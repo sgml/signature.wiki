@@ -15,6 +15,12 @@ https://cordova.apache.org/howto/2018/02/02/cordova-simulate.html
 
 https://reactjs.org/blog/2015/12/16/ismounted-antipattern.html
 
+https://americanexpress.io/faccs-are-an-antipattern/
+
+https://cdb.reacttraining.com/use-a-render-prop-50de598f11ce
+
+https://github.com/facebook/react/blob/master/packages/react-dom/src/__tests__/ReactDOM-test.js
+
 ## String formatting
 http://www.cse.psu.edu/~trj1/cse544-f15/docs/aeg-current.pdf
  
