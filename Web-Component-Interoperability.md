@@ -37,6 +37,16 @@ Pattern Category &#x9; Library &#x9; API Method Name &#x9; URL
 Exception Handler &#x9; React &#x9;&#x9; componentDidCatch &#x9; https://reactjs.org/docs/error-boundaries.html
 </pre>
 
+JSX
+
+You can have a single module that exports many React components. 
+
+Children passed to a custom component can be anything, as long as that component transforms them into something React can understand before rendering.
+
+Some “falsy” values, such as the 0 number, are still rendered by React. To fix this, make sure that the expression before && is always boolean
+
+Conversely, if you want a value like false, true, null, or undefined to appear in the output, you have to convert it to a string first
+
 ## REFERENCES
 * http://www.ibiblio.org/hhalpin/homepage/notes/vcardtable.html
 * https://www.w3.org/2011/rdfa-context/rdfa-1.1
