@@ -187,6 +187,9 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://resources.docs.salesforce.com/214/latest/en-us/sfdc/pdf/salesforce_technical_requirements.pdf
 * https://www.salesforce.com/content/dam/web/en_us/www/documents/platform/salesforce-only-in-lightning-features.pdf
 * https://help.salesforce.com/articleView?id=getstart_browser_aloha.htm&type=5
+* https://github.com/forcedotcom/salesforcedx-vscode/pull/152/commits
+* https://github.com/forcedotcom/salesforcedx-vscode/issues/929
+* https://salesforce.stackexchange.com/questions/231715/how-to-run-apex-anonymous-code-from-visual-studio-code
 
 ## Math
 * https://developer.salesforce.com/blogs/developer-relations/2013/07/selecting-random-numbers-and-records-on-the-force-com-platform-part-1.html
