@@ -30,6 +30,9 @@
 * https://superevr.com/blog/2012/im-shocked-a-url-can-look-like-this/
 * 209.59.119.34
 * https://www.example.com
+* https://yaml.org
+* https://www.crockford.com/
+* http://www.aaronsw.com
 * https://www.internic.net/ 
 * https://sqlite.org
 * http://www.mobileread.mobi/
