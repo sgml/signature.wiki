@@ -204,6 +204,8 @@ https://sites.google.com/site/pydatalog/
 
 # Game Architecture (Scoring, Interaction, Binding)
 
+https://www.xml.com/articles/2019/05/20/game-xforms/
+
 https://jsfiddle.net/twophayse/ay6rkLwt/
 
 https://developer.apple.com/library/archive/samplecode/TicTacToe/Introduction/Intro.html#//apple_ref/doc/uid/DTS40010309
