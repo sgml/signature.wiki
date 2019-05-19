@@ -16,6 +16,12 @@
 1. WPAD
 1. XML Processing Instruction
 
+## Simplest OOP
+
+https://reactjs.org/docs/composition-vs-inheritance.html
+
+https://davidwalsh.name/react-force-render
+
 ## Simplest Stylesheets
 * https://www.w3.org/StyleSheets/base.css
 
