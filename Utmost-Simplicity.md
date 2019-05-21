@@ -25,6 +25,17 @@ https://davidwalsh.name/react-force-render
 ## Simplest Stylesheets
 * https://www.w3.org/StyleSheets/base.css
 
+## Simplest Advanced Search Forms
+* https://www.google.com/advanced_search
+* https://search.yahoo.com//web/advanced
+* https://www.startpage.com/en/advanced-search.html
+
+## Simplest Help Pages
+* https://en.wikipedia.org/wiki/Wikipedia:Advanced_source_searching
+* https://www.reddit.com/wiki/search
+* http://help.bing.microsoft.com/#apex/18/en-us/10002/0
+* https://yandex.com/support/search/how-to-search/advanced-search.html
+
 ## Simplest REPLs
 * https://jsfiddle.net/twophayse/ay6rkLwt/
 * https://metacpan.org/release/Devel-REPL/source/lib/Devel/REPL.pm
