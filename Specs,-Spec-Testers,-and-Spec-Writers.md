@@ -68,8 +68,10 @@ https://www.quirksmode.org/donations.html
 http://www.cssplay.co.uk/ads_page.html
 http://pointedears.de/scripts/test/es-matrix/
 https://mvnrepository.com/open-source/java-specs
+https://developers.google.com/web/updates/2018/03/cssom
 https://maven.apache.org/plugins/maven-shade-plugin/examples/resource-transformers.html
 https://wiki.creativecommons.org/wiki/CC_OpenSearch
+http://www.chromium.org/tab-to-search
 https://www.chenhuijing.com/blog/css-grid-flexbox-combo/
 https://www.linusakesson.net/programming/tty/
 http://codingfreak.blogspot.com/2012/03/daemon-izing-process-in-linux.html
