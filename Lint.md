@@ -1,6 +1,7 @@
 eslint --config ../../../config/eslint/.eslintrc *.js
 
 * https://csvlint.io
+* https://www.crockford.com/jscheck.html
 * http://xmlsoft.org/xmllint.html
 * http://linterrors.com/
 * http://sap.github.io/chevrotain/playground/?example=tutorial%20fault%20tolerance
