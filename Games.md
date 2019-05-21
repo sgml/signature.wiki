@@ -925,6 +925,8 @@ https://en.wikipedia.org/wiki/List_of_commercially_released_independently_develo
 http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titles-the-dreamcast-keeps-on-living
 
 PSOne
+NASCAR 2000
+Valkyrie Profile
 Disney's Atlantis: The Lost Empire ( UPC: 711719463627 )
 Colony Wars 3: Red Sun ( UPC: 031719268443 )
 Einhander ( UPC: 711719424321 )
