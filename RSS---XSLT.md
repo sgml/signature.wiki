@@ -2,6 +2,8 @@
 
 https://www.archives.gov/social-media/rss-feeds.html
 
+https://www.w3.org/TR/void/#opensearch
+
 https://www.dailymail.co.uk/home/rssMenu.html
 
 https://newsroom.courts.ca.gov/rss
