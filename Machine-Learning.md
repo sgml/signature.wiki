@@ -29,6 +29,7 @@
 
 ## NLP
 * https://luckytoilet.wordpress.com/2018/01/01/real-world-applications-of-automaton-theory/
+* https://en.wikipedia.org/wiki/Bag-of-words_model
 * https://www.npmjs.com/package/search-index
 * https://davidwalsh.name/open-search
 * http://2ality.com/2013/06/chrome-omnibox-search.html
