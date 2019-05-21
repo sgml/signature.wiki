@@ -1,3 +1,8 @@
+## Simple Async/DOM comparison
+if (String(this.xhr.keyword).trim() === String(this.handleChange.keyword).trim()) {
+    GO();
+    }
+
 ## Debounce
 * https://gist.github.com/beaucharman/e46b8e4d03ef30480d7f4db5a78498ca
 * https://codeburst.io/throttling-and-debouncing-in-javascript-646d076d0a44?gi=4117630fb481
