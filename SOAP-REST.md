@@ -6,6 +6,21 @@ https://www.oreilly.com/ideas/how-a-restful-api-server-reacts-to-requests
 
 http://webreference.com/authoring/web_service/index-2.html
 
+http://docs.openlinksw.com/virtuoso/soapcallhandling/
+
+http://docs.openlinksw.com/virtuoso/exposplaswsdl/
+
+https://www.codeproject.com/Articles/1182165/Call-a-Web-Service-using-SSIS-then-Store-and-Query
+
+https://wiki.eclipse.org/EclipseLink/Examples/DBWS/EndToEndPLSQLRecord
+
+https://www.eclipse.org/eclipselink/documentation/2.7/dbws/creating_dbws_services009.htm
+
+http://www.yaldex.com/sql_server/progsqlsvr-CHP-8-SECT-3.html
+
+http://infocenter.sybase.com/help/index.jsp?topic=/com.sybase.infocenter.dc36272.1570/html/commands/CHDEACIH.htm
+
+https://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cucm/devguide/9_0_1/xmldev-901/serviceability.pdf
 https://www.nativescript.org/blog/handle-xml-response-from-soap-service-in-nativescript
 
 http://blog.getpostman.com/2014/08/22/making-soap-requests-using-postman/
