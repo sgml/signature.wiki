@@ -112,6 +112,8 @@ Interactive Patch of Selected Files or Commits
 
 Auto Conflict Resolution
 
+>When you get into a failed merge state, the index/stage splits into three. The first index is the abyss. The second index is your version of things. The third is the remote version of things. From here, you can either git checkout file --ours or git checkout file --theirs. This will accept either your file or their file into the stage, overriding the merge conflict in that file. git commit and that pesky merge conflict is dead.
+
     git checkout origin/dev-intgr --ours -- foo.bar
 
     git checkout origin/feature/baseline --ours -- ApplicationMockData.js
