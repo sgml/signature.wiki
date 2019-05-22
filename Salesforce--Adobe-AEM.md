@@ -232,7 +232,6 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://developer.salesforce.com/page/Best_Practices_for_Salesforce_to_Salesforce
 * https://help.salesforce.com/articleView?id=Best-Practices-to-Avoid-Excessive-SOAP-and-REST-API-DML&language=en_US&type=1
 * https://help.salesforce.com/articleView?id=security_transactions_best_practices.htm&type=5
-* https://help.salesforce.com/articleView?id=Best-Practices-to-Avoid-Excessive-SOAP-and-REST-API-DML&language=en_US&type=1
 * https://help.salesforce.com/articleView?id=vpm_considerations_bestpractices.htm&type=5
 * https://help.salesforce.com/articleView?id=business_network_mapping_best_practices.htm&type=5
 * https://help.salesforce.com/articleView?id=domain_name_guidelines.htm&type=0
@@ -496,7 +495,6 @@ https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/i
 https://developer.salesforce.com/page/Alert!_Salesforce_Event_Notification_Designs_for_Force.com_Apps
 https://developer.salesforce.com/page/Streaming_Real_Time_Data_into_Visualforce
 https://developer.salesforce.com/index.php?title=Data_Driven_Menu_with_jQuery
-https://developer.salesforce.com/page/Sample_SOAP_Messages
 https://developer.salesforce.com/blogs/developer-relations/2015/06/running-aura-app-heroku.html
 https://success.salesforce.com/issues_view?id=a1p300000008XKUAA2
 https://research.trust.salesforce.com/vulns/
@@ -668,6 +666,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 
 ## SOAP/REST
 * soap exception error site:trailhead.salesforce.com
+* http://data.un.org/Host.aspx?Content=API
 * https://success.salesforce.com/issues_view?id=a1p3A000000EQLlQAO&title=documentation-fields-described-in-soap-api-developer-guide-and-actual-eventlogfile-does-not-match
 * https://success.salesforce.com/ideaView?id=08730000000kjcwAAA
 * https://success.salesforce.com/ideaView?id=08730000000BqG9AAK
