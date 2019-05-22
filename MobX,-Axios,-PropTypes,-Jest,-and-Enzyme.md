@@ -23,6 +23,7 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 1. https://raw.githubusercontent.com/facebook/react/master/packages/react-is/src/__tests__/ReactIs-test.js
 
 ## Docs
+1. https://airbnb.io/enzyme/docs/api/ReactWrapper/exists.html
 1. https://github.com/mobxjs/mobx/wiki/Migrating-from-mobx-3-to-mobx-4
 1. https://github.com/mobxjs/mobx/blob/master/CHANGELOG.md
 1. https://github.com/facebook/jest/blob/master/CHANGELOG.md
@@ -71,6 +72,8 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 
 ## Migration
 1. https://itnext.io/build-a-view-framework-free-data-layer-based-on-mobx-integration-with-vue-1-8b524b86c7b8
+1. https://goshakkk.name/controlled-vs-uncontrolled-inputs-react/
+1. https://www.robinwieruch.de/conditional-rendering-react/
 1. https://www.robinwieruch.de/mobx-react/
 1. https://appendto.com/2017/08/journey-vue-mobx/
 1. https://stackoverflow.com/questions/45947741/how-to-test-a-mobx-store-function-asynchronously-with-jest
@@ -91,6 +94,8 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 1. https://airbnb.io/enzyme/docs/api/ShallowWrapper/contains.html
 1. https://airbnb.io/enzyme/docs/api/shallow.html
 1. https://devhints.io/enzyme
+1. https://devhints.io/enzyme@2
+1. https://devhints.io/jest
 1. https://jestjs.io/docs/en/expect
 1. https://jestjs.io/docs/en/troubleshooting#tests-are-failing-and-you-don-t-know-why
 1. https://github.com/mobxjs/mobx-react/blob/master/test/propTypes.test.js
