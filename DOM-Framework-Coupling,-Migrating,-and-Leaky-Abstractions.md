@@ -34,6 +34,11 @@ https://www.gamasutra.com/blogs/AlexNichiporchik/20140312/212884/5_things_learne
 * http://www.ericfeminella.com/blog/2014/01/19/quick-tip-backbone-collection-validation/
 
 ## React
+* https://github.com/facebook/react/blob/master/CHANGELOG.md
+* https://github.com/facebook/react/blob/master/packages/react-dom/src/__tests__/ReactFunctionComponent-test.js
+* https://reactjs.org/warnings/legacy-factories.html
+* https://reactjs.org/docs/strict-mode.html
+* https://reactjs.org/warnings/dont-call-proptypes.html
 * https://github.com/facebook/react/issues/8379
 * https://reactjs.org/docs/design-principles.html
 * https://reactjs.org/docs/accessibility.html
@@ -44,6 +49,10 @@ https://www.gamasutra.com/blogs/AlexNichiporchik/20140312/212884/5_things_learne
 * https://github.com/facebook/react/issues/12500
 
 ## MobX
+* https://mobx.js.org/refguide/api
+* https://mobx.js.org/refguide/computed-decorator.html - Getters/Setters
+* https://mobx.js.org/refguide/spy.html - Trace mutation observers
+* https://mobx.js.org/refguide/when.html - Cancel Computed Values like hide/show
 * https://stackoverflow.com/questions/45700250/objects-are-not-valid-as-a-react-child-found-object-with-keys
 * https://stackoverflow.com/questions/40897966/objects-are-not-valid-as-a-react-child-in-internet-explorer-11-for-react-15-4-1
 
