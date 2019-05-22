@@ -377,6 +377,7 @@ https://www.roberthalf.com/blog/job-market/22-best-technology-job-boards-you-nee
 
 
 # Gender Bias
+* https://www.apnews.com/700263dd1dd14586a48f70f5912ce2ab
 * http://www.devouard.org/english/public-speaker
 * https://www.self.com/story/sevyn-streeter-depression-mental-health
 * https://www.huffingtonpost.com/lauren-bacon/women-in-tech-and-empathy_b_2573434.html
