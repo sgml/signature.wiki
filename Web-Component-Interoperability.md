@@ -69,6 +69,7 @@ Conversely, if you want a value like false, true, null, or undefined to appear i
 * http://vuetips.com/global-event-bus
 * https://staltz.com/nothing-new-in-react-and-flux-except-one-thing.html
 * https://medium.com/@foxdonut00/you-dont-need-redux-mobx-rxjs-cerebral-6a735b150a02
+* http://zhenhua-lee.github.io/react/state-manage.html
 * https://reactjs.org/docs/uncontrolled-components.html 
 * https://daveceddia.com/angular-directives-mapped-to-react/
 * https://docs.microsoft.com/en-us/sharepoint/dev/general-development/build-reusable-components-for-sharepoint
