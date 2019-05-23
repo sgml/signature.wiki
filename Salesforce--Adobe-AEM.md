@@ -82,6 +82,7 @@ url:servlet ext:pdf site:salesforce.com
 * https://help.salesforce.com/articleView?id=search_index_considerations.htm&type=5
 
 ## Auditing Tools / Heroku Apps
+* https://cloud4good.com/announcements/audit-trail-hidden-gem/
 * https://help.salesforce.com/articleView?id=approval_history_reports.htm&type=5
 * https://admin.salesforce.com/salesforce-csi-uncovering-previously-built
 * https://starter-kit-demo.herokuapp.com/
@@ -849,6 +850,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://help.salesforce.com/articleView?id=approval_history_reports.htm&type=5
 * https://www.postgresql.org/docs/9.5/sql-notify.html
 * https://devcenter.heroku.com/articles/java-support
+* https://cumulusci.readthedocs.io/en/latest/features.html
 
 ## Heroku Connect
 * https://www.sparkpost.com/blog/forwarding-inbound-email-with-heroku/
@@ -1094,6 +1096,8 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://help.salesforce.com/articleView?id=custommetadatatypes_limits.htm&type=5
 
 ## Custom Extensions
+* https://katiekodes.com/salesforce-custom-metadata-vs-custom-objects/
+* https://www.sputnikmoment.com/re-parenting-records-and-what-it-does-to-workflows/
 * https://resources.docs.salesforce.com/212/latest/en-us/sfdc/pdf/extend_code.pdf
 * https://help.salesforce.com/articleView?id=csp_trusted_sites.htm&type=5
 * https://help.salesforce.com/articleView?id=pages_browser_security_settings.htm&type=0
@@ -1777,6 +1781,7 @@ Format:2xx0xx000
 * https://developer.salesforce.com/forums/?id=906F00000008vMRIAY
 * https://developer.salesforce.com/docs/atlas.en-us.salesforce_developer_environment_tipsheet.meta/salesforce_developer_environment_tipsheet/salesforce_developer_environment_overview.htm
 * https://github.com/developerforce/Force.com-Toolkit-for-PHP/blob/master/soapclient/metadata.wsdl.xml
+* https://github.com/SalesforceFoundation/Cumulus/blob/master/src/package.xml
 * http://mvnrepository.com/artifact/com.force.api/force-wsc
 
 ## OData
