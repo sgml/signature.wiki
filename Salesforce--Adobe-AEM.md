@@ -339,6 +339,7 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * http://certification.salesforce.com/OnlineProctoringGuide-WindowsOperatingSystem.pdf
 * http://certification.salesforce.com/OnlineProctoringGuide-MacintoshOperatingSystem.pdf
 * https://www.salesforce.com/dreamforce/certification/
+* http://salesforcememo.com/2017/09/18/how-to-prepare-for-and-pass-identity-and-access-management-designer-exam/
 * https://success.salesforce.com/ideaView?id=08730000000DltWAAS
 * http://certification.salesforce.com/certification-detail-print?conId=003G0000017EBHmIAO
 * https://trailhead.salesforce.com/credentials/developeroverview
@@ -1906,6 +1907,12 @@ Format:2xx0xx000
 * https://salesforce.stackexchange.com/questions/213736/api-access-to-trailhead-data
 
 # Non-Profit / Education
+https://powerofus.force.com/s/article/NPSP-Documentation
+http://developer.salesforce.org/Cumulus/Contributor/Developer-Edition-Salesforce-Instance.html
+https://s3-us-west-2.amazonaws.com/sfdo-docs/npsp_upgrade_guide.pdf
+https://developer.salesforce.com/page/Nonprofit_Starter_Pack_Account_Model
+
+https://github.com/americanexpress/jest-image-snapshot/issues/36
 * https://tech.ucsf.edu/salesforce-ucsf-build-simple-crms-fast
 * http://www4.uky.edu/lifecycle/sites/www.uky.edu.lifecycle/files/Salesforce.org%20for%20UK%20%28screenshots%29%201.17.17%20%281%29.pdf
 * https://aggieservice.ucdavis.edu/s/article/How-to-Access-the-Knowledge-Base
