@@ -367,6 +367,7 @@ Bit.Trip Runner
 Castlevania: The Adventure ReBirth
 Art of Balance
 Lead the Meerkats
+Pokémon Rumble
 http://wehackwii.pbworks.com/w/page/24811097/WiiWare%20NTSCU
 
 Virtual Console
@@ -416,6 +417,7 @@ Drone Tactics
 Advance Wars: Days of Ruin
 Final Fantasy XII: Revenant Wings
 Glory Days 2
+Pokémon Conquest
 
 <h4>Point and Click</h4>
 Phoenix Wright
@@ -434,9 +436,11 @@ Super Scribblenauts
 Mario vs. Donkey Kong: Mini-Land Mayhem
 
 <h4>Action</h4>
+Pokémon Rumble Blast
 Bleach: Blade of Fate
 Bleach: The 3rd Phantom
 Ninja Gaiden: Dragon Sword
+Mini Ninjas
 Rondo of Swords
 Assassin's Creed 2
 Ultimate Spider-Man
@@ -940,12 +944,18 @@ C-12: Final Resistance ( UPC: 711719466628 )
 Tiny Toon Adventures: Plucky's Big Adventure ( UPC: 815315000078 )
 Spider-Man 2: Enter Electro ( UPC: 047875801738 )
 Wu-Tang: Shaolin Style ( UPC:  047875108158 )
+Legend of Mana 
+Chrono Cross
+Final Fantasy IX
 
 N64
 Mystical Ninja Starring Goemon ( UPC: 083717180142 )
 Goemon's Great Adventure ( UPC: 083717180142 )
 Looney Toons: Duck Dodgers ( UPC: 020295120115 )
 Ogre Battle 64 ( UPC: 730865730032 )
+Monopoly
+Lode Runner 3-D
+Rocket: Robot on Wheels
 
 PS2
 Get on da Mic
@@ -990,6 +1000,7 @@ Harvest Moon
 Kirby's Dream Land 3
 Illusion of Gaia
 Marvel Super Heroes In War of the Gems
+Torneko: The Last Hope
 
 Genesis
 Star Trek: The Next Generation: Echoes From the Past
@@ -1015,6 +1026,7 @@ The Spongebob Squarepants Movie ( UPC: 785138321639 )
 American Dragon: Jake Long ( UPC: 712725002558 )
 X-Men: The Official Game ( UPC: 047875814431 )
 TMNT
+Hudson Best Collection
 The Legend of Spyro: The Eternal Night
 Sega Arcade Gallery ( UPC: 785138321219 )
 Sonic Advance + Sonic Pinball Party Combo Pack ( UPC: 010086600339 )
