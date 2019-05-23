@@ -927,6 +927,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 PSOne
 NASCAR 2000
 Valkyrie Profile
+Bomberman
 Disney's Atlantis: The Lost Empire ( UPC: 711719463627 )
 Colony Wars 3: Red Sun ( UPC: 031719268443 )
 Einhander ( UPC: 711719424321 )
@@ -984,6 +985,9 @@ Strike Eagle
 Front Mission
 Syndicate
 Shadowrun
+Cool World
+Harvest Moon
+Marvel Super Heroes In War of the Gems
 
 Genesis
 Star Trek: The Next Generation: Echoes From the Past
