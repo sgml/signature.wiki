@@ -987,6 +987,8 @@ Syndicate
 Shadowrun
 Cool World
 Harvest Moon
+Kirby's Dream Land 3
+Illusion of Gaia
 Marvel Super Heroes In War of the Gems
 
 Genesis
