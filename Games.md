@@ -980,6 +980,28 @@ WWE All Stars
 
 SNES
 NCAA Basketball
+Strike Eagle
+Front Mission
+Syndicate
+Shadowrun
+
+Genesis
+Star Trek: The Next Generation: Echoes From the Past
+Aerobiz Supersonic
+Outrunners
+Zero Tolerance
+Virtual Pinball
+Tecmo Super Hockey
+Tiny Toon Adventures: Buster's Hidden Treasure
+Disney's Aladdin
+Prince of Persia
+Sylvester and Tweety in Cagey Capers
+Sparkster
+Greatest Heavyweights
+Ranger X
+The Adventures of Batman & Robin
+Red Zone
+
 
 GBA
 Justice League Heroes: The Flash ( UPC: 788687400237 )
