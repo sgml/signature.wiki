@@ -390,7 +390,6 @@ Sin and Punishment
 Kirby's Adventure
 Riot Zone
 Rygar
-Shadow of the Ninja
 Zoda's Revenge: StarTropics II
 Ufouria: The Saga
 Ys I and II
@@ -487,6 +486,7 @@ Final Fantasy III
 Chrono Trigger
 Rune Factory
 Rune Factory 3: A Fantasy Harvest Moon
+Little King's Story
 Dragon Quest IX: Protectors of the Starry Sky
 Drawn to Life: The Next Chapter
 Atelier Annie: Alchemists of Sera Island
@@ -515,6 +515,7 @@ Nine Hours, Nine Persons, Nine Doors
 IL-2 Sturmovik: Birds of Prey
 Grand Theft Auto
 Call of Duty 4
+SimCity DS
 
 <h4>Racing</h4>
 Race Driver GRID
@@ -995,6 +996,9 @@ Strike Eagle
 Front Mission
 Syndicate
 Shadowrun
+Last Action Hero
+Theme Park
+Populus 2
 Cool World
 Harvest Moon
 Kirby's Dream Land 3
@@ -1046,6 +1050,7 @@ The Legend of Zelda: Link's Awakening DX
 Shantae
 
 NES
+Adventures of Bayou Billy
 Little Nemo: The Dream Master
 Vice: Project Doom
 Adventures of Lolo
