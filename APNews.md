@@ -1,0 +1,10 @@
+* https://www.apnews.com/Mobilenetworks
+* https://www.apnews.com/Mobilephones
+* https://www.apnews.com/Smartphones
+* https://www.apnews.com/Software
+* https://www.apnews.com/Email
+* https://www.apnews.com/Wi-fi
+* https://www.apnews.com/Textmessaging
+* https://www.apnews.com/FederalCommunicationsCommission
+* https://www.apnews.com/Lawsuits
+* https://www.apnews.com/Economy
