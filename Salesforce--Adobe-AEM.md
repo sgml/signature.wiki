@@ -2007,6 +2007,7 @@ Content authoring and editorial functionality is separate from front-end develop
 project references resources field overview roadmap -issues domain:www.drupal.org
 title:faq site:www.drupal.org
 * https://www.drupal.org/project/webform
+* https://www.drupal.org/project/google_feeds
 * https://www.drupal.org/core/gates
 * https://www.drupal.org/association/faq
 * https://www.drupal.org/blog/three-ways-we-can-improve-drupals-evaluator-experience
