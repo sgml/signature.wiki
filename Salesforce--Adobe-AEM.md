@@ -2004,11 +2004,24 @@ Content authoring and editorial functionality is separate from front-end develop
 * https://helpx.adobe.com/experience-manager/6-4/sites/developing/using/model-data.html
 
 ## Drupal
-
+project references resources field overview roadmap -issues domain:www.drupal.org
+title:faq site:www.drupal.org
+* https://www.drupal.org/project/webform
+* https://www.drupal.org/core/gates
+* https://www.drupal.org/association/faq
 * https://www.drupal.org/blog/three-ways-we-can-improve-drupals-evaluator-experience
+* https://www.drupal.org/planet
+* https://www.drupal.org/core/d8-frontend-bc-policy
 * https://www.drupal.org/node/2365547
 * https://dri.es/how-to-decouple-drupal-in-2018
 * https://dri.es/announcing-node-js-on-acquia-cloud
 * https://builtwith.com/ancestry.com
 * https://css-tricks.com/what-is-a-headless-cms/
-*
+* https://www.drupal.org/project/gender
+* https://www.drupal.org/project/rules
+* https://www.drupal.org/project/features
+* https://www.drupal.org/project/comment_notify
+
+## Fractal
+http://www.fractal.org/Fractalary/Fractalary.htm
+http://thevscn.blogspot.com/2013/02/the-heart-plan-mandelbrot-set-and-torus.html
