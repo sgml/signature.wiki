@@ -478,6 +478,7 @@ LEGO Batman 2
 LEGO Marvel Super Heroes: Universe in Peril ( UPC: 883929319794 )
 Kirby: Mass Attack
 Ghost Trick: Phantom Detective
+Solatorobo: Red the Hunter
 
 
 <h4>RPG</h4>
@@ -933,6 +934,7 @@ PSOne
 NASCAR 2000
 Valkyrie Profile
 Bomberman
+Tail Concerto
 Disney's Atlantis: The Lost Empire ( UPC: 711719463627 )
 Colony Wars 3: Red Sun ( UPC: 031719268443 )
 Einhander ( UPC: 711719424321 )
