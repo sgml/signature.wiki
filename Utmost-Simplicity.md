@@ -16,6 +16,11 @@
 1. WPAD
 1. XML Processing Instruction
 
+## Simplest Functions
+1. Tacit Programming (no named args via Rest Parameters/Arguments Array + Array.of )
+1. Proxy for all assignment/method calls to avoid mocks
+1. Date based IDs for all DOM elements to avoid inline event handlers
+
 ## Simplest OOP
 
 https://reactjs.org/docs/composition-vs-inheritance.html
