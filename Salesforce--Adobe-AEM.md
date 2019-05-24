@@ -2010,6 +2010,7 @@ title:faq site:www.drupal.org
 * https://www.drupal.org/core/gates
 * https://www.drupal.org/association/faq
 * https://www.drupal.org/blog/three-ways-we-can-improve-drupals-evaluator-experience
+* https://www.drupal.org/forum/general/general-discussion/2015-12-21/so-long-drupal-i-am-going-to-wordpress
 * https://www.drupal.org/planet
 * https://www.drupal.org/core/d8-frontend-bc-policy
 * https://www.drupal.org/node/2365547
