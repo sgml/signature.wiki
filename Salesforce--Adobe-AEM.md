@@ -2006,6 +2006,7 @@ Content authoring and editorial functionality is separate from front-end develop
 ## Drupal
 project references resources field overview roadmap -issues domain:www.drupal.org
 title:faq site:www.drupal.org
+* https://www.drupal.org/project/feeds_ex
 * https://www.drupal.org/project/webform
 * https://www.drupal.org/project/google_feeds
 * https://www.drupal.org/core/gates
