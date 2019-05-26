@@ -2,6 +2,7 @@
 
 >>I work at one such large org. We would pay good money for a 5 year support contract for a fixed version of a framework getting backported security (and maybe a few feature) updates.
 
+* https://en.wikipedia.org/wiki/Jeopardy!_audition_process
 * https://www.apnews.com/BusinessWire/d5d005bb970341028eb9c5cf1e6ce59b
 * https://www.apnews.com/c18886af6ba7432db5a27f0d9fef1e15
 * https://synchchaos.com/essay-from-ayokunle-adeleye-13/
