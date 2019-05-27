@@ -1,3 +1,17 @@
+## Mathematics
+* https://en.wikipedia.org/wiki/Droste_effect
+* http://www.human-resonance.org/phi.html
+* https://www.forbes.com/sites/startswithabang/2019/03/15/this-is-why-the-multiverse-must-exist/#689b72cb6d08
+* https://www.forbes.com/sites/startswithabang/2016/07/14/the-multiverse-for-non-scientists/#6221661766ce
+* https://www.maa.org/sites/default/files/images/upload_library/4/vol6/Growney/MathPoetry.html
+* https://en.wikipedia.org/wiki/Significance_of_numbers_in_Judaism
+* https://phys.org/news/2007-05-law-digits-scientists.html
+* https://gamasutra.com/blogs/EduardoGraells/20141217/232531/From_Game_Balance_and_MetaGame_to_Matchup_Prediction_Understanding_the_Street_Fighter_Tier_List.php
+* https://poetrywithmathematics.blogspot.com/2010/05/epitome-eulers-identity.html
+* https://www.khouse.org/articles/2003/482/
+* https://www.gamasutra.com/blogs/VasiliySabirov/20170801/302792/Game_Seasonality_How_to_Predict_Your_Numbers_in_Summer.php
+* https://strategywiki.org/wiki/Tetris_(Tengen)
+
 ## Youth
 * http://eyesofesca.com/
 * https://en.wikipedia.org/wiki/Lil_Mosey
