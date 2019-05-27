@@ -14,6 +14,8 @@
 * http://billiards.colostate.edu/threads/physics.html
 * http://mathworld.wolfram.com/Billiards.html
 * https://www.quora.com/Why-doesnt-Bohmian-Mechanics-receive-more-attention
+* https://hsm.stackexchange.com/questions/6276/why-and-who-was-the-first-to-denote-the-square-root-operation-in-fractional-form
+* https://themathematicaltourist.wordpress.com/2014/05/24/a-piece-of-the-berlin-papyrus/
 
 * https://www.r-bloggers.com/python-r-vs-spss-sas/
 * https://pandas.pydata.org/pandas-docs/stable/overview.html
