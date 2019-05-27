@@ -12,6 +12,9 @@
 * https://medium.com/@mikeharrisNY/the-heist-is-the-coin-toss-77ee4d870037
 * https://docs.aws.amazon.com/silk/latest/developerguide/machine-learning.html
 * https://www.codeproject.com/Articles/4414/A-Proposed-Model-for-Simulating-Human-Artificial-I
+* https://sports.stackexchange.com/questions/749/do-basketball-players-tend-to-improve-at-shooting-free-throws-over-the-course-of
+* https://sports.stackexchange.com/questions/12074/how-to-collect-stats-in-nba
+* https://sports.stackexchange.com/questions/20922/is-there-a-standard-advanced-stat-in-basketball-for-measuring-player-consist
 
 ## Techniques
 * https://rosettacode.org/wiki/Rock-paper-scissors
