@@ -898,6 +898,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Final Fight: Double Impact
 * Bit.Trip Presents...Runner2: Future Legend of Rhythm Alien
 * Guacameelee
+* Lara Croft and the Guardian of Light
 
 PC
 ===
@@ -933,6 +934,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 PSOne
 NASCAR 2000
 Valkyrie Profile
+Breath of Fire IV
 Bomberman
 Tail Concerto
 Disney's Atlantis: The Lost Empire ( UPC: 711719463627 )
@@ -995,6 +997,7 @@ WWE All Stars
 SNES
 NCAA Basketball
 Strike Eagle
+Wings 2: Aces High
 Front Mission
 Syndicate
 Shadowrun
@@ -1010,6 +1013,7 @@ Torneko: The Last Hope
 
 Genesis
 Star Trek: The Next Generation: Echoes From the Past
+Light Crusader
 Aerobiz Supersonic
 Outrunners
 Zero Tolerance
@@ -1032,6 +1036,7 @@ The Spongebob Squarepants Movie ( UPC: 785138321639 )
 American Dragon: Jake Long ( UPC: 712725002558 )
 X-Men: The Official Game ( UPC: 047875814431 )
 TMNT
+Mario Pinball Land
 Hudson Best Collection
 The Legend of Spyro: The Eternal Night
 Sega Arcade Gallery ( UPC: 785138321219 )
@@ -1040,6 +1045,8 @@ Capcom Classics Mini Mix ( UPC: 013388280308 )
 Spider-Man: Mysterio's Menace
 Spider-Man 3
 Zelda: A Link to the Past
+Scurge: Hive
+Juka and the Monophonic Menace
 
 GBC
 Cannon Fodder
@@ -1060,6 +1067,7 @@ Ducktales
 Darkwing Duck
 Chip and Dale Rescue Rangers
 Tecmo Super NBA Basketball
+Tetris: The Soviet Mind Game
 
 CONSOLES
 PSP 1000: ( UPC: 711719850700 )
