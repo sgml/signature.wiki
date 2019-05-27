@@ -813,6 +813,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * The Legend of Heroes: Trails of Cold Steel
 * The Legend of Heroes: Trails of Cold Steel II 
 * El Shaddai: Ascension of the Metatron
+* Asura's Wrath
 * Starkhawk
 * Tom Clancy's H.A.W.X
 * Test Drive Unlimited 2
