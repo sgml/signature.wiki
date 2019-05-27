@@ -1,3 +1,49 @@
+Use the following process:
+
+* To update the data from the client, use a custom HTTP header via AJAX
+* To send the data from the server, bind the custom HTTP header value to a cookie using mod_session
+
+>Browser based session
+
+     Session On
+     SessionCookieName session path=/
+
+>The session is not useful unless it can be written to or read from. The following example shows how values can be injected into the session through the use of a predetermined HTTP response header called X-Replace-Session.
+
+>Writing to a session
+
+    Session On
+    SessionCookieName session path=/
+    SessionHeader X-Replace-Session
+
+>The header should contain name value pairs expressed in the same format as a query string in a URL, as in the example below. Setting a key to the empty string has the effect of removing that key from the session.
+
+* For persistence, store the custom HTTP header or the entire cookie into an environment variable using `SetEnv`. For example:
+
+        SetEnv X-Replace-Session %{X-Replace-Session}
+        SetEnv X-Replace-Session req_novary('X-Replace-Session')
+        SetEnv X-Replace-Session resp('X-Replace-Session')
+
+        SetEnv HTTP_COOKIE %{HTTP_COOKIE}
+
+ 
+
+**References**
+
+* [mod_session](https://httpd.apache.org/docs/2.4/mod/mod_session.html)
+
+* [mod_env](https://httpd.apache.org/docs/2.4/mod/mod_env.html)
+
+* [RewriteRule flags](https://httpd.apache.org/docs/2.4/rewrite/flags.html)
+
+* [Expressions in Apache HTTP Server - Apache HTTP Server Version 2.5](https://httpd.apache.org/docs/trunk/expr.html)
+
+* [General Size Limits: Cookies, Headers, URLs | Fastly](https://community.fastly.com/t/general-size-limits-cookies-headers-urls/284)
+
+* [set Environment variable as cookie (apache) - Stack Overflow](https://stackoverflow.com/questions/43534891/set-environment-variable-as-cookie-apache)
+
+* [Browser Storage Limits and Eviction Criteria | MDN](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Browser_storage_limits_and_eviction_criteria)
+
 . https://www.slideshare.net/RomanTeresch/jetty-tls-troubleshooting
 . https://developer.xamarin.com/api/namespace/Org.Apache.Http.Client/
 . https://www.codeproject.com/Articles/1223459/Using-Jetty-to-Serve-Static-Web-Content
