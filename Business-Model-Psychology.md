@@ -183,6 +183,7 @@
 
 # Historical Bias
 * https://www.apnews.com/1a64f4b2eed74402a5ae36c9a9bd6d6f
+* https://www.apnews.com/527ebbffde1e41dc87e62fcad8f846b4
 * https://scholar.lib.vt.edu/ejournals/JOTS/v30/v30n4/pdf/johnson.pdf
 * http://xroads.virginia.edu/~MA03/faturoti/harlem/collage/washington.html
 * https://www.apnews.com/18b84bb032e048b3958467f1e744ca6c/AP-Explains:-Modern-media-magnify-impact-of-assassinations
