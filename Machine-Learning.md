@@ -11,10 +11,15 @@
 * https://blog.wolfram.com/2010/11/30/how-to-win-at-coin-flipping/
 * https://medium.com/@mikeharrisNY/the-heist-is-the-coin-toss-77ee4d870037
 * https://docs.aws.amazon.com/silk/latest/developerguide/machine-learning.html
+
+## Research
 * https://www.codeproject.com/Articles/4414/A-Proposed-Model-for-Simulating-Human-Artificial-I
 * https://sports.stackexchange.com/questions/749/do-basketball-players-tend-to-improve-at-shooting-free-throws-over-the-course-of
 * https://sports.stackexchange.com/questions/12074/how-to-collect-stats-in-nba
 * https://sports.stackexchange.com/questions/20922/is-there-a-standard-advanced-stat-in-basketball-for-measuring-player-consist
+* https://prosportsanalytics.com/2017/05/25/predicting-nba-salaries-part-1/
+* http://horror.dreamdawn.com/?p=49113
+* https://www.gamasutra.com/blogs/PaulTozour/20141216/232023/The_Game_Outcomes_Project_Part_1_The_Best_and_the_Rest.php
 
 ## Techniques
 * https://rosettacode.org/wiki/Rock-paper-scissors
@@ -23,6 +28,8 @@
 * https://www.reddit.com/r/askscience/comments/3zghfk/mathematics_probability_question_do_we_treat_coin/
 * https://statweb.stanford.edu/~susan/papers/headswithJ.pdf
 * https://www.kaggle.com/yusukesaito0141/bigqueryml-is-all-you-need
+* https://codegolf.stackexchange.com/questions/11880/build-a-working-game-of-tetris-in-conways-game-of-life
+* https://gamedev.stackexchange.com/questions/55151/rpg-logarithmic-leveling-formula
 
 ## Relational Data Interoperability
 * http://www.kde.cs.tsukuba.ac.jp/~masa/papers/thesis.pdf
