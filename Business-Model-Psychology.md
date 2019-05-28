@@ -225,6 +225,7 @@
 * https://everipedia.org/wiki/lang_en/steven-pruitt/
 
 # Free Bias
+* http://jsfiddle.net/leaverou/5X5Tq/
 * https://en.wikipedia.org/wiki/Moka_exchange
 * https://en.wikipedia.org/wiki/Postcardware
 * https://en.wikipedia.org/wiki/Social_center
