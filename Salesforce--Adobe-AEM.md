@@ -2031,7 +2031,3 @@ https://sports.stackexchange.com/questions/12074/how-to-collect-stats-in-nba
 * https://www.drupal.org/project/rules
 * https://www.drupal.org/project/features
 * https://www.drupal.org/project/comment_notify
-
-## Fractal
-http://www.fractal.org/Fractalary/Fractalary.htm
-http://thevscn.blogspot.com/2013/02/the-heart-plan-mandelbrot-set-and-torus.html
