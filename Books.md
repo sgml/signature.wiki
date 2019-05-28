@@ -6,6 +6,12 @@ All You Need to Know about the Music Business
 
 https://www.goodreads.com/list/show/23942.Books_Read_by_Tupac_Shakur_
 
+https://en.wikipedia.org/wiki/2019_in_public_domain
+
+https://en.wikipedia.org/wiki/Abram_Ranovich
+
+https://en.wikipedia.org/wiki/Why_We_Can%27t_Wait
+
 http://pubgen.com/blog/book-richest-man-world-billionaires/
 
 https://archive.org/stream/copticapocrypha00robigoog/copticapocrypha00robigoog_djvu.txt
