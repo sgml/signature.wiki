@@ -21,6 +21,9 @@
 ## Implementations
 * https://w3c.github.io/wot-security/
 * https://support.microsoft.com/en-us/help/172983/explanation-of-the-three-way-handshake-via-tcp-ip
+* https://tools.ietf.org/id/draft-burgess-promise-iot-arch-01.html
+* https://tools.ietf.org/html/rfc8568
+* https://tools.ietf.org/id/draft-geng-netslices-architecture-01.html
 
 ## Blockchain
 * https://geoprise.com/blog/adding-blockchain-erp-system
