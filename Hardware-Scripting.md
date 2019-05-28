@@ -5,6 +5,7 @@
 * https://www.youtube.com/watch?v=BiBvOGP-GNg
 * https://reactjsexample.com/game-of-life-in-react-and-redux/
 * https://www.gamasutra.com/view/feature/134736/an_intro_to_cellular_automation.php
+* https://liballeg.org/
 * https://softwareengineering.stackexchange.com/questions/179501/which-are-the-fundamental-stack-manipulation-operations
 * http://www.eurogamer.net/articles/digitalfoundry-2017-soul-reaver-legacy-of-kain-the-genesis-of-todays-open-world-epics
 * https://en.wikipedia.org/wiki/Stack_machine
