@@ -67,3 +67,15 @@ https://www.sciencedaily.com/releases/2010/01/100107143909.htm
 https://www.quantumgravityresearch.org/golden-ratio-in-nature-overview
 
 https://apps.dtic.mil/dtic/tr/fulltext/u2/a165185.pdf
+
+https://www.sciencedaily.com/releases/2008/05/080529141344.htm
+
+https://gamedev.stackexchange.com/questions/55151/rpg-logarithmic-leveling-formula
+
+https://www.sciencedaily.com/releases/2008/05/080529141344.htm
+
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035662
+
+http://news.mit.edu/2012/thinking-logarithmically-1005
+
+https://www.livescience.com/50940-logarithms.html
