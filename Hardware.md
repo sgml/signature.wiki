@@ -100,6 +100,9 @@ Fishing/Sealing Walls
 * https://www.huduser.gov/portal/publications/moisture.pdf
 * https://www.practical-home-theater-guide.com/support-files/home-theater-wiring-guide-crutchfield.pdf
 
+Bike Repair
+* https://www.razor.com/wp-content/uploads/2018/02/SX350_MX350_400_MAN_US_180614.pdf
+
 Cisco
 * https://www.cisco.com/c/en/us/td/docs/routers/connectedgrid/antennas/installing/cg_antenna_install_guide/Installation.pdf
 * https://www.cisco.com/c/dam/en/us/td/docs/video/access_edge/RF_Electronics/Cisco-1_2GHz-GainMaker-System-Amplifier-Installation-and-Operation-Guide.pdf
