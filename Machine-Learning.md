@@ -11,6 +11,10 @@
 * https://blog.wolfram.com/2010/11/30/how-to-win-at-coin-flipping/
 * https://medium.com/@mikeharrisNY/the-heist-is-the-coin-toss-77ee4d870037
 * https://docs.aws.amazon.com/silk/latest/developerguide/machine-learning.html
+* https://en.wikipedia.org/wiki/Logic_learning_machine
+* https://en.wikipedia.org/wiki/Hierarchical_classifier
+* https://en.wikipedia.org/wiki/Quasi-likelihood
+
 
 ## Research
 * https://www.codeproject.com/Articles/4414/A-Proposed-Model-for-Simulating-Human-Artificial-I
