@@ -11,6 +11,7 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 1. https://github.com/moroshko/react-autosuggest/issues/362
 
 ## Spy Limitations
+1. https://stackoverflow.com/questions/41150475/how-to-fake-being-offline-in-jasmine
 1. https://github.com/facebook/jest/issues/6798
 1. https://github.com/facebook/jest/issues/6798
 1. https://github.com/jasmine/jasmine/issues/299
