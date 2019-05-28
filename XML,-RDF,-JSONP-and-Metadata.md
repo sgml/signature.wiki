@@ -1,3 +1,5 @@
+* https://tools.wmflabs.org/wikidata-exports/rdf/
+
 * https://en.wikipedia.org/wiki/Common_Crawl#cite_note-semanticweb_1-7
 
 * https://medium.com/virtuoso-blog/describing-a-new-york-times-web-service-7a07a11019ae
