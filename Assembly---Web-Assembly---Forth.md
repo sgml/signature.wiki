@@ -1,6 +1,7 @@
 * https://meatfighter.com/nintendotetrisai/
 * https://rosettacode.org/wiki/Loops/Infinite#ARM_Assembly
 * https://www.theiphonewiki.com/wiki/MobileDevice_Library
+* https://android-developers.googleblog.com/2015/07/game-performance-data-oriented.html
 * http://cggallant.blogspot.com/2018/01/webassembly-caching-when-using.html
 * https://en.wikipedia.org/wiki/Fork_bomb
 * http://files.catwell.info/misc/mirror/lua-5.2-bytecode-vm-dirk-laurie/lua52vm.html
