@@ -23,6 +23,22 @@ function addPointOrVector(a, b) {
 
 https://www.tonymarston.net/php-mysql/singletons-are-not-evil.html
 
+https://0x00sec.org/t/linux-internals-the-art-of-symbol-resolution/1488
+
+https://lwn.net/Kernel/LDD2/ch11.lwn
+
+https://www.gnu.org/software/kawa/Mangling.html
+ 
+https://hsivonen.fi/no-json-ns/
+
+https://www.bennadel.com/blog/1370-ask-ben-instantiating-nested-java-classes-in-coldfusion.htm
+
+https://academy.realm.io/posts/swift-summit-boris-bugling-runtime-funtime/
+
+http://buegling.com/blog/2015/5/3/swift-access-modifiers
+
+http://www.globalnerdy.com/2014/06/03/swift-fun-fact-1-you-can-use-emoji-characters-in-variable-constant-function-and-class-names/
+
 https://www.keithcirkel.co.uk/proposal-operator-overloading/
 
 http://2ality.com/2016/01/classes-inner-names.html#the-inner-names-of-classes
