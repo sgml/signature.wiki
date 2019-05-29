@@ -47,7 +47,9 @@ RJ45
 1. https://en.wikipedia.org/wiki/Structured_cabling#Standards
 
 IP Camera
-
+1. https://www.hometips.com/diy-how-to/hardwire-home-surveillance-cameras.html
+1. https://reolink.com/how-to-run-security-camera-wires/
+1. https://www.ezwatch.com/security-cameras/wiring-power-security-cameras
 1. https://www.codingepiphany.com/2015/02/10/easy-secure-home-ip-camera-access-with-your-own-vpn/
 1. https://medium.com/@jaredtoddpetersen/home-security-live-streaming-with-raspberry-pi-f9293efca7ba
 1. https://www.instructables.com/id/Raspberry-Pi-as-low-cost-HD-surveillance-camera/
