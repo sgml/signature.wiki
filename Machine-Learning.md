@@ -35,6 +35,9 @@
 * https://codegolf.stackexchange.com/questions/11880/build-a-working-game-of-tetris-in-conways-game-of-life
 * https://gamedev.stackexchange.com/questions/55151/rpg-logarithmic-leveling-formula
 
+## OCR
+* https://www.makeuseof.com/tag/convert-handwriting-text-ocr/
+
 ## Relational Data Interoperability
 * http://www.kde.cs.tsukuba.ac.jp/~masa/papers/thesis.pdf
 * http://cmj4.web.rice.edu/mat_vec.pdf
