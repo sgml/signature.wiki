@@ -28,11 +28,11 @@ COMMON COMPONENTS
     wai-aria
     i18n
 
-Tranclusion
+## Transclusion
 The collections are the key:
 >Added React.Children.toArray which takes a nested children object and returns a flat array with keys assigned to each child. This helper makes it easier to manipulate collections of children in your render methods, especially if you want to reorder or slice this.props.children before passing it down. In addition, React.Children.map now returns plain arrays too.
 
-ES6 Modules
+## ES6 Modules
 
 With CommonJS, on the other hand, the shape of a module is not known until after the code is evaluated. What this means is, without making significant changes to the ECMAScript language spec, it will not be possible to use Named Imports from a CommonJS module. 
 
