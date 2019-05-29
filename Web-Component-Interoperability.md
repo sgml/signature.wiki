@@ -186,3 +186,4 @@ https://redux.js.org/introduction/ecosystem
 * https://msdn.microsoft.com/en-us/magazine/mt632272.aspx
 * http://odinodin.no/2015-07-14-react-hover/
 * https://www.balisage.net/Proceedings/vol21/html/Thompson01/BalisageVol21-Thompson01.html
+* https://codeburst.io/the-true-delight-of-reacts-error-and-warning-messages-137002a3bbd4
