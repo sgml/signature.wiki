@@ -2,6 +2,8 @@
 
 * http://www.perfectxml.com/
 
+* https://community.openhab.org/t/spice-up-your-sitemap-with-unicode-symbols/13866/2
+
 * https://en.wikipedia.org/wiki/Common_Crawl#cite_note-semanticweb_1-7
 
 * https://medium.com/virtuoso-blog/describing-a-new-york-times-web-service-7a07a11019ae
