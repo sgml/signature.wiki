@@ -2,6 +2,8 @@ achsah keturah kezia jael
 
 https://www.lessonplanet.com/search?keywords=tupac
 
+http://www.corestandards.org/Math/Content/HSF/IF/
+
 https://en.wikipedia.org/wiki/Ida_B._Wells
 
 https://en.wikipedia.org/wiki/Supreme_Understanding
