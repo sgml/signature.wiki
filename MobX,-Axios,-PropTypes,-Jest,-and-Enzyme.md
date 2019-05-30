@@ -87,6 +87,7 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 ## Mock Functions
 1. https://jestjs.io/docs/en/mock-function-api
 1. https://medium.com/@deanslamajr/jest-fn-all-the-things-d26f3b929986
+1. https://stackoverflow.com/questions/51990121/how-to-test-in-jest-the-mediaquerlist-addlistener/52001808
 1. http://nicolerauch.de/posts/2016-05-16-shallow-rendering.html
 1. https://mateuszroth.pl/komp/article-react-jest-enzyme.php
 
