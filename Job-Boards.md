@@ -40,6 +40,15 @@ Working knowledge of Java and JavaScript.
 Experience with DITA and XML authoring tools such as Oxygen or Arbortext.
 Strong visualization skills and experience creating images and diagrams of complex systems.
 
+## Bullet Points
+Lead design and development for concurrent projects
+Provide technical leadership to on and offshore teams
+Organize team members to focus on scope, schedule, priority
+Mentor and Motivate team members
+Review design frameworks and methodologies
+
+
+## Titles
 technical trainer
 technical writer
 requirements analyst
