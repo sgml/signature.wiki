@@ -12,7 +12,11 @@ https://addons.mozilla.org/en-US/firefox/addon/404-bookmarks/
 
 https://addons.mozilla.org/en-US/firefox/addon/salesforce-inspector/?src=search
 
-https://legacycollector.org/firefox-addons/
+## Firefox Collections
+
+* https://extensionschallenge.com/
+
+* https://legacycollector.org/firefox-addons/
 
 ## Mozilla APIs
 https://wiki.mozilla.org/Firefox/Activity_Stream
