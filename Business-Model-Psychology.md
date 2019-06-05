@@ -48,6 +48,9 @@
 # Fellowships
 * https://foundation.mozilla.org/fellowships/
 
+# Patent Bias
+* https://www.bustedcubicle.com/features/industry-disrupted/programming
+
 # Resource Bias
 * https://academic.oup.com/jla/article/9/1/51/3572441
 * http://www.dla.mil/Portals/104/Documents/J8Finance/DLA%20WCF%20FY18%20AFR%20Master.pdf
