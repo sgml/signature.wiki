@@ -270,6 +270,8 @@
 * http://social-bite.co.uk/profits-projects/
 * https://www.merriam-webster.com/dictionary/collateral
 * https://www.apnews.com/4a56a88ce7704b268d1d27586d9fafd3
+* https://forum.palemoon.org/viewtopic.php?t=13163
+* https://noscript.net/changelog
 
 # Data Bias
 * https://www.rhymedb.com/word/glove
@@ -342,6 +344,9 @@
 * https://en.wikipedia.org/wiki/Combinatorial_design
 * https://en.wikipedia.org/wiki/Taboo_(game)
 * https://en.wikipedia.org/wiki/Pictionary
+* https://news.microsoft.com/1998/05/21/microsoft-sega-collaborate-on-dreamcast-the-ultimate-home-video-game-system/
+* https://addons.mozilla.org/en-US/firefox/collections/4757633/extensions-challenge-honorees/
+
 
 # Market Bias
 http://www.commoditytrademantra.com/commodity-trading/heres-why-commodities-are-the-investment-to-grow-your-money-in-2018/
