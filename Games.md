@@ -680,6 +680,16 @@ Pinball Hall of Fame - $5
 Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 
 
+PS4/Xbox1
+middle earth
+styx
+UFC
+Gravel
+Zoo Tycoon
+
+Xbox1
+https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
+Disneyland Adventures
 PSP
 Wipeout Pure
 Wipeout Pulse
