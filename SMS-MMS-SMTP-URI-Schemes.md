@@ -6,3 +6,7 @@
 * https://www.adobe.com/devnet/air/quick_start_as/quickstarts/qs_using_uris.html
 * https://tools.ietf.org/html/rfc8089
 * https://en.wikipedia.org/wiki/About_URI_scheme
+* https://aaronweb.net/blog/2014/11/migrating-mail-between-imap-servers-using-mbsync/
+* https://blog.stefanproell.at/2015/11/19/migrate-all-your-mail-between-two-imap-servers-with-offlineimap/
+* https://www.basvanbeek.nl/linux/migrate-mail-from-outlook-pst-file-to-remote-imap-server/
+* https://www.bitrecover.com/blog/migrate-imap-to-yahoo-mail/
