@@ -257,6 +257,9 @@
 * https://www.lifehack.org/articles/productivity/5-reasons-stop-mind-mapping-immediately.html
 * https://www.researchgate.net/publication/236376796_Ontology-driven_mindmapping
 * http://www.image-net.org/
+* https://www.bbc.co.uk/blogs/bbcinternet/2009/05
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4056246/
+* https://trends.builtwith.com/websitelist/Python-3.5
 
 # Team Building
 * https://blog.codinghorror.com/what-does-stack-overflow-want-to-be-when-it-grows-up/
