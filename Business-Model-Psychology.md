@@ -516,6 +516,10 @@ https://trends.google.com/trends/explore?date=today%205-y&q=%2Fm%2F0dhx5b,%2Fm%2
 
 http://wordnetweb.princeton.edu/perl/webwn?s=way&sub=Search+WordNet&o2=&o0=1&o8=1&o1=1&o7=&o5=&o9=&o6=&o3=&o4=&h=0000
 
+https://trends.builtwith.com/websitelist/Perl
+
+https://winbuzzer.com/2019/01/28/xbox-one-has-only-sold-half-as-many-units-as-playstation-4-xcxwbn/
+
 http://wn-similarity.sourceforge.net
 
 https://colin.io/curation-is-creation/
