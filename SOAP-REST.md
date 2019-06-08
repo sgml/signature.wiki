@@ -59,3 +59,15 @@ https://developer.yahoo.com/mail/code/
 https://sites.google.com/site/technocairn/home/links/rest
 
 http://xml.coverpages.org/owf.html
+
+https://www.howtoforge.com/talking-soap-with-exchange
+
+https://www.w3.org/TR/soapjms/
+
+https://dasunhegoda.com/make-soap-request-command-line-curl/596/
+
+https://docs.oracle.com/cd/E83857_01/saas/applications-common/18b/oeswa/Perl.html
+
+https://developer.channeladvisor.com/authorization/soap-api-credentials-flow/rest-request-access-endpoint
+
+https://stackoverflow.com/questions/51406640/webservice-denies-access-on-soap-request-node-js
