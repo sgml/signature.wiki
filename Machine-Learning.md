@@ -1,6 +1,7 @@
 > In new research accepted for publication in Chaos, they showed that improved predictions of chaotic systems like the Kuramoto-Sivashinsky equation become possible by hybridizing the data-driven, machine-learning approach and traditional model-based prediction. Ott sees this as a more likely avenue for improving weather prediction and similar efforts, since we don’t always have complete high-resolution data or perfect physical models. “What we should do is use the good knowledge that we have where we have it,” he said, “and if we have ignorance we should use the machine learning to fill in the gaps where the ignorance resides.”
 
 ## Concepts
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2722922/
 * http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
 * https://machinelearningmastery.com/youre-wrong-machine-learning-not-hard/
 * https://www.robinwieruch.de/machine-learning-javascript-web-developers/
