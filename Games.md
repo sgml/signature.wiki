@@ -684,8 +684,10 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 
 
 PS4/Xbox1
-middle earth
-styx
+Middle Earth
+Life is Strange
+Wasteland 2
+Styx
 UFC
 Gravel
 Zoo Tycoon
@@ -693,6 +695,8 @@ Zoo Tycoon
 Xbox1
 https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
 Disneyland Adventures
+Halo Wars 2
+
 PSP
 Wipeout Pure
 Wipeout Pulse
@@ -823,6 +827,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Batman: Arkham Asylum + Batman: Arkham City DUAL PACK
 ### Single-Player
 * Persona 5
+* Steins;Gate
 * The Legend of Heroes: Trails of Cold Steel
 * The Legend of Heroes: Trails of Cold Steel II 
 * El Shaddai: Ascension of the Metatron
