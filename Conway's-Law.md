@@ -36,3 +36,10 @@ Using under-defined behaviors, e.g. “a user agent must reject malformed XML”
 * https://apps.dtic.mil/dtic/tr/fulltext/u2/a512409.pdf
 * http://users.csc.calpoly.edu/~jdalbey/301/Forms/PSP0ProcessScript.pdf
 * https://www.lanl.gov/projects/CartaBlanca/webdocs/PhippsPaperOnJavaEfficiency.pdf
+* https://www.agilealliance.org/wp-content/uploads/2015/12/ExperienceReport.2014.Zuill_.pdf
+* https://www.agilealliance.org/wp-content/uploads/2016/09/2263_BeyondBudgeting.pdf
+* https://www.agilealliance.org/wp-content/uploads/2016/01/Lean_UX_500S_020311.pdf
+* https://www.agilealliance.org/wp-content/uploads/2016/08/The_Prevalence_of_UX_Design_in_Agile_Development_Processes_in_Industry.pdf
+* https://www.agilealliance.org/wp-content/uploads/2016/01/Agile2011_ClaudiaMelo_.pdf
+* http://cobec.com/wp-content/uploads/2016/08/Agile-and-Function-Points-A-Winning-Combination-by-Daniel-French.pdf
+* https://www.pomsmeetings.org/ConfProceedings/065/Full%20Papers/Final%20Full%20Papers/065-1028.pdf
