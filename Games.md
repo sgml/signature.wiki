@@ -684,6 +684,8 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 
 
 PS4/Xbox1
+Final Fantasy Type-0 HD
+Project CARS
 Middle Earth
 Life is Strange
 Wasteland 2
