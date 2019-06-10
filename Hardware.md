@@ -18,6 +18,10 @@ HTPC
 
 1. R7 350 
 1. Sempron 250
+1. https://en.wikipedia.org/wiki/QNX
+
+Phones
+ZTE Axon Elite, LG G7, Google Pixel XL, Samsung Galaxy S8+, HTC U11 Life and Motorola Moto G5 Plus are also world's safest smartphones in terms of SAR.
 
 FOB
 
