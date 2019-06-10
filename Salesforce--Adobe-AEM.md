@@ -1355,6 +1355,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://financesonline.com/top-10-alternatives-salesforce-crm-popular-crm-software-solutions/
 
 ## Audio/Video
+* https://developer.salesforce.com/calendar/
 * https://developer.salesforce.com/dreamforce/2016-recap
 * http://salesforce.vidyard.com/watch/ARIjWm2qrDkJVJxEhReFug
 * https://www.youtube.com/watch?v=Yc5FrviQqO8
@@ -1681,7 +1682,9 @@ Format:2xx0xx000
 * https://help.salesforce.com/articleView?id=remoteaccess_revoke_token.htm&type=5
 
 ## Web Components
+* https://lwc.dev/
 * http://amitsalesforce.blogspot.com/2018/12/Invoke-Apex-Controller-from-Lightning-Web-Component.html
+* https://developer.salesforce.com/blogs/2019/05/introducing-lightning-web-components-open-source.html
 
 ## Edition Licensing Comparison
 * https://help.salesforce.com/articleView?id=lex_supported_editions.htm&type=5
