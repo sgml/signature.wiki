@@ -18,3 +18,9 @@
 * https://yosefk.com/blog/my-history-with-forth-stack-machines.html
 * https://www.sqlite.org/opcode.html
 * https://www.quora.com/What-is-the-difference-between-CPU-and-a-GPU-for-parallel-computing
+* http://www.sco.com/developers/java/unix_javaxcomm/javax.comm-ReleaseNotes.html
+* http://www.agaveblue.org/howtos/Comm_How-To.shtml
+* https://www.oreilly.com/library/view/java-io/1565924851/apas09.html
+* https://www.javaworld.com/article/2076664/java-gets-serial-support-with-the-new-javax-comm-package.html
+* http://www.java2s.com/Code/Java/Development-Class/OpenaserialportusingJavaCommunications.htm
+* https://en.wikibooks.org/wiki/Serial_Programming/Serial_Java
