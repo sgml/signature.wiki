@@ -14,6 +14,11 @@ Universal Remote
 1. https://electronics.stackexchange.com/questions/404238/how-do-universal-ir-remote-codes-work
 1. https://www.appsapk.com/ir-universal-remote/
 
+HTPC
+
+1. R7 350 
+1. Sempron 250
+
 FOB
 
 1. https://www.wikihow.com/Replace-the-Battery-in-a-Key-Fob
