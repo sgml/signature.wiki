@@ -18,6 +18,8 @@ https://addons.mozilla.org/en-US/firefox/addon/salesforce-inspector/?src=search
 
 * https://legacycollector.org/firefox-addons/
 
+* https://addons.mozilla.org/en-US/firefox/user/5642089/
+
 ## Mozilla APIs
 https://wiki.mozilla.org/Firefox/Activity_Stream
 
