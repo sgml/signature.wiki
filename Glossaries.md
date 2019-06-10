@@ -18,6 +18,9 @@
 1. https://www.enterprisegrc.com/news-events/fun-stuff-puzzles-reinforcers-inspiration/sec-glossary
 1. https://docs.secureauth.com/display/SI90/SecureAuth+IdP+9.x+Web+Admin+Glossary
 
+## Communities
+1. https://en.wikipedia.org/wiki/Category:Glossaries_of_computers
+
 ## Architectures
 1. https://docs.marklogic.com/guide/copyright/glossary
 1. https://social.technet.microsoft.com/wiki/contents/articles/20580.wiki-glossary-of-technology-acronyms.aspx
