@@ -26,6 +26,8 @@
 * https://tools.ietf.org/id/draft-geng-netslices-architecture-01.html
 
 ## Blockchain
+* https://geoprise.com/content/gm-x-blockchain
+* https://www.multichain.com/blog/2016/05/four-genuine-blockchain-use-cases/
 * https://geoprise.com/blog/adding-blockchain-erp-system
 * https://torrentfreak.com/researchers-use-a-blockchain-to-boost-anonymous-torrent-sharing-180129/
 * https://www.upi.com/Top_News/US/2018/06/13/Experts-Price-manipulation-behind-bitcoins-rise-in-2017/1691528904252/
