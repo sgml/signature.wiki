@@ -404,10 +404,6 @@ Comix Zone
 
 <a href="http://en.wikipedia.org/wiki/List_of_Wii_games_that_use_the_Nintendo_GameCube_controller">GCN Controller Compatible Games</a>
 
-Nintendo 3DS
-============
-* Dragon Quest XI
-
 NINTENDO DS
 ===========
 <h4>Strategy</h4>
@@ -689,9 +685,11 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 
 PS4/Xbox1
 Final Fantasy Type-0 HD
-Nier: Automata
-Shadow of the Tomb Raider
-Dishonored 2
+Sonic Mania Plus
+Shantae: Half-Genie Hero - Ultimate Edition
+Guacamelee! Super Turbo Championship Edition
+Ori and the Blind Forest
+Deus Ex: Mankind Divided
 Project CARS
 Middle Earth
 Life is Strange
@@ -825,23 +823,9 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Sacred 2: Fallen Angel
 * Chronicles of Narnia: Prince Caspian 
 * All-Pro Football 2K8
-* JASF: Janes Advanced Strike Fighter
-* One Piece Unlimited World Red
-* PROTOTYPE 2
-* Dark Void
-* Dark Sector
 ### Greatest Hits
-* The Last of Us
-* Batman: Arkham Origins
-* Metal Gear Solid 4
 * Dishonored Game of the Year Edition
-* Uncharted
-* Uncharted 2
 * Watch Dogs
-* Sleeping Dogs
-* Legend of Guardians: Owls Ga'Hoole
-* Metal Gear Solid V: Ground Zeroes
-* LittleBigPlanet
 * Fight Night Round 3
 * Fight Night Round 4
 * Tomb Raider Greatest Hits
