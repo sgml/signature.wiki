@@ -1195,6 +1195,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 
 ## Bug Bounty
 * https://engineering.salesforce.com/open-sourcing-autotriagebot-deced9933cd7
+* https://trust.salesforce.com/en/security/responsible-disclosure-policy/
 
 ## Lightning
 * https://help.salesforce.com/articleView?id=lightning_components_roadmap.htm
