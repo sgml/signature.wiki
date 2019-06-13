@@ -710,6 +710,12 @@ Flight Simulator
 LEGO Star Wars: The Skywalker Saga
 The Outer Worlds
 Twelve Minutes
+Dying Light 2
+Elden Ring
+Ori and the Will of The Wisps
+Tales of Arise
+Wasteland 3
+The Outer Worlds 
 
 PSP
 Wipeout Pure
