@@ -703,6 +703,12 @@ Xbox1
 https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
 Disneyland Adventures
 Halo Wars 2
+Battletoads
+Dragon Ball Z: Kakarot
+Cyberpunk 2077 Cyberpunk 2077
+LEGO Star Wars: The Skywalker Saga
+The Outer Worlds
+Twelve Minutes
 
 PSP
 Wipeout Pure
