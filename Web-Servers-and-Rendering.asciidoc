@@ -125,3 +125,12 @@ https://stackoverflow.com/questions/10586779/redirectmatch-changes-post-to-get
 . https://blogs.msdn.microsoft.com/azureossds/2015/04/23/converting-apache-htaccess-rules-to-iis-web-config-using-iis-manager-for-azure-websites/
 . https://blogs.msdn.microsoft.com/africaapps/2013/11/05/creating-a-wimp-stack-windows-server-iis-mysql-php-on-windows-azure/
 . https://support.citrix.com/article/CTX137987
+
+== node.js
+wds disconnected https -angular -windows
+
+Stop and Start
+Change the domain of the XHR requests
+Reauthenticate
+https://github.com/webpack/webpack-dev-server/issues/863
+https://github.com/rails/webpacker/issues/2067
