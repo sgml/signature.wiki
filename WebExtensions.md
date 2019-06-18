@@ -18,6 +18,7 @@ title:firefox title:chrome +webextension site:github.com -title:issue
 * Parseur: https://chrome.google.com/webstore/detail/parseur/nehphjhcffmoaajeoeehlohbndahlolm
 
 ## Github
+* Hosting: https://add0n.com/
 * Github Notifier: https://chrome.google.com/webstore/detail/github-notifier/hoapibhhppbolnldjengllkcdbpbbgih?hl=en
 
 ## Feeds
