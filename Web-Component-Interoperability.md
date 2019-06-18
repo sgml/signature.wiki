@@ -190,3 +190,8 @@ https://redux.js.org/introduction/ecosystem
 * https://www.balisage.net/Proceedings/vol21/html/Thompson01/BalisageVol21-Thompson01.html
 * https://codeburst.io/the-true-delight-of-reacts-error-and-warning-messages-137002a3bbd4
 * https://amp.dev/documentation/examples/
+* https://dev.to/ben/why-the-react-community-is-missing-the-point-about-web-components-1ic3
+* https://github.com/vuejs/vue-router/pull/1448
+* https://github.com/vuejs/vue-router/pull/1396
+* https://github.com/Wildhoney/ReactShadow
+* https://joecritchley.svbtle.com/transclusion-in-react
