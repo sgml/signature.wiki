@@ -15,6 +15,7 @@
 * https://en.wikipedia.org/wiki/Logic_learning_machine
 * https://en.wikipedia.org/wiki/Hierarchical_classifier
 * https://en.wikipedia.org/wiki/Quasi-likelihood
+* https://www.microsoft.com/en-us/research/wp-content/uploads/2017/02/unknown_unknowns_identify_algo.pdf
 
 
 ## Research
