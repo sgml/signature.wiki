@@ -107,3 +107,9 @@ Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automa
 * https://www.btaa.org/docs/default-source/library/accessibility-reports/btaa-pubmed-accessibilityreview.pdf?sfvrsn=be5b4af3_4
 
 * https://medium.com/@WebReflection/web-standards-are-dead-long-life-web-standards-7420548709bd?source=---------3------------------
+
+* https://www.grahamlea.com/2013/07/10-reasons-you-shouldnt-have-senior-developers-tech-leads-or-architects/
+
+* https://www.24a11y.com/2018/accessibility-pro-certified/
+
+* https://www.accessibilityassociation.org/wascertification
