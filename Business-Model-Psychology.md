@@ -70,6 +70,7 @@
 * https://www.consumerfinance.gov/about-us/newsroom/cfpb-spotlights-concerns-with-medical-debt-collection-and-reporting/
 * https://files.consumerfinance.gov/f/201412_cfpb_reports_consumer-credit-medical-and-non-medical-collections.pdf
 * https://www.sej.org/sites/default/files/SEJ-Guide-to-Diversity-in-Environmental-Reporting.pdf
+* https://www.entrepreneur.com/article/228340
 
 # Editorial Bias
 * http://egyankosh.ac.in/bitstream/123456789/7454/3/Unit-1.pdf
@@ -303,6 +304,8 @@
 
 # Technology Bias
 * http://www.neuronews.blog
+* https://www.tonymarston.net/aboutme/disasters.html
+* https://www.tonymarston.net/aboutme/cv.html
 * https://spectrum.ieee.org/tech-talk/computing/hardware/darpas-planning-a-major-remake-of-us-electronics-pay-attention.html
 * https://sourceforge.net/blog/openwashing-still-present/
 * https://blogsofnote.blogspot.co.uk
