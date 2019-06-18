@@ -18,3 +18,4 @@
 * https://www.codeproject.com/Questions/481149/CreateplusandplusimplimentplusAimlplusCustomplusTa
 * http://www.mulberrytech.com/papers/WhatIsXML/WhatIsXML.pdf
 * http://www.translationdirectory.com/glossaries/glossary368.php
+* https://github.blog/2014-02-14-rendered-prose-diffs/
