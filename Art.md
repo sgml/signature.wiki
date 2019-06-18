@@ -80,3 +80,7 @@
 * https://en.wikipedia.org/wiki/Robert_Earl_Jones
 * https://en.wikipedia.org/wiki/Marley_Dias
 * https://en.wikipedia.org/wiki/Gitanjali_Rao_(scientist)
+
+The Kingdom Come
+America is D.S
+Thug Pound
