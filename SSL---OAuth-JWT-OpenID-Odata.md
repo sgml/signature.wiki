@@ -1,3 +1,7 @@
+## Chrome SSL Flags
+chrome://flags/#allow-insecure-localhost
+
+## References
 * https://developer.yahoo.com/oauth2/guide/flows_authcode/
 * https://www.oauth.com/oauth2-servers/map-oauth-2-0-specs/
 * https://api.slack.com/methods/oauth.token
