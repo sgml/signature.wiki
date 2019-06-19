@@ -63,3 +63,9 @@ https://shop.brucelee.com/product/XLAM0517/flying-man-foam-nunchaku?cp=null
 https://shop.brucelee.com/product/XLAM0499/keep-your-mind-on-the-things-you-want-canvas-print?cp=51324_105315_52620
 
 https://shop.brucelee.com/product/XLAM0424/the-dragon-rises-trade-paperback?cp=51324_105315_53768
+
+https://cdn.preterhuman.net/texts/survival/Wing%20Chung%20Kung%20Fu%20-%20History,Philosophy,Dim%20Mak,Proper%20Breathing,%20And%20Dummy%20Techniques.pdf
+
+https://ymaa.com/sites/default/files/book/sample/Simple-Qigong-Exercises-for-Health.pdf
+
+https://pdfs.semanticscholar.org/d2a6/88c08e73ccfd8e19f460c7f1b332f3fa8a51.pdf
