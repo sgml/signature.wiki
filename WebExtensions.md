@@ -16,6 +16,7 @@ title:firefox title:chrome +webextension site:github.com -title:issue
 
 ## Web Scraping
 * Parseur: https://chrome.google.com/webstore/detail/parseur/nehphjhcffmoaajeoeehlohbndahlolm
+* Flix Plus: https://chrome.google.com/webstore/detail/flix-plus-by-lifehacker/fcjjgdnadfneaamhipplgpfkdnbfagla
 
 ## Github
 * Hosting: https://add0n.com/
