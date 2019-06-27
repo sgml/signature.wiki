@@ -5,6 +5,7 @@
 * https://help.salesforce.com/articleView?id=identity_provider_about.htm&type=5
 * https://developer.okta.com/standards/SAML/index
 * https://blog.norz.at/citrix-netscaler-as-a-saml-idp-and-saml-sp/
+* https://www.ssocircle.com/en/developer-tutorial-saml-testing-using-curl-and-ssocheck-api/developer-tutorial-part-i-a-saml-sso-flow-from-the-command-line-with-curl/
 * https://docs.cloudfoundry.org/uaa/identity-providers.html
 * https://docs.pivotal.io/p-identity/1-2/pingfederate/config-pingfederate.html
 * https://wiki.library.ucsf.edu/pages/viewpage.action?pageId=361762610
