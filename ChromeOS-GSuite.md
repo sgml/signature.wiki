@@ -30,6 +30,8 @@ https://support.google.com/wifi/answer/6274503#when
 
 https://www.reddit.com/r/chromeos/comments/9rv9vk/smb_sharing_on_chrome_os_ive_been_waiting_for_this/
 
+https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/net-debugging.md
+
 https://bugs.chromium.org/p/chromium/issues/detail?id=377990
 
 # Preferences JS
