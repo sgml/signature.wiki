@@ -686,6 +686,8 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 PS4/Xbox1
 Final Fantasy Type-0 HD
 Sonic Mania Plus
+XCOM 2 Collection
+Valkyria Chronicles 4
 Shantae: Half-Genie Hero - Ultimate Edition
 Guacamelee! Super Turbo Championship Edition
 Ori and the Blind Forest
@@ -848,6 +850,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 ### Single-Player
 * Persona 5
 * Steins;Gate
+* Valkyria Chronicles
 * The Legend of Heroes: Trails of Cold Steel
 * The Legend of Heroes: Trails of Cold Steel II 
 * El Shaddai: Ascension of the Metatron
