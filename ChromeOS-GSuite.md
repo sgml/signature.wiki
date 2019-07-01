@@ -93,6 +93,19 @@ https://webapps.stackexchange.com/questions/26795/automated-solution-to-delete-c
 
 https://www.upwork.com/o/jobs/browse/skill/chrome-extension/?client_hires=0
 
+https://chrome.google.com/webstore/detail/server-details/bdjdcpoklgpglobffdadmmjcgbknmkfh
+
+https://medium.com/@firt/google-play-store-now-open-for-progressive-web-apps-ec6f3c6ff3cc
+
+https://chrome.google.com/webstore/detail/cloud-browser/kmomimblkpkjeilfbkinoonalgiejlcl
+
+https://chrome.google.com/webstore/detail/google-apps-script-github/lfjcgcmkmjjlieihflfhjopckgpelofo
+
+https://chrome.google.com/webstore/detail/passwordstate/appojfilknpkghkebigcdkmopdfcjhim
+
+https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjcmaippbijnacfdmpnnha
+
+
 ## References
 * https://www.google.com/search?q=offline+androidget+in-app-purchases+site:chrome.google.com&ei=IoKqW7CEI4_W5gL6iomQBw&start=150&sa=N&biw=1280&bih=588
 * https://developers.google.com/appmaker/getting-started/faq#am_access
