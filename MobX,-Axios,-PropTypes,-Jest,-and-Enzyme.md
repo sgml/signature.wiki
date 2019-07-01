@@ -33,7 +33,8 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 
 ## Cheatsheets
 1. https://github.com/sapegin/jest-cheat-sheet
-* https://hackernoon.com/the-react-state-museum-a278c726315
+1. https://reactjs.org/docs/hooks-faq.html
+1. https://hackernoon.com/the-react-state-museum-a278c726315
 1. https://medium.com/@paulanthonysalvatore/jest-my-summer-approaching-various-problems-with-jest-enzyme-fc1ad992aece
 1. https://engineering.classdojo.com/blog/2017/01/12/integration-testing-react-redux/
 1. https://github.com/airbnb/enzyme/blob/master/docs/guides/jsdom.md
@@ -78,6 +79,7 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 1. https://www.robinwieruch.de/conditional-rendering-react/
 1. https://www.robinwieruch.de/mobx-react/
 1. https://appendto.com/2017/08/journey-vue-mobx/
+1. https://medium.com/@aravishack/react-js-hooks-suspense-lazy-memo-context-api-hoc-refs-2c0266761f59
 1. https://stackoverflow.com/questions/45947741/how-to-test-a-mobx-store-function-asynchronously-with-jest
 1. https://stackoverflow.com/questions/49623682/jest-framework-throwing-error-as-unexpected-identifier-for-jquery-import
 1. https://stackoverflow.com/questions/51261252/jest-unexpected-identifier-react
