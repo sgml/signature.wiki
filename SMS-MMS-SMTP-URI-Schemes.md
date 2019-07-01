@@ -10,3 +10,6 @@
 * https://blog.stefanproell.at/2015/11/19/migrate-all-your-mail-between-two-imap-servers-with-offlineimap/
 * https://www.basvanbeek.nl/linux/migrate-mail-from-outlook-pst-file-to-remote-imap-server/
 * https://www.bitrecover.com/blog/migrate-imap-to-yahoo-mail/
+* https://stackoverflow.com/questions/8826902/how-to-read-sms-from-gsm-using-java-comm
+* https://www.java-samples.com/showtutorial.php?tutorialid=22
+* https://stackoverflow.com/questions/14306287/how-to-receive-sms-messages-using-javax-comm-serial-event-listener
