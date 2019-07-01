@@ -165,6 +165,8 @@
 * https://en.wikipedia.org/wiki/Black_Pearl_(disambiguation)
 
 # Reinvent Bias
+* https://en.wikipedia.org/wiki/The_Apple_Dumpling_Gang_(film)
+* https://en.wikipedia.org/wiki/Category:Films_based_on_children%27s_books
 * https://en.wikipedia.org/wiki/Lonnie_Johnson_(inventor)
 * https://en.wikipedia.org/wiki/Kido_Takayoshi
 * http://www.geraldmweinberg.com/Site/Home.html
