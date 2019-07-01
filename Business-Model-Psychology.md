@@ -279,6 +279,7 @@
 
 # Data Bias
 * https://www.rhymedb.com/word/glove
+* http://lloydtabb.com/data-hacking-coding-up-a-recommendation-engine-from-simple-playlist-data
 * https://www.commondreams.org/views/2017/07/10/eating-our-way-disease
 * https://www.truthdig.com/articles/james-cones-gospel-of-the-penniless-jobless-marginalized-and-despised/
 * https://money.stackexchange.com/questions/2301/what-are-the-best-software-tools-for-personal-finance/4503#4503
