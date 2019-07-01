@@ -4,6 +4,11 @@ Blu-Ray
 1. https://www.panasonic.com/my/consumer/home-entertainment/blu-ray-dvd.html
 1. http://av.jpn.support.panasonic.com/support/global/cs/bd/app/
 
+HDD
+
+1. https://www.newegg.com/silicon-power-model-sp010tbphda60s3k-1tb/p/N82E16822301022
+
+
 E-Reader
 
 1. https://wiki.mobileread.com/wiki/PocketBook
