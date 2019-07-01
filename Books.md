@@ -79,3 +79,5 @@ https://en.wikipedia.org/wiki/Critical_Path_(book)
 https://en.wikipedia.org/wiki/Science,_technology_and_society
 
 https://en.wikipedia.org/wiki/Working_with_the_Hands
+
+https://en.wikipedia.org/wiki/Martin_Stepek
