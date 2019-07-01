@@ -193,6 +193,9 @@ https://redux.js.org/introduction/ecosystem
 * https://dev.to/ben/why-the-react-community-is-missing-the-point-about-web-components-1ic3
 * https://github.com/vuejs/vue-router/pull/1448
 * https://github.com/vuejs/vue-router/pull/1396
+* https://medium.com/@oneminutejs/a-deep-dive-in-the-vue-js-source-code-the-initmixin-function-part-1-dc951603a3c
+* https://www.tutorialspoint.com/vuejs/vuejs_instances.htm
+* https://medium.com/js-dojo/use-any-javascript-library-with-vue-js-3f7e2a4974a8
 * https://github.com/Wildhoney/ReactShadow
 * https://joecritchley.svbtle.com/transclusion-in-react
 * https://blog.scottlogic.com/2017/05/24/creating-semantic-components-in-angular-and-react.html
