@@ -119,6 +119,9 @@ title:firefox title:chrome +webextension site:github.com -title:issue
 * AXE Accessibility Testing
 * Nuff Tabs
 * Aesop Ipsum
+* https://resources.infosecinstitute.com/owned-by-chrome-extensions/
+* https://medium.com/aviabird/handling-cross-origin-fetches-in-chrome-extensions-for-chrome-73-98a094052b7f
+* https://developer.chrome.com/webstore/program_policies
 * https://chrome.google.com/webstore/detail/ecmascript-6-transpiler-e/pdhcmniladmhlgbonkemgneaajaegepe?hl=en
 * https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Developing_WebExtensions_for_Firefox_for_Android
 * https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Chrome_incompatibilities
