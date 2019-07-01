@@ -1,5 +1,21 @@
 https://www.bennadel.com/blog/1966-sending-sms-text-messages-from-twilio-using-coldfusion.htm
 
+https://www.weather.gov/subscribe/
+
+https://stackoverflow.com/questions/2161197/how-to-send-receive-sms-using-at-commands
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3846341/
+
+http://smsiseasy.com/technical-information/
+
+https://www.developershome.com/sms/howToReceiveSMSUsingPC.asp
+
+https://www.geico.com/web-and-mobile/mobile-apps/text-alerts/
+
+https://maker.pro/raspberry-pi/tutorial/how-to-make-an-sms-app-for-raspberry-pi-with-node-red
+
+https://www.howtoforge.com/tutorial/how-to-install-raspberry-pi-sms-server/
+
 https://www.twilio.com/blog/2017/03/building-python-web-apps-with-flask.html
 
 http://rion.io/2017/06/19/how-the-microsoft-bot-framework-changed-where-my-friends-and-i-eat-part-2/
