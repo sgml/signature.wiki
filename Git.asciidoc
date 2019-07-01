@@ -10,7 +10,11 @@ Create the directories, initialize the local git repo, and copy the code locally
     mkdir framework
     cd framework
     git init
-    git clone https://bitbucket.etrade.com/scm/tsa/framework.git
+    git remote add origin https://bitbucket.com/framework.git
+
+To view remotes:
+
+    git remote -v show
 
 To create a new branch, use git checkout -b:
 
