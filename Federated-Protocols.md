@@ -11,3 +11,5 @@
 * https://wiki.library.ucsf.edu/pages/viewpage.action?pageId=361762610
 * https://www.npmjs.com/package/samlify
 * https://pdoyl.curd.io/langserver.org/
+* https://support.citrix.com/article/CTX201725
+* https://blogs.oracle.com/blogbypuneeth/steps-to-configure-saml-20-with-weblogic-server-using-embedded-ldap-as-a-security-store-only-for-dev-environment
