@@ -15,3 +15,6 @@
 * http://www.ust-solutions.com/ugmsamples.aspx
 * https://en.wikipedia.org/wiki/Comparison_of_parser_generators
 * https://developers.google.com/web/updates/2016/08/removing-document-write
+* https://www2005.org/cdrom/docs/p692.pdf
+* https://www.upf.edu/web/ai-ml/universal-pddl-parser
+* https://developer.ibm.com/streamsdev/2017/05/30/adaptive-parser-fast-flexible-parsing-toolkit-ibm-streams-part-1/
