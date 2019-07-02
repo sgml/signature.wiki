@@ -94,3 +94,10 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965110/
 
 ### Immune Cell Modulation
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4034018/
+
+## Stress
+http://www.hse.gov.uk/stress/assets/docs/returntowork.pdf
+http://www.hse.gov.uk/search/results.htm?cof=FORID%3A11&cx=015848178315289032903%3Akous-jano68&q=stress&as_epq=&as_oq=&as_eq=&btnG=Search&as_filetype=&as_qdr=all&as_occt=any&as_sitesearch=hse.gov.uk/research&sort=#1184
+http://www.hse.gov.uk/statistics/causdis/stress.pdf
+http://www.hse.gov.uk/stress/assets/docs/examplepolicy.pdf
+http://www.hse.gov.uk/stress/mental-health.htm
