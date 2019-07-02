@@ -322,6 +322,8 @@
 
 # DIY Bias
 * https://www.simplemost.com/natural-ways-to-kill-and-prevent-weeds/
+* https://study.com/academy/lesson/consumer-generated-advertising-definition-examples.html
+* https://www.marketing-schools.org/types-of-marketing/consumer-generated-marketing.html
 
 # Loyalty Bias
 * http://www.affiliateprograms.com/video-game-affiliate-programs/
