@@ -16,6 +16,7 @@
 * https://en.wikipedia.org/wiki/Hierarchical_classifier
 * https://en.wikipedia.org/wiki/Quasi-likelihood
 * https://www.microsoft.com/en-us/research/wp-content/uploads/2017/02/unknown_unknowns_identify_algo.pdf
+* https://www.quora.com/Are-artificial-intelligence-compiler-theory-and-Automata-related-together-If-so-then-how
 
 
 ## Research
@@ -26,6 +27,8 @@
 * https://prosportsanalytics.com/2017/05/25/predicting-nba-salaries-part-1/
 * http://horror.dreamdawn.com/?p=49113
 * https://www.gamasutra.com/blogs/PaulTozour/20141216/232023/The_Game_Outcomes_Project_Part_1_The_Best_and_the_Rest.php
+* https://ai.stackexchange.com/questions/5577/is-it-possible-to-write-an-adaptive-parser
+
 
 ## Techniques
 * https://rosettacode.org/wiki/Rock-paper-scissors
