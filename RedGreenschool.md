@@ -13,3 +13,5 @@
 https://workplace.stackexchange.com/questions/42726/in-usa-what-benefit-does-a-degree-from-a-more-prestigious-university-hold-when/78862#78862
 
 https://www.quora.com/How-true-is-the-quote-A-students-work-for-B-students-at-companies-founded-by-C-students
+
+http://blog.thefirehoseproject.com/posts/cs-degree-or-coding-bootcamp/
