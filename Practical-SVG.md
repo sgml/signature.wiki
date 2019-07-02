@@ -6,3 +6,5 @@
 * https://codepen.io/zackahl/pen/zZgNdv
 * https://www.mikemjharris.com/experiments/svg.html
 * https://codeburst.io/animating-react-components-with-css-and-styled-components-cc5a0585f105
+* https://developer.mozilla.org/en-US/docs/Web/SVG/Scripting
+* https://dev.opera.com/articles/photoshop-like-effects-in-svg/
