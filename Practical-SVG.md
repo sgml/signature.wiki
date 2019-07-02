@@ -1,5 +1,8 @@
 * https://thenounproject.com/term/cartoon/
 * https://davidwalsh.name/cmx-js
+* https://www.w3.org/TR/intersection-observer/
+* https://webdesign.tutsplus.com/tutorials/how-to-intersection-observer--cms-30250
+* http://bl.ocks.org/nitaku/fdbb70c3baa36e8feb4e
 * https://www.smashingmagazine.com/2010/07/css3-design-contest-results/
 * https://www.smashingmagazine.com/2009/07/misunderstanding-markup-xhtml-2-comic-strip/
 * http://svgjs.com
