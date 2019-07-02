@@ -104,6 +104,8 @@ and unescaped strings can be dangerous as well:
 
 * [The Good and Bad parts of JSX – Roman Liutikov – Medium](https://medium.com/@roman01la/the-good-and-bad-parts-of-jsx-33d01ea5c21f)
 
+* [XSS via a spoofed React element](http://danlec.com/blog/xss-via-a-spoofed-react-element)
+
 * [How can I securely use CSS-in-JS with React?](https://reactarmory.com/answers/how-can-i-use-css-in-js-securely)
 
 * [React Issue #1545: Escaping curly brackets](https://github.com/facebook/react/issues/1545)
