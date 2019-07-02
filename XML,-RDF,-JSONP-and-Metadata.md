@@ -158,3 +158,7 @@ http://faculty.trinity.edu/rjensen/XBRLandOLAP.htm
 * https://developer.android.com/reference/javax/xml/transform/TransformerFactory
 
 * https://developer.apple.com/documentation/foundation/xmldocument/1415843-object
+
+* https://developer.mozilla.org/en-US/docs/Archive/JXON
+
+* https://docs.campaign.adobe.com/doc/AC/en/jsapi/p-7.html
