@@ -18,6 +18,8 @@ Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automa
 
 * [Windows Automation API SDK Tools – Microsoft Windows UI Automation Blog](https://blogs.msdn.microsoft.com/winuiautomation/2009/06/03/windows-automation-api-sdk-tools/)
 
+* [Cross-Browser Testing: Accessibility](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Accessibility)
+
 * [Orion/Accessibility - Eclipsepedia](https://wiki.eclipse.org/Orion/Accessibility)
 
 * [NSAccessibility - AppKit | Apple Developer Documentation](https://developer.apple.com/reference/appkit/nsaccessibility)
