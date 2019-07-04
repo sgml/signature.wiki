@@ -686,6 +686,13 @@ Pinball Hall of Fame - $5
 Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 
 
+3DS
+The Legend of Zelda: A Link Between Worlds
+Metroid: Samus Returns
+Captain Toad: Treasure Tracker
+Detective Pikachu
+
+
 PS4/Xbox1
 Final Fantasy Type-0 HD
 Sonic Mania Plus
