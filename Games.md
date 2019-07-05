@@ -691,6 +691,8 @@ The Legend of Zelda: A Link Between Worlds
 Metroid: Samus Returns
 Captain Toad: Treasure Tracker
 Detective Pikachu
+Fantasy Life
+Bravely Default
 
 
 PS4/Xbox1
