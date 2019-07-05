@@ -64,6 +64,8 @@ https://shop.brucelee.com/product/XLAM0499/keep-your-mind-on-the-things-you-want
 
 https://shop.brucelee.com/product/XLAM0424/the-dragon-rises-trade-paperback?cp=51324_105315_53768
 
+https://www.researchgate.net/publication/319112250_Aikido_A_Martial_Art_With_Mindfulness_Somatic_Relational_and_Spiritual_Benefits_for_Veterans
+
 https://cdn.preterhuman.net/texts/survival/Wing%20Chung%20Kung%20Fu%20-%20History,Philosophy,Dim%20Mak,Proper%20Breathing,%20And%20Dummy%20Techniques.pdf
 
 https://ymaa.com/sites/default/files/book/sample/Simple-Qigong-Exercises-for-Health.pdf
