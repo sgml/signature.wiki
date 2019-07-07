@@ -36,6 +36,7 @@
 * https://resources.whitesourcesoftware.com/blog-whitesource/apache-struts-spring-vulnerabilities
 * http://www.devx.com/print/Java/Article/29208
 * https://www.codeproject.com/Articles/1239668/A-Note-on-Webpack-Maven
+* https://auth0.com/blog/integrating-node-dot-js-build-tools-with-maven/
 * https://guides.gradle.org/running-webpack-with-gradle/
 * http://lvtutorial.com/spring-mvc/angularjs-spring-mvc-crud-example.html
 * https://dzone.com/articles/hybrid-spring-boot-and-react-or-angular-a-better-w
