@@ -250,6 +250,7 @@
 * https://en.wikipedia.org/wiki/Freeganism
 * https://en.wikipedia.org/wiki/Self-Censorship
 * https://en.wikipedia.org/wiki/Prisoner%27s_dilemma
+* https://apnews.com/c0d7ae6c495d4c94b5109108a8aae17c
 
 # Mind Map
 * https://toolkit.mozilla.org/method/mind-map/
