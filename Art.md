@@ -27,6 +27,10 @@
 * https://harddrop.com/wiki/The_Tetris_Company
 * https://tagn.wordpress.com/2009/07/30/why-does-tetris-get-faster/
 
+## Film
+* https://reelgood.com/person/denzel-washington-1954
+* https://www.themoviedb.org/documentation/api?language=en-US
+
 ## Youth
 * http://eyesofesca.com/
 * https://en.wikipedia.org/wiki/Lil_Mosey
@@ -44,7 +48,7 @@
 ## Icons
 * https://en.wikipedia.org/wiki/Elly_Mayday
 
-# Philosophies
+## Philosophies
 * https://en.wikipedia.org/wiki/Stalking_horse
 * https://en.wikipedia.org/wiki/Psychological_manipulation
 
