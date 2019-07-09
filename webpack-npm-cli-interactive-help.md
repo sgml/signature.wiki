@@ -71,7 +71,7 @@ app                                                       [target]
  └─ styles                            │                    └─ site.css
      ├─ site.scss  --> SassPlugin() ──┘
      └─ layout.scss
-<pre>
+</pre>
 
 **Cross-Browser Parity Testing**
 1. Run in IE11, Chrome, and Firefox
