@@ -57,6 +57,22 @@ grunt.registerTask	                   apply-loader(https://github.com/mogelbrod/
 grunt.file.copy                            CopyWebpackPlugin; Use transform (https://github.com/webpack-contrib/copy-webpack-plugin/blob/master/README.md#transform)
 </pre>
 
+## Architecture
+
+Broccoli works by managing a set of directories, connected together by plugins, which describe how files are moved or transformed at each step of the build process. Broccoli ensures plugins are called in the prescribed order, and writes the result to a target directory. Each plugin is responsible for processing files passed to it in input directories, and writing files to its output directory. This allows you to focus on the transformations and not how files are passed between each plugin.
+
+For example:
+
+<pre>
+app                                                       [target]
+ ├─ src                                                    │
+ │   ├─ index.js   --> ConcatPlugin() ┐                    │
+ │   └─ other.js                      ├─ MergePlugin() --> ├─ prod.js
+ └─ styles                            │                    └─ site.css
+     ├─ site.scss  --> SassPlugin() ──┘
+     └─ layout.scss
+<pre>
+
 **Cross-Browser Parity Testing**
 1. Run in IE11, Chrome, and Firefox
 1. Copy/Paste polyfills as an unminified script tag in index.html, then remove them one-by-one
