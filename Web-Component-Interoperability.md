@@ -201,4 +201,5 @@ https://redux.js.org/introduction/ecosystem
 * https://blog.scottlogic.com/2017/05/24/creating-semantic-components-in-angular-and-react.html
 * https://hackernoon.com/how-to-turn-react-component-into-native-web-component-84834315cb24
 * https://vahrushev.info/2018/02/03/angular-like-multi-slot-transclusion-in-reac/
+* https://www.polymer-project.org/blog/2018-10-02-webcomponents-v0-deprecations
 * https://medium.com/@gilfink/gil-fink-s-blog-a04dc4f49f45
