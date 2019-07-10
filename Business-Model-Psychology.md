@@ -140,6 +140,8 @@
 
 # Historical Bias
 * https://www.salesforce.com/content/dam/web/en_gb/www/pdf/open-banking-report.pdf
+* https://www.fool.com/investing/2017/01/08/a-love-letter-to-jack-bogle.aspx
+* https://www.inquirer.com/philly/blogs/inq-phillydeals/John-Bogles-40-year-history-of-Vanguard.html
 * https://en.wikipedia.org/wiki/Intercropping
 * https://en.wikipedia.org/wiki/Lost-wax_casting
 * https://en.wikipedia.org/wiki/United_States_Senate_Select_Committee_on_Nutrition_and_Human_Needs
