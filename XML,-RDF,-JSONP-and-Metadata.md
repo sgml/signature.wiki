@@ -32,6 +32,10 @@
 
 * https://plainjs.com/javascript/ajax/jsonp-ajax-requests-50/
 
+* https://www.owasp.org/images/3/35/2017-04-20-JSONPXSS.pdf
+
+* https://securitycafe.ro/2017/01/18/practical-jsonp-injection/
+
 * https://chroniclingamerica.loc.gov/about/api/
 
 * https://earthquake.usgs.gov/fdsnws/event/1/
