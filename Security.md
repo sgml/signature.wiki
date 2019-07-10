@@ -54,19 +54,35 @@ https://developer.mozilla.org/en-US/docs/Web/Security/Securing_your_site/Turning
 https://crypto.stackexchange.com/questions/63450/why-doesnt-steganography-increase-the-size-of-an-uncompressed-image
 
 # Templating
-https://html5sec.org
-https://nvd.nist.gov/vuln/detail/CVE-2000-1050
-http://tomcat.apache.org/security-4.html
-https://www.securityfocus.com/bid/4997
-https://docs.oracle.com/cd/A97688_16/generic.903/a97679/jspxml.htm
-https://www.developer.com/tech/article.php/626351/JavaServer-Pages-Comments-Declaration-and-Expressions.htm
-https://www.mindedsecurity.com/fileshare/ExpressionLanguageInjection.pdf
-http://www.oracle.com/technetwork/java/seccodeguide-139067.html
-https://github.com/facebook/react/issues/3473
-https://lolware.net/2015/08/19/reactjs-xss-testing.html
-https://vip.wordpress.com/2015/03/25/preventing-xss-in-javascript/
-https://labs.detectify.com/2017/01/18/stored-xss-ing-millions-of-sites-through-html-comment-box/
-https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180620-anyconnect-dos
+* https://html5sec.org
+* https://nvd.nist.gov/vuln/detail/CVE-2000-1050
+* http://tomcat.apache.org/security-4.html
+* https://www.securityfocus.com/bid/4997
+* https://docs.oracle.com/cd/A97688_16/generic.903/a97679/jspxml.htm
+* https://www.developer.com/tech/article.php/626351/JavaServer-Pages-Comments-Declaration-and-Expressions.htm
+* https://www.mindedsecurity.com/fileshare/ExpressionLanguageInjection.pdf
+* http://www.oracle.com/technetwork/java/seccodeguide-139067.html
+* https://github.com/facebook/react/issues/3473
+* https://lolware.net/2015/08/19/reactjs-xss-testing.html
+* https://vip.wordpress.com/2015/03/25/preventing-xss-in-javascript/
+* https://labs.detectify.com/2017/01/18/stored-xss-ing-millions-of-sites-through-html-comment-box/
+* https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180620-anyconnect-dos
 
 # Same Origin Policy
-https://marc.info/?l=bugtraq&m=102796732924658&w=2
+* https://marc.info/?l=bugtraq&m=102796732924658&w=2
+* https://dev.to/rdegges/please-stop-using-local-storage-1i04
+* https://labs.detectify.com/2016/12/15/postmessage-xss-on-a-million-sites/
+* https://www.sec-1.com/blog/wp-content/uploads/2016/08/Hunting-postMessage-Vulnerabilities.pdf
+* https://hackerone.com/reports/398054
+* https://medium.com/bugbountywriteup/exploiting-post-message-to-steal-users-cookies-7df43a00289a
+
+# Service Worker
+* https://github.com/w3c/ServiceWorker/issues/940
+* https://ahussam.me/Amazon-leaking-csrf-token-using-service-worker/
+* https://dzone.com/articles/using-csp-nonces-effectively-with-a-service-worker
+
+# Reflected XSS
+https://dzone.com/articles/reflected-xss-explained-how-to-prevent-reflected-x
+
+# DOM XSS
+https://www.owasp.org/images/f/f4/ASDC12-Unraveling_some_of_the_Mysteries_around_DOMbased_XSS.pdf
