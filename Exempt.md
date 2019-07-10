@@ -25,6 +25,10 @@ https://www.irs.gov/instructions/i8606
 https://taxpayeradvocate.irs.gov/
 https://www.irs.gov/taxpayer-advocate
 
+https://www.irs.gov/pub/irs-wd/201610017.pdf
+https://www.irs.gov/pub/irs-drop/rr99-44.pdf
+https://www.irs.gov/pub/irs-wd/0529004.pdf
+
 https://www.gao.gov/assets/80/76911.pdf
 
 https://www.gao.gov/assets/80/76911.pdf
