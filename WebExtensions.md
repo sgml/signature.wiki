@@ -5,6 +5,12 @@ title:firefox title:chrome +webextension site:github.com -title:issue
 * https://bugs.chromium.org/p/chromium/issues/detail?id=813285
 * https://bugs.chromium.org/p/chromium/issues/detail?id=798169
 
+## Secure Shell Extension
+* https://chromium.googlesource.com/apps/libapps/+/master/nassh/doc/FAQ.md
+* https://en.wikipedia.org/wiki/Web-based_SSH
+* https://virtualnomadblog.com/2016/09/11/vmware-host-client-and-chrome-ssh-console/
+* https://docs.bitnami.com/bch/faq/get-started/access-ssh-tunnel/
+
 ## Source Debugging
 * Chrome Extension Source Viewer: https://chrome.google.com/webstore/detail/chrome-extension-source-v/jifpbeccnghkjeaalbbjmodiffmgedin
 * Chrome App and Extensions Developer Tool: https://chrome.google.com/webstore/detail/chrome-apps-extensions-de/ohmmkhmmmpcnpikjeljgnaoabkaalbgc
