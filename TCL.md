@@ -1,5 +1,9 @@
 # FAQs
 
+https://www.tutorialspoint.com/tcl-tk/tcl_packages.htm
+
+https://tcl.tk/man/tcl8.5/tutorial/Tcl31.html
+
 https://www3.rocketsoftware.com/rocketd3/support/documentation/d3nt/91/refman/tcl/tcl_commands.htm
 
 https://wiki.tcl-lang.org/page/What+is+Tcl
