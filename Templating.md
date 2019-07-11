@@ -106,6 +106,10 @@ and unescaped strings can be dangerous as well:
 
 * [XSS via a spoofed React element](http://danlec.com/blog/xss-via-a-spoofed-react-element)
 
+* [Stealing Session Tokens on Plunker with an Angular Expression Injection](https://ryhanson.com/stealing-session-tokens-on-plunker-with-an-angular-expression-injection/)
+
+* [Walkthrough for Angular Expression Injection Challenge](https://ryhanson.com/angular-expression-injection-walkthrough/)
+
 * [How can I securely use CSS-in-JS with React?](https://reactarmory.com/answers/how-can-i-use-css-in-js-securely)
 
 * [React Issue #1545: Escaping curly brackets](https://github.com/facebook/react/issues/1545)
