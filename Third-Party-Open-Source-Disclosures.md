@@ -1,3 +1,4 @@
+* https://www.apple.com/legal/internet-services/news/notices-acknowledgements.html
 * https://www.adobe.com/content/dam/acom/en/products/eula/third_party/pdfs/EdgeCodePreview_thirdpartypage_2013-02-07.pdf
 * https://www.adobe.com/content/dam/acom/en/products/eula/third_party/pdfs/flex4_5_sdk_opensource_legal_notices.pdf
 * https://docs.citrix.com/en-us/xenapp-and-xendesktop/current-release/downloads/fnp-licensing-11-15-0-ncsd-summary.pdf
