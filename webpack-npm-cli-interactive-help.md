@@ -217,6 +217,7 @@ app                                                       [target]
 # Mocking
 * https://www.npmjs.com/package/mock-webpack-plugin
 * https://cdn.polyfill.io/v3/polyfill.js
+* https://www.thebasement.be/updating-to-babel-7.4/
 
 # HTML Email
 https://blog.edmdesigner.com/css-inliner-tools-in-email/
