@@ -9,6 +9,8 @@ schema.org
 
 csv/tsv
 
+Dependency Replacement
+>Let's say you provide component A which contains component B which contains component C. Someone else wants to replace C with D, so they have to customize B to create D instead of C (which results in component E) and then customize component A to instantiate E instead of B. So the end goal was A contains B contains D, but the result was F contains E contains D.
 
 HTML5 Interactive Elements
     `<menu>` element 
@@ -58,6 +60,7 @@ Some “falsy” values, such as the 0 number, are still rendered by React. To f
 Conversely, if you want a value like false, true, null, or undefined to appear in the output, you have to convert it to a string first
 
 ## REFERENCES
+* https://community.alfresco.com/community/ecm/blog/2017/01/16/deja-vue
 * http://www.ibiblio.org/hhalpin/homepage/notes/vcardtable.html
 * https://www.w3.org/2011/rdfa-context/rdfa-1.1
 * https://itnext.io/a-wicked-custom-elements-alternative-6d1504b5857f?source=user_profile---------2------------------&gi=a1ec46e1619f
