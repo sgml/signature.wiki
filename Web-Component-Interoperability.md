@@ -60,7 +60,9 @@ Conversely, if you want a value like false, true, null, or undefined to appear i
 * https://bugzilla.mozilla.org/buglist.cgi?quicksearch=product%3Adevtools+summary%3Areact+component%3Ageneral+resolution%3Afixed
 * https://hackernoon.com/transforming-callbacks-into-promises-and-back-again-e274c7cf7293
 * http://vuetips.com/vue-web-components
+* https://codepen.io/Codebryo/pen/wGEzwv
 * https://thesoftwaresimpleton.com/blog/2017/11/05/accessible-react
+* https://www.codeandweb.com/babeledit/tutorials/how-to-translate-your-vue-app-with-vue-i18n
 * https://vuejsdevelopers.com/2019/05/13/accessibility-validation-aria-vuejs/
 * https://marketing.adobe.com/resources/help/en_US/sc/implement/accelerated-mobile-pages.html
 * https://www.webcomponents.org/specs
