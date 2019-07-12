@@ -31,6 +31,8 @@ COMMON COMPONENTS
 ## Semantic UI
 * https://semantic-ui-vue.github.io
 * https://react.semantic-ui.com
+* https://ng-semantic.herokuapp.com/
+* https://edcarroll.github.io/ng2-semantic-ui/
 
 ## Transclusion
 The collections are the key:
