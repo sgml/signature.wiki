@@ -5,6 +5,7 @@ JIRA
 1. https://community.atlassian.com/t5/Jira-articles/Becoming-a-JIRA-Search-Ninja-History-searches-in-JIRA/ba-p/461943
 1. https://www.atlassian.com/blog/jira-software/jql-the-most-flexible-way-to-search-jira-24
 1. https://docs.atlassian.com/software/jira/docs/api/7.6.1/constant-values.html
+1. https://docs.atlassian.com/DAC/rest/jira/6.1.html
 1. https://confluence.atlassian.com/jirasoftwarecloud/advanced-searching-764478330.html
 1. https://jira.atlassian.com/browse/JRASERVER-60724
 
@@ -12,10 +13,12 @@ Tempo
 1. http://mutexoy.blogspot.com/2018/06/the-worst-api-ever-tempo-timesheets.html
 
 Confluence
+1. https://developer.atlassian.com/server/confluence/expansions-in-the-rest-api/
 1. https://docs.atlassian.com/atlassian-confluence/REST/6.6.0/
 1. https://docs.atlassian.com/atlassian-confluence/6.6.0/
 
 Bitbucket
+1. https://confluence.atlassian.com/bitbucketserver/bitbucket-server-config-properties-776640155.html
 1. https://docs.atlassian.com/bitbucket-server/rest/5.16.0/bitbucket-rest.html
 1. https://docs.atlassian.com/bitbucket-server/rest/4.9.1/bitbucket-rest.html
 1. https://developer.atlassian.com/server/bitbucket/reference/js-api/
@@ -29,6 +32,8 @@ Security
 1. https://www.atlassian.com/trust/policies
 
 Interop
+1. https://www.atlassian.design/server/
 1. https://community.atlassian.com/t5/Jira-questions/I-would-like-to-track-Atlassian-product-releases/qaq-p/308308
 1. https://community.atlassian.com/t5/tag/rss/tg-p/tag-id/540
 1. https://en.wikipedia.org/wiki/Oracle_Beehive
+1. https://developer.atlassian.com/cloud/jira/platform/api-changes-for-user-privacy-announcement/
