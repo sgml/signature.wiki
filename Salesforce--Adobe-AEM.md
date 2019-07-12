@@ -852,6 +852,12 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://devcenter.heroku.com/articles/java-support
 * https://cumulusci.readthedocs.io/en/latest/features.html
 
+## Heroku CI
+* https://developer.salesforce.com/blogs/2019/05/continuous-integration-with-salesforce-dx.html
+* https://developer.salesforce.com/blogs/2018/06/running-tests-5x-faster-using-sfdx-and-heroku-ci.html
+* https://devcenter.heroku.com/articles/heroku-uat-via-3rd-party-providers
+* https://blog.heroku.com/how-to-deploy-your-slack-bots-to-heroku
+
 ## Heroku Connect
 * https://www.sparkpost.com/blog/forwarding-inbound-email-with-heroku/
 * https://www.salesforce.com/blog/2018/08/heroku-certifications-customer-data-security
