@@ -4,6 +4,7 @@ JIRA
 1. https://confluence.atlassian.com/jiracoreserver072/advanced-searching-fields-reference-829092671.html
 1. https://community.atlassian.com/t5/Jira-articles/Becoming-a-JIRA-Search-Ninja-History-searches-in-JIRA/ba-p/461943
 1. https://www.atlassian.com/blog/jira-software/jql-the-most-flexible-way-to-search-jira-24
+1. https://jira.atlassian.com/browse/JRASERVER-20359?jql=text%20~%20%22sqlite%22%20ORDER%20BY%20created%20DESC
 1. https://docs.atlassian.com/software/jira/docs/api/7.6.1/constant-values.html
 1. https://docs.atlassian.com/DAC/rest/jira/6.1.html
 1. https://confluence.atlassian.com/jirasoftwarecloud/advanced-searching-764478330.html
