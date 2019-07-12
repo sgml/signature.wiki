@@ -1,4 +1,5 @@
 * https://thenounproject.com/term/cartoon/
+* https://en.wikipedia.org/wiki/Nonzero-rule
 * https://davidwalsh.name/cmx-js
 * https://www.w3.org/TR/intersection-observer/
 * https://webdesign.tutsplus.com/tutorials/how-to-intersection-observer--cms-30250
