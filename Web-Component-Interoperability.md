@@ -60,6 +60,9 @@ Some “falsy” values, such as the 0 number, are still rendered by React. To f
 Conversely, if you want a value like false, true, null, or undefined to appear in the output, you have to convert it to a string first
 
 ## REFERENCES
+* https://github.com/glimmerjs/glimmer-vm/blob/master/guides/11-glossary.md
+* https://ngdev.space/custom-elements-v1-and-angular-eb6b3fdb5c51
+* https://netbasal.com/understanding-the-magic-behind-angular-elements-8e6804f32e9f
 * https://community.alfresco.com/community/ecm/blog/2017/01/16/deja-vue
 * http://www.ibiblio.org/hhalpin/homepage/notes/vcardtable.html
 * https://www.w3.org/2011/rdfa-context/rdfa-1.1
