@@ -1,3 +1,5 @@
+>The researchers explain that both the static and dynamic effects of phyllotaxis are purely geometrical. The various patterns can be described by the simple fact that a spine’s nearest neighbors in one dimension (along the stem) are not its nearest neighbors in three dimensions (around the curved surface of the stem). 
+
 ## Mathematics
 * [The Mysteries of Pi and e](https://www.khouse.org/articles/2003/482/)
 
