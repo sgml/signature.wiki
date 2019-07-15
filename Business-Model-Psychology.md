@@ -175,6 +175,8 @@
 * https://en.wikipedia.org/wiki/Rosenwald_Fund
 * https://en.wikipedia.org/wiki/1K_ZX_Chess
 * https://en.wikipedia.org/wiki/Eclipse_Che
+* https://en.wikipedia.org/wiki/Bicycle_mechanic
+* https://en.wikipedia.org/wiki/Language_professional
 
 # University Bias
 * http://www.salesforce.org/highered/hed-marketing/
