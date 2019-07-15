@@ -177,6 +177,7 @@
 * https://en.wikipedia.org/wiki/Eclipse_Che
 * https://en.wikipedia.org/wiki/Bicycle_mechanic
 * https://en.wikipedia.org/wiki/Language_professional
+* https://en.wikipedia.org/wiki/Infopreneur
 
 # University Bias
 * http://www.salesforce.org/highered/hed-marketing/
