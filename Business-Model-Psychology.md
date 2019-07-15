@@ -153,6 +153,7 @@
 * https://www.theindependent.co.zw/2017/12/21/art-war-business-leadership/
 * http://www.doonething.org/quotes/enemies-quotes.htm
 * https://files.eric.ed.gov/fulltext/ED130948.pdf
+* https://time.com/magazine/us/5615604/july-8th-2019-vol-194-no-2-u-s/
 
 # Iconography Bias
 * https://en.wikipedia.org/wiki/Enheduanna
@@ -256,6 +257,7 @@
 * https://en.wikipedia.org/wiki/Self-Censorship
 * https://en.wikipedia.org/wiki/Prisoner%27s_dilemma
 * https://apnews.com/c0d7ae6c495d4c94b5109108a8aae17c
+* https://www.merriam-webster.com/thesaurus/patron
 
 # Mind Map
 * https://toolkit.mozilla.org/method/mind-map/
