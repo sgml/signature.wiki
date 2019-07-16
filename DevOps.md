@@ -160,6 +160,9 @@ Perl Jenkins Redis
 * https://docs.microsoft.com/en-us/azure/app-service-mobile/app-service-mobile-offline-data-sync
 * https://github.com/firebase/firebase-js-sdk/issues/17
 * https://www.joshmorony.com/offline-syncing-in-ionic-2-with-pouchdb-couchdb/
+* https://docs.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker
+* https://www.elastic.co/guide/en/elasticsearch/reference/current/circuit-breaker.html
+
 
 **References**
 
