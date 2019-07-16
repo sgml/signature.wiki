@@ -2,6 +2,8 @@
 
 https://help.salesforce.com/articleView?id=000333297&type=1&mode=1
 
+https://help.salesforce.com/articleView?id=000317627&type=1&mode=1
+
 https://www.quora.com/How-can-I-easily-create-an-Android-app-for-free-without-coding-and-Java-skills
 
 https://hackernoon.com/making-the-most-of-flutter-from-basics-to-customization-433171581d01?gi=6af18eb8bee7
