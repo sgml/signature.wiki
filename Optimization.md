@@ -49,6 +49,8 @@
 
 ## Specs
 
+https://help.salesforce.com/articleView?id=console2_technical_requirements.htm&type=5
+
 https://w3c.github.io/perf-timing-primer/
 
 https://mimesniff.spec.whatwg.org
