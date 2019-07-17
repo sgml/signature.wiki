@@ -15,3 +15,7 @@ Use interceptors for push/pop to store logic
 
 Use Object.keys + Object.values, map/reduce/filter, sort/slice/splice, evaluation
 */
+
+## References
+* https://perldoc.perl.org/functions/exists.html
+* https://www.php.net/manual/en/function.array-key-exists.php
