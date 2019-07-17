@@ -107,6 +107,11 @@ Car Radio
 Water Proofing
 1. https://www.health.ny.gov/publications/7064.pdf
 
+Washing Machine
+1. http://media.datatail.com/docs/installation/88068_en.pdf
+1. http://docs.alliancelaundry.com/tech_pdf/Production/204104en.pdf
+1. https://diy.stackexchange.com/questions/93351/washer-dryer-lost-power-after-the-main-breaker-tripped
+
 Satellite Dish
 1. https://www.wikihow.com/Install-and-Set-Up-Free-to-Air-Satellite-TV-Program-Receiver-System
 1. https://puntodepartida.com/en/guides/point_and_install_satellite_dish/
