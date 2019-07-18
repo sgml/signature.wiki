@@ -1,6 +1,12 @@
+## Definitions
+
 Lazy production is reactive
+
 Lazy consuming is streaming
 
+Lazy evaluation is functional
+
+* https://nolanlawson.com/2018/03/20/smaller-lodash-bundles-with-webpack-and-babel/
 * https://developers.google.com/web/updates/2017/11/dynamic-import
 * https://www.npmjs.com/package/require-lazy-loader
 * https://medium.com/walkme-engineering/how-and-when-not-to-use-webpack-for-lazy-loading-bef9d37c42c1
