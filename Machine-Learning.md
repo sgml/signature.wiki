@@ -28,7 +28,7 @@
 * http://horror.dreamdawn.com/?p=49113
 * https://www.gamasutra.com/blogs/PaulTozour/20141216/232023/The_Game_Outcomes_Project_Part_1_The_Best_and_the_Rest.php
 * https://ai.stackexchange.com/questions/5577/is-it-possible-to-write-an-adaptive-parser
-
+* https://towardsdatascience.com/deep-neural-network-implemented-in-pure-sql-over-bigquery-f3ed245814d3
 
 ## Techniques
 * https://rosettacode.org/wiki/Rock-paper-scissors
@@ -100,6 +100,7 @@
 ## Chatbots
 * https://easydita.com/a-chatbot-maturity-model/
 * https://www.sam-solutions.com/blog/java-is-it-the-best-language-for-artificial-intelligence/
+* https://chatterbot.readthedocs.io/en/stable/tutorial.html
 
 ## Slackbots
 https://medium.com/slack-developer-blog/conversing-with-ai-on-slack-5af2561f98a5
