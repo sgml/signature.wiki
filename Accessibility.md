@@ -14,7 +14,11 @@ Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automa
 
 * [Using tabindex](https://developers.google.com/web/fundamentals/accessibility/focus/using-tabindex)
 
+* [Lists and Safari](https://www.scottohara.me/blog/2019/01/12/lists-and-safari.html)
+
 * [Screen Readers](https://dequeuniversity.com/screenreaders/)
+
+* [HTML5 Accessibility Tests](https://stevefaulkner.github.io/HTML5accessibility/tests/hidden-2016.html)
 
 * [Windows Automation API SDK Tools – Microsoft Windows UI Automation Blog](https://blogs.msdn.microsoft.com/winuiautomation/2009/06/03/windows-automation-api-sdk-tools/)
 
@@ -117,3 +121,21 @@ Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automa
 * https://www.24a11y.com/2018/accessibility-pro-certified/
 
 * https://www.accessibilityassociation.org/wascertification
+
+* https://a11yproject.com/
+
+* https://www.smashingmagazine.com/2017/07/designing-perfect-date-time-picker/
+
+* https://hugogiraudel.com/2016/10/13/css-hide-and-seek/
+
+*  https://www.smashingmagazine.com/2018/12/voiceover-screen-reader-web-apps/
+
+* https://webaim.org/techniques/tables/
+
+* https://www.apple.com/voiceover/info/guide/_1131.html
+
+* https://www.tetchi.ca/a11y-tables-and-borders
+
+* https://github.com/h5bp/main.css/issues/12
+
+* https://medium.com/@schofeld/apple-voice-over-absolute-positioning-read-order-bug-6c59d59f4a33
