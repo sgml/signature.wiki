@@ -89,6 +89,7 @@
 
 ## Fantasy Basketball
 * https://basketball.fantasysports.yahoo.com/nba/167497/
+* https://developer.yahoo.com/fantasysports/guide/
 
 ## Fantasy Football
 * https://archive.fantasysports.yahoo.com/nfl/2016/560404/
