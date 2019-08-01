@@ -252,7 +252,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://serverfault.com/questions/351129/can-the-environment-variables-tool-in-windows-be-launched-directly
 
 ## Migration
-
+* https://angular.io/guide/ajs-quick-reference
 * http://dl.icdst.org/pdfs/files/97d1ecb3fbedcc609c6f66fdb028de68.pdf
 * https://www.labkey.org/Documentation/wiki-page.view?name=gradlebuild
 * https://cwiki.apache.org/confluence/display/OFBIZ/From+Ant+to+Gradle+-+trunk+version
