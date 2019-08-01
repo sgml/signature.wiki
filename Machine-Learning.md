@@ -122,6 +122,7 @@ https://dzone.com/articles/build-a-scheduler-slackbot-in-30-minutes
 * https://lemire.me/blog/2014/12/02/when-bad-ideas-will-not-die-from-classical-ai-to-linked-data/
 
 ## Recognition
+* https://www.asug.com/news/costco-bakes-machine-learning-into-a-tasty-customer-experience
 * https://gdpr.report/news/2017/08/23/deep-learning-not-ai-future/
 * https://www.codeproject.com/Articles/1273113/Apple-tron-an-AI-for-farmers
 * https://rationalwiki.org/wiki/Machine_learning
