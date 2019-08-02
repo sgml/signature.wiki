@@ -62,6 +62,9 @@
 * https://www.theverge.com/2018/3/29/17173362/apple-swift-playgrounds-xcode-cliff-ipad-learn-to-code-education
 * https://www.computerhistory.org/atchm/what-do-anniversaries-mean-internet-protocols-at-40/
 
+# International Bias
+* https://support.t-mobile.com/docs/DOC-2182
+
 # Bug Bias
 * https://bugbounty.linecorp.com/en/
 * https://readme.readme.io/docs/bug-bounty-program
@@ -284,6 +287,7 @@
 * http://social-bite.co.uk/profits-projects/
 * https://www.merriam-webster.com/dictionary/collateral
 * https://www.apnews.com/4a56a88ce7704b268d1d27586d9fafd3
+* https://www.apnews.com/bf7275bba3dd425ca79dc4f1af47202a
 * https://forum.palemoon.org/viewtopic.php?t=13163
 * https://noscript.net/changelog
 
