@@ -147,3 +147,7 @@ Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automa
 * https://snook.ca/archives/html_and_css/hiding-content-for-accessibility
 
 * https://codepen.io/scottohara/pen/LjyYbm
+
+* https://www.powermapper.com/tests/screen-readers/tables/table-summary/
+
+* http://accessibleculture.org/articles/2011/08/responsive-data-tables-and-screen-reader-accessibility/
