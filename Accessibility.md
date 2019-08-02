@@ -139,3 +139,11 @@ Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automa
 * https://github.com/h5bp/main.css/issues/12
 
 * https://medium.com/@schofeld/apple-voice-over-absolute-positioning-read-order-bug-6c59d59f4a33
+
+* https://bbc-news.github.io/accessibility-news-and-you/accessibility-and-testing-with-voiceover-ios.html
+
+* https://webaim.org/techniques/css/invisiblecontent/
+
+* https://snook.ca/archives/html_and_css/hiding-content-for-accessibility
+
+* https://codepen.io/scottohara/pen/LjyYbm
