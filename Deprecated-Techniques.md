@@ -7,6 +7,7 @@
 * https://www.brunildo.org/test/
 * https://msdn.microsoft.com/en-us/ie/ms530764(v=vs.94)
 * http://estelleweyl.com/portfolio/
+* https://developers.google.com/web/updates/2016/04/keyboardevent-keys-codes
 * https://www.smashingmagazine.com/2018/05/using-the-web-with-javascript-turned-off/
 * https://old.lwn.net/archives/
 * https://lists.w3.org/Archives/Public/www-style/
