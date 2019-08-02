@@ -76,6 +76,8 @@ https://www.quora.com/Can-you-give-me-a-list-of-marketplaces-like-ThemeForest-or
 
 upwork: coldfusion mediawiki joomla perl vbscript sqlite xslt
 
+https://www.portnov.com/free-sample-resumes/free-technical-support-resume-samples
+
 https://www.pacific.edu/Documents/student-life/crc/Cover_Letter_Handbook.pdf
 
 title:salesforce title:developer site:linkedin.com title:us +pulse
