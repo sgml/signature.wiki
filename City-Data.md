@@ -70,6 +70,8 @@ https://www.yelp.com/biz/mccoy-tires-modesto-2?rh_type=service_attribute&rh_iden
 
 https://www.yelp.com/biz/oil-changers-livermore
 
+"patterson ca" title:computer repair
+
 ## Camp
 
 https://www.larpd.org/summer-nature-camp
