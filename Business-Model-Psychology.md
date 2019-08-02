@@ -283,6 +283,9 @@
 * https://www.oecd.org/finance/financial-education/48211690.pdf
 
 # Poverty Bias
+* https://www.apnews.com/Homelessness
+* https://www.apnews.com/5a4beaba11d74eecbc0b79a81e9b4ec2
+* https://www.apnews.com/9489e7a73b62497997bc3d55cd5d7424
 * https://2018.jsconf.us/speakers/caroline-dikibo/
 * http://social-bite.co.uk/profits-projects/
 * https://www.merriam-webster.com/dictionary/collateral
