@@ -210,6 +210,8 @@ https://www.infoworld.com/article/2946953/collaboration-software/hands-on-slack-
 
 https://get.slack.help/hc/en-us/articles/202288908-How-can-I-add-formatting-to-my-messages-
 
+https://get.slack.help/hc/en-us/articles/208423427-Set-a-reminder
+
 http://csis.pace.edu/~marchese/SE735/L1/L1.htm
 
 # Requirements
