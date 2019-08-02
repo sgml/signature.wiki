@@ -100,3 +100,9 @@ HTML Events are imperative events defined in the DOM specification as HTMLEvents
 * [From Scheme to Java: Section 1.9 The Command Pattern](https://www.cs.rice.edu/~cork/book/node53.html)
 
 * [Unix Interface Design Patterns](https://homepage.cs.uri.edu/~thenry/resources/unix_art/ch11s06.html)
+
+* https://stackoverflow.com/questions/24635536/different-behavior-of-blur-event-in-different-browsers
+
+* https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/15480916/
+
+* https://github.com/WICG/focus-visible/issues/15
