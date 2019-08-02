@@ -151,3 +151,5 @@ Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automa
 * https://www.powermapper.com/tests/screen-readers/tables/table-summary/
 
 * http://accessibleculture.org/articles/2011/08/responsive-data-tables-and-screen-reader-accessibility/
+
+* https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Advanced
