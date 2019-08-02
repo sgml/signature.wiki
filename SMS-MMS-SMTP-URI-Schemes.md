@@ -15,4 +15,4 @@
 * https://stackoverflow.com/questions/14306287/how-to-receive-sms-messages-using-javax-comm-serial-event-listener
 * https://www.business.com/categories/best-text-message-marketing-services/
 * https://www.textlocal.com/blog/2017/09/27/5-ways-sms-marketing-can-be-used-in-the-event-and-entertainment-industries/
-* 
+* https://en.wikipedia.org/wiki/URL_normalization
