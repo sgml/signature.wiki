@@ -425,6 +425,7 @@ https://www.roberthalf.com/blog/job-market/22-best-technology-job-boards-you-nee
 * http://www3.weforum.org/docs/WEF_Future_of_Jobs.pdf
 
 # Health Bias
+* https://www.apnews.com/7ba023de672548959b7b01ea5e4b2bf4
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3180298/
 * https://cosmicktraveler.wordpress.com/2017/10/15/calcite-crystals-in-the-pineal-gland/
 * https://sites.google.com/site/naomiastral/ancient-kemet/the-pineal-gland---dmt---melanin-myth
