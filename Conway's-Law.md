@@ -24,6 +24,7 @@ Using under-defined behaviors, e.g. “a user agent must reject malformed XML”
 ## References
 * https://resources.sei.cmu.edu/asset_files/TechnicalReport/2000_005_001_13751.pdf
 * http://wiki.c2.com/?PersonalSoftwareProcess
+* https://www.inc.com/geoffrey-james/its-official-open-plan-offices-are-now-dumbest-management-fad-of-all-time.html
 * https://www.slideshare.net/GurbakashPhonsa/software-quality-isocmmpsp
 * https://www.pitt.edu/~ckemerer/PSP_Data.pdf
 * https://www.slideshare.net/alanmcsweeney/conways-law-cognitive-diversity-organisation-transformation-and-solution-design-66522207
