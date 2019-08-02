@@ -1,3 +1,7 @@
+https://help.twitter.com/en/glossary
+
+https://help.twitter.com/en/using-twitter/twitter-sms
+
 https://www.bennadel.com/blog/1966-sending-sms-text-messages-from-twilio-using-coldfusion.htm
 
 https://www.weather.gov/subscribe/
