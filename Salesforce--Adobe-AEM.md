@@ -225,8 +225,6 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://resources.docs.salesforce.com/212/latest/en-us/sfdc/pdf/salesforce_visualforce_best_practices.pdf
 * https://help.salesforce.com/servlet/servlet.FileDownload?file=015300000037hrbAAA
 * https://developer.salesforce.com/blogs/2017/09/error-handling-best-practices-lightning-apex.html
-* https://developer.salesforce.com
-* https://developer.salesforce.com/blogs/2017/09/error-handling-best-practices-lightning-apex.html
 /page/Best_Practice:_Use_of_the_Limits_Apex_Methods_to_avoid_Hitting_Governor_Limits
 * https://resources.docs.salesforce.com/210/latest/en-us/sfdc/pdf/limits_limitations.pdf
 * https://help.salesforce.com/articleView?id=000272809&type=1&language=en_US
@@ -807,6 +805,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://developer.salesforce.com/blogs/2018/06/working-with-modular-development-and-unlocked-packages-part-1.html
 * https://developer.salesforce.com/blogs/2018/06/working-with-modular-development-and-unlocked-packages-part-2.html
 * https://developer.salesforce.com/blogs/2018/02/announcing-unlocked-packages-beta.html
+* https://lekkimworld.com/2018/10/22/salesforce-dx-error-output-will-go-to-stdout-starting-with-v45/
 * https://www.linkedin.com/pulse/salesforce-dx-praneel-pidikiti/
 * https://www.linkedin.com/pulse/salesforce-dx-simplify-development-platform-resolving-sourav-basak/
 * https://developer.salesforce.com/docs/atlas.en-us.210.0.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm
