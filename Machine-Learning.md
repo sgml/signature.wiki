@@ -1,5 +1,7 @@
 > In new research accepted for publication in Chaos, they showed that improved predictions of chaotic systems like the Kuramoto-Sivashinsky equation become possible by hybridizing the data-driven, machine-learning approach and traditional model-based prediction. Ott sees this as a more likely avenue for improving weather prediction and similar efforts, since we don’t always have complete high-resolution data or perfect physical models. “What we should do is use the good knowledge that we have where we have it,” he said, “and if we have ignorance we should use the machine learning to fill in the gaps where the ignorance resides.”
 
+AI is skilled at games Machine learning is skilled at statistics "Deep learning is also highly susceptible to bias. When Google's facial recognition system was initially rolled out, for instance, it tagged many black faces as gorillas.
+
 ## Concepts
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2722922/
 * http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
@@ -39,6 +41,10 @@
 * https://www.kaggle.com/yusukesaito0141/bigqueryml-is-all-you-need
 * https://codegolf.stackexchange.com/questions/11880/build-a-working-game-of-tetris-in-conways-game-of-life
 * https://gamedev.stackexchange.com/questions/55151/rpg-logarithmic-leveling-formula
+* https://www.forbes.com/sites/audreymurrell/2019/05/30/big-data-and-the-problem-of-bias-in-higher-education/
+* https://newsroom.haas.berkeley.edu/minority-homebuyers-face-widespread-statistical-lending-discrimination-study-finds/
+* http://machineintelligenceafrica.org/about/
+* https://www.technologyreview.com/s/613848/ai-africa-machine-learning-ibm-google/
 
 ## OCR
 * https://www.makeuseof.com/tag/convert-handwriting-text-ocr/
@@ -86,6 +92,10 @@
 ## Classifiers
 * https://pdfs.semanticscholar.org/ccba/c9c9cda72b27bfda0d780be86da744b6ce7c.pdf
 * https://www.supermarketguru.com/articles/the-first-of-its-kind-study-shows-ai-tool-can-improve-best-practices-in-managing-nut-allergies/
+* https://www.businessinsider.com/how-to-say-hello-around-the-world-2015-8
+* https://growth.wingify.com/what-you-need-to-know-before-you-board-the-machine-learning-train-a81c513098fe
+* https://blog.fastforwardlabs.com/2017/03/09/fairml-auditing-black-box-predictive-models.html
+* http://inverseprobability.com/talks/notes/the-three-ds-of-machine-learning.html
 
 ## Fantasy Basketball
 * https://basketball.fantasysports.yahoo.com/nba/167497/
