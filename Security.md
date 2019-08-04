@@ -1,3 +1,6 @@
+## Culture
+* https://www.adobe.com/content/dam/acom/en/security/pdfs/adb_security-culture-wp.pdf
+
 ## References
 * https://www.owasp.org/index.php/OWASP_Periodic_Table_of_Vulnerabilities
 * https://www.mozilla.org/en-US/about/policy/lean-data/build-security/
@@ -50,6 +53,8 @@ http://10rem.net/blog/2012/02/14/ux-anti-patterns-for-security-on-the-web-and-in
 
 https://developer.mozilla.org/en-US/docs/Web/Security/Securing_your_site/Turning_off_form_autocompletion
 
+http://www.solomoncloudsolutions.com/uploads/5/2/7/9/52794453/microsoftdynamicsslsecurity.pdf
+
 # Binary
 https://crypto.stackexchange.com/questions/63450/why-doesnt-steganography-increase-the-size-of-an-uncompressed-image
 
@@ -85,4 +90,16 @@ https://crypto.stackexchange.com/questions/63450/why-doesnt-steganography-increa
 https://dzone.com/articles/reflected-xss-explained-how-to-prevent-reflected-x
 
 # DOM XSS
+https://hackerone.com/reports/46072
+
+http://danlec.com/blog/xss-via-a-spoofed-react-element
+
+https://www.slideshare.net/kseniadmitrieva/how-to-react-to-javascript-insecurity
+
+https://medium.com/javascript-security/avoiding-xss-in-react-is-still-hard-d2b5c7ad9412
+
+https://medium.com/dailyjs/exploiting-script-injection-flaws-in-reactjs-883fb1fe36c1
+
+https://medium.com/@arkadiusz.machalica/how-to-render-static-markup-with-react-e0d192ac3a8c
+
 https://www.owasp.org/images/f/f4/ASDC12-Unraveling_some_of_the_Mysteries_around_DOMbased_XSS.pdf
