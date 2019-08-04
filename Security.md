@@ -94,6 +94,8 @@ https://hackerone.com/reports/46072
 
 http://danlec.com/blog/xss-via-a-spoofed-react-element
 
+https://cure53.de/fp170.pdf
+
 https://www.slideshare.net/kseniadmitrieva/how-to-react-to-javascript-insecurity
 
 https://medium.com/javascript-security/avoiding-xss-in-react-is-still-hard-d2b5c7ad9412
