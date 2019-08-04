@@ -20,3 +20,11 @@ http://www.realtimerendering.com/blog/moving-targets-and-why-theyre-bad/
 
 https://www.archiveteam.org/index.php?title=URLTeam
 
+* https://opentimestamps.org/
+* https://en.wikipedia.org/wiki/Wikipedia:Link_rot
+* https://blog.archive.org/2018/10/01/more-than-9-million-broken-links-on-wikipedia-are-now-rescued/
+* https://digitalcommons.odu.edu/cgi/viewcontent.cgi?article=1090&context=computerscience_etds
+* https://o-date.github.io/draft/book/odate.pdf
+* https://pdfs.semanticscholar.org/c493/c749980a4cb2d668e5be3e708539d6f6879b.pdf
+* https://causeprioritization.org/Knowledge_loss_over_time
+* https://meta.stackoverflow.com/questions/300916/i-estimate-10-of-the-links-posted-here-are-dead-how-do-we-deal-with-them
