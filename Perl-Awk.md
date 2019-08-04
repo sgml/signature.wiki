@@ -69,6 +69,7 @@ https://docs.servicenow.com/bundle/london-application-development/page/integrate
 * https://opensource.com/article/18/1/why-i-love-perl-5
 * https://engineering.semantics3.com/a-perl-toolchain-for-building-micro-services-at-scale-8851626a4b1b
 * https://docs.oracle.com/cd/E52668_01/E87205/html/section_krw_nfv_dq.html
+* https://metacpan.org/pod/JSON::PP
 
 CGI/PSGI
 * https://developers.redhat.com/blog/2015/11/18/deploying-psgi-applications-rhscl-docker-containers/
