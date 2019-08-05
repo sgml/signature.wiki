@@ -79,6 +79,12 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://www.import.io/post/neural-nets-how-regular-expressions-brought-about-deep-learning/
 * http://www.agence-nationale-recherche.fr/Project-ANR-14-CE24-0033
 
+## Gender Prediction
+* https://pypi.org/project/gender-guesser/
+* https://stephenholiday.com/articles/2011/gender-prediction-with-python/
+* https://www.kdnuggets.com/2015/11/machine-learning-predict-gender.html
+* https://github.com/alecglassford/compciv-2016/blob/master/projects/gender-detector-data/README.md
+
 ## Codegen
 * https://www.codeproject.com/Articles/1156694/A-Look-into-the-Future-Source-Code-Generation-by-t
 * https://www.red3d.com/cwr/steer/
