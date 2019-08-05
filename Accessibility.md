@@ -155,3 +155,13 @@ Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automa
 * https://webaim.org/articles/voiceover/
 
 * https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Advanced
+
+* https://www.hassellinclusion.com/blog/accessible-accordions-part-2-using-details-summary/
+
+* https://support.brightcove.com/using-screen-reader-brightcove-player
+
+* https://support.google.com/docs/answer/6282736?co=GENIE.Platform%3DDesktop&hl=en
+
+* https://www.oomphinc.com/notes/2019/01/images-alt-tags-out-loud-experience-oomph-inc/
+
+* https://knowbility.org/programs/accessu/2019/mobile-web-accessibility-with-voiceover-and-talkback/
