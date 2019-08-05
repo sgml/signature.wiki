@@ -12,6 +12,7 @@ Concurrent is for time sharing by not waiting for the result of one line of code
 * https://jstoelm.com/episodes/18-ports-by-example/
 * https://theburningmonk.com/2012/09/takeaways-from-hewitt-meijer-and-szyperskis-talk-on-the-actor-model/
 * http://blogs.perl.org/users/rafael_garcia-suarez/2011/10/why-dart-is-not-the-language-of-the-future.html
+* https://caml.inria.fr/pub/docs/oreilly-book/html/book-ora176.html#@concepts355
 
 ## References
 
