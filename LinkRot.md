@@ -4,6 +4,8 @@ https://en.wikipedia.org/wiki/Wikipedia:Link_rot
 
 http://amberlink.org/
 
+http://hiberlink.org/about.html
+
 https://venturebeat.com/2017/01/13/the-internet-archive-launches-wayback-machine-chrome-extension-to-combat-link-rot/
 
 https://www.entrepreneur.com/article/271033
