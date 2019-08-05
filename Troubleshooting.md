@@ -91,3 +91,11 @@ https://www.contentful.com/blog/2017/10/27/put-your-webpack-bundle-on-a-diet-par
 https://cve.mitre.org/cve/editorial_policies/cd_abstraction.html
 
 https://www.mediawiki.org/wiki/Release_notes/1.29
+
+https://superuser.com/questions/1251679/running-chrome-dev-tools-snippet-from-keyboard
+
+https://kentcdodds.com/blog/spelunking-in-node-modules
+
+https://stackoverflow.com/questions/36994564/how-can-one-tell-the-version-of-react-running-at-runtime-in-the-browser
+
+https://levelup.gitconnected.com/step-up-your-console-messaging-game-in-your-react-app-42eee17659ec
