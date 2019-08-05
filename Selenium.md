@@ -1,4 +1,6 @@
 * https://wiki.saucelabs.com/display/DOCS/Annotating+Tests+with+Selenium%27s+JavaScript+Executor
+* https://stackoverflow.com/questions/12380454/how-to-setup-ie-webdriver-on-a-remote-box
+* https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Your_own_automation_environment
 * https://github.com/americanexpress/jest-image-snapshot/issues/36
 * https://marmelab.com/blog/2016/04/19/e2e-testing-with-node-and-es6.html
 * https://www.swtestacademy.com/xpath-selenium/
