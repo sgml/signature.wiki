@@ -1,6 +1,9 @@
 * https://thenounproject.com/term/cartoon/
 * https://en.wikipedia.org/wiki/Nonzero-rule
 * https://davidwalsh.name/cmx-js
+* https://www.w3.org/TR/SVG/interact.html#hit-testing
+* https://www.w3.org/wiki/Hit_Testing
+* https://css-tricks.com/solved-with-css-logical-styling-based-on-the-number-of-given-elements/
 * https://www.w3.org/TR/intersection-observer/
 * https://webdesign.tutsplus.com/tutorials/how-to-intersection-observer--cms-30250
 * http://bl.ocks.org/nitaku/fdbb70c3baa36e8feb4e
