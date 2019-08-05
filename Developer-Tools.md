@@ -6,12 +6,16 @@ Cross-reference:
 
 Online Compilers
 1. https://www.tutorialspoint.com/compile_java_online.php
+1. https://www.tutorialspoint.com/compile_csharp_online.php
+1. https://www.tutorialspoint.com/compile_ocaml_online.php
+1. https://www.tutorialspoint.com/compile_fsharp_online.php
 1. https://www.compilejava.net/
 1. https://www.jdoodle.com/online-java-compiler
 1. https://dotnetfiddle.net/
-1. https://www.tutorialspoint.com/compile_csharp_online.php
+1. https://repl.it/languages/fsharp
 1. https://ideone.com/samples
 1. https://codesandbox.io/
+1. https://try.ocamlpro.com/
 
 Online Build Tools
 1. https://webpack-config-generator.app/4x/
