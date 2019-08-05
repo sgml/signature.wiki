@@ -159,4 +159,4 @@ If you do find you need to store transitory client data on the server, think abo
 1. http://events.linkeddata.org/ldow2018/papers/LDOW2018_paper_1.pdf
 1. http://ceur-ws.org/Vol-1629/paper4.pdf
 1. https://www.gnu.org/software/emacs/emacs-paper.html
-1. * http://nlp.seas.harvard.edu/NamedTensor
+1. http://nlp.seas.harvard.edu/NamedTensor
