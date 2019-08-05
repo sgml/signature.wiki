@@ -1,3 +1,9 @@
+https://github.com/ocaml-community/awesome-ocaml
+
+https://github.com/fsprojects/awesome-fsharp
+
+https://github.com/josephmisiti/awesome-machine-learning
+
 https://content.iospress.com/articles/information-services-and-use/isu859
 
 http://www.xmlnews.org/docs/meta-spec.html
