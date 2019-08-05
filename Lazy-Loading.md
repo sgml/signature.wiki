@@ -48,3 +48,5 @@ Lazy evaluation is functional
 * http://elm-lang.org/blog/farewell-to-frp
 * https://medium.com/@tkh44/writing-a-css-in-js-library-from-scratch-96cd23a017b4
 * https://davidwalsh.name/add-rules-stylesheets
+* https://overreacted.io/react-as-a-ui-runtime/
+* https://www.slightedgecoder.com/2017/12/03/loading-react-components-dynamically-demand/
