@@ -261,6 +261,8 @@
 * https://en.wikipedia.org/wiki/Prisoner%27s_dilemma
 * https://apnews.com/c0d7ae6c495d4c94b5109108a8aae17c
 * https://www.merriam-webster.com/thesaurus/patron
+* https://www.kcet.org/history-society/remembering-amiri-baraka
+* https://www.npr.org/2011/06/15/137198590/taalam-acey-i-chose-to-be-poet-when-i-lost-my-mind
 
 # Mind Map
 * https://toolkit.mozilla.org/method/mind-map/
