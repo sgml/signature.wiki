@@ -12,6 +12,7 @@
 * https://www.codeproject.com/Articles/45788/The-Real-Protected-Long-mode-assembly-tutorial-for
 * https://wiki.osdev.org/Virtual_8086_Mode
 * http://infocenter.arm.com/help/topic/com.arm.doc.dai0235c/DAI0235C_migrating_from_mips_to_arm.pdf
+* https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/xax-osdi08.pdf
 * https://download-mirror.savannah.gnu.org/releases/pgubook/ProgrammingGroundUp-0-8.pdf
 * https://kripken.github.io/emscripten-site/docs/porting/connecting_cpp_and_javascript/WebIDL-Binder.html
 * https://github.com/WebAssembly/design/issues/755
