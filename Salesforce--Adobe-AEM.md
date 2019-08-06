@@ -1979,7 +1979,6 @@ Content authoring and editorial functionality is separate from front-end develop
 * https://helpx.adobe.com/experience-manager/6-2/sites/developing/using/ht-projects-maven.html
 * https://helpx.adobe.com/experience-manager/using/querying-experience-manager-data-using1.html
 * https://helpx.adobe.com/experience-manager/using/oak-login.html
-* https://helpx.adobe.com/animate/kb/unsupported-features-html5-canvas-webgl.html
 * https://helpx.adobe.com/experience-manager/kt/sites/using/getting-started-wknd-tutorial-develop/part3.html
 * https://helpx.adobe.com/experience-manager/using/creating-htl-component.html
 * https://helpx.adobe.com/digital-publishing-solution/help/content-producer-service-sdk.html
