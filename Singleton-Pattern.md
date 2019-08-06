@@ -39,6 +39,8 @@ http://buegling.com/blog/2015/5/3/swift-access-modifiers
 
 http://www.globalnerdy.com/2014/06/03/swift-fun-fact-1-you-can-use-emoji-characters-in-variable-constant-function-and-class-names/
 
+https://www.dzombak.com/blog/2017/01/Statically-Typechecked-Duck-Types-in-Swift.html
+
 https://www.keithcirkel.co.uk/proposal-operator-overloading/
 
 http://2ality.com/2016/01/classes-inner-names.html#the-inner-names-of-classes
