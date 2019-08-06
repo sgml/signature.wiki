@@ -84,6 +84,9 @@ http://man.cat-v.org/unix_8th/1/tr
 * DNS: https://tools.ietf.org/html/rfc8324
 * link: https://tools.ietf.org/html/rfc8288
 * JSON: https://tools.ietf.org/html/rfc8259
+* preflight: https://greenbytes.de/tech/webdav/rfc8297.html
+* CDN: https://greenbytes.de/tech/webdav/rfc8586.html
+* Websocket Tunnel: https://greenbytes.de/tech/webdav/rfc8441.html
 * OAuth: https://tools.ietf.org/html/rfc8252
 * CBOR: https://tools.ietf.org/html/rfc8152
 * GeoJSON: https://tools.ietf.org/html/rfc8142
