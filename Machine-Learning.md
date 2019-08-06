@@ -2,9 +2,23 @@
 
 AI is skilled at games Machine learning is skilled at statistics "Deep learning is also highly susceptible to bias. When Google's facial recognition system was initially rolled out, for instance, it tagged many black faces as gorillas.
 
+## Child Psychology
+* https://www.pnas.org/content/105/13/5012
+* https://scienceblogs.com/cognitivedaily/2009/04/29/do-we-reason-with-statistics-i
+* https://datascience.aero/how-much-data-you-need/
+* http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.878.1367&rep=rep1&type=pdf
+* http://www.cogsci.ucsd.edu/~deak/cdlab/Publication/LietalTR2009.pdf
+
 ## Concepts
 * https://www.linkedin.com/pulse/cat-teaching-computers-how-learn-mike-volpi/
+* https://www.frontiersin.org/articles/10.3389/fpsyg.2015.01120/full
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2722922/
+* http://www.alice.id.tue.nl/references/kahnemann-2003.pdf
+* https://ruccs.rutgers.edu/images/personal-rochel-gelman/publications/Obrecht_Chapman_Gelman_2007_Intuitive_t_Tests_Lay_use_of_statistical_information.pdf
+* https://ir.lib.uwo.ca/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1230&context=etd
+* https://en.wikipedia.org/wiki/Sortition
+* https://www.nature.com/articles/ncomms15694:
+* https://law.vanderbilt.edu/files/archive/Judicial_Intuition.pdf
 * http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
 * https://machinelearningmastery.com/youre-wrong-machine-learning-not-hard/
 * https://www.robinwieruch.de/machine-learning-javascript-web-developers/
