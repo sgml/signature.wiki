@@ -1,3 +1,4 @@
+## Virtual File Systems
 * https://ss64.com/nt/syntax-variables.html
 * http://www.drdobbs.com/architecture-and-design/object-file-formats/184410191
 * https://en.wikibooks.org/wiki/Guide_to_Unix/Explanations/Filesystems_and_Swap
@@ -7,9 +8,12 @@
 * https://www.systutorials.com/docs/linux/man/7-hier/
 * https://www.syntricate.com/files/Windows%20Directory%20Structures.pdf
 * https://wiki.apache.org/commons/VfsCapabilitiesMatrix
+
+## CMIS
 * http://camel.apache.org/enterprise-integration-patterns.html
 * https://greenbytes.de/tech/webdav/rfc4316.html
 * https://www.opentext.com/file_source/OpenText/en_US/PDF/opentext-whitepaper-opentext-process-suite-platform-architecture-en.pdf
+* https://www.opentext.com/file_source/OpenText/en_US/PDF/opentext-ovum-decision-matrix-selecting-ecm-solution.pdf
 * https://svn.apache.org/repos/asf/jackrabbit/oak/trunk/oak-examples/standalone/README.md
 * https://help.adobe.com/en_US/AdobeDrive/5.0/CMIS_Connector_TechNote.pdf
 * https://helpx.adobe.com/drive/release-note/drive-cc-version-50-release.html
@@ -31,6 +35,7 @@
 * https://www.laserfiche.com/support/webhelp/Laserfiche/10/en-us/administration/Default.htm#../Subsystems/LFAdmin/Content/WebDAV_Configuration.htm
 * https://docs.vmware.com/en/VMware-AirWatch/9.3/AirWatch%20Content%20Gateway%20Guide%20for%20Windows%20v9_3.pdf
 * https://docs.aws.amazon.com/storagegateway/latest/userguide/Requirements.html
+* https://www.ziaconsulting.com/wp-content/uploads/2017/07/ECM-Migration-Whitepaper.pdf
 
 ## Streams to File Redirection
 * https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_redirection?view=powershell-6
