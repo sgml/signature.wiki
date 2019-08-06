@@ -25,6 +25,7 @@
 * XSLTSL: http://xsltsl.sourceforge.net/
 * ClassNames: http://jedwatson.github.io/classnames/
 * XHTML2: https://www.w3.org/TR/xhtml2/
+* XSLFO: https://www.npmjs.com/package/jsx-xsl-fo
 
 ## Adoption Rates
 
