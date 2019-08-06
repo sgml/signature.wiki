@@ -150,3 +150,5 @@ and unescaped strings can be dangerous as well:
 * [MkDocs](https://www.mkdocs.org/)
 
 * [Docusaurus · Easy to Maintain Open Source Documentation Websites](https://docusaurus.io/)
+
+* [ES6 in Depth: Template Strings](https://hacks.mozilla.org/2015/05/es6-in-depth-template-strings-2/]
