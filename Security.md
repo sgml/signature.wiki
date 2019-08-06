@@ -4,6 +4,11 @@
 ## References
 * https://www.owasp.org/index.php/OWASP_Periodic_Table_of_Vulnerabilities
 * https://www.mozilla.org/en-US/about/policy/lean-data/build-security/
+* https://html5sec.org/
+* https://blog.it-securityguard.com/bugbounty-papyal-xml-upload-cross-site-scripting-vulnerability/
+* https://webstersprodigy.net/2012/02/04/serving-back-xml-for-xss/
+* http://www.howtocreate.co.uk/crosssite.html
+* https://labs.detectify.com/2018/09/04/xss-using-quirky-implementations-of-acme-http-01/
 * http://www.dtic.mil/dtic/tr/fulltext/u2/1021683.pdf
 * https://developer.android.com/docs/quality-guidelines/core-app-quality
 * https://developer.android.com/guide/components/intents-filters#Types
