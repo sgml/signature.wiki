@@ -110,3 +110,13 @@ https://medium.com/dailyjs/exploiting-script-injection-flaws-in-reactjs-883fb1fe
 https://medium.com/@arkadiusz.machalica/how-to-render-static-markup-with-react-e0d192ac3a8c
 
 https://www.owasp.org/images/f/f4/ASDC12-Unraveling_some_of_the_Mysteries_around_DOMbased_XSS.pdf
+
+http://blog.k3170makan.com/2016/02/stealing-secrets-with-css-cross-origin.html
+
+https://github.com/cure53/XSSChallengeWiki/wiki/ES6-Challenge
+
+https://www.owasp.org/index.php/XSS_Filter_Evasion_Cheat_Sheet
+
+https://cure53.de/es6-for-penetration-testers.pdf
+
+https://github.com/facebook/react/issues/10506
