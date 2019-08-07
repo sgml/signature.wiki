@@ -1,0 +1,12 @@
+* https://docs.microsoft.com/en-us/microsoft-edge/progressive-web-apps/get-started
+* https://steffenjahr.de/2017/05/12/microsoft-edge-and-you-pwa-service-worker-ahead/
+* https://medium.com/@kennethrohde/progressive-web-apps-coming-to-all-chrome-platforms-80e31272e2a8
+* https://infrequently.org/2015/06/progressive-apps-escaping-tabs-without-losing-our-soul/
+* https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/
+* https://medium.com/@firt/whats-new-on-ios-12-2-for-progressive-web-apps-75c348f8e945
+* https://auth0.com/blog/introduction-to-progressive-web-apps-push-notifications-part-3/
+* https://pwa-directory.appspot.com
+* http://debuggerdotbreak.judahgabriel.com/2018/04/13/i-built-a-pwa-and-published-it-in-3-app-stores-heres-what-i-learned/
+* https://docs.microsoft.com/en-us/microsoft-edge/progressive-web-apps/windows-features
+* https://blogs.windows.com/msedgedev/2018/02/06/welcoming-progressive-web-apps-edge-windows-10/
+* https://devblogs.microsoft.com/premier-developer/introduction-to-progressive-web-applications-pwa/
