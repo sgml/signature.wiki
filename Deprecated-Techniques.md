@@ -217,6 +217,10 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * http://www.sociodox.com/theminer/faq.html
 * https://github.com/as3lang/ActionScript3/wiki/Debug
 
+## Flash
+* http://blogs.adobe.com/flashplayer/2015/10/flash-player-guidance-for-internet-explorer-11-and-microsoft-edge.html#sthash.JYi4Gtlb.leyHme55.dpbs
+* https://www.adobe.com/devnet/flashplayer/articles/flash_player_admin_guide.html
+
 ## Content Tracking
 * https://docs.oracle.com/cloud/latest/marketingcs_gs/OMCAA/Help/EloquaAsynchronousTrackingScripts/Tasks/FlashContentTracking.htm
 
