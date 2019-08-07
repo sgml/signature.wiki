@@ -1,5 +1,21 @@
 The language parser is a singleton controller, the symbol table is a singleton model, the language runtime is a singleton view. So overloading or overriding the global or local symbols with delegation, decoration, or memoization is a temporary extension to the language itself.
 
+ES6 has a global resource for creating symbols: the symbol registry. The symbol registry provides us with a one-to-one relationship between strings and symbols. The registry returns symbols using Symbol.for( key ).
+
+`Symbol.for( key1 ) === Symbol.for( key2 )` whenever `key1 === key2`. This correspondance works even across service workers and iframes.
+
+Symbols can be given a description, which is really just used for debugging to make life a little easier when logging them to a console: `var symbol = Symbol.for('foo')`
+
+Symbol.toPrimitive is used when the JavaScript engine needs to convert your Object into a primitive value.
+There is one really bad feature of all this, which is that ToPrimitive does not enforce any type-checking on the return values, other than that they are primitive
+
+Given a symbol symbol, Symbol.keyFor(symbol) returns the key that was associated with symbol when the symbol was added to the global registry.
+`console.log(Symbol.keyFor(symbol))`
+
+Symbol.iterator also lets developers redefine navigation patterns without cloning the object or modifying its order in-place.
+
+These patterns can then be written once in a function, class, or module and used anywhere. That means you can loop through an Array forwards, backwards, randomly, or infinitely in a modular fashion.
+
 ## Operator Overloading Getter 
 
 <pre>
@@ -22,6 +38,18 @@ function addPointOrVector(a, b) {
 ## References
 
 https://www.tonymarston.net/php-mysql/singletons-are-not-evil.html
+
+https://medium.com/front-end-weekly/thank-u-symbol-iterator-next-aef9f09ff78
+
+https://javascript.info/async-iterators-generators
+
+https://medium.com/@chanakyabhardwaj/es6-reverse-iterable-for-an-array-5dae91c02904
+
+https://codeburst.io/a-simple-guide-to-es6-iterators-in-javascript-with-examples-189d052c3d8e
+
+https://www.keithcirkel.co.uk/metaprogramming-in-es6-symbols/
+
+https://www.keithcirkel.co.uk/metaprogramming-in-es6-part-3-proxies/
 
 https://0x00sec.org/t/linux-internals-the-art-of-symbol-resolution/1488
 
