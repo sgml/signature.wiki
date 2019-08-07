@@ -6,6 +6,10 @@ https://bergie.iki.fi/blog/working-on-android-2017/
 
 https://www.quora.com/How-can-I-easily-create-an-Android-app-for-free-without-coding-and-Java-skills
 
+https://hackernoon.com/code-a-react-website-on-your-android-smartphone-or-tablet-like-you-never-imagined-3e56c534f6e7
+
+https://www.guidingtech.com/19202/hide-on-screen-keyboard-android-external/
+
 ## Code
 
 https://help.salesforce.com/articleView?id=000333297&type=1&mode=1
