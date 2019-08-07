@@ -1,3 +1,6 @@
+## Obscurity
+parse csv with xslt
+
 ## Culture
 * https://www.adobe.com/content/dam/acom/en/security/pdfs/adb_security-culture-wp.pdf
 
