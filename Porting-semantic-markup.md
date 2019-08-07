@@ -324,3 +324,4 @@ Create filters to replace directives
 * https://confluence.atlassian.com/confcloud/keyboard-shortcuts-markdown-and-autocomplete-724764956.html
 * https://confluence.atlassian.com/bitbucketserver040/markdown-syntax-guide-785329478.html
 * https://codeburst.io/the-most-uncommon-html5-tags-52273fabc0a7
+* https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016.pdf
