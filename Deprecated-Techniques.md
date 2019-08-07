@@ -121,6 +121,11 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://docs.microsoft.com/en-us/office/vba/language/reference/user-interface-help/security-dialog-box
 * https://docs.microsoft.com/en-us/office/vba/outlook/how-to/security/security-behavior-of-the-outlook-object-model
 
+## NIEM
+* https://www.acf.hhs.gov/sites/default/files/assets/webservices_suite_roadmap_version_10.pdf
+* https://it.ojp.gov/documents/Global_Justice_XML_Data_Model_Overview.pdf
+* https://www.irs.gov/pub/irs-utl/mef_state_and_trading_partners_icd_ref_guide_-_1-7-11.pdf
+
 ## AutoIt/AutoHotKey
 * https://www.autoitscript.com/wiki/Associative_Arrays
 
