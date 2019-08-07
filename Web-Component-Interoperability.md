@@ -136,12 +136,6 @@ Conversely, if you want a value like false, true, null, or undefined to appear i
 * https://www.filamentgroup.com/lab/accessible-responsive.html
 * https://stackoverflow.com/questions/38442091/how-to-do-responsive-components-in-angular2
 * https://github.com/facebook/react/issues/2127
-* https://medium.com/@kennethrohde/progressive-web-apps-coming-to-all-chrome-platforms-80e31272e2a8
-* https://infrequently.org/2015/06/progressive-apps-escaping-tabs-without-losing-our-soul/
-* https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/
-* https://auth0.com/blog/introduction-to-progressive-web-apps-push-notifications-part-3/
-* https://pwa-directory.appspot.com
-* http://debuggerdotbreak.judahgabriel.com/2018/04/13/i-built-a-pwa-and-published-it-in-3-app-stores-heres-what-i-learned/
 * https://www.smashingmagazine.com/2018/02/media-queries-responsive-design-2018/
 * http://neekey.net/2016/08/28/implementing-responsive-design-in-react/
 * https://developer.salesforce.com/page/Webinar_FAQ:_Intro_to_Force.com_Canvas
@@ -157,10 +151,6 @@ Conversely, if you want a value like false, true, null, or undefined to appear i
 * https://stuartashworth.com/blog/handling-image-load-errors-in-ext-js-universal-apps/
 * https://mootools.net/more/docs/1.6.0/Utilities/Assets
 * https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/15841301/
-* https://docs.microsoft.com/en-us/microsoft-edge/progressive-web-apps/get-started
-* https://steffenjahr.de/2017/05/12/microsoft-edge-and-you-pwa-service-worker-ahead/
-* https://docs.microsoft.com/en-us/microsoft-edge/progressive-web-apps/windows-features
-* https://blogs.windows.com/msedgedev/2018/02/06/welcoming-progressive-web-apps-edge-windows-10/
 * https://medium.com/the-node-js-collection/an-update-on-es6-modules-in-node-js-42c958b890c
 * https://stackoverflow.com/questions/46110799/is-there-an-equivalent-for-ng-show-and-ng-hide-in-react-js/48651306
 * https://medium.com/@baphemot/a-react-job-interview-recruiter-perspective-f1096f54dd16
@@ -195,7 +185,6 @@ https://redux.js.org/introduction/ecosystem
 * https://medium.com/@wilsotobianco/es6-template-literal-use-cases-e20458992fe
 * https://dev.to/thepassle/web-components-from-zero-to-hero-part-two-38p4
 * https://github.com/Microsoft/vscode/issues/51171
-* https://devblogs.microsoft.com/premier-developer/introduction-to-progressive-web-applications-pwa/
 * https://blogs.msdn.microsoft.com/onecode/tag/vue-js/
 * https://blogs.msdn.microsoft.com/webdev/2017/02/14/building-single-page-applications-on-asp-net-core-with-javascriptservices/
 * https://blogs.msdn.microsoft.com/webdev/2017/11/28/improve-website-performance-by-optimizing-images/
