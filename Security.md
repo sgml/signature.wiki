@@ -1,5 +1,5 @@
 ## Obscurity
-parse csv with xslt
+parse csv with awk, no worries
 
 ## Culture
 * https://www.adobe.com/content/dam/acom/en/security/pdfs/adb_security-culture-wp.pdf
