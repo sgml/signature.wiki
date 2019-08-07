@@ -1,10 +1,16 @@
 +metacritic +android site:en.wikipedia.org +ios -film -office -playstation -ds -psp -vita -3ds -xbox -windows -dreamcast
 
+## Keyboard/Developer Apps
+
+https://bergie.iki.fi/blog/working-on-android-2017/
+
+https://www.quora.com/How-can-I-easily-create-an-Android-app-for-free-without-coding-and-Java-skills
+
+## Code
+
 https://help.salesforce.com/articleView?id=000333297&type=1&mode=1
 
 https://help.salesforce.com/articleView?id=000317627&type=1&mode=1
-
-https://www.quora.com/How-can-I-easily-create-an-Android-app-for-free-without-coding-and-Java-skills
 
 https://hackernoon.com/making-the-most-of-flutter-from-basics-to-customization-433171581d01?gi=6af18eb8bee7
 
@@ -33,6 +39,8 @@ https://www.wikihow.tech/Use-Google-Translate-Android-App-As-OCR
 http://appinventor.mit.edu/explore/ai2/setup.html
 
 http://www.android-ide.com/tutorial_androidapp.html
+
+https://visualstudio.microsoft.com/vs/msft-android-emulator/
 
 https://en.wikipedia.org/wiki/List_of_free_and_open-source_Android_applications
 
