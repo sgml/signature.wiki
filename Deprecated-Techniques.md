@@ -22,11 +22,20 @@
 * http://www.softwaresummit.com/2004/speakers/SteltingExceptionHandling.pdf
 * https://hal.inria.fr/hal-01093908/document
 * https://www.javamex.com/tutorials/exceptions/exceptions_hierarchy.shtml
+* https://dzone.com/articles/50-common-java-errors-and-how-to-avoid-them-part-2
 
 ## Dependency Injection
+duplicate bean annotation classpath circular exception definition collision injection autowire
 * https://spicefactory.github.io/manual/toc.htm
+* https://www.baeldung.com/spring-autowire
+* https://www.baeldung.com/guice-spring-dependency-injection
+* https://www.baeldung.com/circular-dependencies-in-spring
+* https://www.baeldung.com/spring-beancreationexception
+* https://dzone.com/articles/my-case-against-autowiring
+* https://dzone.com/articles/what-is-jar-hell
 * https://blog.ploeh.dk/2017/01/27/from-dependency-injection-to-dependency-rejection/
-
+* https://dzone.com/articles/solving-dependency-conflicts-in-maven
+* https://stackoverflow.com/questions/13801359/annotation-specified-bean-name-conflicts-with-existing-non-compatible-bean-def
 ## Enterprise Architecture
 * https://msdn.microsoft.com/en-us/library/ms525913
 * https://www.torsten-horn.de/techdocs/jee-spring-mvc.htm
