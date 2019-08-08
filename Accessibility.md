@@ -179,3 +179,15 @@ Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automa
 * https://www.oomphinc.com/notes/2019/01/images-alt-tags-out-loud-experience-oomph-inc/
 
 * https://knowbility.org/programs/accessu/2019/mobile-web-accessibility-with-voiceover-and-talkback/
+
+* https://developers.google.com/web/fundamentals/accessibility/how-to-review
+
+* https://guides.emberjs.com/release/reference/accessibility-guide/
+
+* https://www.w3.org/WAI/GL/wiki/Using_ARIA_landmarks_to_identify_regions_of_a_page
+
+* https://www.w3.org/TR/wai-aria-practices/examples/landmarks/contentinfo.html
+
+* https://www.nomensa.com/blog/2010/what-are-wai-aria-document-landmark-roles
+
+* https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/
