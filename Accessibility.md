@@ -191,3 +191,13 @@ Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automa
 * https://www.nomensa.com/blog/2010/what-are-wai-aria-document-landmark-roles
 
 * https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/
+
+https://webaim.org/techniques/keyboard/
+
+https://www.deque.com/blog/accessible-focus-indicators/
+
+https://developer.paciellogroup.com/blog/2012/04/how-to-remove-css-outlines-in-an-accessible-manner/
+
+https://a11yproject.com/posts/never-remove-css-outlines/
+
+http://www.outlinenone.com/
