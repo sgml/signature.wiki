@@ -25,3 +25,7 @@ http://www.nameboy.com/stepsearch.php?primary=blackmovietv&secondary=film&x=0&y=
 http://www.123finder.com/Domains/advanced.html?q=blackmovietv
 
 https://domize.com
+
+https://www.dragonmetrics.com/baidu-seo-guide/
+
+https://webmaster.yandex.com/welcome/
