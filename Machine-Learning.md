@@ -60,6 +60,7 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://newsroom.haas.berkeley.edu/minority-homebuyers-face-widespread-statistical-lending-discrimination-study-finds/
 * http://machineintelligenceafrica.org/about/
 * https://www.technologyreview.com/s/613848/ai-africa-machine-learning-ibm-google/
+* https://medium.com/pandorabots-blog/aiml-tutorial-the-srai-tag-5bb1f9d08169
 
 ## OCR
 * https://www.makeuseof.com/tag/convert-handwriting-text-ocr/
@@ -69,6 +70,10 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * http://cmj4.web.rice.edu/mat_vec.pdf
 * https://core.ac.uk/download/pdf/34329967.pdf
 * https://towardsdatascience.com/set-theory-basic-notation-da93c3d48090
+* https://lucene.apache.org/solr/guide/7_5/machine-learning.html
+* https://findwise.com/blog/improve-search-relevance-using-machine-learning-statistics-apache-solr-learning-rank/
+* https://www.hillstonenet.com/blog/a-hybrid-approach-to-detect-malicious-web-crawlers/
+* http://www.cs.stir.ac.uk/~kms/schools/rps/index.php
 
 ## NLP
 * https://luckytoilet.wordpress.com/2018/01/01/real-world-applications-of-automaton-theory/
@@ -117,6 +122,10 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://growth.wingify.com/what-you-need-to-know-before-you-board-the-machine-learning-train-a81c513098fe
 * https://blog.fastforwardlabs.com/2017/03/09/fairml-auditing-black-box-predictive-models.html
 * http://inverseprobability.com/talks/notes/the-three-ds-of-machine-learning.html
+* https://www.scienceabc.com/innovation/how-did-the-nintendo-game-duck-hunt-work.html
+* https://venturebeat.com/2019/01/18/machine-learning-is-rescuing-old-game-textures-in-zelda-and-final-fantasy/
+* https://www.quora.com/Which-machine-learning-algorithms-do-Super-Smash-Bros-Wii-U-Amiibos-utilize
+* https://towardsdatascience.com/how-to-win-over-70-matches-in-rock-paper-scissors-3e17e67e0dab
 
 ## Fantasy Basketball
 * https://basketball.fantasysports.yahoo.com/nba/167497/
@@ -129,6 +138,13 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://www.tutorialspoint.com/adobe_robohelp/adobe_robohelp_creating_indexes_keywords.htm
 
 ## Chatbots
+* https://chatbotslife.com/text-classification-using-algorithms-e4d50dcba45
+* https://www.codeproject.com/Articles/12454/Developing-AI-chatbots
+* https://www.tutorialspoint.com/aiml/
+* https://blog.publicinput.com/news/blog/introducing-kevin-kamto-and-machine-learning-92c8cd0d67cf
+* https://chatbotsmagazine.com/what-is-the-working-of-a-chatbot-e99e6996f51c
+* https://www.marutitech.com/why-can-chatbots-replace-mobile-apps-immediately/
+* https://www.gamasutra.com/view/feature/132155/beyond_aiml_chatbots_102.php
 * https://easydita.com/a-chatbot-maturity-model/
 * https://www.sam-solutions.com/blog/java-is-it-the-best-language-for-artificial-intelligence/
 * https://chatterbot.readthedocs.io/en/stable/tutorial.html
