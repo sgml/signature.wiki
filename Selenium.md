@@ -21,3 +21,4 @@
 * https://www.reddit.com/r/selenium/comments/3py4u7/anybody_testing_against_reactjs_we_are_having/
 * https://blog.syncano.io/testing-syncano/
 * https://marmelab.com/blog/2016/04/19/e2e-testing-with-node-and-es6.html
+* https://wiki.saucelabs.com/display/DOCS/Front+End+Performance+Metrics+Reference
