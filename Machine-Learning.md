@@ -70,11 +70,17 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * http://cmj4.web.rice.edu/mat_vec.pdf
 * https://core.ac.uk/download/pdf/34329967.pdf
 * https://towardsdatascience.com/set-theory-basic-notation-da93c3d48090
+
+
+## Full Text Faceted Search Engine Marketing
 * https://lucene.apache.org/solr/guide/7_5/machine-learning.html
 * https://findwise.com/blog/improve-search-relevance-using-machine-learning-statistics-apache-solr-learning-rank/
 * https://www.hillstonenet.com/blog/a-hybrid-approach-to-detect-malicious-web-crawlers/
 * http://www.cs.stir.ac.uk/~kms/schools/rps/index.php
-
+* https://www.aclweb.org/anthology/D07-1086
+* https://searchengineland.com/google-extends-same-meaning-close-variants-to-phrase-match-broad-match-modifiers-320138
+* https://www.datacamp.com/community/tutorials/sem-data-science
+* https://moz.com/blog/google-vs-bing-correlation-analysis-of-ranking-elements
 ## NLP
 * https://luckytoilet.wordpress.com/2018/01/01/real-world-applications-of-automaton-theory/
 * https://en.wikipedia.org/wiki/Bag-of-words_model
