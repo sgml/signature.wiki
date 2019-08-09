@@ -201,3 +201,13 @@ https://developer.paciellogroup.com/blog/2012/04/how-to-remove-css-outlines-in-a
 https://a11yproject.com/posts/never-remove-css-outlines/
 
 http://www.outlinenone.com/
+
+## aria-live
+
+http://whatsock.com/training/#hd24
+
+https://cccaccessibility.org/web/web-developer-tutorials/using-aria-live
+
+https://bitsofco.de/using-aria-live/
+
+https://www.w3.org/TR/WCAG20-TECHS/ARIA19.html
