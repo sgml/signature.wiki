@@ -16,6 +16,8 @@
 
 * https://shred.zone/cilla/page/380/little-java-regex-cookbook.html
 
+* https://www.rafaybaloch.com/2017/06/bad-meets-evil-php-meets-regular.html
+
 * https://docs.microsoft.com/en-us/dotnet/standard/base-types/character-escapes-in-regular-expressions
 
 * https://www.perl.com/pub/2004/01/16/regexps.html/
