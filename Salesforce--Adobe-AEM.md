@@ -853,6 +853,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://cumulusci.readthedocs.io/en/latest/features.html
 
 ## Heroku CI
+* https://devcenter.heroku.com/changelog
 * https://developer.salesforce.com/blogs/2019/05/continuous-integration-with-salesforce-dx.html
 * https://developer.salesforce.com/blogs/2018/06/running-tests-5x-faster-using-sfdx-and-heroku-ci.html
 * https://devcenter.heroku.com/articles/heroku-uat-via-3rd-party-providers
@@ -1297,6 +1298,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 ## Beta/Pilot Programs
 * -title:beta -title:salesforce +pilot title:release site:salesforce.com
 * https://help.salesforce.com/articleView?id=admin_setup_search.htm&type=5
+* https://chrome.google.com/webstore/detail/lightning-extension/hfglcknhngdnhbkccblidlkljgflofgh
 
 ## Automation
 * http://resources.docs.salesforce.com/200/12/en-us/sfdc/pdf/salesforce_vpm_implementation_guide.pdf
