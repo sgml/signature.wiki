@@ -147,3 +147,13 @@ https://www.gsma.com/newsroom/wp-content/uploads/TS.22_v5.0.pdf
 https://www.arris.com/globalassets/resources/white-papers/arris_quest_4k_video_over_wi-fi_wp.pdf
 
 https://www.savvius.com/networking-glossary/wireless_lan_overview/wlan_packets/
+
+http://www.practicallynetworked.com/networking/fixing_double_nat.htm
+
+## VOIP + VPN
+
+https://support.ooma.com/home/advanced-connections-and-service-ports/
+
+https://help.webex.com/en-us/b2exve/Port-Reference-for-Cisco-Webex-Calling-Value-Added-Resellers
+
+https://help.webex.com/en-us/WBX264/How-Do-I-Allow-Webex-Meetings-Traffic-on-My-Network
