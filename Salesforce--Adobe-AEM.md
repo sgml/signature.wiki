@@ -61,6 +61,9 @@ url:servlet ext:pdf site:salesforce.com
 * https://help.salesforce.com/articleView?id=flow_troubleshoot_email.htm&type=5
 * https://help.salesforce.com/articleView?id=flow_distribute_runtime.htm&type=5
 * https://help.salesforce.com/articleView?id=flow_build_extend_lc_screen.htm&type=5
+* https://releasenotes.docs.salesforce.com/en-us/summer19/release-notes/rn_forcecom_flow.htm
+* https://releasenotes.docs.salesforce.com/en-us/summer19/release-notes/rn_forcecom_flow_flow_builder.htm
+* https://www.keynodesolutions.com/blog/salesforce-automation-with-flow/
 
 ## Admin
 * https://www.suretysystems.com/insights/salesforce-lightning-object-creator/
