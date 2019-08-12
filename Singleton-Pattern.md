@@ -53,6 +53,10 @@ https://www.keithcirkel.co.uk/metaprogramming-in-es6-part-3-proxies/
 
 https://0x00sec.org/t/linux-internals-the-art-of-symbol-resolution/1488
 
+https://github.com/Microsoft/TypeScript/issues/980
+
+https://dassur.ma/things/reading-specs-2/
+
 https://lwn.net/Kernel/LDD2/ch11.lwn
 
 https://www.gnu.org/software/kawa/Mangling.html
