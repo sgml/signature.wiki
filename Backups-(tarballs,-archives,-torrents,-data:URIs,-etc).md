@@ -1,3 +1,9 @@
+## Email
+
+http://www.emailarchivestaskforce.org/documents/managing-email-for-preservation/
+
+## Web
+
 https://en.wikipedia.org/wiki/Web_ARChive
 
 https://en.wikipedia.org/wiki/Text_Encoding_Initiative
