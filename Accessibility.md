@@ -211,3 +211,15 @@ https://cccaccessibility.org/web/web-developer-tutorials/using-aria-live
 https://bitsofco.de/using-aria-live/
 
 https://www.w3.org/TR/WCAG20-TECHS/ARIA19.html
+
+## aria + IDs
+
+https://developers.google.com/web/fundamentals/accessibility/semantics-aria/aria-labels-and-relationships
+
+## NVDA
+
+### Tables
+* Add &lt;summary&gt; to read a screen-reader only table
+
+### Icons
+* Add role="img" to read an aria-label attached to a visual icon
