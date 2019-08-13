@@ -223,3 +223,8 @@ https://developers.google.com/web/fundamentals/accessibility/semantics-aria/aria
 
 ### Icons
 * Add role="img" to read an aria-label attached to a visual icon
+
+## Accessibility Object Model (AOM)
+
+### Spec
+* https://github.com/WICG/aom/blob/gh-pages/caniuse.md
