@@ -1927,6 +1927,8 @@ Format:2xx0xx000
 * https://force.desk.com/customer/en/portal/topics/1063710-trailhead-challenges/articles?b_id=13478
 * https://partners.salesforce.com/s/education/general/Admin_Training
 * https://salesforce.stackexchange.com/questions/213736/api-access-to-trailhead-data
+* https://www.linkedin.com/pulse/how-to-show-off-your-trailhead-activity-linkedin-profile-lauren-todt/
+* [Show Trailhead badges or Salesforce certifications on your Community Profile](https://help.salesforce.com/articleView?id=000339833&type=1&mode=1)
 
 # Non-Profit / Education
 https://powerofus.force.com/s/article/NPSP-Documentation
