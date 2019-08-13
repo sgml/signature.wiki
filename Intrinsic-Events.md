@@ -106,3 +106,7 @@ HTML Events are imperative events defined in the DOM specification as HTMLEvents
 * https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/15480916/
 
 * https://github.com/WICG/focus-visible/issues/15
+
+* https://github.com/WICG/EventListenerOptions/blob/gh-pages/explainer.md
+
+* https://github.com/w3c/reporting/blob/master/EXPLAINER.md
