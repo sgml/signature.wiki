@@ -9,7 +9,15 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.878.1367&rep=rep1&type=pdf
 * http://www.cogsci.ucsd.edu/~deak/cdlab/Publication/LietalTR2009.pdf
 
+## Storytelling
+>I think stories are what make us different from chimpanzees and Neanderthals. And if story-understanding is really where it’s at, we can’t understand our intelligence until we understand that aspect of it.
+
+* http://nautil.us/issue/75/story/the-storytelling-computer
+* http://people.csail.mit.edu/phw/index.html
+* https://www.memoriesofpatrickwinston.com/
+
 ## Concepts
+* http://people.csail.mit.edu/phw/mit.html
 * https://www.linkedin.com/pulse/cat-teaching-computers-how-learn-mike-volpi/
 * https://www.frontiersin.org/articles/10.3389/fpsyg.2015.01120/full
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2722922/
