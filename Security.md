@@ -99,12 +99,20 @@ https://crypto.stackexchange.com/questions/63450/why-doesnt-steganography-increa
 # Reflected XSS
 https://dzone.com/articles/reflected-xss-explained-how-to-prevent-reflected-x
 
+https://buer.haus/2015/01/21/admin-google-com-reflected-cross-site-scripting-xss/
+
+https://www.theregister.co.uk/2017/05/12/googles_php_api_client_has_xss_vulnerability/
+
+https://seclists.org/fulldisclosure/2017/May/42
+
 # DOM XSS
 https://hackerone.com/reports/46072
 
 http://danlec.com/blog/xss-via-a-spoofed-react-element
 
 https://cure53.de/fp170.pdf
+
+https://www.securityweek.com/javascript-library-introduced-xss-flaw-google-search
 
 https://www.slideshare.net/kseniadmitrieva/how-to-react-to-javascript-insecurity
 
