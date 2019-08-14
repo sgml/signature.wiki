@@ -1,3 +1,23 @@
+## Dockerizing
+https://medium.com/@aandryashin/selenium-on-windows-docker-revolution-f5a7eab205ad
+
+https://www.slideshare.net/IvanKroutov/windows-browsers-how-to-run-them-in-docker-containers
+
+https://www.jamesbaum.co.uk/blether/set-up-internet-explorer-virtual-machines-access-docker/
+
+https://robotninja.com/blog/introduction-using-selenium-docker-containers-end-end-testing/
+
+https://docs.docker.com/v17.09/engine/userguide/networking/#use-a-proxy-server-with-containers
+
+https://github.com/SeleniumHQ/docker-selenium
+
+https://www.qatouch.com/blog/how-to-run-selenium-webdriver-with-docker/
+
+https://www.kenst.com/2018/09/how-to-run-your-selenium-tests-headlessly-in-docker/
+
+https://examples.javacodegeeks.com/core-java/selenium-grid-docker-tutorial/
+
+## References
 * https://wiki.saucelabs.com/display/DOCS/Annotating+Tests+with+Selenium%27s+JavaScript+Executor
 * https://stackoverflow.com/questions/12380454/how-to-setup-ie-webdriver-on-a-remote-box
 * https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Your_own_automation_environment
