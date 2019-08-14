@@ -22,4 +22,10 @@ https://news.ycombinator.com/item?id=17433173
 
 https://www.w3.org/MarkUp/Wilbur/
 
+## StackExchange
+
 https://www.reddit.com/r/programming/comments/ae9sq/stackoverflow_backup_procedures/
+
+https://stackoverflow.blog/2009/12/13/blog-outage-backup-policies/
+
+http://www.stackprinter.com/deleted
