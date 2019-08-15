@@ -293,6 +293,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://docs.oracle.com/cd/E18727_01/doc.121/e13575/T349071T350719.htm
 
 ## IDE
+* https://developer.apple.com/library/archive/technotes/tn2339/_index.html
 * https://wiki.eclipse.org/Performance_Bloopers
 * https://projects.eclipse.org/projects/technology
 * https://wiki.eclipse.org/Eclipse_Corner
