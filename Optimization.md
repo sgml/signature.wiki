@@ -86,3 +86,13 @@ https://medium.com/@wisegain/gulp-vs-webpack-6d1dac0c505b
 https://webdevstudios.com/2016/04/12/gulp-configuration-a-beginners-guide/
 
 https://medium.com/webpack/unambiguous-webpack-config-with-typescript-8519def2cac7
+
+https://httparchive.org/
+
+https://developers.google.com/web/ilt/pwa/lighthouse-pwa-analysis-tool
+
+https://toolbox.googleapps.com/apps/har_analyzer/
+
+https://www.tutorialspoint.com/jmeter/jmeter_quick_guide.htm
+
+https://wilsonmar.github.io/cloud-jmeter/
