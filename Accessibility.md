@@ -216,6 +216,8 @@ https://www.w3.org/TR/WCAG20-TECHS/ARIA19.html
 
 https://developers.google.com/web/fundamentals/accessibility/semantics-aria/aria-labels-and-relationships
 
+https://developer.salesforce.com/blogs/2018/01/promote-equality-building-accessible-content.html
+
 ## NVDA
 
 ### Tables
