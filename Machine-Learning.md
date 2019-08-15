@@ -55,9 +55,19 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://ai.stackexchange.com/questions/5577/is-it-possible-to-write-an-adaptive-parser
 * https://towardsdatascience.com/deep-neural-network-implemented-in-pure-sql-over-bigquery-f3ed245814d3
 
+## Data Quality
+* https://www.openprisetech.com/blog/i-predict-your-predictive-scoring-project-will-fail-heres-why-and-how-to-do-it-right/
+* http://trap.ncirl.ie/3437/1/marinalambert.pdf
+* https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/data-mining-using-machine-learning-to-rediscover-customers-paper.pdf
+* https://docs.oracle.com/cd/E14004_01/books/PDF/MKTG_User.pdf
+* https://steelkiwi.com/blog/what-is-machine-learning/
+* https://www.altexsoft.com/blog/datascience/preparing-your-dat
+
 ## Techniques
 * https://rosettacode.org/wiki/Rock-paper-scissors
 * https://www.analyticsvidhya.com/glossary-of-common-statistics-and-machine-learning-terms/
+* https://www.linkedin.com/pulse/predicting-buying-behavior-through-machine-learning-case-mitra/
+* https://www.altexsoft.com/blog/datascience/preparing-your-dataset-for-machine-learning-8-basic-techniques-that-make-your-data-better/
 * https://www.linkedin.com/pulse/naive-bayes-classifier-foundation-machine-learning-chase-perkins
 * https://www.reddit.com/r/askscience/comments/3zghfk/mathematics_probability_question_do_we_treat_coin/
 * https://statweb.stanford.edu/~susan/papers/headswithJ.pdf
