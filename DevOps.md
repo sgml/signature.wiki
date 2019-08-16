@@ -64,7 +64,13 @@ Perl Jenkins Redis
 * https://www.experoinc.com/post/multi-tenant-applications-reduce-the-complexity
 * https://wiki.jenkins.io/display/JENKINS/ElectricFlow+Plugin
 * http://downloads.electric-cloud.com/plugins/EC-Jenkins/latest/EC-Jenkins_help.xhtml
-* https://dzone.com/articles/jmeter-distributed-testing-with-docker
+
+**SDLC/Release Management**
+* https://dzone.com/articles/pipeline-as-a-code-cleaning-mule-resources-a-devop
+* https://medium.com/@doh_88292/automate-user-acceptance-testing-with-your-devops-pipeline-5278c94a78d8
+* https://www.atlassian.com/blog/continuous-delivery/practical-continuous-deployment
+* https://dltj.org/article/software-development-practice/
+* https://www.gratasoftware.com/what-is-each-server-for-dev-test-uat-or-staging-demo-and-production/
 
 **HyperVisors**
 * https://developer.apple.com/documentation/hypervisor
@@ -74,12 +80,14 @@ Perl Jenkins Redis
 **Clusters**
 * https://developer.ibm.com/code/2017/04/25/wordpress-and-kubernetes-a-natural-pairing/
 * https://developer.ibm.com/patterns/run-drupal-website-on-kubernetes/
+* https://dzone.com/articles/jmeter-distributed-testing-with-docker
 * https://community.toadworld.com/platforms/oracle/w/wiki/11683.creating-a-hello-world-kubernetes-application
 * https://blogs.oracle.com/weblogicserver/security-best-practices-for-weblogic-server-running-in-docker-and-kubernetes
 * https://cloud.google.com/files/whitepaper-running-your-modern-dotnet-app-on-kubernetes.pdf
 * https://www.contentful.com/blog/2018/04/10/sailing-into-infinity-seamlessly-managed-serverless-containers-using-kubernetes-and-aws-fargate/
 * http://blogs.enterprisemanagement.com/torstenvolk/2017/12/01/aws-reinvent-2017-serverless-containers-managed-kubernetes-bare-metal-machine-learning-iot/
 * https://www.serverwatch.com/server-news/amazon-web-services-embraces-kubernetes-debuts-fargate-serverless-containers-service.html
+* https://www.ibm.com/cloud/blog/new-builders/database-deep-dives-couchdb
 
 **GNU**
 * https://www.gnu.org/software/guix/guix-libreplanet-solving-the-deployment-crisis-20160319.pdf
@@ -139,6 +147,7 @@ Perl Jenkins Redis
 * https://about.gitlab.com/product/continuous-integration/
 * https://devcenter.heroku.com/articles/troubleshooting-node-deploys
 * https://hackernoon.com/ci-cd-continuous-integration-tools-delivery-react-web-travis-github-example-tutorial-javascript-vue-db8afe9f9a81?gi=145f00f44599
+* https://www.rookout.com/why-on-earth-did-we-choose-jenkins-for-2019/
 
 **Functions as a Service**
 * https://medium.com/adobetech/2017-will-be-the-year-of-the-cgi-bin-err-serverless-f5d99671bc99
