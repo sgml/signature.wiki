@@ -71,6 +71,8 @@ Perl Jenkins Redis
 * https://www.atlassian.com/blog/continuous-delivery/practical-continuous-deployment
 * https://dltj.org/article/software-development-practice/
 * https://www.gratasoftware.com/what-is-each-server-for-dev-test-uat-or-staging-demo-and-production/
+* https://www.hyscale.io/blog/is-your-ci-cd-pipeline-ready-for-containers/
+* https://blogs.vmware.com/opensource/2018/03/27/maintaining-large-open-source-project/
 
 **HyperVisors**
 * https://developer.apple.com/documentation/hypervisor
@@ -78,8 +80,10 @@ Perl Jenkins Redis
 * https://www.gnu.org/software/hurd/microkernel/mach/gnumach/ports/xen.html
 
 **Clusters**
+* https://www.oreilly.com/library/view/programming-kubernetes/9781492047094/ch01.html
 * https://developer.ibm.com/code/2017/04/25/wordpress-and-kubernetes-a-natural-pairing/
 * https://developer.ibm.com/patterns/run-drupal-website-on-kubernetes/
+* https://github.com/moby/moby/issues/31671
 * https://dzone.com/articles/jmeter-distributed-testing-with-docker
 * https://community.toadworld.com/platforms/oracle/w/wiki/11683.creating-a-hello-world-kubernetes-application
 * https://blogs.oracle.com/weblogicserver/security-best-practices-for-weblogic-server-running-in-docker-and-kubernetes
@@ -148,6 +152,8 @@ Perl Jenkins Redis
 * https://devcenter.heroku.com/articles/troubleshooting-node-deploys
 * https://hackernoon.com/ci-cd-continuous-integration-tools-delivery-react-web-travis-github-example-tutorial-javascript-vue-db8afe9f9a81?gi=145f00f44599
 * https://www.rookout.com/why-on-earth-did-we-choose-jenkins-for-2019/
+* https://runnable.com/blog/how-to-use-lets-encrypt-on-kubernetes
+* https://news.ycombinator.com/item?id=18495697
 
 **Functions as a Service**
 * https://medium.com/adobetech/2017-will-be-the-year-of-the-cgi-bin-err-serverless-f5d99671bc99
