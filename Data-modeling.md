@@ -1,3 +1,6 @@
+* http://web.resource.org/rss/1.0/modules/
+* https://www.xml.com/pub/a/2004/04/07/dive.html
+* https://alistapart.com/article/content-modelling-a-master-skill/
 * https://blogs.cisco.com/getyourbuildon/yang-opensource-tools-for-data-modeling-driven-management
 * https://www.adtran.com/index.php/blog/technology-blog/232-modeling-microservices-in-yang
 * https://communities.cisco.com/community/developer/opendaylight/blog
