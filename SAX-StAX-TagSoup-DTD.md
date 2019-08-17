@@ -1,4 +1,6 @@
+* https://www.w3.org/blog/2007/03/validation-to-conformance/
 * http://www.oracle.com/technetwork/java/javase/tech/stax-1-0-150030.pdf
+* https://www.w3.org/blog/2007/03/validation-to-conformance/
 * http://www.javased.com/index.php?api=javax.xml.stream.XMLStreamReader
 * http://www.java2s.com/Tutorials/Java/Java_XML/0300__Java_StAX_Intro.htm
 * https://blogs.mulesoft.com/dev/mule-dev/fending-off-xxe-attacks/
