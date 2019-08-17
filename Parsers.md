@@ -1,5 +1,6 @@
 * https://javaproperties.readthedocs.io/en/stable/
 * https://github.com/WICG/CSS-Parser-API
+* https://hsivonen.fi/thesis/html5-conformance-checker.xhtml
 * https://nolanlawson.github.io/jison-debugger/
 * https://esprima.readthedocs.io/en/latest/syntactic-analysis.html
 * https://jsonfeed.org
