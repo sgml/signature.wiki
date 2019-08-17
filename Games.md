@@ -697,6 +697,11 @@ Bravely Default
 
 PS4/Xbox1
 Final Fantasy Type-0 HD
+Lego Ninjago
+Lego the Incredibles
+Disney Infinity 3.0
+Divinity: Original Sin
+Bomberman R
 Sonic Mania Plus
 XCOM 2 Collection
 Valkyria Chronicles 4
