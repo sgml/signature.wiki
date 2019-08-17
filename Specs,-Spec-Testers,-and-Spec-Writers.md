@@ -4,6 +4,7 @@
 * https://homepages.cwi.nl/~steven/
 * https://dbaron.org
 * https://florian.rivoal.net
+* https://www.w3.org/blog/2007/03/orthogonal-specifications-is-good/
 * https://www.w3.org/People/howcome/
 * https://www.w3.org/People/Bos/
 
