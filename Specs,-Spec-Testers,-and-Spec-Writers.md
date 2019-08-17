@@ -4,6 +4,7 @@
 * https://homepages.cwi.nl/~steven/
 * https://dbaron.org
 * https://florian.rivoal.net
+* https://www.broken-links.com/2007/05/15/a-call-for-clarity-in-standards-specifications/
 * https://www.w3.org/blog/2007/03/orthogonal-specifications-is-good/
 * https://www.w3.org/People/howcome/
 * https://www.w3.org/People/Bos/
@@ -35,9 +36,9 @@
 * https://developer.chrome.com/extensions/api_other
 * https://developer.mozilla.org/en-US/docs/WebAPI
 * https://node.green/nightly.html
-
 **References**
 * https://www.w3.org/TR/runtime/
+* https://www.w3.org/2019/Process-20190301/
 * https://www.w3.org/TR/css-variables-1/
 * https://www.w3.org/TR/css-flexbox-1/
 * https://www.w3.org/TR/css-backgrounds-3/
