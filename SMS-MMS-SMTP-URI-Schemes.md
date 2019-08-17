@@ -17,3 +17,4 @@
 * https://www.textlocal.com/blog/2017/09/27/5-ways-sms-marketing-can-be-used-in-the-event-and-entertainment-industries/
 * https://en.wikipedia.org/wiki/URL_normalization
 * https://bugzilla.mozilla.org/show_bug.cgi?id=121793
+* https://docs.microsoft.com/en-us/previous-versions/commerce-server/ee784770(v=cs.20)
