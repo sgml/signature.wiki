@@ -697,6 +697,7 @@ Bravely Default
 
 PS4/Xbox1
 Final Fantasy Type-0 HD
+Transformers Devastation
 Lego Ninjago
 Lego the Incredibles
 Disney Infinity 3.0
