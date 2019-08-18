@@ -721,6 +721,8 @@ Zoo Tycoon
 ### Co-Op
 Portal Knights
 Skylanders Imaginators
+Dynasty Warriors 9
+Warriors Orochi 4
 
 Xbox1
 https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
