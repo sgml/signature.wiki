@@ -716,16 +716,12 @@ Zoo Tycoon
 
 ### Co-Op
 Portal Knights
-Skylanders Imaginators
 Dynasty Warriors 9
-Warriors Orochi 4
 Lego Ninjago
 Lego the Incredibles
-Plants vs zombies
+Lego Worlds
 A Way Out
 Never Alone
-Lego Worlds
-Disney Infinity 3.0
 Divinity: Original Sin
 Bomberman R
 
