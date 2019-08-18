@@ -698,11 +698,6 @@ Bravely Default
 PS4/Xbox1
 Final Fantasy Type-0 HD
 Transformers Devastation
-Lego Ninjago
-Lego the Incredibles
-Disney Infinity 3.0
-Divinity: Original Sin
-Bomberman R
 Sonic Mania Plus
 XCOM 2 Collection
 Valkyria Chronicles 4
@@ -724,6 +719,12 @@ Portal Knights
 Skylanders Imaginators
 Dynasty Warriors 9
 Warriors Orochi 4
+Lego Ninjago
+Lego the Incredibles
+Disney Infinity 3.0
+Divinity: Original Sin
+Bomberman R
+
 
 Xbox1
 https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
