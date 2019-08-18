@@ -718,6 +718,10 @@ UFC
 Gravel
 Zoo Tycoon
 
+### Co-Op
+Portal Knights
+Skylanders Imaginators
+
 Xbox1
 https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
 Disneyland Adventures
@@ -735,6 +739,8 @@ Ori and the Will of The Wisps
 Tales of Arise
 Wasteland 3
 The Outer Worlds 
+Rare Replay
+
 
 PSP
 Wipeout Pure
