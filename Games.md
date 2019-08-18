@@ -721,6 +721,11 @@ Dynasty Warriors 9
 Warriors Orochi 4
 Lego Ninjago
 Lego the Incredibles
+Plants vs zombies
+A Way Out
+Cook, Serve, Delicious! 2!!
+Never Alone
+Lego Worlds
 Disney Infinity 3.0
 Divinity: Original Sin
 Bomberman R
