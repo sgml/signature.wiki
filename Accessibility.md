@@ -15,6 +15,14 @@ Windows
 
 Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automation.  The IAccessibleEx interface the bridges between the two worlds.
 
+== Transcripts
+
+https://oit.colorado.edu/tutorial/captioning-making-captions-transcripts-youtube
+
+https://support.google.com/youtube/answer/2734796?hl=en
+
+https://support.google.com/youtube/answer/2734799?hl=en
+
 == References
 
 * https://www.w3.org/TR/core-aam-1.2/
