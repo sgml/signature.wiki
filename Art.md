@@ -4,6 +4,7 @@
 * [The Mysteries of Pi and e](https://www.khouse.org/articles/2003/482/)
 
 * https://en.wikipedia.org/wiki/Droste_effect
+* https://en.wikipedia.org/wiki/Classical_unities
 * http://www.human-resonance.org/phi.html
 * https://www.forbes.com/sites/startswithabang/2019/03/15/this-is-why-the-multiverse-must-exist/#689b72cb6d08
 * https://www.forbes.com/sites/startswithabang/2016/07/14/the-multiverse-for-non-scientists/#6221661766ce
