@@ -296,6 +296,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 ## IDE
 * https://developer.apple.com/library/archive/technotes/tn2339/_index.html
 * https://wiki.eclipse.org/Performance_Bloopers
+* https://www.eclipse.org/articles/Article-Builders/builders.html
+* https://wiki.eclipse.org/FAQ_How_do_I_implement_an_incremental_project_builder%3F
 * https://projects.eclipse.org/projects/technology
 * https://wiki.eclipse.org/Eclipse_Corner
 * https://bugs.eclipse.org/bugs/show_bug.cgi?id=528725
