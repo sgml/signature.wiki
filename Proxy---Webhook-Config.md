@@ -85,3 +85,8 @@ The subscription request is a POST HTTP request. You can issue it using a comman
 * https://www.adobe.io/apis/experienceplatform/events/documentation.html#!adobeio/adobeio-documentation/master/events/intro/webhook_docs_intro.md
 * https://perl6advent.wordpress.com/2016/12/01/consuming-github-webhooks/
 * https://help.cloudforge.com/hc/en-us/articles/215242683-Using-Web-Hooks
+
+### Powershell
+* https://thinkrethink.net/2017/12/14/call-a-webhook-from-inline-powershell/
+* https://deangrant.wordpress.com/2016/01/17/posting-messages-to-slack-channel-using-windows-powershell/
+* https://devblogs.microsoft.com/aspnet/using-asp-net-webhooks-with-ifttt-and-zapier-to-monitor-twitter-and-google-sheets/
