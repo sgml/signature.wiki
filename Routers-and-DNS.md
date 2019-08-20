@@ -14,10 +14,6 @@ https://blog.cloudflare.com/introducing-strict-ssl-protecting-against-a-man-in-t
 
 https://www.sunsetlearning.com/wp-content/uploads/2014/01/The-Next-Generation-of-Cisco-SSL-VPN-Solution-from-Sunset-Learning.pdf
 
-https://davidhamann.de/2017/09/27/vpn-connect-to-server-same-subnet/
-
-https://searchnetworking.techtarget.com/tip/Prevent-IP-address-conflicts-on-your-wireless-network-by-managing-DHCP-scopes
-
 https://docs.microsoft.com/en-us/previous-versions/tn-archive/dd261764(v=technet.10)
 
 https://www.cisco.com/c/en/us/td/docs/security/vpn_client/anyconnect/anyconnect40/administration/guide/b_AnyConnect_Administrator_Guide_4-0/configure-vpn.html
@@ -149,6 +145,20 @@ https://www.arris.com/globalassets/resources/white-papers/arris_quest_4k_video_o
 https://www.savvius.com/networking-glossary/wireless_lan_overview/wlan_packets/
 
 http://www.practicallynetworked.com/networking/fixing_double_nat.htm
+
+## Subnet / DHCP Scopes
+
+https://devblogs.microsoft.com/scripting/use-powershell-for-network-host-and-port-discovery-sweeps/
+
+https://superuser.com/questions/45687/how-can-i-ping-a-range-of-ip-addresses-simultaneously
+
+https://serverfault.com/questions/153776/nmap-find-all-alive-hostnames-and-ips-in-lan
+
+https://superuser.com/questions/805621/test-network-ports-faster-with-powershell
+
+https://davidhamann.de/2017/09/27/vpn-connect-to-server-same-subnet/
+
+https://searchnetworking.techtarget.com/tip/Prevent-IP-address-conflicts-on-your-wireless-network-by-managing-DHCP-scopes
 
 ## VOIP + VPN
 
