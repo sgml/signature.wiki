@@ -50,3 +50,5 @@ Lazy evaluation is functional
 * https://davidwalsh.name/add-rules-stylesheets
 * https://overreacted.io/react-as-a-ui-runtime/
 * https://www.slightedgecoder.com/2017/12/03/loading-react-components-dynamically-demand/
+* https://golb.hplar.ch/2018/01/Self-host-Polyfill-io.html
+* https://github.com/radeno/polyfill-service-docker
