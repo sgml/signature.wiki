@@ -17,6 +17,8 @@ Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automa
 
 == Transcripts
 
+https://developer.mozilla.org/en-US/docs/Plugins/Flash_to_HTML5/Video/Subtitles_captions
+
 https://oit.colorado.edu/tutorial/captioning-making-captions-transcripts-youtube
 
 https://support.google.com/youtube/answer/2734796?hl=en
