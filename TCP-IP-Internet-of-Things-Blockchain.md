@@ -34,6 +34,17 @@
 * https://torrentfreak.com/researchers-use-a-blockchain-to-boost-anonymous-torrent-sharing-180129/
 * https://www.upi.com/Top_News/US/2018/06/13/Experts-Price-manipulation-behind-bitcoins-rise-in-2017/1691528904252/
 
+## RFID / BLE
+* https://www.iotforall.com/iot-solutions-that-improve-senior-care/
+* https://www.rfidjournal.com/articles/view?14043
+* https://www.itsinternational.com/categories/parking-access-control/features/westminster-detects-disabled-parking-bay-abuse/
+* https://iopscience.iop.org/article/10.1088/1742-6596/1019/1/012016/pdf
+* https://blog.atlasrfidstore.com/internet-of-things-and-rfid
+* https://lowrysolutions.com/blog/how-does-passive-rfid-technology-enable-the-internet-of-things-iot-part-1/
+* https://www.rfidjournal.com/articles/view?18610
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6427271/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5995741/
+
 ## UPNP
 * https://www.postscapes.com/iot-voices/interviews/iot-data-modeling-and-remote-access-with-clarke-stevens-of-upnp-forum/
 * https://www.us-cert.gov/ncas/alerts/TA16-288A
