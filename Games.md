@@ -697,6 +697,7 @@ Bravely Default
 
 PS4/Xbox1
 Final Fantasy Type-0 HD
+Trine: Ultimate Collection
 Transformers Devastation
 Sonic Mania Plus
 Ghostbusters: The Video Game Remastered
