@@ -19,3 +19,5 @@ Use Object.keys + Object.values, map/reduce/filter, sort/slice/splice, evaluatio
 ## References
 * https://perldoc.perl.org/functions/exists.html
 * https://www.php.net/manual/en/function.array-key-exists.php
+* https://reactjs.org/docs/react-api.html#reactchildrentoarray
+* https://docs.angularjs.org/api/ng/filter/filter#examples
