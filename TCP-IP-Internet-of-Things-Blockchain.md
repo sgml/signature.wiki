@@ -41,6 +41,12 @@
 * https://iopscience.iop.org/article/10.1088/1742-6596/1019/1/012016/pdf
 * https://blog.atlasrfidstore.com/internet-of-things-and-rfid
 * https://lowrysolutions.com/blog/how-does-passive-rfid-technology-enable-the-internet-of-things-iot-part-1/
+* http://www2.oaklandnet.com/oakca1/groups/ceda/documents/agenda/oak057558.pdf
+* https://www.publicsource.org/can-dynamic-pricing-help-ease-pittsburghers-parking-headaches/
+* https://scialert.net/fulltextmobile/?doi=itj.2009.101.113
+* https://www.bhamgov.org/Advisory%20Parking%20Agenda%20Oct.%2026,%202016.pdf
+* https://www.sciencedirect.com/science/article/pii/S1665642313715803
+* https://enterpriseiotinsights.com/20180901/fundamentals/sensor-applications-smart-parking
 * https://www.rfidjournal.com/articles/view?18610
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6427271/
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5995741/
