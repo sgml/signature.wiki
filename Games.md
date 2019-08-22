@@ -724,6 +724,7 @@ A Way Out
 Never Alone
 Divinity: Original Sin
 Bomberman R
+WRC 7
 
 
 Xbox1
@@ -845,6 +846,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 
 ###  Co-Op
 * Rayman Legends
+* The Legend of Spyro: Dawn of the Dragon
 * LittleBigPlanet
 * Dragon's Crown
 * Smackdown 2010
@@ -865,6 +867,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Sacred 2: Fallen Angel
 * Chronicles of Narnia: Prince Caspian 
 * All-Pro Football 2K8
+
 ### Greatest Hits
 * Dishonored Game of the Year Edition
 * Watch Dogs
