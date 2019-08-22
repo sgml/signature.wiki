@@ -1,3 +1,10 @@
+## Stateless animation
+
+* https://codeburst.io/tutorial-make-a-bouncing-ball-entirely-with-css-1e7e3c853a50
+* https://www.the-art-of-web.com/css/bouncing-ball-animation/
+* https://cssnewbie.com/pure-css-bouncing-ball/#.XV3mobzYrnE
+
+
 ## DOM based stateless toggling
 
 1. Unique CSS class names can be date based. For example: 
