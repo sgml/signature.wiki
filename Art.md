@@ -53,6 +53,9 @@
 ## Icons
 * https://en.wikipedia.org/wiki/Elly_Mayday
 
+## Hip Hop Models
+* https://tinyurl.com/y4hvb28s
+
 ## Philosophies
 * https://en.wikipedia.org/wiki/Stalking_horse
 * https://en.wikipedia.org/wiki/Psychological_manipulation
