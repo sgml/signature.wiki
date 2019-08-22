@@ -1658,6 +1658,7 @@ Format:2xx0xx000
 
 ## Streaming API (cometd/bayeux)
 * https://docs.cometd.org/current/reference/
+* https://salesforce.stackexchange.com/questions/217867/cometd-not-working-in-summer-18
 * https://searchnetworking.techtarget.com/tip/Prevent-IP-address-conflicts-on-your-wireless-network-by-managing-DHCP-scopes
 * https://blog.jeffdouglas.com/2013/01/16/force-com-streaming-api-with-ruby/
 * https://hub.appirio.com/tech-blog/the-salesforce-streaming-api-with-example
