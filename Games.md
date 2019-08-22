@@ -699,6 +699,7 @@ PS4/Xbox1
 Final Fantasy Type-0 HD
 Transformers Devastation
 Sonic Mania Plus
+Ghostbusters: The Video Game Remastered
 XCOM 2 Collection
 Valkyria Chronicles 4
 Shantae: Half-Genie Hero - Ultimate Edition
@@ -724,6 +725,7 @@ A Way Out
 Never Alone
 Divinity: Original Sin
 Bomberman R
+Yooka-Laylee: The Impossible Lair
 WRC 7
 
 
