@@ -7,6 +7,7 @@ https://dzone.com/articles/java-annotations-are-a-big-mistake
 https://www.oracle.com/technetwork/java/javase/9-notes-3745703.html
 
 ## Partial Emulation
+
 https://pythonrants.wordpress.com/2013/12/06/why-i-hate-virtualenv-and-pip/
 
 https://cordova.apache.org/howto/2018/02/02/cordova-simulate.html
@@ -45,3 +46,24 @@ https://doc.lagout.org/programmation/Pragmatic%20Programmers/SQL%20Antipatterns.
 https://www.slideshare.net/BarryOSullivan18/design-patterns-the-good-the-bad-and-the-antipattern
 https://news.ycombinator.com/item?id=4549544
 https://blog.frankel.ch/are-you-guilty-of-overengineering/
+
+## UX
+
+### Infinite Scroll
+
+https://www.smashingmagazine.com/2016/03/pagination-infinite-scrolling-load-more-buttons/
+
+https://logrocket.com/blog/infinite-scroll/
+
+https://www.justinmind.com/blog/4-ux-friendly-alternatives-to-infinite-scroll/
+
+https://uxplanet.org/ux-infinite-scrolling-vs-pagination-1030d29376f1
+
+https://ux.stackexchange.com/questions/106514/should-i-use-regular-pagination-or-infinite-scroll-in-this-case
+
+https://ux.stackexchange.com/questions/33406/infinite-scroll-vs-pagination-in-e-commerce-websites
+
+https://news.ycombinator.com/item?id=7048474
+
+https://www.reddit.com/r/userexperience/comments/8d1ajo/why_doesnt_google_implement_infinite_scroll_to/
+
