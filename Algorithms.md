@@ -16,6 +16,10 @@
 * https://codeincomplete.com/posts/javascript-pong/part5/
 * https://www.quora.com/How-do-I-improve-my-paddle-pong-AI
 
+## Collision Detection
+* https://nick.sarbicki.com/blog/learn-pygame-with-pong/
+* http://programarcadegames.com/python_examples/show_file.php?file=pong.py
+
 ## Logarithm
 * http://mathworld.wolfram.com/Logarithm.html
 * https://math.stackexchange.com/questions/956776/whats-the-inverse-operation-of-exponents
