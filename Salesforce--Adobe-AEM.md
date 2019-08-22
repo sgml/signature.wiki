@@ -2033,6 +2033,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/webform
 * https://www.drupal.org/project/google_feeds
 * https://www.drupal.org/core/gates
+* https://www.drupal.org/docs/8/api/cache-api/
 * https://www.drupal.org/association/faq
 * https://sports.stackexchange.com/questions/20922/is-there-a-standard-advanced-stat-in-basketball-for-measuring-player-consist
 https://sports.stackexchange.com/questions/12074/how-to-collect-stats-in-nba
