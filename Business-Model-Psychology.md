@@ -260,6 +260,7 @@
 * https://en.wikipedia.org/wiki/Self-Censorship
 * https://en.wikipedia.org/wiki/Prisoner%27s_dilemma
 * https://apnews.com/c0d7ae6c495d4c94b5109108a8aae17c
+* https://medium.com/intersections-south-la/north-african-taqueria-fights-to-stay-in-south-los-angeles-e2e41eacf14b
 * https://www.merriam-webster.com/thesaurus/patron
 * https://www.kcet.org/history-society/remembering-amiri-baraka
 * https://www.npr.org/2011/06/15/137198590/taalam-acey-i-chose-to-be-poet-when-i-lost-my-mind
@@ -293,6 +294,11 @@
 * https://2018.jsconf.us/speakers/caroline-dikibo/
 * http://social-bite.co.uk/profits-projects/
 * https://www.merriam-webster.com/dictionary/collateral
+* https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/colored-farmers-alliance-0
+
+* https://www.blackpast.org/african-american-history/fletcher-benjamin-harrison-1890-1949/
+
+* https://socialwelfare.library.vcu.edu/organizations/labor/industrial-workers-world-iww-local-8-1913-1928/
 * https://www.apnews.com/4a56a88ce7704b268d1d27586d9fafd3
 * https://www.apnews.com/bf7275bba3dd425ca79dc4f1af47202a
 * http://postalemployeenetwork.com/news/2010/04/the-u-s-postal-service-is-a-toxic-work-environment/
