@@ -91,6 +91,7 @@ https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?h
 1. https://chromedevtools.github.io/devtools-protocol/
 1. https://developer.chrome.com/extensions/devtools
 1. https://sites.google.com/a/chromium.org/chromedriver/help/devtools-window-keeps-closing
+1. https://commandlinefanatic.com/cgi-bin/showarticle.cgi?article=art035
 1. https://developer.apple.com/library/archive/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/Debugger/Debugger.html
 1. https://blog.ionicframework.com/angularjs-console/
 1. https://dzone.com/articles/8-javascript-debugging-tools-for-2018-and-beyond
