@@ -717,6 +717,7 @@ Gravel
 Zoo Tycoon
 
 ### Co-Op
+Keep Talking and Nobody Explodes
 Portal Knights
 Dynasty Warriors 9
 Lego Ninjago
