@@ -130,6 +130,7 @@ https://trailhead.salesforce.com/en/content/learn/projects/quick-start-apex-codi
 https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 
 ## OAuth/SAML
+* https://trailhead.salesforce.com/users/strailhead/trailmixes/architect-identity-and-access-management
 * https://help.salesforce.com/articleView?id=000221207&type=1
 * https://help.salesforce.com/articleView?id=design_your_app.htm&type=5
 * https://help.salesforce.com/articleView?id=000230807&type=1&language=en_US
