@@ -31,6 +31,9 @@ Copy/Paste
 
 ## References:
 
+### deb.js
+1. https://github.com/krasimir/deb.js/tree/master
+
 ### Time Travel Debugger
 1. https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/time-travel-debugging-overview#what-is-time-travel-debugging
 
@@ -79,6 +82,7 @@ https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?h
 
 ### Browser Development
 1. https://www.test-cors.org/
+1. https://developers.google.com/web/tools/chrome-devtools/javascript/step-code
 1. https://developers.google.com/web/tools/chrome-devtools/network-performance/reference
 1. https://developers.google.com/web/tools/chrome-devtools/manage-data/local-storage#clear-storage
 1. https://developers.google.com/web/fundamentals/instant-and-offline/web-storage/
@@ -87,6 +91,7 @@ https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?h
 1. https://chromedevtools.github.io/devtools-protocol/
 1. https://developer.chrome.com/extensions/devtools
 1. https://sites.google.com/a/chromium.org/chromedriver/help/devtools-window-keeps-closing
+1. https://developer.apple.com/library/archive/documentation/AppleApplications/Conceptual/Safari_Developer_Guide/Debugger/Debugger.html
 1. https://blog.ionicframework.com/angularjs-console/
 1. https://dzone.com/articles/8-javascript-debugging-tools-for-2018-and-beyond
 1. https://medium.com/@baphemot/intro-to-debugging-reactjs-applications-67cf7a50b3dd
