@@ -49,6 +49,8 @@
 * https://en.wikipedia.org/wiki/Gabriel_Okara
 * http://sdonline.org/36/sublimating-hiphop-rap-music-in-white-america/
 * https://www.nofi.media/2017/02/history-of-black-music-from-plantation-to-the-white-house/35687
+* https://www.thehistorymakers.org/biography/carl-ray-39
+
 
 ## Icons
 * https://en.wikipedia.org/wiki/Elly_Mayday
