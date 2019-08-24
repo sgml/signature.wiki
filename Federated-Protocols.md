@@ -13,3 +13,4 @@
 * https://pdoyl.curd.io/langserver.org/
 * https://support.citrix.com/article/CTX201725
 * https://blogs.oracle.com/blogbypuneeth/steps-to-configure-saml-20-with-weblogic-server-using-embedded-ldap-as-a-security-store-only-for-dev-environment
+* https://medium.com/@jeffjonas/why-federated-search-bites-for-enterprise-discovery-2235ca9b5b10
