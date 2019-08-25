@@ -21,3 +21,12 @@
 * https://pandas.pydata.org/pandas-docs/stable/overview.html
 * https://andrewpwheeler.wordpress.com/2016/01/12/turning-spss-data-into-python-data/
 * https://www.themarketingtechnologist.co/helping-our-new-data-scientists-start-in-python-a-guide-to-learning-by-doing/
+
+## OpenGL Camera Matrices
+* https://learnopengl.com/Getting-started/Camera
+* https://www.opengl.org/archives/resources/faq/technical/viewing.htm
+* https://www.codeproject.com/Articles/84698/OpenGL-Camera
+* http://www.swiftgl.org/learn/01-camera.html
+* https://solarianprogrammer.com/2013/05/22/opengl-101-matrices-projection-view-model/
+* http://learnwebgl.brown37.net/transformations2/transformations_matrices.html
+http://davidlively.com/programming/graphics/opengl-matrices/rotation-matrix/
