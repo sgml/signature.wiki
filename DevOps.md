@@ -80,6 +80,7 @@ Perl Jenkins Redis
 * https://www.gnu.org/software/hurd/microkernel/mach/gnumach/ports/xen.html
 
 **Clusters**
+* https://medium.com/@shayn_71079/workloads-pods-vms-placement-on-distributed-kubernetes-and-non-kubernetes-clusters-utilizing-4da82be4b39b
 * https://www.oreilly.com/library/view/programming-kubernetes/9781492047094/ch01.html
 * https://developer.ibm.com/code/2017/04/25/wordpress-and-kubernetes-a-natural-pairing/
 * https://developer.ibm.com/patterns/run-drupal-website-on-kubernetes/
