@@ -1,4 +1,4 @@
-achsah keturah kezia jael
+achsah keturah kezia jael asherah
 
 https://www.lessonplanet.com/search?keywords=tupac
 
@@ -7,7 +7,6 @@ http://www.corestandards.org/Math/Content/HSF/IF/
 https://en.wikipedia.org/wiki/Ida_B._Wells
 
 https://docsouth.unc.edu/neh/allen/allen.html
-
 
 https://en.wikipedia.org/wiki/Supreme_Understanding
 
