@@ -137,3 +137,5 @@ The ownership of the property by a church may mean that special rules are applie
 coinstar => amazon gamestop regal ihop southwest amc chilis
 
 upcs => csv
+
+ETFs with news: SPY QQQ DIA
