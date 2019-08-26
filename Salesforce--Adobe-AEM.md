@@ -916,6 +916,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://community.workday.com/api
 
 ## Change Set Deployment
+* http://salesforce.vidyard.com/watch/dzC5Xx9GF8dJEM8wUqGim5
 * https://help.salesforce.com/articleView?id=changesets_about_connection.htm&type=5
 * https://help.salesforce.com/articleView?id=changesets_inbound_deploy.htm&type=5
 * https://success.salesforce.com/issues_view?id=a1p3A000000mCaKQAU&title=change-set-validation-deployment-stuck-on-in-progress
