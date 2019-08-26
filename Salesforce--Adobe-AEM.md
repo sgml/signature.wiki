@@ -959,6 +959,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 
 ## Chrome Extensions
 * https://business.linkedin.com/sales-solutions/compare-plans/sales-navigator-for-gmail#
+* https://chrome.google.com/webstore/detail/engage-for-gmail/gkohnhkfcjakajmcdcndpgjnghfjlkec?hl=en
 * https://chrome.google.com/webstore/detail/salesforce-lightning-insp/pcpmcffcomlcjgpcheokdfcjipanjdpc
 * https://chrome.google.com/webstore/detail/salesforce-advanced-code/lnkgcmpjkkkeffambkllliefdpjdklmi?hl=en
 
@@ -1511,6 +1512,11 @@ Format:2xx0xx000
 * https://admin.salesforce.com/5-ways-you-can-use-emoji-to-delight-your-users-and-drive-adoption
 * https://help.salesforce.com/articleView?id=collab_group_layout_customize.htm&type=5
 * https://success.salesforce.com/ideaView?id=08730000000LhC6AAK
+
+## SalesforceIQ
+* https://api.salesforceiq.com/#object-model
+* https://help.salesforceiq.com/articles/overview-for-essentials-users-import-salesforceiq-activity-after-migrating-to-sales-cloud
+* https://help.salesforceiq.com/articles/essentials-users-only-how-to-import-comments-into-salesforce-using-dataloader
 
 ## Content Deliveries / Google Suite
 * https://help.salesforce.com/articleView?id=content_delivery_about.htm&type=0
