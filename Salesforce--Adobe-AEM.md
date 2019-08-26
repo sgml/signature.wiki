@@ -772,6 +772,8 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * http://certification.salesforce.com/pardotoverview
 * http://pages.mail.salesforce.com/gettingstarted/pardot/
 * https://www.pardot.com/resources/resource-library/
+* http://knowledge.ondmarc.com/en/articles/1684641-pardot-spf-and-dkim-set-up
+* https://www.pardot.com/blog/pardot-spf-record-update/
 * https://stackoverflow.com/questions/47047487/simulate-a-jsonp-response-with-javascript-urls
 * https://help.salesforce.com/articleView?id=data_deletion_pardot.htm&type=0
 * https://releasenotes.docs.salesforce.com/en-us/winter17/release-notes/rn_security_pe_pardot_data_sync.htm
@@ -1287,7 +1289,17 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://developer.salesforce.com/blogs/2018/08/new-density-settings-for-the-lightning-experience-ui-in-winter-19.html
 * https://medium.com/salesforce-ux/tagged/accessibility
 
+
+## CPQ
+* https://en.wikipedia.org/wiki/Configure,_price_and_quote
+* https://help.salesforce.com/articleView?id=cpq_product_fields.htm&type=5
+* https://help.salesforce.com/articleView?id=cpq_pricing_methods.htm&type=5
+* http://www.salesforcechris.com/salesforce-cpq-specialist-resource-guide/
+
 ## Internationalization / Localization
+* https://help.salesforce.com/articleView?id=cpq_multicurrency_cpq.htm&type=5
+* https://help.salesforce.com/articleView?id=cpq_localization_fields_ref.htm&type=5
+* https://help.salesforce.com/articleView?id=cpq_localization_concept.htm&type=5
 * https://developer.salesforce.com/blogs/isv/2015/07/internationalization-options-in-angularjs-and-salesforce-part-1-localization.html
 * https://help.salesforce.com/articleView?id=translation_file_description.htm&type=0
 * https://help.salesforce.com/articleView?id=workbench_overview.htm&type=0
