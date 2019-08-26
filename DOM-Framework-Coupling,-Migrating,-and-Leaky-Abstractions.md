@@ -33,6 +33,11 @@ https://www.gamasutra.com/blogs/AlexNichiporchik/20140312/212884/5_things_learne
 * https://vuejs.org/v2/cookbook/form-validation.html
 * http://www.ericfeminella.com/blog/2014/01/19/quick-tip-backbone-collection-validation/
 
+## jQuery
+* http://domenlightenment.com/
+* http://youmightnotneedjquery.com/
+* https://html.spec.whatwg.org/multipage/dom.html#the-innertext-idl-attribute
+
 ## React
 * https://github.com/facebook/react/blob/master/CHANGELOG.md
 * https://github.com/facebook/react/blob/master/packages/react-dom/src/__tests__/ReactFunctionComponent-test.js
