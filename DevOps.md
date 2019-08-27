@@ -105,6 +105,9 @@ Perl Jenkins Redis
 * https://cdt.ca.gov/wp-content/uploads/2017/08/17-08-Off-Premises-Cloud-Services-Final.pdf
 * https://cdt.ca.gov/services/wp-content/uploads/sites/2/sites/2/2017/07/IaaS-PaaS-Contract-1-17-70-50A-JHC-Technology.pdf
 
+**Troubleshooting**
+* https://blog.gruntwork.io/why-we-use-terraform-and-not-chef-puppet-ansible-saltstack-or-cloudformation-7989dad2865c
+* https://github.com/ansible/proposals/issues/67
 
 **Containers**
 * https://sqlsailor.com/
