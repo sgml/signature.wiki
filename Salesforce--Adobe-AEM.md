@@ -1839,6 +1839,7 @@ Format:2xx0xx000
 * https://www.reddit.com/r/salesforce/comments/7ca8j7/dummy_data/
 
 ## Testing
+* https://github.com/salesforce/sfdx-lwc-jest/blob/master/README.md
 * https://developer.salesforce.com/page/An_Introduction_to_Apex_Code_Test_Methods
 * http://www.sfdcpoint.com/salesforce/testsetup-method-in-apex-test-classes/
 * https://developer.salesforce.com/blogs/2018/04/getting-started-with-the-lightning-testing-service.html
