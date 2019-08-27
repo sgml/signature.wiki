@@ -51,6 +51,11 @@
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6427271/
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5995741/
 
+## Geofencing
+* https://www.uspsdelivers.com/16-case-studies-to-inspire-your-next-direct-mail-campaign/
+* https://taplytics.com/blog/location-based-push-notification-examples-ideas/
+* https://geomarketing.com/charlotte-russe-shoppers-overwhelmingly-opt-in-to-gpshoppers-location-based-notifications
+
 ## UPNP
 * https://www.postscapes.com/iot-voices/interviews/iot-data-modeling-and-remote-access-with-clarke-stevens-of-upnp-forum/
 * https://www.us-cert.gov/ncas/alerts/TA16-288A
