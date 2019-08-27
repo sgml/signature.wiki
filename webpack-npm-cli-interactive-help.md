@@ -96,7 +96,15 @@ app                                                       [target]
 **References**
 * https://webpack.js.org/migrate/3
 * https://developers.google.com/web/fundamentals/performance/webpack/use-long-term-caching
+* https://github.com/webpack/docs/wiki/configuration
 * https://github.com/webpack/webpack-dev-server/issues?utf8=%E2%9C%93&q=is%3Aissue+disablehostcheck+windows
+* https://github.com/jantimon/html-webpack-plugin/issues/140
+* https://marcduerst.com/2018/08/09/polyfill-vendors-and-app-bundle-using-webpack-4/
+* https://github.com/webpack/webpack/issues/6647
+* https://github.com/webpack/webpack/issues/8437
+* https://siawyoung.com/coding/javascript/exporting-es6-modules-as-single-scripts-with-webpack.html
+* https://itnext.io/calling-a-es6-webpacked-class-from-outside-js-scope-f36dc77ea130
+* https://cobwwweb.com/export-es6-class-globally-webpack
 * https://nodejs.org/en/blog/npm/npm-1-0-global-vs-local-installation/
 * http://jdlm.info/articles/2016/03/06/lessons-building-node-app-docker.html
 * https://blog.scottlogic.com/2018/02/13/npm-shrikwrap-merges-and-conflicts.html
