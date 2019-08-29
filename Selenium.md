@@ -6,6 +6,9 @@ https://robotninja.com/blog/introduction-using-selenium-docker-containers-end-en
 
 https://sandro-keil.de/blog/selenium-grid-in-minutes-with-docker/
 
+https://hub.docker.com/r/smartie19889/selenium
+https://dzone.com/articles/deploying-selenium-grid-using-docker
+
 https://medium.com/@aandryashin/selenium-on-windows-docker-revolution-f5a7eab205ad
 
 https://www.slideshare.net/IvanKroutov/windows-browsers-how-to-run-them-in-docker-containers
@@ -24,11 +27,12 @@ https://www.kenst.com/2018/09/how-to-run-your-selenium-tests-headlessly-in-docke
 
 https://examples.javacodegeeks.com/core-java/selenium-grid-docker-tutorial/
 
-VMWareimg
+## VMWareimg
 
-http://kprakobkit.github.io/how-to-setup-selenium-webdriver-to-run-in-ie-on-a-mac/
-https://openedx.atlassian.net/wiki/spaces/TE/pages/11108687/Virtual+Machines+for+Internet+Explorer
-https://www.viget.com/articles/set-up-a-windows-10-virtual-machine-and-browser-test-ie-11-and-edge-on-mac/
+* http://kprakobkit.github.io/how-to-setup-selenium-webdriver-to-run-in-ie-on-a-mac/
+* https://openedx.atlassian.net/wiki/spaces/TE/pages/11108687/Virtual+Machines+for+Internet+Explorer
+* https://www.viget.com/articles/set-up-a-windows-10-virtual-machine-and-browser-test-ie-11-and-edge-on-mac/
+* https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/10142843/
 
 ## References
 * https://wiki.saucelabs.com/display/DOCS/Annotating+Tests+with+Selenium%27s+JavaScript+Executor
