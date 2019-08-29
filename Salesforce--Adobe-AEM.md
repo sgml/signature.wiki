@@ -2058,6 +2058,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/association/faq
 * https://sports.stackexchange.com/questions/20922/is-there-a-standard-advanced-stat-in-basketball-for-measuring-player-consist
 https://sports.stackexchange.com/questions/12074/how-to-collect-stats-in-nba
+* https://www.lullabot.com/articles/the-simplest-path-to-a-drupal-local-environment
 * https://www.drupal.org/blog/three-ways-we-can-improve-drupals-evaluator-experience
 * https://www.drupal.org/forum/general/general-discussion/2015-12-21/so-long-drupal-i-am-going-to-wordpress
 * https://www.drupal.org/forum/support/upgrading-drupal/2017-01-20/drupal-8-maintenance-is-a-terrible-nightmare
