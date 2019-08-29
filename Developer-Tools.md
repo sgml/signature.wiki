@@ -97,6 +97,8 @@ https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?h
 1. https://dzone.com/articles/8-javascript-debugging-tools-for-2018-and-beyond
 1. https://medium.com/@baphemot/intro-to-debugging-reactjs-applications-67cf7a50b3dd
 1. https://hacks.mozilla.org/2017/07/debug-react-redux-firefox-add-ons/
+1. https://frontendmasters.com/books/front-end-handbook/2019/#3.7
+1. https://blog.logrocket.com/firefox-devtools-for-css-authors-1511f41d1e3/
 1. https://legixinfo.wordpress.com/2017/06/05/implementing-an-akoma-ntoso-editor/
 1. https://people.gnome.org/~dscorgie/labyrinth.html
 1. https://userbase.kde.org/Table_of_equivalent_applications/en
