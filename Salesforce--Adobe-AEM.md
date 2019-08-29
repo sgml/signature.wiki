@@ -2072,3 +2072,19 @@ https://sports.stackexchange.com/questions/12074/how-to-collect-stats-in-nba
 * https://www.drupal.org/project/rules
 * https://www.drupal.org/project/features
 * https://www.drupal.org/project/comment_notify
+
+## Wordpress vs Drupal
+* https://uit.stanford.edu/guide/website/dept-group/wordpress-or-stanfordsites
+
+### IoT
+https://www.cc.gatech.edu/~isbell/papers/isbell-discovery-puc-2006.pdf
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.141.5734&rep=rep1&type=pdf
+https://www.umbc.edu/rssipl/people/aplaza/Papers/Journals/2011.JSTARS.Review.pdf
+
+### Web Component Interop
+https://sebastiandedeyne.com/react-for-vue-developers/
+https://marmelab.com/blog/2019/03/13/react-dependency-injection.html
+https://vuejs.org/v2/guide/components-dynamic-async.html
+
+### Business Model Psychology
+https://www.apnews.com/350bb628d1f7468489be90f4f7539181
