@@ -1,3 +1,9 @@
+* https://developer.yahoo.com/yql/guide/dev-external_tables.html
+* http://nagiworld.net/2010/03/keeping-secrets-safe-with-yql-storage
+* https://developer.yahoo.com/yql/guide/yql_execute.html
+* https://developer.yahoo.com/yql/guide/response.html
+* https://access.redhat.com/documentation/en-us/red_hat_fuse/7.1/html/apache_camel_component_reference/yql-component
+* https://vdocuments.mx/yahoo-query-language-yql-guide.html
 * https://en.wikipedia.org/wiki/WebMethods_Flow
 * https://en.wikipedia.org/wiki/GNU_Radio
 * https://en.wikipedia.org/wiki/OpenMusic
