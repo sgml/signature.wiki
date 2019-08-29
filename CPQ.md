@@ -1,0 +1,1 @@
+* https://michaelrblumberg.com/2018/11/28/servitization-a-b2b-business-model-that-will-be-embraced-by-the-machine-community-in-the-coming-decades/
