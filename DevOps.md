@@ -245,6 +245,8 @@ Perl Jenkins Redis
 * https://hub.docker.com/_/mediawiki/
 * https://support.sonatype.com/hc/en-us/articles/213464518-Troubleshooting-Artifact-Download-Failures
 * https://github.com/sonatype/nexus-ant-tasks/blob/master/nexus-staging-ant-tasks/build.xml
+* https://it.toolbox.com/blogs/jackhiston/running-your-java-application-with-docker-032318
+* https://runnable.com/docker/java/advantages-of-docker-for-java-apps
 * http://forum.spring.io/forum/spring-projects/container/23617-how-to-enable-verbose-logging-in-a-web-app-with-log4j
 * http://forum.spring.io/forum/spring-projects/container/94210-how-to-verbose-log-spring-problems-like-unable-to-build-entitymanagerfactory
 * https://www.safaribooksonline.com/library/view/java-servlet/0596005725/ch04s05.html
