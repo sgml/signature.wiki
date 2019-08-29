@@ -2075,6 +2075,7 @@ https://sports.stackexchange.com/questions/12074/how-to-collect-stats-in-nba
 
 ## Wordpress vs Drupal
 * https://uit.stanford.edu/guide/website/dept-group/wordpress-or-stanfordsites
+* https://www.acquia.com/blog/benefits-drupal-vs-wordpress-higher-education-institutions
 
 ### IoT
 https://www.cc.gatech.edu/~isbell/papers/isbell-discovery-puc-2006.pdf
