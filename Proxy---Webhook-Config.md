@@ -36,6 +36,17 @@ It tells us the canonical URL for this feed. It's the actual feed URL that we sh
 
 The subscription request is a POST HTTP request. You can issue it using a command line tool like curl or any other type of HTTP library and client. The subscription request is sent to the hub URL (see discovery above).
 
+## netcat bash callbacks
+* http://chrisberkhout.com/blog/simple-webhook/
+* https://mtyurt.net/post/bash-script-to-notify-slack-about-sum-of-all-groovy-code-lines.html
+* http://blog.pragbits.com/it/2015/02/09/slack-notifications-via-curl/
+* http://www.sulhome.com/blog/12/post-messages-to-slack-from-bash
+* https://birdie0.github.io/discord-webhooks-guide/tools/curl.html
+* https://www.securesolutions.no/netcat-backdoor-without-e-and-mimicking-netcat-with-bash/
+* http://blog.tekerson.com/2013/11/06/replay-web-hook-requests-with-netcat/
+* https://howto.lintel.in/listen-arbitrary-port-print-data-coming-using-netcat/
+* https://www.linuxjournal.com/content/writing-github-web-hooks-bash
+
 ## References
 1. https://blog.superfeedr.com/howto-pubsubhubbub/
 1. https://codex.wordpress.org/Update_Services
