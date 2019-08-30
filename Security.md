@@ -3,6 +3,12 @@ parse with awk, no worries:
 https://www.gnu.org/software/gawk/manual/html_node/Splitting-By-Content.html
 http://www.theunixschool.com/2012/06/awk-10-examples-to-group-data-in-csv-or.html
 
+## Sandboxing
+* http://www.cse.chalmers.se/~dave/papers/SafeWrappers.pdf
+
+## AOP
+* http://aspectes.tigris.org/
+
 ## Culture
 * https://www.adobe.com/content/dam/acom/en/security/pdfs/adb_security-culture-wp.pdf
 
