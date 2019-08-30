@@ -270,6 +270,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://answers.microsoft.com/en-us/windows/forum/windows_10-other_settings/edit-environment-variables-of-standard-user/788f9195-1900-4553-ab84-bbc8eb3dce4f
 * https://autohotkey.com/board/topic/68086-open-the-environment-variable-editing-window/
 * https://serverfault.com/questions/351129/can-the-environment-variables-tool-in-windows-be-launched-directly
+* https://docs.microsoft.com/en-us/aspnet/core/mvc/views/razor?view=aspnetcore-2.2
+* https://docs.microsoft.com/en-us/aspnet/web-pages/overview/getting-started/introducing-razor-syntax-c
 
 ## Migration
 * https://angular.io/guide/ajs-quick-reference
