@@ -85,3 +85,19 @@ https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0035662
 http://news.mit.edu/2012/thinking-logarithmically-1005
 
 https://www.livescience.com/50940-logarithms.html
+
+http://www.black-inventor.com/Benjamin-Banneker.asp
+
+https://www.bnl.gov/bera/activities/globe/banneker.htm
+
+http://amsterdamnews.com/news/2017/jan/26/inestimable-genius-benjamin-banneker/
+
+https://aaregistry.org/story/benjamin-banneker-astronomer-and-mathematician-born/
+
+https://www.poemhunter.com/poem/the-puzzle-of-the-cooper-and-the-vintner/
+
+https://www.maa.org/press/periodicals/convergence/benjamin-bannekers-trigonometry-puzzle-introduction
+
+http://www.math.buffalo.edu/mad/special/banneker-benjamin.html
+
+http://www.cpnas.org/aahp/biographies/banneker-benjamin.html
