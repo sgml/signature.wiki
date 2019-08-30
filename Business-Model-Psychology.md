@@ -529,6 +529,8 @@ https://gigaom.com/2018/04/20/when-is-a-startup-pitch-not-a-pitch-retrospective-
 # Local Mobile Bias
 https://medium.com/swlh/american-local-buying-selling-startups-will-soon-hit-the-monetization-wall-bd7f6ef349b7
 
+https://www.apnews.com/350bb628d1f7468489be90f4f7539181
+
 https://roaminghunger.com/food-trucks/ca/modesto/
 
 https://www.apnews.com/8fb8cb2076ef48cfb530ca285227aa4b
