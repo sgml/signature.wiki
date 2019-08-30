@@ -101,3 +101,5 @@ https://www.maa.org/press/periodicals/convergence/benjamin-bannekers-trigonometr
 http://www.math.buffalo.edu/mad/special/banneker-benjamin.html
 
 http://www.cpnas.org/aahp/biographies/banneker-benjamin.html
+
+https://artsandculture.google.com/exhibit/QQV_IP01
