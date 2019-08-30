@@ -279,6 +279,13 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://www.labkey.org/Documentation/wiki-page.view?name=gradlebuild
 * https://cwiki.apache.org/confluence/display/OFBIZ/From+Ant+to+Gradle+-+trunk+version
 * https://holygradle.bitbucket.io/workflows.html
+* https://decembersoft.com/posts/typescript-vs-csharp-linq/
+
+## Introspection
+* https://garywoodfine.com/get-c-classes-implementing-interface/
+* https://www.dotnetperls.com/reflection
+* https://stackoverflow.com/questions/358835/getproperties-to-return-all-properties-for-an-interface-inheritance-hierarchy
+* http://www.blackwasp.co.uk/FindAllSubclasses.aspx
 
 ## Naming Conventions
 
