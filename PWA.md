@@ -3,6 +3,7 @@
 * https://medium.com/@kennethrohde/progressive-web-apps-coming-to-all-chrome-platforms-80e31272e2a8
 * https://infrequently.org/2015/06/progressive-apps-escaping-tabs-without-losing-our-soul/
 * https://developers.google.com/web/fundamentals/codelabs/your-first-pwapp/
+* https://bitsofco.de/your-first-performance-budget-with-lighthouse/
 * https://medium.com/@firt/whats-new-on-ios-12-2-for-progressive-web-apps-75c348f8e945
 * https://auth0.com/blog/introduction-to-progressive-web-apps-push-notifications-part-3/
 * https://pwa-directory.appspot.com
