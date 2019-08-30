@@ -111,6 +111,8 @@ https://www.theregister.co.uk/2017/05/12/googles_php_api_client_has_xss_vulnerab
 
 https://seclists.org/fulldisclosure/2017/May/42
 
+https://medium.com/@protector47/how-to-hack-wordpress-website-via-xmlrpc-php-61c813fa3740
+
 # DOM XSS
 https://hackerone.com/reports/46072
 
