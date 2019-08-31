@@ -58,6 +58,9 @@ Perl Jenkins Redis
 * https://stackoverflow.com/questions/50067372/where-to-set-dorg-jenkinsci-plugins-durabletask-bourneshellscript-heartbeat-che/50100551
 
 **Build Pipelines**
+* https://jenkins.io/doc/book/pipeline/syntax/
+* https://fishi.devtail.io/weblog/2019/01/06/jenkins-as-code-part-1/
+* https://news.ycombinator.com/item?id=19781251
 * https://www.agiletestingframework.com/ultimate-devops-toolchain/
 * https://www.slideshare.net/perforce/perforce-on-tour-2015-optimising-the-developer-pipeline-deliver-faster-better
 * https://helpcenter.electric-cloud.com/hc/en-us/articles/205270293-ElectricFlow-Concepts-1-Deploy-Object-Model
@@ -106,6 +109,10 @@ Perl Jenkins Redis
 * https://cdt.ca.gov/services/wp-content/uploads/sites/2/sites/2/2017/07/IaaS-PaaS-Contract-1-17-70-50A-JHC-Technology.pdf
 
 **Troubleshooting**
+* https://docs.docker.com/engine/reference/builder/
+* https://runnable.com/docker/advanced-docker-compose-configuration
+* https://docs.docker.com/compose/environment-variables/
+* https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15
 * https://blog.gruntwork.io/why-we-use-terraform-and-not-chef-puppet-ansible-saltstack-or-cloudformation-7989dad2865c
 * https://github.com/ansible/proposals/issues/67
 
