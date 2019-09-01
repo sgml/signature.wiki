@@ -699,6 +699,7 @@ PS4/Xbox1
 Final Fantasy Type-0 HD
 Trine: Ultimate Collection
 Transformers Devastation
+Mirror's Edge Catalyst
 Sonic Mania Plus
 Ghostbusters: The Video Game Remastered
 XCOM 2 Collection
@@ -734,6 +735,7 @@ WRC 7
 Xbox1
 https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
 Disneyland Adventures
+ReCore: Definitive Edition
 Halo Wars 2
 Battletoads
 Dragon Ball Z: Kakarot
