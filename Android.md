@@ -10,6 +10,13 @@ https://hackernoon.com/code-a-react-website-on-your-android-smartphone-or-tablet
 
 https://www.guidingtech.com/19202/hide-on-screen-keyboard-android-external/
 
+## Database CRUD Apps
+
+https://play.google.com/store/apps/developer?id=Codecheck+AG
+
+https://play.google.com/store/apps/developer?id=Avni&hl=en_US
+
+
 ## Code
 
 https://help.salesforce.com/articleView?id=000333297&type=1&mode=1
