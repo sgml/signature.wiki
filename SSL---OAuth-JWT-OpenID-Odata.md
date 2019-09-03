@@ -93,15 +93,24 @@ chrome://flags/#allow-insecure-localhost
 1. https://whitepages.unlimitedviz.com/2017/01/analyzing-wordpress-site-power-bi-google-analytics/
 1. https://www.kasperonbi.com/getting-data-into-power-query-with-the-twitter-search-api-how-to-hack-pq-to-use-oauth/
 1. https://community.powerbi.com/t5/Desktop/Issue-with-getting-data-via-API-with-bearer-token/td-p/126232
-https://github.com/Microsoft/DataConnectors/blob/master/samples/Github/README.md 
-https://docs.opendatasoft.com/api/explore/odata.html#converting-an-authorization-grant-to-a-bearer-token
-https://www.thebiccountant.com/2017/09/24/custom-connector-import-google-sheets-oauth2-powerbi/
-https://digitalborn.org/post-requests-excel-power-bi/
-https://prathy.com/2017/09/calling-power-bi-api-using-power-bi-desktop-to-document-power-bi-service/
-https://stackapps.com/apps/oauth/view/12623
-https://planningcenter.github.io/api-docs/#personal-access-token
-https://blog.crossjoin.co.uk/2017/10/15/exploring-the-new-ssrs-2017-api-in-power-bi/
-https://stackoverflow.com/questions/33225590/
+1. https://github.com/Microsoft/DataConnectors/blob/master/samples/Github/README.md 
+1. https://docs.opendatasoft.com/api/explore/odata.html#converting-an-authorization-grant-to-a-bearer-token
+1. https://www.thebiccountant.com/2017/09/24/custom-connector-import-google-sheets-oauth2-powerbi/
+1. https://digitalborn.org/post-requests-excel-power-bi/
+1. https://prathy.com/2017/09/calling-power-bi-api-using-power-bi-desktop-to-document-power-bi-service/
+1. https://stackapps.com/apps/oauth/view/12623
+1. https://planningcenter.github.io/api-docs/#personal-access-token
+1. https://blog.crossjoin.co.uk/2017/10/15/exploring-the-new-ssrs-2017-api-in-power-bi/
+1. https://stackoverflow.com/questions/33225590/
+1. https://docs.microsoft.com/en-us/power-bi/desktop-connect-odata
+
+## Office 365
+1. https://docs.microsoft.com/en-us/previous-versions/office/office-365-api/api/version-2.0/extensions-rest-operations
+1. https://support.office.com/en-us/article/access-odata-feeds-from-power-query-82bd48b9-6a2f-4f2a-83c9-6868ba1d30e2
+1. https://www.microsoft.com/en-us/microsoft-365/blog/2015/05/08/11-updates-to-power-query/
+1. https://support.office.com/en-us/article/import-data-from-external-data-sources-power-query-be4330b3-5356-486c-a168-b68e9e616f5a
+
+## OIDC
 https://www.smashingmagazine.com/2017/06/guide-switching-http-https/
 https://www.gilesorr.com/blog/ocsp-hsts.html
 https://security.stackexchange.com/questions/182873/why-isnt-pkce-encouraged-for-single-page-apps
