@@ -84,6 +84,8 @@ The subscription request is a POST HTTP request. You can issue it using a comman
 ## Webhooks
 * https://stacygohyunsi.github.io/
 * https://hackernoon.com/webhook-vs-api-whats-the-difference-8d41e6661652?gi=b9d73f3d5484
+* https://github.com/OfficeDev/Office-365-Connectors/blob/master/Workshop/ASP.NET/README.md
+* https://github.com/OfficeDev/outlook-dev-docs/blob/master/docs/actionable-messages/send-via-connectors.md
 * https://devcenter.heroku.com/articles/webhook-dyno-events
 * https://confluence.atlassian.com/bitbucket/tutorial-create-and-trigger-a-webhook-747606432.html
 * https://chatbotslife.com/creating-a-nodejs-based-webhook-for-intelligent-bots-a91ecbe33402
