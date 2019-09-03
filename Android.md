@@ -16,12 +16,20 @@ https://play.google.com/store/apps/developer?id=Codecheck+AG
 
 https://play.google.com/store/apps/developer?id=Avni&hl=en_US
 
+## Editors
+
+https://langserver.org/
+
+https://medium.com/@agavatar/programming-with-kotlin-in-visual-studio-code-1d745d6b4ad1
+
+https://visualstudiomagazine.com/Blogs/Data-Driver/2017/10/kotlin-visual-studio.aspx
 
 ## Code
 
 https://help.salesforce.com/articleView?id=000333297&type=1&mode=1
 
 https://help.salesforce.com/articleView?id=000317627&type=1&mode=1
+
 
 https://hackernoon.com/making-the-most-of-flutter-from-basics-to-customization-433171581d01?gi=6af18eb8bee7
 
