@@ -18,3 +18,6 @@
 * https://en.wikipedia.org/wiki/URL_normalization
 * https://bugzilla.mozilla.org/show_bug.cgi?id=121793
 * https://docs.microsoft.com/en-us/previous-versions/commerce-server/ee784770(v=cs.20)
+* https://blogs.msdn.microsoft.com/ieinternals/2011/07/13/understanding-protocols/
+* https://www.citrix.com/blogs/2017/02/28/providing-full-receiver-for-web-experience-for-microsoft-edge/
+* https://blog.mozilla.org/webdev/2010/07/26/registerprotocolhandler-enhancing-the-federated-web/
