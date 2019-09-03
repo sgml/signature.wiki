@@ -26,3 +26,4 @@
 * http://gigablast.com/adv.html
 * https://books.google.com/advanced_book_search
 * https://scholar.google.com/scholar?start=10&q=makaveli&hl=en&as_sdt=0,11
+* https://archive.org/advancedsearch.php?q=title%3A%22thrice+great+hermes%22&output=rss
