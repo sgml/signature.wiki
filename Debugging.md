@@ -31,6 +31,7 @@ Set breakpoints on all:
 
 ## References
 * https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/JavaScript
+* https://v8.dev/docs/stack-trace-api
 * http://www.drdobbs.com/tools/visual-debugging-with-ddd/184404519?pgno=1
 * https://stackoverflow.com/questions/36069731/how-to-unit-test-api-calls-with-mocked-fetch-in-react-native-with-jest
 * https://stackoverflow.com/questions/21267250/how-do-you-spy-on-a-call-back-in-an-ajax-call-with-jasmine
