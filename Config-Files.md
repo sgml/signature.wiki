@@ -7,3 +7,4 @@
 * https://victor.kropp.name/blog/java-preferences-api/
 * http://opensourceforgeeks.blogspot.com/2015/09/context-loading-in-spring-mvc.html
 * https://blogs.technet.microsoft.com/markrussinovich/2012/07/01/the-case-of-the-veeerrry-slow-logons/
+* https://medium.com/@ssg/powershell-accidentally-created-a-nice-configuration-format-3efde5448090
