@@ -46,6 +46,10 @@ Perl Jenkins Redis
 * [Welcome to ElectricCommander](http://docs.electric-cloud.com/commander_doc/5_3/Mobile/Help/Advanced/Content/Welcome.htm)
 * http://electric-cloud.com/plugins/directory/p/jenkins/
 
+== Selenium
+* https://medium.com/hepsiburadatech/dockerize-your-ruby-cucumber-project-2a2475b0fc2a
+* https://www.peterkappus.com/blog/get-started-with-bdd-and-test-automation-in-5-minutes-using-docker-and-selenium/
+
 == Jenkins
 * jenkins +cloudbees +512m -1gb +jvm
 * https://www.cloudbees.com/sites/default/files/2016-jenkins-world-soyouwanttobuildtheworldslargestjenkinscluster_final.pdf
