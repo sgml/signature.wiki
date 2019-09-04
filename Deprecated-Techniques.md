@@ -413,6 +413,16 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://docs.spring.io/spring-python/1.2.x/sphinx/html/overview.html
 * https://github.com/spring-projects/spring-boot/commit/ee62633e33b44356f14060fd920130c66d8c9e14
 
+## Servlets
+* https://javaee.github.io/servlet-spec/downloads/servlet-3.1/Proposed%20Final%20Draft/servlet-3_1-PFD-draft.pdf
+* https://www.uml-diagrams.org/examples/java-servlet-30-api-package-diagram-example.html
+* https://static.javadoc.io/javax.servlet/javax.servlet-api/3.1.0/index-all.html
+* https://blogs.msdn.microsoft.com/allthingscontainer/2016/08/25/building-a-java-based-restful-service-to-run-in-dcos/
+* https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/java-tomcat-platform-directorystructure.html
+* https://docs.microsoft.com/ja-jp/previous-versions/technical-document/dd297652(v=msdn.10)
+* https://cloud.google.com/appengine/docs/flexible/java/configuring-the-web-xml-deployment-descriptor
+* https://www.vojtechruzicka.com/spring-get-rid-of-web-xml/
+
 ## Bad Default Environment Variables
 * https://github.com/eclipse/openj9-docs/issues/131
 * https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/envvars002.html
