@@ -46,7 +46,7 @@ Perl Jenkins Redis
 * [Welcome to ElectricCommander](http://docs.electric-cloud.com/commander_doc/5_3/Mobile/Help/Advanced/Content/Welcome.htm)
 * http://electric-cloud.com/plugins/directory/p/jenkins/
 
-== Selenium
+## Selenium
 * https://medium.com/hepsiburadatech/dockerize-your-ruby-cucumber-project-2a2475b0fc2a
 * https://www.peterkappus.com/blog/get-started-with-bdd-and-test-automation-in-5-minutes-using-docker-and-selenium/
 
@@ -197,6 +197,10 @@ Perl Jenkins Redis
 * https://docs.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker
 * https://www.elastic.co/guide/en/elasticsearch/reference/current/circuit-breaker.html
 
+## OpenStack
+* https://access.redhat.com/documentation/en-us/reference_architectures/2019/html-single/deploying_red_hat_openshift_container_platform_3.11_on_red_hat_openstack_platform_13/index
+* https://blog.openshift.com/openshift-openstack-1-2-3-bringing-iaas-paas-together/
+* https://www.ibm.com/blogs/cloud-archive/2016/11/the-future-of-patterns-ibm-openstack-heat-patterns/
 
 **References**
 
