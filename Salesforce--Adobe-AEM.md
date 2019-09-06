@@ -964,10 +964,12 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://chrome.google.com/webstore/detail/salesforce-advanced-code/lnkgcmpjkkkeffambkllliefdpjdklmi?hl=en
 
 ## AppExchange API
+* https://security.secure.force.com/security/tools/webapp/zapbrowsersetup
 * https://resources.docs.salesforce.com/sfdc/pdf/sforce_API.pdf?major=142
 * https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3A00000ErH8oUAF
 * https://appexchange.salesforce.com/appxListingDetail?listingId=a0N30000003I2gDEAS
 * https://developer.salesforce.com/blogs/developer-relations/2017/01/5-steps-transform-idea-appexchange-app.html
+* https://partners.salesforce.com/s/education/appinnovators/Partner_Security_Portal_Overview
 
 ## AppExchange Prospects
 * https://partners.salesforce.com/partnerNews?id=a033A00000FcUVoQAN
