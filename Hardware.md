@@ -34,6 +34,9 @@ HTPC
 Phones
 ZTE Axon Elite, LG G7, Google Pixel XL, Samsung Galaxy S8+, HTC U11 Life and Motorola Moto G5 Plus are also world's safest smartphones in terms of SAR.
 
+MP3 Players
+1. Walmeck C18 8GB MP3
+
 FOB
 
 1. https://www.wikihow.com/Replace-the-Battery-in-a-Key-Fob
