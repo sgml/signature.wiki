@@ -47,6 +47,13 @@
 * https://medium.com/@93/chi-modu-fed003924f9
 * https://en.wikipedia.org/wiki/Joel_Augustus_Rogers
 * https://en.wikipedia.org/wiki/Gabriel_Okara
+* https://en.wikipedia.org/wiki/James_Forten
+* https://en.wikipedia.org/wiki/John_Teasman
+* https://en.wikipedia.org/wiki/Blind_Tom_Wiggins
+* https://en.wikipedia.org/wiki/Nathan_%22Nearest%22_Green
+* https://en.wikipedia.org/wiki/Robert_Robinson_Taylor
+* https://en.wikipedia.org/wiki/Norma_Merrick_Sklarek
+* https://en.wikipedia.org/wiki/Georgia_Louise_Harris_Brown
 * http://sdonline.org/36/sublimating-hiphop-rap-music-in-white-america/
 * https://www.nofi.media/2017/02/history-of-black-music-from-plantation-to-the-white-house/35687
 * https://www.thehistorymakers.org/biography/carl-ray-39
