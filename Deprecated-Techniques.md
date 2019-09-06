@@ -386,6 +386,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 * https://wiki.eclipse.org/Jetty/Tutorial/Jetty_and_Maven_HelloWorld
 * https://github.com/fernandospr/spring-jetty-example/search?q=RequestMapping&unscoped_q=RequestMapping
+* https://www.eclipse.org/jetty/documentation/9.4.x/security-reports.html
+* https://www.eclipse.org/jetty/documentation/current/override-web-xml.html
 * http://www.mkyong.com/spring-mvc/spring-mvc-hello-world-example/
 * http://www.mkyong.com/spring3/spring-3-mvc-hello-world-example-annotation/
 * https://www.slideshare.net/thymeleaf/spring-io-2012-natural-templating-in-spring-mvc-with-thymeleaf?qid=697bc3b6-6387-4b4b-b3cd-933be2316e4e&v=&b=&from_search=8
