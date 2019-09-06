@@ -59,3 +59,8 @@ With this markup:
     <div ng-app="foo">
       <div ng-include="'userContent' | baz"></div>
     </div>
+
+## References
+
+* https://dev.to/thekashey/a-new-react-and-the-old-cache-15h5
+* https://css-tricks.com/render-caching-for-react/
