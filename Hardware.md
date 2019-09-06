@@ -112,6 +112,9 @@ Car Radio
 Water Proofing
 1. https://www.health.ny.gov/publications/7064.pdf
 
+Bolt Loosening
+1. https://wd40.co.uk/tips-and-tricks/how-to-loosen-rusted-and-seized-nuts-and-bolts/
+
 Washing Machine
 1. http://media.datatail.com/docs/installation/88068_en.pdf
 1. http://docs.alliancelaundry.com/tech_pdf/Production/204104en.pdf
