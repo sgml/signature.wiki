@@ -135,6 +135,13 @@ Fishing/Sealing Walls
 
 Bike Repair
 * https://www.razor.com/wp-content/uploads/2018/02/SX350_MX350_400_MAN_US_180614.pdf
+* https://images.homedepot-static.com/catalog/pdfImages/ba/ba230455-65df-4047-acfa-5939884948ad.pdf
+* https://images-na.ssl-images-amazon.com/images/I/C1ore4GEM1S.pdf
+* https://www.kmart.com.au/wcsstore/Kmart/pdfs/42503767_Manual.pdf
+* https://c.shld.net/assets/docs/spin_prod_948320812.pdf
+* https://www.huffybikes.com/media/product_manual/m0077.pdf
+* https://www.huffybikes.com/media/product_manual/m0058.pdf
+* https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Bicycle-Requirements
 
 Cisco
 * https://www.cisco.com/c/en/us/td/docs/routers/connectedgrid/antennas/installing/cg_antenna_install_guide/Installation.pdf
