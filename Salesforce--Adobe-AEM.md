@@ -2076,6 +2076,8 @@ https://sports.stackexchange.com/questions/12074/how-to-collect-stats-in-nba
 * https://www.drupal.org/project/rules
 * https://www.drupal.org/project/features
 * https://www.drupal.org/project/comment_notify
+* https://www.drupal.org/docs/8/modules/salesforce-suite
+* https://github.com/AXN-Informatique/laravel-xform
 
 ## Wordpress vs Drupal
 * https://uit.stanford.edu/guide/website/dept-group/wordpress-or-stanfordsites
