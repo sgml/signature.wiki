@@ -44,3 +44,4 @@ Using under-defined behaviors, e.g. “a user agent must reject malformed XML”
 * https://www.agilealliance.org/wp-content/uploads/2016/01/Agile2011_ClaudiaMelo_.pdf
 * http://cobec.com/wp-content/uploads/2016/08/Agile-and-Function-Points-A-Winning-Combination-by-Daniel-French.pdf
 * https://www.pomsmeetings.org/ConfProceedings/065/Full%20Papers/Final%20Full%20Papers/065-1028.pdf
+* https://www.bennadel.com/blog/3688-solutions-don-t-have-to-work-for-everyone.htm
