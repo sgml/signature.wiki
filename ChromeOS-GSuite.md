@@ -2,6 +2,7 @@ The Chromium developer how-tos and Group Policy presentations outline all of the
 
 # File System
 * [Chrome Group Policy](http://www.scribd.com/doc/163766676)
+* [Chrome Answers](https://support.google.com/chrome/a/answer/6350036#Policies)
 * [Getting Around the Chromium Source Code Directory Structure](http://www.chromium.org/developers/how-tos/getting-around-the-chrome-source-code)
 * [Chrome Windows Build](https://chromium.googlesource.com/chromium/reference_builds/chrome_win/+/master)
 * [Troublesome DLLS](https://code.google.com/p/chromium/codesearch#chromium/src/content/common/sandbox_win.cc&q=ktroublesome&sq=package:chromium&type=cs&l=43)
