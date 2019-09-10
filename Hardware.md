@@ -170,6 +170,13 @@ Hotspot
 1. https://www.makeuseof.com/tag/usb-tethering-fix-laptops-bad-wifi-connection/
 1. https://www.quora.com/How-do-I-use-Android-as-a-WiFi-repeater
 
+Safety
+https://www.cpsc.gov/safety-education/safety-guides/home/indoor-air-pollution-introduction-health-professionals
+https://www.cpsc.gov/s3fs-public/pdfs/blk_media_5015.pdf
+https://www.cpsc.gov/s3fs-public/NIOSH2007107.pdf
+https://www.cpsc.gov/s3fs-public/fluxma_1.pdf
+https://www.cpsc.gov/s3fs-public/homesmokealarm.pdf
+
 Mower
 
 1. https://thewirecutter.com/reviews/best-reel-mower/
