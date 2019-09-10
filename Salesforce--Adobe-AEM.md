@@ -2071,6 +2071,9 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/blog/drupal-8-6-0
 * https://www.drupal.org/blog/drupal-8-7-0
 
+### Routing
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
+
 ### Theming
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/theme_render/8.0.x
