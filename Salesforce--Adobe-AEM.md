@@ -2049,8 +2049,14 @@ Content authoring and editorial functionality is separate from front-end develop
 project references resources field overview roadmap -issues domain:www.drupal.org
 title:faq site:www.drupal.org
 dependencies composer d7 d8 development project site:drupal.org
+### Projects
 * https://www.drupal.org/project/examples
 * https://www.drupal.org/project/salesforce
+* https://www.drupal.org/project/gender
+* https://www.drupal.org/project/rules
+* https://www.drupal.org/project/features
+* https://www.drupal.org/project/comment_notify
+* https://www.drupal.org/docs/8/modules/salesforce-suite
 * https://www.drupal.org/project/ace_editor
 * https://www.drupal.org/project/feeds_ex
 * https://www.drupal.org/project/webform
@@ -2058,10 +2064,24 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/core/gates
 * https://www.drupal.org/docs/8/api/cache-api/
 * https://www.drupal.org/association/faq
-* https://sports.stackexchange.com/questions/20922/is-there-a-standard-advanced-stat-in-basketball-for-measuring-player-consist
-https://sports.stackexchange.com/questions/12074/how-to-collect-stats-in-nba
+
+### Migration
+* https://www.drupal.org/docs/8/update/update-core-manually
+* https://www.drupal.org/blog/drupal-8-5-0
+* https://www.drupal.org/blog/drupal-8-6-0
+* https://www.drupal.org/blog/drupal-8-7-0
+
+### Theming
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/theme_render/8.0.x
+
+### Installation
+* https://api.drupal.org/api/drupal/core!INSTALL.txt/8.8.x
+* https://api.drupal.org/api/drupal/core!INSTALL.sqlite.txt/8.8.x
+* https://docs.bitnami.com/bch/apps/drupal/configuration/configure-timezone/
 * https://www.lullabot.com/articles/the-simplest-path-to-a-drupal-local-environment
 * http://technomile.github.io/drupal/setup.html
+* https://www.drupal.org/docs/8/install
 * https://www.drupal.org/blog/three-ways-we-can-improve-drupals-evaluator-experience
 * https://www.drupal.org/forum/general/general-discussion/2015-12-21/so-long-drupal-i-am-going-to-wordpress
 * https://www.drupal.org/forum/support/upgrading-drupal/2017-01-20/drupal-8-maintenance-is-a-terrible-nightmare
@@ -2072,11 +2092,6 @@ https://sports.stackexchange.com/questions/12074/how-to-collect-stats-in-nba
 * https://dri.es/announcing-node-js-on-acquia-cloud
 * https://builtwith.com/ancestry.com
 * https://css-tricks.com/what-is-a-headless-cms/
-* https://www.drupal.org/project/gender
-* https://www.drupal.org/project/rules
-* https://www.drupal.org/project/features
-* https://www.drupal.org/project/comment_notify
-* https://www.drupal.org/docs/8/modules/salesforce-suite
 * https://github.com/AXN-Informatique/laravel-xform
 
 ## Wordpress vs Drupal
