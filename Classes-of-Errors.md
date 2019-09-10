@@ -39,6 +39,36 @@ https://www.infoq.com/news/2016/08/v8-ignition-javascript-inteprete
 https://webkit.org/blog/3846/type-profiling-and-code-coverage-profiling-for-javascript/
 
 ## React
+And Brian has replied with a proper React-way of resetting error boundary – provide a key to an instance of ErrorBoundary component to reset the instant.error in the next render phase.
+<pre>
+class App extends React.Component {
+  state = {
+    errorBoundaryKey: 0
+  };
+
+  handleRerenderButtonClick = () => this.forceUpdate();
+
+  handleResetButtonClick = () =>
+    this.setState(prevState => ({
+      errorBoundaryKey: prevState.errorBoundaryKey + 1
+    }));
+
+  render() {
+    return (
+      <div className="App">
+        <button onClick={this.handleRerenderButtonClick}>re-render</button>
+        <button onClick={this.handleResetButtonClick}>
+          reset error boundary
+        </button>
+        <ErrorBoundary key={this.state.errorBoundaryKey}>
+          <ComponentThatMayError />
+        </ErrorBoundary>
+      </div>
+    );
+  }
+}
+</pre>
+
 Events:https://github.com/facebook/react/blob/master/packages/react-dom/src/events/ReactBrowserEventEmitter.js
 Plugins: https://github.com/facebook/react/blob/master/packages/react-dom/src/events/ChangeEventPlugin.js
 Draconian Error Handling: https://github.com/facebook/react/issues/11846
