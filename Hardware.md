@@ -133,6 +133,10 @@ Fishing/Sealing Walls
 * https://www.huduser.gov/portal/publications/moisture.pdf
 * https://www.practical-home-theater-guide.com/support-files/home-theater-wiring-guide-crutchfield.pdf
 
+Car Repair
+* http://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-1_om_EN-US_05_2017.pdf
+* https://www.morganolsonparts.com/docs/default-source/morgan-olson-docs/wb-mason/wb_mason_service_manual_2016.pdf?sfvrsn=4933ad6f_0
+
 Bike Repair
 * https://www.razor.com/wp-content/uploads/2018/02/SX350_MX350_400_MAN_US_180614.pdf
 * https://images.homedepot-static.com/catalog/pdfImages/ba/ba230455-65df-4047-acfa-5939884948ad.pdf
