@@ -63,6 +63,8 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://docs.oracle.com/cd/E14004_01/books/PDF/MKTG_User.pdf
 * https://steelkiwi.com/blog/what-is-machine-learning/
 * https://www.altexsoft.com/blog/datascience/preparing-your-dat
+* https://sports.stackexchange.com/questions/20922/is-there-a-standard-advanced-stat-in-basketball-for-measuring-player-consist
+* https://sports.stackexchange.com/questions/12074/how-to-collect-stats-in-nba
 
 ## Techniques
 * https://rosettacode.org/wiki/Rock-paper-scissors
