@@ -1,3 +1,4 @@
+* https://jsonapi.org/format/
 * http://apisjson.org/
 * https://services.odata.org/
 * https://opendata.stackexchange.com/questions/266/a-database-of-open-databases
