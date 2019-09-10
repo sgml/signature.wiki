@@ -68,7 +68,7 @@ class App extends React.Component {
   }
 }
 </pre>
-
+Keys: https://dev.to/dance2die/resetting-error-boundary-error-state-125k
 Events:https://github.com/facebook/react/blob/master/packages/react-dom/src/events/ReactBrowserEventEmitter.js
 Plugins: https://github.com/facebook/react/blob/master/packages/react-dom/src/events/ChangeEventPlugin.js
 Draconian Error Handling: https://github.com/facebook/react/issues/11846
