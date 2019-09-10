@@ -27,6 +27,8 @@
 ## Dependency Injection
 duplicate bean annotation classpath circular exception definition collision injection autowire
 * https://spicefactory.github.io/manual/toc.htm
+* https://www.javatpoint.com/autowiring-in-spring
+* https://docs.spring.io/spring/docs/4.0.x/spring-framework-reference/html/beans.html#beans-factory-collaborators
 * https://www.baeldung.com/spring-autowire
 * https://www.baeldung.com/guice-spring-dependency-injection
 * https://www.baeldung.com/circular-dependencies-in-spring
@@ -283,6 +285,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://cwiki.apache.org/confluence/display/OFBIZ/From+Ant+to+Gradle+-+trunk+version
 * https://holygradle.bitbucket.io/workflows.html
 * https://decembersoft.com/posts/typescript-vs-csharp-linq/
+* https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.0-Migration-Guide
 
 ## Introspection
 * https://garywoodfine.com/get-c-classes-implementing-interface/
@@ -348,6 +351,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 ## Annotations
 * https://docs.microsoft.com/en-us/sql/relational-databases/sqlxml/annotated-xsd-schemas/introduction-to-annotated-xsd-schemas-sqlxml-4-0?view=sql-server-2017
+* https://github.com/spring-projects/spring-framework/blob/master/spring-context/src/main/java/org/springframework/context/annotation/Bean.java
 * https://msdn.microsoft.com/en-us/library/aa468554.aspx
 * https://stevedonovan.github.io/lua-5.1.4/
 * https://github.com/google/closure-compiler/wiki/Annotating-JavaScript-for-the-Closure-Compiler
@@ -385,9 +389,11 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 ## MVC
 
 * https://wiki.eclipse.org/Jetty/Tutorial/Jetty_and_Maven_HelloWorld
+* https://www.tutorialspoint.com/spring/spring_web_mvc_framework.htm
 * https://github.com/fernandospr/spring-jetty-example/search?q=RequestMapping&unscoped_q=RequestMapping
 * https://www.eclipse.org/jetty/documentation/9.4.x/security-reports.html
 * https://www.eclipse.org/jetty/documentation/current/override-web-xml.html
+* https://www.in28minutes.com/spring-boot-maven-eclipse-troubleshooting-guide-and-faq#q---how-do-i-solve-errors-related-to-component-scan
 * http://www.mkyong.com/spring-mvc/spring-mvc-hello-world-example/
 * http://www.mkyong.com/spring3/spring-3-mvc-hello-world-example-annotation/
 * https://www.slideshare.net/thymeleaf/spring-io-2012-natural-templating-in-spring-mvc-with-thymeleaf?qid=697bc3b6-6387-4b4b-b3cd-933be2316e4e&v=&b=&from_search=8
@@ -419,6 +425,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://javaee.github.io/servlet-spec/downloads/servlet-3.1/Proposed%20Final%20Draft/servlet-3_1-PFD-draft.pdf
 * https://www.uml-diagrams.org/examples/java-servlet-30-api-package-diagram-example.html
 * https://static.javadoc.io/javax.servlet/javax.servlet-api/3.1.0/index-all.html
+* https://wiki.base22.com/btg/how-to-setup-spring-mvc-in-a-web-app-fast-47513699.html
 * https://blogs.msdn.microsoft.com/allthingscontainer/2016/08/25/building-a-java-based-restful-service-to-run-in-dcos/
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/java-tomcat-platform-directorystructure.html
 * https://docs.microsoft.com/ja-jp/previous-versions/technical-document/dd297652(v=msdn.10)
@@ -463,6 +470,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://github.com/andirdju/spring-mvc-unit-test-sample/blob/develop/src/test/java/org/andird/controller/RestTimeControllerTest.java
 * https://infinitescript.com/2014/05/unit-testing-of-spring-mvc-controllers/
 * https://stackoverflow.com/questions/1401128/how-to-unit-test-a-spring-mvc-controller-using-pathvariable/2457902
+* https://github.com/spring-projects/spring-framework/blob/master/src/docs/asciidoc/testing.adoc
 
 ## Hardware Abstraction
 * https://docs.oracle.com/cd/E17802_01/products/products/javacomm/reference/api/javax/comm/ParallelPort.html
