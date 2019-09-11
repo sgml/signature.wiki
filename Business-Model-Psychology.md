@@ -76,6 +76,9 @@
 * https://www.sej.org/sites/default/files/SEJ-Guide-to-Diversity-in-Environmental-Reporting.pdf
 * https://www.entrepreneur.com/article/228340
 
+# Bearer UCC Bias
+* https://en.wikipedia.org/wiki/Frane_Selak
+
 # Editorial Bias
 * http://egyankosh.ac.in/bitstream/123456789/7454/3/Unit-1.pdf
 * http://etheses.lse.ac.uk/3658/1/Watanabe__Measuring-Bias.pdf
@@ -234,6 +237,7 @@
 * http://www.etf.com/publications/journalofindexes/joi-articles/12928-sectors-and-style.html?nopaging=1
 * https://fayettevillenc.gov/home/showdocument?id=7761
 * https://www.census.gov/history/pdf/2007econhistory.pdf
+
 
 # Volunteer Bias
 * https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/Steven_Pruitt
