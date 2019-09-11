@@ -397,6 +397,7 @@ https://markets.cboe.com/us/equities/market_statistics/market_quality/
 https://markets.cboe.com/resource/industry_education/how_trading_works/
 
 # Recycling Bias
+* https://en.wikipedia.org/wiki/Informal_economy
 * https://www.tandfonline.com/doi/full/10.1080/00076791.2018.1543041
 * https://www.linkedin.com/feed/news/machines-may-run-on-liquid-sunshine-4542748/
 * https://www.bogleheads.org/wiki/Bogleheads®_investment_philosophy
