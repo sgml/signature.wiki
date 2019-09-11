@@ -288,6 +288,10 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://holygradle.bitbucket.io/workflows.html
 * https://decembersoft.com/posts/typescript-vs-csharp-linq/
 * https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-2.0-Migration-Guide
+* http://edegier.nl/presentations/JavaEEvsSpring.pdf
+* https://dzone.com/articles/an-opinionless-comparison-of-spring-and-guice
+* https://github.com/google/guice/wiki/SpringComparison
+* https://docs.jboss.org/seam/3/spring/latest/reference/en-US/html/spring-usage.html
 
 ## Introspection
 * https://garywoodfine.com/get-c-classes-implementing-interface/
