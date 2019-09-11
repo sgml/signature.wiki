@@ -32,6 +32,7 @@ duplicate bean annotation classpath circular exception definition collision inje
 * https://www.codebyamir.com/blog/spring-startup-exceptions-unsatisfieddependencyexception-nosuchbeandefinitionexception
 * https://www.sourceallies.com/2011/06/testing-spring-wiring/
 * https://www.baeldung.com/spring-autowire
+* https://www.baeldung.com/spring-core-annotations
 * https://www.baeldung.com/guice-spring-dependency-injection
 * https://www.baeldung.com/circular-dependencies-in-spring
 * https://www.baeldung.com/spring-beancreationexception
@@ -40,6 +41,10 @@ duplicate bean annotation classpath circular exception definition collision inje
 * https://blog.ploeh.dk/2017/01/27/from-dependency-injection-to-dependency-rejection/
 * https://dzone.com/articles/solving-dependency-conflicts-in-maven
 * https://stackoverflow.com/questions/13801359/annotation-specified-bean-name-conflicts-with-existing-non-compatible-bean-def
+* https://github.com/spring-projects/spring-framework/blob/master/src/docs/asciidoc/core/core-beans.adoc
+* https://github.com/LinnykOleh/Spring/blob/master/Notes.md
+* https://docs.spring.io/spring-javaconfig/docs/1.0.0.M4/reference/pdf/spring-javaconfig-reference.pdf
+
 ## Enterprise Architecture
 * https://msdn.microsoft.com/en-us/library/ms525913
 * https://www.torsten-horn.de/techdocs/jee-spring-mvc.htm
