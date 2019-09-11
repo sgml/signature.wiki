@@ -6,6 +6,8 @@ https://en.wikipedia.org/wiki/Unicode_equivalence
 
 https://www.w3.org/International/questions/qa-html-encoding-declarations
 
+https://hsivonen.fi/string-length/
+
 https://www.codeproject.com/Articles/8090/MS-Word-style-Symbol-Dialog
 
 https://stackoverflow.com/questions/8169278/firefox-and-utf-16-encoding
