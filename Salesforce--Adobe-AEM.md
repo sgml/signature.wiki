@@ -2073,10 +2073,19 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Routing
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
+* https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
 
 ### Theming
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/theme_render/8.0.x
+* https://www.drupal.org/docs/8/theming/twig/twig-best-practices-preprocess-functions-and-templates
+
+### Media
+* https://www.drupal.org/project/jsonapi/issues/2958554
+* https://opensenselabs.com/blog/articles/top-drupal-modules-media-organisations
+* https://www.zivtech.com/blog/setting-media-drupal-86
+* https://www.drupal.org/docs/8/core/modules/media/faq-transition-from-media-entity-to-media-in-core
 
 ### Installation
 * https://api.drupal.org/api/drupal/core!INSTALL.txt/8.8.x
