@@ -7,6 +7,8 @@
 1. http://apiglossary.com/
 1. https://alexbilbie.com/guide-to-oauth-2-grants/
 1. https://www.oauth.com/oauth2-servers/differences-between-oauth-1-2/
+1. https://docs.alfresco.com/glossary/terms/glossary-terms.html
+1. http://mindprod.com/jgloss/masterindex.html
 
 ## DevOps
 1. http://www.drdobbs.com/cpp/computer-programming-and-precise-termino/208808373
