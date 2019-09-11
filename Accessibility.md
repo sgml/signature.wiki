@@ -29,6 +29,8 @@ https://support.google.com/youtube/answer/2734799?hl=en
 
 * https://www.w3.org/TR/core-aam-1.2/
 
+* * https://www.w3.org/TR/wai-age-literature/
+
 * https://chromium.googlesource.com/chromium/src.git/+/master/docs/accessibility/overview.md
 
 * [Using tabindex](https://developers.google.com/web/fundamentals/accessibility/focus/using-tabindex)
