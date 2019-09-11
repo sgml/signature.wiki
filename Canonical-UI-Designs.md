@@ -51,3 +51,9 @@ Fixed: https://medium.com/@malcolmcollin/look-mom-no-storyboard-1e721101c29f
 * https://ux.stackexchange.com/questions/21727/indeterminate-progress-indicator-styles
 
 * https://ux.stackexchange.com/questions/92070/should-clicking-a-checkbox-in-an-indeterminate-state-check-it-or-clear-it-why
+
+* https://lawsofux.com/
+
+* https://www.nngroup.com/videos/jakobs-law-internet-ux/
+
+* https://medium.com/swlh/ux-laws-with-practical-examples-c418b4738d20
