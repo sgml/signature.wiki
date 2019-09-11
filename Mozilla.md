@@ -2,8 +2,12 @@
 browser.newtabpage.enabled - false
 browser.newtabpage.activity-stream.disableSnippets - true
 
+## Documentation Needs
+
+https://developer.mozilla.org/en-US/docs/tag/NeedsBeginnerUpdate
 
 ## Firefox Extensions
+
 https://medium.muz.li/things-designers-should-know-about-seo-7f228998e539
 
 https://medium.com/@zorzini/mozillas-light-weight-web-design-tools-5cc983f715c3
@@ -37,4 +41,5 @@ https://hacks.mozilla.org/2017/04/fathom-a-framework-for-understanding-web-pages
 https://github.com/mozilla/fathom
 
 ## Mozilla Profiles
+
 https://blog.nightly.mozilla.org/2019/01/14/moving-to-a-profile-per-install-architecture/
