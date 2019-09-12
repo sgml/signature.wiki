@@ -15,3 +15,5 @@ https://workplace.stackexchange.com/questions/42726/in-usa-what-benefit-does-a-d
 https://www.quora.com/How-true-is-the-quote-A-students-work-for-B-students-at-companies-founded-by-C-students
 
 http://blog.thefirehoseproject.com/posts/cs-degree-or-coding-bootcamp/
+
+https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1120&context=cehsdiss
