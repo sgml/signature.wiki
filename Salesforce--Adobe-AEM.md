@@ -2087,6 +2087,7 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Modules
 * https://www.drupal.org/docs/8/api/services-and-dependency-injection/services-and-dependency-injection-in-drupal-8
+* https://www.drupal.org/docs/8/creating-custom-modules/let-drupal-8-know-about-your-module-with-an-infoyml-file
 * https://www.drupal.org/docs/8/modules/accelerated-mobile-pages-amp
 
 ### APIs
