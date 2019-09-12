@@ -2068,6 +2068,7 @@ dependencies composer d7 d8 development project site:drupal.org
 ### Migration
 * https://www.drupal.org/docs/8/distributions/open-social/installing-and-updating
 * https://www.drupal.org/docs/8/update/update-core-manually
+* https://www.drupal.org/docs/8/api/configuration-api/configuration-override-system
 * https://www.drupal.org/blog/drupal-8-5-0
 * https://www.drupal.org/blog/drupal-8-6-0
 * https://www.drupal.org/blog/drupal-8-7-0
@@ -2077,11 +2078,23 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://github.com/drush-ops/drush/blob/master/examples/example.site.yml
 * http://activelamp.com/blog/devops/drupal-8-development-in-docker-redux/
 * https://docs.lando.dev/config/drupal8.html#configuration
+* https://www.drupal.org/docs/user_guide/en/extend-maintenance.html
 
 ### Routing
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
 * https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
+
+### Modules
+* https://www.drupal.org/docs/8/api/services-and-dependency-injection/services-and-dependency-injection-in-drupal-8
+* https://www.drupal.org/docs/8/modules/accelerated-mobile-pages-amp
+
+### APIs
+* https://www.drupal.org/docs/8/modules/jsonapi
+* https://www.drupal.org/docs/8/modules/one-time-password-sms
+* https://www.drupal.org/docs/8/api/restful-web-services-api/custom-rest-resources
+* https://www.drupal.org/docs/8/core/modules/rest/1-getting-started-rest-configuration-rest-request-fundamentals
+* https://dev.acquia.com/blog/decoupling-drupal-8-core-core-rest-hal-and-setting-up-drupal-as-a-web-services-provider/29/03/2018/19311
 
 ### Theming
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
