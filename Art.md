@@ -33,6 +33,7 @@
 ## Film
 * https://reelgood.com/person/denzel-washington-1954
 * https://www.themoviedb.org/documentation/api?language=en-US
+* https://apnews.com/a1bd7432780b420faf0389912ce0091a
 
 ## Youth
 * http://eyesofesca.com/
