@@ -2050,6 +2050,7 @@ project references resources field overview roadmap -issues domain:www.drupal.or
 title:faq site:www.drupal.org
 dependencies composer d7 d8 development project site:drupal.org
 ### Projects
+* https://www.drupal.org/project/devel
 * https://www.drupal.org/project/examples
 * https://www.drupal.org/project/salesforce
 * https://www.drupal.org/project/gender
@@ -2068,34 +2069,22 @@ dependencies composer d7 d8 development project site:drupal.org
 ### Migration
 * https://www.drupal.org/docs/8/distributions/open-social/installing-and-updating
 * https://www.drupal.org/docs/8/update/update-core-manually
-* https://www.drupal.org/docs/8/api/configuration-api/configuration-override-system
 * https://www.drupal.org/blog/drupal-8-5-0
 * https://www.drupal.org/blog/drupal-8-6-0
 * https://www.drupal.org/blog/drupal-8-7-0
 
 ### Deployment
+* https://www.drupal.org/docs/user_guide/en/config-overview.html
+* https://2017.drupalcamp-frankfurt.de/sites/default/files/session_slides/guide-en.pdf
 * https://www.mediacurrent.com/blog/getting-started-drupal-8-configuration
 * https://github.com/drush-ops/drush/blob/master/examples/example.site.yml
 * http://activelamp.com/blog/devops/drupal-8-development-in-docker-redux/
 * https://docs.lando.dev/config/drupal8.html#configuration
-* https://www.drupal.org/docs/user_guide/en/extend-maintenance.html
 
 ### Routing
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
 * https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
-
-### Modules
-* https://www.drupal.org/docs/8/api/services-and-dependency-injection/services-and-dependency-injection-in-drupal-8
-* https://www.drupal.org/docs/8/creating-custom-modules/let-drupal-8-know-about-your-module-with-an-infoyml-file
-* https://www.drupal.org/docs/8/modules/accelerated-mobile-pages-amp
-
-### APIs
-* https://www.drupal.org/docs/8/modules/jsonapi
-* https://www.drupal.org/docs/8/modules/one-time-password-sms
-* https://www.drupal.org/docs/8/api/restful-web-services-api/custom-rest-resources
-* https://www.drupal.org/docs/8/core/modules/rest/1-getting-started-rest-configuration-rest-request-fundamentals
-* https://dev.acquia.com/blog/decoupling-drupal-8-core-core-rest-hal-and-setting-up-drupal-as-a-web-services-provider/29/03/2018/19311
 
 ### Theming
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
