@@ -84,6 +84,8 @@
 
 * http://www.xmlmind.com/tutorials/DITA/
 
+* https://dita.fluidtopics.com/reader/7O8WA55ox7Lhg9IPioVbSQ/rP3NuA_osaBhR88RAmAiYA
+
 * https://xmetal.com/whitepapers/
 
 * http://xml.coverpages.org/xmtp.html
