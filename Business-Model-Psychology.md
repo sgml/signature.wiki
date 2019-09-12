@@ -56,6 +56,7 @@
 * http://www.dla.mil/Portals/104/Documents/J8Finance/DLA%20WCF%20FY18%20AFR%20Master.pdf
 * https://www.airuniversity.af.edu/Portals/10/AUPress/Books/B_0029_MEILINGER_PATHS_OF_HEAVEN.pdf
 * https://dspace.mit.edu/bitstream/handle/1721.1/56570/15-912Spring-2005/NR/rdonlyres/Sloan-School-of-Management/15-912Spring-2005/2A031E19-78E3-4D5E-BE0A-F8B8183651B3/0/integratedenvrmt.pdf
+* https://www.ajol.info
 
 # Experimentation Bias
 * https://9to5mac.com/2018/03/28/making-the-grade-why-apples-education-strategy-is-not-based-on-reality/
@@ -491,6 +492,9 @@ https://www.roberthalf.com/blog/job-market/22-best-technology-job-boards-you-nee
 xkcd t-shirts
 
 # Enterprise Bias
+* https://enterprise.google.com/search/
+* https://aalbc.com/blog/index.php/2017/07/04/2-ways-google-kills-book-websites/
+* https://nypost.com/2018/02/03/big-techs-monopolistic-rule-is-hiding-in-plain-sight/
 * http://www.oa.pa.gov/Policies/Documents/itp_sft009.pdf
 * https://www.apnews.com/87a08b347f8d42a2a59d721a4d407bfa/Cybersecurity-education-growing-in-Nevada-as-risks-increase
 * https://cloud.gov/quickstart/
