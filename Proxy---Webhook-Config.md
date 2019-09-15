@@ -99,6 +99,19 @@ The subscription request is a POST HTTP request. You can issue it using a comman
 * https://perl6advent.wordpress.com/2016/12/01/consuming-github-webhooks/
 * https://help.cloudforge.com/hc/en-us/articles/215242683-Using-Web-Hooks
 
+### Websub
+* https://developers.google.com/youtube/v3/guides/push_notifications
+* https://github.com/pubsubhubbub/PubSubHubbub/wiki/RSS-Feeds
+* https://natelandau.com/jekyll-rss-feed-template/
+* https://rehansaeed.com/building-rssatom-feeds-for-asp-net-mvc/
+* https://alert-hub.appspot.com
+* https://www.feedvalidator.org/docs
+
+### JSONFeed
+* https://leancrew.com/all-this/2017/05/implementing-json-feed/
+* https://feed2json.org
+* https://npr.codes/npr-now-supports-json-feed-1c8af29d0ce7
+
 ### Powershell
 * https://thinkrethink.net/2017/12/14/call-a-webhook-from-inline-powershell/
 * https://deangrant.wordpress.com/2016/01/17/posting-messages-to-slack-channel-using-windows-powershell/
