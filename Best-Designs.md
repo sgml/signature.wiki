@@ -28,6 +28,14 @@
 
 * https://www.healthcare.gov/get-answers/
 
+# Philosophical
+
+* https://www.nytimes.com/2007/03/04/automobiles/04COLANI.html?pagewanted=all&mtrref=en.wikipedia.org&gwh=6B4C8EA22E5316AB095F8740A5529BEC&gwt=pay&assetType=REGIWALL
+
+* https://pyro.de
+
+* https://en.wikipedia.org/wiki/Luigi_Colani
+
 # Content
 
 * https://dev.opera.com/articles/pwa-nigeria-kenya-interview/
