@@ -112,3 +112,12 @@ https://medium.com/@guokai83524/build-a-slack-command-to-fetch-github-open-prs-f
 https://medium.com/google-cloud/analyzing-github-issues-and-comments-with-bigquery-c41410d3308
 https://medium.freecodecamp.org/how-to-solve-webpack-problems-the-practical-case-79fb676417f4
 https://www.apnews.com/8158167fd9ab4cd8966e47a6dd6cbe96
+http://www.rubyflow.com
+https://httptoolkit.tech/blog/5-big-features-of-typescript-3.7/
+http://dotat.at/:/
+https://en.wikipedia.org/wiki/Linklog
+https://www.ghacks.net/ghacksnet-feed-list/
+https://en.wikipedia.org/wiki/Willie_E._Gary
+https://en.wikipedia.org/wiki/TWiT.tv
+https://pro32.ap.org/article/daughters-dispute-pat-bowlens-trust-risking-disinheritance
+https://en.wikisource.org/wiki/The_Code_of_Hammurabi_(Harper_translation)
