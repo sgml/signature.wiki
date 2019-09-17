@@ -502,7 +502,12 @@ xkcd t-shirts
 * https://www.quirksmode.org/blog/archives/2018/09/fronteers_consi_1.html
 
 # Partner Bias
-https://support.roku.com/article/208756538-how-do-i-use-the-movie-store-by-fandango-
+* https://support.roku.com/article/208756538-how-do-i-use-the-movie-store-by-fandango-
+* https://www.nist.gov/blogs/blogrige/what-kaiser-permanente-doing-baldrige-framework
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3076969/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3076973/
+* https://en.wikipedia.org/wiki/Sidney_Garfield
+* https://allhiphop.com/features/master-p-needs-you-to-see-the-bigger-picture-with-i-got-the-hook-up-2-yD60HlxSbE2v1LOFqiR4Gw/
 
 # Credential Bias
 https://www.marketwatch.com/story/shark-robert-herjavec-college-could-be-a-big-waste-of-your-kids-time-2019-01-03
