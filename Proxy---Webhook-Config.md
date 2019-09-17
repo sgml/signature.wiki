@@ -101,6 +101,7 @@ The subscription request is a POST HTTP request. You can issue it using a comman
 
 ### Websub
 * https://developer.github.com/v3/repos/hooks/
+* https://help.launchpad.net/API/Webhooks
 * https://developers.google.com/youtube/v3/guides/push_notifications
 * https://github.com/pubsubhubbub/PubSubHubbub/wiki/RSS-Feeds
 * https://natelandau.com/jekyll-rss-feed-template/
