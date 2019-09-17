@@ -50,6 +50,8 @@
 
 # Patent Bias
 * https://www.bustedcubicle.com/features/industry-disrupted/programming
+* https://patents.google.com/patent/US6335688B1/en
+* https://patents.google.com/patent/US7109869B2/en
 
 # Resource Bias
 * https://academic.oup.com/jla/article/9/1/51/3572441
