@@ -2054,6 +2054,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/devel
 * https://www.drupal.org/project/examples
 * https://www.drupal.org/project/salesforce
+* https://www.drupal.org/project/indieweb
 * https://www.drupal.org/project/gender
 * https://www.drupal.org/project/rules
 * https://www.drupal.org/project/features
