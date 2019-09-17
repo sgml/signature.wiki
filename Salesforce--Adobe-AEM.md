@@ -2100,7 +2100,15 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.zivtech.com/blog/setting-media-drupal-86
 * https://www.drupal.org/docs/8/core/modules/media/faq-transition-from-media-entity-to-media-in-core
 
+
+### Security
+* https://pnwdrupalsummit.org/sites/default/files/slides/Site-Security-In-Drupal-8-PNWDS-2015.pdf
+* https://files.ripstech.com/slides/The_Security_State_of_Open_Source_PHP_Applications.pdf
+* https://www.nttsecurity.com/docs/librariesprovider3/resources/gtic-monthly-threat-report-december-2018
+* https://www.drupal.org/node/2367319
+
 ### Installation
+* https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
 * https://api.drupal.org/api/drupal/core!INSTALL.txt/8.8.x
 * https://api.drupal.org/api/drupal/core!INSTALL.sqlite.txt/8.8.x
 * https://docs.bitnami.com/bch/apps/drupal/configuration/configure-timezone/
@@ -2122,6 +2130,7 @@ dependencies composer d7 d8 development project site:drupal.org
 ## Wordpress vs Drupal
 * https://uit.stanford.edu/guide/website/dept-group/wordpress-or-stanfordsites
 * https://www.acquia.com/blog/benefits-drupal-vs-wordpress-higher-education-institutions
+* https://wordpress.org/support/article/configuring-automatic-background-updates/
 
 ### IoT
 https://www.cc.gatech.edu/~isbell/papers/isbell-discovery-puc-2006.pdf
