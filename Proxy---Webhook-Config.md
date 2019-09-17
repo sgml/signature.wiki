@@ -100,6 +100,7 @@ The subscription request is a POST HTTP request. You can issue it using a comman
 * https://help.cloudforge.com/hc/en-us/articles/215242683-Using-Web-Hooks
 
 ### Websub
+* https://developer.github.com/v3/repos/hooks/
 * https://developers.google.com/youtube/v3/guides/push_notifications
 * https://github.com/pubsubhubbub/PubSubHubbub/wiki/RSS-Feeds
 * https://natelandau.com/jekyll-rss-feed-template/
