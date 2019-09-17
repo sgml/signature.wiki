@@ -308,3 +308,13 @@ Create filters to replace directives
 * https://confluence.atlassian.com/bitbucketserver040/markdown-syntax-guide-785329478.html
 * https://codeburst.io/the-most-uncommon-html5-tags-52273fabc0a7
 * https://www.govinfo.gov/content/pkg/GPO-STYLEMANUAL-2016/pdf/GPO-STYLEMANUAL-2016.pdf
+* https://webmaster.yandex.com/tools/microtest/
+* https://kb.yoast.com/kb/dictionary/
+* https://www.bing.com/webmaster/help/markup-reviews-aggregated-785302d2
+* https://www.bing.com/webmaster/help/marking-up-your-site-with-structured-data-3a93e731
+* https://www.thirdandgrove.com/insights/creating-a-tracking-pixel-with-drupal/
+
+## Pixel Tracking
+* https://cloud.google.com/solutions/serverless-pixel-tracking
+* https://konsole.zendesk.com/hc/en-us/articles/115002590308-Salesforce-Marketing-Cloud-Implementation-Guide
+* https://www.thirdandgrove.com/insights/creating-a-tracking-pixel-with-drupal/
