@@ -775,6 +775,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * http://knowledge.ondmarc.com/en/articles/1684641-pardot-spf-and-dkim-set-up
 * https://www.pardot.com/blog/pardot-spf-record-update/
 * https://stackoverflow.com/questions/47047487/simulate-a-jsonp-response-with-javascript-urls
+* https://thespotforpardot.com/2018/04/29/using-gifs-in-email-marketing-to-surprise-delight/
 * https://help.salesforce.com/articleView?id=data_deletion_pardot.htm&type=0
 * https://releasenotes.docs.salesforce.com/en-us/winter17/release-notes/rn_security_pe_pardot_data_sync.htm
 * https://help.salesforce.com/articleView?id=pardot_landing_pages_multivariate.htm&type=5
