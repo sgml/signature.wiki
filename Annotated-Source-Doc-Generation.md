@@ -1,5 +1,6 @@
 * https://developer.sketchapp.com/reference/api/#document
 * https://github.com/mobxjs/mobx-react/issues/120
+* https://doc.rust-lang.org/1.7.0/book/testing.html#documentation-tests
 * https://www.javaworld.com/article/2076153/java-se/code-generation-using-javadoc.html
 * https://sourceforge.net/projects/xdoclet/
 * http://www.doclet.com
