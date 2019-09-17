@@ -2,6 +2,14 @@ Quotes: http://www.nomodes.com/Larry_Tesler_Consulting/Complexity_Law.html
 
 Help: https://www.craigslist.org/about/help/user_accounts?lang=en&cc=us
 
+Forms: 
+
+https://www.worldcat.org/advancedsearch
+
+https://uscode.house.gov/advancedSearch.xhtml
+
+https://www.epa.gov/home/advanced-search
+
 Contact Us: https://aws.amazon.com/contact-us/?nc1=f_m
 
 Autocomplete: https://sites.google.com/a/chromium.org/dev/user-experience/omnibox
