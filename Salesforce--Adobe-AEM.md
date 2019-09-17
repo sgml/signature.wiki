@@ -2080,6 +2080,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://github.com/drush-ops/drush/blob/master/examples/example.site.yml
 * http://activelamp.com/blog/devops/drupal-8-development-in-docker-redux/
 * https://docs.lando.dev/config/drupal8.html#configuration
+* https://www.javadoc.io/doc/com.infstory/drupalfit/1.0.6
 
 ### Routing
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
