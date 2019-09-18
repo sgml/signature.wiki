@@ -2103,18 +2103,22 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.valuebound.com/resources/blog/integrating-headless-drupal-angularjs
 * https://groups.drupal.org/node/432938
 * https://groups.drupal.org/headless-drupal
+* https://www.drupal.org/docs/8/modules/graphql
 
 ### Media
 * https://www.drupal.org/project/jsonapi/issues/2958554
 * https://opensenselabs.com/blog/articles/top-drupal-modules-media-organisations
 * https://www.zivtech.com/blog/setting-media-drupal-86
 * https://www.drupal.org/docs/8/core/modules/media/faq-transition-from-media-entity-to-media-in-core
+* https://www.drupal.org/project/pwa
 
 ### Security
 * https://pnwdrupalsummit.org/sites/default/files/slides/Site-Security-In-Drupal-8-PNWDS-2015.pdf
 * https://files.ripstech.com/slides/The_Security_State_of_Open_Source_PHP_Applications.pdf
 * https://www.nttsecurity.com/docs/librariesprovider3/resources/gtic-monthly-threat-report-december-2018
 * https://www.drupal.org/node/2367319
+* https://www.drupal.org/docs/8/modules/openid-connect
+* https://www.drupal.org/project/one_time_password
 
 ### Installation
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
