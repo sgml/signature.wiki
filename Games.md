@@ -735,6 +735,8 @@ WRC 7
 Xbox1
 https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
 Disneyland Adventures
+Rush Pixar
+Romance of the Three Kingdoms XIII
 ReCore: Definitive Edition
 Halo Wars 2
 Battletoads
