@@ -101,6 +101,8 @@
 * https://www.mba.org/cmf-newslinks/2018/october/mba-cmf-newslink-10-11-18/top-national-news/lennar-is-in-advanced-talks-to-sell-its-real-estate-lending-unit-rialto-capital
 * https://www.reed.edu/slx-artifacts/
 * https://www.businesswire.com/news/home/20190107005053/en/Hyosung-Corporation-New-Years-Message-2019
+* https://www.latimes.com/business/real-estate/story/2019-09-05/longtime-charger-antonio-gates-lists-modern-encino-mansion-for-7-25-million
+* https://en.wikipedia.org/wiki/The_Last_Movie
 
 # Gamification
 * https://scratch.mit.edu/projects/202338438/#editor
