@@ -2084,6 +2084,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * http://activelamp.com/blog/devops/drupal-8-development-in-docker-redux/
 * https://docs.lando.dev/config/drupal8.html#configuration
 * https://www.javadoc.io/doc/com.infstory/drupalfit/1.0.6
+* https://github.com/lando/lando
 
 ### Routing
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
@@ -2097,12 +2098,17 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/docs/develop/standards/css/css-architecture-for-drupal-8
 * https://www.drupal.org/docs/7/creating-accessible-themes/specifying-colors-and-contrast-for-accessibility
 
+### Endpoints
+* https://hackernoon.com/how-to-create-a-headless-drupal-site-a88519f8ce7b
+* https://www.valuebound.com/resources/blog/integrating-headless-drupal-angularjs
+* https://groups.drupal.org/node/432938
+* https://groups.drupal.org/headless-drupal
+
 ### Media
 * https://www.drupal.org/project/jsonapi/issues/2958554
 * https://opensenselabs.com/blog/articles/top-drupal-modules-media-organisations
 * https://www.zivtech.com/blog/setting-media-drupal-86
 * https://www.drupal.org/docs/8/core/modules/media/faq-transition-from-media-entity-to-media-in-core
-
 
 ### Security
 * https://pnwdrupalsummit.org/sites/default/files/slides/Site-Security-In-Drupal-8-PNWDS-2015.pdf
