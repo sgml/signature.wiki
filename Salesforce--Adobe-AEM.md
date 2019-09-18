@@ -2077,6 +2077,7 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Deployment
 * https://www.drupal.org/docs/user_guide/en/config-overview.html
+* https://www.drupal.org/docs/develop/coding-standards/composer-package-naming-conventions
 * https://2017.drupalcamp-frankfurt.de/sites/default/files/session_slides/guide-en.pdf
 * https://www.mediacurrent.com/blog/getting-started-drupal-8-configuration
 * https://github.com/drush-ops/drush/blob/master/examples/example.site.yml
@@ -2093,6 +2094,8 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/theme_render/8.0.x
 * https://www.drupal.org/docs/8/theming/twig/twig-best-practices-preprocess-functions-and-templates
+* https://www.drupal.org/docs/develop/standards/css/css-architecture-for-drupal-8
+* https://www.drupal.org/docs/7/creating-accessible-themes/specifying-colors-and-contrast-for-accessibility
 
 ### Media
 * https://www.drupal.org/project/jsonapi/issues/2958554
