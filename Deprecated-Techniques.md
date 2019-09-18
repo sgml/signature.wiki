@@ -73,6 +73,7 @@ duplicate bean annotation classpath circular exception definition collision inje
 
 ## Design by Committee
 * https://marionettejs.com/docs/v4.0.0/upgrade-v3-v4.html
+* https://deprecations.emberjs.com/v3.x/#toc_ember-deprecate-globals-resolver
 * https://news.ycombinator.com/item?id=11708840
 * https://webkit.org/blog/7536/jsc-loves-es6/
 * https://node.green/nightly.html
