@@ -2114,6 +2114,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
 * https://api.drupal.org/api/drupal/core!INSTALL.txt/8.8.x
 * https://api.drupal.org/api/drupal/core!INSTALL.sqlite.txt/8.8.x
+* https://www.drupal.org/node/146843
 * https://docs.bitnami.com/bch/apps/drupal/configuration/configure-timezone/
 * https://www.lullabot.com/articles/the-simplest-path-to-a-drupal-local-environment
 * http://technomile.github.io/drupal/setup.html
