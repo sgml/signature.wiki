@@ -29,6 +29,11 @@ https://davidwalsh.name/react-force-render
 
 ## Simplest Stylesheets
 * https://www.w3.org/StyleSheets/base.css
+* https://www.dogpile.com
+* https://www.metacrawler.com
+* https://gametz.com
+* https://libre.fm/themes/2014/css/custom.css
+* https://gnu.io
 
 ## Simplest Advanced Search Forms
 * https://www.google.com/advanced_search
