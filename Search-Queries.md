@@ -78,6 +78,10 @@ wireless lan rf point-to-point ext:pdf domain:mil
 
 +review +game "an android exclusive" -ios -fortnite
 
+## Git
+
+https://github.com/search?l=&p=1&q=followers%3A>1000+repos%3A>500&ref=advsearch&type=Users&utf8=✓
+
 ## Chrome Webstore
 
 https://chrome.google.com/webstore/search/cam%20capture?_category=extensions
