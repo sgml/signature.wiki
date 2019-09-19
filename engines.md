@@ -24,6 +24,7 @@
 * https://www.yandex.com/search/advanced
 * https://www.baidu.com/gaoji/advanced.html
 * http://gigablast.com/adv.html
+* https://github.com/search/advanced
 * https://books.google.com/advanced_book_search
 * https://scholar.google.com/scholar?start=10&q=makaveli&hl=en&as_sdt=0,11
 * https://help.archive.org/hc/en-us/articles/360018359991-Search-A-Basic-Guide
