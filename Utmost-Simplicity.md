@@ -66,6 +66,7 @@ https://davidwalsh.name/react-force-render
 * http://wiki.c2.com/
 
 ## Simplest Social
+* thedailywtf.com
 * https://www.w3.org/community/ostatus/wiki/Workflow
 * https://libre.fm
 
