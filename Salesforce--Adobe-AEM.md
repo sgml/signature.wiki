@@ -2091,6 +2091,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
 * https://www.drupal.org/docs/8/api/cache-api/cache-tags
+* https://dev.acquia.com/blog/coding-with-cache-tags-in-drupal-8/13/09/2018/19851
 
 ### Theming
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
