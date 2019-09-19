@@ -2115,6 +2115,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/pwa
 
 ### Security
+* https://www.drupal.org/drupalorg/docs/build/drupalorg-bug-bounty-program
 * https://pnwdrupalsummit.org/sites/default/files/slides/Site-Security-In-Drupal-8-PNWDS-2015.pdf
 * https://files.ripstech.com/slides/The_Security_State_of_Open_Source_PHP_Applications.pdf
 * https://www.nttsecurity.com/docs/librariesprovider3/resources/gtic-monthly-threat-report-december-2018
@@ -2128,6 +2129,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
 * https://api.drupal.org/api/drupal/core!INSTALL.txt/8.8.x
 * https://api.drupal.org/api/drupal/core!INSTALL.sqlite.txt/8.8.x
+* https://www.drupal.org/docs/develop/using-composer/using-composer-to-install-drupal-and-manage-dependencies
 * https://www.drupal.org/project/drupal/issues/2985788
 * https://www.drupal.org/node/146843
 * https://docs.bitnami.com/bch/apps/drupal/configuration/configure-timezone/
