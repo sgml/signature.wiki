@@ -2120,6 +2120,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.nttsecurity.com/docs/librariesprovider3/resources/gtic-monthly-threat-report-december-2018
 * https://www.drupal.org/node/2367319
 * https://www.drupal.org/docs/8/modules/openid-connect
+* https://www.drupal.org/docs/8/distributions/open-social/social-login
 * https://www.drupal.org/project/one_time_password
 * http://www.drupalonwindows.com/en/content/remote-debugging-production-php-applications-xdebug
 
