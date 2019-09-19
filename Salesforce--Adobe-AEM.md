@@ -2146,6 +2146,10 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://css-tricks.com/what-is-a-headless-cms/
 * https://github.com/AXN-Informatique/laravel-xform
 
+### Example Domains
+* https://www.ihadcancer.com/
+* https://www.kidsreads.com/
+
 ## Wordpress vs Drupal
 * https://uit.stanford.edu/guide/website/dept-group/wordpress-or-stanfordsites
 * https://www.acquia.com/blog/benefits-drupal-vs-wordpress-higher-education-institutions
