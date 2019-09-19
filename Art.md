@@ -34,6 +34,11 @@
 * https://reelgood.com/person/denzel-washington-1954
 * https://www.themoviedb.org/documentation/api?language=en-US
 * https://apnews.com/a1bd7432780b420faf0389912ce0091a
+* https://letterboxd.com/breakyoselffool/list/classic-black-cinema/
+* https://letterboxd.com/souldougie/list/black-movies-i-enjoyed-or-probably-will-enjoy/
+* https://letterboxd.com/davidesquimal/list/rapsploitation/
+* https://letterboxd.com/peroli/list/hip-hop-movies/
+* https://letterboxd.com/kudos/list/afrocentric-films/
 
 ## Youth
 * http://eyesofesca.com/
