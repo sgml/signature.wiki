@@ -60,6 +60,10 @@ https://davidwalsh.name/react-force-render
 * http://www.mobileread.mobi/
 * http://wiki.c2.com/
 
+## Simplest Social
+* https://www.w3.org/community/ostatus/wiki/Workflow
+* https://libre.fm
+
 ## Simplest Specification
 Hypertext Application Language (HAL) 
 * http://stateless.co/hal_specification.html
