@@ -2090,6 +2090,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
 * https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
+* https://www.drupal.org/docs/8/api/cache-api/cache-tags
 
 ### Theming
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
@@ -2119,11 +2120,13 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/node/2367319
 * https://www.drupal.org/docs/8/modules/openid-connect
 * https://www.drupal.org/project/one_time_password
+* http://www.drupalonwindows.com/en/content/remote-debugging-production-php-applications-xdebug
 
 ### Installation
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
 * https://api.drupal.org/api/drupal/core!INSTALL.txt/8.8.x
 * https://api.drupal.org/api/drupal/core!INSTALL.sqlite.txt/8.8.x
+* https://www.drupal.org/project/drupal/issues/2985788
 * https://www.drupal.org/node/146843
 * https://docs.bitnami.com/bch/apps/drupal/configuration/configure-timezone/
 * https://www.lullabot.com/articles/the-simplest-path-to-a-drupal-local-environment
