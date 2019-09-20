@@ -1808,6 +1808,8 @@ Format:2xx0xx000
 * https://help.salesforce.com/articleView?id=networks_search_federated.htm&type=5
 
 ## Mocking
+* https://developer.salesforce.com/docs/atlas.en-us.220.0.eclipse.meta/eclipse/debugger_puzzle_create_accounts.htm
+* https://resources.docs.salesforce.com/220/latest/en-us/sfdc/pdf/eclipse.pdf
 * https://engineering.salesforce.com/flaky-tests-and-how-to-avoid-them-25b84b756f60
 * https://releasenotes.docs.salesforce.com/en-us/winter16/release-notes/rn_apex_callouts_tests.htm
 * https://releasenotes.docs.salesforce.com/en-us/spring17/release-notes/rn_apex_stub_api.htm
