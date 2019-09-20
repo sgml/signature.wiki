@@ -2061,6 +2061,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/comment_notify
 * https://www.drupal.org/docs/8/modules/salesforce-suite
 * https://www.drupal.org/project/ace_editor
+* https://www.drupal.org/project/epub/
 * https://www.drupal.org/project/feeds_ex
 * https://www.drupal.org/project/webform
 * https://www.drupal.org/project/google_feeds
