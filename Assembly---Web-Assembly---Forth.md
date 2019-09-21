@@ -1,6 +1,7 @@
 * https://meatfighter.com/nintendotetrisai/
 * https://rosettacode.org/wiki/Loops/Infinite#ARM_Assembly
 * https://www.theiphonewiki.com/wiki/MobileDevice_Library
+* https://hacks.mozilla.org/2018/07/introducing-the-d-web/
 * https://blog.ircmaxell.com/2019/04/compilers-ffi.html
 * https://android-developers.googleblog.com/2015/07/game-performance-data-oriented.html
 * http://cggallant.blogspot.com/2018/01/webassembly-caching-when-using.html
