@@ -22,6 +22,7 @@ Insert p tags into blank lines: :1,$ s/^$/<p>\n/g
 * https://vi.stackexchange.com/questions/10939/how-to-see-if-a-plugin-is-active
 * https://vi.stackexchange.com/questions/2791/how-to-design-a-command-in-a-plugin-that-can-be-called-from-vimrc
 * https://stackoverflow.com/questions/500989/jump-to-matching-xml-tags-in-vim
+* https://everythingsysadmin.com/2010/09/a-powerful-vim-command-i-never.html
 * https://www.reddit.com/r/vim/wiki/vimrctips
 * https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Vim/VimL_Script_language
 * https://blog.semanticart.com/2017/01/05/lets-write-a-basic-vim-plugin/
