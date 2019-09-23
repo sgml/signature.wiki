@@ -138,6 +138,7 @@ Use the following process:
 . https://medium.com/@RichHewlett/preventing-browser-caching-using-http-headers-52610e1327e8
 . https://blogs.msdn.microsoft.com/azureossds/2015/04/23/converting-apache-htaccess-rules-to-iis-web-config-using-iis-manager-for-azure-websites/
 . https://blogs.msdn.microsoft.com/africaapps/2013/11/05/creating-a-wimp-stack-windows-server-iis-mysql-php-on-windows-azure/
+. https://trends.builtwith.com/websitelist/IIS/Denmark
 
 == Citrix/VMWare/VirtualBox
 * https://support.citrix.com/article/CTX137987
