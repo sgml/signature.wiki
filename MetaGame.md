@@ -11,3 +11,12 @@
 
 ## Blockly
 * https://blockly-games.appspot.com/
+
+## Delphi
+* http://pascal-central.com
+* http://www.delphiforfun.org/programs/
+* https://osgameclones.com
+* https://delphi.fandom.com/wiki/Good_Quality_Applications_Built_With_Delphi
+* https://www.gamasutra.com/blogs/DavidLightbown/20180109/309414/Classic_Tools_Retrospective_Tim_Sweeney_on_the_first_version_of_the_Unreal_Editor.php
+* https://www.gamasutra.com/blogs/DavidLightbown/20181023/328687/Classic_Tools_Retrospective_The_tools_that_built_Deus_Ex_with_Chris_Norden.php
+* https://www.gamasutra.com/view/news/344672/How_id_built_Wolfenstein_3D_using_Commander_Keen_tech.php
