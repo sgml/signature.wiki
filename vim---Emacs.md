@@ -16,8 +16,12 @@ Insert p tags into blank lines: :1,$ s/^$/<p>\n/g
 * http://blog.dreasgrech.com/2010/06/vims-black-hole-register.html
 * https://www.brianstorti.com/vim-registers/
 * http://vimdoc.sourceforge.net/htmldoc/usr_41.html#script
+* http://vimdoc.sourceforge.net/htmldoc/usr_05.html
+* https://github.com/isaacs/.vim/blob/master/macros/matchit.txt
+* https://vi.stackexchange.com/questions/780/how-to-jump-between-matching-html-xml-tags
 * https://vi.stackexchange.com/questions/10939/how-to-see-if-a-plugin-is-active
 * https://vi.stackexchange.com/questions/2791/how-to-design-a-command-in-a-plugin-that-can-be-called-from-vimrc
+* https://stackoverflow.com/questions/500989/jump-to-matching-xml-tags-in-vim
 * https://www.reddit.com/r/vim/wiki/vimrctips
 * https://en.wikibooks.org/wiki/Learning_the_vi_Editor/Vim/VimL_Script_language
 * https://blog.semanticart.com/2017/01/05/lets-write-a-basic-vim-plugin/
@@ -38,3 +42,5 @@ Insert p tags into blank lines: :1,$ s/^$/<p>\n/g
 * https://lamsh.github.io/slide/2017/20171104_VimConf2017/index.html
 * https://blog.codepen.io/2014/02/21/vim-key-bindings/
 * https://superuser.com/questions/713413/vim-how-to-delete-a-vim-buffer-when-you-quit-a-file-in-vim
+* https://news.ycombinator.com/item?id=15321850
+* https://www.ibm.com/developerworks/xml/library/x-emacs/
