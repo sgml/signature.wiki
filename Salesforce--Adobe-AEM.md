@@ -2055,6 +2055,7 @@ dependencies composer d7 d8 development project site:drupal.org
 ### Projects
 * https://www.drupal.org/project/devel
 * https://www.drupal.org/docs/8/core/modules/search/overview
+* https://www.drupal.org/docs/8/modules/sitemap
 * https://www.drupal.org/project/examples
 * https://www.drupal.org/project/salesforce
 * https://www.drupal.org/project/indieweb
@@ -2078,6 +2079,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/typed_data/8.8.x
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/utility/8.8.x
 * https://www.drupal.org/docs/8/api/cache-api/
+* https://www.drupal.org/docs/8/api/plugin-api/why-plugins
 
 ### Migration
 * https://www.drupal.org/docs/8/upgrade/known-issues-when-upgrading-from-drupal-6-or-7-to-drupal-8
