@@ -2072,7 +2072,13 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/association/faq
 
 ### Migration
+* https://www.drupal.org/docs/8/upgrade/known-issues-when-upgrading-from-drupal-6-or-7-to-drupal-8
+* https://www.drupal.org/docs/8/api/migrate-api
+* https://www.drupal.org/docs/8/system-requirements/php-requirements
 * https://www.drupal.org/docs/8/distributions/open-social/installing-and-updating
+* https://dri.es/the-future-of-decoupled-drupal
+* https://www.drupal.org/core/experimental
+* https://dri.es/drupal-8-2-now-with-more-outside-in
 * https://www.drupal.org/docs/8/update/update-core-manually
 * https://www.drupal.org/blog/drupal-8-5-0
 * https://www.drupal.org/blog/drupal-8-6-0
@@ -2097,6 +2103,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://dev.acquia.com/blog/coding-with-cache-tags-in-drupal-8/13/09/2018/19851
 
 ### Theming
+* https://groups.drupal.org/usability
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/theme_render/8.0.x
 * https://www.drupal.org/docs/8/theming/twig/twig-best-practices-preprocess-functions-and-templates
@@ -2152,6 +2159,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://github.com/AXN-Informatique/laravel-xform
 
 ### Example Domains
+* https://trends.builtwith.com/websitelist/Drupal-8
 * https://www.ihadcancer.com/
 * https://www.kidsreads.com/
 
