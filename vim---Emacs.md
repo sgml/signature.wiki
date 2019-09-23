@@ -10,6 +10,13 @@ Delete the first character from diff formatted code: :1,$ s/^[+]//g
 ## Insertion
 Insert p tags into blank lines: :1,$ s/^$/<p>\n/g
 
+## Matching Tags
+You can jump between tags using visual operators, in example:
+
+Place the cursor on the tag.
+Enter visual mode by pressing v then press eiter a+t or i+t for the outer/inner tag.
+Press o or O to jump between the tags.
+
 ## References
 * https://media.readthedocs.org/pdf/vimguide/latest/vimguide.pdf
 * https://vimconfig.com/
