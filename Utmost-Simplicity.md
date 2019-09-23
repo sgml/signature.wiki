@@ -35,6 +35,13 @@ https://davidwalsh.name/react-force-render
 * https://libre.fm/themes/2014/css/custom.css
 * https://gnu.io
 
+## Simplest Form Validation
+* http://www.jslint.com/browser.js
+* https://www.quirksmode.org/dom/forms/examples_blurvalidity.html
+
+## Simples Drag and Drop
+* https://www.quirksmode.org/js/dragdrop.html
+
 ## Simplest Advanced Search Forms
 * https://www.google.com/advanced_search
 * https://search.yahoo.com//web/advanced
