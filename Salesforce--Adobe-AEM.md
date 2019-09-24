@@ -2088,6 +2088,12 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/docs/8/api/cache-api/
 * https://www.drupal.org/docs/8/api/plugin-api/why-plugins
 
+### Presentations
+* https://www.drupalgovcon.org/sites/default/files/session/slides/2018-08/2018%20-%20Drupal%20GovCon%20-%20D8%20Development.pdf
+* https://www.linuxjournal.com/sites/default/files/2018-11/GeekGuide-Symantec-Drupal8Migration.pdf
+* https://poplarware.com/sites/default/files/downloads/IntroEntities.pdf
+* https://2018.badcamp.org/sites/default/files/session/files/2018-08/Understanding%20Drupal.pdf
+
 ### Render
 * https://www.drupal.org/docs/8/core/modules/views/disable-views-caching
 * https://webdev.iac.gatech.edu/blog/drupal-8-caching-for-dummies
@@ -2153,7 +2159,7 @@ dependencies composer d7 d8 development project site:drupal.org
 ### Security
 * https://www.drupal.org/drupalorg/docs/build/drupalorg-bug-bounty-program
 * https://www.drupal.org/drupal-security-team
-* https://arstechnica.com/information-technology/2018/04/drupalgeddon2-touches-off-arms-race-to-mass-exploit-powerful-web-servers/
+* https://unit42.paloaltonetworks.com/unit42-exploit-wild-drupalgeddon2-analysis-cve-2018-7600/
 * https://pnwdrupalsummit.org/sites/default/files/slides/Site-Security-In-Drupal-8-PNWDS-2015.pdf
 * https://files.ripstech.com/slides/The_Security_State_of_Open_Source_PHP_Applications.pdf
 * https://www.nttsecurity.com/docs/librariesprovider3/resources/gtic-monthly-threat-report-december-2018
