@@ -2075,11 +2075,13 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/openapi
 * https://www.drupal.org/project/tota11y
 * https://www.drupal.org/project/ldap
+* https://www.drupal.org/project/recaptcha
 * https://www.drupal.org/core/gates
 * https://www.drupal.org/association/faq
 
 ### APIs
 * https://www.drupal.org/docs/8/modules/external-entities/example-1-wikipedia
+* https://www.drupal.org/docs/8/modules/graphql
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/best_practices/8.8.x
 * https://api.drupal.org/api/drupal/core%21modules%21rdf%21rdf.module/group/rdf/8.8.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21database.api.php/group/schemaapi/8.8.x
@@ -2175,6 +2177,7 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Installation
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
+* https://www.drupal.org/docs/develop/development-tools/development-tools-overview
 * https://api.drupal.org/api/drupal/core!INSTALL.txt/8.8.x
 * https://api.drupal.org/api/drupal/core!INSTALL.sqlite.txt/8.8.x
 * https://www.drupal.org/docs/develop/using-composer/using-composer-to-install-drupal-and-manage-dependencies
