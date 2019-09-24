@@ -1,4 +1,27 @@
-Common Data
+## X-Tag
+<pre>
+xtag.create('x-clock', class extends XTagElement {
+  connectedCallback () {
+    this.start();
+  }
+  start (){
+    this.update();
+    this._interval = setInterval(() => this.update(), 1000);
+  }
+  stop (){
+    this._interval = clearInterval(this._data.interval);
+  }
+  update (){
+    this.textContent = new Date().toLocaleTimeString();
+  }
+  'tap::event' (){
+    if (this._interval) this.stop();
+    else this.start();
+  }
+});
+</pre>
+
+## Common Data
 vCard
 
 iCal
@@ -9,15 +32,15 @@ schema.org
 
 csv/tsv
 
-Dependency Replacement
+## Dependency Replacement
 >Let's say you provide component A which contains component B which contains component C. Someone else wants to replace C with D, so they have to customize B to create D instead of C (which results in component E) and then customize component A to instantiate E instead of B. So the end goal was A contains B contains D, but the result was F contains E contains D.
 
-HTML5 Interactive Elements
+##HTML5 Interactive Elements
     `<menu>` element 
     jpeg-xr
     requestidlecallback
 
-COMMON COMPONENTS
+## COMMON COMPONENTS
     `<base>` decorator 
     `<href>` proxy
     `<form>` validation
@@ -49,7 +72,7 @@ Pattern Category &#x9; Library &#x9; API Method Name &#x9; URL
 Exception Handler &#x9; React &#x9;&#x9; componentDidCatch &#x9; https://reactjs.org/docs/error-boundaries.html
 </pre>
 
-JSX
+## JSX
 
 You can have a single module that exports many React components. 
 
