@@ -1,4 +1,6 @@
-## Deletion
+##Vim
+
+### Deletion
 Delete between quotes: d/' + enter
 
 Delete all blank lines: g/^$/d
@@ -7,19 +9,25 @@ Delete without copying: _d + d or the number of lines
 
 Delete the first character from diff formatted code: :1,$ s/^[+]//g
 
-## Insertion
+### Insertion
 Insert p tags into blank lines: :1,$ s/^$/<p>\n/g
 
-## Matching Tags
-You can jump between tags using visual operators, in example:
+### Matching Tags
+* Place the cursor on the tag.
+* Enter visual mode by pressing v then press eiter a+t or i+t for the outer/inner tag.
+* Press o or O to jump between the tags.
 
-Place the cursor on the tag.
-Enter visual mode by pressing v then press eiter a+t or i+t for the outer/inner tag.
-Press o or O to jump between the tags.
+## Emacs
+
+### Describe Bindings
+C-h b
+
 
 ## References
 * https://media.readthedocs.org/pdf/vimguide/latest/vimguide.pdf
 * https://vimconfig.com/
+* https://www.gnu.org/software/emacs/refcards/pdf/refcard.pdf
+* https://www.gnu.org/software/emacs/manual/html_node/emacs/Misc-Help.html
 * http://blog.dreasgrech.com/2010/06/vims-black-hole-register.html
 * https://www.brianstorti.com/vim-registers/
 * http://vimdoc.sourceforge.net/htmldoc/usr_41.html#script
