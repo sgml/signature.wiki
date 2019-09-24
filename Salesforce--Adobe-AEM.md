@@ -2117,9 +2117,11 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Deployment
 * https://www.drupal.org/docs/user_guide/en/config-overview.html
+* https://www.drupal.org/docs/8/distributions/creating-distributions/
 * https://www.drupal.org/docs/develop/coding-standards/composer-package-naming-conventions
 * https://2017.drupalcamp-frankfurt.de/sites/default/files/session_slides/guide-en.pdf
 * https://www.mediacurrent.com/blog/getting-started-drupal-8-configuration
+* https://www.drupal.org/node/2603018
 * https://github.com/drush-ops/drush/blob/master/examples/example.site.yml
 * http://activelamp.com/blog/devops/drupal-8-development-in-docker-redux/
 * https://docs.lando.dev/config/drupal8.html#configuration
