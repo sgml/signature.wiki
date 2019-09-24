@@ -2055,6 +2055,7 @@ dependencies composer d7 d8 development project site:drupal.org
 ### Projects
 * https://www.drupal.org/project/devel
 * https://www.drupal.org/docs/8/core/modules/search/overview
+* https://www.drupal.org/docs/8/core/modules/book/overview
 * https://www.drupal.org/docs/8/modules/sitemap
 * https://www.drupal.org/project/examples
 * https://www.drupal.org/project/salesforce
@@ -2203,6 +2204,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.ihadcancer.com/
 * https://www.kidsreads.com/
 * https://www.factmonster.com
+* https://itechnologyafrica.com
 
 ### Sponsors
 * https://www.drupal.org/united-nations
