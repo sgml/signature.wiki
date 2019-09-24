@@ -1,3 +1,12 @@
+## EDW
+* https://en.wikipedia.org/wiki/Banker%27s_algorithm
+* https://www.cs.utexas.edu/users/EWD/transcriptions/EWD05xx/EWD594.html
+* https://www.cs.utexas.edu/users/EWD/transcriptions/EWD13xx/EWD1303.html
+* https://www.cs.utexas.edu/users/EWD/transcriptions/EWD13xx/EWD1305.html
+* https://www.cs.utexas.edu/users/EWD/transcriptions/EWD13xx/EWD1307.html
+* https://www.cs.utexas.edu/users/EWD/transcriptions/EWD13xx/EWD1317.html
+
+## References
 * https://tomassetti.me/guide-parsing-algorithms-terminology/
 * https://rosettacode.org/wiki/Fibonacci_word
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5501319/
