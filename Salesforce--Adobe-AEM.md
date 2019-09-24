@@ -2069,6 +2069,12 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/feeds_ex
 * https://www.drupal.org/project/webform
 * https://www.drupal.org/project/google_feeds
+* https://www.drupal.org/project/google_cse
+* https://www.drupal.org/project/transform_uploaded_image
+* https://www.drupal.org/project/fff
+* https://www.drupal.org/project/openapi
+* https://www.drupal.org/project/tota11y
+* https://www.drupal.org/project/ldap
 * https://www.drupal.org/core/gates
 * https://www.drupal.org/association/faq
 
@@ -2082,6 +2088,13 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/docs/8/api/cache-api/
 * https://www.drupal.org/docs/8/api/plugin-api/why-plugins
 
+### Render
+* https://www.drupal.org/docs/8/core/modules/views/disable-views-caching
+* https://webdev.iac.gatech.edu/blog/drupal-8-caching-for-dummies
+* https://www.drupal.org/docs/8/core/modules/dynamic-page-cache/overview
+* https://www.drupal.org/docs/8/api/cache-api/cache-tags
+* https://www.drupal.org/docs/8/api/render-api/cacheability-of-render-arrays
+
 ### Migration
 * https://www.drupal.org/docs/8/upgrade/known-issues-when-upgrading-from-drupal-6-or-7-to-drupal-8
 * https://www.drupal.org/docs/8/api/migrate-api
@@ -2091,6 +2104,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/core/experimental
 * https://dri.es/drupal-8-2-now-with-more-outside-in
 * https://www.drupal.org/docs/8/update/update-core-manually
+* https://www.drupal.org/docs/8/modules/configuration-split
 * https://www.drupal.org/blog/drupal-8-5-0
 * https://www.drupal.org/blog/drupal-8-6-0
 * https://www.drupal.org/blog/drupal-8-7-0
@@ -2103,6 +2117,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://github.com/drush-ops/drush/blob/master/examples/example.site.yml
 * http://activelamp.com/blog/devops/drupal-8-development-in-docker-redux/
 * https://docs.lando.dev/config/drupal8.html#configuration
+* https://www.drupal.org/node/2404989
 * https://www.javadoc.io/doc/com.infstory/drupalfit/1.0.6
 * https://github.com/lando/lando
 
@@ -2137,9 +2152,13 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Security
 * https://www.drupal.org/drupalorg/docs/build/drupalorg-bug-bounty-program
+* https://www.drupal.org/drupal-security-team
+* https://arstechnica.com/information-technology/2018/04/drupalgeddon2-touches-off-arms-race-to-mass-exploit-powerful-web-servers/
 * https://pnwdrupalsummit.org/sites/default/files/slides/Site-Security-In-Drupal-8-PNWDS-2015.pdf
 * https://files.ripstech.com/slides/The_Security_State_of_Open_Source_PHP_Applications.pdf
 * https://www.nttsecurity.com/docs/librariesprovider3/resources/gtic-monthly-threat-report-december-2018
+* https://groups.drupal.org/security/faq-2018-002
+* https://www.drupal.org/docs/develop/security/your-drupal-site-got-hacked-now-what
 * https://www.drupal.org/node/2367319
 * https://www.drupal.org/docs/8/modules/openid-connect
 * https://www.drupal.org/docs/8/distributions/open-social/social-login
@@ -2174,10 +2193,19 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.kidsreads.com/
 * https://www.factmonster.com
 
+### Sponsors
+* https://www.drupal.org/united-nations
+
+### Export
+* https://www.drupal.org/project/views_data_export
+* https://www.drupal.org/forum/support/post-installation/2019-06-28/drupal-873-site-backup
+* https://www.drupal.org/pt-br/docs/user_guide/pt-br/install-dev-making.html
+* https://www.drupal.org/docs/develop/local-server-setup/linux-development-environments/set-up-a-local-development-drupal-0-9
 ## Wordpress vs Drupal
 * https://uit.stanford.edu/guide/website/dept-group/wordpress-or-stanfordsites
 * https://www.acquia.com/blog/benefits-drupal-vs-wordpress-higher-education-institutions
 * https://wordpress.org/support/article/configuring-automatic-background-updates/
+* https://www.linuxjournal.com/content/drupal-framework-why-everyone-needs-understand
 
 ### IoT
 https://www.cc.gatech.edu/~isbell/papers/isbell-discovery-puc-2006.pdf
