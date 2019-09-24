@@ -53,6 +53,8 @@ https://www.keithcirkel.co.uk/metaprogramming-in-es6-part-3-proxies/
 
 https://0x00sec.org/t/linux-internals-the-art-of-symbol-resolution/1488
 
+https://www.gnu.org/software/emacs/manual/html_node/elisp/Syntax-Tables.html#Syntax-Tables
+
 https://github.com/Microsoft/TypeScript/issues/980
 
 https://dassur.ma/things/reading-specs-2/
