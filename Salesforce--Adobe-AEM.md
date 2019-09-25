@@ -2154,6 +2154,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://groups.drupal.org/node/432938
 * https://groups.drupal.org/headless-drupal
 * https://www.drupal.org/docs/8/modules/graphql
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/third_party/8.8.x
 
 ### Media
 * https://www.drupal.org/project/jsonapi/issues/2958554
@@ -2200,6 +2201,19 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://dri.es/announcing-node-js-on-acquia-cloud
 * https://builtwith.com/ancestry.com
 * https://css-tricks.com/what-is-a-headless-cms/
+
+### Customization
+* https://www.drupal.org/docs/8/creating-custom-modules/basic-structure
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/plugin_api/8.8.x
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/annotation/8.7.x
+
+### Event Handling
+* https://www.drupal.org/docs/8/cron-automated-tasks/cron-automated-tasks-overview
+* https://www.drupal.org/docs/8/creating-custom-modules/understanding-hooks
+
+### Exception Handling
+* https://api.drupal.org/api/drupal/8.8.x/search/exception?object_type=interface&sort_by=title_length&sort_order=ASC
+* https://api.drupal.org/api/drupal/vendor%21symfony%21dependency-injection%21ServiceLocator.php/8.8.x
 
 ### Example Domains
 * https://www.drupal.org/project/examples
