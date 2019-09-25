@@ -69,6 +69,7 @@
 
 ## Icons
 * https://en.wikipedia.org/wiki/Elly_Mayday
+* https://en.wikipedia.org/wiki/Olmec_colossal_heads
 
 ## Hip Hop Models
 * https://tinyurl.com/y4hvb28s
@@ -76,6 +77,7 @@
 ## Philosophies
 * https://en.wikipedia.org/wiki/Stalking_horse
 * https://en.wikipedia.org/wiki/Psychological_manipulation
+* https://qblog.aaronsw.com/post/30628091215/the-simple-function-call
 
 ## Projects
 * https://www.oakland.edu/Assets/Oakland/religiousstudies/files-and-documents/faculty-research/Klein,%20Rabbi%20Joe%20-%20Superheroes%20Lecture%20March%208,%202016.pdf
