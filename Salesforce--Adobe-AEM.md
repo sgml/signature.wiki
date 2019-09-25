@@ -2079,6 +2079,8 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/recaptcha
 * https://www.drupal.org/core/gates
 * https://www.drupal.org/association/faq
+* https://www.drupal.org/project/mediawiki_api
+* https://www.drupal.org/project/indeed_search
 
 ### APIs
 * https://www.drupal.org/docs/8/modules/external-entities/example-1-wikipedia
