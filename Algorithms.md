@@ -1,12 +1,16 @@
 ## EDW
 * https://en.wikipedia.org/wiki/Banker%27s_algorithm
+* https://chrisdone.com/posts/dijkstra-haskell-java/
+* https://www.instructables.com/id/Dijkstras-Algorithm-in-Simple-Steps/
 * https://www.cs.utexas.edu/users/EWD/transcriptions/EWD05xx/EWD594.html
+* http://www.cs.utexas.edu/~EWD/transcriptions/EWD10xx/EWD1012.html
 * https://www.cs.utexas.edu/users/EWD/transcriptions/EWD13xx/EWD1303.html
 * https://www.cs.utexas.edu/users/EWD/transcriptions/EWD13xx/EWD1305.html
 * https://www.cs.utexas.edu/users/EWD/transcriptions/EWD13xx/EWD1307.html
 * https://www.cs.utexas.edu/users/EWD/transcriptions/EWD13xx/EWD1317.html
 
 ## References
+* https://www.npmjs.com/package/permutated
 * https://tomassetti.me/guide-parsing-algorithms-terminology/
 * https://rosettacode.org/wiki/Fibonacci_word
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5501319/
