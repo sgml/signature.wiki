@@ -2216,6 +2216,8 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://api.drupal.org/api/drupal/vendor%21symfony%21dependency-injection%21ServiceLocator.php/8.8.x
 
 ### Example Domains
+* https://www.drupal.org/case-study/digital-democracy-redesign-drupal-8
+* https://www.drupal.org/project/openy
 * https://www.drupal.org/project/examples
 * https://trends.builtwith.com/websitelist/Drupal-8
 * https://www.ihadcancer.com/
