@@ -2057,7 +2057,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/docs/8/core/modules/search/overview
 * https://www.drupal.org/docs/8/core/modules/book/overview
 * https://www.drupal.org/docs/8/modules/sitemap
-* https://www.drupal.org/project/examples
+* https://www.drupal.org/project/ui_patterns
 * https://www.drupal.org/project/salesforce
 * https://www.drupal.org/project/indieweb
 * https://www.drupal.org/project/gender
@@ -2120,6 +2120,7 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Deployment
 * https://www.drupal.org/docs/user_guide/en/config-overview.html
+* https://devcenter.heroku.com/articles/deploying-php
 * https://www.drupal.org/docs/8/distributions/creating-distributions/
 * https://www.drupal.org/docs/develop/coding-standards/composer-package-naming-conventions
 * https://2017.drupalcamp-frankfurt.de/sites/default/files/session_slides/guide-en.pdf
@@ -2178,6 +2179,7 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Installation
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
+* https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-php
 * https://www.drupal.org/docs/develop/development-tools/development-tools-overview
 * https://api.drupal.org/api/drupal/core!INSTALL.txt/8.8.x
 * https://api.drupal.org/api/drupal/core!INSTALL.sqlite.txt/8.8.x
@@ -2200,6 +2202,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://css-tricks.com/what-is-a-headless-cms/
 
 ### Example Domains
+* https://www.drupal.org/project/examples
 * https://trends.builtwith.com/websitelist/Drupal-8
 * https://www.ihadcancer.com/
 * https://www.kidsreads.com/
@@ -2211,6 +2214,7 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Export
 * https://www.drupal.org/project/views_data_export
+* https://www.drupal.org/project/web_page_archive
 * https://www.drupal.org/forum/support/post-installation/2019-06-28/drupal-873-site-backup
 * https://www.drupal.org/pt-br/docs/user_guide/pt-br/install-dev-making.html
 * https://www.drupal.org/docs/develop/local-server-setup/linux-development-environments/set-up-a-local-development-drupal-0-9
