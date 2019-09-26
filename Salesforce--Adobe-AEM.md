@@ -2111,6 +2111,7 @@ dependencies composer d7 d8 development project site:drupal.org
 ### Migration
 * https://www.drupal.org/docs/8/upgrade/known-issues-when-upgrading-from-drupal-6-or-7-to-drupal-8
 * https://www.drupal.org/docs/8/api/migrate-api
+* https://kalamuna.atlassian.net/wiki/spaces/KALA/pages/116230409/Migrating+to+Drupal+8+from+previous+versions
 * https://www.drupal.org/docs/8/system-requirements/php-requirements
 * https://www.drupal.org/docs/8/distributions/open-social/installing-and-updating
 * https://dri.es/the-future-of-decoupled-drupal
@@ -2159,6 +2160,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/docs/7/creating-accessible-themes/specifying-colors-and-contrast-for-accessibility
 
 ### Endpoints
+* https://drupalize.me/blog/201401/introduction-restful-web-services-drupal-8
 * https://hackernoon.com/how-to-create-a-headless-drupal-site-a88519f8ce7b
 * https://www.valuebound.com/resources/blog/integrating-headless-drupal-angularjs
 * https://groups.drupal.org/node/432938
@@ -2191,6 +2193,7 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Installation
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
+* https://www.acquia.com/drupal/acquia-dev-desktop
 * https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-php
 * https://www.drupal.org/docs/develop/development-tools/development-tools-overview
 * https://api.drupal.org/api/drupal/core!INSTALL.txt/8.8.x
