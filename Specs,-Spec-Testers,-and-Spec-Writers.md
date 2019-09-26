@@ -32,6 +32,28 @@
 * HTTP 1.1: http://webconcepts.info/concepts/http-status-code/
 * WEBDAV: http://webconcepts.info/concepts/http-method/
 * Services: https://tools.ietf.org/html/rfc8631
+* UDP: https://tools.ietf.org/html/rfc8085
+* IoT: https://tools.ietf.org/html/rfc8352
+* DNS: https://tools.ietf.org/html/rfc8324
+* link: https://tools.ietf.org/html/rfc8288
+* JSON: https://tools.ietf.org/html/rfc8259
+* preflight: https://greenbytes.de/tech/webdav/rfc8297.html
+* CDN: https://greenbytes.de/tech/webdav/rfc8586.html
+* Websocket Tunnel: https://greenbytes.de/tech/webdav/rfc8441.html
+* OAuth: https://tools.ietf.org/html/rfc8252
+* CBOR: https://tools.ietf.org/html/rfc8152
+* GeoJSON: https://tools.ietf.org/html/rfc8142
+* ASCII Art: https://tools.ietf.org/html/rfc8140
+* PDF: https://tools.ietf.org/html/rfc8118
+* json-seq: https://tools.ietf.org/html/rfc7464
+* IPV6: https://tools.ietf.org/html/rfc7404
+* Font Types: https://tools.ietf.org/html/rfc8081
+* Discovery: https://tools.ietf.org/html/rfc6415
+* Identity: https://openid.net/specs/openid-connect-scim-profile-1_0.html
+* Cross-Domain: https://tools.ietf.org/html/rfc7642
+* Authentication: https://infosec.mozilla.org/guidelines/iam/saml.html
+* Link Relations: http://microformats.org/wiki/existing-rel-values
+* HTML Headers: https://gethead.info/
 
 ## Adoption Rates
 
@@ -61,51 +83,29 @@
 * https://tools.ietf.org/html/rfc7231
 * https://tools.ietf.org/html/rfc7903
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types
-https://trends.builtwith.com/docinfo/Purl
-https://caniuse.com/#feat=css-containment
-https://caniuse.com/#feat=css-read-only-write
-https://caniuse.com/#feat=css-reflections
-https://caniuse.com/#feat=css-paint-api
-https://caniuse.com/#feat=css-variables
-https://caniuse.com/#feat=download
-https://caniuse.com/#feat=mediacapture-fromelement
-https://caniuse.com/#feat=subresource-integrity
-https://medium.com/@saurabhpati.pati/javascripts-journey-with-ecma-es-2017-2ad36a7f9538
-https://www.innoarchitech.com/javascript-ecma262-tc39-ecmascript-transpilers-explained/
-https://www.quirksmode.org/donations.html
-http://www.cssplay.co.uk/ads_page.html
-http://pointedears.de/scripts/test/es-matrix/
-https://mvnrepository.com/open-source/java-specs
-https://developers.google.com/web/updates/2018/03/cssom
-https://maven.apache.org/plugins/maven-shade-plugin/examples/resource-transformers.html
-https://wiki.creativecommons.org/wiki/CC_OpenSearch
-http://www.chromium.org/tab-to-search
-https://www.chenhuijing.com/blog/css-grid-flexbox-combo/
-https://www.linusakesson.net/programming/tty/
-http://codingfreak.blogspot.com/2012/03/daemon-izing-process-in-linux.html
-https://www.win.tue.nl/~aeb/linux/lk/lk-10.html
-http://man.openbsd.org/tr
-http://man.cat-v.org/unix_8th/1/tr
-
-* UDP: https://tools.ietf.org/html/rfc8085
-* IoT: https://tools.ietf.org/html/rfc8352
-* DNS: https://tools.ietf.org/html/rfc8324
-* link: https://tools.ietf.org/html/rfc8288
-* JSON: https://tools.ietf.org/html/rfc8259
-* preflight: https://greenbytes.de/tech/webdav/rfc8297.html
-* CDN: https://greenbytes.de/tech/webdav/rfc8586.html
-* Websocket Tunnel: https://greenbytes.de/tech/webdav/rfc8441.html
-* OAuth: https://tools.ietf.org/html/rfc8252
-* CBOR: https://tools.ietf.org/html/rfc8152
-* GeoJSON: https://tools.ietf.org/html/rfc8142
-* ASCII Art: https://tools.ietf.org/html/rfc8140
-* PDF: https://tools.ietf.org/html/rfc8118
-* json-seq: https://tools.ietf.org/html/rfc7464
-* IPV6: https://tools.ietf.org/html/rfc7404
-* Font Types: https://tools.ietf.org/html/rfc8081
-* Discovery: https://tools.ietf.org/html/rfc6415
-* Identity: https://openid.net/specs/openid-connect-scim-profile-1_0.html
-* Cross-Domain: https://tools.ietf.org/html/rfc7642
-* Authentication: https://infosec.mozilla.org/guidelines/iam/saml.html
-* Link Relations: http://microformats.org/wiki/existing-rel-values
-* HTML Headers: https://gethead.info/
+* https://trends.builtwith.com/docinfo/Purl
+* https://caniuse.com/#feat=css-containment
+* https://caniuse.com/#feat=css-read-only-write
+* https://caniuse.com/#feat=css-reflections
+* https://caniuse.com/#feat=css-paint-api
+* https://caniuse.com/#feat=css-variables
+* https://caniuse.com/#feat=download
+* https://caniuse.com/#feat=mediacapture-fromelement
+* https://caniuse.com/#feat=subresource-integrity
+* https://medium.com/@saurabhpati.pati/javascripts-journey-with-ecma-es-2017-2ad36a7f9538
+* https://www.innoarchitech.com/javascript-ecma262-tc39-ecmascript-transpilers-explained/
+* https://www.quirksmode.org/donations.html
+* http://www.cssplay.co.uk/ads_page.html
+* http://pointedears.de/scripts/test/es-matrix/
+* https://mvnrepository.com/open-source/java-specs
+* https://dret.typepad.com/dretblog/2017/10/how-api-languages-evolve.html
+* https://developers.google.com/web/updates/2018/03/cssom
+* https://maven.apache.org/plugins/maven-shade-plugin/examples/resource-transformers.html
+* https://wiki.creativecommons.org/wiki/CC_OpenSearch
+* http://www.chromium.org/tab-to-search
+* https://www.chenhuijing.com/blog/css-grid-flexbox-combo/
+* https://www.linusakesson.net/programming/tty/
+* http://codingfreak.blogspot.com/2012/03/daemon-izing-process-in-linux.html
+* https://www.win.tue.nl/~aeb/linux/lk/lk-10.html
+* http://man.openbsd.org/tr
+* http://man.cat-v.org/unix_8th/1/tr
