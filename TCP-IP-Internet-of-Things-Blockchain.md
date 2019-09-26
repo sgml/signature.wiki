@@ -19,6 +19,7 @@
 * https://www.codeproject.com/Articles/1195419/Reverse-tunneling-port-forwarding-with-Node-js
 
 ## Implementations
+* https://packagist.org/packages/fabiang/xmpp
 * https://w3c.github.io/wot-security/
 
 * https://support.microsoft.com/en-us/help/172983/explanation-of-the-three-way-handshake-via-tcp-ip
