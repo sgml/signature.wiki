@@ -31,6 +31,7 @@
 * XSLFO: https://www.npmjs.com/package/jsx-xsl-fo
 * HTTP 1.1: http://webconcepts.info/concepts/http-status-code/
 * WEBDAV: http://webconcepts.info/concepts/http-method/
+* Services: https://tools.ietf.org/html/rfc8631
 
 ## Adoption Rates
 
