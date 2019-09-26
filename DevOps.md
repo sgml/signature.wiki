@@ -161,10 +161,14 @@ Perl Jenkins Redis
 * https://www.suse.com/c/news/suse-and-microsoft-collaborate-to-deliver-first-enterprise-linux-kernel-optimized-for-azure/
 * https://community.kde.org/Android/Environment_via_Container
 * http://blogs.cornell.edu/cloudification/category/docker/
-* http://wiki.eclipse.org/Linux_Tools_Project/Docker_Tooling/User_Guide
 * http://devops.sys-con.com/node/4046609/print
 * http://www.oracle.com/technetwork/middleware/weblogic/overview/weblogic-server-docker-containers-2491959.pdf
 * https://www.oracle.com/technetwork/middleware/tuxedo/overview/tuxedo-docker-containers-v1-2966620.pdf
+
+## IDE Plugins
+* https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker
+* http://wiki.eclipse.org/Linux_Tools_Project/Docker_Tooling/User_Guide
+* https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack
 
 **Free CI/CD**
 * https://about.gitlab.com/product/continuous-integration/
