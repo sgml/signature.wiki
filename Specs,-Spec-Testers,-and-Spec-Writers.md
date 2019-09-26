@@ -28,6 +28,8 @@
 * ClassNames: http://jedwatson.github.io/classnames/
 * XHTML2: https://www.w3.org/TR/xhtml2/
 * XSLFO: https://www.npmjs.com/package/jsx-xsl-fo
+* HTTP 1.1: http://webconcepts.info/concepts/http-status-code/
+* WEBDAV: http://webconcepts.info/concepts/http-method/
 
 ## Adoption Rates
 
@@ -36,6 +38,7 @@
 * https://developer.chrome.com/extensions/api_other
 * https://developer.mozilla.org/en-US/docs/WebAPI
 * https://node.green/nightly.html
+
 **References**
 * https://www.w3.org/TR/runtime/
 * https://www.w3.org/2019/Process-20190301/
