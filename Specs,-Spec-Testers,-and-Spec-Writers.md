@@ -18,6 +18,7 @@
  
 ## Naming Conventions
 * https://en.wikipedia.org/wiki/List_of_computing_and_IT_abbreviations
+* https://tools.ietf.org/html/draft-wilde-registries-01
 * https://aspe.hhs.gov/report/inventory-health-care-information-standards
 * https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/results.cfm?start_search=1&productcode=&category=&type=&title=&organization=&referencenumber=&regulationnumber=&recognitionnumber=&effectivedatefrom=&effectivedateto=&pagenum=50&sortcolumn=ind
 
