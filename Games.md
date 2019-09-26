@@ -20,11 +20,26 @@
 http://experimentalgameplay.com/blog/2009/10/best-of-the-net-numbers-2/
 http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
-Hardware
-=========
+
+## Hardware
+
+### Auctions
+
+https://techliquidators.com/tl/index.cfm?action=marketplace_main.list&category=139969
+
+### Graphics Cards
+
 Radeon 7750 (UPC: 840777057346)
 
-IR
+### Developer Docs
+
+https://hwdocs.webs.com/ps2
+
+https://www.eurogamer.net/articles/r_pathofneo_ps2
+
+https://twvideo01.ubm-us.net/o1/vault/GD_Mag_Archives/GDM_October_2005.pdf
+
+## IR
 www.hardwaresecrets.com/article/Building-an-Infrared-Transmitter-for-Your-PC/86/2
 
 Wireless Sensor Bar
