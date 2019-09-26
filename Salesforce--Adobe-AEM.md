@@ -2081,6 +2081,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/association/faq
 * https://www.drupal.org/project/mediawiki_api
 * https://www.drupal.org/project/indeed_search
+* https://www.drupal.org/project/config_ignore
 
 ### APIs
 * https://www.drupal.org/docs/8/modules/external-entities/example-1-wikipedia
@@ -2105,6 +2106,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/docs/8/core/modules/dynamic-page-cache/overview
 * https://www.drupal.org/docs/8/api/cache-api/cache-tags
 * https://www.drupal.org/docs/8/api/render-api/cacheability-of-render-arrays
+* https://www.drupal.org/project/drupal/issues/2225765
 
 ### Migration
 * https://www.drupal.org/docs/8/upgrade/known-issues-when-upgrading-from-drupal-6-or-7-to-drupal-8
@@ -2120,6 +2122,11 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/blog/drupal-8-6-0
 * https://www.drupal.org/blog/drupal-8-7-0
 
+### Issues
+* https://www.drupal.org/project/issues/search?text=&projects=Drupal+core&assigned=&submitted=&project_issue_followers=&status%5B%5D=14&categories%5B%5D=3&issue_tags_op=%3D&issue_tags=
+* https://www.drupal.org/project/issues/search?text=&projects=Drupal+core&assigned=&submitted=&project_issue_followers=&status%5B%5D=14&priorities%5B%5D=300&categories%5B%5D=1&issue_tags_op=%3D&issue_tags=
+* https://www.drupal.org/project/issues/search?text=&projects=Drupal+8&assigned=&submitted=&project_issue_followers=&status%5B%5D=1&categories%5B%5D=4&issue_tags_op=%3D&issue_tags=
+
 ### Deployment
 * https://www.drupal.org/docs/user_guide/en/config-overview.html
 * https://devcenter.heroku.com/articles/deploying-php
@@ -2128,6 +2135,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://2017.drupalcamp-frankfurt.de/sites/default/files/session_slides/guide-en.pdf
 * https://www.mediacurrent.com/blog/getting-started-drupal-8-configuration
 * https://www.drupal.org/node/2603018
+* https://www.drupal.org/project/config_ignore/issues/2926737
 * https://github.com/drush-ops/drush/blob/master/examples/example.site.yml
 * http://activelamp.com/blog/devops/drupal-8-development-in-docker-redux/
 * https://docs.lando.dev/config/drupal8.html#configuration
@@ -2160,6 +2168,7 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Media
 * https://www.drupal.org/project/jsonapi/issues/2958554
+* https://www.drupal.org/project/drupal/issues/2113931
 * https://opensenselabs.com/blog/articles/top-drupal-modules-media-organisations
 * https://www.zivtech.com/blog/setting-media-drupal-86
 * https://www.drupal.org/docs/8/core/modules/media/faq-transition-from-media-entity-to-media-in-core
@@ -2216,6 +2225,7 @@ dependencies composer d7 d8 development project site:drupal.org
 ### Exception Handling
 * https://api.drupal.org/api/drupal/8.8.x/search/exception?object_type=interface&sort_by=title_length&sort_order=ASC
 * https://api.drupal.org/api/drupal/vendor%21symfony%21dependency-injection%21ServiceLocator.php/8.8.x
+* https://api.drupal.org/api/drupal/vendor%21symfony%21http-foundation%21Response.php/class/Response/8.2.x
 
 ### Example Domains
 * https://www.drupal.org/case-study/digital-democracy-redesign-drupal-8
