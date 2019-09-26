@@ -699,7 +699,6 @@ PS4/Xbox1
 Final Fantasy Type-0 HD
 Trine: Ultimate Collection
 Transformers Devastation
-Mirror's Edge Catalyst
 Sonic Mania Plus
 Ghostbusters: The Video Game Remastered
 XCOM 2 Collection
@@ -713,9 +712,15 @@ Middle Earth
 Life is Strange
 Wasteland 2
 Styx
-UFC
 Gravel
 Zoo Tycoon
+
+### Under 9 bucks
+Mirror's Edge Catalyst
+Titan Quest
+UFC
+WWE 2K17
+Constructor
 
 ### Co-Op
 Keep Talking and Nobody Explodes
