@@ -147,6 +147,7 @@ Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-s
 * Rodea the Sky Soldier -  ( UPC: 813633015156) https://www.gamestop.com/PickUpAtStore/Request/143248/695
 * Okami - 0 ( UPC: 013388350070 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=13117
 * Bully - 0 ( UPC: 710425342998 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=15306
+* Drawn to Life: The Next Chapter
 * Bleach: Shattered Blade -  ( UPC: 010086650068 )
 * Super Monkey Ball: Banana Blitz -  ( UPC: 010086650013 )
 * Dragon Quest Swords: The Masked Queen and the Tower of Mirrors -  ( UPC: 4988601005142 )
