@@ -25,7 +25,13 @@ All implementations of RAID, redundant array of independent disks, except RAID 0
 
 String validation needs to be pattern based. For example, if a program attempts to reject accessing the file "/etc/passwd", a cracker might pass another variant of this file name, like "/etc/./passwd". Canonicalization libraries can be employed to avoid bugs due to non-canonical input.
 
+## OS
+
+CPU usage alarms should be set to troubleshoot spikes; automated load balancer scripts should reroute traffic
+
 ## References
+https://stackstatus.net/#_=_
+
 https://stackoverflow.com/questions/14495040/tomcat-server-fails-to-start-the-server-and-application-in-sts
 
 https://docs.oracle.com/javase/tutorial/reflect/member/methodTrouble.html
