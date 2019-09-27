@@ -2128,6 +2128,23 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/issues/search?text=&projects=Drupal+core&assigned=&submitted=&project_issue_followers=&status%5B%5D=14&priorities%5B%5D=300&categories%5B%5D=1&issue_tags_op=%3D&issue_tags=
 * https://www.drupal.org/project/issues/search?text=&projects=Drupal+8&assigned=&submitted=&project_issue_followers=&status%5B%5D=1&categories%5B%5D=4&issue_tags_op=%3D&issue_tags=
 
+### Integrations
+* https://www.drupal.org/project/project_module?f%5B0%5D=im_vid_44%3A13028&f%5B1%5D=im_vid_46%3A9988&f%5B2%5D=im_vid_3%3A186018&f%5B3%5D=drupal_core%3A7234&f%5B4%5D=sm_field_project_type%3Afull&f%5B5%5D=bs_project_release_has_full%3Atrue&f%5B6%5D=sm_field_security_advisory_cover%3Acovered&text=&solrsort=ds_created+desc&op=Search
+* https://www.drupal.org/project/jsonrpc
+* https://www.drupal.org/project/book_blocks
+* https://www.drupal.org/project/similarterms
+* https://www.drupal.org/project/metatag
+* https://www.drupal.org/project/ga
+* https://www.drupal.org/project/amp_cts
+* https://www.drupal.org/project/visitors
+* https://www.drupal.org/project/simple_sitemap
+* https://www.drupal.org/project/saml_rules
+* https://www.drupal.org/project/oauth_login_oauth2
+* https://www.drupal.org/project/api_proxy
+* https://www.drupal.org/project/structured_data
+* https://www.drupal.org/project/http_status_dogs
+* https://www.drupal.org/project/helloworld_rest
+
 ### Deployment
 * https://www.drupal.org/docs/user_guide/en/config-overview.html
 * https://devcenter.heroku.com/articles/deploying-php
@@ -2249,6 +2266,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/forum/support/post-installation/2019-06-28/drupal-873-site-backup
 * https://www.drupal.org/pt-br/docs/user_guide/pt-br/install-dev-making.html
 * https://www.drupal.org/docs/develop/local-server-setup/linux-development-environments/set-up-a-local-development-drupal-0-9
+
 ## Wordpress vs Drupal
 * https://uit.stanford.edu/guide/website/dept-group/wordpress-or-stanfordsites
 * https://www.acquia.com/blog/benefits-drupal-vs-wordpress-higher-education-institutions
