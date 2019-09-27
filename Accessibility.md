@@ -214,6 +214,12 @@ https://a11yproject.com/posts/never-remove-css-outlines/
 
 http://www.outlinenone.com/
 
+## blog
+
+https://coolblindtech.com/
+
+https://blogs.microsoft.com/accessibility/
+
 ## aria-live
 
 http://whatsock.com/training/#hd24
