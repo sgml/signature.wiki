@@ -2085,6 +2085,7 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### APIs
 * https://www.drupal.org/docs/8/modules/external-entities/example-1-wikipedia
+* https://colorfield.be/blog/react-and-drupal-8-json-api-2
 * https://www.drupal.org/docs/8/modules/graphql
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/best_practices/8.8.x
 * https://api.drupal.org/api/drupal/core%21modules%21rdf%21rdf.module/group/rdf/8.8.x
@@ -2148,6 +2149,9 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/helloworld_rest
 * https://www.drupal.org/project/amazon_sns
 * https://www.drupal.org/project/api_ai_webhook
+* https://www.drupal.org/project/domain
+* https://www.drupal.org/project/domain_wise_aggregation
+* https://www.drupal.org/project/cms_content_sync
 
 ### Symfony Customization
 * https://www.drupal.org/project/opigno_lms/issues/3080457
@@ -2262,9 +2266,13 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Example Domains
 * https://www.drupal.org/case-study/digital-democracy-redesign-drupal-8
+* https://www.drupal.org/case-study/turner-broadcasting-general-entertainment-multi-site
 * https://www.drupal.org/project/openy
 * https://www.drupal.org/project/examples
 * https://trends.builtwith.com/websitelist/Drupal-8
+* https://www.tntdrama.com/
+* https://powerball.com
+* https://afro.who.int
 * https://www.ihadcancer.com/
 * https://www.kidsreads.com/
 * https://www.factmonster.com
