@@ -2145,6 +2145,17 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/structured_data
 * https://www.drupal.org/project/http_status_dogs
 * https://www.drupal.org/project/helloworld_rest
+* https://www.drupal.org/project/amazon_sns
+* https://www.drupal.org/project/api_ai_webhook
+
+### Symfony Customization
+* https://www.drupal.org/project/opigno_lms/issues/3080457
+* https://www.drupal.org/project/validators
+* https://www.drupal.org/project/freelinking
+* https://www.drupal.org/project/link_to_entity
+* https://www.drupal.org/project/mimeinfo
+* https://www.drupal.org/project/migrate_source_yaml
+* https://www.drupal.org/project/composer
 
 ### Deployment
 * https://www.drupal.org/docs/user_guide/en/config-overview.html
