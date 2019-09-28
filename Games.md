@@ -730,6 +730,15 @@ Wasteland 2
 Styx
 Gravel
 Zoo Tycoon
+Resident Evil 2
+Devil May Cry 5
+
+Phoenix Wright: Ace Attorney Trilogy
+Control
+Ace Combat 7
+Assassin's Creed III Remastered
+Metro Exodus
+Attack on Titan 2
 
 ### Under 9 bucks
 Mirror's Edge Catalyst
@@ -740,6 +749,7 @@ Constructor
 
 ### Co-Op
 Keep Talking and Nobody Explodes
+River City Girls
 Portal Knights
 Dynasty Warriors 9
 Lego Ninjago
