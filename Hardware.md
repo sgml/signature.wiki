@@ -147,6 +147,9 @@ Bike Repair
 * https://www.huffybikes.com/media/product_manual/m0058.pdf
 * https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Bicycle-Requirements
 
+Bike Comparison
+https://www.foldingbikeguy.com/category/latest-reviews/cryusher-folding-mountain-bikes/
+
 Cisco
 * https://www.cisco.com/c/en/us/td/docs/routers/connectedgrid/antennas/installing/cg_antenna_install_guide/Installation.pdf
 * https://www.cisco.com/c/dam/en/us/td/docs/video/access_edge/RF_Electronics/Cisco-1_2GHz-GainMaker-System-Amplifier-Installation-and-Operation-Guide.pdf
