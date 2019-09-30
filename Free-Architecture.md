@@ -11,6 +11,8 @@
 ## Information Architecture
 * https://alistapart.com/article/no-more-faqs-create-purposeful-information-for-a-more-effective-user-experi/
 * https://help.archive.org/hc/en-us/articles/360018818271-Internet-Archive-Metadata
+* https://en.wikipedia.org/wiki/Zachman_Framework
+
 
 ## Non-commercial
 * https://freemusicarchive.org/License_Guide
