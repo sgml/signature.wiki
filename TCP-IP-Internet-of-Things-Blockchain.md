@@ -21,7 +21,7 @@
 ## Implementations
 * https://packagist.org/packages/fabiang/xmpp
 * https://w3c.github.io/wot-security/
-
+* http://xml.coverpages.org/xmpp.html
 * https://support.microsoft.com/en-us/help/172983/explanation-of-the-three-way-handshake-via-tcp-ip
 * https://tools.ietf.org/id/draft-burgess-promise-iot-arch-01.html
 * https://tools.ietf.org/html/rfc8568
