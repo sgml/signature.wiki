@@ -38,3 +38,4 @@ http://www.programmr.com/api
 * http://leansoftwareengineering.com/2007/06/05/the-capture-recapture-code-inspection/
 * http://users.csc.calpoly.edu/~jdalbey/206/Templates/InspectProcess.html
 * https://css-tricks.com/react-code-style-guide/
+* https://old.efn.no/naggum-obituary.txt
