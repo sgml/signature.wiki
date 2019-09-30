@@ -426,6 +426,7 @@ Comix Zone
 NINTENDO DS
 ===========
 <h4>Strategy</h4>
+Super Robot Taisen OG Saga: Endless Frontier
 Big Brain Academy
 Age of Empires
 Endwar
@@ -732,7 +733,6 @@ Gravel
 Zoo Tycoon
 Resident Evil 2
 Devil May Cry 5
-
 Phoenix Wright: Ace Attorney Trilogy
 Control
 Ace Combat 7
@@ -763,10 +763,10 @@ Yooka-Laylee: The Impossible Lair
 WRC 7
 
 
-Xbox1
+## Xbox1
 https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
 Disneyland Adventures
-Rush Pixar
+Rush: A Pixar Adventure
 Romance of the Three Kingdoms XIII
 ReCore: Definitive Edition
 Halo Wars 2
@@ -785,6 +785,8 @@ Wasteland 3
 The Outer Worlds 
 Rare Replay
 
+## PS4
+Project Sakura Wars
 
 PSP
 Wipeout Pure
