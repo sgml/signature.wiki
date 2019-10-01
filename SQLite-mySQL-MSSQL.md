@@ -21,6 +21,7 @@
 * https://plot.ly/python/big-data-analytics-with-pandas-and-sqlite/
 * https://pythonspot.com/sqlite-database-with-pandas/
 * https://www.sqlite.org/oldnews.html
+* https://www.quackit.com/sqlite/tutorial/backup_a_database_to_file.cfm
 
 ### Funding
 * http://eprints.whiterose.ac.uk/132551/8/p29_block.pdf
