@@ -30,6 +30,7 @@ https://davidwalsh.name/react-force-render
 ## Simplest Stylesheets
 * https://www.w3.org/StyleSheets/base.css
 * http://www.csszengarden.com/013/013.css
+* https://stuffandnonsense.co.uk
 * https://backbonejs.org
 * https://www.dogpile.com
 * https://www.metacrawler.com
@@ -41,7 +42,7 @@ https://davidwalsh.name/react-force-render
 * http://www.jslint.com/browser.js
 * https://www.quirksmode.org/dom/forms/examples_blurvalidity.html
 
-## Simples Drag and Drop
+## Simplest Drag and Drop
 * https://www.quirksmode.org/js/dragdrop.html
 
 ## Simplest Advanced Search Forms
