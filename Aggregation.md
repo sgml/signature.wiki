@@ -1,3 +1,5 @@
+https://en.wikipedia.org/wiki/Review_aggregator
+
 https://github.com/ocaml-community/awesome-ocaml
 
 https://github.com/fsprojects/awesome-fsharp
