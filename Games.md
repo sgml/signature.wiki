@@ -709,11 +709,21 @@ Kirby's Extra Epic Yarn
 The Legend of Zelda: A Link Between Worlds
 Metroid: Samus Returns
 Captain Toad: Treasure Tracker
+80's Overdrive
+Miitopia
+Hey! Pikmin
 Detective Pikachu
 Radiant Historia
 Farming Simulator
 Fantasy Life
+Ace Combat: Assault Horizon Legacy 
+Langrisser Re:Incarnation Tensei
+Kirby: Triple Deluxe
+Shadows of Valentia
+Epic Mickey: Power of Illusion
+Luigi's Mansion: Dark Moon
 Bravely Default
+Professor Layton vs. Phoenix Wright: Ace Attorney
 River City: Knights of Justice
 RPG Maker Fes
 Kirby's Blowout Blast
