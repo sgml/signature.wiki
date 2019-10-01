@@ -704,6 +704,7 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 
 
 ## 3DS
+Kirby's Extra Epic Yarn
 The Legend of Zelda: A Link Between Worlds
 Metroid: Samus Returns
 Captain Toad: Treasure Tracker
