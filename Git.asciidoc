@@ -208,8 +208,21 @@ Then clean the untracked files and directories with:
 
   git clean -df
  
+## Rename a Branch
+1. Rename your local branch
 
-Store Password
+    git branch -m new-name
+
+2. Delete the old-name remote branch and push the new-name local branch.
+
+    git push origin :old-name new-name
+
+3. Reset the upstream branch for the new-name local branch.
+
+    git push origin -u new-name
+
+
+## Store Password
 Create a netrc file:
 
 Linux: vi ~/.netrc
