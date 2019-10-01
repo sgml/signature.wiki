@@ -1,5 +1,7 @@
 https://www.w3.org/International/articles/definitions-characters/
 
+http://unicode.org/reports/tr23/
+
 http://www.unicode-symbol.com/block/Braille.html
 
 https://en.wikipedia.org/wiki/Unicode_equivalence
