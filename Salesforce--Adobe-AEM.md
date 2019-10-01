@@ -2164,7 +2164,10 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Deployment
 * https://www.drupal.org/docs/user_guide/en/config-overview.html
+* https://hub.docker.com/_/drupal
+* https://www.fomfus.com/articles/how-to-create-a-drupal-8-project-for-heroku-part-1
 * https://devcenter.heroku.com/articles/deploying-php
+* https://symfony.com/doc/3.4/deployment/heroku.html
 * https://www.drupal.org/docs/8/distributions/creating-distributions/
 * https://www.drupal.org/docs/develop/coding-standards/composer-package-naming-conventions
 * https://2017.drupalcamp-frankfurt.de/sites/default/files/session_slides/guide-en.pdf
