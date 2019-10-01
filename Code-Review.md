@@ -41,3 +41,4 @@ http://www.programmr.com/api
 * https://css-tricks.com/react-code-style-guide/
 * https://old.efn.no/naggum-obituary.txt
 * https://www.owasp.org/index.php/Application_Threat_Modeling
+* https://wiki.php.net/rfc/consistent_type_errors
