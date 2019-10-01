@@ -2279,6 +2279,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.kidsreads.com/
 * https://www.factmonster.com
 * https://itechnologyafrica.com
+* https://us.sunpower.com
 
 ### Sponsors
 * https://www.drupal.org/united-nations
