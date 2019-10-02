@@ -42,6 +42,15 @@ https://en.wikipedia.org/wiki/Coding_by_exception
 ## SQL Antipatterns
 https://doc.lagout.org/programmation/Pragmatic%20Programmers/SQL%20Antipatterns.pdf
  
+## Dependency Injection
+>Dependency injection is not effective if:
+
+* You will never need a different implementation.
+
+* You will never need a different configuration.
+
+If you know you will never change the implementation or configuration of some dependency, there is no benefit in using dependency injection.
+
 ## Cargo Culting
 https://www.slideshare.net/BarryOSullivan18/design-patterns-the-good-the-bad-and-the-antipattern
 https://news.ycombinator.com/item?id=4549544
