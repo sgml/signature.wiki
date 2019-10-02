@@ -741,6 +741,7 @@ Etrian Odyssey V
 Final Fantasy Type-0 HD
 Trine: Ultimate Collection
 Transformers Devastation
+A Hat in Time
 Sonic Mania Plus
 Ghostbusters: The Video Game Remastered
 XCOM 2 Collection
