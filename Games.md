@@ -1181,6 +1181,7 @@ Scurge: Hive
 Juka and the Monophonic Menace
 
 GBC
+The Final Fantasy Legend
 Cannon Fodder
 Woody Woodpecker
 Mega Man
