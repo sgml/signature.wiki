@@ -584,5 +584,9 @@ http://wn-similarity.sourceforge.net
 
 https://colin.io/curation-is-creation/
 
+https://www.kalzumeus.com/2019/6/26/how-brokerages-make-money/
+
+https://alejandrorioja.com/blog/how-does-robinhood-make-money/
+
 # Ad Bias
 https://medium.com/the-graph/rise-of-subscriptions-and-the-fall-of-advertising-d5e4d8800a49
