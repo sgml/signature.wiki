@@ -764,6 +764,14 @@ Ace Combat 7
 Assassin's Creed III Remastered
 Metro Exodus
 Attack on Titan 2
+Sherlock Holmes: Crimes & Punishments
+Dragon Ball Z: Kakarot	
+Psychonauts 2
+System Shock
+Vampire: The Masquerade – Bloodlines 2
+Ace Combat 7: Skies Unknown
+A Way Out
+Spyro Reignited Trilogy
 
 ### Under 9 bucks
 Mirror's Edge Catalyst
