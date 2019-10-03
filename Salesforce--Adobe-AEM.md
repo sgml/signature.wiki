@@ -2262,10 +2262,26 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/docs/8/cron-automated-tasks/cron-automated-tasks-overview
 * https://www.drupal.org/docs/8/creating-custom-modules/understanding-hooks
 
+
 ### Exception Handling
 * https://api.drupal.org/api/drupal/8.8.x/search/exception?object_type=interface&sort_by=title_length&sort_order=ASC
 * https://api.drupal.org/api/drupal/vendor%21symfony%21dependency-injection%21ServiceLocator.php/8.8.x
 * https://api.drupal.org/api/drupal/vendor%21symfony%21http-foundation%21Response.php/class/Response/8.2.x
+
+### Semantic Web
+* https://consensus.enterprises/blog/exposing-drupal-taxonomy-data-sematic-web/
+* https://opensenselabs.com/blogs/articles/little-about-drupal-semantic-web
+* https://www.kalose.net/oss/drupal-8-rdf-ui-schema-org-mappings/
+* http://ualresearchonline.arts.ac.uk/10489/7/idjl-20160712.pdf
+
+### Standards Compliance
+* https://www.drupal.org/docs/develop/standards/api-documentation-and-comment-standards
+* https://www.drupal.org/docs/develop/standards/coding-standards
+* https://www.drupal.org/project/psr0
+* https://api.drupal.org/api/drupal/vendor%21easyrdf%21easyrdf%21lib%21EasyRdf%21Parser%21JsonLdImplementation.php/8.1.x
+* https://api.drupal.org/api/drupal/vendor%21easyrdf%21easyrdf%21lib%21EasyRdf%21Serialiser%21JsonLd_real.php/8.1.x
+* https://api.drupal.org/api/drupal/core%21modules%21rdf%21rdf.module/group/rdf/8.1.x
+* https://api.drupal.org/api/drupal/core%21modules%21rdf%21rdf.module/function/rdf_rdfa_attributes/8.1.x
 
 ### Example Domains
 * https://www.drupal.org/case-study/digital-democracy-redesign-drupal-8
@@ -2299,6 +2315,9 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.acquia.com/blog/benefits-drupal-vs-wordpress-higher-education-institutions
 * https://wordpress.org/support/article/configuring-automatic-background-updates/
 * https://www.linuxjournal.com/content/drupal-framework-why-everyone-needs-understand
+
+### Wiki Vs Drupal
+* https://medium.com/@coredigital/evaluating-semantic-mediawiki-and-drupal-as-a-platform-for-wiki-like-semantic-portals-4a56f5cd6d18
 
 ### IoT
 https://www.cc.gatech.edu/~isbell/papers/isbell-discovery-puc-2006.pdf
