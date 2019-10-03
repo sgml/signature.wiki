@@ -167,3 +167,5 @@ https://support.ooma.com/home/advanced-connections-and-service-ports/
 https://help.webex.com/en-us/b2exve/Port-Reference-for-Cisco-Webex-Calling-Value-Added-Resellers
 
 https://help.webex.com/en-us/WBX264/How-Do-I-Allow-Webex-Meetings-Traffic-on-My-Network
+
+* https://gilks.github.io/post/cisco-hostscan-bypass/
