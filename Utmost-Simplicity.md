@@ -74,6 +74,8 @@ https://davidwalsh.name/react-force-render
 * https://sqlite.org
 * http://www.mobileread.mobi/
 * http://wiki.c2.com/
+* http://www.intertwingly.net/blog/
+* http://www.feedvalidator.org
 
 ## Simplest Social
 * thedailywtf.com
