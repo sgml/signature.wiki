@@ -11,3 +11,6 @@
 * https://en.wikipedia.org/wiki/Library_of_Congress_Linked_Data_Service
 * https://etd2016.sciencesconf.org/file/249161
 * https://protegewiki.stanford.edu/wiki/Protege_Ontology_Library
+
+## Vendors
+* https://www.mediawiki.org/wiki/Professional_development_and_consulting
