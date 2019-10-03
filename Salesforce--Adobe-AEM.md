@@ -2273,6 +2273,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://opensenselabs.com/blogs/articles/little-about-drupal-semantic-web
 * https://www.kalose.net/oss/drupal-8-rdf-ui-schema-org-mappings/
 * http://ualresearchonline.arts.ac.uk/10489/7/idjl-20160712.pdf
+* https://www.drupal.org/project/schema_metatag
 
 ### Standards Compliance
 * https://www.drupal.org/docs/develop/standards/api-documentation-and-comment-standards
