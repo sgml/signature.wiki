@@ -63,6 +63,11 @@
 * https://en.wikipedia.org/wiki/Robert_Robinson_Taylor
 * https://en.wikipedia.org/wiki/Norma_Merrick_Sklarek
 * https://en.wikipedia.org/wiki/Georgia_Louise_Harris_Brown
+* https://en.wikipedia.org/wiki/Tommie_Shelby
+* https://en.wikipedia.org/wiki/Alain_LeRoy_Locke
+* https://en.wikipedia.org/wiki/Louis_George_Gregory
+* https://en.wikipedia.org/wiki/John_Mitchell_Jr.
+* https://en.wikipedia.org/wiki/Charles_Clinton_Spaulding
 * http://sdonline.org/36/sublimating-hiphop-rap-music-in-white-america/
 * https://www.nofi.media/2017/02/history-of-black-music-from-plantation-to-the-white-house/35687
 * https://www.thehistorymakers.org/biography/carl-ray-39
