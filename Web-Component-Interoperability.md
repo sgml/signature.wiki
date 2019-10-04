@@ -235,3 +235,4 @@ https://redux.js.org/introduction/ecosystem
 * https://dev.to/vonheikemen/creating-react-components-using-only-es5-features-52a1
 * https://reactjs.org/docs/react-dom.html#reference
 * https://mithril.js.org/framework-comparison.html
+* https://www.thefutureoftheweb.com/blog/the-simplest-svelte-component-is-an-empty-file
