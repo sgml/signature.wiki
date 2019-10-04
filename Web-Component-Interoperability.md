@@ -234,3 +234,4 @@ https://redux.js.org/introduction/ecosystem
 * https://medium.com/@gilfink/gil-fink-s-blog-a04dc4f49f45
 * https://dev.to/vonheikemen/creating-react-components-using-only-es5-features-52a1
 * https://reactjs.org/docs/react-dom.html#reference
+* https://mithril.js.org/framework-comparison.html
