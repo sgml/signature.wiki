@@ -2293,6 +2293,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.tntdrama.com/
 * https://tbs.com
 * https://nba.com
+* https://www.afp.com/en
 * https://powerball.com
 * https://afro.who.int
 * https://www.ihadcancer.com/
