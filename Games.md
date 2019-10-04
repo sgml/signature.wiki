@@ -743,6 +743,7 @@ Trine: Ultimate Collection
 Transformers Devastation
 A Hat in Time
 Sonic Mania Plus
+Celeste
 Ghostbusters: The Video Game Remastered
 XCOM 2 Collection
 Valkyria Chronicles 4
