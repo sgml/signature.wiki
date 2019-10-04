@@ -168,4 +168,6 @@ https://help.webex.com/en-us/b2exve/Port-Reference-for-Cisco-Webex-Calling-Value
 
 https://help.webex.com/en-us/WBX264/How-Do-I-Allow-Webex-Meetings-Traffic-on-My-Network
 
+https://d1nmyq4gcgsfi5.cloudfront.net/fileMedia/4588769e-3624-4778-9aa6-9456e8336a2f/URL%20API%20WBS%2027%20Ref%20Guide.pdf
+
 * https://gilks.github.io/post/cisco-hostscan-bypass/
