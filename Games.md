@@ -956,6 +956,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Persona 5
 * Steins;Gate
 * Valkyria Chronicles
+* Prototype 2
 * The Legend of Heroes: Trails of Cold Steel
 * The Legend of Heroes: Trails of Cold Steel II 
 * El Shaddai: Ascension of the Metatron
