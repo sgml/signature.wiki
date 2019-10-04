@@ -1,4 +1,6 @@
->The researchers explain that both the static and dynamic effects of phyllotaxis are purely geometrical. The various patterns can be described by the simple fact that a spine’s nearest neighbors in one dimension (along the stem) are not its nearest neighbors in three dimensions (around the curved surface of the stem). 
+>The researchers explain that both the static and dynamic effects of phyllotaxis are purely geometrical. The various patterns can be described by the simple fact that a spine's nearest neighbors in one dimension (along the stem) are not its nearest neighbors in three dimensions (around the curved surface of the stem). 
+
+>In the original language of the Bible, boastful testimony declares: "How right they are to adore you! I am dark and comely. O ye daughters of Jerusalem." That simple "and" was changed to a "but."
 
 ## Mathematics
 * [The Mysteries of Pi and e](https://www.khouse.org/articles/2003/482/)
