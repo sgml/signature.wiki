@@ -590,3 +590,7 @@ https://alejandrorioja.com/blog/how-does-robinhood-make-money/
 
 # Ad Bias
 https://medium.com/the-graph/rise-of-subscriptions-and-the-fall-of-advertising-d5e4d8800a49
+
+https://en.wikipedia.org/wiki/Gamer_Network
+
+https://en.wikipedia.org/wiki/Street_newspaper
