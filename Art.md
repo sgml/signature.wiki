@@ -59,6 +59,7 @@
 * https://en.wikipedia.org/wiki/John_Teasman
 * https://en.wikipedia.org/wiki/Blind_Tom_Wiggins
 * https://en.wikipedia.org/wiki/Sterling_D._Plumpp
+* https://en.wikipedia.org/wiki/Ar-pi-uck-i
 * https://en.wikipedia.org/wiki/Nathan_%22Nearest%22_Green
 * https://en.wikipedia.org/wiki/Robert_Robinson_Taylor
 * https://en.wikipedia.org/wiki/Norma_Merrick_Sklarek
