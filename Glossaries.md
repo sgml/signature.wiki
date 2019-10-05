@@ -75,3 +75,6 @@
 1. https://www.cboe.com/LearnCenter/pdf/understandingindexoptions.pdf
 1. https://legaldictionary.net/blue-sky-laws/
 1. https://www.seclaw.com/secpub/
+
+## DIY
+* https://www.morehandles.co.uk/glossary
