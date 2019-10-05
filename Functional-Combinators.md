@@ -18,6 +18,11 @@ If M is PQ, that is the term is λx.PQ, you want to "push" x inside both parts o
 * https://www.cprogramming.com/tutorial/functors-function-objects-in-c++.html
 * https://www.quantstart.com/articles/Function-Objects-Functors-in-C-Part-1
 * https://caml.inria.fr/pub/docs/oreilly-book/html/book-ora132.html#@fonctions379
+* https://fsharpforfunandprofit.com/posts/defining-functions/
+* https://leanpub.com/combinators/read
+* http://raganwald.com/2018/09/03/mockingbirds-sage-birds-and-widowbirds.html
+* https://www.npmjs.com/package/combinators-js
+* http://benji6.github.io/church/docs/booleans.html
 
 ## Identity Function
 * https://www.oreilly.com/library/view/functional-javascript/9781449360757/ch04.html
