@@ -95,6 +95,7 @@ url:servlet ext:pdf site:salesforce.com
 * https://sforgcompare.herokuapp.com/
 * https://orgdoctor.herokuapp.com/
 * https://openidconnect.herokuapp.com/
+* http://json-schema-tester.herokuapp.com
 * https://lightning-linter.herokuapp.com/
 * https://githubsfdeploy.herokuapp.com/
 * https://sfdatacompare.herokuapp.com/
