@@ -2304,6 +2304,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.factmonster.com
 * https://itechnologyafrica.com
 * https://us.sunpower.com
+* https://www.sonic.com
 * https://si.edu
 
 ### Sponsors
