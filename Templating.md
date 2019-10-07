@@ -154,3 +154,5 @@ and unescaped strings can be dangerous as well:
 * [ES6 in Depth: Template Strings](https://hacks.mozilla.org/2015/05/es6-in-depth-template-strings-2/]
 
 * [ObservableHQ: Introduction to HTML](https://observablehq.com/@observablehq/introduction-to-html)
+
+* [Dreamweaver Template (DWT) Syntax](https://helpx.adobe.com/dreamweaver/using/template-syntax.html)
