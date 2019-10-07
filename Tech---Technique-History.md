@@ -103,3 +103,7 @@ http://www.math.buffalo.edu/mad/special/banneker-benjamin.html
 http://www.cpnas.org/aahp/biographies/banneker-benjamin.html
 
 https://artsandculture.google.com/exhibit/QQV_IP01
+
+https://en.wikipedia.org/wiki/Seminole_Tribe_of_Florida
+
+https://en.wikipedia.org/wiki/Maasai_people
