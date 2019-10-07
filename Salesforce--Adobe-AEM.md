@@ -2213,6 +2213,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.zivtech.com/blog/setting-media-drupal-86
 * https://www.drupal.org/docs/8/core/modules/media/faq-transition-from-media-entity-to-media-in-core
 * https://www.drupal.org/project/pwa
+* www.drupal.org/project/media_pdf_thumbnail
 
 ### Security
 * https://www.drupal.org/drupalorg/docs/build/drupalorg-bug-bounty-program
@@ -2290,6 +2291,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/case-study/turner-broadcasting-general-entertainment-multi-site
 * https://www.drupal.org/project/openy
 * https://www.drupal.org/project/examples
+* http://www.drupalmedia.org/
 * https://trends.builtwith.com/websitelist/Drupal-8
 * https://www.tntdrama.com/
 * https://tbs.com
