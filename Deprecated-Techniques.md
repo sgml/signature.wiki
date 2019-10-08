@@ -114,6 +114,12 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://www.labkey.org/Documentation/wiki-page.view?name=gradleBuild
 * https://docs.gradle.org/current/userguide/migrating_from_ant.html
 
+## Symbian
+* https://en.wikipedia.org/wiki/Open_Programming_Language
+* https://www.slideshare.net/prashanthgedde/developing-applications-with-nokia-wrt
+* http://emulation.gametechwiki.com/index.php/Cellphone_emulators
+* https://fms.komkon.org/Speccy/Speccy.html
+
 ## VB/ASP
 * https://docs.microsoft.com/en-us/previous-versions/office/developer/server-technologies/aa286483(v=msdn.10)
 * https://docs.microsoft.com/en-us/previous-versions//t0aew7h6(v=vs.85)
