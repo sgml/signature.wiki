@@ -25,6 +25,7 @@
 * https://www.nature.com/news/2009/090904/full/news.2009.880.html
 
 ## GameDev
+* https://en.wikipedia.org/wiki/Shinji_Mikami
 * https://gamasutra.com/blogs/EduardoGraells/20141217/232531/From_Game_Balance_and_MetaGame_to_Matchup_Prediction_Understanding_the_Street_Fighter_Tier_List.php
 * https://poetrywithmathematics.blogspot.com/2010/05/epitome-eulers-identity.html
 * https://www.gamasutra.com/blogs/VasiliySabirov/20170801/302792/Game_Seasonality_How_to_Predict_Your_Numbers_in_Summer.php
@@ -69,6 +70,9 @@
 * https://en.wikipedia.org/wiki/Louis_George_Gregory
 * https://en.wikipedia.org/wiki/John_Mitchell_Jr.
 * https://en.wikipedia.org/wiki/Charles_Clinton_Spaulding
+* https://en.wikipedia.org/wiki/Eiji_Yoshikawa
+* https://en.wikipedia.org/wiki/Joseph_Hirshhorn
+* https://en.wikipedia.org/wiki/Gamble_and_Huff
 * http://sdonline.org/36/sublimating-hiphop-rap-music-in-white-america/
 * https://www.nofi.media/2017/02/history-of-black-music-from-plantation-to-the-white-house/35687
 * https://www.thehistorymakers.org/biography/carl-ray-39
