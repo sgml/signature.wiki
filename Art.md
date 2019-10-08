@@ -51,6 +51,7 @@
 * https://en.wikipedia.org/wiki/MC_Pedrinho
 * https://en.wikipedia.org/wiki/Caleel_Harris
 * https://en.wikipedia.org/wiki/Storm_Reid
+* https://en.wikipedia.org/wiki/Myra_Maimoh
 
 ## OGs
 * https://medium.com/@93/chi-modu-fed003924f9
