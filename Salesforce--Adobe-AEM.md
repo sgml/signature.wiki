@@ -2300,6 +2300,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://tbs.com
 * https://nba.com
 * https://www.afp.com/en
+* https://legacy.com
 * https://powerball.com
 * https://afro.who.int
 * https://www.ihadcancer.com/
