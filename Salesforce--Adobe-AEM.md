@@ -2058,6 +2058,8 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/docs/8/core/modules/search/overview
 * https://www.drupal.org/docs/8/core/modules/book/overview
 * https://www.drupal.org/docs/8/modules/sitemap
+* https://www.drupal.org/project/module_filter
+* https://www.drupal.org/project/features
 * https://www.drupal.org/project/ui_patterns
 * https://www.drupal.org/project/salesforce
 * https://www.drupal.org/project/indieweb
@@ -2111,6 +2113,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/drupal/issues/2225765
 
 ### Migration
+* https://www.drupal.org/project/usage
 * https://www.drupal.org/docs/8/upgrade/known-issues-when-upgrading-from-drupal-6-or-7-to-drupal-8
 * https://www.drupal.org/docs/8/api/migrate-api
 * https://kalamuna.atlassian.net/wiki/spaces/KALA/pages/116230409/Migrating+to+Drupal+8+from+previous+versions
