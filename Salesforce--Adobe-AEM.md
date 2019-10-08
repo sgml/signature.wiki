@@ -2307,6 +2307,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.sonic.com
 * https://si.edu
 * https://pro32.ap.org
+* https://oasis-open.org
 
 ### Sponsors
 * https://www.drupal.org/united-nations
