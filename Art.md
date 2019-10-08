@@ -42,6 +42,7 @@
 * https://letterboxd.com/davidesquimal/list/rapsploitation/
 * https://letterboxd.com/peroli/list/hip-hop-movies/
 * https://letterboxd.com/kudos/list/afrocentric-films/
+* https://en.wikipedia.org/wiki/Inside_Straight_(film)
 
 ## Youth
 * http://eyesofesca.com/
