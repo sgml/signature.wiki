@@ -40,6 +40,7 @@
 * preflight: https://greenbytes.de/tech/webdav/rfc8297.html
 * CDN: https://greenbytes.de/tech/webdav/rfc8586.html
 * Websocket Tunnel: https://greenbytes.de/tech/webdav/rfc8441.html
+* Websocket Bindings: https://www.iana.org/assignments/websocket/websocket.txt
 * OAuth: https://tools.ietf.org/html/rfc8252
 * CBOR: https://tools.ietf.org/html/rfc8152
 * GeoJSON: https://tools.ietf.org/html/rfc8142
