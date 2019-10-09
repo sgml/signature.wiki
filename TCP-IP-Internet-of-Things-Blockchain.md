@@ -22,6 +22,9 @@
 * https://packagist.org/packages/fabiang/xmpp
 * https://w3c.github.io/wot-security/
 * http://xml.coverpages.org/xmpp.html
+* https://tools.ietf.org/html/rfc6120#page-68
+* https://developer.cisco.com/docs/jabber-bots/#!cisco-jabber-bot-sdk-introduction/what-is-botkit
+* https://jaxl.readthedocs.io/en/latest/users/xmpp_examples.html
 * https://support.microsoft.com/en-us/help/172983/explanation-of-the-three-way-handshake-via-tcp-ip
 * https://tools.ietf.org/id/draft-burgess-promise-iot-arch-01.html
 * https://tools.ietf.org/html/rfc8568
