@@ -47,6 +47,9 @@ https://www.consumerreports.org/cro/news/2014/04/allergy-proof-your-home-this-sp
 https://www.aafa.org/asthma-triggers-causes/
 
 ### Toxicity
+
+https://toxtutor.nlm.nih.gov/14-004.html
+
 https://www.ncbi.nlm.nih.gov/pubmed/12100764
 
 https://www.ncbi.nlm.nih.gov/pubmed/7937293
