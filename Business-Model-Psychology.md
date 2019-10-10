@@ -79,6 +79,9 @@
 * https://www.sej.org/sites/default/files/SEJ-Guide-to-Diversity-in-Environmental-Reporting.pdf
 * https://www.entrepreneur.com/article/228340
 
+# Obit Bias
+* https://www.legacy.com/obituaries/erietimesnews/obituary.aspx?n=ashley-ann-kuzma&pid=194059148
+
 # Bearer UCC Bias
 * https://en.wikipedia.org/wiki/Frane_Selak
 
@@ -160,7 +163,7 @@
 * http://news.sma.org.sg/4102/SunTzu.pdf
 * https://en.wikipedia.org/wiki/Arturo_Alfonso_Schomburg
 * https://en.wikipedia.org/wiki/Jessie_Carney_Smith
-* https://en.wikipedia.org/wiki/Jessie_Carney_Smith
+* https://en.wikipedia.org/wiki/Steven_Reed_(judge)
 * https://en.wikipedia.org/wiki/Category:African-American_librarians
 * https://www.theindependent.co.zw/2017/12/21/art-war-business-leadership/
 * http://www.doonething.org/quotes/enemies-quotes.htm
