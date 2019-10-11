@@ -2087,6 +2087,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/config_ignore
 
 ### APIs
+* https://getcomposer.org/doc/03-cli.md
 * https://www.drupal.org/docs/8/modules/external-entities/example-1-wikipedia
 * https://colorfield.be/blog/react-and-drupal-8-json-api-2
 * https://www.drupal.org/docs/8/modules/graphql
@@ -2107,6 +2108,7 @@ dependencies composer d7 d8 development project site:drupal.org
 ### Render
 * https://www.drupal.org/docs/8/core/modules/views/disable-views-caching
 * https://webdev.iac.gatech.edu/blog/drupal-8-caching-for-dummies
+* https://www.drupal.org/docs/user_guide/en/prevent-cache-clear.html
 * https://www.drupal.org/docs/8/core/modules/dynamic-page-cache/overview
 * https://www.drupal.org/docs/8/api/cache-api/cache-tags
 * https://www.drupal.org/docs/8/api/render-api/cacheability-of-render-arrays
@@ -2127,6 +2129,8 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/blog/drupal-8-5-0
 * https://www.drupal.org/blog/drupal-8-6-0
 * https://www.drupal.org/blog/drupal-8-7-0
+* https://drupal.stackexchange.com/questions/278021/core-doesnt-update-with-composer
+* https://alvinalexander.com/drupal/list-drush-9-commands-for-drupal-8
 
 ### Issues
 * https://www.drupal.org/project/issues/search?text=&projects=Drupal+core&assigned=&submitted=&project_issue_followers=&status%5B%5D=14&categories%5B%5D=3&issue_tags_op=%3D&issue_tags=
@@ -2168,6 +2172,8 @@ dependencies composer d7 d8 development project site:drupal.org
 
 ### Deployment
 * https://www.drupal.org/docs/user_guide/en/config-overview.html
+* http://www.aegirproject.org
+* https://www.drupal.org/docs/8/update/update-modules
 * https://hub.docker.com/_/drupal
 * https://www.fomfus.com/articles/how-to-create-a-drupal-8-project-for-heroku-part-1
 * https://devcenter.heroku.com/articles/deploying-php
