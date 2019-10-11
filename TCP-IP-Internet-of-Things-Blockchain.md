@@ -25,10 +25,18 @@
 * https://tools.ietf.org/html/rfc6120#page-68
 * https://developer.cisco.com/docs/jabber-bots/#!cisco-jabber-bot-sdk-introduction/what-is-botkit
 * https://jaxl.readthedocs.io/en/latest/users/xmpp_examples.html
+* https://opkode.com/blog/strophe_converse_sasl_external/
+* https://www.keensoft.es/en/how-to-develop-a-javascript-chat-client/
+* https://developer.tizen.org/community/tip-tech/chat-application
 * https://support.microsoft.com/en-us/help/172983/explanation-of-the-three-way-handshake-via-tcp-ip
 * https://tools.ietf.org/id/draft-burgess-promise-iot-arch-01.html
 * https://tools.ietf.org/html/rfc8568
 * https://tools.ietf.org/id/draft-geng-netslices-architecture-01.html
+* https://wiki.debian.org/XMPP/
+* https://github.com/movim
+* https://developer.ibm.com/tutorials/x-realtimexmpptut/
+* https://i2pd.readthedocs.io/en/latest/tutorials/xmpp/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5335972/
 
 ## Blockchain
 * https://geoprise.com/content/gm-x-blockchain
