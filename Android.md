@@ -2,6 +2,9 @@
 
 ## Keyboard/Developer Apps
 
+
+https://android.stackexchange.com/questions/1054/is-there-a-way-to-use-userscripts-greasemonkey-scripts-on-the-android-browser
+
 https://bergie.iki.fi/blog/working-on-android-2017/
 
 https://www.quora.com/How-can-I-easily-create-an-Android-app-for-free-without-coding-and-Java-skills
