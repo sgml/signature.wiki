@@ -2192,6 +2192,8 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://github.com/lando/lando
 
 ### Routing
+* https://www.drupal.org/project/limit_domain_access_by_role
+* https://www.drupal.org/project/login_switch
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
 * https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
