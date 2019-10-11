@@ -1959,11 +1959,11 @@ Format:2xx0xx000
 * [Show Trailhead badges or Salesforce certifications on your Community Profile](https://help.salesforce.com/articleView?id=000339833&type=1&mode=1)
 
 # Non-Profit / Education
-https://powerofus.force.com/s/article/NPSP-Documentation
-http://developer.salesforce.org/Cumulus/Contributor/Developer-Edition-Salesforce-Instance.html
-https://s3-us-west-2.amazonaws.com/sfdo-docs/npsp_upgrade_guide.pdf
-https://developer.salesforce.com/page/Nonprofit_Starter_Pack_Account_Model
-
+* https://powerofus.force.com/s/article/NPSP-Documentation
+* http://developer.salesforce.org/Cumulus/Contributor/Developer-Edition-Salesforce-Instance.html
+* https://s3-us-west-2.amazonaws.com/sfdo-docs/npsp_upgrade_guide.pdf
+* https://developer.salesforce.com/page/Nonprofit_Starter_Pack_Account_Model
+* https://salesforce.stackexchange.com/questions/279747/nonprofit-success-pack-npsp-filter-group/279748#279748
 https://github.com/americanexpress/jest-image-snapshot/issues/36
 * https://tech.ucsf.edu/salesforce-ucsf-build-simple-crms-fast
 * http://www4.uky.edu/lifecycle/sites/www.uky.edu.lifecycle/files/Salesforce.org%20for%20UK%20%28screenshots%29%201.17.17%20%281%29.pdf
