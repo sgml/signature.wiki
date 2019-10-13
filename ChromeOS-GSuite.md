@@ -111,6 +111,9 @@ https://chrome.google.com/webstore/detail/passwordstate/appojfilknpkghkebigcdkmo
 
 https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjcmaippbijnacfdmpnnha
 
+## Developer Mode
+* https://chromium.googlesource.com/chromiumos/docs/+/master/developer_mode.md
+* https://dev.chromium.org/chromium-os/developer-information-for-chrome-os-devices/workaround-for-battery-discharge-in-dev-mode
 
 ## References
 * https://www.google.com/search?q=offline+androidget+in-app-purchases+site:chrome.google.com&ei=IoKqW7CEI4_W5gL6iomQBw&start=150&sa=N&biw=1280&bih=588
@@ -118,7 +121,6 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 * https://developers.google.com/apps-script/guides/content
 * https://developers.google.com/apps-script/api/
 * https://www.chromebeat.com/search
-* https://dev.chromium.org/chromium-os/developer-information-for-chrome-os-devices/workaround-for-battery-discharge-in-dev-mode
 * https://www.chromium.org/developers/telemetry/running-telemetry-on-chrome-os
 * https://www.chromium.org/chromium-os/tips-and-tricks-for-chromium-os-developers
 * https://www.chromium.org/chromium-os/tips-and-tricks-for-chromium-os-developers
