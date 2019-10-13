@@ -953,10 +953,12 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Uncharted 1&2 Dual Pack
 * The Elder Scrolls V: Skyrim & Bioshock Infinite Greatest Hits Bundle
 * Batman: Arkham Asylum + Batman: Arkham City DUAL PACK
+
 ### Single-Player
 * Persona 5
 * Steins;Gate
 * Valkyria Chronicles
+* Star Ocean: The Last Hope
 * Prototype 2
 * The Legend of Heroes: Trails of Cold Steel
 * The Legend of Heroes: Trails of Cold Steel II 
