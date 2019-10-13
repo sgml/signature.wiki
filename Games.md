@@ -433,6 +433,7 @@ Comix Zone
 NINTENDO DS
 ===========
 <h4>Strategy</h4>
+Valkyrie Profile: Covenant of the Plume
 Super Robot Taisen OG Saga: Endless Frontier
 Big Brain Academy
 Age of Empires
