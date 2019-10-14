@@ -27,6 +27,12 @@ https://medium.com/@agavatar/programming-with-kotlin-in-visual-studio-code-1d745
 
 https://visualstudiomagazine.com/Blogs/Data-Driver/2017/10/kotlin-visual-studio.aspx
 
+## Theme Hospital APK 
+
+http://www.armedpineapple.co.uk/2012/02/running-theme-hospital-on-android-with-corsixth/
+
+https://github.com/alanwoolley/CorsixTH-Android
+
 ## Code
 
 https://help.salesforce.com/articleView?id=000333297&type=1&mode=1
