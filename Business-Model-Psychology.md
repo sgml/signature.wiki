@@ -59,6 +59,7 @@
 * https://www.airuniversity.af.edu/Portals/10/AUPress/Books/B_0029_MEILINGER_PATHS_OF_HEAVEN.pdf
 * https://dspace.mit.edu/bitstream/handle/1721.1/56570/15-912Spring-2005/NR/rdonlyres/Sloan-School-of-Management/15-912Spring-2005/2A031E19-78E3-4D5E-BE0A-F8B8183651B3/0/integratedenvrmt.pdf
 * https://www.ajol.info
+* https://en.wikipedia.org/wiki/PeoplePerHour
 
 # Experimentation Bias
 * https://9to5mac.com/2018/03/28/making-the-grade-why-apples-education-strategy-is-not-based-on-reality/
