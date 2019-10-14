@@ -426,7 +426,7 @@ Harvest Moon
 The Ninja Warriors
 Super Thunder Blade
 Star Parodier
-Comix Zone
+Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 
 <a href="http://en.wikipedia.org/wiki/List_of_Wii_games_that_use_the_Nintendo_GameCube_controller">GCN Controller Compatible Games</a>
 
