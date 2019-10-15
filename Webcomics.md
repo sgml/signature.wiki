@@ -1,0 +1,3 @@
+xkcd.com
+
+powernapcomic.com
