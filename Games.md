@@ -745,6 +745,9 @@ Transformers Devastation
 A Hat in Time
 Sonic Mania Plus
 Celeste
+Wasteland 2
+Broken Age
+Shaq Fu: A Legend Reborn
 Ghostbusters: The Video Game Remastered
 XCOM 2 Collection
 Valkyria Chronicles 4
