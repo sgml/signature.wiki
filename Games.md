@@ -1165,6 +1165,11 @@ Marvel Super Heroes In War of the Gems
 Torneko: The Last Hope
 
 Genesis
+Liberty or Death
+Syndicate
+Seaquest DSV
+Theme Park
+Herzog Zwei
 Star Trek: The Next Generation: Echoes From the Past
 Light Crusader
 Aerobiz Supersonic
