@@ -1,5 +1,7 @@
 ## Dockerizing
 
+https://developers.google.com/web/tools/puppeteer/troubleshooting
+
 https://github.com/MicrosoftDocs/Virtualization-Documentation/issues/214
 
 https://robotninja.com/blog/introduction-using-selenium-docker-containers-end-end-testing/
