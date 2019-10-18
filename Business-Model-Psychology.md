@@ -278,6 +278,7 @@
 * https://www.merriam-webster.com/thesaurus/patron
 * https://www.kcet.org/history-society/remembering-amiri-baraka
 * https://www.npr.org/2011/06/15/137198590/taalam-acey-i-chose-to-be-poet-when-i-lost-my-mind
+* https://www.afp.com/en/news/15/aussie-retailers-pull-metoo-book-after-legal-threats-doc-1lh5jo3
 
 # Mind Map
 * https://toolkit.mozilla.org/method/mind-map/
@@ -364,6 +365,7 @@
 * https://www.simplemost.com/natural-ways-to-kill-and-prevent-weeds/
 * https://study.com/academy/lesson/consumer-generated-advertising-definition-examples.html
 * https://www.marketing-schools.org/types-of-marketing/consumer-generated-marketing.html
+* https://en.wikipedia.org/wiki/Wynn_Handman
 
 # Loyalty Bias
 * http://www.affiliateprograms.com/video-game-affiliate-programs/
