@@ -2288,6 +2288,9 @@ dependencies composer d7 d8 development project site:drupal.org
 * http://ualresearchonline.arts.ac.uk/10489/7/idjl-20160712.pdf
 * https://www.drupal.org/project/schema_metatag
 
+### Certification
+* https://www.acquia.com/customer-success/learning-services/acquia-certification-program
+
 ### Standards Compliance
 * https://www.drupal.org/docs/develop/standards/api-documentation-and-comment-standards
 * https://www.drupal.org/docs/develop/standards/coding-standards
