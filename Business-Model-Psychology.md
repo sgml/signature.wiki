@@ -108,6 +108,11 @@
 * https://www.latimes.com/business/real-estate/story/2019-09-05/longtime-charger-antonio-gates-lists-modern-encino-mansion-for-7-25-million
 * https://en.wikipedia.org/wiki/The_Last_Movie
 
+# PG Family Bias
+* https://www.alexa.com/siteinfo/pandora.com
+* https://www.vidangel.com/about
+* https://try.clearplay.com/
+
 # Gamification
 * https://scratch.mit.edu/projects/202338438/#editor
 * https://help.tenderapp.com/kb/reports/advanced-csv-use
