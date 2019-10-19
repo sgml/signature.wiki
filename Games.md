@@ -742,6 +742,8 @@ Etrian Odyssey V
 Final Fantasy Type-0 HD
 Trine: Ultimate Collection
 Transformers Devastation
+Tomb Raider: Definitive Edition
+Rise of the Tomb Raider
 A Hat in Time
 Sonic Mania Plus
 Celeste
