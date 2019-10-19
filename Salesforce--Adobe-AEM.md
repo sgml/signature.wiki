@@ -2313,6 +2313,10 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://tbs.com
 * https://bravotv.com
 * https://nba.com
+* https://linktv.org
+* https://cnbc.com
+* https://pbs.org
+* https://nasa.gov
 * https://www.afp.com/en
 * https://legacy.com
 * https://powerball.com
