@@ -2307,8 +2307,11 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/examples
 * http://www.drupalmedia.org/
 * https://trends.builtwith.com/websitelist/Drupal-8
+* https://poets.org/
 * https://www.tntdrama.com/
+* https://www.nbc.com/
 * https://tbs.com
+* https://bravotv.com
 * https://nba.com
 * https://www.afp.com/en
 * https://legacy.com
