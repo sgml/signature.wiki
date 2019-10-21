@@ -34,6 +34,10 @@ https://techliquidators.com/tl/index.cfm?action=marketplace_main.list&category=1
 
 https://www.ebay.com/sch/139971/i.html?_from=R40&_nkw=dreamcast&_udhi=50&Region%2520Code=NTSC%252DU%252FC%2520%2528US%252FCanada%2529&_dcat=139971&LH_BIN=1&LH_ItemCondition=3000&_stpos=94555&_fspt=1&rt=nc&LH_PrefLoc=1
 
+https://www.ebay.com/itm/USED-Sega-Dreamcast-Console-System-w-1-Controller-4-Games-3-Memory-cards/383163284846?hash=item59364fbd6e:g:53oAAOSw6uVdKSWP
+
+https://www.ebay.com/itm/Super-Mario-World-Advance-2-Game-Only-Nintendo-Game-Boy-Advance/183966644913?hash=item2ad5443ab1%3Ag%3A7bUAAOSwzWldiD4H&LH_BIN=1
+
 ### Graphics Cards
 
 Radeon 7750 (UPC: 840777057346)
