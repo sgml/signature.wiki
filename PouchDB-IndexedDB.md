@@ -14,6 +14,10 @@ https://bitsofco.de/bitsofcode-pwa-part-2-instant-loading-with-indexeddb/
 
 https://medium.com/@riccardocanella/improve-your-cache-using-the-hated-indexeddb-adbd0f65cb7c
 
+https://www.raymondcamden.com/2015/04/24/indexeddb-and-limits-ie
+
+https://blogs.windows.com/msedgedev/2018/07/11/indexeddb-inspection-in-the-microsoft-edge-devtools/#RATWgBjSJCUYC9Gm.97
+
 https://medium.com/@adamrackis/making-your-web-app-work-offline-with-service-workers-and-indexeddb-6ce9c538c48
 
 http://w3c-test.org/IndexedDB/
