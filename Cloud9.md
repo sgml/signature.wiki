@@ -1,4 +1,5 @@
 * https://docs.c9.io/docs/deploying-via-cli
+* https://devcenter.heroku.com/articles/authentication
 * https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-docker.html
 * https://cloud9-salesforce.readme.io/docs/lightning
 * https://fearby.com/article/connecting-to-an-aws-ec2-ubuntu-instance-with-cloud-9-ide-as-user-ubuntu-and-root/
