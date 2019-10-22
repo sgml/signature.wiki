@@ -2245,6 +2245,8 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
 * https://www.acquia.com/drupal/acquia-dev-desktop
 * https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-php
+* https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-cli
+* http://mariechatfield.com/tutorials/web-app/step6.html
 * https://www.drupal.org/docs/develop/development-tools/development-tools-overview
 * https://api.drupal.org/api/drupal/core!INSTALL.txt/8.8.x
 * https://api.drupal.org/api/drupal/core!INSTALL.sqlite.txt/8.8.x
