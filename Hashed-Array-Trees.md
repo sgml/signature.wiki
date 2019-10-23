@@ -97,3 +97,17 @@ File: HashedArrayTree.java
  */
 
 https://en.wikipedia.org/wiki/Dynamic_array
+
+https://blog.domenic.me/es6-iterators-generators-and-iterables/
+
+An iterator is an object with a next method that returns { done, value } tuples.
+
+An iterable is an object which has an internal method, written in the current ES6 draft specs as obj[@@iterator](), that returns an iterator.
+
+A generator is a specific type of iterator whose next results are determined by the behavior of its corresponding generator function. Generators also have a throw method, and their next method takes a parameter.
+
+A generator function is a special type of function that acts as a constructor for generators. Generator function bodies can use the contextual keyword yield, and you can send values or exceptions into the body, at the points where yield appears, via the constructed generator’s next and throw methods. Generator functions are written with function* syntax.
+
+A generator comprehension is a shorthand expression for creating generators, e.g. (for (x of a) for (y of b) x * y).
+
+The new for-of loop works on iterables, i.e. you do for (let x of iterable) { /* ... */ }
