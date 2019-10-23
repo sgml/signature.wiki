@@ -21,3 +21,4 @@
 * https://blogs.msdn.microsoft.com/ieinternals/2011/07/13/understanding-protocols/
 * https://www.citrix.com/blogs/2017/02/28/providing-full-receiver-for-web-experience-for-microsoft-edge/
 * https://blog.mozilla.org/webdev/2010/07/26/registerprotocolhandler-enhancing-the-federated-web/
+* https://en.wikipedia.org/wiki/Feed_URI_scheme
