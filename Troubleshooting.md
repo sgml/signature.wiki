@@ -10,6 +10,10 @@ Lookup the require/import statements for a specific dependency, check the option
 * Use [clear storage](https://developers.google.com/web/tools/chrome-devtools/manage-data/local-storage#clear-storage) in Application tab of the Chrome Devtools 
 * Check the console for errors
 
+## Local Storage
+
+* Use a Symbol as a polyfill in case private browsing is turned on
+
 ## Expected Syntax
 
 * Use syntax highlighting
@@ -30,6 +34,9 @@ String validation needs to be pattern based. For example, if a program attempts 
 CPU usage alarms should be set to troubleshoot spikes; automated load balancer scripts should reroute traffic
 
 ## References
+
+https://michalzalecki.com/why-using-localStorage-directly-is-a-bad-idea/
+
 https://stackstatus.net/#_=_
 
 https://stackoverflow.com/questions/14495040/tomcat-server-fails-to-start-the-server-and-application-in-sts
