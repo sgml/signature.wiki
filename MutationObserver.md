@@ -5,6 +5,7 @@
 **References**
 
 * https://www.npmjs.com/package/react-mutation-observer
+* https://itnext.io/exploring-web-apis-observers-real-life-examples-explained-ed194477314
 * https://eager.io/blog/three-real-world-use-cases-for-mutation-observer/
 * https://bartsimons.me/detect-and-monitor-dom-changes-with-mutationobserver/
 * https://davidwalsh.name/mutationobserver-api
