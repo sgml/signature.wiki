@@ -73,6 +73,8 @@
 # Bug Bias
 * https://bugbounty.linecorp.com/en/
 * https://readme.readme.io/docs/bug-bounty-program
+* https://devcenter.heroku.com/articles/authentication
+* https://www.mozilla.org/en-US/security/client-bug-bounty/
 
 # Debt Bias
 * https://www.consumerfinance.gov/about-us/newsroom/cfpb-spotlights-concerns-with-medical-debt-collection-and-reporting/
