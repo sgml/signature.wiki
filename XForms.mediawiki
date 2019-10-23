@@ -1,4 +1,5 @@
 <code>
+<pre>
 <?xml-stylesheet href="../../../xsltforms/xsltforms.xsl" type="text/xsl"?>
 <html xmlns="http://www.w3.org/1999/xhtml" 
       xmlns:ev="http://www.w3.org/2001/xml-events">
@@ -42,4 +43,5 @@
    </group>
 </body>
 </html>
+</pre>
 </code>
