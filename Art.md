@@ -18,6 +18,7 @@
 * http://www.factsbehindfaith.com/default.aspx?intContentID=36
 * http://www.rosettatarot.com/about.html
 * http://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/parete-sud/lunette/aminadab.html
+* http://www.abarim-publications.com/Meaning/Amminadab.html#.XbLw6OjYrnE
 
 ## Fractal
 
