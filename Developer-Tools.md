@@ -48,6 +48,7 @@ Copy/Paste
 ### QR Code
 1. QR Code Creator: https://createqrcode.appspot.com/
 1. QR Code Generator: http://atomurl.net/qrcode/
+1. QR Code Monkey: https://www.qrcode-monkey.com/
 
 ### Visualization
 1. https://labs.udacity.com/android-visualizer/
