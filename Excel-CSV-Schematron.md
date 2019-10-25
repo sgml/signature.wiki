@@ -1,3 +1,9 @@
+## jsontron
+* https://www.npmjs.com/package/jsontron
+* https://amer-ali.github.io/jsontron/Jsontron-tutorial-v1.pdf
+* http://schematron.com/2018/11/schematron-validation-of-json-data/
+
+## CSV
 * https://mounirmesselmeni.github.io/2012/11/20/reading-csv-file-with-javascript-and-html5-file-api/
 * https://www.slideshare.net/emielpaasschens/xml-business-rules-validation-with-schematron
 * https://reference.niem.gov/niem/specification/sch-in-xsd/1.0alpha4/niem-schematron-in-xsd-1.0alpha4-2016-03-16.html
