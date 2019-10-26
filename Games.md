@@ -751,6 +751,7 @@ Tomb Raider: Definitive Edition
 Rise of the Tomb Raider
 A Hat in Time
 Sonic Mania Plus
+Disney Classics: Aladdin / Lion King
 Celeste
 Wasteland 2
 Broken Age
