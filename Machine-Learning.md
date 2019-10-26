@@ -125,9 +125,12 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://www.newscientist.com/article/2115684-machine-learning-lets-computer-create-melodies-to-fit-any-lyrics/
 * https://medium.com/@yashka.troy/alphabet-array-solving-anagrams-fc5e1ac68431
 * https://www.scirp.org/journal/PaperInformation.aspx?PaperID=20943
-* https://tmthyjames.github.io/2018/february/Predicting-Musical-Genres/
 * https://scholarsarchive.byu.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=3813&context=etd
 * http://www.lwebzem.com/cgi-bin/courses/course_view.cgi?c=naive_bayes_classification_course.cgi
+
+## Music
+* [Creating an AI Musician](https://www.youtube.com/watch?v=sS9wNOrw5EU)
+* [Predicting Musical Genres](https://tmthyjames.github.io/2018/february/Predicting-Musical-Genres/)
 
 ## NLG
 * title:machine title:learning title:lyrics -ext:pdf
