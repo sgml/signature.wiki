@@ -35,3 +35,7 @@
 
     heliosGreets('Eartha')
       //=> 'Hello, Eartha, my name is Helios'
+
+## References
+
+(DSSSL Color Declaration files)[https://cranesoftwrights.github.io/resources/color/colorex.htm]
