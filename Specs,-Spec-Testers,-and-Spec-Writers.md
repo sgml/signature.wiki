@@ -15,7 +15,7 @@
 * https://developer.mozilla.org/en-US/docs/Archive/Web_Standards/Choosing_Standards_Compliance_Over_Proprietary_Practices
 * https://enterprisearchitecture.dk/links/files/FEA-RM_TRMv1.pdf
 * https://www.colleaga.org/sites/default/files/attachments/Standards-Catalogue-v1_0%281%29%5B1%5D.pdf
- 
+
 ## Naming Conventions
 * https://en.wikipedia.org/wiki/List_of_computing_and_IT_abbreviations
 * https://tools.ietf.org/html/draft-wilde-registries-01
@@ -55,6 +55,7 @@
 * Authentication: https://infosec.mozilla.org/guidelines/iam/saml.html
 * Link Relations: http://microformats.org/wiki/existing-rel-values
 * HTML Headers: https://gethead.info/
+* Documentation: https://perldoc.perl.org/perlpodspec.html
 
 ## Adoption Rates
 
