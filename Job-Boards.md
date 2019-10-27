@@ -86,7 +86,12 @@ sac: sunrun kings lennar vsp
 
 solano: community-college bio-rad thatsmybank statefundca
 
+## Adjunct Pools
+* https://yosemite.peopleadmin.com/postings/search?utf8=%E2%9C%93&query=computer+adjunct&query_v0_posted_at_date=&1055=&938=&commit=Search
+
 ## Bookmarks
+
+https://agency.governmentjobs.com/modesto/default.cfm?action=viewJob&jobID=2600387
 
 https://yahoosports-jobs.tumblr.com/post/151030528812/front-end-engineer
 
