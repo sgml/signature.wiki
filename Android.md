@@ -1,7 +1,26 @@
 +metacritic +android site:en.wikipedia.org +ios -film -office -playstation -ds -psp -vita -3ds -xbox -windows -dreamcast
 
-## Keyboard/Developer Apps
+## React Native
 
+### Debugging
+
+https://facebook.github.io/react-native/docs/running-on-device
+
+https://medium.com/react-native-training/a-react-native-sound-recorder-and-player-npm-package-a5f9b3fc7eed
+
+https://www.androidcentral.com/lock-screen-customization-dead
+
+### Vanity Apps
+
+https://www.pdftron.com/blog/mobile/how-to-build-a-pdf-viewer-react-native/
+
+https://reactnativeexample.com/tag/calendars/
+
+https://docs.expo.io/versions/latest/sdk/sms/
+
+https://reactnativeexample.com/tag/calculator/
+
+## Keyboard/Developer Apps
 
 https://android.stackexchange.com/questions/1054/is-there-a-way-to-use-userscripts-greasemonkey-scripts-on-the-android-browser
 
