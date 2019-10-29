@@ -1,3 +1,8 @@
+## Editors
+* https://editor.method.ac/
+* https://svg-edit.github.io/svgedit/releases/svg-edit-2.8.1/svg-editor.html
+
+## References
 * https://thenounproject.com/term/cartoon/
 * https://en.wikipedia.org/wiki/Nonzero-rule
 * https://davidwalsh.name/cmx-js
