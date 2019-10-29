@@ -220,6 +220,10 @@ https://coolblindtech.com/
 
 https://blogs.microsoft.com/accessibility/
 
+## vendors
+
+http://teachingcommons.cdl.edu/access/procurement_process/demonstration.shtml
+
 ## aria-live
 
 http://whatsock.com/training/#hd24
