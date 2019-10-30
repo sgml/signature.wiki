@@ -73,28 +73,105 @@ app                                                       [target]
      └─ layout.scss
 </pre>
 
-**Cross-Browser Parity Testing**
+## Dockerization
+<pre>
+FROM node:10
+# use the latest LTS (long term support) version 10 of node
+
+WORKDIR /usr/src/app
+# the working directory for your application
+
+COPY package*.json ./
+# copy both package.json and package-lock.json
+
+RUN npm install
+# RUN npm ci --only=production for production only
+
+COPY . .
+# Bundle app source
+
+EXPOSE 8080
+# map port 8080 to the docker daemon
+
+CMD [ "node", "server.js" ]
+</pre>
+
+### dockerignore
+    touch .dockerignore
+Create a .dockerignore file in the same directory as your Dockerfile with following content:
+
+* node_modules
+* npm-debug.log
+
+This will prevent your local modules and debug logs from being copied onto your Docker image and possibly overwriting modules installed within your image.
+
+### Building your image
+Go to the directory that has your Dockerfile and run the following command to build the Docker image. The -t flag lets you tag your image so it's easier to find later using the docker images command:
+
+    docker build -t <your username>/node-web-app .
+Your image will now be listed by Docker:
+
+$ docker images
+
+### Example
+<pre>
+REPOSITORY                      TAG        ID              CREATED
+node                            10         1934b0b038d1    5 days ago
+<your username>/node-web-app    latest     d64d3505b0d2    1 minute ago
+Run the image
+Running your image with -d runs the container in detached mode, leaving the container running in the background. The -p flag redirects a public port to a private port inside the container. Run the image you previously built:
+</pre>
+
+    docker run -p 49160:8080 -d <your username>/node-web-app
+Print the output of your app:
+
+### Get container ID
+    $ docker ps
+
+### Print app output
+    $ docker logs <container id>
+
+### Example
+Running on http://localhost:8080
+If you need to go inside the container you can use the exec command:
+
+### Enter the container
+    $ docker exec -it <container id> /bin/bash
+
+### Test
+To test your app, get the port of your app that Docker mapped:
+
+    $ docker ps
+
+### Example
+ID            IMAGE                                COMMAND    ...   PORTS
+ecce33b30ebf  <your username>/node-web-app:latest  npm start  ...   49160->8080
+In the example above, Docker mapped the 8080 port inside of the container to the port 49160 on your machine.
+
+
+
+## Cross-Browser Parity Testing
 1. Run in IE11, Chrome, and Firefox
 1. Copy/Paste polyfills as an unminified script tag in index.html, then remove them one-by-one
 1. Find the corresponding npm polyfills, then replace the copy/paste code with the minified generated code
 1. Find the server.js source code and change its options to resolve server-side regressions
  
 
-**Cross-Project Parity Testing**
+## Cross-Project Parity Testing
 1. Run the scaffold project A
 1. Run the real project B
 1. Compare the directory structure of project A to project B 
 1. Copy hidden or missing node_modules from project A to project B
 1. Run the binaries in the node_modules/.bin directory directly without npm run or npm run-script to create config files
 
-**Defensive Programming**
+## Defensive Programming
 * https://blog.heroku.com/completing-autocomplete
 * https://basarat.gitbooks.io/typescript/docs/tips/defaultIsBad.html
 * https://hackernoon.com/import-export-default-require-commandjs-javascript-nodejs-es6-vs-cheatsheet-different-tutorial-example-5a321738b50f
 * https://news.ycombinator.com/item?id=13308948
 * https://github.com/webpack/webpack/tree/master/examples
 
-**References**
+## References
 * https://webpack.js.org/migrate/3
 * https://developers.google.com/web/fundamentals/performance/webpack/use-long-term-caching
 * https://github.com/webpack/docs/wiki/configuration
