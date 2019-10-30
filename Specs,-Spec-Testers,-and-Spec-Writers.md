@@ -66,6 +66,7 @@
 * https://node.green/nightly.html
 
 **References**
+* https://www.w3.org/TR/fetch-metadata/
 * https://www.w3.org/TR/runtime/
 * https://www.w3.org/2019/Process-20190301/
 * https://www.w3.org/TR/css-variables-1/
