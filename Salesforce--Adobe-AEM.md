@@ -2309,6 +2309,7 @@ dependencies composer d7 d8 development project site:drupal.org
 * https://www.drupal.org/project/examples
 * http://www.drupalmedia.org/
 * https://trends.builtwith.com/websitelist/Drupal-8
+* https://www.drupalpartners.com/
 * https://poets.org/
 * https://markerseven.com/case-study/medicalert-foundation
 * https://www.tntdrama.com/
