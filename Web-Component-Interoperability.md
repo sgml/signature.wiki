@@ -84,6 +84,7 @@ Conversely, if you want a value like false, true, null, or undefined to appear i
 
 ## REFERENCES
 * http://jeffcarp.github.io/frontend-hyperpolyglot/
+* https://apache.github.io/royale-docs/create-an-application/migrate-an-existing-app/migrate-from-flex.html
 * https://github.com/glimmerjs/glimmer-vm/blob/master/guides/11-glossary.md
 * https://ngdev.space/custom-elements-v1-and-angular-eb6b3fdb5c51
 * https://netbasal.com/understanding-the-magic-behind-angular-elements-8e6804f32e9f
