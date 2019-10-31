@@ -110,3 +110,7 @@ HTML Events are imperative events defined in the DOM specification as HTMLEvents
 * https://github.com/WICG/EventListenerOptions/blob/gh-pages/explainer.md
 
 * https://github.com/w3c/reporting/blob/master/EXPLAINER.md
+
+* [Using handleEvent with React](https://medium.com/@trukrs/using-handleevent-with-react-a75a6dc1fe16)
+
+* [Breaking out of the Matrix with React Portals and Mutation Observer](https://medium.com/@viacheslavlushchinskiy/breaking-out-of-the-matrix-with-react-portals-and-mutation-observer-b35b8d977235)
