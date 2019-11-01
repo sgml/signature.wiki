@@ -81,3 +81,7 @@
       </div>
       );
     }
+
+## Pattern
+
+Use createRef bound to a DOM element with a class attribute which has a string appended to it which is generated via Date.now()
