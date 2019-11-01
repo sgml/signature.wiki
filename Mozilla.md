@@ -8,6 +8,8 @@ https://developer.mozilla.org/en-US/docs/tag/NeedsBeginnerUpdate
 
 ## Firefox Extensions
 
+https://addons.mozilla.org/en-US/firefox/addon/h264ify/
+
 https://medium.muz.li/things-designers-should-know-about-seo-7f228998e539
 
 https://medium.com/@zorzini/mozillas-light-weight-web-design-tools-5cc983f715c3
