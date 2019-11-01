@@ -33,6 +33,7 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 
 ## Cheatsheets
 1. https://github.com/sapegin/jest-cheat-sheet
+1. https://reactjs.org/blog/2018/10/23/react-v-16-6.html
 1. https://reactjs.org/docs/hooks-faq.html
 1. https://hackernoon.com/the-react-state-museum-a278c726315
 1. https://medium.com/@paulanthonysalvatore/jest-my-summer-approaching-various-problems-with-jest-enzyme-fc1ad992aece
