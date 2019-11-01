@@ -61,7 +61,8 @@ security specialist
 accessibility specialist
 
 ## Bio
-regexp svg wai-aria coldfusion webextensions
+
+regexp svg wai-aria coldfusion webextensions coldfusion firefox d3 heroku analytics
 
 ## Marketplaces
 
