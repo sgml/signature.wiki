@@ -64,6 +64,8 @@ accessibility specialist
 
 regexp svg wai-aria coldfusion webextensions coldfusion firefox d3 heroku analytics
 
+analytics aggregation data-visualization deployment d3 highcharts firefox git webpack pwa
+
 ## Marketplaces
 
 https://codecanyon.net/category/html5/media
