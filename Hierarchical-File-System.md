@@ -37,6 +37,13 @@
 * https://docs.aws.amazon.com/storagegateway/latest/userguide/Requirements.html
 * https://www.ziaconsulting.com/wp-content/uploads/2017/07/ECM-Migration-Whitepaper.pdf
 
+
+## Recursion
+* https://rosettacode.org/wiki/Walk_a_directory/Recursively
+* https://code.adonline.id.au/folder-file-browser-dialogues-powershell/
+* https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/file-system/how-to-iterate-through-a-directory-tree
+* https://www.dotnetperls.com/recursive-file-list
+
 ## Streams to File Redirection
 * https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_redirection?view=powershell-6
 * https://ss64.com/nt/syntax-redirection.html
