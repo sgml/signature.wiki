@@ -187,7 +187,8 @@ Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-s
 * Deadly Creatures -  ( UPC: 785138301594 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=69538
 * Ben 10: Protector of Earth -  ( UPC: 879278340008 )
 * Order Up - 0 ( UPC: 802068101916 )
-* Epic Mickey 2 - 
+* Epic Mickey 2
+* Tales Of Symphonia: Dawn of the New World
 * Zack and Wiki: Quest for Barbados' Treasure - 0 ( UPC: 013388350018 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=12374
 * Dawn of Discovery - 0 ( UPC: 008888174493 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=74423
 * Sonic Unleashed -  ( UPC: 4974365142216 )
