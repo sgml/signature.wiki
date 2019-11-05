@@ -36,6 +36,7 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 1. https://reactjs.org/blog/2018/10/23/react-v-16-6.html
 1. https://reactjs.org/docs/hooks-faq.html
 1. https://hackernoon.com/the-react-state-museum-a278c726315
+1. https://github.com/mobxjs/mobx-react-lite
 1. https://medium.com/@paulanthonysalvatore/jest-my-summer-approaching-various-problems-with-jest-enzyme-fc1ad992aece
 1. https://engineering.classdojo.com/blog/2017/01/12/integration-testing-react-redux/
 1. https://github.com/airbnb/enzyme/blob/master/docs/guides/jsdom.md
@@ -73,6 +74,7 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 1. https://auth0.com/blog/managing-the-state-of-react-apps-with-mobx/
 1. https://github.com/taming-the-state-in-react/taming-the-state-in-react/blob/master/manuscript/06-mobx/00-mobx.md
 1. http://engineering.pivotal.io/post/tdd-mobx/
+1. https://github.com/gothinkster/react-mobx-realworld-example-app
 
 ## Migration
 1. https://itnext.io/build-a-view-framework-free-data-layer-based-on-mobx-integration-with-vue-1-8b524b86c7b8
