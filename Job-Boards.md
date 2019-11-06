@@ -80,6 +80,57 @@ analytics aggregation data-visualization deployment d3 highcharts firefox git we
   Developer tool: introduced and implemented BrowserRouter
   Articles: https://archive.org/stream/2018CssNotesForProfessionals/2018_css-notes-for-professionals_djvu.txt
 
+## Soft Skills
+
+1. Be able to fix basic PC issues
+
+2. Work the help desk.
+
+3. Do public speaking.
+
+4. Train someone. The best way to learn is to teach.
+
+5. Listen more than you speak.
+
+6. Know basic networking.
+
+7. Know basic system administration.
+
+8. Know how to take a network trace.
+
+9. Know the difference between latency and bandwidth. Latency is the amount of time to get a packet back and forth; bandwidth is the maximum amount of data a link can carry. They are related, but different. A link with high-bandwidth utilization can cause latency to go higher, but if the link isn't full, adding more bandwidth can't reduce latency.
+
+10. Script. 
+
+11. Back up. Before you do anything, for your own sake, back it up.
+
+12. Test backups. If you haven't tested restoring it, it isn't really there. Trust me.
+
+13. Document. 
+
+14. Read "The Cuckoo's Egg." 
+
+16. Run cable. It looks easy, but it isn't.
+
+17. You should know some energy rules of thumb. For example: A device consuming 3.5kW of electricity requires a ton of cooling to compensate for the heat. And I really do mean a ton, not merely "a lot." Note that 3.5kW is roughly what 15 to 20 fairly new 1U and 2U servers consume. One ton of cooling requires three 10-inch-round ducts to handle the air; 30 tons of air requires a duct measuring 80 by 20 inches. Thirty tons of air is a considerable amount.
+
+18. Manage at least one project.
+
+19. Understand operating costs versus capital projects. Operating costs are the costs to run the business. Capital equipment is made of assets that can have their cost spread over a time period -- say, 36 months. Operating costs are sometimes better, sometimes worse. Know which one is better -- it can make a difference between a yes and no.
+
+20. Learn the business processes.
+
+21. Don't be afraid to debate something you know is wrong. But also know when to stop arguing. It's a fine line between having a good idea and being a pain in the ass.
+
+22. If you have to go to your boss with a problem, make sure you have at least one solution.
+
+23. There is no such thing as a dumb question, so ask it ... once. Then write down the answer so that you don't have to ask it again. If you ask the same person the same question more than twice, you're an idiot (in their eyes).
+
+24. Even if it takes you twice as long to figure something out on your own versus asking someone else, take the time to do it yourself. You'll remember it longer. If it takes more than twice as long, ask.
+
+25. Learn how to speak without using acronyms.
+
+
 ## Marketplaces
 
 https://codecanyon.net/category/html5/media
