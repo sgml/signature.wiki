@@ -494,6 +494,8 @@ https://www.roberthalf.com/blog/job-market/22-best-technology-job-boards-you-nee
 # Class Bias
 * https://www.ituc-csi.org/IMG/pdf/samsung_web_en.pdf
 * https://news.ycombinator.com/item?id=16874015
+* https://www.independentnews.com/news/appeals-court-sides-with-llnl-retirees/article_74285a9c-9b55-11e8-9cc5-47fdf9f9fb9b.html
+* https://www.workplacefairness.org/court-cases?state=CA&view=print
 * https://corporate.findlaw.com/human-resources/employer-alert-amp-130-amp-133-negotiating-the-hidden.html
 * http://www.forensicglobal.org/whitepapers/tackling-employee-misclassification-106193.pdf
 * https://implicit.harvard.edu/implicit/selectatest.html
