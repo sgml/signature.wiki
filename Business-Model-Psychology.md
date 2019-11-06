@@ -512,6 +512,7 @@ xkcd t-shirts
 
 # Enterprise Bias
 * https://enterprise.google.com/search/
+* https://www.gluu.org/blog/the-decline-of-siteminder/
 * https://aalbc.com/blog/index.php/2017/07/04/2-ways-google-kills-book-websites/
 * https://nypost.com/2018/02/03/big-techs-monopolistic-rule-is-hiding-in-plain-sight/
 * http://www.oa.pa.gov/Policies/Documents/itp_sft009.pdf
