@@ -23,6 +23,7 @@
 
 ## Communities
 1. https://en.wikipedia.org/wiki/Category:Glossaries_of_computers
+1. https://www.dpsolutions.com/success-center/it-terminology-glossary
 
 ## Architectures
 1. https://docs.marklogic.com/guide/copyright/glossary
