@@ -68,8 +68,8 @@ analytics aggregation data-visualization deployment d3 highcharts firefox git we
 
 ## Exp Points
 
-  functional programming: 
-  a11y/WAI-ARIA:
+  functional programming: lazy eval via ES5 noSuchMethod
+  a11y/WAI-ARIA: Yes
   Unit tests: QUnit, Jest, Jasmine 
   End to end tests:  Selenium, Cucumber, Protractor
   Render callbacks: react-intl
