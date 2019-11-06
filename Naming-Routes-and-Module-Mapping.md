@@ -1,4 +1,5 @@
 ## HTML5 History Routes
+* https://www.sitepoint.com/single-page-app-without-framework/
 * http://krasimirtsonev.com/blog/article/deep-dive-into-client-side-routing-navigo-pushstate-hash
 * http://chrisawren.com/posts/Implementing-microstates-in-Backbone-js
 * https://marionette.gitbooks.io/marionette-guides/content/en/approuter/
