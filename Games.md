@@ -797,7 +797,8 @@ Constructor
 
 ### Co-Op
 Keep Talking and Nobody Explodes
-River City Girls
+Fight'n Rage
+River City Girlsh
 Portal Knights
 Dynasty Warriors 9
 Lego Ninjago
