@@ -1,3 +1,11 @@
+## Babel
+
+https://medium.com/@WebReflection/js-is-not-worse-than-84a5fca0e87d
+
+## Abstractions
+
+https://inventingwithmonster.io/20190207-break-the-rules-of-react-hooks/#running-hooks-within-a-loop
+
 ## X-Tag
 <pre>
 xtag.create('x-clock', class extends XTagElement {
