@@ -12,6 +12,11 @@ http://www.theunixschool.com/2012/06/awk-10-examples-to-group-data-in-csv-or.htm
 ## Culture
 * https://www.adobe.com/content/dam/acom/en/security/pdfs/adb_security-culture-wp.pdf
 
+## OTP
+
+http://www.quuxlabs.com/blog/2010/09/paper-token-gutenbergs-version-of-one-time-passwords/
+
+
 ## References
 * https://www.owasp.org/index.php/OWASP_Periodic_Table_of_Vulnerabilities
 * https://www.mozilla.org/en-US/about/policy/lean-data/build-security/
