@@ -66,6 +66,20 @@ regexp svg wai-aria coldfusion webextensions coldfusion firefox d3 heroku analyt
 
 analytics aggregation data-visualization deployment d3 highcharts firefox git webpack pwa
 
+## Exp Points
+
+  functional programming: 
+  a11y/WAI-ARIA:
+  Unit tests: QUnit, Jest, Jasmine 
+  End to end tests:  Selenium, Cucumber, Protractor
+  Render callbacks: react-intl
+  bundlers: Webpack, Grunt, Maven
+  Profiling: Selenium HAR file analysis, Lighthouse
+  Debugger: Snippets, dynamic breakpoints
+  State management: CSSOM, templateCache, MobX
+  Developer tool: introduced and implemented BrowserRouter
+  Articles: https://archive.org/stream/2018CssNotesForProfessionals/2018_css-notes-for-professionals_djvu.txt
+
 ## Marketplaces
 
 https://codecanyon.net/category/html5/media
