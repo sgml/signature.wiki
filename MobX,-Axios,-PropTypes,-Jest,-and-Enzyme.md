@@ -77,6 +77,9 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 1. https://github.com/gothinkster/react-mobx-realworld-example-app
 
 ## Migration
+1. https://levelup.gitconnected.com/how-to-manage-state-in-ionic-2-apps-with-mobx-df659de6a8aa
+1. https://www.codementor.io/petarvukasinovic/redux-vs-vuex-for-state-management-in-vue-js-n10yd7g2f
+1. https://medium.com/supercharges-mobile-product-guide/angular-redux-the-lesson-weve-learned-for-you-93bc94391958
 1. https://itnext.io/build-a-view-framework-free-data-layer-based-on-mobx-integration-with-vue-1-8b524b86c7b8
 1. https://codeburst.io/migrating-from-redux-to-mobx-state-tree-straight-to-the-steps-735ae20d6cd5
 1. https://goshakkk.name/controlled-vs-uncontrolled-inputs-react/
