@@ -223,3 +223,10 @@ https://www.analyticsvidhya.com/blog/2015/12/job-roles-data-science-industry-who
 https://www.salesforce.com/blog/2017/01/resume-strategies-senior-level-jobs.html
 
 https://searchbusinessanalytics.techtarget.com/news/450421696/Data-analytics-tool-for-data-scientists-goes-beyond-BI-visualization
+
+https://zapier.com/blog/companies-hiring-remote-workers/
+
+https://zapier.com/learn/remote-work/
+
+https://hackernoon.com/the-ultimate-list-of-resources-for-remote-workers-aefb24529c4f
+
