@@ -107,6 +107,7 @@ https://www.occ.treas.gov/publications/publications-by-type/comptrollers-handboo
 https://www.irs.gov/retirement-plans/employee-stock-ownership-plans-esops
 https://www.irs.gov/retirement-plans/s-corporation-esop-guidance
 https://www.sba.gov/offices/headquarters/ofa/resources/4018
+https://www.uschamber.com/co/run/finance/employee-taxes-for-w2-vs-1099-workers
 
 https://en.wikipedia.org/wiki/Shift_Communications
 https://en.wikipedia.org/wiki/Chelsea_Green_Publishing
