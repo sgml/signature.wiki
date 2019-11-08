@@ -24,6 +24,11 @@ title:firefox title:chrome +webextension site:github.com -title:issue
 * Parseur: https://chrome.google.com/webstore/detail/parseur/nehphjhcffmoaajeoeehlohbndahlolm
 * Flix Plus: https://chrome.google.com/webstore/detail/flix-plus-by-lifehacker/fcjjgdnadfneaamhipplgpfkdnbfagla
 
+## Theming
+* https://morpheondark.com/
+* https://www.chromethemer.com/menu.html
+* https://medium.com/@rajithaeye/how-to-create-a-chrome-theme-d7f96cd6aba4
+
 ## Github
 * Hosting: https://add0n.com/
 * Github Notifier: https://chrome.google.com/webstore/detail/github-notifier/hoapibhhppbolnldjengllkcdbpbbgih?hl=en
