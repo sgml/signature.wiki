@@ -3,6 +3,39 @@ if (String(this.xhr.keyword).trim() === String(this.handleChange.keyword).trim()
     GO();
     }
 
+
+userIDs.reduce( async (previousPromise, nextID) => {
+  await previousPromise;
+  return methodThatReturnsAPromise(nextID);
+}, Promise.resolve());
+
+while (k < len) {
+  if (k in o) {
+    value = callback(value, o[k], k, o);
+  }
+  k++;
+}
+
+function methodThatReturnsAPromise(id) {
+  return new Promise((resolve, reject) => {
+    setTimeout(() => {
+      console.log(`Processing ${id}`);
+      resolve(id);
+    }, 1000);
+  });
+}
+
+let result = [1,2,3].reduce( (accumulatorPromise, nextID) => {
+  return accumulatorPromise.then(() => {
+    return methodThatReturnsAPromise(nextID);
+  });
+}, Promise.resolve());
+
+result.then(e => {
+  console.log("Resolution is complete! Let's party.")
+});
+
+
 ## Debounce
 * https://gist.github.com/beaucharman/e46b8e4d03ef30480d7f4db5a78498ca
 * https://codeburst.io/throttling-and-debouncing-in-javascript-646d076d0a44?gi=4117630fb481
