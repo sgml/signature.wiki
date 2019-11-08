@@ -84,6 +84,9 @@ result.then(e => {
 
 ## Idioms and Gotchas
 * https://itnext.io/a-pragmatic-overview-of-async-hooks-api-in-node-js-e514b31460e9
+* https://www.freecodecamp.org/news/promise-all-in-javascript-with-example-6c8c5aea3e32/
+* https://2ality.com/2019/08/promise-combinators.html
+* https://sungcodes-v2.netlify.com/blog/2019/05/18/promise-race-vs-promise-any-and-promise-all-vs-promise-allsettled/
 * https://medium.com/@ian.mundy/async-event-handlers-in-react-a1590ed24399
 * https://github.com/facebook/react/issues/11508
 * https://github.com/facebook/react/issues/1159
