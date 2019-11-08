@@ -29,6 +29,11 @@ title:firefox title:chrome +webextension site:github.com -title:issue
 * https://www.chromethemer.com/menu.html
 * https://medium.com/@rajithaeye/how-to-create-a-chrome-theme-d7f96cd6aba4
 
+## Use Cases
+* https://medium.com/@viditsaxena/list-of-everything-a-chrome-extension-can-do-and-what-it-needs-to-do-so-d2ca4a84131a
+* https://developers.google.com/web/tools/chrome-devtools/customize
+* https://www.valentinog.com/blog/engines/
+
 ## Github
 * Hosting: https://add0n.com/
 * Github Notifier: https://chrome.google.com/webstore/detail/github-notifier/hoapibhhppbolnldjengllkcdbpbbgih?hl=en
