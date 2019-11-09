@@ -88,6 +88,8 @@
 ## Icons
 * https://en.wikipedia.org/wiki/Elly_Mayday
 * https://en.wikipedia.org/wiki/Olmec_colossal_heads
+* https://localemagazine.com/musician-ziggy-marley-new-album/
+* https://jamaicans.com/the-top-10-ziggy-marley-songs/
 
 ## Hip Hop Models
 * https://tinyurl.com/y4hvb28s
