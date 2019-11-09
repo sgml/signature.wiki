@@ -8,6 +8,12 @@ chrome://flags/#allow-insecure-localhost
 * https://portal.liferay.dev/docs/7-1/deploy/-/knowledge_base/d/authentication-verifiers
 * https://requests.kennethreitz.org/en/master/user/authentication/
 * https://learning.getpostman.com/docs/postman/sending-api-requests/authorization/
+* https://swagger.io/docs/specification/authentication/
+* https://www.elastic.co/guide/en/elasticsearch/reference/6.7/trb-security-kerberos.html
+* https://www.ateam-oracle.com/identity-propagation-from-oag-to-rest-apis-protected-by-owsm
+* https://hc.apache.org/httpcomponents-client-4.5.x/tutorial/html/authentication.html
+* https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.0/html-single/server_administration_guide/index
+* https://www.codeproject.com/Articles/1090252/Token-Based-Authentication-using-Postman-as-Client
 
 ## References
 * https://developer.yahoo.com/oauth2/guide/flows_authcode/
