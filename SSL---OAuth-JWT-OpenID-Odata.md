@@ -1,6 +1,14 @@
 ## Chrome SSL Flags
 chrome://flags/#allow-insecure-localhost
 
+## Auth Headers
+* https://blogs.oracle.com/enterprisetechtips/adding-authentication-mechanisms-to-the-glassfish-servlet-container
+* https://buildmedia.readthedocs.org/media/pdf/requests/latest/requests.pdf
+* https://docs.servicestack.net/authentication-and-authorization
+* https://portal.liferay.dev/docs/7-1/deploy/-/knowledge_base/d/authentication-verifiers
+* https://requests.kennethreitz.org/en/master/user/authentication/
+* https://learning.getpostman.com/docs/postman/sending-api-requests/authorization/
+
 ## References
 * https://developer.yahoo.com/oauth2/guide/flows_authcode/
 * https://www.oauth.com/oauth2-servers/map-oauth-2-0-specs/
