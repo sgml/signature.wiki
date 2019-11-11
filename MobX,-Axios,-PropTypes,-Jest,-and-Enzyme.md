@@ -79,6 +79,8 @@ Update the key on a component method to force a re-render.
 1. https://github.com/gothinkster/react-mobx-realworld-example-app
 
 ## Migration
+1. https://tech.small-improvements.com/how-to-migrate-an-angularjs-1-app-to-react/
+1. https://medium.com/hoopeez/the-deep-dive-migration-from-angular-to-react-ea5a807e95eb
 1. https://levelup.gitconnected.com/how-to-manage-state-in-ionic-2-apps-with-mobx-df659de6a8aa
 1. https://medium.com/hacking-talent/setstate-vs-mobx-1e81688b746
 1. https://www.codementor.io/petarvukasinovic/redux-vs-vuex-for-state-management-in-vue-js-n10yd7g2f
