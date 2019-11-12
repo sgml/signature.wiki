@@ -313,6 +313,7 @@ Create filters to replace directives
 * https://www.bing.com/webmaster/help/markup-reviews-aggregated-785302d2
 * https://www.bing.com/webmaster/help/marking-up-your-site-with-structured-data-3a93e731
 * https://www.thirdandgrove.com/insights/creating-a-tracking-pixel-with-drupal/
+* https://www.w3.org/TR/html-polyglot/
 
 ## Pixel Tracking
 * https://cloud.google.com/solutions/serverless-pixel-tracking
