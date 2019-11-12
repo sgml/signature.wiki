@@ -26,6 +26,8 @@ https://github.com/facebook/react/blob/master/packages/react-dom/src/__tests__/R
 
 https://www.w3.org/2001/tag/doc/promises-guide#when-not-to-use
 
+https://www.w3.org/2011/04/webrtc/wiki/images/9/97/ModernWebRTC.pdf
+
 ## String formatting
 http://www.cse.psu.edu/~trj1/cse544-f15/docs/aeg-current.pdf
  
