@@ -71,6 +71,7 @@ result.then(e => {
 * http://2ality.com/2014/10/es6-promises-api.html
 * https://javascript.info/async-await
 * https://www.sitepoint.com/flow-control-callbacks-promises-async-await/
+* https://www.w3.org/TR/requestidlecallback/
 
 ## Boilerplate
 * https://jonbellah.com/articles/async-await/
