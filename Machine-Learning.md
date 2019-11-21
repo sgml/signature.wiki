@@ -192,10 +192,10 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://chatterbot.readthedocs.io/en/stable/tutorial.html
 
 ## Slackbots
-https://medium.com/slack-developer-blog/conversing-with-ai-on-slack-5af2561f98a5
-https://medium.com/@SAPCAI/a-natural-language-slackbot-19ca5b0fc64b
-https://uxplanet.org/design-lessons-from-building-an-ai-slackbot-for-uncle-brian-73f5a9b1fe89
-https://dzone.com/articles/build-a-scheduler-slackbot-in-30-minutes
+* https://medium.com/slack-developer-blog/conversing-with-ai-on-slack-5af2561f98a5
+* https://medium.com/@SAPCAI/a-natural-language-slackbot-19ca5b0fc64b
+* https://uxplanet.org/design-lessons-from-building-an-ai-slackbot-for-uncle-brian-73f5a9b1fe89
+* https://dzone.com/articles/build-a-scheduler-slackbot-in-30-minutes
 
 ## Finite State Machine
 * https://borjaballe.github.io/other/phdthesis.pdf
@@ -220,6 +220,9 @@ https://dzone.com/articles/build-a-scheduler-slackbot-in-30-minutes
 * https://www.oreilly.com/library/view/natural-language-annotation/9781449332693/ch04.html
 * https://www.quora.com/How-do-I-design-a-system-to-query-the-database-based-on-natural-language-input
 
+## Video Games
+* https://www.gamasutra.com/view/news/269634/7_examples_of_game_AI_that_every_developer_should_study.php
+* https://bleacherreport.com/articles/2796233-inside-nba2ks-journey-to-the-top-of-sports-gaming
 ## Prediction
 * https://dalibornasevic.com/posts/61-intro-to-machine-learning-in-ruby
 * http://blogs.perl.org/users/sergey_kolychev/2017/02/machine-learning-in-perl.html
