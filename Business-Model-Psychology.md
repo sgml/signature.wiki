@@ -490,6 +490,7 @@ https://www.roberthalf.com/blog/job-market/22-best-technology-job-boards-you-nee
 # Cultural Bias
 * https://en.wikipedia.org/wiki/Croatan
 * https://en.wikipedia.org/wiki/Sweatt_v._Painter
+* https://bleacherreport.com/articles/2796233-inside-nba2ks-journey-to-the-top-of-sports-gaming
 * https://cis.org/sites/default/files/2018-08/Employers_H1B_2017.pdf
 * https://digitalworks.union.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1036&context=theses
 
