@@ -302,6 +302,7 @@
 * https://trends.builtwith.com/websitelist/Python-3.5
 
 # Team Building
+* https://www.gamasutra.com/view/news/318588/The_great_video_game_exodus.php
 * https://blog.codinghorror.com/what-does-stack-overflow-want-to-be-when-it-grows-up/
 * http://fortune.com/2015/08/18/most-likely-to-succeed/
 * https://resources.sei.cmu.edu/asset_files/Presentation/2006_017_001_22322.pdf
