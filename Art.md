@@ -91,8 +91,8 @@
 * https://localemagazine.com/musician-ziggy-marley-new-album/
 * https://jamaicans.com/the-top-10-ziggy-marley-songs/
 
-## Hip Hop Models
-* https://tinyurl.com/y4hvb28s
+## Hip Hop
+* https://www.datpiff.com/Ms-Dynamite-A-Little-Darker-mixtape.1089.html
 
 ## Philosophies
 * https://en.wikipedia.org/wiki/Stalking_horse
