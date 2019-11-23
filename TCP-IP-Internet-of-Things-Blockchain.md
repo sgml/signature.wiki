@@ -4,6 +4,7 @@
 
 ## Protocols
 * https://tools.ietf.org/html/rfc7228
+* https://developer.apple.com/library/archive/documentation/NetworkingInternet/Conceptual/NetworkingConcepts/NetworkingBasics/NetworkingBasics.html
 * https://rcpmag.com/articles/2017/04/01/why-iot-sucks.aspx
 * https://www.welivesecurity.com/2016/10/24/10-things-know-october-21-iot-ddos-attacks/
 * https://dial.uclouvain.be/memoire/ucl/en/object/thesis%3A366/datastream/PDF_01/view
