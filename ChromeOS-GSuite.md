@@ -22,6 +22,9 @@ The Chromium developer how-tos and Group Policy presentations outline all of the
 # Zoom
 https://support.zoom.us/hc/en-us/articles/201974323-Using-the-Zoom-Chrome-Extension
 
+# Print
+* https://www.amplifiedit.com/google-cloud-print/
+
 # C202
 * https://www.ifixit.com/Wiki/Asus_Chromebook_C202_Troubleshooting
 * https://www.ifixit.com/Document/2289/.pdf
