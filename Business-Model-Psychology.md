@@ -54,6 +54,7 @@
 * https://patents.google.com/patent/US7109869B2/en
 
 # Resource Bias
+* http://www.thefilmcollaborative.org/blog/category/distribution-platformsindustry/
 * https://academic.oup.com/jla/article/9/1/51/3572441
 * http://www.dla.mil/Portals/104/Documents/J8Finance/DLA%20WCF%20FY18%20AFR%20Master.pdf
 * https://www.airuniversity.af.edu/Portals/10/AUPress/Books/B_0029_MEILINGER_PATHS_OF_HEAVEN.pdf
