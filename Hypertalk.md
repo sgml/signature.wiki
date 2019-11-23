@@ -1,0 +1,3 @@
+* https://apple.fandom.com/wiki/HyperTalk
+* http://www.memoryhole.net/~kyle/newwebsite/Curriculum_Vitae_files/hypertalk.pdf
+* http://www.jaedworks.com/hypercard/HT-Masters/scripting.html
