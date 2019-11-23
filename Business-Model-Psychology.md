@@ -146,6 +146,9 @@
 # Obscure Bias
 * https://www.upi.com/Odd_News/2018/10/01/Machine-uses-intricate-chain-reaction-to-dispense-lemonade/9171538418382/
 * https://www.avvo.com/legal-answers/someone-threw-a-glass-bottle-at-my-car--from-his-c-233630.html
+* https://www.geek.com/games/no-surprise-wii-u-gamepad-prototype-was-two-wiimotes-taped-to-a-monitor-1531506/
+* https://hiphopdx.com/news/id.53459/title.interview-speech-discovered-the-tupac-of-this-era-filming-16-bars-documentary
+* https://arstechnica.com/gaming/2015/07/fabled-sony-nintendo-play-station-prototype-discovered/
 
 # Biography Bias
 * https://www.thoughtco.com/biography-of-alexandre-dumas-4165382
