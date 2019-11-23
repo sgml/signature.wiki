@@ -27,6 +27,9 @@ https://reactjs.org/docs/composition-vs-inheritance.html
 
 https://davidwalsh.name/react-force-render
 
+## Simplest Documentation
+https://duktape.org/guide.html
+
 ## Simplest MVC
 https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache.html
 
