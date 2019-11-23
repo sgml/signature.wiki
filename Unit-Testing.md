@@ -717,3 +717,5 @@ http://www.oracle.com/us/technologies/java/assertions-139853.html
 * https://codeburst.io/a-skeptics-guide-to-frontend-testing-part-1-5de4806ad300
 
 * https://medium.com/@jeantimex/how-to-open-source-your-react-components-a2128c75b5b6
+
+* https://www.chaijs.com/api/test/
