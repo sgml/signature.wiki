@@ -25,9 +25,14 @@ Use the following process:
 
 **Google** Google Cloud Storage | Google Cloud Pub/Sub | BigQuery | Cloud Launcher
 
+https://www.cloudbooklet.com/centos-7-server-setup-on-google-cloud-platform/
+
 **Azure** App Service | Container Service | Functions | Search | Bing Speech API | Data Factory | Batch
 
+https://docs.microsoft.com/en-us/azure/virtual-machines/linux/quick-create-portal
+
 https://www.cardinalsolutions.com/blog/2017/10/an_amazing_list_of_free_azure_services
+
 
 **Heroku** PostGres | PHP | Node.js
 
@@ -38,9 +43,10 @@ Develop on Heroku, store on Google, control on AWS, share on Azure
 Perl Jenkins Redis
 
 * https://hub.openshift.com/quickstarts/100-perl-5-10
+* https://access.redhat.com/documentation/en-us/reference_architectures/2017/html-single/build_and_deployment_of_java_applications_on_openshift_container_platform_3/index
 * https://tech.mybuilder.com/virtual-hosts-with-docker/
 * https://www.nearform.com/blog/develop-in-minishift-deploy-to-openshift/
-
+ 
 **Electric Flow**
 * [ElectricCommander](http://docs.electric-cloud.com/commander_doc/CommanderIndex.html)
 * [Welcome to ElectricCommander](http://docs.electric-cloud.com/commander_doc/5_3/Mobile/Help/Advanced/Content/Welcome.htm)
