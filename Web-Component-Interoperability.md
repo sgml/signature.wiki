@@ -6,6 +6,8 @@ https://medium.com/@WebReflection/js-is-not-worse-than-84a5fca0e87d
 
 https://inventingwithmonster.io/20190207-break-the-rules-of-react-hooks/#running-hooks-within-a-loop
 
+* https://americanexpress.io/hydra/
+
 ## X-Tag
 <pre>
 xtag.create('x-clock', class extends XTagElement {
