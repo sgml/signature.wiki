@@ -1,4 +1,6 @@
-achsah keturah kezia jael asherah
+achsah keturah kezia jael asherah alizia zulaikha
+
+https://www.urbandictionary.com/define.php?term=Alizia
 
 https://www.lessonplanet.com/search?keywords=tupac
 
