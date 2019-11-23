@@ -3,11 +3,6 @@
 * https://amer-ali.github.io/jsontron/Jsontron-tutorial-v1.pdf
 * http://schematron.com/2018/11/schematron-validation-of-json-data/
 
-## OPML
-* http://opml2csv.com/
-* http://faq.netvibes.com/knowledgebase/articles/384846-how-do-i-create-an-opml-file-from-a-list-of-rss-ur
-* https://indieweb.org/OPML
-* https://developer.feedly.com/v3/opml/
 ## CSV
 * https://mounirmesselmeni.github.io/2012/11/20/reading-csv-file-with-javascript-and-html5-file-api/
 * https://www.slideshare.net/emielpaasschens/xml-business-rules-validation-with-schematron
