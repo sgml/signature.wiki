@@ -6,3 +6,5 @@
 * https://developer.companieshouse.gov.uk/api/docs/index/gettingStarted/introductionToAPI.html
 * https://developers.arcgis.com/javascript/3/jshelp/inside_esri_request.html
 * https://www.gov.uk/guidance/gds-api-technical-and-data-standards
+* https://www.bing.com/api/maps/sdk/mapcontrol/isdk/geojsonreadexternal
+
