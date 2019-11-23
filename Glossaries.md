@@ -10,6 +10,7 @@
 1. https://docs.alfresco.com/glossary/terms/glossary-terms.html
 1. http://mindprod.com/jgloss/masterindex.html
 1. https://dita.xml.org/glossary
+1. https://resources.data.gov/tools/glossary/
 
 ## DevOps
 1. http://www.drdobbs.com/cpp/computer-programming-and-precise-termino/208808373
