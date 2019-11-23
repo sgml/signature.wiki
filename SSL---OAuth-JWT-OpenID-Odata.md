@@ -126,6 +126,12 @@ chrome://flags/#allow-insecure-localhost
 
 ## OIDC
 https://www.smashingmagazine.com/2017/06/guide-switching-http-https/
+https://docs.cloudfoundry.org/api/uaa/version/74.4.0/index.html
+https://cloud.google.com/identity-platform/docs/managing-providers-programmatically
+https://developers.cloudflare.com/access/configuring-identity-providers/generic-oidc/
+https://wiki.egi.eu/wiki/AAI_guide_for_IdPs
+https://medium.com/@sagarag/reloading-saml-idp-discovery-693b6bff45f0
+https://ldapwiki.com/wiki/Openid-configuration
 https://www.gilesorr.com/blog/ocsp-hsts.html
 https://security.stackexchange.com/questions/182873/why-isnt-pkce-encouraged-for-single-page-apps
 https://docops.ca.com/ca-api-management-oauth-toolkit/3-6/en/openid-connect-implementation/open-id-connect-implementation-details
