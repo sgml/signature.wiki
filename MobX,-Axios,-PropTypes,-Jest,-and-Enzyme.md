@@ -35,6 +35,7 @@ Update the key on a component method to force a re-render.
 
 ## Cheatsheets
 1. https://medium.com/@cameronfletcher92/mobdux-combining-the-good-parts-of-mobx-and-redux-61bac90ee448
+1. https://hackernoon.com/introduction-to-redux-and-mobx-e6fa98b6479
 1. https://github.com/sapegin/jest-cheat-sheet
 1. https://reactjs.org/blog/2018/10/23/react-v-16-6.html
 1. https://reactjs.org/docs/hooks-faq.html
