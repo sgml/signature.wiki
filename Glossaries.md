@@ -27,6 +27,7 @@
 
 ## Architectures
 1. https://docs.marklogic.com/guide/copyright/glossary
+1. https://techietweak.wordpress.com/2015/07/05/mdp/
 1. https://social.technet.microsoft.com/wiki/contents/articles/20580.wiki-glossary-of-technology-acronyms.aspx
 1. https://www.adha.org/sites/default/files/7773_PR_Journalism_Glossary.pdf
 1. https://tools.ietf.org/html/rfc4949
