@@ -994,7 +994,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * The Disgaea Triple Play Collection
 * inFamous Collection
 * Diablo III
-* Assassin's Creed Ezio Trilogy
+* Assassin's Creed Rogue
 * BioShock Infinite: The Complete Edition
 * Grand Theft Auto IV Complete Edition
 * EA Sports Active 2.0 Bundle
