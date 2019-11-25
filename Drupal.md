@@ -281,6 +281,7 @@
 * https://itechnologyafrica.com
 * https://us.sunpower.com
 * https://www.sonic.com
+* https://www.jackdaniels.com
 * https://si.edu
 * https://un.org
 * https://www.sec.gov
@@ -289,6 +290,8 @@
 
 ### Sponsors
 * https://www.drupal.org/united-nations
+* https://www.webdevelopmentgroup.com/2018/11/top-ranked-drupal-websites/
+* https://medium.com/civicactions/silence-is-not-an-option-helping-doctors-without-borders-speak-up-for-vulnerable-humans-7bf5940a19cd
 
 ### Export
 * https://www.drupal.org/project/views_data_export
