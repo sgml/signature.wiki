@@ -36,6 +36,7 @@ https://github.com/TheCraigHewitt/Seriously-Simple-Podcasting/blob/master/templa
 ## Bookmarks
 * http://rssfeeds.packersnews.com/packersnews/home&x=1
 * https://feed.syntax.fm/rss
+* http://feeds.earhustlesq.com/earhustlesq
 * https://www.mysportsfeeds.com/data-feeds/
 * http://feeds.bbci.co.uk/news/rss.xml
 * https://rss.upi.com/news/news.rss
