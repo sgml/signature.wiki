@@ -48,7 +48,7 @@ https://github.com/TheCraigHewitt/Seriously-Simple-Podcasting/blob/master/templa
 * http://www.eastbaytimes.com/rss
 * https://www.cerescourier.com/rss/
 * https://about.radiopublic.com/feed/
-* https://www.housingwire.com/rss/articles
+* https://www.housingwire.com/rss/
 * https://www.xml.com/feed/all/
 * https://open.nytimes.com/feed
 * http://newsone.com/feed
