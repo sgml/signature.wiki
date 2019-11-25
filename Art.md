@@ -94,6 +94,7 @@
 ## Hip Hop
 * https://www.datpiff.com/Ms-Dynamite-A-Little-Darker-mixtape.1089.html
 * https://akala.tmstor.es/cart/product.php?id=32563
+* https://en.wikipedia.org/wiki/Care_Package_(album)
 
 ## Philosophies
 * https://en.wikipedia.org/wiki/Stalking_horse
