@@ -1,0 +1,307 @@
+### Search Queries
+* project references resources field overview roadmap -issues domain:www.drupal.org
+* title:faq site:www.drupal.org
+* dependencies composer d7 d8 development project site:drupal.org
+
+### Projects
+* https://www.drupal.org/project/devel
+* https://www.drupal.org/docs/8/core/modules/search/overview
+* https://www.drupal.org/docs/8/core/modules/book/overview
+* https://www.drupal.org/docs/8/modules/sitemap
+* https://www.drupal.org/project/module_filter
+* https://www.drupal.org/project/features
+* https://www.drupal.org/project/ui_patterns
+* https://www.drupal.org/project/salesforce
+* https://www.drupal.org/project/indieweb
+* https://www.drupal.org/project/gender
+* https://www.drupal.org/project/rules
+* https://www.drupal.org/project/features
+* https://www.drupal.org/project/comment_notify
+* https://www.drupal.org/docs/8/modules/salesforce-suite
+* https://www.drupal.org/project/ace_editor
+* https://www.drupal.org/project/epub/
+* https://www.drupal.org/project/feeds_ex
+* https://www.drupal.org/project/webform
+* https://www.drupal.org/project/google_feeds
+* https://www.drupal.org/project/google_cse
+* https://www.drupal.org/project/transform_uploaded_image
+* https://www.drupal.org/project/fff
+* https://www.drupal.org/project/openapi
+* https://www.drupal.org/project/tota11y
+* https://www.drupal.org/project/ldap
+* https://www.drupal.org/project/recaptcha
+* https://www.drupal.org/core/gates
+* https://www.drupal.org/association/faq
+* https://www.drupal.org/project/mediawiki_api
+* https://www.drupal.org/project/indeed_search
+* https://www.drupal.org/project/config_ignore
+
+### APIs
+* https://getcomposer.org/doc/03-cli.md
+* https://www.drupal.org/docs/8/modules/external-entities/example-1-wikipedia
+* https://colorfield.be/blog/react-and-drupal-8-json-api-2
+* https://www.drupal.org/docs/8/modules/graphql
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/best_practices/8.8.x
+* https://api.drupal.org/api/drupal/core%21modules%21rdf%21rdf.module/group/rdf/8.8.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21database.api.php/group/schemaapi/8.8.x
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/typed_data/8.8.x
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/utility/8.8.x
+* https://www.drupal.org/docs/8/api/cache-api/
+* https://www.drupal.org/docs/8/api/plugin-api/why-plugins
+
+### Presentations
+* https://www.drupalgovcon.org/sites/default/files/session/slides/2018-08/2018%20-%20Drupal%20GovCon%20-%20D8%20Development.pdf
+* https://www.linuxjournal.com/sites/default/files/2018-11/GeekGuide-Symantec-Drupal8Migration.pdf
+* https://poplarware.com/sites/default/files/downloads/IntroEntities.pdf
+* https://2018.badcamp.org/sites/default/files/session/files/2018-08/Understanding%20Drupal.pdf
+
+### Render
+* https://www.drupal.org/docs/8/core/modules/views/disable-views-caching
+* https://webdev.iac.gatech.edu/blog/drupal-8-caching-for-dummies
+* https://www.drupal.org/docs/user_guide/en/prevent-cache-clear.html
+* https://www.drupal.org/docs/8/core/modules/dynamic-page-cache/overview
+* https://www.drupal.org/docs/8/api/cache-api/cache-tags
+* https://www.drupal.org/docs/8/api/render-api/cacheability-of-render-arrays
+* https://www.drupal.org/project/drupal/issues/2225765
+
+### Migration
+* https://www.drupal.org/project/usage
+* https://www.drupal.org/docs/8/upgrade/known-issues-when-upgrading-from-drupal-6-or-7-to-drupal-8
+* https://www.drupal.org/docs/8/api/migrate-api
+* https://kalamuna.atlassian.net/wiki/spaces/KALA/pages/116230409/Migrating+to+Drupal+8+from+previous+versions
+* https://www.drupal.org/docs/8/system-requirements/php-requirements
+* https://www.drupal.org/docs/8/distributions/open-social/installing-and-updating
+* https://dri.es/the-future-of-decoupled-drupal
+* https://www.drupal.org/core/experimental
+* https://dri.es/drupal-8-2-now-with-more-outside-in
+* https://www.drupal.org/docs/8/update/update-core-manually
+* https://www.drupal.org/docs/8/modules/configuration-split
+* https://www.drupal.org/blog/drupal-8-5-0
+* https://www.drupal.org/blog/drupal-8-6-0
+* https://www.drupal.org/blog/drupal-8-7-0
+* https://drupal.stackexchange.com/questions/278021/core-doesnt-update-with-composer
+* https://alvinalexander.com/drupal/list-drush-9-commands-for-drupal-8
+
+### Issues
+* https://www.drupal.org/project/issues/search?text=&projects=Drupal+core&assigned=&submitted=&project_issue_followers=&status%5B%5D=14&categories%5B%5D=3&issue_tags_op=%3D&issue_tags=
+* https://www.drupal.org/project/issues/search?text=&projects=Drupal+core&assigned=&submitted=&project_issue_followers=&status%5B%5D=14&priorities%5B%5D=300&categories%5B%5D=1&issue_tags_op=%3D&issue_tags=
+* https://www.drupal.org/project/issues/search?text=&projects=Drupal+8&assigned=&submitted=&project_issue_followers=&status%5B%5D=1&categories%5B%5D=4&issue_tags_op=%3D&issue_tags=
+
+### Integrations
+* https://www.drupal.org/project/project_module?f%5B0%5D=im_vid_44%3A13028&f%5B1%5D=im_vid_46%3A9988&f%5B2%5D=im_vid_3%3A186018&f%5B3%5D=drupal_core%3A7234&f%5B4%5D=sm_field_project_type%3Afull&f%5B5%5D=bs_project_release_has_full%3Atrue&f%5B6%5D=sm_field_security_advisory_cover%3Acovered&text=&solrsort=ds_created+desc&op=Search
+* https://www.drupal.org/project/jsonrpc
+* https://www.drupal.org/project/websocket
+* https://www.drupal.org/project/mongodb
+* https://www.drupal.org/project/book_blocks
+* https://www.drupal.org/project/similarterms
+* https://www.drupal.org/project/metatag
+* https://www.drupal.org/project/ga
+* https://www.drupal.org/project/amp_cts
+* https://www.drupal.org/project/visitors
+* https://www.drupal.org/project/simple_sitemap
+* https://www.drupal.org/project/saml_rules
+* https://www.drupal.org/project/oauth_login_oauth2
+* https://www.drupal.org/project/api_proxy
+* https://www.drupal.org/project/structured_data
+* https://www.drupal.org/project/http_status_dogs
+* https://www.drupal.org/project/helloworld_rest
+* https://www.drupal.org/project/amazon_sns
+* https://www.drupal.org/project/api_ai_webhook
+* https://www.drupal.org/project/domain
+* https://www.drupal.org/project/domain_wise_aggregation
+* https://www.drupal.org/project/cms_content_sync
+
+### Symfony Customization
+* https://www.drupal.org/project/opigno_lms/issues/3080457
+* https://www.drupal.org/project/validators
+* https://www.drupal.org/project/freelinking
+* https://www.drupal.org/project/link_to_entity
+* https://www.drupal.org/project/mimeinfo
+* https://www.drupal.org/project/migrate_source_yaml
+* https://www.drupal.org/project/composer
+
+### Deployment
+* https://www.drupal.org/docs/user_guide/en/config-overview.html
+* http://www.aegirproject.org
+* https://www.drupal.org/docs/8/update/update-modules
+* https://hub.docker.com/_/drupal
+* https://www.fomfus.com/articles/how-to-create-a-drupal-8-project-for-heroku-part-1
+* https://devcenter.heroku.com/articles/deploying-php
+* https://symfony.com/doc/3.4/deployment/heroku.html
+* https://www.drupal.org/docs/8/distributions/creating-distributions/
+* https://www.drupal.org/docs/develop/coding-standards/composer-package-naming-conventions
+* https://2017.drupalcamp-frankfurt.de/sites/default/files/session_slides/guide-en.pdf
+* https://www.mediacurrent.com/blog/getting-started-drupal-8-configuration
+* https://www.drupal.org/node/2603018
+* https://www.drupal.org/project/config_ignore/issues/2926737
+* https://github.com/drush-ops/drush/blob/master/examples/example.site.yml
+* http://activelamp.com/blog/devops/drupal-8-development-in-docker-redux/
+* https://docs.lando.dev/config/drupal8.html#configuration
+* https://www.drupal.org/node/2404989
+* https://www.javadoc.io/doc/com.infstory/drupalfit/1.0.6
+* https://github.com/lando/lando
+
+### Routing
+* https://www.drupal.org/project/limit_domain_access_by_role
+* https://www.drupal.org/project/login_switch
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
+* https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
+* https://www.drupal.org/docs/8/api/cache-api/cache-tags
+* https://dev.acquia.com/blog/coding-with-cache-tags-in-drupal-8/13/09/2018/19851
+
+### Theming
+* https://groups.drupal.org/usability
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/theme_render/8.0.x
+* https://www.drupal.org/docs/8/theming/twig/twig-best-practices-preprocess-functions-and-templates
+* https://www.drupal.org/docs/develop/standards/css/css-architecture-for-drupal-8
+* https://www.drupal.org/docs/7/creating-accessible-themes/specifying-colors-and-contrast-for-accessibility
+
+### Endpoints
+* https://drupalize.me/blog/201401/introduction-restful-web-services-drupal-8
+* https://hackernoon.com/how-to-create-a-headless-drupal-site-a88519f8ce7b
+* https://www.valuebound.com/resources/blog/integrating-headless-drupal-angularjs
+* https://groups.drupal.org/node/432938
+* https://groups.drupal.org/headless-drupal
+* https://www.drupal.org/docs/8/modules/graphql
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/third_party/8.8.x
+
+### Media
+* https://www.drupal.org/project/jsonapi/issues/2958554
+* https://www.drupal.org/project/drupal/issues/2113931
+* https://opensenselabs.com/blog/articles/top-drupal-modules-media-organisations
+* https://www.zivtech.com/blog/setting-media-drupal-86
+* https://www.drupal.org/docs/8/core/modules/media/faq-transition-from-media-entity-to-media-in-core
+* https://www.drupal.org/project/pwa
+* www.drupal.org/project/media_pdf_thumbnail
+
+### Security
+* https://www.drupal.org/drupalorg/docs/build/drupalorg-bug-bounty-program
+* https://www.drupal.org/drupal-security-team
+* https://unit42.paloaltonetworks.com/unit42-exploit-wild-drupalgeddon2-analysis-cve-2018-7600/
+* https://pnwdrupalsummit.org/sites/default/files/slides/Site-Security-In-Drupal-8-PNWDS-2015.pdf
+* https://files.ripstech.com/slides/The_Security_State_of_Open_Source_PHP_Applications.pdf
+* https://www.nttsecurity.com/docs/librariesprovider3/resources/gtic-monthly-threat-report-december-2018
+* https://groups.drupal.org/security/faq-2018-002
+* https://www.drupal.org/docs/develop/security/your-drupal-site-got-hacked-now-what
+* https://www.drupal.org/node/2367319
+* https://www.drupal.org/docs/8/modules/openid-connect
+* https://www.drupal.org/docs/8/distributions/open-social/social-login
+* https://www.drupal.org/project/one_time_password
+* http://www.drupalonwindows.com/en/content/remote-debugging-production-php-applications-xdebug
+
+### Installation
+* https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
+* https://www.acquia.com/drupal/acquia-dev-desktop
+* https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-php
+* https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-cli
+* http://mariechatfield.com/tutorials/web-app/step6.html
+* https://www.drupal.org/docs/develop/development-tools/development-tools-overview
+* https://api.drupal.org/api/drupal/core!INSTALL.txt/8.8.x
+* https://api.drupal.org/api/drupal/core!INSTALL.sqlite.txt/8.8.x
+* https://www.drupal.org/docs/develop/using-composer/using-composer-to-install-drupal-and-manage-dependencies
+* https://www.drupal.org/project/drupal/issues/2985788
+* https://www.drupal.org/node/146843
+* https://docs.bitnami.com/bch/apps/drupal/configuration/configure-timezone/
+* https://www.lullabot.com/articles/the-simplest-path-to-a-drupal-local-environment
+* http://technomile.github.io/drupal/setup.html
+* https://www.drupal.org/docs/8/install
+* https://www.drupal.org/blog/three-ways-we-can-improve-drupals-evaluator-experience
+* https://www.drupal.org/forum/general/general-discussion/2015-12-21/so-long-drupal-i-am-going-to-wordpress
+* https://www.drupal.org/forum/support/upgrading-drupal/2017-01-20/drupal-8-maintenance-is-a-terrible-nightmare
+* https://www.drupal.org/planet
+* https://www.drupal.org/core/d8-frontend-bc-policy
+* https://www.drupal.org/node/2365547
+* https://dri.es/how-to-decouple-drupal-in-2018
+* https://dri.es/announcing-node-js-on-acquia-cloud
+* https://builtwith.com/ancestry.com
+* https://css-tricks.com/what-is-a-headless-cms/
+
+### Customization
+* https://www.drupal.org/docs/8/creating-custom-modules/basic-structure
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/plugin_api/8.8.x
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/annotation/8.7.x
+
+### Event Handling
+* https://www.drupal.org/docs/8/cron-automated-tasks/cron-automated-tasks-overview
+* https://www.drupal.org/docs/8/creating-custom-modules/understanding-hooks
+
+
+### Exception Handling
+* https://api.drupal.org/api/drupal/8.8.x/search/exception?object_type=interface&sort_by=title_length&sort_order=ASC
+* https://api.drupal.org/api/drupal/vendor%21symfony%21dependency-injection%21ServiceLocator.php/8.8.x
+* https://api.drupal.org/api/drupal/vendor%21symfony%21http-foundation%21Response.php/class/Response/8.2.x
+
+### Semantic Web
+* https://consensus.enterprises/blog/exposing-drupal-taxonomy-data-sematic-web/
+* https://opensenselabs.com/blogs/articles/little-about-drupal-semantic-web
+* https://www.kalose.net/oss/drupal-8-rdf-ui-schema-org-mappings/
+* http://ualresearchonline.arts.ac.uk/10489/7/idjl-20160712.pdf
+* https://www.drupal.org/project/schema_metatag
+
+### Certification
+* https://www.acquia.com/customer-success/learning-services/acquia-certification-program
+
+### Standards Compliance
+* https://www.drupal.org/docs/develop/standards/api-documentation-and-comment-standards
+* https://www.drupal.org/docs/develop/standards/coding-standards
+* https://www.drupal.org/project/psr0
+* https://api.drupal.org/api/drupal/vendor%21easyrdf%21easyrdf%21lib%21EasyRdf%21Parser%21JsonLdImplementation.php/8.1.x
+* https://api.drupal.org/api/drupal/vendor%21easyrdf%21easyrdf%21lib%21EasyRdf%21Serialiser%21JsonLd_real.php/8.1.x
+* https://api.drupal.org/api/drupal/core%21modules%21rdf%21rdf.module/group/rdf/8.1.x
+* https://api.drupal.org/api/drupal/core%21modules%21rdf%21rdf.module/function/rdf_rdfa_attributes/8.1.x
+
+### Example Domains
+* https://www.drupal.org/case-study/digital-democracy-redesign-drupal-8
+* https://www.drupal.org/case-study/turner-broadcasting-general-entertainment-multi-site
+* https://www.drupal.org/project/openy
+* https://www.drupal.org/project/examples
+* http://www.drupalmedia.org/
+* https://trends.builtwith.com/websitelist/Drupal-8
+* https://www.drupalpartners.com/
+* https://poets.org/
+* https://markerseven.com/case-study/medicalert-foundation
+* https://www.tntdrama.com/
+* https://www.nbc.com/
+* https://tbs.com
+* https://bravotv.com
+* https://nba.com
+* https://linktv.org
+* https://cnbc.com
+* https://pbs.org
+* https://nasa.gov
+* https://www.afp.com/en
+* https://legacy.com
+* https://powerball.com
+* https://afro.who.int
+* https://www.ihadcancer.com/
+* https://www.kidsreads.com/
+* https://www.factmonster.com
+* https://itechnologyafrica.com
+* https://us.sunpower.com
+* https://www.sonic.com
+* https://si.edu
+* https://un.org
+* https://www.sec.gov
+* https://pro32.ap.org
+* https://oasis-open.org
+
+### Sponsors
+* https://www.drupal.org/united-nations
+
+### Export
+* https://www.drupal.org/project/views_data_export
+* https://www.drupal.org/project/web_page_archive
+* https://www.drupal.org/forum/support/post-installation/2019-06-28/drupal-873-site-backup
+* https://www.drupal.org/pt-br/docs/user_guide/pt-br/install-dev-making.html
+* https://www.drupal.org/docs/develop/local-server-setup/linux-development-environments/set-up-a-local-development-drupal-0-9
+
+## Wordpress vs Drupal
+* https://uit.stanford.edu/guide/website/dept-group/wordpress-or-stanfordsites
+* https://www.acquia.com/blog/benefits-drupal-vs-wordpress-higher-education-institutions
+* https://wordpress.org/support/article/configuring-automatic-background-updates/
+* https://www.linuxjournal.com/content/drupal-framework-why-everyone-needs-understand
+
+### Wiki Vs Drupal
+* https://medium.com/@coredigital/evaluating-semantic-mediawiki-and-drupal-as-a-platform-for-wiki-like-semantic-portals-4a56f5cd6d18
