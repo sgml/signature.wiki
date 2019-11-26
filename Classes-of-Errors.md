@@ -26,17 +26,17 @@ Heisenbug             Message Passing Concurrency         Erlang
 
 
 ## References
-
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors
-https://dzone.com/articles/top-10-javascript-errors-from-1000-projects-and-ho-1
-https://blog.sentry.io/2017/09/28/react-16-error-boundaries
-https://github.com/substack/tape/issues/59
-https://thefullstack.xyz/debug-exceptions-react-native
-https://blog.sentry.io/2017/09/28/react-16-error-boundaries
-https://www.w3.org/TR/qaframe-spec/
-https://www.w3.org/MarkUp/Test/HTML401/current/assertions/assertions_toc.html
-https://www.infoq.com/news/2016/08/v8-ignition-javascript-inteprete
-https://webkit.org/blog/3846/type-profiling-and-code-coverage-profiling-for-javascript/
+* https://github.com/nodejs/node/blob/master/doc/guides/using-internal-errors.md
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors
+* https://dzone.com/articles/top-10-javascript-errors-from-1000-projects-and-ho-1
+* https://blog.sentry.io/2017/09/28/react-16-error-boundaries
+* https://github.com/substack/tape/issues/59
+* https://thefullstack.xyz/debug-exceptions-react-native
+* https://blog.sentry.io/2017/09/28/react-16-error-boundaries
+* https://www.w3.org/TR/qaframe-spec/
+* https://www.w3.org/MarkUp/Test/HTML401/current/assertions/assertions_toc.html
+* https://www.infoq.com/news/2016/08/v8-ignition-javascript-inteprete
+* https://webkit.org/blog/3846/type-profiling-and-code-coverage-profiling-for-javascript/
 
 ## React
 And Brian has replied with a proper React-way of resetting error boundary – provide a key to an instance of ErrorBoundary component to reset the instant.error in the next render phase.
