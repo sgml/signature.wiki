@@ -12,6 +12,8 @@
 * https://www.drupal.org/project/features
 * https://www.drupal.org/project/ui_patterns
 * https://www.drupal.org/project/salesforce
+* https://www.drupal.org/project/marketing_cloud
+* https://www.drupal.org/project/markdown
 * https://www.drupal.org/project/indieweb
 * https://www.drupal.org/project/gender
 * https://www.drupal.org/project/rules
