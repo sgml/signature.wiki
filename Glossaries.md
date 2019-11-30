@@ -85,3 +85,8 @@
 
 ## DIY
 * https://www.morehandles.co.uk/glossary
+* https://www.edmunds.com/glossary/
+
+## OOP
+* https://en.wikipedia.org/wiki/Index_of_object-oriented_programming_articles
+* https://www.tutisani.com/software-architecture/vocabulary.html
