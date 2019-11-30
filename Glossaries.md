@@ -17,6 +17,9 @@
 1. https://kubernetes.io/docs/reference/glossary/?fundamental=true
 1. https://docs.docker.com/glossary/
 1. https://www.citrix.com/glossary/
+1. https://www.computernetworkingnotes.com/networking-tutorials/types-of-network-protocols-explained-with-functions.html
+1. https://www.w3.org/People/Bos/PROSA/rep-protocols.html
+1. https://www.minnpost.com/business/2016/08/rise-and-fall-gopher-protocol/
 
 ## Security
 1. https://www.enterprisegrc.com/news-events/fun-stuff-puzzles-reinforcers-inspiration/sec-glossary
