@@ -73,6 +73,7 @@
 ## Equities
 1. https://markets.cboe.com/us/equities/market_statistics/market_quality/
 1. http://markets.ap.org/glossary.htm
+1. https://stats.oecd.org/glossary/index.htm
 1. https://cdn.batstrading.com/resources/membership/BATS_US_Equities_Limit_Up_Limit_Down_FAQ.pdf
 1. https://www.sec.gov/rules/sro.shtml
 1. http://www.cboe.com/rmc/2013/day3session1fowler.pdf
