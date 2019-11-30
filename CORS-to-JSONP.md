@@ -7,4 +7,9 @@
 * https://developers.arcgis.com/javascript/3/jshelp/inside_esri_request.html
 * https://www.gov.uk/guidance/gds-api-technical-and-data-standards
 * https://www.bing.com/api/maps/sdk/mapcontrol/isdk/geojsonreadexternal
-
+* https://www.programmableweb.com/api/fillerama
+* https://www.programmableweb.com/api/free-music-archive
+* https://www.programmableweb.com/api/yandex-speller
+* https://www.programmableweb.com/api/wikilocation
+* https://www.programmableweb.com/api/viki
+* https://www.programmableweb.com/api/naturecom-opensearch
