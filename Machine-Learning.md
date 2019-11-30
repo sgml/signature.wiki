@@ -16,20 +16,15 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * http://people.csail.mit.edu/phw/index.html
 * https://www.memoriesofpatrickwinston.com/
 
-## Concepts
-* http://people.csail.mit.edu/phw/mit.html
+## Scaffolding
+* https://www.forbes.com/sites/janakirammsv/2018/01/01/why-do-developers-find-it-hard-to-learn-machine-learning/#4237864f6bf6
+* https://marutitech.com/problems-solved-machine-learning/
 * https://www.linkedin.com/pulse/cat-teaching-computers-how-learn-mike-volpi/
-* https://www.frontiersin.org/articles/10.3389/fpsyg.2015.01120/full
-* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2722922/
-* http://www.alice.id.tue.nl/references/kahnemann-2003.pdf
-* https://ruccs.rutgers.edu/images/personal-rochel-gelman/publications/Obrecht_Chapman_Gelman_2007_Intuitive_t_Tests_Lay_use_of_statistical_information.pdf
-* https://ir.lib.uwo.ca/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1230&context=etd
-* https://en.wikipedia.org/wiki/Sortition
-* https://www.nature.com/articles/ncomms15694:
-* https://law.vanderbilt.edu/files/archive/Judicial_Intuition.pdf
-* http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
 * https://machinelearningmastery.com/youre-wrong-machine-learning-not-hard/
 * https://www.robinwieruch.de/machine-learning-javascript-web-developers/
+* https://law.vanderbilt.edu/files/archive/Judicial_Intuition.pdf
+* http://www.r2d3.us/visual-intro-to-machine-learning-part-1/
+* https://www.gamasutra.com/view/feature/130578/visual_finite_state_machine_ai_.php
 * https://www.codeproject.com/Articles/1275031/Why-Real-Neurons-Learn-Faster
 * https://www.quora.com/Is-there-a-way-to-use-Machine-Learning-to-predict-the-outcome-of-a-coin-toss
 * https://medium.com/@davidllorente/nlg-technologies-artificial-intelligence-vs-rule-base-approach-cf8e9992461e
@@ -37,6 +32,16 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://blog.wolfram.com/2010/11/30/how-to-win-at-coin-flipping/
 * https://medium.com/@mikeharrisNY/the-heist-is-the-coin-toss-77ee4d870037
 * https://docs.aws.amazon.com/silk/latest/developerguide/machine-learning.html
+
+## Concepts
+* http://people.csail.mit.edu/phw/mit.html
+* https://www.frontiersin.org/articles/10.3389/fpsyg.2015.01120/full
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2722922/
+* http://www.alice.id.tue.nl/references/kahnemann-2003.pdf
+* https://ruccs.rutgers.edu/images/personal-rochel-gelman/publications/Obrecht_Chapman_Gelman_2007_Intuitive_t_Tests_Lay_use_of_statistical_information.pdf
+* https://ir.lib.uwo.ca/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1230&context=etd
+* https://en.wikipedia.org/wiki/Sortition
+* https://www.nature.com/articles/ncomms15694:
 * https://en.wikipedia.org/wiki/Logic_learning_machine
 * https://en.wikipedia.org/wiki/Hierarchical_classifier
 * https://en.wikipedia.org/wiki/Quasi-likelihood
@@ -79,6 +84,7 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://codegolf.stackexchange.com/questions/11880/build-a-working-game-of-tetris-in-conways-game-of-life
 * https://gamedev.stackexchange.com/questions/55151/rpg-logarithmic-leveling-formula
 * https://www.forbes.com/sites/audreymurrell/2019/05/30/big-data-and-the-problem-of-bias-in-higher-education/
+* https://2021.ai/fairness-in-machine-learning/
 * https://newsroom.haas.berkeley.edu/minority-homebuyers-face-widespread-statistical-lending-discrimination-study-finds/
 * http://machineintelligenceafrica.org/about/
 * https://www.technologyreview.com/s/613848/ai-africa-machine-learning-ibm-google/
@@ -224,6 +230,11 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 ## Video Games
 * https://www.gamasutra.com/view/news/269634/7_examples_of_game_AI_that_every_developer_should_study.php
 * https://bleacherreport.com/articles/2796233-inside-nba2ks-journey-to-the-top-of-sports-gaming
+* https://www.gamasutra.com/view/news/296245/Have_a_peek_inside_the_AI_code_of_Street_Fighter_II.php
+* https://www.gamasutra.com/view/news/316060/Blizzard_experiments_with_machine_learning_to_fight_Overwatch_toxicity.php
+* https://www.gamasutra.com/view/news/336455/Learn_how_machine_learning_can_help_you_make_better_games_at_GDC_2019.php
+* https://www.gamasutra.com/blogs/BenWeber/20190426/340293/PortfolioScale_Machine_Learning_atZynga.php
+
 ## Prediction
 * https://dalibornasevic.com/posts/61-intro-to-machine-learning-in-ruby
 * http://blogs.perl.org/users/sergey_kolychev/2017/02/machine-learning-in-perl.html
