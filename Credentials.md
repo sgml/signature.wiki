@@ -5,3 +5,5 @@
 * https://support.google.com/google-ads/answer/6089738
 * https://learndigital.withgoogle.com/digitalgarage/course/digital-marketing
 * https://support.google.com/google-ads/answer/9029201
+* https://medium.com/@brianyoung_19331/8-certifications-you-should-chase-8c3243a438b9
+* https://academy.hubspot.com/courses/inbound
