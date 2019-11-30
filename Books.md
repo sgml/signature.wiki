@@ -19,6 +19,8 @@ https://en.wikipedia.org/wiki/Why_We_Can%27t_Wait
 
 http://pubgen.com/blog/book-richest-man-world-billionaires/
 
+https://archive.org/stream/AaronSwartzAProgrammableWeb/Aaron%20Swartz%20%20A%20Programmable%20Web_djvu.txt
+
 https://archive.org/stream/copticapocrypha00robigoog/copticapocrypha00robigoog_djvu.txt
 
 https://archive.org/stream/TheEssentialGuideToHTML5AndCSS3WebDesign/The+Essential+Guide+to+HTML5+and+CSS3+Web+Design+2012_djvu.txt
