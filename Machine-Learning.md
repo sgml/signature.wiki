@@ -56,6 +56,10 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 ## Research
 * https://elitedatascience.com/machine-learning-algorithms
 * https://www.riskiq.com/blog/external-threat-management/machine-learning-silver-bullet/
+* https://medium.com/data-from-the-trenches/marketing-attribution-tutorial-part-2-7bb78dec502
+* https://www.ibm.com/developerworks/community/blogs/jfp/entry/Feature_Engineering_For_Deep_Learning?lang=en
+* https://www.ibm.com/developerworks/community/blogs/jfp/entry/Machine_Learning_As_Prescriptive_Analytics?lang=en
+* https://arxiv.org/pdf/1907.06094.pdf
 * https://www.nasdaq.com/articles/5-ways-companies-are-transforming-their-businesses-machine-learning-2019-03-13
 * https://www.codeproject.com/Articles/4414/A-Proposed-Model-for-Simulating-Human-Artificial-I
 * https://sports.stackexchange.com/questions/749/do-basketball-players-tend-to-improve-at-shooting-free-throws-over-the-course-of
