@@ -29,3 +29,15 @@ https://domize.com
 https://www.dragonmetrics.com/baidu-seo-guide/
 
 https://webmaster.yandex.com/welcome/
+
+https://hackernoon.com/the-death-of-app-attribution-abb6f370d0c7
+
+https://moz.com/blog/how-to-stop-spam-bots-from-ruining-your-analytics-referral-data
+
+https://www.datanami.com/2018/09/05/how-to-build-a-better-machine-learning-pipeline/
+
+https://thesai.org/Downloads/Volume9No6/Paper_30-Data_Mining_Web_Data_Mining_Techniques.pdf
+
+https://hackernoon.com/if-you-can-see-it-you-can-scrape-it-1f51561933d9
+
+http://www.datastuff.tech/programming/how-to-scrape-the-web-using-python-with-scrapy-spiders/
