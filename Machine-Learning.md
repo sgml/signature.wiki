@@ -17,6 +17,7 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * http://nautil.us/issue/75/story/the-storytelling-computer
 * http://people.csail.mit.edu/phw/index.html
 * https://www.memoriesofpatrickwinston.com/
+* https://phys.org/news/2017-12-arrow-relative-concept-absolute.html
 
 ## Scaffolding
 * https://www.forbes.com/sites/janakirammsv/2018/01/01/why-do-developers-find-it-hard-to-learn-machine-learning/#4237864f6bf6
@@ -39,6 +40,7 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * http://people.csail.mit.edu/phw/mit.html
 * https://www.frontiersin.org/articles/10.3389/fpsyg.2015.01120/full
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2722922/
+* https://www.hindawi.com/journals/complexity/2019/2952304/
 * http://www.alice.id.tue.nl/references/kahnemann-2003.pdf
 * https://ruccs.rutgers.edu/images/personal-rochel-gelman/publications/Obrecht_Chapman_Gelman_2007_Intuitive_t_Tests_Lay_use_of_statistical_information.pdf
 * https://ir.lib.uwo.ca/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1230&context=etd
