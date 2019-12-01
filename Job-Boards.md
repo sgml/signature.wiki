@@ -187,6 +187,16 @@ https://yahoosports-jobs.tumblr.com/post/151030528812/front-end-engineer
 
 https://www.codementor.io/freelance-jobs/coldfusion
 
+https://lp.mkdev.me/en/become-a-mentor
+
+https://www.indiehackers.com/interview/how-we-make-12k-month-by-starting-a-conversation-02d83c53e6
+
+https://dzone.com/articles/how-and-why-mkdev-moved-to-vuejs
+
+https://news.ycombinator.com/item?id=19797593
+
+https://www.producthunt.com/posts/mkdev-me
+
 https://www.csustan.edu/accessible-technology-initiative/contact-us
 
 https://www.owasp.org/index.php/Careers
