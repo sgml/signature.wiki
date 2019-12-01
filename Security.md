@@ -11,6 +11,11 @@ http://www.theunixschool.com/2012/06/awk-10-examples-to-group-data-in-csv-or.htm
 
 ## Culture
 * https://www.adobe.com/content/dam/acom/en/security/pdfs/adb_security-culture-wp.pdf
+* https://arxiv.org/pdf/1612.00766.pdf
+* https://webkit.org/blog/8311/intelligent-tracking-prevention-2-0/
+* https://clearcode.cc/blog/intelligent-tracking-prevention/
+* https://moz.com/blog/machine-learning-and-link-spam-my-brush-with-insanity
+* https://blog.acolyer.org/2019/07/08/software-engineering-for-machine-learning/
 
 ## OTP
 
