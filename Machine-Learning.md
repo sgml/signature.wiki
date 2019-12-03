@@ -38,6 +38,9 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 
 ## Concepts
 * http://people.csail.mit.edu/phw/mit.html
+* https://www.sqlservercentral.com/articles/machine-learning-101-the-mathematics-of-an-artificial-neural-network-6
+
+* http://inverseprobability.com/talks/notes/probabilistic-machine-learning.html
 * https://www.frontiersin.org/articles/10.3389/fpsyg.2015.01120/full
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2722922/
 * https://www.hindawi.com/journals/complexity/2019/2952304/
@@ -245,6 +248,9 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://www.gamasutra.com/view/news/316060/Blizzard_experiments_with_machine_learning_to_fight_Overwatch_toxicity.php
 * https://www.gamasutra.com/view/news/336455/Learn_how_machine_learning_can_help_you_make_better_games_at_GDC_2019.php
 * https://www.gamasutra.com/blogs/BenWeber/20190426/340293/PortfolioScale_Machine_Learning_atZynga.php
+* https://towardsdatascience.com/an-exploration-of-neural-networks-playing-video-games-3910dcee8e4a
+* https://deepmind.com/blog/article/alphastar-mastering-real-time-strategy-game-starcraft-ii
+* https://www.freecodecamp.org/news/how-to-use-ai-to-play-sonic-the-hedgehog-its-neat-9d862a2aef98/
 
 ## Prediction
 * https://dalibornasevic.com/posts/61-intro-to-machine-learning-in-ruby
