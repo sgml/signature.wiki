@@ -16,6 +16,7 @@ title:firefox title:chrome +webextension site:github.com -title:issue
 * Chrome App and Extensions Developer Tool: https://chrome.google.com/webstore/detail/chrome-apps-extensions-de/ohmmkhmmmpcnpikjeljgnaoabkaalbgc
 * CRX Viewer: https://robwu.nl/crxviewer/
 * CRXcavator: https://duo.com/blog/crxcavator
+* https://stackoverflow.com/questions/56543240/chrome-extension-not-loading-source-maps
 
 ## AJAX Debugging
 * https://dzone.com/articles/how-we-captured-ajax-api-requests-from-arbitrary-w
