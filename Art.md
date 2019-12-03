@@ -95,6 +95,7 @@
 * https://www.datpiff.com/Ms-Dynamite-A-Little-Darker-mixtape.1089.html
 * https://akala.tmstor.es/cart/product.php?id=32563
 * https://en.wikipedia.org/wiki/Care_Package_(album)
+* https://www.goodreads.com/book/show/6547.The_Dead_Emcee_Scrolls
 
 ## Philosophies
 * https://en.wikipedia.org/wiki/Stalking_horse
@@ -102,6 +103,7 @@
 * https://qblog.aaronsw.com/post/30628091215/the-simple-function-call
 * https://www.aiga.org/standards-professional-practice
 * http://ashkenas.com/docco/
+* https://www.brainyquote.com/authors/saul-williams-quotes
 
 ## Projects
 * https://www.oakland.edu/Assets/Oakland/religiousstudies/files-and-documents/faculty-research/Klein,%20Rabbi%20Joe%20-%20Superheroes%20Lecture%20March%208,%202016.pdf
