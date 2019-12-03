@@ -4,6 +4,10 @@
 * https://www.the-art-of-web.com/css/bouncing-ball-animation/
 * https://cssnewbie.com/pure-css-bouncing-ball/#.XV3mobzYrnE
 
+## Stateless forms
+
+* https://stackoverflow.com/questions/52279950/whats-the-pros-and-cons-of-vues-reactivity-compares-to-immutable-approach-like
+* https://medium.com/@steida/the-boring-react-redux-forms-a15ee8a6b52b
 
 ## DOM based stateless toggling
 
