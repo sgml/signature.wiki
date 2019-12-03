@@ -174,7 +174,9 @@ In the example above, Docker mapped the 8080 port inside of the container to the
 ## References
 * https://webpack.js.org/migrate/3
 * https://developers.google.com/web/fundamentals/performance/webpack/use-long-term-caching
+* https://docs.npmjs.com/cli/update.html
 * https://github.com/webpack/docs/wiki/configuration
+* https://webpack.js.org/guides/caching/
 * https://github.com/webpack/webpack-dev-server/issues?utf8=%E2%9C%93&q=is%3Aissue+disablehostcheck+windows
 * https://github.com/jantimon/html-webpack-plugin/issues/140
 * https://marcduerst.com/2018/08/09/polyfill-vendors-and-app-bundle-using-webpack-4/
