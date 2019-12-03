@@ -1,4 +1,5 @@
 * https://support.us.playstation.com/articles/en_US/KC_Article/PS3-Safe-Mode1
+* http://eugenia.queru.com/2010/06/28/video-editing-with-the-sony-ps3/
 * https://community.playstation.com/content/pdc/us/en_US/pdc-communities/support/Consoles-Peripherals.topic.html/restoring_your_ps3f-QQEc.html
 * https://zeigren.github.io/PS3-Downgrading-PS3-Teardown/
 * https://www.rapidrepair.com/guides/playstation-3-slim-ps3-repair/playstation-3-slim-ps3-repair-guide.html
