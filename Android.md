@@ -32,6 +32,8 @@ https://hackernoon.com/code-a-react-website-on-your-android-smartphone-or-tablet
 
 https://www.guidingtech.com/19202/hide-on-screen-keyboard-android-external/
 
+https://www.androidauthority.com/best-video-editor-apps-android-716248/
+
 ## Database CRUD Apps
 
 https://play.google.com/store/apps/developer?id=Codecheck+AG
