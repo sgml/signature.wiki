@@ -787,6 +787,10 @@ Vampire: The Masquerade – Bloodlines 2
 Ace Combat 7: Skies Unknown
 A Way Out
 Spyro Reignited Trilogy
+Saban's Mighty Morphin Power Rangers: Mega Battle
+Lara Croft and the Temple of Osiris
+Remnant: From the Ashes
+
 
 ### Under 9 bucks
 Mirror's Edge Catalyst
