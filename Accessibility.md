@@ -25,6 +25,14 @@ https://support.google.com/youtube/answer/2734796?hl=en
 
 https://support.google.com/youtube/answer/2734799?hl=en
 
+== WCAG Techniques
+
+https://www.w3.org/WAI/GL/WCAG20/TECHS-SUBMIT/
+
+== Courses
+
+https://www.edx.org/course/web-accessibility-introduction
+
 == References
 
 * https://www.w3.org/TR/core-aam-1.2/
