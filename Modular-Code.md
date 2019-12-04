@@ -113,3 +113,5 @@ Use the following code for <a href="https://dev.to/luispa/lets-try-react-without
 * [Fast Front End Development Cycle with Spring Boot | vorba.ch](https://vorba.ch/2016/fast-spring-boot-development-cycle.html)
 
 * [Spring Boot and Vue.js](https://randyyaj.github.io/post/20161129_vue_spring/)
+
+* [The breakpoint linked location is incorrect when debugging vue in chrome](https://stackoverflow.com/questions/52940628/the-breakpoint-linked-location-is-incorrect-when-debugging-vue-in-chrome)
