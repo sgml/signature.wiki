@@ -16,6 +16,12 @@
 1. WPAD
 1. XML Processing Instruction
 
+## Simplest Archive
+1. https://www.versionmuseum.com/history-of/netscape-browser
+
+## Simplest RFP
+1. https://www.w3.org/2019/11/website-redesign-rfp.html
+
 ## Simplest Functions
 1. Tacit Programming (no named args via Rest Parameters/Arguments Array + Array.of )
 1. Proxy for all assignment/method calls to avoid mocks
