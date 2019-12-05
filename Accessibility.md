@@ -270,3 +270,9 @@ https://developer.salesforce.com/blogs/2018/01/promote-equality-building-accessi
 
 ### Spec
 * https://github.com/WICG/aom/blob/gh-pages/caniuse.md
+
+## Bugs
+
+* https://stackoverflow.com/questions/57621912/creating-form-tooltip-is-not-read-by-screen-reader-the-first-time
+
+* https://stackoverflow.com/questions/53576998/focus-reverts-to-text-input-on-first-attempt-to-transfer-it-to-another-element
