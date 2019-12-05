@@ -1,4 +1,4 @@
-== OSX
+## OSX
 
 Implement the contract of the role-specific protocol (NSAccessibilityButton, NSAccessibilityImage,  NSAccessibilityGroup, etc) within the NSAccessibility protocol that best matches the behavior of the GUI element being rendered.
 
@@ -7,19 +7,21 @@ Implement the contract of the role-specific protocol (NSAccessibilityButton, NSA
 * https://support.apple.com/guide/iphone/operate-iphone-using-voiceover-gestures-iph3e2e2329/ios
 * https://dequeuniversity.com/assets/pdf/screenreaders/voiceover-ios-guide.pdf
 
-== Linux / BSD
+## Linux / BSD
 
 For GNOME applications, the GNOME Accessibility Implementation Library (GAIL) bridges GNOME widgets and the Accessibility Toolkit (ATK). ATK bridges to the Assistive Technology Service Provider Interface (AT-SPI). AT-SPI is currently used by GTK2, Java and OpenOffice.
 
-== Windows 
+## Windows 
 
 Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automation.  The IAccessibleEx interface the bridges between the two worlds.
 
-== Chrome OS
+## Chrome OS
+
+http://www.chromevox.com/next_keyboard_shortcuts.html
 
 https://www.perkinselearning.org/technology/blog/my-experiences-chromebook
 
-== Transcripts
+## Transcripts
 
 https://developer.mozilla.org/en-US/docs/Plugins/Flash_to_HTML5/Video/Subtitles_captions
 
@@ -29,15 +31,15 @@ https://support.google.com/youtube/answer/2734796?hl=en
 
 https://support.google.com/youtube/answer/2734799?hl=en
 
-== WCAG Techniques
+## WCAG Techniques
 
 https://www.w3.org/WAI/GL/WCAG20/TECHS-SUBMIT/
 
-== Courses
+## Courses
 
 https://www.edx.org/course/web-accessibility-introduction
 
-== References
+## References
 
 * https://www.w3.org/TR/core-aam-1.2/
 
