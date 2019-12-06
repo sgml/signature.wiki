@@ -1,8 +1,11 @@
 * https://levelup.gitconnected.com/react-crud-app-without-and-with-redux-da4cd87f2eab
+* https://reactresources.com/topics/state-management
+* https://blog.bitsrc.io/state-of-react-state-management-in-2019-779647206bbc
 * https://medium.com/@sherryhsu/making-async-calls-with-redux-thunk-2484b7be0bfa
 * https://stackoverflow.com/questions/44493294/why-do-we-need-redux-thunk-when-we-already-have-mapdispatchtoprops
 * https://medium.com/htc-research-engineering-blog/react-and-redux-notes-b6506cbc015a
 * https://www.leighhalliday.com/easy-mobx-redux-comparison
+* https://www.sitepoint.com/redux-vs-mobx-which-is-best/
 * https://www.robinwieruch.de/redux-mobx
 * https://www.alonbd.com/blog/2019-10-09-why-you-should-use-mobx
 * https://www.accelebrate.com/blog/state-management-mobx-versus-redux
@@ -11,3 +14,5 @@
 * https://levelup.gitconnected.com/react-crud-app-without-and-with-redux-da4cd87f2eab
 * https://hackernoon.com/introducing-redux-offline-offline-first-architecture-for-progressive-web-applications-and-react-68c5167ecfe0
 * https://levelup.gitconnected.com/using-the-indexeddb-api-with-react-and-hooks-4e63d83a5d1b
+* https://alligator.io/vuejs/roundup-state-management-libraries/
+* https://medium.com/@CKGrafico/does-your-next-project-need-flux-redux-vuex-mobx-or-not-ee54bb6c29a2
