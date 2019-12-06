@@ -1,0 +1,13 @@
+* https://levelup.gitconnected.com/react-crud-app-without-and-with-redux-da4cd87f2eab
+* https://medium.com/@sherryhsu/making-async-calls-with-redux-thunk-2484b7be0bfa
+* https://stackoverflow.com/questions/44493294/why-do-we-need-redux-thunk-when-we-already-have-mapdispatchtoprops
+* https://medium.com/htc-research-engineering-blog/react-and-redux-notes-b6506cbc015a
+* https://www.leighhalliday.com/easy-mobx-redux-comparison
+* https://www.robinwieruch.de/redux-mobx
+* https://www.alonbd.com/blog/2019-10-09-why-you-should-use-mobx
+* https://www.accelebrate.com/blog/state-management-mobx-versus-redux
+* https://marmelab.com/blog/2018/06/27/redux-or-not-redux.html
+* https://morioh.com/p/1094d6924d41
+* https://levelup.gitconnected.com/react-crud-app-without-and-with-redux-da4cd87f2eab
+* https://hackernoon.com/introducing-redux-offline-offline-first-architecture-for-progressive-web-applications-and-react-68c5167ecfe0
+* https://levelup.gitconnected.com/using-the-indexeddb-api-with-react-and-hooks-4e63d83a5d1b
