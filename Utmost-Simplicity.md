@@ -18,6 +18,7 @@
 
 ## Simplest Archive
 1. https://www.versionmuseum.com/history-of/netscape-browser
+1. https://alloyui.com/rosetta-stone/
 
 ## Simplest RFP
 1. https://www.w3.org/2019/11/website-redesign-rfp.html
