@@ -752,6 +752,7 @@ Tomb Raider: Definitive Edition
 Rise of the Tomb Raider
 A Hat in Time
 Sonic Mania Plus
+Sonic Forces
 Disney Classics: Aladdin / Lion King
 Celeste
 Wasteland 2
@@ -978,6 +979,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Valkyria Chronicles
 * Star Ocean: The Last Hope
 * Prototype 2
+* Sonic Generations
 * The Legend of Heroes: Trails of Cold Steel
 * The Legend of Heroes: Trails of Cold Steel II 
 * El Shaddai: Ascension of the Metatron
