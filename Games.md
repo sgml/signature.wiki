@@ -1095,13 +1095,22 @@ Flash Backup
 https://sites.google.com/site/completesg/how-to-use/triiforce
 http://www.sosuke.com/ezflash/wiki/index.php/EZFlash_4
 
-Dreamcast Homebrew
+## Dreamcast Homebrew
 http://www.dreamcast-scene.com/
 http://mc.pp.se/dc/sw.html
 https://en.wikipedia.org/wiki/List_of_commercially_released_independently_developed_Dreamcast_games
 http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titles-the-dreamcast-keeps-on-living
 
-PSOne
+## Saturn
+Super Puzzle Fighter II Turbo
+Die Hard Trilogy
+Batman Forever: The Arcade Game
+Star Fighter
+Grid Runner
+
+## PSOne
+Silent Bomber
+Earthworm Jim 2
 NASCAR 2000
 Valkyrie Profile
 Breath of Fire IV
