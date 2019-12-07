@@ -145,6 +145,8 @@ Use the following process:
 * https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
 
 == node.js
+* https://raygun.com/blog/hapi-vs-express/
+* https://hapi.dev/tutorials/expresstohapi/?lang=en_US
 wds disconnected https -angular -windows
 
 Stop and Start
