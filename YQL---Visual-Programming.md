@@ -4,6 +4,8 @@
 * https://developer.yahoo.com/yql/guide/response.html
 * https://access.redhat.com/documentation/en-us/red_hat_fuse/7.1/html/apache_camel_component_reference/yql-component
 * https://vdocuments.mx/yahoo-query-language-yql-guide.html
+* https://www.gamasutra.com/view/news/253377/The_long_shadow_of_Super_Mario_Bros.php
+* https://www.gamasutra.com/blogs/DoctorLudos/20191019/352537/Making_a_SEGA_Mega_Drive__Genesis_game_in_2019.php
 * https://v1-0.ballerina.io
 * https://en.wikipedia.org/wiki/WebMethods_Flow
 * https://en.wikipedia.org/wiki/GNU_Radio
