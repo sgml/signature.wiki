@@ -22,6 +22,8 @@ Use the following process:
 * https://webinista.com/updates/enable-https-cloudfront-certificate-manager-s3/
 * https://martinfowler.com/articles/serverless.html
 * https://brianklaas.net/aws/coldfusion/2018/06/18/Using-Simple-Notification-Service-In-CFML-Part-3.html
+* https://slacker.ro/2018/10/02/what-i-learned-from-aws-lambda
+
 
 **Google** Google Cloud Storage | Google Cloud Pub/Sub | BigQuery | Cloud Launcher
 
