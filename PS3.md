@@ -1,4 +1,6 @@
 * https://support.us.playstation.com/articles/en_US/KC_Article/PS3-Safe-Mode1
+* https://manuals.playstation.net/document/en/ps3/current/video/videoupload.html
+* https://support.playstation.com/s/article/Troubleshoot-DUALSHOCK-3-SIXAXIS-Controllers?language=en_US
 * http://eugenia.queru.com/2010/06/28/video-editing-with-the-sony-ps3/
 * https://community.playstation.com/content/pdc/us/en_US/pdc-communities/support/Consoles-Peripherals.topic.html/restoring_your_ps3f-QQEc.html
 * https://zeigren.github.io/PS3-Downgrading-PS3-Teardown/
