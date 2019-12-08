@@ -1,6 +1,11 @@
 * https://levelup.gitconnected.com/react-crud-app-without-and-with-redux-da4cd87f2eab
 * https://reactresources.com/topics/state-management
 * https://blog.bitsrc.io/state-of-react-state-management-in-2019-779647206bbc
+* https://blog.logrocket.com/use-hooks-and-context-not-react-and-redux/
+* https://www.freecodecamp.org/news/how-to-work-with-react-the-right-way-to-avoid-some-common-pitfalls-fc9eb5e34d9e/
+* https://developers.soundcloud.com/blog/garbage-collection-in-redux-applications
+* https://blog.discordapp.com/discord-react-memory-leak-565c89763e8
+* https://medium.com/terria/when-and-why-does-mobxs-keepalive-cause-a-memory-leak-8c29feb9ff55
 * https://medium.com/@sherryhsu/making-async-calls-with-redux-thunk-2484b7be0bfa
 * https://stackoverflow.com/questions/44493294/why-do-we-need-redux-thunk-when-we-already-have-mapdispatchtoprops
 * https://medium.com/htc-research-engineering-blog/react-and-redux-notes-b6506cbc015a
