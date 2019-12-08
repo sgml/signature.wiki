@@ -30,6 +30,12 @@
 * https://codeincomplete.com/posts/javascript-pong/part5/
 * https://www.quora.com/How-do-I-improve-my-paddle-pong-AI
 
+## Games
+* https://www.gamasutra.com/blogs/ZachBarth/20170828/304568/How_and_why_we_ported_SHENZHEN_SOLITAIRE_to_MSDOS.php
+* https://www.gamasutra.com/view/news/126423/Opinion_The_Demise_Of_The_Low_Level_Programmer.php
+* https://www.gamasutra.com/blogs/DavidLightbown/20180109/309414/Classic_Tools_Retrospective_Tim_Sweeney_on_the_first_version_of_the_Unreal_Editor.php
+* https://www.gamasutra.com/blogs/DoctorLudos/20191019/352537/Making_a_SEGA_Mega_Drive__Genesis_game_in_2019.php
+
 ## Collision Detection
 * https://nick.sarbicki.com/blog/learn-pygame-with-pong/
 * http://programarcadegames.com/python_examples/show_file.php?file=pong.py
