@@ -30,6 +30,8 @@ Set breakpoints on all:
 * Assignment statements
 
 ## References
+* https://www.gamasutra.com/blogs/MikeActon/20170828/304529/Last_Inner_Product.php
+* https://games.slashdot.org/story/14/05/18/034237/the-technical-difficulty-in-porting-a-ps3-game-to-the-ps4
 * https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/JavaScript
 * https://v8.dev/docs/stack-trace-api
 * http://www.drdobbs.com/tools/visual-debugging-with-ddd/184404519?pgno=1
