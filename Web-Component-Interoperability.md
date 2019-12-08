@@ -4,9 +4,11 @@ https://medium.com/@WebReflection/js-is-not-worse-than-84a5fca0e87d
 
 ## Abstractions
 
-https://inventingwithmonster.io/20190207-break-the-rules-of-react-hooks/#running-hooks-within-a-loop
-
+* https://inventingwithmonster.io/20190207-break-the-rules-of-react-hooks/#running-hooks-within-a-loop
 * https://americanexpress.io/hydra/
+* https://peteroshaughnessy.com/posts/disappearing-frameworks/
+* https://blog.bitsrc.io/9-web-component-ui-libraries-you-should-know-in-2019-9d4476c3f103
+* https://www.infoq.com/news/2019/05/svelte-3-interview-rich-harris/
 
 ## X-Tag
 <pre>
