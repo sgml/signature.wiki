@@ -4,3 +4,7 @@
 * https://blog.bitsrc.io/a-practical-guide-to-es6-proxy-229079c3c2f0
 * https://bytes.referralcandy.com/react-pure-components-now-with-more-weakmaps-f676ce8162e7
 * https://reactjsnews.com/proxies-with-redux-types
+* https://mail.mozilla.org/pipermail/es-discuss/2012-July/024111.html
+* https://developer.mozilla.org/en-US/docs/Tools/Debugger.Object
+* https://developers.google.com/web/updates/2016/02/es2015-proxies
+* https://stackoverflow.com/questions/55733647/chrome-devtools-formatter-for-javascript-proxy
