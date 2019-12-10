@@ -32,6 +32,7 @@
 * HTTP 1.1: http://webconcepts.info/concepts/http-status-code/
 * WEBDAV: http://webconcepts.info/concepts/http-method/
 * Services: https://tools.ietf.org/html/rfc8631
+* TCP/IP: https://www.w3.org/People/Frystyk/thesis/TcpIp.html
 * UDP: https://tools.ietf.org/html/rfc8085
 * IoT: https://tools.ietf.org/html/rfc8352
 * DNS: https://tools.ietf.org/html/rfc8324
