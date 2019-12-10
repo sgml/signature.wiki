@@ -285,6 +285,8 @@
 * https://www.sonic.com
 * https://www.jackdaniels.com
 * https://si.edu
+* www.apc.org
+* https://nist.gov
 * https://un.org
 * https://www.sec.gov
 * https://pro32.ap.org
