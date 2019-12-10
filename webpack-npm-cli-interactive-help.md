@@ -384,6 +384,9 @@ https://www.smashingmagazine.com/2017/01/introduction-building-sending-html-emai
 # Localhost
 * https://medium.com/webpack/webpack-dev-server-middleware-security-issues-1489d950874a
 
+# Trends
+* https://www.npmtrends.com/icmp-vs-udp-vs-star-rating-web-component
+
 # Optimization
 * https://webpack.js.org/configuration/optimization/
 * https://webpack.js.org/configuration/devtool/
