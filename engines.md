@@ -1,3 +1,5 @@
+* https://publicwww.com/
+* https://nerdydata.com/
 * https://searx.me
 * http://gibiru.com
 * https://about.qwant.com/
