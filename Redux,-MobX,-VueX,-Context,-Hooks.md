@@ -1,5 +1,7 @@
 * https://levelup.gitconnected.com/react-crud-app-without-and-with-redux-da4cd87f2eab
 * https://reactresources.com/topics/state-management
+* https://blog.grossman.io/angular-1-using-redux-architecture/
+* https://tech.webinterpret.com/why-we-decided-to-use-redux-in-our-angularjs-application/
 * https://blog.bitsrc.io/state-of-react-state-management-in-2019-779647206bbc
 * https://blog.logrocket.com/use-hooks-and-context-not-react-and-redux/
 * https://www.freecodecamp.org/news/how-to-work-with-react-the-right-way-to-avoid-some-common-pitfalls-fc9eb5e34d9e/
