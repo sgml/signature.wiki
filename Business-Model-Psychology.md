@@ -49,6 +49,7 @@
 * https://foundation.mozilla.org/fellowships/
 
 # Patent Bias
+* https://www.forbes.com/sites/danielfisher/2012/12/14/the-patent-troll-you-dont-read-about-in-bar-code-inventors-obituaries/#52ee094f7388
 * https://www.bustedcubicle.com/features/industry-disrupted/programming
 * https://patents.google.com/patent/US6335688B1/en
 * https://patents.google.com/patent/US7109869B2/en
