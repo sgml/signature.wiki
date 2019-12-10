@@ -89,6 +89,13 @@ Gamecube Action Replay ( UPC: 850006000036 )
 http://www.buy.com/prod/50014357.html 
 http://www.amazon.com/dp/B00008DHLX
 
+PlayStation Controller
+- Dualshock 3
+
+https://www.overstock.com/Electronics/28956920/product.html ( UPC: )
+
+https://www.psdevwiki.com/ps3/DualShock_3
+
 Gamecube Controller
 - WaveBird
 http://product.half.ebay.com/_W0QQprZ46849929QQtgZinfo ( UPC: 045496950200 )
