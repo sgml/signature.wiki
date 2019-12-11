@@ -89,6 +89,10 @@ Gamecube Action Replay ( UPC: 850006000036 )
 http://www.buy.com/prod/50014357.html 
 http://www.amazon.com/dp/B00008DHLX
 
+Genesis Controller
+
+http://www.sega-16.com/2004/08/genesis-accessory-peripheral-guide/
+
 PlayStation Controller
 - Dualshock 3
 
