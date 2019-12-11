@@ -115,3 +115,17 @@ https://en.wikipedia.org/wiki/Maasai_people
 https://www.znakovi-vremena.net/en/epochs_of_the_world.htm
 
 https://alchetron.com/Selvarajan-Yesudian
+
+https://www.aip.org/sites/default/files/history/teaching-guides/african-american-inventors-work/African%20American%20Inventors%20in%20History_Patents%20List.pdf
+
+https://undark.org/2019/02/28/black-scientists-and-inventors/
+
+https://www.historynet.com/whose-patent-is-it-american-patent-law-denies-slave-creativity.htm
+
+https://en.wikipedia.org/wiki/Michael_Lee-Chin
+
+https://en.wikipedia.org/wiki/Rose_Fortune
+
+https://en.wikipedia.org/wiki/Viola_Desmond
+
+https://en.wikipedia.org/wiki/Bunmi_Banjo
