@@ -26,6 +26,16 @@ https://addons.mozilla.org/en-US/firefox/addon/salesforce-inspector/?src=search
 
 * https://addons.mozilla.org/en-US/firefox/user/5642089/
 
+## Mozilla Developers
+
+https://addons.mozilla.org/en-US/firefox/addon/fantasy-basketball-wizard/
+
+https://addons.mozilla.org/en-US/firefox/addon/dino_game/
+
+https://addons.mozilla.org/en-US/firefox/addon/avengers-movie-2012-2/?src=search
+
+https://color.firefox.com/
+
 ## Mozilla APIs
 https://wiki.mozilla.org/Firefox/Activity_Stream
 
