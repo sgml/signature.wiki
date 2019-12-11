@@ -1,4 +1,8 @@
 * https://meatfighter.com/nintendotetrisai/
+* https://wiki.nesdev.com/w/index.php/Standard_controller
+* https://www.chibiakumas.com/z80/Gameboy.php
+* https://codebase64.org/doku.php?id=base:joystick_input_handling
+* https://www.chibiakumas.com/68000/platform2.php
 * https://rosettacode.org/wiki/Loops/Infinite#ARM_Assembly
 * https://www.theiphonewiki.com/wiki/MobileDevice_Library
 * https://hacks.mozilla.org/2018/07/introducing-the-d-web/
