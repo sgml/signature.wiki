@@ -58,9 +58,10 @@ Perl Jenkins Redis
 * https://medium.com/hepsiburadatech/dockerize-your-ruby-cucumber-project-2a2475b0fc2a
 * https://www.peterkappus.com/blog/get-started-with-bdd-and-test-automation-in-5-minutes-using-docker-and-selenium/
 
-== Jenkins
+## Jenkins
 * jenkins +cloudbees +512m -1gb +jvm
 * https://www.cloudbees.com/sites/default/files/2016-jenkins-world-soyouwanttobuildtheworldslargestjenkinscluster_final.pdf
+* https://jenkins.io/doc/pipeline/steps/workflow-cps/
 * https://stackoverflow.com/questions/46974251/deploying-docker-image-with-jenkins-on-heroku-container-registry
 * https://wilsonmar.github.io/jenkins-setup/
 * https://alexbilbie.com/2015/04/setting-up-jenkins/
