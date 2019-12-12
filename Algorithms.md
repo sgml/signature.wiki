@@ -56,6 +56,9 @@
 ## Hash
 * https://en.wikibooks.org/wiki/A-level_Computing_2009/AQA/Problem_Solving,_Programming,_Operating_Systems,_Databases_and_Networking/Programming_Concepts/Hashing
 * https://blog.burntsushi.net/transducers/
+* https://www.autoitscript.com/wiki/Associative_Arrays
+* https://v8.dev/blog/hash-code
+* https://databricks.com/glossary/hash-buckets
 
 ## Sound
 * http://musictechstudent.org/tech-beginnings/first-contact-with-music-tech/basics-of-sound/
