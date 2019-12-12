@@ -30,6 +30,7 @@
 * https://www.w3.org/TR/ld-glossary/
 * https://www.w3.org/2003/glossary/subglossary/rdf-mt.rdf/
 * https://virtuoso.openlinksw.com/whitepapers/composite%20services.pdf
+* http://svn.aksw.org/papers/2015/ISWC_Wikidata2DBpedia/public.pdf
 * https://www.wikidata.org/wiki/Wikidata:Relation_between_properties_in_RDF_and_in_Wikidata
 * https://docs.oracle.com/en/database/oracle/oracle-database/12.2/rdfrm/rdf-semantic-graph-overview.html#GUID-55180C4B-7B8B-4F45-A948-A46D227935FA
 * https://docs.oracle.com/en/database/oracle/oracle-database/12.2/rdfrm/spatial-and-graph-rdf-semantic-graph-developers-guide.pdf
