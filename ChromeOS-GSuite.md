@@ -125,6 +125,7 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 
 ## Crosh
 * https://chromium.googlesource.com/chromiumos/platform2/+/master/crosh/README.md
+* https://support.google.com/chromebook/answer/3463300?hl=en
 * https://www.chromestory.com/2011/05/how-to-access-chromebooks-native-sounds-manager-alsamixer/
 * https://chrome.google.com/webstore/detail/crosh-window/nhbmpbdladcchdhkemlojfjdknjadhmh
 
