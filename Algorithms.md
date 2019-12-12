@@ -53,6 +53,10 @@
 * https://promisesaplus.com/
 * https://www.w3.org/TR/resource-priorities/
 
+## Hash
+* https://en.wikibooks.org/wiki/A-level_Computing_2009/AQA/Problem_Solving,_Programming,_Operating_Systems,_Databases_and_Networking/Programming_Concepts/Hashing
+* https://blog.burntsushi.net/transducers/
+
 ## Sound
 * http://musictechstudent.org/tech-beginnings/first-contact-with-music-tech/basics-of-sound/
 * https://music.stackexchange.com/questions/58739/drum-programming-and-tempo-bpm
