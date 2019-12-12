@@ -9,6 +9,8 @@ http://tuxgraphics.org/~guido/scripts/awk-one-liner.html
 
 http://ramblingcookiemonster.github.io/PSSlack/
 
+https://www.autoitconsulting.com/site/scripting/autoit-cmdlets-for-windows-powershell/
+
 ## VBScript
 
 https://stackoverflow.com/questions/28637817/call-slack-api-via-vbscript-rule-in-outlook
