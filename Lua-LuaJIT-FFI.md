@@ -16,6 +16,22 @@ https://blog.roblox.com/2012/02/an-optimization-for-lua-scripts/
 
 https://blog.roblox.com/2017/05/optimizing-lua-c-interoperability/
 
+Lua for Mediawiki:
+
+https://en.wikipedia.org/wiki/Wikipedia:Comparable_Lua_functions_to_wikitext
+
+https://www.mediawiki.org/wiki/Manual:Coding_conventions/Lua
+
+Lua for JS Developers:
+
+http://phrogz.net/Lua/LearningLua_FromJS.html
+
+http://daurnimator.github.io/lua.vm.js/lua.vm.js.html
+
+https://fengari.io/
+
+http://lua.space/webdev/why-we-rewrote-lua-in-js
+
 Lua for C Testing:
 
 http://blog.llvm.org/2011/05/what-every-c-programmer-should-know.html
