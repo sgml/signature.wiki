@@ -49,6 +49,9 @@
 * https://www.ecma-international.org/ecma-262/8.0/#sec-%typedarray%.prototype.sort
 * https://www.ecma-international.org/ecma-262/8.0/#sec-array.prototype.sort
 
+## Search Tree
+* https://iq.opengenus.org/ternary-search-tree/
+
 ## Lazy Loading
 * https://promisesaplus.com/
 * https://www.w3.org/TR/resource-priorities/
