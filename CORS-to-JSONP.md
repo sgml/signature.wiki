@@ -14,3 +14,8 @@
 * https://www.programmableweb.com/api/wikilocation
 * https://www.programmableweb.com/api/viki
 * https://www.programmableweb.com/api/naturecom-opensearch
+
+## CSRF
+* https://security.stackexchange.com/questions/9096/how-an-iframe-can-cause-xsrf
+* https://security.stackexchange.com/questions/8099/is-it-possible-to-forge-a-post-request
+* https://blog.codinghorror.com/cross-site-request-forgeries-and-you/
