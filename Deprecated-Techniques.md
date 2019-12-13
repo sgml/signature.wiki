@@ -1,6 +1,7 @@
 ## UI
 
 * http://v3.jasonsantamaria.com/
+* https://24ways.org/2018/designing-your-site-like-its-1998/
 * http://emacspeak.sourceforge.net/raman/
 * http://www.peachpit.com/
 * https://www.tf.uni-kiel.de/matwis/amat/iss/
@@ -50,6 +51,12 @@ duplicate bean annotation classpath circular exception definition collision inje
 
 ## Enterprise Architecture
 * https://msdn.microsoft.com/en-us/library/ms525913
+* https://devcenter.heroku.com/articles/intro-for-java-developers
+* https://devcenter.heroku.com/articles/java-webapp-runner
+* https://devcenter.heroku.com/articles/create-a-java-web-application-using-embedded-tomcat
+* https://devcenter.heroku.com/articles/war-deployment
+* http://v1.uncontained.io/playbooks/app_dev/binary_deployment_howto.html
+* https://blog.openshift.com/category/technologies/tomcat/
 * https://www.torsten-horn.de/techdocs/jee-spring-mvc.htm
 * https://manning-content.s3.amazonaws.com/download/9/fa540da-3ce5-4964-ba56-ecf6c72b68c9/Sample-Ch07.pdf
 * http://www.ijettcs.org/Volume2Issue2/IJETTCS-2013-04-10-091.pdf
