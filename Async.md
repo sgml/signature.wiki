@@ -99,5 +99,13 @@ result.then(e => {
 * https://github.com/whatwg/xhr/issues/20
 * https://github.com/salesforce-ux/test-drive-brown-bag/blob/master/__tests__/components/App.spec.jsx
 
+## Promisification
+* https://medium.com/@TheJesseLewis/promisifying-node-js-fs-with-es8-async-await-1ab98ff695d
+* https://hackernoon.com/node8s-util-promisify-is-so-freakin-awesome-1d90c184bf44
+* https://dev.to/blacksonic/what-does-javascript-promise-us-for-2020-4l1i
+* https://news.ycombinator.com/item?id=15099927
+* https://medium.com/better-programming/dynamic-promise-chaining-af9c5cb87f2e
+* https://blog.logrocket.com/promise-chaining-is-dead-long-live-async-await-445897870abc/
+
 ## Generators
 * https://observablehq.com/@observablehq/observables-not-javascript
