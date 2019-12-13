@@ -134,6 +134,9 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 * https://developer.chrome.com/native-client/devguide/coding/nacl_io
 * http://docs.nwjs.io/en/latest/For%20Users/Advanced/Use%20NaCl%20in%20NW.js/
 
+## Troubleshooting
+* https://support.google.com/chromebook/answer/6309225?hl=en
+
 ## References
 * https://www.google.com/search?q=offline+androidget+in-app-purchases+site:chrome.google.com&ei=IoKqW7CEI4_W5gL6iomQBw&start=150&sa=N&biw=1280&bih=588
 * https://developers.google.com/appmaker/getting-started/faq#am_access
