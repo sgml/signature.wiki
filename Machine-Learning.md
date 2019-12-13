@@ -3,6 +3,11 @@
 AI is skilled at games Machine learning is skilled at statistics "Deep learning is also highly susceptible to bias. When Google's facial recognition system was initially rolled out, for instance, it tagged many black faces as gorillas.
 
 ## Child Psychology
+* https://www.hackster.io/Fryden-Learning/ai-and-machine-learning-for-kids-2baa1f
+* https://machinelearningforkids.co.uk/#!/worksheets
+* https://www.commonsense.org/education/top-picks/best-coding-tools-for-middle-school
+* https://www.stevemurch.com/machine-learning-ai-for-kids-resources/2018/12
+* https://blog.ozobot.com/parenting/parents-can-explain-artificial-intelligence-machine-learning-kids/
 * https://www.samplereality.com/2015/09/05/your-mistake-was-a-vital-strategy/
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6287292/
 * https://www.pnas.org/content/105/13/5012
