@@ -55,3 +55,6 @@ Lazy evaluation is functional
 * https://v1.framework7.io/docs/lazy-load.html
 * https://dev.to/coolgoose/how-to-stop-requestanimationframe-in-vuejs-javascript-5f75
 * https://www.nollaversio.fi/blog/public/vue/paper-and-vue/
+* https://medium.com/walmartlabs/infinite-scrolling-the-right-way-11b098a08815
+* https://medium.com/the-non-traditional-developer/how-to-use-an-intersectionobserver-in-a-react-hook-9fb061ac6cb5
+* https://www.robinwieruch.de/react-intersection-observer-api
