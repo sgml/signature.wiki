@@ -139,3 +139,13 @@ https://www.netiq.com/documentation/access-manager-44/admin/data/b1dj6b2f.html
 https://security.stackexchange.com/questions/146572/is-cors-ever-needed-during-any-aspect-of-oauth-openidconnect-authentication
 https://developer.okta.com/docs/api/resources/oidc
 https://www.gartner.com/reviews/market/access-management/compare/okta-vs-ping-identity
+
+## Comparisons
+https://stackoverflow.com/questions/50687332/odata-vs-graphql
+https://blog.logrocket.com/5-reasons-you-shouldnt-be-using-graphql-61c7846e7ed3/
+https://www.dyspatch.io/blog/building-a-scalable-graphql-server-with-lessons-from-odata/
+https://www.progress.com/blogs/rest-api-industry-debate-odata-vs-graphql-vs-ords
+https://apifriends.com/api-management/api-is-dead/
+http://www.soa4u.co.uk/2019/02/a-brief-look-at-evolution-of-interface.html
+https://nordicapis.com/when-to-use-what-rest-graphql-webhooks-grpc/
+https://improbable.io/blog/grpc-web-moving-past-restjson-towards-type-safe-web-apis
