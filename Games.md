@@ -761,6 +761,8 @@ Trine: Ultimate Collection
 Transformers Devastation
 Tomb Raider: Definitive Edition
 Rise of the Tomb Raider
+Deus Ex: Mankind Divided
+Middle-earth: Shadow of Mordor
 A Hat in Time
 Sonic Mania Plus
 Sonic Forces
@@ -1065,6 +1067,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 ### PSN
 ========
 https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games
+* Freedom Cry
 * Abyss Odyssey
 * Dead Nation
 * Legend of Kay - Anniversary
