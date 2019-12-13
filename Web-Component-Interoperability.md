@@ -2,6 +2,11 @@
 
 https://medium.com/@WebReflection/js-is-not-worse-than-84a5fca0e87d
 
+## XSS
+* https://dev.to/nandod1707/should-you-care-about-xss-in-vuejs-1ea6
+* https://blog.sqreen.com/xss-in-vue-js/
+* https://vuejs.org/v2/guide/security.html
+
 ## Abstractions
 
 * https://inventingwithmonster.io/20190207-break-the-rules-of-react-hooks/#running-hooks-within-a-loop
