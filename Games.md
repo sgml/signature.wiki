@@ -96,7 +96,7 @@ http://www.sega-16.com/2004/08/genesis-accessory-peripheral-guide/
 PlayStation Controller
 - Dualshock 3
 
-https://www.overstock.com/Electronics/28956920/product.html ( UPC: 00711719174097, 711719990048)
+https://www.overstock.com/Electronics/28956920/product.html ( UPC: 711719174097, 711719990048, 707003242054, 79531840973, 71171999010, 711719805007, 711719236337, 707003240289, 711719990048)
 
 https://www.psdevwiki.com/ps3/DualShock_3
 
