@@ -52,3 +52,6 @@ Lazy evaluation is functional
 * https://www.slightedgecoder.com/2017/12/03/loading-react-components-dynamically-demand/
 * https://golb.hplar.ch/2018/01/Self-host-Polyfill-io.html
 * https://github.com/radeno/polyfill-service-docker
+* https://v1.framework7.io/docs/lazy-load.html
+* https://dev.to/coolgoose/how-to-stop-requestanimationframe-in-vuejs-javascript-5f75
+* https://www.nollaversio.fi/blog/public/vue/paper-and-vue/
