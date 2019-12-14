@@ -9,6 +9,11 @@
 * https://stackoverflow.com/questions/52279950/whats-the-pros-and-cons-of-vues-reactivity-compares-to-immutable-approach-like
 * https://medium.com/@steida/the-boring-react-redux-forms-a15ee8a6b52b
 
+## Stateless Components
+
+* https://vuejs.org/v2/guide/render-function.html#Functional-Components
+* https://reactjs.org/docs/hooks-state.html#recap
+
 ## DOM based stateless toggling
 
 1. Unique CSS class names can be date based. For example: 
