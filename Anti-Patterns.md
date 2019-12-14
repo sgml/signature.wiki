@@ -6,6 +6,11 @@ https://dzone.com/articles/java-annotations-are-a-big-mistake
 
 https://www.oracle.com/technetwork/java/javase/9-notes-3745703.html
 
+## Components
+
+https://mithril.js.org/components.html#avoid-anti-patterns
+
+
 ## Partial Emulation
 
 https://pythonrants.wordpress.com/2013/12/06/why-i-hate-virtualenv-and-pip/
