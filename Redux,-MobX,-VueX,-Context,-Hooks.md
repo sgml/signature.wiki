@@ -1,6 +1,8 @@
 * https://levelup.gitconnected.com/react-crud-app-without-and-with-redux-da4cd87f2eab
 * https://mobx-react.js.org/observer-hook
 * https://reactresources.com/topics/state-management
+* https://dev.to/deciduously/reactive-canvas-with-typescript-and-vue-1ne9
+* https://itnext.io/using-react-hooks-with-canvas-f188d6e416c0
 * https://blog.grossman.io/angular-1-using-redux-architecture/
 * https://tech.webinterpret.com/why-we-decided-to-use-redux-in-our-angularjs-application/
 * https://blog.bitsrc.io/state-of-react-state-management-in-2019-779647206bbc
