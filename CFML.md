@@ -1,5 +1,9 @@
+https://www.bennadel.com/blog/3682-installing-user-defined-functions-udf-as-an-extension-for-built-in-functions-bif-in-lucee-5-3-2-77.htm
+https://blogs.msdn.microsoft.com/mihansen/2017/08/10/running-coldfusion-in-azure-webapp/
 https://dev.to/mikeborn/five-reasons-to-learn-cf-in-2019-2odc
-https://fixinator.app/
 https://coldfusion.adobe.com/2019/06/5-reasons-adobe-coldfusion-better-c/
+https://brianklaas.net/aws/coldfusion/2019/06/28/Using-AWS-Step-Functions-In-CFML-Part-13.html
 https://docs.lucee.org/guides/updating-lucee/migrate-from-acf.html
+https://dev.to/mikeborn/yes-coldfusion-is-unpopular-no-i-don-t-care-5f8c
 https://cfdocs.org
+https://fixinator.app/
