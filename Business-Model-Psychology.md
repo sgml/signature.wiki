@@ -446,6 +446,8 @@ https://www.crunchbase.com/person/robert-f-smith
 * https://en.wikipedia.org/wiki/Mozdev.org
 * https://savannah.gnu.org/people/
 * https://bocoup.com/blog/so-youd-like-to-start-an-open-source-project
+* https://www.popflock.com/
+
 
 # Historical Bias
 http://press.uchicago.edu/ucp/books/book/distributed/R/bo27406408.html
