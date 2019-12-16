@@ -7,3 +7,11 @@
 * https://dev.to/mikeborn/yes-coldfusion-is-unpopular-no-i-don-t-care-5f8c
 * https://cfdocs.org
 * https://fixinator.app/
+
+## CFAdmin
+* https://www.cfguide.io/coldfusion-administrator/enterprise-manager-cluster-manager/
+* https://www.cfguide.io/coldfusion-administrator/client-variables/
+* https://docs.lucee.org/guides/Various/FAQs/technical-FAQs/database-session.html
+* https://docs.lucee.org/guides/deploying-lucee-server-apps/locking-down-lucee-server.html
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
+* http://modius.io/2016/07/13/lucee-memcached-session-clustering/
