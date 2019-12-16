@@ -106,6 +106,8 @@ https://webapps.stackexchange.com/questions/26795/automated-solution-to-delete-c
 
 https://www.upwork.com/o/jobs/browse/skill/chrome-extension/?client_hires=0
 
+https://chrome.google.com/webstore/detail/dinoactivator/jlmpofjcnelpgghfboodiebaoiidghlc
+
 https://chrome.google.com/webstore/detail/server-details/bdjdcpoklgpglobffdadmmjcgbknmkfh
 
 https://medium.com/@firt/google-play-store-now-open-for-progressive-web-apps-ec6f3c6ff3cc
