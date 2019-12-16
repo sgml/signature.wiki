@@ -95,3 +95,6 @@ In React, this is also achieved by composition, where a more “specific” comp
 * https://github.com/networknt/react-schema-form
 
 * https://docs.microsoft.com/en-us/dotnet/framework/wpf/data/how-to-bind-to-xml-data-using-an-xmldataprovider-and-xpath-queries
+
+* https://www.quirksmode.org/blog/archives/2017/12/native_form_val_2.html
+
