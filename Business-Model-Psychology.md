@@ -456,6 +456,9 @@ http://etfdb.com/indexes/inverse/
 # Niches
 Culture:
 https://newsone.com/3884862/nicaila-matthews-okome-muoyo-okome-color-noir-app/
+https://www.dazeddigital.com/art-photography/article/47145/1/the-bmx-boys-that-accidentally-started-a-new-subculture-in-lagos
+https://history.howstuffworks.com/historical-events/black-panthers.htm
+https://www.sfchronicle.com/bayarea/article/Black-Panther-volunteer-still-serving-hungry-kids-14900129.php
 Date/Time: https://playback.fm/
 Geolocation: http://www.fanmail.biz/
 Muscles:
