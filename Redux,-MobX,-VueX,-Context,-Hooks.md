@@ -26,3 +26,8 @@
 * https://levelup.gitconnected.com/using-the-indexeddb-api-with-react-and-hooks-4e63d83a5d1b
 * https://alligator.io/vuejs/roundup-state-management-libraries/
 * https://medium.com/@CKGrafico/does-your-next-project-need-flux-redux-vuex-mobx-or-not-ee54bb6c29a2
+* https://www.npmjs.com/package/mobx-angularjs
+* https://philhosoft.github.io/Programming/AngularJS-1-and-MobX-2/
+* https://netbasal.com/managing-state-in-angular-with-mobx-51191803e14f
+* https://medium.com/@vivainio/mobx-with-angular-part-2-patterns-perks-and-gotchas-37e2a393e0eb
+* https://rangle.io/blog/managing-state-redux-angular/
