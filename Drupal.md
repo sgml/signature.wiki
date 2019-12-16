@@ -284,6 +284,7 @@
 * https://us.sunpower.com
 * https://www.sonic.com
 * https://www.jackdaniels.com
+* https://prettygirlssweat.com
 * https://si.edu
 * www.apc.org
 * https://nist.gov
