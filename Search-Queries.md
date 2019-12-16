@@ -32,6 +32,8 @@ json asynchronous domain:salesforce.com ext:pdf
 
 "jack kirby" "bill finger" "joe shuster" domain:edu
 
+black panther -mashable -twitter -imdb -wiki -cnbc -complex -vice -spotify -popsugar -looper -amazon -facebook -wikipedia -today -huffpost -instagram -youtube -cnn -aple -uk -aol -abcnews
+
 plugin autoload title:vim +vimrc -vundle -pathogen -manager -personal +wiki
 
 humorous visual financial education
