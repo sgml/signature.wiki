@@ -132,6 +132,9 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * http://merwin.bespin.org/t4a/specs/nokia_rtttl.txt
 * https://www.mobilefish.com/tutorials/rtttl/rtttl_quickguide_specification.html
 
+## DOS
+* https://www.pcgamingwiki.com/wiki/Grim_Fandango
+
 ## VB/ASP
 * https://docs.microsoft.com/en-us/previous-versions/office/developer/server-technologies/aa286483(v=msdn.10)
 * https://docs.microsoft.com/en-us/previous-versions//t0aew7h6(v=vs.85)
