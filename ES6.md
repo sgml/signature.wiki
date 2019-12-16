@@ -1,3 +1,6 @@
+* https://dxr.mozilla.org/mozilla-central/source/js/src/tests/non262/Proxy/global-receiver.js
+* https://dxr.mozilla.org/mozilla-central/source/js/src/tests/non262/Proxy/proxy-__proto__.js
+* https://dxr.mozilla.org/mozilla-central/source/js/src/tests/non262/Proxy/trap-null.js
 * https://medium.com/dailyjs/how-to-use-javascript-proxies-for-fun-and-profit-365579d4a9f8
 * https://dev.to/solkimicreb/the-ideas-behind-react-easy-state-utilizing-es6-proxies-1dc7
 * https://x-c3ll.github.io/posts/javascript-antidebugging/
