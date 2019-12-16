@@ -68,9 +68,12 @@
 * https://www.theverge.com/2018/3/29/17173362/apple-swift-playgrounds-xcode-cliff-ipad-learn-to-code-education
 * https://webkit.org/debugging-webkit/
 * https://www.computerhistory.org/atchm/what-do-anniversaries-mean-internet-protocols-at-40/
+* https://www.quirksmode.org/blog/archives/2017/10/intersection_ob.html
+* https://www.quirksmode.org/blog/archives/2017/12/native_form_val_1.html
 
 # International Bias
 * https://support.t-mobile.com/docs/DOC-2182
+* https://www.quirksmode.org/blog/archives/2017/07/the_elephant_in.html
 
 # Bug Bias
 * https://bugbounty.linecorp.com/en/
@@ -325,9 +328,8 @@
 * http://social-bite.co.uk/profits-projects/
 * https://www.merriam-webster.com/dictionary/collateral
 * https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/colored-farmers-alliance-0
-
+* https://www.quirksmode.org/blog/archives/2017/08/the_gig_economy.html
 * https://www.blackpast.org/african-american-history/fletcher-benjamin-harrison-1890-1949/
-
 * https://socialwelfare.library.vcu.edu/organizations/labor/industrial-workers-world-iww-local-8-1913-1928/
 * https://www.apnews.com/4a56a88ce7704b268d1d27586d9fafd3
 * https://www.apnews.com/bf7275bba3dd425ca79dc4f1af47202a
@@ -406,6 +408,7 @@
 * https://www.giftcards.com/gcgf/lost-gift-card
 
 # Game Bias
+* https://en.wikipedia.org/wiki/List_of_browser_games
 * https://en.wikipedia.org/wiki/Game_tree
 * https://en.wikipedia.org/wiki/M,n,k-game
 * https://en.wikipedia.org/wiki/Futile_game
