@@ -126,6 +126,8 @@ https://www.edx.org/course/web-accessibility-introduction
 
 * https://www.archives.gov/files/global-pages/accessibility.html
 
+* https://webaim.org/blog/alexa-100-update-2/
+
 * https://www1.nyc.gov/assets/doitt/downloads/pdf/nyc-web-accessibility-report.pdf
 
 * https://www.wccusd.net/cms/lib/CA01001466/Centricity/Domain/2414/Accessibility%20Webinar%20Deck.pdf
