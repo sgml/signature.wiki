@@ -323,6 +323,7 @@
 * https://www.apnews.com/9db1dfda462f466c8a656a255e2e5163
 * https://www.apnews.com/5a4beaba11d74eecbc0b79a81e9b4ec2
 * https://www.apnews.com/9489e7a73b62497997bc3d55cd5d7424
+* https://press.opera.com/2019/09/23/opera-mini-becomes-the-first-browser-to-introduce-file-sharing/
 * https://www.arl.army.mil/www/pages/8/W911NF-17-S-0006.pdf
 * https://2018.jsconf.us/speakers/caroline-dikibo/
 * http://social-bite.co.uk/profits-projects/
