@@ -24,6 +24,7 @@
 ## Simplest RFP
 1. https://www.w3.org/2019/11/website-redesign-rfp.html
 
+
 ## Simplest Functions
 1. Tacit Programming (no named args via Rest Parameters/Arguments Array + Array.of )
 1. Proxy for all assignment/method calls to avoid mocks
@@ -34,6 +35,8 @@
 https://reactjs.org/docs/composition-vs-inheritance.html
 
 https://davidwalsh.name/react-force-render
+
+https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal-8-and-php-7
 
 ## Simplest Documentation
 https://duktape.org/guide.html
