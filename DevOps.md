@@ -20,6 +20,7 @@ Use the following process:
 * https://docs.aws.amazon.com/AmazonS3/latest/dev/S3Torrent.html
 * https://docs.aws.amazon.com/AWSECommerceService/latest/DG/CHAP_RequestResponseExamples.html
 * https://webinista.com/updates/enable-https-cloudfront-certificate-manager-s3/
+* https://wsvincent.com/static-site-hosting-with-s3-and-cloudflare/
 * https://martinfowler.com/articles/serverless.html
 * https://brianklaas.net/aws/coldfusion/2018/06/18/Using-Simple-Notification-Service-In-CFML-Part-3.html
 * https://slacker.ro/2018/10/02/what-i-learned-from-aws-lambda
