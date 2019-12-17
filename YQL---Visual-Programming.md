@@ -1,3 +1,4 @@
+* https://improvado.io/blog/tableau-vs-looker-vs-power-bi-vs-google-data-studio-vs-bigquery
 * https://developer.yahoo.com/yql/guide/dev-external_tables.html
 * http://nagiworld.net/2010/03/keeping-secrets-safe-with-yql-storage
 * https://developer.yahoo.com/yql/guide/yql_execute.html
