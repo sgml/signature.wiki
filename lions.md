@@ -3,5 +3,6 @@
 * usain bolt 
 * louis armstrong 
 * haile-selassie 
-* menelik ii 
+* menelik ii
+* doug williams 
 * tom brady
