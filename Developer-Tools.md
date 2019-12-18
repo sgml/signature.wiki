@@ -21,7 +21,9 @@ Online Build Tools
 1. https://webpack-config-generator.app/4x/
 
 Online Data Converters
-https://bitbucket.etrade.com/projects/WEBP/repos/react-aip/commits/b632f33121c932fd9bbc34e7d0c7b2d9bd3178be
+https://www.onlineconverter.com/
+
+https://online2pdf.com/
 
 Copy/Paste
 1. HAR files
