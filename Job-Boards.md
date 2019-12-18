@@ -88,6 +88,8 @@ regexp svg wai-aria coldfusion webextensions coldfusion firefox d3 heroku analyt
 
 analytics aggregation data-visualization deployment d3 highcharts firefox git webpack pwa
 
+"event loop" csrf bootstrap graphql 
+
 ## Exp Points
 
   functional programming: lazy eval via ES5 noSuchMethod
