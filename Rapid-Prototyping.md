@@ -742,3 +742,9 @@ https://medium.com/@johnpcutler/of-course-psychological-safety-but-how-21adb8d97
 https://www.clever-cloud.com/blog/features/2018/02/13/issues-helper/
 
 https://reactpatterns.com/
+
+http://www.cssdesk.com/LF8VJ
+
+https://www.techdirt.com/articles/20100324/1806018708.shtml
+
+https://www.instapaper.com/save/browser
