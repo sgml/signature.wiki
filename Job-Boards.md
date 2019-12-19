@@ -62,20 +62,20 @@ accessibility specialist
 
 ## Shortlist
 
-https://www.indeed.com/jobs?q=part%20time%20thinkful&l=remote&vjk=495a1d377d7c19b1
-https://www.continued.com/jobs/leadfedev
-https://heap.io/careers/job?gh_jid=685335
-https://jobs.lever.co/glitch/808dbbf8-7276-4689-a0ca-4a5c51d6e3e8/apply
-https://www.indeed.com/cmp/Tyler-Technologies,-Inc./jobs?q=javascript&l=Texas
-https://jobs.lever.co/formidable/cb807ebf-9487-45e4-863a-f9736ba08f63
-https://auth0.com/careers/job/ui-engineer:5320868a-18e8-4269-953c-fca2b4d14769
-https://runkit.com/jobs/developer-advocate/apply
-https://www.wix.com/jobs/locations/new-york/positions/3144
-https://www.womenwhocode.com/jobs/5544
-https://www.womenwhocode.com/jobs/5609
-https://www.womenwhocode.com/jobs/5551
-https://www.skipthedrive.com/remote-web-developer-jobs/
-https://www.forbes.com/sites/laurencebradford/2017/06/25/11-websites-where-you-can-find-a-remote-tech-job/#c1a1d0ae9f6b
+* https://www.indeed.com/jobs?q=part%20time%20thinkful&l=remote&vjk=495a1d377d7c19b1
+* https://www.continued.com/jobs/leadfedev
+* https://heap.io/careers/job?gh_jid=685335
+* https://jobs.lever.co/glitch/808dbbf8-7276-4689-a0ca-4a5c51d6e3e8/apply
+* https://www.indeed.com/cmp/Tyler-Technologies,-Inc./jobs?q=javascript&l=Texas
+* https://jobs.lever.co/formidable/cb807ebf-9487-45e4-863a-f9736ba08f63
+* https://runkit.com/jobs/developer-advocate/apply
+* https://www.wix.com/jobs/locations/new-york/positions/3144
+* https://www.usajobs.gov/Search/?l=Menlo%20Park%2C%20California&k=cybersecurity
+* https://www.womenwhocode.com/jobs/5544
+* https://www.womenwhocode.com/jobs/5609
+* https://www.womenwhocode.com/jobs/5551
+* https://www.skipthedrive.com/remote-web-developer-jobs/
+* https://www.forbes.com/sites/laurencebradford/2017/06/25/11-websites-where-you-can-find-a-remote-tech-job/#c1a1d0ae9f6b
 
 ## Bootcamps
 * https://studywebdevelopment.com/best-coding-bootcamps.html
