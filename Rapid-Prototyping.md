@@ -748,3 +748,7 @@ http://www.cssdesk.com/LF8VJ
 https://www.techdirt.com/articles/20100324/1806018708.shtml
 
 https://www.instapaper.com/save/browser
+
+https://www.freecodecamp.org/news/prototyping-the-future-of-devtools-f54ba4d51891/
+
+https://www.quora.com/How-does-Ghostery-work
