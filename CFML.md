@@ -16,8 +16,9 @@
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
 * http://modius.io/2016/07/13/lucee-memcached-session-clustering/
 
-## Concepts
-* https://teratech.com/introducing-swansea-jack-lucee-cfml-6-announced/
+## Serverless
+* https://www.petefreitag.com/item/861.cfm
+* https://fuseless.org/
 * https://www.rasia.io/blog/your-cfml-engine-is-a-java-servlet.html
 
 ## Deployment
