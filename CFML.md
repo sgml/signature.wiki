@@ -15,3 +15,13 @@
 * https://docs.lucee.org/guides/deploying-lucee-server-apps/locking-down-lucee-server.html
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies
 * http://modius.io/2016/07/13/lucee-memcached-session-clustering/
+
+## Concepts
+* https://teratech.com/introducing-swansea-jack-lucee-cfml-6-announced/
+* https://www.rasia.io/blog/your-cfml-engine-is-a-java-servlet.html
+
+## Deployment
+* https://docs.lucee.org/guides/Various/deploy-AWSElasticBeanstalk.html
+* https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-java.html
+* https://devcenter.heroku.com/articles/deploying-java-applications-with-the-heroku-maven-plugin
+* https://docs.lucee.org/guides/Various/lucee-maven.html
