@@ -57,6 +57,10 @@
 * https://poplarware.com/sites/default/files/downloads/IntroEntities.pdf
 * https://2018.badcamp.org/sites/default/files/session/files/2018-08/Understanding%20Drupal.pdf
 
+### Deployment
+* https://aws.amazon.com/quickstart/architecture/drupal/
+* https://github.com/aws-samples/eb-php-drupal
+
 ### Render
 * https://www.drupal.org/docs/8/core/modules/views/disable-views-caching
 * https://webdev.iac.gatech.edu/blog/drupal-8-caching-for-dummies
