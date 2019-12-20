@@ -5,9 +5,12 @@ Use the following process:
 * Use a [proxy module](https://www.npmjs.com/package/local-ssl-proxy) to emulate SSL
 
 **Amazon** sns | codecommit | codepipeline | ses
-
+* https://aws.amazon.com/getting-started/projects/setup-jenkins-build-server/faq/
+* https://aws.amazon.com/quickstart/architecture/couchbase/
+* https://docs.couchbase.com/server/current/cloud/couchbase-aws-best-practices.html
+* https://confluence.atlassian.com/enterprise/deploying-enterprise-scale-confluence-on-aws-a-step-by-step-guide-974374349.html
+* https://teratech.com/cio-guide-coldfusion-aws-cloud
 * https://docs.aws.amazon.com/general/latest/gr/glos-chap.html
-* https://aws.amazon.com/sns/faqs/
 * https://aws.amazon.com/sns/faqs/
 * https://aws.amazon.com/ses/faqs/
 * https://aws.amazon.com/codebuild/faqs/
@@ -24,7 +27,7 @@ Use the following process:
 * https://martinfowler.com/articles/serverless.html
 * https://brianklaas.net/aws/coldfusion/2018/06/18/Using-Simple-Notification-Service-In-CFML-Part-3.html
 * https://slacker.ro/2018/10/02/what-i-learned-from-aws-lambda
-
+* https://www.logicworks.com/blog/2019/09/convert-jenkins-to-aws-lambda/
 
 **Google** Google Cloud Storage | Google Cloud Pub/Sub | BigQuery | Cloud Launcher
 
