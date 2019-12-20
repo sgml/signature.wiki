@@ -10,3 +10,6 @@
 * https://github.com/silexlabs/Silex/wiki/How-to-Host-An-Instance-of-Silex
 * https://fearby.com/article/the-quickest-way-to-setup-a-scalable-development-ide-and-web-server/
 * https://www.digitalmarketplace.service.gov.uk/g-cloud/services/327698313890176
+* https://docs.aws.amazon.com/cloud9/latest/user-guide/settings-project.html
+* https://aws.amazon.com/cloud9/faqs/
+* https://docs.aws.amazon.com/cloud9/latest/user-guide/tutorial-lambda.html
