@@ -103,8 +103,20 @@ Perl Jenkins Redis
 * http://www.gnu.org/software/pexec/pexec.1.html
 * https://www.gnu.org/software/hurd/microkernel/mach/gnumach/ports/xen.html
 
+**Localhost**
+* https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-docker.html
+* http://www.snee.com/bobdc.blog/2018/06/running-and-querying-my-own-wi.html
+* https://docs.couchdb.org/en/stable/install/docker.html
+* http://kimh.github.io/blog/en/docker/using-docker-to-run-cucumber-tests-in-parallel/
+* https://databoss.starschema.net/tableau-server-linux-docker-container/
+* https://www.blazemeter.com/blog/make-use-of-docker-with-jmeter-learn-how/
+* https://dev.to/manikmagar/how-to-run-mule-4-in-docker-container-403k
+
 **Clusters**
 * https://apple.github.io/foundationdb/cap-theorem.html
+* https://testdriven.io/blog/distributed-testing-with-selenium-grid/
+* https://www.softwaretestinghelp.com/docker-selenium-tutorial/
+* https://medium.com/faun/deploying-a-couchdb-cluster-on-kubernetes-d4eb50a08b34
 * https://medium.com/@shayn_71079/workloads-pods-vms-placement-on-distributed-kubernetes-and-non-kubernetes-clusters-utilizing-4da82be4b39b
 * https://www.oreilly.com/library/view/programming-kubernetes/9781492047094/ch01.html
 * https://developer.ibm.com/code/2017/04/25/wordpress-and-kubernetes-a-natural-pairing/
