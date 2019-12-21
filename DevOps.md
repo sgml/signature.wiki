@@ -7,6 +7,7 @@ Use the following process:
 **Amazon** sns | codecommit | codepipeline | ses
 * https://aws.amazon.com/getting-started/projects/setup-jenkins-build-server/faq/
 * https://aws.amazon.com/quickstart/architecture/couchbase/
+* https://speakerdeck.com/romaricdrigon/deploy-a-symfony-application-on-aws-elastic-beanstalk-with-docker?slide=10
 * https://docs.couchbase.com/server/current/cloud/couchbase-aws-best-practices.html
 * https://confluence.atlassian.com/enterprise/deploying-enterprise-scale-confluence-on-aws-a-step-by-step-guide-974374349.html
 * https://teratech.com/cio-guide-coldfusion-aws-cloud
@@ -105,12 +106,16 @@ Perl Jenkins Redis
 
 **Localhost**
 * https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-docker.html
+* https://symfony.com/doc/current/setup/symfony_server.html#docker-integration
 * http://www.snee.com/bobdc.blog/2018/06/running-and-querying-my-own-wi.html
 * https://docs.couchdb.org/en/stable/install/docker.html
 * http://kimh.github.io/blog/en/docker/using-docker-to-run-cucumber-tests-in-parallel/
 * https://databoss.starschema.net/tableau-server-linux-docker-container/
 * https://www.blazemeter.com/blog/make-use-of-docker-with-jmeter-learn-how/
 * https://dev.to/manikmagar/how-to-run-mule-4-in-docker-container-403k
+* https://www.digitalocean.com/community/tutorials/how-to-set-up-laravel-nginx-and-mysql-with-docker-compose
+* https://awesomeopensource.com/project/tulik/symfony-docker
+* https://api-platform.com/docs/deployment/docker-compose/
 
 **Clusters**
 * https://apple.github.io/foundationdb/cap-theorem.html
