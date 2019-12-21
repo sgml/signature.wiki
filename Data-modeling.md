@@ -10,6 +10,10 @@
 == Doubly Linked List
 * https://www.php.net/manual/en/spl.datastructures.php
 
+== Linked List
+* https://developer.mozilla.org/en-US/docs/Mozilla/Projects/SpiderMonkey/SavedFrame
+* https://blog.theodorejb.me/sql-linked-lists/
+
 == Hashtable
 * https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XPCOM/Guide/Hashtables_detailed
 * https://wiki.mozilla.org/User:Jorend/Deterministic_hash_tables
@@ -24,4 +28,5 @@
 == B Tree
 * https://dzone.com/articles/database-btree-indexing-in-sqlite
 
-
+== Lazy List
+https://en.wikibooks.org/wiki/Haskell/Laziness
