@@ -80,6 +80,7 @@
 * https://readme.readme.io/docs/bug-bounty-program
 * https://devcenter.heroku.com/articles/authentication
 * https://www.mozilla.org/en-US/security/client-bug-bounty/
+* https://www.fifthdomain.com/civilian/2019/08/01/whistleblower-vindicated-in-cisco-cybersecurity-case/
 
 # Debt Bias
 * https://www.consumerfinance.gov/about-us/newsroom/cfpb-spotlights-concerns-with-medical-debt-collection-and-reporting/
