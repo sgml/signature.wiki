@@ -105,6 +105,8 @@ Perl Jenkins Redis
 * https://www.gnu.org/software/hurd/microkernel/mach/gnumach/ports/xen.html
 
 **Localhost**
+* https://docker-curriculum.com/
+* http://containertutorials.com/docker-apps/apache-server-static-site.html
 * https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-docker.html
 * https://symfony.com/doc/current/setup/symfony_server.html#docker-integration
 * http://www.snee.com/bobdc.blog/2018/06/running-and-querying-my-own-wi.html
