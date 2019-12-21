@@ -26,3 +26,6 @@
 * https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-java.html
 * https://devcenter.heroku.com/articles/deploying-java-applications-with-the-heroku-maven-plugin
 * https://docs.lucee.org/guides/Various/lucee-maven.html
+
+## Community
+https://coldfusionbloggers.org/
