@@ -857,7 +857,7 @@ Rare Replay
 ## PS4
 Project Sakura Wars
 
-PSP
+## PSP
 Wipeout Pure
 Wipeout Pulse
 Metal Gear
@@ -912,10 +912,10 @@ Valkyria Chronicles II
 Zettai Hero Project: Unlosing Ranger vs. Darkdeath Evilman Review
 Carnage Heart Portable ( UPC: 4994934800040 )
 
-PSP Mini
+## PSP Mini
 Young Thor
 
-PSVITA
+## PS VITA
 LittleBigPlanet
 Persona 4 Golden
 Tearaway
@@ -986,7 +986,6 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Tomb Raider Greatest Hits
 * Uncharted 1&2 Dual Pack
 * The Elder Scrolls V: Skyrim & Bioshock Infinite Greatest Hits Bundle
-* Batman: Arkham Asylum + Batman: Arkham City DUAL PACK
 
 ### Single-Player
 * Persona 5
