@@ -116,6 +116,9 @@ Perl Jenkins Redis
 * https://www.hamrodev.com/en/app-development/joomla-docker-tutorial
 * https://www.digitalocean.com/community/tutorials/how-to-set-up-laravel-nginx-and-mysql-with-docker-compose
 * https://awesomeopensource.com/project/tulik/symfony-docker
+* https://michaelsoolee.com/compile-jekyll-site-docker/
+* https://jtreminio.com/blog/setting-up-a-static-site-with-hugo-and-push-to-deploy/
+* https://www.terriblecode.com/blog/deploying-static-sites-with-docker-and-ssl/
 * https://api-platform.com/docs/deployment/docker-compose/
 
 **Clusters**
