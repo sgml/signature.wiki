@@ -801,7 +801,6 @@ Psychonauts 2
 System Shock
 Vampire: The Masquerade – Bloodlines 2
 Ace Combat 7: Skies Unknown
-A Way Out
 Spyro Reignited Trilogy
 Saban's Mighty Morphin Power Rangers: Mega Battle
 Lara Croft and the Temple of Osiris
@@ -816,17 +815,16 @@ WWE 2K16
 Constructor
 
 ### Co-Op
+A Way Out
+Warriors Orichi 4
+Dynasty Warriors 9
+Sonic Mania
 Keep Talking and Nobody Explodes
-Fight'n Rage
-River City Girls
 Portal Knights
 X-Men Arcade
-Sonic Mania
-Dynasty Warriors 9
 Lego Ninjago
 Lego the Incredibles
 Lego Worlds
-A Way Out
 Never Alone
 Divinity: Original Sin
 Bomberman R
