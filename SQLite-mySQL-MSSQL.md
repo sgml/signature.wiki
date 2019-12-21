@@ -33,6 +33,9 @@
 * https://blog.lizardwrangler.com/2008/02/27/the-sqlite-consortium/
 * https://sqlite.org/prosupport.html
 
+### Internals
+* https://www.sqlite.org/inmemorydb.html
+
 ## MySQL
 * https://jugad2.blogspot.com/2014/03/database-to-json-in-python.html
 * https://www.ibm.com/developerworks/library/ws-simplelogin/
