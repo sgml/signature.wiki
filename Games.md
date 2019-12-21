@@ -818,8 +818,10 @@ Constructor
 ### Co-Op
 Keep Talking and Nobody Explodes
 Fight'n Rage
-River City Girlsh
+River City Girls
 Portal Knights
+X-Men Arcade
+Sonic Mania
 Dynasty Warriors 9
 Lego Ninjago
 Lego the Incredibles
