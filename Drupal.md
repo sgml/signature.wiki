@@ -59,6 +59,7 @@
 
 ### Deployment
 * https://aws.amazon.com/quickstart/architecture/drupal/
+* http://technomile.github.io/drupal/setup.html
 * https://github.com/aws-samples/eb-php-drupal
 
 ### Render
