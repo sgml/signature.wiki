@@ -816,7 +816,7 @@ Constructor
 
 ### Co-Op
 A Way Out
-Warriors Orichi 4
+Warriors Orochi 4
 Dynasty Warriors 9
 Sonic Mania
 Keep Talking and Nobody Explodes
