@@ -5,6 +5,15 @@ https://github.com/addshore/mediawiki-docker-dev#readme
 
 https://trends.builtwith.com/cms/MediaWiki/Russia
 
+https://addshore.com/2018/12/wikidata-architecture-overview-diagrams/
+
+https://www.mediawiki.org/wiki/Manual:Caching
+
+https://www.mediawiki.org/wiki/Offline_content_generator/Architecture
+
+https://www.mediawiki.org/wiki/MediaWiki_architecture_document/text/revision_2
+
+
 ## TiddlyWiki
 https://tiddlywiki.com/static/Page%2520and%2520tiddler%2520layout%2520customisation.html
 
