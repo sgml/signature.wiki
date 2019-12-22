@@ -26,6 +26,7 @@
 * https://auth0.com/blog/face-off-virtual-dom-vs-incremental-dom-vs-glimmer/
 * https://www.slideshare.net/polyvore/mturk-machine-learning-8417481
 
+
 ## AI
 * https://codeincomplete.com/posts/javascript-pong/part5/
 * https://www.quora.com/How-do-I-improve-my-paddle-pong-AI
@@ -42,8 +43,19 @@
 
 ## Logarithm
 * http://mathworld.wolfram.com/Logarithm.html
+* https://web.mst.edu/~gbert/logs/logarithm.html
+* https://www.nytimes.com/2016/05/03/science/eugenia-cheng-math-how-to-bake-pi.html
+* https://sciencing.com/how-math-used-cooking-4899712.html
+* https://www.escoffier.edu/blog/baking-pastry/how-chefs-make-use-of-math-and-science-in-the-kitchen/
 * https://math.stackexchange.com/questions/956776/whats-the-inverse-operation-of-exponents
 * https://people.richland.edu/james/lecture/m116/functions/inverses.html
+* https://www.morebeer.com/articles/understanding_ph_in_brewing
+* http://www.classofoods.com/page1_3.html
+* https://www.bakingbusiness.com/articles/48661-pyler-says-the-role-of-ph-in-bread-baking
+* http://www.classofoods.com/page3_5.html
+* https://aggie-horticulture.tamu.edu/food-technology/food-processing-entrepreneurs/microbiology-of-food/
+* http://www.fao.org/3/x0560e/x0560e08.htm
+* https://www.maltosefalcons.com/tech/yeast-propagation-and-maintenance-principles-and-practices
 
 ## Sort
 * https://www.ecma-international.org/ecma-262/8.0/#sec-%typedarray%.prototype.sort
