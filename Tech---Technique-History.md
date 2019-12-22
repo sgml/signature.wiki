@@ -2,6 +2,8 @@ achsah keturah kezia jael asherah alizia zulaikha
 
 https://www.urbandictionary.com/define.php?term=Alizia
 
+https://geekfeminism.wikia.org/wiki/List_of_Women_Characters_in_Video_Games
+
 https://www.themarysue.com/winter-soldier-history/
 
 https://www.lessonplanet.com/search?keywords=tupac
