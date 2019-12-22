@@ -123,4 +123,6 @@ https://www.reddit.com/r/patientgamers/comments/4qjdcn/what_older_games_have_gre
 
 https://en.wikipedia.org/wiki/List_of_Android_games
 
+https://www.malavida.com/en/soft/cuphead-mobile/android/
+
 https://f-droid.org/en/packages/email.schaal.ocreader/
