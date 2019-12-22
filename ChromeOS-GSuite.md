@@ -19,8 +19,9 @@ The Chromium developer how-tos and Group Policy presentations outline all of the
 * https://www.makeuseof.com/tag/diy-chromebook-chromebox/
 * https://www.makeuseof.com/tag/install-windows-programs-on-chromebooks/
 
-# Family Link
-https://downloads.tomsguide.com/Firebug-Lite,0301-26393.html
+# Firebug Lite
+* https://downloads.tomsguide.com/Firebug-Lite,0301-26393.html
+* https://cdnjs.cloudflare.com/ajax/libs/firebug-lite/1.4.0/firebug-lite.js
 
 # Zoom
 https://support.zoom.us/hc/en-us/articles/201974323-Using-the-Zoom-Chrome-Extension
