@@ -117,6 +117,8 @@ Perl Jenkins Redis
 * https://dev.to/manikmagar/how-to-run-mule-4-in-docker-container-403k
 * https://www.hamrodev.com/en/app-development/joomla-docker-tutorial
 * https://www.digitalocean.com/community/tutorials/how-to-set-up-laravel-nginx-and-mysql-with-docker-compose
+* https://hveem.no/using-docker-as-lua-nginx-appserver
+* https://www.moesif.com/blog/technical/kong/Load-Balancing-using-Kong-API-Gateway-with-Docker/
 * https://awesomeopensource.com/project/tulik/symfony-docker
 * https://michaelsoolee.com/compile-jekyll-site-docker/
 * https://jtreminio.com/blog/setting-up-a-static-site-with-hugo-and-push-to-deploy/
