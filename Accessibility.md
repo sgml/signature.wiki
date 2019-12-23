@@ -284,3 +284,13 @@ https://developer.salesforce.com/blogs/2018/01/promote-equality-building-accessi
 * https://stackoverflow.com/questions/57621912/creating-form-tooltip-is-not-read-by-screen-reader-the-first-time
 
 * https://stackoverflow.com/questions/53576998/focus-reverts-to-text-input-on-first-attempt-to-transfer-it-to-another-element
+
+## Tools
+
+* https://developers.google.com/web/tools/chrome-devtools/accessibility/reference
+* https://hacks.mozilla.org/2019/10/auditing-for-accessibility-problems-with-firefox-developer-tools/
+* https://blog.mozilla.org/press/2019/10/mozillas-accessibility-inspector-helps-developers-to-make-websites-and-content-accessible-for-all/
+* https://developer.paciellogroup.com/blog/2019/02/accessibility-testing-tools-we-use/
+* https://arstechnica.com/information-technology/2019/10/vivaldi-mobile-review-can-everyones-favorite-power-browser-work-on-phones/
+* https://blogs.opera.com/desktop/2019/04/opera-60-reborn-3-web-3-0-vpn-ad-blocker/
+* https://support.microsoft.com/en-us/help/4000734/windows-10-microsoft-edge-ease-of-access
