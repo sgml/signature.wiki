@@ -31,3 +31,10 @@
 * https://netbasal.com/managing-state-in-angular-with-mobx-51191803e14f
 * https://medium.com/@vivainio/mobx-with-angular-part-2-patterns-perks-and-gotchas-37e2a393e0eb
 * https://rangle.io/blog/managing-state-redux-angular/
+* https://adamwathan.me/renderless-components-in-vuejs/
+* https://css-tricks.com/building-renderless-vue-components/
+* https://vuejsdevelopers.com/2019/02/11/renderless-component-libraries/
+* https://vuejs.org/v2/guide/components-edge-cases.html
+* https://vuejs.org/v2/guide/components-slots.html
+* https://css-tricks.com/using-scoped-slots-in-vue-js-to-abstract-functionality/
+* https://vuejs.org/v2/cookbook/adding-instance-properties.html
