@@ -12,6 +12,12 @@ http://www.xmlnews.org/docs/meta-spec.html
 
 https://www.newslookup.com/
 
+https://snltranscripts.jt.org/
+
+https://www.plainlanguage.gov/
+
+https://publicdomainvectors.org/
+
 https://www.broadcastradio.com/myriad-news
 
 https://www.marketnews.com/syndication
