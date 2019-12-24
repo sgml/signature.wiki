@@ -30,6 +30,12 @@ https://www.tomsguide.com/us/best-android-games,review-3951-12.html
 
 https://www.polygon.com/games/android/reviewed
 
+https://www.goodguide.com/#/
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995509/
+
+https://player.fm/podcasts/Monologue
+
 ## Static Site Generator Rankings
 
 http://www.modernstatic.com/
