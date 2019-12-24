@@ -39,6 +39,9 @@
 * https://i2pd.readthedocs.io/en/latest/tutorials/xmpp/
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5335972/
 
+## Disruptors
+* https://a16z.com/2019/11/15/the-end-of-cloud-computing-2/
+
 ## Blockchain
 * https://geoprise.com/content/gm-x-blockchain
 * https://blog.coinbase.com/blockchain-infrastructure-at-coinbase-366c09dbcef4
