@@ -61,7 +61,18 @@ security specialist
 accessibility specialist
 
 ## Shortlist
-
+https://trends.builtwith.com/websitelist/USWDS
+* https://jsremotely.com/job/658-edward-jones-senior-programmer-analyst--ux-development---remote
+* https://jsremotely.com/job/586-blue-orange-digital-experienced-javascript-engineer
+* https://jsremotely.com/job/683-doximity-senior-front-end-software-engineer
+* https://jsremotely.com/job/684-inquirium-llc-front-end-web-developer-for-education
+* https://jsremotely.com/job/727-djangoforce-us-based-salesforce-dev-lightning-web-components-experience---full-time
+* https://jsremotely.com/job/710-thinkful-inc-javascript-web-development-instructor-nights--weekends-course
+* https://vuejobs.com/jobs/903-senior-frontend-engineer
+* https://frontendremotejobs.com/jobs/senior-programmer-analyst-ux-development-2
+* https://www.highcharts.com/blog/jobs/technical-writer/
+* https://jsremotely.com/job/620-songspace-inc-react-software-engineer
+* https://jsremotely.com/job/756-platformsh-seasoned-front-end-engineer
 * https://www.indeed.com/jobs?q=part%20time%20thinkful&l=remote&vjk=495a1d377d7c19b1
 * https://www.continued.com/jobs/leadfedev
 * https://heap.io/careers/job?gh_jid=685335
@@ -81,6 +92,7 @@ accessibility specialist
 * https://studywebdevelopment.com/best-coding-bootcamps.html
 * https://careerkarma.com/blog/thinkful-vs-general-assembly/
 * https://www.thinkful.com/bootcamps/
+* http://www.oecd.org/els/emp/Backtowork-report.pdf
 
 ## Bio
 
