@@ -76,6 +76,38 @@ Scientists reveal first image ever made of a black hole https://www.apnews.com/0
 
 https://www.sciencedaily.com/releases/2010/01/100107143909.htm
 
+https://www.ncpedia.org/black-freemasonry
+
+http://blog.nyhistory.org/african-american-freemasonry-and-new-yorks-grand-colored-lodge/
+
+https://www.pushblack.us/news/surprising-revolutionary-war-roots-prince-hall-masons
+
+https://blackthen.com/the-black-wolf-of-wall-street-jeremiah-g-hamiliton-the-ruthless-black-wall-street-broker-who-made-millions-before-the-civil-war-video/
+
+https://www.nydailynews.com/opinion/arthur-browne-history-black-hole-article-1.2490604
+
+http://www.blackadvancement.com/category/doyouknow/
+
+https://www.jhfcenter.org/magazine-newspaper-articles
+
+https://mg.co.za/article/2019-04-03-00-blackness-has-a-history-of-assets
+
+https://www.investopedia.com/insights/origins-black-wall-street/
+
+https://blackmainstreet.net/the-first-6-african-americans-who-escaped-slavery-and-became-millionaires/6/
+
+https://pragmaticobotsunite2018.com/category/film/
+
+https://www.museumofplay.org/blog/2018/02/video-game-history-is-black-history
+
+https://nowthisoriginals.com/videos/news/the-history-of-black-video-game-characters
+
+https://www.geek.com/culture/check-out-geek-coms-black-history-month-coverage-1690195/
+
+https://www.geek.com/games/the-latest-in-black-people-at-gdc-2018-1734794/
+
+https://www.geek.com/comics/kwanza-osajyefo-on-writing-the-most-powerful-person-on-earth-in-black-af-americas-sweetheart-1729557/
+
 https://www.quantumgravityresearch.org/golden-ratio-in-nature-overview
 
 https://apps.dtic.mil/dtic/tr/fulltext/u2/a165185.pdf
