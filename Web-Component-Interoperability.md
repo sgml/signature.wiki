@@ -9,6 +9,7 @@ https://medium.com/@WebReflection/js-is-not-worse-than-84a5fca0e87d
 
 ## Abstractions
 
+* https://pdfernhout.net/on-moving-to-mithril-and-typescript-for-narrafirma.html
 * https://inventingwithmonster.io/20190207-break-the-rules-of-react-hooks/#running-hooks-within-a-loop
 * https://americanexpress.io/hydra/
 * https://peteroshaughnessy.com/posts/disappearing-frameworks/
