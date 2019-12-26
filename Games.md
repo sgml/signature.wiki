@@ -731,6 +731,7 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 
 
 ## 3DS
+Sonic Lost World
 Shakedown: Hawaii
 Detective Pikachu
 Kirby's Extra Epic Yarn
