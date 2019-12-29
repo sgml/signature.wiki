@@ -854,6 +854,7 @@ Tales of Arise
 Wasteland 3
 The Outer Worlds 
 Rare Replay
+Ace Combat 6
 
 ## PS4
 Project Sakura Wars
@@ -987,6 +988,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Tomb Raider Greatest Hits
 * Uncharted 1&2 Dual Pack
 * The Elder Scrolls V: Skyrim & Bioshock Infinite Greatest Hits Bundle
+* Remember Me
 
 ### Single-Player
 * Persona 5
@@ -1010,6 +1012,10 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Middle-earth: Shadow of Mordor
 * Ratchet and Clank: All 4 One
 * Armored Core V
+* Armored Core IV
+* Dynasty Warriors 7
+* The Witch and the Hundred Knight
+* Bully: Scholarship Edition
 * Inversion
 * Tomb Raider Collection
 * The Disgaea Triple Play Collection
