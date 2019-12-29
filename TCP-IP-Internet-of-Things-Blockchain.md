@@ -1,6 +1,7 @@
 ## Use Cases for Raspberry Pi / Arduino
 * https://bsmulders.com/2017/06/serverless-iot/
 * https://blog.alexellis.io/your-serverless-raspberry-pi-cluster/
+* https://www.vice.com/en_us/article/epg4xm/amazon-ring-camera-security
 
 ## Protocols
 * https://tools.ietf.org/html/rfc7228
