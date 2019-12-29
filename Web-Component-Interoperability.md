@@ -15,6 +15,8 @@ https://medium.com/@WebReflection/js-is-not-worse-than-84a5fca0e87d
 * https://peteroshaughnessy.com/posts/disappearing-frameworks/
 * https://blog.bitsrc.io/9-web-component-ui-libraries-you-should-know-in-2019-9d4476c3f103
 * https://www.infoq.com/news/2019/05/svelte-3-interview-rich-harris/
+* https://home.aveek.io/blog/post/get-started-with-svelte/
+* https://mithril.js.org/keys.html
 
 ## X-Tag
 <pre>
