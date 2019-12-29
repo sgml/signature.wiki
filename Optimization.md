@@ -100,3 +100,5 @@ https://wilsonmar.github.io/cloud-jmeter/
 http://intertwingly.net/blog/2017/12/29/Realtime-Updates-of-Web-Content-Using-WebSockets
 
 https://dzone.com/articles/data-grid-performance-comparison
+
+http://www.bizcoder.com/optimizing-for-the-speed-of-light
