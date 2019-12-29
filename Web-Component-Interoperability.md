@@ -17,6 +17,9 @@ https://medium.com/@WebReflection/js-is-not-worse-than-84a5fca0e87d
 * https://www.infoq.com/news/2019/05/svelte-3-interview-rich-harris/
 * https://home.aveek.io/blog/post/get-started-with-svelte/
 * https://mithril.js.org/keys.html
+* https://gilbert.ghost.io/mithril-js-tutorial-1/
+* https://medium.com/@miiny/getting-to-know-mithril-js-b6825641e043
+* https://vadosware.io/post/mithril-systemjs-and-rollup-getting-started-guide/
 
 ## X-Tag
 <pre>
