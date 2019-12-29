@@ -20,6 +20,7 @@ https://medium.com/@WebReflection/js-is-not-worse-than-84a5fca0e87d
 * https://gilbert.ghost.io/mithril-js-tutorial-1/
 * https://medium.com/@miiny/getting-to-know-mithril-js-b6825641e043
 * https://vadosware.io/post/mithril-systemjs-and-rollup-getting-started-guide/
+* https://news.ycombinator.com/item?id=17032866
 
 ## X-Tag
 <pre>
