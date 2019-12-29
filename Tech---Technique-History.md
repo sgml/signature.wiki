@@ -132,6 +132,12 @@ http://amsterdamnews.com/news/2017/jan/26/inestimable-genius-benjamin-banneker/
 
 https://aaregistry.org/story/benjamin-banneker-astronomer-and-mathematician-born/
 
+https://www.blackfacts.com/fact/1921-marcus-garvey-address-to-the-second-unia-convention
+
+https://www.npr.org/sections/codeswitch/2015/04/22/401021823/a-history-of-beef-between-black-writers-artists-and-intellectuals
+
+https://memory.loc.gov/ammem/aaohtml/exhibit/aopart1.html
+
 https://www.poemhunter.com/poem/the-puzzle-of-the-cooper-and-the-vintner/
 
 https://www.maa.org/press/periodicals/convergence/benjamin-bannekers-trigonometry-puzzle-introduction
