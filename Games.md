@@ -680,6 +680,15 @@ GAMECUBE
 ========
 Carmen Sandiego: The Secret of the Stolen Drums ( UPC: 5060031061925 )
 Fight Night Round 2
+Rayman Arena
+TMNT
+True Crime
+Battalion Wars
+Monster House
+The Haunted Mansion
+Spawn Armageddon
+Goin' Quackers
+Freedom Fighters 
 Peter Jackson's King Kong
 Mega Man X Collection
 Teen Titans
