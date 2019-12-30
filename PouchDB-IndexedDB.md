@@ -10,6 +10,8 @@ https://stackoverflow.com/questions/2860879/detecting-if-a-browser-is-using-priv
 
 https://www.uio.no/studier/emner/matnat/ifi/INF5750/h14/lecture-presentations/inf5750---lecture-6.b---html5-offline-data.pdf
 
+https://levelup.gitconnected.com/using-the-indexeddb-api-with-react-and-hooks-4e63d83a5d1b
+
 https://blogs.msdn.microsoft.com/ie/2011/09/27/building-offline-experiences-with-html5-appcache-and-indexeddb/
 
 https://developer.amazon.com/blogs/home/tag/HTML5
