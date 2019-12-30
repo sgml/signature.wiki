@@ -15,6 +15,9 @@ For GNOME applications, the GNOME Accessibility Implementation Library (GAIL) br
 
 Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automation.  The IAccessibleEx interface the bridges between the two worlds.
 
+## Consoles
+* https://www.boia.org/blog/xbox-accessibility-guidelines-provide-best-practices-so-more-gamers-can-play
+
 ## Chrome OS
 
 http://www.chromevox.com/next_keyboard_shortcuts.html
