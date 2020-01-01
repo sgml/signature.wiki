@@ -22,6 +22,11 @@ https://medium.com/@WebReflection/js-is-not-worse-than-84a5fca0e87d
 * https://vadosware.io/post/mithril-systemjs-and-rollup-getting-started-guide/
 * https://news.ycombinator.com/item?id=17032866
 
+## Feature Parity
+* https://medium.com/javascript-in-plain-english/i-created-the-exact-same-app-in-react-and-svelte-here-are-the-differences-c0bd2cc9b3f8
+* https://www.mikenikles.com/blog/why-i-moved-from-react-to-svelte-and-why-others-will-follow/
+* https://www.twilio.com/blog/building-a-single-page-application-with-symfony-php-and-react
+
 ## X-Tag
 <pre>
 xtag.create('x-clock', class extends XTagElement {
