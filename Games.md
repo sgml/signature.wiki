@@ -236,6 +236,7 @@ Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-s
 * Sin and Punishment: Star Successor - 0 ( UPC: 045496901820 )
 * Shiren the Wanderer - 0 ( UPC: 730865700073 )
 * Dragon Ball: Revenge of King Picollo - 0 ( UPC: 722674800235 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=75475
+* Rampage: Total Destruction
 * Disaster: Day of Crisis ( UPC: 45496366445 )
 * Tiger Woods 10 -  ( UPC: 014633190199 )
 * Wii Play -  ( UPC: 045496900069 )
