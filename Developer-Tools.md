@@ -72,6 +72,7 @@ https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?h
 
 ### Metadata Conversion
 1. https://www.mister42.me/tools/html-to-markdown
+1. https://webcode.tools/json-ld-generator/music-album
 
 ### Test Code Generation
 1. https://www.npmjs.com/package/babel-plugin-s2s-jest-unit-test-case
