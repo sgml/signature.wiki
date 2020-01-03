@@ -62,7 +62,8 @@ accessibility specialist
 
 ## Shortlist
 https://trends.builtwith.com/websitelist/USWDS
-* https://jsremotely.com/job/658-edward-jones-senior-programmer-analyst--ux-development---remote
+* https://olo.applytojob.com/apply/J9mNx4eJB4/Senior-FrontEnd-Engineer-JavaScript
+ https://jsremotely.com/job/658-edward-jones-senior-programmer-analyst--ux-development---remote
 * https://jsremotely.com/job/586-blue-orange-digital-experienced-javascript-engineer
 * https://jsremotely.com/job/683-doximity-senior-front-end-software-engineer
 * https://jsremotely.com/job/684-inquirium-llc-front-end-web-developer-for-education
