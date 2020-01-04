@@ -4,6 +4,10 @@
 ### Wikisource Typography (Hammurabi)
 document.styleSheets[0].insertRule('p{ margin-bottom: 5em; font-size: 1.5em; }')
 
+## Social Bookmarklets
+
+https://glitch.com/~bookmarklet
+
 ## References
 
 https://openuserjs.org/
