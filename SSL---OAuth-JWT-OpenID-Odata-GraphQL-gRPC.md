@@ -125,27 +125,28 @@ chrome://flags/#allow-insecure-localhost
 1. https://support.office.com/en-us/article/import-data-from-external-data-sources-power-query-be4330b3-5356-486c-a168-b68e9e616f5a
 
 ## OIDC
-https://www.smashingmagazine.com/2017/06/guide-switching-http-https/
-https://docs.cloudfoundry.org/api/uaa/version/74.4.0/index.html
-https://cloud.google.com/identity-platform/docs/managing-providers-programmatically
-https://developers.cloudflare.com/access/configuring-identity-providers/generic-oidc/
-https://wiki.egi.eu/wiki/AAI_guide_for_IdPs
-https://medium.com/@sagarag/reloading-saml-idp-discovery-693b6bff45f0
-https://ldapwiki.com/wiki/Openid-configuration
-https://www.gilesorr.com/blog/ocsp-hsts.html
-https://security.stackexchange.com/questions/182873/why-isnt-pkce-encouraged-for-single-page-apps
-https://docops.ca.com/ca-api-management-oauth-toolkit/3-6/en/openid-connect-implementation/open-id-connect-implementation-details
-https://www.netiq.com/documentation/access-manager-44/admin/data/b1dj6b2f.html
-https://security.stackexchange.com/questions/146572/is-cors-ever-needed-during-any-aspect-of-oauth-openidconnect-authentication
-https://developer.okta.com/docs/api/resources/oidc
-https://www.gartner.com/reviews/market/access-management/compare/okta-vs-ping-identity
+* https://www.smashingmagazine.com/2017/06/guide-switching-http-https/
+* https://docs.cloudfoundry.org/api/uaa/version/74.4.0/index.html
+* https://cloud.google.com/identity-platform/docs/managing-providers-programmatically
+* https://developers.cloudflare.com/access/configuring-identity-providers/generic-oidc/
+* https://wiki.egi.eu/wiki/AAI_guide_for_IdPs
+* https://medium.com/@sagarag/reloading-saml-idp-discovery-693b6bff45f0
+* https://ldapwiki.com/wiki/Openid-configuration
+* https://www.gilesorr.com/blog/ocsp-hsts.html
+* https://security.stackexchange.com/questions/182873/why-isnt-pkce-encouraged-for-single-page-apps
+* https://docops.ca.com/ca-api-management-oauth-toolkit/3-6/en/openid-connect-implementation/open-id-connect-implementation-details
+* https://www.netiq.com/documentation/access-manager-44/admin/data/b1dj6b2f.html
+* https://security.stackexchange.com/questions/146572/is-cors-ever-needed-during-any-aspect-of-oauth-openidconnect-authentication
+* https://developer.okta.com/docs/api/resources/oidc
+* https://www.gartner.com/reviews/market/access-management/compare/okta-vs-ping-identity
 
 ## Comparisons
-https://stackoverflow.com/questions/50687332/odata-vs-graphql
-https://blog.logrocket.com/5-reasons-you-shouldnt-be-using-graphql-61c7846e7ed3/
-https://www.dyspatch.io/blog/building-a-scalable-graphql-server-with-lessons-from-odata/
-https://www.progress.com/blogs/rest-api-industry-debate-odata-vs-graphql-vs-ords
-https://apifriends.com/api-management/api-is-dead/
-http://www.soa4u.co.uk/2019/02/a-brief-look-at-evolution-of-interface.html
-https://nordicapis.com/when-to-use-what-rest-graphql-webhooks-grpc/
-https://improbable.io/blog/grpc-web-moving-past-restjson-towards-type-safe-web-apis
+* https://stackoverflow.com/questions/50687332/odata-vs-graphql
+* https://blog.logrocket.com/5-reasons-you-shouldnt-be-using-graphql-61c7846e7ed3/
+* https://www.dyspatch.io/blog/building-a-scalable-graphql-server-with-lessons-from-odata/
+* https://www.progress.com/blogs/rest-api-industry-debate-odata-vs-graphql-vs-ords
+* https://www.jannikbuschke.de/blog/odata-getting-started/
+* https://apifriends.com/api-management/api-is-dead/
+* http://www.soa4u.co.uk/2019/02/a-brief-look-at-evolution-of-interface.html
+* https://nordicapis.com/when-to-use-what-rest-graphql-webhooks-grpc/
+* https://improbable.io/blog/grpc-web-moving-past-restjson-towards-type-safe-web-apis
