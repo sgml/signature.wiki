@@ -152,6 +152,8 @@ https://en.wikipedia.org/wiki/Seminole_Tribe_of_Florida
 
 https://en.wikipedia.org/wiki/Maasai_people
 
+https://en.wikipedia.org/wiki/Toussaint_Louverture
+
 https://www.znakovi-vremena.net/en/epochs_of_the_world.htm
 
 https://alchetron.com/Selvarajan-Yesudian
