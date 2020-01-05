@@ -5,3 +5,8 @@
 * http://www.saxonica.com/papers/xmlprague-2019mhk.pdf
 * https://www.saxonica.com/html/documentation/about/gettingstarted/gettingstartedjava.html
 * https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-java.html
+
+## Tail Recursion / DVC
+* https://dnovatchev.wordpress.com/2007/01/26/some-experience-with-tail-recursion-optimization-by-xslt-2-0-processors/
+* https://stackoverflow.com/questions/12709797/print-every-year-in-a-loop-with-xslt
+* https://stackoverflow.com/questions/5435881/xslt-processing-recursion-depth
