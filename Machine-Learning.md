@@ -44,7 +44,6 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 ## Concepts
 * http://people.csail.mit.edu/phw/mit.html
 * https://www.sqlservercentral.com/articles/machine-learning-101-the-mathematics-of-an-artificial-neural-network-6
-
 * http://inverseprobability.com/talks/notes/probabilistic-machine-learning.html
 * https://www.frontiersin.org/articles/10.3389/fpsyg.2015.01120/full
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2722922/
@@ -79,6 +78,12 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://ai.stackexchange.com/questions/5577/is-it-possible-to-write-an-adaptive-parser
 * https://conf.slac.stanford.edu/xldb2019/sites/xldb2019.conf.slac.stanford.edu/files/Wed_10.55_Seyed_Umar_BigQueryML-XLDB2019.pdf
 * https://towardsdatascience.com/deep-neural-network-implemented-in-pure-sql-over-bigquery-f3ed245814d3
+
+## SQL Algorithms
+* https://thenewstack.io/sql-fans-can-now-develop-ml-applications/
+* https://www.snowflake.com/blog/synthetic-data-generation-at-scale-part-2/
+* https://towardsdatascience.com/machine-learning-with-sql-ae46b1fe78a9?gi=bd255df749bd
+* https://towardsdatascience.com/learning-sql-201-optimizing-queries-regardless-of-platform-918a3af9c8b1
 
 ## Data Quality
 * http://www.oecd.org/statistics/statisticalresources.htm
