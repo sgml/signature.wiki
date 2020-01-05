@@ -1,5 +1,9 @@
 https://github.com/w3c/web-platform-tests/tree/master/IndexedDB
 
+https://blog.couchdb.org/2017/06/28/how-couchdb-gives-toyota-racing-development-an-edge-up-on-the-competition/
+
+https://nolanlawson.com/2013/11/15/couchdb-doesnt-want-to-be-your-database-it-wants-to-be-your-web-site/
+
 https://developers.google.com/web/fundamentals/instant-and-offline/web-storage/indexeddb-best-practices
 
 https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API
