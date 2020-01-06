@@ -15,4 +15,3 @@ https://www.servicescape.com/short-story-award
 https://www.awpwriter.org/community_calendar/writers_calendar?awards=true&submissions=true
 
 https://www.pw.org/classifieds
-
