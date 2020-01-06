@@ -563,6 +563,7 @@ http://www.latimes.com/business/la-fi-us-economy-20180501-story.html
 * https://en.wikipedia.org/wiki/James_H._Cone
 * https://www.bibliomondo.com/america
 * https://www.bibleodyssey.org/en/people/related-articles/was-the-gospel-of-thomas-gnostic
+* http://www.gnosis.org/
 
 # Regional Bias
 * https://lawsuitsearch.ohioattorneygeneral.gov/
