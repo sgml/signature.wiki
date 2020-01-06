@@ -6,6 +6,8 @@ https://publishedtodeath.blogspot.com/feeds/posts/default
 
 https://www.bcala.org/bcala-awards/literary-book-award/
 
+https://www.publishersweekly.com/
+
 https://shenandoahliterary.org/submissions/
 
 https://www.servicescape.com/short-story-award
