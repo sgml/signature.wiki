@@ -1,0 +1,25 @@
+## Games
+* https://www.weareteachers.com/math-card-games/
+* https://nrich.maths.org/1200
+
+## Celebrities
+* https://blacksoftware.com/computer-games/
+* https://www.ebony.com/news/maurice-ashley-chess-education/
+* https://mashupmath.com/blog/famous-african-american-mathematicians
+
+## Induction
+* http://mathandmultimedia.com/2010/09/27/mathematical-induction/
+* https://learn.canvas.net/courses/1579/pages/refresher-proof
+* https://www.technologyreview.com/s/509641/the-curious-mathematics-of-domino-chain-reactions/
+
+##  Greek Symbols and Terminology
+* https://www.intmath.com/blog/learn-math/math-its-all-greek-to-me-1048
+* https://byjus.com/maths/math-symbols/
+* https://webusers.imj-prg.fr/~jan.nekovar/co/en/en.pdf
+* http://www.maths.qmul.ac.uk/~pjc/notes/prob.pdf
+* https://www.mathwords.com/a_to_z.htm
+* http://www.cs.yale.edu/homes/aspnes/classes/202/notes.pdf
+* https://www.chemtube3d.com/spectromathunits/
+* https://www.storyofmathematics.com/glossary.html
+* https://www.overleaf.com/learn/latex/List_of_Greek_letters_and_math_symbols
+* https://www.chemtube3d.com/spectromathunits/
