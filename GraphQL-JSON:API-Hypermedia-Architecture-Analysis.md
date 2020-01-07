@@ -9,3 +9,7 @@
 * https://swagger.io/docs/specification/using-ref/
 * https://articles.microservices.com/an-alternative-way-of-visualizing-microservice-architecture-837cbee575c1
 * https://blogs.mulesoft.com/dev/api-dev/common-api-mistakes/
+* https://laravel-news.com/json-api-introduction
+* https://nordicapis.com/the-benefits-of-using-json-api/
+* https://jsonapi.org/format/#document-meta
+* http://www.opensearchserver.com/documentation/api_v1/README.md
