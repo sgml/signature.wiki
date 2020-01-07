@@ -171,3 +171,7 @@ https://en.wikipedia.org/wiki/Rose_Fortune
 https://en.wikipedia.org/wiki/Viola_Desmond
 
 https://en.wikipedia.org/wiki/Bunmi_Banjo
+
+http://freeblackspace.blogspot.com/
+
+http://www.sofiatopia.org/maat/ten_keys.htm
