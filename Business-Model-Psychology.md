@@ -452,8 +452,9 @@ https://www.crunchbase.com/person/robert-f-smith
 
 
 # Historical Bias
-http://press.uchicago.edu/ucp/books/book/distributed/R/bo27406408.html
-http://etfdb.com/indexes/inverse/
+* http://press.uchicago.edu/ucp/books/book/distributed/R/bo27406408.html
+* http://etfdb.com/indexes/inverse/
+* http://www.freeafricanamericans.com/Stringer-Talbot.htm
 
 # Niches
 Culture:
