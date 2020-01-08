@@ -61,9 +61,11 @@ security specialist
 accessibility specialist
 
 ## Shortlist
-https://trends.builtwith.com/websitelist/USWDS
+* https://trends.builtwith.com/websitelist/USWDS
+* https://jobs.codeforamerica.org/job-postings/1554-software-engineer
+* https://jobs.lever.co/corbalt/34a31357-1b9a-485a-98d8-371313eb4e5d
 * https://olo.applytojob.com/apply/J9mNx4eJB4/Senior-FrontEnd-Engineer-JavaScript
- https://jsremotely.com/job/658-edward-jones-senior-programmer-analyst--ux-development---remote
+* https://jsremotely.com/job/658-edward-jones-senior-programmer-analyst--ux-development---remote
 * https://jsremotely.com/job/586-blue-orange-digital-experienced-javascript-engineer
 * https://jsremotely.com/job/683-doximity-senior-front-end-software-engineer
 * https://jsremotely.com/job/684-inquirium-llc-front-end-web-developer-for-education
@@ -94,6 +96,8 @@ https://trends.builtwith.com/websitelist/USWDS
 * https://careerkarma.com/blog/thinkful-vs-general-assembly/
 * https://www.thinkful.com/bootcamps/
 * http://www.oecd.org/els/emp/Backtowork-report.pdf
+* https://ben.balter.com/2015/04/22/the-difference-between-18f-and-usds/
+
 
 ## Bio
 
