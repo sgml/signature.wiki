@@ -38,6 +38,7 @@
 * Sonar => auditjs (https://www.npmjs.com/package/auditjs)
 * Jira => semantic-kanban (https://www.npmjs.com/package/semantic-kanban)
 * Flex => Apache Royale ( https://www.npmjs.com/package/@apache-royale/royale-js )
+* SQLite => Better SQLite3 ( https://www.npmjs.com/package/better-sqlite3 )
 
 ## References
 
