@@ -89,6 +89,12 @@ npchrome_frame.dll
 
 https://www.reddit.com/r/k12sysadmin/
 
+https://learning.getpostman.com/docs/postman-enterprise/sso/saml-gsuite/
+
+https://community.spiceworks.com/cloud/g-suite
+
+http://listserv.educause.edu/scripts/wa.exe?A1=ind1912&L=GOOGLEGSUITE
+
 https://developers.google.com/chart/interactive/docs/basic_load_libs
 
 https://gsuite.google.com/marketplace/app/data_connector_for_salesforce/857627895310
@@ -119,6 +125,8 @@ https://webapps.stackexchange.com/questions/26795/automated-solution-to-delete-c
 ## Marketplace
 
 https://www.upwork.com/o/jobs/browse/skill/chrome-extension/?client_hires=0
+
+https://www.upwork.com/freelance-jobs/google-apps-script/
 
 https://chrome.google.com/webstore/detail/dinoactivator/jlmpofjcnelpgghfboodiebaoiidghlc
 
