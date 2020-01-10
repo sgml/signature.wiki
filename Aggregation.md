@@ -42,6 +42,13 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2995509/
 
 https://player.fm/podcasts/Monologue
 
+https://www.newsnow.co.uk/h/
+
+https://www.africanslive.com/
+
+https://theworldnews.net/
+
+
 ## Static Site Generator Rankings
 
 http://www.modernstatic.com/
