@@ -1,22 +1,13 @@
 React's key prop gives you the ability to control component instances. This allows you to return the exact same element type, but force React to unmount the previous instance, and mount a new one.
 
+## Comparisons
 * https://levelup.gitconnected.com/react-crud-app-without-and-with-redux-da4cd87f2eab
-* https://mobx-react.js.org/observer-hook
 * https://reactresources.com/topics/state-management
 * https://hackernoon.com/the-react-state-museum-a278c726315
 * https://dev.to/deciduously/reactive-canvas-with-typescript-and-vue-1ne9
-* https://itnext.io/using-react-hooks-with-canvas-f188d6e416c0
-* https://blog.grossman.io/angular-1-using-redux-architecture/
-* https://tech.webinterpret.com/why-we-decided-to-use-redux-in-our-angularjs-application/
 * https://blog.bitsrc.io/state-of-react-state-management-in-2019-779647206bbc
-* https://blog.logrocket.com/use-hooks-and-context-not-react-and-redux/
 * https://www.freecodecamp.org/news/how-to-work-with-react-the-right-way-to-avoid-some-common-pitfalls-fc9eb5e34d9e/
-* https://developers.soundcloud.com/blog/garbage-collection-in-redux-applications
 * https://blog.discordapp.com/discord-react-memory-leak-565c89763e8
-* https://medium.com/terria/when-and-why-does-mobxs-keepalive-cause-a-memory-leak-8c29feb9ff55
-* https://medium.com/@sherryhsu/making-async-calls-with-redux-thunk-2484b7be0bfa
-* https://stackoverflow.com/questions/44493294/why-do-we-need-redux-thunk-when-we-already-have-mapdispatchtoprops
-* https://medium.com/htc-research-engineering-blog/react-and-redux-notes-b6506cbc015a
 * https://www.leighhalliday.com/easy-mobx-redux-comparison
 * https://www.sitepoint.com/redux-vs-mobx-which-is-best/
 * https://www.robinwieruch.de/redux-mobx
@@ -26,14 +17,38 @@ React's key prop gives you the ability to control component instances. This allo
 * https://morioh.com/p/1094d6924d41
 * https://levelup.gitconnected.com/react-crud-app-without-and-with-redux-da4cd87f2eab
 * https://hackernoon.com/introducing-redux-offline-offline-first-architecture-for-progressive-web-applications-and-react-68c5167ecfe0
-* https://levelup.gitconnected.com/using-the-indexeddb-api-with-react-and-hooks-4e63d83a5d1b
 * https://alligator.io/vuejs/roundup-state-management-libraries/
 * https://medium.com/@CKGrafico/does-your-next-project-need-flux-redux-vuex-mobx-or-not-ee54bb6c29a2
+
+## MobX
 * https://www.npmjs.com/package/mobx-angularjs
 * https://philhosoft.github.io/Programming/AngularJS-1-and-MobX-2/
 * https://netbasal.com/managing-state-in-angular-with-mobx-51191803e14f
 * https://medium.com/@vivainio/mobx-with-angular-part-2-patterns-perks-and-gotchas-37e2a393e0eb
+* https://medium.com/terria/when-and-why-does-mobxs-keepalive-cause-a-memory-leak-8c29feb9ff55
+
+## Redux
+* https://blog.grossman.io/angular-1-using-redux-architecture/
+* https://tech.webinterpret.com/why-we-decided-to-use-redux-in-our-angularjs-application/
 * https://rangle.io/blog/managing-state-redux-angular/
+* https://developers.soundcloud.com/blog/garbage-collection-in-redux-applications
+* https://medium.com/@sherryhsu/making-async-calls-with-redux-thunk-2484b7be0bfa
+* https://stackoverflow.com/questions/44493294/why-do-we-need-redux-thunk-when-we-already-have-mapdispatchtoprops
+* https://medium.com/htc-research-engineering-blog/react-and-redux-notes-b6506cbc015a
+* https://dev.to/mizchi/redux-workerized---redux-in-webworker-for-react-and-vue-13c9
+
+## Hooks
+* https://blog.bitsrc.io/using-react-redux-hooks-97654aff01e4
+* https://thoughtbot.com/blog/using-redux-with-react-hooks
+* https://medium.com/better-programming/using-hooks-to-replace-redux-392f98ca61b7
+* https://mobx-react.js.org/observer-hook
+* https://blog.logrocket.com/use-hooks-and-context-not-react-and-redux/
+* https://itnext.io/using-react-hooks-with-canvas-f188d6e416c0
+* https://levelup.gitconnected.com/using-the-indexeddb-api-with-react-and-hooks-4e63d83a5d1b
+
+## VueX
+* https://blog.imaginea.com/migrating-between-redux-and-vuex-part-1/
+* https://www.codementor.io/@petarvukasinovic/redux-vs-vuex-for-state-management-in-vue-js-n10yd7g2f
 * https://adamwathan.me/renderless-components-in-vuejs/
 * https://css-tricks.com/building-renderless-vue-components/
 * https://vuejsdevelopers.com/2019/02/11/renderless-component-libraries/
@@ -41,7 +56,3 @@ React's key prop gives you the ability to control component instances. This allo
 * https://vuejs.org/v2/guide/components-slots.html
 * https://css-tricks.com/using-scoped-slots-in-vue-js-to-abstract-functionality/
 * https://vuejs.org/v2/cookbook/adding-instance-properties.html
-
-## Hooks
-* https://blog.bitsrc.io/using-react-redux-hooks-97654aff01e4
-* https://thoughtbot.com/blog/using-redux-with-react-hooks
