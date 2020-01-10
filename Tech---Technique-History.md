@@ -175,3 +175,7 @@ https://en.wikipedia.org/wiki/Bunmi_Banjo
 http://freeblackspace.blogspot.com/
 
 http://www.sofiatopia.org/maat/ten_keys.htm
+
+https://bkhonline.com/the-black-inventor/
+
+https://news.janegoodall.org/2017/02/28/black-history-present-and-future-of-great-minds-and-leaders/
