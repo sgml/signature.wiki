@@ -101,6 +101,16 @@ https://ctrlq.org/dev/google-apps-script
 
 https://www.gamasutra.com/blogs/ChristopherPfeiffer/20170418/296193/Using_Google_Action_Script_to_create_highly_collaborative_dev_tools.php
 
+https://www.lucidchart.com/techblog/2017/12/07/6-deadly-sins-google-apps-script-add-on/
+
+https://codelabs.developers.google.com/codelabs/apps-script-intro/#0
+
+https://geeksperhour.com/hire/google-apps-script-developer/
+
+https://www.benlcollins.com/apps-script/google-apps-script-beginner-guide/
+
+https://ctrlq.org/
+
 https://webapps.stackexchange.com/questions/33263/force-users-to-update-password-every-3-months-for-google-apps
 
 https://webapps.stackexchange.com/questions/26795/automated-solution-to-delete-certain-gmail-messages-older-than-n-days
