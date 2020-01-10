@@ -1,4 +1,4 @@
-JIRA
+## JIRA
 1. https://confluence.atlassian.com/jirakb/search-for-inactive-users-346947771.html
 1. https://media.readthedocs.org/pdf/jira/stable/jira.pdf
 1. http://scriptrunner-docs.connect.adaptavist.com/jiracloud/jql-aliases.html
@@ -14,10 +14,13 @@ JIRA
 Tempo
 1. http://mutexoy.blogspot.com/2018/06/the-worst-api-ever-tempo-timesheets.html
 
-Confluence
+## Confluence
 1. https://developer.atlassian.com/server/confluence/expansions-in-the-rest-api/
 1. https://docs.atlassian.com/atlassian-confluence/REST/6.6.0/
 1. https://docs.atlassian.com/atlassian-confluence/6.6.0/
+1. https://www.quora.com/Is-Confluence-a-good-CMS-for-a-corporate-intranet
+1. https://www.atlassian.com/blog/archives/publishing-kick-ass-websites-confluence
+1. https://www.addteq.com/blog/2017/07/3-ways-of-turning-confluence-into-your-website-s-cms
 
 Bitbucket
 1. https://confluence.atlassian.com/bitbucketserver/bitbucket-server-config-properties-776640155.html
