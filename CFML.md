@@ -8,6 +8,11 @@
 * https://cfdocs.org
 * https://fixinator.app/
 
+## Hiring
+* https://jooble.org/jobs-coldfusion-remote?p=2
+* https://dev.lucee.org/c/jobs
+
+
 ## CFAdmin
 * https://www.cfguide.io/coldfusion-administrator/enterprise-manager-cluster-manager/
 * https://www.cfguide.io/coldfusion-administrator/client-variables/
