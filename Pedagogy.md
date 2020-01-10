@@ -9,3 +9,19 @@
 * https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0196024
 * https://www.wired.com/2016/10/meet-new-math-unlike-old-math/
 * https://www.hindawi.com/journals/edri/2019/3745406/
+
+## Paper Airplanes
+* https://nzmaths.co.nz/resource/paper-planes
+* https://study.com/academy/lesson/paper-airplane-games-for-kids.html
+
+## Dominoes
+* https://www.scholastic.com/parents/school-success/learning-toolkit-blog/math-domino-games.html
+
+## Origami
+* https://archive.bridgesmathart.org/1999/bridges1999-191.pdf
+* https://www.edutopia.org/blog/why-origami-improves-students-skills-ainissa-ramirez
+
+## Mandelbrot
+* https://kids.kiddle.co/Mandelbrot_set
+* https://mikesmathpage.wordpress.com/2016/05/21/an-introduction-to-the-mandelbrot-set-for-kids/
+* https://educationonline.ku.edu/articles/teaching-kids-patterns-in-nature
