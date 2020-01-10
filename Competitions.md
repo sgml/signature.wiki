@@ -15,3 +15,9 @@ https://www.servicescape.com/short-story-award
 https://www.awpwriter.org/community_calendar/writers_calendar?awards=true&submissions=true
 
 https://www.pw.org/classifieds
+
+https://www.programmableweb.com/category/celebrities/api
+
+https://aescifi.ca/submit/
+
+https://www.chickensoup.com/story-submissions/possible-book-topics
