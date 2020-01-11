@@ -36,6 +36,7 @@ React's key prop gives you the ability to control component instances. This allo
 * https://stackoverflow.com/questions/44493294/why-do-we-need-redux-thunk-when-we-already-have-mapdispatchtoprops
 * https://medium.com/htc-research-engineering-blog/react-and-redux-notes-b6506cbc015a
 * https://dev.to/mizchi/redux-workerized---redux-in-webworker-for-react-and-vue-13c9
+* https://dev.to/edrpls/migrating-a-large-flux-app-toredux-without-everything-falling-apart-133g
 
 ## Hooks
 * https://blog.bitsrc.io/using-react-redux-hooks-97654aff01e4
