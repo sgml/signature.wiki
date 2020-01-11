@@ -832,14 +832,12 @@ Dynasty Warriors 9
 Sonic Mania
 Keep Talking and Nobody Explodes
 Portal Knights
-X-Men Arcade
 Lego Ninjago
 Lego the Incredibles
 Lego Worlds
 Never Alone
 Divinity: Original Sin
 Bomberman R
-Yooka-Laylee: The Impossible Lair
 WRC 7
 
 
