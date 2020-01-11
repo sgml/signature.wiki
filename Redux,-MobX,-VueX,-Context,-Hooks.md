@@ -56,3 +56,5 @@ React's key prop gives you the ability to control component instances. This allo
 * https://vuejs.org/v2/guide/components-slots.html
 * https://css-tricks.com/using-scoped-slots-in-vue-js-to-abstract-functionality/
 * https://vuejs.org/v2/cookbook/adding-instance-properties.html
+* https://jsfiddle.net/thebigsurf/sewvqspq/
+* https://jsfiddle.net/szabi/davn5bbp/
