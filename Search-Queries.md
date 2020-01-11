@@ -4,6 +4,11 @@ Author + Glossary + Philosophy + Comparison + Diagram + Example
 
 wiki:yes deleted:1
 
+## Amazon
+
+https://www.amazon.com/s?i=stripbooks&rh=p_30%3AO%27Reilly+Media&s=price&Adv-Srch-Books-Submit.x=22&Adv-Srch-Books-Submit.y=11&field-datemod=12&field-dateop=After&field-dateyear=2015
+
+
 ## Web
 
 +component +util +src +test title:structure +react +images +css +sass
