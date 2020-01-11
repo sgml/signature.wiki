@@ -43,12 +43,14 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 
 ## Concepts
 * http://people.csail.mit.edu/phw/mit.html
+* https://ml-cheatsheet.readthedocs.io/en/latest/nn_concepts.html
 * https://www.sqlservercentral.com/articles/machine-learning-101-the-mathematics-of-an-artificial-neural-network-6
 * http://inverseprobability.com/talks/notes/probabilistic-machine-learning.html
 * https://www.frontiersin.org/articles/10.3389/fpsyg.2015.01120/full
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2722922/
 * https://www.hindawi.com/journals/complexity/2019/2952304/
 * http://www.alice.id.tue.nl/references/kahnemann-2003.pdf
+* https://stackoverflow.com/questions/616292/is-it-possible-for-a-computer-to-learn-a-regular-expression-by-user-provided-e
 * https://ruccs.rutgers.edu/images/personal-rochel-gelman/publications/Obrecht_Chapman_Gelman_2007_Intuitive_t_Tests_Lay_use_of_statistical_information.pdf
 * https://ir.lib.uwo.ca/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1230&context=etd
 * https://en.wikipedia.org/wiki/Sortition
