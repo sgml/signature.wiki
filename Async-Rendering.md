@@ -1,0 +1,17 @@
+* https://stackoverflow.com/questions/49360650/saving-prefilled-inputs-in-vue
+* https://markus.oberlehner.net/blog/form-fields-two-way-data-binding-and-vuex/
+* https://vuejsexamples.com/tag/autocomplete/
+* https://vuejs.org/2015/10/28/why-no-template-url/
+* https://spin.atomicobject.com/2018/06/05/autocomplete-react-redux-apollo/
+* https://netbasal.com/advanced-angular-implementing-a-reusable-autocomplete-component-9908c2f04f5
+* https://www.npmjs.com/package/angular-text-input-autocomplete
+* https://emberobserver.com/categories/autocomplete
+* https://codinglatte.com/posts/angular/ng-material-autocomplete-http-lookup/
+* https://www.freakyjolly.com/angular-7-6-material-autocomplete-example-with-remote-server-side-results/
+* https://www.basefactor.com/react-how-to-display-a-loading-indicator-on-fetch-calls
+* https://blog.logrocket.com/async-rendering-in-react-with-suspense-5d0eaac886c8/
+* https://news.ycombinator.com/item?id=20499200
+* https://hackernoon.com/magic-of-react-suspense-with-concurrent-react-and-react-lazy-api-e32dc5f30ed1
+* https://blog.envylabs.com/taming-asynchronous-uis-with-react-suspense-609d8b20f0e9
+* https://dev.to/maurogarcia_19/5-things-i-love-about-svelte-39h9
+* https://enmascript.com/articles/2018/10/12/the-power-of-dynamic-imports-in-javascript-and-react
