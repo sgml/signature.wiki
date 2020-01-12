@@ -1,2 +1,9 @@
-http://chameleon-stego.tripod.com/features.html
-https://www.sentinelone.com/blog/hiding-code-inside-images-malware-steganography/
+* http://chameleon-stego.tripod.com/features.html
+* https://www.sentinelone.com/blog/hiding-code-inside-images-malware-steganography/
+* http://www.crypto-it.net/eng/theory/steganography.html
+* https://www.sciencedirect.com/topics/computer-science/microdots
+* https://www.researchgate.net/publication/12921709_Hiding_messages_in_DNA_microdots
+* https://www.garykessler.net/library/steganography.html
+* https://www.sans.org/reading-room/whitepapers/stenganography/steganography-steganalysis-overview-553
+* https://arxiv.org/pdf/0802.3746.pdf
+* http://scbx.mssm.edu/bancroftlab/papers/NATURE.pdf
