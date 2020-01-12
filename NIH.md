@@ -6,6 +6,10 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2662939/
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4853504/
 
+https://www.iahe.com/docs/articles/4-ways-to-keep-your-lymphatic-system-healthy.pdf
+
+https://recordsetter.com/jumping-jack-world-records
+
 https://www.mdedge.com/pulmonary-health-hub/article/63494/asthma/singulair-induced-anaphylaxis
 
 https://asthma.net/living/update-singulair-and-that-black-box-warning/
