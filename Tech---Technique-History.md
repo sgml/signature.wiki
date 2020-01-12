@@ -12,6 +12,8 @@ http://www.corestandards.org/Math/Content/HSF/IF/
 
 https://en.wikipedia.org/wiki/Ida_B._Wells
 
+https://en.wikipedia.org/wiki/Anna_Johnson_Julian
+
 https://docsouth.unc.edu/neh/allen/allen.html
 
 https://en.wikipedia.org/wiki/Supreme_Understanding
