@@ -51,6 +51,7 @@ React's key prop gives you the ability to control component instances. This allo
 * https://blog.imaginea.com/migrating-between-redux-and-vuex-part-1/
 * https://www.codementor.io/@petarvukasinovic/redux-vs-vuex-for-state-management-in-vue-js-n10yd7g2f
 * https://adamwathan.me/renderless-components-in-vuejs/
+* https://markus.oberlehner.net/blog/how-to-pre-render-vue-powered-websites-with-webpack/
 * https://css-tricks.com/building-renderless-vue-components/
 * https://vuejsdevelopers.com/2019/02/11/renderless-component-libraries/
 * https://vuejs.org/v2/guide/components-edge-cases.html
