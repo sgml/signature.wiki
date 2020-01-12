@@ -75,6 +75,11 @@
 * https://support.t-mobile.com/docs/DOC-2182
 * https://www.quirksmode.org/blog/archives/2017/07/the_elephant_in.html
 
+# Hero Bias
+* https://totesamaymay-archive.tumblr.com/
+* http://daviduhayesgames.yolasite.com/spider-man.php
+* http://www.spiderfan.org/review/comics/spiderman_amazing/004.html
+
 # Bug Bias
 * https://bugbounty.linecorp.com/en/
 * https://readme.readme.io/docs/bug-bounty-program
@@ -97,6 +102,7 @@
 # Editorial Bias
 * http://egyankosh.ac.in/bitstream/123456789/7454/3/Unit-1.pdf
 * http://etheses.lse.ac.uk/3658/1/Watanabe__Measuring-Bias.pdf
+* https://www.iol.co.za/news/opinion/americas-gross-miscalculation-40355215
 * https://earsiv.anadolu.edu.tr/xmlui/bitstream/handle/11421/1410/114130.pdf?sequence=1&isAllowed=y
 * http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.198.3488&rep=rep1&type=pdf
 * http://pdfproc.lib.msu.edu/?file=/DMC/African%20Journals/pdfs/africa%20media%20review/vol3no1/jamr003001010.pdf
