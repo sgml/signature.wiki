@@ -1,0 +1,9 @@
+* https://component.kitchen/blog/posts/using-react-app-techniques-at-the-web-component-level-with-redux-virtual-dom-and-jsx
+* https://css-tricks.com/a-guide-to-custom-elements-for-react-developers/
+* https://medium.com/@gilfink/wrapping-react-components-inside-custom-elements-97431d1155bd
+* https://hackernoon.com/how-to-turn-react-component-into-native-web-component-84834315cb24
+* https://codeburst.io/integrate-custom-elements-into-react-app-ef38eba12905
+* https://www.grapecity.com/blogs/using-web-components-with-react-2019
+* https://andrewrabon.com/the-case-for-react-like-web-components-63887335fe41
+* https://www.petergoes.nl/blog/differentiate-ssr-states-in-a-web-component/
+* https://datatables.net/examples/advanced_init/row_callback.html
