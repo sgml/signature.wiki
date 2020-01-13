@@ -229,6 +229,11 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://knowledgebase.progress.com/articles/Article/P188708
 * https://www.xml.com/pub/a/2005/06/15/py-xml.html
 
+## ORMs
+* https://blog.logrocket.com/why-you-should-avoid-orms-with-examples-in-node-js-e0baab73fa5/
+* https://www.blinkingcaret.com/2018/04/25/orm-less-data-access-in-net-core/
+* https://eli.thegreenplace.net/2019/to-orm-or-not-to-orm/
+
 ## XQuery
 * https://www.progress.com/tutorials/xquery/learn-xquery-in-10-minutes
 * https://www.progress.com/tutorials/xquery/working-with-other-data-sources
