@@ -11,6 +11,7 @@
 * https://www.cs.utexas.edu/users/EWD/transcriptions/EWD13xx/EWD1317.html
 
 ## References
+* https://rosettacode.org/wiki/Truth_table
 * https://www.npmjs.com/package/permutated
 * https://tomassetti.me/guide-parsing-algorithms-terminology/
 * https://rosettacode.org/wiki/Fibonacci_word
