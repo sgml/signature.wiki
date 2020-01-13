@@ -1,6 +1,11 @@
 * https://docs.c9.io/docs/deploying-via-cli
 * https://devcenter.heroku.com/articles/authentication
 * https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-docker.html
+* https://aws.amazon.com/blogs/compute/running-java-applications-on-amazon-ec2-a1-instances-with-amazon-corretto/
+* https://docs.aws.amazon.com/cloud9/latest/user-guide/tutorial-ruby.html
+* https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-go.html
+* https://dev.to/kayis/rust-on-aws-lambda-with-neon--cloud9--4el7
+* https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-typescript.html
 * https://cloud9-salesforce.readme.io/docs/lightning
 * https://fearby.com/article/connecting-to-an-aws-ec2-ubuntu-instance-with-cloud-9-ide-as-user-ubuntu-and-root/
 * https://medium.com/@pitadey/rails-api-development-setup-with-postgres-on-cloud9-in-under-15-minutes-27c2772495b8
