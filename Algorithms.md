@@ -15,6 +15,8 @@
 * https://www.npmjs.com/package/permutated
 * https://tomassetti.me/guide-parsing-algorithms-terminology/
 * https://rosettacode.org/wiki/Fibonacci_word
+* https://news.ycombinator.com/item?id=163177
+* http://pgdemath2011.blogspot.com/2011/08/caution-beware-of-how-you-use-ladder.html
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5501319/
 * http://www.nytimes.com/2007/08/28/science/28conv.html
 * https://en.wikipedia.org/wiki/Lateral_computing
