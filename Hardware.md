@@ -14,6 +14,11 @@ E-Reader
 1. https://wiki.mobileread.com/wiki/PocketBook
 1. https://www.aliexpress.com/category/2204/ebook-reader.html
 
+Cell
+1. https://www.consumerreports.org/smartphones/how-to-unlock-phone-verizon-att-tmobile-sprint/
+1. https://www.samsung.com/ca/support/mobile-devices/galaxy-smartphone-how-to-enter-an-unlock-code/
+1. https://forums.att.com/conversations/other-phones-devices/how-to-unlock-your-att-phone/5defc295bad5f2f606ddc2ce
+
 Ring
 
 1. https://support.ring.com/hc/en-us/articles/360000019526-Getting-Started-Understanding-the-Emergency-Process
