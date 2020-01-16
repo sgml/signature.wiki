@@ -15,6 +15,13 @@ chrome://flags/#allow-insecure-localhost
 * https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.0/html-single/server_administration_guide/index
 * https://www.codeproject.com/Articles/1090252/Token-Based-Authentication-using-Postman-as-Client
 
+## Porting
+* https://developer.ibm.com/open/projects/openapi-to-graphql/
+* https://jaxenter.com/openapi-to-graphql-v1-0-159822.html
+* https://openapi.tools/
+* https://metacpan.org/pod/GraphQL::Plugin::Convert::OpenAPI
+* https://loopback.io/getting-started-openapi-to-graphql.html
+
 ## References
 * https://developer.yahoo.com/oauth2/guide/flows_authcode/
 * https://www.oauth.com/oauth2-servers/map-oauth-2-0-specs/
