@@ -8,3 +8,13 @@
 * https://www.python.org/doc/essays/metaclasses/
 * https://en.wikibooks.org/wiki/Python_Programming/Reflection
 * https://developer.ibm.com/tutorials/ba-metaprogramming-python/
+
+## Ruby
+* https://shime.sh/deep-dive-into-did-you-mean
+* https://bugs.ruby-lang.org/issues/11252
+
+## Perl
+* https://www.perl.com/article/37/2013/8/18/Catch-and-Handle-Signals-in-Perl/
+* https://www.effectiveperlprogramming.com/2011/05/override-die-with-end-or-coreglobaldie/
+* https://metacpan.org/pod/distribution/perl/pod/perlsub.pod#Overriding-Built-in-Functions
+* https://perldoc.perl.org/overload.html
