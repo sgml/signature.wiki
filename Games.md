@@ -335,6 +335,7 @@ Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-s
 * Samba de Amigo
 * Disney Planes
 * Disney Planes: Fire & Rescue
+* Transformers Prime
 * Toy Story 3
 * Tangled
 * Happy Feet 2
