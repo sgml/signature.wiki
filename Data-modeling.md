@@ -8,6 +8,12 @@
 * https://www.tonymarston.net/php-mysql/dont-do-domain-driven-design.html#2018-12-02
 * https://coggle.it/diagram/Wq28jcGZixoKb8bx/t/msf-usa-drupal-8-content-model
 
+## Type Systems
+* https://docs.python.org/3/library/stdtypes.html
+* https://docs.ruby-lang.org/en/master/security_rdoc.html
+* https://www.php.net/manual/en/language.operators.type.php
+* https://rosettacode.org/wiki/Metaprogramming#Perl_6
+
 ## Doubly Linked List
 * https://www.php.net/manual/en/spl.datastructures.php
 
