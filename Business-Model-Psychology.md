@@ -559,7 +559,8 @@ xkcd t-shirts
 * https://allhiphop.com/features/master-p-needs-you-to-see-the-bigger-picture-with-i-got-the-hook-up-2-yD60HlxSbE2v1LOFqiR4Gw/
 
 # Credential Bias
-https://www.marketwatch.com/story/shark-robert-herjavec-college-could-be-a-big-waste-of-your-kids-time-2019-01-03
+* https://www.marketwatch.com/story/shark-robert-herjavec-college-could-be-a-big-waste-of-your-kids-time-2019-01-03
+* https://en.wikipedia.org/wiki/Programmers_Guild
 
 # Housing Bias
 https://www.apnews.com/tag/Housingpolicy
