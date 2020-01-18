@@ -160,3 +160,5 @@ and unescaped strings can be dangerous as well:
 * [React JSX via ECMAScript 6 template strings](https://2ality.com/2014/07/jsx-template-strings.html)
 
 * [Stack your classes within template literals](https://medium.com/@chrisnager/stack-your-classes-within-template-literals-d537bf463d4a)
+
+* [MDN: String.raw](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/raw)
