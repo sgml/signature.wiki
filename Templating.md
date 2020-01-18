@@ -168,3 +168,5 @@ and unescaped strings can be dangerous as well:
 * [Replacing JSX with Template Literals](https://medium.com/@anywhichway/replacing-jsx-with-template-literals-413c8ff3e588)
 
 * [ES6 Tagged Template Literals](https://codeburst.io/javascript-es6-tagged-template-literals-a45c26e54761)
+
+* [HyperScript Tagged Markup](https://news.ycombinator.com/item?id=18510922)
