@@ -6,6 +6,7 @@
 
 ## Trends
 * https://blog.usejournal.com/a-hypothesis-on-how-react-js-became-so-popular-dc5953c67cf6
+* https://2019.stateofjs.com/front-end-frameworks/svelte/
 
 ## Online Compilers
 1. https://www.tutorialspoint.com/compile_java_online.php
