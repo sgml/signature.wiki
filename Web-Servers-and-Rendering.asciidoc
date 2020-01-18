@@ -66,6 +66,8 @@ Use the following process:
 
 * https://blogs.iis.net/robert_mcmurray/iis-notes-on-server-side-includes-ssi-syntax-kb-203064-revisited
 
+* https://alligator.io/nodejs/take-command-with-env-cmd/
+
 . https://www.slideshare.net/RomanTeresch/jetty-tls-troubleshooting
 . https://developer.xamarin.com/api/namespace/Org.Apache.Http.Client/
 . https://www.codeproject.com/Articles/1223459/Using-Jetty-to-Serve-Static-Web-Content
