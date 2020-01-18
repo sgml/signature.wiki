@@ -162,3 +162,9 @@ and unescaped strings can be dangerous as well:
 * [Stack your classes within template literals](https://medium.com/@chrisnager/stack-your-classes-within-template-literals-d537bf463d4a)
 
 * [MDN: String.raw](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/raw)
+
+* [Announcing XHP-JS: Building efficient user interface components with Hack, React, and XHP](https://engineering.fb.com/open-source/announcing-xhp-js-building-efficient-user-interface-components-with-hack-react-and-xhp/)
+
+* [Replacing JSX with Template Literals](https://medium.com/@anywhichway/replacing-jsx-with-template-literals-413c8ff3e588)
+
+* [ES6 Tagged Template Literals](https://codeburst.io/javascript-es6-tagged-template-literals-a45c26e54761)
