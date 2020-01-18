@@ -25,6 +25,8 @@ https://archive.org/stream/copticapocrypha00robigoog/copticapocrypha00robigoog_d
 
 https://archive.org/stream/TheEssentialGuideToHTML5AndCSS3WebDesign/The+Essential+Guide+to+HTML5+and+CSS3+Web+Design+2012_djvu.txt
 
+https://cdn.hackaday.io/files/1649347056536256/History%20of%20Video%20Games-Four%20Decades%20of%20Video%20Entertainment.pdf
+
 https://www.bartleby.com/269/index2.html
 
 https://www.e-reading.club/bookreader.php/139986/Programming_Erlang.pdf
