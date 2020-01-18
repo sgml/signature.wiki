@@ -4,6 +4,9 @@
 1. AJAX callback functions to Event handler functions
 1. Event handler functions to HTML DOM event bindings
 
+## Trends
+* https://blog.usejournal.com/a-hypothesis-on-how-react-js-became-so-popular-dc5953c67cf6
+
 ## Online Compilers
 1. https://www.tutorialspoint.com/compile_java_online.php
 1. https://www.tutorialspoint.com/compile_csharp_online.php
