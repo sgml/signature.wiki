@@ -133,6 +133,7 @@
 * https://help.tenderapp.com/kb/reports/advanced-csv-use
 
 # Nintendo
+* https://www.gamasutra.com/view/feature/183233/nintendo_power_remembering_.php
 * https://seekingalpha.com/article/4230230-nintendo-intellectual-property-goldmine
 * https://www.apnews.com/a9c4bf2a147244eab9e6de7984e185e7
 * https://repositorio.iscte-iul.pt/bitstream/10071/9081/1/Thesis%20Cl%C3%A1udio%20Almeida.pdf
