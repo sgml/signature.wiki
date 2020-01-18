@@ -5,6 +5,7 @@ http://www.theunixschool.com/2012/06/awk-10-examples-to-group-data-in-csv-or.htm
 
 ## Sandboxing
 * http://www.cse.chalmers.se/~dave/papers/SafeWrappers.pdf
+* https://medium.com/nassec-cybersecurity-writeups/tips-from-a-security-researcher-to-a-qa-engineer-to-enhance-software-quality-assurance-80a01e2be194
 
 ## AOP
 * http://aspectes.tigris.org/
