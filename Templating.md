@@ -156,3 +156,7 @@ and unescaped strings can be dangerous as well:
 * [ObservableHQ: Introduction to HTML](https://observablehq.com/@observablehq/introduction-to-html)
 
 * [Dreamweaver Template (DWT) Syntax](https://helpx.adobe.com/dreamweaver/using/template-syntax.html)
+
+* [React JSX via ECMAScript 6 template strings](https://2ality.com/2014/07/jsx-template-strings.html)
+
+* [Stack your classes within template literals](https://medium.com/@chrisnager/stack-your-classes-within-template-literals-d537bf463d4a)
