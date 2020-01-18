@@ -103,6 +103,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://www-01.ibm.com/support/docview.wss?uid=swg27045455&aid=5
 * http://www.decosta.com/Nomad/library/nsp.html
 * https://cwiki.apache.org/confluence/display/FLEX/Simulating+AS3+language+features+in+JavaScript+using+AMD+and+ES5
+* https://medium.com/@ylerjen/migrating-angularjs-application-to-typescript-5230eb8c46e1
+* https://developerhandbook.com/typescript/writing-angularjs-1-x-with-typescript/
 
 ## C#
 * https://www.xmlfiles.com/articles/xsl-transformations-in-net-2-0/
