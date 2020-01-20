@@ -2,6 +2,7 @@
 * https://pdfkit.org/docs/annotations.html
 * https://helpx.adobe.com/pdf/aem-forms/6-3/ddxRef.pdf
 * https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html#main-pars_table_0
+* http://section5oh8.com/pdf-remediation/understanding-the-pdf-tags-tree/
 * https://www.iso.org/obp/ui/#iso:std:iso:19444:-1:ed-1:v1:en
 * https://www.adobe.com/content/dam/acom/en/devnet/acrobat/pdfs/5186AcroJS.pdf
 * https://acrobatusers.com/tutorials/how-save-pdf-acrobat-javascript
