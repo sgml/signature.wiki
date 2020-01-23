@@ -164,6 +164,8 @@
 
 # Biography Bias
 * https://www.thoughtco.com/biography-of-alexandre-dumas-4165382
+* https://www.businessinsider.com/accidental-inventions-that-changed-the-world-2016-6
+* https://www.tuskegee.edu/support-tu/george-washington-carver/carver-peanut-products
 * https://en.wikipedia.org/wiki/Gaston_Means
 * https://en.wikipedia.org/wiki/Spike_Jones
 * https://en.wikipedia.org/wiki/Odoacer
