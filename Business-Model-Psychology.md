@@ -446,6 +446,9 @@
 * https://en.wikipedia.org/wiki/Olivia_Egleston_Phelps_Stokes
 * https://en.wikipedia.org/wiki/Elijah_Parish_Lovejoy
 
+# Deprecation Bias
+* https://www.musicradar.com/news/back-from-the-dead-digidesigns-classic-procontrol-and-controlor24-now-work-with-pro-tools-again-and-theres-logic-pro-x-and-cubase-support-too
+
 # Recycling Bias
 * https://en.wikipedia.org/wiki/Informal_economy
 * https://www.tandfonline.com/doi/full/10.1080/00076791.2018.1543041
