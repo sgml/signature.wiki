@@ -7,6 +7,9 @@ https://medium.com/@WebReflection/js-is-not-worse-than-84a5fca0e87d
 * https://blog.sqreen.com/xss-in-vue-js/
 * https://vuejs.org/v2/guide/security.html
 
+## Widgets
+* https://semantic-ui-vue.github.io/#/
+
 ## Abstractions
 
 * https://pdfernhout.net/on-moving-to-mithril-and-typescript-for-narrafirma.html
