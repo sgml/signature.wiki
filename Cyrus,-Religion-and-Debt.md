@@ -31,6 +31,7 @@ https://plato.stanford.edu/entries/chaos/
 https://fs.blog/2017/08/the-butterfly-effect/
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2446457/
 http://mpe.dimacs.rutgers.edu/2013/03/17/chaos-in-an-atmosphere-hanging-on-a-wall/
+https://www.pbs.org/tpt/slavery-by-another-name/themes/peonage/
 https://curiosity.com/topics/the-butterfly-effect-is-why-its-impossible-to-predict-the-weather-curiosity/
 https://history.aip.org/climate/chaos.htm
 https://www.popsci.com/is-climate-too-complex-to-model-or-predict
