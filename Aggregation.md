@@ -12,6 +12,10 @@ https://content.iospress.com/articles/information-services-and-use/isu859
 
 http://www.xmlnews.org/docs/meta-spec.html
 
+https://en.wikipedia.org/wiki/Flipboard
+
+https://patch.com/
+
 https://www.newslookup.com/
 
 https://snltranscripts.jt.org/
