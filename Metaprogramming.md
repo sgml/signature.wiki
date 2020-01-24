@@ -9,3 +9,4 @@
 
 ## Stack Trace Customization
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/stack
+* https://docs.python.org/2/library/traceback.html
