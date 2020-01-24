@@ -28,6 +28,9 @@
 ## Simplest Wiki
 1. https://trac.webkit.org/wiki
 
+## Simplest Blog
+1. https://www.petefreitag.com/category/coldfusion.cfm
+
 ## Simplest Functions
 1. Tacit Programming (no named args via Rest Parameters/Arguments Array + Array.of )
 1. Proxy for all assignment/method calls to avoid mocks
