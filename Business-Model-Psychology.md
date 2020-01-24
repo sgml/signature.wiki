@@ -556,6 +556,7 @@ xkcd t-shirts
 * https://cloud.gov/quickstart/
 * https://alistapart.com/article/web-developer-representation-in-w3c
 * https://www.quirksmode.org/blog/archives/2018/09/fronteers_consi_1.html
+* https://www.wired.com/coupons/stores
 
 # Partner Bias
 * https://support.roku.com/article/208756538-how-do-i-use-the-movie-store-by-fandango-
