@@ -12,6 +12,8 @@ https://content.iospress.com/articles/information-services-and-use/isu859
 
 http://www.xmlnews.org/docs/meta-spec.html
 
+https://www.pro-tools-expert.com/home-page/2018/3/5/the-history-of-pro-tools-2007-to-2012
+
 https://en.wikipedia.org/wiki/Flipboard
 
 https://patch.com/
