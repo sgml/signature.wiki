@@ -20,6 +20,8 @@
 * https://digital.library.wayne.edu/item/wayne:WayneStateUniversityPress3722/file/HTML_FULL
 * https://ufdc.ufl.edu/AA00061985/00001
 * https://pdfs.semanticscholar.org/82ad/92b7e938b36680165c562eebafb0137479a9.pdf
+* https://pdfs.semanticscholar.org/6cda/d2929db5297089dc97f5d64f1a3872d80ba0.pdf
+* https://www.mdpi.com/2077-1444/10/10/552/htm
 * https://howtomakeapoem.files.wordpress.com/2010/07/a-historical-guide-to-langston-hughes-historical-guides-to-american-authors.pdf
 * https://www.forbes.com/free_forbes/2002/1223/258_4.html
 * https://www.intellectualtakeout.org/article/6-brilliant-authors-who-died-penniless
