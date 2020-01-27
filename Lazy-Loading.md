@@ -58,3 +58,7 @@ Lazy evaluation is functional
 * https://medium.com/walmartlabs/infinite-scrolling-the-right-way-11b098a08815
 * https://medium.com/the-non-traditional-developer/how-to-use-an-intersectionobserver-in-a-react-hook-9fb061ac6cb5
 * https://www.robinwieruch.de/react-intersection-observer-api
+* https://www.drupov.com/blog/react-lazy-suspense-api-drupal
+* https://hswolff.com/blog/react-lazy-and-suspense/
+* https://tkacz.pro/vue-dynamic-async-components-lazy-load/
+* https://blog.hackages.io/vue-js-async-components-f55a353bf73f﻿
