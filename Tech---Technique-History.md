@@ -181,3 +181,13 @@ http://www.sofiatopia.org/maat/ten_keys.htm
 https://bkhonline.com/the-black-inventor/
 
 https://news.janegoodall.org/2017/02/28/black-history-present-and-future-of-great-minds-and-leaders/
+
+https://en.wikipedia.org/wiki/Shawna_Rochelle_Kimbrell
+
+https://en.wikipedia.org/wiki/Romare_Bearden
+
+https://en.wikipedia.org/wiki/Hiram_Rhodes_Revels
+
+https://en.wikipedia.org/wiki/P._B._S._Pinchback
+
+https://en.wikipedia.org/wiki/Larisa_Kronberg
