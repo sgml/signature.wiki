@@ -506,6 +506,10 @@ https://www.roberthalf.com/blog/job-market/22-best-technology-job-boards-you-nee
 # Love Bias
 * https://www.thesun.co.uk/news/5765043/russian-sex-spies-red-sparrows/
 * https://www.axios.com/kobe-bryant-death-viral-d4ee0e60-7b85-495a-a691-54416df93997.html
+* https://www.newsbud.com/2017/05/08/newsbud-exclusive-kgb-swallows-russian-intelligence-the-honey-trap/
+* https://economictimes.indiatimes.com/magazines/panache/cambridge-analytica-may-be-leading-honeytrap-inc-now-but-mata-hari-made-waves-during-wwi/articleshow/63842782.cms
+* https://www.thedailybeast.com/the-epic-honey-trap-a-classic-case-shows-just-how-far-moscow-will-go
+* https://www.telegraph.co.uk/news/worldnews/dominique-strauss-kahn/8544909/Vladimir-Putin-hints-at-Dominique-Strauss-Kahn-conspiracy.html
 
 # Health Bias
 * https://rechargingqigong.com/acupuncture/how-to-protect-yourself-from-cancer/
