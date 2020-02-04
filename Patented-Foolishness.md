@@ -3,3 +3,5 @@
 https://patents.google.com/patent/US5860073
 
 https://patents.google.com/patent/US7681178
+
+https://academic.oup.com/grurint/article/69/1/91/5697808
