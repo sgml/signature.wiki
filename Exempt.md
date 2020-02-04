@@ -97,7 +97,7 @@ https://www.balloonhq.com/faq/twister_busking.html
 https://www.oecd.org/sdd/41746975.pdf
 https://higherlogicdownload.s3.amazonaws.com/NSACCT/725010a8-142f-4092-8b5d-077c2618c728/UploadedImages/ABA%20Ch%20%203%20Uniform%20Commercial%20Code.pdf
 https://thebusinessprofessor.com/knowledge-base/negotiable-instruments-order-or-bearer-paper/
-
+https://www.cogencyglobal.com/blog/the-penalties-and-consequences-of-not-being-properly-registered-as-a-foreign-entity
 https://www.nasdaq.com/article/3-taxsensitive-investment-strategies-to-implement-now-cm390868
 http://kelsoinstitute.org/louiskelso/kelso-paradigm/questions-and-answers/
 https://www.irs.gov/irm/part4/irm_04-072-004
