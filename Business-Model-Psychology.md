@@ -281,6 +281,7 @@
 * https://everipedia.org/wiki/lang_en/steven-pruitt/
 
 # Free Bias
+* http://www.openculture.com/free-documentaries-online
 * http://jsfiddle.net/leaverou/5X5Tq/
 * https://en.wikipedia.org/wiki/Moka_exchange
 * https://en.wikipedia.org/wiki/Postcardware
@@ -321,6 +322,7 @@
 * https://trends.builtwith.com/websitelist/Python-3.5
 
 # Team Building
+* https://www.gameworkersunite.org/worker-co-op-resource
 * https://www.gamasutra.com/view/news/318588/The_great_video_game_exodus.php
 * https://blog.codinghorror.com/what-does-stack-overflow-want-to-be-when-it-grows-up/
 * http://fortune.com/2015/08/18/most-likely-to-succeed/
@@ -501,7 +503,12 @@ https://www.roberthalf.com/blog/job-market/22-best-technology-job-boards-you-nee
 * http://www.academia.edu/7147034/The_Totemic_Analogy_in_Bible_Symbolism
 * http://www3.weforum.org/docs/WEF_Future_of_Jobs.pdf
 
+# Love Bias
+* https://www.thesun.co.uk/news/5765043/russian-sex-spies-red-sparrows/
+* https://www.axios.com/kobe-bryant-death-viral-d4ee0e60-7b85-495a-a691-54416df93997.html
+
 # Health Bias
+* https://rechargingqigong.com/acupuncture/how-to-protect-yourself-from-cancer/
 * https://www.apnews.com/7ba023de672548959b7b01ea5e4b2bf4
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3180298/
 * https://cosmicktraveler.wordpress.com/2017/10/15/calcite-crystals-in-the-pineal-gland/
@@ -511,6 +518,7 @@ https://www.roberthalf.com/blog/job-market/22-best-technology-job-boards-you-nee
 * https://www.apnews.com/b4c7e8aace4d45bca6d4b2f6b2ee0ac0
 
 # Language Bias
+* https://www.nbc4i.com/news/local-news/more-than-100k-sign-petition-for-msnbc-anchor-to-be-fired-after-racial-slur-allegation/
 * https://archive.org/details/aliteraltransla00unkngoog
 * http://self.gutenberg.org/articles/eng/Jah
 * http://aramaicnt.com/Research/Peshitta%20History.pdf
