@@ -1,6 +1,10 @@
 ## Keywords
 * https://docs.data.world/documentation/sql/concepts/advanced/WITH.html%20
 
+## Postgres
+* https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
+* https://wiki.postgresql.org/wiki/PostgreSQL_Clients#JackDB
+
 ## SQLite
 ### Usage
 * https://www.twosixlabs.com/sqlite-as-a-shell-script/
