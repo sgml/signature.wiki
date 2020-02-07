@@ -18,3 +18,14 @@
 * https://docs.aws.amazon.com/cloud9/latest/user-guide/settings-project.html
 * https://aws.amazon.com/cloud9/faqs/
 * https://docs.aws.amazon.com/cloud9/latest/user-guide/tutorial-lambda.html
+
+## CLI
+* https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-aws-cli.html
+
+## Lambda
+* https://docs.aws.amazon.com/cloud9/latest/user-guide/tutorial-lambda-next-steps.html
+* https://docs.aws.amazon.com/cloud9/latest/user-guide/troubleshooting.html
+
+## VPC
+* https://docs.aws.amazon.com/cloud9/latest/user-guide/vpc-settings.html
+* https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-docker.html
