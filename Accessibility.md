@@ -24,6 +24,10 @@ http://www.chromevox.com/next_keyboard_shortcuts.html
 
 https://www.perkinselearning.org/technology/blog/my-experiences-chromebook
 
+## Focus
+
+https://boom-bath.glitch.me/tabindex.html
+
 ## Transcripts
 
 https://developer.mozilla.org/en-US/docs/Plugins/Flash_to_HTML5/Video/Subtitles_captions
