@@ -22,6 +22,15 @@
 # URL
     https://query.wikidata.org/#%23%20Demonstrates%20filtering%20for%20value%20greater%20than%20a%20real%20number%0ASELECT%20DISTINCT%20%3Falexarank%20%3Fwebsite%20%3FwebsiteLabel%20%3Fsitelink%20%0AWHERE%0A%7B%0A%09%3Fwebsite%20wdt%3AP1661%20%3Falexarank.%0A%20%20%20%20OPTIONAL%7B%20%3Fwebsite%20wdt%3AP856%20%3Fsitelink%20%7D%0A%09FILTER%20%28%3Falexarank%20<%20200%29%20.%0A%09SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20"%5BAUTO_LANGUAGE%5D%2Cen"%20%7D%0A%7D%0AORDER%20BY%20%3Falexarank
 
+## Cheatsheets
+* https://ai.ia.agh.edu.pl/_media/pl:dydaktyka:semweb:sparql-cheat-sheet.pdf
+* http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf
+* https://www.slideshare.net/jelabra/introduction-to-sparql-83806610
+* https://www.slideshare.net/OpenDataSupport/introduction-to-rdf-sparql
+* https://www.slideshare.net/_Emw/an-ambitious-wikidata-tutorial
+
+## Endpoints
+* https://www.w3.org/wiki/SparqlEndpoints
 **References**
 * https://www.youtube.com/watch?v=6qc8ytfgAOw
 * https://www.youtube.com/watch?v=bifqad-SG4k
@@ -52,9 +61,6 @@
 * https://www.cambridgesemantics.com/blog/semantic-university/learn-sparql/sparql-vs-sql/
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5856163/
 * https://www.w3.org/2007/03/RdfRDB/papers/seaborne.html
-* https://www.slideshare.net/jelabra/introduction-to-sparql-83806610
-* https://www.slideshare.net/OpenDataSupport/introduction-to-rdf-sparql
-* https://www.slideshare.net/_Emw/an-ambitious-wikidata-tutorial
 * https://sites.tufts.edu/liam/2014/02/27/sparql/
 * http://dig.csail.mit.edu/2010/Courses/6.898/resources/sparql-tutorial.pdf
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4893829/
