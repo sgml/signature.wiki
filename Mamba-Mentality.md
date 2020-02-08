@@ -1,0 +1,1 @@
+https://csq.com/2020/01/kobe-bryant-jeff-stibel-changing-playing-field-2/
