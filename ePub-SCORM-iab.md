@@ -34,6 +34,9 @@ And here are a couple of tutorials:
 * http://www.adotas.com/2016/02/vast-4-0-what-does-iabs-recent-video-ad-serving-template-mean-for-publishers-and-advertisers/
 * https://developers.google.com/interactive-media-ads/
 
+## Flash/HTML5
+* https://www.elearninglearning.com/2020/flash-to-html5-conversion/
+
 ## PhoneGap
 
 * https://cordova.apache.org/docs/en/latest/guide/appdev/security/
