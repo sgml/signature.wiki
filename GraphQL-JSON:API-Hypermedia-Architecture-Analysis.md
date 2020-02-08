@@ -1,5 +1,16 @@
+## GraphQL
+* https://www.npmjs.com/package/graphql-to-sparql
+* https://www.topquadrant.com/graphql/graphql-queries.html
+* https://graphql.org/blog/rest-api-graphql-wrapper/
+* https://graphql.org/graphql-js/utilities/
+* http://spec.graphql.org/June2018/
+* https://www.linkedin.com/pulse/yet-another-query-language-really-athanassios-hatzis-phd
 * https://edgecoders.com/you-dont-need-a-fancy-framework-to-use-graphql-with-react-b47b436626fb
 * https://apisyouwonthate.com/blog/representing-state-in-rest-and-graphql
+* https://arxiv.org/pdf/1903.04181.pdf
+* https://s3.amazonaws.com/artifacts.opencypher.org/website/materials/sql-pg-2018-0046r3-GQL-Scope-and-Features.pdf
+
+## Hypermedia
 * https://jss.sitecore.com/docs/fundamentals/architecture
 * http://xahlee.info/w/steve_yegge_google_platforms_rant.html
 * https://mherman.org/blog/designing-a-restful-api-with-node-and-postgres/
