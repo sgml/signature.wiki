@@ -1306,6 +1306,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * http://www.salesforcechris.com/salesforce-cpq-specialist-resource-guide/
 
 ## Internationalization / Localization
+* https://releasenotes.docs.salesforce.com/en-us/winter20/release-notes/rn_forcecom_globalization_enable_icu_cruc.htm
 * https://help.salesforce.com/articleView?id=cpq_multicurrency_cpq.htm&type=5
 * https://help.salesforce.com/articleView?id=cpq_localization_fields_ref.htm&type=5
 * https://help.salesforce.com/articleView?id=cpq_localization_concept.htm&type=5
