@@ -1,4 +1,5 @@
 * https://docs.microsoft.com/en-us/microsoft-edge/progressive-web-apps/get-started
+* https://developers.google.com/web/progressive-web-apps/desktop
 * https://developers.google.com/web/updates/2019/02/rendering-on-the-web
 * https://steffenjahr.de/2017/05/12/microsoft-edge-and-you-pwa-service-worker-ahead/
 * https://medium.com/@kennethrohde/progressive-web-apps-coming-to-all-chrome-platforms-80e31272e2a8
