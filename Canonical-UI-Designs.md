@@ -2,6 +2,8 @@ Quotes: http://www.nomodes.com/Larry_Tesler_Consulting/Complexity_Law.html
 
 Help: https://www.craigslist.org/about/help/user_accounts?lang=en&cc=us
 
+Payments: https://developers.google.com/web/fundamentals/payments/merchant-guide/payment-request-ux-considerations
+
 Forms: 
 
 https://www.worldcat.org/advancedsearch
