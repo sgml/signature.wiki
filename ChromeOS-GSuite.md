@@ -124,6 +124,7 @@ https://webapps.stackexchange.com/questions/26795/automated-solution-to-delete-c
 
 ## Marketplace
 
+https://developers.google.com/gsuite/add-ons/concepts/types#g_suite_add-ons
 https://www.upwork.com/o/jobs/browse/skill/chrome-extension/?client_hires=0
 
 https://www.upwork.com/freelance-jobs/google-apps-script/
