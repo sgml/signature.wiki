@@ -43,6 +43,7 @@
 * https://www.drupal.org/docs/8/modules/external-entities/example-1-wikipedia
 * https://colorfield.be/blog/react-and-drupal-8-json-api-2
 * https://www.drupal.org/docs/8/modules/graphql
+* https://www.drupal.org/project/graphql_xml
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/best_practices/8.8.x
 * https://api.drupal.org/api/drupal/core%21modules%21rdf%21rdf.module/group/rdf/8.8.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21database.api.php/group/schemaapi/8.8.x
