@@ -10,6 +10,11 @@ https://medium.com/@WebReflection/js-is-not-worse-than-84a5fca0e87d
 ## Widgets
 * https://semantic-ui-vue.github.io/#/
 
+## Globals
+* https://012.vuejs.org/api/global-api.html
+* 
+* https://reactjs.org/docs/react-api.html
+
 ## Abstractions
 
 * https://pdfernhout.net/on-moving-to-mithril-and-typescript-for-narrafirma.html
