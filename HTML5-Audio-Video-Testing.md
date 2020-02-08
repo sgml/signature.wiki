@@ -10,6 +10,8 @@ https://developer.mozilla.org/en-US/docs/Web/API/Screen_Capture_API/Using_Screen
 
 https://blog.mozilla.org/blog/2019/12/03/news-from-firefox-on-mobile-private-network-and-desktop/#PiP
 
+https://developers.google.com/web/updates/2017/09/picture-in-picture
+
 https://dvcs.w3.org/hg/audio/raw-file/tip/webaudio/webrtc-integration.html
 
 https://recordrtc.org/
