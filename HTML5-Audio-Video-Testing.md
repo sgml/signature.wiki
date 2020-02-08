@@ -8,6 +8,8 @@ https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Visualizations_wi
 
 https://developer.mozilla.org/en-US/docs/Web/API/Screen_Capture_API/Using_Screen_Capture
 
+https://blog.mozilla.org/blog/2019/12/03/news-from-firefox-on-mobile-private-network-and-desktop/#PiP
+
 https://dvcs.w3.org/hg/audio/raw-file/tip/webaudio/webrtc-integration.html
 
 https://recordrtc.org/
