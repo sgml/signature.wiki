@@ -13,8 +13,11 @@
 * https://dial.uclouvain.be/memoire/ucl/en/object/thesis%3A366/datastream/PDF_01/view
 * https://www.savvius.com/networking-glossary/glossary-network-terms/
 
-## Sockets
+## Ports
+* https://support.ringcentral.com/s/article/Port-Forwarding-and-Port-Triggering?language=en_US#
 * https://www.techradar.com/news/networking/how-to-secure-your-tcp-ip-ports-633089
+
+## Sockets
 * https://en.wikipedia.org/wiki/HTTP_tunnel#HTTP_CONNECT_tunneling
 * http://www.delphisources.ru/pages/faq/master-delphi-7/content/LiB0189.html
 * http://docwiki.embarcadero.com/RADStudio/Tokyo/en/Working_with_Sockets
