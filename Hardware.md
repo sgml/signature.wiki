@@ -8,6 +8,10 @@ HDD
 
 1. https://www.newegg.com/silicon-power-model-sp010tbphda60s3k-1tb/p/N82E16822301022
 
+PSN / XBLA / VOIP
+
+1. https://support.playstation.com/s/article/PS4-Connection-Error-Codes?language=en_US
+1. https://support.thebehemoth.com/hc/en-us/articles/204767649-What-is-NAT-and-why-should-I-care-about-it-
 
 E-Reader
 
