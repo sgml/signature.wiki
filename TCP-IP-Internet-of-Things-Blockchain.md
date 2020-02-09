@@ -14,6 +14,7 @@
 * https://www.savvius.com/networking-glossary/glossary-network-terms/
 
 ## Sockets
+* https://www.techradar.com/news/networking/how-to-secure-your-tcp-ip-ports-633089
 * https://en.wikipedia.org/wiki/HTTP_tunnel#HTTP_CONNECT_tunneling
 * http://www.delphisources.ru/pages/faq/master-delphi-7/content/LiB0189.html
 * http://docwiki.embarcadero.com/RADStudio/Tokyo/en/Working_with_Sockets
