@@ -1,4 +1,8 @@
 * https://test-ipv6.comcast.net
+* https://unix.stackexchange.com/questions/377948/ipv6-security-on-internal-network
+* https://forum.netgate.com/topic/68312/how-to-setup-ipv6-with-comcast-full-internet-connectivity
+* https://community.cisco.com/t5/networking-documents/comcast-6rd-configuration-example-home-router/ta-p/3126454
+* https://community.cisco.com/t5/ipv6/residential-ipv6-comcast-connectivity/td-p/2092409
 * https://www.internetsociety.org/blog/2012/04/comcast-rolling-out-home-gateway-support-for-ipv6-and-nothings-controversial-about-a-64/
 * https://cromwell-intl.com/open-source/ipv6-comcast-surfboard.html
 * https://idndx.com/2016/07/20/routeros-meets-comcast-ipv6/
