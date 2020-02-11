@@ -1,4 +1,5 @@
 ## GraphQL
+* https://www.howtographql.com/advanced/4-security/
 * https://www.forbes.com/sites/cognitiveworld/2019/10/28/graphql-and-the-rise-of-universal-data-access/
 * https://www.npmjs.com/package/graphql-to-sparql
 * https://www.topquadrant.com/graphql/graphql-queries.html
