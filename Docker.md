@@ -3,6 +3,8 @@ https://medium.com/coderbunker/rapid-api-development-tutorial-with-docker-postgr
 
 https://hackernoon.com/dont-install-postgres-docker-pull-postgres-bee20e200198
 
+https://medium.com/@mikaelino/querying-a-database-with-graphql-and-dataloader-an-introduction-in-go-d8d2609bc635
+
 ## Network
 https://docs.docker.com/network/
 
