@@ -5,6 +5,16 @@ https://hackernoon.com/dont-install-postgres-docker-pull-postgres-bee20e200198
 
 https://medium.com/@mikaelino/querying-a-database-with-graphql-and-dataloader-an-introduction-in-go-d8d2609bc635
 
+https://medium.com/@harshityadav95/postgresql-in-windows-subsystem-for-linux-wsl-6dc751ac1ff3
+
+https://medium.com/@stephanedmonson/solution-for-connecting-postgresql-via-wsl-windows-subsystem-for-linux-ubuntu18-c79940fa5742
+
+## Debian
+
+https://wiki.debian.org/nftables
+
+https://lwn.net/Articles/676831/
+
 ## Network
 https://docs.docker.com/network/
 
@@ -20,6 +30,8 @@ https://coreos.com/os/docs/latest/customizing-docker.html
 
 http://www.softpanorama.org/Commercial_linuxes/Startup_and_shutdown/systemd.shtml
 
+https://www.slideshare.net/SreenivasMakam/docker-networking-common-issues-and-troubleshooting-techniques
+
 ## Daemon
 https://docs.docker.com/config/daemon/
 
@@ -28,3 +40,7 @@ https://docs.docker.com/engine/security/https/
 http://dockerlabs.collabnix.com/beginners/components/daemon/
 
 https://support.coreos.com/hc/en-us/articles/115002311127-Debugging-docker-daemon-Issues
+
+https://github.com/docker/cli/issues/2104
+
+https://serverfault.com/questions/681571/docker-exposed-ports-accessible-from-outside-iptables-rules-ignored
