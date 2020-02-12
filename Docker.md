@@ -1,15 +1,26 @@
+## Postgres
 https://medium.com/coderbunker/rapid-api-development-tutorial-with-docker-postgresql-postgraphile-e387c1c73dd8
 
 https://hackernoon.com/dont-install-postgres-docker-pull-postgres-bee20e200198
 
+## Network
 https://docs.docker.com/network/
 
 https://docs.docker.com/engine/reference/commandline/dockerd/
 
+## Containers
 https://docs.docker.com/config/containers/live-restore/
 
+## Startup/Shutdown
 https://docs.docker.com/config/daemon/systemd/
 
 https://coreos.com/os/docs/latest/customizing-docker.html
 
 http://www.softpanorama.org/Commercial_linuxes/Startup_and_shutdown/systemd.shtml
+
+## Daemon
+https://docs.docker.com/config/daemon/
+
+http://dockerlabs.collabnix.com/beginners/components/daemon/
+
+https://support.coreos.com/hc/en-us/articles/115002311127-Debugging-docker-daemon-Issues
