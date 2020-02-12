@@ -23,6 +23,8 @@ http://www.softpanorama.org/Commercial_linuxes/Startup_and_shutdown/systemd.shtm
 ## Daemon
 https://docs.docker.com/config/daemon/
 
+https://docs.docker.com/engine/security/https/
+
 http://dockerlabs.collabnix.com/beginners/components/daemon/
 
 https://support.coreos.com/hc/en-us/articles/115002311127-Debugging-docker-daemon-Issues
