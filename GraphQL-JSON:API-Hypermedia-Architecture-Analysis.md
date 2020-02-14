@@ -1,6 +1,13 @@
 ## GraphQL
 * https://www.howtographql.com/advanced/4-security/
 * https://blog.acolyer.org/2018/05/21/semantics-and-complexity-of-graphql/
+* https://graphql.org/learn/best-practices/
+* https://atheros.ai/blog/graphql-best-practices-for-graphql-schema-design
+* http://graphdatamodeling.com/Graph%20Data%20Modeling/GraphQL/GraphQL.html
+* https://medium.com/ottofellercom/two-important-things-about-graphql-schema-design-c729f474e749
+* https://medium.com/atheros/graphql-best-practices-for-graphql-schema-design-91fcab4dec0a
+* https://blog.apollographql.com/graphql-schema-design-building-evolvable-schemas-1501f3c59ed5
+* https://blog.apollographql.com/graphql-schema-design-building-evolvable-schemas-1501f3c59ed5
 * https://www.forbes.com/sites/cognitiveworld/2019/10/28/graphql-and-the-rise-of-universal-data-access/
 * https://www.npmjs.com/package/graphql-to-sparql
 * https://www.topquadrant.com/graphql/graphql-queries.html
@@ -12,6 +19,19 @@
 * https://apisyouwonthate.com/blog/representing-state-in-rest-and-graphql
 * https://arxiv.org/pdf/1903.04181.pdf
 * https://s3.amazonaws.com/artifacts.opencypher.org/website/materials/sql-pg-2018-0046r3-GQL-Scope-and-Features.pdf
+* https://blog.apollographql.com/graphql-schema-design-building-evolvable-schemas-1501f3c59ed5
+* https://www.apollographql.com/docs/apollo-server/schema/schema/
+* https://engineering.shopify.com/blogs/engineering/solving-the-n-1-problem-for-graphql-through-batching
+* https://www.prisma.io/blog/the-problems-of-schema-first-graphql-development-x1mn4cb0tyl3
+* https://stackoverflow.com/questions/53863934/is-graphql-schema-circular-reference-an-anti-pattern
+* https://github.com/graphql/graphql-spec/issues/91
+* https://github.com/graphql/graphql-js/issues/373
+* https://www.freecodecamp.org/news/five-common-problems-in-graphql-apps-and-how-to-fix-them-ac74d37a293c/
+* https://apihandyman.io/and-graphql-for-all-a-few-things-to-think-about-before-blindly-dumping-rest-for-graphql/
+* https://arxiv.org/pdf/1907.13012.pdf
+* https://airtechzone.iata.org/docs/Data%20Formats%20-%20Paradigms%20-%20GraphQL.pdf
+* https://blog.apimatic.io/moving-to-graphql-from-soap-or-rest-2383f7dc6523
+* https://blog.softwaremill.com/how-to-communicate-your-microservices-6542cb4f98c7
 
 ## Hypermedia
 * https://jss.sitecore.com/docs/fundamentals/architecture
