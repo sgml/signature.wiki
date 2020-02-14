@@ -1,8 +1,14 @@
 ## GraphQL
 * https://www.howtographql.com/advanced/4-security/
 * https://blog.acolyer.org/2018/05/21/semantics-and-complexity-of-graphql/
+* https://www.apollographql.com/docs/apollo-server/federation/core-concepts/
+* https://medium.com/naresh-bhatia/graphql-concepts-i-wish-someone-explained-to-me-a-year-ago-514d5b3c0eab
+* https://www.howtographql.com/advanced/2-more-graphql-concepts/
+* https://blog.apollographql.com/the-concepts-of-graphql-bc68bd819be3
+* https://graphql.org/learn/schema/
 * https://graphql.org/learn/best-practices/
 * https://atheros.ai/blog/graphql-best-practices-for-graphql-schema-design
+* https://techblog.commercetools.com/modeling-graphql-mutations-52d4369f73b1
 * http://graphdatamodeling.com/Graph%20Data%20Modeling/GraphQL/GraphQL.html
 * https://medium.com/ottofellercom/two-important-things-about-graphql-schema-design-c729f474e749
 * https://medium.com/atheros/graphql-best-practices-for-graphql-schema-design-91fcab4dec0a
