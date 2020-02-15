@@ -5,6 +5,7 @@
 * https://medium.com/naresh-bhatia/graphql-concepts-i-wish-someone-explained-to-me-a-year-ago-514d5b3c0eab
 * https://www.howtographql.com/advanced/2-more-graphql-concepts/
 * https://blog.apollographql.com/the-concepts-of-graphql-bc68bd819be3
+* https://html.developreference.com/article/10312827/GraphQL%3A+One+Big+Query+vs+Lots+of+Little+Queries
 * https://graphql.org/learn/schema/
 * https://graphql.org/learn/best-practices/
 * https://atheros.ai/blog/graphql-best-practices-for-graphql-schema-design
