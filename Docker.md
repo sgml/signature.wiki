@@ -9,6 +9,11 @@ https://medium.com/@harshityadav95/postgresql-in-windows-subsystem-for-linux-wsl
 
 https://medium.com/@stephanedmonson/solution-for-connecting-postgresql-via-wsl-windows-subsystem-for-linux-ubuntu18-c79940fa5742
 
+## Compose
+
+https://docs.docker.com/compose/compose-file/
+
+
 ## Debian
 
 https://wiki.debian.org/nftables
@@ -18,7 +23,9 @@ https://lwn.net/Articles/676831/
 ## Network
 https://docs.docker.com/network/
 
-https://docs.docker.com/engine/reference/commandline/dockerd/
+https://docs.docker.com/v17.09/engine/userguide/networking/configure-dns/
+
+https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-private-registry-on-vpn/11117
 
 ## Containers
 https://docs.docker.com/config/containers/live-restore/
@@ -36,6 +43,8 @@ https://www.slideshare.net/SreenivasMakam/docker-networking-common-issues-and-tr
 https://docs.docker.com/config/daemon/
 
 https://docs.docker.com/engine/security/https/
+
+https://docs.docker.com/engine/reference/commandline/dockerd/
 
 http://dockerlabs.collabnix.com/beginners/components/daemon/
 
