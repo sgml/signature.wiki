@@ -15,6 +15,11 @@
 * https://hackernoon.com/using-yarn-with-docker-c116ad289d56
 * http://webiks.com/working-offline-with-angular-cli/
 
+## Private NPM Modules
+* https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-private-registry-on-vpn/11117
+* https://medium.com/@oscargodson/npm-private-modules-with-heroku-25a171ce022e
+* http://npm.github.io/installation-setup-docs/installing/logging-in-and-out.html
+
 **Webpack**
 
 * http://steveholgado.com/posts/rxjs-socketio-chat-app/
