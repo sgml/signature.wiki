@@ -5,6 +5,10 @@ All You Need to Know about the Music Business
 
 https://www.becomingminimalist.com/20-places-to-donate-used-books/
 
+https://archive.org/details/largereducation00washrich/
+
+https://docsouth.unc.edu/fpn/washeducation/washing.html
+
 https://www.pcworld.com/article/3290373/free-kindle-books.html#tk.rss_all
 
 https://www.goodreads.com/list/show/23942.Books_Read_by_Tupac_Shakur_
