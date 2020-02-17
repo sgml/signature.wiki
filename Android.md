@@ -1,5 +1,14 @@
 +metacritic +android site:en.wikipedia.org +ios -film -office -playstation -ds -psp -vita -3ds -xbox -windows -dreamcast
 
+## Virtualization
+
+https://www.androidauthority.com/install-android-pc-668643/
+
+https://visualgdb.com/tutorials/android/virtualbox/
+
+https://linuxhint.com/install_android_virtualbox/
+
+
 ## React Native
 
 ### Debugging
