@@ -831,7 +831,6 @@ A Way Out
 Warriors Orochi 4
 Dynasty Warriors 9
 Sonic Mania
-Keep Talking and Nobody Explodes
 Portal Knights
 Lego Ninjago
 Lego the Incredibles
@@ -971,6 +970,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * LittleBigPlanet
 * Dragon's Crown
 * Smackdown 2010
+* Marvel: Ultimate Alliance 2
 * Green Lantern: Rise of the Manhunters
 * Bionic Command Rearmed
 * Star Trek
