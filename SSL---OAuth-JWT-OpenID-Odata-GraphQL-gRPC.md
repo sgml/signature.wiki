@@ -22,6 +22,9 @@ chrome://flags/#allow-insecure-localhost
 * https://metacpan.org/pod/GraphQL::Plugin::Convert::OpenAPI
 * https://loopback.io/getting-started-openapi-to-graphql.html
 
+## Polyglot
+* http://wildermuth.com/2019/12/07/Should-We-Be-Thinking-of-APIs-in-a-more-Polyglot-Way
+
 ## References
 * https://developer.yahoo.com/oauth2/guide/flows_authcode/
 * https://www.oauth.com/oauth2-servers/map-oauth-2-0-specs/
