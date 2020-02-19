@@ -63,7 +63,6 @@ accessibility specialist
 ## Shortlist
 * https://trends.builtwith.com/websitelist/USWDS
 * https://jobs.codeforamerica.org/job-postings/1554-software-engineer
-* https://join.tts.gsa.gov/join/consulting-software-engineer/
 * https://jobs.lever.co/corbalt/34a31357-1b9a-485a-98d8-371313eb4e5d
 * https://olo.applytojob.com/apply/J9mNx4eJB4/Senior-FrontEnd-Engineer-JavaScript
 * https://jsremotely.com/job/658-edward-jones-senior-programmer-analyst--ux-development---remote
@@ -97,12 +96,15 @@ accessibility specialist
 * https://careerkarma.com/blog/thinkful-vs-general-assembly/
 * https://www.thinkful.com/bootcamps/
 * http://www.oecd.org/els/emp/Backtowork-report.pdf
-* https://ben.balter.com/2015/04/22/the-difference-between-18f-and-usds/
 
+## Gov
+* https://gsa.github.io/github-federal-stats/
+* https://ben.balter.com/2015/04/22/the-difference-between-18f-and-usds/
+* https://join.tts.gsa.gov/join/consulting-software-engineer/
 
 ## Bio
 
-regexp svg wai-aria coldfusion webextensions coldfusion firefox d3 heroku analytics
+regexp svg wai-aria coldfusion webextensions coldfusion firefox d3 heroku docker aws
 
 analytics aggregation data-visualization deployment d3 highcharts firefox git webpack pwa
 
