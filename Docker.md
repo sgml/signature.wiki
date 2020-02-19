@@ -1,3 +1,7 @@
+## Wordpress
+
+https://devtidbits.com/2019/11/02/customise-wordpress-on-docker/
+
 ## Postgres
 https://medium.com/coderbunker/rapid-api-development-tutorial-with-docker-postgresql-postgraphile-e387c1c73dd8
 
