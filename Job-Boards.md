@@ -101,10 +101,11 @@ accessibility specialist
 * https://gsa.github.io/github-federal-stats/
 * https://ben.balter.com/2015/04/22/the-difference-between-18f-and-usds/
 * https://join.tts.gsa.gov/join/consulting-software-engineer/
+* https://gsa.github.io/github-federal-stats/
 
 ## Bio
 
-regexp svg wai-aria coldfusion webextensions coldfusion firefox d3 heroku docker aws
+regexp svg wai-aria coldfusion webextensions coldfusion firefox d3 heroku docker aws nuxt
 
 analytics aggregation data-visualization deployment d3 highcharts firefox git webpack pwa
 
