@@ -5,3 +5,7 @@ https://patents.google.com/patent/US5860073
 https://patents.google.com/patent/US7681178
 
 https://academic.oup.com/grurint/article/69/1/91/5697808
+
+https://sites.psu.edu/magdaliapassionblog/2018/01/24/thomas-edison/
+
+https://www.nationalgeographic.org/article/african-american-inventors-19th-century/
