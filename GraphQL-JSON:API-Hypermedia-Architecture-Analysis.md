@@ -1,7 +1,9 @@
 ## GraphQL
 * https://www.howtographql.com/advanced/4-security/
+* https://about.sourcegraph.com/graphql/graphql-under-the-hood
 * https://blog.acolyer.org/2018/05/21/semantics-and-complexity-of-graphql/
 * https://www.apollographql.com/docs/apollo-server/federation/core-concepts/
+* https://www.keystonejs.com/guides/mutation-lifecycle
 * https://medium.com/naresh-bhatia/graphql-concepts-i-wish-someone-explained-to-me-a-year-ago-514d5b3c0eab
 * https://www.howtographql.com/advanced/2-more-graphql-concepts/
 * https://blog.apollographql.com/the-concepts-of-graphql-bc68bd819be3
