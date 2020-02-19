@@ -48,6 +48,7 @@
 
 ## Youth
 * http://eyesofesca.com/
+* https://urbanintellectuals.com/creator-first-pro-black-egyptian-cartoon-gives-us-scoop-successful-launch/
 * https://en.wikipedia.org/wiki/Lil_Mosey
 * https://en.wikipedia.org/wiki/Kida_Burns
 * https://en.wikipedia.org/wiki/MC_Loma
