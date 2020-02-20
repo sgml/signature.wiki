@@ -22,6 +22,9 @@
 * https://aspe.hhs.gov/report/inventory-health-care-information-standards
 * https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/results.cfm?start_search=1&productcode=&category=&type=&title=&organization=&referencenumber=&regulationnumber=&recognitionnumber=&effectivedatefrom=&effectivedateto=&pagenum=50&sortcolumn=ind
 
+## Log Formats
+* https://www.graylog.org/post/log-formats-a-complete-guide
+
 ## Standard Libraries
 
 * CoreJS: https://github.com/zloirock/core-js
