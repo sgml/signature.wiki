@@ -161,6 +161,12 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 
 ## Troubleshooting
 * https://support.google.com/chromebook/answer/6309225?hl=en
+* http://www.pocketables.com/2013/03/how-to-use-change-the-dns-settings-on-your-chromebook-and-use-googles.html
+* https://support.opendns.com/hc/en-us/articles/228006847-Configuration-for-Chromebook-OS
+
+## FlintOS/CloudReady
+* https://www.electromaker.io/blog/article/flint-os-vs-chromium-os-vs-cloudready-which-chrome-os-is-best
+* https://www.chromestory.com/2019/07/eol-chromebook-install-cloudready/
 
 ## References
 * https://www.google.com/search?q=offline+androidget+in-app-purchases+site:chrome.google.com&ei=IoKqW7CEI4_W5gL6iomQBw&start=150&sa=N&biw=1280&bih=588
@@ -180,8 +186,6 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 * http://www.scentral.k12.in.us/technology/2096-chromebook-q-a-s/file
 * https://www.technibble.com/how-to-gain-computer-repair-customers-through-volunteer-work/
 * http://towncountrynews.com/2017/06/05/hands-on-learning-milaca-man-teaches-braham-students-to-repair-school-issued-devices/
-* http://www.pocketables.com/2013/03/how-to-use-change-the-dns-settings-on-your-chromebook-and-use-googles.html
-* https://support.opendns.com/hc/en-us/articles/228006847-Configuration-for-Chromebook-OS
 * https://github.com/dnschneid/crouton/wiki/How-to-mount-network-shares-on-Chromebook-(sshfs,-cifs,-nfs-etc)
 * https://qualityshepherd.com/2013/02/chromebook-advanced-shell-commands/
 * https://www.quora.com/How-is-Chrome-OS-built-on-top-of-Linux
