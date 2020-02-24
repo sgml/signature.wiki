@@ -2,6 +2,7 @@
 
 >>I work at one such large org. We would pay good money for a 5 year support contract for a fixed version of a framework getting backported security (and maybe a few feature) updates.
 
+## Knowledge Bias
 * https://en.wikipedia.org/wiki/Jeopardy!_audition_process
 * https://www.apnews.com/BusinessWire/d5d005bb970341028eb9c5cf1e6ce59b
 * https://www.apnews.com/c18886af6ba7432db5a27f0d9fef1e15
@@ -10,6 +11,9 @@
 * https://medium.com/aws-enterprise-collection/6-strategies-for-migrating-applications-to-the-cloud-eb4e85c412b4
 * https://yourstory.com/2014/03/ultimate-master-list-revenue-models-web-mobile-companies/
 * https://www.apnews.com/4a8c30e18ec84f60a0aa0178d8485355
+
+## Consolidation Bias
+* https://sagan-production.cfapps.io/blog/2008/05/28/open-source-open-strategy-the-springsource-manifesto
 * https://producthabits.com/atlassian-built-10-billion-growth-engine/
 * https://blogs.oracle.com/marketingcloud/5-ways-you-can-bring-more-creativity-into-brainstorming-and-kick-start-the-flow-of-ideas
 * https://www.barrons.com/articles/morgan-stanley-bullish-on-salesforce-com-servicenow-after-tmt-conference-1488901606
@@ -448,10 +452,12 @@
 # Philanthropic Bias
 * https://en.wikipedia.org/wiki/Olivia_Egleston_Phelps_Stokes
 * https://en.wikipedia.org/wiki/Elijah_Parish_Lovejoy
-
 # Deprecation Bias
 * https://www.musicradar.com/news/back-from-the-dead-digidesigns-classic-procontrol-and-controlor24-now-work-with-pro-tools-again-and-theres-logic-pro-x-and-cubase-support-too
 * https://en.wikipedia.org/wiki/Mozi
+* https://thriveglobal.com/stories/the-art-of-peace-vs-the-art-of-war/
+* https://quizlet.com/53255283/aikido-the-art-of-peace-by-morihei-ueshiba-o-sensei-flash-cards/
+* https://www.elise.com/q/quotes/ueshibaq.htm
 
 # Recycling Bias
 * https://en.wikipedia.org/wiki/Informal_economy
