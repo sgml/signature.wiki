@@ -112,6 +112,9 @@ https://www.uschamber.com/co/run/finance/employee-taxes-for-w2-vs-1099-workers
 https://en.wikipedia.org/wiki/Shift_Communications
 https://en.wikipedia.org/wiki/Chelsea_Green_Publishing
 
+https://www.cpacanada.ca/en/news/canada/2019-04-15-small-business-tax-tips
+https://www.oreilly.com/library/view/the-tax-aspects/9781948580687/text/Sea80670_ch01.xhtml
+http://www.gutenberg.org/cache/epub/11231/pg11231.txt
 
 As noted above, this depends on the location of the property. France, for example, has a housing tax:
 
