@@ -3,6 +3,17 @@ parse with awk, no worries:
 https://www.gnu.org/software/gawk/manual/html_node/Splitting-By-Content.html
 http://www.theunixschool.com/2012/06/awk-10-examples-to-group-data-in-csv-or.html
 
+## Man-in-the-Middle
+* https://www.schneier.com/blog/archives/2017/07/a_man-in-the-mi.html
+* https://medium.com/@Alibaba_Cloud/protect-your-website-how-to-avoid-sms-traffic-flooding-attacks-d8d9561dcdeb
+
+## Multi-Factor
+* https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html
+* https://media.defense.gov/2019/Sep/09/2002180346/-1/-1/0/TRANSITION%20TO%20MULTI-FACTOR%20AUTHENTICATION.PDF
+
+## Passwordless
+* https://breakingdefense.com/2019/05/end-of-passwords-disa-tests-walkabout-identity-system/
+
 ## Sandboxing
 * http://www.cse.chalmers.se/~dave/papers/SafeWrappers.pdf
 * https://medium.com/nassec-cybersecurity-writeups/tips-from-a-security-researcher-to-a-qa-engineer-to-enhance-software-quality-assurance-80a01e2be194
