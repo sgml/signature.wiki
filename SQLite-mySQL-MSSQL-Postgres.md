@@ -1,6 +1,14 @@
 ## Keywords
 * https://docs.data.world/documentation/sql/concepts/advanced/WITH.html%20
 
+## SQLAlchemy
+* https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
+* http://newcoder.io/scrape/part-3/
+* https://overiq.com/sqlalchemy-101/installing-sqlalchemy-and-connecting-to-database/
+* https://blog.theodo.com/2017/03/developping-a-flask-web-app-with-a-postresql-database-making-all-the-possible-errors/
+* https://flask-sqlalchemy.palletsprojects.com/en/2.x/config/
+* https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
+
 ## Postgres
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
 * https://wiki.postgresql.org/wiki/PostgreSQL_Clients#JackDB
