@@ -22,6 +22,8 @@
 * https://wiki.postgresql.org/wiki/Don%27t_Do_This
 
 ## SQLite
+### Architecture
+* https://medium.com/technology-in-essence/how-sqlite-database-works-b10ac80e4f07
 ### Usage
 * https://www.twosixlabs.com/sqlite-as-a-shell-script/
 * https://kailaspatil.blogspot.com/2013/07/python-script-to-convert-json-file-into.html
