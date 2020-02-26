@@ -1142,6 +1142,8 @@ Star Fighter
 Grid Runner
 
 ## PSOne
+Strider 2
+Disney Kitchen
 Silent Bomber
 Earthworm Jim 2
 NASCAR 2000
