@@ -37,6 +37,7 @@
 * https://coderwall.com/p/byoycg/export-all-tables-in-a-sqlite3-db-to-csv-files
 * http://www.seanbehan.com/how-to-import-csv-into-sqlite3/
 * https://www.sqlite.org/cvstrac/wiki?p=ImportingFiles
+* https://www.sqlitetutorial.net/
 * http://proc-x.com/2014/08/translate-sass-sas7bdat-format-to-sqlite-and-pandas/
 * https://simply-python.com/2015/03/04/storing-and-retrieving-stock-data-from-sqlite-database/
 * https://www.reddit.com/r/Python/comments/6y1ud9/writing_a_sqlite_clone_from_scratch_in_c/
