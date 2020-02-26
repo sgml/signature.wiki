@@ -5,6 +5,8 @@ Use the following process:
 * Use a [proxy module](https://www.npmjs.com/package/local-ssl-proxy) to emulate SSL
 
 **Amazon** sns | codecommit | codepipeline | ses
+* https://docs.aws.amazon.com/sns/latest/api/CommonErrors.html
+* https://docs.aws.amazon.com/lambda/latest/dg/API_Invoke.html#API_Invoke_Errors
 * https://aws.amazon.com/getting-started/projects/setup-jenkins-build-server/faq/
 * https://aws.amazon.com/quickstart/architecture/couchbase/
 * https://speakerdeck.com/romaricdrigon/deploy-a-symfony-application-on-aws-elastic-beanstalk-with-docker?slide=10
