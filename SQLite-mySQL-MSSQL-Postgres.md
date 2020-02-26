@@ -18,6 +18,7 @@
 * https://www.slideshare.net/AlexanderKorotkov/oh-that-ubiquitous-json
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
 * https://wiki.postgresql.org/wiki/PostgreSQL_Clients#JackDB
+* https://wiki.postgresql.org/wiki/Don%27t_Do_This
 
 ## SQLite
 ### Usage
