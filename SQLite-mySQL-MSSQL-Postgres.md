@@ -1,6 +1,10 @@
 ## Keywords
 * https://docs.data.world/documentation/sql/concepts/advanced/WITH.html%20
 
+## ANSI SQL 
+* https://modern-sql.com/blog/2017-06/whats-new-in-sql-2016
+* https://cs.ulb.ac.be/public/_media/teaching/infoh415/tempfeaturessql2011.pdf
+
 ## SQLAlchemy
 * https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
 * http://newcoder.io/scrape/part-3/
@@ -10,6 +14,8 @@
 * https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
 
 ## Postgres
+* https://www.postgresql.org/docs/9.4/functions-json.html
+* https://www.slideshare.net/AlexanderKorotkov/oh-that-ubiquitous-json
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
 * https://wiki.postgresql.org/wiki/PostgreSQL_Clients#JackDB
 
