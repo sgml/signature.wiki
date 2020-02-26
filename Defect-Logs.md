@@ -12,6 +12,10 @@ Cached value was wrong - I cached a dynamic value in a variable instead of wrapp
 * https://www.loggly.com/docs/automated-parsing/
 * https://www.loggly.com/blog/8-handy-tips-consider-logging-json/
 
+## Loguru Example Code
+* https://github.com/Daniel-at-github/lightning_loguru/blob/master/slides.md
+* https://github.com/David-Lor/Logging-Requests-POC/blob/master/logging_requests_poc/logger.py
+
 ## References
 * https://siderite.blogspot.com/2017/02/caching-as-antipattern.html
 * https://news.ycombinator.com/item?id=3233526
