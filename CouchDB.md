@@ -342,4 +342,4 @@ When I look through the PouchDB source code, this enormous accomplishment still 
 * https://medium.com/engenharia-noalvo/ways-to-have-your-private-npm-registry-and-a-final-diy-solution-eed001a88e74
 * https://blog.couchdb.org/2018/12/17/cve-2018-17188/
 * https://www.ibm.com/cloud/blog/new-builders/database-deep-dives-couchdb
-* 
+* https://thejeshgn.com/2018/02/08/noteself-tiddywiki-couchdb-backend/
