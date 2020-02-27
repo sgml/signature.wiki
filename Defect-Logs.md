@@ -11,6 +11,7 @@ Cached value was wrong - I cached a dynamic value in a variable instead of wrapp
 ## Log Types
 * https://www.loggly.com/docs/automated-parsing/
 * https://www.loggly.com/blog/8-handy-tips-consider-logging-json/
+* https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-92.pdf
 
 ## Loguru Example Code
 * https://github.com/Daniel-at-github/lightning_loguru/blob/master/slides.md
