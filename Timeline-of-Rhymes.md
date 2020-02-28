@@ -19,6 +19,10 @@
 1. vince staples
 1. joey bad$$$
 1. Lyric Michelle
+1. Neisha Neshae
+1. Dreezy
+1. Angel Haze
+
 
 **References**
 1. https://www.soundclick.com/docs/WhatIsSc.cfm
