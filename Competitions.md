@@ -21,3 +21,7 @@ https://www.programmableweb.com/category/celebrities/api
 https://aescifi.ca/submit/
 
 https://www.chickensoup.com/story-submissions/possible-book-topics
+
+https://www.sba.gov/blog/20-things-you-can-sell-online-you-might-not-have-thought
+
+https://makinthebacon.com/blog/6-surprising-ways-that-you-can-invest-your-money/
