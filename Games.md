@@ -868,6 +868,11 @@ Ace Combat 6
 Project Sakura Wars
 
 ## PSP
+Persona 3 Portable
+Lord of Arcana
+Ace Combat X: Skies of Deception
+Ace Combat: Assault Horizon Legacy
+God Eater
 Wipeout Pure
 Wipeout Pulse
 Metal Gear
@@ -1002,6 +1007,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 ### Single-Player
 * Persona 5
 * Steins;Gate
+* Drakengard 3
 * Valkyria Chronicles
 * Star Ocean: The Last Hope
 * Prototype 2
