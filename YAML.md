@@ -96,6 +96,25 @@ YAML supports three styles of escape notation:
 
 ## References
 
++pyyaml "yaml lists" +dump
+
+http://sweetohm.net/article/introduction-yaml.en.html
+
+https://rtfm.co.ua/en/what-is-yaml-its-overview-basic-data-types-yaml-vs-json-and-pyyaml/
+
+http://www.chrisrolle.com/en/blog/yaml-list
+
+https://confit.readthedocs.io/en/latest/
+
+https://itnext.io/what-is-yaml-its-overview-basic-data-types-yaml-vs-json-and-pyyaml-92059d1a24fa
+
+https://www.redhat.com/sysadmin/yaml-tips
+
+https://rollout.io/blog/yaml-tutorial-everything-you-need-get-started/
+
+https://hackersandslackers.com/simplify-your-python-projects-configuration/
+
+https://www.serendipidata.com/posts/safe-api-design-and-pyyaml
 http://docs.racket-lang.org/yaml/
 
 https://news.ycombinator.com/item?id=17358103
