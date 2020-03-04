@@ -12,8 +12,12 @@ https://medium.com/@WebReflection/js-is-not-worse-than-84a5fca0e87d
 
 ## Globals
 * https://012.vuejs.org/api/global-api.html
-* 
+* https://nuxtjs.org/api/context
 * https://reactjs.org/docs/react-api.html
+
+## Metrics 
+* https://developer.salesforce.com/blogs/2020/01/accessibility-for-web-components.html
+* https://developer.salesforce.com/blogs/2020/02/designing-lightning-pages-for-scale.html
 
 ## Abstractions
 
