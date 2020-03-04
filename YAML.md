@@ -94,9 +94,19 @@ YAML supports three styles of escape notation:
 
 >I've been producing and consuming YAML lately. If you have objects serialized to text, you need some form of introspection to reconstruct them with a generic parser. The YAML parser does not know or care about the code in those other modules. It just assumes that the names in the input correspond to classes currently loaded by whomever called the parser. It relies on the language's introspection system to convert the strings in the YAML into calls to constructors.
 
-## References
+## Tools
+
+http://yaml-online-parser.appspot.com/
+
+https://yamllint.com
+
+## Queries
 
 +pyyaml "yaml lists" +dump
+
+yaml +python +ruby +dump
+
+## References
 
 http://sweetohm.net/article/introduction-yaml.en.html
 
@@ -115,6 +125,9 @@ https://rollout.io/blog/yaml-tutorial-everything-you-need-get-started/
 https://hackersandslackers.com/simplify-your-python-projects-configuration/
 
 https://www.serendipidata.com/posts/safe-api-design-and-pyyaml
+
+https://yaml.readthedocs.io/en/latest/api.html
+
 http://docs.racket-lang.org/yaml/
 
 https://news.ycombinator.com/item?id=17358103
