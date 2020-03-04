@@ -11,6 +11,8 @@ https://www.amazon.com/s?i=stripbooks&rh=p_30%3AO%27Reilly+Media&s=price&Adv-Src
 
 ## Web
 
+pyyaml dumps ext:pdf
+
 +component +util +src +test title:structure +react +images +css +sass
 
 ratio dividend adr otcpk site:seekingalpha.com "strong fundamentals"
