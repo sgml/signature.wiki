@@ -7,3 +7,11 @@
 * https://docs.pytest.org/en/latest/goodpractices.html
 * https://www.eventbrite.com/engineering/packaging-and-releasing-private-python-code-pt-2/
 * https://blog.ionelmc.ro/2014/06/25/python-packaging-pitfalls/
+* https://www.guidodiepen.nl/2019/02/implementing-a-simple-plugin-framework-in-python/
+* https://www.python.org/dev/peps/pep-0420/
+* https://codereview.stackexchange.com/questions/70268/list-all-classes-in-a-package-directory/70282
+* https://chrisyeh96.github.io/2017/08/08/definitive-guide-python-imports.html
+* https://pymotw.com/2/pkgutil/
+* https://tomassetti.me/python-reflection-how-to-list-modules-and-inspect-functions/
+* https://www.programcreek.com/python/example/5302/pkgutil.walk_packages
+* https://www.tutorialspoint.com/package-extension-utility-in-python
