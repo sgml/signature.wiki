@@ -277,7 +277,6 @@
 * https://fayettevillenc.gov/home/showdocument?id=7761
 * https://www.census.gov/history/pdf/2007econhistory.pdf
 
-
 # Volunteer Bias
 * https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/Steven_Pruitt
 * https://en.wikipedia.org/wiki/User:Ser_Amantio_di_Nicolao
@@ -483,20 +482,21 @@
 * http://www.freeafricanamericans.com/Stringer-Talbot.htm
 
 # Niches
-Culture:
-https://newsone.com/3884862/nicaila-matthews-okome-muoyo-okome-color-noir-app/
-https://www.dazeddigital.com/art-photography/article/47145/1/the-bmx-boys-that-accidentally-started-a-new-subculture-in-lagos
-https://history.howstuffworks.com/historical-events/black-panthers.htm
-https://www.sfchronicle.com/bayarea/article/Black-Panther-volunteer-still-serving-hungry-kids-14900129.php
-Date/Time: https://playback.fm/
-Geolocation: http://www.fanmail.biz/
-Muscles:
-http://legacy.ymaa.com/articles/muscle-tendon-changing-and-brain-marrow-washing-qigong
-https://petarsmi.com/en/2016/12/22/in-qigong-we-use-tendons/
-Resumes:
-https://www.quora.com/What-are-the-top-10-online-recruitment-portals
-https://www.reviews.com/job-sites/
-https://www.roberthalf.com/blog/job-market/22-best-technology-job-boards-you-need-to-know-about
+## Culture:
+* https://newsone.com/3884862/nicaila-matthews-okome-muoyo-okome-color-noir-app/
+* http://www.historyworkshop.org.uk/radical-objects-the-black-fist-afro-comb/
+* https://www.dazeddigital.com/art-photography/article/47145/1/the-bmx-boys-that-accidentally-started-a-new-subculture-in-lagos
+* https://history.howstuffworks.com/historical-events/black-panthers.htm
+* https://www.sfchronicle.com/bayarea/article/Black-Panther-volunteer-still-serving-hungry-kids-14900129.php
+* Date/Time: https://playback.fm/
+* Geolocation: http://www.fanmail.biz/
+## Muscles:
+* http://legacy.ymaa.com/articles/muscle-tendon-changing-and-brain-marrow-washing-qigong
+* https://petarsmi.com/en/2016/12/22/in-qigong-we-use-tendons/
+## Resumes:
+* https://www.quora.com/What-are-the-top-10-online-recruitment-portals
+* https://www.reviews.com/job-sites/
+* https://www.roberthalf.com/blog/job-market/22-best-technology-job-boards-you-need-to-know-about
 
 
 # Gender Bias
