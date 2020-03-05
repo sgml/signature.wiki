@@ -15,3 +15,4 @@
 * https://tomassetti.me/python-reflection-how-to-list-modules-and-inspect-functions/
 * https://www.programcreek.com/python/example/5302/pkgutil.walk_packages
 * https://www.tutorialspoint.com/package-extension-utility-in-python
+* https://timothybramlett.com/How_to_create_a_Python_Package_with___init__py.html
