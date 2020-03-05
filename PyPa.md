@@ -1,0 +1,9 @@
+* https://www.poftut.com/how-to-update-upgrade-a-python-package-with-pip/
+* https://www.tutorialdocs.com/tutorial/pip/quickstart.html
+* https://medium.com/@thucnc/how-to-publish-your-own-python-package-to-pypi-4318868210f9
+* https://pip.readthedocs.io/en/1.4.1/usage.html
+* https://betterscientificsoftware.github.io/python-for-hpc/tutorials/python-pypi-packaging/
+* https://opensource.com/sites/default/files/gated-content/cheat_sheet_pip.pdf
+* https://docs.pytest.org/en/latest/goodpractices.html
+* https://www.eventbrite.com/engineering/packaging-and-releasing-private-python-code-pt-2/
+* https://blog.ionelmc.ro/2014/06/25/python-packaging-pitfalls/
