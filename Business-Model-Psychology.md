@@ -311,6 +311,7 @@
 * https://www.npr.org/2011/06/15/137198590/taalam-acey-i-chose-to-be-poet-when-i-lost-my-mind
 * https://www.afp.com/en/news/15/aussie-retailers-pull-metoo-book-after-legal-threats-doc-1lh5jo3
 * https://alumni.berkeley.edu/california-magazine/topic/prison-newspaper
+* https://www.prisonfellowship.org/wp-content/uploads/2019/12/2020Winter_IJM_PrinterFinal.pdf
 * https://sanquentinnews.com/
 * https://slingshotcollective.org/
 * https://www.prisonactivist.org/
