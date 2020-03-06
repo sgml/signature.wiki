@@ -36,6 +36,10 @@
 1. Proxy for all assignment/method calls to avoid mocks
 1. Date based IDs for all DOM elements to avoid inline event handlers
 
+## Simplest SAAS
+* https://www.alexa.com/siteinfo/tinyurl.com
+* https://validator.w3.org/checklink
+
 ## Simplest OOP
 
 https://reactjs.org/docs/composition-vs-inheritance.html
