@@ -487,6 +487,17 @@
 * http://www.freeafricanamericans.com/Stringer-Talbot.htm
 
 # Niches
+## Professional Groups:
+* https://blackdoctor.org
+* https://blacklawyers.com
+* https://littleknownblacklibrarianfacts.blogspot.com/
+* https://www.essence.com/fashion/black-influential-designers/#298816
+* https://atlantablackstar.com/2015/07/07/10-black-ballerinas-other-than-misty-copeland-who-are-also-changing-the-face-of-ballet/
+* https://atlantablackstar.com/2020/01/23/just-let-it-go-black-photographer-captures-4-year-old-in-magnificent-photo-shoot-after-texas-school-wanted-him-to-wear-a-dress-or-cut-his-hair/
+* https://blackfilmmakersacademy.com/
+* http://blacktherapistnetwork.com/
+* https://www.thoughtco.com/african-american-architects-builders-of-america-177886
+* http://atlantametroblackdentist.com/
 ## Culture:
 * https://newsone.com/3884862/nicaila-matthews-okome-muoyo-okome-color-noir-app/
 * http://www.historyworkshop.org.uk/radical-objects-the-black-fist-afro-comb/
