@@ -13,6 +13,10 @@
 * https://chrisyeh96.github.io/2017/08/08/definitive-guide-python-imports.html
 * https://pymotw.com/2/pkgutil/
 * https://tomassetti.me/python-reflection-how-to-list-modules-and-inspect-functions/
-* https://www.programcreek.com/python/example/5302/pkgutil.walk_packages
-* https://www.tutorialspoint.com/package-extension-utility-in-python
+* https://www.programcreek.com/python/example/5302/pkgutil.walk_* 
+https://www.tutorialspoint.com/package-extension-utility-in-python
 * https://timothybramlett.com/How_to_create_a_Python_Package_with___init__py.html
+* https://blog.quiltdata.com/import-almost-anything-in-python-an-intro-to-module-loaders-and-finders-f5e7b15cda47
+* https://flask.palletsprojects.com/en/1.1.x/patterns/packages/
+* https://stackoverflow.com/questions/60161503/python-importlib-loader-exec-module-to-run-a-function-of-a-py-file
+* https://pymotw.com/3/importlib/index.html
