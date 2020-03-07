@@ -22,6 +22,9 @@
 1. https://caniuse.com/
 1. https://exrx.net
 
+## Simplest Thesaurus
+1. https://www.antonym.com/
+
 ## Simplest RFP
 1. https://www.w3.org/2019/11/website-redesign-rfp.html
 
