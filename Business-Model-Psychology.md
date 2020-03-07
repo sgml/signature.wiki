@@ -555,6 +555,11 @@
 * https://www.rand.org/content/dam/rand/pubs/monograph_reports/MR969/MR969.ch12.pdf
 * http://www.who.int/quantifying_ehimpacts/publications/en/ebd6.pdf
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3812823/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1694062/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5633595/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4260452/
+* https://www.ncbi.nlm.nih.gov/pubmed/6993608
+* https://www.ncbi.nlm.nih.gov/books/NBK232630/
 
 # Cultural Bias
 * https://en.wikipedia.org/wiki/Croatan
