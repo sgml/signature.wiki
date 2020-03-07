@@ -1,3 +1,5 @@
+* https://dev.to/rf_schubert/how-to-create-a-pip-package-and-host-on-private-github-repo-58pa
+* https://www.linode.com/docs/applications/project-management/how-to-create-a-private-python-package-repository/
 * https://www.poftut.com/how-to-update-upgrade-a-python-package-with-pip/
 * https://www.tutorialdocs.com/tutorial/pip/quickstart.html
 * https://medium.com/@thucnc/how-to-publish-your-own-python-package-to-pypi-4318868210f9
