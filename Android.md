@@ -43,6 +43,14 @@ https://www.guidingtech.com/19202/hide-on-screen-keyboard-android-external/
 
 https://www.androidauthority.com/best-video-editor-apps-android-716248/
 
+## USB File Transfer
+
+https://support.google.com/android/answer/9064445
+
+http://eguides.sprint.com/support/eguides/samsunggalaxys8s8plus/content/samsung_galaxy_s8_s8_plus_ug/transfer_files_between_your_phone_and_a_computer.html
+
+https://www.android.com/results/?q=transfer
+
 ## Database CRUD Apps
 
 https://play.google.com/store/apps/developer?id=Codecheck+AG
@@ -115,12 +123,6 @@ https://leanpub.com/gradle-goodness-notebook/read
 https://vertx.io/blog/tcp-client-using-eclipse-vert-x-kotlin-and-gradle-build/
 
 http://www.alexmedearis.com/junit-mockito-powermock-eclipse/
-
-http://eguides.sprint.com/support/eguides/samsunggalaxys8s8plus/content/samsung_galaxy_s8_s8_plus_ug/transfer_files_between_your_phone_and_a_computer.html
-
-https://www.android.com/results/?q=transfer
-
-https://support.google.com/android/answer/9064445?hl=en
 
 https://www.gamespot.com/new-games/best-android-games/
 
