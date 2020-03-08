@@ -90,6 +90,17 @@ https://blackthen.com/the-black-wolf-of-wall-street-jeremiah-g-hamiliton-the-rut
 
 https://www.nydailynews.com/opinion/arthur-browne-history-black-hole-article-1.2490604
 
+https://libertywritersafrica.com/meet-the-black-man-who-invented-the-mobile-refrigerator-60-other-patents/
+
+https://www.nairaland.com/981268/12-great-african-inventions-changed
+
+http://www.let.rug.nl/usa/documents/1851-1875/frederick-law-olmsted-journey-in-the-seaboard-states/ingenuity-of-the-negro.php
+
+https://ethw.org/Frederick_McKinley_Jones
+
+http://www.theinventors.org/library/inventors/blf_jones.htm
+
+http://content.time.com/time/specials/packages/article/0,28804,1963424_1963480_1963466,00.html
 http://www.blackadvancement.com/category/doyouknow/
 
 https://www.jhfcenter.org/magazine-newspaper-articles
