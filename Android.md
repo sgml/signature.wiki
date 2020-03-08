@@ -45,6 +45,8 @@ https://www.androidauthority.com/best-video-editor-apps-android-716248/
 
 ## USB File Transfer
 
+https://support.microsoft.com/en-us/help/4027134/windows-10-import-photos-and-videos-from-phone-to-pc
+
 https://support.google.com/android/answer/9064445
 
 http://eguides.sprint.com/support/eguides/samsunggalaxys8s8plus/content/samsung_galaxy_s8_s8_plus_ug/transfer_files_between_your_phone_and_a_computer.html
