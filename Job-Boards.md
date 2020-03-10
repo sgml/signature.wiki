@@ -47,6 +47,14 @@ Organize team members to focus on scope, schedule, priority
 Mentor and Motivate team members
 Review design frameworks and methodologies
 
+## AA/AS
+kinesiology
+photography
+electrician
+network technician
+gerontology
+recording arts
+accounting clerk
 
 ## Titles
 technical trainer
