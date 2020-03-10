@@ -7,3 +7,5 @@ https://flask.palletsprojects.com/en/1.1.x/testing/
 https://philchen.com/2019/07/15/scaling-a-python-flask-app-with-nginx-using-multiple-containers-with-docker-compose
 
 https://xplordat.com/2020/02/16/a-flask-full-of-whiskey-wsgi/
+
+https://gist.github.com/ivanlmj/dbf29670761cbaed4c5c787d9c9c006b
