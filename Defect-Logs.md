@@ -17,6 +17,11 @@ Cached value was wrong - I cached a dynamic value in a variable instead of wrapp
 * https://github.com/Daniel-at-github/lightning_loguru/blob/master/slides.md
 * https://github.com/David-Lor/Logging-Requests-POC/blob/master/logging_requests_poc/logger.py
 
+## Python Logging Example Code
+* https://medium.com/better-programming/python-progress-bars-with-tqdm-by-example-ce98dbbc9697
+* https://github.com/Supervisor/supervisor/blob/master/supervisor/loggers.py
+* https://stackoverflow.com/questions/616645/how-to-duplicate-sys-stdout-to-a-log-file/616686
+
 ## References
 * https://siderite.blogspot.com/2017/02/caching-as-antipattern.html
 * https://news.ycombinator.com/item?id=3233526
