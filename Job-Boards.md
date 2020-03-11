@@ -54,7 +54,12 @@ electrician
 network technician
 gerontology
 recording arts
+audio engineer
 accounting clerk
+asl
+esl
+dba
+sysadmin
 
 ## Titles
 technical trainer
