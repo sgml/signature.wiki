@@ -1,3 +1,7 @@
+## YAML
+
+https://docs.docker.com/config/containers/live-restore/
+
 ## Wordpress
 
 https://devtidbits.com/2019/11/02/customise-wordpress-on-docker/
@@ -13,10 +17,24 @@ https://medium.com/@harshityadav95/postgresql-in-windows-subsystem-for-linux-wsl
 
 https://medium.com/@stephanedmonson/solution-for-connecting-postgresql-via-wsl-windows-subsystem-for-linux-ubuntu18-c79940fa5742
 
+## Docker Engine API
+
+https://docs-stage.docker.com/engine/api/v1.24/
+
+https://docs.microsoft.com/en-us/virtualization/windowscontainers/manage-docker/configure-docker-daemon
+
+https://jackiechen.org/2015/04/20/understanding-docker-directory-structure/
+
 ## Compose
+
+https://bobcares.com/blog/docker-change-container-configuration/
+
+https://linuxhint.com/run_postgresql_docker_compose/
 
 https://docs.docker.com/compose/compose-file/
 
+## Inspect
+https://www.mankier.com/1/docker-inspect
 
 ## Debian
 
