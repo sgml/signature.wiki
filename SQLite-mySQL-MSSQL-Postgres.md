@@ -6,6 +6,7 @@
 * https://cs.ulb.ac.be/public/_media/teaching/infoh415/tempfeaturessql2011.pdf
 
 ## SQLAlchemy
+* https://www.compose.com/articles/using-postgresql-through-sqlalchemy/
 * https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
 * http://newcoder.io/scrape/part-3/
 * https://overiq.com/sqlalchemy-101/installing-sqlalchemy-and-connecting-to-database/
