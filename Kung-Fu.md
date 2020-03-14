@@ -56,18 +56,22 @@ Have no friends not equal to yourself.
 
 * https://www.wikihow.com/Cure-a-Stomach-Ache
 
-https://shop.brucelee.com/product/XLAM0452/bruce-lee-words-of-the-dragon-book?cp=51324_105315_53768
+* https://barbellnation.wordpress.com/2013/05/27/yoga-and-powerlifting-a-match-made-in-heaven/
 
-https://shop.brucelee.com/product/XLAM0517/flying-man-foam-nunchaku?cp=null
+* https://www.girlsgonestrong.com/blog/articles/what-to-do-when-more-exercise-and-stricter-dieting-dont-work/
 
-https://shop.brucelee.com/product/XLAM0499/keep-your-mind-on-the-things-you-want-canvas-print?cp=51324_105315_52620
+* https://shop.brucelee.com/product/XLAM0452/bruce-lee-words-of-the-dragon-book?cp=51324_105315_53768
 
-https://shop.brucelee.com/product/XLAM0424/the-dragon-rises-trade-paperback?cp=51324_105315_53768
+* https://shop.brucelee.com/product/XLAM0517/flying-man-foam-nunchaku?cp=null
 
-https://www.researchgate.net/publication/319112250_Aikido_A_Martial_Art_With_Mindfulness_Somatic_Relational_and_Spiritual_Benefits_for_Veterans
+* https://shop.brucelee.com/product/XLAM0499/keep-your-mind-on-the-things-you-want-canvas-print?cp=51324_105315_52620
 
-https://cdn.preterhuman.net/texts/survival/Wing%20Chung%20Kung%20Fu%20-%20History,Philosophy,Dim%20Mak,Proper%20Breathing,%20And%20Dummy%20Techniques.pdf
+* https://shop.brucelee.com/product/XLAM0424/the-dragon-rises-trade-paperback?cp=51324_105315_53768
 
-https://ymaa.com/sites/default/files/book/sample/Simple-Qigong-Exercises-for-Health.pdf
+* https://www.researchgate.net/publication/319112250_Aikido_A_Martial_Art_With_Mindfulness_Somatic_Relational_and_Spiritual_Benefits_for_Veterans
 
-https://pdfs.semanticscholar.org/d2a6/88c08e73ccfd8e19f460c7f1b332f3fa8a51.pdf
+* https://cdn.preterhuman.net/texts/survival/Wing%20Chung%20Kung%20Fu%20-%20History,Philosophy,Dim%20Mak,Proper%20Breathing,%20And%20Dummy%20Techniques.pdf
+
+* https://ymaa.com/sites/default/files/book/sample/Simple-Qigong-Exercises-for-Health.pdf
+
+* https://pdfs.semanticscholar.org/d2a6/88c08e73ccfd8e19f460c7f1b332f3fa8a51.pdf
