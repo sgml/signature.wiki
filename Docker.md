@@ -27,6 +27,8 @@ https://jackiechen.org/2015/04/20/understanding-docker-directory-structure/
 
 ## Compose
 
+https://gist.github.com/eliashussary/379e44a99e2389bd6a8ea6a23c2d5af8
+
 https://bobcares.com/blog/docker-change-container-configuration/
 
 https://linuxhint.com/run_postgresql_docker_compose/
