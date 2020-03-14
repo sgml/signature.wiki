@@ -4,6 +4,8 @@ https://patents.google.com/patent/US5860073
 
 https://patents.google.com/patent/US7681178
 
+https://ir.tivo.com/investor-news/news-details/2020/Federal-Circuit-Affirms-International-Trade-Commissions-Import-Ban-on-Comcast-X1-Set-Top-Boxes/default.aspx
+
 https://academic.oup.com/grurint/article/69/1/91/5697808
 
 https://sites.psu.edu/magdaliapassionblog/2018/01/24/thomas-edison/
