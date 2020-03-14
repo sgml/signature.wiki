@@ -214,6 +214,7 @@
 * https://en.wikipedia.org/wiki/Black_Pearl_(disambiguation)
 
 # Reinvent Bias
+* https://apnews.com/7323f8303d398c762d1866d7ba26657e
 * https://en.wikipedia.org/wiki/The_Apple_Dumpling_Gang_(film)
 * https://en.wikipedia.org/wiki/Category:Films_based_on_children%27s_books
 * https://en.wikipedia.org/wiki/Lonnie_Johnson_(inventor)
