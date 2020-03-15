@@ -64,6 +64,12 @@ http://stanislausconnections.org/connections%20MAR%2019.pdf
 
 https://register.communitypass.net/reg/facility_list.cfm?a=1468
 
+## Crops
+
+https://www.farmprogress.com/crops/sodicity-and-salinity-what-s-difference
+
+https://www.salineagricultureworldwide.com/saline-agriculture
+
 ## Services
 
 https://www.bayareaparent.com/Article/In-the-Cameras-Eye/
