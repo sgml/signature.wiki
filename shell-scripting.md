@@ -19,6 +19,13 @@
 * https://technet.microsoft.com/en-us/library/bb613488(v=vs.85).aspx
 * https://ss64.com/ps/syntax-run.html
 
+## Co-Process
+* https://it.toolbox.com/question/using-sftp-with-a-co-process-within-ksh-051711
+* https://www.unix.com/answers-to-frequently-asked-questions/14020-automate-ftp-scripting-ftp-transfers.html
+* http://www.dartmouth.edu/~rc/classes/ksh/coprocesses.html
+* https://www.livefirelabs.com/unix_tip_trick_shell_script/feb_2004/02092004.htm
+* https://www.linuxjournal.com/content/bash-co-processes
+
 ## msysgit Git Bash
 https://danlimerick.wordpress.com/2011/07/11/git-for-windows-tip-setting-home-and-the-startup-directory/
 
