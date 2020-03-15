@@ -20,6 +20,7 @@
 ## Postgres
 * https://www.postgresql.org/docs/current/libpq-envars.html
 * https://www.postgresql.org/docs/9.4/functions-json.html
+* https://en.wikibooks.org/wiki/PostgreSQL/ClientServerComm_Client
 * https://jip.dev/notes/postgresql/
 * https://www.slideshare.net/AlexanderKorotkov/oh-that-ubiquitous-json
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
