@@ -2,11 +2,23 @@
 
 https://docs.docker.com/config/containers/live-restore/
 
+## Environment Variables
+
+https://docs.docker.com/compose/environment-variables/
+
 ## Wordpress
 
 https://devtidbits.com/2019/11/02/customise-wordpress-on-docker/
 
 ## Postgres
+https://stackoverflow.com/questions/26598738/how-to-create-user-database-in-script-for-docker-postgres
+
+https://davejansen.com/how-to-set-up-and-use-postgres-using-docker/
+
+https://markheath.net/post/exploring-postgresql-with-docker
+
+https://medium.com/better-programming/connect-from-local-machine-to-postgresql-docker-container-f785f00461a7
+
 https://medium.com/coderbunker/rapid-api-development-tutorial-with-docker-postgresql-postgraphile-e387c1c73dd8
 
 https://hackernoon.com/dont-install-postgres-docker-pull-postgres-bee20e200198
