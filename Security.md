@@ -11,6 +11,10 @@ http://www.theunixschool.com/2012/06/awk-10-examples-to-group-data-in-csv-or.htm
 * https://cheatsheetseries.owasp.org/cheatsheets/Multifactor_Authentication_Cheat_Sheet.html
 * https://media.defense.gov/2019/Sep/09/2002180346/-1/-1/0/TRANSITION%20TO%20MULTI-FACTOR%20AUTHENTICATION.PDF
 
+## Fax Machine
+* https://www.cnbc.com/2018/02/10/milllennial-doctors-forced-to-use-fax-machines-causing-puzzlement.html
+* https://thehackernews.com/2018/08/hack-printer-fax-machine.html
+
 ## Passwordless
 * https://breakingdefense.com/2019/05/end-of-passwords-disa-tests-walkabout-identity-system/
 
