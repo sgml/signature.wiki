@@ -6,11 +6,14 @@ https://docs.docker.com/config/containers/live-restore/
 
 https://docs.docker.com/compose/environment-variables/
 
+https://www.quora.com/Is-there-a-way-to-change-environment-variables-from-outside-a-Docker-container-If-we-have-a-server-already-running-is-there-a-clever-technique-we-can-use-to-change-the-environment-variables-without-rebuilding-the
+
 ## Wordpress
 
 https://devtidbits.com/2019/11/02/customise-wordpress-on-docker/
 
 ## Postgres
+
 https://stackoverflow.com/questions/26598738/how-to-create-user-database-in-script-for-docker-postgres
 
 https://davejansen.com/how-to-set-up-and-use-postgres-using-docker/
