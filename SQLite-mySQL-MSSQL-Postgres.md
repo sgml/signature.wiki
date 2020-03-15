@@ -8,6 +8,7 @@
 ## SQLAlchemy
 * https://www.compose.com/articles/using-postgresql-through-sqlalchemy/
 * https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
+* https://docs.sqlalchemy.org/en/13/errors.html
 * http://newcoder.io/scrape/part-3/
 * https://overiq.com/sqlalchemy-101/installing-sqlalchemy-and-connecting-to-database/
 * https://blog.theodo.com/2017/03/developping-a-flask-web-app-with-a-postresql-database-making-all-the-possible-errors/
@@ -15,6 +16,7 @@
 * https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
 
 ## Postgres
+* https://www.postgresql.org/docs/current/libpq-envars.html
 * https://www.postgresql.org/docs/9.4/functions-json.html
 * https://jip.dev/notes/postgresql/
 * https://www.slideshare.net/AlexanderKorotkov/oh-that-ubiquitous-json
