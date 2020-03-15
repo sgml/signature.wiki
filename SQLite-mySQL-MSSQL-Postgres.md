@@ -10,6 +10,7 @@
 * https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
 * https://docs.sqlalchemy.org/en/13/errors.html
 * https://docs.sqlalchemy.org/en/13/orm/session_state_management.html
+* https://www.pythoncentral.io/understanding-python-sqlalchemy-session/
 * http://newcoder.io/scrape/part-3/
 * https://overiq.com/sqlalchemy-101/installing-sqlalchemy-and-connecting-to-database/
 * https://blog.theodo.com/2017/03/developping-a-flask-web-app-with-a-postresql-database-making-all-the-possible-errors/
