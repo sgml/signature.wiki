@@ -1,3 +1,12 @@
+## Commands
+### Exec
+
+<pre>
+docker exec -it postgres-localhost bash
+psql -U postgres
+CREATE DATABASE mytestdb;
+</pre>
+
 ## YAML
 
 https://docs.docker.com/config/containers/live-restore/
