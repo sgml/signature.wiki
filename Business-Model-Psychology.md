@@ -95,6 +95,7 @@
 * https://www.who.int/csr/disease/yellowfev/trial-version-of-a-new-ELISA-test/en/
 * https://www.livescience.com/32767-what-are-false-positives-and-false-negatives.html
 * https://www.globalresearch.ca/all-sectors-us-establishment-lock-step-deep-states-latest-bio-war/5702773
+* https://f1000research.com/published-xml-urls
 
 # Debt Bias
 * https://www.consumerfinance.gov/about-us/newsroom/cfpb-spotlights-concerns-with-medical-debt-collection-and-reporting/
