@@ -1140,6 +1140,11 @@ http://mc.pp.se/dc/sw.html
 https://en.wikipedia.org/wiki/List_of_commercially_released_independently_developed_Dreamcast_games
 http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titles-the-dreamcast-keeps-on-living
 
+## Wii HOmebrew
+* https://html.com/blog/best-wii-homebrew-games/
+* https://wiibrew.org/wiki/List_of_all_homebrew
+
+
 ## Saturn
 Super Puzzle Fighter II Turbo
 Die Hard Trilogy
