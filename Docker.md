@@ -23,6 +23,8 @@ https://devtidbits.com/2019/11/02/customise-wordpress-on-docker/
 
 ## Postgres
 
+https://github.com/Radu-Raicea/Dockerized-Flask/wiki/[Docker]-Access-the-PostgreSQL-command-line-terminal-through-Docker
+
 https://stackoverflow.com/questions/26598738/how-to-create-user-database-in-script-for-docker-postgres
 
 https://davejansen.com/how-to-set-up-and-use-postgres-using-docker/
