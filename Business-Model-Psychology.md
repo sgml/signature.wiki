@@ -90,6 +90,11 @@
 * https://devcenter.heroku.com/articles/authentication
 * https://www.mozilla.org/en-US/security/client-bug-bounty/
 * https://www.fifthdomain.com/civilian/2019/08/01/whistleblower-vindicated-in-cisco-cybersecurity-case/
+* https://www.peakprosperity.com/coronavirus-what-we-can-say-publicly-what-we-cant/
+* https://wattsupwiththat.com/2020/02/17/chinese-study-the-killer-coronavirus-probably-originated-from-a-laboratory-in-wuhan/
+* https://www.who.int/csr/disease/yellowfev/trial-version-of-a-new-ELISA-test/en/
+* https://www.livescience.com/32767-what-are-false-positives-and-false-negatives.html
+* https://www.globalresearch.ca/all-sectors-us-establishment-lock-step-deep-states-latest-bio-war/5702773
 
 # Debt Bias
 * https://www.consumerfinance.gov/about-us/newsroom/cfpb-spotlights-concerns-with-medical-debt-collection-and-reporting/
