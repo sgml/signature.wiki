@@ -188,6 +188,7 @@ Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-s
 * Okami - 0 ( UPC: 013388350070 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=13117
 * Bully - 0 ( UPC: 710425342998 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=15306
 * Drawn to Life: The Next Chapter
+* Scooby-Doo and the Spooky Swamp
 * Bleach: Shattered Blade -  ( UPC: 010086650068 )
 * Super Monkey Ball: Banana Blitz -  ( UPC: 010086650013 )
 * Dragon Quest Swords: The Masked Queen and the Tower of Mirrors -  ( UPC: 4988601005142 )
@@ -491,6 +492,7 @@ Pokémon Rumble Blast
 Bleach: Blade of Fate
 Bleach: The 3rd Phantom
 Ninja Gaiden: Dragon Sword
+Spider-Man: The Battle for New York
 Mini Ninjas
 Rondo of Swords
 Assassin's Creed 2
@@ -1266,6 +1268,7 @@ The Spongebob Squarepants Movie ( UPC: 785138321639 )
 American Dragon: Jake Long ( UPC: 712725002558 )
 X-Men: The Official Game ( UPC: 047875814431 )
 TMNT
+Fantastic Four
 Mario Pinball Land
 Hudson Best Collection
 The Legend of Spyro: The Eternal Night
