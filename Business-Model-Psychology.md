@@ -91,6 +91,14 @@
 * https://www.mozilla.org/en-US/security/client-bug-bounty/
 * https://www.fifthdomain.com/civilian/2019/08/01/whistleblower-vindicated-in-cisco-cybersecurity-case/
 * https://www.peakprosperity.com/coronavirus-what-we-can-say-publicly-what-we-cant/
+* https://www.energyandcapital.com/articles/coronavirus-is-not-the-reason-for-this-week-s-sell-off/95118
+* https://www.webmd.com/lung/coronavirus#1
+* https://omegashock.com/2020/02/01/the-wuhan-coronavirus-truth-vs-the-clickbait-kabuki-theater/
+* https://nworeport.me/2018/07/02/robert-kennedy-jr-cdc-is-a-privately-owned-vaccine-company/
+* http://wwww.whatreallyhappened.com/de/category/hidden-history
+* https://off-guardian.org/2020/01/25/coronavirus-update-following-the-money/
+* https://www.afp.com/en/news/15/us-fed-slashes-key-interest-rate-rolls-out-massive-response-pandemic-doc-1px2it2
+* https://correspondent.afp.com/life-time-coronavirus
 * https://wattsupwiththat.com/2020/02/17/chinese-study-the-killer-coronavirus-probably-originated-from-a-laboratory-in-wuhan/
 * https://www.who.int/csr/disease/yellowfev/trial-version-of-a-new-ELISA-test/en/
 * https://www.livescience.com/32767-what-are-false-positives-and-false-negatives.html
