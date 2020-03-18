@@ -3,6 +3,10 @@
 * https://github.com/Delgan/loguru/blob/master/setup.py
 * https://github.com/edgewall/trac/blob/trunk/setup.py
 
+## Sample Code
+* https://mkyong.com/python/
+* https://www.askpython.com/python
+
 ## References
 * https://dev.to/rf_schubert/how-to-create-a-pip-package-and-host-on-private-github-repo-58pa
 * https://www.linode.com/docs/applications/project-management/how-to-create-a-private-python-package-repository/
