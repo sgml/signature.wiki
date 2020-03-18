@@ -269,13 +269,14 @@ https://www.slideshare.net/Ozmodiar/drupalcamp-ghent-2014-developing-drupal-7-wi
 * https://api.drupal.org/api/drupal/core%21modules%21rdf%21rdf.module/function/rdf_rdfa_attributes/8.1.x
 
 ### Example Domains
+* https://trends.builtwith.com/websitelist/Drupal-8
 * https://www.drupal.org/case-study/digital-democracy-redesign-drupal-8
 * https://www.drupal.org/case-study/turner-broadcasting-general-entertainment-multi-site
 * https://www.drupal.org/project/openy
 * https://www.drupal.org/project/examples
 * http://www.drupalmedia.org/
 * https://www.dannyenglander.com/code/
-* https://trends.builtwith.com/websitelist/Drupal-8
+* https://devcollaborative.com/
 * https://www.drupalpartners.com/
 * https://poets.org/
 * https://markerseven.com/case-study/medicalert-foundation
@@ -308,7 +309,7 @@ https://www.slideshare.net/Ozmodiar/drupalcamp-ghent-2014-developing-drupal-7-wi
 * http://usajobs.gov/
 * https://rti.org
 * https://si.edu
-* www.apc.org
+* https://www.apc.org
 * https://nist.gov
 * https://un.org
 * https://www.sec.gov
