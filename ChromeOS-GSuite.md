@@ -87,6 +87,8 @@ npchrome_frame.dll
 
 ## GSuite
 
+"g suite" "admin" reseller partner licenses
+
 https://www.reddit.com/r/k12sysadmin/
 
 https://learning.getpostman.com/docs/postman-enterprise/sso/saml-gsuite/
