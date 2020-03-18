@@ -91,6 +91,10 @@ npchrome_frame.dll
 
 https://www.reddit.com/r/k12sysadmin/
 
+https://www.amplifiedit.com/gfe-collaboratives/
+
+https://support.google.com/a/table/7539891?hl=en
+
 https://learning.getpostman.com/docs/postman-enterprise/sso/saml-gsuite/
 
 https://community.spiceworks.com/cloud/g-suite
