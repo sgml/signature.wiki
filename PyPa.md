@@ -3,6 +3,10 @@
 * https://github.com/Delgan/loguru/blob/master/setup.py
 * https://github.com/edgewall/trac/blob/trunk/setup.py
 
+## Debugging Modules
+* http://python-notes.curiousefficiency.org/en/latest/python_concepts/import_traps.html
+* https://help.pythonanywhere.com/pages/DebuggingImportError/
+
 ## Sample Code
 * https://mkyong.com/python/
 * https://www.askpython.com/python
