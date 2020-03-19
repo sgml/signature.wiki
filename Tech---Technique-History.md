@@ -204,3 +204,13 @@ https://en.wikipedia.org/wiki/Hiram_Rhodes_Revels
 https://en.wikipedia.org/wiki/P._B._S._Pinchback
 
 https://en.wikipedia.org/wiki/Larisa_Kronberg
+
+https://www.azlyrics.com/lyrics/2pac/tonguekissing.html
+
+https://2pacsalbums.blogspot.com/2014/04/the-og-albums-rare-unreleased-tracks.html
+
+https://mixtapewire.com/2014/05/2pac-life-ghetto-star/
+
+https://www.du-bruit.com/samples-tupac.html
+
+https://2paclegacy.net/11-2-pac-late-night-better-dayz-disc-1/
