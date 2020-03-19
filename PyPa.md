@@ -4,6 +4,8 @@
 * https://github.com/edgewall/trac/blob/trunk/setup.py
 
 ## Debugging Modules
+* https://docs.pytest.org/en/latest/pythonpath.html
+* https://stackoverflow.com/questions/37233140/python-module-not-found
 * http://python-notes.curiousefficiency.org/en/latest/python_concepts/import_traps.html
 * https://help.pythonanywhere.com/pages/DebuggingImportError/
 
