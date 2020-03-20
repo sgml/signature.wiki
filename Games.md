@@ -747,7 +747,9 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 Sonic Lost World
 Shakedown: Hawaii
 Detective Pikachu
-Kirby's Extra Epic Yarn
+Super Mario Maker
+Kirby: Triple Deluxe
+Ultimate NES Remix
 The Legend of Zelda: A Link Between Worlds
 Metroid: Samus Returns
 Captain Toad: Treasure Tracker
