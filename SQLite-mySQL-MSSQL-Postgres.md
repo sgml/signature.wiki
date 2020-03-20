@@ -18,6 +18,9 @@
 * https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
 
 ## Postgres
+* https://x-team.com/blog/automatic-timestamps-with-postgresql/
+* https://www.postgresql.org/docs/9.2/plpgsql-trigger.html
+* https://postgis.net/workshops/postgis-intro/history_tracking.html
 * https://www.postgresql.org/docs/current/libpq-envars.html
 * https://tomcam.github.io/postgres/
 * https://www.postgresql.org/docs/9.4/functions-json.html
