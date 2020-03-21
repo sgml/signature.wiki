@@ -4,8 +4,14 @@ Use the following process:
 * Use a [hosts module](https://www.npmjs.com/package/hostile) for programmatic access to the hosts file
 * Use a [proxy module](https://www.npmjs.com/package/local-ssl-proxy) to emulate SSL
 
+## Serverless Framework
+* https://github.com/serverless/examples
+
 **Amazon** sns | codecommit | codepipeline | ses
 * https://docs.aws.amazon.com/sns/latest/api/CommonErrors.html
+* https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-delegated-user.html
+* https://docs.aws.amazon.com/lambda/latest/dg/lambda-python.html
+* https://docs.aws.amazon.com/lambda/latest/dg/python-tracing.html
 * https://docs.aws.amazon.com/lambda/latest/dg/API_Invoke.html#API_Invoke_Errors
 * https://aws.amazon.com/getting-started/projects/setup-jenkins-build-server/faq/
 * https://aws.amazon.com/quickstart/architecture/couchbase/
