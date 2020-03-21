@@ -554,6 +554,7 @@
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3180298/
 * https://cosmicktraveler.wordpress.com/2017/10/15/calcite-crystals-in-the-pineal-gland/
 * https://sites.google.com/site/naomiastral/ancient-kemet/the-pineal-gland---dmt---melanin-myth
+* https://factcheck.afp.com/busting-coronavirus-myths
 * https://hyperboreanhealth.com/mercury-fluoride-and-long-skulls-what-do-they-have-in-common/
 * https://blog.paleohacks.com/belly-boost-shot/
 * https://www.apnews.com/b4c7e8aace4d45bca6d4b2f6b2ee0ac0
