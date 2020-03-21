@@ -1,4 +1,23 @@
+## Vulnerabilities
+* https://tech.slashdot.org/story/17/04/09/0452220/tunnelled-ipv6-attacks-bypass-network-intrusion-detection-systems
+* https://blog.apnic.net/2016/05/04/you-have-ipv6-turn-it-on/
+* https://blog.apnic.net/2019/03/18/common-misconceptions-about-ipv6-security/
+* https://www.internetsociety.org/deploy360/ipv6/security/
+* https://www.sophos.com/en-us/security-news-trends/security-trends/why-switch-to-ipv6.aspx
+
+## Testing Tools
 * https://test-ipv6.comcast.net
+* https://test-ipv6.com/
+
+## Client Configuration
+* https://www.wikihow.com/Disable-IPv6-on-PC-or-Mac
+* https://wiki.debian.org/DebianIPv6
+* https://support.google.com/wifi/answer/6361450?hl=en
+
+## Routing
+* https://en.wikibooks.org/wiki/Routing_protocols_and_architectures/IPv6_routing
+
+## References
 * https://unix.stackexchange.com/questions/377948/ipv6-security-on-internal-network
 * https://forum.netgate.com/topic/68312/how-to-setup-ipv6-with-comcast-full-internet-connectivity
 * https://community.cisco.com/t5/networking-documents/comcast-6rd-configuration-example-home-router/ta-p/3126454
