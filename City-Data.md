@@ -90,6 +90,10 @@ https://www.yelp.com/biz/oil-changers-livermore
 
 https://docs.google.com/document/d/1UeLx1ZMFYVkAy4VlBwcJOA_NCG77n1poUrno8p1rHio/edit
 
+* https://www.patterson.k12.ca.us/departments/administrative_services/information_technology
+
+* https://www.patterson.k12.ca.us/departments/educational_services/student_services/s_s_t
+
 ## Camp
 
 https://www.larpd.org/summer-nature-camp
