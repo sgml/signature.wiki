@@ -1,5 +1,6 @@
 ## Overview
-https://stackoverflow.com/questions/51149679/
+* https://stackoverflow.com/questions/51149679/
+* https://wiki.owasp.org/index.php/OWASP_Cloud_Testing_Guide
 
 ## SES
 https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
