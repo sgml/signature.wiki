@@ -83,6 +83,8 @@ The subscription request is a POST HTTP request. You can issue it using a comman
 
 ## Webhooks
 * https://stacygohyunsi.github.io/
+* https://medium.com/@venetucci/a-bot-to-help-you-read-your-way-through-next-4-years-7ba9d80066fc
+* https://medium.com/@hopsor/building-a-slack-serverless-bot-with-google-apps-script-and-spreadsheets-35bdac755a44
 * https://hackernoon.com/webhook-vs-api-whats-the-difference-8d41e6661652?gi=b9d73f3d5484
 * https://github.com/OfficeDev/Office-365-Connectors/blob/master/Workshop/ASP.NET/README.md
 * https://github.com/OfficeDev/outlook-dev-docs/blob/master/docs/actionable-messages/send-via-connectors.md
