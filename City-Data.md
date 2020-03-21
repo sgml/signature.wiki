@@ -86,6 +86,10 @@ https://www.yelp.com/biz/oil-changers-livermore
 
 "patterson ca" title:computer repair
 
+## School
+
+https://docs.google.com/document/d/1UeLx1ZMFYVkAy4VlBwcJOA_NCG77n1poUrno8p1rHio/edit
+
 ## Camp
 
 https://www.larpd.org/summer-nature-camp
