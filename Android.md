@@ -1,5 +1,12 @@
 +metacritic +android site:en.wikipedia.org +ios -film -office -playstation -ds -psp -vita -3ds -xbox -windows -dreamcast
 
+## Reference Apps
+* https://play.google.com/store/apps/collection/cluster?clp=igM4ChkKEzU3MDAzMTM2MTg3ODYxNzc3MDUQCBgDEhkKEzU3MDAzMTM2MTg3ODYxNzc3MDUQCBgDGAA%3D:S:ANO1ljLC8CY&gsr=CjuKAzgKGQoTNTcwMDMxMzYxODc4NjE3NzcwNRAIGAMSGQoTNTcwMDMxMzYxODc4NjE3NzcwNRAIGAMYAA%3D%3D:S:ANO1ljKF24s
+
+## Permissions
+* https://support.google.com/googleplay/answer/6014972?p=app_permissions&rd=1
+* https://support.google.com/chromebook/answer/1059252
+
 ## Virtualization
 
 https://www.androidauthority.com/install-android-pc-668643/
