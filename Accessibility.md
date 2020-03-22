@@ -24,6 +24,13 @@ http://www.chromevox.com/next_keyboard_shortcuts.html
 
 https://www.perkinselearning.org/technology/blog/my-experiences-chromebook
 
+## 
+
+https://medium.com/@sheribyrnehaber/handling-accessibility-demand-letters-a10107566e3e
+
+
+https://medium.com/@sheribyrnehaber/this-week-in-accessibility-gomez-v-gnc-89fee5f26b5f
+
 ## Focus
 
 https://boom-bath.glitch.me/tabindex.html
