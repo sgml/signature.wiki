@@ -6,6 +6,14 @@
 * https://cs.ulb.ac.be/public/_media/teaching/infoh415/tempfeaturessql2011.pdf
 
 ## SQLAlchemy
+* https://docs.sqlalchemy.org/en/13/core/connections.html?highlight=dispose#sqlalchemy.engine.Engine.dispose
+* https://docs.sqlalchemy.org/en/13/core/events.html?highlight=dispose#sqlalchemy.events.ConnectionEvents.engine_disposed
+* https://stackoverflow.com/questions/43128475/generate-schema-sql-with-sqlalchemy
+* https://stackoverflow.com/questions/15750557/sqlalchemy-why-create-a-sessionmaker-before-assign-it-to-a-session-object
+* https://github.com/ChrisCummins/format/blob/master/labm8/py/sqlutil.py
+* https://github.com/Luidiblu/stock-api/blob/master/stock_api/database/__init__.py
+* https://github.com/ppaskowsky/linuxtorrents/blob/master/main.py
+* https://github.com/crazyguitar/pysheeet/blob/master/docs/notes/python-sqlalchemy.rst
 * https://www.compose.com/articles/using-postgresql-through-sqlalchemy/
 * https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
 * https://docs.sqlalchemy.org/en/13/errors.html
