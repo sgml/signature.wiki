@@ -10,6 +10,11 @@
 * https://help.pythonanywhere.com/pages/DebuggingImportError/
 * https://nerdparadise.com/programming/python/import2vs3
 
+## site-packages
+* https://stackoverflow.com/questions/14295680/unable-to-import-a-module-that-is-definitely-installed
+* https://leemendelowitz.github.io/blog/how-does-python-find-packages.html
+* https://docs.python.org/3/library/site.html
+
 ## Async
 * https://wiki.python.org/moin/Generators
 * https://asgi.readthedocs.io/en/latest/introduction.html
