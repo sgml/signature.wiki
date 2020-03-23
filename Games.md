@@ -1269,6 +1269,7 @@ Justice League Heroes: The Flash ( UPC: 788687400237 )
 The Spongebob Squarepants Movie ( UPC: 785138321639 )
 American Dragon: Jake Long ( UPC: 712725002558 )
 X-Men: The Official Game ( UPC: 047875814431 )
+Nicktoons: Battle for Volcano Island 
 TMNT
 Fantastic Four
 Mario Pinball Land
