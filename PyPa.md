@@ -14,6 +14,7 @@
 * https://wiki.python.org/moin/Generators
 * https://asgi.readthedocs.io/en/latest/introduction.html
 * https://www.trek10.com/blog/aws-lambda-python-asyncio/
+* https://stackoverflow.com/questions/39038358/function-chaining-in-python
 
 ## Sample Code
 * https://mkyong.com/python/
