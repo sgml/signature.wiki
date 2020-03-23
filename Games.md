@@ -850,14 +850,18 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 Disneyland Adventures
 Rush: A Pixar Adventure
 Romance of the Three Kingdoms XIII
-ReCore: Definitive Edition
+Mighty Switch Force! Collection
+Red Faction Guerrilla Re-Mars-tered
+Fernz Gate
+Just Cause 4
 Halo Wars 2
 Battletoads
-Dragon Ball Z: Kakarot
+Anthem
 Cyberpunk 2077
 Flight Simulator
 LEGO Star Wars: The Skywalker Saga
 The Outer Worlds
+The Outer Wilds
 Twelve Minutes
 Dying Light 2
 Elden Ring
