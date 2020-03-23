@@ -1195,6 +1195,7 @@ PS2
 Get on da Mic
 MTV Music Generator 2
 Power Rangers: Super Legends
+Dawn of Mana
 Greg Hastings Tournament Paintball MAX'D
 Sega Sports Tennis
 Ice Age: Dawn of the Dinosaurs
@@ -1237,7 +1238,7 @@ Cool World
 Harvest Moon
 Kirby's Dream Land 3
 Illusion of Gaia
-Marvel Super Heroes In War of the Gems
+Marvel Super Heroes in War of the Gems
 Torneko: The Last Hope
 
 Genesis
