@@ -1,5 +1,6 @@
 ## APIs
 1. https://docs.perl6.org/language/glossary
+1. https://docs.python.org/3/glossary.html
 1. https://www.apollographql.com/docs/resources/graphql-glossary/
 1. https://console.bluemix.net/docs/overview/glossary/glossary.html#glossary
 1. https://auth0.com/identity-glossary
