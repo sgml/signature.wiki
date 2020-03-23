@@ -170,3 +170,5 @@ and unescaped strings can be dangerous as well:
 * [ES6 Tagged Template Literals](https://codeburst.io/javascript-es6-tagged-template-literals-a45c26e54761)
 
 * [HyperScript Tagged Markup](https://news.ycombinator.com/item?id=18510922)
+
+* [Jinja2 Changelog](https://jinja.palletsprojects.com/en/2.11.x/changelog/)
