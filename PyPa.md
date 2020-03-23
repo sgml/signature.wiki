@@ -8,6 +8,12 @@
 * https://stackoverflow.com/questions/37233140/python-module-not-found
 * http://python-notes.curiousefficiency.org/en/latest/python_concepts/import_traps.html
 * https://help.pythonanywhere.com/pages/DebuggingImportError/
+* https://nerdparadise.com/programming/python/import2vs3
+
+## Async
+* https://wiki.python.org/moin/Generators
+* https://asgi.readthedocs.io/en/latest/introduction.html
+* https://www.trek10.com/blog/aws-lambda-python-asyncio/
 
 ## Sample Code
 * https://mkyong.com/python/
