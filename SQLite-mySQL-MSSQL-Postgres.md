@@ -9,6 +9,7 @@
 * https://docs.sqlalchemy.org/en/13/core/connections.html?highlight=dispose#sqlalchemy.engine.Engine.dispose
 * https://docs.sqlalchemy.org/en/13/core/events.html?highlight=dispose#sqlalchemy.events.ConnectionEvents.engine_disposed
 * https://stackoverflow.com/questions/43128475/generate-schema-sql-with-sqlalchemy
+* https://docs.sqlalchemy.org/en/13/orm/examples.html#extending-the-orm
 * https://stackoverflow.com/questions/15750557/sqlalchemy-why-create-a-sessionmaker-before-assign-it-to-a-session-object
 * https://github.com/ChrisCummins/format/blob/master/labm8/py/sqlutil.py
 * https://github.com/Luidiblu/stock-api/blob/master/stock_api/database/__init__.py
