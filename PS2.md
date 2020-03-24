@@ -2,6 +2,8 @@ ps2 reddit sksapps -forums -forum -showthread -php
 
 https://archive.org/download/sksapps/SKS/sksapps.com/
 
+https://vsrecommendedgames.fandom.com/wiki/PlayStation_2
+
 https://sites.google.com/site/ashholt/ps2softmod
 
 http://www.oocities.org/gibbo501/
