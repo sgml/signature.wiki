@@ -21,6 +21,11 @@
 * https://www.trek10.com/blog/aws-lambda-python-asyncio/
 * https://stackoverflow.com/questions/39038358/function-chaining-in-python
 
+## JWT
+
+* https://github.com/jpadilla/pyjwt/issues?q=is%3Aissue+bearer+
+* https://stackoverflow.com/questions/37975523/pyjwt-raises-an-error-on-decode
+
 ## Sample Code
 * https://mkyong.com/python/
 * https://www.askpython.com/python
