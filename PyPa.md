@@ -24,6 +24,7 @@
 ## Sample Code
 * https://mkyong.com/python/
 * https://www.askpython.com/python
+* https://runestone.academy/runestone/books/published/thinkcspy/Lists/TupleAssignment.html
 
 ## References
 * https://dev.to/rf_schubert/how-to-create-a-pip-package-and-host-on-private-github-repo-58pa
