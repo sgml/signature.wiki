@@ -643,7 +643,9 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ANDROID
 =======
-Sonic 4 
+Dan the Man
+Pokemon Rumble
+Sonic 4
 Mickey: Castle of Illusion
 Rayman Classic
 NBA Jam
