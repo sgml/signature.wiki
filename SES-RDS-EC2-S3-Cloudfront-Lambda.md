@@ -2,6 +2,13 @@
 * https://stackoverflow.com/questions/51149679/
 * https://wiki.owasp.org/index.php/OWASP_Cloud_Testing_Guide
 
+## Testing
+* https://github.com/localstack/serverless-localstack
+* https://github.com/motdotla/node-lambda
+* https://coderwall.com/p/3vqf2g/send-emails-via-amazon-ses-with-bash-and-curl
+* https://stackoverflow.com/questions/34629574/can-bash-script-be-written-inside-a-aws-lambda-function
+* https://stackoverflow.com/questions/34196043/are-there-any-emulator-for-aws-lambda
+
 ## SES
 https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
 
