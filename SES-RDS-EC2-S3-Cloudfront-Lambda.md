@@ -5,12 +5,17 @@
 ## Testing
 * https://github.com/localstack/serverless-localstack
 * https://github.com/motdotla/node-lambda
-* https://coderwall.com/p/3vqf2g/send-emails-via-amazon-ses-with-bash-and-curl
+* https://serverless-stack.com/chapters/invoke-lambda-functions-locally.html
 * https://stackoverflow.com/questions/34629574/can-bash-script-be-written-inside-a-aws-lambda-function
 * https://stackoverflow.com/questions/34196043/are-there-any-emulator-for-aws-lambda
 
 ## SES
-https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
+* https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
+* https://coderwall.com/p/3vqf2g/send-emails-via-amazon-ses-with-bash-and-curl
+
+## API Gateway
+* https://serverless.com/framework/docs/providers/aws/events/apigateway/
+* https://gist.github.com/crypticmind/c75db15fd774fe8f53282c3ccbe3d7ad
 
 ## Lambda
 * https://aws.amazon.com/blogs/compute/parallel-processing-in-python-with-aws-lambda/
