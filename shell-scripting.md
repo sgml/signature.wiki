@@ -20,6 +20,10 @@
 * https://technet.microsoft.com/en-us/library/bb613488(v=vs.85).aspx
 * https://ss64.com/ps/syntax-run.html
 
+## Escaping Strings
+* https://unix.stackexchange.com/questions/33339/cant-use-exclamation-mark-in-bash
+* https://www.oreilly.com/library/view/learning-the-bash/1565923472/ch01s09.html
+
 ## Co-Process
 * https://it.toolbox.com/question/using-sftp-with-a-co-process-within-ksh-051711
 * https://www.unix.com/answers-to-frequently-asked-questions/14020-automate-ftp-scripting-ftp-transfers.html
