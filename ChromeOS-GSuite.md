@@ -153,11 +153,14 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 * https://willschenk.com/articles/2019/setting_up_chromebook/
 * https://chromium.googlesource.com/chromiumos/docs/+/master/developer_mode.md
 * https://dev.chromium.org/chromium-os/developer-information-for-chrome-os-devices/workaround-for-battery-discharge-in-dev-mode
+* https://www.wikihow.com/Category:Chromebook
 
 ## Crosh
 * https://chromium.googlesource.com/chromiumos/platform2/+/master/crosh/README.md
 * https://support.google.com/chromebook/answer/3463300?hl=en
+* https://www.dell.com/support/article/en-us/sln293879/using-the-crosh-diagnostics-on-your-dell-chromebook?lang=en
 * https://www.chromestory.com/2011/05/how-to-access-chromebooks-native-sounds-manager-alsamixer/
+* https://www.makeuseof.com/tag/terminal-commands-chromebook/
 * https://chrome.google.com/webstore/detail/crosh-window/nhbmpbdladcchdhkemlojfjdknjadhmh
 
 ## Native Client
