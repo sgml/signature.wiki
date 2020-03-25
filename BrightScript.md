@@ -1,6 +1,15 @@
 ## Github 
+* https://github.com/lvcabral/brs-emu
 * https://github.com/trending/brightscript
 * https://github.com/search?q=org%3Abrightsign+brightscript&unscoped_q=brightscript
+
+## Roku Devtools
+* https://devtools.web.roku.com/
+* https://developer.roku.com/docs/developer-program/publishing/packaging-channels.md
+* https://blog.roku.com/developer/debug-protocol
+
+## Telnet
+* https://developer.roku.com/docs/developer-program/debugging/debugging-channels.md
 
 ## NPM
 * https://www.npmjs.com/package/eslint-plugin-roku
