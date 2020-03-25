@@ -6,6 +6,32 @@ Use the following process:
 
 ## Serverless Framework
 * https://github.com/serverless/examples
+* https://serverless-stack.com/chapters/cognito-user-pool-vs-identity-pool.html
+* https://read.iopipe.com/the-right-way-to-do-serverless-in-python-e99535574454
+* https://levelup.gitconnected.com/creating-a-chat-app-with-serverless-websockets-and-python-a-tutorial-54cbc432e4f
+* https://serverless.com/framework/docs/providers/aws/guide/quick-start/
+* https://serverless.com/blog/flask-python-rest-api-serverless-lambda-dynamodb/
+
+## Boto
+* https://boto3.amazonaws.com/v1/documentation/api/latest/reference/core/session.html?highlight=get_credentials
+* https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp_use-resources.html
+* https://kb.indexexchange.com/Reporting/Client_Audit_Logs/Code_Examples.htm
+
+## S3
+* https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-auth-using-authorization-header.html
+
+## Secrets Manager
+* https://aws.amazon.com/blogs/security/how-to-rotate-your-twitter-api-key-and-bearer-token-automatically-with-aws-secrets-manager/
+
+## API Gateway
+* https://www.alexdebrie.com/posts/lambda-custom-authorizers/
+* https://aws.amazon.com/blogs/compute/control-access-to-your-apis-using-amazon-api-gateway-resource-policies/
+* https://securityboulevard.com/2019/02/aws-security-best-practices-for-api-gateway/
+
+## Cognito
+* https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html
+* https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html
+* https://swagger.io/docs/specification/authentication/bearer-authentication/
 
 **Amazon** sns | codecommit | codepipeline | ses
 * https://docs.aws.amazon.com/sns/latest/api/CommonErrors.html
