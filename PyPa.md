@@ -21,8 +21,11 @@
 * https://www.trek10.com/blog/aws-lambda-python-asyncio/
 * https://stackoverflow.com/questions/39038358/function-chaining-in-python
 
-## JWT
+## Lazy Eval
+* https://stackoverflow.com/questions/21377020/python-how-to-do-lazy-debug-logging/22204021
+* https://news.ycombinator.com/item?id=19991634
 
+## JWT
 * https://github.com/jpadilla/pyjwt/issues?q=is%3Aissue+bearer+
 * https://stackoverflow.com/questions/37975523/pyjwt-raises-an-error-on-decode
 
