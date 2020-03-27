@@ -14,6 +14,9 @@
 * https://coderwall.com/p/3vqf2g/send-emails-via-amazon-ses-with-bash-and-curl
 
 ## API Gateway
+* https://dzone.com/articles/our-tryst-with-aws-api-gateway-and-xml-transformat
+* https://blog.codecentric.de/en/2016/12/serverless-soap-legacy-api-integration-java-aws-lambda-aws-api-gateway/
+* https://docs.aws.amazon.com/apigateway/latest/developerguide/integration-passthrough-behaviors.html
 * https://serverless.com/framework/docs/providers/aws/events/apigateway/
 * https://gist.github.com/crypticmind/c75db15fd774fe8f53282c3ccbe3d7ad
 
