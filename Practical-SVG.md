@@ -2,8 +2,13 @@
 * https://editor.method.ac/
 * https://svg-edit.github.io/svgedit/releases/svg-edit-2.8.1/svg-editor.html
 
-## References
+## Animation
+* https://blog.tomayac.com/2019/12/01/animated-svg-favicons/
 * https://thenounproject.com/term/cartoon/
+* http://tapper-ware.net/data/devel/web/apps/SMIL.Stickman/index.svg
+* https://www.smashingmagazine.com/2015/09/creating-cel-animations-with-svg/
+
+## References
 * https://en.wikipedia.org/wiki/Nonzero-rule
 * https://davidwalsh.name/cmx-js
 * https://www.w3.org/TR/SVG/interact.html#hit-testing
