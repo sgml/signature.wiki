@@ -30,3 +30,7 @@ https://www.k15t.com/blog/2014/07/apples-and-oranges-seven-reasons-why-confluenc
 https://community.atlassian.com/t5/Confluence-questions/Is-it-possible-import-DITA-into-Confluence-or-export-Confluence/qaq-p/19842
 
 https://www.k15t.com/blog/2017/01/switching-from-dita-to-confluence-and-scroll-versions
+
+## ezvid
+
+https://wiki.ezvid.com/best-kids-xbox-one-games
