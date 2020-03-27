@@ -645,9 +645,12 @@ ANDROID
 =======
 Dan the Man
 Pokemon Rumble
+Lost in Harmony
 Sonic 4
 Mickey: Castle of Illusion
 Rayman Classic
+World of Goo
+Jetpack Joyride
 NBA Jam
 Injustice
 Lego Marvel Super Heroes
