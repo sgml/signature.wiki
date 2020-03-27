@@ -10,6 +10,9 @@
 * https://docs.sqlalchemy.org/en/13/core/events.html?highlight=dispose#sqlalchemy.events.ConnectionEvents.engine_disposed
 * https://stackoverflow.com/questions/43128475/generate-schema-sql-with-sqlalchemy
 * https://docs.sqlalchemy.org/en/13/orm/examples.html#extending-the-orm
+* https://capnfabs.net/posts/sqlalchemy-connection-management/
+* https://docs.sqlalchemy.org/en/13/orm/persistence_techniques.html
+* https://dev.to/zchtodd/sqlalchemy-performance-anti-patterns-and-their-fixes-4bmm
 * https://stackoverflow.com/questions/15750557/sqlalchemy-why-create-a-sessionmaker-before-assign-it-to-a-session-object
 * https://github.com/ChrisCummins/format/blob/master/labm8/py/sqlutil.py
 * https://github.com/Luidiblu/stock-api/blob/master/stock_api/database/__init__.py
