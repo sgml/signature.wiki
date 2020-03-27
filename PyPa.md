@@ -3,6 +3,10 @@
 * https://github.com/Delgan/loguru/blob/master/setup.py
 * https://github.com/edgewall/trac/blob/trunk/setup.py
 
+## Perfomance Profiling
+* https://marcobonzanini.com/2015/01/05/my-python-code-is-slow-tips-for-profiling/
+* https://wiki.python.org/moin/PythonSpeed/PerformanceTips
+
 ## Debugging Modules
 * https://docs.pytest.org/en/latest/pythonpath.html
 * https://stackoverflow.com/questions/37233140/python-module-not-found
