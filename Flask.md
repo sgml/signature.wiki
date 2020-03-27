@@ -16,4 +16,12 @@ https://flask-jwt-extended.readthedocs.io/en/stable/basic_usage/
 
 https://github.com/vimalloc/flask-jwt-extended/issues/204
 
+https://overiq.com/flask-101/custom-response-and-hook-points-in-flask/
+
+https://chase-seibert.github.io/blog/2016/03/31/flask-sqlalchemy-sessionless.html
+
+https://fabianlee.org/2019/11/18/python-using-flask-to-stream-chunked-dynamic-content-to-end-users/
+
 https://gist.github.com/ivanlmj/dbf29670761cbaed4c5c787d9c9c006b
+
+https://coddyschool.com/upload/Flask_Web_Development_Developing.pdf
