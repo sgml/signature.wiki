@@ -160,3 +160,6 @@ If you do find you need to store transitory client data on the server, think abo
 1. http://ceur-ws.org/Vol-1629/paper4.pdf
 1. https://www.gnu.org/software/emacs/emacs-paper.html
 1. http://nlp.seas.harvard.edu/NamedTensor
+1. https://docs.pylonsproject.org/projects/pyramid/en/latest/designdefense.html
+1. https://testdriven.io/blog/django-vs-flask/
+1. https://github.com/ckan/ckan/wiki/Migration-from-Pylons-to-Flask
