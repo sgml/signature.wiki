@@ -121,6 +121,14 @@ Car Radio
 1. https://www.wikihow.com/Install-a-Basic-Aftermarket-Car-Stereo
 1. https://www.instructables.com/id/How-to-Install-an-Aftermarket-Radio-in-a-1999-2004/
 
+Car Battery
+1. https://mechanics.stackexchange.com/questions/61746/how-long-it-takes-for-the-internal-lights-to-drain-a-relatively-new-battery
+1. https://arduino.stackexchange.com/questions/25108/hooking-up-the-arduino-to-a-cars-12v
+1. https://electronics.stackexchange.com/questions/74956/why-do-we-connect-a-battery-to-ground-when-jumping-a-car
+1. https://auto.howstuffworks.com/how-to-use-jumper-cables.htm
+1. https://physics.stackexchange.com/questions/57794/calculating-engine-starter-s-energy-use
+1. https://www.wikihow.com/Jumpstart-a-Vehicle
+
 Water Proofing
 1. https://www.health.ny.gov/publications/7064.pdf
 
