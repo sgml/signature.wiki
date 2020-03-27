@@ -191,6 +191,8 @@ https://sophiafoundation.org/wp-content/uploads/2018/12/Starlight-2018-Advent-FI
 
 http://handrade.tripod.com/wisdom.htm
 
+https://biblewise.com/bible_study/characters/wisdom-literature.php
+
 https://community.berea.edu/scienceandfaith/essay01.asp
 
 http://freeblackspace.blogspot.com/
