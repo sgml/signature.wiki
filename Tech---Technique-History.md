@@ -187,6 +187,12 @@ https://en.wikipedia.org/wiki/Viola_Desmond
 
 https://en.wikipedia.org/wiki/Bunmi_Banjo
 
+https://sophiafoundation.org/wp-content/uploads/2018/12/Starlight-2018-Advent-FINAL-97pp.pdf
+
+http://handrade.tripod.com/wisdom.htm
+
+https://community.berea.edu/scienceandfaith/essay01.asp
+
 http://freeblackspace.blogspot.com/
 
 http://www.sofiatopia.org/maat/ten_keys.htm
