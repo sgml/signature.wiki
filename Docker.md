@@ -11,6 +11,10 @@ CREATE DATABASE mytestdb;
 
 https://docs.docker.com/config/containers/live-restore/
 
+https://docs.docker.com/compose/compose-file/
+
+https://github.com/docker-library/postgres/issues/581
+
 ## Environment Variables
 
 https://docs.docker.com/compose/environment-variables/
@@ -59,7 +63,7 @@ https://bobcares.com/blog/docker-change-container-configuration/
 
 https://linuxhint.com/run_postgresql_docker_compose/
 
-https://docs.docker.com/compose/compose-file/
+https://stackoverflow.com/questions/44198512/howto-pass-postgres-user-env-variable-when-using-docker-compose-yml-for-docker
 
 ## Inspect
 https://www.mankier.com/1/docker-inspect
