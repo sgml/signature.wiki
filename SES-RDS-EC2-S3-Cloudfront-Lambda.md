@@ -20,6 +20,12 @@
 ## Lambda
 * https://aws.amazon.com/blogs/compute/parallel-processing-in-python-with-aws-lambda/
 * https://medium.com/@venetucci/a-bot-to-help-you-read-your-way-through-next-4-years-7ba9d80066fc
+* https://github.com/aws/aws-cli/issues/602
+* https://devops.stackexchange.com/questions/255/how-to-performance-test-aws-lambda-functions
+* https://serverlesscode.com/post/aws-lambda-limitations/
+* https://blog.cloudflare.com/serverless-performance-with-cpu-bound-tasks/
+* https://dashbird.io/blog/exploring-lambda-limitations/
+* https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html
 
 ## EC2
 https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
