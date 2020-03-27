@@ -10,4 +10,8 @@ https://philchen.com/2019/07/15/scaling-a-python-flask-app-with-nginx-using-mult
 
 https://xplordat.com/2020/02/16/a-flask-full-of-whiskey-wsgi/
 
+https://flask-jwt-extended.readthedocs.io/en/stable/basic_usage/
+
+https://github.com/vimalloc/flask-jwt-extended/issues/204
+
 https://gist.github.com/ivanlmj/dbf29670761cbaed4c5c787d9c9c006b
