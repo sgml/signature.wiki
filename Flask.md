@@ -25,3 +25,7 @@ https://fabianlee.org/2019/11/18/python-using-flask-to-stream-chunked-dynamic-co
 https://gist.github.com/ivanlmj/dbf29670761cbaed4c5c787d9c9c006b
 
 https://coddyschool.com/upload/Flask_Web_Development_Developing.pdf
+
+https://stackoverflow.com/questions/10999990/get-raw-post-body-in-python-flask-regardless-of-content-type-header?rq=1
+
+https://stackoverflow.com/questions/10434599/get-the-data-received-in-a-flask-request
