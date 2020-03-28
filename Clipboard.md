@@ -1,4 +1,8 @@
 * https://docs.microsoft.com/en-us/windows/desktop/dataxchg/clipboard
+* https://gallery.technet.microsoft.com/scriptcenter/PowerShell-Clipboard-c414ec78
+* https://learn-powershell.net/2014/07/24/building-a-clipboard-history-viewer-using-powershell/
+* https://wiki.archlinux.org/index.php/Clipboard
+* https://github.com/bburns/clipmon
 * https://superuser.com/questions/861521/putty-to-windows-shell-is-there-any-command-to-copy-text-output-to-clipboard
 * https://stackoverflow.com/questions/18880062/piping-output-from-git-bash-to-clipboard
 * https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/set-clipboard?view=powershell-5.1
