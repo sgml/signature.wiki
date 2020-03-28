@@ -9,6 +9,8 @@ https://archive.org/details/largereducation00washrich/
 
 https://docsouth.unc.edu/fpn/washeducation/washing.html
 
+https://www.theguardian.com/childrens-books-site/2015/jan/19/the-teen-books-that-saved-my-life-blue-monday
+
 https://www.pcworld.com/article/3290373/free-kindle-books.html#tk.rss_all
 
 https://en.wikipedia.org/wiki/National_Book_Award_for_Nonfiction
