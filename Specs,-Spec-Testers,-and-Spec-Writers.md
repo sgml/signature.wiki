@@ -9,6 +9,10 @@
 * https://www.w3.org/People/howcome/
 * https://www.w3.org/People/Bos/
 
+## Consultants
+* https://www.quirksmode.org/donations.html
+* http://www.cssplay.co.uk/ads_page.html
+* http://www.megginson.com/consulting/
 
 ## Organizations
 
@@ -103,8 +107,6 @@
 * https://caniuse.com/#feat=subresource-integrity
 * https://medium.com/@saurabhpati.pati/javascripts-journey-with-ecma-es-2017-2ad36a7f9538
 * https://www.innoarchitech.com/javascript-ecma262-tc39-ecmascript-transpilers-explained/
-* https://www.quirksmode.org/donations.html
-* http://www.cssplay.co.uk/ads_page.html
 * http://pointedears.de/scripts/test/es-matrix/
 * https://mvnrepository.com/open-source/java-specs
 * https://dret.typepad.com/dretblog/2017/10/how-api-languages-evolve.html
