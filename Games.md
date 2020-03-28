@@ -482,10 +482,11 @@ Women's Murder Club Games of Passion
 Nintendogs
 Brain Age
 Viva Piñata: Pocket Paradise
-Elite Beat Agents
 Looney Tunes: Duck Amuck
+Looney Tunes: Cartoon Conductor
 Super Scribblenauts
 Mario vs. Donkey Kong: Mini-Land Mayhem
+Theatrhythm Final Fantasy
 
 <h4>Action</h4>
 Pokémon Rumble Blast
@@ -754,6 +755,8 @@ Shakedown: Hawaii
 Detective Pikachu
 Super Mario Maker
 Kirby: Triple Deluxe
+Retro Game Challenge
+Bit.Trip Runner
 Ultimate NES Remix
 The Legend of Zelda: A Link Between Worlds
 Metroid: Samus Returns
