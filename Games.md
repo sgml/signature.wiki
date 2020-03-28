@@ -789,6 +789,8 @@ Tomb Raider: Definitive Edition
 Rise of the Tomb Raider
 Deus Ex: Mankind Divided
 Middle-earth: Shadow of Mordor
+GreedFall
+Vampyr
 A Hat in Time
 Sonic Mania Plus
 Sonic Forces
