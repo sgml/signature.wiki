@@ -38,15 +38,11 @@
 * http://www.esd.whs.mil/Portals/54/NARA%20Social%20Media%20Capture.pdf
 * http://www.dla.mil/Portals/104/Documents/LandAndMaritime/V/VA/PSMC/Spring%2017/LM_SWISS%20-%20What%20do%20you%20Hire%20A%20Standard%20to%20do_Spring%202017%20PSMC170526.pdf
 
-# ML Competitions
-* https://www.kaggle.com/c/NFL-Punt-Analytics-Competition
-* https://www.kaggle.com/c/NFL-Punt-Analytics-Competition/discussion/73664
-* https://www.kaggle.com/getting-started/23393
-* https://www.kaggle.com/docs/kernels
-* https://www.kaggle.com/mrisdal/brand-new-to-kernels-start-here
+# Competitions
 * salesforce appexchange nba nfl
 * https://www.quora.com/challenges
 * https://www.datascienceweekly.org/articles/5-reasons-kaggle-projects-won-t-help-your-data-science-resume
+* https://www.pch.com/games
 * https://www.drivendata.org/
 
 # Fellowships
