@@ -21,7 +21,16 @@
     International: Intl
     Applications: Apps
 
-**References**
+## Static Site Markdown
+* https://www.staticgen.com/usmu
+
+* https://www.staticgen.com/couscous
+
+* https://www.staticgen.com/poole
+
+* https://www.staticgen.com/tclssg
+
+## References
 
 * https://tools.ietf.org/html/rfc7764
 
