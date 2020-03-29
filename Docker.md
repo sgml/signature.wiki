@@ -23,6 +23,8 @@ https://www.quora.com/Is-there-a-way-to-change-environment-variables-from-outsid
 
 ## Race Conditions
 
+https://labouardy.com/preventing-race-conditions-in-docker/
+
 https://github.com/moby/moby/issues/26768
 
 https://github.com/moby/moby/issues/38064
