@@ -299,6 +299,7 @@ https://www.slideshare.net/Ozmodiar/drupalcamp-ghent-2014-developing-drupal-7-wi
 * https://itechnologyafrica.com
 * https://thehill.com/
 * https://wwe.com
+* https://kanopy.com
 * https://www.fooddemocracynow.org/
 * https://www.commonsensemedia.org/
 * https://alumni.berkeley.edu/
