@@ -21,6 +21,17 @@ https://docs.docker.com/compose/environment-variables/
 
 https://www.quora.com/Is-there-a-way-to-change-environment-variables-from-outside-a-Docker-container-If-we-have-a-server-already-running-is-there-a-clever-technique-we-can-use-to-change-the-environment-variables-without-rebuilding-the
 
+## Race Conditions
+
+https://github.com/moby/moby/issues/26768
+
+https://github.com/moby/moby/issues/38064
+
+https://www.digitalocean.com/community/tutorials/how-to-debug-and-fix-common-docker-issues
+
+https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket
+
+
 ## Wordpress
 
 https://devtidbits.com/2019/11/02/customise-wordpress-on-docker/
