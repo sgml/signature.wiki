@@ -75,3 +75,7 @@ Have no friends not equal to yourself.
 * https://ymaa.com/sites/default/files/book/sample/Simple-Qigong-Exercises-for-Health.pdf
 
 * https://pdfs.semanticscholar.org/d2a6/88c08e73ccfd8e19f460c7f1b332f3fa8a51.pdf
+
+* https://ezinearticles.com/?The-Great-Gama-Workout---These-2-Magical-Exercises-Made-the-Great-Gama-Undefeated&id=1363848
+
+* https://sportsstories.substack.com/p/the-great-gama
