@@ -269,6 +269,10 @@
 * https://fairuse.stanford.edu/overview/fair-use/four-factors/
 * http://tvtropes.org/pmwiki/pmwiki.php/Main/CoverAlbum
 
+# Ability Bias
+* https://www.dailymoth.com/blog/deaf-organizations-solve-accessibility-gaps-in-white-house-briefings
+* https://www.dailymoth.com/blog/deaf-asian-americans-describe-anxiety-during-time-of-coronavirus
+
 # Proverbial Bias
 * https://digitalcommons.usu.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1081&context=usupress_pubs
 * http://www.quotationspage.com/subjects/questioning/
