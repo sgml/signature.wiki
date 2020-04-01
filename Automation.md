@@ -48,3 +48,7 @@ https://stackoverflow.com/questions/28637817/call-slack-api-via-vbscript-rule-in
 * https://api.ccu.akamai.com/ccu/v2/docs/
 * https://www.slideshare.net/Akamaidev/from-development-to-deployment-use-akamai-to-facilitate-workflow-automation
 * https://www.codeproject.com/Articles/186089/How-to-Purge-Cache-in-Akamai-Proxy-Server-using-C
+* https://superuser.com/questions/140047/how-to-run-a-batch-file-without-launching-a-command-window
+* https://github.com/mzomparelli/zVirtualDesktop/issues/214
+* https://ui.vision/blog/ahk-vs-autoit/
+* https://rosettacode.org/wiki/Simulate_input/Keyboard
