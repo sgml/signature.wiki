@@ -26,6 +26,7 @@ chrome://flags/#allow-insecure-localhost
 * http://wildermuth.com/2019/12/07/Should-We-Be-Thinking-of-APIs-in-a-more-Polyglot-Way
 
 ## Request Flows
+* https://developers.gigya.com/display/GD/OIDC+Relying+Party+Flow+Diagram+Template
 * https://www.nccoe.nist.gov/publication/1800-3/VolB/
 * https://www.nccoe.nist.gov/publication/1800-13/VolB/index.html
 * https://www.nccoe.nist.gov/publication/1800-13/VolC/index.html
