@@ -25,6 +25,17 @@ chrome://flags/#allow-insecure-localhost
 ## Polyglot
 * http://wildermuth.com/2019/12/07/Should-We-Be-Thinking-of-APIs-in-a-more-Polyglot-Way
 
+## Request Flows
+* https://www.nccoe.nist.gov/publication/1800-3/VolB/
+* https://www.nccoe.nist.gov/publication/1800-13/VolB/index.html
+* https://www.nccoe.nist.gov/publication/1800-13/VolC/index.html
+* https://infosec.mozilla.org/guidelines/iam/openid_connect
+* https://infosec.mozilla.org/guidelines/iam/saml
+* https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.0/html/server_administration_guide/sso_protocols
+* http://docs.identityserver.io/en/release/quickstarts/3_interactive_login.html
+* https://wikis.forgerock.org/confluence/display/openam/OpenID+Connect+-+Curl+Commands
+* https://stackoverflow.com/questions/5462950/openid-via-curl
+
 ## References
 * https://developer.yahoo.com/oauth2/guide/flows_authcode/
 * https://www.oauth.com/oauth2-servers/map-oauth-2-0-specs/
