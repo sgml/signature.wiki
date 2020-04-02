@@ -834,8 +834,9 @@ Remnant: From the Ashes
 
 
 ### Under 9 bucks
+The Messenger
+Dead Cells
 Mirror's Edge Catalyst
-Titan Quest
 UFC
 WWE 2K16
 Constructor
