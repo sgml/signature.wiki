@@ -17,6 +17,10 @@
 ## Koji
 * https://stackoverflow.com/jobs/290582/
 
+## Nintendo Web Framework
+* https://www.prweb.com/printer/11185943.htm
+* https://www.cranksoftware.com/press-release/crank-software-webkit-chosen-to-power-nintendo-web-framework-october-02-2013
+
 ## Delphi
 * http://pascal-central.com
 * http://www.delphiforfun.org/programs/
