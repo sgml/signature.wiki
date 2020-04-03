@@ -10,6 +10,10 @@ var clickInterval = window.setInterval(click1000, 1000);
 
 ## References
 
+chrome://guerilla-script-dox/content/README.txt
+
+https://superuser.com/questions/140047/how-to-run-a-batch-file-without-launching-a-command-window
+
 https://www.tampermonkey.net/documentation.php
 
 https://violentmonkey.github.io/api/gm/
