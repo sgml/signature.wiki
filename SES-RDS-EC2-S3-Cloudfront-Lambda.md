@@ -21,6 +21,7 @@
 * https://gist.github.com/crypticmind/c75db15fd774fe8f53282c3ccbe3d7ad
 
 ## Lambda
+* https://stackoverflow.com/questions/44811982/xml-parsing-in-aws-lambda-function
 * https://aws.amazon.com/blogs/compute/parallel-processing-in-python-with-aws-lambda/
 * https://medium.com/@venetucci/a-bot-to-help-you-read-your-way-through-next-4-years-7ba9d80066fc
 * https://github.com/aws/aws-cli/issues/602
