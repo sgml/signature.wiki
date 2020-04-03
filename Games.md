@@ -758,6 +758,9 @@ Kirby: Triple Deluxe
 Retro Game Challenge
 Bit.Trip Runner
 Ultimate NES Remix
+Disney Art Academy
+Luigi's Mansion
+Disney Magical World
 The Legend of Zelda: A Link Between Worlds
 Metroid: Samus Returns
 Captain Toad: Treasure Tracker
@@ -769,7 +772,6 @@ Farming Simulator
 Fantasy Life
 Ace Combat: Assault Horizon Legacy 
 Langrisser Re:Incarnation Tensei
-Kirby: Triple Deluxe
 Shadows of Valentia
 Epic Mickey: Power of Illusion
 Luigi's Mansion: Dark Moon
@@ -778,7 +780,6 @@ Professor Layton vs. Phoenix Wright: Ace Attorney
 River City: Knights of Justice
 RPG Maker Fes
 Kirby's Blowout Blast
-Culdcept Revolt
 Etrian Odyssey V
 
 ## PS4/Xbox1
