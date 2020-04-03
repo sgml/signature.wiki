@@ -8,6 +8,8 @@ https://github.com/josephmisiti/awesome-machine-learning
 
 http://www.wiseoldsayings.com/exercise-quotes/
 
+https://www.followthemoney.org/our-data/about-our-data
+
 https://content.iospress.com/articles/information-services-and-use/isu859
 
 http://www.xmlnews.org/docs/meta-spec.html
