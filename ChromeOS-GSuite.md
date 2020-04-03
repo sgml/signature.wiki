@@ -38,6 +38,9 @@ https://support.zoom.us/hc/en-us/articles/201974323-Using-the-Zoom-Chrome-Extens
 # Pixel C
 * https://en.wikipedia.org/wiki/Pixel_C
 
+# Keyboard Shortcuts
+https://www.dummies.com/computers/pcs/turning-chromebooks-shortcut-keys-into-function-keys/
+
 # DHCP
 https://support.google.com/a/answer/2634553?hl=en
 
