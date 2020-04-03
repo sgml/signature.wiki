@@ -5,3 +5,10 @@
 
 ### Personification
 >Before I was aware, my soul set me Upon the chariots of my princely people.
+
+
+http://poetscollective.org/poetryforms/ghazal/
+
+https://pennyspoetry.fandom.com/wiki/How_to_write_a_ghazal
+
+https://theunpoetspoems.wordpress.com/poetry-forms/
