@@ -41,6 +41,9 @@
 * HTTP 1.1: http://webconcepts.info/concepts/http-status-code/
 * WEBDAV: http://webconcepts.info/concepts/http-method/
 * Services: https://tools.ietf.org/html/rfc8631
+* JSON: https://www.loc.gov/preservation/digital/formats/fdd/fdd000381.shtml
+* JWT: https://www.rfc-editor.org/rfc/rfc8725.html
+* iGov: https://openid.net/specs/openid-igov-openid-connect-1_0.html
 * TCP/IP: https://www.w3.org/People/Frystyk/thesis/TcpIp.html
 * UDP: https://tools.ietf.org/html/rfc8085
 * IoT: https://tools.ietf.org/html/rfc8352
