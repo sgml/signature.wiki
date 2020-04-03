@@ -761,6 +761,7 @@ Ultimate NES Remix
 Disney Art Academy
 Luigi's Mansion
 Disney Magical World
+Fire Emblem Warriors
 The Legend of Zelda: A Link Between Worlds
 Metroid: Samus Returns
 Captain Toad: Treasure Tracker
@@ -780,7 +781,6 @@ Professor Layton vs. Phoenix Wright: Ace Attorney
 River City: Knights of Justice
 RPG Maker Fes
 Kirby's Blowout Blast
-Etrian Odyssey V
 
 ## PS4/Xbox1
 Final Fantasy Type-0 HD
