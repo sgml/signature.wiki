@@ -5,6 +5,21 @@
 
 * https://play.google.com/store/apps/collection/promotion_30022cc_popular_characters?hl=en_US
 
+## Free
+909
+Aesop's Fables
+Afroverbs
+Assembly 8086
+Drum Machine
+JSRun
+JSLint
+JSON Visualizer
+Mini C#
+MuPDF Viewer
+Permissions Friendly Apps
+Regexpal
+Tower of Hanoi
+VuDroid
 ## Permissions
 * https://support.google.com/googleplay/answer/6014972?p=app_permissions&rd=1
 * https://support.google.com/chromebook/answer/1059252
