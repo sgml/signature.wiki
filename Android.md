@@ -18,6 +18,7 @@ Mini C#
 MuPDF Viewer
 Permissions Friendly Apps
 Regexpal
+Tao Te Ching+
 Tower of Hanoi
 VuDroid
 ## Permissions
