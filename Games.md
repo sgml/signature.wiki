@@ -17,6 +17,7 @@
 * Metro: Last Light
 * Psychonauts
 * Trauma
+* Mega Man Zero/ZX Legacy Collection Review
 
 http://experimentalgameplay.com/blog/2009/10/best-of-the-net-numbers-2/
 http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
@@ -790,6 +791,10 @@ Transformers Devastation
 Tomb Raider: Definitive Edition
 Rise of the Tomb Raider
 One Punch Man: A Hero Nobody Knows
+Control
+RAD
+Tropico 6
+Deliver us the Moon
 Deus Ex: Mankind Divided
 Middle-earth: Shadow of Mordor
 GreedFall
@@ -806,6 +811,7 @@ Ghostbusters: The Video Game Remastered
 XCOM 2 Collection
 Valkyria Chronicles 4
 Shantae: Half-Genie Hero - Ultimate Edition
+Shantae and the Seven Sirens
 Guacamelee! Super Turbo Championship Edition
 Ori and the Blind Forest
 Deus Ex: Mankind Divided
