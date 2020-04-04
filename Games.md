@@ -757,6 +757,7 @@ Super Mario Maker
 Kirby: Triple Deluxe
 Retro Game Challenge
 Bit.Trip Runner
+Mario & Sonic at the Rio 2016 Olympic Games
 Ultimate NES Remix
 Disney Art Academy
 Luigi's Mansion
@@ -788,6 +789,7 @@ Trine: Ultimate Collection
 Transformers Devastation
 Tomb Raider: Definitive Edition
 Rise of the Tomb Raider
+One Punch Man: A Hero Nobody Knows
 Deus Ex: Mankind Divided
 Middle-earth: Shadow of Mordor
 GreedFall
