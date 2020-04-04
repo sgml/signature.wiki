@@ -3,6 +3,8 @@
 ## Reference Apps
 * https://play.google.com/store/apps/collection/cluster?clp=igM4ChkKEzU3MDAzMTM2MTg3ODYxNzc3MDUQCBgDEhkKEzU3MDAzMTM2MTg3ODYxNzc3MDUQCBgDGAA%3D:S:ANO1ljLC8CY&gsr=CjuKAzgKGQoTNTcwMDMxMzYxODc4NjE3NzcwNRAIGAMSGQoTNTcwMDMxMzYxODc4NjE3NzcwNRAIGAMYAA%3D%3D:S:ANO1ljKF24s
 
+* https://play.google.com/store/apps/collection/promotion_30022cc_popular_characters?hl=en_US
+
 ## Permissions
 * https://support.google.com/googleplay/answer/6014972?p=app_permissions&rd=1
 * https://support.google.com/chromebook/answer/1059252
