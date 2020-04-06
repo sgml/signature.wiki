@@ -4,6 +4,8 @@ http://www.emailarchivestaskforce.org/documents/managing-email-for-preservation/
 
 ## Web
 
+https://www.loc.gov/preservation/digital/formats/fdd/fdd000235.shtml
+
 https://consumerist.com/
 
 https://en.wikipedia.org/wiki/Web_ARChive
