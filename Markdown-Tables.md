@@ -46,6 +46,8 @@
 
 * https://www.makeuseof.com/tag/online-markdown-editors/
 
+* https://daringfireball.net/projects/markdown/syntax
+
 * https://tools.ietf.org/html/rfc7763
 
 * https://tools.ietf.org/html/rfc7764
