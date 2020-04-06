@@ -37,11 +37,16 @@ chrome://flags/#allow-insecure-localhost
 * https://wikis.forgerock.org/confluence/display/openam/OpenID+Connect+-+Curl+Commands
 * https://stackoverflow.com/questions/5462950/openid-via-curl
 
-## References
+## OAuth
 * https://developer.yahoo.com/oauth2/guide/flows_authcode/
 * https://www.oauth.com/oauth2-servers/map-oauth-2-0-specs/
 * https://api.slack.com/methods/oauth.token
 * https://security.stackexchange.com/questions/127071/odd-history-of-oauth-2-device-flow
+* https://security.stackexchange.com/questions/81285/oauth-confused-deputy-access-token-verification-state-parameter/81315
+* https://github.com/IdentityModel/oidc-client-js/issues
+* http://wiki.openid.net/w/page/12995200/OpenID%20Security%20Best%20Practices
+
+## References
 * https://www.hindawi.com/journals/misy/2018/6020461/
 * https://docs.blackberry.com/content/dam/docs-blackberry-com/release-pdfs/en/blackberry-access/latest/BlackBerry-Access-Administration-Guide-2.11.pdf
 * https://docs.iot.blackberry.com/guides/authentication/
