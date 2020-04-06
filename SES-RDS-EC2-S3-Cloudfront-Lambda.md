@@ -13,6 +13,14 @@
 * https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
 * https://coderwall.com/p/3vqf2g/send-emails-via-amazon-ses-with-bash-and-curl
 
+## IAM
+* https://securityriskadvisors.com/blog/aws-iam-exploitation/
+* https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-user_externalid.html
+
+## WAF
+* https://aws.amazon.com/blogs/security/how-financial-institutions-can-approve-aws-services-for-highly-confidential-data/
+
+
 ## API Gateway
 * https://dzone.com/articles/our-tryst-with-aws-api-gateway-and-xml-transformat
 * https://blog.codecentric.de/en/2016/12/serverless-soap-legacy-api-integration-java-aws-lambda-aws-api-gateway/
