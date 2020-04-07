@@ -32,6 +32,9 @@ chrome://flags/#allow-insecure-localhost
 * https://www.nccoe.nist.gov/publication/1800-13/VolC/index.html
 * https://infosec.mozilla.org/guidelines/iam/openid_connect
 * https://infosec.mozilla.org/guidelines/iam/saml
+* https://github.com/mozilla/mozilla-django-oidc
+* https://flask-oidc.readthedocs.io/en/latest/
+* https://pythonhosted.org/Flask-OpenID/
 * https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.0/html/server_administration_guide/sso_protocols
 * http://docs.identityserver.io/en/release/quickstarts/3_interactive_login.html
 * https://wikis.forgerock.org/confluence/display/openam/OpenID+Connect+-+Curl+Commands
