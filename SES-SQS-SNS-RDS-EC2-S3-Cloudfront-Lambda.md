@@ -2,12 +2,24 @@
 * https://stackoverflow.com/questions/51149679/
 * https://wiki.owasp.org/index.php/OWASP_Cloud_Testing_Guide
 
+## Cost
+* https://news.ycombinator.com/item?id=17601455
+* https://aws.amazon.com/blogs/mt/introducing-service-quotas-view-and-manage-your-quotas-for-aws-services-from-one-central-location/
+* https://aws.amazon.com/premiumsupport/knowledge-center/stop-future-free-tier-charges/
+
 ## Testing
 * https://github.com/localstack/serverless-localstack
 * https://github.com/motdotla/node-lambda
 * https://serverless-stack.com/chapters/invoke-lambda-functions-locally.html
 * https://stackoverflow.com/questions/34629574/can-bash-script-be-written-inside-a-aws-lambda-function
 * https://stackoverflow.com/questions/34196043/are-there-any-emulator-for-aws-lambda
+
+## SQS
+* https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-creating-custom-policies-access-policy-examples.html
+* https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-automating-troubleshooting.html
+* https://boto3.amazonaws.com/v1/documentation/api/latest/guide/sqs.html
+* https://boto3.amazonaws.com/v1/documentation/api/latest/guide/sqs-example-sending-receiving-msgs.html
+* https://docs.aws.amazon.com/cli/latest/reference/sqs/send-message.html
 
 ## SES
 * https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
