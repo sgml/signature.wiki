@@ -12,3 +12,6 @@
 * https://petegraham.co.uk/rename-postgres-table-with-alembic/
 * https://www.compose.com/articles/schema-migrations-with-alembic-python-and-postgresql/
 * https://jamaicandevelopers.com/p/create-a-database-migration-script-for-kotti
+
+## QA
+* https://stackoverflow.com/questions/48242324/undo-last-alembic-migration
