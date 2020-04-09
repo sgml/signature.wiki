@@ -1,6 +1,7 @@
 ## Overview
 * https://stackoverflow.com/questions/51149679/
 * https://wiki.owasp.org/index.php/OWASP_Cloud_Testing_Guide
+* https://d1.awsstatic.com/events/reinvent/2019/REPEAT_1_Finding_a_home_for_your_data_in_your_serverless_app_SVS223-R1.pdf
 
 ## Cost
 * https://news.ycombinator.com/item?id=17601455
@@ -8,11 +9,19 @@
 * https://aws.amazon.com/premiumsupport/knowledge-center/stop-future-free-tier-charges/
 
 ## Testing
+* https://www.cvedetails.com/vendor/17201/Palletsprojects.html
 * https://github.com/localstack/serverless-localstack
 * https://github.com/motdotla/node-lambda
 * https://serverless-stack.com/chapters/invoke-lambda-functions-locally.html
 * https://stackoverflow.com/questions/34629574/can-bash-script-be-written-inside-a-aws-lambda-function
 * https://stackoverflow.com/questions/34196043/are-there-any-emulator-for-aws-lambda
+
+## CLI
+* https://docs.aws.amazon.com/en_en/cli/latest/userguide/cli-chap-troubleshooting.html
+* https://russell.ballestrini.net/working-with-botocores-awsconfig/
+* https://www.simplified.guide/aws/cli-configure-multiple-profiles
+* https://forums.aws.amazon.com/thread.jspa?messageID=883208&tstart=0
+* https://docs.aws.amazon.com/cli/latest/topic/return-codes.html
 
 ## SQS
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-creating-custom-policies-access-policy-examples.html
@@ -33,6 +42,7 @@
 * https://aws.amazon.com/blogs/security/how-financial-institutions-can-approve-aws-services-for-highly-confidential-data/
 
 ## Lambda
+* https://docs.aws.amazon.com/lambda/latest/dg/lambda-dg.pdf
 * https://stackoverflow.com/questions/44811982/xml-parsing-in-aws-lambda-function
 * https://aws.amazon.com/blogs/compute/parallel-processing-in-python-with-aws-lambda/
 * https://medium.com/@venetucci/a-bot-to-help-you-read-your-way-through-next-4-years-7ba9d80066fc
@@ -44,7 +54,10 @@
 * https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html
 
 ## EC2
-https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
+* https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
+
+## Cloudwatch
+* https://blog.papertrailapp.com/better-logging-for-lambda-functions/?
 
 ## Serverless Framework
 * https://github.com/serverless/examples
@@ -53,14 +66,20 @@ https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check
 * https://levelup.gitconnected.com/creating-a-chat-app-with-serverless-websockets-and-python-a-tutorial-54cbc432e4f
 * https://serverless.com/framework/docs/providers/aws/guide/quick-start/
 * https://serverless.com/blog/flask-python-rest-api-serverless-lambda-dynamodb/
+* https://github.com/serverless/serverless/issues/5855
 
 ## Boto
+* https://buildmedia.readthedocs.org/media/pdf/boto/latest/boto.pdf
+* https://boto3.amazonaws.com/v1/documentation/api/latest/reference/core/resources.html
+* https://boto3.amazonaws.com/v1/documentation/api/latest/guide/clients.html
+* http://2017.compciv.org/guide/topics/aws/intro-to-aws-boto3.html
 * https://boto3.amazonaws.com/v1/documentation/api/latest/reference/core/session.html?highlight=get_credentials
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp_use-resources.html
 * https://kb.indexexchange.com/Reporting/Client_Audit_Logs/Code_Examples.htm
 
 ## S3
 * https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-auth-using-authorization-header.html
+* https://github.com/aws-amplify/amplify-js/issues/3243
 
 ## Secrets Manager
 * https://aws.amazon.com/blogs/security/how-to-rotate-your-twitter-api-key-and-bearer-token-automatically-with-aws-secrets-manager/
