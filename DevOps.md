@@ -4,36 +4,7 @@ Use the following process:
 * Use a [hosts module](https://www.npmjs.com/package/hostile) for programmatic access to the hosts file
 * Use a [proxy module](https://www.npmjs.com/package/local-ssl-proxy) to emulate SSL
 
-## Serverless Framework
-* https://github.com/serverless/examples
-* https://serverless-stack.com/chapters/cognito-user-pool-vs-identity-pool.html
-* https://read.iopipe.com/the-right-way-to-do-serverless-in-python-e99535574454
-* https://levelup.gitconnected.com/creating-a-chat-app-with-serverless-websockets-and-python-a-tutorial-54cbc432e4f
-* https://serverless.com/framework/docs/providers/aws/guide/quick-start/
-* https://serverless.com/blog/flask-python-rest-api-serverless-lambda-dynamodb/
-
-## Boto
-* https://boto3.amazonaws.com/v1/documentation/api/latest/reference/core/session.html?highlight=get_credentials
-* https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp_use-resources.html
-* https://kb.indexexchange.com/Reporting/Client_Audit_Logs/Code_Examples.htm
-
-## S3
-* https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-auth-using-authorization-header.html
-
-## Secrets Manager
-* https://aws.amazon.com/blogs/security/how-to-rotate-your-twitter-api-key-and-bearer-token-automatically-with-aws-secrets-manager/
-
-## API Gateway
-* https://www.alexdebrie.com/posts/lambda-custom-authorizers/
-* https://aws.amazon.com/blogs/compute/control-access-to-your-apis-using-amazon-api-gateway-resource-policies/
-* https://securityboulevard.com/2019/02/aws-security-best-practices-for-api-gateway/
-
-## Cognito
-* https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html
-* https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html
-* https://swagger.io/docs/specification/authentication/bearer-authentication/
-
-**Amazon** sns | codecommit | codepipeline | ses
+## AWS | sns | codecommit | codepipeline | ses
 * https://docs.aws.amazon.com/sns/latest/api/CommonErrors.html
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-delegated-user.html
 * https://docs.aws.amazon.com/lambda/latest/dg/lambda-python.html
@@ -64,31 +35,31 @@ Use the following process:
 * https://slacker.ro/2018/10/02/what-i-learned-from-aws-lambda
 * https://www.logicworks.com/blog/2019/09/convert-jenkins-to-aws-lambda/
 
-**Google** Google Cloud Storage | Google Cloud Pub/Sub | BigQuery | Cloud Launcher
+## GCP | Google Cloud Storage | Google Cloud Pub/Sub | BigQuery | Cloud Launcher
+
+https://about.gitlab.com/blog/2020/02/12/plundering-gcp-escalating-privileges-in-google-cloud-platform/
 
 https://www.cloudbooklet.com/centos-7-server-setup-on-google-cloud-platform/
 
-**Azure** App Service | Container Service | Functions | Search | Bing Speech API | Data Factory | Batch
+## Azure | App Service | Container Service | Functions | Search | Bing Speech API | Data Factory | Batch
 
 https://docs.microsoft.com/en-us/azure/virtual-machines/linux/quick-create-portal
 
 https://www.cardinalsolutions.com/blog/2017/10/an_amazing_list_of_free_azure_services
 
 
-**Heroku** PostGres | PHP | Node.js
+## Heroku | Postgres | PHP | Node.js
 
 Develop on Heroku, store on Google, control on AWS, share on Azure
 
-**OpenShift**
-
-Perl Jenkins Redis
+## OpenShift | Perl | Redis
 
 * https://hub.openshift.com/quickstarts/100-perl-5-10
 * https://access.redhat.com/documentation/en-us/reference_architectures/2017/html-single/build_and_deployment_of_java_applications_on_openshift_container_platform_3/index
 * https://tech.mybuilder.com/virtual-hosts-with-docker/
 * https://www.nearform.com/blog/develop-in-minishift-deploy-to-openshift/
  
-**Electric Flow**
+## Electric Flow
 * [ElectricCommander](http://docs.electric-cloud.com/commander_doc/CommanderIndex.html)
 * [Welcome to ElectricCommander](http://docs.electric-cloud.com/commander_doc/5_3/Mobile/Help/Advanced/Content/Welcome.htm)
 * http://electric-cloud.com/plugins/directory/p/jenkins/
@@ -113,7 +84,7 @@ Perl Jenkins Redis
 * https://support.cloudbees.com/hc/en-us/articles/209715698-How-to-add-Java-arguments-to-Jenkins-
 * https://stackoverflow.com/questions/50067372/where-to-set-dorg-jenkinsci-plugins-durabletask-bourneshellscript-heartbeat-che/50100551
 
-**Build Pipelines**
+### Build Pipelines
 * https://jenkins.io/doc/book/pipeline/syntax/
 * https://fishi.devtail.io/weblog/2019/01/06/jenkins-as-code-part-1/
 * https://news.ycombinator.com/item?id=19781251
@@ -124,7 +95,7 @@ Perl Jenkins Redis
 * https://wiki.jenkins.io/display/JENKINS/ElectricFlow+Plugin
 * http://downloads.electric-cloud.com/plugins/EC-Jenkins/latest/EC-Jenkins_help.xhtml
 
-**SDLC/Release Management**
+## SDLC/Release Management
 * https://dzone.com/articles/pipeline-as-a-code-cleaning-mule-resources-a-devop
 * https://medium.com/@doh_88292/automate-user-acceptance-testing-with-your-devops-pipeline-5278c94a78d8
 * https://www.atlassian.com/blog/continuous-delivery/practical-continuous-deployment
@@ -133,12 +104,12 @@ Perl Jenkins Redis
 * https://www.hyscale.io/blog/is-your-ci-cd-pipeline-ready-for-containers/
 * https://blogs.vmware.com/opensource/2018/03/27/maintaining-large-open-source-project/
 
-**HyperVisors**
+## HyperVisors
 * https://developer.apple.com/documentation/hypervisor
 * http://www.gnu.org/software/pexec/pexec.1.html
 * https://www.gnu.org/software/hurd/microkernel/mach/gnumach/ports/xen.html
 
-**Localhost**
+## Localhost
 * https://docker-curriculum.com/
 * http://containertutorials.com/docker-apps/apache-server-static-site.html
 * https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-docker.html
@@ -159,7 +130,7 @@ Perl Jenkins Redis
 * https://www.terriblecode.com/blog/deploying-static-sites-with-docker-and-ssl/
 * https://api-platform.com/docs/deployment/docker-compose/
 
-**Clusters**
+## Clusters
 * https://apple.github.io/foundationdb/cap-theorem.html
 * https://testdriven.io/blog/distributed-testing-with-selenium-grid/
 * https://www.softwaretestinghelp.com/docker-selenium-tutorial/
@@ -357,39 +328,39 @@ Perl Jenkins Redis
 * https://carlosmchica.github.io/maven-demystified/
 * http://maven.apache.org/ref/3.0.4/maven-model-builder/super-pom.html
 * https://help.sonatype.com/display/NXRM3/Repository+Manager+2+to+3+Feature+Equivalency
-http://commandlinefanatic.com/cgi-bin/showarticle.cgi?article=art005
-http://javasampleapproach.com/tool/maven/maven-introduction-part-4-maven-build-lifecycle
-https://www.ibm.com/developerworks/java/tutorials/j-mavenv2/
-https://cloud.google.com/appengine/docs/standard/java/tools/maven
-http://archive.apachecon.com/eu2012/presentations/08-Thursday/L1L-Apache_Daily/aceu-2012-unit-and-integration-testing-with-maven.pdf
-http://blog.ciplogic.com/index.php/blog/117-maven-for-noobs-beginners
-https://www.slideshare.net/javaonkar/maven-41088192
-http://www.vogella.com/tutorials/ApacheMaven/article.html
-https://www.adobe.com/devnet/flex/articles/flex-maven-flexmojos-pt1.html
-http://www.bogotobogo.com/Java/tutorials/Maven/Apache_Maven3_compile_build_install.php
-https://dzone.com/refcardz/getting-started-repository?chapter=1
-https://maxrohde.com/2010/05/29/setting-up-a-maven-repository-using-nexus-and-artifactory/
-http://maven.apache.org/ref/3.5.0/maven-core/lifecycles.html
-http://commandlinefanatic.com/cgi-bin/showarticle.cgi?article=art064
-https://dzone.com/articles/reverse-engineering-of-production-web-application
-https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html
-https://www.ibm.com/support/knowledgecenter/was_beta/com.ibm.websphere.wdt.doc/topics/cwebprojects.htm
-http://saml.xml.org/wiki/sp-initiated-single-sign-on-postartifact-bindings
-https://labs.signalsciences.com/paas-heroku-ibm-bluemix-pivotal-get-started
-http://xku6.com/2016/07/18/5-minute-rest-api-docker/
-https://www.trustradius.com/compare-products/heroku-vs-ibm-cloud-paas
-https://dzone.com/articles/paas-buildpacks
-https://www.digitalocean.com/community/tutorials/docker-explained-how-to-containerize-python-web-applications
-https://getalternative.net/software/flatpak
-https://naildrivin5.com/blog/2008/09/17/getting-rakes-packagetask-to-depend-on-generated-files.html
-http://hyperpolyglot.org/build
-https://www.engineyard.com/blog/rake-and-ant-together-a-pick-it-n-stick-it-approach
-https://webpack.js.org/api/cli/
-https://books.sonatype.com/mvnref-book/reference/running-sect-options.html
-http://maven.apache.org/plugins/maven-help-plugin/examples/describe-configuration.html
-https://docs.gradle.org/current/userguide/command_line_interface.html
-http://www.stuartellis.name/articles/rake/
-https://github.com/ruby/rake/blob/master/doc/rakefile.rdoc
-http://blog.qt.io/blog/2012/02/15/introducing-qbs/
-http://www.jacn.net/vol3/188-IS002.pdf
-https://news.ycombinator.com/item?id=13556914
+* http://commandlinefanatic.com/cgi-bin/showarticle.cgi?article=art005
+* http://javasampleapproach.com/tool/maven/maven-introduction-part-4-maven-build-lifecycle
+* https://www.ibm.com/developerworks/java/tutorials/j-mavenv2/
+* https://cloud.google.com/appengine/docs/standard/java/tools/maven
+* http://archive.apachecon.com/eu2012/presentations/08-Thursday/L1L-Apache_Daily/aceu-2012-unit-and-integration-testing-with-maven.pdf
+* http://blog.ciplogic.com/index.php/blog/117-maven-for-noobs-beginners
+* https://www.slideshare.net/javaonkar/maven-41088192
+* http://www.vogella.com/tutorials/ApacheMaven/article.html
+* https://www.adobe.com/devnet/flex/articles/flex-maven-flexmojos-pt1.html
+* http://www.bogotobogo.com/Java/tutorials/Maven/Apache_Maven3_compile_build_install.php
+* https://dzone.com/refcardz/getting-started-repository?chapter=1
+* https://maxrohde.com/2010/05/29/setting-up-a-maven-repository-using-nexus-and-artifactory/
+* http://maven.apache.org/ref/3.5.0/maven-core/lifecycles.html
+* http://commandlinefanatic.com/cgi-bin/showarticle.cgi?article=art064
+* https://dzone.com/articles/reverse-engineering-of-production-web-application
+* https://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html
+* https://www.ibm.com/support/knowledgecenter/was_beta/com.ibm.websphere.wdt.doc/topics/cwebprojects.htm
+* http://saml.xml.org/wiki/sp-initiated-single-sign-on-postartifact-bindings
+* https://labs.signalsciences.com/paas-heroku-ibm-bluemix-pivotal-get-started
+* http://xku6.com/2016/07/18/5-minute-rest-api-docker/
+* https://www.trustradius.com/compare-products/heroku-vs-ibm-cloud-paas
+* https://dzone.com/articles/paas-buildpacks
+* https://www.digitalocean.com/community/tutorials/docker-explained-how-to-containerize-python-web-applications
+* https://getalternative.net/software/flatpak
+* https://naildrivin5.com/blog/2008/09/17/getting-rakes-packagetask-to-depend-on-generated-files.html
+* http://hyperpolyglot.org/build
+* https://www.engineyard.com/blog/rake-and-ant-together-a-pick-it-n-stick-it-approach
+* https://webpack.js.org/api/cli/
+* https://books.sonatype.com/mvnref-book/reference/running-sect-options.html
+* http://maven.apache.org/plugins/maven-help-plugin/examples/describe-configuration.html
+* https://docs.gradle.org/current/userguide/command_line_interface.html
+* http://www.stuartellis.name/articles/rake/
+* https://github.com/ruby/rake/blob/master/doc/rakefile.rdoc
+* http://blog.qt.io/blog/2012/02/15/introducing-qbs/
+* http://www.jacn.net/vol3/188-IS002.pdf
+* https://news.ycombinator.com/item?id=13556914
