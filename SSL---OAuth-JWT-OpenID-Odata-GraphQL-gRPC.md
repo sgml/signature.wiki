@@ -43,6 +43,7 @@ chrome://flags/#allow-insecure-localhost
 ## OAuth
 * https://developer.yahoo.com/oauth2/guide/flows_authcode/
 * https://www.oauth.com/oauth2-servers/map-oauth-2-0-specs/
+* * https://github.com/google/gmail-oauth2-tools/wiki/OAuth2DotPyRunThrough
 * https://api.slack.com/methods/oauth.token
 * https://security.stackexchange.com/questions/127071/odd-history-of-oauth-2-device-flow
 * https://security.stackexchange.com/questions/81285/oauth-confused-deputy-access-token-verification-state-parameter/81315
