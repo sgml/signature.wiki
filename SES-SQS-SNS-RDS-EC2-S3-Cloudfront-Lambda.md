@@ -2,6 +2,8 @@
 * https://stackoverflow.com/questions/51149679/
 * https://wiki.owasp.org/index.php/OWASP_Cloud_Testing_Guide
 * https://d1.awsstatic.com/events/reinvent/2019/REPEAT_1_Finding_a_home_for_your_data_in_your_serverless_app_SVS223-R1.pdf
+* https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html
+* https://serverless-stack.com/chapters/what-is-an-arn.html
 
 ## Cost
 * https://news.ycombinator.com/item?id=17601455
@@ -52,6 +54,7 @@
 * https://github.com/aws/aws-cli/issues/602
 * https://devops.stackexchange.com/questions/255/how-to-performance-test-aws-lambda-functions
 * https://serverlesscode.com/post/aws-lambda-limitations/
+* https://serverless.com/plugins/serverless-pseudo-parameters/
 * https://blog.cloudflare.com/serverless-performance-with-cpu-bound-tasks/
 * https://dashbird.io/blog/exploring-lambda-limitations/
 * https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html
