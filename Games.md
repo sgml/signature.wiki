@@ -371,6 +371,12 @@ Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-s
 * Scooby-Doo! and the Spooky Swamp
 * Kid Adventures: Sky Captain
 
+WII REMOTE
+===========
+https://www.neogaf.com/threads/best-wii-games-with-minimal-no-motion-controls.439066/
+
+https://www.reddit.com/r/patientgamers/comments/1ulnrg/wii_games_that_only_require_the_wiimote/
+
 
 CLASSIC CONTROLLER
 ===================
