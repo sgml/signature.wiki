@@ -32,14 +32,6 @@
 ## WAF
 * https://aws.amazon.com/blogs/security/how-financial-institutions-can-approve-aws-services-for-highly-confidential-data/
 
-
-## API Gateway
-* https://dzone.com/articles/our-tryst-with-aws-api-gateway-and-xml-transformat
-* https://blog.codecentric.de/en/2016/12/serverless-soap-legacy-api-integration-java-aws-lambda-aws-api-gateway/
-* https://docs.aws.amazon.com/apigateway/latest/developerguide/integration-passthrough-behaviors.html
-* https://serverless.com/framework/docs/providers/aws/events/apigateway/
-* https://gist.github.com/crypticmind/c75db15fd774fe8f53282c3ccbe3d7ad
-
 ## Lambda
 * https://stackoverflow.com/questions/44811982/xml-parsing-in-aws-lambda-function
 * https://aws.amazon.com/blogs/compute/parallel-processing-in-python-with-aws-lambda/
@@ -53,3 +45,37 @@
 
 ## EC2
 https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
+
+## Serverless Framework
+* https://github.com/serverless/examples
+* https://serverless-stack.com/chapters/cognito-user-pool-vs-identity-pool.html
+* https://read.iopipe.com/the-right-way-to-do-serverless-in-python-e99535574454
+* https://levelup.gitconnected.com/creating-a-chat-app-with-serverless-websockets-and-python-a-tutorial-54cbc432e4f
+* https://serverless.com/framework/docs/providers/aws/guide/quick-start/
+* https://serverless.com/blog/flask-python-rest-api-serverless-lambda-dynamodb/
+
+## Boto
+* https://boto3.amazonaws.com/v1/documentation/api/latest/reference/core/session.html?highlight=get_credentials
+* https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp_use-resources.html
+* https://kb.indexexchange.com/Reporting/Client_Audit_Logs/Code_Examples.htm
+
+## S3
+* https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-auth-using-authorization-header.html
+
+## Secrets Manager
+* https://aws.amazon.com/blogs/security/how-to-rotate-your-twitter-api-key-and-bearer-token-automatically-with-aws-secrets-manager/
+
+## API Gateway
+* https://www.alexdebrie.com/posts/lambda-custom-authorizers/
+* https://aws.amazon.com/blogs/compute/control-access-to-your-apis-using-amazon-api-gateway-resource-policies/
+* https://securityboulevard.com/2019/02/aws-security-best-practices-for-api-gateway/
+* https://dzone.com/articles/our-tryst-with-aws-api-gateway-and-xml-transformat
+* https://blog.codecentric.de/en/2016/12/serverless-soap-legacy-api-integration-java-aws-lambda-aws-api-gateway/
+* https://docs.aws.amazon.com/apigateway/latest/developerguide/integration-passthrough-behaviors.html
+* https://serverless.com/framework/docs/providers/aws/events/apigateway/
+* https://gist.github.com/crypticmind/c75db15fd774fe8f53282c3ccbe3d7ad
+
+## Cognito
+* https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html
+* https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html
+* https://swagger.io/docs/specification/authentication/bearer-authentication/
