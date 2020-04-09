@@ -14,7 +14,7 @@ chrome://flags/#allow-insecure-localhost
 * https://hc.apache.org/httpcomponents-client-4.5.x/tutorial/html/authentication.html
 * https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.0/html-single/server_administration_guide/index
 * https://www.codeproject.com/Articles/1090252/Token-Based-Authentication-using-Postman-as-Client
-
+* http://blog.intothesymmetry.com/2014/02/oauth-2-attacks-and-bug-bounties.html
 ## Porting
 * https://developer.ibm.com/open/projects/openapi-to-graphql/
 * https://jaxenter.com/openapi-to-graphql-v1-0-159822.html
