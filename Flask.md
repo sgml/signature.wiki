@@ -1,4 +1,6 @@
-https://pythonise.com/series/learning-flask/python-before-after-request\
+https://www.cvedetails.com/cve/CVE-2018-1000656/
+
+https://pythonise.com/series/learning-flask/python-before-after-request
 
 https://flask.palletsprojects.com/en/1.1.x/api/#flask.Flask
 
