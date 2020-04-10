@@ -4,6 +4,7 @@
 * https://d1.awsstatic.com/events/reinvent/2019/REPEAT_1_Finding_a_home_for_your_data_in_your_serverless_app_SVS223-R1.pdf
 * https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html
 * https://serverless-stack.com/chapters/what-is-an-arn.html
+* https://aws.amazon.com/answers/networking/aws-multiple-region-multi-vpc-connectivity/
 
 ## Cost
 * https://news.ycombinator.com/item?id=17601455
