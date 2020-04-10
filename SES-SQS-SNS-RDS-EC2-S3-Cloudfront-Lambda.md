@@ -1,7 +1,6 @@
 ## Overview
+* https://docs.aws.amazon.com/general/latest/gr/glos-chap.html
 * https://stackoverflow.com/questions/51149679/
-* https://wiki.owasp.org/index.php/OWASP_Cloud_Testing_Guide
-* https://d1.awsstatic.com/events/reinvent/2019/REPEAT_1_Finding_a_home_for_your_data_in_your_serverless_app_SVS223-R1.pdf
 * https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html
 * https://serverless-stack.com/chapters/what-is-an-arn.html
 * https://aws.amazon.com/answers/networking/aws-multiple-region-multi-vpc-connectivity/
@@ -12,6 +11,7 @@
 * https://aws.amazon.com/premiumsupport/knowledge-center/stop-future-free-tier-charges/
 
 ## Testing
+* https://wiki.owasp.org/index.php/OWASP_Cloud_Testing_Guide
 * https://www.cvedetails.com/vendor/17201/Palletsprojects.html
 * https://serverless.com/blog/serverless-local-development/
 * https://serverless.com/framework/docs/providers/aws/cli-reference/invoke-local/
@@ -51,6 +51,7 @@
 
 ## Lambda
 * https://docs.aws.amazon.com/lambda/latest/dg/lambda-dg.pdf
+* https://d1.awsstatic.com/events/reinvent/2019/REPEAT_1_Finding_a_home_for_your_data_in_your_serverless_app_SVS223-R1.pdf
 * https://stackoverflow.com/questions/44811982/xml-parsing-in-aws-lambda-function
 * https://aws.amazon.com/blogs/compute/parallel-processing-in-python-with-aws-lambda/
 * https://medium.com/@venetucci/a-bot-to-help-you-read-your-way-through-next-4-years-7ba9d80066fc
