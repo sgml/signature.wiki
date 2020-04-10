@@ -12,6 +12,8 @@
 
 ## Testing
 * https://www.cvedetails.com/vendor/17201/Palletsprojects.html
+* https://serverless.com/blog/serverless-local-development/
+* https://serverless.com/framework/docs/providers/aws/cli-reference/invoke-local/
 * https://github.com/localstack/serverless-localstack
 * https://github.com/motdotla/node-lambda
 * https://serverless-stack.com/chapters/invoke-lambda-functions-locally.html
@@ -26,6 +28,7 @@
 * https://docs.aws.amazon.com/cli/latest/topic/return-codes.html
 
 ## SQS
+* https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/CommonErrors.html
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-creating-custom-policies-access-policy-examples.html
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-automating-troubleshooting.html
 * https://boto3.amazonaws.com/v1/documentation/api/latest/guide/sqs.html
@@ -33,7 +36,6 @@
 * https://docs.aws.amazon.com/cli/latest/reference/sqs/send-message.html
 * https://www.slideshare.net/AmazonWebServices/speed-and-reliability-at-any-scale-amazon-sqs-and-database-services-svc206-aws-reinvent-2013-28430970
 * https://www.red-gate.com/simple-talk/cloud/cloud-development/combining-amazon-aurora-lambda-and-sqs-to-go-beyond-the-native-capabilities-of-mysql/
-
 
 ## SES
 * https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
