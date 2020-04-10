@@ -3,6 +3,13 @@
 * title:faq site:www.drupal.org
 * dependencies composer d7 d8 development project site:drupal.org
 
+### Symfony
+* https://bref.sh/docs/frameworks/symfony.html
+* https://opensenselabs.com/blog/articles/serverless-computing-drupal
+
+### Fundraising
+* https://www.drupal.org/association/sustain-da-covid-19
+
 ### Projects
 * https://www.drupal.org/project/devel
 * https://www.drupal.org/docs/8/core/modules/search/overview
