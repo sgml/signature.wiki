@@ -85,7 +85,10 @@
 * https://readme.readme.io/docs/bug-bounty-program
 * https://devcenter.heroku.com/articles/authentication
 * https://www.mozilla.org/en-US/security/client-bug-bounty/
-* * https://www.google.com/about/appsecurity/research/
+* https://www.bugcrowd.com/bug-bounty-list/
+* https://www.united.com/ual/en/us/fly/contact/bugbounty.html
+* https://www.engadget.com/2020-01-31-microsoft-xbox-live-bug-bounty-program.html
+* https://www.google.com/about/appsecurity/research/
 * https://www.fifthdomain.com/civilian/2019/08/01/whistleblower-vindicated-in-cisco-cybersecurity-case/
 * https://www.peakprosperity.com/coronavirus-what-we-can-say-publicly-what-we-cant/
 * https://www.energyandcapital.com/articles/coronavirus-is-not-the-reason-for-this-week-s-sell-off/95118
