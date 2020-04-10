@@ -496,6 +496,8 @@ Mario vs. Donkey Kong: Mini-Land Mayhem
 Theatrhythm Final Fantasy
 
 <h4>Action</h4>
+de Blob 2
+Shantae
 Pokémon Rumble Blast
 Bleach: Blade of Fate
 Bleach: The 3rd Phantom
@@ -757,6 +759,7 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 
 
 ## 3DS
+Shantae
 Sonic Lost World
 Shakedown: Hawaii
 Detective Pikachu
