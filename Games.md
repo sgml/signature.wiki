@@ -800,14 +800,15 @@ Transformers Devastation
 Tomb Raider: Definitive Edition
 Rise of the Tomb Raider
 One Punch Man: A Hero Nobody Knows
+Fallout 4
 Control
 RAD
 Tropico 6
 Deliver us the Moon
 Deus Ex: Mankind Divided
-Middle-earth: Shadow of Mordor
 GreedFall
 Vampyr
+A Plague Tale: Innocence
 A Hat in Time
 Sonic Mania Plus
 Sonic Forces
@@ -858,6 +859,7 @@ Mirror's Edge Catalyst
 UFC
 WWE 2K16
 Constructor
+Fallout 4
 
 ### Co-Op
 A Way Out
@@ -881,11 +883,12 @@ Rush: A Pixar Adventure
 Romance of the Three Kingdoms XIII
 Mighty Switch Force! Collection
 Red Faction Guerrilla Re-Mars-tered
+Quantum Break
 Fernz Gate
 Just Cause 4
 Halo Wars 2
 Battletoads
-Anthem
+Streets of Rage 4
 Cyberpunk 2077
 Flight Simulator
 LEGO Star Wars: The Skywalker Saga
@@ -897,12 +900,13 @@ Elden Ring
 Ori and the Will of The Wisps
 Tales of Arise
 Wasteland 3
-The Outer Worlds 
 Rare Replay
 Ace Combat 6
 
 ## PS4
 Project Sakura Wars
+Spider-Man
+Final Fantasy VII Remake
 
 ## PSP
 Persona 3 Portable
