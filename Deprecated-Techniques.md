@@ -549,6 +549,8 @@ https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/envvars002.h
 
 * http://stacktips.com/tutorials/java/spring/how-spring-controller-request-mapping-works-in-spring-mvc
 
+## Regedit
+* https://github.com/pentestmonkey/windows-privesc-check/blob/master/wpc/conf.py
 
 ## Certifications
 
