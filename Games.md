@@ -391,8 +391,6 @@ Klonoa
 The Last Story ( UPC: 4902370518665 ) https://www.ebay.com/itm/264589365130
 Dokapon Kingdom
 Monster Hunter Tri
-WWE 13
-Madden 13
 Pro Evolution Soccer 2013
 FIFA 2011
 NBA 2K12
@@ -858,7 +856,6 @@ Dead Cells
 Mirror's Edge Catalyst
 UFC
 NBA 2k Playgrounds 2
-WWE 2K16
 Constructor
 Fallout 4
 
@@ -1016,7 +1013,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * The Legend of Spyro: Dawn of the Dragon
 * LittleBigPlanet
 * Dragon's Crown
-* Smackdown 2010
+* Smackdown 2011
 * Marvel: Ultimate Alliance 2
 * Green Lantern: Rise of the Manhunters
 * Bionic Command Rearmed
