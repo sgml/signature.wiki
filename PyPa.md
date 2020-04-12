@@ -3,6 +3,10 @@
 * https://github.com/Delgan/loguru/blob/master/setup.py
 * https://github.com/edgewall/trac/blob/trunk/setup.py
 
+## pylint
+* http://pylint-messages.wikidot.com/messages:e1136
+* https://github.com/PyCQA/pylint/issues/289
+
 ## Perfomance Profiling
 * https://marcobonzanini.com/2015/01/05/my-python-code-is-slow-tips-for-profiling/
 * https://wiki.python.org/moin/PythonSpeed/PerformanceTips
