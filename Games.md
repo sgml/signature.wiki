@@ -760,10 +760,10 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 Shantae
 Sonic Lost World
 Shakedown: Hawaii
+Lego Batman 3
 Detective Pikachu
 Super Mario Maker
 Kirby: Triple Deluxe
-Retro Game Challenge
 Giana Sisters
 Henry Hatsworth
 Simpsons
