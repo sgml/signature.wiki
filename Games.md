@@ -457,9 +457,8 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 
 <a href="http://en.wikipedia.org/wiki/List_of_Wii_games_that_use_the_Nintendo_GameCube_controller">GCN Controller Compatible Games</a>
 
-NINTENDO DS
-===========
-<h4>Strategy</h4>
+## NINTENDO DS
+### Strategy
 Valkyrie Profile: Covenant of the Plume
 Super Robot Taisen OG Saga: Endless Frontier
 Big Brain Academy
@@ -476,7 +475,7 @@ Final Fantasy XII: Revenant Wings
 Glory Days 2
 Pokémon Conquest
 
-<h4>Point and Click</h4>
+### Point and Click
 Phoenix Wright
 Ace Attorney Investigations
 Apollo Justice: Ace Attorney
@@ -493,10 +492,9 @@ Super Scribblenauts
 Mario vs. Donkey Kong: Mini-Land Mayhem
 Theatrhythm Final Fantasy
 
-<h4>Action</h4>
+### Action
 de Blob 2
-Shantae
-Pokémon Rumble Blast
+Retro Game Challenge
 Bleach: Blade of Fate
 Bleach: The 3rd Phantom
 Ninja Gaiden: Dragon Sword
@@ -512,13 +510,13 @@ Konami Classics: Arcade Hits ( UPC: 083717241225 )
 Big Hero 6: Battle in the Bay ( UPC: 834656090319 )
 Transformers: Ultimate Autobots Edition ( UPC: 047875767942 )
 
-<h4>Shooter</h4>
+### Shooter
 Bangai-O Spirits
 Nanostray 2
 Contra IV
 Disney Planes ( UPC: 712725023508 )
 
-<h4>Platform</h4>
+### Platform
 Sonic Rush
 Sonic Colors
 Dragon Ball Origins 2
@@ -528,7 +526,7 @@ Castlevania
 New Super Mario Bros ( UPC: 045496737313 )
 Lego Indiana Jones: The Original Adventures
 
-<h4>Adventure</h4>
+### Adventure
 Zelda: The Phantom Hourglass ( UPC: 045496739461 )
 Zelda: Spirit Tracks
 Mario &amp; Luigi: Partners in Time
@@ -543,7 +541,7 @@ Ghost Trick: Phantom Detective
 Solatorobo: Red the Hunter
 
 
-<h4>RPG</h4>
+### RPG
 Radiant Historia
 Final Fantasy III
 Chrono Trigger
@@ -574,13 +572,13 @@ Infinite Space
 Golden Sun: Dark Dawn
 Nine Hours, Nine Persons, Nine Doors
 
-<h4>Simulation</h4>
+### Simulation
 IL-2 Sturmovik: Birds of Prey
 Grand Theft Auto
 Call of Duty 4
 SimCity DS
 
-<h4>Racing</h4>
+### Racing
 Race Driver GRID
 Need for Speed: Nitro
 Trackmania
@@ -588,7 +586,7 @@ MX vs. ATV Reflex
 Sonic &amp; Sega All-Stars Racing
 DIRT 2
 
-<h4>Sports</h4>
+### Sports
 Super Dodgeball Brawlers
 Sega Superstars Tennis
 Peggle
@@ -597,10 +595,10 @@ Tecmo Bowl: Kickoff
 Smackdown
 Madden 08
 
-Music
+### Music
 Korg DS-10 Plus
 
-KIDS
+### KIDS
 Personal Trainer: Math
 Math Blaster in the Prime Adventure
 Mister Slime
@@ -621,7 +619,7 @@ Ben 10 Triple Pack ( UPC: 879278320277 )
 Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!
 
 
-DSiWARE
+### DSiWARE
 Shantae: Risky's Revenge
 Spotto!
 Dark Void Zero
@@ -642,15 +640,14 @@ Surfacer+
 Art Style Intersection
 Art Style Digidrive
 
-DSiWare Demos
+### DSiWare Demos
 http://davr.org/ds2/demos2/
 http://www.ehow.com/how_6520607_send-ds-demos-using-computer.html
 http://library.dev-scene.com/index.php?dir=DS/PC/WMB/
 http://wiki.akkit.org/Downloadable_DS_Demos
 http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
-ANDROID
-=======
+## ANDROID
 Dan the Man
 Pokemon Rumble
 Lost in Harmony
@@ -670,8 +667,7 @@ DuckTales: Remastered
 Scribblenauts Unlimited
 Lode Runner
 
-IOS
-===
+## iOS
 Crash Nitro Kart
 Earthworm Jim
 de Blob
@@ -683,8 +679,7 @@ Spider-man: Total Mayhem
 ScribbleNauts
 Lode Runner
 
-CHROME OS
-=========
+## CHROME OS
 Solitaire
 Word Search
 Web Quake
@@ -693,8 +688,7 @@ Happy 8 Puzzle
 Robo-Ninjs
 Beambox
 
-GAMECUBE
-========
+## GAMECUBE
 Carmen Sandiego: The Secret of the Stolen Drums ( UPC: 5060031061925 )
 Fight Night Round 2
 Rayman Arena
@@ -757,6 +751,7 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 
 
 ## 3DS
+Pokémon Rumble Blast
 Shantae
 Sonic Lost World
 Shakedown: Hawaii
