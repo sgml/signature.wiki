@@ -6,6 +6,7 @@
 ## pylint
 * http://pylint-messages.wikidot.com/messages:e1136
 * https://github.com/PyCQA/pylint/issues/289
+* http://pylint.pycqa.org/en/latest/technical_reference/features.html#pylint-checkers-options-and-switches
 
 ## Perfomance Profiling
 * https://marcobonzanini.com/2015/01/05/my-python-code-is-slow-tips-for-profiling/
