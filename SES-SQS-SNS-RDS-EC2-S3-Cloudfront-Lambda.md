@@ -52,6 +52,10 @@
 ## Lambda
 * https://docs.aws.amazon.com/lambda/latest/dg/lambda-dg.pdf
 * https://d1.awsstatic.com/events/reinvent/2019/REPEAT_1_Finding_a_home_for_your_data_in_your_serverless_app_SVS223-R1.pdf
+* https://www.linkedin.com/pulse/accessing-postgresql-databases-from-aws-python-lambda-wang/
+* https://aws.amazon.com/blogs/database/query-your-aws-database-from-your-serverless-application/
+* http://blog.brianz.bz/post/serverless-how-to-handle-db-transactions/
+* https://docs.aws.amazon.com/lambda/latest/dg/python-context.html
 * https://stackoverflow.com/questions/44811982/xml-parsing-in-aws-lambda-function
 * https://aws.amazon.com/blogs/compute/parallel-processing-in-python-with-aws-lambda/
 * https://medium.com/@venetucci/a-bot-to-help-you-read-your-way-through-next-4-years-7ba9d80066fc
