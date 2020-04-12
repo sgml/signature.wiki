@@ -764,6 +764,11 @@ Detective Pikachu
 Super Mario Maker
 Kirby: Triple Deluxe
 Retro Game Challenge
+Giana Sisters
+Henry Hatsworth
+Simpsons
+Legend of Spyro
+Sonic Colors
 Bit.Trip Runner
 Mario & Sonic at the Rio 2016 Olympic Games
 Ultimate NES Remix
