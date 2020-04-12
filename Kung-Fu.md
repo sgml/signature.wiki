@@ -46,6 +46,8 @@ Have no friends not equal to yourself.
 
 * [The Internet Classics Archive | The Great Learning by Confucius](http://classics.mit.edu/Confucius/learning.html)
 
+* https://en.wikipedia.org/wiki/Kappo
+
 * https://www.headlineshirts.net/confucius-says-womens-t-shirt.html
 
 * http://management-quotes.net/authors/Confucius
