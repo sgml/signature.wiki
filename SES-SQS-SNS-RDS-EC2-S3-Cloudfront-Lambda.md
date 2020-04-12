@@ -73,8 +73,14 @@
 ## Cloudwatch
 * https://blog.papertrailapp.com/better-logging-for-lambda-functions/?
 
+## Cloudformation
+* https://stackoverflow.com/questions/34237218/user-is-not-authorized-to-perform-cloudformationcreatestack
+* https://serverless.com/blog/serverless-workaround-cloudformation-200-resource-limit/
+* https://aws.amazon.com/blogs/architecture/serverless-dynamic-web-pages-in-aws-provisioned-with-cloudformation/
+
 ## Serverless Framework
 * https://github.com/serverless/examples
+* https://serverless.com/framework/docs/providers/aws/guide/resources/
 * https://serverless-stack.com/chapters/cognito-user-pool-vs-identity-pool.html
 * https://read.iopipe.com/the-right-way-to-do-serverless-in-python-e99535574454
 * https://levelup.gitconnected.com/creating-a-chat-app-with-serverless-websockets-and-python-a-tutorial-54cbc432e4f
