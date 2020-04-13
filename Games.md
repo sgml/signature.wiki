@@ -757,6 +757,8 @@ Sonic Lost World
 Shakedown: Hawaii
 Lego Batman 3
 Detective Pikachu
+Blaster Master Zero
+Gunman Clive 2
 Super Mario Maker
 Kirby: Triple Deluxe
 Giana Sisters
