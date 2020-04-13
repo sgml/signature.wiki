@@ -273,12 +273,7 @@ Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-s
 * Xenoblade Chronicles - 0 http://www.nintendo.com/games/detail/09LPao0thCWTobgndPH5UTuz4zsz63F4
 * Ultimate Shooting Collection - 0 ( UPC: 695771900521 )
 * TrackMania -  ( UPC: 897749002972 )
-* Lego Star Wars III: The Clone Wars -  ( UPC: 023272342630 )
-* Lego Batman -  ( UPC: 883929020720 )
 * LEGO Batman 2:DC Super Heroes -  ( UPC: 883929243372 )
-* Lego Indiana Jones -  ( UPC: 023272333638 )
-* Lego Indiana Jones 2: The Adventure Continues -  ( UPC: 023272339630 )
-* LEGO The Lord of the Rings
 * Lego Pirates of the Caribbean -  ( UPC: 712725021153 )
 * Lego Lord of the Rings ( UPC: 883929247080 )
 * Lost in Shadow - 0 ( UPC: 083717401063 )
@@ -524,7 +519,7 @@ Kirby: Canvas Course
 Yoshi's Island
 Castlevania
 New Super Mario Bros ( UPC: 045496737313 )
-Lego Indiana Jones: The Original Adventures
+Power Rangers Samurai
 
 ### Adventure
 Zelda: The Phantom Hourglass ( UPC: 045496739461 )
@@ -534,8 +529,9 @@ Mario &amp; Luigi: Bowser's Inside Story
 Lunar Knights
 Heroes of Mana
 Kingdom Hearts 358/2 Days
-LEGO Batman 2
+LEGO Batman 3
 LEGO Marvel Super Heroes: Universe in Peril ( UPC: 883929319794 )
+Lego Indiana Jones: The Original Adventures
 Kirby: Mass Attack
 Ghost Trick: Phantom Detective
 Solatorobo: Red the Hunter
