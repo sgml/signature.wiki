@@ -753,9 +753,10 @@ Sonic Lost World
 Shakedown: Hawaii
 Lego Batman 3
 Rodea the Sky Soldier
-Detective Pikachu
+Spongebob Squarepants: Plankton's Robotic Revenge
 Blaster Master Zero
 Gunman Clive 2
+Detective Pikachu
 Super Mario Maker
 Kirby: Triple Deluxe
 Giana Sisters
