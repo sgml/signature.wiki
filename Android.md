@@ -75,7 +75,11 @@ https://www.androidauthority.com/best-video-editor-apps-android-716248/
 
 https://www.samsung.com/us/support/answer/ANS00043937/
 
+https://www.samsung.com/us/support/answer/ANS00083982/
+
 ## USB File Transfer
+
+https://chromereleases.googleblog.com/2014/10/stable-channel-update-for-chrome-os.html
 
 https://support.microsoft.com/en-us/help/4027134/windows-10-import-photos-and-videos-from-phone-to-pc
 
