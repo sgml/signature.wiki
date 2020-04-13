@@ -820,7 +820,8 @@ XCOM 2 Collection
 Valkyria Chronicles 4
 Shantae: Half-Genie Hero - Ultimate Edition
 Shantae and the Seven Sirens
-Guacamelee! Super Turbo Championship Edition
+Guacamelee! 2
+Indivisible
 Ori and the Blind Forest
 Deus Ex: Mankind Divided
 Project CARS
@@ -837,9 +838,7 @@ Control
 Ace Combat 7
 Assassin's Creed III Remastered
 Metro Exodus
-Attack on Titan 2
 Sherlock Holmes: Crimes & Punishments
-Dragon Ball Z: Kakarot	
 Psychonauts 2
 System Shock
 Vampire: The Masquerade – Bloodlines 2
