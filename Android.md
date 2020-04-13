@@ -71,6 +71,10 @@ https://www.guidingtech.com/19202/hide-on-screen-keyboard-android-external/
 
 https://www.androidauthority.com/best-video-editor-apps-android-716248/
 
+## Samsung
+
+https://www.samsung.com/us/support/answer/ANS00043937/
+
 ## USB File Transfer
 
 https://support.microsoft.com/en-us/help/4027134/windows-10-import-photos-and-videos-from-phone-to-pc
