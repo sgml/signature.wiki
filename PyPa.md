@@ -8,7 +8,7 @@
 * https://github.com/PyCQA/pylint/issues/289
 * http://pylint.pycqa.org/en/latest/technical_reference/features.html#pylint-checkers-options-and-switches
 
-## Perfomance Profiling
+## Performance Profiling
 * https://marcobonzanini.com/2015/01/05/my-python-code-is-slow-tips-for-profiling/
 * https://wiki.python.org/moin/PythonSpeed/PerformanceTips
 
@@ -18,6 +18,9 @@
 * http://python-notes.curiousefficiency.org/en/latest/python_concepts/import_traps.html
 * https://help.pythonanywhere.com/pages/DebuggingImportError/
 * https://nerdparadise.com/programming/python/import2vs3
+
+## Recipes
+* https://code.activestate.com/recipes/580616-python-method-chaining-examples/
 
 ## site-packages
 * https://stackoverflow.com/questions/14295680/unable-to-import-a-module-that-is-definitely-installed
