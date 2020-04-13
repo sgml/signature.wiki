@@ -756,6 +756,7 @@ Shantae
 Sonic Lost World
 Shakedown: Hawaii
 Lego Batman 3
+Rodea the Sky Soldier
 Detective Pikachu
 Blaster Master Zero
 Gunman Clive 2
