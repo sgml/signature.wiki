@@ -538,6 +538,7 @@ Solatorobo: Red the Hunter
 
 
 ### RPG
+How to Train Your Dragon
 Radiant Historia
 Final Fantasy III
 Chrono Trigger
