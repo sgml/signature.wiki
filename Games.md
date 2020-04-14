@@ -454,188 +454,186 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 
 ## NINTENDO DS
 ### Strategy
-Valkyrie Profile: Covenant of the Plume
-Super Robot Taisen OG Saga: Endless Frontier
-Big Brain Academy
-Age of Empires
-Endwar
-Feel the Magic: XX/XY
-Sid Meier's Civilization Revolution
-Super Robot Taisen: OG Saga
-Laevatein Tactics
-Front Mission
-Drone Tactics
-Advance Wars: Days of Ruin
-Final Fantasy XII: Revenant Wings
-Glory Days 2
-Pokémon Conquest
+* Valkyrie Profile: Covenant of the Plume
+* Super Robot Taisen OG Saga: Endless Frontier
+* Big Brain Academy
+* Age of Empires
+* Endwar
+* Feel the Magic: XX/XY
+* Sid Meier's Civilization Revolution
+* Super Robot Taisen: OG Saga
+* Laevatein Tactics
+* Front Mission
+* Drone Tactics
+* Advance Wars: Days of Ruin
+* Final Fantasy XII: Revenant Wings
+* Glory Days 2
+* Pokémon Conquest
 
 ### Point and Click
-Phoenix Wright
-Ace Attorney Investigations
-Apollo Justice: Ace Attorney
-Miles Edgeworth: Ace Attorney
-Professor Layton and the Diabolical Box
-Professor Layton and the Unwound Future
-Women's Murder Club Games of Passion
-Nintendogs
-Brain Age
-Viva Piñata: Pocket Paradise
-Looney Tunes: Duck Amuck
-Looney Tunes: Cartoon Conductor
-Super Scribblenauts
-Mario vs. Donkey Kong: Mini-Land Mayhem
-Theatrhythm Final Fantasy
+* Phoenix Wright
+* Ace Attorney Investigations
+* Apollo Justice: Ace Attorney
+* Miles Edgeworth: Ace Attorney
+* Professor Layton and the Diabolical Box
+* Professor Layton and the Unwound Future
+* Women's Murder Club Games of Passion
+* Nintendogs
+* Brain Age
+* Viva Piñata: Pocket Paradise
+* Looney Tunes: Duck Amuck
+* Looney Tunes: Cartoon Conductor
+* Super Scribblenauts
+* Mario vs. Donkey Kong: Mini-Land Mayhem
+* Theatrhythm Final Fantasy
 
 ### Action
-de Blob 2
-Retro Game Challenge
-Bleach: Blade of Fate
-Bleach: The 3rd Phantom
-Ninja Gaiden: Dragon Sword
-Spider-Man: The Battle for New York
-Mini Ninjas
-Rondo of Swords
-Assassin's Creed 2
-Ultimate Spider-Man
-Tomb Raider Underworld
-Teenage Mutant Ninja Turtles: Arcade Attack
-C.O.P. The Recruit
-Konami Classics: Arcade Hits ( UPC: 083717241225 )
-Big Hero 6: Battle in the Bay ( UPC: 834656090319 )
-Transformers: Ultimate Autobots Edition ( UPC: 047875767942 )
+* de Blob 2
+* Retro Game Challenge
+* Bleach: Blade of Fate
+* Bleach: The 3rd Phantom
+* Ninja Gaiden: Dragon Sword
+* Spider-Man: The Battle for New York
+* Mini Ninjas
+* Rondo of Swords
+* Assassin's Creed 2
+* Ultimate Spider-Man
+* Tomb Raider Underworld
+* Teenage Mutant Ninja Turtles: Arcade Attack
+* C.O.P. The Recruit
+* Konami Classics: Arcade Hits ( UPC: 083717241225 )
+* Big Hero 6: Battle in the Bay ( UPC: 834656090319 )
 
 ### Shooter
-Bangai-O Spirits
-Nanostray 2
-Contra IV
-Disney Planes ( UPC: 712725023508 )
+* Bangai-O Spirits
+* Nanostray 2
+* Contra IV
+* Disney Planes ( UPC: 712725023508 )
 
 ### Platform
-Sonic Rush
-Sonic Colors
-Dragon Ball Origins 2
-Kirby: Canvas Course
-Yoshi's Island
-Castlevania
-New Super Mario Bros ( UPC: 045496737313 )
-Power Rangers Samurai
+* Sonic Rush
+* Sonic Colors
+* Dragon Ball Origins 2
+* Kirby: Canvas Course
+* Yoshi's Island
+* Castlevania
+* New Super Mario Bros ( UPC: 045496737313 )
+* Power Rangers Samurai
 
 ### Adventure
-Zelda: The Phantom Hourglass ( UPC: 045496739461 )
-Zelda: Spirit Tracks
-Mario &amp; Luigi: Partners in Time
-Mario &amp; Luigi: Bowser's Inside Story
-Lunar Knights
-Heroes of Mana
-Kingdom Hearts 358/2 Days
-LEGO Batman 3
-LEGO Marvel Super Heroes: Universe in Peril ( UPC: 883929319794 )
-Lego Indiana Jones: The Original Adventures
-Kirby: Mass Attack
-Ghost Trick: Phantom Detective
-Solatorobo: Red the Hunter
+* Kingdom Hearts 358/2 Days
+* Zelda: The Phantom Hourglass ( UPC: 045496739461 )
+* Zelda: Spirit Tracks
+* Mario &amp; Luigi: Partners in Time
+* Mario &amp; Luigi: Bowser's Inside Story
+* Lunar Knights
+* Heroes of Mana
+* LEGO Batman 3
+* LEGO Marvel Super Heroes: Universe in Peril ( UPC: 883929319794 )
+* Lego Indiana Jones: The Original Adventures
+* Kirby: Mass Attack
+* Ghost Trick: Phantom Detective
+* Solatorobo: Red the Hunter
 
 
 ### RPG
-How to Train Your Dragon
-Radiant Historia
-Final Fantasy III
-Chrono Trigger
-Rune Factory
-Rune Factory 3: A Fantasy Harvest Moon
-Little King's Story
-Dragon Quest IX: Protectors of the Starry Sky
-Drawn to Life: The Next Chapter
-Atelier Annie: Alchemists of Sera Island
-Summon Night: Twin Age
-Etrian Odyssey II: Heroes of Lagaard
-Final Fantasy Crystal Chronicles: Ring of Fates
-The World Ends With You
-Fire Emblem: Shadow Dragon
-Shin Megami Tensei: Devil Survivor
-Shin Megami Tensei: Devil Survivor 2
-Nine Hours, Nine Persons, Nine Doors
-Dawn of Discovery
-Valkyrie Profile
-Golden Sun DS
-Dawn of Heroes
-Suikoden Tierkreis
-Spectral Force Genesis
-Might &amp; Magic Clash of Heroes
-Lufia
-Final Fantasy: The 4 Heroes of Light
-Infinite Space
-Golden Sun: Dark Dawn
-Nine Hours, Nine Persons, Nine Doors
+* How to Train Your Dragon
+* Radiant Historia
+* Final Fantasy III
+* Chrono Trigger
+* Rune Factory
+* Rune Factory 3: A Fantasy Harvest Moon
+* Little King's Story
+* Dragon Quest IX: Protectors of the Starry Sky
+* Drawn to Life: The Next Chapter
+* Atelier Annie: Alchemists of Sera Island
+* Summon Night: Twin Age
+* Etrian Odyssey II: Heroes of Lagaard
+* Final Fantasy Crystal Chronicles: Ring of Fates
+* The World Ends With You
+* Fire Emblem: Shadow Dragon
+* Shin Megami Tensei: Devil Survivor
+* Shin Megami Tensei: Devil Survivor 2
+* Nine Hours, Nine Persons, Nine Doors
+* Dawn of Discovery
+* Valkyrie Profile
+* Golden Sun DS
+* Dawn of Heroes
+* Suikoden Tierkreis
+* Spectral Force Genesis
+* Might &amp; Magic Clash of Heroes
+* Lufia
+* Final Fantasy: The 4 Heroes of Light
+* Infinite Space
+* Golden Sun: Dark Dawn
+* Nine Hours, Nine Persons, Nine Doors
 
 ### Simulation
-IL-2 Sturmovik: Birds of Prey
-Grand Theft Auto
-Call of Duty 4
-SimCity DS
+* IL-2 Sturmovik: Birds of Prey
+* Call of Duty 4
+* SimCity DS
 
 ### Racing
-Race Driver GRID
-Need for Speed: Nitro
-Trackmania
-MX vs. ATV Reflex
-Sonic &amp; Sega All-Stars Racing
-DIRT 2
+* Race Driver GRID
+* Need for Speed: Nitro
+* Trackmania
+* MX vs. ATV Reflex
+* Sonic &amp; Sega All-Stars Racing
+* DIRT 2
 
 ### Sports
-Super Dodgeball Brawlers
-Sega Superstars Tennis
-Peggle
-Rhythm Heaven
-Tecmo Bowl: Kickoff
-Smackdown
-Madden 08
+* Super Dodgeball Brawlers
+* Sega Superstars Tennis
+* Peggle
+* Rhythm Heaven
+* Tecmo Bowl: Kickoff
+* Smackdown
+* Madden 08
 
 ### Music
 Korg DS-10 Plus
 
 ### KIDS
-Personal Trainer: Math
-Math Blaster in the Prime Adventure
-Mister Slime
-Free Running
-The Amazing Race
-My Virtual Tutor: Reading Pre-K to Kindergarten
-My Virtual Tutor: Reading -- First to Second Grade
-Reader Rabbit Kindergarten
-Drivers' Ed Portable
-My Fun Facts Coach
-Sesame Street: Cookie's Counting Carnival - The Videogame
-Sesame Street: Elmo's A-to-Zoo Adventure 
-World Championship Spelling
-Master Jin Jin's IQ Challenge
-Disney Friends
-DreamWorks Madagascar 3 & The Croods: Combo Pack
-Ben 10 Triple Pack ( UPC: 879278320277 )
-Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!
+* Personal Trainer: Math
+* Math Blaster in the Prime Adventure
+* Mister Slime
+* Free Running
+* The Amazing Race
+* My Virtual Tutor: Reading Pre-K to Kindergarten
+* My Virtual Tutor: Reading -- First to Second Grade
+* Reader Rabbit Kindergarten
+* Drivers' Ed Portable
+* My Fun Facts Coach
+* Sesame Street: Cookie's Counting Carnival - The Videogame
+* Sesame Street: Elmo's A-to-Zoo Adventure 
+* World Championship Spelling
+* Master Jin Jin's IQ Challenge
+* Disney Friends
+* DreamWorks Madagascar 3 & The Croods: Combo Pack
+* Ben 10 Triple Pack ( UPC: 879278320277 )
+* Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!
 
 
 ### DSiWARE
-Shantae: Risky's Revenge
-Spotto!
-Dark Void Zero
-X-Scape
-Starship Defense
-Pop Island - Paperfield
-Flight Control
-Cave Story
-Divergent Shift
-Phantasy Star Zero Mini
-Valet Parking 1989
-DodoGo!
-Mighty Flip Champs
-Escapee GO!
-Alpha Bounce
-Aura Aura Climber
-Surfacer+
-Art Style Intersection
-Art Style Digidrive
+* Shantae: Risky's Revenge
+* Spotto!
+* Dark Void Zero
+* X-Scape
+* Starship Defense
+* Pop Island - Paperfield
+* Flight Control
+* Cave Story
+* Divergent Shift
+* Phantasy Star Zero Mini
+* Valet Parking 1989
+* DodoGo!
+* Mighty Flip Champs
+* Escapee GO!
+* Alpha Bounce
+* Aura Aura Climber
+* Surfacer+
+* Art Style Intersection
+* Art Style Digidrive
 
 ### DSiWare Demos
 http://davr.org/ds2/demos2/
