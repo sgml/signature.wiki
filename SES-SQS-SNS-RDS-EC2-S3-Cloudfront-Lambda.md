@@ -47,6 +47,7 @@
 ## Product Advertising
 * https://docs.aws.amazon.com/AWSECommerceService/latest/DG/Locales.html
 * https://docs.aws.amazon.com/AWSECommerceService/latest/DG/ErrorMessages.html
+* https://docs.aws.amazon.com/AWSECommerceService/latest/DG/UsingXML.html
 * https://docs.aws.amazon.com/AWSECommerceService/latest/DG/TroubleshootingApplications.html#efficiency-guidelines
 
 ## SES
@@ -97,6 +98,11 @@
 * https://dashbird.io/blog/exploring-lambda-limitations/
 * https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html
 
+## RDS
+* https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/APITroubleshooting.html
+* https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/APITroubleshooting.html
+* https://aws.amazon.com/blogs/database/category/database/amazon-rds/rds-for-postgresql/
+
 ## EC2
 * https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
 
@@ -132,6 +138,7 @@
 ## S3
 * https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-auth-using-authorization-header.html
 * https://docs.aws.amazon.com/AmazonS3/latest/dev/ErrorBestPractices.html
+* https://docs.aws.amazon.com/AmazonS3/latest/API/ErrorResponses.html
 * https://github.com/aws-amplify/amplify-js/issues/3243
 * https://docs.aws.amazon.com/AmazonS3/latest/dev/UsingSOAPOperations.html
 
