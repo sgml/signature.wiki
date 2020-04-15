@@ -746,6 +746,11 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 
 
 ## 3DS
+Hyrule Warriors
+Castlevania: Lords of Shadow – Mirror of Fate
+The Legend of Legacy
+The Alliance Alive
+Power Rangers Super Megaforce
 Pokémon Rumble Blast
 Shantae
 Sonic Lost World
