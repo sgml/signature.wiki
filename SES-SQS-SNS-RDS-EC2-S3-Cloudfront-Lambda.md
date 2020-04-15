@@ -18,6 +18,7 @@
 ## Permissions
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-api-permissions-reference.html
 * https://blog.richardkeller.net/anatomy-of-a-serverless-yaml-file/
+* https://stackoverflow.com/questions/57700391/how-to-share-an-authorizer-between-templates-without-hitting-limit-of-authorizer
 * https://dev.to/dvddpl/a-couple-of-tips-about-writing-and-debugging-serverless-cloudformation-configs-pj7
 
 ## Testing
