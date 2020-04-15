@@ -40,8 +40,21 @@
 * https://forums.aws.amazon.com/thread.jspa?messageID=883208&tstart=0
 * https://docs.aws.amazon.com/cli/latest/topic/return-codes.html
 
+## Marketplace
+* https://docs.aws.amazon.com/marketplace-catalog/latest/api-reference/AWSMPCAPIReference.pdf
+* https://docs.developer.amazonservices.com/en_UK/dev_guide/DG_ResponseFormat.html
+
+## Product Advertising
+* https://docs.aws.amazon.com/AWSECommerceService/latest/DG/Locales.html
+* https://docs.aws.amazon.com/AWSECommerceService/latest/DG/ErrorMessages.html
+* https://docs.aws.amazon.com/AWSECommerceService/latest/DG/TroubleshootingApplications.html#efficiency-guidelines
+
+## SES
+* https://docs.aws.amazon.com/ses/latest/DeveloperGuide/query-interface-responses.html
+
 ## SQS
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/CommonErrors.html
+* https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-api-responses.html
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-creating-custom-policies-access-policy-examples.html
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-automating-troubleshooting.html
 * https://boto3.amazonaws.com/v1/documentation/api/latest/guide/sqs.html
@@ -118,7 +131,9 @@
 
 ## S3
 * https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-auth-using-authorization-header.html
+* https://docs.aws.amazon.com/AmazonS3/latest/dev/ErrorBestPractices.html
 * https://github.com/aws-amplify/amplify-js/issues/3243
+* https://docs.aws.amazon.com/AmazonS3/latest/dev/UsingSOAPOperations.html
 
 ## Secrets Manager
 * https://aws.amazon.com/blogs/security/how-to-rotate-your-twitter-api-key-and-bearer-token-automatically-with-aws-secrets-manager/
