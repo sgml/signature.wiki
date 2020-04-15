@@ -5,10 +5,19 @@
 * https://serverless-stack.com/chapters/what-is-an-arn.html
 * https://aws.amazon.com/answers/networking/aws-multiple-region-multi-vpc-connectivity/
 
+## ARNs Dereferencing
+* https://forum.serverless.com/t/unclear-how-to-reference-lambda-role-arn-in-serverless-yml/1147/3
+* https://github.com/serverless/serverless/issues/2579
+
 ## Cost
 * https://news.ycombinator.com/item?id=17601455
 * https://aws.amazon.com/blogs/mt/introducing-service-quotas-view-and-manage-your-quotas-for-aws-services-from-one-central-location/
 * https://aws.amazon.com/premiumsupport/knowledge-center/stop-future-free-tier-charges/
+
+## Permissions
+* https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-api-permissions-reference.html
+* https://blog.richardkeller.net/anatomy-of-a-serverless-yaml-file/
+* https://dev.to/dvddpl/a-couple-of-tips-about-writing-and-debugging-serverless-cloudformation-configs-pj7
 
 ## Testing
 * https://wiki.owasp.org/index.php/OWASP_Cloud_Testing_Guide
@@ -39,6 +48,7 @@
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/working-with-messages.html
 * https://github.com/mParticle/mparticle-python-sdk/wiki/SQS-Upload
 * https://stackoverflow.com/questions/32567062/how-to-send-a-json-file-to-amazon-sqs-queue-using-boto
+* https://dev.to/piczmar_0/aws-lambda-sqs-events-with-serverless-framework-oj6
 * https://www.slideshare.net/AmazonWebServices/speed-and-reliability-at-any-scale-amazon-sqs-and-database-services-svc206-aws-reinvent-2013-28430970
 * https://www.red-gate.com/simple-talk/cloud/cloud-development/combining-amazon-aurora-lambda-and-sqs-to-go-beyond-the-native-capabilities-of-mysql/
 
@@ -56,6 +66,7 @@
 ## Lambda
 * https://docs.aws.amazon.com/lambda/latest/dg/lambda-dg.pdf
 * https://d1.awsstatic.com/events/reinvent/2019/REPEAT_1_Finding_a_home_for_your_data_in_your_serverless_app_SVS223-R1.pdf
+* https://www.tutorialspoint.com/aws_lambda/aws_lambda_creating_and_deploying_using_serverless_framework.htm
 * https://www.linkedin.com/pulse/accessing-postgresql-databases-from-aws-python-lambda-wang/
 * https://aws.amazon.com/blogs/database/query-your-aws-database-from-your-serverless-application/
 * http://blog.brianz.bz/post/serverless-how-to-handle-db-transactions/
