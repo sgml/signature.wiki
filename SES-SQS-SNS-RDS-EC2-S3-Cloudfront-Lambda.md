@@ -6,6 +6,7 @@
 * https://aws.amazon.com/answers/networking/aws-multiple-region-multi-vpc-connectivity/
 
 ## ARNs Dereferencing
+* https://github.com/serverless-heaven/serverless-aws-alias/issues/101
 * https://forum.serverless.com/t/unclear-how-to-reference-lambda-role-arn-in-serverless-yml/1147/3
 * https://github.com/serverless/serverless/issues/2579
 
