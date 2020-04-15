@@ -252,6 +252,10 @@ Develop on Heroku, store on Google, control on AWS, share on Azure
 * https://blog.openshift.com/openshift-openstack-1-2-3-bringing-iaas-paas-together/
 * https://www.ibm.com/blogs/cloud-archive/2016/11/the-future-of-patterns-ibm-openstack-heat-patterns/
 
+## OpenWhisk
+* https://medium.com/ibm-garage/openwhisk-polyglot-application-with-ibm-cloud-functions-1209186ee1df
+* https://www.ibm.com/blogs/cloud-archive/tag/openwhisk/
+
 **References**
 
 * [The Relationship between devops and continuous delivery](https://go.forrester.com/blogs/11-09-09-the_relationship_between_dev_ops_and_continuous_delivery_a_conversation_with_jez_humble_of_thought/)
