@@ -1,5 +1,7 @@
 https://www.cvedetails.com/cve/CVE-2018-1000656/
 
+https://www.cvedetails.com/vendor/17201/Palletsprojects.html
+
 https://pythonise.com/series/learning-flask/python-before-after-request
 
 https://flask.palletsprojects.com/en/1.1.x/api/#flask.Flask
