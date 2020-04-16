@@ -4,6 +4,7 @@
 * https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html
 * https://serverless-stack.com/chapters/what-is-an-arn.html
 * https://aws.amazon.com/answers/networking/aws-multiple-region-multi-vpc-connectivity/
+* https://livebook.manning.com/book/serverless-architectures-on-aws/chapter-2/108
 
 ## ARNs Dereferencing
 * https://github.com/serverless-heaven/serverless-aws-alias/issues/101
@@ -136,6 +137,8 @@
 * https://kb.indexexchange.com/Reporting/Client_Audit_Logs/Code_Examples.htm
 
 ## S3
+* https://docs.aws.amazon.com/AmazonS3/latest/dev/notification-content-structure.html
+* https://docs.aws.amazon.com/AmazonS3/latest/dev/ways-to-add-notification-config-to-bucket.html
 * https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-auth-using-authorization-header.html
 * https://docs.aws.amazon.com/AmazonS3/latest/dev/ErrorBestPractices.html
 * https://docs.aws.amazon.com/AmazonS3/latest/API/ErrorResponses.html
