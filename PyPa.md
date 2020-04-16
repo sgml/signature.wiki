@@ -7,6 +7,9 @@
 * http://pylint-messages.wikidot.com/messages:e1136
 * https://github.com/PyCQA/pylint/issues/289
 * http://pylint.pycqa.org/en/latest/technical_reference/features.html#pylint-checkers-options-and-switches
+* https://en.wikipedia.org/wiki/Python_syntax_and_semantics
+* https://wiki.python.org/moin/Why%20is%20Python%20a%20dynamic%20language%20and%20also%20a%20strongly%20typed%20language
+* https://upload.wikimedia.org/wikipedia/commons/9/91/Python_Programming.pdf
 
 ## Performance Profiling
 * https://marcobonzanini.com/2015/01/05/my-python-code-is-slow-tips-for-profiling/
