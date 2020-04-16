@@ -72,6 +72,7 @@
 * https://boto3.amazonaws.com/v1/documentation/api/latest/guide/sqs-example-sending-receiving-msgs.html
 * https://docs.aws.amazon.com/cli/latest/reference/sqs/send-message.html
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/working-with-messages.html
+* https://stackoverflow.com/questions/51596709/sqs-triggers-lambda-with-multiple-records-messages
 * https://github.com/mParticle/mparticle-python-sdk/wiki/SQS-Upload
 * https://stackoverflow.com/questions/32567062/how-to-send-a-json-file-to-amazon-sqs-queue-using-boto
 * https://dev.to/piczmar_0/aws-lambda-sqs-events-with-serverless-framework-oj6
