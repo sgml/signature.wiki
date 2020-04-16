@@ -22,6 +22,15 @@
 * https://stackoverflow.com/questions/57700391/how-to-share-an-authorizer-between-templates-without-hitting-limit-of-authorizer
 * https://dev.to/dvddpl/a-couple-of-tips-about-writing-and-debugging-serverless-cloudformation-configs-pj7
 
+## Performance
+* https://docs.aws.amazon.com/lambda/latest/dg/python-tracing.html
+* https://devops.stackexchange.com/questions/255/how-to-performance-test-aws-lambda-functions
+* https://serverless.zone/my-accidental-3-5x-speed-increase-of-aws-lambda-functions-6d95351197f3
+* https://blog.cloudflare.com/serverless-performance-with-cpu-bound-tasks/
+* https://dashbird.io/blog/exploring-lambda-limitations/
+* https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html
+* https://serverless.com/blog/keep-your-lambdas-warm/
+
 ## Testing
 * https://wiki.owasp.org/index.php/OWASP_Cloud_Testing_Guide
 * https://www.cvedetails.com/vendor/17201/Palletsprojects.html
@@ -93,12 +102,8 @@
 * https://aws.amazon.com/blogs/compute/parallel-processing-in-python-with-aws-lambda/
 * https://medium.com/@venetucci/a-bot-to-help-you-read-your-way-through-next-4-years-7ba9d80066fc
 * https://github.com/aws/aws-cli/issues/602
-* https://devops.stackexchange.com/questions/255/how-to-performance-test-aws-lambda-functions
 * https://serverlesscode.com/post/aws-lambda-limitations/
 * https://serverless.com/plugins/serverless-pseudo-parameters/
-* https://blog.cloudflare.com/serverless-performance-with-cpu-bound-tasks/
-* https://dashbird.io/blog/exploring-lambda-limitations/
-* https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html
 
 ## RDS
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/APITroubleshooting.html
