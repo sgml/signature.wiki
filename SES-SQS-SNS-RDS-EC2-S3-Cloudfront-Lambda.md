@@ -33,7 +33,7 @@
 
 ## Testing
 * https://wiki.owasp.org/index.php/OWASP_Cloud_Testing_Guide
-* https://www.cvedetails.com/vendor/17201/Palletsprojects.html
+* https://medium.com/@reginald.johnson/testing-aws-lambda-functions-the-easy-way-41cf1ed8c090
 * https://serverless.com/blog/serverless-local-development/
 * https://serverless.com/framework/docs/providers/aws/cli-reference/invoke-local/
 * https://www.jeremydaly.com/developing-serverless-applications-locally-with-the-serverless-cloudside-plugin/
