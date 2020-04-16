@@ -5,3 +5,6 @@
 * https://mobiforge.com/design-development/html5-mobile-web-a-guide-geolocation-api
 * https://whatwebcando.today/geolocation.html
 * https://medium.com/esri-insider/top-10-reasons-to-share-your-data-with-arcgis-open-data-d0c744cd0e87
+* https://qrcodegeneratorfree.online/geo.php
+* https://gis.stackexchange.com/questions/11803/is-the-geo-tag-for-qr-codes-lat-long-or-long-lat
+* https://qrd.by/pet-tag-tracking
