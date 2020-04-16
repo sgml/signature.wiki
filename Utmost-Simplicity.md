@@ -29,6 +29,9 @@
 1. https://www.w3.org/2019/11/website-redesign-rfp.html
 1. https://humanwhocodes.com/blog/2020/02/how-i-think-about-solving-problems/
 
+## Simplest Color Scheme
+1. https://amp.dev/documentation/examples/style-layout/dark_mode_toggle/?format=websites
+
 ## Simplest Wiki
 1. https://trac.webkit.org/wiki
 
