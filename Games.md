@@ -488,6 +488,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Theatrhythm Final Fantasy
 
 ### Action
+* Mega Man Zero Collection
 * de Blob 2
 * Retro Game Challenge
 * Bleach: Blade of Fate
@@ -746,54 +747,55 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 
 
 ## 3DS
-Hyrule Warriors
-Castlevania: Lords of Shadow – Mirror of Fate
-The Legend of Legacy
-The Alliance Alive
-Power Rangers Super Megaforce
-Pokémon Rumble Blast
-Shantae
-Sonic Lost World
-Shakedown: Hawaii
-Lego Batman 3
-Rodea the Sky Soldier
-Spongebob Squarepants: Plankton's Robotic Revenge
-Blaster Master Zero
-Gunman Clive 2
-Detective Pikachu
-Super Mario Maker
-Kirby: Triple Deluxe
-Giana Sisters
-Henry Hatsworth
-Simpsons
-Legend of Spyro
-Sonic Colors
-Bit.Trip Runner
-Mario & Sonic at the Rio 2016 Olympic Games
-Ultimate NES Remix
-Disney Art Academy
-Luigi's Mansion
-Disney Magical World
-Fire Emblem Warriors
-The Legend of Zelda: A Link Between Worlds
-Metroid: Samus Returns
-Captain Toad: Treasure Tracker
-80's Overdrive
-Miitopia
-Hey! Pikmin
-Radiant Historia
-Farming Simulator
-Fantasy Life
-Ace Combat: Assault Horizon Legacy 
-Langrisser Re:Incarnation Tensei
-Shadows of Valentia
-Epic Mickey: Power of Illusion
-Luigi's Mansion: Dark Moon
-Bravely Default
-Professor Layton vs. Phoenix Wright: Ace Attorney
-River City: Knights of Justice
-RPG Maker Fes
-Kirby's Blowout Blast
+* Bloodstained: Curse of the Moon
+* Hyrule Warriors
+* Castlevania: Lords of Shadow – Mirror of Fate
+* The Legend of Legacy
+* The Alliance Alive
+* Power Rangers Super Megaforce
+* Pokémon Rumble Blast
+* Shantae
+* Sonic Lost World
+* Shakedown: Hawaii
+* Lego Batman 3
+* Rodea the Sky Soldier
+* Spongebob Squarepants: Plankton's Robotic Revenge
+* Blaster Master Zero
+* Gunman Clive 2
+* Detective Pikachu
+* Super Mario Maker
+* Kirby: Triple Deluxe
+* Giana Sisters
+* Henry Hatsworth
+* Simpsons
+* Legend of Spyro
+* Sonic Colors
+* Bit.Trip Runner
+* Mario & Sonic at the Rio 2016 Olympic Games
+* Ultimate NES Remix
+* Disney Art Academy
+* Luigi's Mansion
+* Disney Magical World
+* Fire Emblem Warriors
+* The Legend of Zelda: A Link Between Worlds
+* Metroid: Samus Returns
+* Captain Toad: Treasure Tracker
+* 80's Overdrive
+* Miitopia
+* Hey! Pikmin
+* Radiant Historia
+* Farming Simulator
+* Fantasy Life
+* Ace Combat: Assault Horizon Legacy 
+* Langrisser Re:Incarnation Tensei
+* Shadows of Valentia
+* Epic Mickey: Power of Illusion
+* Luigi's Mansion: Dark Moon
+* Bravely Default
+* Professor Layton vs. Phoenix Wright: Ace Attorney
+* River City: Knights of Justice
+* RPG Maker Fes
+* Kirby's Blowout Blast
 
 ## PS4/Xbox1
 Final Fantasy Type-0 HD
