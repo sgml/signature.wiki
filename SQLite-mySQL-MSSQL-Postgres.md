@@ -42,7 +42,27 @@
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
 * https://wiki.postgresql.org/wiki/PostgreSQL_Clients#JackDB
 * https://wiki.postgresql.org/wiki/Don%27t_Do_This
+### JSONB
+* https://www.postgresql.org/docs/11/release-11.html
+* https://www.postgresql.org/docs/11/functions-textsearch.html
+* https://stackoverflow.com/questions/41922828/filtering-on-postgresql-jsonb-column-doesnt-work
+<pre>
 
+
+Output aliases cannot be used in the WHERE part. You have two choices: subquery or duplicate the definition.
+```
+select jsonb_array_elements((ARRAY(select jsonb_array_elements(msg->'root') ele ))[2]::jsonb) filterin
+from js
+where jsonb_array_elements((ARRAY(select jsonb_array_elements(msg->'root') ele ))[2]::jsonb)->>'cid'='CID1';
+```
+or
+```
+SELECT filterin FROM 
+(select jsonb_array_elements((ARRAY(select jsonb_array_elements(msg->'root') ele ))[2]::jsonb) filterin
+from js) data
+WHERE filterin->>'cid'='CID1';
+```
+</pre>
 ## SQLite
 ### Architecture
 * https://medium.com/technology-in-essence/how-sqlite-database-works-b10ac80e4f07
