@@ -47,6 +47,7 @@
 1. Date based IDs for all DOM elements to avoid inline event handlers
 
 ## Simplest SAAS
+* https://cve.mitre.org/
 * https://www.alexa.com/siteinfo/tinyurl.com
 * https://validator.w3.org/checklink
 
