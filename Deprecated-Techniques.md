@@ -85,6 +85,7 @@ duplicate bean annotation classpath circular exception definition collision inje
 * https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/resource-center/analyst-report/analyst-status-quo-creates-security-risk.pdf
 
 ## Design by Committee
+* https://www.slideshare.net/SpringCentral/spring-and-big-data
 * https://marionettejs.com/docs/v4.0.0/upgrade-v3-v4.html
 * https://deprecations.emberjs.com/v3.x/#toc_ember-deprecate-globals-resolver
 * https://news.ycombinator.com/item?id=11708840
