@@ -563,6 +563,7 @@
 * https://hyperboreanhealth.com/mercury-fluoride-and-long-skulls-what-do-they-have-in-common/
 * https://blog.paleohacks.com/belly-boost-shot/
 * https://www.apnews.com/b4c7e8aace4d45bca6d4b2f6b2ee0ac0
+* https://retractionwatch.com/2019/10/25/misguided-and-ineffectual-publisher-offers-mea-culpa-in-retraction-of-paper-questioning-link-between-hiv-and-aids/
 
 # Language Bias
 * https://www.nbc4i.com/news/local-news/more-than-100k-sign-petition-for-msnbc-anchor-to-be-fired-after-racial-slur-allegation/
