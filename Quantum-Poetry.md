@@ -12,3 +12,7 @@ http://poetscollective.org/poetryforms/ghazal/
 https://pennyspoetry.fandom.com/wiki/How_to_write_a_ghazal
 
 https://theunpoetspoems.wordpress.com/poetry-forms/
+
+https://en.wikipedia.org/wiki/Kshetrayya
+
+https://en.wikipedia.org/wiki/Category:Bharatanatyam
