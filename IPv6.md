@@ -14,6 +14,10 @@
 * https://wiki.debian.org/DebianIPv6
 * https://support.google.com/wifi/answer/6361450?hl=en
 
+## Server Configuration
+* https://www.freecodecamp.org/news/how-to-run-ipv6-enabled-docker-containers-on-aws-87e090ab0397/
+* https://www.smarthomebeginner.com/run-pihole-in-docker-on-ubuntu-with-reverse-proxy/
+
 ## Routing
 * https://en.wikibooks.org/wiki/Routing_protocols_and_architectures/IPv6_routing
 
