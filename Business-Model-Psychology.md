@@ -651,6 +651,7 @@ http://www.latimes.com/business/la-fi-us-economy-20180501-story.html
 * https://lawsuitsearch.ohioattorneygeneral.gov/
 * http://www.au.af.mil/au/awc/awcgate/dia/educing_info.pdf
 * car+idling+illegal
+* https://www.thenewsminute.com/article/how-art-devadasis-was-appropriated-create-world-bharatanatyam-38808
 
 # Physical Bias
 * http://navylive.dodlive.mil/2010/07/09/making-fitness-fun/
