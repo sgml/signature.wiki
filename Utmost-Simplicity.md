@@ -29,6 +29,10 @@
 1. https://www.w3.org/2019/11/website-redesign-rfp.html
 1. https://humanwhocodes.com/blog/2020/02/how-i-think-about-solving-problems/
 
+## Simplest Online Training
+1. https://www.section508.gov/training
+1. https://www.internetsociety.org/deploy360/ipv6/training/
+
 ## Simplest Color Scheme
 1. https://amp.dev/documentation/examples/style-layout/dark_mode_toggle/?format=websites
 
