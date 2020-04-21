@@ -16,3 +16,4 @@
 
 ## QA
 * https://stackoverflow.com/questions/48242324/undo-last-alembic-migration
+* https://stackoverflow.com/questions/33705697/alembic-integrityerror-column-contains-null-values-when-adding-non-nullable
