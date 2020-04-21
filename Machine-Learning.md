@@ -100,6 +100,7 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 
 ## Techniques
 * https://rosettacode.org/wiki/Rock-paper-scissors
+* https://stripe.com/blog/fraud-reporting
 * https://www.analyticsvidhya.com/glossary-of-common-statistics-and-machine-learning-terms/
 * https://www.linkedin.com/pulse/predicting-buying-behavior-through-machine-learning-case-mitra/
 * https://www.altexsoft.com/blog/datascience/preparing-your-dataset-for-machine-learning-8-basic-techniques-that-make-your-data-better/
