@@ -9,6 +9,10 @@
 * https://test-ipv6.comcast.net
 * https://test-ipv6.com/
 
+## FAQs
+* https://www.tp-link.com/us/support/faq/881/
+* https://insights.sei.cmu.edu/sei_blog/2018/10/ipv6-adoption-is-your-isp-ready-to-support-ipv6.html
+
 ## Client Configuration
 * https://www.wikihow.com/Disable-IPv6-on-PC-or-Mac
 * https://wiki.debian.org/DebianIPv6
