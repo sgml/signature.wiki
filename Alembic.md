@@ -1,17 +1,18 @@
-## References
-* https://github.com/sqlalchemy/alembic/blob/master/docs/build/branches.rst
-* https://alembic.sqlalchemy.org/en/latest/ops.html
-* https://alembic.sqlalchemy.org/en/latest/api/commands.html?highlight=heads#alembic.command.heads
-* https://alembic-offline.readthedocs.io/en/latest/
-* https://docs.makotemplates.org/en/latest/defs.html
-
 ## Tutorials
+* https://medium.com/the-andela-way/alembic-how-to-add-a-non-nullable-field-to-a-populated-table-998554003134
 * https://docs.securedrop.org/en/latest/development/database_migrations.html
 * https://blog.jerrycodes.com/multiple-heads-in-alembic-migrations/
 * https://gist.github.com/killerswan/22a0d7f93935d26d3b8d
 * https://petegraham.co.uk/rename-postgres-table-with-alembic/
 * https://www.compose.com/articles/schema-migrations-with-alembic-python-and-postgresql/
 * https://jamaicandevelopers.com/p/create-a-database-migration-script-for-kotti
+
+## References
+* https://github.com/sqlalchemy/alembic/blob/master/docs/build/branches.rst
+* https://alembic.sqlalchemy.org/en/latest/ops.html
+* https://alembic.sqlalchemy.org/en/latest/api/commands.html?highlight=heads#alembic.command.heads
+* https://alembic-offline.readthedocs.io/en/latest/
+* https://docs.makotemplates.org/en/latest/defs.html
 
 ## QA
 * https://stackoverflow.com/questions/48242324/undo-last-alembic-migration
