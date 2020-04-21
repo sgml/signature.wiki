@@ -8,6 +8,12 @@
 * https://www.niaid.nih.gov/diseases-conditions/ebola-vaccines
 * https://www.statnews.com/2020/01/07/inside-story-scientists-produced-world-first-ebola-vaccine/
 
+## RCT
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3726253/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4458465/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6258045/
+* https://ssir.org/articles/entry/rcts_not_all_that_glitters_is_gold
+
 ## Singulair / Montelukast
 
 https://en.wikipedia.org/wiki/Montelukast
