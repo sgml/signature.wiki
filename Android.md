@@ -21,6 +21,7 @@ MuPDF Viewer
 Permissions Friendly Apps
 Regexpal
 Tao Te Ching+
+Text Fairy
 Tower of Hanoi
 VuDroid
 
