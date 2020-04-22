@@ -240,6 +240,8 @@ https://www.producthunt.com/posts/mkdev-me
 
 https://www.csustan.edu/accessible-technology-initiative/contact-us
 
+https://mjc.edu/instruction/online/studentcontinuityresources.php
+
 https://www.4cdcareers.net/postings/6388
 
 https://www.owasp.org/index.php/Careers
