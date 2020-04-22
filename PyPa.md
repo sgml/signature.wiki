@@ -11,6 +11,12 @@
 * https://wiki.python.org/moin/Why%20is%20Python%20a%20dynamic%20language%20and%20also%20a%20strongly%20typed%20language
 * https://upload.wikimedia.org/wikipedia/commons/9/91/Python_Programming.pdf
 
+## switch/case method dispatch table
+* python.org/dev/peps/pep-3103/
+* https://www.pydanny.com/why-doesnt-python-have-switch-case.html
+* https://www.python.org/dev/peps/pep-3103/
+* https://www.journaldev.com/15642/python-switch-case
+
 ## Performance Profiling
 * https://marcobonzanini.com/2015/01/05/my-python-code-is-slow-tips-for-profiling/
 * https://wiki.python.org/moin/PythonSpeed/PerformanceTips
