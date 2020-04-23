@@ -32,6 +32,9 @@
 1. https://en.wikipedia.org/wiki/Category:Glossaries_of_computers
 1. https://www.dpsolutions.com/success-center/it-terminology-glossary
 
+## Printers
+1. https://files.support.epson.com/htmldocs/pho22_/pho22_rf/gloss.htm
+
 ## Cultures
 1. http://onlineslangdictionary.com/
 
