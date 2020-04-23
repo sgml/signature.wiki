@@ -2,6 +2,8 @@
 * https://bsmulders.com/2017/06/serverless-iot/
 * https://blog.alexellis.io/your-serverless-raspberry-pi-cluster/
 * https://www.vice.com/en_us/article/epg4xm/amazon-ring-camera-security
+* https://randomnerdtutorials.com/security-access-using-mfrc522-rfid-reader-with-arduino/
+
 
 ## Protocols
 * https://tools.ietf.org/html/rfc7228
