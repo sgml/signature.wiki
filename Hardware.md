@@ -23,6 +23,9 @@ Cell
 1. https://www.samsung.com/ca/support/mobile-devices/galaxy-smartphone-how-to-enter-an-unlock-code/
 1. https://forums.att.com/conversations/other-phones-devices/how-to-unlock-your-att-phone/5defc295bad5f2f606ddc2ce
 
+Hotspot
+1. https://www.t-mobile.com/tablet/franklin-t9-mobile-hotspot?sku=610214660763
+
 Ring
 
 1. https://support.ring.com/hc/en-us/articles/360000019526-Getting-Started-Understanding-the-Emergency-Process
