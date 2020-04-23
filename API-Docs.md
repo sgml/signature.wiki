@@ -69,3 +69,4 @@
 * https://www.oracle.com/corporate/features/jdk9-new-developer-features.html
 * https://get.slack.help/hc/en-us/articles/202528808-Search-in-Slack-#use-search-modifiers
 * https://docs.microsoft.com/en-us/cpp/dotnet/managed-types-cpp-cli?view=vs-2019
+* https://pawjershauge.blogspot.com/2010/03/clr-data-types-and-more.html
