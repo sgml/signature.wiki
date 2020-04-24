@@ -42,9 +42,11 @@
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
 * https://wiki.postgresql.org/wiki/PostgreSQL_Clients#JackDB
 * https://wiki.postgresql.org/wiki/Don%27t_Do_This
+
 ### JSONB
 * https://www.postgresql.org/docs/11/release-11.html
 * https://www.postgresql.org/docs/11/functions-textsearch.html
+* https://compose.com/articles/faster-operations-with-the-jsonb-data-type-in-postgresql/
 * https://stackoverflow.com/questions/41922828/filtering-on-postgresql-jsonb-column-doesnt-work
 <pre>
 
