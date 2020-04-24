@@ -15,6 +15,11 @@
 * https://ssir.org/articles/entry/rcts_not_all_that_glitters_is_gold
 * https://news.stanford.edu/2017/01/06/stanford-researchers-explore-legacy-tuskegee-syphilis-study-today/
 
+## Fat
+* https://www.ncbi.nlm.nih.gov/books/NBK223925/
+* https://www.ncbi.nlm.nih.gov/pubmed/6704963
+* https://www.centrawealth.com.au/lifestyle/the-15-cancer-causing-foods-to-avoid/
+
 ## Singulair / Montelukast
 
 https://en.wikipedia.org/wiki/Montelukast
