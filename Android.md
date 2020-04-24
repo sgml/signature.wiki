@@ -96,6 +96,14 @@ https://play.google.com/store/apps/developer?id=Codecheck+AG
 
 https://play.google.com/store/apps/developer?id=Avni&hl=en_US
 
+## Reverse Engineering
+
+https://reverseengineering.stackexchange.com/questions/12393/reverse-engineering-android-vendor-system-apps
+
+https://reverseengineering.stackexchange.com/questions/15904/can-apk-files-have-protection-against-being-debugged/16002#16002
+
+https://reverseengineering.stackexchange.com/questions/18851/does-android-apk-contain-game-mechanics/18852#18852
+
 ## Editors
 
 https://langserver.org/
