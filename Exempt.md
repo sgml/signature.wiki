@@ -117,6 +117,12 @@ https://www.cpacanada.ca/en/news/canada/2019-04-15-small-business-tax-tips
 https://www.oreilly.com/library/view/the-tax-aspects/9781948580687/text/Sea80670_ch01.xhtml
 http://www.gutenberg.org/cache/epub/11231/pg11231.txt
 
+https://www.bankrate.com/retirement/golden-retirement-benefits-for-congress/
+https://www.opm.gov/faqs/topic/insure/index.aspx?cid=6bf9dd32-d3b9-4fc7-9416-431e535f933a&page=7
+https://dchealthlink.com/glossary
+https://www.opm.gov/healthcare-insurance/insurance-faqs/?cid=6bf9dd32-d3b9-4fc7-9416-431e535f933a&page=4
+
+
 As noted above, this depends on the location of the property. France, for example, has a housing tax:
 
 >Housing tax is established annually according to the taxpayer’s situation on 1 January of the tax year. This tax is collected by the municipality where the taxpayer’s home is located, and is calculated on the net rental value.
