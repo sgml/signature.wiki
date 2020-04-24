@@ -94,6 +94,16 @@ npchrome_frame.dll
 
 ## GSuite
 
+### Docs
+
+https://support.google.com/docs/answer/45893?co=GENIE.Platform%3DAndroid&hl=en
+
+https://support.google.com/docs/answer/45893
+
+https://wordpress.com/support/google-docs/
+
+### Admin
+
 "g suite" "admin" reseller partner licenses
 
 https://www.reddit.com/r/k12sysadmin/
