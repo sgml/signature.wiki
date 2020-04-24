@@ -2,6 +2,7 @@
 * https://github.com/pallets/flask/blob/master/setup.py
 * https://github.com/Delgan/loguru/blob/master/setup.py
 * https://github.com/edgewall/trac/blob/trunk/setup.py
+* https://elder.dev/posts/open-source-virtual-background/
 
 ## pylint
 * http://pylint-messages.wikidot.com/messages:e1136
