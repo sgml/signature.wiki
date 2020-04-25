@@ -866,8 +866,7 @@ Fallout 4
 
 ### Co-Op
 A Way Out
-Warriors Orochi 4
-Dynasty Warriors 9
+Cartoon Network: Battle Crashers
 Sonic Mania
 Portal Knights
 Lego Ninjago
