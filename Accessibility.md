@@ -299,8 +299,16 @@ https://developer.salesforce.com/blogs/2018/01/promote-equality-building-accessi
 
 * https://stackoverflow.com/questions/53576998/focus-reverts-to-text-input-on-first-attempt-to-transfer-it-to-another-element
 
-## Tools
+## Accesskey
 
+* https://www.hobo-web.co.uk/uk-gov-access-keys/
+* https://webaim.org/techniques/keyboard/accesskey
+* https://www.w3.org/WAI/PF/HTML/wiki/Talk:Access/access_key_requirements
+* https://www.w3.org/WAI/UA/TS/html401/cp0101/0101-ACCESSKEY-BUTTON.html
+* https://validator.w3.org/accesskeys.html 
+
+## Tools
+* https://keycode.info/
 * https://developers.google.com/web/tools/chrome-devtools/accessibility/reference
 * https://hacks.mozilla.org/2019/10/auditing-for-accessibility-problems-with-firefox-developer-tools/
 * https://blog.mozilla.org/press/2019/10/mozillas-accessibility-inspector-helps-developers-to-make-websites-and-content-accessible-for-all/
