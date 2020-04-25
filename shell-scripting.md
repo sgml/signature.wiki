@@ -1,6 +1,7 @@
 * https://developer.apple.com/library/archive/documentation/OpenSource/Conceptual/ShellScripting/Introduction/Introduction.html
 * https://en.wikibooks.org/wiki/Bash_Shell_Scripting
 * https://www.tutorialspoint.com/powershell/powershell_alias.htm
+* https://www.johndcook.com/blog/powershellcookbook/
 * https://blogs.msdn.microsoft.com/powershell/2012/06/15/high-level-architecture-of-windows-powershell-workflow-part-1/
 * https://docs.microsoft.com/en-us/powershell/scripting/whats-new/what-s-new-in-powershell-core-60
 * https://docs.oseems.com/general/ssh/set-remove-passphrase
