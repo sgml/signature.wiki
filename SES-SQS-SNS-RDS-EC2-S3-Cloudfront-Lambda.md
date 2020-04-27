@@ -150,6 +150,7 @@
 * https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-auth-using-authorization-header.html
 * https://docs.aws.amazon.com/AmazonS3/latest/dev/ErrorBestPractices.html
 * https://docs.aws.amazon.com/AmazonS3/latest/API/ErrorResponses.html
+* https://webinista.com/updates/restore-deleted-s3-object-versions/
 * https://github.com/aws-amplify/amplify-js/issues/3243
 * https://docs.aws.amazon.com/AmazonS3/latest/dev/UsingSOAPOperations.html
 
