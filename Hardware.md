@@ -71,6 +71,7 @@ RFID
 1. http://eie.uonbi.ac.ke/sites/default/files/cae/engineering/eie/INTELLIGENT%20KEY%20FINDER.pdf
 1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3988747/
 1. http://www.ahg.com/business-mobile-apps-blog/mobile-asset-tracking-technologies.html
+1. https://telecoms.com/category/5g/
 
 RJ45
 
