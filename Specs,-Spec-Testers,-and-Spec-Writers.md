@@ -4,6 +4,7 @@
 * https://homepages.cwi.nl/~steven/
 * https://dbaron.org
 * https://florian.rivoal.net
+* https://gist.github.com/webinista/
 * https://www.broken-links.com/2007/05/15/a-call-for-clarity-in-standards-specifications/
 * https://www.w3.org/blog/2007/03/orthogonal-specifications-is-good/
 * https://www.w3.org/People/howcome/
