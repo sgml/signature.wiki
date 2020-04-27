@@ -410,6 +410,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * http://www.nivot.org/blog/post/2013/05/07/PowerShell-Masochistic-Assembly-Patching-for-Guts-and-Glory
 * https://www.xmlfiles.com/dtd/dtd-validation/
 * https://support.microsoft.com/en-us/help/315533/how-to-validate-an-xml-document-by-using-dtd-xdr-or-xsd-in-visual-basi
+* http://www.mulesoft.org/schema/mule/oauth2/mule-oauth2.xsd
 
 ## Path Finding
 * https://docs.oracle.com/javase/8/docs/technotes/tools/findingclasses.html
