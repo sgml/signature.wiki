@@ -236,6 +236,7 @@ Develop on Heroku, store on Google, control on AWS, share on Azure
 **Backend as a Service**
 * https://loige.co/from-bare-metal-to-serverless/
 * https://toys.lerdorf.com/archives/61-Testing-VPS-solutions.html
+* https://www.oreilly.com/content/implement-oauth0-in-15-minutes-with-firebase/
 * https://www.codeproject.com/Articles/1256245/Integrate-Firebase-Phone-Authentication-With-Larav
 * https://codeburst.io/building-a-serverless-api-using-firebase-cloud-functions-e5a6be42144c
 * https://firebase.google.com/docs/firestore/manage-data/enable-offline
