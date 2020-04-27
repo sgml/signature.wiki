@@ -10,3 +10,6 @@
 
 # Cucumber
 * https://www.testingexcellence.com/selenium-and-cucumber-ui-automation-challenges/
+
+# OAuth
+* https://tools.ietf.org/html/draft-ietf-oauth-assertions-18
