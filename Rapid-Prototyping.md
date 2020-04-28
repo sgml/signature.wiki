@@ -1,3 +1,20 @@
+# Daily
+1. Pull a story
+1. Start the web server
+1. Make edits
+1. Update linting
+1. Update unit tests
+1. Update comments
+1. Code review
+
+# Hourly
+1. Checkout code
+1. Start docker
+1. Sync local env vars to dev; EXCEPT DB
+
+# Presently
+FOCUS; NO DISTRACTIONS; CONCENTRATION
+
 1 Measurement
 1.1 Non-Project Time
 1.2 Non-Development Project Time
