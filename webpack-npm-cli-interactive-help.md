@@ -74,6 +74,9 @@ app                                                       [target]
 </pre>
 
 ## Dockerization
+* https://docs.npmjs.com/using-private-packages-in-a-ci-cd-workflow
+* https://docs.npmjs.com/docker-and-private-modules
+
 <pre>
 FROM node:10
 # use the latest LTS (long term support) version 10 of node
@@ -104,6 +107,9 @@ Create a .dockerignore file in the same directory as your Dockerfile with follow
 * npm-debug.log
 
 This will prevent your local modules and debug logs from being copied onto your Docker image and possibly overwriting modules installed within your image.
+
+### Hardening
+* https://nodesecroadmap.fyi/node-sec-roadmap.pdf
 
 ### Building your image
 Go to the directory that has your Dockerfile and run the following command to build the Docker image. The -t flag lets you tag your image so it's easier to find later using the docker images command:
