@@ -1,5 +1,6 @@
 ## Tutorials
 * https://medium.com/the-andela-way/alembic-how-to-add-a-non-nullable-field-to-a-populated-table-998554003134
+* https://stackoverflow.com/questions/44631175/alembic-how-to-alter-a-foreigenkey-column/44632927#44632927
 * https://docs.securedrop.org/en/latest/development/database_migrations.html
 * https://blog.jerrycodes.com/multiple-heads-in-alembic-migrations/
 * https://gist.github.com/killerswan/22a0d7f93935d26d3b8d
