@@ -8,6 +8,7 @@
 * https://jamaicandevelopers.com/p/create-a-database-migration-script-for-kotti
 
 ## References
+* https://github.com/sqlalchemy/alembic/blob/master/alembic/config.py
 * https://github.com/sqlalchemy/alembic/blob/master/docs/build/branches.rst
 * https://alembic.sqlalchemy.org/en/latest/ops.html
 * https://alembic.sqlalchemy.org/en/latest/api/commands.html?highlight=heads#alembic.command.heads
