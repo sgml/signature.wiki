@@ -19,6 +19,14 @@ https://www.reddit.com/r/vba/comments/6tz0yz/slack_vba_api/
 
 https://stackoverflow.com/questions/28637817/call-slack-api-via-vbscript-rule-in-outlook
 
+## Bash
+
+https://www.bogotobogo.com/Linux/linux-If-elif-else-statement.php
+
+## Batch
+
+https://superuser.com/questions/1480118/how-can-i-configure-microsoft-windows-so-that-each-time-microsoft-windows-gets-l
+
 ## Reference
 
 * http://docs.activestate.com/activeperl/5.10/Windows/WindowsScriptHost.html#elemjob
