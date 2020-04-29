@@ -5,6 +5,7 @@
 * https://serverless-stack.com/chapters/what-is-an-arn.html
 * https://aws.amazon.com/answers/networking/aws-multiple-region-multi-vpc-connectivity/
 * https://livebook.manning.com/book/serverless-architectures-on-aws/chapter-2/108
+* https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-options.html
 
 ## ARNs Dereferencing
 * https://github.com/serverless-heaven/serverless-aws-alias/issues/101
