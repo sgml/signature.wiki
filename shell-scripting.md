@@ -21,6 +21,10 @@
 * https://technet.microsoft.com/en-us/library/bb613488(v=vs.85).aspx
 * https://ss64.com/ps/syntax-run.html
 
+## Bash BNF
+* https://my.safaribooksonline.com/book/operating-systems-and-server-administration/unix/1565923472/syntax/lbs.appd.div.3
+* https://github.com/jalanb/jab/blob/master/src/bash/bash.bnf
+
 ## Escaping Strings
 * https://unix.stackexchange.com/questions/33339/cant-use-exclamation-mark-in-bash
 * https://www.oreilly.com/library/view/learning-the-bash/1565923472/ch01s09.html
