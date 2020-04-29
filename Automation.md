@@ -23,7 +23,8 @@ https://stackoverflow.com/questions/28637817/call-slack-api-via-vbscript-rule-in
 
 https://www.bogotobogo.com/Linux/linux-If-elif-else-statement.php
 
-## Batch
+## Batch / Task Scheduler
+https://docs.microsoft.com/en-us/windows/win32/taskschd/task-scheduler-schema
 
 https://superuser.com/questions/1480118/how-can-i-configure-microsoft-windows-so-that-each-time-microsoft-windows-gets-l
 
