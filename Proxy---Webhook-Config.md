@@ -80,7 +80,12 @@ The subscription request is a POST HTTP request. You can issue it using a comman
 * https://gorillalogic.com/blog/webpack-and-cors/
 * https://expressjs.com/en/resources/middleware/cors.html
 * https://daniel.haxx.se/blog/2016/11/26/https-proxy-with-curl/
-
+### Nuxt
+* https://github.com/nuxt-community/axios-module/issues/126
+* https://nuxtjs.org/faq/http-proxy/
+### Gatsby
+* https://www.gatsbyjs.org/docs/api-proxy/
+ 
 ## Webhooks
 * https://stacygohyunsi.github.io/
 * https://medium.com/@venetucci/a-bot-to-help-you-read-your-way-through-next-4-years-7ba9d80066fc
