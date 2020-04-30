@@ -27,3 +27,13 @@
 * https://www.javaworld.com/article/2076664/java-gets-serial-support-with-the-new-javax-comm-package.html
 * http://www.java2s.com/Code/Java/Development-Class/OpenaserialportusingJavaCommunications.htm
 * https://en.wikibooks.org/wiki/Serial_Programming/Serial_Java
+
+## Debian
+### Browsers
+* https://howtouselinux.net/linux-security-tools/
+* http://dquinton.github.io/debian-install/netinstall/step4.html
+* https://github.com/brave/browser-laptop/blob/master/docs/linuxInstall.md
+* https://linuxg.net/how-to-install-srware-iron-browser-35-on-ubuntu-debian-fedora-centos-opensuse-mageia-openmandriva-and-derivative-systems/
+### X11
+* https://seanthegeek.net/234/graphical-linux-applications-bash-ubuntu-windows/
+* https://www.businessnewsdaily.com/11035-how-to-use-x11-forwarding.html
