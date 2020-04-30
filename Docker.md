@@ -96,6 +96,9 @@ https://docs.docker.com/v17.09/engine/userguide/networking/configure-dns/
 
 https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-private-registry-on-vpn/11117
 
+## X11
+* https://nelkinda.com/blog/xeyes-in-docker/
+
 ## Containers
 https://docs.docker.com/config/containers/live-restore/
 
