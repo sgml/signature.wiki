@@ -1,3 +1,10 @@
+## JSONSchema Forms
+* https://stackoverflow.com/questions/55220981/json-schema-required-validation-set-removed-by-checkbox
+* https://rjsf-team.github.io/react-jsonschema-form/
+* https://github.com/json-schema-org/json-schema-spec/issues/180
+* https://json-schema.org/understanding-json-schema/reference/conditionals.html
+
+## XSLTForms
 <pre>
     <?xml-stylesheet href="../../../xsltforms/xsltforms.xsl" type="text/xsl"?>
     <html xmlns="http://www.w3.org/1999/xhtml" 
