@@ -32,6 +32,8 @@
 * https://www.cubic.org/docs/configuring.htm
 * https://www.computerhope.com/emm386hl.htm
 * https://github.com/search?q=org%3AMicrosoftDocs+regedit+hklm&type=Code
+* https://techcommunity.microsoft.com/t5/ask-the-performance-team/useful-wmic-queries/ba-p/375023
+
 ## Debian
 ### Browsers
 * https://howtouselinux.net/linux-security-tools/
