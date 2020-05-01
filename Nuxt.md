@@ -2,6 +2,12 @@ https://nuxtjs.org/faq/nginx-proxy/
 
 https://vuejs-templates.github.io/webpack/structure.html
 
+https://github.com/vuejs/vuejs.org/blob/master/src/v2/guide/components-edge-cases.md#x-templates
+
+https://vuejsdevelopers.com/2017/03/24/vue-js-component-templates/
+
+https://github.com/vuejs/vue/blob/master/examples/tree/index.html
+
 https://stackoverflow.blog/2020/03/25/tracking-down-performance-pitfalls-in-vue-js/?cb=1
 
 https://markus.oberlehner.net/blog/accessible-custom-vue-form-select-component-simple-but-advanced/
