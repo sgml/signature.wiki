@@ -18,3 +18,6 @@ https://jonathanmh.com/deploying-a-nuxt-js-app-with-docker/
 
 ## v-model
 * https://dev.to/vue-storefront/vue-during-coffee-break-using-v-model-with-custom-components-3bo9
+
+## pub/sub
+* https://pusher.com/tutorials/vue-custom-events
