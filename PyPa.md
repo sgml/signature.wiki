@@ -12,6 +12,13 @@
 * https://wiki.python.org/moin/Why%20is%20Python%20a%20dynamic%20language%20and%20also%20a%20strongly%20typed%20language
 * https://upload.wikimedia.org/wikipedia/commons/9/91/Python_Programming.pdf
 
+## pandas
+* https://www.dataquest.io/blog/pandas-big-data/
+* https://pythonspeed.com/articles/indexing-pandas-sqlite/
+* https://sdsawtelle.github.io/blog/output/large-data-files-pandas-sqlite.html
+* https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.to_pickle.html
+* https://crypto.stackexchange.com/questions/3917/how-to-avoid-a-chicken-and-egg-scenario-with-encrypting-passwords
+
 ## switch/case method dispatch table
 * python.org/dev/peps/pep-3103/
 * https://www.pydanny.com/why-doesnt-python-have-switch-case.html
