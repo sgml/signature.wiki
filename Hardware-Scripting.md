@@ -28,6 +28,10 @@
 * http://www.java2s.com/Code/Java/Development-Class/OpenaserialportusingJavaCommunications.htm
 * https://en.wikibooks.org/wiki/Serial_Programming/Serial_Java
 
+## EMM386
+* https://www.cubic.org/docs/configuring.htm
+* https://www.computerhope.com/emm386hl.htm
+* https://github.com/search?q=org%3AMicrosoftDocs+regedit+hklm&type=Code
 ## Debian
 ### Browsers
 * https://howtouselinux.net/linux-security-tools/
