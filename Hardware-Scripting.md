@@ -40,6 +40,8 @@
 * http://dquinton.github.io/debian-install/netinstall/step4.html
 * https://github.com/brave/browser-laptop/blob/master/docs/linuxInstall.md
 * https://linuxg.net/how-to-install-srware-iron-browser-35-on-ubuntu-debian-fedora-centos-opensuse-mageia-openmandriva-and-derivative-systems/
+
 ### X11
 * https://seanthegeek.net/234/graphical-linux-applications-bash-ubuntu-windows/
 * https://www.businessnewsdaily.com/11035-how-to-use-x11-forwarding.html
+* https://stackoverflow.com/questions/39182483/how-to-use-x-windows-with-emacs-on-windows-10-bash
