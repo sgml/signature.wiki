@@ -4,6 +4,8 @@ https://creativewritersopps.blogspot.com/feeds/posts/default
 
 https://publishedtodeath.blogspot.com/feeds/posts/default
 
+https://kwelijournal.submittable.com/submit/6269/poetry
+
 https://www.bcala.org/bcala-awards/literary-book-award/
 
 https://www.publishersweekly.com/
