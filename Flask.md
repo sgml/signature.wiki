@@ -4,6 +4,8 @@ https://www.cvedetails.com/vendor/17201/Palletsprojects.html
 
 https://pythonise.com/series/learning-flask/python-before-after-request
 
+https://github.com/pallets/flask/blob/master/tests/test_cli.py
+
 https://flask.palletsprojects.com/en/1.1.x/api/#flask.Flask
 
 https://flask.palletsprojects.com/en/1.1.x/patterns/deferredcallbacks/
