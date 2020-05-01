@@ -15,6 +15,8 @@
 * https://www.programmableweb.com/api/viki
 * https://www.programmableweb.com/api/naturecom-opensearch
 
+## CORS
+* http://blogs.reliablepenguin.com/2017/04/13/test-cors-curl
 ## CSRF
 * https://security.stackexchange.com/questions/9096/how-an-iframe-can-cause-xsrf
 * https://security.stackexchange.com/questions/8099/is-it-possible-to-forge-a-post-request
