@@ -1,3 +1,10 @@
+## Localhost
+To copy data:
+* Rename the tables with mock data
+* Copy the table you need from develop
+* Copy the tables which have the foreign keys you need
+* Test with the new data
+
 ## Tutorials
 * https://medium.com/the-andela-way/alembic-how-to-add-a-non-nullable-field-to-a-populated-table-998554003134
 * https://stackoverflow.com/questions/44631175/alembic-how-to-alter-a-foreigenkey-column/44632927#44632927
