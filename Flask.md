@@ -4,6 +4,8 @@ https://www.cvedetails.com/vendor/17201/Palletsprojects.html
 
 https://pythonise.com/series/learning-flask/python-before-after-request
 
+https://github.com/corydolphin/flask-cors/blob/master/tests/core/helper_tests.py
+
 https://tech-habit.info/posts/https-cert-based-auth-with-flask-and-gunicorn
 
 https://stackoverflow.com/questions/29458548/can-you-add-https-functionality-to-a-python-flask-web-server
