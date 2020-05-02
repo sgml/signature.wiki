@@ -167,6 +167,7 @@ Update the key on a component method to force a re-render.
 1. https://www.leighhalliday.com/testing-asynchronous-components-mocks-jest
 1. https://github.com/axios/axios/blob/master/test/specs/options.spec.js
 1. https://github.com/nuxt-community/axios-module/blob/master/docs/extend.md
+1. https://kapeli.com/cheat_sheets/Axios.docset/Contents/Resources/Documents/index
 1. https://axios.nuxtjs.org/options.html#headers
 1. https://axios.nuxtjs.org/extend.html
 
