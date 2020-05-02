@@ -1,0 +1,9 @@
+* https://restfulapi.net/rest-api-n-1-problem/
+* https://ayende.com/blog/3732/solving-the-select-n-1-problem
+* https://www.exakat.io/reports/sylius/datas/analyzers_doc.html
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC528939/
+* https://stackoverflow.com/questions/97197/what-is-the-n1-selects-problem-in-orm-object-relational-mapping?noredirect=1&lq=1
+* https://engineering.shopify.com/blogs/engineering/solving-the-n-1-problem-for-graphql-through-batching
+* https://www.codeproject.com/Articles/102647/Select-N-1-Problem-How-to-Decrease-Your-ORM-Perfor
+* https://medium.com/@gdprao/fixing-hibernate-n-1-problem-in-spring-boot-application-a99c38c5177d
+* https://www.variancejournal.org/articlespress/articles/Fundamental-Boehme.pdf
