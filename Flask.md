@@ -6,6 +6,8 @@ https://pythonise.com/series/learning-flask/python-before-after-request
 
 https://tech-habit.info/posts/https-cert-based-auth-with-flask-and-gunicorn
 
+https://stackoverflow.com/questions/29458548/can-you-add-https-functionality-to-a-python-flask-web-server
+
 https://github.com/pallets/flask/blob/master/tests/test_cli.py
 
 https://flask.palletsprojects.com/en/1.1.x/api/#flask.Flask
