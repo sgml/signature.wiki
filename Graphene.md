@@ -1,5 +1,9 @@
 https://github.com/graphql-python/graphene
 
+https://vincenttechblog.com/building-web-api-with-python-flask-graphql-sqlalchemy-and-postgresql/
+
+https://pypi.org/project/graphene/
+
 https://docs.graphene-python.org/projects/sqlalchemy/en/latest/
 
 https://serverless.com/blog/running-scalable-reliable-graphql-endpoint-with-serverless/
