@@ -25,6 +25,9 @@
 * https://my.safaribooksonline.com/book/operating-systems-and-server-administration/unix/1565923472/syntax/lbs.appd.div.3
 * https://github.com/jalanb/jab/blob/master/src/bash/bash.bnf
 
+## Environment Variables
+* export -n FOO to remove foo
+
 ## Escaping Strings
 * https://unix.stackexchange.com/questions/33339/cant-use-exclamation-mark-in-bash
 * https://www.oreilly.com/library/view/learning-the-bash/1565923472/ch01s09.html
