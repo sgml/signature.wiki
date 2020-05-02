@@ -7,8 +7,12 @@
 * https://petegraham.co.uk/rename-postgres-table-with-alembic/
 * https://www.compose.com/articles/schema-migrations-with-alembic-python-and-postgresql/
 * https://jamaicandevelopers.com/p/create-a-database-migration-script-for-kotti
+* https://blog.miguelgrinberg.com/post/resolving-database-schema-conflicts
+* https://wiki.asterisk.org/wiki/display/AST/Merging+alembic+scripts
 
 ## References
+* https://alembic.sqlalchemy.org/en/latest/api/commands.html
+* http://manpages.ubuntu.com/manpages/bionic/man1/alembic.1.html
 * https://github.com/sqlalchemy/alembic/blob/master/alembic/config.py
 * https://github.com/sqlalchemy/alembic/blob/master/docs/build/branches.rst
 * https://alembic.sqlalchemy.org/en/latest/ops.html
