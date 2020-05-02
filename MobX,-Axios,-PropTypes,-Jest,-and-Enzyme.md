@@ -165,6 +165,8 @@ Update the key on a component method to force a re-render.
 ## Axios
 1. https://codereviewvideos.com/blog/7-things-i-learned-adding-jest-existing-project/
 1. https://www.leighhalliday.com/testing-asynchronous-components-mocks-jest
+1. https://axios.nuxtjs.org/options.html#headers
+1. https://axios.nuxtjs.org/extend.html
 
 ## Enzyme
 * https://github.com/facebook/jest/blob/master/docs/SnapshotTesting.md
