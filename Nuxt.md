@@ -1,3 +1,4 @@
+## Config
 https://nuxtjs.org/faq/nginx-proxy/
 
 https://vuejs-templates.github.io/webpack/structure.html
@@ -19,6 +20,7 @@ https://dev.to/vuevixens/dockerise-your-nuxt-ssr-app-like-a-boss-a-true-vue-vixe
 https://jonathanmh.com/deploying-a-nuxt-js-app-with-docker/
 
 ## Guides
+* https://christopherkade.com/posts/nuxt-cheat-sheet
 * https://www.vuemastery.com/pdf/Nuxtjs-Cheat-Sheet.pdf
 * https://www.vuemastery.com/pdf/Vue-Essentials-Cheat-Sheet.pdf
 * https://devhints.io/vue
