@@ -168,6 +168,7 @@ Update the key on a component method to force a re-render.
 1. https://github.com/axios/axios/blob/master/test/specs/options.spec.js
 1. https://github.com/nuxt-community/axios-module/blob/master/docs/extend.md
 1. https://kapeli.com/cheat_sheets/Axios.docset/Contents/Resources/Documents/index
+1. https://medium.com/swlh/handling-access-and-refresh-tokens-using-axios-interceptors-3970b601a5da
 1. https://www.sitepoint.com/axios-beginner-guide/
 1. https://axios.nuxtjs.org/options.html#headers
 1. https://axios.nuxtjs.org/extend.html
