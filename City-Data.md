@@ -70,6 +70,10 @@ https://www.patterson.k12.ca.us/departments/child_welfare___attendance/intra_and
 
 ## Crops
 
+https://commonsensehome.com/natural-spider-repellents/
+
+https://www.goingevergreen.org/plants-that-repel-spiders.html
+
 https://www.farmprogress.com/crops/sodicity-and-salinity-what-s-difference
 
 https://www.salineagricultureworldwide.com/saline-agriculture
