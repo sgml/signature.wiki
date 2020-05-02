@@ -101,6 +101,9 @@ Antennae
 1. https://www.fcc.gov/media/engineering/dtvmaps
 1. https://nocable.org/compare-long-range-outdoor-antenna-reviews
 
+Glue
+1. https://www.imore.com/sos-my-macbook-charging-cable-fraying-how-do-i-save-it
+
 Fuses
 
 1. http://techinfo.honda.com/rjanisis/pubs/OM/AH/AAC0606OM/enu/AC0606OM.PDF
