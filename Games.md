@@ -870,6 +870,8 @@ Cartoon Network: Battle Crashers
 Sonic Mania
 Portal Knights
 Lego Ninjago
+Lego Jurassic Park
+Lego Villians
 Lego the Incredibles
 Lego Worlds
 Never Alone
