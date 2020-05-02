@@ -29,6 +29,7 @@ https://jonathanmh.com/deploying-a-nuxt-js-app-with-docker/
 * https://github.com/conradknapp/nuxt-news/blob/master/README.md
 * https://github.com/arihantdaga/NuxtStarter/blob/master/src/client/plugins/axios.js
 * https://github.com/mobilegurudevelopment/messaging-apis/blob/master/packages/messaging-api-slack/src/SlackOAuthClient.js
+* https://github.com/nuxt-community/auth-module/blob/dev/src/inc/refresh-controller.ts
 
 ## buefy
 * https://github.com/buefy/buefy/blob/master/CHANGELOG.md
