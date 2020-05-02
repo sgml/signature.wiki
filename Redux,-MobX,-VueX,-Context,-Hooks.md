@@ -48,6 +48,7 @@ React's key prop gives you the ability to control component instances. This allo
 * https://levelup.gitconnected.com/using-the-indexeddb-api-with-react-and-hooks-4e63d83a5d1b
 
 ## VueX
+* https://cheatography.com/fortyseven/cheat-sheets/basic-vuex/
 * https://blog.imaginea.com/migrating-between-redux-and-vuex-part-1/
 * https://www.codementor.io/@petarvukasinovic/redux-vs-vuex-for-state-management-in-vue-js-n10yd7g2f
 * https://adamwathan.me/renderless-components-in-vuejs/
