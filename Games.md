@@ -180,8 +180,14 @@ http://www.amazon.com/dp/B0001VNNE8/
 
 Playstation Now Streaming Console (UPC: 711719052418)
 
-WII U
-========
+## Switch
+* Tennis World Tour
+* SparkLite
+* Moto Racer 4
+* Battle Worlds Kronos 
+* Project Highrise Architect Edition
+
+## WII U
 Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
 
 ## WII
