@@ -539,6 +539,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 
 ### RPG
 * How to Train Your Dragon
+* MySims Agents
 * Radiant Historia
 * Final Fantasy III
 * Chrono Trigger
