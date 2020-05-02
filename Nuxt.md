@@ -25,6 +25,11 @@ https://jonathanmh.com/deploying-a-nuxt-js-app-with-docker/
 * https://www.vuemastery.com/pdf/Vue-Essentials-Cheat-Sheet.pdf
 * https://devhints.io/vue
 
+## Sample Code
+* https://github.com/conradknapp/nuxt-news/blob/master/README.md
+* https://github.com/arihantdaga/NuxtStarter/blob/master/src/client/plugins/axios.js
+* https://github.com/mobilegurudevelopment/messaging-apis/blob/master/packages/messaging-api-slack/src/SlackOAuthClient.js
+
 ## buefy
 * https://github.com/buefy/buefy/blob/master/CHANGELOG.md
 * https://github.com/vue-styleguidist/buefy-styleguide-example/blob/master/docs/pages/documentation/form/Checkbox.vue
