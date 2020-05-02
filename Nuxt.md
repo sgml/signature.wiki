@@ -18,6 +18,11 @@ https://dev.to/vuevixens/dockerise-your-nuxt-ssr-app-like-a-boss-a-true-vue-vixe
 
 https://jonathanmh.com/deploying-a-nuxt-js-app-with-docker/
 
+## Guides
+* https://www.vuemastery.com/pdf/Nuxtjs-Cheat-Sheet.pdf
+* https://www.vuemastery.com/pdf/Vue-Essentials-Cheat-Sheet.pdf
+* https://devhints.io/vue
+
 ## buefy
 * https://github.com/buefy/buefy/blob/master/CHANGELOG.md
 * https://github.com/vue-styleguidist/buefy-styleguide-example/blob/master/docs/pages/documentation/form/Checkbox.vue
