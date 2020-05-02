@@ -6,6 +6,7 @@ To copy new data to the local db instance:
 * Test with the new data
 
 ## Tutorials
+
 * https://medium.com/the-andela-way/alembic-how-to-add-a-non-nullable-field-to-a-populated-table-998554003134
 * https://stackoverflow.com/questions/44631175/alembic-how-to-alter-a-foreigenkey-column/44632927#44632927
 * https://docs.securedrop.org/en/latest/development/database_migrations.html
@@ -19,6 +20,7 @@ To copy new data to the local db instance:
 
 ## References
 * https://alembic.sqlalchemy.org/en/latest/api/commands.html
+* https://alembic.sqlalchemy.org/en/latest/api/config.html
 * http://manpages.ubuntu.com/manpages/bionic/man1/alembic.1.html
 * https://github.com/sqlalchemy/alembic/blob/master/alembic/config.py
 * https://github.com/sqlalchemy/alembic/blob/master/docs/build/branches.rst
