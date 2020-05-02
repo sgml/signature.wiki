@@ -1,6 +1,6 @@
 ## Localhost
-To copy data:
-* Rename the tables with mock data
+To copy new data to the local db instance:
+* Rename the tables that have the old data
 * Copy the table you need from develop
 * Copy the tables which have the foreign keys you need
 * Test with the new data
