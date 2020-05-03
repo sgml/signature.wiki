@@ -11,6 +11,9 @@
 * https://medium.com/aws-enterprise-collection/6-strategies-for-migrating-applications-to-the-cloud-eb4e85c412b4
 * https://yourstory.com/2014/03/ultimate-master-list-revenue-models-web-mobile-companies/
 * https://www.apnews.com/4a8c30e18ec84f60a0aa0178d8485355
+* https://www.marketingcharts.com/featured-30401
+* https://stats.oecd.org/Index.aspx?DataSetCode=RPOP#
+
 
 ## Consolidation Bias
 * https://sagan-production.cfapps.io/blog/2008/05/28/open-source-open-strategy-the-springsource-manifesto
