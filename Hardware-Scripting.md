@@ -28,6 +28,10 @@
 * http://www.java2s.com/Code/Java/Development-Class/OpenaserialportusingJavaCommunications.htm
 * https://en.wikibooks.org/wiki/Serial_Programming/Serial_Java
 
+## Telephony
+* https://www.apnsettingss.com/metropcs-apn-settings/amp/
+* https://bestmvno.com/apn-settings/metropcs-apn-settings/
+
 ## EMM386
 * https://www.cubic.org/docs/configuring.htm
 * https://www.computerhope.com/emm386hl.htm
