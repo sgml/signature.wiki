@@ -6,6 +6,13 @@
 * https://usa.visa.com/dam/VCOM/download/merchants/card-acceptance-guidelines-for-merchants.pdf
 * https://usa.visa.com/dam/VCOM/download/merchants/visa-risk-management-guide-ecommerce.pdf
 
+## Merchants
+* https://www.dinersclubus.com/home/customer-service/customer-service-l2/faq/corporate-cardmembers
+* https://techcrunch.com/2020/04/23/stripe-adds-card-issuing-localized-card-networks-and-expanded-approvals-tool/
+
+## Fraud
+* https://kinsta.com/blog/startups-avoid-stripe/
+
 ## Digital Wallets
 * https://www.creditcards.com/credit-card-news/samsung-pay-apple-pay-google-pay-set-up-security-rewards.php
 * https://usa.visa.com/dam/VCOM/global/visa-everywhere/documents/visa-secure-payments-and-internet-of-things-whitepaper.pdf
