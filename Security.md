@@ -41,6 +41,7 @@ http://www.quuxlabs.com/blog/2010/09/paper-token-gutenbergs-version-of-one-time-
 
 ## References
 * https://www.owasp.org/index.php/OWASP_Periodic_Table_of_Vulnerabilities
+* https://owasp.org/www-pdf-archive/OWASP_Cheatsheets_Book.pdf
 * https://www.mozilla.org/en-US/about/policy/lean-data/build-security/
 * https://html5sec.org/
 * https://blog.it-securityguard.com/bugbounty-papyal-xml-upload-cross-site-scripting-vulnerability/
