@@ -41,3 +41,6 @@ https://jonathanmh.com/deploying-a-nuxt-js-app-with-docker/
 
 ## pub/sub
 * https://pusher.com/tutorials/vue-custom-events
+
+## Internals
+* https://techfindings.one/archives/tag/vue-js
