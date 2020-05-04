@@ -23,8 +23,14 @@
 * http://blogs.reliablepenguin.com/2017/04/13/test-cors-curl
 * https://reqbin.com/req/c-taimahsa
 * https://owasp.org/www-community/attacks/CORS_OriginHeaderScrutiny
+* https://www.wikihow.com/Enable-Cross-Origin-Resource-Sharing-%28CORS%29-for-Sharing-Resource-Using-Apache-Servers%2C-PHP-and-Jquery
+* https://cors-errors.info/faq
+* https://www.w3.org/2011/webappsec/track/actions/46
+* https://wiki.mozilla.org/Security/Origin
 
 ## CSRF
 * https://security.stackexchange.com/questions/9096/how-an-iframe-can-cause-xsrf
 * https://security.stackexchange.com/questions/8099/is-it-possible-to-forge-a-post-request
 * https://blog.codinghorror.com/cross-site-request-forgeries-and-you/
+* https://security.stackexchange.com/questions/158045/is-checking-the-referer-and-origin-headers-enough-to-prevent-csrf-provided-that
+* https://engineering.mixmax.com/blog/modern-csrf/
