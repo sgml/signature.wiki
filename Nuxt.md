@@ -32,6 +32,7 @@ https://jonathanmh.com/deploying-a-nuxt-js-app-with-docker/
 * https://github.com/nuxt-community/auth-module/blob/dev/src/inc/refresh-controller.ts
 
 ## buefy
+* https://github.com/buefy/buefy/blob/master/helper-json/tags.json
 * https://github.com/buefy/buefy/blob/master/CHANGELOG.md
 * https://github.com/vue-styleguidist/buefy-styleguide-example/blob/master/docs/pages/documentation/form/Checkbox.vue
 
