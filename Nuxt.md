@@ -19,6 +19,11 @@ https://dev.to/vuevixens/dockerise-your-nuxt-ssr-app-like-a-boss-a-true-vue-vixe
 
 https://jonathanmh.com/deploying-a-nuxt-js-app-with-docker/
 
+## Lifecycle
+* https://markus.oberlehner.net/blog/renderless-vue-lifecycle-hook-components/
+* https://css-tricks.com/methods-computed-and-watchers-in-vue-js/
+* https://alligator.io/vuejs/component-lifecycle/
+
 ## Guides
 * https://christopherkade.com/posts/nuxt-cheat-sheet
 * https://www.vuemastery.com/pdf/Nuxtjs-Cheat-Sheet.pdf
