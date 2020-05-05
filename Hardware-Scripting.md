@@ -37,6 +37,14 @@
 * https://www.computerhope.com/emm386hl.htm
 * https://github.com/search?q=org%3AMicrosoftDocs+regedit+hklm&type=Code
 * https://techcommunity.microsoft.com/t5/ask-the-performance-team/useful-wmic-queries/ba-p/375023
+* https://wiki.janforman.com/windows
+* http://metadataconsulting.blogspot.com/2016/07/windows-10-registry-size-number-of-keys-number-of-key-value-pairs.html
+* https://www.pcgamingwiki.com/wiki/Microsoft_Windows
+* https://answers.microsoft.com/en-us/windows/forum/all/disable-windows-10-upgrade-remove-software-related/d6c3ae6d-d8a7-4322-bc54-ed007c3f16a3
+* https://microsoft.fandom.com/wiki/Windows_Registry
+* https://www.tenforums.com/tutorials/109799-turn-off-clipboard-history-windows-10-a.html
+* https://support.microsoft.com/en-us/help/310516/how-to-add-modify-or-delete-registry-subkeys-and-values-by-using-a-reg
+
 
 ## Debian
 ### Browsers
