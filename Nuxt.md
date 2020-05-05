@@ -24,6 +24,16 @@ https://jonathanmh.com/deploying-a-nuxt-js-app-with-docker/
 * https://css-tricks.com/methods-computed-and-watchers-in-vue-js/
 * https://alligator.io/vuejs/component-lifecycle/
 
+## Components
+* https://adamwathan.me/renderless-components-in-vuejs/
+* https://markus.oberlehner.net/blog/how-to-pre-render-vue-powered-websites-with-webpack/
+* https://css-tricks.com/building-renderless-vue-components/
+* https://vuejsdevelopers.com/2019/02/11/renderless-component-libraries/
+* https://vuejs.org/v2/guide/components-edge-cases.html
+* https://vuejs.org/v2/guide/components-slots.html
+* https://css-tricks.com/using-scoped-slots-in-vue-js-to-abstract-functionality/
+* https://vuejs.org/v2/cookbook/adding-instance-properties.html
+
 ## Guides
 * https://christopherkade.com/posts/nuxt-cheat-sheet
 * https://www.vuemastery.com/pdf/Nuxtjs-Cheat-Sheet.pdf
@@ -31,6 +41,8 @@ https://jonathanmh.com/deploying-a-nuxt-js-app-with-docker/
 * https://devhints.io/vue
 
 ## Sample Code
+* https://jsfiddle.net/thebigsurf/sewvqspq/
+* https://jsfiddle.net/szabi/davn5bbp/
 * https://github.com/conradknapp/nuxt-news/blob/master/README.md
 * https://github.com/arihantdaga/NuxtStarter/blob/master/src/client/plugins/axios.js
 * https://github.com/mobilegurudevelopment/messaging-apis/blob/master/packages/messaging-api-slack/src/SlackOAuthClient.js
