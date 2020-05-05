@@ -17,6 +17,7 @@
 * https://security.stackexchange.com/questions/72849/pci-dss-mask-pan-and-log-individual-access-to-pan
 * https://www.pcisecuritystandards.org/pci_security/glossary
 * https://www.pcicomplianceguide.org/whats-the-best-practice-for-masking-or-truncating-pan/
+* https://www.pcicomplianceguide.org/4-ways-to-avoid-security-compliance-overload/
 
 ## Digital Wallets
 * https://www.creditcards.com/credit-card-news/samsung-pay-apple-pay-google-pay-set-up-security-rewards.php
