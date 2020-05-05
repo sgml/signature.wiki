@@ -13,6 +13,11 @@
 ## Fraud
 * https://kinsta.com/blog/startups-avoid-stripe/
 
+## DSS
+* https://security.stackexchange.com/questions/72849/pci-dss-mask-pan-and-log-individual-access-to-pan
+* https://www.pcisecuritystandards.org/pci_security/glossary
+* https://www.pcicomplianceguide.org/whats-the-best-practice-for-masking-or-truncating-pan/
+
 ## Digital Wallets
 * https://www.creditcards.com/credit-card-news/samsung-pay-apple-pay-google-pay-set-up-security-rewards.php
 * https://usa.visa.com/dam/VCOM/global/visa-everywhere/documents/visa-secure-payments-and-internet-of-things-whitepaper.pdf
