@@ -30,6 +30,9 @@
 * https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
 
 ## Postgres
+* https://github.com/dbcli/pgcli/blob/master/tests/test_sqlcompletion.py
+* https://github.com/dbcli/pgcli/blob/master/changelog.rst
+* https://www.pgcli.com/commands
 * https://x-team.com/blog/automatic-timestamps-with-postgresql/
 * https://www.postgresql.org/docs/9.2/plpgsql-trigger.html
 * https://postgis.net/workshops/postgis-intro/history_tracking.html
