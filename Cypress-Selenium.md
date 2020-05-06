@@ -1,4 +1,11 @@
 * https://hackernoon.com/the-world-needs-an-alternative-to-selenium-so-we-built-one-zrk3j3nyr
+* https://blog.logrocket.com/cypress-io-the-selenium-killer/
+* https://www.deque.com/blog/how-to-test-for-accessibility-with-cypress/
+* https://dev.to/bahmutov/unit-testing-vuex-data-store-using-cypress-io-test-runner-3g4n
+* https://gorillalogic.com/blog/e2e-testing-with-cypress-automation-ui-rest-api/
+* https://damiencosset.com/posts/getting-started-cypress/
+* https://www.ackee.cz/blog/en/cypress-testing/
+* https://circleci.com/blog/streamlined-web-application-testing-with-the-cypress-circleci-orb/
 * https://github.com/cypress-io/cypress/issues/310#issue-191595673
 * https://docs.cypress.io/guides/guides/network-requests.html#Stub-Responses
 * https://docs.cypress.io/faq/questions/using-cypress-faq.html
