@@ -27,6 +27,10 @@
 * https://www.npmjs.com/package/react-server-routing-example
 * https://github.com/BiteBit/koa-oai-router
 
+## Client Side Routes
+* https://github.com/vuejs/vue-router/issues?q=is%3Aissue+navigationduplicated+
+* https://routify.dev/guide/navigation
+
 ## Module Mapping
 * https://medium.com/@timoxley/named-exports-as-the-default-export-api-670b1b554f65
 * https://symphonyoss.atlassian.net/wiki/spaces/WGA/pages/80974147/RESTful+API+Design+Guidelines
