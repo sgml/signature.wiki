@@ -7,6 +7,7 @@
 * https://www.ackee.cz/blog/en/cypress-testing/
 * https://circleci.com/blog/streamlined-web-application-testing-with-the-cypress-circleci-orb/
 * https://github.com/cypress-io/cypress/issues/310#issue-191595673
+* https://github.com/cypress-io/cypress-example-recipes/blob/master/examples/server-communication__xhr-assertions/cypress/integration/spec.js
 * https://docs.cypress.io/guides/guides/network-requests.html#Stub-Responses
 * https://docs.cypress.io/faq/questions/using-cypress-faq.html
 * https://www.cypress.io/blog/2017/05/05/atom-test-utils/
