@@ -1,5 +1,16 @@
 achsah keturah kezia jael asherah alizia zulaikha
 
+blanche k bruce 
+p.b.s. pinchback
+rufus herron
+major robert russa moton
+bishop george w clinton
+major john r lynch
+john m langston
+"bring education to their homes and their daily work and play"
+
+
+
 https://www.urbandictionary.com/define.php?term=Alizia
 
 https://geekfeminism.wikia.org/wiki/List_of_Women_Characters_in_Video_Games
