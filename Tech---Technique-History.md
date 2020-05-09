@@ -227,4 +227,6 @@ https://en.wikipedia.org/w/index.php?title=Category:Films_about_race_and_ethnici
 
 https://www.du-bruit.com/samples-tupac.html
 
+https://www.phoenix.gov/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf
+
 https://2paclegacy.net/11-2-pac-late-night-better-dayz-disc-1/
