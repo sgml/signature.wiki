@@ -219,6 +219,12 @@ https://2pacsalbums.blogspot.com/2014/04/the-og-albums-rare-unreleased-tracks.ht
 
 https://mixtapewire.com/2014/05/2pac-life-ghetto-star/
 
+https://www.thehistorymakers.org/biography/reverend-dr-herbert-d-daughtry
+
+http://heymse.blogspot.com/2014/03/rev-dr-herbert-daughtrypastoractoreduca.html
+
+https://en.wikipedia.org/w/index.php?title=Category:Films_about_race_and_ethnicity
+
 https://www.du-bruit.com/samples-tupac.html
 
 https://2paclegacy.net/11-2-pac-late-night-better-dayz-disc-1/
