@@ -174,6 +174,8 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 
 ## Feature Parity
 * title:not title:lightning site:help.salesforce.com
+* https://developer.salesforce.com/docs/atlas.en-us.api_cti.meta/api_cti/sforce_api_cti_intro_lightning_vs_classic_methods.htm
+* https://developer.salesforce.com/docs/atlas.en-us.api_console.meta/api_console/sforce_api_console_js_lightning_parity.htm
 * https://releasenotes.docs.salesforce.com/en-us/summer18/release-notes/rn_files_replacing_flash.htm
 * https://www.jitendrazaa.com/blog/salesforce/using-salesforcedx-sfdx-with-non-scratch-orgs/
 * https://github.com/afawcett/dependencies-cli/wiki/How-to-untangle-an-Org-into-Packages
