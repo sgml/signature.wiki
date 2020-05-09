@@ -18,6 +18,7 @@
 ## Ports
 * https://support.ringcentral.com/s/article/Port-Forwarding-and-Port-Triggering?language=en_US#
 * https://www.techradar.com/news/networking/how-to-secure-your-tcp-ip-ports-633089
+* https://heipei.io/2015/02/26/SSH-Agent-Forwarding-considered-harmful/
 
 ## Sockets
 * https://en.wikipedia.org/wiki/HTTP_tunnel#HTTP_CONNECT_tunneling
