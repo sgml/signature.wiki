@@ -3,6 +3,10 @@
 * https://www.php.net/manual/en/function.set-exception-handler.php
 
 ## Python
+>TypeError: string indices must be integers
+Pass a list or an array rather than a dict or object
+
+### Recipes
 * http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
 * https://docs.python.org/3/reference/datamodel.html
 * https://www.python.org/doc/essays/metaclasses/
