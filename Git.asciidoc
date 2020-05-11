@@ -270,6 +270,8 @@ http://help.manuscript.com/7984/mercurial-branches-versus-kiln-branches
 ## References
 https://www.linux.org/docs/man7/gitrevisions.html
 
+https://help.github.com/en/github/searching-for-information-on-github/searching-issues-and-pull-requests
+
 http://people.irisa.fr/Anthony.Baire/git/git-advanced-handout.pdf
 
 https://github.com/git/git/blob/master/Documentation/git-checkout.txt
