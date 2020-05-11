@@ -24,6 +24,10 @@
 
 ## API
 * https://docs.cypress.io/api/events/catalog-of-events.html#App-Events
-* https://docs.cypress.io/guides/guides/debugging.html#Anatomy-of-an-error
 * https://www.jondjones.com/frontend/javascript/testing/useful-code-snippets-to-help-you-write-cypress-tests/
+
+## Debugging
+To see all events, open devtools in the Cypress browser window and type the following in the console:
+ `localStorage.debug = 'cypress:*'`
 * https://docs.cypress.io/guides/references/best-practices.html
+* https://docs.cypress.io/guides/guides/debugging.html#Anatomy-of-an-error
