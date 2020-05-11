@@ -21,7 +21,9 @@
 * https://github.com/cypress-io/cypress/blob/master/packages/driver/test/cypress/integration/commands/navigation_spec.coffee
 * https://github.com/qajatin/cypress-loandolphin/blob/fc23d79803a9d8d2e07e58618c0d69bf0ea28ff9/cypress/support/create-post/steps/step1.js
 * https://github.com/qajatin/cypress-loandolphin/blob/fc23d79803a9d8d2e07e58618c0d69bf0ea28ff9/cypress/support/dashboard/actions/index.js
+
 ## API
 * https://docs.cypress.io/api/events/catalog-of-events.html#App-Events
 * https://docs.cypress.io/guides/guides/debugging.html#Anatomy-of-an-error
 * https://www.jondjones.com/frontend/javascript/testing/useful-code-snippets-to-help-you-write-cypress-tests/
+* https://docs.cypress.io/guides/references/best-practices.html
