@@ -4,6 +4,7 @@
 
 ## Knowledge Bias
 * https://en.wikipedia.org/wiki/Jeopardy!_audition_process
+* https://www.chicagotribune.com/business/blue-sky/ct-mitra-dutta-uic-gender-diversity-bsi-20150915-story.html
 * https://www.apnews.com/BusinessWire/d5d005bb970341028eb9c5cf1e6ce59b
 * https://www.apnews.com/c18886af6ba7432db5a27f0d9fef1e15
 * https://synchchaos.com/essay-from-ayokunle-adeleye-13/
