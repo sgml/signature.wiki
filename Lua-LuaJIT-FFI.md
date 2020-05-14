@@ -24,6 +24,8 @@ https://www.mediawiki.org/wiki/Manual:Coding_conventions/Lua
 
 Lua for JS Developers:
 
+https://benchmarksgame-team.pages.debian.net/benchmarksgame/fastest/lua.html
+
 http://phrogz.net/Lua/LearningLua_FromJS.html
 
 http://daurnimator.github.io/lua.vm.js/lua.vm.js.html
