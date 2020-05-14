@@ -7,6 +7,8 @@
 
 # pyTest
 * https://docs.pytest.org/en/latest/monkeypatch.html
+* https://holgerkrekel.net/2009/03/03/monkeypatching-in-unit-tests-done-right/
+* https://www.patricksoftwareblog.com/monkeypatching-with-pytest/
 
 # Cucumber
 * https://www.testingexcellence.com/selenium-and-cucumber-ui-automation-challenges/
