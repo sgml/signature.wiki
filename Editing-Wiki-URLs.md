@@ -1,11 +1,11 @@
 // Chrome Extension
 Copy the URL
-Use the Github API
+Use accesskeys to make edits
 Update the wiki
 Close the tab
 
-* https://www.npmjs.com/package/markdown-link-check
 * https://twitter.com/search?q=%23visualforce
+* https://www.npmjs.com/package/markdown-link-check
 * https://github.com/DoclerLabs/HaxelibPackager
 * https://reactjsexample.com/tag/video/
 * https://hacks.mozilla.org/2017/04/replace-bootstrap-layouts-with-css-grid/
