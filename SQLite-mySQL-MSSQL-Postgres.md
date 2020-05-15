@@ -4,6 +4,12 @@
 ## ANSI SQL 
 * https://modern-sql.com/blog/2017-06/whats-new-in-sql-2016
 * https://cs.ulb.ac.be/public/_media/teaching/infoh415/tempfeaturessql2011.pdf
+* https://www.oracle.com/technetwork/database/database-technologies/rdb/0307-sql1999-130211.pdf
+* https://crate.io/docs/sql-99/en/latest/chapters/01.html
+* https://stackoverflow.com/questions/1599050/will-ansi-join-vs-non-ansi-join-queries-perform-differently
+* https://www.databasejournal.com/features/mysql/querying-multiple-mysql-tables.html
+* https://dba.stackexchange.com/questions/212200/how-do-i-do-a-join-in-ansi-sql-89-syntax
+* https://en.wikibooks.org/wiki/SQL_Dialects_Reference/Print_version
 
 ## SQLAlchemy
 * https://docs.sqlalchemy.org/en/13/core/connections.html?highlight=dispose#sqlalchemy.engine.Engine.dispose
