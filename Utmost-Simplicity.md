@@ -36,6 +36,9 @@
 ## Simplest Color Scheme
 1. https://amp.dev/documentation/examples/style-layout/dark_mode_toggle/?format=websites
 
+## Simplest Social Network
+1. http://pinboard.in/tour/
+
 ## Simplest Wiki
 1. https://trac.webkit.org/wiki
 
