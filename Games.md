@@ -751,7 +751,7 @@ Smuggler's Run ( UPC: 710425241260 )
 Pikmin - $10 ( UPC: 045496960025 )
 Pinball Hall of Fame - $5
 Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
-
+Midway Arcade Treasures
 
 ## 3DS
 * Bloodstained: Curse of the Moon
