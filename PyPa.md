@@ -19,6 +19,9 @@
 * https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.to_pickle.html
 * https://crypto.stackexchange.com/questions/3917/how-to-avoid-a-chicken-and-egg-scenario-with-encrypting-passwords
 
+## arguments
+* https://linux.die.net/diveintopython/html/power_of_introspection/optional_arguments.html
+
 ## switch/case method dispatch table
 * python.org/dev/peps/pep-3103/
 * https://www.pydanny.com/why-doesnt-python-have-switch-case.html
