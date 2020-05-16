@@ -118,6 +118,7 @@
 
 # Obit Bias
 * https://www.legacy.com/obituaries/erietimesnews/obituary.aspx?n=ashley-ann-kuzma&pid=194059148
+* https://www.decostainc.com/past/
 
 # Bearer UCC Bias
 * https://en.wikipedia.org/wiki/Frane_Selak
