@@ -144,11 +144,19 @@ Use the following process:
 . https://blogs.msdn.microsoft.com/africaapps/2013/11/05/creating-a-wimp-stack-windows-server-iis-mysql-php-on-windows-azure/
 . https://trends.builtwith.com/websitelist/IIS/Denmark
 
-== Citrix/VMWare/VirtualBox
+## Citrix/VMWare/VirtualBox
 * https://support.citrix.com/article/CTX137987
 * https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/
 
-== node.js
+## WSGI
+* https://www.python.org/dev/peps/pep-3333/#error-handling
+* http://code.activestate.com/recipes/576906-python-3-wsgi-server/
+* https://thejimmyg.github.io/pylonsbook/en/1.0/the-web-server-gateway-interface-wsgi.html
+* https://werkzeug.palletsprojects.com/en/0.15.x/wsgi/
+* https://wsgi.readthedocs.io/en/latest/specifications.html
+* http://ivory.idyll.org/articles/wsgi-intro/what-is-wsgi.html
+* http://wsgi.tutorial.codepoint.net/intro
+## node.js
 * https://raygun.com/blog/hapi-vs-express/
 * https://hapi.dev/tutorials/expresstohapi/?lang=en_US
 wds disconnected https -angular -windows
