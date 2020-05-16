@@ -112,7 +112,7 @@ Interactive Patch of Selected Files or Commits
 
     git checkout -b myDevIntgrMerge #new branch
 
-    git checkout -p origin/dev-intgr -- src/ #pick branch and subdirectories
+    git checkout -p origin/foo -- ./test #pick branch and subdirectories
 
 Auto Conflict Resolution
 
@@ -237,6 +237,13 @@ login myusername
 password mypassword
     
 
+## Patch Mode
+https://www.codementor.io/@maksimivanov/add-specific-lines-with-git-patch-eais7k69j
+
+https://thoughtbot.com/blog/intent-to-add
+
+https://dev.to/krnsk0/a-thorough-introduction-to-git-s-interactive-patch-mode-4bl6
+
 ## History
 
 https://www.theregister.co.uk/2005/04/14/torvalds_attacks_tridgell/
@@ -268,6 +275,8 @@ https://thenewstack.io/microsoft-forged-scalable-git/
 http://help.manuscript.com/7984/mercurial-branches-versus-kiln-branches
 
 ## References
+https://docs.microsoft.com/en-us/archive/msdn-magazine/2017/august/devops-git-internals-architecture-and-index-files
+
 https://www.linux.org/docs/man7/gitrevisions.html
 
 https://help.github.com/en/github/searching-for-information-on-github/searching-issues-and-pull-requests
