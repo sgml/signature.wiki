@@ -4,6 +4,11 @@ Blu-Ray
 1. https://www.panasonic.com/my/consumer/home-entertainment/blu-ray-dvd.html
 1. http://av.jpn.support.panasonic.com/support/global/cs/bd/app/
 
+Disc Repair
+
+1. https://gistgear.com/electronics/tv/disc-repair-kits
+1. https://www.lifewire.com/best-cd-repair-kits-4159771
+
 HDD
 
 1. https://www.newegg.com/silicon-power-model-sp010tbphda60s3k-1tb/p/N82E16822301022
