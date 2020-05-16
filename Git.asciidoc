@@ -238,6 +238,7 @@ password mypassword
     
 
 ## Patch Mode
+
 https://www.codementor.io/@maksimivanov/add-specific-lines-with-git-patch-eais7k69j
 
 https://thoughtbot.com/blog/intent-to-add
@@ -274,8 +275,22 @@ https://thenewstack.io/microsoft-forged-scalable-git/
 
 http://help.manuscript.com/7984/mercurial-branches-versus-kiln-branches
 
-## References
+## Architecture
 https://docs.microsoft.com/en-us/archive/msdn-magazine/2017/august/devops-git-internals-architecture-and-index-files
+
+https://wiki.gentoo.org/wiki/Git
+
+http://www.linuxfromscratch.org/blfs/view/svn/general/git.html
+
+https://www.freshports.org/devel/git/
+
+## Search Engine
+
+https://github.com/git/git/blob/master/Documentation/git-grep.txt
+
+https://www.endpoint.com/blog/2010/04/26/make-git-grep-recurse-into-submodules
+
+## References
 
 https://www.linux.org/docs/man7/gitrevisions.html
 
