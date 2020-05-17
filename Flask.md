@@ -41,3 +41,11 @@ https://coddyschool.com/upload/Flask_Web_Development_Developing.pdf
 https://stackoverflow.com/questions/10999990/get-raw-post-body-in-python-flask-regardless-of-content-type-header?rq=1
 
 https://stackoverflow.com/questions/10434599/get-the-data-received-in-a-flask-request
+
+## pytest-flask
+* https://stackoverflow.com/questions/45703591/how-to-send-post-data-to-flask-using-pytest-flask
+* https://stackoverflow.com/questions/30249082/python-flask-test-client-doesnt-have-request-authorization-with-pytest
+* https://stackoverflow.com/questions/46846762/flask-jwt-extended-fake-authorization-header-during-testing-pytest
+* https://stackoverflow.com/questions/38545913/accessing-flask-test-client-session-in-pytest-test-when-using-an-app-factory
+* https://stackoverflow.com/questions/56939383/flaskpytestsqlalchemy-cant-create-and-drop-tables-when-run-pytest-using-flas
+* https://stackoverflow.com/questions/57312603/how-to-completely-teardown-flask-app-after-each-test-in-pytest
