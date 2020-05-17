@@ -777,7 +777,7 @@ Midway Arcade Treasures
 * Simpsons
 * Legend of Spyro
 * Sonic Colors
-* Bit.Trip Runner
+* Bit.Trip Collection
 * Mario & Sonic at the Rio 2016 Olympic Games
 * Ultimate NES Remix
 * Disney Art Academy
@@ -1240,6 +1240,7 @@ Lode Runner 3-D
 Rocket: Robot on Wheels
 
 PS2
+SNK Arcade Classics Vol. 1
 Get on da Mic
 MTV Music Generator 2
 Power Rangers: Super Legends
