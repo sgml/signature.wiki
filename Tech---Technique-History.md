@@ -241,3 +241,7 @@ https://www.du-bruit.com/samples-tupac.html
 https://www.phoenix.gov/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf
 
 https://2paclegacy.net/11-2-pac-late-night-better-dayz-disc-1/
+
+https://www.xfinity.com/networkmanagement
+
+http://www.encyclopediadubuque.org/index.php?title=KNIGHTS_OF_LABOR
