@@ -172,4 +172,9 @@ https://help.webex.com/en-us/WBX264/How-Do-I-Allow-Webex-Meetings-Traffic-on-My-
 
 https://d1nmyq4gcgsfi5.cloudfront.net/fileMedia/4588769e-3624-4778-9aa6-9456e8336a2f/URL%20API%20WBS%2027%20Ref%20Guide.pdf
 
+https://www.dslreports.com/forum/r32629626-Price-I-just-don-t-get-it~start=30
+
+http://www.dslreports.com/faq/15643
+
+https://www.xfinity.com/networkmanagement
 * https://gilks.github.io/post/cisco-hostscan-bypass/
