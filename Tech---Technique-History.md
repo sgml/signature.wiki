@@ -242,6 +242,10 @@ https://www.phoenix.gov/pddsite/Documents/HP/pdd_hp_pdf_00082.pdf
 
 https://2paclegacy.net/11-2-pac-late-night-better-dayz-disc-1/
 
-https://www.xfinity.com/networkmanagement
-
 http://www.encyclopediadubuque.org/index.php?title=KNIGHTS_OF_LABOR
+
+https://kids.kiddle.co/Knights_of_Labor
+
+https://www.thoughtco.com/1886-haymarket-square-riot-chicago-1773901
+
+http://gossipsloth.com/article/knights-of-labor
