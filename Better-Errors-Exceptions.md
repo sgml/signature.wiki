@@ -9,6 +9,8 @@ Pass a list or an array rather than a dict or object
 >UnboundLocalError: local variable 'foo' referenced before assignment
 Define the variable a default value outside of an `if` statement
 
+>SQLAlchemy Invalidrequesterror: fix constructor call that references the table class to use named parameters
+
 ### Recipes
 * http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
 * https://docs.python.org/3/reference/datamodel.html
