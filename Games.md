@@ -807,6 +807,7 @@ Midway Arcade Treasures
 ## PS4/Xbox1
 Final Fantasy Type-0 HD
 Trine: Ultimate Collection
+Mafia: Trilogy
 Transformers Devastation
 Tomb Raider: Definitive Edition
 Rise of the Tomb Raider
