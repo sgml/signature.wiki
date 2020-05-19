@@ -21,6 +21,9 @@
     International: Intl
     Applications: Apps
 
+## CodeGen
+* https://www.tablesgenerator.com/markdown_tables
+
 ## Static Site Markdown
 * https://www.staticgen.com/usmu
 
