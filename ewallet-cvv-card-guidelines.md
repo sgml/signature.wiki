@@ -9,6 +9,7 @@
 ## Last 4
 * https://www.dataprivacyandsecurityinsider.com/2018/09/the-importance-of-protecting-the-last-four-digits-of-your-social-security-number/
 * https://support.microsoft.com/en-us/office/display-only-the-last-four-digits-of-identification-numbers-ef699b5f-8b85-4226-ac11-2a568c8a9fe1
+* https://www.sciencedirect.com/topics/computer-science/card-verification
 
 ## Merchants
 * https://www.dinersclubus.com/home/customer-service/customer-service-l2/faq/corporate-cardmembers
