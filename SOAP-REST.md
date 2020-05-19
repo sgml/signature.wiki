@@ -2,6 +2,10 @@ https://aws.amazon.com/blogs/compute/redirection-in-a-serverless-api-with-aws-la
 
 http://developer.ebay.com/devzone/finding/concepts/MakingACall.html
 
+https://docs.microsoft.com/en-us/iis-administration/api/crud
+
+https://restfulapi.net/http-methods/
+
 https://www.oreilly.com/ideas/how-a-restful-api-server-reacts-to-requests
 
 http://webreference.com/authoring/web_service/index-2.html
