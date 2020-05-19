@@ -68,6 +68,7 @@
 * https://en.wikipedia.org/wiki/PeoplePerHour
 
 # Experimentation Bias
+* https://asiatimes.com/2020/05/the-hazards-of-human-animal-chimera-experiments/
 * https://9to5mac.com/2018/03/28/making-the-grade-why-apples-education-strategy-is-not-based-on-reality/
 * https://www.theverge.com/2018/3/29/17173362/apple-swift-playgrounds-xcode-cliff-ipad-learn-to-code-education
 * https://webkit.org/debugging-webkit/
