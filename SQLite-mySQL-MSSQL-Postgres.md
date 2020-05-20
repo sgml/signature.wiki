@@ -18,6 +18,8 @@
 ## SQLAlchemy
 * https://docs.sqlalchemy.org/en/13/core/connections.html?highlight=dispose#sqlalchemy.engine.Engine.dispose
 * https://docs.sqlalchemy.org/en/13/core/events.html?highlight=dispose#sqlalchemy.events.ConnectionEvents.engine_disposed
+* https://lucumr.pocoo.org/2011/7/19/sqlachemy-and-you/
+* https://overiq.com/sqlalchemy-101/crud-using-sqlalchemy-orm/
 * https://stackoverflow.com/questions/43128475/generate-schema-sql-with-sqlalchemy
 * https://docs.sqlalchemy.org/en/13/orm/examples.html#extending-the-orm
 * https://capnfabs.net/posts/sqlalchemy-connection-management/
