@@ -192,6 +192,7 @@ Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-s
 
 ## WII
 * Rodea the Sky Soldier -  ( UPC: 813633015156) https://www.gamestop.com/PickUpAtStore/Request/143248/695
+* Dragon Ball: Revenge of King Picollo - 0 ( UPC: 722674800235 ) http://www.ebgames.com/Catalog
 * Okami - 0 ( UPC: 013388350070 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=13117
 * Bully - 0 ( UPC: 710425342998 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=15306
 * Drawn to Life: The Next Chapter
@@ -243,7 +244,7 @@ Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-s
 * Drawn to Life: The Next Chapter - 0 ( UPC: 785138302270 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=75006
 * Sin and Punishment: Star Successor - 0 ( UPC: 045496901820 )
 * Shiren the Wanderer - 0 ( UPC: 730865700073 )
-* Dragon Ball: Revenge of King Picollo - 0 ( UPC: 722674800235 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=75475
+/ProductDetails.aspx?product_id=75475
 * Rampage: Total Destruction
 * Disaster: Day of Crisis ( UPC: 45496366445 )
 * Tiger Woods 10 -  ( UPC: 014633190199 )
@@ -1058,6 +1059,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Remember Me
 
 ### Single-Player
+* Earth Defense Force 2025
 * Persona 5
 * Steins;Gate
 * Drakengard 3
