@@ -13,6 +13,7 @@
 * https://www.cypress.io/blog/2017/05/05/atom-test-utils/
 
 ## Issues
+* https://github.com/cypress-io/cypress/issues/5577
 * https://github.com/cypress-io/cypress/issues/4062
 * https://github.com/cypress-io/cypress/issues/1805
 * https://github.com/cypress-io/cypress/issues/5577
