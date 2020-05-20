@@ -53,6 +53,8 @@ https://the-eye.eu/public/Books/IT%20Various/OReilly%20Designing%20Evolvable%20W
 
 http://www.oreilly.com/catalog/errata.csp?isbn=9780596518189
 
+https://landing.google.com/sre/sre-book/toc/
+
 http://shop.oreilly.com/product/9780596521196.do
 
 http://shop.oreilly.com/product/9780470069172.do
