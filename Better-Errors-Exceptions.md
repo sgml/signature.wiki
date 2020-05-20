@@ -16,6 +16,7 @@ Define the variable a default value outside of an `if` statement
 >AttributeError: 'NoneType' object has no attribute 'get_meta': If SQLAlchemy, the query returned no records
 
 >TypeError: Object of type BaseQuery is not JSON serializable: Object needs to be iterated through and appended to a list
+>sqlalchemy.exc.InvalidRequestError: Table 'XXXX' is already defined for this MetaData instance: The sqlalchemy method call is not returning properly
 
 >TypeError: check_vendor() takes 2 positional arguments but 3 were given: `self` needs to be added to the args list
 
