@@ -4,27 +4,36 @@
 
 ## Python
 >TypeError: string indices must be integers
+
 Pass a list or an array rather than a dict or object
 
 >UnboundLocalError: local variable 'foo' referenced before assignment
+
 Define the variable a default value outside of an `if` statement
 
 >SQLAlchemy Invalidrequesterror: 
-fix constructor call that references the table class to use named parameters
+
+Fix the constructor call that references the table class to use named parameters
 
 >AttributeError: 'Flask' object has no attribute 'InvalidUsage': 
-request JSON is improperly formatted
+
+The request JSON is improperly formatted
 
 >AttributeError: 'NoneType' object has no attribute 'get_meta': 
-If SQLAlchemy, the query returned no records
+
+If SQLAlchemy, the query returned no records; otherwise the dot notation parent object does not exist
 
 >TypeError: Object of type BaseQuery is not JSON serializable: 
+
 Object needs to be iterated through and appended to a list
 
 >sqlalchemy.exc.InvalidRequestError: Table 'XXXX' is already defined for this MetaData instance: 
+
 The sqlalchemy Class for this table is duplicated; comment it out the Class definition to see the real error;
 
->TypeError: check_vendor() takes 2 positional arguments but 3 were given: `self` needs to be added to the args list
+>TypeError: check_vendor() takes 2 positional arguments but 3 were given: 
+
+`self` needs to be added to the args list and you need to instantiate the Class
 
 ### Recipes
 * http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
