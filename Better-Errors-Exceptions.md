@@ -13,6 +13,9 @@ Define the variable a default value outside of an `if` statement
 
 >AttributeError: 'Flask' object has no attribute 'InvalidUsage': request JSON is improperly formatted
 
+>AttributeError: 'NoneType' object has no attribute 'get_meta': If SQLAlchemy, the query returned no records
+
+
 ### Recipes
 * http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
 * https://docs.python.org/3/reference/datamodel.html
