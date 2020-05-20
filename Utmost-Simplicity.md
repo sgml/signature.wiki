@@ -80,6 +80,10 @@ https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-appli
 ## Simplest Information Architecture
 * afrinic.net
 
+## Simplest Dark Mode
+* http://csszengarden.com/
+* https://www.w3.org/TR/WCAG20-TECHS/C29.html
+
 ## Simplest Stylesheets
 * https://www.w3.org/StyleSheets/base.css
 * http://www.csszengarden.com/013/013.css
