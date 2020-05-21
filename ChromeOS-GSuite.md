@@ -96,6 +96,12 @@ npchrome_frame.dll
 
 ### Docs
 
+* If there are a lot of pages, use the table of contents function to organize your thoughts
+
+* If there are internal links, use the bookmark function to emulate footnotes
+
+* If there are embedded images, save as PDF to zoom in
+
 https://support.google.com/docs/answer/45893?co=GENIE.Platform%3DAndroid&hl=en
 
 https://support.google.com/docs/answer/45893
