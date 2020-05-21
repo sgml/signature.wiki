@@ -1211,27 +1211,17 @@ Grid Runner
 Strider 2
 Disney Kitchen
 Silent Bomber
-Earthworm Jim 2
+Bomberman Land
 NASCAR 2000
-Valkyrie Profile
 Breath of Fire IV
 Bomberman
 Tail Concerto
-Disney's Atlantis: The Lost Empire ( UPC: 711719463627 )
-Colony Wars 3: Red Sun ( UPC: 031719268443 )
-Einhander ( UPC: 711719424321 )
-Silhouette Mirage ( UPC: 735366007287 )
 Guilty Gear ( UPC: 730865520145 )
 Incredible Crisis ( UPC: 091493054281 )
 Carnage Heart ( UPC: 711719460428 )
-Medi-Evil 2 ( UPC: 711719456421 )
-C-12: Final Resistance ( UPC: 711719466628 )
 Tiny Toon Adventures: Plucky's Big Adventure ( UPC: 815315000078 )
-Spider-Man 2: Enter Electro ( UPC: 047875801738 )
-Wu-Tang: Shaolin Style ( UPC:  047875108158 )
 Legend of Mana 
 Chrono Cross
-Final Fantasy IX
 
 N64
 Mystical Ninja Starring Goemon ( UPC: 083717180142 )
