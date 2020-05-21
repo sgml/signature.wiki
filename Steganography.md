@@ -7,3 +7,5 @@
 * https://www.sans.org/reading-room/whitepapers/stenganography/steganography-steganalysis-overview-553
 * https://arxiv.org/pdf/0802.3746.pdf
 * http://scbx.mssm.edu/bancroftlab/papers/NATURE.pdf
+* https://www.idontplaydarts.com/2012/06/encoding-web-shells-in-png-idat-chunks/
+* https://blog.miki.it/2014/7/8/abusing-jsonp-with-rosetta-flash/
