@@ -12,6 +12,10 @@ wiki:yes deleted:1
 
 https://www.amazon.com/s?i=stripbooks&rh=p_30%3AO%27Reilly+Media&s=price&Adv-Srch-Books-Submit.x=22&Adv-Srch-Books-Submit.y=11&field-datemod=12&field-dateop=After&field-dateyear=2015
 
+## Github
+
+https://github.com/search?q=org%3Ajquery+xpath&type=Code
+
 ## Web
 
 pyyaml dumps ext:pdf
