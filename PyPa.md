@@ -3,6 +3,10 @@ Use the following built-ins to distinguish strings:
     min("0", "hi") # if you expect a numeric string, but get a alphanum string, this returns 0
     max("9999", "0") # if you expect a alphanum string, but get a numeric string, this returns 9999
 
+## Reflection
+* https://stackoverflow.com/qugamstions/10875442/possible-to-change-a-functions-repr-in-python
+* https://stackoverflow.com/questions/1350397/java-equivalent-of-python-repr
+
 ## Sample Projects
 * https://github.com/pallets/flask/blob/master/setup.py
 * https://github.com/Delgan/loguru/blob/master/setup.py
