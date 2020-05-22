@@ -16,6 +16,10 @@
 * https://en.wikibooks.org/wiki/SQL_Dialects_Reference/Print_version
 
 ## SQLAlchemy
+* https://github.com/sqlalchemy/sqlalchemy/wiki/UsageRecipes
+* https://github.com/sqlalchemy/sqlalchemy/wiki/Views
+* https://docs.sqlalchemy.org/en/13/glossary.html
+* https://hackersandslackers.com/sqlalchemy-data-models/
 * https://docs.sqlalchemy.org/en/13/core/connections.html?highlight=dispose#sqlalchemy.engine.Engine.dispose
 * https://docs.sqlalchemy.org/en/13/core/events.html?highlight=dispose#sqlalchemy.events.ConnectionEvents.engine_disposed
 * https://lucumr.pocoo.org/2011/7/19/sqlachemy-and-you/
