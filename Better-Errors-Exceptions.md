@@ -35,6 +35,10 @@ The sqlalchemy Class for this table is duplicated; comment it out the Class defi
 
 `self` needs to be added to the args list and you need to instantiate the Class
 
+>alembic "Can't locate revision"
+
+Clear the revision out of the `alembic_version` table; replace it with the version that you want to revert to
+
 ### Recipes
 * http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
 * https://docs.python.org/3/reference/datamodel.html
