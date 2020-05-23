@@ -245,6 +245,8 @@ https://thoughtbot.com/blog/intent-to-add
 
 https://dev.to/krnsk0/a-thorough-introduction-to-git-s-interactive-patch-mode-4bl6
 
+https://git-scm.com/docs/git-apply
+
 ## History
 
 https://www.theregister.co.uk/2005/04/14/torvalds_attacks_tridgell/
@@ -283,6 +285,10 @@ https://wiki.gentoo.org/wiki/Git
 http://www.linuxfromscratch.org/blfs/view/svn/general/git.html
 
 https://www.freshports.org/devel/git/
+
+## Large Files
+
+https://support.acquia.com/hc/en-us/articles/360004334093-Removing-large-files-from-Git-without-losing-history
 
 ## Search Engine
 
@@ -428,10 +434,6 @@ http://blog.kablamo.org/2013/12/08/git-restore/
 
 https://stackoverflow.com/questions/6531241/how-to-use-expect-and-git-clone?rq=1
 
-https://git-scm.com/docs/git-config
-
-http://web.mit.edu/jhawk/mnt/spo/git/www/git-config.html
-
 https://www.atlassian.com/blog/git/extending-git
 
 https://easyengine.io/tutorials/git/git-resolve-merge-conflicts/
@@ -529,6 +531,14 @@ https://www.oreilly.com/library/view/git-pocket-guide/9781449327507/ch11.html
 https://kernelnewbies.org/FirstKernelPatch
 
 https://hugogiraudel.com/2014/03/17/git-tips-and-tricks-part-2/
+
+## Config
+
+https://git-scm.com/docs/git-config
+
+http://web.mit.edu/jhawk/mnt/spo/git/www/git-config.html
+
+https://git-scm.com/docs/gitattributes
 
 ## Worst Parts
 
