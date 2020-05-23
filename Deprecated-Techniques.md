@@ -85,6 +85,15 @@ duplicate bean annotation classpath circular exception definition collision inje
 * https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/data-sheet/servicenow-dpa-with-sccs.pdf
 * https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/resource-center/analyst-report/analyst-status-quo-creates-security-risk.pdf
 
+## Operating System Architecture
+* https://docs.microsoft.com/en-us/windows/win32/com/single-threaded-apartments
+* https://chromium.googlesource.com/chromium/src/+/master/docs/threading_and_tasks.md
+* https://docs.microsoft.com/en-us/windows/win32/com/processes--threads--and-apartments
+* https://www.codeproject.com/articles/9190/understanding-the-com-single-threaded-apartment-pa
+* https://stackoverflow.com/questions/485086/single-threaded-apartments-vs-multi-threaded-apartments
+* http://www.opengroup.org/comsource/techref2/CHP06GDC.HTM
+* https://support.microsoft.com/en-us/help/150777/info-descriptions-and-workings-of-ole-threading-models
+
 ## Design by Committee
 * https://www.slideshare.net/SpringCentral/spring-and-big-data
 * https://marionettejs.com/docs/v4.0.0/upgrade-v3-v4.html
@@ -481,7 +490,6 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 ## Bad Default Environment Variables
 * https://github.com/eclipse/openj9-docs/issues/131
-* 
 * https://ruby-doc.org/stdlib-trunk/libdoc/cgi/rdoc/CGI.html
 https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/envvars002.html
 * https://stackoverflow.com/questions/17294382/how-to-add-more-than-one-parameter-to-java-tool-options
