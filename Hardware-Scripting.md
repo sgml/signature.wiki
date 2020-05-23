@@ -37,6 +37,7 @@
 * https://www.computerhope.com/emm386hl.htm
 * https://github.com/search?q=org%3AMicrosoftDocs+regedit+hklm&type=Code
 * https://techcommunity.microsoft.com/t5/ask-the-performance-team/useful-wmic-queries/ba-p/375023
+* https://blog.emsisoft.com/en/28620/antimalware-service-executable/
 * https://wiki.janforman.com/windows
 * http://metadataconsulting.blogspot.com/2016/07/windows-10-registry-size-number-of-keys-number-of-key-value-pairs.html
 * https://www.pcgamingwiki.com/wiki/Microsoft_Windows
