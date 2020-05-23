@@ -44,7 +44,7 @@
 * https://microsoft.fandom.com/wiki/Windows_Registry
 * https://www.tenforums.com/tutorials/109799-turn-off-clipboard-history-windows-10-a.html
 * https://support.microsoft.com/en-us/help/310516/how-to-add-modify-or-delete-registry-subkeys-and-values-by-using-a-reg
-
+* https://www.thewindowsclub.com/what-is-yourphone-exe-process-in-windows-10-do-i-remove-it/
 
 ## Debian
 ### Browsers
