@@ -38,6 +38,7 @@
 * https://github.com/search?q=org%3AMicrosoftDocs+regedit+hklm&type=Code
 * https://techcommunity.microsoft.com/t5/ask-the-performance-team/useful-wmic-queries/ba-p/375023
 * https://blog.emsisoft.com/en/28620/antimalware-service-executable/
+* https://www.tenforums.com/microsoft-office-365/14300-how-permanently-disable-cortana.html
 * https://wiki.janforman.com/windows
 * http://metadataconsulting.blogspot.com/2016/07/windows-10-registry-size-number-of-keys-number-of-key-value-pairs.html
 * https://www.pcgamingwiki.com/wiki/Microsoft_Windows
