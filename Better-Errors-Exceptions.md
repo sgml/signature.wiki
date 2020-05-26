@@ -39,6 +39,10 @@ The sqlalchemy Class for this table is duplicated; comment it out the Class defi
 
 Clear the revision out of the `alembic_version` table; replace it with the version that you want to revert to
 
+> TypeError: 'dict' object is not callable The view function did not return a valid response
+
+Return a valid JSON object rather than a dictionary from the method bound to the route
+
 >Exception: entity_uuid not found: 5ece90e9-a37f-464b-8deb-291f7d91636e
 
 Add this uuid to the table in question
