@@ -39,6 +39,10 @@ The sqlalchemy Class for this table is duplicated; comment it out the Class defi
 
 Clear the revision out of the `alembic_version` table; replace it with the version that you want to revert to
 
+># Exception: entity_uuid not found: 5ece90e9-a37f-464b-8deb-291f7d91636e
+
+Add this uuid to the table in question
+
 ### Recipes
 * http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
 * https://docs.python.org/3/reference/datamodel.html
