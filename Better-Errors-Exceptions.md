@@ -47,6 +47,10 @@ Return a valid JSON object rather than a dictionary from the method bound to the
 
 Add this uuid to the table in question
 
+>botocore
+
+The environment variable doesn't exist; add it to your bashrc or CI env vars
+
 ### Recipes
 * http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
 * https://docs.python.org/3/reference/datamodel.html
