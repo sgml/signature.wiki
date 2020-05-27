@@ -150,6 +150,11 @@ WHERE filterin->>'cid'='CID1';
 * https://www.convert-in.com/mysql-to-postgres-types-mapping.htm
 * https://www.periscopedata.com/blog/how-to-format-numbers-as-currency-in-postgres-mysql-and-redshift
 
+### Triggers
+* https://www.tutorialspoint.com/postgresql/postgresql_triggers.htm
+* https://www.enterprisedb.com/postgres-tutorials/everything-you-need-know-about-postgresql-triggers
+* https://www.sqltutorial.org/sql-triggers/
+
 ## Abstraction
 * https://modern-sql.com/blog/2017-06/whats-new-in-sql-2016
 * http://media.datadirect.com/download/docs/ddxquery/allddxq/reference/wwhelp/wwhimpl/common/html/wwhelp.htm?context=reference&file=database_support3.html
