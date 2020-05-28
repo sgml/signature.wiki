@@ -15,6 +15,11 @@
 * https://dba.stackexchange.com/questions/212200/how-do-i-do-a-join-in-ansi-sql-89-syntax
 * https://en.wikibooks.org/wiki/SQL_Dialects_Reference/Print_version
 
+## Feature Parity
+### Triggers
+* https://www.codeproject.com/articles/621532/comparison-of-triggers-in-ms-sql-and-oracle
+* https://stackoverflow.com/questions/10167346/row-level-trigger-vs-statement-level-trigger
+
 ## SQLAlchemy
 * https://github.com/sqlalchemy/sqlalchemy/wiki/UsageRecipes
 * https://github.com/sqlalchemy/sqlalchemy/wiki/Views
