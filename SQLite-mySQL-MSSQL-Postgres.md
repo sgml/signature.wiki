@@ -154,6 +154,9 @@ WHERE filterin->>'cid'='CID1';
 * https://www.tutorialspoint.com/postgresql/postgresql_triggers.htm
 * https://www.enterprisedb.com/postgres-tutorials/everything-you-need-know-about-postgresql-triggers
 * https://www.sqltutorial.org/sql-triggers/
+* https://www.postgresqltutorial.com/creating-first-trigger-postgresql/
+* https://dba.stackexchange.com/questions/95415/how-to-delete-all-rows-with-empty-field-via-function-trigger-combo-in-postgres-v
+* https://stackoverflow.com/questions/11001118/postgres-trigger-after-insert-accessing-new
 
 ## Abstraction
 * https://modern-sql.com/blog/2017-06/whats-new-in-sql-2016
