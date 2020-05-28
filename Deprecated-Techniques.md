@@ -570,3 +570,51 @@ https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/envvars002.h
 #Sales
 https://www.salesforce.com/blog/2014/03/5-closing-techniques-that-are-obsolete-gp.html
 https://www.salesforce.com/blog/2014/12/traditional-sales-obsolete-shift-consultative-selling-gp.html
+
+## jtidy
+
+* Get jtidy from maven central: http://central.maven.org/maven2/net/sf/jtidy/jtidy/r938/jtidy-r938.jar
+
+* Alias the file
+<pre>
+cp jtidy-r938.jar ~/jtidy.jar
+Run the help file
+java -jar jtidy.jar -h
+Create an alias for it using xargs
+vi ~/alias
+alias jtidy='xargs | java -jar ~/jtidy.jar'
+Run it on a file
+cd html
+jtidy foo.html
+</pre>
+
+* Create a config file
+<pre>
+indent: auto
+indent-spaces: 2
+quiet: yes
+tidy-mark: no
+doctype: omit
+new-blocklevel-tags: main
+newline: LF
+output-html: yes
+show-body-only: yes
+trim-empty-elements: no
+drop-empty-paras: no
+wrap: 148
+input-encoding: UTF-8
+output-encoding: UTF-8
+char-encoding: UTF-8
+
+Save it as config.txt
+
+Run with a config file:
+
+jtidy.jar -config config.txt foo.html
+</pre>
+
+References:
+* http://api.html-tidy.org/tidy/tidylib_api_5.2.0/tidy_config.html
+* http://jtidy.sourceforge.net/howto.html
+* https://stackoverflow.com/q/7151180/1113772
+
