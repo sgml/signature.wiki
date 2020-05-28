@@ -17,278 +17,231 @@
 # Presently
 FOCUS; NO DISTRACTIONS; CONCENTRATION
 
-1 Measurement
-1.1 Non-Project Time
-1.2 Non-Development Project Time
-2 Development
-3 Rapid Prototyping
-3.2 jtidy
-3.3 jsFiddle
-3.4 Debugging
-3.5 Linting
-3.6 Ten Minute Tasks
-3.6.1 Test Mock Data
-3.6.2 Sync Copy Deck Text
-3.6.3 Adding ARIA
-3.6.4 Fix Layout
-3.6.5 Test Filters
-3.6.6 Start App Server
-3.6.7 Setup session
-3.6.8 Update JIRA
-3.6.9 Update QC
-3.7 30 Minute Tasks
-3.7.1 Parameterize code
-3.7.2 Test Services
-3.7.3 Add scripts to index.html
-3.7.4 Test Controllers
-3.7.5 Test XSLT
-3.8 60 Minute Tasks
-3.8.1 Trace Errors
-3.8.2 Create Markup and Styles from Comps
-3.8.3 Pixel Perfection
-3.9 120 Minute Tasks
-3.9.1 Generalize Code
-3.9.2 Unit Test
-3.9.3 Integration Testing
-3.9.4 Functional Test
-3.9.5 Isolation of Bugs
-3.10 240 Minute Tasks
-3.10.1 Diagram Flows
-3.11 360 Minute Tasks
-3.11.1 Refactor Code
-3.12 480 Minute Tasks
-3.12.1 Error Messaging
-3.12.2 Rollback and Reapply after Code Freeze
-3.13 Browser
-3.14 IDE
-3.14.1 HTML
-3.14.2 JavaScript
-3.14.3 CSS
-3.15 Boilerplate
-3.16 Pseudocode
-3.17 Bootstrap 2
-3.17.1 Fluid Rows (non-floated)
-3.17.2 Inline-Block Form Fields
-3.17.3 Block Form Fields
-3.18 Bootstrap 3
-3.18.1 No Float
-3.18.2 Left aligned Block Row
-3.18.3 Indented Row
-3.18.4 Indented Column
-3.18.5 Relative Containers
-3.18.6 Inline-Block Containers
-3.18.7 Inline-Table
-3.18.8 Inline-Block Form Fieldset
-3.18.9 Inline-Block Form Fields
-3.18.10 100% Width Grid-Based Blocks
-3.18.11 100% Width Grid-Based Inline-Blocks
-3.18.12 Justified Inline-Blocks
-3.18.13 Vertical Alignment
-3.18.14 Centered Blocks:
-3.18.15 25% width:
-3.18.16 50% width:
-3.18.17 75% width:
-3.18.18 Block containers:
-3.18.19 Help content:
-3.18.20 Collapsing Margins:
-3.18.21 No outline
-3.18.22 Pseudo href
-3.18.23 Tooltips
-3.18.24 ARIA
-3.18.25 Pressed
-3.18.26 Hidden
-3.18.27 Name Label
-3.18.28 Modal Control Indicator
-3.18.29 Tab Control Indicator
-3.18.30 Modal Container
-3.18.31 Modal Content
-3.18.32 Screen Reader
-3.18.33 Persistence
-3.18.34 Use the following attribute on user/pass and other session specific form fields to disable saving across tabs:
-3.19 Scratchpad
-3.20 Porting or Merge Down
-3.21 Refactoring and Regression
-3.22 Test Driven Development (TDD)
-3.23 Grunt
-3.24 Mock data
-3.25 Code Coverage
-3.26 Code Review
-3.27 Chores
-3.28 Automation
-3.29 API Design
-3.29.1 Usability
-3.29.2 Flexibility
-3.29.3 Reliability
-3.29.4 Maintainability
-3.29.5 Security
-3.29.6 Integrity
-3.29.7 Simplicity
-3.29.8 Ubiquity
-3.29.8.1 Points of References
-3.30 References
-[edit]Measurement
+* 1 Measurement
+* 1.1 Non-Project Time
+* 1.2 Non-Development Project Time
+* 2 Development
+* 3 Rapid Prototyping
+* 3.2 jtidy
+* 3.3 jsFiddle
+* 3.4 Debugging
+* 3.5 Linting
+* 3.6 Ten Minute Tasks
+* 3.6.1 Test Mock Data
+* 3.6.2 Sync Copy Deck Text
+* 3.6.3 Adding ARIA
+* 3.6.4 Fix Layout
+* 3.6.5 Test Filters
+* 3.6.6 Start App Server
+* 3.6.7 Setup session
+* 3.6.8 Update JIRA
+* 3.6.9 Update QC
+* 3.7 30 Minute Tasks
+* 3.7.1 Parameterize code
+* 3.7.2 Test Services
+* 3.7.3 Add scripts to index.html
+* 3.7.4 Test Controllers
+* 3.7.5 Test XSLT
+* 3.8 60 Minute Tasks
+* 3.8.1 Trace Errors
+* 3.8.2 Create Markup and Styles from Comps
+* 3.8.3 Pixel Perfection
+* 3.9 120 Minute Tasks
+* 3.9.1 Generalize Code
+* 3.9.2 Unit Test
+* 3.9.3 Integration Testing
+* 3.9.4 Functional Test
+* 3.9.5 Isolation of Bugs
+* 3.10 240 Minute Tasks
+* 3.10.1 Diagram Flows
+* 3.11 360 Minute Tasks
+* 3.11.1 Refactor Code
+* 3.12 480 Minute Tasks
+* 3.12.1 Error Messaging
+* 3.12.2 Rollback and Reapply after Code Freeze
+* 3.13 Browser
+* 3.14 IDE
+* 3.14.1 HTML
+* 3.14.2 JavaScript
+* 3.14.3 CSS
+* 3.15 Boilerplate
+* 3.16 Pseudocode
+* 3.17 Bootstrap 2
+* 3.17.1 Fluid Rows (non-floated)
+* 3.17.2 Inline-Block Form Fields
+* 3.17.3 Block Form Fields
+* 3.18 Bootstrap 3
+* 3.18.1 No Float
+* 3.18.2 Left aligned Block Row
+* 3.18.3 Indented Row
+* 3.18.4 Indented Column
+* 3.18.5 Relative Containers
+* 3.18.6 Inline-Block Containers
+* 3.18.7 Inline-Table
+* 3.18.8 Inline-Block Form Fieldset
+* 3.18.9 Inline-Block Form Fields
+* 3.18.10 100% Width Grid-Based Blocks
+* 3.18.11 100% Width Grid-Based Inline-Blocks
+* 3.18.12 Justified Inline-Blocks
+* 3.18.13 Vertical Alignment
+* 3.18.14 Centered Blocks:
+* 3.18.15 25% width:
+* 3.18.16 50% width:
+* 3.18.17 75% width:
+* 3.18.18 Block containers:
+* 3.18.19 Help content:
+* 3.18.20 Collapsing Margins:
+* 3.18.21 No outline
+* 3.18.22 Pseudo href
+* 3.18.23 Tooltips
+* 3.18.24 ARIA
+* 3.18.25 Pressed
+* 3.18.26 Hidden
+* 3.18.27 Name Label
+* 3.18.28 Modal Control Indicator
+* 3.18.29 Tab Control Indicator
+* 3.18.30 Modal Container
+* 3.18.31 Modal Content
+* 3.18.32 Screen Reader
+* 3.18.33 Persistence
+* 3.18.34 Use the following attribute on user/pass and other session specific form fields to disable saving across tabs:
+* 3.19 Scratchpad
+* 3.20 Porting or Merge Down
+* 3.21 Refactoring and Regression
+* 3.22 Test Driven Development (TDD)
+* 3.23 Grunt
+* 3.24 Mock data
+* 3.25 Code Coverage
+* 3.26 Code Review
+* 3.27 Chores
+* 3.28 Automation
+* 3.29 API Design
+* 3.29.1 Usability
+* 3.29.2 Flexibility
+* 3.29.3 Reliability
+* 3.29.4 Maintainability
+* 3.29.5 Security
+* 3.29.6 Integrity
+* 3.29.7 Simplicity
+* 3.29.8 Ubiquity
+* 3.29.8.1 Points of References
+* 3.30 References
 
-[edit]Non-Project Time
+## Measurement
 
-Status Meetings
-Department Meetings
-Company Meetings
-Team Meetings
-One-on-One Meetings
-Compliance Training
-Application Training
-Framework Training
-Goal Setting
-Demos
-FRD Review
-Test Plan Review
-Test Case Review
-Go/No Go Meeting
-ECO Meeting
-[edit]Non-Development Project Time
+* Debugging time
+* Time-boxed spikes
+* Spec writing time
 
-API Diagramming
-User Flow Diagramming
-Event Diagramming
-Responsive Design
-Algorithm Design
-Test Design
-Algorithm Design Review
-API Design Review
-Responsive Design Review
-Developer Collaboration
-Business Clarification
-Self-Code-Review of Code on Paper
-Peer-Code-Review of Code on Screen
-Unit Test of Code on Screen
-Functional Test of UI
-System Test of User Flows
-Implementation Design
-UAT Promote
-Environment Setup
-Environment Troubleshooting
-Patching
-Patch Troubleshooting
-Workload Rebalancing
-Defect Status Reporting
-[edit]Development
+## Non-Project Time
 
-Algorithm Implementation time
-Algorithm Debugging Time
-Layout Prototyping Time
-Accessibility Implementation Time
-Data Mocking Time
-Private API Commenting Time
-Public API Documentaton Time
-Code Indentation Time
-Number of linting defects
-Number of styling defects
-Number of runtime defects
-Number of compilation defects
-[edit]Rapid Prototyping
+* Status Meetings
+* Department Meetings
+* Company Meetings
+* Team Meetings
+* One-on-One Meetings
+* Compliance Training
+* Application Training
+* Framework Training
+* Goal Setting
+* Demos
+* FRD Review
+* Test Plan Review
+* Test Case Review
+* Go/No Go Meeting
+* ECO Meeting
 
-Download comps
-Setup download script with the following alias
-[edit]jtidy
+## Non-Development Project Time
 
-Get jtidy from maven central:
-http://central.maven.org/maven2/net/sf/jtidy/jtidy/r938/jtidy-r938.jar
+* API Diagramming
+* User Flow Diagramming
+* Event Diagramming
+* Responsive Design
+* Algorithm Design
+* Test Design
+* Algorithm Design Review
+* API Design Review
+* Responsive Design Review
+* Developer Collaboration
+* Business Clarification
+* Self-Code-Review of Code on Paper
+* Peer-Code-Review of Code on Screen
+* Unit Test of Code on Screen
+* Functional Test of UI
+* System Test of User Flows
+* Implementation Design
+* UAT Promote
+* Environment Setup
+* Environment Troubleshooting
+* Patching
+* Patch Troubleshooting
+* Workload Rebalancing
+* Defect Status Reporting
 
-Alias the file
-cp jtidy-r938.jar ~/jtidy.jar
-Run the help file
-java -jar jtidy.jar -h
-Create an alias for it using xargs
-vi ~/alias
-alias jtidy='xargs | java -jar ~/jtidy.jar'
-Run it on a file
-cd html
-jtidy foo.html
-Create a config file
+## Development
 
-indent: auto
-indent-spaces: 2
-quiet: yes
-tidy-mark: no
-doctype: omit
-new-blocklevel-tags: main
-newline: LF
-output-html: yes
-show-body-only: yes
-trim-empty-elements: no
-drop-empty-paras: no
-wrap: 148
-input-encoding: UTF-8
-output-encoding: UTF-8
-char-encoding: UTF-8
+* Algorithm Implementation time
+* Algorithm Debugging Time
+* Layout Prototyping Time
+* Accessibility Implementation Time
+* Data Mocking Time
+* Private API Commenting Time
+* Public API Documentaton Time
+* Code Indentation Time
+* Number of linting defects
+* Number of styling defects
+* Number of runtime defects
+* Number of compilation defects
+* Start with working code
+* Modify with mock data
 
-Save it as config.txt
+## Debugging
 
-Run with a config file:
+* think: five w's
+* motivation:jsfiddle
+* tool:grep
+* topic:error
+* progress:logging
+* answer:hardcoding
+* solution:parameterization
 
-jtidy.jar -config config.txt foo.html
+## Test Mock Data
 
+* Open the JSON file
+* Copy it to the JS file
+* Assign it to a global
+* Add it to the application cache or localStorage
+* Reference it in the template or bind it to an event
 
-References:
-http://api.html-tidy.org/tidy/tidylib_api_5.2.0/tidy_config.html
-http://jtidy.sourceforge.net/howto.html
-https://stackoverflow.com/q/7151180/1113772
-[edit]jsFiddle
+## Sync Copy Deck Text
 
-Deminify code
-Start with working code
-Modify with mock data
-[edit]Debugging
+* Open the copy deck
+* Copy the text
+* Replace special characters with entities
+* Paste into the markup or into a script tag with a custom MIME type
+* Reload the page
 
-think: five w's
-motivation:jsfiddle
-tool:grep
-topic:error
-progress:logging
-answer:hardcoding
-solution:parameterization
-[edit]Linting
+## Adding ARIA
 
-Run JSHint with the following options:
-es3: true, // do not allow code which is not valid ECMAScript 3 (for IE8)
-jquery: true, // allow access to $ and jQuery
-undef: true, // do not allow undefined variables (implicit globals)
-Use the following to replace quotes in vim:
-1,$ s/=."/=.'/g
-[edit]Ten Minute Tasks
+* Open the template
+* Add a class to each input
+* Add a class to each link
+* Add a class to each button
 
-[edit]Test Mock Data
+## Fix Layout
 
-Open the JSON file
-Copy it to the JS file
-Assign it to a global
-Add it to the application cache or localStorage
-Reference it in the template or bind it to an event
-[edit]Sync Copy Deck Text
+* Align left and right bookends
+* Equalize table columns
+* Wrap words consistently
+* Set colors based on style guide
 
-Open the copy deck
-Copy the text
-Replace special characters with entities
-Paste into the markup or into a script tag with a custom MIME type
-Reload the page
-[edit]Adding ARIA
+## Test Filters
 
-Open the template
-Add a class to each input
-Add a class to each link
-Add a class to each button
-[edit]Fix Layout
+* Create function
+* Test in console
+* Wrap in a module
 
-Align left and right bookends
-Equalize table columns
-Wrap words consistently
-Set colors based on style guide
-[edit]Test Filters
-
-Create function
-Test in console
-Wrap in a module
-[edit]Start App Server
+## Start App Server
 
 Checkout webapp instance
 Change em.properties
