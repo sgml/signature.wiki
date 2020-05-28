@@ -1,3 +1,5 @@
+>“Think about the ideal way to write a web app.Write the code to make it happen."
+
 # Daily
 1. Pull a story
 1. Start the web server
