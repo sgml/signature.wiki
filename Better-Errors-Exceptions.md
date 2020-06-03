@@ -47,9 +47,14 @@ Return a valid JSON object rather than a dictionary from the method bound to the
 
 Add this uuid to the table in question
 
->botocore
+>botocore exceptions
 
 The environment variable doesn't exist; add it to your bashrc or CI env vars
+
+> TypeError: byte indices must be integers or slices, not str
+
+Convert the HTTP byte stream to JSON, using .json() for requests or .get_json() for Flask. Use foo.keys() to check for a key before referencing it, e.g. foo["bar"]
+
 
 ### Recipes
 * http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
