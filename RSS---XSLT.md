@@ -59,6 +59,12 @@ https://github.com/TheCraigHewitt/Seriously-Simple-Podcasting/blob/master/templa
 * https://www.normalyouare.com/feed.xml
 * https://js.foundation/feed
 
+## Conversion Stylesheets
+* https://yaml.org/xml/xml2yaml.xsl
+
+## XSL Alternative DSLs
+* https://fdik.org/yml/yslt
+* https://github.com/bramstein/xsltjson/
 ## Coding
 * https://dzone.com/articles/transforming-xml-message-using-xslt-with-apache-ca
 * https://dzone.com/articles/service-call-from-xslt-inside-a-mule-application
