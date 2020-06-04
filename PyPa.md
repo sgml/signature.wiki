@@ -21,6 +21,12 @@ Use the following built-ins to distinguish strings:
 * https://wiki.python.org/moin/Why%20is%20Python%20a%20dynamic%20language%20and%20also%20a%20strongly%20typed%20language
 * https://upload.wikimedia.org/wikipedia/commons/9/91/Python_Programming.pdf
 
+## pytest
+* https://docs.pytest.org/en/5.4.3/monkeypatch.html?highlight=patch
+* http://docs.activestate.com/activepython/3.5/pkg/pytest/contents.html
+* https://www.linuxjournal.com/content/testing-your-code-pythons-pytest-part-ii
+* https://semaphoreci.com/community/tutorials/mocks-and-monkeypatching-in-python
+
 ## pandas
 * https://www.dataquest.io/blog/pandas-big-data/
 * https://pythonspeed.com/articles/indexing-pandas-sqlite/
@@ -58,6 +64,7 @@ Use the following built-ins to distinguish strings:
 * https://docs.python.org/3/library/site.html
 
 ## Async
+* https://testdriven.io/blog/fastapi-crud/
 * https://wiki.python.org/moin/Generators
 * https://asgi.readthedocs.io/en/latest/introduction.html
 * https://www.trek10.com/blog/aws-lambda-python-asyncio/
