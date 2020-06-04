@@ -24,6 +24,7 @@ Use the following built-ins to distinguish strings:
 ## pytest
 * https://docs.pytest.org/en/5.4.3/monkeypatch.html?highlight=patch
 * http://docs.activestate.com/activepython/3.5/pkg/pytest/contents.html
+* https://www.patricksoftwareblog.com/monkeypatching-with-pytest/
 * https://www.linuxjournal.com/content/testing-your-code-pythons-pytest-part-ii
 * https://semaphoreci.com/community/tutorials/mocks-and-monkeypatching-in-python
 
