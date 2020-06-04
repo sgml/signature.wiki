@@ -27,6 +27,7 @@ Use the following built-ins to distinguish strings:
 * https://www.patricksoftwareblog.com/monkeypatching-with-pytest/
 * https://gist.github.com/alexmic/7482313
 * https://gist.github.com/mariocesar/11167b45eb2fd163f6dc0ac341e61de7
+* https://github.com/serverstf/python-valve/blob/master/tests/test_api.py
 * https://www.linuxjournal.com/content/testing-your-code-pythons-pytest-part-ii
 * https://semaphoreci.com/community/tutorials/mocks-and-monkeypatching-in-python
 
