@@ -189,14 +189,17 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 ## Packet Capture/Dongle/Network Diagnostics
 * https://framebyframewifi.net/2016/05/10/chrome-os-wifi-diagnostics/
 * https://support.google.com/chromebook/answer/3463300?hl=en
+* https://bugs.chromium.org/p/chromium/issues/detail?id=377990
 
 ## Native Client
 * https://developer.chrome.com/native-client/io2014
 * https://developer.chrome.com/native-client/devguide/coding/nacl_io
 * http://docs.nwjs.io/en/latest/For%20Users/Advanced/Use%20NaCl%20in%20NW.js/
+* https://github.com/electron/electron/issues/12712
 
 ## Troubleshooting
 * https://support.google.com/chromebook/answer/6309225?hl=en
+* https://bugs.chromium.org/p/chromium/issues/detail?id=377990
 * http://www.pocketables.com/2013/03/how-to-use-change-the-dns-settings-on-your-chromebook-and-use-googles.html
 * https://support.opendns.com/hc/en-us/articles/228006847-Configuration-for-Chromebook-OS
 
