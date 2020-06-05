@@ -46,13 +46,15 @@ https://support.google.com/chromebook/answer/6320705?hl=en
 https://www.computerhope.com/shortcut/chromebook.htm
 
 # DHCP
+Manual IP => Reserve MAC => Remove manual IP
+ 
 https://support.google.com/a/answer/2634553?hl=en
 
 https://support.google.com/wifi/answer/6274660?hl=en
 
 https://support.google.com/wifi/answer/6274503#when
 
-https://www.reddit.com/r/chromeos/comments/9rv9vk/smb_sharing_on_chrome_os_ive_been_waiting_for_this/
+https://www.reddit.com/r/chromeos/comments/9rv9vk/smb_shnaring_on_chrome_os_ive_been_waiting_for_this/
 
 https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/net-debugging.md
 
