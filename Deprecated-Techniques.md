@@ -20,6 +20,8 @@
 * https://simpl.info/websql/
 * http://exslt.org/
 * http://xulfr.org/wiki/E4X
+* https://martinfowler.com/bliki/MovingAwayFromXslt.html
+* https://wiki.tcl-lang.org/page/XPath
 
 ## ANSI Terminal
 * http://artscene.textfiles.com/ansimusic/
