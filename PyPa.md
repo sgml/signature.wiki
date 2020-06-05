@@ -2,6 +2,13 @@
 Use the following built-ins to distinguish strings:
     min("0", "hi") # if you expect a numeric string, but get a alphanum string, this returns 0
     max("9999", "0") # if you expect a alphanum string, but get a numeric string, this returns 9999
+* https://wiki.python.org/moin/PythonGlossary
+* https://wiki.c2.com/?PythonLanguage
+
+## Gotchas
+* https://wiki.c2.com/?PythonProblems
+* https://python-docs.readthedocs.io/en/latest/writing/gotchas.html
+* http://python-notes.curiousefficiency.org/en/latest/python_concepts/import_traps.html
 
 ## Reflection
 * https://stackoverflow.com/qugamstions/10875442/possible-to-change-a-functions-repr-in-python
@@ -49,6 +56,10 @@ Use the following built-ins to distinguish strings:
 
 ## Performance Profiling
 * https://marcobonzanini.com/2015/01/05/my-python-code-is-slow-tips-for-profiling/
+* https://wiki.python.org/moin/PythonSpeed/PerformanceTips
+
+## Time Complexity
+* https://wiki.python.org/moin/TimeComplexity
 * https://wiki.python.org/moin/PythonSpeed/PerformanceTips
 
 ## Debugging Modules
