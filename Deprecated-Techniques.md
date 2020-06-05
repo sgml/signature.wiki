@@ -356,6 +356,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * http://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html
 * https://maven.apache.org/guides/mini/guide-3rd-party-jars-remote.html
 * http://maven.apache.org/ref/3.2.5/maven-repository-metadata/repository-metadata.html
+* https://cwiki.apache.org/confluence/display/METAMODEL/Schema+and+table+semantics
 
 ## Changelog
 
