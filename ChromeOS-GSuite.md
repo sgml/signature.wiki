@@ -186,6 +186,10 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 * https://www.makeuseof.com/tag/terminal-commands-chromebook/
 * https://chrome.google.com/webstore/detail/crosh-window/nhbmpbdladcchdhkemlojfjdknjadhmh
 
+## Packet Capture/Dongle/Network Diagnostics
+* https://framebyframewifi.net/2016/05/10/chrome-os-wifi-diagnostics/
+* https://support.google.com/chromebook/answer/3463300?hl=en
+
 ## Native Client
 * https://developer.chrome.com/native-client/io2014
 * https://developer.chrome.com/native-client/devguide/coding/nacl_io
