@@ -180,6 +180,11 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 * https://dev.chromium.org/chromium-os/developer-information-for-chrome-os-devices/workaround-for-battery-discharge-in-dev-mode
 * https://www.wikihow.com/Category:Chromebook
 
+## Linux Mode
+* https://support.google.com/chromebook/answer/9145439?hl=en
+* https://www.omgubuntu.co.uk/2018/08/chrome-os-69-linux-for-chromebooks
+* https://chromium.googlesource.com/chromiumos/docs/+/master/containers_and_vms.md#Overview
+
 ## Crosh
 * https://chromium.googlesource.com/chromiumos/platform2/+/master/crosh/README.md
 * https://support.google.com/chromebook/answer/3463300?hl=en
