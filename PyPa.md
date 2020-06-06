@@ -10,6 +10,18 @@ Use the following built-ins to distinguish strings:
 * https://python-docs.readthedocs.io/en/latest/writing/gotchas.html
 * http://python-notes.curiousefficiency.org/en/latest/python_concepts/import_traps.html
 
+## pip
+* https://stackoverflow.com/questions/13270877/how-to-manually-install-a-pypi-module-without-pip-easy-install
+
+## __init / sys.path
+* https://copdips.com/2018/06/import-python-module-with-sys-path-when-without-init-file.html
+* https://askubuntu.com/questions/470982/how-to-add-a-python-module-to-syspath
+* https://unix.stackexchange.com/questions/10113/configure-python-to-include-another-directory-when-looking-for-packages
+* http://wiki.micropython.org/Importing-Modules
+
+## command-line args
+* https://opensource.com/article/17/3/python-tricks-artists-interactivity-Python-scripts
+
 ## Reflection
 * https://stackoverflow.com/qugamstions/10875442/possible-to-change-a-functions-repr-in-python
 * https://stackoverflow.com/questions/1350397/java-equivalent-of-python-repr
