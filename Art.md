@@ -106,6 +106,7 @@
 * https://www.aiga.org/standards-professional-practice
 * http://ashkenas.com/docco/
 * https://www.brainyquote.com/authors/saul-williams-quotes
+* https://www.pinterest.com/thesocycinema/
 
 ## Projects
 * https://www.oakland.edu/Assets/Oakland/religiousstudies/files-and-documents/faculty-research/Klein,%20Rabbi%20Joe%20-%20Superheroes%20Lecture%20March%208,%202016.pdf
