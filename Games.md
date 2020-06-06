@@ -478,6 +478,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Pokémon Conquest
 
 ### Point and Click
+* Secret Files: Tunguska
 * Phoenix Wright
 * Ace Attorney Investigations
 * Apollo Justice: Ace Attorney
@@ -485,9 +486,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Professor Layton and the Diabolical Box
 * Professor Layton and the Unwound Future
 * Women's Murder Club Games of Passion
-* Nintendogs
 * Brain Age
-* Viva Piñata: Pocket Paradise
 * Looney Tunes: Duck Amuck
 * Looney Tunes: Cartoon Conductor
 * Super Scribblenauts
