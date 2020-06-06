@@ -152,6 +152,8 @@ https://www.livescience.com/50940-logarithms.html
 
 http://www.black-inventor.com/Benjamin-Banneker.asp
 
+https://superblack.co/tag/black-characters/
+
 https://www.bnl.gov/bera/activities/globe/banneker.htm
 
 http://amsterdamnews.com/news/2017/jan/26/inestimable-genius-benjamin-banneker/
