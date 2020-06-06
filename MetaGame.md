@@ -7,6 +7,10 @@
 * https://en.scratch-wiki.info/wiki/Scratch_3.0
 * https://scratch.mit.edu/projects/editor/?tutorial=getStarted
 * https://en.scratch-wiki.info/wiki/Creating_a_Quiz
+* https://scratch.mit.edu/projects/291/editor/
+* https://www.dummies.com/programming/how-to-add-collision-to-a-game-in-scratch/
+* https://www.youtube.com/watch?v=1euCFohZ014
+* https://en.scratch-wiki.info/wiki/Wall_Sensors
 
 ## MakeCode
 * https://arcade.makecode.com/
