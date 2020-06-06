@@ -152,6 +152,10 @@ https://webapps.stackexchange.com/questions/33263/force-users-to-update-password
 
 https://webapps.stackexchange.com/questions/26795/automated-solution-to-delete-certain-gmail-messages-older-than-n-days
 
+## CRX
+https://developer.chrome.com/extensions/linux_hosting
+
+https://developers.chrome.com/apps/migration
 
 ## Marketplace
 
