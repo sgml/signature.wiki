@@ -29,6 +29,7 @@ Use the following built-ins to distinguish strings:
 * https://upload.wikimedia.org/wikipedia/commons/9/91/Python_Programming.pdf
 
 ## pytest
+* https://github.com/pytest-dev/pytest/blob/master/testing/test_monkeypatch.py#L49
 * https://docs.pytest.org/en/5.4.3/monkeypatch.html?highlight=patch
 * http://docs.activestate.com/activepython/3.5/pkg/pytest/contents.html
 * https://www.patricksoftwareblog.com/monkeypatching-with-pytest/
