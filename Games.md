@@ -582,6 +582,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * SimCity DS
 
 ### Racing
+* Ferrari Challenge
 * Race Driver GRID
 * Need for Speed: Nitro
 * Trackmania
@@ -1147,6 +1148,7 @@ https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games
 * Freedom Cry
 * Abyss Odyssey
 * Dead Nation
+* Sacred Citadel
 * Legend of Kay - Anniversary
 * Teenage Mutant Ninja Turtles: Out of the Shadows 
 * Trine 2
