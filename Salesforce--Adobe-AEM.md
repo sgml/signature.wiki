@@ -1292,6 +1292,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://www.salesforce.com/blog/2018/04/introducing-proactive-monitoring.html
 
 ## Accessibility
+* https://help.salesforce.com/articleView?id=accessibility_keyboard_shortcuts_lex.htm&type=5
 * https://developer.salesforce.com/blogs/2018/01/promote-equality-building-accessible-content.html
 * https://releasenotes.docs.salesforce.com/en-us/winter16/release-notes/rn_general_accessibility_lex.htm
 * https://www.salesforce.com/company/legal/508_accessibility/
