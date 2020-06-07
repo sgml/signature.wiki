@@ -482,6 +482,8 @@
 # Philanthropic Bias
 * https://en.wikipedia.org/wiki/Olivia_Egleston_Phelps_Stokes
 * https://en.wikipedia.org/wiki/Elijah_Parish_Lovejoy
+* https://mg.co.za/article/2011-04-08-leaders-speech-leaves-us-at-a-loss-for-words/
+
 # Deprecation Bias
 * https://www.musicradar.com/news/back-from-the-dead-digidesigns-classic-procontrol-and-controlor24-now-work-with-pro-tools-again-and-theres-logic-pro-x-and-cubase-support-too
 * https://en.wikipedia.org/wiki/Mozi
