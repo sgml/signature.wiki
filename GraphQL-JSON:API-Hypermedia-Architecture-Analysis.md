@@ -1,6 +1,7 @@
 ## GraphQL
 * https://www.howtographql.com/advanced/4-security/
 * https://about.sourcegraph.com/graphql/graphql-under-the-hood
+* https://hasura.io/blog/using-custom-sql-functions-for-queries-with-postgres-and-graphql-ddca6caf6681/
 * https://blog.acolyer.org/2018/05/21/semantics-and-complexity-of-graphql/
 * https://www.apollographql.com/docs/apollo-server/federation/core-concepts/
 * https://www.keystonejs.com/guides/mutation-lifecycle
