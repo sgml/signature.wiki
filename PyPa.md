@@ -9,6 +9,7 @@ Use the following built-ins to distinguish strings:
 * https://wiki.c2.com/?PythonProblems
 * https://python-docs.readthedocs.io/en/latest/writing/gotchas.html
 * http://python-notes.curiousefficiency.org/en/latest/python_concepts/import_traps.html
+* https://www.hackerfactor.com/blog/index.php?/archives/825-8-Reasons-Python-Sucks.html
 
 ## pip
 * https://stackoverflow.com/questions/13270877/how-to-manually-install-a-pypi-module-without-pip-easy-install
