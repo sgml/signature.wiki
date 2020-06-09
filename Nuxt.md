@@ -1,4 +1,6 @@
 ## Config
+https://vuejs.org/v2/guide/deployment.html
+
 https://nuxtjs.org/faq/nginx-proxy/
 
 https://vuejs-templates.github.io/webpack/structure.html
