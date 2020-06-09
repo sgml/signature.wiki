@@ -8,6 +8,8 @@ https://stackoverflow.com/questions/57313080/perform-nested-query-in-python-grap
 
 https://matthewgladney.com/blog/data/graphql/adding-to-a-graphene-schema-to-execute-a-graphql-query/
 
+https://github.com/graphql-python/graphene-django/issues/142
+
 https://pypi.org/project/graphene/
 
 https://docs.graphene-python.org/projects/sqlalchemy/en/latest/
