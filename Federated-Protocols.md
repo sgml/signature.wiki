@@ -1,3 +1,8 @@
+## OpenSearch
+* https://www.programmableweb.com/api/naturecom-opensearch
+* https://docs.microsoft.com/en-us/windows/win32/search/-search-federated-search-osdx-file?redirectedfrom=MSDN
+
+## SAML
 * https://docs.oasis-open.org/security/saml/v2.0/saml-core-2.0-os.pdf
 * https://medium.com/@Ratnaparkhi/testing-saml-flow-in-your-node-js-application-1ab82f95b69d
 * https://wso2.com/blogs/cloud/integrating-oauth-api-gateway-with-saml-identity-provider/
