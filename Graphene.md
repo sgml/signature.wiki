@@ -1,6 +1,12 @@
+https://buildmedia.readthedocs.org/media/pdf/graphene-python/stable/graphene-python.pdf
+
 https://github.com/graphql-python/graphene
 
 https://vincenttechblog.com/building-web-api-with-python-flask-graphql-sqlalchemy-and-postgresql/
+
+https://stackoverflow.com/questions/57313080/perform-nested-query-in-python-graphene-with-distinct-types-in-schema
+
+https://matthewgladney.com/blog/data/graphql/adding-to-a-graphene-schema-to-execute-a-graphql-query/
 
 https://pypi.org/project/graphene/
 
