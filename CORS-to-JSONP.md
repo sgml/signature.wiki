@@ -18,7 +18,6 @@
 * https://www.programmableweb.com/api/yandex-speller
 * https://www.programmableweb.com/api/wikilocation
 * https://www.programmableweb.com/api/viki
-* https://www.programmableweb.com/api/naturecom-opensearch
 
 ## CORS
 * http://blogs.reliablepenguin.com/2017/04/13/test-cors-curl
