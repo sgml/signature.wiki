@@ -23,6 +23,12 @@ Use the following built-ins to distinguish strings:
 ## command-line args
 * https://opensource.com/article/17/3/python-tricks-artists-interactivity-Python-scripts
 
+## Activestate
+* https://medium.com/better-programming/how-do-you-split-a-list-into-evenly-sized-chunks-952c4c22e762
+* http://code.activestate.com/recipes/425397-split-a-list-into-roughly-equal-sized-pieces/
+* http://code.activestate.com/recipes/303279-getting-items-in-batches/
+* http://code.activestate.com/recipes/579075-de-chunk-and-decompress-http-body/
+
 ## Reflection
 * https://stackoverflow.com/qugamstions/10875442/possible-to-change-a-functions-repr-in-python
 * https://stackoverflow.com/questions/1350397/java-equivalent-of-python-repr
