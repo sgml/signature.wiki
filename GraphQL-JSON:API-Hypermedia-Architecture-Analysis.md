@@ -43,6 +43,13 @@
 * https://blog.apimatic.io/moving-to-graphql-from-soap-or-rest-2383f7dc6523
 * https://blog.softwaremill.com/how-to-communicate-your-microservices-6542cb4f98c7
 
+## GraphiQL
+https://blog.logrocket.com/graphql-variables-in-simple-terms/
+
+https://github.com/graphql/graphiql/issues/72
+
+https://medium.com/atheros/graphql-quick-tip-how-to-pass-variables-into-a-mutation-in-graphiql-23ecff4add57
+
 ## Hypermedia
 * https://jss.sitecore.com/docs/fundamentals/architecture
 * http://xahlee.info/w/steve_yegge_google_platforms_rant.html
