@@ -494,6 +494,8 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Theatrhythm Final Fantasy
 
 ### Action
+* Dragon Ball: Origins
+* Dragon Ball: Origins 2
 * Mega Man Zero Collection
 * de Blob 2
 * Retro Game Challenge
@@ -758,6 +760,7 @@ Midway Arcade Treasures
 * Bloodstained: Curse of the Moon
 * Hyrule Warriors
 * Castlevania: Lords of Shadow – Mirror of Fate
+* Young Justice: Legacy
 * The Legend of Legacy
 * The Alliance Alive
 * Power Rangers Super Megaforce
