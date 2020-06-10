@@ -494,6 +494,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Theatrhythm Final Fantasy
 
 ### Action
+* Contra 4
 * Dragon Ball: Origins
 * Dragon Ball: Origins 2
 * Mega Man Zero Collection
