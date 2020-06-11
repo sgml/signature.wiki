@@ -144,6 +144,12 @@
 
 * https://www.w3.org/MarkUp/htmlplus_paper/htmlplus.html
 
+* https://docstore.mik.ua/orelly/webprog/php/ch11_03.htm
+
+* http://www.macs.hw.ac.uk/~hwloidl/docs/PHP/ref.xml.html
+
+* https://www.w3schools.com/php/func_xml_set_processing_instruction_handler.asp
+
 ## XML History
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC130066/
