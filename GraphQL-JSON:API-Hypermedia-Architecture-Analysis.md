@@ -7,6 +7,14 @@
 * https://arxiv.org/pdf/1907.13012.pdf
 * https://blog.acolyer.org/2018/05/21/semantics-and-complexity-of-graphql/
 * http://graphql.github.io/learn/validation/
+### Project Structure
+* https://dmyz.org/en/archives/1172
+* https://teckexperts.com/building-api-with-python-flask-graphql-sqlalchemy-postgresql-460.html
+* https://medium.com/@fasterpancakes/graphql-server-up-and-running-with-50-lines-of-python-85e8ada9f637
+### Gotchas
+* https://itnext.io/python-graphql-tips-tricks-and-performance-improvements-beede1f4adb6
+* https://blog.graphqleditor.com/GraphQL-Performance-issues-and-how-to-handle-them/
+* https://www.freecodecamp.org/news/five-common-problems-in-graphql-apps-and-how-to-fix-them-ac74d37a293c/
 ### Implementations
 * https://www.howtographql.com/advanced/4-security/
 * https://about.sourcegraph.com/graphql/graphql-under-the-hood
