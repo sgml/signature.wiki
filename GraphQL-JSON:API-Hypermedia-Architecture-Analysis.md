@@ -2,6 +2,7 @@
 ### Concepts
 * https://www.oreilly.com/library/view/learning-graphql/9781492030706/ch04.html
 * https://developer.github.com/v4/guides/intro-to-graphql/
+* http://spec.graphql.org/June2018/#sec-Introspection
 * https://docs.aws.amazon.com/appsync/latest/devguide/scalars.html
 * https://arxiv.org/pdf/1907.13012.pdf
 * https://blog.acolyer.org/2018/05/21/semantics-and-complexity-of-graphql/
