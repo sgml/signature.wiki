@@ -87,6 +87,7 @@ https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-appli
 ## Simplest Stylesheets
 * https://www.w3.org/StyleSheets/base.css
 * http://www.csszengarden.com/013/013.css
+* https://oddmuse.org/wiki/Cascading_Style_Sheet
 * https://stuffandnonsense.co.uk
 * https://backbonejs.org
 * https://www.dogpile.com
@@ -96,6 +97,7 @@ https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-appli
 * https://gnu.io
 
 ## Simplest Form Validation
+* https://participate.whatwg.org/agreement
 * http://www.jslint.com/browser.js
 * https://www.quirksmode.org/dom/forms/examples_blurvalidity.html
 
