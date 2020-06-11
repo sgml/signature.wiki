@@ -262,6 +262,15 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 ## XPath
 * https://vtd-xml.sourceforge.io/
 
+## XHTML
+* https://www.xml.com/pub/a/2003/05/21/deviant.html
+* https://html.spec.whatwg.org/multipage/xhtml.html
+
+## Spec Writing
+* https://wiki.whatwg.org/wiki/W3C
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4403711/
+* https://digital.gov/resources/federal-social-media-accessibility-toolkit-hackpad/
+
 ## Templating
 
 * https://www.baeldung.com/apache-velocity
