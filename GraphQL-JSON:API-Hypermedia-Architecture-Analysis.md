@@ -1,8 +1,15 @@
 ## GraphQL
+### Concepts
+* https://www.oreilly.com/library/view/learning-graphql/9781492030706/ch04.html
+* https://developer.github.com/v4/guides/intro-to-graphql/
+* https://docs.aws.amazon.com/appsync/latest/devguide/scalars.html
+* https://arxiv.org/pdf/1907.13012.pdf
+* https://blog.acolyer.org/2018/05/21/semantics-and-complexity-of-graphql/
+* http://graphql.github.io/learn/validation/
+### Implementations
 * https://www.howtographql.com/advanced/4-security/
 * https://about.sourcegraph.com/graphql/graphql-under-the-hood
 * https://hasura.io/blog/using-custom-sql-functions-for-queries-with-postgres-and-graphql-ddca6caf6681/
-* https://blog.acolyer.org/2018/05/21/semantics-and-complexity-of-graphql/
 * https://www.apollographql.com/docs/apollo-server/federation/core-concepts/
 * https://www.keystonejs.com/guides/mutation-lifecycle
 * https://medium.com/naresh-bhatia/graphql-concepts-i-wish-someone-explained-to-me-a-year-ago-514d5b3c0eab
