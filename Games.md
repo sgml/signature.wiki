@@ -600,7 +600,6 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Rhythm Heaven
 * Tecmo Bowl: Kickoff
 * Smackdown
-* Madden 08
 
 ### Music
 Korg DS-10 Plus
