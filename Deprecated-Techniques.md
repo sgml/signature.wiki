@@ -296,11 +296,13 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 * http://www.ecma-international.org/news/PressReleases/White%20Paper%20on%20TC39%20PR%2019%20August%202008.pdf
 
-## Integration
+## Integration Testing
 
 * https://www.slideshare.net/PankajBiswas3/uploading-files-using-selenium-web-driver
 
 * http://nginx2.prod.saucelabs.net/resources/articles/How-to-Configure-Webdriver-Selenium-for-Java-in-Eclipse-on-Windows
+
+* https://www.cpan.org/modules/by-module/HTML/WWW-Mechanize-Firefox-0.79.readme
 
 ## Modeling
 
