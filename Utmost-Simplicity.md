@@ -18,6 +18,7 @@
 
 ## Simplest Archive
 1. https://www.versionmuseum.com/history-of/netscape-browser
+1. https://www.carnegie-libraries.org/
 1. https://alloyui.com/rosetta-stone/
 1. https://caniuse.com/
 1. https://exrx.net
