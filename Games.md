@@ -596,12 +596,11 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * DIRT 2
 
 ### Sports
-* Super Dodgeball Brawlers
 * Sega Superstars Tennis
 * Peggle
 * Rhythm Heaven
 * Tecmo Bowl: Kickoff
-* Smackdown
+* Smackdown vs Raw 2010
 
 ### Music
 Korg DS-10 Plus
