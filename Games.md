@@ -523,6 +523,8 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 ### Platform
 * Sonic Rush
 * Sonic Colors
+* Super Princess Peach
+* Dragon Ball Origins
 * Dragon Ball Origins 2
 * Kirby: Canvas Course
 * Yoshi's Island
