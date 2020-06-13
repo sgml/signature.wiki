@@ -27,6 +27,8 @@ Using under-defined behaviors, e.g. “a user agent must reject malformed XML”
 * https://www.inc.com/geoffrey-james/its-official-open-plan-offices-are-now-dumbest-management-fad-of-all-time.html
 * https://www.slideshare.net/GurbakashPhonsa/software-quality-isocmmpsp
 * https://www.pitt.edu/~ckemerer/PSP_Data.pdf
+* https://www.win.tue.nl/~wstomv/quotes/humphrey-psp.html
+* https://resources.sei.cmu.edu/news-events/events/watts/watts.cfm
 * https://www.slideshare.net/alanmcsweeney/conways-law-cognitive-diversity-organisation-transformation-and-solution-design-66522207
 * https://developer.salesforce.com/blogs/engineering/2015/04/overcommitting-agile-11-practical-solutions-part-2.html
 * https://sites.google.com/a/scrumplop.org/published-patterns/product-organization-pattern-language/conway-s-law
