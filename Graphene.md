@@ -1,5 +1,7 @@
 https://buildmedia.readthedocs.org/media/pdf/graphene-python/stable/graphene-python.pdf
 
+https://docs.graphene-python.org/en/latest/types/mutations/
+
 https://github.com/graphql-python/graphene
 
 https://vincenttechblog.com/building-web-api-with-python-flask-graphql-sqlalchemy-and-postgresql/
