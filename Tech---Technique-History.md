@@ -75,6 +75,12 @@ https://www.geni.com/projects/Queens-Women-Warriors-of-Africa/14190
 
 https://hiphopdx.com/interviews/id.2778/title.angel-haze-blames-former-label-republic-records-for-attempting-to-whitewash-her
 
+https://www.talenthouse.com/lyric-michelle-umeh/about
+
+https://www.houstonchronicle.com/entertainment/columnists/dansby/article/Rapper-Michelle-Umeh-is-choosing-her-own-rules-6836582.php
+
+https://www.chron.com/entertainment/music/article/12-of-the-year-s-best-Houston-albums-10822449.php
+
 https://www.nytimes.com/1989/04/16/sports/sports-of-the-times-why-nobody-steals-home-anymore.html
 
 https://www.si.com/more-sports/2009/06/29/stealing-home-0
