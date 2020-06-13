@@ -29,3 +29,5 @@ https://itnext.io/python-graphql-tips-tricks-and-performance-improvements-beede1
 https://github.com/graphql-python/graphene-sqlalchemy/blob/master/docs/tutorial.rst
 
 https://medium.com/free-code-camp/how-to-develop-a-flask-graphql-graphene-mysql-and-docker-starter-kit-4d475f24ee76
+
+https://www.youtube.com/watch?v=iDqgMbPSUYs
