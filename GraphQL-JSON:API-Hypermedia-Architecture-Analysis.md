@@ -10,6 +10,8 @@
 * https://medium.com/paypal-engineering/graphql-resolvers-best-practices-cd36fdbcef55
 ### Project Structure
 * https://dmyz.org/en/archives/1172
+* https://docs.graphene-python.org/projects/sqlalchemy/en/latest/tutorial/
+* https://blog.logrocket.com/code-first-vs-schema-first-development-graphql/
 * https://teckexperts.com/building-api-with-python-flask-graphql-sqlalchemy-postgresql-460.html
 * https://medium.com/@fasterpancakes/graphql-server-up-and-running-with-50-lines-of-python-85e8ada9f637
 ### Gotchas
