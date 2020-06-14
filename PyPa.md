@@ -39,6 +39,21 @@ Use the following built-ins to distinguish strings:
 * https://github.com/edgewall/trac/blob/trunk/setup.py
 * https://elder.dev/posts/open-source-virtual-background/
 
+## decorators / mixins
+https://effectivepython.com/2019/12/18/prefer-class-decorators-over-metaclasses
+
+https://flask-login.readthedocs.io/en/latest/_modules/flask_login/mixins.html
+
+https://www.residentmar.io/2019/07/07/python-mixins.html
+
+## metaclasses 
+https://pypi.org/project/phantom-types/
+
+https://rszalski.github.io/magicmethods/
+
+https://igraph.org/python/doc/abc.ABCMeta-class.html
+
+
 ## pylint
 * http://pylint-messages.wikidot.com/messages:e1136
 * https://github.com/PyCQA/pylint/issues/289
