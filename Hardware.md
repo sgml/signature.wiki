@@ -6,7 +6,7 @@ Blu-Ray
 
 Disc Repair
 
-1. https://gistgear.com/electronics/tv/disc-repair-kits
+1. https://gistgear.com/menu-electronics.aspx#tv
 1. https://www.lifewire.com/best-cd-repair-kits-4159771
 
 HDD
