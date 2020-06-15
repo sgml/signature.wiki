@@ -55,6 +55,8 @@ The environment variable doesn't exist; add it to your bashrc or CI env vars
 
 Convert the HTTP byte stream to JSON, using .json() for requests or .get_json() for Flask. Use foo.keys() to check for a key before referencing it, e.g. foo["bar"]
 
+>unhashable type
+The type of data you expect is really a string; add a try/except block when assigning its value and use len() and type() to see the data that's actually returned
 
 ### Recipes
 * http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
