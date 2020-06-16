@@ -53,6 +53,8 @@
 
 ## Postgres
 * https://github.com/dbcli/pgcli/blob/master/tests/test_sqlcompletion.py
+* https://rietta.com/blog/postgresql-currency-types/
+* https://severalnines.com/database-blog/understanding-check-constraints-postgresql
 * https://github.com/dbcli/pgcli/blob/master/changelog.rst
 * https://lerner.co.il/2014/05/22/looking-postgresql-arrays/
 * https://stackoverflow.com/questions/28405654/how-to-get-last-24-hrs-data-in-postgresql
