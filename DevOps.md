@@ -198,7 +198,6 @@ Develop on Heroku, store on Google, control on AWS, share on Azure
 * https://community.oracle.com/docs/DOC-1017486
 * https://www.gnu.org/software/guix/blog/2017/creating-bundles-with-guix-pack/
 * https://blog.mozilla.org/webqa/2016/06/28/dockerized-owasp-zap-security-scanning-in-jenkins-part-two/
-* https://blog.mozilla.org/webqa/2016/06/28/dockerized-owasp-zap-security-scanning-in-jenkins-part-two/
 * https://www.mediawiki.org/wiki/Manual:Running_MediaWiki_on_Red_Hat_Linux
 * https://www.cyberciti.biz/faq/install-use-setup-docker-on-rhel7-centos7-linux/
 * https://docs.docker.com/install/linux/docker-ee/centos/#upgrade-docker-ee-1
@@ -327,6 +326,7 @@ Develop on Heroku, store on Google, control on AWS, share on Azure
 * https://www.safaribooksonline.com/library/view/java-servlet/0596005725/ch04s05.html
 * https://www.usenix.org/system/files/conference/atc17/atc17-tak.pdf
 * https://www.denimgroup.com/resources/blog/2016/12/effective-application-security-testing-in-devops-pipelines/
+* https://erikschwartz.net/blog/
 * http://khmarbaise.github.io/maven-site/fluido/guides/mini/guide-m1-m2.html
 * http://books.sonatype.com/mvnref-book/reference/writing-plugins-sect-plugins-lifecycle.html
 * http://takari.io/2015/03/19/polyglot-maven.html
