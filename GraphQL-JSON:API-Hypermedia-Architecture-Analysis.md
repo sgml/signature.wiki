@@ -8,6 +8,7 @@
 * https://blog.acolyer.org/2018/05/21/semantics-and-complexity-of-graphql/
 * http://graphql.github.io/learn/validation/
 * https://medium.com/paypal-engineering/graphql-resolvers-best-practices-cd36fdbcef55
+* https://gist.github.com/sam-kiptoo/ab28a5e51c3132a8bbff4d921e76c6e2
 ### Project Structure
 * https://dmyz.org/en/archives/1172
 * https://docs.graphene-python.org/projects/sqlalchemy/en/latest/tutorial/
