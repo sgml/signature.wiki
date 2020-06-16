@@ -461,6 +461,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 
 ## NINTENDO DS
 ### Strategy
+* Pokemon Conquest
 * Valkyrie Profile: Covenant of the Plume
 * Super Robot Taisen OG Saga: Endless Frontier
 * Big Brain Academy
@@ -549,6 +550,8 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 
 
 ### RPG
+* Black Sigil: Blade of the Exiled
+* Nostalgia
 * How to Train Your Dragon
 * MySims Agents
 * Radiant Historia
