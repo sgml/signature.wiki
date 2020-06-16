@@ -30,4 +30,11 @@ https://github.com/graphql-python/graphene-sqlalchemy/blob/master/docs/tutorial.
 
 https://medium.com/free-code-camp/how-to-develop-a-flask-graphql-graphene-mysql-and-docker-starter-kit-4d475f24ee76
 
+https://stackoverflow.com/questions/46415795/how-to-place-a-multi-line-single-string-json-in-postman/60083076#60083076
+
+https://stackoverflow.com/questions/60115681/python-multiline-graphql-mutation-with-variables-keyerror
+
+https://stackoverflow.com/questions/62384215/best-way-to-construct-a-graphql-query-string-in-python
+
+https://stackoverflow.com/search?q=graphql+python+%22multiline%22
 https://www.youtube.com/watch?v=iDqgMbPSUYs
