@@ -36,3 +36,7 @@ To copy new data to the local db instance:
 * https://stackoverflow.com/questions/33705697/alembic-integrityerror-column-contains-null-values-when-adding-non-nullable
 * https://stackoverflow.com/questions/44631175/alembic-how-to-alter-a-foreigenkey-column/44632927#44632927
 * https://news.ycombinator.com/item?id=19880334
+
+## Gotchas
+* https://github.com/sqlalchemy/alembic/issues/241
+* https://medium.com/@sethsubr/handling-postgresql-invalid-input-syntax-for-integer-null-while-type-casting-a-column-declared-5debfb3e864b
