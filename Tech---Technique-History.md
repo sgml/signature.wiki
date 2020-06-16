@@ -259,3 +259,5 @@ https://www.thoughtco.com/1886-haymarket-square-riot-chicago-1773901
 http://gossipsloth.com/article/knights-of-labor
 
 https://www.youtube.com/watch?v=hBKq6AZtoF0
+
+https://www.cmu.edu/history/cause/
