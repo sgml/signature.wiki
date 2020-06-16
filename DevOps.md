@@ -5,6 +5,7 @@ Use the following process:
 * Use a [proxy module](https://www.npmjs.com/package/local-ssl-proxy) to emulate SSL
 
 ## AWS | sns | codecommit | codepipeline | ses
+* https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_QuerySyntax-examples.html
 * https://docs.aws.amazon.com/sns/latest/api/CommonErrors.html
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-delegated-user.html
 * https://docs.aws.amazon.com/lambda/latest/dg/lambda-python.html
