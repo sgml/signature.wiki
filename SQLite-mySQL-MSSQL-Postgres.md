@@ -23,7 +23,10 @@
 ## SQLAlchemy
 * https://github.com/sqlalchemy/sqlalchemy/wiki/UsageRecipes
 * https://github.com/sqlalchemy/sqlalchemy/wiki/Views
+* https://docs.sqlalchemy.org/en/13/orm/tutorial.html#common-filter-operators
 * https://docs.sqlalchemy.org/en/13/glossary.html
+* https://stackoverflow.com/questions/8603088/sqlalchemy-in-clause
+* https://stackoverflow.com/questions/29974143/python-sqlalchemy-and-postgres-how-to-query-a-json-element/29975187
 * https://kite.com/python/docs/sqlalchemy.engine.ResultProxy.fetchone
 * https://hackersandslackers.com/sqlalchemy-data-models/
 * https://docs.sqlalchemy.org/en/13/core/connections.html?highlight=dispose#sqlalchemy.engine.Engine.dispose
@@ -158,6 +161,8 @@ WHERE filterin->>'cid'='CID1';
 * https://severalnines.com/blog/migrating-mssql-postgresql-what-you-should-know
 * https://www.convert-in.com/mysql-to-postgres-types-mapping.htm
 * https://www.periscopedata.com/blog/how-to-format-numbers-as-currency-in-postgres-mysql-and-redshift
+* https://opensolitude.com/2013/12/26/postgresql-json.html
+* https://wiki.postgresql.org/wiki/What%27s_new_in_PostgreSQL_9.2
 
 ### Triggers
 * https://www.tutorialspoint.com/postgresql/postgresql_triggers.htm
