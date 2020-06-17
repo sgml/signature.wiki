@@ -817,6 +817,7 @@ Midway Arcade Treasures
 Final Fantasy Type-0 HD
 Trine: Ultimate Collection
 Mafia: Trilogy
+Desperados III
 Transformers Devastation
 Tomb Raider: Definitive Edition
 Rise of the Tomb Raider
