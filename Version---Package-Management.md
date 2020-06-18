@@ -20,7 +20,13 @@
 * https://medium.com/@oscargodson/npm-private-modules-with-heroku-25a171ce022e
 * http://npm.github.io/installation-setup-docs/installing/logging-in-and-out.html
 
-**Webpack**
+## Private Yarn Modules
+
+* https://yarnpkg.com/configuration/yarnrc
+* https://yarnpkg.com/advanced/migration
+* https://classic.yarnpkg.com/en/docs/yarnrc/
+
+## Webpack
 
 * http://steveholgado.com/posts/rxjs-socketio-chat-app/
 * https://www.codeproject.com/Articles/1119961/Build-Component-Based-Website
