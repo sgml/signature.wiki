@@ -97,6 +97,11 @@ https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-appli
 * https://libre.fm/themes/2014/css/custom.css
 * https://gnu.io
 
+## Simplest Dynamic Theme Switcher
+* https://www.youtube.com/watch?v=lpDQF2lFnBU
+* https://themes.getbootstrap.com/
+* https://www.drupal.org/project/theme_switcher
+
 ## Simplest Form Validation
 * https://participate.whatwg.org/agreement
 * http://www.jslint.com/browser.js
