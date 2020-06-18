@@ -22,6 +22,10 @@
 * https://technet.microsoft.com/en-us/library/bb613488(v=vs.85).aspx
 * https://ss64.com/ps/syntax-run.html
 
+## Bash
+* https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_08_02.html
+* https://linuxhint.com/bash_yes_command/
+
 ## Bash BNF
 * https://my.safaribooksonline.com/book/operating-systems-and-server-administration/unix/1565923472/syntax/lbs.appd.div.3
 * https://github.com/jalanb/jab/blob/master/src/bash/bash.bnf
