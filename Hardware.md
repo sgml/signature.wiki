@@ -8,6 +8,9 @@ Disc Repair
 
 1. https://gistgear.com/menu-electronics.aspx#tv
 1. https://www.lifewire.com/best-cd-repair-kits-4159771
+1. https://www.lifewire.com/how-to-fix-a-scratched-cd-4684544
+1. https://www.domesday86.com/?page_id=2855
+1. https://www.instructables.com/id/Re-surfacing-CDs-so-they-work-again./
 
 HDD
 
