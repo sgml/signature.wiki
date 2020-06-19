@@ -261,3 +261,5 @@ http://gossipsloth.com/article/knights-of-labor
 https://www.youtube.com/watch?v=hBKq6AZtoF0
 
 https://www.cmu.edu/history/cause/
+
+https://www.lucidpress.com/blog/10-influential-black-designers
