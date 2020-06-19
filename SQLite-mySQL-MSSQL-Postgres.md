@@ -14,6 +14,8 @@
 * https://www.databasejournal.com/features/mysql/querying-multiple-mysql-tables.html
 * https://dba.stackexchange.com/questions/212200/how-do-i-do-a-join-in-ansi-sql-89-syntax
 * https://en.wikibooks.org/wiki/SQL_Dialects_Reference/Print_version
+* https://dveeden.github.io/modern-sql-in-mysql/
+
 
 ## Feature Parity
 ### Triggers
