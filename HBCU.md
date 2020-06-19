@@ -8,3 +8,4 @@
 * https://www.americaninno.com/atlanta/newsletters/
 * https://www.hbcustartup.com/
 * https://hbcutimes.com/
+* https://peopleofcolorintech.com/
