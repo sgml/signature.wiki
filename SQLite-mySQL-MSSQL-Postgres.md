@@ -15,6 +15,9 @@
 * https://dba.stackexchange.com/questions/212200/how-do-i-do-a-join-in-ansi-sql-89-syntax
 * https://en.wikibooks.org/wiki/SQL_Dialects_Reference/Print_version
 * https://dveeden.github.io/modern-sql-in-mysql/
+* http://metadata-standards.org/Document-library/Documents-by-number/WG2-N1501-N1550/WG2_N1536_koa046-Temporal-features-in-SQL-standard.pdf
+* http://www.redbooks.ibm.com/redbooks/pdfs/sg247847.pdf
+* https://archive.org/stream/DiscoveringSQLAHandsOnGuideForBeginners/Kriegel_Alex_-_Discovering_SQL_A_Hands-On_Guide_for_Beginners_djvu.txt
 
 
 ## Feature Parity
