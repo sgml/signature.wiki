@@ -14,6 +14,7 @@
 * https://www.kochan.io/nodejs/why-should-we-use-pnpm.html
 * https://hackernoon.com/using-yarn-with-docker-c116ad289d56
 * http://webiks.com/working-offline-with-angular-cli/
+* https://medium.com/@kyle_martin/understanding-and-protecting-against-malicious-npm-package-lifecycle-scripts-8b6129619d7c
 
 ## Private NPM Modules
 * https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-private-registry-on-vpn/11117
@@ -25,6 +26,7 @@
 * https://yarnpkg.com/configuration/yarnrc
 * https://yarnpkg.com/advanced/migration
 * https://classic.yarnpkg.com/en/docs/yarnrc/
+* https://dev.to/loujaybee/yarn-and-the-dark-future-of-third-party-npm-clients-2ie3
 
 ## Webpack
 
