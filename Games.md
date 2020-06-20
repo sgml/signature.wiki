@@ -767,6 +767,7 @@ Midway Arcade Treasures
 * Young Justice: Legacy
 * The Legend of Legacy
 * The Alliance Alive
+* Project X Zone
 * Power Rangers Super Megaforce
 * Pokémon Rumble Blast
 * Shantae
@@ -1160,7 +1161,7 @@ https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games
 * Sacred Citadel
 * Legend of Kay - Anniversary
 * Teenage Mutant Ninja Turtles: Out of the Shadows 
-* Trine 2
+* Chroma Squad
 * Scott Pilgrim vs. The World: The Game
 * Double Dragon Neon
 * Trine
