@@ -95,6 +95,8 @@ and unescaped strings can be dangerous as well:
 
 * [JSP JSTL - OWASP](https://www.owasp.org/index.php/JSP_JSTL)
 
+* [Using the HTML Template Element](https://www.blustemy.io/using-the-html-template-element/)
+
 * [Why Haven’t We Stamped Out SQL Injection and XSS Yet? (pdf)](https://www.rsaconference.com/writable/presentations/file_upload/asec-f42.pdf)
 
 * [Common Attacks on JSP Pages | Securing Servlets and JSPs in Sun Java System Application Server, Part 2 | InformIT](http://www.informit.com/articles/article.aspx?p=1334089&seqNum=4)
