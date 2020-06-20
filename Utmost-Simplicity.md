@@ -46,6 +46,10 @@
 ## Simplest Blog
 1. https://www.petefreitag.com/category/coldfusion.cfm
 
+## Simplest Forum Organization
+1. https://developer.apple.com/support/forums-tags/
+1. https://www.developerfusion.com/t/coldfusion/forum/
+
 ## Simplest Business Toolkit
 1. https://smallbusiness.yahoo.com/advisor/business-tools
 
