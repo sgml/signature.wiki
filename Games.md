@@ -768,6 +768,10 @@ Midway Arcade Treasures
 * The Legend of Legacy
 * The Alliance Alive
 * Project X Zone
+* Tom Clancy's Ghost Recon: Shadow Wars
+* Legna Tactica
+* Code Name S.T.E.A.M
+* Spider-Man: Edge of Time
 * Power Rangers Super Megaforce
 * Pokémon Rumble Blast
 * Shantae
