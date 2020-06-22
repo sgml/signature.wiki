@@ -823,6 +823,7 @@ Final Fantasy Type-0 HD
 Trine: Ultimate Collection
 Mafia: Trilogy
 Desperados III
+Dishonored: Death of the Outsider
 Transformers Devastation
 Tomb Raider: Definitive Edition
 Rise of the Tomb Raider
@@ -885,6 +886,7 @@ UFC
 NBA 2k Playgrounds 2
 Constructor
 Fallout 4
+Fear Effect Sedna
 
 ### Co-Op
 A Way Out
