@@ -824,6 +824,7 @@ Trine: Ultimate Collection
 Mafia: Trilogy
 Desperados III
 Dishonored: Death of the Outsider
+Shadow Tactics: Blades of the Shogun
 Transformers Devastation
 Tomb Raider: Definitive Edition
 Rise of the Tomb Raider
