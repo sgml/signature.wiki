@@ -263,3 +263,7 @@ https://www.youtube.com/watch?v=hBKq6AZtoF0
 https://www.cmu.edu/history/cause/
 
 https://www.lucidpress.com/blog/10-influential-black-designers
+
+https://www.telesurenglish.net/analysis/Che-Is-Still-Alive-Indian-Left-Activist-and-Professor-Tells-teleSUR-20181007-0006.html
+
+https://www.pinterest.com/pin/477733472948685824/
