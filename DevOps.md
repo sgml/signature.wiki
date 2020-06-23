@@ -7,6 +7,9 @@ Use the following process:
 ## AWS | sns | codecommit | codepipeline | ses
 * https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_QuerySyntax-examples.html
 * https://docs.aws.amazon.com/sns/latest/api/CommonErrors.html
+* https://docs.aws.amazon.com/general/latest/gr/sns.html
+* https://aws.amazon.com/sns/faqs/
+* https://aws.amazon.com/ses/faqs/
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-delegated-user.html
 * https://docs.aws.amazon.com/lambda/latest/dg/lambda-python.html
 * https://docs.aws.amazon.com/lambda/latest/dg/python-tracing.html
