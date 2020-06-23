@@ -49,7 +49,7 @@ Add this uuid to the table in question
 
 >botocore exceptions
 
-The environment variable doesn't exist; add it to your bashrc or CI env vars
+The environment variable doesn't exist; add it to your bashrc or CI env vars; look for `os.getenv('*secret')` calls and cross-reference the names with `secretsmanager`
 
 > TypeError: byte indices must be integers or slices, not str
 
