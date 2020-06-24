@@ -7,6 +7,12 @@
 ## RCE
 * https://medium.com/@akshukatkar/rce-with-flask-jinja-template-injection-ea5d0201b870
 * https://royaljay.com/security/angular-expression-injections/
+* https://www.reddit.com/r/webdev/comments/808ls4/mixing_vuejs_templates_with_serverside_templates/
+* https://ryhanson.com/angular-expression-injection-walkthrough/
+* https://blog.hackmetrix.com/should-you-care-about-xss-in-vuejs/
+* https://github.com/dotboris/vuejs-serverside-template-xss
+* https://snyk.io/vuln/npm:vue:20180802
+* https://github.com/vuejs/vue/issues/7860
 
 ## Obscurity
 parse with awk, no worries:
