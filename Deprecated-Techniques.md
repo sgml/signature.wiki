@@ -33,6 +33,9 @@
 * https://hal.inria.fr/hal-01093908/document
 * https://www.javamex.com/tutorials/exceptions/exceptions_hierarchy.shtml
 * https://dzone.com/articles/50-common-java-errors-and-how-to-avoid-them-part-2
+* https://www.xml.com/axml/notes/Draconian.html
+* https://www.w3.org/html/wg/wiki/DraconianErrorHandling
+
 
 ## Dependency Injection
 duplicate bean annotation classpath circular exception definition collision injection autowire
