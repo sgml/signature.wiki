@@ -29,6 +29,10 @@ Set breakpoints on all:
 * DOM mutation function calls (setAttribute, $("#foo").val("bar"), cloneNode(), etc)
 * Assignment statements
 
+## Remote Debugging
+* https://appletoolbox.com/use-web-inspector-debug-mobile-safari/
+* https://general.support.brightcove.com/developer/debugging-mobile-devices.html
+
 ## References
 * https://www.gamasutra.com/blogs/MikeActon/20170828/304529/Last_Inner_Product.php
 * https://games.slashdot.org/story/14/05/18/034237/the-technical-difficulty-in-porting-a-ps3-game-to-the-ps4
