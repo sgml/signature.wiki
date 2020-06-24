@@ -28,6 +28,8 @@
 * https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/results.cfm?start_search=1&productcode=&category=&type=&title=&organization=&referencenumber=&regulationnumber=&recognitionnumber=&effectivedatefrom=&effectivedateto=&pagenum=50&sortcolumn=ind
 * https://www.w3.org/TR/personalization-semantics-1.0/
 
+## Widgets
+* https://www.oembed.com/
 
 ## Log Formats
 * https://www.graylog.org/post/log-formats-a-complete-guide
