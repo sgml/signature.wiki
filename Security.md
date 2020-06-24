@@ -13,6 +13,7 @@
 * https://github.com/dotboris/vuejs-serverside-template-xss
 * https://snyk.io/vuln/npm:vue:20180802
 * https://github.com/vuejs/vue/issues/7860
+* https://vuejs.org/v2/guide/syntax.html#Using-JavaScript-Expressions
 
 ## Obscurity
 parse with awk, no worries:
