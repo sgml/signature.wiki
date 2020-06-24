@@ -1,3 +1,4 @@
+* https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash
 * https://developer.apple.com/library/archive/documentation/OpenSource/Conceptual/ShellScripting/Introduction/Introduction.html
 * http://git.savannah.gnu.org/cgit/bash.git/tree/CHANGES
 * https://en.wikibooks.org/wiki/Bash_Shell_Scripting
