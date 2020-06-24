@@ -21,6 +21,15 @@ https://dev.to/vuevixens/dockerise-your-nuxt-ssr-app-like-a-boss-a-true-vue-vixe
 
 https://jonathanmh.com/deploying-a-nuxt-js-app-with-docker/
 
+https://nuxtjs.org/api/nuxt/
+
+## Middleware
+* https://levelup.gitconnected.com/how-to-test-nuxtjs-middleware-793a4fbd039d
+* https://www.digitalocean.com/community/tutorials/implementing-authentication-in-nuxtjs-app
+* https://dev.to/husteadrobert/how-to-use-global-navigation-guards-with-nuxt-middleware-and-why-you-absolutely-should-not-7bl
+* https://auth.nuxtjs.org/guide/middleware.html
+* https://nuxtjs.org/api/pages-middleware/
+
 ## Lifecycle
 * https://markus.oberlehner.net/blog/renderless-vue-lifecycle-hook-components/
 * https://css-tricks.com/methods-computed-and-watchers-in-vue-js/
