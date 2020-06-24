@@ -35,7 +35,7 @@
 * https://dzone.com/articles/50-common-java-errors-and-how-to-avoid-them-part-2
 * https://www.xml.com/axml/notes/Draconian.html
 * https://www.w3.org/html/wg/wiki/DraconianErrorHandling
-
+* https://flask.palletsprojects.com/en/1.1.x/htmlfaq/
 
 ## Dependency Injection
 duplicate bean annotation classpath circular exception definition collision injection autowire
