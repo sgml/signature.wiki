@@ -1,7 +1,17 @@
+* evaluating python code inside curly brackets
+* put expressions in form fields
+* see if an expression evaluates by looking for it in the dev tools
+* if it does, try to grab data from that scope in the devtools
+* if that works, try the equivalent in the form field
+
+## RCE
+* https://medium.com/@akshukatkar/rce-with-flask-jinja-template-injection-ea5d0201b870
+* https://royaljay.com/security/angular-expression-injections/
+
 ## Obscurity
 parse with awk, no worries:
-https://www.gnu.org/software/gawk/manual/html_node/Splitting-By-Content.html
-http://www.theunixschool.com/2012/06/awk-10-examples-to-group-data-in-csv-or.html
+* https://www.gnu.org/software/gawk/manual/html_node/Splitting-By-Content.html
+* http://www.theunixschool.com/2012/06/awk-10-examples-to-group-data-in-csv-or.html
 
 ## Man-in-the-Middle
 * https://www.schneier.com/blog/archives/2017/07/a_man-in-the-mi.html
@@ -14,6 +24,9 @@ http://www.theunixschool.com/2012/06/awk-10-examples-to-group-data-in-csv-or.htm
 ## Fax Machine
 * https://www.cnbc.com/2018/02/10/milllennial-doctors-forced-to-use-fax-machines-causing-puzzlement.html
 * https://thehackernews.com/2018/08/hack-printer-fax-machine.html
+
+## Notifications
+* https://notifications.spec.whatwg.org/
 
 ## Passwordless
 * https://breakingdefense.com/2019/05/end-of-passwords-disa-tests-walkabout-identity-system/
