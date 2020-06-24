@@ -16,6 +16,8 @@ https://www.thehistorymakers.org/search?search_api_fulltext=nonprofit+penitentia
 
 https://www.followthemoney.org/our-data/about-our-data
 
+https://www.1news.info/
+
 https://content.iospress.com/articles/information-services-and-use/isu859
 
 http://www.xmlnews.org/docs/meta-spec.html
