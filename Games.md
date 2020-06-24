@@ -1179,7 +1179,6 @@ https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games
 * King's Quest: The Complete Collection
 * Final Fight: Double Impact
 * Bit.Trip Presents...Runner2: Future Legend of Rhythm Alien
-* Guacameelee
 * Lara Croft and the Guardian of Light
 
 PC
@@ -1203,9 +1202,13 @@ http://swfans.wikia.com/wiki/The_Sith_Lords_Restored_Content_Mod
 http://www.gamercize.net/
 https://sites.google.com/site/ashholt/ps2softmod
 
-Flash Backup
+## Flash Backup
 https://sites.google.com/site/completesg/how-to-use/triiforce
 http://www.sosuke.com/ezflash/wiki/index.php/EZFlash_4
+
+## Gameboy Homebrew
+http://www.gunmanclive.com/gameboy/
+http://gbdk.sourceforge.net/
 
 ## Dreamcast Homebrew
 http://www.dreamcast-scene.com/
