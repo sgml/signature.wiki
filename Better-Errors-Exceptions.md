@@ -58,6 +58,9 @@ Convert the HTTP byte stream to JSON, using .json() for requests or .get_json() 
 >unhashable type
 The type of data you expect is really a string; add a try/except block when assigning its value and use len() and type() to see the data that's actually returned
 
+> Unable to configure handler 'Processor'
+The path to the log file needs to be updated to be within the docker container. Look for a default path that starts with `~/` or `home` and change it
+
 ### Recipes
 * http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
 * https://docs.python.org/3/reference/datamodel.html
