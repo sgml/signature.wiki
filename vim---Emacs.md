@@ -26,6 +26,9 @@ C-h b
 ## References
 * https://media.readthedocs.org/pdf/vimguide/latest/vimguide.pdf
 * https://vimconfig.com/
+* https://gist.github.com/simonista/8703722
+* https://chrisyeh96.github.io/2017/12/18/vimrc.html
+* http://vimdoc.sourceforge.net/htmldoc/vimfaq.html
 * https://www.gnu.org/software/emacs/refcards/pdf/refcard.pdf
 * https://www.gnu.org/software/emacs/manual/html_node/emacs/Misc-Help.html
 * http://blog.dreasgrech.com/2010/06/vims-black-hole-register.html
