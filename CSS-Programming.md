@@ -26,6 +26,13 @@ Finally, insert a background-image rule for the body element at the end of the s
 * https://developer.mozilla.org/en-US/docs/Web/CSS/:read-write
 * https://webdesignerwall.com/tutorials/you-might-be-tempted-to-use-these-css-tricks-but-should-you
 
+## Adaptive Design
+* https://www.smashingmagazine.com/2009/06/smart-fixes-for-fluid-layouts/
+* https://www.sitepoint.com/adaptive-design-different-responsive-design/
+* https://experienceleaguecommunities.adobe.com/t5/adobe-experience-manager/aem-responsive-design-vs-adaptive-design/qaq-p/201918?profile.language=en&pageRefresh=true
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Content_negotiation/List_of_default_Accept_values
+* https://www.quora.com/What-are-the-pros-and-cons-of-media-queries-vs-http-user-agent?share=1
+
 ## References
 * https://dxr.mozilla.org/mozilla-release/source/layout/style/res/html.css
 * https://svn.webkit.org/repository/webkit/trunk/Source/WebCore/css/html.css
