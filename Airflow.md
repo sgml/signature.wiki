@@ -4,6 +4,10 @@
 * https://towardsdatascience.com/getting-started-with-airflow-using-docker-cd8b44dbff98
 * https://peterlyons.com/problog/2017/12/how-to-use-docker-to-run-local-databases/
 
+## Parallelism /Task Dependencies
+* https://stackoverflow.com/questions/52389105/how-operator-defines-task-dependencies-in-airflow
+* https://www.astronomer.io/guides/managing-dependencies/
+
 ## Persistent Volumes
 * https://stackoverflow.com/questions/59956806/enable-pyspark-on-airflow-for-docker
 * https://towardsdatascience.com/getting-started-with-airflow-locally-and-remotely-d068df7fcb4
@@ -28,6 +32,9 @@
 * https://medium.com/@dustinstansbury/understanding-apache-airflows-key-concepts-a96efed52b1a
 * https://medium.com/@grahamplace/airflow-zero-to-production-aa145ea72fe9
 * http://michal.karzynski.pl/blog/2017/03/19/developing-workflows-with-apache-airflow/
+* https://stackoverflow.com/questions/38200666/airflow-parallelism
+* https://issues.apache.org/jira/browse/AIRFLOW-57
+* https://www.astronomer.io/guides/airflow-scaling-workers/
 
 ## Backfilling
 * https://engblog.nextdoor.com/how-to-trick-airflow-to-reduce-wasteful-processing-b1744f4aaece
