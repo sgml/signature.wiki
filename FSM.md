@@ -37,3 +37,5 @@ Use Map to generate functions for each state as an IDL:
 * http://wiki.c2.com/?AutomatedCodeGeneration
 
 * http://ithare.com/ultra-fast-serialization-of-c-objects/
+
+* https://stackoverflow.com/questions/62344025/prune-json-tree-with-javascript
