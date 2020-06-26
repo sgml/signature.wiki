@@ -29,6 +29,10 @@
 * https://medium.com/@grahamplace/airflow-zero-to-production-aa145ea72fe9
 * http://michal.karzynski.pl/blog/2017/03/19/developing-workflows-with-apache-airflow/
 
+## Backfilling
+* https://engblog.nextdoor.com/how-to-trick-airflow-to-reduce-wasteful-processing-b1744f4aaece
+* https://www.astronomer.io/guides/dag-best-practices/
+
 ## Scheduler
 * https://airflow.readthedocs.io/en/stable/scheduler.html
 
