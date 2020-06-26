@@ -103,6 +103,13 @@ https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-privat
 * https://blog.morizyun.com/infra/docker-volume.html
 * https://arothuis.nl/posts/one-off-docker-images/
 * https://stackoverflow.com/questions/42248198/how-to-mount-a-single-file-in-a-volume
+* https://stackoverflow.com/questions/23439126/how-to-mount-a-host-directory-in-a-docker-container
+* https://stackoverflow.com/questions/49950326/how-to-create-docker-volume-device-host-path
+* https://medium.com/@loomchild/backup-restore-docker-named-volumes-350397b8e362
+* https://docs.oracle.com/cd/E37670_01/E75728/html/section_x54_32w_gp.html
+* https://denibertovic.com/posts/handling-permissions-with-docker-volumes/
+* https://maximorlov.com/docker-compose-syntax-volume-or-bind-mount/
+* https://www.phase2technology.com/blog/bending-your
 
 ## X11
 * https://nelkinda.com/blog/xeyes-in-docker/
