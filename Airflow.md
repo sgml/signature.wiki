@@ -7,6 +7,12 @@
 ## Parallelism /Task Dependencies
 * https://stackoverflow.com/questions/52389105/how-operator-defines-task-dependencies-in-airflow
 * https://www.astronomer.io/guides/managing-dependencies/
+* https://stackoverflow.com/questions/49856870/airflow-how-to-run-a-task-on-multiple-workers
+
+## Celery
+* https://jsatt.com/blog/class-based-celery-tasks/
+* https://airflow.readthedocs.io/en/stable/_modules/airflow/executors/celery_executor.html
+* https://news.ycombinator.com/item?id=11868774
 
 ## Persistent Volumes
 * https://stackoverflow.com/questions/59956806/enable-pyspark-on-airflow-for-docker
