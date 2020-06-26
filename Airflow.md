@@ -13,6 +13,11 @@
 * https://jsatt.com/blog/class-based-celery-tasks/
 * https://airflow.readthedocs.io/en/stable/_modules/airflow/executors/celery_executor.html
 * https://news.ycombinator.com/item?id=11868774
+* https://docs.celeryproject.org/en/stable/userguide/tasks.html
+* https://stackoverflow.com/questions/18122458/celery-task-decorator-throws-typeerror-module-object-is-not-callable
+* https://docs.celeryproject.org/en/2.1-archived/reference/celery.task.html#celery.task.execute_remote
+* https://medium.com/@ZymergenTechBlog/building-a-parallel-task-api-with-celery-dbae5ced4e28
+
 
 ## Persistent Volumes
 * https://stackoverflow.com/questions/59956806/enable-pyspark-on-airflow-for-docker
