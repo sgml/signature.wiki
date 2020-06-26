@@ -96,6 +96,14 @@ https://docs.docker.com/v17.09/engine/userguide/networking/configure-dns/
 
 https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-private-registry-on-vpn/11117
 
+## File/Directory/Volume Bind Mounts
+* https://docs.docker.com/storage/bind-mounts/
+* https://stackoverflow.com/questions/55366386/docker-compose-volume-type-bind-vs-volume
+* https://github.com/moby/moby/issues/13121
+* https://blog.morizyun.com/infra/docker-volume.html
+* https://arothuis.nl/posts/one-off-docker-images/
+* https://stackoverflow.com/questions/42248198/how-to-mount-a-single-file-in-a-volume
+
 ## X11
 * https://nelkinda.com/blog/xeyes-in-docker/
 
