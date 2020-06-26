@@ -4,11 +4,23 @@
 * https://towardsdatascience.com/getting-started-with-airflow-using-docker-cd8b44dbff98
 * https://peterlyons.com/problog/2017/12/how-to-use-docker-to-run-local-databases/
 
+## Persistent Volumes
+* https://stackoverflow.com/questions/59956806/enable-pyspark-on-airflow-for-docker
+* https://towardsdatascience.com/getting-started-with-airflow-locally-and-remotely-d068df7fcb4
+
+## Testing
+* https://dev.to/digitaldisorder/how-to-develop-apache-airflow-dags-in-docker-compose-95m
+
 ## Concepts
 * https://airflow.apache.org/docs/stable/start.html
 * https://medium.com/@dustinstansbury/understanding-apache-airflows-key-concepts-a96efed52b1a
 * https://medium.com/@grahamplace/airflow-zero-to-production-aa145ea72fe9
 * http://michal.karzynski.pl/blog/2017/03/19/developing-workflows-with-apache-airflow/
+
+## Scheduler
+* https://airflow.readthedocs.io/en/stable/scheduler.html
+
+## References
 * https://github.com/jghoman/awesome-apache-airflow
 
 ## CLI
