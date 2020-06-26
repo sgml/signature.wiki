@@ -8,8 +8,20 @@
 * https://stackoverflow.com/questions/59956806/enable-pyspark-on-airflow-for-docker
 * https://towardsdatascience.com/getting-started-with-airflow-locally-and-remotely-d068df7fcb4
 
+## Permissions
+* https://stackoverflow.com/questions/62499661/airflow-dockeroperator-fails-with-permission-denied-error
+
+## Logging
+* https://github.com/puckel/docker-airflow/issues/44
+* https://stackoverflow.com/questions/59412917/errno-13-permission-denied-when-airflow-tries-to-write-to-logs
+* https://www.astronomer.io/guides/logging/
+* https://airflow.readthedocs.io/en/stable/howto/write-logs.html
+
 ## Testing
 * https://dev.to/digitaldisorder/how-to-develop-apache-airflow-dags-in-docker-compose-95m
+* https://itnext.io/testing-airflow-data-pipelines-with-catcher-end-to-end-93cec5c881ad
+* https://medium.com/slalom-technology/automated-airflow-testing-a29b6426148b
+* https://airflow.apache.org/docs/stable/_api/airflow/executors/local_executor/index.html
 
 ## Concepts
 * https://airflow.apache.org/docs/stable/start.html
@@ -19,9 +31,6 @@
 
 ## Scheduler
 * https://airflow.readthedocs.io/en/stable/scheduler.html
-
-## References
-* https://github.com/jghoman/awesome-apache-airflow
 
 ## CLI
 * https://stackoverflow.com/questions/58991074/airflow-initdb-slot-pool-does-not-exists
@@ -34,11 +43,5 @@
 * https://stlong0521.github.io/20161023%20-%20Airflow.html
 * https://gist.github.com/rosiehoyem/9e111067fe4373eb701daf9e7abcc423
 
-## Local Testing
-* https://itnext.io/testing-airflow-data-pipelines-with-catcher-end-to-end-93cec5c881ad
-* https://medium.com/slalom-technology/automated-airflow-testing-a29b6426148b
-* https://airflow.apache.org/docs/stable/_api/airflow/executors/local_executor/index.html
-
-## Logging
-* https://www.astronomer.io/guides/logging/
-* https://airflow.readthedocs.io/en/stable/howto/write-logs.html
+## References
+* https://github.com/jghoman/awesome-apache-airflow
