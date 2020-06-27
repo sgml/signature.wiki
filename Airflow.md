@@ -69,6 +69,7 @@
 * http://michael-harmon.com/blog/AirflowETL.html
 
 ## Config
+* https://github.com/apache/airflow/blob/master/airflow/config_templates/default_airflow.cfg
 * https://stlong0521.github.io/20161023%20-%20Airflow.html
 * https://gist.github.com/rosiehoyem/9e111067fe4373eb701daf9e7abcc423
 
