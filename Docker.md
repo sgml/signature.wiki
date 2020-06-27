@@ -100,6 +100,8 @@ https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-privat
 * https://docs.docker.com/storage/bind-mounts/
 * https://stackoverflow.com/questions/55366386/docker-compose-volume-type-bind-vs-volume
 * https://github.com/moby/moby/issues/13121
+* https://stackoverflow.com/questions/57630545/bind-mount-a-single-file-with-docker-compose
+* https://github.com/moby/moby/issues/15793
 * https://blog.morizyun.com/infra/docker-volume.html
 * https://arothuis.nl/posts/one-off-docker-images/
 * https://stackoverflow.com/questions/42248198/how-to-mount-a-single-file-in-a-volume
