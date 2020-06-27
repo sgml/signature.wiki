@@ -7,6 +7,19 @@ psql -U postgres
 CREATE DATABASE mytestdb;
 </pre>
 
+### Volume Mappings
+<pre>
+    volumes:
+      - my_test_volume:/usr/local/airflow/mydags
+volumes:
+  my_test_volume:
+    driver: local
+    driver_opts:
+       o: bind
+       type: none
+       device: $PWD/mydags
+</pre>
+
 ## YAML
 
 https://docs.docker.com/config/containers/live-restore/
@@ -97,6 +110,10 @@ https://docs.docker.com/v17.09/engine/userguide/networking/configure-dns/
 https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-private-registry-on-vpn/11117
 
 ## File/Directory/Volume Bind Mounts
+* https://stackoverflow.com/questions/49950326/how-to-create-docker-volume-device-host-path
+* https://github.com/docker/compose/issues/4675
+* https://github.com/docker/compose/issues/3715
+* https://github.com/docker/compose/issues/3270
 * https://docs.docker.com/storage/bind-mounts/
 * https://stackoverflow.com/questions/55366386/docker-compose-volume-type-bind-vs-volume
 * https://github.com/moby/moby/issues/13121
