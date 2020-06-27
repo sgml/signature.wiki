@@ -77,5 +77,6 @@
 * https://www.astronomer.io/guides/error-notifications-in-airflow/
 
 ## References
+* https://airflow.apache.org/docs/1.10.3/cli.html
 * https://medium.com/analytics-and-data/10-benefits-to-using-airflow-33d312537bae
 * https://github.com/jghoman/awesome-apache-airflow
