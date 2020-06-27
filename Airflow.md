@@ -65,5 +65,14 @@
 * https://stlong0521.github.io/20161023%20-%20Airflow.html
 * https://gist.github.com/rosiehoyem/9e111067fe4373eb701daf9e7abcc423
 
+## Sample Code
+* https://github.com/adaptaqatestaccount/airfloe-test/blob/master/tests/test_core.py
+* https://github.com/dimk00z/airflow_project/blob/master/air_project_parallels_dag.py
+* https://github.com/hubmapconsortium/ingest-pipeline/blob/master/src/ingest-pipeline/airflow/dags/devtest_step2.py
+* https://github.com/Loganjaden/airflow/blob/master/airflow_DAG/old_back_active_adv_action_user_action.py
+* https://gist.github.com/adamhaney/916a21b0adcabef4038c38e3ac96a36f
+
+## Error Handling
+* https://stackoverflow.com/questions/55069155/airflow-error-handling-task-trigger-rule-for-triggering-directly-linked-task-fai
 ## References
 * https://github.com/jghoman/awesome-apache-airflow
