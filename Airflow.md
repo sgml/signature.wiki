@@ -74,5 +74,8 @@
 
 ## Error Handling
 * https://stackoverflow.com/questions/55069155/airflow-error-handling-task-trigger-rule-for-triggering-directly-linked-task-fai
+* https://www.astronomer.io/guides/error-notifications-in-airflow/
+
 ## References
+* https://medium.com/analytics-and-data/10-benefits-to-using-airflow-33d312537bae
 * https://github.com/jghoman/awesome-apache-airflow
