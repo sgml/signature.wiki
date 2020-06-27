@@ -12,6 +12,9 @@
 * https://www.astronomer.io/guides/managing-dependencies/
 * https://stackoverflow.com/questions/49856870/airflow-how-to-run-a-task-on-multiple-workers
 
+## Network Connections
+* https://stackoverflow.com/questions/38407314/airflow-too-many-connections-as-a-default
+
 ## Celery
 * https://jsatt.com/blog/class-based-celery-tasks/
 * https://airflow.readthedocs.io/en/stable/_modules/airflow/executors/celery_executor.html
