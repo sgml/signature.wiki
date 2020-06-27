@@ -1,3 +1,4 @@
+<pre>
 10 things I learned from reading (and writing) the PouchDB source
 Nolan Lawson
 By: Nolan Lawson
@@ -320,6 +321,7 @@ Furthermore, Google went on to create LevelDB as their implementation of the Ind
 So from the earliest discussions of IndexedDB, influenced as it was by CouchDB and Web SQL, through LevelDB and the LevelUP ecosystem, we now have a database that unites them all: PouchDB.
 
 When I look through the PouchDB source code, this enormous accomplishment still gives me chills. It's enough to make you overlook all the odd hacks, workarounds, and inelegancies. The fact that PouchDB works at all is a tiny miracle.
+</pre>
 
 **References**
 * https://cwiki.apache.org/confluence/display/COUCHDB/Apache+as+a+proxy
@@ -344,3 +346,4 @@ When I look through the PouchDB source code, this enormous accomplishment still 
 * https://www.ibm.com/cloud/blog/new-builders/database-deep-dives-couchdb
 * https://thejeshgn.com/2018/02/08/noteself-tiddywiki-couchdb-backend/
 * https://www.ibm.com/cloud/blog/database-deep-dives-couchdb
+* https://pspdfkit.com/blog/2018/how-to-run-your-phoenix-application-with-docker/
