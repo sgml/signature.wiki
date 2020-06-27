@@ -4,6 +4,9 @@
 * https://towardsdatascience.com/getting-started-with-airflow-using-docker-cd8b44dbff98
 * https://peterlyons.com/problog/2017/12/how-to-use-docker-to-run-local-databases/
 
+## Alembic initdb/createdb/upgradedb
+* https://stackoverflow.com/questions/58991074/airflow-initdb-slot-pool-does-not-exists
+
 ## Parallelism /Task Dependencies
 * https://stackoverflow.com/questions/52389105/how-operator-defines-task-dependencies-in-airflow
 * https://www.astronomer.io/guides/managing-dependencies/
@@ -25,10 +28,13 @@
 
 ## Permissions
 * https://stackoverflow.com/questions/62499661/airflow-dockeroperator-fails-with-permission-denied-error
+* https://airflow.apache.org/docs/stable/security.html
 
 ## Logging
 * https://github.com/puckel/docker-airflow/issues/44
+* https://github.com/puckel/docker-airflow/issues/307
 * https://stackoverflow.com/questions/59412917/errno-13-permission-denied-when-airflow-tries-to-write-to-logs
+* https://stackoverflow.com/questions/55588755/airflow-failed-to-fetch-log-file-from-worker-404-client-error-not-found-for
 * https://www.astronomer.io/guides/logging/
 * https://airflow.readthedocs.io/en/stable/howto/write-logs.html
 
@@ -53,6 +59,7 @@
 
 ## Scheduler
 * https://airflow.readthedocs.io/en/stable/scheduler.html
+* https://stackoverflow.com/questions/45477935/airflow-log-file-isnt-local-unsupported-remote-log-location
 
 ## CLI
 * https://stackoverflow.com/questions/58991074/airflow-initdb-slot-pool-does-not-exists
