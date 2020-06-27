@@ -9,15 +9,13 @@ CREATE DATABASE mytestdb;
 
 ### Volume Mappings
 <pre>
+docker volume create --name my_dag_log_volume --opt type=none --opt device=$PWD/airflow/logs --opt o=bind
+</pre>
+<pre>
     volumes:
-      - my_test_volume:/usr/local/airflow/mydags
+      - my_dag_log_volume:/usr/local/airflow/logs
 volumes:
-  my_test_volume:
-    driver: local
-    driver_opts:
-       o: bind
-       type: none
-       device: $PWD/mydags
+  my_dag_log_volume:
 </pre>
 
 ## YAML
