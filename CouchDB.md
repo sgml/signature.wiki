@@ -343,3 +343,4 @@ When I look through the PouchDB source code, this enormous accomplishment still 
 * https://blog.couchdb.org/2018/12/17/cve-2018-17188/
 * https://www.ibm.com/cloud/blog/new-builders/database-deep-dives-couchdb
 * https://thejeshgn.com/2018/02/08/noteself-tiddywiki-couchdb-backend/
+* https://www.ibm.com/cloud/blog/database-deep-dives-couchdb
