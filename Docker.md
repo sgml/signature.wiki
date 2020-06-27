@@ -32,6 +32,20 @@ https://docs.docker.com/compose/environment-variables/
 
 https://www.quora.com/Is-there-a-way-to-change-environment-variables-from-outside-a-Docker-container-If-we-have-a-server-already-running-is-there-a-clever-technique-we-can-use-to-change-the-environment-variables-without-rebuilding-the
 
+https://code.visualstudio.com/docs/remote/containers-advanced
+
+https://docs.docker.com/compose/reference/envvars/
+
+## User/Group Permissions
+
+https://dev.to/acro5piano/specifying-user-and-group-in-docker-i2e
+
+https://stackoverflow.com/questions/40462189/docker-compose-set-user-and-group-on-mounted-volume
+
+https://code.visualstudio.com/docs/containers/python-user-rights
+
+https://medium.com/@nielssj/docker-volumes-and-file-system-permissions-772c1aee23ca
+
 ## Race Conditions
 
 https://labouardy.com/preventing-race-conditions-in-docker/
