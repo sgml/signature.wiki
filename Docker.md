@@ -53,6 +53,12 @@ https://code.visualstudio.com/docs/containers/python-user-rights
 
 https://medium.com/@nielssj/docker-volumes-and-file-system-permissions-772c1aee23ca
 
+https://stackoverflow.com/questions/52754149/operation-of-the-mkdir-command-with-dockerfile/52754409
+
+https://github.com/moby/moby/issues/20920
+
+https://stackoverflow.com/questions/52737690/how-to-copy-a-directory-over-the-docker-cp
+
 ## Race Conditions
 
 https://labouardy.com/preventing-race-conditions-in-docker/
