@@ -32,6 +32,7 @@ https://www.joyfulbikeshedding.com/blog/2019-08-27-debugging-docker-builds.html
 
 https://medium.com/@betz.mark/ten-tips-for-debugging-docker-containers-cde4da841a1d
 
+https://rasa.com/docs/rasa-x/installation-and-setup/docker-compose-manual/
 
 ## Environment Variables
 
