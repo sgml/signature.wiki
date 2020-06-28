@@ -43,7 +43,10 @@ https://code.visualstudio.com/docs/remote/containers-advanced
 
 https://docs.docker.com/compose/reference/envvars/
 
+
 ## User/Group Permissions
+
+https://docs.docker.com/engine/install/linux-postinstall/
 
 https://dev.to/acro5piano/specifying-user-and-group-in-docker-i2e
 
@@ -117,6 +120,7 @@ https://bobcares.com/blog/docker-change-container-configuration/
 https://linuxhint.com/run_postgresql_docker_compose/
 
 https://stackoverflow.com/questions/44198512/howto-pass-postgres-user-env-variable-when-using-docker-compose-yml-for-docker
+
 
 ## Inspect
 https://www.mankier.com/1/docker-inspect
