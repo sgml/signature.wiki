@@ -24,7 +24,6 @@
 * https://docs.celeryproject.org/en/2.1-archived/reference/celery.task.html#celery.task.execute_remote
 * https://medium.com/@ZymergenTechBlog/building-a-parallel-task-api-with-celery-dbae5ced4e28
 
-
 ## Persistent Volumes
 * https://stackoverflow.com/questions/59956806/enable-pyspark-on-airflow-for-docker
 * https://towardsdatascience.com/getting-started-with-airflow-locally-and-remotely-d068df7fcb4
@@ -78,6 +77,7 @@
 * https://stlong0521.github.io/20161023%20-%20Airflow.html
 * https://gist.github.com/rosiehoyem/9e111067fe4373eb701daf9e7abcc423
 * https://stackoverflow.com/questions/43410836/how-to-remove-default-example-dags-in-airflow
+* https://airflow.apache.org/docs/stable/howto/set-config.html
 
 ## Sample Code
 * https://github.com/adaptaqatestaccount/airfloe-test/blob/master/tests/test_core.py
