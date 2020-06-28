@@ -66,6 +66,7 @@
 * https://stackoverflow.com/questions/62476844/airflow-how-to-run-webserver-and-scheduler-together-from-a-docker-image
 * https://airflow.apache.org/docs/stable/howto/check-health.html
 * https://hub.docker.com/r/bitnami/airflow-scheduler/
+* https://github.com/apache/airflow/pull/1559
 
 ## CLI
 * https://stackoverflow.com/questions/58991074/airflow-initdb-slot-pool-does-not-exists
