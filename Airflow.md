@@ -11,6 +11,7 @@
 * https://stackoverflow.com/questions/52389105/how-operator-defines-task-dependencies-in-airflow
 * https://www.astronomer.io/guides/managing-dependencies/
 * https://stackoverflow.com/questions/49856870/airflow-how-to-run-a-task-on-multiple-workers
+* https://html.developreference.com/article/10279398/Apache+Airflow%3A+run+all+parallel+tasks+in+single+DAG+run
 
 ## Network Connections
 * https://stackoverflow.com/questions/38407314/airflow-too-many-connections-as-a-default
