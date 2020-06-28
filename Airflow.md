@@ -63,6 +63,8 @@
 ## Scheduler
 * https://airflow.readthedocs.io/en/stable/scheduler.html
 * https://stackoverflow.com/questions/45477935/airflow-log-file-isnt-local-unsupported-remote-log-location
+* https://stackoverflow.com/questions/62476844/airflow-how-to-run-webserver-and-scheduler-together-from-a-docker-image
+* https://airflow.apache.org/docs/stable/howto/check-health.html
 
 ## CLI
 * https://stackoverflow.com/questions/58991074/airflow-initdb-slot-pool-does-not-exists
