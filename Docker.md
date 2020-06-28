@@ -26,6 +26,13 @@ https://docs.docker.com/compose/compose-file/
 
 https://github.com/docker-library/postgres/issues/581
 
+## Debugging
+
+https://www.joyfulbikeshedding.com/blog/2019-08-27-debugging-docker-builds.html
+
+https://medium.com/@betz.mark/ten-tips-for-debugging-docker-containers-cde4da841a1d
+
+
 ## Environment Variables
 
 https://docs.docker.com/compose/environment-variables/
