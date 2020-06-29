@@ -7,7 +7,7 @@
 ## Alembic initdb/createdb/upgradedb
 * https://stackoverflow.com/questions/58991074/airflow-initdb-slot-pool-does-not-exists
 
-## Parallelism /Task Dependencies
+## Parallelism / Task Dependencies
 * https://stackoverflow.com/questions/52389105/how-operator-defines-task-dependencies-in-airflow
 * https://www.astronomer.io/guides/managing-dependencies/
 * https://stackoverflow.com/questions/49856870/airflow-how-to-run-a-task-on-multiple-workers
@@ -33,7 +33,16 @@
 * https://stackoverflow.com/questions/62499661/airflow-dockeroperator-fails-with-permission-denied-error
 * https://airflow.apache.org/docs/stable/security.html
 
+## Operators
+* https://github.com/apache/airflow/blob/master/tests/operators/test_python.py
+* for i in range(2, 5):
+
+## Upstream/Downstream Iteration
+* https://github.com/apache/airflow/blob/master/scripts/perf/dags/perf_dag_2.py
+* https://github.com/apache/airflow/blob/master/scripts/perf/dags/perf_dag_1.py
+
 ## Logging
+* https://github.com/apache/airflow/blob/master/tests/utils/test_log_handlers.py
 * https://github.com/puckel/docker-airflow/issues/44
 * https://github.com/puckel/docker-airflow/issues/307
 * https://stackoverflow.com/questions/59412917/errno-13-permission-denied-when-airflow-tries-to-write-to-logs
@@ -61,6 +70,7 @@
 * https://www.astronomer.io/guides/dag-best-practices/
 
 ## Scheduler
+* https://github.com/apache/airflow/blob/master/tests/jobs/test_scheduler_job.py
 * https://airflow.readthedocs.io/en/stable/scheduler.html
 * https://stackoverflow.com/questions/45477935/airflow-log-file-isnt-local-unsupported-remote-log-location
 * https://stackoverflow.com/questions/62476844/airflow-how-to-run-webserver-and-scheduler-together-from-a-docker-image
