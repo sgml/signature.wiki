@@ -79,5 +79,6 @@ The path to the log file needs to be updated to be within the docker container. 
 * https://perldoc.perl.org/overload.html
 
 ## Marshmallow
+* https://github.com/marshmallow-code/marshmallow/blob/dev/docs/upgrading.rst
 * https://github.com/marshmallow-code/marshmallow/blob/dev/tests/test_deserialization.py
 * https://marshmallow.readthedocs.io/en/stable/_modules/marshmallow/exceptions.html
