@@ -191,6 +191,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
 
 ## WII
+* X-Men Destiny
 * Rodea the Sky Soldier -  ( UPC: 813633015156) https://www.gamestop.com/PickUpAtStore/Request/143248/695
 * Dragon Ball: Revenge of King Picollo - 0 ( UPC: 722674800235 ) http://www.ebgames.com/Catalog
 * Okami - 0 ( UPC: 013388350070 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=13117
@@ -321,6 +322,7 @@ Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-s
 * Potpourri
 * Create
 * You Don't Know Jack
+
 ### KIDS
 * Wild Earth: African Safari
 * JumpStart Get Moving
@@ -762,6 +764,7 @@ Midway Arcade Treasures
 
 ## 3DS
 * Bloodstained: Curse of the Moon
+* Transformers: Rise of the Dark Spark
 * Hyrule Warriors
 * Castlevania: Lords of Shadow – Mirror of Fate
 * Young Justice: Legacy
