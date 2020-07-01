@@ -37,6 +37,9 @@
 ## Simplest Color Scheme
 1. https://amp.dev/documentation/examples/style-layout/dark_mode_toggle/?format=websites
 
+## Simplest URL Scheme
+1. https://blog.cdivilly.com/2019/02/28/uri-trailing-slashes
+
 ## Simplest Social Network
 1. http://pinboard.in/tour/
 
