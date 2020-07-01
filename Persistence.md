@@ -11,4 +11,4 @@ function bar (err, data)
   /* If an error exists, show it, otherwise show the file */
   err ? Function("error","throw error")(err) : console.log(JSON.parse(data.toString()) );
   };
-</ore<
+</pre>
