@@ -49,6 +49,10 @@ https://www.residentmar.io/2019/07/07/python-mixins.html
 ## metaclasses 
 https://pypi.org/project/phantom-types/
 
+https://stackoverflow.com/questions/44799976/python-exception-how-does-the-args-attribute-get-automatically-set
+
+https://airbrake.io/blog/python-exception-handling/attributeerror
+
 https://rszalski.github.io/magicmethods/
 
 https://igraph.org/python/doc/abc.ABCMeta-class.html
