@@ -4,10 +4,14 @@
 * https://towardsdatascience.com/getting-started-with-airflow-using-docker-cd8b44dbff98
 * https://peterlyons.com/problog/2017/12/how-to-use-docker-to-run-local-databases/
 
+## Slack
+* https://stackoverflow.com/questions/52054427/how-to-integrate-apache-airflow-with-slack
+
 ## Alembic initdb/createdb/upgradedb
 * https://stackoverflow.com/questions/58991074/airflow-initdb-slot-pool-does-not-exists
 
 ## Parallelism / Task Dependencies
+* https://blog.freetrade.io/how-we-simplified-our-data-pipeline-54f377fad3c
 * https://stackoverflow.com/questions/52389105/how-operator-defines-task-dependencies-in-airflow
 * https://www.astronomer.io/guides/managing-dependencies/
 * https://stackoverflow.com/questions/49856870/airflow-how-to-run-a-task-on-multiple-workers
@@ -42,6 +46,7 @@
 * https://github.com/apache/airflow/blob/master/scripts/perf/dags/perf_dag_1.py
 
 ## Logging
+* https://bcb.github.io/airflow/run-dag-and-watch-logs
 * https://github.com/apache/airflow/blob/master/tests/utils/test_log_handlers.py
 * https://github.com/puckel/docker-airflow/issues/44
 * https://github.com/puckel/docker-airflow/issues/307
