@@ -34,6 +34,11 @@ https://medium.com/@betz.mark/ten-tips-for-debugging-docker-containers-cde4da841
 
 https://rasa.com/docs/rasa-x/installation-and-setup/docker-compose-manual/
 
+## Directives
+https://design.jboss.org/redhatdeveloper/marketing/docker_cheatsheet/cheatsheet/images/docker_cheatsheet_r3v2.pdf
+
+https://duo.com/decipher/docker-bug-allows-root-access-to-host-file-system
+
 ## Environment Variables
 
 https://docs.docker.com/compose/environment-variables/
