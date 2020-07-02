@@ -124,3 +124,9 @@
 
 * https://legixinfo.wordpress.com/2013/12/11/sheldons-roommate-agreement-in-akoma-ntoso/\
 * https://akomantoso.io/resources/
+
+* https://www.quora.com/What-is-something-I-can-do-to-honor-Aaron-Swartzs-memory
+* https://www.quora.com/Why-do-cryptographers-eschew-the-simplicity-and-efficacy-of-a-One-Time-Pad-cipher-with-a-key-length-plaintext-length-when-the-key-exchange-issue-is-overcome-with-simple-steganography-techniques
+* https://www.quora.com/Is-there-a-metadata-model-generating-tool-for-sqlalchemy-I-have-a-complicated-DB-and-dont-want-to-start-with-SQLAlchemy-from-scratch-I-need-the-model-for-Alembic
+* https://www.quora.com/What-are-common-alternatives-to-Apache-Airflow
+* https://www.quora.com/q/uerjxghwhvujgvhz/How-to-Build-GraphQL-APIs-for-Text-Analytics-in-Python
