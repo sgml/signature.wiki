@@ -130,3 +130,8 @@
 * https://www.quora.com/Is-there-a-metadata-model-generating-tool-for-sqlalchemy-I-have-a-complicated-DB-and-dont-want-to-start-with-SQLAlchemy-from-scratch-I-need-the-model-for-Alembic
 * https://www.quora.com/What-are-common-alternatives-to-Apache-Airflow
 * https://www.quora.com/q/uerjxghwhvujgvhz/How-to-Build-GraphQL-APIs-for-Text-Analytics-in-Python
+
+* https://hiphopdx.com/news/id.56617/title.master-p-teaches-the-stock-market-business-ownership-while-crowning-lil-baby-dababy
+* https://hiphopdx.com/news/id.56613/title.21-savage-announces-free-financial-literacy-program-for-kids-k-12
+* https://www.startribune.com/minneapolis-city-council-votes-unanimously-for-proposal-that-could-replace-police-department/571504662/
+* https://www.npr.org/2020/06/25/883263263/house-approves-police-reform-bill-but-issue-stalled-amid-partisan-standoff
