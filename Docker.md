@@ -140,6 +140,8 @@ https://lwn.net/Articles/676831/
 ## Network
 https://docs.docker.com/network/
 
+https://stackoverflow.com/questions/36454955/docker-and-netstat-netstat-is-not-showing-ports-exposed-by-docker-containers
+
 https://docs.docker.com/v17.09/engine/userguide/networking/configure-dns/
 
 https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-private-registry-on-vpn/11117
