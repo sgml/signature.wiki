@@ -49,3 +49,4 @@ Using under-defined behaviors, e.g. “a user agent must reject malformed XML”
 * https://www.bennadel.com/blog/3688-solutions-don-t-have-to-work-for-everyone.htm
 * https://tech.gsa.gov/playbooks/database/
 * https://medium.com/@pascalwrites/thought-value-of-mental-energy-95402f16a697
+* https://www.techrepublic.com/article/how-to-become-an-effective-software-development-manager-and-team-leader-tips-and-advice-from-drupal-founder-dries/
