@@ -10,6 +10,9 @@
 ## Alembic initdb/createdb/upgradedb
 * https://stackoverflow.com/questions/58991074/airflow-initdb-slot-pool-does-not-exists
 
+## LocalExecutor
+* https://github.com/puckel/docker-airflow/issues/446
+
 ## Parallelism / Task Dependencies
 * https://blog.freetrade.io/how-we-simplified-our-data-pipeline-54f377fad3c
 * https://stackoverflow.com/questions/52389105/how-operator-defines-task-dependencies-in-airflow
@@ -75,6 +78,7 @@
 * https://www.astronomer.io/guides/dag-best-practices/
 
 ## Scheduler
+* https://cwiki.apache.org/confluence/display/AIRFLOW/Scheduler+Basics
 * https://github.com/apache/airflow/blob/master/tests/jobs/test_scheduler_job.py
 * https://airflow.readthedocs.io/en/stable/scheduler.html
 * https://stackoverflow.com/questions/45477935/airflow-log-file-isnt-local-unsupported-remote-log-location
@@ -107,8 +111,10 @@
 ## Error Handling
 * https://stackoverflow.com/questions/55069155/airflow-error-handling-task-trigger-rule-for-triggering-directly-linked-task-fai
 * https://www.astronomer.io/guides/error-notifications-in-airflow/
+* https://blog.twitter.com/engineering/en_us/topics/insights/2018/ml-workflows.html
 
 ## References
+* https://buildmedia.readthedocs.org/media/pdf/airflow/1.10.0/airflow.pdf
 * https://airflow.apache.org/docs/1.10.3/cli.html
 * https://airflow.apache.org/docs/1.10.3/faq.html
 * https://medium.com/analytics-and-data/10-benefits-to-using-airflow-33d312537bae
