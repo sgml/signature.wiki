@@ -96,6 +96,7 @@
 
 ## Config
 * https://github.com/apache/airflow/blob/master/airflow/config_templates/default_airflow.cfg
+* https://github.com/apache/airflow/blob/master/airflow/config_templates/airflow_local_settings.py
 * https://stlong0521.github.io/20161023%20-%20Airflow.html
 * https://gist.github.com/rosiehoyem/9e111067fe4373eb701daf9e7abcc423
 * https://stackoverflow.com/questions/43410836/how-to-remove-default-example-dags-in-airflow
