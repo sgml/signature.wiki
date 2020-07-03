@@ -36,9 +36,16 @@
 * https://stackoverflow.com/questions/59956806/enable-pyspark-on-airflow-for-docker
 * https://towardsdatascience.com/getting-started-with-airflow-locally-and-remotely-d068df7fcb4
 
+## pip install
+* https://medium.com/@xnuinside/install-python-dependencies-to-docker-compose-cluster-without-re-build-images-8c63a431e11c
+* https://stackoverflow.com/questions/57433501/where-does-airflow-dags-get-its-dependencies
+* https://news.ycombinator.com/item?id=18612590
+* https://sourcery.ai/blog/python-docker/
+
 ## Permissions
 * https://stackoverflow.com/questions/62499661/airflow-dockeroperator-fails-with-permission-denied-error
 * https://airflow.apache.org/docs/stable/security.html
+* https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket
 
 ## Operators
 * https://github.com/apache/airflow/blob/master/tests/operators/test_python.py
@@ -113,6 +120,17 @@
 * https://stackoverflow.com/questions/55069155/airflow-error-handling-task-trigger-rule-for-triggering-directly-linked-task-fai
 * https://www.astronomer.io/guides/error-notifications-in-airflow/
 * https://blog.twitter.com/engineering/en_us/topics/insights/2018/ml-workflows.html
+
+## Troubleshooting
+* https://forum.astronomer.io/t/errno-13-permission-denied-usr-local-airflow-logs-scheduler/410/3
+* https://github.com/puckel/docker-airflow/issues/44
+* https://github.com/bitnami/bitnami-docker-airflow-scheduler/issues/2
+* https://stackoverflow.com/questions/49783850/remove-airflow-scheduler-logs
+* https://github.com/puckel/docker-airflow/issues/94
+<pre>
+volumes:
+    airflowlogs:/usr/local/airflow/log #Add a named volume to the webserver and scheduler section of docker-compose map to fix Errno 13
+</pre>
 
 ## References
 * https://buildmedia.readthedocs.org/media/pdf/airflow/1.10.0/airflow.pdf
