@@ -267,3 +267,5 @@ https://www.lucidpress.com/blog/10-influential-black-designers
 https://www.telesurenglish.net/analysis/Che-Is-Still-Alive-Indian-Left-Activist-and-Professor-Tells-teleSUR-20181007-0006.html
 
 https://www.pinterest.com/pin/477733472948685824/
+
+http://captaindacosta.com/diary/chapter-1-my-early-life-in-lisbon/
