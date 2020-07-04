@@ -74,6 +74,7 @@
 ## Concepts
 * https://airflow.apache.org/docs/stable/start.html
 * https://medium.com/@dustinstansbury/understanding-apache-airflows-key-concepts-a96efed52b1a
+* https://medium.com/flyr-labs-blog/airflow-a5a78238bfbe
 * https://medium.com/@grahamplace/airflow-zero-to-production-aa145ea72fe9
 * http://michal.karzynski.pl/blog/2017/03/19/developing-workflows-with-apache-airflow/
 * https://stackoverflow.com/questions/38200666/airflow-parallelism
@@ -93,6 +94,11 @@
 * https://airflow.apache.org/docs/stable/howto/check-health.html
 * https://hub.docker.com/r/bitnami/airflow-scheduler/
 * https://github.com/apache/airflow/pull/1559
+* https://forum.astronomer.io/t/airflow-start-date-concepts/393
+* https://stackoverflow.com/questions/53783626/does-apache-airflow-1-10-scheduler-support-running-2-dags-in-different-dst-awar
+* https://livebook.manning.com/book/data-pipelines-with-apache-airflow/chapter-3/v-1/
+* https://tech.marksblogg.com/install-and-configure-apache-airflow.html
+* https://eng.lyft.com/running-apache-airflow-at-lyft-6e53bb8fccff
 
 ## CLI
 * https://stackoverflow.com/questions/58991074/airflow-initdb-slot-pool-does-not-exists
@@ -127,6 +133,10 @@
 * https://github.com/bitnami/bitnami-docker-airflow-scheduler/issues/2
 * https://stackoverflow.com/questions/49783850/remove-airflow-scheduler-logs
 * https://github.com/puckel/docker-airflow/issues/94
+* https://medium.com/@hafizbadrie/airflow-when-your-dag-is-far-behind-the-schedule-ea11bf02e44c
+* https://github.com/puckel/docker-airflow/issues/94
+* https://github.com/puckel/docker-airflow/issues/233
+
 <pre>
 volumes:
     airflowlogs:/usr/local/airflow/log #Add a named volume to the webserver and scheduler section of docker-compose map to fix Errno 13
