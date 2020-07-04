@@ -18,6 +18,19 @@ volumes:
   my_dag_log_volume:
 </pre>
 
+## Concepts
+https://docs.docker.com/glossary/
+
+https://dockerbook.com/TheDockerBook_sample.pdf
+
+https://docs.docker.com/compose/release-notes/
+
+https://docs.docker.com/compose/gettingstarted/
+
+https://vsupalov.com/docker-arg-env-variable-guide/
+
+https://www.techrepublic.com/article/what-is-the-difference-between-dockerfile-and-docker-compose-yml-files/
+
 ## YAML
 
 https://docs.docker.com/config/containers/live-restore/
