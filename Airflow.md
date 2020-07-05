@@ -136,6 +136,10 @@
 * https://medium.com/@hafizbadrie/airflow-when-your-dag-is-far-behind-the-schedule-ea11bf02e44c
 * https://github.com/puckel/docker-airflow/issues/94
 * https://github.com/puckel/docker-airflow/issues/233
+* https://issues.apache.org/jira/browse/AIRFLOW-5506
+* https://stackoverflow.com/questions/45853013/airflow-tasks-get-stuck-at-queued-status-and-never-gets-running
+* https://airflow.apache.org/docs/stable/faq.html#why-isn-t-my-task-getting-scheduled
+* https://stackoverflow.com/questions/49021055/airflow-1-9-0-is-queuing-but-not-launching-tasks/49047832#49047832
 
 <pre>
 volumes:
