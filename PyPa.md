@@ -11,6 +11,11 @@ Use the following built-ins to distinguish strings:
 * http://python-notes.curiousefficiency.org/en/latest/python_concepts/import_traps.html
 * https://www.hackerfactor.com/blog/index.php?/archives/825-8-Reasons-Python-Sucks.html
 
+## Data Model
+* https://docs.micropython.org/en/latest/genrst/core_language.html
+* https://www.oreilly.com/library/view/fluent-python/9781491946237/ch01.html
+* http://www.srikanthtechnologies.com/blog/python/mro.aspx
+
 ## pip
 * https://stackoverflow.com/questions/13270877/how-to-manually-install-a-pypi-module-without-pip-easy-install
 
