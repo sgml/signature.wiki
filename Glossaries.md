@@ -13,6 +13,7 @@
 1. http://mindprod.com/jgloss/masterindex.html
 1. https://dita.xml.org/glossary
 1. https://resources.data.gov/tools/glossary/
+1. https://project-open-data.cio.gov/glossary/
 
 ## DevOps
 1. http://www.drdobbs.com/cpp/computer-programming-and-precise-termino/208808373
