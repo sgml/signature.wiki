@@ -50,6 +50,7 @@
 
 ## Operators
 * https://github.com/apache/airflow/blob/master/tests/operators/test_python.py
+* https://www.astronomer.io/guides/dynamically-generating-dags/
 * for i in range(2, 5):
 
 ## Upstream/Downstream Iteration
