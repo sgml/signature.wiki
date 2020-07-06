@@ -1,4 +1,5 @@
 ## docker-compose
+* https://github.com/puckel/docker-airflow/blob/master/script/entrypoint.sh
 * https://github.com/xnuinside/airflow_in_docker_compose
 * https://medium.com/@xnuinside/quick-guide-how-to-run-apache-airflow-cluster-in-docker-compose-615eb8abd67a
 * https://towardsdatascience.com/getting-started-with-airflow-using-docker-cd8b44dbff98
