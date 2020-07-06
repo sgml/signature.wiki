@@ -28,6 +28,7 @@
 * https://www.slideshare.net/jelabra/introduction-to-sparql-83806610
 * https://www.slideshare.net/OpenDataSupport/introduction-to-rdf-sparql
 * https://www.slideshare.net/_Emw/an-ambitious-wikidata-tutorial
+* https://www.mediawiki.org/wiki/Wikibase/DataModel
 
 ## Endpoints
 * https://www.w3.org/wiki/SparqlEndpoints
