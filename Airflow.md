@@ -65,6 +65,8 @@
 ## Upstream/Downstream Iteration
 * https://github.com/apache/airflow/blob/master/scripts/perf/dags/perf_dag_2.py
 * https://github.com/apache/airflow/blob/master/scripts/perf/dags/perf_dag_1.py
+* https://stackoverflow.com/questions/44718584/airflow-cannot-run-dag-because-of-upstream-tasks-been-failed
+* https://issues.apache.org/jira/browse/AIRFLOW-3237
 
 ## Logging
 * https://bcb.github.io/airflow/run-dag-and-watch-logs
