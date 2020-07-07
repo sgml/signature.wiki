@@ -1,3 +1,10 @@
+## QR Codes
+* https://en.wikiversity.org/wiki/Reed%E2%80%93Solomon_codes_for_coders#QR_code_structure
+* https://blog.wikimedia.org/2011/09/28/qr-codes-wikipedia/
+* https://qrcodegeneratorfree.online/geo.php
+* https://qrd.by/pet-tag-tracking
+
+## Geocoding
 * https://www.mapbox.com/pricing/
 * https://www.emberjs.com/blog/2015/05/10/run-up-to-two-oh.html
 * https://developers.arcgis.com/javascript/3/jssamples/styling_svg_fb.html
@@ -5,6 +12,4 @@
 * https://mobiforge.com/design-development/html5-mobile-web-a-guide-geolocation-api
 * https://whatwebcando.today/geolocation.html
 * https://medium.com/esri-insider/top-10-reasons-to-share-your-data-with-arcgis-open-data-d0c744cd0e87
-* https://qrcodegeneratorfree.online/geo.php
 * https://gis.stackexchange.com/questions/11803/is-the-geo-tag-for-qr-codes-lat-long-or-long-lat
-* https://qrd.by/pet-tag-tracking
