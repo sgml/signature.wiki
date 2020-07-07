@@ -14,13 +14,19 @@
 ## LocalExecutor
 * https://stlong0521.github.io/20161023%20-%20Airflow.html
 * https://6chaoran.github.io/data-story/data-engineering/airflow-set-up/
+* https://stackoverflow.com/questions/39862590/airflow-does-not-trigger-concurrent-dags-with-localexecutor
+* https://stackoverflow.com/questions/55875683/apache-airflow-how-many-tasks-in-a-dag-is-too-many
 * https://github.com/puckel/docker-airflow/issues/446
 
 ## Parallelism / Task Dependencies
+* https://airflow.readthedocs.io/en/stable/tutorial.html?highlight=example#example-pipeline-definition
 * https://blog.freetrade.io/how-we-simplified-our-data-pipeline-54f377fad3c
 * https://stackoverflow.com/questions/52389105/how-operator-defines-task-dependencies-in-airflow
 * https://www.astronomer.io/guides/managing-dependencies/
 * https://stackoverflow.com/questions/49856870/airflow-how-to-run-a-task-on-multiple-workers
+* http://engineering.pmc.com/2017/03/playing-around-with-apache-airflow-bigquery-62/
+* https://stackoverflow.com/questions/38200666/airflow-parallelism
+* https://www.astronomer.io/guides/airflow-scaling-workers/
 * https://html.developreference.com/article/10279398/Apache+Airflow%3A+run+all+parallel+tasks+in+single+DAG+run
 
 ## Network Connections
@@ -77,16 +83,19 @@
 
 ## Concepts
 * https://airflow.apache.org/docs/stable/start.html
+* https://www.qubole.com/tech-blog/understand-apache-airflows-modular-architecture/
+* https://www.linkedin.com/pulse/building-data-pipeline-airflow-mehmet-vergili/
 * https://medium.com/@dustinstansbury/understanding-apache-airflows-key-concepts-a96efed52b1a
 * https://medium.com/flyr-labs-blog/airflow-a5a78238bfbe
 * https://medium.com/@grahamplace/airflow-zero-to-production-aa145ea72fe9
 * http://michal.karzynski.pl/blog/2017/03/19/developing-workflows-with-apache-airflow/
-* https://stackoverflow.com/questions/38200666/airflow-parallelism
 * https://issues.apache.org/jira/browse/AIRFLOW-57
-* https://www.astronomer.io/guides/airflow-scaling-workers/
 
 ## Backfilling
 * https://engblog.nextdoor.com/how-to-trick-airflow-to-reduce-wasteful-processing-b1744f4aaece
+* https://confusedcoders.com/data-engineering/airflow/how-to-run-incremental-and-range-run-scripts-in-airflow
+
+## Best Practices
 * https://www.astronomer.io/guides/dag-best-practices/
 
 ## Scheduler
@@ -105,6 +114,8 @@
 * https://eng.lyft.com/running-apache-airflow-at-lyft-6e53bb8fccff
 
 ## CLI
+* https://airflow.apache.org/docs/1.10.2/cli.html
+* https://airflow.readthedocs.io/en/stable/usage-cli.html?highlight=example#display-dags-structure
 * https://stackoverflow.com/questions/58991074/airflow-initdb-slot-pool-does-not-exists
 * https://github.com/apache/airflow/tree/master/airflow/cli
 
@@ -133,6 +144,7 @@
 * https://blog.twitter.com/engineering/en_us/topics/insights/2018/ml-workflows.html
 
 ## Troubleshooting
+* https://cwiki.apache.org/confluence/display/AIRFLOW/Common+Pitfalls
 * https://forum.astronomer.io/t/errno-13-permission-denied-usr-local-airflow-logs-scheduler/410/3
 * https://github.com/puckel/docker-airflow/issues/44
 * https://github.com/bitnami/bitnami-docker-airflow-scheduler/issues/2
