@@ -23,6 +23,23 @@ https://jonathanmh.com/deploying-a-nuxt-js-app-with-docker/
 
 https://nuxtjs.org/api/nuxt/
 
+## Routing
+
+https://nuxtjs.org/api/components-nuxt-child/
+
+https://zaengle.com/blog/named-routes-in-nuxt
+
+https://router.vuejs.org/guide/essentials/navigation.html
+
+https://farnabaz.ir/@farnabaz/reveal-hidden-capabilities-of-nuxt-router/
+
+https://css-tricks.com/creating-dynamic-routes-in-a-nuxt-application/
+
+https://blog.pusher.com/demystifying-page-transitions-nuxt/
+
+https://nuxt-community.github.io/nuxt-i18n/routing.html
+
+
 ## Middleware
 * https://levelup.gitconnected.com/how-to-test-nuxtjs-middleware-793a4fbd039d
 * https://www.digitalocean.com/community/tutorials/implementing-authentication-in-nuxtjs-app
@@ -46,6 +63,9 @@ https://nuxtjs.org/api/nuxt/
 * https://vuejs.org/v2/cookbook/adding-instance-properties.html
 
 ## Guides
+* https://www.smashingmagazine.com/2020/04/getting-started-nuxt/
+* https://www.sitepoint.com/nuxt-js-universal-vue-js/
+* https://www.storyblok.com/tp/nuxt-js-multilanguage-website-tutorial
 * https://christopherkade.com/posts/nuxt-cheat-sheet
 * https://www.vuemastery.com/pdf/Nuxtjs-Cheat-Sheet.pdf
 * https://www.vuemastery.com/pdf/Vue-Essentials-Cheat-Sheet.pdf
@@ -73,4 +93,9 @@ https://nuxtjs.org/api/nuxt/
 * https://pusher.com/tutorials/vue-custom-events
 
 ## Internals
+* https://hire.jonasgalvez.com.br/2019/apr/27/nuxt-the-hard-parts/
 * https://techfindings.one/archives/tag/vue-js
+
+## References
+* https://github.com/nuxt-community/awesome-nuxt
+* https://awesomeopensource.com/projects/nuxtjs
