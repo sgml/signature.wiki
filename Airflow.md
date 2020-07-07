@@ -12,6 +12,8 @@
 * https://stackoverflow.com/questions/58991074/airflow-initdb-slot-pool-does-not-exists
 
 ## LocalExecutor
+* https://stlong0521.github.io/20161023%20-%20Airflow.html
+* https://6chaoran.github.io/data-story/data-engineering/airflow-set-up/
 * https://github.com/puckel/docker-airflow/issues/446
 
 ## Parallelism / Task Dependencies
