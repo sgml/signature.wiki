@@ -118,6 +118,7 @@
 * https://airflow.apache.org/docs/stable/howto/set-config.html
 
 ## Sample Code
+* https://github.com/apache/airflow/blob/master/tests/models/test_dag.py
 * https://github.com/adaptaqatestaccount/airfloe-test/blob/master/tests/test_core.py
 * https://github.com/dimk00z/airflow_project/blob/master/air_project_parallels_dag.py
 * https://github.com/hubmapconsortium/ingest-pipeline/blob/master/src/ingest-pipeline/airflow/dags/devtest_step2.py
