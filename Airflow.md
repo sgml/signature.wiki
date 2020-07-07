@@ -145,6 +145,7 @@
 
 ## Troubleshooting
 * https://cwiki.apache.org/confluence/display/AIRFLOW/Common+Pitfalls
+* https://gtoonstra.github.io/etl-with-airflow/gotchas.html
 * https://forum.astronomer.io/t/errno-13-permission-denied-usr-local-airflow-logs-scheduler/410/3
 * https://github.com/puckel/docker-airflow/issues/44
 * https://github.com/bitnami/bitnami-docker-airflow-scheduler/issues/2
