@@ -24,3 +24,7 @@ https://www.paraesthesia.com/archive/2018/09/20/docker-on-wsl-with-virtualbox-an
 https://nsrc.org/workshops/2014/btnog/raw-attachment/wiki/Track2Agenda/ex-virtualbox-portforward-ssh.htm
 
 https://www.nakivo.com/blog/virtualbox-network-setting-guide/
+
+https://www.techcrowder.com/fix-linux-screen-resolution-in-virtualbox/
+
+https://superuser.com/questions/760327/vbox-guest-additions-iso-cant-be-mounted-because-of-verr-pdm-media-locked
