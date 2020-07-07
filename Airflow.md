@@ -14,6 +14,7 @@
 ## LocalExecutor
 * https://stlong0521.github.io/20161023%20-%20Airflow.html
 * https://6chaoran.github.io/data-story/data-engineering/airflow-set-up/
+* https://stlong0521.github.io/20161023%20-%20Airflow.html
 * https://stackoverflow.com/questions/39862590/airflow-does-not-trigger-concurrent-dags-with-localexecutor
 * https://stackoverflow.com/questions/55875683/apache-airflow-how-many-tasks-in-a-dag-is-too-many
 * https://github.com/puckel/docker-airflow/issues/446
