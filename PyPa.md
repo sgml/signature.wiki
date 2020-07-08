@@ -130,6 +130,9 @@ https://igraph.org/python/doc/abc.ABCMeta-class.html
 
 ## Multiprocessing
 * https://data-flair.training/blogs/python-multiprocessing/
+* https://www.blog.pythonlibrary.org/2016/08/02/python-201-a-multiprocessing-tutorial/
+* https://www.python.org/dev/peps/pep-0371/
+
 ## Lazy Eval
 * https://stackoverflow.com/questions/21377020/python-how-to-do-lazy-debug-logging/22204021
 * https://news.ycombinator.com/item?id=19991634
