@@ -1,3 +1,9 @@
+## Release Notes / Changelogs
+* https://nuxtjs.org/guide/release-notes/
+* https://github.com/nuxt-community/auth-module/blob/dev/CHANGELOG.md
+* https://github.com/nuxt-community/nuxt-i18n/blob/master/CHANGELOG.md
+* https://github.com/vuejs/vue/releases
+
 ## Config
 https://vuejs.org/v2/guide/deployment.html
 
@@ -80,8 +86,9 @@ https://nuxt-community.github.io/nuxt-i18n/routing.html
 * https://github.com/nuxt-community/auth-module/blob/dev/src/inc/refresh-controller.ts
 
 ## buefy / Bulma
+* https://github.com/buefy/buefy/blob/dev/CHANGELOG.md
+* https://github.com/jgthms/bulma/blob/master/CHANGELOG.md
 * https://github.com/buefy/buefy/blob/master/helper-json/tags.json
-* https://github.com/buefy/buefy/blob/master/CHANGELOG.md
 * https://github.com/vue-styleguidist/buefy-styleguide-example/blob/master/docs/pages/documentation/form/Checkbox.vue
 * https://bulma.io/documentation/layout/section/https://bulma.io/documentation/components/card/
 * https://bulma.io/documentation/layout/section/https://bulma.io/documentation/components/card/
