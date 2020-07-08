@@ -134,9 +134,18 @@
 * https://stackoverflow.com/questions/43410836/how-to-remove-default-example-dags-in-airflow
 * https://airflow.apache.org/docs/stable/howto/set-config.html
 
-## Dynamic Tasks
+## Dynamic Tasks / Task IDs
 * https://github.com/search?l=Python&p=2&q=%22return+pythonoperator%22+range&type=Code
 * https://codereview.stackexchange.com/questions/220907/dynamic-operators-within-dags-airflow
+* https://github.com/jonathasrocha/desafio-stones/blob/master/tmdb_etl.py
+* https://github.com/nuebar/fantasy-football-app/blob/master/airflow/dags/dags.py
+
+### Pattern
+* Set an empty array as a global
+* Populate it using a method not bound to a task
+* Create a method that returns a PythonOperator
+* Call that method while looping through the populated array
+
 
 ## Sample Code
 * https://github.com/apache/airflow/blob/master/tests/models/test_dag.py
