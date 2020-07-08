@@ -50,6 +50,7 @@ https://nuxt-community.github.io/nuxt-i18n/routing.html
 * https://levelup.gitconnected.com/how-to-test-nuxtjs-middleware-793a4fbd039d
 * https://www.digitalocean.com/community/tutorials/implementing-authentication-in-nuxtjs-app
 * https://dev.to/husteadrobert/how-to-use-global-navigation-guards-with-nuxt-middleware-and-why-you-absolutely-should-not-7bl
+* https://dev.to/mrnaif2018/how-to-make-nuxt-auth-working-with-jwt-a-definitive-guide-9he
 * https://auth.nuxtjs.org/guide/middleware.html
 * https://nuxtjs.org/api/pages-middleware/
 
@@ -84,6 +85,11 @@ https://nuxt-community.github.io/nuxt-i18n/routing.html
 * https://github.com/arihantdaga/NuxtStarter/blob/master/src/client/plugins/axios.js
 * https://github.com/mobilegurudevelopment/messaging-apis/blob/master/packages/messaging-api-slack/src/SlackOAuthClient.js
 * https://github.com/nuxt-community/auth-module/blob/dev/src/inc/refresh-controller.ts
+
+## Plugins
+* https://www.codementor.io/@cedpoilly/why-and-how-i-created-my-first-vue-js-plugin-g4xhza3vx
+* https://medium.com/@codebeast_/why-your-third-party-plugin-dont-work-in-nuxt-and-how-to-fix-it-d1a8caadf422
+
 
 ## buefy / Bulma
 * https://github.com/buefy/buefy/blob/dev/CHANGELOG.md
