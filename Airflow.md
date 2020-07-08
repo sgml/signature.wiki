@@ -139,6 +139,7 @@
 * https://codereview.stackexchange.com/questions/220907/dynamic-operators-within-dags-airflow
 * https://github.com/jonathasrocha/desafio-stones/blob/master/tmdb_etl.py
 * https://github.com/nuebar/fantasy-football-app/blob/master/airflow/dags/dags.py
+* https://www.data-essential.com/create-dynamic-workflow-in-apache-airflow/
 
 ### Pattern
 * Set an empty array as a global
