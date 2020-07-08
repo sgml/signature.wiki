@@ -128,6 +128,8 @@ https://igraph.org/python/doc/abc.ABCMeta-class.html
 * https://www.trek10.com/blog/aws-lambda-python-asyncio/
 * https://stackoverflow.com/questions/39038358/function-chaining-in-python
 
+## Multiprocessing
+* https://data-flair.training/blogs/python-multiprocessing/
 ## Lazy Eval
 * https://stackoverflow.com/questions/21377020/python-how-to-do-lazy-debug-logging/22204021
 * https://news.ycombinator.com/item?id=19991634
