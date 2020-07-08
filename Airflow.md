@@ -135,6 +135,7 @@
 * https://airflow.apache.org/docs/stable/howto/set-config.html
 
 ## Dynamic Tasks / Task IDs
+* https://stackoverflow.com/questions/48825335/dynamic-task-definition-in-airflow
 * https://github.com/search?l=Python&p=2&q=%22return+pythonoperator%22+range&type=Code
 * https://codereview.stackexchange.com/questions/220907/dynamic-operators-within-dags-airflow
 * https://github.com/jonathasrocha/desafio-stones/blob/master/tmdb_etl.py
