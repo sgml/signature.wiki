@@ -134,6 +134,10 @@
 * https://stackoverflow.com/questions/43410836/how-to-remove-default-example-dags-in-airflow
 * https://airflow.apache.org/docs/stable/howto/set-config.html
 
+## Dynamic Tasks
+* https://github.com/search?l=Python&p=2&q=%22return+pythonoperator%22+range&type=Code
+* https://codereview.stackexchange.com/questions/220907/dynamic-operators-within-dags-airflow
+
 ## Sample Code
 * https://github.com/apache/airflow/blob/master/tests/models/test_dag.py
 * https://github.com/adaptaqatestaccount/airfloe-test/blob/master/tests/test_core.py
