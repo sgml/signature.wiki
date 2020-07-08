@@ -40,7 +40,7 @@
 * https://docs.celeryproject.org/en/stable/userguide/tasks.html
 * https://stackoverflow.com/questions/18122458/celery-task-decorator-throws-typeerror-module-object-is-not-callable
 * https://docs.celeryproject.org/en/2.1-archived/reference/celery.task.html#celery.task.execute_remote
-* https://medium.com/@ZymergenTechBlog/building-a-parallel-task-api-with-celery-dbae5ced4e28
+* https://medium.com/@ZymergenTechBlog/building-a-parallel-task-api-with -celery-dbae5ced4e28
 
 ## Persistent Volumes
 * https://stackoverflow.com/questions/59956806/enable-pyspark-on-airflow-for-docker
@@ -88,6 +88,7 @@
 ## Concepts
 * https://airflow.apache.org/docs/stable/start.html
 * https://www.qubole.com/tech-blog/understand-apache-airflows-modular-architecture/
+* https://news.ycombinator.com/item?id=17867987
 * https://www.linkedin.com/pulse/building-data-pipeline-airflow-mehmet-vergili/
 * https://medium.com/@dustinstansbury/understanding-apache-airflows-key-concepts-a96efed52b1a
 * https://medium.com/flyr-labs-blog/airflow-a5a78238bfbe
