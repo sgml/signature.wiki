@@ -64,6 +64,12 @@
 * https://blog.softwaremill.com/how-to-communicate-your-microservices-6542cb4f98c7
 
 ## GraphiQL
+https://github.com/graphql/graphiql/issues/670
+
+https://lucasconstantino.github.io/graphiql-online/
+
+https://graphiql.github.io/
+
 https://blog.logrocket.com/graphql-variables-in-simple-terms/
 
 https://github.com/graphql/graphiql/issues/72
