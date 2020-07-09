@@ -24,7 +24,6 @@
 * https://dev.socrata.com/docs/formats/csv.html
 * https://www.resourcespace.com/knowledge-base/user/plugin-csv-upload
 * https://docs.safe.com/fme/html/FME_Desktop_Documentation/FME_ReadersWriters/csv2/csv2.htm
-* 
 
 ## Platforms
 * https://en.wikipedia.org/wiki/Pump.io
