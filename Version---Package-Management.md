@@ -22,7 +22,8 @@
 * http://npm.github.io/installation-setup-docs/installing/logging-in-and-out.html
 
 ## Private Yarn Modules
-
+* https://github.com/yarnpkg/yarn/issues?q=is%3Aissue+private+in%3Atitle
+* https://classic.yarnpkg.com/en/docs/cli/config/
 * https://yarnpkg.com/configuration/yarnrc
 * https://yarnpkg.com/advanced/migration
 * https://classic.yarnpkg.com/en/docs/yarnrc/
