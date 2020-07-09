@@ -9,6 +9,7 @@
 # Github
 
 * https://docs.github.com/en/rest/reference/activity#example-of-getting-an-atom-feed
+* https://docs.github.com/en/github/searching-for-information-on-github/searching-issues-and-pull-requests
 
 # References
 * https://github.com/zloirock/core-js
