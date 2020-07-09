@@ -6,6 +6,10 @@
 * https://docs.aws.amazon.com/AWSECommerceService/latest/GSG/GettingStarted.html
 * https://webservices.amazon.com/scratchpad/index.html
 
+# Github
+
+* https://docs.github.com/en/rest/reference/activity#example-of-getting-an-atom-feed
+
 # References
 * https://github.com/zloirock/core-js
 * http://www.drdobbs.com/tools/testing-complex-software-automatically/240169188
