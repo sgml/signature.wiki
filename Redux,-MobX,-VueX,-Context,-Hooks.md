@@ -58,3 +58,10 @@ React's key prop gives you the ability to control component instances. This allo
 * https://gist.github.com/f-space/4f42e1f4b3542065ef84c91d97859a0e
 * https://gist.github.com/wonderful-panda/46c072497f8731a2bde28da40e9ea2d7
 * https://github.com/Raiondesu/tuex
+
+## Multiple Stores
+* https://mobx-react.js.org/recipes-context#multiple-global-stores
+* https://github.com/vuejs/vuex/issues/414
+* https://blog.logrocket.com/managing-multiple-central-stores-with-vuex-74cc44646043/
+* https://blogreact.com/indexeddb-with-react/
+* https://github.com/HenrikJoreteg/redux-persist-middleware
