@@ -128,6 +128,7 @@
 * http://michael-harmon.com/blog/AirflowETL.html
 
 ## Config
+* https://donagh.io/configuring-airflow-dags-with-yaml/
 * https://github.com/apache/airflow/blob/master/airflow/config_templates/default_airflow.cfg
 * https://github.com/apache/airflow/blob/master/airflow/config_templates/airflow_local_settings.py
 * https://stlong0521.github.io/20161023%20-%20Airflow.html
