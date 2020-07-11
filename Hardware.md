@@ -16,6 +16,10 @@ HDD
 
 1. https://www.newegg.com/silicon-power-model-sp010tbphda60s3k-1tb/p/N82E16822301022
 
+Laser
+
+1. https://www.ifixit.com/Guide/PlayStation+2+Optical+Disc+Drive+Lens+Cleaning/1331
+
 PSN / XBLA / VOIP
 
 1. https://support.playstation.com/s/article/PS4-Connection-Error-Codes?language=en_US
