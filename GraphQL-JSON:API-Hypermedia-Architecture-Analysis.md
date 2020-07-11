@@ -90,3 +90,7 @@ https://medium.com/atheros/graphql-quick-tip-how-to-pass-variables-into-a-mutati
 * https://nordicapis.com/the-benefits-of-using-json-api/
 * https://jsonapi.org/format/#document-meta
 * http://www.opensearchserver.com/documentation/api_v1/README.md
+* https://developer.avid.com/ctms/hal_intro.html
+
+## AsyncAPI
+* https://www.asyncapi.com/docs/specifications/2.0.0/#channelItemObject
