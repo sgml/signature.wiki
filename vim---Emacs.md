@@ -1,4 +1,26 @@
 ## Vim
+<pre>
+set nocompatible
+" set nocompatible fixes arrow keys in insert mode
+
+set backspace=indent,eol,start
+" set backspace fix backspace in normal mode
+set bs=2
+" set bs fixes backspace in insert mode
+
+set autoindent
+" set autoindent preseves indentation when pasting text
+
+set exrc
+
+set fileformats=unix,dos,mac
+
+nmap k <Up>
+nmap j <Down>
+nmap h <Left>
+nmap l <Right>
+imap <Up> <Up>
+</pre>
 
 ### Deletion
 Delete between quotes: d/' + enter
