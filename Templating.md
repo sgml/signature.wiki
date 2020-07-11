@@ -91,6 +91,12 @@ and unescaped strings can be dangerous as well:
     }
     </style>
   
+## RFC 6570
+* https://docs.rs/uritemplate/0.1.2/uritemplate/
+* https://www.javadoc.io/doc/com.damnhandy/handy-uri-templates/latest/com/damnhandy/uri/template/UriTemplate.html
+* https://medialize.github.io/URI.js/uri-template.html
+* https://godoc.org/google.golang.org/api/internal/third_party/uritemplates#example-Expand
+
 **References**
 
 * [JSP JSTL - OWASP](https://www.owasp.org/index.php/JSP_JSTL)
