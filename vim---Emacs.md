@@ -22,6 +22,8 @@ Insert p tags into blank lines: :1,$ s/^$/<p>\n/g
 ### Describe Bindings
 C-h b
 
+## Sample files
+* https://github.com/search?l=Vim+script&p=1&q=delete+cpo+exrc+backspace+nocompatible+nmap+utf-8&type=Code
 
 ## References
 * https://media.readthedocs.org/pdf/vimguide/latest/vimguide.pdf
