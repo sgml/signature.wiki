@@ -27,4 +27,6 @@ https://www.nakivo.com/blog/virtualbox-network-setting-guide/
 
 https://www.techcrowder.com/fix-linux-screen-resolution-in-virtualbox/
 
+https://forums.virtualbox.org/viewforum.php?f=6&sid=31238e2796b6b6fc147b28710ef32353
+
 https://superuser.com/questions/760327/vbox-guest-additions-iso-cant-be-mounted-because-of-verr-pdm-media-locked
