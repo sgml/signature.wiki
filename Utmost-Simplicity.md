@@ -40,6 +40,9 @@
 ## Simplest URL Scheme
 1. https://blog.cdivilly.com/2019/02/28/uri-trailing-slashes
 
+## Simplest Resume
+1. http://www.aaronsw.com/
+
 ## Simplest Social Network
 1. http://pinboard.in/tour/
 
