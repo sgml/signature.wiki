@@ -165,6 +165,8 @@
 * https://blog.twitter.com/engineering/en_us/topics/insights/2018/ml-workflows.html
 
 ## Troubleshooting
+* https://airflow.apache.org/docs/stable/executor/debug.html
+* https://airflow.readthedocs.io/en/stable/_modules/airflow/models/dag.html#DAG.cli
 * https://cwiki.apache.org/confluence/display/AIRFLOW/Common+Pitfalls
 * https://gtoonstra.github.io/etl-with-airflow/gotchas.html
 * https://forum.astronomer.io/t/errno-13-permission-denied-usr-local-airflow-logs-scheduler/410/3
