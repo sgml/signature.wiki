@@ -7,6 +7,7 @@
 
 ## Slack
 * https://stackoverflow.com/questions/52054427/how-to-integrate-apache-airflow-with-slack
+* https://airflow.apache.org/docs/stable/_api/airflow/operators/slack_operator/index.html
 
 ## Alembic initdb/createdb/upgradedb
 * https://stackoverflow.com/questions/58991074/airflow-initdb-slot-pool-does-not-exists
