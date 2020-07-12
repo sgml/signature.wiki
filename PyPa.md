@@ -20,6 +20,7 @@ Use the following built-ins to distinguish strings:
 
 ## pip
 * https://stackoverflow.com/questions/13270877/how-to-manually-install-a-pypi-module-without-pip-easy-install
+* https://stackoverflow.com/questions/5226311/installing-specific-package-versions-with-pip
 
 ## __init / sys.path
 * https://copdips.com/2018/06/import-python-module-with-sys-path-when-without-init-file.html
