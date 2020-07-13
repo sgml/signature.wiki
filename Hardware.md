@@ -4,6 +4,10 @@ Blu-Ray
 1. https://www.panasonic.com/my/consumer/home-entertainment/blu-ray-dvd.html
 1. http://av.jpn.support.panasonic.com/support/global/cs/bd/app/
 
+DVD Writer
+
+1. https://www.lg.com/us/burners-drives/lg-GP50NB40-external-dvd-drive ( UPC: 058231309133 )
+
 Disc Repair
 
 1. https://gistgear.com/menu-electronics.aspx#tv
