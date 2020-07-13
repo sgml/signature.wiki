@@ -33,6 +33,8 @@
 
 ## Network Connections
 * https://stackoverflow.com/questions/38407314/airflow-too-many-connections-as-a-default
+* https://medium.com/leboncoin-engineering-blog/data-traffic-control-with-apache-airflow-ab8fd3fc8638
+* https://stackoverflow.com/questions/57761998/problem-updating-the-connections-in-airflow-programatically/57765115#57765115
 
 ## Celery
 * https://jsatt.com/blog/class-based-celery-tasks/
