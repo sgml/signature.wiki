@@ -86,6 +86,8 @@
 * https://airflow.readthedocs.io/en/stable/howto/write-logs.html
 
 ## Testing
+* https://github.com/apache/airflow/blob/master/tests/models/test_dag.py
+* https://github.com/adaptaqatestaccount/airfloe-test/blob/master/tests/test_core.py
 * https://github.com/apache/airflow/blob/master/airflow/config_templates/default_test.cfg
 * https://opensource.creativecommons.org/blog/entries/apache-airflow-testing-with-pytest/
 * https://dev.to/digitaldisorder/how-to-develop-apache-airflow-dags-in-docker-compose-95m
@@ -162,14 +164,13 @@
 
 
 ## Sample Code
-* https://github.com/apache/airflow/blob/master/tests/models/test_dag.py
-* https://github.com/adaptaqatestaccount/airfloe-test/blob/master/tests/test_core.py
+* https://airflow.apache.org/docs/stable/_modules/airflow/example_dags/
 * https://github.com/dimk00z/airflow_project/blob/master/air_project_parallels_dag.py
+* https://github.com/airflow-plugins/Example-Airflow-DAGs
 * https://github.com/hubmapconsortium/ingest-pipeline/blob/master/src/ingest-pipeline/airflow/dags/devtest_step2.py
 * https://github.com/Loganjaden/airflow/blob/master/airflow_DAG/old_back_active_adv_action_user_action.py
 * https://gist.github.com/adamhaney/916a21b0adcabef4038c38e3ac96a36f
 * https://www.slideshare.net/tedmiston/momentum-dev-con-airflow-talk-final-version-pdf
-* https://github.com/airflow-plugins/Example-Airflow-DAGs
 
 ## Error Handling
 * https://stackoverflow.com/questions/55069155/airflow-error-handling-task-trigger-rule-for-triggering-directly-linked-task-fai
