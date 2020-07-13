@@ -168,6 +168,8 @@
 * https://github.com/hubmapconsortium/ingest-pipeline/blob/master/src/ingest-pipeline/airflow/dags/devtest_step2.py
 * https://github.com/Loganjaden/airflow/blob/master/airflow_DAG/old_back_active_adv_action_user_action.py
 * https://gist.github.com/adamhaney/916a21b0adcabef4038c38e3ac96a36f
+* https://www.slideshare.net/tedmiston/momentum-dev-con-airflow-talk-final-version-pdf
+* https://github.com/airflow-plugins/Example-Airflow-DAGs
 
 ## Error Handling
 * https://stackoverflow.com/questions/55069155/airflow-error-handling-task-trigger-rule-for-triggering-directly-linked-task-fai
