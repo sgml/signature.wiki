@@ -54,6 +54,9 @@
 * https://sourcery.ai/blog/python-docker/
 
 ## Permissions
+* https://stackoverflow.com/questions/59412917/errno-13-permission-denied-when-airflow-tries-to-write-to-logs
+* https://eng.lyft.com/securing-apache-airflow-ui-with-dag-level-access-a7bc649a2821
+* https://community.bitnami.com/t/permission-issues-running-dags-with-local-package/76175/6
 * https://stackoverflow.com/questions/62499661/airflow-dockeroperator-fails-with-permission-denied-error
 * https://airflow.apache.org/docs/stable/security.html
 * https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket
@@ -81,6 +84,8 @@
 * https://airflow.readthedocs.io/en/stable/howto/write-logs.html
 
 ## Testing
+* https://github.com/apache/airflow/blob/master/airflow/config_templates/default_test.cfg
+* https://opensource.creativecommons.org/blog/entries/apache-airflow-testing-with-pytest/
 * https://dev.to/digitaldisorder/how-to-develop-apache-airflow-dags-in-docker-compose-95m
 * https://itnext.io/testing-airflow-data-pipelines-with-catcher-end-to-end-93cec5c881ad
 * https://medium.com/slalom-technology/automated-airflow-testing-a29b6426148b
