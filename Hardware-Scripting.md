@@ -32,6 +32,11 @@
 * https://www.apnsettingss.com/metropcs-apn-settings/amp/
 * https://bestmvno.com/apn-settings/metropcs-apn-settings/
 
+## MVNO
+* https://www.t-mobile.com/support/devices/not-sold-by-t-mobile/byod-t-mobile-data-and-apn-settings
+* https://www.4gapn.com/us/en/t-mobile
+* https://tamingthedroid.com/mobile-virtual-network-operator-type
+
 ## EMM386
 * https://www.cubic.org/docs/configuring.htm
 * https://www.computerhope.com/emm386hl.htm
