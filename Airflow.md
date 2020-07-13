@@ -127,6 +127,8 @@
 
 ## ETL
 * http://michael-harmon.com/blog/AirflowETL.html
+* https://dev.framing.life/data/airflow-aws-lessons/
+* https://stackoverflow.com/questions/48378712/efficient-way-to-deploy-dag-files-on-airflow
 
 ## Config
 * https://donagh.io/configuring-airflow-dags-with-yaml/
