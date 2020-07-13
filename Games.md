@@ -731,6 +731,7 @@ Skies of Arcadia Legends - $30 ( UPC: 010086610185 )
 Paper Mario - $10 ( UPC: 045496962050 )
 Zelda: The Wind Waker - $20 ( UPC: 045496960469 )
 Zelda: Twilight Princess - $25 ( UPC: 045496963071 )
+Grand Slam Tennis - $5 ( UPC: 014633190045 )
 Mario Sunshine - $10 ( UPC: 045496960346 )
 Wario World - $10 ( UPC: 045496960407 )
 Animal Crossing - $10 ( UPC: 045496960322 )
@@ -786,6 +787,7 @@ Midway Arcade Treasures
 * Sonic Lost World
 * Shakedown: Hawaii
 * Lego Batman 3
+* Deca Sports Extreme
 * Rodea the Sky Soldier
 * Spongebob Squarepants: Plankton's Robotic Revenge
 * Blaster Master Zero
