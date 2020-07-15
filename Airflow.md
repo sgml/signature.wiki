@@ -105,6 +105,7 @@
 ## Concepts
 * https://airflow.apache.org/docs/stable/start.html
 * https://www.qubole.com/tech-blog/understand-apache-airflows-modular-architecture/
+* https://big-data-demystified.ninja/2020/05/26/why-choose-airflow-over-a-legacy-etl-or-a-modern-elt-tool-for-data-ingestion-why-not-choose-airflow/
 * https://news.ycombinator.com/item?id=17867987
 * https://www.linkedin.com/pulse/building-data-pipeline-airflow-mehmet-vergili/
 * https://medium.com/@dustinstansbury/understanding-apache-airflows-key-concepts-a96efed52b1a
