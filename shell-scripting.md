@@ -34,6 +34,13 @@
 ## Environment Variables
 * export -n FOO to remove foo
 
+## Reset DNS
+<pre>
+sudo mv /etc/resolv.conf /etc/resolv.conf-original
+sudo ln -s /run/systemd/resolve/resolv.conf /etc/resolv.conf
+sudo systemctl restart systemd-resolved
+</pre>
+
 ## Escaping Strings
 * https://unix.stackexchange.com/questions/33339/cant-use-exclamation-mark-in-bash
 * https://www.oreilly.com/library/view/learning-the-bash/1565923472/ch01s09.html
