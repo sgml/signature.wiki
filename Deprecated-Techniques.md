@@ -23,6 +23,13 @@
 * https://martinfowler.com/bliki/MovingAwayFromXslt.html
 * https://wiki.tcl-lang.org/page/XPath
 
+## Technical Documentation
+* wikibooks
+* slideshare
+* codeproject
+* codementor
+* LinkedIn Pulse
+
 ## ANSI Terminal
 * http://artscene.textfiles.com/ansimusic/
 
