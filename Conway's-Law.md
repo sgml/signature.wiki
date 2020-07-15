@@ -21,11 +21,15 @@ Using a passive voice for describing the behavior, e.g. “an invalid XML file m
 Using under-defined behaviors, e.g. “a user agent must reject malformed XML” without defining the algorithmic process that is to “reject” something — this makes it impossible to define the outcome of the testable assertion.
 </blockquote>
 
+## Handling Complexity
+
 >Writing inline assertions helps immensely for large stories.
 
 >Every time you fix a bug, you want to avoid making the same mistake again. In order to do so, write down the problem, the workaround, and the permanent solution before you forget
 
 >Tracing function calls, generating a workflow data model, and visualization of the data flow is the best way to analyze all the code paths
+
+>Define an initialize cache for default data, a user-data cache for event-driven data, and a sync function to merge the two after initialization
 
 ## References
 * https://resources.sei.cmu.edu/asset_files/TechnicalReport/2000_005_001_13751.pdf
