@@ -120,6 +120,9 @@
 ## Cloudwatch
 * https://blog.papertrailapp.com/better-logging-for-lambda-functions/?
 
+## Cloudfront
+* https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-signed-urls.html
+
 ## Cloudformation
 * https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-getatt.html
 * https://stackoverflow.com/questions/34237218/user-is-not-authorized-to-perform-cloudformationcreatestack
