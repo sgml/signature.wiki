@@ -63,6 +63,12 @@
 * https://airflow.apache.org/docs/stable/security.html
 * https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket
 
+## XCom
+* https://airflow.apache.org/docs/stable/concepts.html#concepts-xcom
+* https://stackoverflow.com/questions/60282738/airflow-communicate-between-task-without-xcom
+* https://stackoverflow.com/questions/58792721/global-variables-in-airflow
+* https://ralsina.me/weblog/posts/airflow-by-example.html
+
 ## Operators
 * https://github.com/apache/airflow/blob/master/tests/operators/test_python.py
 * https://stackoverflow.com/questions/50708226/airflow-macros-in-python-operator
@@ -89,6 +95,7 @@
 * https://github.com/apache/airflow/blob/master/tests/models/test_dag.py
 * https://github.com/adaptaqatestaccount/airfloe-test/blob/master/tests/test_core.py
 * https://github.com/apache/airflow/blob/master/airflow/config_templates/default_test.cfg
+* https://stackoverflow.com/questions/51047050/test-dag-run-for-airflow-1-9-in-unittest
 * https://opensource.creativecommons.org/blog/entries/apache-airflow-testing-with-pytest/
 * https://dev.to/digitaldisorder/how-to-develop-apache-airflow-dags-in-docker-compose-95m
 * https://itnext.io/testing-airflow-data-pipelines-with-catcher-end-to-end-93cec5c881ad
