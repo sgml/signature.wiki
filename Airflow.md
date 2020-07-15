@@ -127,6 +127,7 @@
 * https://livebook.manning.com/book/data-pipelines-with-apache-airflow/chapter-3/v-1/
 * https://tech.marksblogg.com/install-and-configure-apache-airflow.html
 * https://eng.lyft.com/running-apache-airflow-at-lyft-6e53bb8fccff
+* https://www.waitingforcode.com/apache-airflow/apache-airflow-sequential-execution/read
 
 ## CLI
 * https://airflow.apache.org/docs/1.10.2/cli.html
