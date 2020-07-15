@@ -159,7 +159,10 @@
 
 ## Dynamic Tasks / Task IDs
 * https://stackoverflow.com/questions/48825335/dynamic-task-definition-in-airflow
+* https://github.com/InesDon/avg_rep_airflow/blob/master/dags/api/insert_into_postgres.py
+* https://github.com/InesDon/avg_rep_airflow/blob/master/dags/api/insert_into_postgres.py
 * https://github.com/search?l=Python&p=2&q=%22return+pythonoperator%22+range&type=Code
+* https://github.com/search?l=Python&q=airflow+%22set_upstream%22+dynamic+provide_context%3D%27True%27%22+%22op_kwargs%22+kwargs&type=Code
 * https://codereview.stackexchange.com/questions/220907/dynamic-operators-within-dags-airflow
 * https://github.com/jonathasrocha/desafio-stones/blob/master/tmdb_etl.py
 * https://github.com/nuebar/fantasy-football-app/blob/master/airflow/dags/dags.py
