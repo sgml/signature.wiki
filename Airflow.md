@@ -65,7 +65,9 @@
 
 ## XCom
 * https://airflow.apache.org/docs/stable/concepts.html#concepts-xcom
+* https://github.com/apache/airflow/blob/master/airflow/example_dags/example_xcom.py
 * https://stackoverflow.com/questions/60282738/airflow-communicate-between-task-without-xcom
+* https://stackoverflow.com/questions/46059161/airflow-how-to-pass-xcom-variable-into-python-function
 * https://stackoverflow.com/questions/58792721/global-variables-in-airflow
 * https://ralsina.me/weblog/posts/airflow-by-example.html
 
@@ -105,6 +107,7 @@
 ## Concepts
 * https://airflow.apache.org/docs/stable/start.html
 * https://www.qubole.com/tech-blog/understand-apache-airflows-modular-architecture/
+* https://artwr.github.io/airflow-workshop-dataengconf-sf-2017/anatomy_of_a_dag.html
 * https://big-data-demystified.ninja/2020/05/26/why-choose-airflow-over-a-legacy-etl-or-a-modern-elt-tool-for-data-ingestion-why-not-choose-airflow/
 * https://news.ycombinator.com/item?id=17867987
 * https://www.linkedin.com/pulse/building-data-pipeline-airflow-mehmet-vergili/
