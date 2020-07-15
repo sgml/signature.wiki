@@ -19,6 +19,10 @@ https://alchemist.digital/articles/vagrant-ansible-and-virtualbox-on-wsl-windows
 
 ## Virtualbox
 
+https://en.wikibooks.org/wiki/VirtualBox/Print_version
+
+http://www.kevinlabranche.com/blog/OracleVirtualBoxNotesForADeveloper.aspx
+
 https://www.paraesthesia.com/archive/2018/09/20/docker-on-wsl-with-virtualbox-and-docker-machine/
 
 https://nsrc.org/workshops/2014/btnog/raw-attachment/wiki/Track2Agenda/ex-virtualbox-portforward-ssh.htm
