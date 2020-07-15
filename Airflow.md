@@ -139,6 +139,7 @@
 * http://michael-harmon.com/blog/AirflowETL.html
 * https://dev.framing.life/data/airflow-aws-lessons/
 * https://stackoverflow.com/questions/48378712/efficient-way-to-deploy-dag-files-on-airflow
+* https://stackoverflow.com/questions/42403755/running-job-on-airflow-based-on-webrequest
 
 ## Config
 * https://donagh.io/configuring-airflow-dags-with-yaml/
