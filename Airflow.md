@@ -191,6 +191,7 @@
 
 ## Troubleshooting
 * https://airflow.apache.org/docs/stable/executor/debug.html
+* https://big-data-demystified.ninja/2020/04/03/airflow-use-case-improving-success-rate-of-api-calls/
 * https://airflow.readthedocs.io/en/stable/_modules/airflow/models/dag.html#DAG.cli
 * https://cwiki.apache.org/confluence/display/AIRFLOW/Common+Pitfalls
 * https://gtoonstra.github.io/etl-with-airflow/gotchas.html
