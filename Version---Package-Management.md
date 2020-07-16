@@ -1,4 +1,8 @@
-**NPM/Yarn**
+## ECMAScript
+* https://exploringjs.com/es6/ch_one-javascript.html
+* https://www.loc.gov/preservation/digital/formats/fdd/fdd000443.shtml
+
+## NPM/Yarn
 * https://docs.npmjs.com/misc/semver
 * https://www.nearform.com/blog/nodejs-sudo-free/
 * https://stackoverflow.com/questions/5786433/how-to-install-a-node-js-module-without-using-npm
