@@ -212,6 +212,11 @@
 * https://airflow.apache.org/docs/stable/faq.html#why-isn-t-my-task-getting-scheduled
 * https://stackoverflow.com/questions/49021055/airflow-1-9-0-is-queuing-but-not-launching-tasks/49047832#49047832
 
+## Sample Projects
+* https://github.com/steinsag/apache-airflow-test
+* https://github.com/feryandi/freeflow
+* https://github.com/dnvriend/airflow-test
+
 <pre>
 volumes:
     airflowlogs:/usr/local/airflow/log #Add a named volume to the webserver and scheduler section of docker-compose map to fix Errno 13
