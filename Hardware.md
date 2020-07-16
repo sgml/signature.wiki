@@ -24,6 +24,11 @@ Laser
 
 1. https://www.ifixit.com/Guide/PlayStation+2+Optical+Disc+Drive+Lens+Cleaning/1331
 
+Flourescent Lights
+https://www.wikihow.com/Test-Fluorescent-Bulbs
+
+https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-Appr/
+
 PSN / XBLA / VOIP
 
 1. https://support.playstation.com/s/article/PS4-Connection-Error-Codes?language=en_US
