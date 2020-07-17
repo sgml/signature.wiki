@@ -26,6 +26,9 @@
 ## Simplest Thesaurus
 1. https://www.antonym.com/
 
+## Simplest Navigation
+1. http://www.ohhla.com/anonymous/nyoil/
+
 ## Simplest RFP
 1. https://www.w3.org/2019/11/website-redesign-rfp.html
 1. https://humanwhocodes.com/blog/2020/02/how-i-think-about-solving-problems/
