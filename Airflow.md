@@ -63,6 +63,12 @@
 * https://airflow.apache.org/docs/stable/security.html
 * https://www.digitalocean.com/community/questions/how-to-fix-docker-got-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket
 
+## Roles
+* https://airflow.readthedocs.io/en/latest/howto/add-new-role.html
+* https://wecode.wepay.com/posts/improving-airflow-ui-security
+* https://stackoverflow.com/questions/53386012/how-to-use-the-user-role-in-airflow-1-10-rbac
+* https://airflow.apache.org/docs/stable/security.html#default-roles
+
 ## XCom
 * https://airflow.apache.org/docs/stable/concepts.html#concepts-xcom
 * https://github.com/apache/airflow/blob/master/airflow/example_dags/example_xcom.py
