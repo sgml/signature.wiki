@@ -91,6 +91,7 @@
 
 ## Logging
 * https://bcb.github.io/airflow/run-dag-and-watch-logs
+* https://stackoverflow.com/questions/43548744/removing-airflow-task-logs
 * https://github.com/apache/airflow/blob/master/tests/utils/test_log_handlers.py
 * https://github.com/puckel/docker-airflow/issues/44
 * https://github.com/puckel/docker-airflow/issues/307
