@@ -116,6 +116,7 @@
 * https://www.qubole.com/tech-blog/understand-apache-airflows-modular-architecture/
 * https://artwr.github.io/airflow-workshop-dataengconf-sf-2017/anatomy_of_a_dag.html
 * https://big-data-demystified.ninja/2020/05/26/why-choose-airflow-over-a-legacy-etl-or-a-modern-elt-tool-for-data-ingestion-why-not-choose-airflow/
+* https://www.solita.fi/en/blogs/apache-airflow-why-everyone-working-on-data-domain-should-be-interested-of-it/
 * https://news.ycombinator.com/item?id=17867987
 * https://www.linkedin.com/pulse/building-data-pipeline-airflow-mehmet-vergili/
 * https://medium.com/@dustinstansbury/understanding-apache-airflows-key-concepts-a96efed52b1a
@@ -240,3 +241,5 @@ volumes:
 * https://airflow.apache.org/docs/1.10.3/faq.html
 * https://medium.com/analytics-and-data/10-benefits-to-using-airflow-33d312537bae
 * https://github.com/jghoman/awesome-apache-airflow
+* https://gtoonstra.github.io/etl-with-airflow/principles.html
+* https://www.reddit.com/r/dataengineering/comments/epzhs6/opinions_of_apache_airflow/
