@@ -243,3 +243,4 @@ volumes:
 * https://github.com/jghoman/awesome-apache-airflow
 * https://gtoonstra.github.io/etl-with-airflow/principles.html
 * https://www.reddit.com/r/dataengineering/comments/epzhs6/opinions_of_apache_airflow/
+* "Maxime Beauchemin" title:airflow slideshare
