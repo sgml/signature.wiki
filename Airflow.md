@@ -224,6 +224,11 @@
 * https://github.com/feryandi/freeflow
 * https://github.com/dnvriend/airflow-test
 
+## Blogs
+* https://airflow.apache.org/blog/
+* https://blog.clairvoyantsoft.com/tagged/airflow
+* https://airflowsummit.org/blog/tags/general/
+
 <pre>
 volumes:
     airflowlogs:/usr/local/airflow/log #Add a named volume to the webserver and scheduler section of docker-compose map to fix Errno 13
