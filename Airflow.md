@@ -177,6 +177,7 @@
 * https://github.com/search?l=Python&q=airflow+%22set_upstream%22+dynamic+provide_context%3D%27True%27%22+%22op_kwargs%22+kwargs&type=Code
 * https://codereview.stackexchange.com/questions/220907/dynamic-operators-within-dags-airflow
 * https://github.com/jonathasrocha/desafio-stones/blob/master/tmdb_etl.py
+* https://github.com/molei20021/airflowdag/blob/a8108eb7e32106d1d145a3a9d7410e5ce6ff7476/dynamictask.py
 * https://github.com/nuebar/fantasy-football-app/blob/master/airflow/dags/dags.py
 * https://www.data-essential.com/create-dynamic-workflow-in-apache-airflow/
 
