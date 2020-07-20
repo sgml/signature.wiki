@@ -39,5 +39,6 @@ Windows Registry Editor Version 5.00
 ### References
 * https://docs.microsoft.com/en-us/windows-hardware/customize/enterprise/uwf-antimalware-support
 * https://superuser.com/questions/947873/disable-windows-defender-in-windows-10
+* https://superuser.com/questions/1107407/how-can-web-search-be-disabled-in-the-windows-10-anniversary-update-build-1607
 * https://troubleshooter.xyz/wiki/how-to-take-full-control-or-ownership-of-windows-registry-keys/
 * https://docs.microsoft.com/en-us/windows/privacy/manage-connections-from-windows-operating-system-components-to-microsoft-services#bkmk-cortana
