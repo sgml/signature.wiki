@@ -1,6 +1,12 @@
 ## Local Repository Guide
  
-Make a new folder and go to it:
+To clone a specific branch, use`--single-branch --branch <branchname> <remoterepo>:
+
+<pre>
+git clone --single-branch --branch foo git@github.com:foo-bar/baz.git
+</pre>
+
+To sync a new repo, make a new folder and go to it:
 
 <pre>
 mkdir selenium
