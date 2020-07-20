@@ -134,6 +134,7 @@
 
 ## Scheduler
 * https://cwiki.apache.org/confluence/display/AIRFLOW/Scheduler+Basics
+* https://cwiki.apache.org/confluence/display/AIRFLOW/Event+Based+Scheduling
 * https://github.com/apache/airflow/blob/master/tests/jobs/test_scheduler_job.py
 * https://airflow.readthedocs.io/en/stable/scheduler.html
 * https://stackoverflow.com/questions/45477935/airflow-log-file-isnt-local-unsupported-remote-log-location
