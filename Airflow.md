@@ -4,6 +4,7 @@
 * https://medium.com/@xnuinside/quick-guide-how-to-run-apache-airflow-cluster-in-docker-compose-615eb8abd67a
 * https://towardsdatascience.com/getting-started-with-airflow-using-docker-cd8b44dbff98
 * https://peterlyons.com/problog/2017/12/how-to-use-docker-to-run-local-databases/
+* https://cwiki.apache.org/confluence/display/AIRFLOW/Airflow+Release+Planning+and+Supported+Release+Lifetime
 
 ## Slack
 * https://stackoverflow.com/questions/52054427/how-to-integrate-apache-airflow-with-slack
