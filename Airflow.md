@@ -68,6 +68,7 @@
 * https://wecode.wepay.com/posts/improving-airflow-ui-security
 * https://stackoverflow.com/questions/53386012/how-to-use-the-user-role-in-airflow-1-10-rbac
 * https://airflow.apache.org/docs/stable/security.html#default-roles
+* https://cwiki.apache.org/confluence/display/AIRFLOW/Airflow+Impersonation+Design+Doc
 
 ## XCom
 * https://airflow.apache.org/docs/stable/concepts.html#concepts-xcom
@@ -112,6 +113,7 @@
 * https://airflow.apache.org/docs/stable/_api/airflow/executors/local_executor/index.html
 
 ## Concepts
+* https://cwiki.apache.org/confluence/display/INCUBATOR/AirflowProposal
 * https://airflow.apache.org/docs/stable/start.html
 * https://www.qubole.com/tech-blog/understand-apache-airflows-modular-architecture/
 * https://artwr.github.io/airflow-workshop-dataengconf-sf-2017/anatomy_of_a_dag.html
