@@ -269,3 +269,5 @@ https://www.telesurenglish.net/analysis/Che-Is-Still-Alive-Indian-Left-Activist-
 https://www.pinterest.com/pin/477733472948685824/
 
 http://captaindacosta.com/diary/chapter-1-my-early-life-in-lisbon/
+
+https://en.wikipedia.org/wiki/Lucio_Urtubia
