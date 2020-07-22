@@ -20,6 +20,11 @@ React's key prop gives you the ability to control component instances. This allo
 * https://alligator.io/vuejs/roundup-state-management-libraries/
 * https://medium.com/@CKGrafico/does-your-next-project-need-flux-redux-vuex-mobx-or-not-ee54bb6c29a2
 
+## Migration
+* https://blog.imaginea.com/migrating-between-redux-and-vuex-part-1/
+* https://www.codementor.io/@petarvukasinovic/redux-vs-vuex-for-state-management-in-vue-js-n10yd7g2f
+* https://dev.to/edrpls/migrating-a-large-flux-app-toredux-without-everything-falling-apart-133g
+
 ## MobX
 * https://www.npmjs.com/package/mobx-angularjs
 * https://philhosoft.github.io/Programming/AngularJS-1-and-MobX-2/
@@ -36,7 +41,6 @@ React's key prop gives you the ability to control component instances. This allo
 * https://stackoverflow.com/questions/44493294/why-do-we-need-redux-thunk-when-we-already-have-mapdispatchtoprops
 * https://medium.com/htc-research-engineering-blog/react-and-redux-notes-b6506cbc015a
 * https://dev.to/mizchi/redux-workerized---redux-in-webworker-for-react-and-vue-13c9
-* https://dev.to/edrpls/migrating-a-large-flux-app-toredux-without-everything-falling-apart-133g
 
 ## Hooks
 * https://blog.bitsrc.io/using-react-redux-hooks-97654aff01e4
@@ -52,8 +56,7 @@ React's key prop gives you the ability to control component instances. This allo
 * https://vuex.vuejs.org/api/
 * https://docs.gitlab.com/ee/development/fe_guide/vuex.html
 * https://cheatography.com/fortyseven/cheat-sheets/basic-vuex/
-* https://blog.imaginea.com/migrating-between-redux-and-vuex-part-1/
-* https://www.codementor.io/@petarvukasinovic/redux-vs-vuex-for-state-management-in-vue-js-n10yd7g2f
+* https://github.com/vuejs/vuex/blob/dev/test/unit/helpers.spec.js
 * https://alligator.io/vuejs/intro-to-vuex/
 * https://gist.github.com/f-space/4f42e1f4b3542065ef84c91d97859a0e
 * https://gist.github.com/wonderful-panda/46c072497f8731a2bde28da40e9ea2d7
