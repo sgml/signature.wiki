@@ -3,6 +3,9 @@
 * title:faq site:www.drupal.org
 * dependencies composer d7 d8 development project site:drupal.org
 
+### Changelog
+* https://api.drupal.org/api/drupal/core%21CHANGELOG.txt/8.2.x
+
 ### Symfony
 * https://bref.sh/docs/frameworks/symfony.html
 * https://opensenselabs.com/blog/articles/serverless-computing-drupal
