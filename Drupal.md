@@ -298,6 +298,7 @@
 * https://devcollaborative.com/
 * https://www.drupalpartners.com/
 * https://poets.org/
+* https://ir.avid.com/
 * https://section508.gov/
 * https://markerseven.com/case-study/medicalert-foundation
 * https://www.tntdrama.com/
