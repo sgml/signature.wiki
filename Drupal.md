@@ -186,6 +186,11 @@
 * https://www.drupal.org/docs/develop/standards/css/css-architecture-for-drupal-8
 * https://www.drupal.org/docs/7/creating-accessible-themes/specifying-colors-and-contrast-for-accessibility
 
+### Views RSS
+* https://yalesites.yale.edu/module-tutorials/views-rss
+* https://www.group42.ca/drupal_6_rss_omnibus
+* https://cheekymonkeymedia.ca/blog/drupal-checklist-every-developer-needs
+
 ### Endpoints
 * https://drupalize.me/blog/201401/introduction-restful-web-services-drupal-8
 * https://hackernoon.com/how-to-create-a-headless-drupal-site-a88519f8ce7b
