@@ -61,6 +61,10 @@ The type of data you expect is really a string; add a try/except block when assi
 > Unable to configure handler 'Processor'
 The path to the log file needs to be updated to be within the docker container. Look for a default path that starts with `~/` or `home` and change it
 
+### VueX
+> Property or method "foo" is not defined on the instance but referenced during rende
+Your property is set in state, but not in a getter. Refresh the page after the change.
+
 ### Recipes
 * http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
 * https://docs.python.org/3/reference/datamodel.html
