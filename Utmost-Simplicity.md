@@ -26,6 +26,9 @@
 ## Simplest Thesaurus
 1. https://www.antonym.com/
 
+## Simplest Small Business Microsite
+1. https://goldcoincarwash.com/
+
 ## Simplest Navigation
 1. http://www.ohhla.com/anonymous/nyoil/
 
