@@ -84,6 +84,7 @@
 * https://www.drupal.org/project/drupal/issues/2225765
 
 ### Migration
+* https://api.drupal.org/api/drupal/core%21modules%21migrate%21migrate.api.php/group/migration/8.6.x
 * https://api.drupal.org/api/drupal/core%21modules%21system%21migrations%21system_rss.yml/9.0.x
 * https://www.slideshare.net/AcquiaInc/upgrading-acquiacom-from-drupal-7-to-drupal-8-the-developer-perspective
 * https://www.slideshare.net/AcquiaInc/upgrading-acquiacom-from-drupal-7-to-drupal-8-if-we-knew-then-what-we-know-now-135771936
