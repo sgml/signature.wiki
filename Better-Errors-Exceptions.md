@@ -61,6 +61,13 @@ The type of data you expect is really a string; add a try/except block when assi
 > Unable to configure handler 'Processor'
 The path to the log file needs to be updated to be within the docker container. Look for a default path that starts with `~/` or `home` and change it
 
+### Vue
+> Unknown custom element: - did you register the component correctly 
+A component `Foo` needs:
+* A `export` statement with a `name` in its foo.vue file: `export default { name: 'FundTransactions' }
+* An `import` statement in a parent component: `import Foo from '~/components/Foo.vue'`
+* An object literal which declares the component `components: { Foo }` from a parent component
+
 ### VueX
 > Property or method "foo" is not defined on the instance but referenced during rende
 Your property is set in state, but not in a getter. Refresh the page after the change.
