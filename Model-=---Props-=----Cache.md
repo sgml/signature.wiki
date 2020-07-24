@@ -60,6 +60,27 @@ With this markup:
       <div ng-include="'userContent' | baz"></div>
     </div>
 
+## Migration
+### AngularJS
+1. Create a `sharedCache` method that injects `cacheFactory`
+2. Call `$cacheFactory('sharedCache')` to initialize it
+<pre>
+    function sharedCache($cacheFactory)
+       {
+       var sharedCache = $cacheFactory.get('sharedCache') ? $cacheFactory.get('sharedCache') : $cacheFactory('sharedCache');
+    
+       return sharedCache;
+       }
+</pre>
+
+* VueX
+1. Create a sharedCache.js file in the `/store` directory
+2. Create a sharedCache key/value pair in the state method
+<pre>
+export const state = () => ({
+  sharedCache: []
+</pre>
+
 ## References
 
 * https://dev.to/thekashey/a-new-react-and-the-old-cache-15h5
