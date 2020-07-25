@@ -180,3 +180,8 @@ and unescaped strings can be dangerous as well:
 * [HyperScript Tagged Markup](https://news.ycombinator.com/item?id=18510922)
 
 * [Jinja2 Changelog](https://jinja.palletsprojects.com/en/2.11.x/changelog/)
+
+## Property Accessors
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Property_accessors
+* https://ocramius.github.io/blog/intercepting-public-property-access-in-php/
+* https://wiki.php.net/rfc/write_once_properties
