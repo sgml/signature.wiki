@@ -49,6 +49,15 @@
 * https://www.drupal.org/project/indeed_search
 * https://www.drupal.org/project/config_ignore
 
+### Type System
+* https://www.drupal.org/docs/drupal-apis/entity-api/entity-types
+* https://www.drupal.org/docs/8/api/entity-api/display-modes-view-modes-and-form-modes
+* https://www.drupal.org/docs/drupal-apis/entity-api/working-with-the-entity-api
+* https://www.drupal.org/docs/8/api/entity-api/making-the-content-entity-searchable
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Entity%21Entity%21EntityViewMode.php/class/EntityViewMode/8.2.x
+* https://www.drupal.org/docs/drupal-apis/configuration-api/simple-configuration-api
+* https://www.drupal.org/node/1809494
+
 ### APIs
 * https://getcomposer.org/doc/03-cli.md
 * https://www.drupal.org/docs/8/modules/external-entities/example-1-wikipedia
@@ -193,6 +202,7 @@
 * https://cheekymonkeymedia.ca/blog/drupal-checklist-every-developer-needs
 
 ### Endpoints
+* https://thebrainfiles.wearebrain.com/how-to-quickly-configure-drupal-as-a-decoupled-api-first-system-8730a3623388
 * https://drupalize.me/blog/201401/introduction-restful-web-services-drupal-8
 * https://hackernoon.com/how-to-create-a-headless-drupal-site-a88519f8ce7b
 * https://www.valuebound.com/resources/blog/integrating-headless-drupal-angularjs
