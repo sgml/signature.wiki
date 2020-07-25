@@ -1,14 +1,14 @@
-Blu-Ray
+## Blu-Ray
 
 1. https://docs.sony.com/release/Specs/BDPS3500_MKSP.pdf
 1. https://www.panasonic.com/my/consumer/home-entertainment/blu-ray-dvd.html
 1. http://av.jpn.support.panasonic.com/support/global/cs/bd/app/
 
-DVD Writer
+## DVD Writer
 
 1. https://www.lg.com/us/burners-drives/lg-GP50NB40-external-dvd-drive ( UPC: 058231309133 )
 
-Disc Repair
+## Disc Repair
 
 1. https://gistgear.com/menu-electronics.aspx#tv
 1. https://www.lifewire.com/best-cd-repair-kits-4159771
@@ -16,25 +16,29 @@ Disc Repair
 1. https://www.domesday86.com/?page_id=2855
 1. https://www.instructables.com/id/Re-surfacing-CDs-so-they-work-again./
 
-HDD
+## Analog->Digital
+1. https://geoffthegreygeek.com/how-do-i-connect-a-vcr-to-a-flat-screen-tv/
+1. http://content.etilize.com/User-Manual/1027013087.pdf
+
+## HDD
 
 1. https://www.newegg.com/silicon-power-model-sp010tbphda60s3k-1tb/p/N82E16822301022
 
-Laser
+## Laser
 
 1. https://www.ifixit.com/Guide/PlayStation+2+Optical+Disc+Drive+Lens+Cleaning/1331
 
-Flourescent Lights
+## Flourescent Lights
 https://www.wikihow.com/Test-Fluorescent-Bulbs
 
 https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-Appr/
 
-PSN / XBLA / VOIP
+## PSN / XBLA / VOIP
 
 1. https://support.playstation.com/s/article/PS4-Connection-Error-Codes?language=en_US
 1. https://support.thebehemoth.com/hc/en-us/articles/204767649-What-is-NAT-and-why-should-I-care-about-it-
 
-E-Reader
+## E-Reader
 
 1. https://wiki.mobileread.com/wiki/PocketBook
 1. https://www.aliexpress.com/category/2204/ebook-reader.html
