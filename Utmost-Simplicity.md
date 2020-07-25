@@ -29,6 +29,9 @@
 ## Simplest Directory
 1. http://bbb.org/
 
+1. Simplest Personal Site
+1. http://www.aaronsw.com/
+
 ## Simplest Small Business Microsite
 1. https://goldcoincarwash.com/
 
