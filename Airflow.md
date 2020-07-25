@@ -102,6 +102,14 @@
 * https://www.astronomer.io/guides/logging/
 * https://airflow.readthedocs.io/en/stable/howto/write-logs.html
 
+## Schema Models
+* https://airflow.readthedocs.io/en/latest/_api/airflow/models/index.html
+* https://airflow.apache.org/docs/1.10.3/_modules/airflow/models.html
+
+## Exceptions
+* https://airflow.readthedocs.io/en/latest/_api/airflow/exceptions/index.html
+* https://airflow.apache.org/docs/1.10.3/_modules/airflow/exceptions.html
+
 ## Testing
 * https://github.com/apache/airflow/blob/master/tests/models/test_dag.py
 * https://github.com/adaptaqatestaccount/airfloe-test/blob/master/tests/test_core.py
