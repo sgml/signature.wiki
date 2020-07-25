@@ -120,6 +120,13 @@
 * https://drupal.stackexchange.com/questions/278021/core-doesnt-update-with-composer
 * https://alvinalexander.com/drupal/list-drush-9-commands-for-drupal-8
 
+### Console CLI
+* https://drupalconsole.com/
+
+### Boilerplate
+* https://www.enik.io/drupal/boilerplate/2019/08/30/drupal-boilerplates.html
+* https://github.com/docksal/boilerplate-drupal8
+
 ### Issues
 * https://www.drupal.org/project/issues/search?text=&projects=Drupal+core&assigned=&submitted=&project_issue_followers=&status%5B%5D=14&categories%5B%5D=3&issue_tags_op=%3D&issue_tags=
 * https://www.drupal.org/project/issues/search?text=&projects=Drupal+core&assigned=&submitted=&project_issue_followers=&status%5B%5D=14&priorities%5B%5D=300&categories%5B%5D=1&issue_tags_op=%3D&issue_tags=
