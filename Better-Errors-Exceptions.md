@@ -56,13 +56,20 @@ The environment variable doesn't exist; add it to your bashrc or CI env vars; lo
 Convert the HTTP byte stream to JSON, using .json() for requests or .get_json() for Flask. Use foo.keys() to check for a key before referencing it, e.g. foo["bar"]
 
 >unhashable type
+
 The type of data you expect is really a string; add a try/except block when assigning its value and use len() and type() to see the data that's actually returned
 
 > Unable to configure handler 'Processor'
+
 The path to the log file needs to be updated to be within the docker container. Look for a default path that starts with `~/` or `home` and change it
 
 ### Vue
+> Template Not Found
+
+The component defined in the index.vue file of the route is not defined properly; try a minimal `<script>` tag content such as: `export default { name: 'foo' }`
+
 > Unknown custom element: - did you register the component correctly 
+
 A component `Foo` needs:
 * A `export` statement with a `name` in its foo.vue file: `export default { name: 'FundTransactions' }
 * An `import` statement in a parent component: `import Foo from '~/components/Foo.vue'`
@@ -70,6 +77,7 @@ A component `Foo` needs:
 
 ### VueX
 > Property or method "foo" is not defined on the instance but referenced during rende
+
 Your property is set in state, but not in a getter. Refresh the page after the change.
 
 ### Recipes
