@@ -240,6 +240,10 @@ volumes:
     airflowlogs:/usr/local/airflow/log #Add a named volume to the webserver and scheduler section of docker-compose map to fix Errno 13
 </pre>
 
+## Boilerplate
+* https://cwiki.apache.org/confluence/display/AIRFLOW/Streamlined+%28Functional%29+Airflow
+* https://github.com/ziwon/airflow-boilerplate
+
 ## References
 * https://buildmedia.readthedocs.org/media/pdf/airflow/1.10.0/airflow.pdf
 * https://airflow.apache.org/docs/1.10.3/cli.html
