@@ -4,10 +4,15 @@
 * https://github.com/nuxt-community/nuxt-i18n/blob/master/CHANGELOG.md
 * https://github.com/vuejs/vue/releases
 
+## Nginx
+* https://www.digitalocean.com/community/tutorials/how-to-secure-a-containerized-node-js-application-with-nginx-let-s-encrypt-and-docker-compose
+
 ## Config
 https://vuejs.org/v2/guide/deployment.html
 
 https://nuxtjs.org/faq/nginx-proxy/
+
+https://www.digitalocean.com/community/tutorials/implementing-authentication-in-nuxtjs-app
 
 https://vuejs-templates.github.io/webpack/structure.html
 
