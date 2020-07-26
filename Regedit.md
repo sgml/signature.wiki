@@ -42,3 +42,4 @@ Windows Registry Editor Version 5.00
 * https://superuser.com/questions/1107407/how-can-web-search-be-disabled-in-the-windows-10-anniversary-update-build-1607
 * https://troubleshooter.xyz/wiki/how-to-take-full-control-or-ownership-of-windows-registry-keys/
 * https://docs.microsoft.com/en-us/windows/privacy/manage-connections-from-windows-operating-system-components-to-microsoft-services#bkmk-cortana
+* https://www.lifewire.com/turn-off-cortana-in-windows-10-4165920
