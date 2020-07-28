@@ -47,7 +47,11 @@ https://www.computerhope.com/shortcut/chromebook.htm
 
 # DHCP
 Manual IP => Reserve MAC => Remove manual IP
- 
+
+chrome://system => ifconfig => expand => wlan0
+
+https://framebyframewifi.net/2016/05/10/chrome-os-wifi-diagnostics/
+
 https://support.google.com/a/answer/2634553?hl=en
 
 https://support.google.com/wifi/answer/6274660?hl=en
@@ -183,6 +187,7 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 * https://chromium.googlesource.com/chromiumos/docs/+/master/developer_mode.md
 * https://dev.chromium.org/chromium-os/developer-information-for-chrome-os-devices/workaround-for-battery-discharge-in-dev-mode
 * https://www.wikihow.com/Category:Chromebook
+* https://www.techjunkie.com/change-mac-address-chromebook/
 
 ## Linux Mode
 * https://support.google.com/chromebook/answer/9145439?hl=en
