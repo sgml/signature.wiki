@@ -68,17 +68,26 @@ With this markup:
     function sharedCache($cacheFactory)
        {
        var sharedCache = $cacheFactory.get('sharedCache') ? $cacheFactory.get('sharedCache') : $cacheFactory('sharedCache');
+       sharedCache.put('sharedCache', [])
     
        return sharedCache;
        }
 </pre>
+3. Reference the namespace:
+<pre>
+var foo = () => { return $cacheFactory.get('sharedCache').get('sharedCache') }
+</pre>
 
-* VueX
+### VueX
 1. Create a sharedCache.js file in the `/store` directory
 2. Create a sharedCache key/value pair in the state method
 <pre>
 export const state = () => ({
   sharedCache: []
+</pre>
+3. Reference the namespace:
+<pre>
+var foo = () => { return this.$store.state.sharedCache.sharedCache }
 </pre>
 
 ## References
