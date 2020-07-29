@@ -211,3 +211,9 @@ https://support.coreos.com/hc/en-us/articles/115002311127-Debugging-docker-daemo
 https://github.com/docker/cli/issues/2104
 
 https://serverfault.com/questions/681571/docker-exposed-ports-accessible-from-outside-iptables-rules-ignored
+
+## Compile from Source(s)
+
+* https://ma.ttias.be/how-to-compile-and-install-php-extensions-from-source/
+* https://localwp.com/community/t/how-do-i-compile-additional-php-extensions/2272
+* https://www.sitepoint.com/install-php-extensions-source/
