@@ -76,8 +76,15 @@
 * https://github.com/apache/airflow/blob/master/airflow/example_dags/example_xcom.py
 * https://stackoverflow.com/questions/60282738/airflow-communicate-between-task-without-xcom
 * https://stackoverflow.com/questions/46059161/airflow-how-to-pass-xcom-variable-into-python-function
+* https://stackoverflow.com/questions/46707132/how-to-delete-xcom-objects-once-the-dag-finishes-its-run-in-airflow
+* https://stackoverflow.com/questions/57686514/how-to-cancel-the-xcoms-display-in-airflow-ui?noredirect=1&lq=1
 * https://stackoverflow.com/questions/58792721/global-variables-in-airflow
 * https://ralsina.me/weblog/posts/airflow-by-example.html
+
+## Variables
+* https://stackoverflow.com/questions/54045048/with-code-how-do-you-update-an-airflow-variable
+* https://github.com/irvifa/google-cloud-platform-notes/wiki/dynamic-dags
+* https://github.com/aktechthoughts/airflow-examples/blob/master/airflow/cli/commands/variable_command.py
 
 ## Operators
 * https://github.com/apache/airflow/blob/master/tests/operators/test_python.py
