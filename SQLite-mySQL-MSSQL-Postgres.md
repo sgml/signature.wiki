@@ -60,6 +60,7 @@
 * https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
 
 ## Postgres
+* https://www.postgresql.org/docs/current/information-schema.html
 * https://www.postgresql.org/docs/9.1/sql-update.html
 * https://www.postgresql.org/docs/12/server-start.html
 * https://github.com/dbcli/pgcli/blob/master/tests/test_sqlcompletion.py
