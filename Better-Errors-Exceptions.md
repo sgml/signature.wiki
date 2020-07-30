@@ -63,6 +63,11 @@ The type of data you expect is really a string; add a try/except block when assi
 
 The path to the log file needs to be updated to be within the docker container. Look for a default path that starts with `~/` or `home` and change it
 
+> Unmatched quote
+
+The string literal needs double quotes with nested single quotes or vice versa:
+    """select foo from bar where foo like '%{baz}%' """
+
 ### Vue
 > Template Not Found
 
