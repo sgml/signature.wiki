@@ -2,6 +2,8 @@
 * https://madewithvuejs.com/blog/why-it-doesnt-matter-which-javascript-framework-you-choose
 
 ## Vue.js
+* Migration from AngularJS to Vue: https://www.slideshare.net/michailkuznetsov/vuejs-for-angular-developers
+* Comparison of Redux and VueX:https://www.codementor.io/@petarvukasinovic/redux-vs-vuex-for-state-management-in-vue-js-n10yd7g2f
 * https://medium.com/@Pier/vue-js-the-good-the-meh-and-the-ugly-82800bbe6684
 * https://codewithhugo.com/from-angularjs-to-vue.js-commonjs-and-jest/
 * https://tpalmer75.github.io/AngularToVue/
