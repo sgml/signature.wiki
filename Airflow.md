@@ -83,6 +83,7 @@
 
 ## Variables
 * https://stackoverflow.com/questions/54045048/with-code-how-do-you-update-an-airflow-variable
+* https://github.com/apache/airflow/blob/master/tests/models/test_variable.py
 * https://github.com/irvifa/google-cloud-platform-notes/wiki/dynamic-dags
 * https://github.com/aktechthoughts/airflow-examples/blob/master/airflow/cli/commands/variable_command.py
 
