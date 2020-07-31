@@ -4,6 +4,10 @@ https://docs.gitlab.com/ee/api/wikis.html
 
 ## MediaWiki
 
+https://www.wikihow.com/Category:Wikipedia
+
+https://en.wikipedia.org/wiki/Wikipedia:Syndication
+
 https://www.mediawiki.org/wiki/Project:Current_issues
 
 https://github.com/addshore/mediawiki-docker-dev#readme
