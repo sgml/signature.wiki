@@ -52,6 +52,7 @@ React's key prop gives you the ability to control component instances. This allo
 * https://levelup.gitconnected.com/using-the-indexeddb-api-with-react-and-hooks-4e63d83a5d1b
 
 ## VueX
+* https://vuex.vuejs.org/api/
 * https://api.github.com/repos/vuejs/vuex/releases
 * https://vuex.vuejs.org/api/
 * https://docs.gitlab.com/ee/development/fe_guide/vuex.html
@@ -61,6 +62,13 @@ React's key prop gives you the ability to control component instances. This allo
 * https://gist.github.com/f-space/4f42e1f4b3542065ef84c91d97859a0e
 * https://gist.github.com/wonderful-panda/46c072497f8731a2bde28da40e9ea2d7
 * https://github.com/Raiondesu/tuex
+
+### Async
+* https://stackoverflow.com/questions/50236767/how-can-i-disable-vuex-getter-caching
+* https://vuedose.tips/two-less-known-facts-about-vuex/
+* https://github.com/vuejs/vuex/issues/1098
+* https://github.com/vuejs/vuex/issues/24
+
 
 ## Multiple Stores
 * https://mobx-react.js.org/recipes-context#multiple-global-stores
