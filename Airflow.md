@@ -6,6 +6,9 @@
 * https://peterlyons.com/problog/2017/12/how-to-use-docker-to-run-local-databases/
 * https://cwiki.apache.org/confluence/display/AIRFLOW/Airflow+Release+Planning+and+Supported+Release+Lifetime
 
+## Bash script
+* https://github.com/evonnec/intel-data-mgmt-for-rt-models/blob/master/bash_scripts/airflow_run.sh
+
 ## Slack
 * https://stackoverflow.com/questions/52054427/how-to-integrate-apache-airflow-with-slack
 * https://airflow.apache.org/docs/stable/_api/airflow/operators/slack_operator/index.html
@@ -87,6 +90,9 @@
 * https://github.com/irvifa/google-cloud-platform-notes/wiki/dynamic-dags
 * https://github.com/aktechthoughts/airflow-examples/blob/master/airflow/cli/commands/variable_command.py
 
+## Sensors
+* https://github.com/cprakti/airflow_tutorial/blob/master/README.md
+
 ## Operators
 * https://github.com/apache/airflow/blob/master/tests/operators/test_python.py
 * https://stackoverflow.com/questions/50708226/airflow-macros-in-python-operator
@@ -101,6 +107,7 @@
 
 ## Logging
 * https://bcb.github.io/airflow/run-dag-and-watch-logs
+* https://tech.marksblogg.com/install-and-configure-apache-airflow.html
 * https://stackoverflow.com/questions/43548744/removing-airflow-task-logs
 * https://github.com/apache/airflow/blob/master/tests/utils/test_log_handlers.py
 * https://github.com/puckel/docker-airflow/issues/44
@@ -122,6 +129,7 @@
 * https://github.com/apache/airflow/blob/master/tests/models/test_dag.py
 * https://github.com/adaptaqatestaccount/airfloe-test/blob/master/tests/test_core.py
 * https://github.com/apache/airflow/blob/master/airflow/config_templates/default_test.cfg
+* https://opensource.creativecommons.org/blog/entries/apache-airflow-testing-with-pytest/
 * https://stackoverflow.com/questions/51047050/test-dag-run-for-airflow-1-9-in-unittest
 * https://opensource.creativecommons.org/blog/entries/apache-airflow-testing-with-pytest/
 * https://dev.to/digitaldisorder/how-to-develop-apache-airflow-dags-in-docker-compose-95m
@@ -132,6 +140,7 @@
 ## Concepts
 * https://cwiki.apache.org/confluence/display/INCUBATOR/AirflowProposal
 * https://airflow.apache.org/docs/stable/start.html
+* https://airflow-tutorial.readthedocs.io/en/latest/first-airflow.html
 * https://www.qubole.com/tech-blog/understand-apache-airflows-modular-architecture/
 * https://artwr.github.io/airflow-workshop-dataengconf-sf-2017/anatomy_of_a_dag.html
 * https://big-data-demystified.ninja/2020/05/26/why-choose-airflow-over-a-legacy-etl-or-a-modern-elt-tool-for-data-ingestion-why-not-choose-airflow/
