@@ -68,7 +68,7 @@ React's key prop gives you the ability to control component instances. This allo
 * https://vuedose.tips/two-less-known-facts-about-vuex/
 * https://github.com/vuejs/vuex/issues/1098
 * https://github.com/vuejs/vuex/issues/24
-
+* https://github.com/vuejs/vuex/issues/877
 
 ## Multiple Stores
 * https://mobx-react.js.org/recipes-context#multiple-global-stores
