@@ -70,6 +70,17 @@ React's key prop gives you the ability to control component instances. This allo
 * https://github.com/vuejs/vuex/issues/24
 * https://github.com/vuejs/vuex/issues/877
 
+### MapGetters
+* https://stackoverflow.com/questions/48091687/how-exactly-does-the-spread-syntax-work-with-mapgetters
+* https://stackoverflow.com/questions/45437585/vue-2-vuex-mapgetters-and-pass-params
+* https://stackoverflow.com/questions/41833424/how-to-access-vuex-module-getters-and-mutations
+
+### Watch
+* https://stackoverflow.com/questions/43270159/vue-js-2-how-to-watch-store-values-from-vuex
+
+### Subscribe
+* https://stackoverflow.com/questions/45845789/vuex-subscribe-to-individual-mutation
+
 ## Multiple Stores
 * https://mobx-react.js.org/recipes-context#multiple-global-stores
 * https://github.com/vuejs/vuex/issues/414
