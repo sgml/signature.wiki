@@ -51,6 +51,12 @@ chrome://flags/#allow-insecure-localhost
 * https://github.com/IdentityModel/oidc-client-js/issues
 * http://wiki.openid.net/w/page/12995200/OpenID%20Security%20Best%20Practices
 
+
+### Pairing
+* https://docs.pingidentity.com/bundle/solution-guides/page/swp1564001124792.html
+* https://help.salesforce.com/articleView?id=mobile_security_oauth.htm&type=5
+* http://mobilecaddy.net/assets/MobileCaddy_Security_Overview_v2.2.pdf
+
 ## References
 * https://www.hindawi.com/journals/misy/2018/6020461/
 * https://docs.blackberry.com/content/dam/docs-blackberry-com/release-pdfs/en/blackberry-access/latest/BlackBerry-Access-Administration-Guide-2.11.pdf
