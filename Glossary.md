@@ -28,4 +28,4 @@ Actions are anything that modify the state. An action is required to modify obse
 
 Watchers are useful when you want to perform asynchronous or expensive operations in response to changing data. A watch allows us to perform an asynchronous operation (accessing an API), limit how often we perform that operation, and set intermediary states until we get a final answer. None of that would be possible with a computed property. 
 
-Getters and setters are cached, computed properties that can be shared. You will always access store properties using the get method, and set properties using the set method. This allows the observing objects to be notified and computed properties to be handled properly. You can also pass arguments to getters by returning a function. This is particularly useful when you want to query an array in the store. You can also pass arguments to getters by returning a function. This is particularly useful when you want to query an array in the store.
+Getters are cached, computed properties that can be shared. You can also pass arguments to getters by returning a function. This is particularly useful when you want to query an array in the store.
