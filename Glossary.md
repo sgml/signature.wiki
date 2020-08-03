@@ -20,6 +20,8 @@ The state tree is a living tree. The tree consists of mutable, but strictly prot
 
 The store contains all of the data for records loaded from the server. The only way to change the state inside it is to dispatch an action on it. A dispatch is forbidden while stores are handling the action and emitting updates. Stores accept updates and reconcile them as appropriate, rather than depending on something external (like custom events) to update its data in a consistent way. Nothing outside the store has any insight into how it manages the data for its domain, helping to keep a clear separation of concerns. 
 
+An action commits mutations to the store. By committing mutations, a plugin can be used to sync a data source to the store. For example, to sync a websocket data source to the store, commit a mutation from the plugin to the store
+
 Subscribe adds a change listener. You can subscribe to store mutations to know when the state tree has been changed, or store actions to know when an action is dispatched.
 
 A computed property is a cached, trackable value outside of the store. By default the getter will only be called once and the result will be cached. You can specify various properties that your computed property depends on. This will force the cached result to be cleared if the dependencies are modified, and lazily recomputed the next time something asks for it. If a computed property is not in use by some reaction, computed expressions will be evaluated lazily; each time their value is requested (so they just act as normal property). Computed values will only track their dependencies if they are observed. It is possible to provide a setter for a computed property as well. A setter should always invoke an action.
