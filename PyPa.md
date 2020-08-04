@@ -4,6 +4,7 @@ Use the following built-ins to distinguish strings:
     max("9999", "0") # if you expect a alphanum string, but get a numeric string, this returns 9999
 * https://wiki.python.org/moin/PythonGlossary
 * https://wiki.c2.com/?PythonLanguage
+* https://docs.python.org/3/reference/grammar.html
 * https://docs.python.org/3/faq/programming.html
 * http://stupidpythonideas.blogspot.com/2016/01/for-each-loops-should-define-new.html
 
