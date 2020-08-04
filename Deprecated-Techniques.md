@@ -595,6 +595,51 @@ https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/envvars002.h
 https://www.salesforce.com/blog/2014/03/5-closing-techniques-that-are-obsolete-gp.html
 https://www.salesforce.com/blog/2014/12/traditional-sales-obsolete-shift-consultative-selling-gp.html
 
+## Ant
+git:
+
+<pre>
+<macrodef name = "git">
+    <attribute name = "command" />
+    <attribute name = "dir" default = "" />
+    <element name = "args" optional = "true" />
+    <sequential>
+        <echo message = "git @{command}" />
+        <exec executable = "git" dir = "@{dir}">
+            <arg value = "@{command}" />
+            <args/>
+        </exec>
+    </sequential>
+</macrodef>
+
+git clone/pull:
+<macrodef name = "git-clone-pull">
+    <attribute name = "repository" />
+    <attribute name = "dest" />
+    <sequential>
+        <git command = "clone">
+            <args>
+                <arg value = "@{repository}" />
+                <arg value = "@{dest}" />
+            </args>
+        </git>
+        <git command = "pull" dir = "@{dest}" />
+    </sequential>
+</macrodef>
+
+git clone:
+<git command = "clone">
+    <args>
+        <arg value = "git://github.com/280north/ojunit.git" />
+        <arg value = "ojunit" />
+    </args>
+</git>
+
+git pull:
+<git command = "pull" dir = "repository_path" />
+</pre>
+
+
 ## jtidy
 
 * Get jtidy from maven central: http://central.maven.org/maven2/net/sf/jtidy/jtidy/r938/jtidy-r938.jar
