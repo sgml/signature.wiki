@@ -196,6 +196,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Yooka Laylee
 * Luigi's Mansion 3
 * Splatoon
+* Double Dragon & Kunio-kun: Retro Brawler Bundle
+* Rayman Legends Definitive Edition
+* Kirby Star Allies
 
 ## WII U
 Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
