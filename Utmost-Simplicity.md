@@ -23,6 +23,9 @@
 1. https://caniuse.com/
 1. https://exrx.net
 
+## Simplest Input Validation
+1. https://perldoc.perl.org/Params/Check.html
+
 ## Simplest Thesaurus
 1. https://www.antonym.com/
 
