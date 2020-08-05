@@ -192,6 +192,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * The World Ends with You: Final Remix
 * NBA 2K Playgrounds 2
 * Shovel Knight: Treasure Trove
+* Captain Toad
 * Yooka Laylee
 * Luigi's Mansion 3
 * Splatoon
