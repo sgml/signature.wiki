@@ -199,6 +199,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Double Dragon & Kunio-kun: Retro Brawler Bundle
 * Rayman Legends Definitive Edition
 * Kirby Star Allies
+* Super Mario Maker 2
+* Animal Crossing: New Horizons
+
 
 ## WII U
 Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
