@@ -191,6 +191,10 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Travis Strikes Again
 * The World Ends with You: Final Remix
 * NBA 2K Playgrounds 2
+* Shovel Knight: Treasure Trove
+* Yooka Laylee
+* Luigi's Mansion 3
+* Splatoon
 
 ## WII U
 Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
