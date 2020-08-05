@@ -26,6 +26,9 @@
 ## Simplest Input Validation
 1. https://perldoc.perl.org/Params/Check.html
 
+## Simplest Error Recovery
+1. https://github.com/sgml/DidYouMean-Python
+
 ## Simplest Thesaurus
 1. https://www.antonym.com/
 
