@@ -51,6 +51,9 @@
 1. https://www.w3.org/2019/11/website-redesign-rfp.html
 1. https://humanwhocodes.com/blog/2020/02/how-i-think-about-solving-problems/
 
+## Simplest Specification Implementation
+1. https://ruby-doc.org/stdlib/libdoc/rss/rdoc/RSS.html
+
 ## Simplest Online Training
 1. https://www.section508.gov/training
 1. https://www.internetsociety.org/deploy360/ipv6/training/
