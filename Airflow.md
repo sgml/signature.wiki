@@ -271,6 +271,10 @@ volumes:
 * https://cwiki.apache.org/confluence/display/AIRFLOW/Streamlined+%28Functional%29+Airflow
 * https://github.com/ziwon/airflow-boilerplate
 
+## Email Configuration
+* https://danvatterott.com/blog/2018/08/29/custom-email-alerts-in-airflow/
+* https://stackoverflow.com/questions/51829200/how-to-set-up-airflow-send-email
+
 ## References
 * https://buildmedia.readthedocs.org/media/pdf/airflow/1.10.0/airflow.pdf
 * https://airflow.apache.org/docs/1.10.3/cli.html
