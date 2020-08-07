@@ -91,6 +91,7 @@
 * https://github.com/aktechthoughts/airflow-examples/blob/master/airflow/cli/commands/variable_command.py
 
 ## Sensors
+* https://airflow.readthedocs.io/en/latest/operators-and-hooks-ref.html
 * https://github.com/cprakti/airflow_tutorial/blob/master/README.md
 
 ## Operators
@@ -142,6 +143,7 @@
 * https://airflow.apache.org/docs/stable/start.html
 * https://airflow-tutorial.readthedocs.io/en/latest/first-airflow.html
 * https://www.qubole.com/tech-blog/understand-apache-airflows-modular-architecture/
+* https://technofob.com/2019/05/30/get-started-developing-workflows-with-apache-airflow/
 * https://artwr.github.io/airflow-workshop-dataengconf-sf-2017/anatomy_of_a_dag.html
 * https://big-data-demystified.ninja/2020/05/26/why-choose-airflow-over-a-legacy-etl-or-a-modern-elt-tool-for-data-ingestion-why-not-choose-airflow/
 * https://www.solita.fi/en/blogs/apache-airflow-why-everyone-working-on-data-domain-should-be-interested-of-it/
