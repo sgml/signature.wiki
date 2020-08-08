@@ -2,6 +2,32 @@
 Use the following built-ins to distinguish strings:
     min("0", "hi") # if you expect a numeric string, but get a alphanum string, this returns 0
     max("9999", "0") # if you expect a alphanum string, but get a numeric string, this returns 9999
+
+<pre>
+from collections import namedtuple
+
+Case = namedtuple('Case', ['condition', 'code'])
+
+cases = (Case('i > 0.5',
+            """print 'greater than 0.5'"""),
+
+         Case('i == 5',
+            """print 'it is equal to 5'"""),
+
+         Case('i > 5 and i < 6',
+            """print 'somewhere between 5 and 6'"""))
+
+def switch(cases, **namespace):
+    for case in cases:
+        if eval(case.condition, namespace):
+            exec(case.code, namespace)
+            break
+    else:
+        print 'default case'
+
+switch(cases, i=5)
+</pre>
+## Glossary
 * https://wiki.python.org/moin/PythonGlossary
 * https://wiki.c2.com/?PythonLanguage
 * https://docs.python.org/3/reference/grammar.html
