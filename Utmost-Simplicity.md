@@ -54,6 +54,9 @@
 ## Simplest Specification Implementation
 1. https://ruby-doc.org/stdlib/libdoc/rss/rdoc/RSS.html
 
+## Simplest Specification Marketing Site
+1. https://www.xml.com/
+
 ## Simplest Online Training
 1. https://www.section508.gov/training
 1. https://www.internetsociety.org/deploy360/ipv6/training/
