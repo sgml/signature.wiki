@@ -7,7 +7,7 @@ React's key prop gives you the ability to control component instances. This allo
 * https://dev.to/deciduously/reactive-canvas-with-typescript-and-vue-1ne9
 * https://blog.bitsrc.io/state-of-react-state-management-in-2019-779647206bbc
 * https://www.freecodecamp.org/news/how-to-work-with-react-the-right-way-to-avoid-some-common-pitfalls-fc9eb5e34d9e/
-* https://blog.discordapp.com/discord-react-memory-leak-565c89763e8
+* https://blog.discord.com/discord-react-memory-leak-565c89763e8
 * https://www.leighhalliday.com/easy-mobx-redux-comparison
 * https://www.sitepoint.com/redux-vs-mobx-which-is-best/
 * https://www.robinwieruch.de/redux-mobx
