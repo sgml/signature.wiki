@@ -1,4 +1,4 @@
-* https://tools.wmflabs.org/wikidata-exports/rdf/
+* https://wikidata-exports.toolforge.org/rdf/
 
 * http://www.perfectxml.com/
 
