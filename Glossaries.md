@@ -25,6 +25,7 @@
 1. https://www.minnpost.com/business/2016/08/rise-and-fall-gopher-protocol/
 
 ## Security
+1. https://www.gamatech.com.hk/iamglossary
 1. https://www.enterprisegrc.com/news-events/fun-stuff-puzzles-reinforcers-inspiration/sec-glossary
 1. https://docs.secureauth.com/display/SI90/SecureAuth+IdP+9.x+Web+Admin+Glossary
 1. https://pages.nist.gov/800-63-3/sp800-63-3.html
