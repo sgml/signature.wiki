@@ -864,6 +864,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://www.postgresql.org/docs/9.5/sql-notify.html
 * https://devcenter.heroku.com/articles/java-support
 * https://cumulusci.readthedocs.io/en/latest/features.html
+* https://stackoverflow.com/questions/19145642/heroku-dbpull-dbpull-is-not-a-heroku-command/22615073#22615073
 
 ## Heroku CI
 * https://devcenter.heroku.com/changelog
