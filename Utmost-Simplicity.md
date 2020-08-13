@@ -47,6 +47,9 @@
 ## Simplest Navigation
 1. http://www.ohhla.com/anonymous/nyoil/
 
+## Simplest Form Controls
+1. https://www.ebay.com/sch/ebayadvsearch
+
 ## Simplest Sitemap
 1. https://apnews.com/sitemap/sitemap_index.xml
 
