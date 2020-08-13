@@ -1,26 +1,29 @@
-Functions take no arguments
-Each template is a standalone document
-No string literals or global variables in functions
-Methods and arguments are passed via templates
-Template API converts them to instance variables
+* Functions all take the same set of arguments
+* Each template is a standalone document
+* No string literals or global variables in functions
+* Methods and arguments are passed via templates
 
 Example:
+* Template API converts arguments into instances
+
 Instead of:
+<pre>
 function foo(){
 var injector = angular.injector(['ng', 'myModule']);
 var greeter = injector.get('greeter');
 }
-
+</pre>
 do:
+<pre>
 <foo class="angular" method="injector" arg="bar" cb="baz,bop">
-
+</pre>
 with:
 function foo(){
 var modules = ['ng', 'myModule'];
 console.log(foo.class);
 }
 
-and isolateScope and bindToController set to true.
+and `isolateScope` and `bindToController` set to true by default.
 
 **References**
 http://www.xmlplease.com/xml/pi/
