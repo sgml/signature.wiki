@@ -32,6 +32,7 @@ Using under-defined behaviors, e.g. “a user agent must reject malformed XML”
 >Define an initialize cache for default data, a user-data cache for event-driven data, and a sync function to merge the two after initialization
 
 ## References
+* https://uxwriting.etrade.design/title-sentence-casing
 * https://resources.sei.cmu.edu/asset_files/TechnicalReport/2000_005_001_13751.pdf
 * http://wiki.c2.com/?PersonalSoftwareProcess
 * https://www.inc.com/geoffrey-james/its-official-open-plan-offices-are-now-dumbest-management-fad-of-all-time.html
