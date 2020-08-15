@@ -414,7 +414,7 @@ https://jacksondunstan.com/articles/2439
     <input type="hidden" name="id" value="awk_csv" />
     <a href="/awk_csv" class="breadcrumbs" title="awk_csv">AWK CSV</a>
     <img src="awk_csv.png" width="2" height="1" alt="awk_csv" />
-    <script type="text/javascript">/*<![CDATA[*/var JSINFO = {"id":"using_awk_on_csv_files"};/*!]]>*/</script>
+    <script type="text/javascript">/*<![CDATA[*/var ____awk_csv = {"id":"using_awk_on_csv_files"};/*!]]>*/</script>
     <bdi>awk_csv</bdi>
 
 # Events
