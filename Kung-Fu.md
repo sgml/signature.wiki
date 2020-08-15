@@ -81,3 +81,5 @@ Have no friends not equal to yourself.
 * https://ezinearticles.com/?The-Great-Gama-Workout---These-2-Magical-Exercises-Made-the-Great-Gama-Undefeated&id=1363848
 
 * https://sportsstories.substack.com/p/the-great-gama
+
+* https://en.wikipedia.org/wiki/Chin_Na
