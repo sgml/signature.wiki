@@ -1416,6 +1416,7 @@ http://www.amazon.co.uk/Virtua-Tennis-3-PC-DVD/dp/B0014FUJPQ/
 MOVIES
 
 MANUALS
+https://en-americas-support.nintendo.com/app/answers/detail/a_id/16881/~/downloadable-manuals
 http://www.replacementdocs.com
 http://gamescanner.org/
 
