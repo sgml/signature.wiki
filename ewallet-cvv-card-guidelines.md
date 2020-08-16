@@ -17,6 +17,8 @@
 
 ## Fraud
 * https://kinsta.com/blog/startups-avoid-stripe/
+* https://together.bunq.com/d/3985-how-do-i-activate-and-deactivate-my-card
+* https://together.bunq.com/d/3509-what-s-the-difference-between-freezing-and-blocking-a-card
 
 ## DSS
 * https://security.stackexchange.com/questions/72849/pci-dss-mask-pan-and-log-individual-access-to-pan
