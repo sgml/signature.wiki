@@ -100,6 +100,13 @@
 * https://www.morehandles.co.uk/glossary
 * https://www.edmunds.com/glossary/
 
+
+## Algorithms
+* https://www.searchenginejournal.com/seo-101/seo-glossary-terms-definitions/
+* https://morningscore.io/seo-glossary/
+* https://www.searchcandy.uk/seo/seo-glossary/
+* https://moz.com/google-algorithm-change
+
 ## OOP
 * https://en.wikipedia.org/wiki/Index_of_object-oriented_programming_articles
 * https://www.tutisani.com/software-architecture/vocabulary.html
