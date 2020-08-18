@@ -901,6 +901,8 @@ Saban's Mighty Morphin Power Rangers: Mega Battle
 Lara Croft and the Temple of Osiris
 Remnant: From the Ashes
 
+### Free-to-Play
+Dauntless
 
 ### Under 9 bucks
 The Messenger
