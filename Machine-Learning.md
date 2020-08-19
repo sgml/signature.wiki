@@ -86,7 +86,7 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://www.snowflake.com/blog/synthetic-data-generation-at-scale-part-2/
 * https://towardsdatascience.com/machine-learning-with-sql-ae46b1fe78a9?gi=bd255df749bd
 * https://towardsdatascience.com/learning-sql-201-optimizing-queries-regardless-of-platform-918a3af9c8b1
-
+ 
 ## Data Quality
 * http://www.oecd.org/statistics/statisticalresources.htm
 * https://www.openprisetech.com/blog/i-predict-your-predictive-scoring-project-will-fail-heres-why-and-how-to-do-it-right/
