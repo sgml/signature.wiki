@@ -1,8 +1,15 @@
-## CRLF
+## Specs
 * https://tools.ietf.org/html/rfc4180
 * https://www.ietf.org/rfc/rfc3676.txt
 * https://tools.ietf.org/html/rfc2822
 * https://tools.ietf.org/html/rfc2646
+
+## CRLF
+* https://sendgrid.com/docs/ui/sending-email/formatting-html/
+* https://mathiasbynens.be/notes/gmail-plain-text
+* https://discussions.apple.com/thread/2235362
+* https://stackoverflow.com/questions/22765834/insert-a-line-break-in-mailto-body
+* https://support.google.com/mail/thread/22778647?hl=en
 
 ## DKIM
 * https://help.yahoo.com/kb/new-mail-for-desktop/pop-access-settings-instructions-yahoo-mail-sln4724.html
