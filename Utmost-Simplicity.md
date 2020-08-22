@@ -23,6 +23,11 @@
 1. https://caniuse.com/
 1. https://exrx.net
 
+## Simplest DevOps
+1. Store code/data in github
+2. Call the github api
+3. Print
+
 ## Simplest Input Validation
 1. https://perldoc.perl.org/Params/Check.html
 
