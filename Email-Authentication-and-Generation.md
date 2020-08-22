@@ -1,3 +1,10 @@
+## CRLF
+* https://tools.ietf.org/html/rfc4180
+* https://www.ietf.org/rfc/rfc3676.txt
+* https://tools.ietf.org/html/rfc2822
+* https://tools.ietf.org/html/rfc2646
+
+## DKIM
 * https://help.yahoo.com/kb/new-mail-for-desktop/pop-access-settings-instructions-yahoo-mail-sln4724.html
 * https://www.internet.nl/
 * https://seanthegeek.net/459/demystifying-dmarc/
