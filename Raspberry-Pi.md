@@ -10,6 +10,9 @@
 * https://core-electronics.com.au/tutorials/cooling-your-raspberry-pi.html
 * https://www.freva.com/2019/08/26/placing-heatsinks-on-the-raspberry-pi-4/
 
+## Security
+* https://www.raspberrypi.org/documentation/configuration/security.md
+
 ## Bash Scripts
 <pre>
 function temperature() {
