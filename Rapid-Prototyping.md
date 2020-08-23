@@ -1,4 +1,30 @@
 >“Think about the ideal way to write a web app.Write the code to make it happen."
+## Basic MVC
+* Push to github (model)
+* Pull from github API (controller)
+* Convert to JSON (view)
+Example:
+<pre>
+import urllib2
+import json
+req = urllib2.Request("http://localhost:81/sensors/temperature.json")
+opener = urllib2.build_opener()
+f = opener.open(req)
+json = json.loads(f.read())
+print json
+print json['unit']
+
+# Array example
+
+import urllib2
+import json
+req = urllib2.Request("http://vimeo.com/api/v2/video/38356.json")
+opener = urllib2.build_opener()
+f = opener.open(req)
+json = json.loads(f.read())
+print json
+print json[0]['title']
+</pre>
 
 # Daily
 1. Pull a story
