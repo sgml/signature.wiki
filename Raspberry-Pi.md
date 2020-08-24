@@ -12,10 +12,34 @@
 
 ## Security
 * https://www.raspberrypi.org/documentation/configuration/security.md
+* https://github.com/raspberrypi/noobs
 
 ## Bash Scripts
 <pre>
 function temperature() {
 vcgencmd measure_temp
 }
+
+function cpu_gpu_memory_split() {
+vcgencmd get_mem arm && vcgencmd get_mem gpu
+}
+
+function display_gpio_pinout() {
+pinout
+}
+
+function list_usb_devices() {
+lsusb
+}
+
+function wireless_config() {
+iwconfig
+}
+
 </pre>
+
+## References
+* https://wiki.christophchamp.com/index.php?title=Raspberry_Pi
+* https://fizzy.cc/notes-for-raspberry-pi/
+* https://archlinuxarm.org/wiki/Raspberry_Pi
+* https://wiki.janforman.com/raspberrypi
