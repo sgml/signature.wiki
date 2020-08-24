@@ -5,6 +5,7 @@
 
 ## Troubleshooting
 * https://www.raspberrypi.org/forums/viewtopic.php?p=437084
+* https://www.raspberrypi.org/documentation/configuration/led_blink_warnings.md
 
 ## Cooling
 * https://core-electronics.com.au/tutorials/cooling-your-raspberry-pi.html
@@ -39,6 +40,7 @@ iwconfig
 </pre>
 
 ## References
+* https://www.raspberrypi.org/documentation/configuration/
 * https://wiki.christophchamp.com/index.php?title=Raspberry_Pi
 * https://fizzy.cc/notes-for-raspberry-pi/
 * https://archlinuxarm.org/wiki/Raspberry_Pi
