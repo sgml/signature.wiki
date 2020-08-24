@@ -846,7 +846,7 @@ Final Fantasy Type-0 HD
 Trine: Ultimate Collection
 Mafia: Trilogy
 Desperados III
-Dishonored: Death of the Outsider
+The Witness
 Shadow Tactics: Blades of the Shogun
 Transformers Devastation
 Tomb Raider: Definitive Edition
