@@ -26,6 +26,20 @@ print json
 print json[0]['title']
 </pre>
 
+## Basic API
+<pre>
+$ curl -u username:token https://api.github.com/user
+
+curl \
+  -H "Accept: application/vnd.github.v3+json" \
+  https://api.github.com/gists/GIST_ID
+
+curl \
+  -X POST \
+  -H "Accept: application/vnd.github.v3+json" \
+  https://api.github.com/repos/octocat/hello-world/hooks \
+  -d '{"config":{"url":"url","content_type":"content_type","secret":"secret","insecure_ssl":"insecure_ssl"}}'
+</pre>
 # Daily
 1. Pull a story
 1. Start the web server
