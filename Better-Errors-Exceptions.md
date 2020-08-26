@@ -49,7 +49,9 @@ Add this uuid to the table in question
 
 >botocore exceptions
 
-The environment variable doesn't exist; add it to your bashrc or CI env vars; look for `os.getenv('*secret')` calls and cross-reference the names with `secretsmanager`
+1. Run the framework server `sls wsgi serve --stage develop` rather than the flask server
+
+2. The environment variable doesn't exist; add it to your bashrc or CI env vars; look for `os.getenv('*secret')` calls and cross-reference the names with `secretsmanager` e.g. FOO_SECRET=/foo/bar/baz
 
 > TypeError: byte indices must be integers or slices, not str
 
