@@ -81,6 +81,9 @@
 ## Simplest URL Scheme
 1. https://blog.cdivilly.com/2019/02/28/uri-trailing-slashes
 
+## Simplest DB Schema
+1. Bugzilla https://www.bugzilla.org/docs/2.16/html/dbschema.html
+
 ## Simplest Resume
 1. http://www.aaronsw.com/
 
