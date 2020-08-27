@@ -195,6 +195,15 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://it.ojp.gov/documents/Global_Justice_XML_Data_Model_Overview.pdf
 * https://www.irs.gov/pub/irs-utl/mef_state_and_trading_partners_icd_ref_guide_-_1-7-11.pdf
 
+## Docbook
+* https://ci.apache.org/projects/openjpa/2.2.x/docbook/ref_guide_schema_xml.html
+
+## Alfresco
+* http://www.lionsgatesoft.com/understanding-alfresco-content-data-model/
+* https://www.slideshare.net/jvonka/summit2014-core-repo/20
+* https://soft-builder.com/en/docs/Alfresco/index.html
+* https://hub.alfresco.com/t5/alfresco-content-services-forum/alfresco-database-schema-diagram-erd/td-p/134381
+
 ## AutoIt/AutoHotKey
 * https://www.autoitscript.com/wiki/Associative_Arrays
 
