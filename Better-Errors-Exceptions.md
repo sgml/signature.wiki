@@ -82,6 +82,11 @@ A component `Foo` needs:
 * An `import` statement in a parent component: `import Foo from '~/components/Foo.vue'`
 * An object literal which declares the component `components: { Foo }` from a parent component
 
+> Error: Child compilation failed
+
+Switching branches in git has caused a mismatch between the source and the compiled objects. Stop nuxt, remove the `.nuxt` folder and run `yarn build`
+ 
+
 ### VueX
 > Property or method "foo" is not defined on the instance but referenced during rende
 
