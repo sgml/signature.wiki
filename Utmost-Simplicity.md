@@ -58,8 +58,11 @@
 ## Simplest Form Controls
 1. https://www.ebay.com/sch/ebayadvsearch
 
-## Simplest Sitemap
+## Simplest XML Sitemap
 1. https://apnews.com/sitemap/sitemap_index.xml
+
+## Simplest HTML Sitemap
+1. https://www.cnn.com/article/sitemap-2019-11.html
 
 ## Simplest RFP
 1. https://www.w3.org/2019/11/website-redesign-rfp.html
