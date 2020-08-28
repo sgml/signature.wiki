@@ -273,11 +273,12 @@
 * https://www.drupal.org/docs/8/creating-custom-modules/basic-structure
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/plugin_api/8.8.x
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/annotation/8.7.x
+* http://api.drupalhelp.net/api/drupal/modules--block--block.api.php/function/hook_block_info/8
+* https://www.slideshare.net/AcquiaInc/entities-101-understanding-data-structures-in-drupal
 
 ### Event Handling
 * https://www.drupal.org/docs/8/cron-automated-tasks/cron-automated-tasks-overview
 * https://www.drupal.org/docs/8/creating-custom-modules/understanding-hooks
-
 
 ### Exception Handling
 * https://api.drupal.org/api/drupal/8.8.x/search/exception?object_type=interface&sort_by=title_length&sort_order=ASC
