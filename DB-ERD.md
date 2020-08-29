@@ -10,6 +10,6 @@
     * https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/data_model.htm
     * https://developer.salesforce.com/blogs/2018/06/lets-talk-metadata-retrieval.html
     * https://powerofus.force.com/s/article/EDA-Entity-Relationship-Diagram
-
+* FileMan: http://www.modelright.com/products/screenshots/ModelReport.htm
 
 
