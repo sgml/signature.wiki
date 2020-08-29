@@ -1,5 +1,17 @@
-## References
+## Data Quality
+* https://kb.informatica.com/proddocs/Product%20Documentation/4/DE_90_PreparingDataGuide_en.pdf
+* https://www.codeproject.com/Articles/1065295/SQL-Server-Table-and-Column-Naming-Conventions
+* http://www.nyu.edu/classes/jcf/CSCI-GA.2433-001_sp15/slides/session4/PracticalRelationalDatabaseDesign.pdf
 
+## Tutorials
+* https://www.codeproject.com/Articles/652108/Create-First-Data-WareHouse
+* https://www.codeproject.com/Articles/5163401/Database-for-Financial-Accounting-Application-II
+* https://help.gooddata.com/doc/en/building-on-gooddata-platform/data-preparation-and-distribution/data-preparation-and-distribution-pipeline/data-pipeline-reference/data-warehouse-reference/data-warehouse/database-schema-design/logical-schema-design-tables-and-views/primary-and-foreign-keys
+* https://dataedo.com/tutorials/documenting-data-warehouse
+* https://docs.oracle.com/database/121/DWHSG/concept.htm#DWHSG-GUID-452FBA23-6976-4590-AA41-1369647AD14D
+
+## References
+* https://www.essentialsql.com/what-is-the-difference-between-a-primary-key-and-a-foreign-key/
 * https://technet.microsoft.com/en-us/library/hh393512(v=sql.110).aspx
 * https://dwbi1.wordpress.com/2012/08/01/initial-data-load/
 * https://sigmodrecord.org/publications/sigmodRecord/0009/standards.pdf
