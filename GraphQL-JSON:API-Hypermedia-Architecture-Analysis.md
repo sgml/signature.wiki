@@ -63,6 +63,21 @@
 * https://blog.apimatic.io/moving-to-graphql-from-soap-or-rest-2383f7dc6523
 * https://blog.softwaremill.com/how-to-communicate-your-microservices-6542cb4f98c7
 
+## Code
+Declare args
+<pre>
+$args
+</pre>
+Declaare matching JSON
+<pre>
+{"args": {
+"name": "jim rome,
+"createdBy": "radio",
+"data": "{\"msg\": \"hi\", \"group_name\": \"bye\", \"group_description\": \"guy\", \"group_cadence\": \"why\"}"
+}
+}
+</pre>
+
 ## GraphiQL
 https://github.com/graphql/graphiql/issues/670
 
