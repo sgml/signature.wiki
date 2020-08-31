@@ -1,6 +1,6 @@
 ## QR Codes
 * https://en.wikiversity.org/wiki/Reed%E2%80%93Solomon_codes_for_coders#QR_code_structure
-* https://blog.wikimedia.org/2011/09/28/qr-codes-wikipedia/
+* https://diff.wikimedia.org/2011/09/28/qr-codes-wikipedia/
 * https://qrcodegeneratorfree.online/geo.php
 * https://qrd.by/pet-tag-tracking
 
