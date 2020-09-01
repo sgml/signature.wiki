@@ -1,4 +1,14 @@
+## Promisified setTimeout
+<pre>
+async function wait(ms) {
+  return new Promise(resolve => {
+    setTimeout(resolve, ms);
+  });
+}
+</pre>
+
 ## Simple Async/DOM comparison
+<pre>
 if (String(this.xhr.keyword).trim() === String(this.handleChange.keyword).trim()) {
     GO();
     }
@@ -34,7 +44,7 @@ let result = [1,2,3].reduce( (accumulatorPromise, nextID) => {
 result.then(e => {
   console.log("Resolution is complete! Let's party.")
 });
-
+</pre>
 
 ## Debounce
 * https://gist.github.com/beaucharman/e46b8e4d03ef30480d7f4db5a78498ca
