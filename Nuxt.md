@@ -4,6 +4,18 @@
 * https://github.com/nuxt-community/nuxt-i18n/blob/master/CHANGELOG.md
 * https://github.com/vuejs/vue/releases
 
+## Async Utilities
+<pre>
+  async timeout(context, payload) {
+    console.warn('waiting', payload)
+    await new Promise((resolve) => setTimeout(resolve, payload))
+  }
+
+  async foo(context) {
+    await context.dispatch('timeout', 1000)
+  }
+</pre>
+
 ## Nginx
 * https://www.digitalocean.com/community/tutorials/how-to-secure-a-containerized-node-js-application-with-nginx-let-s-encrypt-and-docker-compose
 
