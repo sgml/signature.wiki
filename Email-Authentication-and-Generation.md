@@ -4,6 +4,11 @@
 * https://tools.ietf.org/html/rfc2822
 * https://tools.ietf.org/html/rfc2646
 
+## Escaping HTML
+<pre>
+(text).replace(/&lt;br&gt;/g, '<br>')
+</pre>
+
 ## CRLF
 * https://sendgrid.com/docs/ui/sending-email/formatting-html/
 * https://mathiasbynens.be/notes/gmail-plain-text
