@@ -4,6 +4,7 @@ You can find out more in these articles:
 
 **References**
 * https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts
+* https://support.microsoft.com/en-us/help/4026387/windows-10-keyboard-shortcuts-for-xbox-game-bar
 * https://support.apple.com/en-us/HT207935
 * https://defkey.com/what-means/ctrl-o
 * https://en.wikipedia.org/wiki/PenPoint_OS
