@@ -181,6 +181,7 @@ http://www.amazon.com/dp/B0001VNNE8/
 Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
+* Astral Chain
 * Tennis World Tour
 * SparkLite
 * Moto Racer 4
@@ -842,64 +843,65 @@ Midway Arcade Treasures
 * 80s Overdrive
 
 ## PS4/Xbox1
-Final Fantasy Type-0 HD
-Trine: Ultimate Collection
-Mafia: Trilogy
-Desperados III
-The Witness
-Shadow Tactics: Blades of the Shogun
-Transformers Devastation
-Tomb Raider: Definitive Edition
-Rise of the Tomb Raider
-One Punch Man: A Hero Nobody Knows
-Fallout 4
-Control
-RAD
-Tropico 6
-Deliver us the Moon
-Deus Ex: Mankind Divided
-GreedFall
-Vampyr
-A Plague Tale: Innocence
-A Hat in Time
-Sonic Mania Plus
-Sonic Forces
-Disney Classics: Aladdin / Lion King
-Celeste
-Wasteland 2
-Broken Age
-Shaq Fu: A Legend Reborn
-Ghostbusters: The Video Game Remastered
-XCOM 2 Collection
-Valkyria Chronicles 4
-Shantae: Half-Genie Hero - Ultimate Edition
-Shantae and the Seven Sirens
-Guacamelee! 2
-Indivisible
-Deus Ex: Mankind Divided
-Project CARS
-Middle Earth
-Life is Strange
-Wasteland 2
-Styx
-Gravel
-Zoo Tycoon
-Resident Evil 2
-Devil May Cry 5
-Phoenix Wright: Ace Attorney Trilogy
-Control
-Ace Combat 7
-Assassin's Creed III Remastered
-Metro Exodus
-Sherlock Holmes: Crimes & Punishments
-Psychonauts 2
-System Shock
-Vampire: The Masquerade – Bloodlines 2
-Ace Combat 7: Skies Unknown
-Spyro Reignited Trilogy
-Saban's Mighty Morphin Power Rangers: Mega Battle
-Lara Croft and the Temple of Osiris
-Remnant: From the Ashes
+* Nier: Automata
+* Final Fantasy Type-0 HD
+* Trine: Ultimate Collection
+* Mafia: Trilogy
+* Desperados III
+* The Witness
+* Shadow Tactics: Blades of the Shogun
+* Transformers Devastation
+* Tomb Raider: Definitive Edition
+* Rise of the Tomb Raider
+* One Punch Man: A Hero Nobody Knows
+* Fallout 4
+* Control
+* RAD
+* Tropico 6
+* Deliver us the Moon
+* Deus Ex: Mankind Divided
+* GreedFall
+* Vampyr
+* A Plague Tale: Innocence
+* A Hat in Time
+* Sonic Mania Plus
+* Sonic Forces
+* Disney Classics: Aladdin / Lion King
+* Celeste
+* Wasteland 2
+* Broken Age
+* Shaq Fu: A Legend Reborn
+* Ghostbusters: The Video Game Remastered
+* XCOM 2 Collection
+* Valkyria Chronicles 4
+* Shantae: Half-Genie Hero - Ultimate Edition
+* Shantae and the Seven Sirens
+* Guacamelee! 2
+* Indivisible
+* Deus Ex: Mankind Divided
+* Project CARS
+* Middle Earth
+* Life is Strange
+* Wasteland 2
+* Styx
+* Gravel
+* Zoo Tycoon
+* Resident Evil 2
+* Devil May Cry 5
+* Phoenix Wright: Ace Attorney Trilogy
+* Control
+* Ace Combat 7
+* Assassin's Creed III Remastered
+* Metro Exodus
+* Sherlock Holmes: Crimes & Punishments
+* Psychonauts 2
+* System Shock
+* Vampire: The Masquerade – Bloodlines 2
+* Ace Combat 7: Skies Unknown
+* Spyro Reignited Trilogy
+* Saban's Mighty Morphin Power Rangers: Mega Battle
+* Lara Croft and the Temple of Osiris
+* Remnant: From the Ashes
 
 ### Free-to-Play
 Dauntless
