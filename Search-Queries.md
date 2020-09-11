@@ -14,7 +14,13 @@ https://www.amazon.com/s?i=stripbooks&rh=p_30%3AO%27Reilly+Media&s=price&Adv-Src
 
 ## Github
 
+"e_notice" "e_all" language:c
+
 https://github.com/search?q=org%3Ajquery+xpath&type=Code
+
+https://github.com/search?l=JavaScript&q=grant+highcharts+userscript&type=Code
+
+https://github.com/search?l=&p=1&q=followers%3A>1000+repos%3A>500&ref=advsearch&type=Users&utf8=✓
 
 ## Web
 
@@ -98,9 +104,6 @@ wireless lan rf point-to-point ext:pdf domain:mil
 
 +review +game "an android exclusive" -ios -fortnite
 
-## Git
-
-https://github.com/search?l=&p=1&q=followers%3A>1000+repos%3A>500&ref=advsearch&type=Users&utf8=✓
 
 ## Chrome Webstore
 
@@ -120,9 +123,6 @@ Companies started in the 1500s: https://www.crunchbase.com/search/organization.c
 
 https://wego.here.com/search/equifax?map=33.749,-84.388,3,normal&x=ep
 
-## Github
-
-"e_notice" "e_all" language:c
 
 **References**
 
