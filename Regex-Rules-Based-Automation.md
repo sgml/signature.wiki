@@ -1,3 +1,20 @@
+## How to Replace a String while honoring Escape Characters in JavaScript
+<pre>
+function replacer(match, offset, fullstring)
+  {
+  return match.substr(-1);
+  }
+
+function mapper(match, offset, fullstring)
+  {
+  return offset;
+  }
+
+// replace ## with the index; replace \\# with #
+"####\\##\\#".replace(/#(?=#|$)/g, mapper).replace(/\\./g, replacer); //012#5#8
+</pre>
+
+## References
 * https://www.hackerearth.com/practice/machine-learning/advanced-techniques/regular-expressions-string-manipulation-r/tutorial/
 * https://blog.ouseful.info/2013/05/22/notes-on-narrative-science-and-automated-insight/
 * https://datascience.stackexchange.com/questions/26789/should-i-use-regex-or-machine-learning
