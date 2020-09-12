@@ -1,3 +1,31 @@
+## Selenese
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCase seleniumIDEVersion="1.0.7" baseURL="http://mywebsite/">
+<selenese>
+    <command>open</command>
+    <target><![CDATA[/?p=1337]]></target>
+    <value><![CDATA[]]></value>
+</selenese>
+<selenese>
+    <command>assertTextPresent</command>
+    <target><![CDATA[future success]]></target>
+    <value><![CDATA[]]></value>
+</selenese>
+<!--this is a selenium comment-->
+<selenese>
+    <command>clickAndWait</command>
+    <target><![CDATA[link=companies]]></target>
+    <value><![CDATA[]]></value>
+</selenese>
+<selenese>
+    <command>type</command>
+    <target><![CDATA[inputSearch]]></target>
+    <value><![CDATA[awesome]]></value>
+</selenese>
+</TestCase>
+```
+
 ## Dockerizing
 
 https://developers.google.com/web/tools/puppeteer/troubleshooting
@@ -37,6 +65,10 @@ https://examples.javacodegeeks.com/core-java/selenium-grid-docker-tutorial/
 * https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/10142843/
 
 ## References
+* https://automationtrekker.home.blog/2019/02/02/test-case-and-page-object-creation-using-record-and-playback/
+* https://stackoverflow.com/questions/6875876/selenium-ide-pass-a-variable-to-open-url
+* https://techdocs.broadcom.com/us/en/ca-enterprise-software/it-operations-management/app-synthetic-monitor/SaaS/using/Build-WebDriver-Scripts.html
+* https://github.com/search?o=asc&q=selenese+xml+utf-8+cdata+testcase+type+seleniumideversion&s=indexed&type=Code
 * https://wiki.saucelabs.com/display/DOCS/Annotating+Tests+with+Selenium%27s+JavaScript+Executor
 * https://stackoverflow.com/questions/12380454/how-to-setup-ie-webdriver-on-a-remote-box
 * https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Your_own_automation_environment
