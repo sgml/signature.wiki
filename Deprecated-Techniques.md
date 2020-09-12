@@ -326,6 +326,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 ## Integration Testing
 
+* https://docs.katalon.com/katalon-studio/docs/run-test-case-external-data.html#create-a-new-test-suite-with-test-case-variables
+
 * https://www.slideshare.net/PankajBiswas3/uploading-files-using-selenium-web-driver
 
 * http://nginx2.prod.saucelabs.net/resources/articles/How-to-Configure-Webdriver-Selenium-for-Java-in-Eclipse-on-Windows
