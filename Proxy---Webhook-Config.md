@@ -51,6 +51,7 @@ The subscription request is a POST HTTP request. You can issue it using a comman
 1. https://blog.superfeedr.com/howto-pubsubhubbub/
 1. https://codex.wordpress.org/Update_Services
 1. https://zapier.com/apps/rss/integrations/webhook/1746/send-a-webhook-when-an-rss-feed-is-updated
+1. https://api.qualtrics.com/guides/docs/Guides/Actions%20and%20Webhooks/webhooks.md
 1. https://webrender.net/2017/11/23/automate-github-pages-ifttt-glitch.html
 1. https://github.com/adlnet/ADL_LRS/wiki/Webhooks
 1. https://www.codemag.com/Article/1705031/Office-365-Connectors-and-WebHooks-Part-1
