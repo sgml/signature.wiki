@@ -47,7 +47,8 @@ Return a valid JSON object rather than a dictionary from the method bound to the
 
 Add this uuid to the table in question
 
->botocore exceptions
+## botocore exceptions
+>Invalid type for parameter SecretId
 
 1. Run the framework server `sls wsgi serve --stage develop` rather than the flask server
 
