@@ -47,13 +47,6 @@ Return a valid JSON object rather than a dictionary from the method bound to the
 
 Add this uuid to the table in question
 
-## botocore exceptions
->Invalid type for parameter SecretId
-
-1. Run the framework server `sls wsgi serve --stage develop` rather than the flask server
-
-2. The environment variable doesn't exist; add it to your bashrc or CI env vars; look for `os.getenv('*secret')` calls and cross-reference the names with `secretsmanager` e.g. FOO_SECRET=/foo/bar/baz
-
 > TypeError: byte indices must be integers or slices, not str
 
 Convert the HTTP byte stream to JSON, using .json() for requests or .get_json() for Flask. Use foo.keys() to check for a key before referencing it, e.g. foo["bar"]
@@ -71,7 +64,14 @@ The path to the log file needs to be updated to be within the docker container. 
 The string literal needs double quotes with nested single quotes or vice versa:
     """select foo from bar where foo like '%{baz}%' """
 
-### Vue
+## botocore exceptions
+>Invalid type for parameter SecretId
+
+1. Run the framework server `sls wsgi serve --stage develop` rather than the flask server
+
+2. The environment variable doesn't exist; add it to your bashrc or CI env vars; look for `os.getenv('*secret')` calls and cross-reference the names with `secretsmanager` e.g. FOO_SECRET=/foo/bar/baz
+
+## Vue
 > Template Not Found
 
 The component defined in the index.vue file of the route is not defined properly; try a minimal `<script>` tag content such as: `export default { name: 'foo' }`
@@ -92,13 +92,6 @@ Switching branches in git has caused a mismatch between the source and the compi
 > Property or method "foo" is not defined on the instance but referenced during rende
 
 Your property is set in state, but not in a getter. Refresh the page after the change.
-
-### Recipes
-* http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
-* https://docs.python.org/3/reference/datamodel.html
-* https://www.python.org/doc/essays/metaclasses/
-* https://en.wikibooks.org/wiki/Python_Programming/Reflection
-* https://developer.ibm.com/tutorials/ba-metaprogramming-python/
 
 ## Ruby
 * https://shime.sh/deep-dive-into-did-you-mean
