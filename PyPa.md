@@ -63,11 +63,19 @@ switch(cases, i=5)
 ## command-line args
 * https://opensource.com/article/17/3/python-tricks-artists-interactivity-Python-scripts
 
+
 ## Activestate
 * https://medium.com/better-programming/how-do-you-split-a-list-into-evenly-sized-chunks-952c4c22e762
 * http://code.activestate.com/recipes/425397-split-a-list-into-roughly-equal-sized-pieces/
 * http://code.activestate.com/recipes/303279-getting-items-in-batches/
 * http://code.activestate.com/recipes/579075-de-chunk-and-decompress-http-body/
+
+## Recipes
+* http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
+* https://docs.python.org/3/reference/datamodel.html
+* https://www.python.org/doc/essays/metaclasses/
+* https://en.wikibooks.org/wiki/Python_Programming/Reflection
+* https://developer.ibm.com/tutorials/ba-metaprogramming-python/
 
 ## Reflection
 * https://stackoverflow.com/qugamstions/10875442/possible-to-change-a-functions-repr-in-python
