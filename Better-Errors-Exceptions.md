@@ -3,6 +3,9 @@
 * https://www.php.net/manual/en/function.set-exception-handler.php
 
 ## Python
+>Unexpected EOF while parsing
+Remove unindented whitespace at the end of the file below the last def or class declaration
+
 >TypeError: string indices must be integers
 
 Pass a list or an array rather than a dict or object
