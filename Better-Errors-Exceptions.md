@@ -15,6 +15,10 @@ Define the variable a default value outside of an `if` statement
 
 Fix the constructor call that references the table class to use named parameters
 
+>column cons.consrc 
+
+Downgrade Postgres from 12 to 11
+
 >AttributeError: 'Flask' object has no attribute 'InvalidUsage': 
 
 The request JSON is improperly formatted
