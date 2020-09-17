@@ -39,10 +39,6 @@ The sqlalchemy Class for this table is duplicated; comment it out the Class defi
 
 `self` needs to be added to the args list and you need to instantiate the Class
 
->alembic "Can't locate revision"
-
-Clear the revision out of the `alembic_version` table; replace it with the version that you want to revert to
-
 > TypeError: 'dict' object is not callable The view function did not return a valid response
 
 Return a valid JSON object rather than a dictionary from the method bound to the route
@@ -68,12 +64,23 @@ The path to the log file needs to be updated to be within the docker container. 
 The string literal needs double quotes with nested single quotes or vice versa:
     """select foo from bar where foo like '%{baz}%' """
 
-## botocore exceptions
+### botocore exceptions
 >Invalid type for parameter SecretId
 
 1. Run the framework server `sls wsgi serve --stage develop` rather than the flask server
 
 2. The environment variable doesn't exist; add it to your bashrc or CI env vars; look for `os.getenv('*secret')` calls and cross-reference the names with `secretsmanager` e.g. FOO_SECRET=/foo/bar/baz
+
+### Alembic
+>"Can't locate revision"
+
+Clear the revision out of the `alembic_version` table; replace it with the version that you want to revert to
+
+>FAILED: Destination 7bedd7e947ad is not a valid downgrade target from current head(s)
+
+Run `alembic current`; if it is an empty string, then:
+* run `alembic history | less` to get the head revision, for instance `999999`
+* then run `alembic stamp 999999`
 
 ## Vue
 > Template Not Found
