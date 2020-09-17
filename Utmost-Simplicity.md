@@ -81,6 +81,9 @@
 ## Simplest Color Scheme
 1. https://amp.dev/documentation/examples/style-layout/dark_mode_toggle/?format=websites
 
+### Simplest two column layout
+1. https://www.similartech.com/compare/outbrain-vs-zergnet
+
 ## Simplest URL Scheme
 1. https://blog.cdivilly.com/2019/02/28/uri-trailing-slashes
 
