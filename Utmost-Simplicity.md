@@ -46,6 +46,9 @@
 ## Simplest Non-Profit Site
 1. https://www.csb-cde.ca.gov/about/history/
 
+## Simplest Headlines
+1. https://www.zergnet.com/
+
 ## Simplest Personal Site
 1. http://www.aaronsw.com/
 
