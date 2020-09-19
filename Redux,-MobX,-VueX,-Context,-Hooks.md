@@ -57,6 +57,8 @@ React's key prop gives you the ability to control component instances. This allo
 * https://vuex.vuejs.org/api/
 * https://docs.gitlab.com/ee/development/fe_guide/vuex.html
 * https://cheatography.com/fortyseven/cheat-sheets/basic-vuex/
+* https://tenmilesquare.com/understanding-mapgetters-in-vuex/
+* https://stackoverflow.com/questions/59277092/how-to-use-mapgetters-with-vuex-modules
 * https://github.com/vuejs/vuex/blob/dev/test/unit/helpers.spec.js
 * https://alligator.io/vuejs/intro-to-vuex/
 * https://gist.github.com/f-space/4f42e1f4b3542065ef84c91d97859a0e
