@@ -95,6 +95,7 @@
 
 ## Simplest Social Network
 1. http://pinboard.in/tour/
+1. https://twitter.com/pinboard?lang=en
 
 ## Simplest Wiki
 1. https://trac.webkit.org/wiki
