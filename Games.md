@@ -182,6 +182,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 * Astral Chain
+* Rune Factory 4 Special
 * Tennis World Tour
 * SparkLite
 * Moto Racer 4
