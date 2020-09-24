@@ -85,6 +85,16 @@ Run `alembic current`; if it is an empty string, then:
 * run `alembic history | less` to get the head revision, for instance `999999`
 * then run `alembic stamp 999999`
 
+## Axios
+> TypeError: Cannot read property 'includes' of undefined
+
+The variable the defines the URL of the API endpoint is undefined; add it to the local constants declaration
+ 
+## Nuxt
+> Error: Child compilation failed
+
+Switching branches in git has caused a mismatch between the source and the compiled objects. Stop nuxt, remove the `.nuxt` folder and run `yarn build`
+ 
 ## Vue
 > Template Not Found
 
@@ -96,11 +106,6 @@ A component `Foo` needs:
 * A `export` statement with a `name` in its foo.vue file: `export default { name: 'FundTransactions' }
 * An `import` statement in a parent component: `import Foo from '~/components/Foo.vue'`
 * An object literal which declares the component `components: { Foo }` from a parent component
-
-> Error: Child compilation failed
-
-Switching branches in git has caused a mismatch between the source and the compiled objects. Stop nuxt, remove the `.nuxt` folder and run `yarn build`
- 
 
 ### VueX
 > Property or method "foo" is not defined on the instance but referenced during rende
