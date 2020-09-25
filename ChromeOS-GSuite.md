@@ -182,7 +182,8 @@ https://chrome.google.com/webstore/detail/passwordstate/appojfilknpkghkebigcdkmo
 
 https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjcmaippbijnacfdmpnnha
 
-## Developer Mode
+## Developer Mode / Unpacked Extensions
+* https://solomonvictorino.com/reloading-unpacked-chrome-extensions-on-save-from-anywhere/
 * https://willschenk.com/articles/2019/setting_up_chromebook/
 * https://chromium.googlesource.com/chromiumos/docs/+/master/developer_mode.md
 * https://dev.chromium.org/chromium-os/developer-information-for-chrome-os-devices/workaround-for-battery-discharge-in-dev-mode
