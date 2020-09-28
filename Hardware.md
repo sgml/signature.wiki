@@ -24,6 +24,10 @@
 
 1. https://www.newegg.com/silicon-power-model-sp010tbphda60s3k-1tb/p/N82E16822301022
 
+## Antenna
+
+1. https://www.instructables.com/id/Indoors-Fractal-HDTV-Antenna/
+
 ## Laser
 
 1. https://www.ifixit.com/Guide/PlayStation+2+Optical+Disc+Drive+Lens+Cleaning/1331
