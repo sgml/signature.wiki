@@ -27,6 +27,7 @@
 ## Antenna
 
 1. https://www.instructables.com/id/Indoors-Fractal-HDTV-Antenna/
+1. https://www.wikihow.com/Build-Antennas
 
 ## Laser
 
