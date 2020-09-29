@@ -312,6 +312,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 ## Flash
 * http://blogs.adobe.com/flashplayer/2015/10/flash-player-guidance-for-internet-explorer-11-and-microsoft-edge.html#sthash.JYi4Gtlb.leyHme55.dpbs
 * https://www.adobe.com/devnet/flashplayer/articles/flash_player_admin_guide.html
+* https://helpx.adobe.com/air/archived-docs-download.html
 
 ## MHTML
 * https://docs.microsoft.com/en-us/previous-versions//ms531423(v=vs.85)
