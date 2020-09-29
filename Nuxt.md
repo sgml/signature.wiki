@@ -16,6 +16,16 @@
   }
 </pre>
 
+## i18N Utilities
+<pre>
+// each param replaces the literal; $route is used instead of this.$route
+// for each iteration of foo, use foo.id to get the unique URL
+localePath({
+  name: 'slug-foos-foo-fooid',
+  params: { slug: $route.params.slug, fooid: foo.id }
+})
+</pre>
+
 ## Nginx
 * https://www.digitalocean.com/community/tutorials/how-to-secure-a-containerized-node-js-application-with-nginx-let-s-encrypt-and-docker-compose
 
