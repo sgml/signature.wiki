@@ -131,6 +131,10 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://medium.com/@ylerjen/migrating-angularjs-application-to-typescript-5230eb8c46e1
 * https://developerhandbook.com/typescript/writing-angularjs-1-x-with-typescript/
 
+## Objective-C
+* https://github.com/google/google-api-objectivec-client-for-rest/wiki
+* https://www.tutorialspoint.com/objective_c/index.htm
+
 ## C#
 * https://www.xmlfiles.com/articles/xsl-transformations-in-net-2-0/
 * https://www.xmlfiles.com/articles/transforming-xml-with-xslt-and-asp/
