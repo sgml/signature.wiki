@@ -121,6 +121,7 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://www.makeuseof.com/tag/convert-handwriting-text-ocr/
 
 ## Decision Trees
+* https://www.slideshare.net/ShivangiGupta54/tree-pruning-56173803
 * https://machinelearningmastery.com/implement-decision-tree-algorithm-scratch-python/
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4980076/
 * https://medium.com/greyatom/decision-trees-a-simple-way-to-visualize-a-decision-dc506a403aeb
