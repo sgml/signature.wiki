@@ -1,3 +1,5 @@
+>The German calamity of years ago repeats itself: People acquiesce without resistance and align themselves with the forces of evil.
+
 * https://blogs.gnome.org/jrb/files/2017/07/A-Brief-History-of-GNOME-1.pdf
 * https://www.gnu.org/software/parallel/history.html
 * https://opensource.apple.com/source/cups/cups-86/doc/overview.pdf
