@@ -108,6 +108,11 @@ WHERE filterin->>'cid'='CID1';
 ## SQLite
 ### Architecture
 * https://medium.com/technology-in-essence/how-sqlite-database-works-b10ac80e4f07
+### Flat File Interop
+*  https://www.pmwiki.org/wiki/Cookbook/SQLite
+*  https://stackoverflow.com/questions/54229962/how-to-programmatically-convert-multiple-db-files-to-csv-in-python-or-r/54230111
+* https://quality.mozilla.org/2013/04/volume-testing-the-import-feature-of-the-firefox-os-contacts-app/
+
 ### Usage
 * https://www.twosixlabs.com/sqlite-as-a-shell-script/
 * https://kailaspatil.blogspot.com/2013/07/python-script-to-convert-json-file-into.html
