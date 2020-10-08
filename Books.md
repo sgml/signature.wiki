@@ -3,6 +3,8 @@ All You Need to Know about the Music Business
 
 [60s, [logo, basic]], [70s, [forth, smalltalk, idl]], [80s, [objective-c, perl, python]], [90s, [powershell, coldfusion]], [2000s, groovy], [2010s, perl6]
 
+https://www.oreilly.com/library/view/leadership-leaders-followers/9780470907207/h2-74.html
+
 https://www.becomingminimalist.com/20-places-to-donate-used-books/
 
 https://www.oreilly.com/openbook/linag2/book/
