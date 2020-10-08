@@ -462,6 +462,7 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://github.com/SalesforceCommerceCloud/
 * https://github.com/quip/quip-api
 * https://github.com/salesforce-ux
+* https://github.com/salesforce-ux/design-system-ui-kit
 * https://github.com/salesforceidentity
 * https://github.com/SalesforceFoundation
 * https://github.com/SFDO-Tooling
