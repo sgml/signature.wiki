@@ -40,6 +40,12 @@
 
 ## Cultures
 1. http://onlineslangdictionary.com/
+1. https://www.irs.gov/newsroom/tax-quotes
+
+## Legal
+1. https://www.irs.gov/irm/part25/irm_25-003-001
+1. https://www.federalregister.gov/documents/2018/06/21/2018-12992/definition-of-employer-under-section-35-of-erisa-association-health-plans
+1. https://www.in.gov/sboa/5291.htm
 
 ## Architectures
 1. https://docs.marklogic.com/guide/copyright/glossary
