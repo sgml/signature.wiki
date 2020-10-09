@@ -100,6 +100,10 @@ npchrome_frame.dll
 
 ## GSuite
 
+### GMail
+
+* To use HTML mode, ust the following URL: https://mail.google.com/mail/u/0/h/1pq68r75kzvdr/?v%3Dlui
+
 ### Docs
 
 * If there are a lot of pages, use the table of contents function to organize your thoughts
