@@ -1,4 +1,5 @@
 ## Troubleshooting
+* https://superuser.com/questions/881880/turn-off-wi-fi-scanning-on-windows-8
 * https://www.nerdsonsite.com/blog/how-to-fix-wifi-dead-spots/
 * https://documentation.meraki.com/MR/WiFi_Basics_and_Best_Practices/Channel_Planning_Best_Practices
 * https://support.apple.com/en-us/HT201542
