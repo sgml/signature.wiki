@@ -66,6 +66,7 @@ url:servlet ext:pdf site:salesforce.com
 * https://www.keynodesolutions.com/blog/salesforce-automation-with-flow/
 
 ## Admin
+* https://help.salesforce.com/articleView?id=bi_explorer_add_action_to_object.htm&type=5
 * https://www.suretysystems.com/insights/salesforce-lightning-object-creator/
 * https://www.forbes.com/sites/jasonbloomberg/2018/07/30/low-codeno-code-hpapaas-heres-what-everybody-is-missing/
 * https://admin.salesforce.com/salesforce-admin-podcast
