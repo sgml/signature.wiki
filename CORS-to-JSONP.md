@@ -20,6 +20,7 @@
 * https://www.programmableweb.com/api/viki
 
 ## CORS
+* https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/cors-and-webview-api.md
 * http://blogs.reliablepenguin.com/2017/04/13/test-cors-curl
 * https://reqbin.com/req/c-taimahsa
 * https://owasp.org/www-community/attacks/CORS_OriginHeaderScrutiny
