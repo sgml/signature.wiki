@@ -189,9 +189,10 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Moto Racer 4
 * Project Highrise Architect Edition
 * Red Faction: re-mars-tered
-* Sphinx and the cursed mummy
+* Sphinx and the Cursed Mummy
 * NBA 2K Playgrounds 2
 * Shovel Knight: Treasure Trove
+* Ys Origin 
 * Captain Toad
 * Yooka Laylee
 * Luigi's Mansion 3
@@ -200,7 +201,16 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Rayman Legends Definitive Edition
 * Hyrule Warriors Definitive Edition
 * Hob Definitive Edition
-
+* Mega Man Zero / ZX Legacy Collection
+* Sniper Elite III
+* Panzer Paladin
+* Ori and the Blind Forest: Definitive Edition
+* Collection of Mana
+* Bastion
+* Shantae
+* Child of Light
+* Spiritfarer
+* DC Universe Online
 * Kirby Star Allies
 * Super Mario Maker 2
 * New Super Mario Bros. U Deluxe
