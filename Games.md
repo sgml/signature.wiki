@@ -186,12 +186,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Tennis World Tour
 * SparkLite
 * Moto Racer 4
-* Battle Worlds Kronos 
 * Project Highrise Architect Edition
 * Red Faction: re-mars-tered
 * Sphinx and the cursed mummy
-* Travis Strikes Again
-* The World Ends with You: Final Remix
 * NBA 2K Playgrounds 2
 * Shovel Knight: Treasure Trove
 * Captain Toad
@@ -200,6 +197,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Splatoon
 * Double Dragon & Kunio-kun: Retro Brawler Bundle
 * Rayman Legends Definitive Edition
+* Hyrule Warriors Definitive Edition
+* Hob Definitive Edition
+
 * Kirby Star Allies
 * Super Mario Maker 2
 * New Super Mario Bros. U Deluxe
