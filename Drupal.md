@@ -292,10 +292,19 @@
 * http://ualresearchonline.arts.ac.uk/10489/7/idjl-20160712.pdf
 * https://www.drupal.org/project/schema_metatag
 
+## Taxonomy
+* https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21src%21Plugin%21views%21argument%21Taxonomy.php/class/Taxonomy/9.0.x
+* https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21taxonomy.module/9.0.x
+* https://www.drupal.org/docs/8/modules/yaml-content/examples-and-snippets-v8x-1x
+
 ## Tables
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21database.api.php/group/database/8.2.x
+* https://www.drupal.org/node/1785994
+* https://www.drupal.org/node/2360885
 * https://github.com/drush-ops/drush/issues/2743
 * https://github.com/methos2016/rasta-mouse.github.io/blob/master/writeups/index.xml
 * http://www.oneworld.net/modules/report.html
+
 
 ### Certification
 * https://www.acquia.com/customer-success/learning-services/acquia-certification-program
