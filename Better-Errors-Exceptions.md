@@ -1,3 +1,33 @@
+## JavaScript
+>Uncaught (in promise)
+
+Handle a Promise by making sure there is a catch clause or callback and that the argument passed to the callback is not null, undefined, or `""`
+
+>RangeError
+
+Change recursive functions to loops
+
+>InvalidStateError: An attempt was made to use an object that is not, or is no longer, usable
+
+Add any prerequisite function calls before the function call that throws the error
+
+>URI malformed
+
+Fix the argument to the `decodeURIComponent` function call
+
+>Uncaught SyntaxError: Unexpected token ILLEGAL
+
+There is a mismatched quote
+
+>Unexpected token ;
+
+There is a mismatched paren
+
+>Uncaught TypeError: Converting circular structure to JSON
+
+Run JSONLint to find the circular reference, then remove it
+
+
 ## PHP
 * https://www.php.net/manual/en/function.set-error-handler
 * https://www.php.net/manual/en/function.set-exception-handler.php
