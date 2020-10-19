@@ -142,6 +142,9 @@ A component `Foo` needs:
 
 Your property is set in state, but not in a getter. Refresh the page after the change.
 
+## JS
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors
+
 ## Ruby
 * https://shime.sh/deep-dive-into-did-you-mean
 * https://bugs.ruby-lang.org/issues/11252
