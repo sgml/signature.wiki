@@ -229,6 +229,7 @@
 * www.drupal.org/project/media_pdf_thumbnail
 
 ### Security
+* https://www.drupal.org/docs/security-in-drupal/writing-secure-code-for-drupal
 * https://www.drupal.org/drupalorg/docs/build/drupalorg-bug-bounty-program
 * https://www.drupal.org/drupal-security-team
 * https://unit42.paloaltonetworks.com/unit42-exploit-wild-drupalgeddon2-analysis-cve-2018-7600/
