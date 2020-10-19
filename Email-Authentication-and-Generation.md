@@ -4,6 +4,11 @@
 * https://tools.ietf.org/html/rfc2822
 * https://tools.ietf.org/html/rfc2646
 
+## 2FA
+* https://www.logintc.com/blog/2014-01-14-one-time-passwords.html
+* https://www.sans.org/reading-room/whitepapers/authentication/two-factor-authentication-2fa-openotp-36087
+* https://securityintelligence.com/whats-wrong-with-sms-authentication-two-ibm-experts-weigh-in-on-the-nist-recommendation/
+
 ## Escaping HTML
 <pre>
 (text).replace(/&lt;br&gt;/g, '<br>')
@@ -27,4 +32,3 @@
 * https://empathysites.com/keep-email-and-web-hosting-separate/
 * https://www.sparkpost.com/blog/forwarding-inbound-email-with-heroku/
 * https://www.iplocation.net/email-delivery-problems
-* https://www.sans.org/reading-room/whitepapers/authentication/two-factor-authentication-2fa-openotp-36087
