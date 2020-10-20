@@ -1042,6 +1042,7 @@ Young Thor
 
 ## PS VITA
 LittleBigPlanet
+Uncharted
 Persona 4 Golden
 Tearaway
 Lumines
@@ -1074,6 +1075,10 @@ ULTIMATE MARVEL VS. CAPCOM 3
 DISGAEA 4: A PROMISE REVISITED
 NEED FOR SPEED: MOST WANTED - A CRITERION GAME
 PERSONA 4: DANCING ALL NIGHT 
+Valhalla Knights 3
+Macross Delta Scramble
+Demon Gaze
+Soul Sacrifice
 
 
 ## PS3
