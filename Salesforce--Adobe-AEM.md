@@ -1504,6 +1504,7 @@ Format:2xx0xx000
 
 ## Analytics
 * https://www.salesforce.com/blog/2018/06/einstein-analytics-templates.html
+* https://help.salesforce.com/articleView?id=bi_integrate_connectors_S3.htm&type=5
 * https://help.salesforce.com/articleView?id=approval_history_reports.htm&type=5
 * https://help.salesforce.com/articleView?id=000249567&type=1&language=en_US
 * https://resources.docs.salesforce.com/sfdc/pdf/bi_dev_guide_ext_data_format.pdf
