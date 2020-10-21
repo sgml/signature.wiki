@@ -53,6 +53,10 @@ Stash changed files:
 
     git stash
 
+Stash specific files: 
+
+    git stash push [--] [<pathspec>...]
+
 Pull new changes from the repo:
 
     git pull
