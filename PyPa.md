@@ -32,6 +32,18 @@ def switch(cases, **namespace):
 
 switch(cases, i=5)
 </pre>
+
+Use the following pattern to create a ternary statement:
+
+<pre>
+>>> li1 = None
+>>> li2 = [1, 2, 3]
+
+#  li1 is None so li2 is assigned 
+a = li1 or li2
+
+</pre>
+
 ## Glossary
 * https://wiki.python.org/moin/PythonGlossary
 * https://wiki.c2.com/?PythonLanguage
