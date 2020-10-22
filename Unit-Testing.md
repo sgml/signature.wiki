@@ -1,4 +1,4 @@
->The way unit testing works you have to take the entire engine apart and test every part individually. 
+>The way unit testing works you have to take the entire engine apart and put it back multiple time until you find where the weird noise is coming from.
 
 >The way integration testing works you have to swap old parts for new parts and see if the engine sounds the same with either one. 
 
