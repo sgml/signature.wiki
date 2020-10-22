@@ -3,6 +3,9 @@
 * https://magpi.raspberrypi.org/
 * https://blog.feedspot.com/raspberry_pi_rss_feeds/
 
+## App Development
+* https://magpi.raspberrypi.org/articles/develop-android-app-raspberry-pi
+
 ## Troubleshooting
 * https://www.raspberrypi.org/forums/viewtopic.php?p=437084
 * https://www.raspberrypi.org/documentation/configuration/led_blink_warnings.md
