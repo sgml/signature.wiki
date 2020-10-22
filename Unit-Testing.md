@@ -1,3 +1,9 @@
+>The way unit testing works you have to take the entire engine apart and test every part individually. 
+
+>The way integration testing works you have to swap old parts for new parts and see if the engine sounds the same with either one. 
+
+>The way end-to-end testing you need to turn the key and drive around the block.
+
 Mockgen:
     var mock = 'window.name'.replace('.', '":{"').replace(/^/,'{"').replace(/$/,'":""}}')
 
