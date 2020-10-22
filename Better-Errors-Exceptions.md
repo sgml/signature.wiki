@@ -27,6 +27,19 @@ There is a mismatched paren
 
 Run JSONLint to find the circular reference, then remove it
 
+## VueJS
+
+>Page level error
+
+A component method is failing. Move the method to the store as a getter and reference it as a computed property in the component
+
+>this is undefined
+
+Within a VueX store, use context instead
+
+>Undefined is returned for a property, but it exists
+
+The object has duplicate key names on two levels, such as `data.data`. When passing an object, do not wrap it in curly braces
 
 ## PHP
 * https://www.php.net/manual/en/function.set-error-handler
