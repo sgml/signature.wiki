@@ -33,6 +33,9 @@
 ## ANSI Terminal
 * http://artscene.textfiles.com/ansimusic/
 
+## C++
+* https://www.reddit.com/r/programming/comments/2rferc/admitting_defeat_on_kr_in_learn_c_the_hard_way/
+
 ## Exception Hierarchy
 * https://cs.nju.edu.cn/changxu/2_seminar/papers/Paper_24.pdf
 * https://www.hillside.net/plop/2018/papers/13.6.pdf
