@@ -215,6 +215,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Super Mario Maker 2
 * New Super Mario Bros. U Deluxe
 * Animal Crossing: New Horizons
+* The Outer Worlds
 
 
 ## WII U
