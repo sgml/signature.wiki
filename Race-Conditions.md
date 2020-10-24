@@ -2,6 +2,7 @@ Non-preemptive multitasking means that when two function calls have the same pri
 
 Shared nothing multitasking means that processes are isolated from one another, share no mutable state, and a failure in one process cannot affect another process in an unstructured way.
 
+* https://github.com/TheHackerDev/race-the-web
 * https://www.owasp.org/index.php/Reviewing_Code_for_Race_Conditions
 * http://onsmalltalk.com/smalltalk-concurrency-playing-with-futures
 * http://pillarhub.pharocloud.com/hub/Uko/concurrentProgrammingInPharo
