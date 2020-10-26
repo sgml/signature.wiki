@@ -1,3 +1,7 @@
+## Concepts
+* https://inquisitivedeveloper.com/lwm-elixir-2/
+* https://platform.sh/blog/2020/elixir/
+
 ## Cheatsheet
 * https://elixir-lang.org/cheatsheets/
 * https://devhints.io/elixir
