@@ -1,0 +1,67 @@
+## Cheatsheet
+* https://elixir-lang.org/cheatsheets/
+* https://devhints.io/elixir
+* https://media.pragprog.com/titles/elixir/ElixirCheat.pdf
+* https://github.com/Financial-Times/aws-cf-elixir
+
+## JSON Schema
+* https://hexdocs.pm/json_schema/getting-started.html
+* https://github.com/jonasschmidt/ex_json_schema
+
+## UUID
+* https://hexdocs.pm/uuid/UUID.html
+* https://hexdocs.pm/ecto/Ecto.UUID.html
+
+## I/O
+* https://elixir-lang.org/getting-started/io-and-the-file-system.html
+* https://hexdocs.pm/elixir/Port.html
+* https://hexdocs.pm/porcelain/Porcelain.html
+
+## CircleCI
+* https://circleci.com/blog/the-missing-guide-to-elixir/
+* https://circleci.com/docs/2.0/language-elixir/
+
+## Raspberry Pi
+* https://www.erlang-solutions.com/blog/installing-elixir-on-a-raspberry-pi-the-easy-way.html
+* https://blog.differentpla.net/blog/2020/02/07/rpi-elixir/
+* https://livebook.manning.com/book/the-little-elixir-and-otp-guidebook/appendix/
+* https://blog.trueheart78.com/development-tools/2015/07/03/elixir-on-raspberry-pi.html
+
+## OAuth Ueberauth
+* https://thoughtbot.com/blog/authentication-in-elixir-web-applications-with-ueberauth-and-guardian-part-4
+* https://alchemist.camp/episodes/ueberauth-oauth2-phoenix
+* https://levelup.gitconnected.com/how-to-do-oauth-with-github-in-elixir-phoenix-1-5-c2bd5dc05cb1
+* https://elixirschool.com/en/lessons/libraries/guardian/
+* https://thoughtbot.com/blog/authentication-in-elixir-web-applications-with-guardian-part-2
+
+## OIDC
+* https://hexdocs.pm/openid_connect/readme.html
+* https://github.com/DockYard/openid_connect
+
+## Database Migration Ecto
+* https://github.com/samsamai/ecto_immigrant
+* https://hexdocs.pm/ecto_sql/Ecto.Migration.html
+* http://elixirbridge.org/03_Intro_to_Phoenix/15-creating-a-migration.html
+* https://thoughtbot.com/blog/why-ecto-s-way-of-storing-embedded-lists-of-maps-makes-querying-hard
+
+## CSP
+* https://github.com/costaraphael/cspex
+
+## CORS
+* https://hexdocs.pm/cors_plug/readme.html#content
+
+## HTTPS
+* https://hexdocs.pm/phoenix/Mix.Tasks.Phx.Gen.Cert.html
+* https://hexdocs.pm/phoenix/using_ssl.html
+* https://til.hashrocket.com/posts/b8p5oalouz--serve-phoenix-app-locally-with-https-
+
+## FTP
+* https://github.com/2trde/exftp
+
+## SMTP
+* https://hexdocs.pm/phoenix/1.3.0-rc.3/sending_email_with_smtp.html
+
+## Logging
+* https://timber.io/blog/the-ultimate-guide-to-logging-in-elixir/
+* https://timber.io/blog/elixir-logger-and-the-power-of-metadata/
+* https://blog.appsignal.com/2020/10/13/capabilities-of-elixir-logger.html
