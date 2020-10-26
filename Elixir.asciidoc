@@ -2,6 +2,11 @@
 * https://elixir-lang.org/cheatsheets/
 * https://devhints.io/elixir
 * https://media.pragprog.com/titles/elixir/ElixirCheat.pdf
+
+## Recipes
+* http://elixir-recipes.github.io/
+
+## Templates
 * https://github.com/Financial-Times/aws-cf-elixir
 
 ## JSON Schema
