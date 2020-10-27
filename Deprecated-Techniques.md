@@ -409,6 +409,12 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 * https://docs.oracle.com/cd/E18727_01/doc.121/e13575/T349071T350719.htm
 
+## OOP
+
+* http://www.cs.otago.ac.nz/staffpriv/ok/Joe-Hates-OO.htm
+* https://www.gamedev.net/articles/programming/general-and-gameplay-programming/the-faster-you-unlearn-oop-the-better-for-you-and-your-software-r5026/
+* http://loup-vaillant.fr/articles/deaths-of-oop
+
 ## IDE
 * https://developer.apple.com/library/archive/technotes/tn2339/_index.html
 * https://wiki.eclipse.org/Performance_Bloopers
