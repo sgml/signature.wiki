@@ -11,6 +11,10 @@
 ## Comparison
 * https://www.nickaws.net/elixir/2019/04/29/Goodbye-Joe.html
 
+## CSRF
+* https://hexdocs.pm/plug/Plug.CSRFProtection.html
+* https://angelika.me/2019/12/31/csrf-protection-in-phoenix/
+
 ## Cheatsheet
 * https://elixir-lang.org/cheatsheets/
 * https://devhints.io/elixir
