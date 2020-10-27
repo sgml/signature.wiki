@@ -251,6 +251,8 @@ https://www.owasp.org/index.php/Careers
 
 https://www.fremont.k12.ca.us/Page/325
 
+https://www.edjoin.org/Home/JobDescriptions?id=929&jobType=certificated
+
 https://www.husd.us/certificatedvacancies
 
 http://www.slzusd.org/cms/page_view?d=x&piid=&vpid=1241915537618
