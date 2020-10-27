@@ -1046,6 +1046,8 @@ Young Thor
 LittleBigPlanet
 Uncharted
 Persona 4 Golden
+Wipeout 2048
+Michael Jackson The Experience
 Tearaway
 Lumines
 Ys: Memories of Celceta
