@@ -1,6 +1,15 @@
 ## Concepts
 * https://inquisitivedeveloper.com/lwm-elixir-2/
 * https://platform.sh/blog/2020/elixir/
+* https://dockyard.com/blog/2018/07/18/all-for-reliability-reflections-on-the-erlang-thesis
+* https://www.erlang-solutions.com/blog/remembering-joe-a-quarter-of-a-century-of-inspiration-and-friendship.html
+* https://news.ycombinator.com/item?id=19706514
+
+## Jobs
+* https://elixirforum.com/c/community/elixir-jobs/16
+
+## Comparison
+* https://www.nickaws.net/elixir/2019/04/29/Goodbye-Joe.html
 
 ## Cheatsheet
 * https://elixir-lang.org/cheatsheets/
