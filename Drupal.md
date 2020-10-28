@@ -16,9 +16,11 @@
 
 ### Projects
 * https://www.drupal.org/project/devel
+* https://www.drupal.org/docs/contributed-modules/webform/webform-add-ons
 * https://www.drupal.org/docs/8/core/modules/search/overview
 * https://www.drupal.org/docs/8/core/modules/book/overview
 * https://www.drupal.org/docs/8/modules/sitemap
+* https://www.drupal.org/project/jsonapi_explorer
 * https://www.drupal.org/project/module_filter
 * https://www.drupal.org/project/passwordless
 * https://www.drupal.org/project/features
