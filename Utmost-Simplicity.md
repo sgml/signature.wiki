@@ -31,6 +31,9 @@
 ## Simplest Input Validation
 1. https://perldoc.perl.org/Params/Check.html
 
+## Simplest Data Sync
+1. https://www.rfc-editor.org/rfc/rfc8620
+
 ## Simplest File Parsing
 1. https://www.digitalocean.com/community/tutorials/how-to-use-the-awk-language-to-manipulate-text-in-linux
 
