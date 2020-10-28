@@ -1,16 +1,3 @@
-<pre>
-var cartoon = {"george jetson":{"son":"elroy","daughter":"judy"} }
-Use the Object constructor to convert a string to an object:
-
-cartoon["george jetson"].son = Object(cartoon["george jetson"].son)
-Then bind the sibling value:
-
-cartoon["george jetson"].son.sister = cartoon["george jetson"].daughter
-And use toString to get the original value:
-
-cartoon["george jetson"].son.toString()
-</pre>
-
 https://en.wikibooks.org/wiki/Reverse_Engineering/Mac_OS_X
 
 https://davidwalsh.name/reverse-engineer-os-ios-software
