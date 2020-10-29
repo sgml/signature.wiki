@@ -64,6 +64,9 @@
 ## Simplest Form Controls
 1. https://www.ebay.com/sch/ebayadvsearch
 
+## Simplest Form API
+1. https://xmpp.org/extensions/xep-0004.html
+
 ## Simplest XML Sitemap
 1. https://apnews.com/sitemap/sitemap_index.xml
 
