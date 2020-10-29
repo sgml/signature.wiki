@@ -13,3 +13,8 @@
 * https://whatwebcando.today/geolocation.html
 * https://medium.com/esri-insider/top-10-reasons-to-share-your-data-with-arcgis-open-data-d0c744cd0e87
 * https://gis.stackexchange.com/questions/11803/is-the-geo-tag-for-qr-codes-lat-long-or-long-lat
+
+## GeoJSON
+* https://www.here.xyz/api/concepts/jsonschema/
+* https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php
+* https://www.loc.gov/preservation/digital/formats/fdd/fdd000382.shtml
