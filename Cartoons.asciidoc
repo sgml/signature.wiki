@@ -1,0 +1,5 @@
+* https://github.com/SecondToGod/cartoon.js
+* https://github.com/balint42/comic.js
+* https://github.com/balint42/comic.js/blob/master/README.md
+* https://github.com/gramener/comicgen
+* https://github.com/myoung34/xkcd-js/
