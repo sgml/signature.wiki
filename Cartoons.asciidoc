@@ -3,3 +3,4 @@
 * https://github.com/balint42/comic.js/blob/master/README.md
 * https://github.com/gramener/comicgen
 * https://github.com/myoung34/xkcd-js/
+* https://www.npmjs.com/package/animejs
