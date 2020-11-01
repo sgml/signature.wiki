@@ -183,6 +183,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 * Ghostrunner
 * Astral Chain
+* Final Fantasy Crystal Chronicles
 * Crash 4
 * Rune Factory 4 Special
 * Tennis World Tour
@@ -948,6 +949,7 @@ WRC 7
 
 ## Xbox1
 https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
+Battletoads
 Disneyland Adventures
 Ori and the Blind Forest
 Rush: A Pixar Adventure
