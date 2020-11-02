@@ -5,3 +5,5 @@
 * https://github.com/gramener/comicgen
 * https://github.com/myoung34/xkcd-js/
 * https://www.npmjs.com/package/animejs
+* http://www.stripcreator.com/make.php
+* http://gws.ala.org/category/arts/games-entertainment
