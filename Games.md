@@ -192,6 +192,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Project Highrise Architect Edition
 * Red Faction: re-mars-tered
 * Sphinx and the Cursed Mummy
+* Legend of Kay Anniversary
 * NBA 2K Playgrounds 2
 * Shovel Knight: Treasure Trove
 * Ys Origin 
