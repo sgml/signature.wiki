@@ -138,6 +138,11 @@ The variable the defines the URL of the API endpoint is undefined; add it to the
 
 Switching branches in git has caused a mismatch between the source and the compiled objects. Stop nuxt, remove the `.nuxt` folder and run `yarn build`
  
+> Module build failed (from ./node_modules/vue-loader/lib/loaders/stylePostLoader.js):
+> TypeError: Cannot read property 'spaces' of undefined
+
+The CSS parser is failing because of a CSS syntax error. Check for a misplaced delimiter such as an orphaned comma or unmatched brace
+
 ## Vue
 > Template Not Found
 
