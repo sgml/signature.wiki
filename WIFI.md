@@ -1,4 +1,6 @@
 ## Troubleshooting
+* https://help.amplifi.com/hc/en-us/articles/360015870373-Troubleshooting-AmpliFi-Stops-Broadcasting-a-Wi-Fi-Network-SSID-
+* https://www.accessagility.com/blog/why-ssid-hiding-is-not-secure
 * https://superuser.com/questions/881880/turn-off-wi-fi-scanning-on-windows-8
 * https://www.nerdsonsite.com/blog/how-to-fix-wifi-dead-spots/
 * https://documentation.meraki.com/MR/WiFi_Basics_and_Best_Practices/Channel_Planning_Best_Practices
