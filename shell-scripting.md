@@ -22,6 +22,7 @@
 * https://blogs.technet.microsoft.com/heyscriptingguy/2013/01/04/understanding-and-using-powershell-profiles/
 * https://technet.microsoft.com/en-us/library/bb613488(v=vs.85).aspx
 * https://ss64.com/ps/syntax-run.html
+* https://stackoverflow.com/questions/1955505/parsing-json-with-unix-tools
 
 ## Bash
 * https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_08_02.html
