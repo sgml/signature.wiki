@@ -220,6 +220,7 @@ Cisco
 * https://www.cisco.com/c/dam/en/us/td/docs/video/access_edge/Optoelectronics/Prisma_D_PON/4028196_D.pdf
 
 Hotspot
+
 1. https://turbofuture.com/computers/Use-a-4g-Hotspot-for-Internet-in-Your-Home-Network
 1. https://community.jisc.ac.uk/system/files/222/How%20to%20correctly%20mount%20wireless%20Access%20Points.pdf
 1. http://www.tomshardware.com/answers/id-2221584/connect-mobile-hotspot-router-ethernet-connections.html
@@ -228,6 +229,7 @@ Hotspot
 1. https://www.quora.com/How-do-I-use-Android-as-a-WiFi-repeater
 
 Safety
+
 https://www.cpsc.gov/safety-education/safety-guides/home/indoor-air-pollution-introduction-health-professionals
 https://www.cpsc.gov/s3fs-public/pdfs/blk_media_5015.pdf
 https://www.cpsc.gov/s3fs-public/NIOSH2007107.pdf
