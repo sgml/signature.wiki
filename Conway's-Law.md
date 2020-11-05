@@ -61,3 +61,5 @@ Using under-defined behaviors, e.g. “a user agent must reject malformed XML”
 * https://tech.gsa.gov/playbooks/database/
 * https://medium.com/@pascalwrites/thought-value-of-mental-energy-95402f16a697
 * https://www.techrepublic.com/article/how-to-become-an-effective-software-development-manager-and-team-leader-tips-and-advice-from-drupal-founder-dries/
+* https://softwareengineering.stackexchange.com/questions/92862/im-a-manager-how-can-i-improve-work-relationships-and-communication-with-progr
+* https://softwareengineering.stackexchange.com/questions/103807/what-is-negative-code
