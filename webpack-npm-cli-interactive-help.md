@@ -26,6 +26,10 @@ Check the shrinkwrap docs (http://npm.github.io/using-pkgs-docs/shrinkwrap/) for
 
 Check the troubleshooting page (https://docs.npmjs.com/troubleshooting/common-errors) for any error messages
 
+## Basic Yarn
+
+Run yarn why npm to find all of its dependents
+
 ## Basic Webpack
 
     const path = require('path');
