@@ -7,6 +7,7 @@
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5367766/
 
 ## DataSets
+* https://www.loc.gov/preservation/digital/formats/index.shtml
 * https://www.w3.org/2005/Incubator/lld/wiki/Vocabulary_and_Dataset
 * https://en.wikipedia.org/wiki/Library_of_Congress_Linked_Data_Service
 * https://etd2016.sciencesconf.org/file/249161
