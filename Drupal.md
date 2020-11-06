@@ -351,6 +351,7 @@
 * https://legacy.com
 * https://powerball.com
 * https://afro.who.int
+* https://www.hrw.org/
 * https://www.ihadcancer.com/
 * https://www.kidsreads.com/
 * https://chaamp.virginia.edu/taxonomy/term/101
