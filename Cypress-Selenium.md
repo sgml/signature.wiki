@@ -27,6 +27,10 @@
 * https://docs.cypress.io/api/events/catalog-of-events.html#App-Events
 * https://www.jondjones.com/frontend/javascript/testing/useful-code-snippets-to-help-you-write-cypress-tests/
 
+## Auth
+* https://stackoverflow.com/questions/51208998/how-to-login-in-auth0-in-an-e2e-test-with-cypress
+* https://github.com/cypress-io/cypress-example-recipes/tree/master/examples/logging-in__jwt
+
 ## Debugging
 To see all events, open devtools in the Cypress browser window and type the following in the console:
  `localStorage.debug = 'cypress:*'`
