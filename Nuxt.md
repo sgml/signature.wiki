@@ -32,6 +32,8 @@ localePath({
 ## Config
 https://vuejs.org/v2/guide/deployment.html
 
+https://vue-loader.vuejs.org/guide/pre-processors.html
+
 https://nuxtjs.org/faq/nginx-proxy/
 
 https://www.digitalocean.com/community/tutorials/implementing-authentication-in-nuxtjs-app
