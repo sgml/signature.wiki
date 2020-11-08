@@ -10,6 +10,8 @@
 ## Installation
 * https://www.saxonica.com/documentation9.5/using-xsl/commandline.html
 * http://johnbokma.com/mexit/2011/07/04/installing-saxon-he-ubuntu.html
+* https://www.saxonica.com/saxon-c/doc/html/saxonc.html
+* https://github.com/ajelenak/pysaxon
 
 ## Tail Recursion / DVC
 * https://stackoverflow.com/search?q=dvc+xslt+tail
