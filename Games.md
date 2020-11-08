@@ -182,6 +182,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 * Ghostrunner
+* The End is Nigh
 * Astral Chain
 * Final Fantasy Crystal Chronicles
 * Crash 4
@@ -1047,6 +1048,7 @@ Young Thor
 
 ## PS VITA
 LittleBigPlanet
+The Binding of Isaac: Rebirth
 Uncharted
 Persona 4 Golden
 Wipeout 2048
