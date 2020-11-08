@@ -1,6 +1,9 @@
 ## Chrome SSL Flags
 chrome://flags/#allow-insecure-localhost
 
+## Chrome Secure Cookie Implementation
+* https://bugs.chromium.org/p/chromium/issues/detail?id=843371
+ 
 ## Auth Headers
 * https://blogs.oracle.com/enterprisetechtips/adding-authentication-mechanisms-to-the-glassfish-servlet-container
 * https://buildmedia.readthedocs.org/media/pdf/requests/latest/requests.pdf
