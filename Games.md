@@ -184,6 +184,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Ghostrunner
 * The End is Nigh
 * Astral Chain
+* Cave Story+
 * Final Fantasy Crystal Chronicles
 * Crash 4
 * Rune Factory 4 Special
