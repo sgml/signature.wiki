@@ -37,7 +37,11 @@
 * https://www.reddit.com/r/programming/comments/2rferc/admitting_defeat_on_kr_in_learn_c_the_hard_way/
 
 ## XForms
-https://en.wikibooks.org/wiki/XForms/Validate_with_schema_types
+* https://en.wikibooks.org/wiki/XForms/Validate_with_schema_types
+
+## UIML
+* http://xml.coverpages.org/userInterfaceXML.html#uiml
+* https://www.slideshare.net/jozilla/how-to-survive-multidevice-user-interface-design-with-uiml
 
 ## Exception Hierarchy
 * https://cs.nju.edu.cn/changxu/2_seminar/papers/Paper_24.pdf
