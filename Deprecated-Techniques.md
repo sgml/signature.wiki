@@ -18,10 +18,13 @@
 * https://lists.w3.org/Archives/Public/www-style/
 * https://www.jibbering.com/faq/
 * https://simpl.info/websql/
+
+## XML
 * http://exslt.org/
 * http://xulfr.org/wiki/E4X
 * https://martinfowler.com/bliki/MovingAwayFromXslt.html
 * https://wiki.tcl-lang.org/page/XPath
+* https://xbrl.us/home/use/xbrl-api-community/
 
 ## Technical Documentation
 * wikibooks
