@@ -165,6 +165,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * http://commons.apache.org/proper/commons-chain/cookbook.html
 * https://maven.apache.org/plugin-developers/cookbook/generate-assembly.html
 * https://www.baeldung.com/ant-maven-gradle
+* https://www.baeldung.com/java-generalized-target-type-inference
+* https://www.baeldung.com/java-10-local-variable-type-inference
 * https://commandlinefanatic.com/cgi-bin/showarticle.cgi?article=art005
 * https://www.labkey.org/Documentation/wiki-page.view?name=gradleBuild
 * https://docs.gradle.org/current/userguide/migrating_from_ant.html
