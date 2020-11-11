@@ -58,6 +58,7 @@ Develop on Heroku, store on Google, control on AWS, share on Azure
 
 ## OpenShift | Perl | Redis
 
+* https://developers.redhat.com/blog/2020/10/20/get-started-with-node-js-14-on-red-hat-openshift/
 * https://hub.openshift.com/quickstarts/100-perl-5-10
 * https://access.redhat.com/documentation/en-us/reference_architectures/2017/html-single/build_and_deployment_of_java_applications_on_openshift_container_platform_3/index
 * https://tech.mybuilder.com/virtual-hosts-with-docker/
