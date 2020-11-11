@@ -1,3 +1,5 @@
+* https://alternativeto.net/software/wick-editor/about/
+* https://wiki.synfig.org/Doc:Basic_Bone_Tutorial
 * https://downthetubes.net/?page_id=17009
 * https://github.com/SecondToGod/cartoon.js
 * https://github.com/balint42/comic.js
