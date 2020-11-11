@@ -77,6 +77,7 @@ duplicate bean annotation classpath circular exception definition collision inje
 * https://github.com/spring-projects/spring-framework/blob/master/src/docs/asciidoc/core/core-beans.adoc
 * https://github.com/LinnykOleh/Spring/blob/master/Notes.md
 * https://docs.spring.io/spring-javaconfig/docs/1.0.0.M4/reference/pdf/spring-javaconfig-reference.pdf
+* https://medium.com/@shihab1511/communication-between-controllers-in-angularjs-using-broadcast-emit-and-on-6f3ff2b0239d
 
 ## Enterprise Architecture
 * https://msdn.microsoft.com/en-us/library/ms525913
