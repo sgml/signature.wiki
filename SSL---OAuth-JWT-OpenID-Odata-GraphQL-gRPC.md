@@ -29,6 +29,10 @@ chrome://flags/#allow-insecure-localhost
 * https://www.pingidentity.com/en/company/blog/posts/2019/jwt-security-nobody-talks-about.html
 * https://developer.atlassian.com/cloud/jira/software/user-impersonation-for-connect-apps/
 * https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/
+* https://github.com/nuxt-community/auth-module/issues/281
+* https://developers.google.com/web/fundamentals/push-notifications/web-push-protocol
+* https://github.com/parse-community/parse-server/issues/6849
+
 
 ## Polyglot
 * http://wildermuth.com/2019/12/07/Should-We-Be-Thinking-of-APIs-in-a-more-Polyglot-Way
