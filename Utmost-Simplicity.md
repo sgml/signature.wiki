@@ -87,6 +87,9 @@
 ## Simplest Specification Implementation
 1. https://ruby-doc.org/stdlib/libdoc/rss/rdoc/RSS.html
 
+## Simplest Specification Interop
+1. https://www.xml.com/pub/a/2003/01/02/tr.html
+
 ## Simplest Specification Marketing Site
 1. https://www.xml.com/
 
