@@ -25,6 +25,11 @@ chrome://flags/#allow-insecure-localhost
 * https://metacpan.org/pod/GraphQL::Plugin::Convert::OpenAPI
 * https://loopback.io/getting-started-openapi-to-graphql.html
 
+## JWT Best Practices
+* https://www.pingidentity.com/en/company/blog/posts/2019/jwt-security-nobody-talks-about.html
+* https://developer.atlassian.com/cloud/jira/software/user-impersonation-for-connect-apps/
+* https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/
+
 ## Polyglot
 * http://wildermuth.com/2019/12/07/Should-We-Be-Thinking-of-APIs-in-a-more-Polyglot-Way
 
