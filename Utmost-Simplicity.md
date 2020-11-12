@@ -74,7 +74,16 @@
 ## Simplest Form API
 1. https://xmpp.org/extensions/xep-0004.html
 
-## Simplest XML Sitemap
+## Simplest Wordpress Sitemap Generation
+1. https://medium.com/@deondazy/how-to-generate-xml-sitemap-in-wordpress-without-using-a-plugin-450014521c23
+
+## Simplest Generator of a List of RSS Feeds
+1. https://ericgar.com/2009/12/28/xslt-for-opml-to-xhtml-list/
+
+## Simplest XML Standard
+1. https://indieweb.org/OPML
+
+## Simplest XML Sitemap Content
 1. https://apnews.com/sitemap/sitemap_index.xml
 
 ## Simplest HTML Sitemap
@@ -91,7 +100,7 @@
 1. https://www.xml.com/pub/a/2003/01/02/tr.html
 
 ## Simplest Specification Marketing Site
-1. https://www.xml.com/
+1. https://www.xbrl.org/
 
 ## Simplest Online Training
 1. https://www.section508.gov/training
