@@ -20,6 +20,7 @@
 * https://www.programmableweb.com/api/viki
 
 ## CORS
+* https://owasp.org/www-project-web-security-testing-guide/v41/4-Web_Application_Security_Testing/11-Client_Side_Testing/07-Testing_Cross_Origin_Resource_Sharing.html
 * https://chromium.googlesource.com/chromium/src/+/HEAD/android_webview/docs/cors-and-webview-api.md
 * http://blogs.reliablepenguin.com/2017/04/13/test-cors-curl
 * https://reqbin.com/req/c-taimahsa
