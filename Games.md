@@ -1053,6 +1053,7 @@ The Binding of Isaac: Rebirth
 Uncharted
 Persona 4 Golden
 Wipeout 2048
+Street Fighter X Tekken 
 New Little King's Story
 F1 2011
 Need for Speed Most Wanted
