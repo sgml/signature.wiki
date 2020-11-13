@@ -340,6 +340,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 ## Content Tracking
 * https://docs.oracle.com/cloud/latest/marketingcs_gs/OMCAA/Help/EloquaAsynchronousTrackingScripts/Tasks/FlashContentTracking.htm
+* https://rometools.github.io/rome/
+* https://docs.microsoft.com/en-us/previous-versions/windows/desktop/ms686420(v=vs.85)
 
 ## Release Planning
 * https://community.oracle.com/community/support/support-blogs/taleo-support-blog/
