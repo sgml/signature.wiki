@@ -65,6 +65,7 @@
 * json-seq: https://tools.ietf.org/html/rfc7464
 * IPV6: https://tools.ietf.org/html/rfc7404
 * Font Types: https://tools.ietf.org/html/rfc8081
+* Conditional GET: https://tools.ietf.org/html/rfc7232
 * Discovery: https://tools.ietf.org/html/rfc6415
 * Identity: https://openid.net/specs/openid-connect-scim-profile-1_0.html
 * Cross-Domain: https://tools.ietf.org/html/rfc7642
