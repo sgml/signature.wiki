@@ -221,6 +221,9 @@ https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-appli
 ## Simplest Protocol
 * https://www.npmjs.com/package/icmp
 
+## Simplest Syntax
+https://logicmag.io/care/built-to-last/
+
 ## Simplest HTML
 * http://dinosaur.compilertools.net/flex/manpage.html
 * https://www.x.org/releases/X11R7.5/doc/man/man1/xman.1.html
