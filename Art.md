@@ -148,3 +148,30 @@ The Piece Maker 3
 The Lost Tapes 2
 Top 5 Dead or Alive
 Ludaversal
+KRS-One + Bumpy Knuckles – Royalty Check
+Big L – Return Of The Devil's Son
+Redman - Reggie
+Skillz – The World Needs More Skillz
+David Banner & 9th Wonder – Death Of A Pop Star
+DJ Premier – Year Round Records: Get Used To Us
+Cee-Lo Green – The Lady Killer
+Rah Digga – Classic
+Black Milk – Album Of The Year
+Freddie Gibbs – Str8 Killa
+Bun B – Trill O.G.
+Big Boi – Sir Lucious Leftfoot: The Son of Chico Dusty
+Drake - Thank Me Later
+Talib Kweli + Hi-Tek (Reflection Eternal) – Revolutions Per Minute
+Ras Kass & Apollo Brown – Blasphemy
+Diamond D – The Diam Piece
+J-Live – Around The Sun
+Childish Gambino – Because The Internet
+Black Milk – No Poison No Paradise
+Joey Bada$$ – Summer Knights EP
+Dead Prez – Information Age
+Ryan Leslie – Les Is More
+Public Enemy – The Evil Empire Of Everything
+The Man With The Iron Fists Soundtrack
+Chino XL – RICANstruction: The Black Rosary
+Brother Ali – Mourning In America, Dreaming In Color
+David Banner – Sex, Drugs, & Video Games
