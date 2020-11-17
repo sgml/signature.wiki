@@ -254,10 +254,18 @@ https://logicmag.io/care/built-to-last/
 * https://www.w3.org/community/ostatus/wiki/Workflow
 * https://libre.fm
 
-## Simplest Specification
+## Simplest Language Specification
 Hypertext Application Language (HAL) 
 * http://stateless.co/hal_specification.html
 * https://www.slideshare.net/kiphampton/magpie-13369038
+
+## Simples Authoring Specification
+WEBDAV
+* https://datatracker.ietf.org/doc/rfc4918/
+
+## Simplest Transport Specification
+DNS
+* https://tools.ietf.org/html/rfc1034
 
 ## Simplest Event Model
 * https://homepages.cwi.nl/~steven/xsltforms/
