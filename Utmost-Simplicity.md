@@ -59,6 +59,9 @@
 ## Simplest Headlines
 1. https://www.zergnet.com/
 
+## Simplest Law Wiki
+1. https://itlaw.wikia.org/wiki/DMCA_Safe_Harbors
+
 ## Simplest Personal Site
 1. http://www.aaronsw.com/
 
