@@ -260,6 +260,9 @@ Hypertext Application Language (HAL)
 * https://homepages.cwi.nl/~steven/xsltforms/
 * https://homepages.cwi.nl/~steven/forms/examples/xmlcom/clock/clock4b.xhtml
 
+## Simplest Templating Spec
+1. http://mustache.github.io/mustache.5.html
+
 ## Simplest Domain Specific Language (DSL)
 
 <pre>
@@ -279,7 +282,7 @@ Example Script:
 	</script>
 </pre>
 
-Simplest Message Passing
+## Simplest Message Passing
 
 1. window.postMessage
 1. Object.defineProperty
