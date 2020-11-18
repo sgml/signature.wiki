@@ -280,6 +280,9 @@ DNS
 ## Simplest Templating Spec
 1. http://mustache.github.io/mustache.5.html
 
+## Simplest Diagram Tool
+1. https://app.diagrams.net/
+
 ## Simplest Domain Specific Language (DSL)
 
 <pre>
