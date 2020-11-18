@@ -6,6 +6,18 @@ http://amberlink.org/
 
 http://hiberlink.org/about.html
 
+https://www.slideshare.net/martinklein0815/reference-rot-and-link-decoration
+
+https://arxiv.org/ftp/arxiv/papers/1105/1105.3459.pdf
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4277367/
+
+https://www.vice.com/en/article/78xgaq/the-interplanetary-file-system-wants-to-create-a-permanent-web
+
+https://www.businesswire.com/news/home/20191105006233/en/Arweave-Secures-5m-Led-by-a16z-Crypto-to-Combat-Link-Rot-and-Unlock-the-Promise-of-Permanent-Data-Storage-for-the-First-Time%C2%A0
+
+https://www.textmetrics.com/link-rot-is-normal-heres-how-you-stop-it/
+
 https://venturebeat.com/2017/01/13/the-internet-archive-launches-wayback-machine-chrome-extension-to-combat-link-rot/
 
 https://www.entrepreneur.com/article/271033
