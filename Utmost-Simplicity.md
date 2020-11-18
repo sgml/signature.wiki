@@ -274,6 +274,9 @@ DNS
 * https://homepages.cwi.nl/~steven/xsltforms/
 * https://homepages.cwi.nl/~steven/forms/examples/xmlcom/clock/clock4b.xhtml
 
+## Simplest Macros
+1. http://www.xmlplease.com/xml/pi/
+
 ## Simplest Templating Spec
 1. http://mustache.github.io/mustache.5.html
 
