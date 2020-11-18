@@ -12,3 +12,4 @@
 1. http://congility.com/ditaweb/
 1. https://www.infomanagementcenter.com/publications/best-practices-newsletter/2009-best-practices-newsletter/indexing-effectively-in-dita/
 1. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.131.2069&rep=rep1&type=pdf
+1. https://blog.oxygenxml.com/topics/pageBreakPlugin.html
