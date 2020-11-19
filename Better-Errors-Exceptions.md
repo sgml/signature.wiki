@@ -156,7 +156,11 @@ A component `Foo` needs:
 * An object literal which declares the component `components: { Foo }` from a parent component
 
 ### VueX
-> Property or method "foo" is not defined on the instance but referenced during rende
+> Do not mutate vuex store state outside mutation handlers
+
+You need to call an action to update the state properly. Update the data using map/filter/etc in the axios callback, copy the key/value pairs into a new object in the component method, or use Object.defineProperty in the store getter to workaround this
+
+> Property or method "foo" is not defined on the instance but referenced during render
 
 Your property is set in state, but not in a getter. Refresh the page after the change.
 
