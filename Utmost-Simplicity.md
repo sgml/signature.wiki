@@ -30,6 +30,9 @@
 ## Simplest License Terms
 1. https://www.sitepoint.com/creative-commons-sources/
 
+## Simplest Cartoon
+1. https://upload.wikimedia.org/wikipedia/commons/f/fd/Animated_pendulum.svg
+
 ## Simplest DevOps
 1. Store code/data in github
 2. Call the github api
