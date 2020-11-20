@@ -41,6 +41,7 @@
 ## Cultures
 1. http://onlineslangdictionary.com/
 1. https://www.irs.gov/newsroom/tax-quotes
+1. https://www.tfec.org/glossary-of-nonprofit-community-foundation-terms/
 
 ## Legal
 1. https://www.irs.gov/irm/part25/irm_25-003-001
