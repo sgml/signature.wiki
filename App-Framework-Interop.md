@@ -16,6 +16,7 @@ CQRS means that your read and write models become separate. Instead of interacti
 * https://docs.microsoft.com/en-us/archive/msdn-magazine/authors/dino_esposito
 
 ## XMPP
+* https://planet.jabber.org/
 * http://blog.fanout.io/2013/10/09/publishing-json-over-xmpp/
 
 ## ESB
