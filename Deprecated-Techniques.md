@@ -227,6 +227,12 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 ## AutoIt/AutoHotKey
 * https://www.autoitscript.com/wiki/Associative_Arrays
 
+## CoffeeScript
+* https://maslosoft.com/blog/2018/01/10/defining-getter-and-setter-in-coffeescript/
+
+## ES6 Subclasses
+* https://artandlogic.com/2016/05/es6-subclasses-and-object-defineproperty/
+
 ## Solaris/Linux Library Linking
 * https://en.wikipedia.org/wiki/Executable_and_Linkable_Format
 * http://www.linker-aliens.org/blogs/ali/entry/ancillary_objects_separate_debug_elf/
