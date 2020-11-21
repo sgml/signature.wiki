@@ -175,3 +175,7 @@ The Man With The Iron Fists Soundtrack
 Chino XL – RICANstruction: The Black Rosary
 Brother Ali – Mourning In America, Dreaming In Color
 David Banner – Sex, Drugs, & Video Games
+Masta Ace - The Falling Season
+Young Dolph - King of Memphis
+Outlawz - Killuminati 2K11
+Chamillionaire - Reignfall
