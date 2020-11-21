@@ -185,6 +185,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * The End is Nigh
 * Astral Chain
 * Cave Story+
+* Raji: An Ancient Epic
 * Final Fantasy Crystal Chronicles
 * Crash 4
 * Rune Factory 4 Special
