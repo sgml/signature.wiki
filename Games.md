@@ -802,6 +802,9 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 Midway Arcade Treasures
 
 ## 3DS
+* Kirby Planet Robobot
+* Ever Oasis
+* River City: Tokyo Rumble
 * Bloodstained: Curse of the Moon
 * Transformers: Rise of the Dark Spark
 * Hyrule Warriors
@@ -840,12 +843,9 @@ Midway Arcade Treasures
 * Luigi's Mansion
 * Disney Magical World
 * Fire Emblem Warriors
-* The Legend of Zelda: A Link Between Worlds
-* Metroid: Samus Returns
 * Captain Toad: Treasure Tracker
 * 80's Overdrive
 * Miitopia
-* Hey! Pikmin
 * Radiant Historia
 * Farming Simulator
 * Fantasy Life
@@ -859,7 +859,6 @@ Midway Arcade Treasures
 * River City: Knights of Justice
 * RPG Maker Fes
 * Kirby's Blowout Blast
-* 80s Overdrive
 
 ## PS4/Xbox1
 * Nier: Automata
