@@ -1,0 +1,9 @@
+## Paddle Light Switch
+### Removal
+* Turn off circuit at circuit breaker
+* Unscrew all screws on the old switches
+* Unscrew screws attached to the new switches
+### Reinstall
+* Skip lining up inner screws
+* Line up outer screws to plate and screw the new light switches into the plate first
+* Screw the plate into the wall
