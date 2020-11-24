@@ -42,6 +42,9 @@
 ## XForms
 * https://en.wikibooks.org/wiki/XForms/Validate_with_schema_types
 
+## Microformats
+* http://www.kevinmarks.com/microformatschema.html
+
 ## UIML
 * http://xml.coverpages.org/userInterfaceXML.html#uiml
 * https://www.slideshare.net/jozilla/how-to-survive-multidevice-user-interface-design-with-uiml
