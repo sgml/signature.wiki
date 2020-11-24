@@ -3,6 +3,7 @@
 * Mediawiki: https://www.mediawiki.org/w/index.php?title=Manual:Database_layout/diagram&action=render
 * Alfresco: https://www.slideshare.net/jvonka/summit2014-core-repo
 * Drupal: https://upsitesweb.com/sites/upsites.co/files/drupal7_model_0.png
+* Sharepoint: https://docs.microsoft.com/en-us/sharepoint/dev/schema/schema-reference-for-sharepoint
 * W3C: https://w3c.github.io/opentrack-cg/spec/model/images/competitor_model.svg
 * Salesforce: 
     * https://www.pinterest.com/pin/159877855505340174/
