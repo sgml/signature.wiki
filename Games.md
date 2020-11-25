@@ -702,7 +702,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## ANDROID
 Dan the Man
-Pokemon Rumble
 Lost in Harmony
 Final Fantasy Brave Exvius: War Of The Visions'
 Sonic 4
@@ -809,6 +808,7 @@ Midway Arcade Treasures
 * Metroid Prime: Federation Force
 * Kirby Planet Robobot
 * Yoshi's New Island
+* Pokémon Rumble Blast
 * Heroes of Ruin
 * Ridge Racer 3D
 * Ever Oasis
