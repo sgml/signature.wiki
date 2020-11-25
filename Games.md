@@ -804,7 +804,9 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 Midway Arcade Treasures
 
 ## 3DS
+* Teenage Mutant Ninja Turtles: Danger of the Ooze
 * Pilotwings Resort
+* Samurai Warriors: Chronicles 3
 * Metroid Prime: Federation Force
 * Kirby Planet Robobot
 * Yoshi's New Island
