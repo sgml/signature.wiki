@@ -184,6 +184,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Ghostrunner
 * The End is Nigh
 * Astral Chain
+* SteamWorld Heist: Ultimate Edition
+* Monster Boy and the Cursed Kingdom 
+* The Elder Scrolls V: Skyrim 
 * Cave Story+
 * Raji: An Ancient Epic
 * Final Fantasy Crystal Chronicles
