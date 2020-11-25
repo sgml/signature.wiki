@@ -802,7 +802,12 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 Midway Arcade Treasures
 
 ## 3DS
+* Pilotwings Resort
+* Metroid Prime: Federation Force
 * Kirby Planet Robobot
+* Yoshi's New Island
+* Heroes of Ruin
+* Ridge Racer 3D
 * Ever Oasis
 * River City: Tokyo Rumble
 * Bloodstained: Curse of the Moon
