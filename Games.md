@@ -210,6 +210,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Double Dragon & Kunio-kun: Retro Brawler Bundle
 * Rayman Legends Definitive Edition
 * Hyrule Warriors Definitive Edition
+* Fire Emblem Warriors
 * Hob Definitive Edition
 * Mega Man Zero / ZX Legacy Collection
 * Sniper Elite III
@@ -818,7 +819,7 @@ Midway Arcade Treasures
 * River City: Tokyo Rumble
 * Bloodstained: Curse of the Moon
 * Transformers: Rise of the Dark Spark
-* Hyrule Warriors
+* Hyrule Warriors Legends
 * Castlevania: Lords of Shadow – Mirror of Fate
 * Young Justice: Legacy
 * The Legend of Legacy
