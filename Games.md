@@ -192,6 +192,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Final Fantasy Crystal Chronicles
 * Crash 4
 * Rune Factory 4 Special
+* Fire Emblem Warriors
 * Tennis World Tour
 * SparkLite
 * Moto Racer 4
@@ -610,7 +611,6 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Etrian Odyssey II: Heroes of Lagaard
 * Final Fantasy Crystal Chronicles: Ring of Fates
 * The World Ends With You
-* Fire Emblem: Shadow Dragon
 * Shin Megami Tensei: Devil Survivor
 * Shin Megami Tensei: Devil Survivor 2
 * Nine Hours, Nine Persons, Nine Doors
@@ -649,7 +649,8 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Smackdown vs Raw 2010
 
 ### Music
-Korg DS-10 Plus
+* Korg DS-10 Plus
+* Lego Rock Band
 
 ### KIDS
 * Personal Trainer: Math
@@ -829,7 +830,7 @@ Midway Arcade Treasures
 * Spider-Man: Edge of Time
 * Power Rangers Super Megaforce
 * Pokémon Rumble Blast
-* Shantae
+* Shantae and the Pirate's Curse
 * Sonic Lost World
 * Shakedown: Hawaii
 * Lego Batman 3
@@ -852,7 +853,6 @@ Midway Arcade Treasures
 * Disney Art Academy
 * Luigi's Mansion
 * Disney Magical World
-* Fire Emblem Warriors
 * Captain Toad: Treasure Tracker
 * 80's Overdrive
 * Miitopia
