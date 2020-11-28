@@ -3,8 +3,9 @@
 * Plugins
 * Filters
 * Interpolation defaults {{ foo || true }}
+* NoSuchMethod
 * Getters/Setters (Object.defineProperty)
-* Semantics
+* Semantic HTML
 * Flux
 
 ## Anti-Patterns
