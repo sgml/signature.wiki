@@ -652,6 +652,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 ### Music
 * Korg DS-10 Plus
 * Lego Rock Band
+* Rhapsody: A Musical Adventure
 
 ### KIDS
 * Personal Trainer: Math
