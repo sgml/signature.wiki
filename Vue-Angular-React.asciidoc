@@ -1,0 +1,19 @@
+## Patterns
+* Multiple Child components: slots
+* Plugins
+* Filters
+* Interpolation defaults {{ foo || true }}
+* Getters/Setters (Object.defineProperty)
+* Semantics
+* Flux
+
+## Anti-Patterns
+* Pub/Sub component APIs: $root, $watch, $emit, $parent, $once, $on, $off
+* Inlining: x-template
+* Force Update: $forceUpdate
+
+## References
+* https://dev.to/amcdnl/react-hooks-the-journey-of-mixins-to-hooks-2jch
+* https://dev.to/jinjiang/understanding-reactivity-in-vue-3-0-1jni
+* https://v3.vuejs.org/guide/a11y-semantics.html#labels
+* https://blog.logrocket.com/whats-new-in-vuex-4/
