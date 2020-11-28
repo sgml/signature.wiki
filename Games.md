@@ -1108,6 +1108,9 @@ Freedom Wars
 https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles#endnote_a
 
 ###  Co-Op
+* Uncharted 3
+* Gundam 3
+* Watchmen
 * Rayman Legends
 * The Legend of Spyro: Dawn of the Dragon
 * LittleBigPlanet
