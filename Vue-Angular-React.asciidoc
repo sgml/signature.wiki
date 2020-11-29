@@ -6,6 +6,7 @@
 * NoSuchMethod
 * Getters/Setters (Object.defineProperty)
 * Semantic HTML
+* Caching (CacheFactory/computed)
 * Flux
 
 ## Anti-Patterns
