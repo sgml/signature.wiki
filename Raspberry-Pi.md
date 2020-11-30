@@ -10,6 +10,11 @@
 * https://www.raspberrypi.org/forums/viewtopic.php?p=437084
 * https://www.raspberrypi.org/documentation/configuration/led_blink_warnings.md
 
+## Power Supply
+* https://news.ycombinator.com/item?id=20276832
+* https://raspberrypi.stackexchange.com/questions/100096/usb-powerbank-for-raspberry-pi-4
+* https://www.zdnet.com/article/raspberry-pi-4-wont-work-with-some-power-cables-due-to-its-usb-c-design-flaw/
+
 ## Cooling
 * https://core-electronics.com.au/tutorials/cooling-your-raspberry-pi.html
 * https://www.freva.com/2019/08/26/placing-heatsinks-on-the-raspberry-pi-4/
