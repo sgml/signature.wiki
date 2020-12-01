@@ -11,6 +11,11 @@
 * https://docs.github.com/en/rest/reference/activity#example-of-getting-an-atom-feed
 * https://docs.github.com/en/github/searching-for-information-on-github/searching-issues-and-pull-requests
 
+# Slack
+* https://get.slack.help/hc/en-us/articles/202528808-Search-in-Slack-#use-search-modifiers
+* https://slack.com/blog/productivity/automate-tasks-in-slack-with-workflow-builder
+* https://api.slack.com/messaging/webhooks
+
 # References
 * https://github.com/zloirock/core-js
 * http://www.drdobbs.com/tools/testing-complex-software-automatically/240169188
@@ -72,6 +77,5 @@
 * https://medium.com/@DuroSoft/why-crystal-is-the-most-promising-programming-language-of-2018-aad669d8344f
 * https://hackernoon.com/an-introduction-to-the-crystal-programming-language-b9e0222b5b5e?gi=a0cdc28a6014
 * https://www.oracle.com/corporate/features/jdk9-new-developer-features.html
-* https://get.slack.help/hc/en-us/articles/202528808-Search-in-Slack-#use-search-modifiers
 * https://docs.microsoft.com/en-us/cpp/dotnet/managed-types-cpp-cli?view=vs-2019
 * https://pawjershauge.blogspot.com/2010/03/clr-data-types-and-more.html
