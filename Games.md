@@ -807,6 +807,7 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 Midway Arcade Treasures
 
 ## 3DS
+* Adventure Time: The Secret of the Nameless Kingdom
 * Teenage Mutant Ninja Turtles: Danger of the Ooze
 * Pilotwings Resort
 * Samurai Warriors: Chronicles 3
@@ -818,9 +819,7 @@ Midway Arcade Treasures
 * Ridge Racer 3D
 * Ever Oasis
 * River City: Tokyo Rumble
-* Bloodstained: Curse of the Moon
 * Transformers: Rise of the Dark Spark
-* Hyrule Warriors Legends
 * Castlevania: Lords of Shadow – Mirror of Fate
 * Young Justice: Legacy
 * The Legend of Legacy
