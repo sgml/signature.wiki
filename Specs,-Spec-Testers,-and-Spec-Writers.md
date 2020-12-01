@@ -10,6 +10,25 @@
 * https://www.w3.org/People/howcome/
 * https://www.w3.org/People/Bos/
 
+## How-to
+* https://www.ietf.org/blog/how-read-rfc/
+
+## Requirements / User Stories
+* https://datatracker.ietf.org/doc/rfc1812/?include_text=1
+* https://datatracker.ietf.org/doc/rfc7084/?include_text=1
+* https://www.w3.org/TR/2007/NOTE-xquery-requirements-20070323/
+* https://www.w3.org/TR/xpath-full-text-10-requirements/
+* https://www.w3.org/TR/xquery-31-requirements/
+* https://www.w3.org/WAI/GL/low-vision-a11y-tf/wiki/User_stories_-_use_cases
+* https://www.w3.org/TR/2018/NOTE-web-payments-use-cases-20180719/
+* https://www.w3.org/TR/pwp-ucr/
+* http://microformats.org/wiki/process
+
+## Architecture Diagrams
+* https://www.oreilly.com/library/view/exist/9781449337094/ch04.html
+* https://tools.ietf.org/html/rfc6749
+* https://webdav.io/webdav/
+
 ## Consultants
 * https://www.quirksmode.org/donations.html
 * http://www.cssplay.co.uk/ads_page.html
