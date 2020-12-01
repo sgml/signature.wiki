@@ -12,7 +12,3 @@
     * https://developer.salesforce.com/blogs/2018/06/lets-talk-metadata-retrieval.html
     * https://powerofus.force.com/s/article/EDA-Entity-Relationship-Diagram
 * FileMan: http://www.modelright.com/products/screenshots/ModelReport.htm
-
-## Specs
-* https://www.w3.org/TR/2007/NOTE-xquery-requirements-20070323/
-* https://www.oreilly.com/library/view/exist/9781449337094/ch04.html
