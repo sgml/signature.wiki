@@ -26,7 +26,7 @@
 
 ## Architecture Diagrams
 * https://www.oreilly.com/library/view/exist/9781449337094/ch04.html
-* https://tools.ietf.org/html/rfc6749
+* https://www.ietf.org/rfc/rfc6749.txt
 * https://webdav.io/webdav/
 * https://www.ietf.org/rfc/rfc6250.txt
 
