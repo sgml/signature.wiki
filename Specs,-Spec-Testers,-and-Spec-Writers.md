@@ -28,6 +28,7 @@
 * https://www.oreilly.com/library/view/exist/9781449337094/ch04.html
 * https://tools.ietf.org/html/rfc6749
 * https://webdav.io/webdav/
+* https://www.ietf.org/rfc/rfc6250.txt
 
 ## Consultants
 * https://www.quirksmode.org/donations.html
