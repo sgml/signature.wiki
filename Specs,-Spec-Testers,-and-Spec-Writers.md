@@ -13,6 +13,9 @@
 ## How-to
 * https://www.ietf.org/blog/how-read-rfc/
 
+## Taxonomy Modeling
+* https://www.w3.org/TR/wai-aria/img/rdf_model
+
 ## Requirements / User Stories
 * https://datatracker.ietf.org/doc/rfc1812/?include_text=1
 * https://datatracker.ietf.org/doc/rfc7084/?include_text=1
