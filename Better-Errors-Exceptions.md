@@ -136,7 +136,7 @@ The constant that maps the URL of the API endpoint from the .env file to the sto
 ## Nuxt
 > Error: Child compilation failed
 
-Switching branches in git has caused a mismatch between the source and the compiled objects. Stop nuxt, remove the `.nuxt` folder and run `yarn build`
+Switching branches in git has caused a mismatch between the source and the compiled objects. Stop nuxt, kill the node process, remove the `.nuxt` folder, and run `yarn build`. Then run `yarn run dev`
  
 > Module build failed (from ./node_modules/vue-loader/lib/loaders/stylePostLoader.js):
 > TypeError: Cannot read property 'spaces' of undefined
