@@ -131,7 +131,7 @@ Run `alembic current`; if it is an empty string, then:
 ## Axios
 > TypeError: Cannot read property 'includes' of undefined
 
-The URL of the API endpoint is undefined; add it to the local constants declaration
+The constant that maps the URL of the API endpoint from the .env file to the store is undefined; add it to the local constants declaration
  
 ## Nuxt
 > Error: Child compilation failed
