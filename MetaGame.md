@@ -11,6 +11,7 @@
 * https://www.dummies.com/programming/how-to-add-collision-to-a-game-in-scratch/
 * https://www.youtube.com/watch?v=1euCFohZ014
 * https://en.scratch-wiki.info/wiki/Wall_Sensors
+* https://scratch.mit.edu/info/faq
 
 ## MakeCode
 * https://arcade.makecode.com/
