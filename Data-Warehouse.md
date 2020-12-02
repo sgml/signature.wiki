@@ -3,6 +3,10 @@
 * https://www.codeproject.com/Articles/1065295/SQL-Server-Table-and-Column-Naming-Conventions
 * http://www.nyu.edu/classes/jcf/CSCI-GA.2433-001_sp15/slides/session4/PracticalRelationalDatabaseDesign.pdf
 
+## Druid
+* https://github.com/apache/druid/blob/master/docs/querying/searchquery.md
+* https://druid.apache.org/faq
+
 ## Tutorials
 * https://www.codeproject.com/Articles/652108/Create-First-Data-WareHouse
 * https://www.codeproject.com/Articles/5163401/Database-for-Financial-Accounting-Application-II
