@@ -7,6 +7,12 @@ Pass the hat, don't complain
 Be the best, never stress
 SMS, peace and rest
 
+unincorpate, W-8,
+associate, constitute,
+follow the greats
+never hate....
+and just wait
+
 https://en.wikipedia.org/wiki/Scratchcard
 https://www.ftb.ca.gov/businesses/Exempt-organizations/
 https://www.ftb.ca.gov/forms/misc/927.pdf
