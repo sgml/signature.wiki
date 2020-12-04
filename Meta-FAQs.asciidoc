@@ -1,0 +1,7 @@
+"Why is some feature disabled by default"
+"Why doesn't some feature work in a specific browser" 
+"What is the difference between the old version and the new version" 
+"How do I upgrade something manually" 
+"What is the definition of this obscure term"
+"How do I manually install something"
+"Why should I choose this safe subset of features"
