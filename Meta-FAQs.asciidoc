@@ -15,3 +15,5 @@
 >"How do I test something in production that I cannot test in develop/UAT?"
 
 >"How do I test something that only happens once a year?"
+
+>"When do I need to use some HTTP header, and what are does each option do?"
