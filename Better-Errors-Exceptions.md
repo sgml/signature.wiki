@@ -164,6 +164,15 @@ You need to call an action to update the state properly. Update the data using m
 
 Your property is set in state, but not in a getter. Refresh the page after the change.
 
+## Localhost VM
+>VERR_INTNET_FLT_IF_NOT_FOUND
+
+Enable the Virtual Network Adapter or run docker-machine create foo to start from scratch
+
+>Is the server running on host "localhost" (127.0.0.1) and accepting connections on TCP/IP ####
+
+Start forwarding the port in question
+
 ## JS
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors
 
@@ -181,3 +190,6 @@ Your property is set in state, but not in a getter. Refresh the page after the c
 * https://github.com/marshmallow-code/marshmallow/blob/dev/docs/upgrading.rst
 * https://github.com/marshmallow-code/marshmallow/blob/dev/tests/test_deserialization.py
 * https://marshmallow.readthedocs.io/en/stable/_modules/marshmallow/exceptions.html
+
+## Virtualbox
+* https://dzone.com/articles/how-to-create-a-docker-machine-with-a-bridged-netw
