@@ -510,6 +510,10 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://docs.oracle.com/javase/7/docs/technotes/tools/share/unpack200.html
 * https://wiki.eclipse.org/Pack200
 
+## Serial Ports
+* https://www.oracle.com/java/technologies/java-communications-api.html
+* https://docs.microsoft.com/en-us/dotnet/api/system.io.ports.serialport?view=dotnet-plat-ext-5.0
+
 ## Data Modeling
 
 * http://developer.classpath.org/doc/java/util/Properties-source.html
