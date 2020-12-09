@@ -185,6 +185,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * The End is Nigh
 * Astral Chain
 * SteamWorld Heist: Ultimate Edition
+* Owlboy
 * Monster Boy and the Cursed Kingdom 
 * The Elder Scrolls V: Skyrim 
 * Cave Story+
