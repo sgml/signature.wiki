@@ -1,3 +1,10 @@
+## Definitions
+* https://www.xfinity.com/support/articles/performance-benefits-of-80211-technology
+* https://community.cisco.com/t5/small-business-wireless/wap4410n-what-does-b-g-n-mixed-mode-do-exactly/td-p/1782120
+* https://www.ciscopress.com/articles/article.asp?p=1349392&seqNum=3
+* https://support.apple.com/en-us/HT202068
+* https://www.xfinity.com/support/articles/performance-benefits-of-80211-technology
+
 ## Troubleshooting
 * https://help.amplifi.com/hc/en-us/articles/360015870373-Troubleshooting-AmpliFi-Stops-Broadcasting-a-Wi-Fi-Network-SSID-
 * https://www.accessagility.com/blog/why-ssid-hiding-is-not-secure
