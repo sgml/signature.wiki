@@ -540,6 +540,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Theatrhythm Final Fantasy
 
 ### Action
+* Aliens Infestation
 * Contra 4
 * Dragon Ball: Origins
 * Dragon Ball: Origins 2
@@ -567,8 +568,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Disney Planes ( UPC: 712725023508 )
 
 ### Platform
-* Sonic Rush
-* Sonic Colors
+* Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!!
 * Super Princess Peach
 * Dragon Ball Origins
 * Dragon Ball Origins 2
@@ -672,7 +672,6 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Disney Friends
 * DreamWorks Madagascar 3 & The Croods: Combo Pack
 * Ben 10 Triple Pack ( UPC: 879278320277 )
-* Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!
 
 
 ### DSiWARE
@@ -808,6 +807,7 @@ Midway Arcade Treasures
 
 ## 3DS
 * Adventure Time: The Secret of the Nameless Kingdom
+* Regular Show: Mordecai and Rigby in 8-Bit Land
 * Teenage Mutant Ninja Turtles: Danger of the Ooze
 * Pilotwings Resort
 * Samurai Warriors: Chronicles 3
