@@ -184,6 +184,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Ghostrunner
 * The End is Nigh
 * Astral Chain
+* Pumpkin Jack
 * SteamWorld Heist: Ultimate Edition
 * Owlboy
 * Monster Boy and the Cursed Kingdom 
