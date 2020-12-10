@@ -1,0 +1,12 @@
+## SDK
+* https://github.com/vitasdk
+* https://gamedevtodied.blogspot.com/2018/04/playstation-vita-ps-vita-getting-start.html
+* https://wololo.net/2016/11/23/vita-programming-tutorial-part-1-hello-world/
+
+## Deploying Code
+* https://www.codeproject.com/Articles/535325/Hello-World-on-the-PlayStation-Vita-Deploying-code
+* https://www.youtube.com/watch?v=FNZVHvmGOIE
+
+## Wikis
+* https://wiibrew.org/wiki/Homebrew_Browser
+* https://en.wikibooks.org/wiki/PSP_Development/Hello_World_Application
