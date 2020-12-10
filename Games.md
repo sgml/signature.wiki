@@ -182,6 +182,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 * Ghostrunner
+* The Turing Test
 * The End is Nigh
 * Astral Chain
 * Pumpkin Jack
