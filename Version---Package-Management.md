@@ -33,6 +33,22 @@
 * https://classic.yarnpkg.com/en/docs/yarnrc/
 * https://dev.to/loujaybee/yarn-and-the-dark-future-of-third-party-npm-clients-2ie3
 
+## npmrc
+* https://docs.npmjs.com/configuring-your-registry-settings-as-an-npm-enterprise-user
+* https://npm.community/t/login-adduser-doesnt-work-when-you-have-separate-accounts-for-different-scopes-in-the-same-registry/4941/4
+* http://npm.github.io/installation-setup-docs/installing/logging-in-and-out.html
+
+## public npm publish (registry.npmjs.org)
+* https://www.w3resource.com/npm/how-to-create-node-and-how-to-publish-and-update-a-package.php
+* https://gist.github.com/coolaj86/1318304/27bc153c639dbbb7dee17c16bf4d5108afe28b44
+* https://javascript.tutorialhorizon.com/2018/07/13/how-to-publish-a-package-on-npm/
+* https://blog.npmjs.org/post/111475741445/publishing-your-jquery-plugin-to-npm-the-quick
+* http://parseobjects.com/publish-vue-js-components-npm/
+
+## github npm publish
+* https://formidable.com/blog/2020/publish-npm-packages/
+* https://blog.dennisokeeffe.com/blog/2020-07-05-your-first-github-npm-package-in-five-minutes/
+
 ## Webpack
 
 * http://steveholgado.com/posts/rxjs-socketio-chat-app/
