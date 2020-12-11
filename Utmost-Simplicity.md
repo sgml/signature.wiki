@@ -59,6 +59,9 @@
 ## Simplest Directory
 1. http://bbb.org/
 
+## Simplest Deployment
+1. https://blog.lichter.io/posts/jamstack-nuxt-netlify/
+
 ## Simplest Non-Profit Site
 1. https://www.csb-cde.ca.gov/about/history/
 
