@@ -655,6 +655,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Rhythm Heaven
 * Tecmo Bowl: Kickoff
 * Smackdown vs Raw 2010
+* Metroid Prime Pinball 
 
 ### Music
 * Korg DS-10 Plus
@@ -818,7 +819,6 @@ Midway Arcade Treasures
 * Teenage Mutant Ninja Turtles: Danger of the Ooze
 * Pilotwings Resort
 * Samurai Warriors: Chronicles 3
-* Metroid Prime: Federation Force
 * Kirby Planet Robobot
 * Yoshi's New Island
 * Pokémon Rumble Blast
