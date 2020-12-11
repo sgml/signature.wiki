@@ -820,7 +820,7 @@ Midway Arcade Treasures
 * Pilotwings Resort
 * Samurai Warriors: Chronicles 3
 * Kirby Planet Robobot
-* Yoshi's New Island
+* WWE All Stars
 * Pokémon Rumble Blast
 * Heroes of Ruin
 * Ridge Racer 3D
