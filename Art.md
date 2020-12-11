@@ -179,3 +179,9 @@ Masta Ace - The Falling Season
 Young Dolph - King of Memphis
 Outlawz - Killuminati 2K11
 Chamillionaire - Reignfall
+Childish Gambino - 3.15.20
+KRS-One and Buckshot - Survival Skills
+Cashmere Cat - 9
+Statik Selektah - Extended Play
+Reks - Grey Hairs
+Termanology - Term Brady
