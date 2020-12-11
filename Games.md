@@ -238,9 +238,9 @@ Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-s
 ## WII
 https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_nunchuk/
 * X-Men Destiny
+* Conduit 2
 * Rodea the Sky Soldier -  ( UPC: 813633015156) https://www.gamestop.com/PickUpAtStore/Request/143248/695
 * Dragon Ball: Revenge of King Picollo - 0 ( UPC: 722674800235 ) http://www.ebgames.com/Catalog
-* Okami - 0 ( UPC: 013388350070 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=13117
 * Bully - 0 ( UPC: 710425342998 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=15306
 * Drawn to Life: The Next Chapter
 * Scooby-Doo and the Spooky Swamp
@@ -525,6 +525,10 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Final Fantasy XII: Revenant Wings
 * Glory Days 2
 * Pokémon Conquest
+
+### FPS
+* Moon
+* 9 Hours, 9 Persons, 9 Doors
 
 ### Point and Click
 * Secret Files: Tunguska
