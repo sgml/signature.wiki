@@ -13,3 +13,7 @@ https://consolehax.blogspot.com/2007/06/rk-swapper-code9-files-and-booting.html
 https://gamefaqs.gamespot.com/company/13014-nippon-ichi-software
 
 https://gamefaqs.gamespot.com/company/10608-atlus
+
+https://www.ifixit.com/Guide/PlayStation+2+Optical+Disc+Drive+Laser+Assembly+Replacement/1384
+
+https://www.ebay.com/sch/i.html?_nkw=ps2+laser+lens
