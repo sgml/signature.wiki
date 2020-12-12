@@ -509,7 +509,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 
 ## NINTENDO DS
 ### Strategy
-* Pokemon Conquest
+* Sid Meier's Civilization Revolution
 * Valkyrie Profile: Covenant of the Plume
 * Super Robot Taisen OG Saga: Endless Frontier
 * Big Brain Academy
@@ -575,6 +575,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Disney Planes ( UPC: 712725023508 )
 
 ### Platform
+* Wreck-it-Ralph
 * Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!!
 * Super Princess Peach
 * Dragon Ball Origins
