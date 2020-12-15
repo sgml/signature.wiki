@@ -182,6 +182,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 * Ghostrunner
+* Assassin's Creed The Rebel Collection
 * The Turing Test
 * The End is Nigh
 * Astral Chain
@@ -815,6 +816,7 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 Midway Arcade Treasures
 
 ## 3DS
+* Fantasy Life
 * Adventure Time: The Secret of the Nameless Kingdom
 * Regular Show: Mordecai and Rigby in 8-Bit Land
 * Teenage Mutant Ninja Turtles: Danger of the Ooze
@@ -827,14 +829,11 @@ Midway Arcade Treasures
 * Ridge Racer 3D
 * Ever Oasis
 * River City: Tokyo Rumble
-* Transformers: Rise of the Dark Spark
 * Castlevania: Lords of Shadow – Mirror of Fate
-* Young Justice: Legacy
 * The Legend of Legacy
 * The Alliance Alive
 * Project X Zone
 * Tom Clancy's Ghost Recon: Shadow Wars
-* Legna Tactica
 * Code Name S.T.E.A.M
 * Spider-Man: Edge of Time
 * Power Rangers Super Megaforce
@@ -842,37 +841,30 @@ Midway Arcade Treasures
 * Shantae and the Pirate's Curse
 * Sonic Lost World
 * Shakedown: Hawaii
-* Lego Batman 3
 * Deca Sports Extreme
 * Rodea the Sky Soldier
 * Spongebob Squarepants: Plankton's Robotic Revenge
-* Blaster Master Zero
 * Gunman Clive 2
 * Detective Pikachu
 * Super Mario Maker
 * Kirby: Triple Deluxe
 * Giana Sisters
 * Henry Hatsworth
-* Simpsons
 * Legend of Spyro
-* Sonic Colors
 * Bit.Trip Collection
 * Mario & Sonic at the Rio 2016 Olympic Games
 * Ultimate NES Remix
 * Disney Art Academy
-* Luigi's Mansion
 * Disney Magical World
 * Captain Toad: Treasure Tracker
 * 80's Overdrive
 * Miitopia
 * Radiant Historia
 * Farming Simulator
-* Fantasy Life
 * Ace Combat: Assault Horizon Legacy 
 * Langrisser Re:Incarnation Tensei
 * Shadows of Valentia
 * Epic Mickey: Power of Illusion
-* Luigi's Mansion: Dark Moon
 * Bravely Default
 * Professor Layton vs. Phoenix Wright: Ace Attorney
 * River City: Knights of Justice
