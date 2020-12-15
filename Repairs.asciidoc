@@ -4,6 +4,9 @@
 * Unscrew all screws on the old switches
 * Unscrew screws attached to the new switches
 ### Reinstall
-* Skip lining up inner screws
-* Line up outer screws to plate and screw the new light switches into the plate first
+* Line up the inner screws to the box and screw the new light switches into the holes using short screws
+* Line up the outer screws to plate and screw the new light switches into the plate using long screws
 * Screw the plate into the wall
+
+## RAM
+* https://www.windowscentral.com/how-upgrade-ram-your-lenovo-ideapad-flex-14
