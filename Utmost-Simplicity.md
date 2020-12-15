@@ -198,6 +198,7 @@ https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-appli
 ## Simplest Stylesheets
 * https://www.w3.org/StyleSheets/base.css
 * http://www.csszengarden.com/013/013.css
+* https://meyerweb.com/eric/css/edge/main.css
 * https://oddmuse.org/wiki/Cascading_Style_Sheet
 * https://stuffandnonsense.co.uk
 * https://backbonejs.org
