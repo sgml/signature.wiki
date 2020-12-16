@@ -173,6 +173,10 @@ Your property is set in state, but not in a getter. Refresh the page after the c
 
 Kill all the node processes
 
+>Google Auth does not redirect
+
+Incognito Mode does not work with Google Auth
+
 ## Localhost VM
 >VERR_INTNET_FLT_IF_NOT_FOUND
 
