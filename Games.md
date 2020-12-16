@@ -195,7 +195,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Raji: An Ancient Epic
 * Final Fantasy Crystal Chronicles
 * Crash 4
-* Rune Factory 4 Special
 * Fire Emblem Warriors
 * Tennis World Tour
 * SparkLite
@@ -817,6 +816,9 @@ Midway Arcade Treasures
 
 ## 3DS
 * Fantasy Life
+* Zero Escape: Virtue's Last Reward
+* Rune Factory 4
+* Poochy & Yoshi's Woolly World
 * Adventure Time: The Secret of the Nameless Kingdom
 * Regular Show: Mordecai and Rigby in 8-Bit Land
 * Teenage Mutant Ninja Turtles: Danger of the Ooze
