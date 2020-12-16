@@ -7,8 +7,13 @@
 6. Use wikimedia commons for SVG letters to splice into logos. For example: svg "letter w" site:commons.wikimedia.org
 7. Use bootstrap components for rapid prototyping
 
+## Regex Utils
+### SVG encoding
+<pre>
+('<text x="0" y="0" alignment-baseline="middle" font-size="12" stroke-width="0" stroke="#000" text-anchor="middle">HueLink</text>').replace(/</g,'%3C').replace(/"/g,"'").replace(/>/g,'%3E')
+</pre>
 
-**References**
+## References
 
 * https://www.sitepoint.com/expressions-javascript/
 
