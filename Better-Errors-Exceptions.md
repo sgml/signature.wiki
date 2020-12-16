@@ -137,7 +137,11 @@ The constant that maps the URL of the API endpoint from the .env file to the sto
 > Error: Child compilation failed
 
 Switching branches in git has caused a mismatch between the source and the compiled objects. Stop nuxt, kill the node process, remove the `.nuxt` folder, and run `yarn build`. Then run `yarn run dev`
- 
+
+> @foo not found in registry.npmjs.org
+
+Permissions error. Clone the repo and run yarn link in the repo, then run yarn link "@foo" in the web project
+
 > Module build failed (from ./node_modules/vue-loader/lib/loaders/stylePostLoader.js):
 > TypeError: Cannot read property 'spaces' of undefined
 
@@ -163,6 +167,11 @@ You need to call an action to update the state properly. Update the data using m
 > Property or method "foo" is not defined on the instance but referenced during render
 
 Your property is set in state, but not in a getter. Refresh the page after the change.
+
+## Localhost NodeJS Server
+>Loading status bar message stays forever
+
+Kill all the node processes
 
 ## Localhost VM
 >VERR_INTNET_FLT_IF_NOT_FOUND
