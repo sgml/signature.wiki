@@ -231,6 +231,7 @@ https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-appli
 * https://www.reddit.com/wiki/search
 * http://help.bing.microsoft.com/#apex/18/en-us/10002/0
 * https://yandex.com/support/search/how-to-search/advanced-search.html
+* https://www.linkedin.com/help/linkedin/answer/1615/add-change-edit-or-delete-your-linkedin-profile-photo?lang=en
 
 ## Simplest REPLs
 * https://jsfiddle.net/twophayse/ay6rkLwt/
