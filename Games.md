@@ -874,6 +874,7 @@ Midway Arcade Treasures
 
 ## PS4/Xbox1
 * Shantae: Risky's Revenge
+* Huntdown
 * Star Wars: Squadrons
 * Nier: Automata
 * Final Fantasy Type-0 HD
