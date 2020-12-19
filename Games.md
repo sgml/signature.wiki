@@ -873,6 +873,8 @@ Midway Arcade Treasures
 * Kirby's Blowout Blast
 
 ## PS4/Xbox1
+* Shantae: Risky's Revenge
+* Star Wars: Squadrons
 * Nier: Automata
 * Final Fantasy Type-0 HD
 * Trine: Ultimate Collection
