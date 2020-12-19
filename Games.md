@@ -184,6 +184,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * A Hat in Time
 * Samurai Jack: Battle Through Time
 * Assassin's Creed: The Rebel Collection
+* Dragon Quest Builders
 * Rocket League
 * Dead by Daylight
 * Trials of Mana
