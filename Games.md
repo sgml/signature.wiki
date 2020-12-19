@@ -592,21 +592,18 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 
 ### Adventure
 * Kingdom Hearts 358/2 Days
-* Zelda: The Phantom Hourglass ( UPC: 045496739461 )
-* Zelda: Spirit Tracks
 * Mario &amp; Luigi: Partners in Time
 * Mario &amp; Luigi: Bowser's Inside Story
-* Lunar Knights
-* Heroes of Mana
-* LEGO Batman 3
-* LEGO Marvel Super Heroes: Universe in Peril ( UPC: 883929319794 )
+* Lego Marvel Super Heroes: Universe in Peril ( UPC: 883929319794 )
 * Lego Indiana Jones: The Original Adventures
 * Kirby: Mass Attack
-* Ghost Trick: Phantom Detective
 * Solatorobo: Red the Hunter
 
 
 ### RPG
+* Lufia: Curse of the Sinistrals
+* Nine Hours, Nine Persons, Nine Doors
+* Dawn of Discovery
 * Black Sigil: Blade of the Exiled
 * Nostalgia
 * How to Train Your Dragon
@@ -626,8 +623,6 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * The World Ends With You
 * Shin Megami Tensei: Devil Survivor
 * Shin Megami Tensei: Devil Survivor 2
-* Nine Hours, Nine Persons, Nine Doors
-* Dawn of Discovery
 * Valkyrie Profile
 * Golden Sun DS
 * Dawn of Heroes
@@ -638,7 +633,6 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Final Fantasy: The 4 Heroes of Light
 * Infinite Space
 * Golden Sun: Dark Dawn
-* Nine Hours, Nine Persons, Nine Doors
 
 ### Simulation
 * IL-2 Sturmovik: Birds of Prey
