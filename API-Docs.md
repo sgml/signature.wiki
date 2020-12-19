@@ -10,6 +10,9 @@
 
 * https://docs.github.com/en/rest/reference/activity#example-of-getting-an-atom-feed
 * https://docs.github.com/en/github/searching-for-information-on-github/searching-issues-and-pull-requests
+* https://github.com/octokit/core.js#readme
+* https://medium.com/@jpoehnelt/secrets-sync-github-action-d185963f4f3e
+
 
 # Slack
 * https://get.slack.help/hc/en-us/articles/202528808-Search-in-Slack-#use-search-modifiers
