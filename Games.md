@@ -186,6 +186,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Assassin's Creed: The Rebel Collection
 * Rocket League
 * Dead by Daylight
+* Trials of Mana
 * The Turing Test
 * The End is Nigh
 * Astral Chain
