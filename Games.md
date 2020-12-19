@@ -181,8 +181,10 @@ http://www.amazon.com/dp/B0001VNNE8/
 Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
-* Ghostrunner
-* Assassin's Creed The Rebel Collection
+* A Hat in Time
+* Assassin's Creed: The Rebel Collection
+* Rocket League
+* Dead by Daylight
 * The Turing Test
 * The End is Nigh
 * Astral Chain
