@@ -880,7 +880,6 @@ Midway Arcade Treasures
 * Final Fantasy Type-0 HD
 * Trine: Ultimate Collection
 * Mafia: Trilogy
-* Desperados III
 * The Witness
 * Shadow Tactics: Blades of the Shogun
 * Transformers Devastation
@@ -899,17 +898,14 @@ Midway Arcade Treasures
 * A Hat in Time
 * Sonic Mania Plus
 * Sonic Forces
-* Disney Classics: Aladdin / Lion King
 * Celeste
 * Wasteland 2
 * Broken Age
 * Shaq Fu: A Legend Reborn
-* Ghostbusters: The Video Game Remastered
 * XCOM 2 Collection
 * Valkyria Chronicles 4
 * Shantae: Half-Genie Hero - Ultimate Edition
 * Shantae and the Seven Sirens
-* Guacamelee! 2
 * Indivisible
 * Deus Ex: Mankind Divided
 * Project CARS
