@@ -818,6 +818,8 @@ Midway Arcade Treasures
 * Zero Escape: Virtue's Last Reward
 * Rune Factory 4
 * Poochy & Yoshi's Woolly World
+* Pac-Man and Galaga Dimensions
+* Frogger 3D
 * Adventure Time: The Secret of the Nameless Kingdom
 * Regular Show: Mordecai and Rigby in 8-Bit Land
 * Teenage Mutant Ninja Turtles: Danger of the Ooze
@@ -871,6 +873,13 @@ Midway Arcade Treasures
 * River City: Knights of Justice
 * RPG Maker Fes
 * Kirby's Blowout Blast
+
+## 3DS eShop
+* Monster Shooter
+* Starship Damry
+* Dementium Remastered
+* Code of Princess
+
 
 ## PS4/Xbox1
 * Shantae: Risky's Revenge
