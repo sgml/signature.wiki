@@ -879,7 +879,12 @@ Midway Arcade Treasures
 * Starship Damry
 * Dementium Remastered
 * Code of Princess
-
+* ExCave
+* Iron Combat
+* Liberation Maiden
+* Moon Chronicles
+* Nano Assault EX
+* Amazing Spider-Man
 
 ## PS4/Xbox1
 * Shantae: Risky's Revenge
