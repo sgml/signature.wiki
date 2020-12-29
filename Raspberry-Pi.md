@@ -10,6 +10,9 @@
 * https://www.raspberrypi.org/forums/viewtopic.php?p=437084
 * https://www.raspberrypi.org/documentation/configuration/led_blink_warnings.md
 
+## Updating
+* https://www.raspberrypi.org/documentation/hardware/raspberrypi/booteeprom.md
+
 ## Power Supply
 * https://news.ycombinator.com/item?id=20276832
 * https://raspberrypi.stackexchange.com/questions/100096/usb-powerbank-for-raspberry-pi-4
