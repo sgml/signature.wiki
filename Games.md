@@ -814,6 +814,7 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 Midway Arcade Treasures
 
 ## 3DS
+* Yo-kai Watch Blasters
 * Fantasy Life
 * Zero Escape: Virtue's Last Reward
 * Rune Factory 4
