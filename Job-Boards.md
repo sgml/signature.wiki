@@ -47,6 +47,12 @@ Organize team members to focus on scope, schedule, priority
 Mentor and Motivate team members
 Review design frameworks and methodologies
 
+## BS
+* Kinesiology
+* Accounting
+* Photography
+* Graphic Design
+
 ## AA/AS
 kinesiology
 photography
