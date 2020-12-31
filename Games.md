@@ -580,6 +580,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Disney Planes ( UPC: 712725023508 )
 
 ### Platform
+* Henry Hatsworth
 * Wreck-it-Ralph
 * Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!!
 * Super Princess Peach
@@ -817,6 +818,8 @@ Midway Arcade Treasures
 * Yo-kai Watch Blasters
 * Fantasy Life
 * Zero Escape: Virtue's Last Reward
+* Rodea the Sky Soldier
+* Spongebob Hero Pants
 * Rune Factory 4
 * Poochy & Yoshi's Woolly World
 * Pac-Man and Galaga Dimensions
@@ -825,7 +828,6 @@ Midway Arcade Treasures
 * Regular Show: Mordecai and Rigby in 8-Bit Land
 * Teenage Mutant Ninja Turtles: Danger of the Ooze
 * Pilotwings Resort
-* Samurai Warriors: Chronicles 3
 * Kirby Planet Robobot
 * WWE All Stars
 * Pokémon Rumble Blast
@@ -842,18 +844,13 @@ Midway Arcade Treasures
 * Spider-Man: Edge of Time
 * Power Rangers Super Megaforce
 * Pokémon Rumble Blast
-* Shantae and the Pirate's Curse
 * Sonic Lost World
 * Shakedown: Hawaii
 * Deca Sports Extreme
-* Rodea the Sky Soldier
-* Spongebob Squarepants: Plankton's Robotic Revenge
-* Gunman Clive 2
 * Detective Pikachu
 * Super Mario Maker
 * Kirby: Triple Deluxe
 * Giana Sisters
-* Henry Hatsworth
 * Legend of Spyro
 * Bit.Trip Collection
 * Mario & Sonic at the Rio 2016 Olympic Games
@@ -869,13 +866,13 @@ Midway Arcade Treasures
 * Langrisser Re:Incarnation Tensei
 * Shadows of Valentia
 * Epic Mickey: Power of Illusion
-* Bravely Default
-* Professor Layton vs. Phoenix Wright: Ace Attorney
 * River City: Knights of Justice
 * RPG Maker Fes
 * Kirby's Blowout Blast
 
 ## 3DS eShop
+* Shantae and the Pirate's Curse
+* Gunman Clive 2
 * Monster Shooter
 * Starship Damry
 * Dementium Remastered
