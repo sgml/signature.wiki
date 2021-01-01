@@ -818,9 +818,8 @@ Midway Arcade Treasures
 * Yo-kai Watch Blasters
 * Fantasy Life
 * Zero Escape: Virtue's Last Reward
-* Sonic Lost World
 * Rodea the Sky Soldier
-* Spongebob HeroPants
+* Spongebob Hero Pants
 * Rune Factory 4
 * Poochy & Yoshi's Woolly World
 * Pac-Man and Galaga Dimensions
@@ -844,6 +843,8 @@ Midway Arcade Treasures
 * Code Name S.T.E.A.M
 * Spider-Man: Edge of Time
 * Power Rangers Super Megaforce
+* Pokémon Rumble Blast
+* Sonic Lost World
 * Shakedown: Hawaii
 * Deca Sports Extreme
 * Detective Pikachu
@@ -1243,6 +1244,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 ### PSN
 ========
 https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games
+* Beyond Good and Evil HD
 * Freedom Cry
 * Abyss Odyssey
 * Dead Nation
