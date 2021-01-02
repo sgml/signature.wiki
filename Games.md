@@ -815,6 +815,7 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 Midway Arcade Treasures
 
 ## 3DS
+* Skylanders (https://www.ebay.com/sch/i.html_nkw=skylanders%20adventure%20starter%20pack%20bulk%203ds)
 * Yo-kai Watch Blasters
 * Fantasy Life
 * Zero Escape: Virtue's Last Reward
