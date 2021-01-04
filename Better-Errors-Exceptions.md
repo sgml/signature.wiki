@@ -74,6 +74,10 @@ Install the plugin:
 
     sls plugin install -n serverless-python-requirements --stage develop
 
+Confirm it is installed:
+
+    npm list | grep serverless
+
 >SQLAlchemy Invalidrequesterror: 
 
 Fix the constructor call that references the table class to use named parameters
