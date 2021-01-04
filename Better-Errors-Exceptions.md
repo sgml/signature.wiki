@@ -171,6 +171,14 @@ Use git clone to download the private source, run npm link in the repo root path
 * https://docs.gitlab.com/ee/user/packages/npm_registry/
 * https://joegornick.com/2019/04/15/yarn-with-private-npm-registries-and-authentication/
 
+## NPM
+>expecting a function but got [object Object]
+
+Newer JS syntax in a dependency module is conflicting with old JS syntax in a dependent module
+
+   rm -rf node_modules
+   npm install
+
 ## Nuxt
 > Error: Child compilation failed
 
