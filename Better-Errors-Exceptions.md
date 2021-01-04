@@ -59,7 +59,14 @@ Define the variable a default value outside of an `if` statement
 
 >pg_config not found
 
-pip install psycopg2-binary
+Postgres library and python bindings are not installed. Run the following:
+
+    sudo apt-get install libpq-dev
+    pip install psycopg2-binary
+
+>Running setup.py install for cffi ... error
+
+libffi is not installed. Run apt-cache search libffi | grep dev, then install one of the packages
 
 >SQLAlchemy Invalidrequesterror: 
 
