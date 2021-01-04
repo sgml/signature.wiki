@@ -223,6 +223,10 @@ Kill all the node processes
 
 Incognito Mode does not work with Google Auth
 
+>path not found
+
+    PATH=${PATH%:\/home\/wrong\/dir\/}
+
 ## Localhost VM
 >VERR_INTNET_FLT_IF_NOT_FOUND
 
