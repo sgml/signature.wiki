@@ -57,6 +57,10 @@ Pass a list or an array rather than a dict or object
 
 Define the variable a default value outside of an `if` statement
 
+>pg_config not found
+
+pip install psycopg2-binary
+
 >SQLAlchemy Invalidrequesterror: 
 
 Fix the constructor call that references the table class to use named parameters
