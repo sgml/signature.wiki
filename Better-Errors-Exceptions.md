@@ -68,6 +68,12 @@ Postgres library and python bindings are not installed. Run the following:
 
 libffi is not installed. Run apt-cache search libffi | grep dev, then install one of the packages
 
+>Serverless plugin "serverless-python-requirements" not found
+
+Install the plugin:
+
+    sls plugin install -n serverless-python-requirements --stage develop
+
 >SQLAlchemy Invalidrequesterror: 
 
 Fix the constructor call that references the table class to use named parameters
