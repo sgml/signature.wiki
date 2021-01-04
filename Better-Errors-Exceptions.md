@@ -142,6 +142,11 @@ The constant that maps the URL of the API endpoint from the .env file to the sto
 
 node-gyp is not installed; run `sudp apt-get install -y node-gyp` then retry
 
+> node-gyp print error
+
+sudo apt-get install python2-7
+yarn config set python /usr/bin/python2.7
+
 > 404 for scoped private package
 
 Use git clone to download the private source, run npm link in the repo root path, then run npm link @foo/bar in the main repo root path and remove the dependencies from the package.json file
