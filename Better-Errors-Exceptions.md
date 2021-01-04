@@ -138,6 +138,13 @@ The constant that maps the URL of the API endpoint from the .env file to the sto
 
 node-gyp is not installed; run `sudp apt-get install -y node-gyp` then retry
 
+> 404 for scoped private package
+
+Use git clone to download the private source, run npm link in the repo root path, then run npm link @foo/bar in the main repo root path and remove the dependencies from the package.json file
+
+* https://docs.gitlab.com/ee/user/packages/npm_registry/
+* https://joegornick.com/2019/04/15/yarn-with-private-npm-registries-and-authentication/
+
 ## Nuxt
 > Error: Child compilation failed
 
