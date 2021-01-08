@@ -33,7 +33,16 @@
 
 1. https://www.ifixit.com/Guide/PlayStation+2+Optical+Disc+Drive+Lens+Cleaning/1331
 
+## Battery Bank
+
+https://www.gamefly.com/product/kmd-universal-emergency-battery-bank/5022557
+
+## Saturn Controller for PC
+
+https://www.gamefly.com/product/cirka-saturn-style-usb-controller-for-pc-mac-black/5024168
+
 ## Flourescent Lights
+
 https://www.wikihow.com/Test-Fluorescent-Bulbs
 
 https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-Appr/
