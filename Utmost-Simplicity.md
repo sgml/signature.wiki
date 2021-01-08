@@ -221,6 +221,9 @@ https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-appli
 ## Simplest Drag and Drop
 * https://www.quirksmode.org/js/dragdrop.html
 
+## Simplest Advertising Model
+* https://biblehub.com
+
 ## Simplest Advanced Search Forms
 * https://www.google.com/advanced_search
 * https://search.yahoo.com//web/advanced
