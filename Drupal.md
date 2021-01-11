@@ -7,6 +7,10 @@
 * https://api.drupal.org/api/drupal/core%21CHANGELOG.txt/8.2.x
 * https://www.drupal.org/to-be-migrated
 
+### Release Cycle
+* https://www.drupal.org/about/core/policies/core-release-cycles/drupal-core-release-cycle-major-minor-and-patch-releases
+* https://www.drupal.org/psa-2020-06-24
+
 ### Symfony
 * https://bref.sh/docs/frameworks/symfony.html
 * https://opensenselabs.com/blog/articles/serverless-computing-drupal
@@ -401,6 +405,7 @@
 
 ## Repos
 * https://git.drupalcode.org/project/usajobs/blob/HEAD/README.txt
+
 ## Wordpress vs Drupal
 * https://uit.stanford.edu/guide/website/dept-group/wordpress-or-stanfordsites
 * https://www.acquia.com/blog/benefits-drupal-vs-wordpress-higher-education-institutions
