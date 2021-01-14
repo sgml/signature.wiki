@@ -499,6 +499,9 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://support.microsoft.com/en-us/help/315533/how-to-validate-an-xml-document-by-using-dtd-xdr-or-xsd-in-visual-basi
 * http://www.mulesoft.org/schema/mule/oauth2/mule-oauth2.xsd
 
+## Auth
+* https://www.keycloak.org/docs/latest/server_admin/
+
 ## Pattern Matching
 * http://www.tbray.org/ongoing/When/200x/2003/03/16/XML-Prog
 
