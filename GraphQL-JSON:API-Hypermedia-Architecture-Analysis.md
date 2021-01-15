@@ -107,5 +107,8 @@ https://medium.com/atheros/graphql-quick-tip-how-to-pass-variables-into-a-mutati
 * http://www.opensearchserver.com/documentation/api_v1/README.md
 * https://developer.avid.com/ctms/hal_intro.html
 
+## JSON-Patch
+* https://cassiomolin.com/2019/08/08/comparing-json-documents-in-java-with-jsonp/
+
 ## AsyncAPI
 * https://www.asyncapi.com/docs/specifications/2.0.0/#channelItemObject
