@@ -1417,6 +1417,10 @@ Format:2xx0xx000
 * https://success.salesforce.com/answers?id=90630000000gyh3AAA
 * https://success.salesforce.com/ideaView?id=08730000000ZEucAAG
 * https://success.salesforce.com/ideaview?id=08730000000BrApAAK
+
+## Gov Cloud
+* https://help.salesforce.com/articleView?id=000331188&type=1&mode=1
+* https://www.mikearthur.net/oauth-2-0-authorisation-with-jwt-bearer-flow
 * https://www.us-cert.gov/sites/default/files/publications/Cloud_Security_Guidance-.gov_Cloud_Security_Baseline.pdf
 
 ## Release Notes
