@@ -181,6 +181,7 @@ http://www.amazon.com/dp/B0001VNNE8/
 Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
+* The World Ends with You: Final Remix
 * A Hat in Time
 * Samurai Jack: Battle Through Time
 * Assassin's Creed: The Rebel Collection
@@ -593,6 +594,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Power Rangers Samurai
 
 ### Adventure
+* Spectrobes: Beyond the Portals
 * Kingdom Hearts 358/2 Days
 * Mario &amp; Luigi: Partners in Time
 * Mario &amp; Luigi: Bowser's Inside Story
