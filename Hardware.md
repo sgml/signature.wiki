@@ -25,7 +25,7 @@
 1. https://www.newegg.com/silicon-power-model-sp010tbphda60s3k-1tb/p/N82E16822301022
 
 ## Antenna
-
+1. https://cordcutter.plex.tv/hardware-for-cord-cutters/choose-the-right-over-the-air-antenna/
 1. https://www.instructables.com/id/Indoors-Fractal-HDTV-Antenna/
 1. https://www.wikihow.com/Build-Antennas
 
