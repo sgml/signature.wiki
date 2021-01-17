@@ -39,6 +39,9 @@
 ## Printers
 1. https://files.support.epson.com/htmldocs/pho22_/pho22_rf/gloss.htm
 
+## Streaming
+1. https://thestreamable.com/live-tv-streaming/comparison
+
 ## Cultures
 1. http://onlineslangdictionary.com/
 1. https://www.irs.gov/newsroom/tax-quotes
