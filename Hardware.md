@@ -20,6 +20,9 @@
 1. https://geoffthegreygeek.com/how-do-i-connect-a-vcr-to-a-flat-screen-tv/
 1. http://content.etilize.com/User-Manual/1027013087.pdf
 
+## Embedded
+1. http://layers.openembedded.org/layerindex/branch/master/layers/
+
 ## HDD
 
 1. https://www.newegg.com/silicon-power-model-sp010tbphda60s3k-1tb/p/N82E16822301022
