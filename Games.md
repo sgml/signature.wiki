@@ -553,7 +553,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Theatrhythm Final Fantasy
 
 ### Action
-* Justice League Heroes
+* Spider-Man 3
 * Aliens Infestation
 * Contra 4
 * Dragon Ball: Origins
@@ -599,7 +599,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Lego Indiana Jones: The Original Adventures
 * Kirby: Mass Attack
 * Solatorobo: Red the Hunter
-
+* Bee Movie Game
 
 ### RPG
 * Lufia: Curse of the Sinistrals
@@ -815,6 +815,7 @@ Midway Arcade Treasures
 
 ## 3DS
 * Skylanders (https://www.ebay.com/sch/i.html_nkw=skylanders%20adventure%20starter%20pack%20bulk%203ds)
+* Skylanders SuperChargers Racing
 * Yo-kai Watch Blasters
 * Fantasy Life
 * Zero Escape: Virtue's Last Reward
