@@ -553,6 +553,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Theatrhythm Final Fantasy
 
 ### Action
+* Justice League Heroes
 * Aliens Infestation
 * Contra 4
 * Dragon Ball: Origins
@@ -560,8 +561,6 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Mega Man Zero Collection
 * de Blob 2
 * Retro Game Challenge
-* Bleach: Blade of Fate
-* Bleach: The 3rd Phantom
 * Ninja Gaiden: Dragon Sword
 * Spider-Man: The Battle for New York
 * Mini Ninjas
@@ -585,8 +584,6 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Wreck-it-Ralph
 * Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!!
 * Super Princess Peach
-* Dragon Ball Origins
-* Dragon Ball Origins 2
 * Kirby: Canvas Course
 * Yoshi's Island
 * Castlevania
