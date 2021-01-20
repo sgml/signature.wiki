@@ -72,7 +72,7 @@ libffi is not installed. Run apt-cache search libffi | grep dev, then install on
 
 Install the plugin:
 
-    sls plugin install -n serverless-python-requirements --stage develop
+    sls plugin install -n serverless-python-requirements -p 8000 --stage develop 
 
 Confirm it is installed:
 
