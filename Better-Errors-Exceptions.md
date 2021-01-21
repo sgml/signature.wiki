@@ -118,6 +118,10 @@ Return a valid JSON object rather than a dictionary from the method bound to the
 
 Add this uuid to the table in question
 
+>'UUID' object has no attribute 'openapi_types'
+
+Use str(foo_uuid) to convert the UUID from an object to a string
+
 > TypeError: byte indices must be integers or slices, not str
 
 Convert the HTTP byte stream to JSON, using .json() for requests or .get_json() for Flask. Use foo.keys() to check for a key before referencing it, e.g. foo["bar"]
