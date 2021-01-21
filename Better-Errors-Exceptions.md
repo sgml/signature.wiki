@@ -176,7 +176,8 @@ Use git clone to download the private source, run npm link in the repo root path
 
 Newer JS syntax in a dependency module is conflicting with old JS syntax in a dependent module
 
-   rm -rf node_modules
+   rm -rf ./node_modules
+   rm -rf ~/.node_modules
    npm install
 
 ## Nuxt
