@@ -241,6 +241,12 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## WII U
 Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
 
+Project Zero: Maiden of Black Water
+
+Affordable Space Adventures (Wii U eShop)
+
+Tokyo Mirage Sessions #FE
+
 ## WII
 https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_nunchuk/
 * X-Men Destiny
