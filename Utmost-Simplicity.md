@@ -29,6 +29,7 @@
 
 ## Simplest License Terms
 1. https://www.sitepoint.com/creative-commons-sources/
+1. https://www.vectorportal.com/
 
 ## Simplest Cartoon
 1. https://upload.wikimedia.org/wikipedia/commons/f/fd/Animated_pendulum.svg
