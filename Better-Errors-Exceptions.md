@@ -178,7 +178,7 @@ Newer JS syntax in a dependency module is conflicting with old JS syntax in a de
 
    rm -rf ./node_modules
    rm -rf ~/.node_modules
-   npm uninstall -g serverless
+   sudo npm uninstall -g serverless
    npm install
 
 ## Nuxt
