@@ -90,6 +90,10 @@ Downgrade Postgres from 12 to 11
 
 The request JSON is improperly formatted
 
+>werkzeug routing error at the beginning of the stack trace
+
+Upgrade from 0.15.4 to to a later version.
+
 >AttributeError: 'NoneType' object has no attribute 'get_meta': 
 
 If SQLAlchemy, the query returned no records; otherwise the dot notation parent object does not exist
