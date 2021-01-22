@@ -149,11 +149,13 @@ The string literal needs double quotes with nested single quotes or vice versa:
 
 > List index out of range
 
-The existence check needs to be done
-   if foo:
-       bar = foo[0]
-   else:
-       bar = {}
+Do an existence check on the list before referencing its index, then default if it does not exist:
+
+    if foo:
+        bar = foo[0]
+    else:
+        bar = {}
+
 ### botocore exceptions
 >Invalid type for parameter SecretId
 
