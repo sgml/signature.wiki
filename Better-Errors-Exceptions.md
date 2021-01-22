@@ -120,7 +120,7 @@ The environment variable is not defined; define it and restart the server
 
 >Secrets Manager can't find the specified secret.
 
-The environment variable is not capitalized correctly
+The environment variable `FOO` has a value that not match the name in Secrets Manager. Use `echo $FOO` to check, and `unset FOO` to delete
 
 >Exception: uuid not found: 5ece90e9-a37f-464b-8deb-291f7d91636e
 
