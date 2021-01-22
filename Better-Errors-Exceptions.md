@@ -118,7 +118,11 @@ Return a valid JSON object rather than a dictionary from the method bound to the
 
 The environment variable is not defined; define it and restart the server
 
->Exception: entity_uuid not found: 5ece90e9-a37f-464b-8deb-291f7d91636e
+>Secrets Manager can't find the specified secret.
+
+The environment variable is not capitalized correctly
+
+>Exception: uuid not found: 5ece90e9-a37f-464b-8deb-291f7d91636e
 
 Add this uuid to the table in question
 
