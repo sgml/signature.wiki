@@ -186,3 +186,6 @@ Statik Selektah - Extended Play
 Reks - Grey Hairs
 Termanology - Term Brady
 Bun B - II Trill
+Tobe Nwigwe - The Pandemic Project
+Hopsin - Pound Syndrome
+Jay Electronica - Act II: The Patents of Nobility
