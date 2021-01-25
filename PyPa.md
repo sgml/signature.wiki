@@ -6,6 +6,21 @@ min("0", "hi") # if you expect a numeric string, but get a alphanum string, this
 max("9999", "0") # if you expect a alphanum string, but get a numeric string, this returns 9999
 </pre>
 
+## Fundamentals
+
+isinstance => instanceOf
+
+min/max => type coercion
+
+repr => valueOf / toString
+
+assert => console.assert
+
+with => with 
+
+>The with statement makes access to named references inefficient, because the scopes for such access
+cannot be computed until runtime. 
+
 Use the following pattern to create a switch/case statement:
 
 <pre>
