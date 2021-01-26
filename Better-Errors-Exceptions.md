@@ -168,6 +168,17 @@ The list index cannot be referenced because the object type is None, not list. A
 
 The server is no longer running; restart the server
 
+> name 'bop' is not defined
+
+Nest try/except blocks to suppress:
+    try:
+        try:
+            bop
+        except Exception as e:
+            print(e)
+    except Exception as e:
+        print(e)
+
 >  E0001: invalid syntax (<unknown>, line ###)
 
 Nested double quotes or some other error, use syntax highlighter to find the root cause
