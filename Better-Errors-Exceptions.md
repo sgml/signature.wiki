@@ -158,7 +158,15 @@ Do an existence check on the list before referencing its index, then default if 
 
 > TypeError: 'NoneType' object is not subscriptable
 
-The list index cannot be referenced because the object type is None, not list
+The list index cannot be referenced because the object type is None, not list. Add a length check to `foo[0]`:
+
+   if instance(foo, list):
+      if len(foo) > 0:
+          return foo[0]
+
+> TypeError: Failed to fetch
+
+The server is no longer running; restart the server
 
 ### botocore exceptions
 >Invalid type for parameter SecretId
