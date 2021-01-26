@@ -156,6 +156,10 @@ Do an existence check on the list before referencing its index, then default if 
     else:
         bar = {}
 
+> TypeError: 'NoneType' object is not subscriptable
+
+The list index cannot be referenced because the object type is None, not list
+
 ### botocore exceptions
 >Invalid type for parameter SecretId
 
