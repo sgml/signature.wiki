@@ -823,6 +823,7 @@ Midway Arcade Treasures
 * Skylanders (https://www.ebay.com/sch/i.html_nkw=skylanders%20adventure%20starter%20pack%20bulk%203ds)
 * Skylanders SuperChargers Racing
 * Yo-kai Watch Blasters
+* Shakedown Hawaii
 * Fantasy Life
 * Zero Escape: Virtue's Last Reward
 * Rodea the Sky Soldier
