@@ -181,7 +181,7 @@ http://www.amazon.com/dp/B0001VNNE8/
 Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
-* The World Ends with You: Final Remix
+* Cyber Shadow
 * A Hat in Time
 * Samurai Jack: Battle Through Time
 * Assassin's Creed: The Rebel Collection
