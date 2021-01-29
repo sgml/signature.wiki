@@ -187,6 +187,10 @@ Nested double quotes or some other error, use syntax highlighter to find the roo
 
 Add 'foo' into the signature of the `mutate` method corresponding to the class where the `foo` is instantiated
 
+>AttributeError: '_AppCtxGlobals' object has no attribute '_foo'
+
+g._foo is not defined as an attribute in the global object
+
 ### botocore exceptions
 >Invalid type for parameter SecretId
 
