@@ -183,6 +183,10 @@ Nest try/except blocks to suppress:
 
 Nested double quotes or some other error, use syntax highlighter to find the root cause
 
+>mutate() got an unexpected keyword argument 'foo'
+
+Add 'foo' into the signature of the `mutate` method corresponding to the class where the `foo` is instantiated
+
 ### botocore exceptions
 >Invalid type for parameter SecretId
 
