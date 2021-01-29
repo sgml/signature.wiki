@@ -166,7 +166,7 @@ The list index cannot be referenced because the object type is None, not list. A
 
 > TypeError: Failed to fetch
 
-The server is no longer running; restart the server
+Either the mutation has a syntax error, or the server is no longer running; check the logs, then fix the error or restart the server
 
 > name 'bop' is not defined
 
