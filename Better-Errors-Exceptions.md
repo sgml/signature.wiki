@@ -189,7 +189,7 @@ Add 'foo' into the signature of the `mutate` method corresponding to the class w
 
 >AttributeError: '_AppCtxGlobals' object has no attribute '_foo'
 
-g._foo is not defined as an attribute in the global object
+g._foo is not defined as an attribute in the global object. Hardcode it in __init__.py.
 
 ### botocore exceptions
 >Invalid type for parameter SecretId
