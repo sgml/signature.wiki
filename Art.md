@@ -206,12 +206,14 @@ Jay Electronica - Act II: The Patents of Nobility
 2004. Kanye West - The College Dropout
 2005. The Game - The Documentary
 2006. Rhymefest - Blue Collar
+2006. The Coup - Pick a Bigger Weapon
 2007. Chamillionaire - Ultimate Victory
 2008. T.I. - Paper Trail
 2009. Fabolous - Loso's Way
 2010. Kanye West - My Beautiful Dark Twisted Fantasy
 2011. J. Cole - Cole World: The Sideline Story
 2012. Big K.R.I.T - Live from the Underground
+2012. The Coup - Sorry to Bother You
 2013. Bun B - Trill OG: The Epilogue
 2013. Fast & Furious 6 Soundtrack
 2014. Logic - Under Pressure
