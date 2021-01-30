@@ -203,6 +203,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2003. T.I. - Trap Muzik
 2003. Jay Z - The Black Album
 2004. Masta Ace - A Long Hot Summer
+2004. Kanye West - The College Dropout
 2005. The Game - The Documentary
 2006. Rhymefest - Blue Collar
 2007. Chamillionaire - Ultimate Victory
