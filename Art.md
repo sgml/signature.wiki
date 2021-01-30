@@ -220,7 +220,9 @@ Jay Electronica - Act II: The Patents of Nobility
 2015. Ludacris - Ludaversal
 2016. Lyric Michelle - Miss Direction
 2016. Birth of a Nation Soundtrack
+2016. Us or Else: Letter to the System
 2017. Hopsin - No Shame
+2017. Lecrae - All Things Work Together
 2018. Tobe Nwigwe - The Originals
 2019. Queen & Slim Soundtrack
 2020. Childish Gambino - 3.15.20
