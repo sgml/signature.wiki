@@ -220,6 +220,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2007. Lupe Fiasco - Lupe Fiasco's The Cool
 2007. Afro Samurai: The Album
 2008. T.I. - Paper Trail
+2008. E-40 - The Ball Street Journal
 2009. Fabolous - Loso's Way
 2009. Termanology - Politics as Usual
 2009. Afro Samurai Resurrection Soundtrack
