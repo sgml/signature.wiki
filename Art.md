@@ -218,6 +218,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2015. Hopsin - Pound Syndrome
 2015. Hamilton (album)
 2015. Ludacris - Ludaversal
+2015. Empire: Original Soundtrack from Season 1
 2016. Lyric Michelle - Miss Direction
 2016. Birth of a Nation Soundtrack
 2016. Us or Else: Letter to the System
