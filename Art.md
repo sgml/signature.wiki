@@ -205,6 +205,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2004. Masta Ace - A Long Hot Summer
 2004. Kanye West - The College Dropout
 2005. The Game - The Documentary
+2005. Ms. Dynamite - Judgement Days
 2006. Rhymefest - Blue Collar
 2006. The Coup - Pick a Bigger Weapon
 2007. Chamillionaire - Ultimate Victory
