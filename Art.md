@@ -189,3 +189,36 @@ Bun B - II Trill
 Tobe Nwigwe - The Pandemic Project
 Hopsin - Pound Syndrome
 Jay Electronica - Act II: The Patents of Nobility
+
+1998. 2Pac - Greatest Hits
+1999. Prince Paul - A Prince Among Thieves
+2000. Dead Prez - Let's Get Free
+2001. Masta Ace - Disposable Arts
+2001. Sticky Fingaz - Black Trash: The Autobiography of Kirk Jones
+2002. Ms. Dynamite - A Little Deeper
+2002. Eminem - The Eminem Show
+2002. Scarface - The Fix
+2003. T.I. - Trap Muzik
+2003. Jay Z - The Black Album
+2004. Masta Ace - A Long Hot Summer
+2005. The Game - The Documentary
+2006. Rhymefest - Blue Collar
+2007. Chamillionaire - Ultimate Victory
+2008. T.I. - Paper Trail
+2009. Fabolous - Loso's Way
+2010. Kanye West - My Beautiful Dark Twisted Fantasy
+2011. J. Cole - Cole World: The Sideline Story
+2012. Big K.R.I.T - Live from the Underground
+2013. Bun B - Trill OG: The Epilogue
+2013. Fast & Furious 6 Soundtrack
+2014. Logic - Under Pressure
+2014. Beyond the Lights Soundtrack
+2015. Hopsin - Pound Syndrome
+2015. Hamilton (album)
+2015. Ludacris - Ludaversal
+2016. Lyric Michelle - Miss Direction
+2016. Birth of a Nation Soundtrack
+2017. Hopsin - No Shame
+2018. Tobe Nwigwe - The Originals
+2019. Queen & Slim Soundtrack
+2020. Childish Gambino - 3.15.20
