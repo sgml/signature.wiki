@@ -198,22 +198,31 @@ Jay Electronica - Act II: The Patents of Nobility
 1998. 2Pac - Greatest Hits
 1999. Prince Paul - A Prince Among Thieves
 2000. Dead Prez - Let's Get Free
+2000. Big L - The Big Picture
 2001. Masta Ace - Disposable Arts
 2001. Sticky Fingaz - Black Trash: The Autobiography of Kirk Jones
+2002. J Live - All of the Above
 2002. Ms. Dynamite - A Little Deeper
 2002. Eminem - The Eminem Show
 2002. Scarface - The Fix
 2003. T.I. - Trap Muzik
 2003. Jay Z - The Black Album
+2003. Prince Paul - Politics of the Business
 2004. Masta Ace - A Long Hot Summer
 2004. Kanye West - The College Dropout
+2004. Erick Sermon - Chilltown N.Y.
 2005. The Game - The Documentary
 2005. Ms. Dynamite - Judgement Days
 2006. Rhymefest - Blue Collar
 2006. The Coup - Pick a Bigger Weapon
+2006. Waist Deep Soundtrack
 2007. Chamillionaire - Ultimate Victory
+2007. Lupe Fiasco - Lupe Fiasco's The Cool
+2007. Afro Samurai: The Album
 2008. T.I. - Paper Trail
 2009. Fabolous - Loso's Way
+2009. Termanology - Politics as Usual
+2009. Afro Samurai Resurrection Soundtrack
 2010. Kanye West - My Beautiful Dark Twisted Fantasy
 2011. J. Cole - Cole World: The Sideline Story
 2012. Big K.R.I.T - Live from the Underground
@@ -221,6 +230,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2013. Bun B - Trill OG: The Epilogue
 2013. Fast & Furious 6 Soundtrack
 2014. Logic - Under Pressure
+2014. Locksmith - A Thousand Cuts
 2014. Beyond the Lights Soundtrack
 2015. Hopsin - Pound Syndrome
 2015. Hamilton (album)
