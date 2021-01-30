@@ -141,6 +141,8 @@
 * https://en.wikipedia.org/wiki/Marley_Dias
 * https://en.wikipedia.org/wiki/Gitanjali_Rao_(scientist)
 
+## Albums
+<pre>
 The Kingdom Come
 America is D.S
 Thug Pound
@@ -189,6 +191,7 @@ Bun B - II Trill
 Tobe Nwigwe - The Pandemic Project
 Hopsin - Pound Syndrome
 Jay Electronica - Act II: The Patents of Nobility
+</pre>
 
 ## Albums
 <pre>
@@ -231,4 +234,6 @@ Jay Electronica - Act II: The Patents of Nobility
 2018. Tobe Nwigwe - The Originals
 2019. Queen & Slim Soundtrack
 2020. Childish Gambino - 3.15.20
+2020. Sa-Roc - The Sharecropper's Daughter
+2020. Tobe Nwigwe: The Pandemic Project
 </pre>
