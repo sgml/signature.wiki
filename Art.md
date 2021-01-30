@@ -190,6 +190,8 @@ Tobe Nwigwe - The Pandemic Project
 Hopsin - Pound Syndrome
 Jay Electronica - Act II: The Patents of Nobility
 
+## Albums
+<pre>
 1998. 2Pac - Greatest Hits
 1999. Prince Paul - A Prince Among Thieves
 2000. Dead Prez - Let's Get Free
@@ -222,3 +224,4 @@ Jay Electronica - Act II: The Patents of Nobility
 2018. Tobe Nwigwe - The Originals
 2019. Queen & Slim Soundtrack
 2020. Childish Gambino - 3.15.20
+</pre>
