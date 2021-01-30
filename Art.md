@@ -228,6 +228,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2010. Kanye West - My Beautiful Dark Twisted Fantasy
 2010. Scarface - Emeritus
 2011. J. Cole - Cole World: The Sideline Story
+2011. Kendrick Lamar - Section.80
 2012. Big K.R.I.T - Live from the Underground
 2012. The Coup - Sorry to Bother You
 2013. Bun B - Trill OG: The Epilogue
