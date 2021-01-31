@@ -226,6 +226,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2008. Immortal Technique – 3rd World
 2008. J-Live - Then What Happened
 2008. eMC - The Show
+2008. Mark Ronson presents Rhymefest
 2009. Fabolous - Loso's Way
 2009. Termanology - Politics as Usual
 2009. Afro Samurai Resurrection Soundtrack
