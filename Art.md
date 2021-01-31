@@ -220,8 +220,11 @@ Jay Electronica - Act II: The Patents of Nobility
 2007. Chamillionaire - Ultimate Victory
 2007. Lupe Fiasco - Lupe Fiasco's The Cool
 2007. Afro Samurai: The Album
+2007. X-Clan - Return from Mecca
 2008. T.I. - Paper Trail
 2008. E-40 - The Ball Street Journal
+2008. Immortal Technique – 3rd World
+2008. J-Live - Then What Happened
 2009. Fabolous - Loso's Way
 2009. Termanology - Politics as Usual
 2009. Afro Samurai Resurrection Soundtrack
@@ -229,8 +232,10 @@ Jay Electronica - Act II: The Patents of Nobility
 2010. Scarface - Emeritus
 2011. J. Cole - Cole World: The Sideline Story
 2011. Kendrick Lamar - Section.80
+2011. Outlawz - Perfect Timing
 2012. Big K.R.I.T - Live from the Underground
 2012. The Coup - Sorry to Bother You
+2012. Chino XL - Ricanstruction: The Black Rosary
 2013. Bun B - Trill OG: The Epilogue
 2013. Fast & Furious 6 Soundtrack
 2014. Logic - Under Pressure
