@@ -225,6 +225,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2008. E-40 - The Ball Street Journal
 2008. Immortal Technique – 3rd World
 2008. J-Live - Then What Happened
+2008. eMC - The Show
 2009. Fabolous - Loso's Way
 2009. Termanology - Politics as Usual
 2009. Afro Samurai Resurrection Soundtrack
@@ -245,9 +246,11 @@ Jay Electronica - Act II: The Patents of Nobility
 2015. Hamilton (album)
 2015. Ludacris - Ludaversal
 2015. Empire: Original Soundtrack from Season 1
+2015. eMC - The Tonite Show
 2016. Lyric Michelle - Miss Direction
 2016. Birth of a Nation Soundtrack
 2016. Us or Else: Letter to the System
+2016. Masta Ace - The Falling Season
 2017. Hopsin - No Shame
 2017. Lecrae - All Things Work Together
 2018. Tobe Nwigwe - The Originals
