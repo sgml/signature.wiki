@@ -211,6 +211,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2004. Masta Ace - A Long Hot Summer
 2004. Kanye West - The College Dropout
 2004. Erick Sermon - Chilltown N.Y.
+2004. Jadakiss - Kiss of Death
 2005. The Game - The Documentary
 2005. Ms. Dynamite - Judgement Days
 2005. J-Live - The Hear After
