@@ -240,6 +240,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2012. The Coup - Sorry to Bother You
 2012. Chino XL - Ricanstruction: The Black Rosary
 2013. Bun B - Trill OG: The Epilogue
+2013. Chamillionaire - Reignfall
 2013. Fast & Furious 6 Soundtrack
 2014. Logic - Under Pressure
 2014. Locksmith - A Thousand Cuts
