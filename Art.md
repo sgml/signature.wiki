@@ -257,6 +257,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2017. Lecrae - All Things Work Together
 2018. Tobe Nwigwe - The Originals
 2019. Little Simz - Grey Area
+2019. Big K.R.I.T - K.R.I.T. Iz Here
 2019. Queen & Slim Soundtrack
 2020. Childish Gambino - 3.15.20
 2020. Sa-Roc - The Sharecropper's Daughter
