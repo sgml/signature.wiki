@@ -206,12 +206,10 @@ Jay Electronica - Act II: The Patents of Nobility
 2002. Eminem - The Eminem Show
 2002. Scarface - The Fix
 2003. T.I. - Trap Muzik
-2003. Jay Z - The Black Album
 2003. Prince Paul - Politics of the Business
 2004. Masta Ace - A Long Hot Summer
 2004. Kanye West - The College Dropout
 2004. Erick Sermon - Chilltown N.Y.
-2004. Jadakiss - Kiss of Death
 2005. The Game - The Documentary
 2005. Ms. Dynamite - Judgement Days
 2005. J-Live - The Hear After
@@ -256,6 +254,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2017. Hopsin - No Shame
 2017. Lecrae - All Things Work Together
 2018. Tobe Nwigwe - The Originals
+2018. Locksmith - Ali
 2019. Little Simz - Grey Area
 2019. Big K.R.I.T - K.R.I.T. Iz Here
 2019. Queen & Slim Soundtrack
