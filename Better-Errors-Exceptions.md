@@ -191,6 +191,10 @@ Add 'foo' into the signature of the `mutate` method corresponding to the class w
 
 g._foo is not defined as an attribute in the global object. Hardcode it in __init__.py.
 
+>"The 'hubspot-api-client' distribution was not found and is required by the application"
+
+Check the requirements.txt parsing in the build logs; bump the version of the package
+
 ### botocore exceptions
 >Invalid type for parameter SecretId
 
