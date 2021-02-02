@@ -207,6 +207,8 @@ Jay Electronica - Act II: The Patents of Nobility
 2002. Scarface - The Fix
 2003. T.I. - Trap Muzik
 2003. Prince Paul - Politics of the Business
+2003. Dead Prez - Turn Off The Radio Vol. 2
+2003. K-Os - Exit
 2004. Masta Ace - A Long Hot Summer
 2004. Kanye West - The College Dropout
 2004. Erick Sermon - Chilltown N.Y.
