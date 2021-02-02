@@ -210,14 +210,21 @@ Jay Electronica - Act II: The Patents of Nobility
 2003. Dead Prez - Turn Off The Radio Vol. 2
 2003. K-Os - Exit
 2003. Killah Priest - Black August
+2003. Freddie Foxxx - Konexion
 2004. Masta Ace - A Long Hot Summer
 2004. Kanye West - The College Dropout
 2004. Erick Sermon - Chilltown N.Y.
+2004. K-Os - Joyful Rebellion
 2005. The Game - The Documentary
 2005. Ms. Dynamite - Judgement Days
 2005. J-Live - The Hear After
 2006. Rhymefest - Blue Collar
 2006. The Coup - Pick a Bigger Weapon
+2006. Army Of The Pharaohs – The Torture Papers
+2006. Public Enemy – Rebirth of a Nation
+2006. Wordsworth - Mirror Music
+2006. Method Man - 4:21: The Day After
+2006. Idlewild Soundtrack
 2006. Waist Deep Soundtrack
 2007. Chamillionaire - Ultimate Victory
 2007. Lupe Fiasco - Lupe Fiasco's The Cool
