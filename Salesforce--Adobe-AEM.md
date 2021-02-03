@@ -1335,6 +1335,14 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 ## Automation
 * http://resources.docs.salesforce.com/200/12/en-us/sfdc/pdf/salesforce_vpm_implementation_guide.pdf
 
+## Date Fields
+* https://trailblazer.salesforce.com/ideaView?id=08730000000750AAAQ
+* https://help.mulesoft.com/s/article/Millisecond-precision-salesforce
+
+## Custom Fields
+* https://help.salesforce.com/articleView?id=sf.adding_fields.htm&type=5
+* https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/custom_fields.htm
+
 ## Formula Fields
 * https://resources.docs.salesforce.com/214/latest/en-us/sfdc/pdf/salesforce_useful_formula_fields.pdf
 * https://resources.docs.salesforce.com/204/latest/en-us/sfdc/pdf/salesforce_formula_size_tipsheet.pdf
