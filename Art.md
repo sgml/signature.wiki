@@ -206,6 +206,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2002. Eminem - The Eminem Show
 2002. Scarface - The Fix
 2002. AZ - Aziatic
+2002. Jurassic 5 - Power in Numbers
 2003. T.I. - Trap Muzik
 2003. Prince Paul - Politics of the Business
 2003. Dead Prez - Turn Off The Radio Vol. 2
