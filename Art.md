@@ -205,6 +205,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2002. Ms. Dynamite - A Little Deeper
 2002. Eminem - The Eminem Show
 2002. Scarface - The Fix
+2002. AZ - Aziatic
 2003. T.I. - Trap Muzik
 2003. Prince Paul - Politics of the Business
 2003. Dead Prez - Turn Off The Radio Vol. 2
@@ -218,12 +219,14 @@ Jay Electronica - Act II: The Patents of Nobility
 2005. The Game - The Documentary
 2005. Ms. Dynamite - Judgement Days
 2005. J-Live - The Hear After
+2005. AZ - A.W.O.L.
 2006. Rhymefest - Blue Collar
 2006. The Coup - Pick a Bigger Weapon
 2006. Army Of The Pharaohs – The Torture Papers
 2006. Public Enemy – Rebirth of a Nation
 2006. Wordsworth - Mirror Music
 2006. Method Man - 4:21: The Day After
+2006. Project Pat - Crook by da Book: The Fed Story
 2006. Idlewild Soundtrack
 2006. Waist Deep Soundtrack
 2007. Chamillionaire - Ultimate Victory
@@ -235,6 +238,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2008. Immortal Technique – 3rd World
 2008. J-Live - Then What Happened
 2008. eMC - The Show
+2008. Large Professor - Main Source
 2008. Mark Ronson presents Rhymefest
 2009. Fabolous - Loso's Way
 2009. Termanology - Politics as Usual
@@ -247,6 +251,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2012. Big K.R.I.T - Live from the Underground
 2012. The Coup - Sorry to Bother You
 2012. Chino XL - Ricanstruction: The Black Rosary
+2012. Large Professor - Professor @ Large
 2013. Bun B - Trill OG: The Epilogue
 2013. Chamillionaire - Reignfall
 2013. Fast & Furious 6 Soundtrack
@@ -256,6 +261,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2015. Hopsin - Pound Syndrome
 2015. Hamilton (album)
 2015. Ludacris - Ludaversal
+2015. Project Pat - Mista Don't Play 2 Everythangs Money
 2015. Empire: Original Soundtrack from Season 1
 2016. Lyric Michelle - Miss Direction
 2016. Birth of a Nation Soundtrack
