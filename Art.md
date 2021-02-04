@@ -250,6 +250,10 @@ Jay Electronica - Act II: The Patents of Nobility
 2009. Afro Samurai Resurrection Soundtrack
 2010. Kanye West - My Beautiful Dark Twisted Fantasy
 2010. Scarface - Emeritus
+2010. AZ - Doe Or Die: 15th Anniversary Edition
+2010. Statik Selektah + Termanology – 1982
+2010. Bun B – Trill O.G
+2010. Nas + Damian Marley - Distant Relatives
 2011. J. Cole - Cole World: The Sideline Story
 2011. Kendrick Lamar - Section.80
 2011. Never Forget: A Journey of Revelations
