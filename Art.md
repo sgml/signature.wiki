@@ -243,6 +243,10 @@ Jay Electronica - Act II: The Patents of Nobility
 2008. Mark Ronson presents Rhymefest
 2009. Fabolous - Loso's Way
 2009. Termanology - Politics as Usual
+2009. Freddie Foxxx – Crazy Like A Foxxx
+2009. EPMD - We Mean Business
+2009. Raekwon – Only Built For Cuban Links Pt. 2
+2009. Ryan Leslie – Transition
 2009. Afro Samurai Resurrection Soundtrack
 2010. Kanye West - My Beautiful Dark Twisted Fantasy
 2010. Scarface - Emeritus
