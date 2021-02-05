@@ -4,6 +4,7 @@
 
 ## SAML
 * https://docs.oasis-open.org/security/saml/v2.0/saml-core-2.0-os.pdf
+* https://support.zendesk.com/hc/en-us/articles/360001422528-How-to-set-up-two-Zendesk-SSO-integrations
 * https://medium.com/@Ratnaparkhi/testing-saml-flow-in-your-node-js-application-1ab82f95b69d
 * https://wso2.com/blogs/cloud/integrating-oauth-api-gateway-with-saml-identity-provider/
 * https://help.salesforce.com/articleView?id=identity_provider_about.htm&type=5
