@@ -39,6 +39,10 @@ https://support.zoom.us/hc/en-us/articles/201974323-Using-the-Zoom-Chrome-Extens
 * https://en.wikipedia.org/wiki/Pixel_C
 
 # Keyboard Shortcuts
+https://developers.google.com/web/updates/2019/03/devtools
+
+https://developers.google.com/web/tools/chrome-devtools/shortcuts
+
 https://www.dummies.com/computers/pcs/turning-chromebooks-shortcut-keys-into-function-keys/
 
 https://support.google.com/chromebook/answer/6320705?hl=en
