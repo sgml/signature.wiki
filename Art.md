@@ -233,6 +233,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2007. Chamillionaire - Ultimate Victory
 2007. Lupe Fiasco - Lupe Fiasco's The Cool
 2007. Afro Samurai: The Album
+2007. Never Forget: A Journey of Revelations
 2007. X-Clan - Return from Mecca
 2008. T.I. - Paper Trail
 2008. E-40 - The Ball Street Journal
@@ -256,7 +257,6 @@ Jay Electronica - Act II: The Patents of Nobility
 2010. Nas + Damian Marley - Distant Relatives
 2011. J. Cole - Cole World: The Sideline Story
 2011. Kendrick Lamar - Section.80
-2011. Never Forget: A Journey of Revelations
 2011. Immortal Technique - The Martyr
 2011. Saigon – The Greatest Story Never Told
 2011. Outlawz - Perfect Timing
@@ -266,9 +266,16 @@ Jay Electronica - Act II: The Patents of Nobility
 2012. Large Professor - Professor @ Large
 2013. Bun B - Trill OG: The Epilogue
 2013. Chamillionaire - Reignfall
+2013. Childish Gambino – Because The Internet
+2013. Run The Jewels
 2013. Fast & Furious 6 Soundtrack
 2014. Logic - Under Pressure
 2014. Locksmith - A Thousand Cuts
+2014. Run the Jewels - RTJ2
+2014. DJ Premier + Royce Da 5’9 – PRhyme
+2014. Ras Kass + Apollo Brown – Blasphemy
+2014. Ghostface Killah – 36 Seasons
+2014. Pharoahe Monch – PTSD
 2014. Beyond the Lights Soundtrack
 2015. Hopsin - Pound Syndrome
 2015. Hamilton (album)
@@ -280,8 +287,13 @@ Jay Electronica - Act II: The Patents of Nobility
 2016. Us or Else: Letter to the System
 2016. Masta Ace - The Falling Season
 2017. Hopsin - No Shame
+2017. Joey Bada$$ - All Amerikkkan Bada$$
+2017. Big Sean - I Decided
+2017. Remy Ma + Fat Joe - Plata O Plomo
 2017. Lecrae - All Things Work Together
 2018. Tobe Nwigwe - The Originals
+2018. J. Cole - KOD
+2018. Royce the 5'9 - Book of Ryan
 2018. Locksmith - Ali
 2019. Little Simz - Grey Area
 2019. Big K.R.I.T - K.R.I.T. Iz Here
