@@ -900,6 +900,7 @@ Midway Arcade Treasures
 * Amazing Spider-Man
 
 ## PS4/Xbox1
+* Yakuza Kiwami
 * Shantae: Risky's Revenge
 * Huntdown
 * Star Wars: Squadrons
@@ -910,7 +911,7 @@ Midway Arcade Treasures
 * The Witness
 * Shadow Tactics: Blades of the Shogun
 * Transformers Devastation
-* Tomb Raider: Definitive Edition
+* Shadow of the Tomb Raider
 * Rise of the Tomb Raider
 * One Punch Man: A Hero Nobody Knows
 * Fallout 4
