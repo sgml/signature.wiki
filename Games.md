@@ -239,6 +239,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 
 ## WII U
+
+Pac-Man and the Ghostly Adventures 2
+
 Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
 
 Project Zero: Maiden of Black Water
