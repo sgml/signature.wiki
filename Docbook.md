@@ -9,6 +9,7 @@
 1. http://www.sagehill.net/docbookxsl/GenerateIndex.html
 
 ## DITA
+1. https://www.xml.com/articles/2020/12/29/3-useful-things-dita/
 1. http://congility.com/ditaweb/
 1. https://www.infomanagementcenter.com/publications/best-practices-newsletter/2009-best-practices-newsletter/indexing-effectively-in-dita/
 1. http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.131.2069&rep=rep1&type=pdf
