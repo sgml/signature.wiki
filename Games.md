@@ -562,6 +562,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Theatrhythm Final Fantasy
 
 ### Action
+* Thor: God of Thunder
 * Iron Man
 * Toy Story 3
 * Lilo and Stitch
@@ -829,7 +830,6 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 Midway Arcade Treasures
 
 ## 3DS
-* Thor 3ds
 * Skylanders (https://www.ebay.com/sch/i.html_nkw=skylanders%20adventure%20starter%20pack%20bulk%203ds)
 * Skylanders SuperChargers Racing
 * Yo-kai Watch Blasters
