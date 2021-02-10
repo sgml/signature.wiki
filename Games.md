@@ -831,7 +831,7 @@ Midway Arcade Treasures
 
 ## 3DS
 * Pac-Man and the Ghostly Adventures 2
-* Skylanders (https://www.ebay.com/sch/i.html_nkw=skylanders%20adventure%20starter%20pack%20bulk%203ds)
+* Skylanders (https://www.ebay.com/sch/i.html?_nkw=skylanders%20adventure%20starter%20pack%20bulk%203ds)
 * Skylanders SuperChargers Racing
 * Yo-kai Watch Blasters
 * Shakedown Hawaii
