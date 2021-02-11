@@ -1212,6 +1212,12 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://developer.salesforce.com/blogs/engineering/2013/02/extreme-salesforce-data-loading-part-1-tune-your-data-model.html
 * https://developer.salesforce.com/blogs/engineering/2013/06/extreme-force-com-data-loading-part-4-sequencing-load-operations.html
 * https://developer.salesforce.com/page/Best_Practices_for_Deployments_with_Large_Data_Volumes
+* https://developer.salesforce.com/docs/atlas.en-us.api_asynch.meta/api_asynch/async_api_headers_enable_pk_chunking.htm
+
+## CSV
+* https://developer.salesforce.com/docs/atlas.en-us.api_bulk_v2.meta/api_bulk_v2/datafiles_csv_samples.htm
+* https://help.salesforce.com/articleView?id=000312803&type=1&mode=1
+* https://help.salesforce.com/articleView?id=000313396&type=1&mode=1
 
 ## Routing
 * https://developer.salesforce.com/blogs/2018/01/heres-need-know-new-url-format-lightning.html
