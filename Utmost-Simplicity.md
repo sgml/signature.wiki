@@ -31,7 +31,10 @@
 1. https://www.sitepoint.com/creative-commons-sources/
 1. https://www.vectorportal.com/
 
-## Simplest Cartoon
+## Simplest Comic Strip Generator
+1. https://scratch.mit.edu/studios/25152735/
+
+## Simplest Animation
 1. https://upload.wikimedia.org/wikipedia/commons/f/fd/Animated_pendulum.svg
 
 ## Simplest DevOps
