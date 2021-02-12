@@ -207,6 +207,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2002. Scarface - The Fix
 2002. AZ - Aziatic
 2002. Jurassic 5 - Power in Numbers
+2002. Halftooth Records Presents: You Don't Know The Half
 2003. T.I. - Trap Muzik
 2003. Prince Paul - Politics of the Business
 2003. Dead Prez - Turn Off The Radio Vol. 2
@@ -267,6 +268,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2013. Bun B - Trill OG: The Epilogue
 2013. Chamillionaire - Reignfall
 2013. Childish Gambino – Because The Internet
+2013. Marco Polo - PA2: The Director's Cut
 2013. Run The Jewels
 2013. Fast & Furious 6 Soundtrack
 2014. Logic - Under Pressure
@@ -296,6 +298,8 @@ Jay Electronica - Act II: The Patents of Nobility
 2018. Royce the 5'9 - Book of Ryan
 2018. Locksmith - Ali
 2019. Little Simz - Grey Area
+2019. Gang Starr - One of the Best Yet
+2019. Bun B + Statik Selektah- TrillStatik
 2019. Big K.R.I.T - K.R.I.T. Iz Here
 2019. Queen & Slim Soundtrack
 2020. Childish Gambino - 3.15.20
