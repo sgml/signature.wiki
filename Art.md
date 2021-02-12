@@ -269,6 +269,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2013. Chamillionaire - Reignfall
 2013. Childish Gambino – Because The Internet
 2013. Marco Polo - PA2: The Director's Cut
+2013. Skyzoo - A Dream Deferred
 2013. Run The Jewels
 2013. Fast & Furious 6 Soundtrack
 2014. Logic - Under Pressure
