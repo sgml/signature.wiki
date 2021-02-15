@@ -100,6 +100,10 @@
 * https://www.drupal.org/project/drupal/issues/2225765
 
 ### Migration
+* https://pantheon.io/docs/drupal-9
+* https://pantheon.io/blog/announcing-more-modern-approach-drupal-9
+* https://www.drupal.org/project/social/issues/3194420
+* https://www.drupal.org/docs/develop/git/setting-up-git-for-drupal/drupal-git-usage-policies/including-3rd-party-libraries
 * https://api.drupal.org/api/drupal/core%21modules%21migrate%21migrate.api.php/group/migration/8.6.x
 * https://api.drupal.org/api/drupal/core%21modules%21system%21migrations%21system_rss.yml/9.0.x
 * https://www.slideshare.net/AcquiaInc/upgrading-acquiacom-from-drupal-7-to-drupal-8-the-developer-perspective
