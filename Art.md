@@ -289,6 +289,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2016. Birth of a Nation Soundtrack
 2016. Us or Else: Letter to the System
 2016. Masta Ace - The Falling Season
+2016. Skepta ‎- Konnichiwa
 2017. Hopsin - No Shame
 2017. Joey Bada$$ - All Amerikkkan Bada$$
 2017. Big Sean - I Decided
