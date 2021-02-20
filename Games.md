@@ -832,7 +832,7 @@ Midway Arcade Treasures
 ## 3DS
 * Pac-Man and the Ghostly Adventures 2
 * One Piece: Unlimited World Red
-* Transformers: Dark of the Moon
+* Transformers Prime
 * Skylanders (https://www.ebay.com/sch/i.html?_nkw=skylanders%20adventure%20starter%20pack%20bulk%203ds)
 * Skylanders SuperChargers Racing
 * Yo-kai Watch Blasters
