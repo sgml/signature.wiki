@@ -837,6 +837,7 @@ Midway Arcade Treasures
 * Penguins of Madagascar
 * Skylanders (https://www.ebay.com/sch/i.html?_nkw=skylanders%20adventure%20starter%20pack%20bulk%203ds)
 * Skylanders SuperChargers Racing
+* Disney Planes: Fire & Rescue
 * Yo-kai Watch Blasters
 * Shakedown Hawaii
 * Fantasy Life
@@ -845,7 +846,6 @@ Midway Arcade Treasures
 * Spongebob Hero Pants
 * Rune Factory 4
 * Poochy & Yoshi's Woolly World
-* Pac-Man and Galaga Dimensions
 * Frogger 3D
 * Adventure Time: The Secret of the Nameless Kingdom
 * Regular Show: Mordecai and Rigby in 8-Bit Land
@@ -876,7 +876,6 @@ Midway Arcade Treasures
 * Giana Sisters
 * Legend of Spyro
 * Bit.Trip Collection
-* Mario & Sonic at the Rio 2016 Olympic Games
 * Ultimate NES Remix
 * Disney Art Academy
 * Disney Magical World
