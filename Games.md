@@ -833,6 +833,8 @@ Midway Arcade Treasures
 * Pac-Man and the Ghostly Adventures 2
 * One Piece: Unlimited World Red
 * Transformers Prime
+* Nickleodeon Teenage Mutant Ninja Turtles: Master Splinter's Training Pack
+* Penguins of Madagascar
 * Skylanders (https://www.ebay.com/sch/i.html?_nkw=skylanders%20adventure%20starter%20pack%20bulk%203ds)
 * Skylanders SuperChargers Racing
 * Yo-kai Watch Blasters
