@@ -655,6 +655,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * IL-2 Sturmovik: Birds of Prey
 * Call of Duty 4
 * SimCity DS
+* Disney Friends
 
 ### Racing
 * Ferrari Challenge
