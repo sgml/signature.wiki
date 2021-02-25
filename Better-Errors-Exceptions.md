@@ -27,6 +27,10 @@ There is a mismatched paren
 
 Run JSONLint to find the circular reference, then remove it
 
+>Error : No ESLint configuration found
+
+Comment out the eslint config code when running yarn link or npm link
+
 ## VueJS
 
 >Page level error
