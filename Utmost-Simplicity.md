@@ -42,6 +42,12 @@
 2. Call the github api
 3. Print
 
+## Simplest Documentation
+1. https://code.visualstudio.com/Docs/languages/markdown
+
+## Simplest Code Generation
+1. https://docs.github.com/en/github/working-with-github-pages/setting-a-markdown-processor-for-your-github-pages-site-using-jekyll
+
 ## Simplest Input Validation
 1. https://perldoc.perl.org/Params/Check.html
 
