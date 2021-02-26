@@ -48,6 +48,9 @@
 ## Simplest Data Sync
 1. https://www.rfc-editor.org/rfc/rfc8620
 
+## Simplest Full Text Search
+1. https://tools.ietf.org/rfc/rfc5147.txt
+
 ## Simplest File Parsing
 1. https://www.digitalocean.com/community/tutorials/how-to-use-the-awk-language-to-manipulate-text-in-linux
 
