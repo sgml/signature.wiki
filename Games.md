@@ -653,7 +653,6 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 
 ### Simulation
 * IL-2 Sturmovik: Birds of Prey
-* Call of Duty 4
 * SimCity DS
 
 ### Racing
