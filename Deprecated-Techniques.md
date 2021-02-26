@@ -746,6 +746,8 @@ Run with a config file:
 jtidy.jar -config config.txt foo.html
 </pre>
 
+>Hibernate, Spring, Struts, and other frameworks reveal Java's deficiencies rather than its strengths. A future platform shouldn't need a cacophony of frameworks just to do the basics.
+
 References:
 * http://api.html-tidy.org/tidy/tidylib_api_5.2.0/tidy_config.html
 * http://jtidy.sourceforge.net/howto.html
