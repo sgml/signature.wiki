@@ -113,6 +113,15 @@ a = li1 or li2
 
 </pre>
 
+## Gotchas
+If you define a method with a default argument, its mutations will be cached, and all future calls will merge the new data and the mutated data.
+
+Use `None` as a default argument to avoid this.
+
+If you bind a default value to a lambda, it will be bound to the method:
+
+    f = lambda x=x: x
+
 ## Glossary
 * https://wiki.python.org/moin/PythonGlossary
 * https://wiki.c2.com/?PythonLanguage
