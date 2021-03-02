@@ -40,7 +40,7 @@ if str(foo) not in (bar.get("baz", "") or ""):
 <pre>
 number_list = ["1 2 3 4 "].strip().split(' ')
 # remove extra whitespace between list indices
-normalized_number_list = [index.strip() for index in foo]
+normalized_number_list = [index.strip() for index in number_list]
 normalized_number_list.remove(4)
 # convert list back to a string 
 foo = " ".join(normalized_number_list)
