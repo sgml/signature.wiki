@@ -122,6 +122,12 @@ If you bind a default value to a lambda, it will be bound to the method:
 
     f = lambda x=x: x
 
+If you override a class method, you can access the original via an unbound method call by using the class name and passing the instance,
+<pre>
+baz = Foo()
+Foo.bar(baz)
+</pre>
+
 ## Glossary
 * https://wiki.python.org/moin/PythonGlossary
 * https://wiki.c2.com/?PythonLanguage
