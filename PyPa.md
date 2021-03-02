@@ -110,7 +110,6 @@ Use the following pattern to create a ternary statement:
 
 #  li1 is None so li2 is assigned 
 a = li1 or li2
-
 </pre>
 
 ## Gotchas
@@ -121,6 +120,8 @@ Use `None` as a default argument to avoid this.
 If you bind a default value to a lambda, it will be bound to the method:
 
     f = lambda x=x: x
+
+Decorating a Python method with `staticmethod` ensures that `self` will not be provided as an argument. staticmethods. Unlike other methods in Python, the first argument is always the class object.
 
 ## Glossary
 * https://wiki.python.org/moin/PythonGlossary
