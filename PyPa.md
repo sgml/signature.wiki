@@ -265,6 +265,17 @@ https://igraph.org/python/doc/abc.ABCMeta-class.html
 * https://www.trek10.com/blog/aws-lambda-python-asyncio/
 * https://stackoverflow.com/questions/39038358/function-chaining-in-python
 
+## Patterns
+* https://www.tutorialspoint.com/python_design_patterns/index.htm
+* https://pymotw.com/2/abc/
+
+## Quiz
+* https://www.vskills.in/practice/python-oop-test
+* https://www.tutorialspoint.com/python3/python_online_quiz.htm
+* https://www.tutorialspoint.com/python/python_online_test.htm
+* https://www.w3schools.com/python/pandas/pandas_quiz.asp
+* https://www.w3schools.com/python/python_quiz.asp
+* 
 ## Multiprocessing
 * https://data-flair.training/blogs/python-multiprocessing/
 * https://www.blog.pythonlibrary.org/2016/08/02/python-201-a-multiprocessing-tutorial/
