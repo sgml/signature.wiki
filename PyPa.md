@@ -122,12 +122,6 @@ If you bind a default value to a lambda, it will be bound to the method:
 
     f = lambda x=x: x
 
-If you override a class method, you can access the original via an unbound method call by using the class name and passing the instance,
-<pre>
-baz = Foo()
-Foo.bar(baz)
-</pre>
-
 ## Glossary
 * https://wiki.python.org/moin/PythonGlossary
 * https://wiki.c2.com/?PythonLanguage
@@ -190,7 +184,13 @@ https://flask-login.readthedocs.io/en/latest/_modules/flask_login/mixins.html
 
 https://www.residentmar.io/2019/07/07/python-mixins.html
 
-## metaclasses 
+## classes
+
+https://docs.python.org/3/c-api/method.html
+
+https://wiki.python.org/moin/PythonDecoratorLibrary
+
+## metaclasses
 https://pypi.org/project/phantom-types/
 
 https://stackoverflow.com/questions/44799976/python-exception-how-does-the-args-attribute-get-automatically-set
