@@ -1,10 +1,63 @@
 ## Idioms
-Use the following built-ins to distinguish strings:
+### Use the following built-ins to distinguish strings:
 <pre>
-min("0", "hi") # if you expect a numeric string, but get a alphanum string, this returns 0
+int(min("0", "hi")) # if you expect a numeric string, but get a alphanum string, this returns 0
 
-max("9999", "0") # if you expect a alphanum string, but get a numeric string, this returns 9999
+str(max("9999", "A")) # if you expect a alphanum string, but get a numeric string, this returns 9999
 </pre>
+
+### If a sequence is length zero, it is falsy, so no need to check  > 0
+
+<pre>
+search result = []
+
+if foo:
+    print(f"foo is empty: {len(foo)}")
+</pre>
+
+### Use getattr to check for existence in an object
+
+foo = str(getattr(name, 'first_name', None))
+
+### Use a dictionary for caching
+<pre>
+foo_cache = {}
+
+if str(first_name) not in name_cache:
+   new_name = search_name(first_name)
+   if new_name:
+       name_cache["first_name"] = new_name
+</pre>
+
+### Use .get() and `or` to search dictionaries
+<pre>
+# if get() returns None, the or statement will return a string which can be parsed by the `in` operator
+if str(foo) not in (bar.get("baz", "") or ""):
+    bar["baz"] = str(foo)
+</pre>
+
+### Use `split` and `join` rather than string manipulation
+<pre>
+number_list = ["1 2 3 4 "].strip().split(' ')
+# remove extra whitespace between list indices
+normalized_number_list = [index.strip() for index in foo]
+normalized_number_list.remove(4)
+# convert list back to a string 
+foo = " ".join(normalized_number_list)
+# use the new length as a separate variable
+foo_length = len(normalized_number_list)
+</pre>
+
+### Use str(), int() and min() to defensively add numbers
+<pre>
+# Normalize all inputs as a string
+foo = str("error")
+bar = str(1)
+# fallback to the numeric value if casting both as an integer fails
+try:
+    baz = int(foo) + int(bar) 
+except:
+    baz = int(min(foo, bar))
 
 ## Fundamentals
 
