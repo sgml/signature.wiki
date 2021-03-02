@@ -58,6 +58,7 @@ try:
     baz = int(foo) + int(bar) 
 except:
     baz = int(min(foo, bar))
+</pre>
 
 ## Fundamentals
 
