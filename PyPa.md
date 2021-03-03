@@ -1,4 +1,16 @@
 ## Idioms
+### Use nested try/except blocks to swallow errors:
+<pre>
+try:
+    bar
+    try:
+        foo
+    except Exception as e:
+        print("foo")
+except Exception as e:
+    print("bar")
+</pre>
+
 ### Use the following built-ins to distinguish strings:
 <pre>
 int(min("0", "hi")) # if you expect a numeric string, but get a alphanum string, this returns 0
