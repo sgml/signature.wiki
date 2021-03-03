@@ -2,13 +2,13 @@
 ### Use nested try/except blocks to swallow errors:
 <pre>
 try:
-    bar
+    foo
     try:
-        foo
+        bar
     except Exception as e:
-        print("foo")
+        print("inner")
 except Exception as e:
-    print("bar")
+    print("outer")</pre>
 </pre>
 
 ### Use the following built-ins to distinguish strings:
