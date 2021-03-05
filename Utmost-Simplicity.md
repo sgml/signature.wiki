@@ -162,6 +162,9 @@
 ## Simplest Forums
 1. https://www.mobygames.com/forums/
 
+## Simplest Technical Writing
+1. https://www.mobygames.com/info/standards
+
 ## Simplest State Machine
 1. https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
