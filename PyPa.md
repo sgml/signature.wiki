@@ -135,6 +135,13 @@ If you bind a default value to a lambda, it will be bound to the method:
 
 Decorating a Python method with `staticmethod` ensures that `self` will not be provided as an argument. staticmethods. Unlike other methods in Python, the first argument is always the class object.
 
+Use the following argument to the print statement to clear the output buffer: `flush=true`
+<pre>
+for i in range(10):
+    print(i, end=" ", flush=True)
+    time.sleep(.2)
+    print()
+</pre>
 ## Glossary
 * https://wiki.python.org/moin/PythonGlossary
 * https://wiki.c2.com/?PythonLanguage
