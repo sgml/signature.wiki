@@ -12,9 +12,12 @@
 * Books
 * Hard Towels
 * Printer
+* Oven Mitts
 
-## Closet
-* Daybed
+## Bedroom Closets
+* Pillows
+* Sheets
+* Blankets
 
 ## Entertainment Center
 * Photo Albums
