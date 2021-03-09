@@ -659,6 +659,16 @@ https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/envvars002.h
 https://www.salesforce.com/blog/2014/03/5-closing-techniques-that-are-obsolete-gp.html
 https://www.salesforce.com/blog/2014/12/traditional-sales-obsolete-shift-consultative-selling-gp.html
 
+## Windows Batch
+Stop Cortana
+<pre>
+:loop
+ taskkill /f /im SearchUI.exe
+ timeout /t 1
+ goto loop
+</pre>
+Add this to the Task Scheduler to run after logon is successful
+
 ## Ant
 git:
 
