@@ -29,6 +29,29 @@
 * Paper towels
 * Soft towels
 
+## Above the sink
+* Tupperware
+* Glassware
+
+## Above the stove
+* Large pots
+* Microwave accessories
+
+## Countertop
+* Small Pots
+* Cans
+* Pasta
+* Cereals
+
+## Under the Countertops
+* Pot Tops
+* Bakeware
+
+## Above the Refrigerator
+* Spices
+* Oils
+* Cook Sprays
+
 ## Fixes
 * Keep thermostat ON instead of AUTO
 * In general, turn OFF and turn back ON to reset anything
