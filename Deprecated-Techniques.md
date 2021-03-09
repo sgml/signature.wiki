@@ -759,6 +759,9 @@ jtidy.jar -config config.txt foo.html
 >Hibernate, Spring, Struts, and other frameworks reveal Java's deficiencies rather than its strengths. A future platform shouldn't need a cacophony of frameworks just to do the basics.
 
 References:
+* https://en.wikibooks.org/wiki/Windows_Batch_Scripting
+* https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/
+* https://ss64.com/nt/goto.html
 * http://api.html-tidy.org/tidy/tidylib_api_5.2.0/tidy_config.html
 * http://jtidy.sourceforge.net/howto.html
 * https://stackoverflow.com/q/7151180/1113772
