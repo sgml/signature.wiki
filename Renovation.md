@@ -1,6 +1,7 @@
 ## Trash
 * Expired Food
 * Expired Condiments
+* Expired Spices
 * Expired Meds
 * Junk food
 * Cleaning supplies
@@ -27,3 +28,7 @@
 ## Linen closet
 * Paper towels
 * Soft towels
+
+## Fixes
+* Keep thermostat ON instead of AUTO
+* In general, turn OFF and turn back ON to reset anything
