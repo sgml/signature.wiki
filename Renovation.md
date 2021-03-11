@@ -33,13 +33,21 @@
 * Paper Plates
 * Paper cups
 * Glassware
+* Aluminum Foil
+* Sandwich bags
+
+# Below the stove
+* Large pots
+* Small pots
 
 ## Above the stove
-* Large pots
-* Microwave accessories
+* Coffee
+* Tea
+* Beans and rice
 
 ## Countertop
-* Small Pots
+* Utensils
+* Skewers
 * Cans
 * Pasta
 * Cereals
@@ -49,7 +57,6 @@
 * Flashlights
 * Tape
 * Glue
-* Skewers
 * Sticky Notepads
 
 ## Under the Countertops
