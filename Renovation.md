@@ -30,7 +30,8 @@
 * Soft towels
 
 ## Above the sink
-* Tupperware
+* Paper Plates
+* Paper cups
 * Glassware
 
 ## Above the stove
@@ -42,6 +43,14 @@
 * Cans
 * Pasta
 * Cereals
+
+## Kitchen Drawers
+* Batteries
+* Flashlights
+* Tape
+* Glue
+* Skewers
+* Sticky Notepads
 
 ## Under the Countertops
 * Pot Tops
