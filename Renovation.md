@@ -3,8 +3,8 @@
 * Expired Condiments
 * Expired Spices
 * Expired Meds
+* Sugar free rat poison
 * Junk food
-* Cleaning supplies
 
 ## Donation
 * Silverware
@@ -14,6 +14,9 @@
 * Hard Towels
 * Printer
 * Oven Mitts
+
+## Refrigerator
+* Water bottles
 
 ## Bedroom Closets
 * Pillows
@@ -39,6 +42,12 @@
 # Below the stove
 * Large pots
 * Small pots
+
+## Sink Drawer
+* Trash bags
+* Wipes
+* Tissues
+* First Aid Kit
 
 ## Above the stove
 * Coffee
