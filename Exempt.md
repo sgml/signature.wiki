@@ -18,6 +18,7 @@ https://www.ftb.ca.gov/businesses/Exempt-organizations/
 https://www.ftb.ca.gov/forms/misc/927.pdf
 https://www.ftb.ca.gov/Archive/Law/fedchanges/14FedTax.pdf
 https://www.ftb.ca.gov/forms/misc/3500.pdf
+https://www.ftb.ca.gov/forms/misc/3500-booklet.html
 https://www.ftb.ca.gov/forms/2017/17_100bk.pdf
 https://www.ci.east-palo-alto.ca.us/DocumentCenter/View/2823
 https://www.dca.ca.gov/publications/legal_guides/s_11.shtml
@@ -130,6 +131,7 @@ https://www.opm.gov/faqs/topic/insure/index.aspx?cid=6bf9dd32-d3b9-4fc7-9416-431
 https://dchealthlink.com/glossary
 https://www.opm.gov/healthcare-insurance/insurance-faqs/?cid=6bf9dd32-d3b9-4fc7-9416-431e535f933a&page=4
 
+ftb 23701f unincorporated
 
 As noted above, this depends on the location of the property. France, for example, has a housing tax:
 
