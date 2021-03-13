@@ -1,10 +1,10 @@
 <pre>
-<!doctype html>
-<html>
-    <head>
-        <title>Git Repo API</title>
-    </head>
-    <body>
+    <!doctype html>
+    <html>
+        <head>
+            <title>Git Repo API</title>
+        </head>
+        <body>
         <script type="module">
             import { Octokit } from "https://cdn.skypack.dev/@octokit/core";
 
