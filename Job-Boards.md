@@ -47,6 +47,8 @@ Organize team members to focus on scope, schedule, priority
 Mentor and Motivate team members
 Review design frameworks and methodologies
 
+>Saxonica was founded in 2004 by Michael Kay, developer of the Saxon product, to bring what until then had been an open-source product to the commercial market. The company was created to ensure continued investment in moving the Saxon technology forwards, and remove the risk associated with using open-source software that has no support infrastructure. Over the years Saxonica has been operating, this strategy has proved successful in providing quality products and services to both the commercial and open source user communities.
+
 ## BS
 * Kinesiology
 * Accounting
