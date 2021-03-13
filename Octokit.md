@@ -1,4 +1,3 @@
-<pre>
     <!doctype html>
     <html>
         <head>
@@ -45,5 +44,4 @@
             bar()
         </script>
     </body>
-</html>
-</pre>
+    </html>
