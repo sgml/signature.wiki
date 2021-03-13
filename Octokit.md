@@ -19,9 +19,11 @@
 
             /*
             To get the file sha, change this URL:
-                https://github.com/sweattep/ancient_quotes/blob/master/README.md
+                https://github.com/octokit/core.js/blob/master/README.md
             to this:
-                https://api.github.com/repos/sweattep/ancient_quotes/contents/README.md
+                https://api.github.com/repos/octokit/core.js/contents/README.md
+            the pattern is:
+                https://api.github.com/repos/[owner]/[reponame]/contents/[filepath]
 
             And read the sha value from the JSON response
             */
