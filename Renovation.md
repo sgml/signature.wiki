@@ -31,11 +31,13 @@
 ## Linen closet
 * Paper towels
 * Soft towels
+* Blankets
+* Rugs
 
 ## Above the sink
 * Paper Plates
 * Paper cups
-* Glassware
+* Glasswarefff
 * Aluminum Foil
 * Sandwich bags
 
