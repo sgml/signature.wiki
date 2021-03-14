@@ -68,6 +68,10 @@
 * Glue
 * Sticky Notepads
 
+## Kitchen Floor
+* Bottled water
+* Soda cans
+* 
 ## Under the Countertops
 * Pot Tops
 * Bakeware
@@ -78,6 +82,20 @@
 * Spices
 * Oils
 * Cook Sprays
+
+## Living room 
+### Shelf
+
+### Coffee table
+* Cup full of pens
+
+### Entertainment center
+* Power strips
+
+## Garage
+### Hanging Organizer
+* Duct Tape
+* Electrical Tape
 
 ## Fixes
 * Keep thermostat ON instead of AUTO
