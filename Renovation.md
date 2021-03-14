@@ -28,7 +28,7 @@
 * Instruction Manuals
 * Stereo
 
-## Linen closet
+## Linen Closet
 * Paper towels
 * Soft towels
 * Blankets
@@ -37,13 +37,11 @@
 ## Above the sink
 * Paper Plates
 * Paper cups
-* Glasswarefff
+* Glassware
+
+# Stove Drawer
 * Aluminum Foil
 * Sandwich bags
-
-# Below the stove
-* Large pots
-* Small pots
 
 ## Sink Drawer
 * Trash bags
@@ -73,6 +71,8 @@
 ## Under the Countertops
 * Pot Tops
 * Bakeware
+* Large pots
+* Small pots
 
 ## Above the Refrigerator
 * Spices
