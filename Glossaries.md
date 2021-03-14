@@ -48,6 +48,7 @@
 1. https://www.tfec.org/glossary-of-nonprofit-community-foundation-terms/
 
 ## Legal
+1. https://definitions.uslegal.com/i/illegal/
 1. https://www.irs.gov/irm/part25/irm_25-003-001
 1. https://www.federalregister.gov/documents/2018/06/21/2018-12992/definition-of-employer-under-section-35-of-erisa-association-health-plans
 1. https://www.in.gov/sboa/5291.htm
