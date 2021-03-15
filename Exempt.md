@@ -31,7 +31,13 @@ employee discounts
 
 >is not taxed if it is set aside to be used for religious, charitable, scientific, literary, or educational purposes
 
+>Consultation, training, and other forms of management assistance services to nonprofit groups within the Education major group area.
+
+
 https://www.irs.gov/charities-non-profits/exempt-organizations-revenue-rulings
+https://www.irs.gov/pub/irs-tege/p4838.pdf
+http://archive.icann.org/en/tlds/org/applications/dotorgfoundation/docs/ntee.html
+https://nccs.urban.org/publication/irs-activity-codes
 https://en.wikipedia.org/wiki/Scratchcard
 https://www.ftb.ca.gov/businesses/Exempt-organizations/
 https://www.ftb.ca.gov/forms/misc/927.pdf
