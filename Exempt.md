@@ -29,6 +29,8 @@ employee discounts
 
 >you can deduct gambling losses you had during the year, but only up to the amount of your winnings
 
+>is not taxed if it is set aside to be used for religious, charitable, scientific, literary, or educational purposes
+
 https://en.wikipedia.org/wiki/Scratchcard
 https://www.ftb.ca.gov/businesses/Exempt-organizations/
 https://www.ftb.ca.gov/forms/misc/927.pdf
