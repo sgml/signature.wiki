@@ -31,10 +31,17 @@ employee discounts
 
 >is not taxed if it is set aside to be used for religious, charitable, scientific, literary, or educational purposes
 
+>Literary activities include promoting books and authors, providing forums for discussions of literary topic
+
+>without publication and distribution of the magazine the foundation could not achieve its stated purpose of promoting literary excellence nor could it function as a forum for articles and writers unlikely to be published in profit-oriented magazines 
+
+>publishing material on environmental preservation, highway safety, or drug and alcohol abuse information.
+
 >Consultation, training, and other forms of management assistance services to nonprofit groups within the Education major group area.
 
 
 https://www.irs.gov/charities-non-profits/exempt-organizations-revenue-rulings
+https://www.irs.gov/pub/irs-tege/eotopice88.pdf
 https://www.irs.gov/pub/irs-tege/p4838.pdf
 http://archive.icann.org/en/tlds/org/applications/dotorgfoundation/docs/ntee.html
 https://nccs.urban.org/publication/irs-activity-codes
