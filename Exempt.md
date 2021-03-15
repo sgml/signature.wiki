@@ -13,6 +13,22 @@ follow the greats
 never hate....
 and just wait
 
+barter
+
+auction 
+
+carpool 
+
+Notary public 
+
+Foreign currency transactions 
+
+Foster care providers 
+
+employee discounts
+
+>you can deduct gambling losses you had during the year, but only up to the amount of your winnings
+
 https://en.wikipedia.org/wiki/Scratchcard
 https://www.ftb.ca.gov/businesses/Exempt-organizations/
 https://www.ftb.ca.gov/forms/misc/927.pdf
