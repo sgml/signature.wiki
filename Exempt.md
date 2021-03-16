@@ -45,6 +45,7 @@ https://www.irs.gov/pub/irs-tege/eotopice88.pdf
 https://www.irs.gov/pub/irs-tege/p4838.pdf
 http://archive.icann.org/en/tlds/org/applications/dotorgfoundation/docs/ntee.html
 https://nccs.urban.org/publication/irs-activity-codes
+https://www.cwa-union.org/sites/default/files/part_v_federal_reporting_0.pdf
 https://en.wikipedia.org/wiki/Scratchcard
 https://www.ftb.ca.gov/businesses/Exempt-organizations/
 https://www.ftb.ca.gov/forms/misc/927.pdf
