@@ -114,7 +114,7 @@ def switch(cases, **namespace):
 switch(cases, i=5)
 </pre>
 
-Use the following pattern to create a ternary statement:
+Use the following pattern to create a default value:
 
 <pre>
 >>> li1 = None
