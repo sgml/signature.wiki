@@ -2,6 +2,7 @@
 * https://developer.mozilla.org/en-US/docs/Web/API/Event/Comparison_of_Event_Targets
 * https://www.oreilly.com/library/view/effective-awk-programming/9781491904930/ch04.html
 * http://write.flossmanuals.net/command-line/awk/
+* https://help.clubhouse.io/hc/en-us/articles/205587509-Quick-Filters-and-Filtering-By-User-Label-or-Keyword
 * https://www.oreilly.com/library/view/effective-awk-programming/0596000707/ch01.html
 * http://www.softpanorama.org/Editors/Vimorama/vim_regular_expressions.shtml
 * https://en.wikibooks.org/wiki/Vim
