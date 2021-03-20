@@ -183,6 +183,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 * Cyber Shadow
 * A Hat in Time
+* Megami Nocturne
 * Samurai Jack: Battle Through Time
 * Assassin's Creed: The Rebel Collection
 * Dragon Quest Builders
