@@ -197,7 +197,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * SteamWorld Heist: Ultimate Edition
 * Owlboy
 * Monster Boy and the Cursed Kingdom 
-* The Elder Scrolls V: Skyrim 
+* Crash Bandicoot N. Sane Trilogy 
 * Cave Story+
 * Raji: An Ancient Epic
 * Final Fantasy Crystal Chronicles
