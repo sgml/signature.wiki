@@ -18,5 +18,5 @@
 ## Python
 *  https://stackoverflow.com/a/55870204
 
-## Objective-C
+## Swift
 * https://stackoverflow.com/questions/26189656/how-can-i-set-an-nsdate-object-to-midnight
