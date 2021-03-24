@@ -6,9 +6,9 @@ carvedilol - blood pressure
 
 metformin - blood sugar
 
-## Afternoon
-
 ferrous sulfate - anemia
+
+## Afternoon
 
 folic acid - anemia, memory and apetite
 
@@ -21,6 +21,8 @@ lisinopril - high blood pressure
 metformin - blood sugar
 
 aspirin - blood thinner
+
+ferrous sulfate - anemia
 
 ## No longer taking
 
