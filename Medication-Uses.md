@@ -20,6 +20,8 @@ lisinopril - high blood pressure
 
 metformin - blood sugar
 
+aspirin - blood thinner
+
 ## No longer taking
 
 pantoprazole - heartburn
@@ -27,5 +29,3 @@ pantoprazole - heartburn
 furosemide - water pills
 
 amiodarone - arrythmmia
-
-aspirin - blood thinner
