@@ -1,7 +1,5 @@
 ## Morning
 
-amiodarone - arrythmmia
-
 apixaban - blood thinner
 
 aspirin - blood thinner
@@ -29,3 +27,5 @@ metformin - blood sugar
 pantoprazole - heartburn
 
 furosemide - water pills
+
+amiodarone - arrythmmia
