@@ -910,6 +910,7 @@ Midway Arcade Treasures
 * Amazing Spider-Man
 
 ## PS4/Xbox1
+* Beyond Blue
 * Yakuza Kiwami
 * Shantae: Risky's Revenge
 * Huntdown
