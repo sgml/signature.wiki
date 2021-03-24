@@ -2,8 +2,6 @@
 
 apixaban - blood thinner
 
-aspirin - blood thinner
-
 carvedilol - blood pressure
 
 metformin - blood sugar
@@ -29,3 +27,5 @@ pantoprazole - heartburn
 furosemide - water pills
 
 amiodarone - arrythmmia
+
+aspirin - blood thinner
