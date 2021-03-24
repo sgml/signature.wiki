@@ -318,3 +318,15 @@ https://hackernoon.com/the-ultimate-list-of-resources-for-remote-workers-aefb245
 https://workfromhomehappiness.com/international-work-from-home-jobs/
 
 https://remotewoman.com/
+
+https://hypepotamus.com/people/fireside-chat-with-dr-paul-q-judge/
+
+>So have something very specific in mind when you approach people, because often they want to help but they are just limited in time. With some people there will be a match and with some people there won’t be a match, but if you meet with enough people then you will stumble upon your match. Someone who is interested enough in what you do that they will actually call you back.
+
+>However, when you are funding a company and something goes wrong, there is not enough cash in the bank and payroll is tomorrow, and you have to call your banker and tell him to wire the money to cover payroll for forty people, you get another view of things.
+
+>You see growing up in high school, I had never captured the fact that you actually have to study books along the way and not just the day before the test. You make your cheat sheets and then you study. So I struggled there because I had to literally figure out how to study. Then I got to graduate school and there people’s work ethic was really intense so I struggled. I struggled through a lot of things along the way but you just have to refuse to lose and push through.
+
+>Sometimes in academia a person creates this breakthrough innovation but the question is whether it fits in the market. I use this term a lot, but is it a valuable problem? Not is it a hard problem, or an interesting problem, but is it a valuable problem? This means people are willing to pay you to solve this problem in a repetitive fashion.
+
+>If I find myself halfway working and then watching TV, then that just doesn’t work and I might as well go and play. If I find myself halfway playing, I might as well go home and write some code and just really maximize whatever you are doing. Then in terms of relationships, they just have to understand that this is a lifestyle. Right now I work with people who have wives and kids and so the startup lifestyle does not have to mean that you stay up coding till 2 or 3am every night.
