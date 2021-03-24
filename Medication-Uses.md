@@ -22,9 +22,10 @@ atorvastatin - cholesterol
 
 lisinopril - high blood pressure
 
-furosemide - excess fluid and water
-
+metformin - blood sugar
 
 ## No longer taking
 
 pantoprazole - heartburn
+
+furosemide - water pills
