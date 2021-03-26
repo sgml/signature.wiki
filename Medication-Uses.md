@@ -12,6 +12,8 @@ ferrous sulfate - anemia
 
 folic acid - anemia, memory and apetite
 
+amiodarone - arrythmmia
+
 ## Night
 
 atorvastatin - cholesterol
@@ -29,5 +31,3 @@ ferrous sulfate - anemia
 pantoprazole - heartburn
 
 furosemide - water pills
-
-amiodarone - arrythmmia
