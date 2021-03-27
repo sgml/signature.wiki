@@ -309,6 +309,12 @@ https://igraph.org/python/doc/abc.ABCMeta-class.html
 * https://github.com/jpadilla/pyjwt/issues?q=is%3Aissue+bearer+
 * https://stackoverflow.com/questions/37975523/pyjwt-raises-an-error-on-decode
 
+## WSGI
+* https://www.python.org/dev/peps/pep-3333/#the-start-response-callable
+* https://www.mediawiki.org/wiki/Toolserver:Python_WSGI
+* https://buildmedia.readthedocs.org/media/pdf/trac/latest/trac.pdf
+* https://programming.vip/docs/exception-handling-of-flask-development-skills.html
+
 ## Sample Code
 * https://mkyong.com/python/
 * https://www.askpython.com/python
