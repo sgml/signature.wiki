@@ -4,6 +4,10 @@ https://www.cvedetails.com/vendor/17201/Palletsprojects.html
 
 https://pythonise.com/series/learning-flask/python-before-after-request
 
+https://werkzeug.palletsprojects.com/en/master/exceptions/
+
+https://programming.vip/docs/exception-handling-of-flask-development-skills.html
+
 https://github.com/corydolphin/flask-cors/blob/master/tests/core/helper_tests.py
 
 https://tech-habit.info/posts/https-cert-based-auth-with-flask-and-gunicorn
