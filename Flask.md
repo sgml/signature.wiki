@@ -12,6 +12,10 @@ Flask uses thread-local objects internally so that you don’t have to pass obje
 
 https://flask.palletsprojects.com/en/1.1.x/design/
 
+https://stackoverflow.com/questions/20036520/what-is-the-purpose-of-flasks-context-stacks
+
+https://github.com/pallets/flask/issues/1151
+
 https://www.cvedetails.com/cve/CVE-2018-1000656/
 
 https://www.cvedetails.com/vendor/17201/Palletsprojects.html
