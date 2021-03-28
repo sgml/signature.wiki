@@ -1,3 +1,17 @@
+Flask itself just bridges to Werkzeug to implement a proper WSGI application and to Jinja2 to handle templating.
+
+A view function is a python method decorated by app.route
+
+The flask object implements a WSGI application
+
+Blueprints record operations to execute before or after route changes. Flask associates view functions with blueprints for reusability. 
+
+flask.g is the global object used to store user-defined data across requests
+
+Flask uses thread-local objects internally so that you don’t have to pass objects around from function to function
+
+https://flask.palletsprojects.com/en/1.1.x/design/
+
 https://www.cvedetails.com/cve/CVE-2018-1000656/
 
 https://www.cvedetails.com/vendor/17201/Palletsprojects.html
