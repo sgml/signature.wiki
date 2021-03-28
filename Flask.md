@@ -4,6 +4,10 @@ https://www.cvedetails.com/vendor/17201/Palletsprojects.html
 
 https://pythonise.com/series/learning-flask/python-before-after-request
 
+https://stackoverflow.com/questions/8896473/exception-for-non-existing-parameter-in-flask
+
+https://flask.palletsprojects.com/en/1.1.x/api/#flask.Flask.trap_http_exception
+
 https://werkzeug.palletsprojects.com/en/master/exceptions/
 
 https://programming.vip/docs/exception-handling-of-flask-development-skills.html
