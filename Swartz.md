@@ -11,3 +11,5 @@ https://en.wikisource.org/wiki/Page:Aaron_Swartz_s_A_Programmable_Web_An_Unfinis
 https://www.morganclaypool.com/doi/pdf/10.2200/S00481ED1V01Y201302WBE005
 
 https://tools.ietf.org/html/draft-swartz-rdfcore-rdfxml-mediatype-05
+
+http://www.aaronsw.com/2002/rss30
