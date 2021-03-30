@@ -17,8 +17,8 @@
 
 4. Criss-cross applesauce scooting
 
-5. Fall down and Sit Up
+5. Single-Arm Stand - https://wiisports.fandom.com/wiki/Single-Arm_Stand
 
-6. Swimming on dry land
+6. Swimming on dry land - https://www.youtube.com/watch?v=Ff3_COSiux4
 
 7. Running up two Stairs at a time
