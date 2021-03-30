@@ -19,6 +19,6 @@
 
 5. Fall down and Sit Up
 
-6. Sideways Foot to Head Stretch
+6. Swimming on dry land
 
 7. Running up two Stairs at a time
