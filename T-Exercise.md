@@ -1,3 +1,4 @@
+## In-Place
 1. reverse plank 
 2. roman chair situp 
 3. toe touch 
@@ -6,12 +7,18 @@
 6. isometric pushup - https://blackbeltwiki.com/isometric-push-ups
 7. handstand
 
-Knees to chest
+## Moving Around
 
-One legged slide
+1. Crawling
 
-Criss-cross applesauce
+2. Rolling with Knees to chest
 
-Sideways Sit Up
+3. Deep Lunges
 
-Sideways Foot to Head Stretch
+4. Criss-cross applesauce
+
+5. Sideways Sit Up
+
+6. Sideways Foot to Head Stretch
+
+7. Running up two Stairs at a time
