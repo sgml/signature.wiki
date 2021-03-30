@@ -15,7 +15,7 @@
 
 3. Deep Lunges
 
-4. Criss-cross applesauce bowing
+4. Criss-cross applesauce scooting
 
 5. Fall down and Sit Up
 
