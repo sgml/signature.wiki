@@ -17,7 +17,7 @@
 
 4. Criss-cross applesauce bowing
 
-5. Sideways Sit Up
+5. Fall down and Sit Up
 
 6. Sideways Foot to Head Stretch
 
