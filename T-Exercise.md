@@ -11,7 +11,7 @@
 
 1. Crawling
 
-2. Rolling with Knees to chest
+2. Rolling with Knees to chest and arms under your knees
 
 3. Deep Lunges
 
