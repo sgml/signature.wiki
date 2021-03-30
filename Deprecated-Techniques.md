@@ -4,6 +4,7 @@
 * https://foundation.mozilla.org/en/artifacts/
 * https://24ways.org/2018/designing-your-site-like-its-1998/
 * https://www.hover.com/blog/10-things-that-used-to-be-on-every-website-that-you-totally-forgot-about/
+* https://www.php.net/manual/en/funcref.php
 * http://emacspeak.sourceforge.net/raman/
 * http://www.peachpit.com/
 * http://www.disney--games.com/
