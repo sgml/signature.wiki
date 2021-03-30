@@ -765,4 +765,4 @@ References:
 * http://api.html-tidy.org/tidy/tidylib_api_5.2.0/tidy_config.html
 * http://jtidy.sourceforge.net/howto.html
 * https://stackoverflow.com/q/7151180/1113772
-
+* http://www.oldversion.com/windows/foxit-pdf-reader/
