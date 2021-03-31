@@ -1,6 +1,6 @@
 ## In-Place
 1. reverse plank 
-2. roman chair situp 
+2. corpse pose 
 3. toe touch 
 4. wall squat 
 5. back bridge pushup - https://www.exercise.com/exercises/back-bridge-push-up
