@@ -3,6 +3,7 @@
 * https://docs.microsoft.com/en-us/windows/win32/search/-search-federated-search-osdx-file?redirectedfrom=MSDN
 
 ## SAML
+* https://support.google.com/a/answer/2463723?hl=en
 * https://docs.oasis-open.org/security/saml/v2.0/saml-core-2.0-os.pdf
 * https://support.zendesk.com/hc/en-us/articles/360001422528-How-to-set-up-two-Zendesk-SSO-integrations
 * https://medium.com/@Ratnaparkhi/testing-saml-flow-in-your-node-js-application-1ab82f95b69d
