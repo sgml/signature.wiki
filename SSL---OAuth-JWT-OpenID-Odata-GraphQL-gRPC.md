@@ -53,6 +53,9 @@ chrome://flags/#allow-insecure-localhost
 * https://stackoverflow.com/questions/5462950/openid-via-curl
 
 ## OAuth
+* https://developers.googleblog.com/2019/09/get-smart-about-preparing-your-app-for-OAuth-verfication.html
+* https://support.google.com/cloud/answer/6158849
+* https://developers.google.com/identity/protocols/oauth2
 * https://developer.yahoo.com/oauth2/guide/flows_authcode/
 * https://www.oauth.com/oauth2-servers/map-oauth-2-0-specs/
 * https://speakerdeck.com/aaronpk/oauth-when-things-go-wrong
