@@ -183,8 +183,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 * Cyber Shadow
 * A Hat in Time
-* Megami Nocturne
 * Samurai Jack: Battle Through Time
+* Kaze and the Wild Masks
 * Assassin's Creed: The Rebel Collection
 * Dragon Quest Builders
 * Rocket League
@@ -1287,7 +1287,6 @@ https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games
 * Chariot
 * Yakuza 5
 * King's Quest: The Complete Collection
-* Final Fight: Double Impact
 * Bit.Trip Presents...Runner2: Future Legend of Rhythm Alien
 * Lara Croft and the Guardian of Light
 
