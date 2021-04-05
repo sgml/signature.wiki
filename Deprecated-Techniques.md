@@ -431,6 +431,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 * https://jenkins.io/changelog-old/
 
+* https://wiki.shibboleth.net/confluence/pages/viewpage.action?pageId=70352982
+
 ## Troubleshooting
 
 * https://docs.oracle.com/cd/E18727_01/doc.121/e13575/T349071T350719.htm
