@@ -223,6 +223,12 @@ Run `alembic current`; if it is an empty string, then:
 The constant that maps the URL of the API endpoint from the .env file to the store is undefined; add it to the local constants declaration
  
 ## Yarn
+> CI build suceeds, but local build fails
+Use the build log to run yarn locally with the same arguments as CI uses, for example if no lockfile is used in CI, then clear your `node_modules` and reinstll all modules:
+
+    rm -rf node_modules
+    yarn install --no-lockfile
+
 > Error: Spawn node-gyp ENOENT
 
 node-gyp is not installed; run `sudp apt-get install -y node-gyp` then retry
@@ -249,6 +255,9 @@ Then confirm the module exists:
     cd node_modules
     cd @babel/compat-data
     ls
+
+And run npm link in the directory, then npm link @babel/compat-data in the directory where it failed
+
 
 ## NPM
 >expecting a function but got [object Object]
