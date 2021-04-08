@@ -239,6 +239,17 @@ Use git clone to download the private source, run npm link in the repo root path
 * https://docs.gitlab.com/ee/user/packages/npm_registry/
 * https://joegornick.com/2019/04/15/yarn-with-private-npm-registries-and-authentication/
 
+> Cannot find @babel/compat-data
+Install it using a forward slash to escape the backslash and an older version:
+
+    yarn add @babel\/compat-data@7.12.0
+
+Then confirm the module exists:
+
+    cd node_modules
+    cd @babel/compat-data
+    ls
+
 ## NPM
 >expecting a function but got [object Object]
 
