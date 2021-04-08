@@ -255,10 +255,10 @@ Then confirm the module exists:
 
 Newer JS syntax in a dependency module is conflicting with old JS syntax in a dependent module
 
-   rm -rf ./node_modules
-   rm -rf ~/.node_modules
-   sudo npm uninstall -g serverless
-   npm install
+    rm -rf ./node_modules
+    rm -rf ~/.node_modules
+    sudo npm uninstall -g serverless
+    npm install
 
 ## Nuxt
 > Error: Child compilation failed
