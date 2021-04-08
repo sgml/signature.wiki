@@ -226,7 +226,7 @@ The constant that maps the URL of the API endpoint from the .env file to the sto
 > CI build suceeds, but local build fails
 Use the build log to run yarn locally with the same arguments as CI uses, for example if no lockfile is used in CI, then clear your `node_modules` and reinstll all modules:
 
-    rm -rf node_modules
+    rm -rf ./node_modules
     yarn install --no-lockfile
 
 > Error: Spawn node-gyp ENOENT
