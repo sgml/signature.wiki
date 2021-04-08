@@ -207,6 +207,22 @@ https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache
 
 https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-applications/designing-and-optimizing-a-coldfusion-application/elements-of-a-coldfusion-application.html
 
+## Simplest Resouce Based Access Control
+
+    protected static defaultErrorStatusCodes = [
+        { error: Errors.ResourceNotFound,               code: HTTPCodes.NotFound },
+        { error: Errors.Locked,                         code: HTTPCodes.Locked },
+        { error: Errors.BadAuthentication,              code: HTTPCodes.Unauthorized },
+        { error: Errors.NotEnoughPrivilege,             code: HTTPCodes.Unauthorized },
+        { error: Errors.ResourceAlreadyExists,          code: HTTPCodes.Conflict },
+        { error: Errors.IntermediateResourceMissing,    code: HTTPCodes.Conflict },
+        { error: Errors.WrongParentTypeForCreation,     code: HTTPCodes.Conflict },
+        { error: Errors.InsufficientStorage,            code: HTTPCodes.InsufficientStorage },
+        { error: Errors.Forbidden,                      code: HTTPCodes.Forbidden }
+    ];
+
+https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/RequestContext.ts
+
 ## Simplest Information Architecture
 * afrinic.net
 
@@ -555,6 +571,23 @@ PROCEDURE DIVISION USING n, from-pole, to-pole, via-pole.
     .
 END PROGRAM move-disk.
 </pre>
+
+# Messaging
+
+https://wiki.ubuntu.com/error%20and%20warning%20messages
+
+# Source
+
+https://www.sqlite.org/src/doc/trunk/src/os_unix.c
+
+# Mutual Editing
+
+https://www.w3.org/1999/04/Editing/
+
+https://fossies.org/linux/lighttpd/src/mod_webdav.c
+
+https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
+
 
 # Events
 http://backbonejs.org/#Events-stopListening
