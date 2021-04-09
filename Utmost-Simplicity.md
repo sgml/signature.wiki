@@ -572,6 +572,10 @@ PROCEDURE DIVISION USING n, from-pole, to-pole, via-pole.
 END PROGRAM move-disk.
 </pre>
 
+# URLs
+
+https://en.wikipedia.org/wiki/List_of_/.well-known/_services_offered_by_webservers
+
 # Messaging
 
 https://wiki.ubuntu.com/error%20and%20warning%20messages
