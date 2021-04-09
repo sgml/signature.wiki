@@ -576,6 +576,8 @@ END PROGRAM move-disk.
 
 https://en.wikipedia.org/wiki/List_of_/.well-known/_services_offered_by_webservers
 
+https://datatracker.ietf.org/doc/rfc7807/?include_text=1
+
 # Messaging
 
 https://wiki.ubuntu.com/error%20and%20warning%20messages
