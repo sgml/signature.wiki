@@ -1747,6 +1747,7 @@ Format:2xx0xx000
 * https://www.xml.com/pub/a/2003/09/17/stax.html
 
 ## JSONP
+* https://salesforce.stackexchange.com/questions/302034/how-do-i-get-started-working-with-json-in-apex
 * https://opfocus.com/json-deserialization-techniques-in-salesforce/
 * http://peterknolle.com/accessing-apex-rest-from-site-com/
 * https://help.salesforce.com/articleView?id=000264418&language=en_US&type=1
