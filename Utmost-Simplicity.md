@@ -308,7 +308,11 @@ Hypertext Application Language (HAL)
 * http://stateless.co/hal_specification.html
 * https://www.slideshare.net/kiphampton/magpie-13369038
 
-## Simples Authoring Specification
+## Simplest Authentication
+* SQLite user-auth extension: https://www.sqlite.org/src/doc/trunk/ext/userauth/user-auth.txt
+* SQLite AltHTTP daemon: https://sqlite.org/althttpd/doc/trunk/althttpd.md
+
+## Simplest Authoring Specification
 WEBDAV
 * https://datatracker.ietf.org/doc/rfc4918/
 
