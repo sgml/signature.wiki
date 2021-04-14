@@ -327,6 +327,9 @@ DNS
 ## Simplest Macros
 1. http://www.xmlplease.com/xml/pi/
 
+## Simplest Curriculum
+1. https://openlibrary.org/search?mode=everything&q=manifesto&sort=new
+
 ## Simplest Templating Spec
 1. http://mustache.github.io/mustache.5.html
 
