@@ -8,7 +8,7 @@ Of fans to boo and throw you off 'til you lose your flow
 >Can't sleep cause all the dirt make my heart hurt
 Put in work and shed tears for my dead peers
 
-1. AB-AAB-CCD-DD
+1. AB-BAB-CCD-DD
 >At last I'm literally lounging black,
 Sitting back counting double digit thousand stacks
 Had to re-up see what's up with my peeps
