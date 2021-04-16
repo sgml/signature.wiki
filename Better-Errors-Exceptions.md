@@ -305,6 +305,10 @@ You need to call an action to update the state properly. Update the data using m
 Your property is set in state, but not in a getter. Refresh the page after the change.
 
 ## Localhost NodeJS Server
+>localhost://3000localhost:8000 URLs in the Network panel
+
+A `.env` URL is missing the //. change it from http:8000 to http://8000
+
 >Loading status bar message stays forever
 
 Kill all the node processes
