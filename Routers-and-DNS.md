@@ -1,3 +1,5 @@
+https://www.dslreports.com/forum/r32534903-DSL-I-solved-my-high-latency-problem-created-by-frontier
+
 http://www.linux-magazine.com/Issues/2014/161/Security-and-SOHO-Routers
 
 http://screenshots.portforward.com/
