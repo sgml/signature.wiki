@@ -1,3 +1,4 @@
+* https://ilsr.org/report-most-americans-have-no-real-choice-in-internet-providers/
 * https://wfulawpolicyjournaldotcom.files.wordpress.com/2016/06/laybourn_parks_omega_psi_phi.pdf
 * http://nothingmorepowerful.blogspot.com/2017/08/who-dcs-schools-are-named-for.html
 * https://www.culturaltourismdc.org/portal/web/portal%20/lucy-diggs-slowe-residence-african-american-heritage-trail
