@@ -197,3 +197,8 @@ coinstar => amazon gamestop regal ihop southwest amc chilis
 upcs => csv
 
 ETFs with news: SPY QQQ DIA
+
+eastern - tenessee
+central - tenessee
+mountain - new mexico
+pacific - nevada
