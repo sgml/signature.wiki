@@ -181,6 +181,7 @@ http://www.amazon.com/dp/B0001VNNE8/
 Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
+* Brothers: A Tale of Two Sons
 * Cyber Shadow
 * A Hat in Time
 * Samurai Jack: Battle Through Time
