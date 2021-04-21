@@ -501,6 +501,9 @@ https://jsfiddle.net/twophayse/ay6rkLwt/
 
 https://developer.apple.com/library/archive/samplecode/TicTacToe/Introduction/Intro.html#//apple_ref/doc/uid/DTS40010309
 
+# Simplest Donation Model
+Give back something that was stolen: https://tvnewscheck.com/article/tag/locast/
+
 # Query Architecture 
 
 https://anyonecanlearntocode.com/blog_posts/why-vue-not-react-is-the-new-jquery
