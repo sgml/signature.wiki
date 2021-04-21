@@ -2,6 +2,10 @@
 
 git upstream site:gist.github.com -rebase
 
+## Cheatsheet
+
+https://gist.github.com/jedmao/5053440
+
 ## Local Repository Guide
  
 To clone a specific branch, use`--single-branch --branch <branchname> <remoterepo>:
