@@ -604,6 +604,13 @@ https://fossies.org/linux/lighttpd/src/mod_webdav.c
 
 https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 
+# Simplest Business
+* business plan - Scholarships & Student Financial Aid; Adult Education
+* financing - pay for new hardware and domain registration via bug bounties
+* office space - library
+* employees - chatbots, web scrapers, devops tools
+* bookkeeping - roundup / change charity
+
 
 # Events
 http://backbonejs.org/#Events-stopListening
