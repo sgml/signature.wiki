@@ -50,7 +50,12 @@ The object has duplicate key names on two levels, such as `data.data`. When pass
 * https://www.php.net/manual/en/function.set-exception-handler.php
 
 ## Python
+>glob.glob returns nothing
+
+Run python from the root of the repo; DO NOT cd into the directory of the python script; glob drills down from the current directory
+
 >Unexpected EOF while parsing
+
 Remove unindented whitespace at the end of the file below the last def or class declaration
 
 >TypeError: string indices must be integers
