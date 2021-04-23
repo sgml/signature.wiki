@@ -50,6 +50,9 @@ The object has duplicate key names on two levels, such as `data.data`. When pass
 * https://www.php.net/manual/en/function.set-exception-handler.php
 
 ## Python
+>Invalid URL 'None/warmer': No schema supplied. Perhaps you meant http://None/warmer?
+Add the variable the evals to None to the environment
+
 >glob.glob returns nothing
 
 Run python from the root of the repo; DO NOT cd into the directory of the python script; glob drills down from the current directory
