@@ -16,13 +16,13 @@ folic acid - anemia, memory and apetite
 
 atorvastatin - cholesterol
 
-lisinopril - high blood pressure
-
 metformin - blood sugar
 
 aspirin - blood thinner
 
 ferrous sulfate - anemia
+
+amiodarone - arrythmmia
 
 ## No longer taking
 
@@ -30,4 +30,4 @@ pantoprazole - heartburn
 
 furosemide - water pills
 
-amiodarone - arrythmmia
+lisinopril - high blood pressure
