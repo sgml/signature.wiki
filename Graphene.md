@@ -30,6 +30,8 @@ Translates to
 
 ```baz:String```
 
+https://github.com/graphql-python/graphene/issues/268
+
 https://buildmedia.readthedocs.org/media/pdf/graphene-python/stable/graphene-python.pdf
 
 https://docs.graphene-python.org/en/latest/types/mutations/
