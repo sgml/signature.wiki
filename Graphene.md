@@ -1,3 +1,35 @@
+* Create a function:
+```
+def resolve_bar(
+```
+
+* Create a field:
+```
+bar = graphene.Field(schema.foo)
+```
+Translates to
+```
+   foo{
+      bar{}
+   }
+```
+* Create variables
+
+```
+baz=graphene.String(required=True)
+``` 
+
+Translates to 
+```
+baz:String!
+```
+
+```term=graphene.String(required=False)```
+
+Translates to 
+
+```baz:String```
+
 https://buildmedia.readthedocs.org/media/pdf/graphene-python/stable/graphene-python.pdf
 
 https://docs.graphene-python.org/en/latest/types/mutations/
