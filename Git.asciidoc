@@ -222,13 +222,18 @@ The “-s” variant creates a commit that merges current branch and “xyz”, 
 To fix an invalid commit message(no iTrack, no whitespace, etc), do the following:
 
   git commit --amend
+
 To clean mistaken deletes or checkins, do the following:
 
   git reset --hard HEAD
 
 Then clean the untracked files and directories with:
 
-  git clean -df
+    git clean -df
+
+## Search the commit history of a branch
+
+    git reflog master@{one.week.ago}
  
 ## Rename a Branch
 1. Rename your local branch
