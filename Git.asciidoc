@@ -85,7 +85,11 @@ Amend an unacceptable commit message:
 
     git commit --amend
 
-Revert the last commit
+Undo an amended or other staged commit:
+   
+   git reset 'HEAD@{1}' --soft
+
+Revert the last pushed commit
 
     git revert HEAD 
 
