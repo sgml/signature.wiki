@@ -50,6 +50,9 @@ The object has duplicate key names on two levels, such as `data.data`. When pass
 * https://www.php.net/manual/en/function.set-exception-handler.php
 
 ## Python
+>Invalid syntax: print(f"{self.foo}")
+Upgrade python or switch to a newer version via virtualenv
+
 >Invalid URL 'None/warmer': No schema supplied. Perhaps you meant http://None/warmer?
 Add the variable the evals to None to the environment
 
