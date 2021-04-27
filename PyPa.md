@@ -142,9 +142,12 @@ for i in range(10):
     time.sleep(.2)
     print()
 </pre>
+
 ## Glossary
 * https://wiki.python.org/moin/PythonGlossary
 * https://wiki.c2.com/?PythonLanguage
+
+## Grammar
 * https://docs.python.org/3/reference/grammar.html
 * https://docs.python.org/3/faq/programming.html
 * http://stupidpythonideas.blogspot.com/2016/01/for-each-loops-should-define-new.html
