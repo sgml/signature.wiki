@@ -286,6 +286,7 @@ https://igraph.org/python/doc/abc.ABCMeta-class.html
 * https://stackoverflow.com/questions/39038358/function-chaining-in-python
 
 ## Patterns
+* https://google.github.io/styleguide/pyguide.html
 * https://www.tutorialspoint.com/python_design_patterns/index.htm
 * https://pymotw.com/2/abc/
 
