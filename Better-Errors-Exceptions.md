@@ -103,6 +103,18 @@ Fix the constructor call that references the table class to use named parameters
 
 Downgrade Postgres from 12 to 11
 
+>TypeError: 'Response' object is not subscriptable
+
+The JSON serialization of the Response is not the default, use foo.get_json() to return the subscriptable format
+
+>pytest test failed
+
+Add a print statement and raise an exception to debug from there:
+
+    foo = client.get("example.com")
+    print(f"foo: {repr(foo)}")
+    raise Exception("bar")
+
 >AttributeError: 'Flask' object has no attribute 'InvalidUsage': 
 
 The request JSON is improperly formatted
