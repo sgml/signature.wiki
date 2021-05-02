@@ -10,7 +10,6 @@ ipconfig /renew
 
 netsh int ip reset
 
-netsh winsock reset
 netsh winsock reset c:\winsocklog.txt
 </pre>
 
