@@ -1,3 +1,19 @@
+
+<pre>
+ipconfig /flushdns
+
+ipconfig /registerdns
+
+ipconfig /release
+
+ipconfig /renew
+
+netsh int ip reset
+
+netsh winsock reset
+netsh winsock reset c:\winsocklog.txt
+</pre>
+
 https://www.dslreports.com/forum/r32534903-DSL-I-solved-my-high-latency-problem-created-by-frontier
 
 http://www.linux-magazine.com/Issues/2014/161/Security-and-SOHO-Routers
