@@ -320,6 +320,9 @@ WEBDAV
 DNS
 * https://tools.ietf.org/html/rfc1034
 
+## Simplest Web Service
+* https://www.grc.com/dns/dns.htm
+
 ## Simplest Event Model
 * https://homepages.cwi.nl/~steven/xsltforms/
 * https://homepages.cwi.nl/~steven/forms/examples/xmlcom/clock/clock4b.xhtml
