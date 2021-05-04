@@ -46,6 +46,15 @@
 * https://letterboxd.com/kudos/list/afrocentric-films/
 * https://en.wikipedia.org/wiki/Inside_Straight_(film)
 
+## Comics
+* Falcon 
+* John Stewart 
+* War machine 
+* Static Shock
+* Storm 
+* Bishop
+* Mr. Terrific
+
 ## Youth
 * http://eyesofesca.com/
 * https://urbanintellectuals.com/creator-first-pro-black-egyptian-cartoon-gives-us-scoop-successful-launch/
