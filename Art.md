@@ -217,6 +217,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2002. AZ - Aziatic
 2002. Jurassic 5 - Power in Numbers
 2002. Halftooth Records Presents: You Don't Know The Half
+2002. Bad Company Soundtrack
 2003. T.I. - Trap Muzik
 2003. Prince Paul - Politics of the Business
 2003. Dead Prez - Turn Off The Radio Vol. 2
