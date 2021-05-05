@@ -2,10 +2,6 @@
 * Hardcore the client DNS server to point to the router to fail fast
 * Reset TCP/IP
 
-https://techcommunity.microsoft.com/t5/windows-insider-program/system-reports-no-internet-despite-having-active-connection/m-p/687560/page/2
-
-https://www.guidetotcpip.com/wp-content/uploads/files/Appendices/tcpip5e_CommandLineIPUtils.pdf
-
 <pre>
 ipconfig /flushdns
 
@@ -19,6 +15,12 @@ netsh int ip reset
 
 netsh winsock reset c:\winsocklog.txt
 </pre>
+
+https://techcommunity.microsoft.com/t5/windows-insider-program/system-reports-no-internet-despite-having-active-connection/m-p/687560/page/2
+
+https://www.guidetotcpip.com/wp-content/uploads/files/Appendices/tcpip5e_CommandLineIPUtils.pdf
+
+https://techwiser.com/how-to-reset-tcp/
 
 https://www.dslreports.com/forum/r32534903-DSL-I-solved-my-high-latency-problem-created-by-frontier
 
