@@ -109,8 +109,8 @@ npchrome_frame.dll
 * To use HTML mode, ust the following URL: https://mail.google.com/mail/u/0/h/1pq68r75kzvdr/?v%3Dlui
 
 * To make an email alias:
-  * Add a period anywhere in your email address
-  * Or add a plus sign to the end of your email
+  * Add a period before the at-sign, such as foo.@gmail.com
+  * Or add a plus sign before the at-sign, such as bar++@gmail.com
 
 ### Docs
 
