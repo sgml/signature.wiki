@@ -163,6 +163,7 @@ try:
 * http://stupidpythonideas.blogspot.com/2016/01/for-each-loops-should-define-new.html
 
 ## Gotchas
+* https://docs.python.org/3/tutorial/errors.html
 * https://wiki.c2.com/?PythonProblems
 * https://python-docs.readthedocs.io/en/latest/writing/gotchas.html
 * http://python-notes.curiousefficiency.org/en/latest/python_concepts/import_traps.html
