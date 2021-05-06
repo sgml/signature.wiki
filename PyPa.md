@@ -143,6 +143,16 @@ for i in range(10):
     print()
 </pre>
 
+Use `raise` to bubble up errors raised in a `try` clause:
+
+<pre>
+try:
+    raise NameError('HiThere')
+    except NameError:
+        print('An exception flew by!')
+        raise
+</pre>
+
 ## Glossary
 * https://wiki.python.org/moin/PythonGlossary
 * https://wiki.c2.com/?PythonLanguage
