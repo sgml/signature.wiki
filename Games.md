@@ -912,6 +912,7 @@ Midway Arcade Treasures
 
 ## PS4/Xbox1
 * It Takes Two
+* One Piece Pirate Warriors 4
 * Beyond Blue
 * Yakuza Kiwami
 * Shantae: Risky's Revenge
