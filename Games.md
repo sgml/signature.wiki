@@ -917,6 +917,7 @@ Midway Arcade Treasures
 * Yakuza Kiwami
 * Shantae: Risky's Revenge
 * Huntdown
+* Foregone
 * Star Wars: Squadrons
 * Nier: Automata
 * Final Fantasy Type-0 HD
