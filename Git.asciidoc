@@ -598,3 +598,5 @@ https://backlog.com/git-tutorial/rewriting-history/change-commit-using-rebase/
 https://juderosario.com/2016/09/25/gitting-the-commit-message-right/
 
 https://help.github.com/en/articles/changing-a-commit-message
+
+http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
