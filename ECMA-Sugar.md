@@ -1,3 +1,5 @@
+## Interpolation
+
     // Template Literals
     var box = jsx`
       <${Box}>
@@ -26,6 +28,16 @@
           </Box.Comment>
         }
       </Box>;
+
+# Prototypal Inheritance
+
+    Foo = function(message){
+        this.message = message;
+    }
+
+    Foo.prototype = new Error();
+
+## References
 
 * Template Literals: https://facebook.github.io/jsx/
 * Namespacing: http://2ality.com/2014/12/es6-symbols.html
