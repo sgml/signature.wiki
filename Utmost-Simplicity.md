@@ -130,6 +130,9 @@
 ## Simplest Specification Interop
 1. https://www.xml.com/pub/a/2003/01/02/tr.html
 
+## Simplest Data Model
+1. https://schema.org/docs/datamodel.html
+
 ## Simplest Specification Marketing Site
 1. https://www.xbrl.org/
 
