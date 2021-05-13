@@ -81,6 +81,13 @@ Postgres library and python bindings are not installed. Run the following:
     sudo apt-get install libpq-dev
     pip install psycopg2-binary
 
+>'ResultProxy' object is not subscriptable
+
+The resultset is a iterable object which needs to be converted into a list:
+
+    resultset = [dict(row) for row in res]
+    print resultset
+
 >Running setup.py install for cffi ... error
 
 libffi is not installed. Run apt-cache search libffi | grep dev, then install one of the packages
