@@ -88,6 +88,10 @@ The resultset is a iterable object which needs to be converted into a list:
     resultset = [dict(row) for row in res]
     print resultset
 
+>tuple index out of range
+
+The number of indices in the tuple does not match the method signature
+
 >Running setup.py install for cffi ... error
 
 libffi is not installed. Run apt-cache search libffi | grep dev, then install one of the packages
