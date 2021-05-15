@@ -106,6 +106,7 @@ url:servlet ext:pdf site:salesforce.com
 * https://force-cli.herokuapp.com/
 
 ## Syntax
+* https://www.rosettacode.org/wiki/Category:Apex
 * https://developer.salesforce.com/page/A_Brief_Overview_of_the_Apex_Language
 * https://resources.docs.salesforce.com/sfdc/pdf/dbcom_apex_language_reference.pdf?major=178
 * https://github.com/forceworkbench/forceworkbench/wiki
