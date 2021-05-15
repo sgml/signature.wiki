@@ -346,6 +346,12 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * http://www.sociodox.com/theminer/faq.html
 * https://github.com/as3lang/ActionScript3/wiki/Debug
 
+# ActionScript
+* https://xoax.net/blog/declaring-and-using-vectors-in-actionscript-3-0/
+* https://www.jacksondunstan.com/articles/702
+* https://www.h3xed.com/programming/actionscript-3-array-vs-vector-performance
+* https://gametuts.org/shufflerandomize-arrayvector-in-as3/
+
 ## Flash
 * http://blogs.adobe.com/flashplayer/2015/10/flash-player-guidance-for-internet-explorer-11-and-microsoft-edge.html#sthash.JYi4Gtlb.leyHme55.dpbs
 * https://www.adobe.com/devnet/flashplayer/articles/flash_player_admin_guide.html
