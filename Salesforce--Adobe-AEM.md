@@ -1711,6 +1711,7 @@ Format:2xx0xx000
 * https://success.salesforce.com/ideaView?id=08730000000bDsmAAE
 
 ## Websockets
+* https://blogs.mulesoft.com/dev-guides/api-connectors-templates/websockets-connector/
 * https://developer.salesforce.com/blogs/developer-relations/2012/11/real-time-push-notifications-from-force-com-to-heroku-using-websockets.html
 * https://blog.jamigibbs.com/websockets-in-salesforce-with-lightning-web-components/
 
