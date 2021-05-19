@@ -44,6 +44,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://agilecloudconsulting.com/salesforce-freelancing-a-z-everything-you-need-to-know/
 * https://www.masonfrank.com/salesforce-blog/salesforce-contract-work/
 * https://www.indeed.com/jobs?q=Salesforce+Administrator&jt=parttime
+* https://www.masonfrank.com/search?query=&type=Permanent%3BContract&role_level%5B%5D=junior&remote=1
 
 ## Bullet Points
 Lead design and development for concurrent projects
