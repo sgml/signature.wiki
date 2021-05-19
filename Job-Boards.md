@@ -40,6 +40,11 @@ Working knowledge of Java and JavaScript.
 Experience with DITA and XML authoring tools such as Oxygen or Arbortext.
 Strong visualization skills and experience creating images and diagrams of complex systems.
 
+## Salesforce
+* https://agilecloudconsulting.com/salesforce-freelancing-a-z-everything-you-need-to-know/
+* https://www.masonfrank.com/salesforce-blog/salesforce-contract-work/
+* https://www.indeed.com/jobs?q=Salesforce+Administrator&jt=parttime
+
 ## Bullet Points
 Lead design and development for concurrent projects
 Provide technical leadership to on and offshore teams
