@@ -44,7 +44,13 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://agilecloudconsulting.com/salesforce-freelancing-a-z-everything-you-need-to-know/
 * https://www.masonfrank.com/salesforce-blog/salesforce-contract-work/
 * https://www.indeed.com/jobs?q=Salesforce+Administrator&jt=parttime
+* https://nonprofitremote.com/jobs?utf8=%E2%9C%93&q=salesforce
 * https://www.masonfrank.com/search?query=&type=Permanent%3BContract&role_level%5B%5D=junior&remote=1
+
+## Non-Profit
+* https://www.foundationlist.org/jobs/advanced-search/?query=wordpress
+* https://philanthropynewsdigest.org/jobs/(search)/?D=other&search_text=engineer
+* https://www.idealist.org/en/careers/nonprofit-jobs-united-states-around-world
 
 ## Bullet Points
 Lead design and development for concurrent projects
