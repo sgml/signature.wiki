@@ -1,1 +1,3 @@
 https://haxe.org/manual/macro.html
+
+https://gitter.im/HaxeFoundation/haxe?source=orgpage
