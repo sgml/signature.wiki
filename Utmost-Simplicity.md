@@ -523,6 +523,9 @@ https://www.quora.com/Why-did-jQuery-win
 # Types
 https://en.wikipedia.org/wiki/Rebol
 
+# Iconography
+https://glyphsearch.com/
+
 # Names
 https://en.wikipedia.org/wiki/Category:Computing_stubs
 https://en.wikipedia.org/wiki/Wrapper_library
