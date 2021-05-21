@@ -51,6 +51,10 @@ Strong visualization skills and experience creating images and diagrams of compl
 
 ## Technical Writer
 * https://nodesk.co/remote-jobs/technical-writer/
+* https://developers.google.com/tech-writing/
+* https://www.w3.org/2002/05/rec-tips
+* https://careers.microsoft.com/professionals/us/en/search-results?keywords=dita
+* https://writing.stackexchange.com/questions/16210/any-advice-on-how-to-learn-dita-for-technical-writing
 
 ## Non-Profit
 * https://www.foundationlist.org/jobs/advanced-search/?query=wordpress
