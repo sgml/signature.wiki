@@ -133,6 +133,9 @@
 ## Simplest Data Model
 1. https://schema.org/docs/datamodel.html
 
+## Simplest Marketing Site
+1. https://www.npmjs.com/package/codementor/v/1.0.8
+
 ## Simplest Specification Marketing Site
 1. https://www.xbrl.org/
 
