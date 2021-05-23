@@ -49,6 +49,12 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://trailhead.salesforce.com/career-path/admin
 * https://www.workingnomads.co/remote-salesforce-jobs
 
+## Niches
+* https://remoteok.io/remote-nuxt-jobs
+* https://www.codementor.io/graphene-experts
+* https://remoteok.io/remote-cypress-jobs
+* https://www.codementor.io/etl-experts
+
 ## Technical Writer
 * https://nodesk.co/remote-jobs/technical-writer/
 * https://developers.google.com/tech-writing/
