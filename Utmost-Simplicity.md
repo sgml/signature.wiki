@@ -133,8 +133,13 @@
 ## Simplest Data Model
 1. https://schema.org/docs/datamodel.html
 
+## Simplest RFC
+1. https://www.rfc-editor.org/rfc/rfc8890.html
+
 ## Simplest Marketing Site
 1. https://www.npmjs.com/package/codementor/v/1.0.8
+1. https://www.patreon.com/caniuse
+1. https://bestofjs.org/hall-of-fame
 
 ## Simplest Specification Marketing Site
 1. https://www.xbrl.org/
