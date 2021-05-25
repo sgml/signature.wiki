@@ -138,6 +138,11 @@ IP Camera
 1. https://www.vueville.com/blog/how-we-built-our-diy-home-security-camera-system/
 1. https://dzone.com/articles/easyiot-cloud-and-camera
 
+IP Phone
+1. https://www.ebay.com/sch/i.html?_nkw=ooma+hd2+handset
+1. https://support.ooma.com/home/ooma-accessory-compatibility-with-ooma-telo/
+1. https://support.ooma.com/home/compatibility-with-other-devices/
+
 Antennae
 
 1. https://www.fcc.gov/media/engineering/dtvmaps
