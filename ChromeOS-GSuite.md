@@ -232,6 +232,11 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 * http://www.pocketables.com/2013/03/how-to-use-change-the-dns-settings-on-your-chromebook-and-use-googles.html
 * https://support.opendns.com/hc/en-us/articles/228006847-Configuration-for-Chromebook-OS
 
+## Social Sign-On
+* https://support.google.com/a/search?q=oauth2&from_promoted_search=true
+* https://support.google.com/workspacemigrate/answer/9222992
+* https://workspaceupdates.googleblog.com/
+
 ## FlintOS/CloudReady
 * https://www.electromaker.io/blog/article/flint-os-vs-chromium-os-vs-cloudready-which-chrome-os-is-best
 * https://www.chromestory.com/2019/07/eol-chromebook-install-cloudready/
