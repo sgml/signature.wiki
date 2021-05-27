@@ -428,6 +428,9 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://stackoverflow.com/questions/358835/getproperties-to-return-all-properties-for-an-interface-inheritance-hierarchy
 * http://www.blackwasp.co.uk/FindAllSubclasses.aspx
 
+## Perl + Emacs
+1. https://alexschroeder.ch/wiki/Oddmuse
+
 ## Naming Conventions
 
 * https://maven.apache.org/plugins/maven-install-plugin/examples/specific-local-repo.html
