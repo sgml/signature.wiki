@@ -124,6 +124,9 @@
 ## Simplest Collection
 1. https://www.ncbi.nlm.nih.gov/books/NBK215073/
 
+# Simplest Spec
+1. RSS 3.0
+
 ## Simplest Specification Implementation
 1. https://ruby-doc.org/stdlib/libdoc/rss/rdoc/RSS.html
 
