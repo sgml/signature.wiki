@@ -179,6 +179,22 @@
 ## Simplest State Machine
 1. https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
+## Simplest Algorithm
+### Awk Script for Word Frequency:
+<pre>
+BEGIN {
+    FS="[^a-zA-Z]+"
+}
+{
+    for (i=1; i<=NF; i++)
+        words[tolower($i)]++
+}
+END {
+    for (i in words)
+        print i, words[i]
+}
+</pre>
+
 ## Simplest Blog
 1. https://www.petefreitag.com/category/coldfusion.cfm
 
