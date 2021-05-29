@@ -13,6 +13,14 @@
 * https://help.archive.org/hc/en-us/articles/360018818271-Internet-Archive-Metadata
 * https://en.wikipedia.org/wiki/Zachman_Framework
 
+## Horizontal Scaling
+* https://www.ncbi.nlm.nih.gov/books/NBK350677/
+* https://apps.dtic.mil/sti/pdfs/AD1123285.pdf
+* https://apps.dtic.mil/sti/pdfs/AD1087333.pdf
+* https://apps.dtic.mil/sti/pdfs/AD1081014.pdf
+* https://software.af.mil/wp-content/uploads/2019/12/DoD-Enterprise-DevSecOps-Initiative-Keynote-v1.7.pdf
+* https://apps.dtic.mil/sti/pdfs/AD1000434.pdf
+
 
 ## Non-commercial
 * https://freemusicarchive.org/License_Guide
