@@ -1,4 +1,7 @@
 * https://www.npmjs.com/package/erlang
+* http://erlang.org/doc/man/global.html
+* https://github.com/uhub/awesome-erlang/blob/master/README.md
+* https://medium.com/erlang-battleground/distributed-caching-in-elixir-using-nebulex-9af589186caa
 * https://hexdocs.pm/mix/
 * http://erlang.org/doc/apps/xmerl/xmerl_xs_examples.html
 * http://erlang.org/doc/reference_manual/data_types.html
