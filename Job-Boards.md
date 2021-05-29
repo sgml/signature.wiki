@@ -1,26 +1,31 @@
-EXAMPLES OF DUTIES
-Specific Duties:
-Unix/Linux Systems and Applications Analyst I/II (Programmer Analyst I/II) will perform installation, support and configuration of Software Applications along with System Infrastructure components for SAP Portal; provide ongoing software maintenance, including updates and security patches; monitor, evaluate, and solve potential hardware and software performance issues; support customers and employees via email, telephone, and face-to-face interaction.
+## EXAMPLES OF DUTIES
 
-PROGRAMMER ANALYST I/II COMPREHENSIVE DUTIES:
+### PROGRAMMER ANALYST I/II COMPREHENSIVE DUTIES:
 Gathers and analyzes information regarding customer systems and requirements and develops or modifies automated systems to fulfill these needs. Conducts feasibility studies and develops system, time, equipment and cost requirements. Using computer generated techniques, simulates hardware and software problems, tests and evaluates alternative solutions, and recommends and implements appropriate applications design. Develops program logic and processing steps; codes programs in varied languages. Plans and develops test data to validate new or modified programs; designs input and output forms and documents. Troubleshoots software problems as needed, for customers, other agencies and information systems personnel. Writes program documentation, customer procedures and instructions; assists customer departments and staff in implementing new or modified programs and applications; tracks and evaluates project and systems progress. Writes utility programs to support and validate adopted systems and programs. Confers with user department staff regarding assigned functional program areas. Maintains records and prepares periodic and special reports of work performed. Maintains current knowledge of technology and new computer customer applications. Contributes to the efficiency and effectiveness of the unit's service to its customers by offering suggestions and directing or participating as an active member of a work team. Uses standard office equipment in the course of the work; may drive a personal or County motor vehicle or be able to provide for appropriate transportation between various work sites, depending upon departments and/or projects assigned.
 
+### Backend
+Bachelor's degree in Engineering, Computer Science or related field or equivalent experience. Other relevant professional certifications welcomed.
+5+ years Python experience (v3, asyncio, Poetry)
+5+ years SQL experience (e.g., views, functions, aggregations, etc.)
+3+ years experience using FastAPI (or Flask) and SQLAlchemy
+3+ years experience using design patterns (MVC, Object-oriented programming, etc.)
+3+ years experience using test-driven methodologies (e.g., unittest)
+Strong understanding of data structures and algorithms (search, sort, graph)
+Comfortable using Linux (Red Hat/CentOS/Amazon Linux)
+Detail-oriented with focus on clear documentation and proper use of language for logging, error handling, etc.
+Familiarity with VSCode, Bitbucket, Git, JIRA, AWS SDK
+Comfortable working with the command line (e.g., bash, Python scripts)
+Ability to work independently and communicate changes and recommendations
+Experience integrating APIs (REST, GraphQL) preferred
+Experience working with large datasets (1TB+) preferred
+Experience building rapid prototypes using Amazon Web Services preferred
+Experience with Nginx, MySQL, PostgreSQL preferred
+Knowledge of eCommerce concepts/experience building Ad Tech platforms preferred
+Proven track record as a sound communicator who is detail and process-oriented
+Proven track record of driving your own personal and professional development
+Early-stage growth company experience advantageous but not essential
 
-Bachelor's degree in Computer Sciences or equivalent field, plus 3+ years of relevant experience
-Track record of being a top performer in current and past roles
-Deep understanding of object oriented programming and experience with at least one object oriented programming language (Java, Javascript, C++, C#, Ruby, Python)
-Solid understanding of web technologies, such as JavaScript, CSS, HTML5, XML, JavaScript, JSON, and/or Ajax
-Solid knowledge of Database technologies such as SQL, PL/SQL and relational database schema design
-Experience in automated testing including unit and functional testing using Java, JUnit, JSUnit, Selenium
-Excellent interpersonal and communication skills
-
-Preferred Requirements:
-Experience building highly scalable web applications.
-Experience with Agile software development and test-driven development.
-Master's degree in Computer Sciences or equivalent field
-
-
-
+### Technical Writer
 What we care about:
 You write clear concise documentation for complex technical content (from scratch and within existing docs).
 You like to dig into the stuff you're writing about so you understand not just how it works, but why it matters to the people using it; serving as the voice of our users when collaborating with scrum teams.
