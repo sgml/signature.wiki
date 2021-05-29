@@ -153,6 +153,18 @@ try:
         raise
 </pre>
 
+Use `if/else` and `raise` inside a `try` clause to conditionally bubble up non-programmatic errors in a REST API:
+
+<pre>
+try:
+   if foo:
+       return jsonify({"foo":str(foo)})
+   else:
+       raise Exception(f'foo is None so the response cannot be parsed')
+except Exception as e:
+   return jsonify({"exception": str(e)})
+
+
 ## Glossary
 * https://wiki.python.org/moin/PythonGlossary
 * https://wiki.c2.com/?PythonLanguage
