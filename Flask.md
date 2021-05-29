@@ -12,6 +12,12 @@ Flask uses thread-local objects internally so that you don’t have to pass obje
 
 https://flask.palletsprojects.com/en/1.1.x/design/
 
+https://pythonbasics.org/flask-rest-api/
+
+https://sodocumentation.net/flask/topic/1789/working-with-json
+
+http://www2.lawrence.edu/fast/GREGGJ/CMSC210/flask/flask.html
+
 https://stackoverflow.com/questions/104983/what-is-thread-local-storage-in-python-and-why-do-i-need-it
 
 https://stackoverflow.com/questions/20036520/what-is-the-purpose-of-flasks-context-stacks
@@ -31,6 +37,8 @@ https://flask.palletsprojects.com/en/1.1.x/api/#flask.Flask.trap_http_exception
 https://werkzeug.palletsprojects.com/en/master/exceptions/
 
 https://programming.vip/docs/exception-handling-of-flask-development-skills.html
+
+https://apps.dtic.mil/sti/pdfs/AD1038470.pdf
 
 https://github.com/corydolphin/flask-cors/blob/master/tests/core/helper_tests.py
 
