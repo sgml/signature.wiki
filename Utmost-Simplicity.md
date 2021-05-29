@@ -6,6 +6,8 @@
 
 >"There should be a single 'source of truth'"
 
+>JavaScript Object Notation [JSON] is another example of a scalable language. Specifically, JSON provides for standalone use of a declarative subset of the literal declaration syntax from the JavaScript language. Standardization of language subsets can facilitate simple models for Web publishing, while providing for integration with more powerful language variants when necessary.
+
 ## Simplest Controllers
 
 1. RegExp
@@ -36,6 +38,9 @@
 
 ## Simplest Animation
 1. https://upload.wikimedia.org/wikipedia/commons/f/fd/Animated_pendulum.svg
+
+## Simplest Analysis
+1. https://www.w3.org/2001/tag/doc/leastPower.html
 
 ## Simplest DevOps
 1. Store code/data in github
