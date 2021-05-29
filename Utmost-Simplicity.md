@@ -49,6 +49,7 @@
 
 ## Simplest Documentation
 1. https://code.visualstudio.com/Docs/languages/markdown
+1. https://www.uml-diagrams.org/package-diagrams-examples.html
 
 ## Simplest Code Generation
 1. https://docs.github.com/en/github/working-with-github-pages/setting-a-markdown-processor-for-your-github-pages-site-using-jekyll
