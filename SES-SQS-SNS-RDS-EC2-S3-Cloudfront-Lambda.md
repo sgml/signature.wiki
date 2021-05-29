@@ -122,6 +122,8 @@
 
 ## Cloudfront
 * https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-signed-urls.html
+* https://wordpress.org/support/article/optimization/
+* https://aws.amazon.com/blogs/startups/how-to-accelerate-your-wordpress-site-with-amazon-cloudfront/
 
 ## Cloudformation
 * https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-getatt.html
@@ -176,3 +178,6 @@
 * https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html
 * https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html
 * https://swagger.io/docs/specification/authentication/bearer-authentication/
+
+## Route 53
+* https://wpmudev.com/blog/host-wordpress-multiple-aws-server-instances/
