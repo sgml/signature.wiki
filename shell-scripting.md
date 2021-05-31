@@ -28,6 +28,15 @@
 ## Bash
 * https://tldp.org/LDP/Bash-Beginners-Guide/html/sect_08_02.html
 * https://linuxhint.com/bash_yes_command/
+* https://www.gnu.org/software/bash/manual/html_node/Controlling-the-Prompt.html
+* https://people.cs.clemson.edu/~jmarty/courses/papers/BashUserManual-12-2020.pdf
+* https://en.wikibooks.org/wiki/Guide_to_Unix/Environment_Variables
+* https://www.ibiblio.org/pub/Linux/docs/HOWTO/other-formats/html_single/Bash-Prompt-HOWTO.html
+* http://www.softpanorama.org/Scripting/Shellorama/Reference/bash_prompt_reference.shtml
+* http://www.softpanorama.org/Scripting/Shellorama/Bash_as_command_interpreter/shell_prompts.shtml
+* https://tldp.org/LDP/abs/html/sample-bashrc.html
+* https://tldp.org/LDP/abs/html/internalvariables.html
+* https://linuxcommand.org/lc3_man_pages/ps1.html
 
 ## Bash BNF
 * https://my.safaribooksonline.com/book/operating-systems-and-server-administration/unix/1565923472/syntax/lbs.appd.div.3
