@@ -836,6 +836,7 @@ Midway Arcade Treasures
 * Pac-Man and the Ghostly Adventures 2
 * One Piece: Unlimited World Red
 * Transformers Prime
+* Jake Hunter Detective Story: Ghost of the Dusk 
 * Scooby Doo! & Looney Tunes Cartoon Universe: Adventure
 * Nickleodeon Teenage Mutant Ninja Turtles: Master Splinter's Training Pack
 * Penguins of Madagascar
