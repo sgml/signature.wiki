@@ -181,6 +181,7 @@ http://www.amazon.com/dp/B0001VNNE8/
 Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
+* Naruto Shippuden Ultimate Ninja Storm Trilogy
 * Brothers: A Tale of Two Sons
 * Mark of the Ninja Remastered
 * A Hat in Time
@@ -915,6 +916,7 @@ Midway Arcade Treasures
 * It Takes Two
 * One Piece Pirate Warriors 4
 * Ghostrunner
+* Mark of the Ninja: Remastered
 * Shadow of the Warrior 2
 * Beyond Blue
 * Yakuza Kiwami
