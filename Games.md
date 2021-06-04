@@ -182,7 +182,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 * Brothers: A Tale of Two Sons
-* Cyber Shadow
+* Mark of the Ninja Remastered
 * A Hat in Time
 * Samurai Jack: Battle Through Time
 * Kaze and the Wild Masks
@@ -914,6 +914,8 @@ Midway Arcade Treasures
 ## PS4/Xbox1
 * It Takes Two
 * One Piece Pirate Warriors 4
+* Ghostrunner
+* Shadow of the Warrior 2
 * Beyond Blue
 * Yakuza Kiwami
 * Shantae: Risky's Revenge
@@ -963,7 +965,6 @@ Midway Arcade Treasures
 * Devil May Cry 5
 * Phoenix Wright: Ace Attorney Trilogy
 * Control
-* Ace Combat 7
 * Assassin's Creed III Remastered
 * Metro Exodus
 * Sherlock Holmes: Crimes & Punishments
