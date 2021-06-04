@@ -152,6 +152,11 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://medium.com/@ylerjen/migrating-angularjs-application-to-typescript-5230eb8c46e1
 * https://developerhandbook.com/typescript/writing-angularjs-1-x-with-typescript/
 
+## Architecture
+* https://wiki.mozilla.org/Platform/XML_Rewrite
+* https://wiki.mozilla.org/MOSS/Secure_Open_Source/Completed
+* https://firefox-source-docs.mozilla.org/contributing/directory_structure.html
+
 ## Objective-C
 * https://github.com/google/google-api-objectivec-client-for-rest/wiki
 * https://www.tutorialspoint.com/objective_c/index.htm
