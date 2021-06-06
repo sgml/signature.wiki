@@ -2,6 +2,11 @@
 
 >In the original language of the Bible, boastful testimony declares: "How right they are to adore you! I am dark and comely. O ye daughters of Jerusalem." That simple "and" was changed to a "but."
 
+## Arts and Crafts
+* https://www.twinkl.com/resources/usa-resources/christian-education-usa/bible-stories-christian-education-usa
+* https://tinytruthsbible.com/crafts
+* https://sundayschoolzone.com/activities-search/
+
 ## Mathematics
 * [The Mysteries of Pi and e](https://www.khouse.org/articles/2003/482/)
 
