@@ -128,6 +128,7 @@ duplicate bean annotation classpath circular exception definition collision inje
 * https://www.slideshare.net/SpringCentral/spring-and-big-data
 * https://marionettejs.com/docs/v4.0.0/upgrade-v3-v4.html
 * https://deprecations.emberjs.com/v3.x/#toc_ember-deprecate-globals-resolver
+* https://ember-learn.github.io/ember-octane-vs-classic-cheat-sheet/
 * http://rajatsingla.com/2017/12/22/clean-way-to-handle-scroll-events-in-emberjs-app-without-blocking-task-queue-and-runtime
 * https://news.ycombinator.com/item?id=11708840
 * https://webkit.org/blog/7536/jsc-loves-es6/
