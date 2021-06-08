@@ -117,6 +117,12 @@
 ## Simplest XML Sitemap Content
 1. https://apnews.com/sitemap/sitemap_index.xml
 
+## Simplest Passive Income
+1. Newsletter Generator
+
+## Simplest Active Income
+1. Newsletter
+
 ## Simplest HTML Sitemap
 1. https://www.cnn.com/article/sitemap-2019-11.html
 
