@@ -111,6 +111,15 @@ npchrome_frame.dll
 * To make an email alias:
   * Or add a plus sign before the at-sign, such as bar++@gmail.com
 
+### Sheets
+* Function Reference: https://support.google.com/docs/table/25273?hl=en&ref_topic=3105472
+Use CONCAT, INDIRECT and ROW to get the value of a column in the current row and concat it with a string to create a dynamic column:
+
+```
+=CONCAT(INDIRECT(CONCAT("A", ROW())),"@example.org")
+```
+
+
 ### Docs
 
 * If there are a lot of pages, use the table of contents function to organize your thoughts
