@@ -117,6 +117,9 @@
 ## Simplest XML Sitemap Content
 1. https://apnews.com/sitemap/sitemap_index.xml
 
+## Simplest Podcast
+1. https://www.levarburtonpodcast.com/
+
 ## Simplest Passive Income
 1. Newsletter Generator
 
