@@ -215,6 +215,8 @@ Jay Electronica - Act II: The Patents of Nobility
 2000. Big L - The Big Picture
 2001. Masta Ace - Disposable Arts
 2001. Sticky Fingaz - Black Trash: The Autobiography of Kirk Jones
+2001. Dungeon Family - Even in Darkness
+2001. Left Eye - Supernova
 2002. J Live - All of the Above
 2002. Ms. Dynamite - A Little Deeper
 2002. Eminem - The Eminem Show
