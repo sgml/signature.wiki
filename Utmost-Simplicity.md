@@ -121,7 +121,7 @@
 1. https://www.levarburtonpodcast.com/
 
 ## Simplest Passive Income
-1. Newsletter Generator
+1. Hip Hop Trivia
 
 ## Simplest Active Income
 1. Newsletter
