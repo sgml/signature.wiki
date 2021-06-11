@@ -229,6 +229,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2003. K-Os - Exit
 2003. Killah Priest - Black August
 2003. Freddie Foxxx - Konexion
+2003. Killer Mike - Monster
 2004. Masta Ace - A Long Hot Summer
 2004. Kanye West - The College Dropout
 2004. Erick Sermon - Chilltown N.Y.
