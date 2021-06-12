@@ -121,7 +121,10 @@
 1. https://www.levarburtonpodcast.com/
 
 ## Simplest Passive Income
-1. Hip Hop Trivia
+1. Hip Hop Trivia Generator
+
+## Simplest Active Income
+1. DITA Technical Writer https://rss.indeed.com/rss?q=xml+dita+-healthcare+-boomi+-saas+-spring+-jquery+-illustrator+-c%23+-marketing+-manager+-azure+-php&l=remote
 
 ## Simplest Active Income
 1. Newsletter
