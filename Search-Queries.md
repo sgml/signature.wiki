@@ -119,6 +119,8 @@ https://www.google.com/search?q=offline+androidget+in-app-purchases+site:chrome.
 
 bicycle "wheel retainer" "tab" nut handlebars ext:pdf
 
+"hammer lock" carotid "pepper spray" ext:pdf
+
 ## Crunchbase
 
 Companies started in the 1500s: https://www.crunchbase.com/search/organization.companies/42467ee8750ebe6bcc7b67440e1b50b73b730864
