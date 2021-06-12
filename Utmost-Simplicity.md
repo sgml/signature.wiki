@@ -229,6 +229,9 @@ END {
 ## Simplest Consulting Business
 1. https://zedshaw.com
 
+## Simplest Business Model
+1. Give away ad-free tool (https://alldocs.app/about) to advertise yourself(https://twitter.com/_ueberdosis)
+
 ## Simplest Functions
 1. Tacit Programming (no named args via Rest Parameters/Arguments Array + Array.of )
 1. Proxy for all assignment/method calls to avoid mocks
