@@ -242,6 +242,9 @@ END {
 * https://www.alexa.com/siteinfo/tinyurl.com
 * https://validator.w3.org/checklink
 
+## Simplest Freemium Proposition
+* https://www.ghostery.com/pricing/
+
 ## Simplest OOP
 
 https://reactjs.org/docs/composition-vs-inheritance.html
