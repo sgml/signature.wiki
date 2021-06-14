@@ -99,6 +99,9 @@
 ## Simplest Navigation
 1. http://www.ohhla.com/anonymous/nyoil/
 
+## Simplest Slogan
+1. https://en.wikipedia.org/wiki/We_are_the_99%25
+
 ## Simplest Form Controls
 1. https://www.ebay.com/sch/ebayadvsearch
 
