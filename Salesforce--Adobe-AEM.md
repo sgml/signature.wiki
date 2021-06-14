@@ -1502,6 +1502,10 @@ Format:2xx0xx000
 
 ## Einstein
 * https://einstein.ai/terms-of-service
+* https://digitalcommons.bryant.edu/cgi/viewcontent.cgi?article=1149&context=mark_jou
+* https://itlc.it.wisc.edu/wp-content/uploads/Salesforce-Einstein-in-Higher-Ed.pdf
+* https://digital.hbs.edu/platform-digit/submission/salesforce-democratizing-ai-for-small-businesses/
+* https://digital.hbs.edu/platform-rctom/submission/salesforce-is-stealing-einsteins-thunder/
 * https://help.salesforce.com/articleView?id=aac_data_policy_delete_activity.htm&type=5#aac_data_policy_delete_activity
 * https://help.salesforce.com/articleView?id=nba_perms_and_entitlements.htm&type=5
 * https://www.salesforce.com/blog/2017/08/ai-for-marketers
