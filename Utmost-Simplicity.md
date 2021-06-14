@@ -60,6 +60,13 @@
 ## Simplest Data Sync
 1. https://www.rfc-editor.org/rfc/rfc8620
 
+## Simplest Categorization
+1. http://www.faqs.org/rfcs/np.html
+
+## Simplest Test Suite
+1. https://www-archive.mozilla.org/quality/networking/testing/datatests.html
+
+
 ## Simplest Full Text Search
 1. https://tools.ietf.org/rfc/rfc5147.txt
 
