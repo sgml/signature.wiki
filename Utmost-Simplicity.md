@@ -240,6 +240,7 @@ END {
 1. https://zedshaw.com
 
 ## Simplest Business Model
+1. PDF-based browser tooling (Printable View Component, Print to PDF)
 1. Give away ad-free tool (https://alldocs.app/about) to advertise yourself(https://twitter.com/_ueberdosis)
 
 ## Simplest Functions
