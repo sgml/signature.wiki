@@ -357,6 +357,9 @@ https://logicmag.io/care/built-to-last/
 ## Simplest ETL
 https://www.joeldare.com/wiki/using_awk_on_csv_files
 
+## Simplest Bookmarklets
+http://microformats.org/wiki/bookmarklets
+
 ## Simplest HTML
 * http://dinosaur.compilertools.net/flex/manpage.html
 * https://www.x.org/releases/X11R7.5/doc/man/man1/xman.1.html
