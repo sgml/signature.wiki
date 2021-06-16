@@ -183,6 +183,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 * Naruto Shippuden Ultimate Ninja Storm Trilogy
 * Brothers: A Tale of Two Sons
+* Aragami
+* Thief Simulator
+* Inside
 * Mark of the Ninja Remastered
 * Earth Defense Force: World Brothers
 * A Hat in Time
