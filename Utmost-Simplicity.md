@@ -417,6 +417,9 @@ DNS
 ## Simplest Templating Spec
 1. http://mustache.github.io/mustache.5.html
 
+## Simplest Spec Template
+1. https://greenbytes.de/tech/webdav/rfc2629xslt/rfc2629xslt.html
+
 ## Simplest Diagram Tool
 1. https://app.diagrams.net/
 
