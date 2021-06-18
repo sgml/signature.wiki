@@ -172,6 +172,16 @@
 1. https://www.patreon.com/caniuse
 1. https://bestofjs.org/hall-of-fame
 
+## Simplest Salesmanship Questions
+1. "what does it do for me"
+2. "how does it make me feel"
+3. "how would I describe it"
+4. "how does it make me look"
+5. "who else is doing it"
+6. "who's better than me"
+7. "who's the best of the best"
+
+
 ## Simplest Specification Marketing Site
 1. https://www.xbrl.org/
 
