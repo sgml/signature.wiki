@@ -1125,7 +1125,13 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://help.salesforce.com/articleView?id=pages_limits.htm&type=5
 * https://help.salesforce.com/articleView?id=custommetadatatypes_limits.htm&type=5
 
-## Custom Extensions
+## Custom Objects and Custom Settings
+* https://help.salesforce.com/articleView?id=cs_limits.htm&type=0
+* https://help.salesforce.com/articleView?id=sf.extend_click_find_objectmgmt_parent.htm&type=5
+* https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/extend_click.pdf
+* https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/customobject.htm
+
+## Custom Metadata
 * https://katiekodes.com/salesforce-custom-metadata-vs-custom-objects/
 * https://www.sputnikmoment.com/re-parenting-records-and-what-it-does-to-workflows/
 * https://resources.docs.salesforce.com/212/latest/en-us/sfdc/pdf/extend_code.pdf
