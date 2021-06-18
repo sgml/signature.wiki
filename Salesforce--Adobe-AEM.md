@@ -1130,6 +1130,10 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://help.salesforce.com/articleView?id=sf.extend_click_find_objectmgmt_parent.htm&type=5
 * https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/extend_click.pdf
 * https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/customobject.htm
+* https://help.salesforce.com/articleView?id=sf.dev_objectcreate_notes.htm&type=5
+* https://trailhead.salesforce.com/content/learn/projects/quick-start-customize-an-app-with-lightning-object-creator/import-data-to-create-a-custom-object
+* https://admin.salesforce.com/blog/2019/lightning-object-creator-now-generally-available
+* https://object-creator.salesforce.com/
 
 ## Custom Metadata
 * https://katiekodes.com/salesforce-custom-metadata-vs-custom-objects/
