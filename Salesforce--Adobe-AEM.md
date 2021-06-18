@@ -1128,16 +1128,21 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 ## Custom Objects and Custom Settings
 * https://help.salesforce.com/articleView?id=cs_limits.htm&type=0
 * https://help.salesforce.com/articleView?id=sf.extend_click_find_objectmgmt_parent.htm&type=5
+* https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_relationships_and_custom_objects.htm
 * https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/extend_click.pdf
 * https://developer.salesforce.com/docs/atlas.en-us.api_meta.meta/api_meta/customobject.htm
+* https://help.salesforce.com/articleView?id=sf.relationships_considerations.htm&type=5
 * https://help.salesforce.com/articleView?id=sf.dev_objectcreate_notes.htm&type=5
 * https://trailhead.salesforce.com/content/learn/projects/quick-start-customize-an-app-with-lightning-object-creator/import-data-to-create-a-custom-object
+* https://help.salesforce.com/articleView?id=000326493&mode=1&type=1
 * https://admin.salesforce.com/blog/2019/lightning-object-creator-now-generally-available
 * https://object-creator.salesforce.com/
 
 ## Custom Metadata
 * https://katiekodes.com/salesforce-custom-metadata-vs-custom-objects/
 * https://www.sputnikmoment.com/re-parenting-records-and-what-it-does-to-workflows/
+* https://help.salesforce.com/articleView?id=sf.custommetadatatypes_relationships_create.htm&type=5
+* https://help.salesforce.com/articleView?id=sf.custommetadatatypes_relationships.htm&type=5
 * https://resources.docs.salesforce.com/212/latest/en-us/sfdc/pdf/extend_code.pdf
 * https://help.salesforce.com/articleView?id=csp_trusted_sites.htm&type=5
 * https://help.salesforce.com/articleView?id=pages_browser_security_settings.htm&type=0
