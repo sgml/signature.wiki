@@ -719,6 +719,8 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * employees - chatbots, web scrapers, devops tools
 * bookkeeping - roundup / change charity
 
+# Simplest Financial Gauge
+* https://www.marketwatch.com/investing/index/vix
 
 # Events
 http://backbonejs.org/#Events-stopListening
