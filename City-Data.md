@@ -106,6 +106,10 @@ https://www.merryhillschool.com/preschools/modesto/roseburg-ave/programs/summer-
 
 https://www.merryhillschool.com/elementary/san-jose/north-capitol-ave/camps/summer-camp/
 
+https://mcusercontent.com/30f4a508eb53eada96609dd2a/files/e7a70dda-9779-3d1a-8eb3-3657fe4eb87c/GB_Lesson_Plan_June_Week_3_Wednesday.pdf
+
+https://mcusercontent.com/30f4a508eb53eada96609dd2a/files/f697d6c3-4dad-dc48-2884-a1bbb423d675/GB_Lesson_Plan_June_Week_3_Thursday_1_.pdf
+
 https://apm.activecommunities.com/ceresparksrecreationfacilities/Activity_Search?txtActivitySearch=camp&applyFiltersDefaultValue=true&cat=Activities
 
 http://www.stocktonca.gov/government/departments/communityServices/programs/dayCamp.html
