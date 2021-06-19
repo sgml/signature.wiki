@@ -371,6 +371,13 @@ https://www.joeldare.com/wiki/using_awk_on_csv_files
 ## Simplest Bookmarklets
 http://microformats.org/wiki/bookmarklets
 
+## Simplest Bookmarklet Explanation
+https://muckrack.com/bookmarklets
+
+Add any Muck Rack bookmarklet on this page to your web browser by dragging and dropping the bookmarklet button into the bookmarks bar.
+
+On a mobile device, tap a bookmarklet button to copy its script. Create a new bookmark and paste the script into the bookmark's URL field.
+
 ## Simplest HTML
 * http://dinosaur.compilertools.net/flex/manpage.html
 * https://www.x.org/releases/X11R7.5/doc/man/man1/xman.1.html
