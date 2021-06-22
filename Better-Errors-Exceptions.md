@@ -138,6 +138,10 @@ Upgrade from 0.15.4 to to a later version.
 
 If SQLAlchemy, the query returned no records; otherwise the dot notation parent object does not exist
 
+>TypeError: argument of type 'NoneType' is not iterable
+
+A list is expected, but the value is None; trace the method calls to the one which maps keys to values via a dict or a yaml config and make sure each key exists 
+ 
 >TypeError: Object of type BaseQuery is not JSON serializable: 
 
 Object needs to be iterated through and appended to a list
