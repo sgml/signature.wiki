@@ -265,8 +265,8 @@ solano: community-college bio-rad thatsmybank statefundca
 * airplane mechanic
 * private investigator
 * financial planner
-* cable installation
-* network installation
+* desktop support manager
+* network engineer
 * real estate photographer
 * dental assistant
 * paralegal
