@@ -258,6 +258,21 @@ sac: sunrun kings lennar vsp
 
 solano: community-college bio-rad thatsmybank statefundca
 
+## No BABS
+* personal trainer
+* nutritionist
+* pilot
+* airplane mechanic
+* private investigator
+* financial planner
+* cable installation
+* network installation
+* real estate photographer
+* dental assistant
+* paralegal
+* radiology technician
+* train engineer
+
 ## Adjunct Pools
 * https://yosemite.peopleadmin.com/postings/search?utf8=%E2%9C%93&query=computer+adjunct&query_v0_posted_at_date=&1055=&938=&commit=Search
 
