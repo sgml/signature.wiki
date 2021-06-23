@@ -259,6 +259,9 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://blogs.oracle.com/solaris/gnu-hash-elf-sections-v2
 * http://blog.k3170makan.com/2018/10/introduction-to-elf-format-part-vi_18.html
 
+## LAMP
+* http://highscalability.com/flickr-architecture
+
 ## Ada
 * http://docs.adacore.com/live/wave/binutils-stable/html/as/as.html
 
