@@ -8,6 +8,14 @@
 
 1. https://www.ebay.com/sch/i.html?_nkw=6941260420877
 
+## Tablet
+
+1. https://www.tablets-world.com/android-tablets/
+
+1. https://www.ifixit.com/Device/Sony_Android_Tablet
+
+1. https://www.upcitemdb.com/upc/62118687337
+
 ## DVD Writer
 
 1. https://www.lg.com/us/burners-drives/lg-GP50NB40-external-dvd-drive ( UPC: 058231309133 )
