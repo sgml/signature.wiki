@@ -217,6 +217,7 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 * https://chromium.googlesource.com/chromiumos/docs/+/master/containers_and_vms.md#Overview
 
 ## Crosh
+* https://alexsurkov.medium.com/hidden-gem-of-chromium-accessibility-d0c38e0210b0
 * https://chromium.googlesource.com/chromiumos/platform2/+/master/crosh/README.md
 * https://support.google.com/chromebook/answer/3463300?hl=en
 * https://www.dell.com/support/article/en-us/sln293879/using-the-crosh-diagnostics-on-your-dell-chromebook?lang=en
