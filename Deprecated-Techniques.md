@@ -255,6 +255,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * http://www.linker-aliens.org/blogs/ali/entry/ancillary_objects_separate_debug_elf/
 * https://github.com/tuhdo/os01/files/776266/Operating_System_From_0_to_1.pdf
 * https://perf.wiki.kernel.org/index.php/Tutorial
+* https://www.redhat.com/en/blog/limits-compatibility-and-supportability-containers
 * https://www.macieira.org/blog/2012/01/sorry-state-of-dynamic-libraries-on-linux/
 * https://blogs.oracle.com/solaris/gnu-hash-elf-sections-v2
 * http://blog.k3170makan.com/2018/10/introduction-to-elf-format-part-vi_18.html
