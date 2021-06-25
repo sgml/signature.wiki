@@ -142,6 +142,9 @@
 ## Simplest HTML Sitemap
 1. https://www.cnn.com/article/sitemap-2019-11.html
 
+## Simplest Layout
+1. https://2.bp.blogspot.com/-WK2GzDJTa1Q/WNksUGjclYI/AAAAAAAAEbg/UGV57MqarB4OzTIZX-m-jO5sxl2WaMw6ACLcB/s1600/2Pac%2BUntil%2BThe%2BEnd%2Bof%2BTime%2BPostcard-2.jpg
+
 ## Simplest RFP
 1. https://www.w3.org/2019/11/website-redesign-rfp.html
 1. https://humanwhocodes.com/blog/2020/02/how-i-think-about-solving-problems/
