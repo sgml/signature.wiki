@@ -582,6 +582,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 ## Configuration
 
+* https://www.jenkins.io/blog/2018/04/25/configuring-jenkins-pipeline-with-yaml-file/
 * https://docs.oracle.com/javase/7/docs/technotes/tools/windows/classpath.html
 * https://maven.apache.org/examples/injecting-properties-via-settings.html
 * https://maven.apache.org/guides/mini/guide-encryption.html
