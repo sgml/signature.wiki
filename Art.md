@@ -299,6 +299,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2014. Ghostface Killah – 36 Seasons
 2014. Pharoahe Monch – PTSD
 2014. Beyond the Lights Soundtrack
+2014. GOOD Music - Cruel Summer
 2015. Hopsin - Pound Syndrome
 2015. Hamilton (album)
 2015. Ludacris - Ludaversal
@@ -313,6 +314,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2017. Joey Bada$$ - All Amerikkkan Bada$$
 2017. Big Sean - I Decided
 2017. Remy Ma + Fat Joe - Plata O Plomo
+2017. Cyhi the Prynce - No Dope on Sundays
 2017. Lecrae - All Things Work Together
 2018. Tobe Nwigwe - The Originals
 2018. J. Cole - KOD
