@@ -114,6 +114,10 @@ Fix the constructor call that references the table class to use named parameters
 
 Downgrade Postgres from 12 to 11
 
+>InFailedSqlTransaction ... VALUES (nextval(...))
+
+The sequence name is wrong; find the correct name in the sequences view of the current db(https://www.postgresql.org/docs/10/view-pg-sequences.html
+
 >TypeError: 'Response' object is not subscriptable
 
 The JSON serialization of the Response is not the default, use foo.get_json() to return the subscriptable format
