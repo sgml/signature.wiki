@@ -284,6 +284,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2012. The Coup - Sorry to Bother You
 2012. Chino XL - Ricanstruction: The Black Rosary
 2012. Large Professor - Professor @ Large
+2012. GOOD Music - Cruel Summer
 2013. Bun B - Trill OG: The Epilogue
 2013. Chamillionaire - Reignfall
 2013. Childish Gambino – Because The Internet
@@ -299,7 +300,6 @@ Jay Electronica - Act II: The Patents of Nobility
 2014. Ghostface Killah – 36 Seasons
 2014. Pharoahe Monch – PTSD
 2014. Beyond the Lights Soundtrack
-2014. GOOD Music - Cruel Summer
 2015. Hopsin - Pound Syndrome
 2015. Hamilton (album)
 2015. Ludacris - Ludaversal
