@@ -66,6 +66,10 @@ Run python from the root of the repo; DO NOT cd into the directory of the python
 
 Remove unindented whitespace at the end of the file below the last def or class declaration
 
+>KeyError: 'production'
+
+The name is not one of the keys within the dictionary; look at the dictionary to see which key names are defined, and change your variable name to match
+
 >TypeError: string indices must be integers
 
 Pass a list or an array rather than a dict or object
