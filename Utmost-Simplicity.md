@@ -161,6 +161,13 @@
 # Simplest Spec
 1. RSS 3.0
 
+## Simplest Meta Specification
+1. https://datatracker.ietf.org/doc/html/rfc3552
+
+## Simplest Reverse Engineering Specification
+1. https://datatracker.ietf.org/doc/html/rfc7624
+1. https://datatracker.ietf.org/doc/html/rfc8576
+
 ## Simplest Specification Implementation
 1. https://ruby-doc.org/stdlib/libdoc/rss/rdoc/RSS.html
 
