@@ -42,6 +42,9 @@
 ## Simplest Analysis
 1. https://www.w3.org/2001/tag/doc/leastPower.html
 
+## Simplest Debugging
+1. https://wiki.c2.com/?LetItCrash
+
 ## Simplest DevOps
 1. Store code/data in github
 2. Call the github api
