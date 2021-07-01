@@ -24,3 +24,11 @@ Cause I just want to ball yeah and you just want to fall yeah
 I pick up my phone what the heck
 Coming at my neck
 Tripping via text disrespect
+
+1. ABAB-ABCAB-ABDAB-ABDAB
+
+>Watch those undercovers, cop those, rock those
+Glock blows, leave 'em baggy and collect, spot closed
+Keep a watch froze, lean on the yacht, wash clothes
+Let the chop blow, bag a half a block, plot grows, what?
+
