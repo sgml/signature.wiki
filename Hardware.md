@@ -114,6 +114,9 @@ XP Hard Drive
 1. https://askleo.com/why_cant_i_connect_with_a_169254xx_ip_address/
 
 irDA
+1. https://www.betaarchive.com/wiki/index.php?title=Microsoft_KB_Archive/313296
+
+Bluetooth
 1. http://ask-leo.com/whats_bluetooth.html
 
 SMTP Server
