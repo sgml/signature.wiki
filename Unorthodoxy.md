@@ -4,8 +4,8 @@
 * Pulling the chair
 * Kickball
 * Two-minute defense
-* Bench the starters / Jordan Rules
-* 
+* Bench the startes
+* Jordan Rules
 
 ## Indefensible Offense
 * Throw the ball straight up in the air
