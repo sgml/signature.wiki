@@ -304,6 +304,11 @@ https://igraph.org/python/doc/abc.ABCMeta-class.html
 * https://leemendelowitz.github.io/blog/how-does-python-find-packages.html
 * https://docs.python.org/3/library/site.html
 
+## String Formatting
+* https://stackoverflow.com/questions/3542714/variable-interpolation-in-python
+* https://riptutorial.com/python/example/1077/str-format-and-f-strings--format-values-into-a-string
+* https://docs.python.org/3/library/string.html
+
 ## Async
 * https://testdriven.io/blog/fastapi-crud/
 * https://wiki.python.org/moin/Generators
@@ -367,7 +372,7 @@ https://igraph.org/python/doc/abc.ABCMeta-class.html
 * https://pymotw.com/2/pkgutil/
 * https://tomassetti.me/python-reflection-how-to-list-modules-and-inspect-functions/
 * https://www.programcreek.com/python/example/5302/pkgutil.walk_* 
-https://www.tutorialspoint.com/package-extension-utility-in-python
+* https://www.tutorialspoint.com/package-extension-utility-in-python
 * https://timothybramlett.com/How_to_create_a_Python_Package_with___init__py.html
 * https://blog.quiltdata.com/import-almost-anything-in-python-an-intro-to-module-loaders-and-finders-f5e7b15cda47
 * https://flask.palletsprojects.com/en/1.1.x/patterns/packages/
