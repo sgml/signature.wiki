@@ -605,6 +605,14 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://cloud.google.com/appengine/docs/flexible/java/configuring-the-web-xml-deployment-descriptor
 * https://www.vojtechruzicka.com/spring-get-rid-of-web-xml/
 
+## Doclets
+* https://openjdk.java.net/jeps/221
+* https://openjdk.java.net/groups/compiler/using-new-doclet.html
+* https://openjdk.java.net/groups/compiler/javadoc-architecture.html
+* https://github.com/MarkusBernhardt/xml-doclet/issues/14
+* https://github.com/asciidoctor/asciidoclet/issues/71
+
+
 ## Bad Default Environment Variables
 * https://github.com/eclipse/openj9-docs/issues/131
 * https://ruby-doc.org/stdlib-trunk/libdoc/cgi/rdoc/CGI.html
