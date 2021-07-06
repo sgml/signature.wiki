@@ -55,6 +55,10 @@ https://twvideo01.ubm-us.net/o1/vault/GD_Mag_Archives/GDM_October_2005.pdf
 ## IR
 www.hardwaresecrets.com/article/Building-an-Infrared-Transmitter-for-Your-PC/86/2
 
+Console
+- gba micro ( UPC: 045496717131 )
+- ds lite ( UPC: 045496718350 )
+
 Wireless Sensor Bar
 - mad catz wireless sensebar ( UPC: 728658013448 )
 http://www.amazon.com/dp/B000V9GSEM
