@@ -29,16 +29,41 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
 ## Hardware
 
+### Wholesalers
+
+* https://www.overstock.com/Electronics/INSTEN-Retractable-Stylus-for-Nintendo-3DS-XL-Pack-of-5/7440896/product.html?refccid=PCIOSLC7A3V3F7SIFWVOQEG3PA&searchidx=1&kwds=3ds%20nintendo&rfmt=
+
+### NFT
+
+https://www.wired.com/story/video-game-stocks-vintage-games-mario-pokemon/
+
+https://www.gamasutra.com/view/news/380507/Sega_partners_with_Double_Jump_Tokyo_to_sell_NFTs_of_classic_game_assets.php
+
+http://www.digra.org/wp-content/uploads/digital-library/DiGRA_2020_paper_438.pdf
 
 ### Auctions
 
-https://techliquidators.com/tl/index.cfm?action=marketplace_main.list&category=139969
+https://www2.deloitte.com/content/dam/Deloitte/lu/Documents/financial-services/artandfinance/lu-art-and-finance-report-2019.pdf
+
+https://qisahn.com/products/playstation-vita-2000-console-pre-owned
+
+https://techliquidators.com/tl/index.cfm?action=marketplace_main.search
+
+https://wholesgame.com/catalog/consoles/nintendo-3ds-xl-console/
+
+https://wholesgame.com/catalog/consoles/nintendo-3ds-xl-console-black-gold-limited-edition-zelda-link-worlds/
+
+https://www.play-asia.com/dreamgear-rainbow-stylus-5-pack-for-3ds-xl/13/70cqkl
 
 https://www.ebay.com/sch/139971/i.html?_from=R40&_nkw=dreamcast&_udhi=50&Region%2520Code=NTSC%252DU%252FC%2520%2528US%252FCanada%2529&_dcat=139971&LH_BIN=1&LH_ItemCondition=3000&_stpos=94555&_fspt=1&rt=nc&LH_PrefLoc=1
 
 https://www.ebay.com/itm/USED-Sega-Dreamcast-Console-System-w-1-Controller-4-Games-3-Memory-cards/383163284846?hash=item59364fbd6e:g:53oAAOSw6uVdKSWP
 
 https://www.ebay.com/itm/Super-Mario-World-Advance-2-Game-Only-Nintendo-Game-Boy-Advance/183966644913?hash=item2ad5443ab1%3Ag%3A7bUAAOSwzWldiD4H&LH_BIN=1
+
+### Museum
+
+https://www.shacknews.com/article/95843/back-to-the-future-the-noble-quest-for-game-preservation
 
 ### Graphics Cards
 
