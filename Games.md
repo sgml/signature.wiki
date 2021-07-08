@@ -866,6 +866,7 @@ Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
 Midway Arcade Treasures
 
 ## 3DS
+* Mario & Luigi: Dream Team
 * Lego Jurassic World
 * Captain America
 * Pac-Man and the Ghostly Adventures 2
