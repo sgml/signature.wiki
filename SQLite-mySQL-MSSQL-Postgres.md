@@ -199,6 +199,10 @@ WHERE filterin->>'cid'='CID1';
 * https://hackernoon.com/are-implicit-conversions-killing-your-sql-query-performance-70961e547f11
 * https://prestosql.io/blog/2019/05/21/optimizing-the-casts-away.html
 
+## Implementing a Graph Database
+* https://www.sqlshack.com/implement-graph-database-sql-server-2017/
+* https://news.ycombinator.com/item?id=25544397
+
 ## Replication
 https://kb.promise.com/thread/what-s-the-difference-between-asynchronous-and-synchronous-mirrors/
 https://library.netapp.com/ecmdocs/ECMP12404965/html/GUID-B513B031-D524-4E0D-8FB1-3984C9D9FA20.html
