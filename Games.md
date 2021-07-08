@@ -867,6 +867,7 @@ Midway Arcade Treasures
 
 ## 3DS
 * Mario & Luigi: Dream Team
+* Paper Mario: Sticker Star
 * Lego Jurassic World
 * Captain America
 * Pac-Man and the Ghostly Adventures 2
