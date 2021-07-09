@@ -118,6 +118,12 @@
 * https://www.astronomer.io/guides/logging/
 * https://airflow.readthedocs.io/en/stable/howto/write-logs.html
 
+## Providers
+* https://airflow.apache.org/docs/apache-airflow-providers-amazon/stable/_api/airflow/providers/amazon/aws/hooks/s3/index.html
+* https://stackoverflow.com/questions/44780736/setting-up-s3-for-logs-in-airflow
+* https://airflow.apache.org/docs/apache-airflow-providers/index.html
+* https://docs.aws.amazon.com/mwaa/latest/userguide/amazon-mwaa-user-guide.pdf
+
 ## Schema Models
 * https://airflow.readthedocs.io/en/latest/_api/airflow/models/index.html
 * https://airflow.apache.org/docs/1.10.3/_modules/airflow/models.html
