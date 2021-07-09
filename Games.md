@@ -61,6 +61,14 @@ https://www.ebay.com/itm/USED-Sega-Dreamcast-Console-System-w-1-Controller-4-Gam
 
 https://www.ebay.com/itm/Super-Mario-World-Advance-2-Game-Only-Nintendo-Game-Boy-Advance/183966644913?hash=item2ad5443ab1%3Ag%3A7bUAAOSwzWldiD4H&LH_BIN=1
 
+### Resellers
+
+http://www.racketboy.com/forum/viewtopic.php?t=25415
+
+https://www.reddit.com/r/vita/comments/nzoajv/are_there_any_online_shops_that_havent_been/
+
+https://www.reddit.com/r/vita/comments/az2a7a/what_are_the_good_websites_that_sell_vita_games/
+
 ### Museum
 
 https://www.shacknews.com/article/95843/back-to-the-future-the-noble-quest-for-game-preservation
