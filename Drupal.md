@@ -7,6 +7,9 @@
 * https://api.drupal.org/api/drupal/core%21CHANGELOG.txt/8.2.x
 * https://www.drupal.org/to-be-migrated
 
+### Roadmap
+* https://www.drupal.org/files/issues/2021-05-11/Drupal10MindMap-May11-2021.pdf
+
 ### Release Cycle
 * https://www.drupal.org/about/core/policies/core-release-cycles/drupal-core-release-cycle-major-minor-and-patch-releases
 * https://www.drupal.org/psa-2020-06-24
@@ -102,6 +105,7 @@
 ### Migration
 * https://pantheon.io/docs/drupal-9
 * https://pantheon.io/blog/announcing-more-modern-approach-drupal-9
+* https://www.drupalasheville.com/sites/default/files/2020-07/Anyone%20Can%20Help%20Upgrade%20Drupal%20Projects%20to%20Be%20Drupal%209%20Compatible%21%20%28DCAVL%202020%29.pdf
 * https://www.drupal.org/project/social/issues/3194420
 * https://www.drupal.org/docs/develop/git/setting-up-git-for-drupal/drupal-git-usage-policies/including-3rd-party-libraries
 * https://api.drupal.org/api/drupal/core%21modules%21migrate%21migrate.api.php/group/migration/8.6.x
