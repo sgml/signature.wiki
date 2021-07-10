@@ -327,6 +327,10 @@ Jay Electronica - Act II: The Patents of Nobility
 2019. Queen & Slim Soundtrack
 2020. Childish Gambino - 3.15.20
 2020. Sa-Roc - The Sharecropper's Daughter
-2020. Tobe Nwigwe: The Pandemic Project
+2020. Tobe Nwigwe - The Pandemic Project
 2020. Run the Jewels - RTJ4
+2021. Devin the Dude - Soulful Distance
+2021. Pete Rock = Petestrumentals 3
+2021. Too Short/E-40 - Ain’t Gone Do It/Terms & Conditions
+2021. Judas and the Black Messiah: The Inspired Album
 </pre>
