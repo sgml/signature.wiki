@@ -332,6 +332,10 @@ Permissions error. Clone the repo and run yarn link in the repo, then run yarn l
 The CSS parser is failing because of a CSS syntax error. Check for a misplaced delimiter such as an orphaned comma or unmatched brace
 
 ## Vue
+> window.foo is undefined
+
+If a component is declaring something in the global scope, a hanging comma may be the issue. Run eslint and prettier on the component and the page that references it
+
 > Template Not Found
 
 The component defined in the index.vue file of the route is not defined properly; try a minimal `<script>` tag content such as: `export default { name: 'foo' }`
