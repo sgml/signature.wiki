@@ -101,6 +101,16 @@ esl
 dba
 sysadmin
 
+## Choomps
+* dog grooming
+* water recycling
+* Water Bottling
+* E-Waste Reclamation
+* Bike Repair
+* Braille Publisher
+* Ice Sculpter
+* Candle Making
+
 ## Titles
 technical trainer
 technical writer
