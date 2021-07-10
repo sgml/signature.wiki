@@ -877,6 +877,8 @@ Midway Arcade Treasures
 * Mario & Luigi: Dream Team
 * Lego Jurassic World
 * Captain America
+* Nintendogs + Cats: French Bulldog and New Friends
+* Brain Age: Concentration Training
 * Pac-Man and the Ghostly Adventures 2
 * One Piece: Unlimited World Red
 * Transformers Prime
