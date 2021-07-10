@@ -54,6 +54,8 @@ https://go.frontier.com/media-streaming-devices
 
 ## Event Calendar
 
+http://ourcalifornia.tv/blog/
+
 https://www.modbee.com/living/article163832113.html
 
 https://www.kidzlovesoccer.com/selection.php?pid=70884&t=Class
