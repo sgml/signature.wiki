@@ -698,6 +698,7 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Golden Sun: Dark Dawn
 
 ### Simulation
+* MySims Skyheroes
 * IL-2 Sturmovik: Birds of Prey
 * SimCity DS
 
