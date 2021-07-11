@@ -286,15 +286,11 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## WII U
 
-Pac-Man and the Ghostly Adventures 2
-
-Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
-
-Project Zero: Maiden of Black Water
-
-Affordable Space Adventures (Wii U eShop)
-
-Tokyo Mirage Sessions #FE
+* Pac-Man and the Ghostly Adventures 2
+* Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
+* Project Zero: Maiden of Black Water
+* Affordable Space Adventures (Wii U eShop)
+* Tokyo Mirage Sessions #FE
 
 ## WII
 https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_nunchuk/
@@ -491,80 +487,81 @@ https://www.reddit.com/r/patientgamers/comments/1ulnrg/wii_games_that_only_requi
 
 CLASSIC CONTROLLER
 ===================
-The Legend of Spyro: The Eternal Night
-MX vs. ATV: Untamed ( UPC: 785138301358 )
-MySims Racing ( UPC: 014633191318 )
-NASCAR Kart Racing ( UPC: 014633191813 )
-A Boy and His Blob
-Conduit 2 ( UPC: 010086650433 )
-Dragon Ball: Revenge of King Piccolo
-Klonoa
-The Last Story ( UPC: 4902370518665 ) https://www.ebay.com/itm/264589365130
-Dokapon Kingdom
-Monster Hunter Tri
-Pro Evolution Soccer 2013
-FIFA 2011
-NBA 2K12
-FIFA 15
+* The Legend of Spyro: The Eternal Night
+* MX vs. ATV: Untamed ( UPC: 785138301358 )
+* MySims Racing ( UPC: 014633191318 )
+* NASCAR Kart Racing ( UPC: 014633191813 )
+* A Boy and His Blob
+* Conduit 2 ( UPC: 010086650433 )
+* Dragon Ball: Revenge of King Piccolo
+* Klonoa
+* The Last Story ( UPC: 4902370518665 ) https://www.ebay.com/itm/264589365130
+* Dokapon Kingdom
+* Monster Hunter Tri
+* Pro Evolution Soccer 2013
+* FIFA 2011
+* NBA 2K12
+* FIFA 15
 
 
 WIIWARE
 ========
-LostWinds
-And Yet it Moves
-Fluidity
-ShadowPlay
-escapeVektor: Chapter 1
-Airport Mania: First Flight
-Liight
-Mix Superstar
-Art Style: light trax
-Water Warfare
-GhostSlayer
-Midnight Pool
-Tetris Party
-NyxQuest: Kindred Spirits
-Final Fantasy IV
-Pearl Harbor Trilogy
-Rage of the Gladiator
-Arkanoid Plus!
-Bit.Trip Void
-Bit.Trip Core
-Bit.Trip Runner
-Castlevania: The Adventure ReBirth
-Art of Balance
-Lead the Meerkats
-Pokémon Rumble
-http://wehackwii.pbworks.com/w/page/24811097/WiiWare%20NTSCU
+* LostWinds
+* And Yet it Moves
+* Fluidity
+* ShadowPlay
+* escapeVektor: Chapter 1
+* Airport Mania: First Flight
+* Liight
+* Mix Superstar
+* Art Style: light trax
+* Water Warfare
+* GhostSlayer
+* Midnight Pool
+* Tetris Party
+* NyxQuest: Kindred Spirits
+* Final Fantasy IV
+* Pearl Harbor Trilogy
+* Rage of the Gladiator
+* Arkanoid Plus!
+* Bit.Trip Void
+* Bit.Trip Core
+* Bit.Trip Runner
+* Castlevania: The Adventure ReBirth
+* Art of Balance
+* Lead the Meerkats
+* Pokémon Rumble
+* http://wehackwii.pbworks.com/w/page/24811097/WiiWare%20NTSCU
+
 
 Virtual Console
 ======
-Ninja Spirit
-Ristar
-Vectorman
-Indiana Jones
-Ironclad
-Crash N the Boys
-River City Ransom
-Lords of Thunder
-Gate of Thunder
-Super Dodgeball
-The Legend of the Mystical Ninja
-Ogre Battle
-Ogre Battle 64
-Super Mario 64
-Sin and Punishment
-Kirby's Adventure
-Riot Zone
-Rygar
-Zoda's Revenge: StarTropics II
-Ufouria: The Saga
-Ys I and II
-Harvest Moon
-The Ninja Warriors
-Super Thunder Blade
-Star Parodier
-Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
+* Ninja Spirit
+* Ristar
+* Vectorman
+* Indiana Jones
+* Ironclad
+* Crash N the Boys
+* River City Ransom
+* Lords of Thunder
+* Gate of Thunder
+* Super Dodgeball
+* The Legend of the Mystical Ninja
+* Ogre Battle
+* Ogre Battle 64
+* Super Mario 64
+* Sin and Punishment
+* Kirby's Adventure
+* Riot Zone
+* Rygar
+* Zoda's Revenge: StarTropics II
+* Ufouria: The Saga
+* Ys I and II
+* Harvest Moon
+* The Ninja Warriors
+* Super Thunder Blade
+* Star Parodier
+* Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 
 <a href="http://en.wikipedia.org/wiki/List_of_Wii_games_that_use_the_Nintendo_GameCube_controller">GCN Controller Compatible Games</a>
 
@@ -577,7 +574,6 @@ Comix Zone ( https://www.youtube.com/watch?v=IjgNdMfg2ow )
 * Age of Empires
 * Endwar
 * Feel the Magic: XX/XY
-* Sid Meier's Civilization Revolution
 * Super Robot Taisen: OG Saga
 * Laevatein Tactics
 * Front Mission
@@ -774,107 +770,107 @@ http://wiki.akkit.org/Downloadable_DS_Demos
 http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## ANDROID
-Dan the Man
-Lost in Harmony
-Final Fantasy Brave Exvius: War Of The Visions'
-Sonic 4
-Mickey: Castle of Illusion
-Rayman Classic
-World of Goo
-Jetpack Joyride
-NBA Jam
-Injustice
-Lego Marvel Super Heroes
-Tomb Raider
-Gunman Clive
-Marvel Pinball
-Sonic and SEGA All-Stars Racing
-DuckTales: Remastered
-Scribblenauts Unlimited
-Lode Runner
+* Dan the Man
+* Lost in Harmony
+* Final Fantasy Brave Exvius: War Of The Visions'
+* Sonic 4
+* Mickey: Castle of Illusion
+* Rayman Classic
+* World of Goo
+* Jetpack Joyride
+* NBA Jam
+* Injustice
+* Lego Marvel Super Heroes
+* Tomb Raider
+* Gunman Clive
+* Marvel Pinball
+* Sonic and SEGA All-Stars Racing
+* DuckTales: Remastered
+* Scribblenauts Unlimited
+* Lode Runner
 
 ## iOS
-Crash Nitro Kart
-Earthworm Jim
-de Blob
-Shantae: Risky's Revenge
-Cave Story
-Mirrors Edge 
-Dark Void Zero
-Spider-man: Total Mayhem
-ScribbleNauts
-Lode Runner
+* Crash Nitro Kart
+* Earthworm Jim
+* de Blob
+* Shantae: Risky's Revenge
+* Cave Story
+* Mirrors Edge 
+* Dark Void Zero
+* Spider-man: Total Mayhem
+* ScribbleNauts
+* Lode Runner
 
 ## CHROME OS
-Solitaire
-Word Search
-Web Quake
-Frozen Bubble
-Happy 8 Puzzle
-Robo-Ninjs
-Beambox
+* Solitaire
+* Word Search
+* Web Quake
+* Frozen Bubble
+* Happy 8 Puzzle
+* Robo-Ninjs
+* Beambox
 
 ## GAMECUBE
-Carmen Sandiego: The Secret of the Stolen Drums ( UPC: 5060031061925 )
-Fight Night Round 2
-Rayman Arena
-TMNT
-Digimon World 4
-Monster House
-The Haunted Mansion
-Spawn Armageddon
-Goin' Quackers
-Freedom Fighters 
-Peter Jackson's King Kong
-Mega Man X Collection
-Teen Titans
-The Incredibles: Rise of the Underminer
-Kirby's Air Ride
-Battalion Wars
-Naruto: Clash of Ninja
-Bomberman Generations  - $10 ( UPC: 096427012863 )
-Bomberman Jetters 
-Tales of Symphonia - $20 ( UPC: 722674300025 )
-Skies of Arcadia Legends - $30 ( UPC: 010086610185 )
-Paper Mario - $10 ( UPC: 045496962050 )
-Zelda: The Wind Waker - $20 ( UPC: 045496960469 )
-Zelda: Twilight Princess - $25 ( UPC: 045496963071 )
-Grand Slam Tennis - $5 ( UPC: 014633190045 )
-Mario Sunshine - $10 ( UPC: 045496960346 )
-Wario World - $10 ( UPC: 045496960407 )
-Animal Crossing - $10 ( UPC: 045496960322 )
-Harvest Moon - $10 ( UPC: 719593090052 )
-Eternal Darkness - $20 ( UPC: 045496960056 )
-Super Smash Bros - $10 ( UPC: 045496960070 )
-Sonic Heroes - $5 ( UPC: 010086610253 )
-Sonic Adventure 2 - $20 ( UPC: 010086610079 )
-Sonic Gems Collection - $20 ( UPC: 010086610444 )
-Sonic Mega Collection - $10 ( UPC: 010086610239 )
-Beach Spikers  - $5 ( UPC: 010086610116 )
-Chibi Robo - $20 ( UPC: 045496963408 )
-Tomb Raider Legend - $20 ( UPC: 788687400176 )
-Robotech: Battlecry - $5 ( UPC: 739069630032 )
-The Simpsons: Hit &amp; Run - $10 ( UPC: 020626721103 )
-I-Ninja - $5 ( UPC: 722674300001 )
-Star Fox Adventures - $5 ( UPC: 045496960063 )
-Star Fox Assault - $15 ( UPC: 045496962074 )
-WWE Day of Reckoning 2 - $10 ( UPC: 785138380452 )
-Star Wars Rogue Squadron II: Rogue Leader - $5 ( UPC: 023272652586 )
-Dr. Muto - $10 ( UPC: 031719198870 )
-Chronicles of Narnia - $5 ( UPC: 712725001711 )
-Lego Star Wars ( UPC: 788687400138 )
-Batman Vengeance ( UPC: 008888150039 )
-Sega Soccer Slam ( UPC: 010086610048 )
-Ice Age 2 ( UPC: 020626724470 )
-Billy Hatcher and the Giant Egg ( UPC: 010086610147 )
-Amazing Island - $5 ( UPC: 010086610321 )
-Ultimate Muscle: Legends vs New Generation ( UPC: 045557184018 )
-Pool Paradise ( UPC: 893384000069 )
-Smuggler's Run ( UPC: 710425241260 )
-Pikmin - $10 ( UPC: 045496960025 )
-Pinball Hall of Fame - $5
-Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
-Midway Arcade Treasures
+* Carmen Sandiego: The Secret of the Stolen Drums ( UPC: 5060031061925 )
+* Fight Night Round 2
+* Rayman Arena
+* TMNT
+* Digimon World 4
+* Monster House
+* The Haunted Mansion
+* Spawn Armageddon
+* Goin' Quackers
+* Freedom Fighters 
+* Peter Jackson's King Kong
+* Mega Man X Collection
+* Teen Titans
+* The Incredibles: Rise of the Underminer
+* Kirby's Air Ride
+* Battalion Wars
+* Naruto: Clash of Ninja
+* Bomberman Generations  - $10 ( UPC: 096427012863 )
+* Bomberman Jetters 
+* Tales of Symphonia - $20 ( UPC: 722674300025 )
+* Skies of Arcadia Legends - $30 ( UPC: 010086610185 )
+* Paper Mario - $10 ( UPC: 045496962050 )
+* Zelda: The Wind Waker - $20 ( UPC: 045496960469 )
+* Zelda: Twilight Princess - $25 ( UPC: 045496963071 )
+* Grand Slam Tennis - $5 ( UPC: 014633190045 )
+* Mario Sunshine - $10 ( UPC: 045496960346 )
+* Wario World - $10 ( UPC: 045496960407 )
+* Animal Crossing - $10 ( UPC: 045496960322 )
+* Harvest Moon - $10 ( UPC: 719593090052 )
+* Eternal Darkness - $20 ( UPC: 045496960056 )
+* Super Smash Bros - $10 ( UPC: 045496960070 )
+* Sonic Heroes - $5 ( UPC: 010086610253 )
+* Sonic Adventure 2 - $20 ( UPC: 010086610079 )
+* Sonic Gems Collection - $20 ( UPC: 010086610444 )
+* Sonic Mega Collection - $10 ( UPC: 010086610239 )
+* Beach Spikers  - $5 ( UPC: 010086610116 )
+* Chibi Robo - $20 ( UPC: 045496963408 )
+* Tomb Raider Legend - $20 ( UPC: 788687400176 )
+* Robotech: Battlecry - $5 ( UPC: 739069630032 )
+* The Simpsons: Hit &amp; Run - $10 ( UPC: 020626721103 )
+* I-Ninja - $5 ( UPC: 722674300001 )
+* Star Fox Adventures - $5 ( UPC: 045496960063 )
+* Star Fox Assault - $15 ( UPC: 045496962074 )
+* WWE Day of Reckoning 2 - $10 ( UPC: 785138380452 )
+* Star Wars Rogue Squadron II: Rogue Leader - $5 ( UPC: 023272652586 )
+* Dr. Muto - $10 ( UPC: 031719198870 )
+* Chronicles of Narnia - $5 ( UPC: 712725001711 )
+* Lego Star Wars ( UPC: 788687400138 )
+* Batman Vengeance ( UPC: 008888150039 )
+* Sega Soccer Slam ( UPC: 010086610048 )
+* Ice Age 2 ( UPC: 020626724470 )
+* Billy Hatcher and the Giant Egg ( UPC: 010086610147 )
+* Amazing Island - $5 ( UPC: 010086610321 )
+* Ultimate Muscle: Legends vs New Generation ( UPC: 045557184018 )
+* Pool Paradise ( UPC: 893384000069 )
+* Smuggler's Run ( UPC: 710425241260 )
+* Pikmin - $10 ( UPC: 045496960025 )
+* Pinball Hall of Fame - $5
+* Animaniacs: The Great Edgar Hunt - $5 ( UPC: 5060050940324 )
+* Midway Arcade Treasures
 
 ## 3DS
 * Mario & Luigi: Dream Team
@@ -1028,176 +1024,176 @@ Midway Arcade Treasures
 * Remnant: From the Ashes
 
 ### Free-to-Play
-Dauntless
+* Dauntless
 
 ### Under 9 bucks
-The Messenger
-Dead Cells
-Mirror's Edge Catalyst
-UFC
-NBA 2k Playgrounds 2
-Constructor
-Fallout 4
-Fear Effect Sedna
+* The Messenger
+* Dead Cells
+* Mirror's Edge Catalyst
+* UFC
+* NBA 2k Playgrounds 2
+* Constructor
+* Fallout 4
+* Fear Effect Sedna
 
 ### Co-Op
-A Way Out
-Cartoon Network: Battle Crashers
-Sonic Mania
-Portal Knights
-Lego Ninjago
-Lego Jurassic Park
-Lego Villians
-Lego the Incredibles
-Lego Worlds
-Never Alone
-Divinity: Original Sin
-Bomberman R
-WRC 7
-
+* A Way Out
+* Cartoon Network: Battle Crashers
+* Sonic Mania
+* Portal Knights
+* Lego Ninjago
+* Lego Jurassic Park
+* Lego Villians
+* Lego the Incredibles
+* Lego Worlds
+* Never Alone
+* Divinity: Original Sin
+* Bomberman R
+* WRC 7
 
 ## Xbox1
 https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
-Battletoads
-Disneyland Adventures
-Ori and the Blind Forest
-Rush: A Pixar Adventure
-Romance of the Three Kingdoms XIII
-Mighty Switch Force! Collection
-Red Faction Guerrilla Re-Mars-tered
-Quantum Break
-Fernz Gate
-Just Cause 4
-Halo Wars 2
-Battletoads
-Streets of Rage 4
-Cyberpunk 2077
-Flight Simulator
-LEGO Star Wars: The Skywalker Saga
-The Outer Worlds
-The Outer Wilds
-Twelve Minutes
-Dying Light 2
-Elden Ring
-Ori and the Will of The Wisps
-Tales of Arise
-Wasteland 3
-Rare Replay
-Ace Combat 6
+* Battletoads
+* Disneyland Adventures
+* Ori and the Blind Forest
+* Rush: A Pixar Adventure
+* Romance of the Three Kingdoms XIII
+* Mighty Switch Force! Collection
+* Red Faction Guerrilla Re-Mars-tered
+* Quantum Break
+* Fernz Gate
+* Just Cause 4
+* Halo Wars 2
+* Battletoads
+* Streets of Rage 4
+* Cyberpunk 2077
+* Flight Simulator
+* LEGO Star Wars: The Skywalker Saga
+* The Outer Worlds
+* The Outer Wilds
+* Twelve Minutes
+* Dying Light 2
+* Elden Ring
+* Ori and the Will of The Wisps
+* Tales of Arise
+* Wasteland 3
+* Rare Replay
+* Ace Combat 6
 
 ## PS4
-Project Sakura Wars
-Spider-Man
-Final Fantasy VII Remake
+* Project Sakura Wars
+* Spider-Man
+* Final Fantasy VII Remake
 
 ## PSP
-Persona 3 Portable
-Lord of Arcana
-Ace Combat X: Skies of Deception
-Ace Combat: Assault Horizon Legacy
-God Eater
-Wipeout Pure
-Wipeout Pulse
-Metal Gear
-Daxter
-Ratchet
-Virtua Tennis
-Mega Man Powered Up
-Crush
-Patapon
-N+
-echochrome
-flOw
-Wild ARMs XF
-Sid Meier's Pirates
-Mega Man Maverick Hunter X
-Valkyrie Profile
-Killzone
-Field Commander
-Gradius Collection
-Ace Combat
-Exit
-Pursuit Force
-Darkstalkers Chronicle
-Pinball Hall of Fame
-Bomberman
-TOCA Race Driver
-Gurumin
-Jeanne d'Arc
-Final Fantasy Tactics: The War of The Lions
-Final Fantasy Dissidia
-Disgaea: Afternoon of Darkness
-Castlevania: The Dracula X Chronicles
-Star Wars: The Force Unleashed
-God of War: Chains of Olympus
-Star Ocean: The First Departure
-Crisis Core: Final Fantasy VII
-Hot Shots Golf: Open Tee 2
-Sonic Rivals
-Virtua Tennis: World Tour
-Tomb Raider: Anniversary
-Metal Gear Solid
-Persona 3 Portable
-Dead or Alive Paradise
-Disgaea Infinite
-Hot Shots Tennis: Get a Grip
-Kingdom Hearts: Birth by Sleep
-Tom Clancy's Ghost Recon: Future Soldier
-Ace Combat: Joint Assault
-Disgaea Infinite
-Ys: The Oath in Felghana
-Valkyria Chronicles II 
-Zettai Hero Project: Unlosing Ranger vs. Darkdeath Evilman Review
-Carnage Heart Portable ( UPC: 4994934800040 )
+* Persona 3 Portable
+* Lord of Arcana
+* Ace Combat X: Skies of Deception
+* Ace Combat: Assault Horizon Legacy
+* God Eater
+* Wipeout Pure
+* Wipeout Pulse
+* Metal Gear
+* Daxter
+* Ratchet
+* Virtua Tennis
+* Mega Man Powered Up
+* Crush
+* Patapon
+* N+
+* echochrome
+* flOw
+* Wild ARMs XF
+* Sid Meier's Pirates
+* Mega Man Maverick Hunter X
+* Valkyrie Profile
+* Killzone
+* Field Commander
+* Gradius Collection
+* Ace Combat
+* Exit
+* Pursuit Force
+* Darkstalkers Chronicle
+* Pinball Hall of Fame
+* Bomberman
+* TOCA Race Driver
+* Gurumin
+* Jeanne d'Arc
+* Final Fantasy Tactics: The War of The Lions
+* Final Fantasy Dissidia
+* Disgaea: Afternoon of Darkness
+* Castlevania: The Dracula X Chronicles
+* Star Wars: The Force Unleashed
+* God of War: Chains of Olympus
+* Star Ocean: The First Departure
+* Crisis Core: Final Fantasy VII
+* Hot Shots Golf: Open Tee 2
+* Sonic Rivals
+* Virtua Tennis: World Tour
+* Tomb Raider: Anniversary
+* Metal Gear Solid
+* Persona 3 Portable
+* Dead or Alive Paradise
+* Disgaea Infinite
+* Hot Shots Tennis: Get a Grip
+* Kingdom Hearts: Birth by Sleep
+* Tom Clancy's Ghost Recon: Future Soldier
+* Ace Combat: Joint Assault
+* Disgaea Infinite
+* Ys: The Oath in Felghana
+* Valkyria Chronicles II 
+* Zettai Hero Project: Unlosing Ranger vs. Darkdeath Evilman Review
+* Carnage Heart Portable ( UPC: 4994934800040 )
 
 ## PSP Mini
-Young Thor
+* Young Thor
 
 ## PS VITA
-LittleBigPlanet
-The Binding of Isaac: Rebirth
-Uncharted
-Persona 4 Golden
-Wipeout 2048
-Street Fighter X Tekken 
-New Little King's Story
-F1 2011
-Need for Speed Most Wanted
-Tearaway
-Lumines
-Ys: Memories of Celceta
-Ultimate Marvel vs. Capcom 3
-Disgaea 4: A Promise Revisited
-Uncharted: Golden Abyss
-Atelier Rorona Plus: The Alchemist of Arland
-Atelier Totori Plus: The Adventurer of Arland
-Disgaea 3: Absence of Detention
-Tales of Hearts R 
-Hustle Kings
-Sly Cooper: Thieves in Time
-Steins;Gate 
-Tokyo Xanadu
-World of Final Fantasy
-Oddworld: Stranger's Wrath HD
-Adventures of Mana
-XCOM Enemy Unknown Plus
-MURAMASA REBIRTH: A CAUSE TO DAIKON FOR
-SLY COOPER: THIEVES IN TIME
-ALONE WITH YOU
-SHIREN THE WANDERER: THE TOWER OF FORTUNE AND THE DICE OF FATE
-TERRARIA
-VIRTUA TENNIS 4: WORLD TOUR EDITION
-SID MEIER'S CIVILIZATION REVOLUTION 2+
-ROGUE LEGACY
-SHANTAE: HALF-GENIE HERO
-ULTIMATE MARVEL VS. CAPCOM 3 
-DISGAEA 4: A PROMISE REVISITED
-PERSONA 4: DANCING ALL NIGHT 
-Valhalla Knights 3
-Macross Delta Scramble
-Demon Gaze
-Soul Sacrifice
-Freedom Wars
+* LittleBigPlanet
+* The Binding of Isaac: Rebirth
+* Uncharted
+* Persona 4 Golden
+* Wipeout 2048
+* Street Fighter X Tekken 
+* New Little King's Story
+* F1 2011
+* Need for Speed Most Wanted
+* Tearaway
+* Lumines
+* Ys: Memories of Celceta
+* Ultimate Marvel vs. Capcom 3
+* Disgaea 4: A Promise Revisited
+* Uncharted: Golden Abyss
+* Atelier Rorona Plus: The Alchemist of Arland
+* Atelier Totori Plus: The Adventurer of Arland
+* Disgaea 3: Absence of Detention
+* Tales of Hearts R 
+* Hustle Kings
+* Sly Cooper: Thieves in Time
+* Steins;Gate 
+* Tokyo Xanadu
+* World of Final Fantasy
+* Oddworld: Stranger's Wrath HD
+* Adventures of Mana
+* XCOM Enemy Unknown Plus
+* MURAMASA REBIRTH: A CAUSE TO DAIKON FOR
+* SLY COOPER: THIEVES IN TIME
+* ALONE WITH YOU
+* SHIREN THE WANDERER: THE TOWER OF FORTUNE AND THE DICE OF FATE
+* TERRARIA
+* VIRTUA TENNIS 4: WORLD TOUR EDITION
+* SID MEIER'S CIVILIZATION REVOLUTION 2+
+* ROGUE LEGACY
+* SHANTAE: HALF-GENIE HERO
+* ULTIMATE MARVEL VS. CAPCOM 3 
+* DISGAEA 4: A PROMISE REVISITED
+* PERSONA 4: DANCING ALL NIGHT 
+* Valhalla Knights 3
+* Macross Delta Scramble
+* Demon Gaze
+* Soul Sacrifice
+* Freedom Wars
+
 
 ## PS3
 https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles#endnote_a
@@ -1347,23 +1343,23 @@ https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games
 * Bit.Trip Presents...Runner2: Future Legend of Rhythm Alien
 * Lara Croft and the Guardian of Light
 
-PC
+## PC
 ===
-Virtua Tennis 3 ( UPC: 5060138430792 )
-NBA 2K9 ( UPC: 710425315046 )
-The Force Unleashed: Ultimate Sith Edition ( UPC: 618870122410 )
-X-Men Origins: Wolverine
-Rainbow Six: Vegas ( UPC: 705381163602 ) 
-Half Life 2 ( UPC: 014633098501 )
-Call of Duty 4: GOYE ( UPC: 047875332492 )
-Call of Duty 4 ( UPC: 047875331792 )
-KOTOR 2 ( UPC: 023272326180 )
-The Ship ( UPC: 187124000854 )
-Jetfighter 2015 ( UPC: 710425312700 )
-Sid Meier's Pirates ( UPC: 710425313943 )
-Attack on Pearl Harbor ( UPC: 894388002011 )
+* Virtua Tennis 3 ( UPC: 5060138430792 )
+* NBA 2K9 ( UPC: 710425315046 )
+* The Force Unleashed: Ultimate Sith Edition ( UPC: 618870122410 )
+* X-Men Origins: Wolverine
+* Rainbow Six: Vegas ( UPC: 705381163602 ) 
+* Half Life 2 ( UPC: 014633098501 )
+* Call of Duty 4: GOYE ( UPC: 047875332492 )
+* Call of Duty 4 ( UPC: 047875331792 )
+* KOTOR 2 ( UPC: 023272326180 )
+* The Ship ( UPC: 187124000854 )
+* Jetfighter 2015 ( UPC: 710425312700 )
+* Sid Meier's Pirates ( UPC: 710425313943 )
+* Attack on Pearl Harbor ( UPC: 894388002011 )
 
-Mods
+## Mods
 http://swfans.wikia.com/wiki/The_Sith_Lords_Restored_Content_Mod
 http://www.gamercize.net/
 https://sites.google.com/site/ashholt/ps2softmod
@@ -1382,163 +1378,162 @@ http://mc.pp.se/dc/sw.html
 https://en.wikipedia.org/wiki/List_of_commercially_released_independently_developed_Dreamcast_games
 http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titles-the-dreamcast-keeps-on-living
 
-## Wii HOmebrew
+## Wii Homebrew
 * https://html.com/blog/best-wii-homebrew-games/
 * https://wiibrew.org/wiki/List_of_all_homebrew
 
 
 ## Saturn
-Super Puzzle Fighter II Turbo
-Die Hard Trilogy
-Batman Forever: The Arcade Game
-Star Fighter
-Grid Runner
+* Super Puzzle Fighter II Turbo
+* Die Hard Trilogy
+* Batman Forever: The Arcade Game
+* Star Fighter
+* Grid Runner
 
 ## PSOne
-Strider 2
-Disney Kitchen
-Silent Bomber
-Bomberman Land
-NASCAR 2000
-Breath of Fire IV
-Bomberman
-Tail Concerto
-Guilty Gear ( UPC: 730865520145 )
-Incredible Crisis ( UPC: 091493054281 )
-Carnage Heart ( UPC: 711719460428 )
-Tiny Toon Adventures: Plucky's Big Adventure ( UPC: 815315000078 )
-Legend of Mana 
-Chrono Cross
+* Strider 2
+* Disney Kitchen
+* Silent Bomber
+* Bomberman Land
+* NASCAR 2000
+* Breath of Fire IV
+* Bomberman
+* Tail Concerto
+* Guilty Gear ( UPC: 730865520145 )
+* Incredible Crisis ( UPC: 091493054281 )
+* Carnage Heart ( UPC: 711719460428 )
+* Tiny Toon Adventures: Plucky's Big Adventure ( UPC: 815315000078 )
+* Legend of Mana 
+* Chrono Cross
 
-N64
-Mystical Ninja Starring Goemon ( UPC: 083717180142 )
-Goemon's Great Adventure ( UPC: 083717180142 )
-Looney Toons: Duck Dodgers ( UPC: 020295120115 )
-Ogre Battle 64 ( UPC: 730865730032 )
-Monopoly
-Lode Runner 3-D
-Rocket: Robot on Wheels
+## N64
+* Mystical Ninja Starring Goemon ( UPC: 083717180142 )
+* Goemon's Great Adventure ( UPC: 083717180142 )
+* Looney Toons: Duck Dodgers ( UPC: 020295120115 )
+* Ogre Battle 64 ( UPC: 730865730032 )
+* Monopoly
+* Lode Runner 3-D
+* Rocket: Robot on Wheels
 
-PS2
-SNK Arcade Classics Vol. 1
-Get on da Mic
-MTV Music Generator 2
-Power Rangers: Super Legends
-Dawn of Mana
-Greg Hastings Tournament Paintball MAX'D
-Sega Sports Tennis
-Ice Age: Dawn of the Dinosaurs
-MLB Power Pros
-Quantum of Solace
-Up
-Melty Blood: Actress Again
-Atelier Iris 2
-Ar tonelico II: Melody of Metafalica
-Mana Khemia 2: Fall of Alchemy
-MotorStorm Arctic Edge
-Justice League Heroes ( UPC: 788687500432 )
-Persona 4 ( UPC: 730865530304 )
-Persona 3: FES ( UPC: 730865530267 )
-Persona 3 ( UPC: 730865530212 )
-Valkyrie Profile 2: Silmeria ( UPC: 662248906102 )
-Dokapon Kingdom ( UPC: 730865530281 )
-Mister Mosquito
-Warship Gunner 2
-Aliens vs Predator: Extinction
-Road Trip
-Gadget Racers
-Heavenly Guardian
-Haunting Ground
-Blood Will Tell
-WWE All Stars
-
-
-SNES
-NCAA Basketball
-Strike Eagle
-Wings 2: Aces High
-Front Mission
-Syndicate
-Shadowrun
-Last Action Hero
-Theme Park
-Populus 2
-Cool World
-Harvest Moon
-Kirby's Dream Land 3
-Illusion of Gaia
-Marvel Super Heroes in War of the Gems
-Torneko: The Last Hope
-
-Genesis
-Liberty or Death
-Syndicate
-Seaquest DSV
-Theme Park
-Herzog Zwei
-Star Trek: The Next Generation: Echoes From the Past
-Light Crusader
-Aerobiz Supersonic
-Outrunners
-Zero Tolerance
-Virtual Pinball
-Tecmo Super Hockey
-Tiny Toon Adventures: Buster's Hidden Treasure
-Disney's Aladdin
-Prince of Persia
-Sylvester and Tweety in Cagey Capers
-Sparkster
-Greatest Heavyweights
-Ranger X
-The Adventures of Batman & Robin
-Red Zone
+## PS2
+* SNK Arcade Classics Vol. 1
+* Get on da Mic
+* MTV Music Generator 2
+* Power Rangers: Super Legends
+* Dawn of Mana
+* Greg Hastings Tournament Paintball MAX'D
+* Sega Sports Tennis
+* Ice Age: Dawn of the Dinosaurs
+* MLB Power Pros
+* Quantum of Solace
+* Up
+* Melty Blood: Actress Again
+* Atelier Iris 2
+* Ar tonelico II: Melody of Metafalica
+* Mana Khemia 2: Fall of Alchemy
+* MotorStorm Arctic Edge
+* Justice League Heroes ( UPC: 788687500432 )
+* Persona 4 ( UPC: 730865530304 )
+* Persona 3: FES ( UPC: 730865530267 )
+* Persona 3 ( UPC: 730865530212 )
+* Valkyrie Profile 2: Silmeria ( UPC: 662248906102 )
+* Dokapon Kingdom ( UPC: 730865530281 )
+* Mister Mosquito
+* Warship Gunner 2
+* Aliens vs Predator: Extinction
+* Road Trip
+* Gadget Racers
+* Heavenly Guardian
+* Haunting Ground
+* Blood Will Tell
+* WWE All Stars
 
 
-GBA
-Justice League Heroes: The Flash ( UPC: 788687400237 )
-The Spongebob Squarepants Movie ( UPC: 785138321639 )
-American Dragon: Jake Long ( UPC: 712725002558 )
-X-Men: The Official Game ( UPC: 047875814431 )
-Mortal Komat: Deadly Alliance
-Madagascar: Operation Penguin (https://www.gamefly.com/game/madagascar-operation-penguin/117335)
-Nicktoons: Battle for Volcano Island 
-TMNT
-Fantastic Four
-Mario Pinball Land
-Hudson Best Collection
-The Legend of Spyro: The Eternal Night
-Sega Arcade Gallery ( UPC: 785138321219 )
-Sonic Advance + Sonic Pinball Party Combo Pack ( UPC: 010086600339 )
-Capcom Classics Mini Mix ( UPC: 013388280308 )
-Spider-Man: Mysterio's Menace
-Spider-Man 3
-Zelda: A Link to the Past
-Scurge: Hive
-Juka and the Monophonic Menace
+## SNES
+* NCAA Basketball
+* Strike Eagle
+* Wings 2: Aces High
+* Front Mission
+* Syndicate
+* Shadowrun
+* Last Action Hero
+* Theme Park
+* Populus 2
+* Cool World
+* Harvest Moon
+* Kirby's Dream Land 3
+* Illusion of Gaia
+* Marvel Super Heroes in War of the Gems
+* Torneko: The Last Hope
 
-GBC
-The Final Fantasy Legend
-Cannon Fodder
-Woody Woodpecker
-Mega Man
-Lufia
-Donkey Kong County
-Wolverine's Rage
-The Legend of Zelda: Link's Awakening DX
-Shantae
+## Genesis
+* Liberty or Death
+* Syndicate
+* Seaquest DSV
+* Theme Park
+* Herzog Zwei
+* Star Trek: The Next Generation: Echoes From the Past
+* Light Crusader
+* Aerobiz Supersonic
+* Outrunners
+* Zero Tolerance
+* Virtual Pinball
+* Tecmo Super Hockey
+* Tiny Toon Adventures: Buster's Hidden Treasure
+* Disney's Aladdin
+* Prince of Persia
+* Sylvester and Tweety in Cagey Capers
+* Sparkster
+* Greatest Heavyweights
+* Ranger X
+* The Adventures of Batman & Robin
+* Red Zone
 
-NES
-Adventures of Bayou Billy
-Little Nemo: The Dream Master
-Vice: Project Doom
-Adventures of Lolo
-Ducktales
-Darkwing Duck
-Chip and Dale Rescue Rangers
-Tecmo Super NBA Basketball
-Tetris: The Soviet Mind Game
+## GBA
+* Justice League Heroes: The Flash ( UPC: 788687400237 )
+* The Spongebob Squarepants Movie ( UPC: 785138321639 )
+* American Dragon: Jake Long ( UPC: 712725002558 )
+* X-Men: The Official Game ( UPC: 047875814431 )
+* Mortal Komat: Deadly Alliance
+* Madagascar: Operation Penguin (https://www.gamefly.com/game/madagascar-operation-penguin/117335)
+* Nicktoons: Battle for Volcano Island 
+* TMNT
+* Fantastic Four
+* Mario Pinball Land
+* Hudson Best Collection
+* The Legend of Spyro: The Eternal Night
+* Sega Arcade Gallery ( UPC: 785138321219 )
+* Sonic Advance + Sonic Pinball Party Combo Pack ( UPC: 010086600339 )
+* Capcom Classics Mini Mix ( UPC: 013388280308 )
+* Spider-Man: Mysterio's Menace
+* Spider-Man 3
+* Zelda: A Link to the Past
+* Scurge: Hive
+* Juka and the Monophonic Menace
 
-CONSOLES
+## GBC
+* The Final Fantasy Legend
+* Cannon Fodder
+* Woody Woodpecker
+* Mega Man
+* Lufia
+* Donkey Kong County
+* Wolverine's Rage
+* The Legend of Zelda: Link's Awakening DX
+* Shantae
+
+## NES
+* Adventures of Bayou Billy
+* Little Nemo: The Dream Master
+* Vice: Project Doom
+* Adventures of Lolo
+* Ducktales
+* Darkwing Duck
+* Chip and Dale Rescue Rangers
+* Tecmo Super NBA Basketball
+* Tetris: The Soviet Mind Game
+
+## CONSOLES
 PSP 1000: ( UPC: 711719850700 )
 PSP 2000: ( UPC: 711719851004 )
 PS3 12GB Super Slim: ( UPC: 711719992424 )
