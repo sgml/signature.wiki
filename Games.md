@@ -63,6 +63,8 @@ https://www.ebay.com/itm/Super-Mario-World-Advance-2-Game-Only-Nintendo-Game-Boy
 
 ### Resellers
 
+search: goodwill 3ds wii
+
 http://www.racketboy.com/forum/viewtopic.php?t=25415
 
 https://www.reddit.com/r/vita/comments/nzoajv/are_there_any_online_shops_that_havent_been/
