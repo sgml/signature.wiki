@@ -427,6 +427,7 @@ https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_
 * You Don't Know Jack
 
 ### KIDS
+https://www.taminggaming.com/
 * Wild Earth: African Safari
 * JumpStart Get Moving
 * Octomania
