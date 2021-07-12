@@ -217,6 +217,9 @@
 ## Simplest Resume
 1. http://www.aaronsw.com/
 
+## Simplest Naming Scheme
+1. https://en.wikipedia.org/wiki/Foobar
+
 ## Simplest Social Network
 1. http://pinboard.in/tour/
 1. https://twitter.com/pinboard?lang=en
