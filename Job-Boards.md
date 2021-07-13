@@ -86,12 +86,12 @@ Review design frameworks and methodologies
 * Photography
 * Architecture 
 * Entrepreneurship
-* Urban Planning
-* Industrial Design
-* Screenwriting
-* Occupational therapy 
+* Urban Planning - tinyhomes.com
+* Industrial Design - benheck.com
+* Screenwriting - reality tv
+* Occupational therapy - defensive-driving.com
 * Radiologic technology
-* Public relations
+* Public relations - trapital.co
 * Criminal justice - private investigator
 
 
