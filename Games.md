@@ -586,9 +586,11 @@ Virtual Console
 
 ### FPS
 * Moon
+* Goldeneye: Rogue Agent
 * 9 Hours, 9 Persons, 9 Doors
 
 ### Point and Click
+* Monopoly
 * Secret Files: Tunguska
 * Phoenix Wright
 * Ace Attorney Investigations
@@ -875,6 +877,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## 3DS
 * Mario & Luigi: Dream Team
+* FIFA 13
 * Lego Jurassic World
 * Captain America
 * Nintendogs + Cats: French Bulldog and New Friends
@@ -934,7 +937,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * 80's Overdrive
 * Miitopia
 * Radiant Historia
-* Farming Simulator
 * Ace Combat: Assault Horizon Legacy 
 * Langrisser Re:Incarnation Tensei
 * Shadows of Valentia
