@@ -85,7 +85,6 @@ Review design frameworks and methodologies
 * Kinesiology
 * Accounting
 * Photography
-* Graphic Design
 * Architecture 
 * Entrepreneurship
 * Urban Planning
