@@ -86,20 +86,36 @@ Review design frameworks and methodologies
 * Accounting
 * Photography
 * Graphic Design
+* Architecture 
+* Entrepreneurship
+* Urban Planning
+* Industrial Design
+* Screenwriting 
+* Fashion design
+* Fashion merchadising
+* Supply chain management
+* Physical therapy 
+* Occupational therapy 
+* Radiologic technology
+* Journalism 
+* Radio and television
+* Public relations
+* Criminal justice
+
 
 ## AA/AS
-kinesiology
-photography
-electrician
-network technician
-gerontology
-recording arts
-audio engineer
-accounting clerk
-asl
-esl
-dba
-sysadmin
+* kinesiology
+* photography
+* electrician
+* network technician
+* gerontology
+* recording arts
+* audio engineer
+* accounting clerk
+* asl
+* esl
+* dba
+* sysadmin
 
 ## Choomps
 * dog grooming
