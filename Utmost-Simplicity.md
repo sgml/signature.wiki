@@ -29,6 +29,9 @@
 1. https://caniuse.com/
 1. https://exrx.net
 
+## Simplest Code
+1. https://en.wikipedia.org/wiki/Foobar
+
 ## Simplest License Terms
 1. https://www.sitepoint.com/creative-commons-sources/
 1. https://www.vectorportal.com/
