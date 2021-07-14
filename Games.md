@@ -585,7 +585,6 @@ Virtual Console
 * Pokémon Conquest
 
 ### FPS
-* Moon
 * Goldeneye: Rogue Agent
 * 9 Hours, 9 Persons, 9 Doors
 
@@ -946,6 +945,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Kirby's Blowout Blast
 
 ## 3DS eShop
+* Moon Chronicles
 * Shantae and the Pirate's Curse
 * Gunman Clive 2
 * Monster Shooter
@@ -955,7 +955,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * ExCave
 * Iron Combat
 * Liberation Maiden
-* Moon Chronicles
 * Nano Assault EX
 * Amazing Spider-Man
 
