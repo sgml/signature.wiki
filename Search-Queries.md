@@ -26,6 +26,10 @@ https://github.com/search?l=&p=1&q=followers%3A>1000+repos%3A>500&ref=advsearch&
 
 docker_host docker_cert_path docker_opts docker_config ext:pdf
 
+## Instrumentals
+
+last ones left instrumental
+
 ## Web
 
 pyyaml dumps ext:pdf
