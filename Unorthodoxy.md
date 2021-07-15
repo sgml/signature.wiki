@@ -8,9 +8,10 @@
 * Jordan Rules
 
 ## Indefensible Offense
+* Aim for the backboard to draw a goaltend
 * Throw the ball straight up in the air
 * Shoot left while fading right
 * Four point play
 * Inbounds Lob
-* Halfcourt Shot
+* Roll the ball
 * Impromptu Jumpball / Scrum
