@@ -223,6 +223,9 @@
 ## Simplest Naming Scheme
 1. https://en.wikipedia.org/wiki/Foobar
 
+## Simplest Low Level API Doc
+1. https://www.scintilla.org/ScintillaDoc.html#SCI_SETREADONLY
+
 ## Simplest Social Network
 1. http://pinboard.in/tour/
 1. https://twitter.com/pinboard?lang=en
@@ -744,6 +747,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 
 # Simplest Financial Gauge
 * https://www.marketwatch.com/investing/index/vix
+
 
 # Events
 http://backbonejs.org/#Events-stopListening
