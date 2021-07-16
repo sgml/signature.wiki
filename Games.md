@@ -606,6 +606,7 @@ Virtual Console
 * Theatrhythm Final Fantasy
 
 ### Action
+* Rango
 * Thor: God of Thunder
 * Iron Man
 * Toy Story 3
