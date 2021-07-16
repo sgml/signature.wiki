@@ -238,6 +238,10 @@ Then clean the untracked files and directories with:
 ## Search the commit history of a branch
 
     git reflog master@{one.week.ago}
+
+## Git easy-to-parse status
+
+    git status --porcelain=2
  
 ## Rename a Branch
 1. Rename your local branch
