@@ -333,6 +333,9 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://www.xml.com/pub/a/2003/05/21/deviant.html
 * https://html.spec.whatwg.org/multipage/xhtml.html
 
+## Regexp
+* https://cran.rstudio.com/web/packages/rex/rex.pdf
+
 ## Spec Writing
 * https://wiki.whatwg.org/wiki/W3C
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4403711/
