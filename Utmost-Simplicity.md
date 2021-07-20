@@ -69,9 +69,11 @@
 ## Simplest Categorization
 1. http://www.faqs.org/rfcs/np.html
 
+## Simplest Config File
+1. http://tidy.sourceforge.net/docs/tidy_man.html
+
 ## Simplest Test Suite
 1. https://www-archive.mozilla.org/quality/networking/testing/datatests.html
-
 
 ## Simplest Full Text Search
 1. https://tools.ietf.org/rfc/rfc5147.txt
