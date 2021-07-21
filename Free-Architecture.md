@@ -1,3 +1,8 @@
+## C4 Model Flow Diagram
+* https://www.ibm.com/garage/method/practices/code/c4-model-for-software-architecture/
+* https://www.diagrams.net/blog/c4-modelling
+* https://www.programmersought.com/article/46825315561/
+
 ## TLD
 * http://napzo.com/create-free-website/
 * http://genrontech.com/top-10-free-domain-name-registration-website/
