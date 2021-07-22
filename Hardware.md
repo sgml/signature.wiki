@@ -72,7 +72,9 @@ https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-A
 1. https://wiki.mobileread.com/wiki/PocketBook
 1. https://www.aliexpress.com/category/2204/ebook-reader.html
 
-Cell
+## Cell
+1. https://www.ebay.com/sch/i.html?_nkw=lumia+550&_sacat=0
+1. https://www.libertywireless.com/Plans.php
 1. https://www.consumerreports.org/smartphones/how-to-unlock-phone-verizon-att-tmobile-sprint/
 1. https://www.samsung.com/ca/support/mobile-devices/galaxy-smartphone-how-to-enter-an-unlock-code/
 1. https://forums.att.com/conversations/other-phones-devices/how-to-unlock-your-att-phone/5defc295bad5f2f606ddc2ce
@@ -153,7 +155,7 @@ IP Camera
 1. https://www.vueville.com/blog/how-we-built-our-diy-home-security-camera-system/
 1. https://dzone.com/articles/easyiot-cloud-and-camera
 
-IP Phone
+## IP Phone
 1. https://www.ebay.com/sch/i.html?_nkw=ooma+hd2+handset
 1. https://support.ooma.com/home/ooma-accessory-compatibility-with-ooma-telo/
 1. https://support.ooma.com/home/compatibility-with-other-devices/
