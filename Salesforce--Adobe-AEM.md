@@ -2042,6 +2042,12 @@ https://engineering.salesforce.com/autodesks-best-practices-for-continuous-innov
 https://www.salesforce.com/au/blog/2018/10/technology-change-management--5-steps-to-success.html
 https://www.salesforce.com/blog/2017/07/scaling-sales-team-3-to-300.html
 
+# Hubspot/Spreadsheet Integration
+* https://blog.hubspot.com/marketing/excel-formulas-keyboard-shortcuts
+* https://blog.hubspot.com/marketing/microsoft-excel
+* https://cdn2.hubspot.net/hubfs/137828/Excel-Tips-Importing-Your-Data-To-Your-CRM.pdf
+* https://knowledge.hubspot.com/workflows/add-data-to-google-sheets-with-workflows
+
 # Adobe 
 ## Headless Architecture
 * Aggregation
