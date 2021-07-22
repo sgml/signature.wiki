@@ -3,8 +3,8 @@
 * Intentional Foul / Hack-a-Shaq
 * Pulling the chair
 * Kickball
-* Two-minute defense
-* Bench the startes
+* Tripping
+* Bench the starters
 * Jordan Rules
 
 ## Indefensible Offense
