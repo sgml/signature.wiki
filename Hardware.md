@@ -74,6 +74,7 @@ https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-A
 
 ## Cell
 1. https://www.ebay.com/sch/i.html?_nkw=lumia+550&_sacat=0
+1. https://www.devicespecifications.com/en/model-sar/f8b83732
 1. https://www.libertywireless.com/Plans.php
 1. https://www.consumerreports.org/smartphones/how-to-unlock-phone-verizon-att-tmobile-sprint/
 1. https://www.samsung.com/ca/support/mobile-devices/galaxy-smartphone-how-to-enter-an-unlock-code/
