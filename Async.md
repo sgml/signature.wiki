@@ -71,6 +71,7 @@ result.then(e => {
 
 ## Flow Control
 * https://davidwalsh.name/promises-results
+* https://developer.salesforce.com/blogs/2020/01/learn-moar-in-spring-20-implementing-promises-with-transaction-finalizers.html
 * http://2ality.com/2017/08/promise-callback-data-flow.html
 * https://theoestudio.com/async-await-chaining/
 * https://stackoverflow.com/questions/50284005/handle-chained-promise-errors-in-async-await
