@@ -271,6 +271,10 @@ Run `alembic current`; if it is an empty string, then:
 The constant that maps the URL of the API endpoint from the .env file to the store is undefined; add it to the local constants declaration
  
 ## Yarn
+>ValidationError: Invalid options object
+
+Run yarn install first before running yarn run
+
 > CI build suceeds, but local build fails
 Use the build log to run yarn locally with the same arguments as CI uses, for example if no lockfile is used in CI, then clear your `node_modules` and reinstll all modules:
 
