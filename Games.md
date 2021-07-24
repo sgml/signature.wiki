@@ -1007,7 +1007,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Middle Earth
 * Life is Strange
 * Wasteland 2
-* Styx
+* Styx: Shards of Darkness
 * Gravel
 * Zoo Tycoon
 * Resident Evil 2
