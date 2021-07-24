@@ -13,3 +13,9 @@
 * https://github.com/stripe/stripe-python/blob/master/tests/api_resources/issuing/test_cardholder.py
 * https://github.com/stripe/stripe-python/blob/master/tests/api_resources/test_recipient.py
 * https://github.com/stripe/stripe-python/blob/master/tests/api_resources/test_webhook_endpoint.py
+
+## Passbook
+* https://www.nerdwallet.com/article/banking/how-regulation-d-affects-your-savings-withdrawals
+* https://maxmyinterest.freshdesk.com/support/solutions/articles/11000015401-can-i-choose-a-savings-account-to-serve-as-my-hub-account-
+* https://www.nytimes.com/2021/04/30/your-money/covid-banks-savings-access.html
+* https://www.depositaccounts.com/blog/2021/04/oneyear-anniversary-reg-change-impact-savings-accounts.html
