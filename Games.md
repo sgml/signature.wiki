@@ -220,6 +220,7 @@ http://www.amazon.com/dp/B0001VNNE8/
 Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
+* Scott Pilgrim vs. The World: The Game Complete Edition
 * Naruto Shippuden Ultimate Ninja Storm Trilogy
 * Brothers: A Tale of Two Sons
 * Aragami
@@ -1335,7 +1336,6 @@ https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games
 * Legend of Kay - Anniversary
 * Teenage Mutant Ninja Turtles: Out of the Shadows 
 * Chroma Squad
-* Scott Pilgrim vs. The World: The Game
 * Double Dragon Neon
 * Trine
 * Arslan: The Warriors of Legend
