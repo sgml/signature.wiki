@@ -963,6 +963,8 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 ## PS4/Xbox1
 * It Takes Two
 * One Piece Pirate Warriors 4
+* Monster Boy and the Cursed Kingdom
+* Nier Automata
 * Ghostrunner
 * Mark of the Ninja: Remastered
 * Shadow of the Warrior 2
@@ -1058,6 +1060,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 ## Xbox1
 https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
 * Battletoads
+* Nier Automata Become as Gods Edition
 * Disneyland Adventures
 * Ori and the Blind Forest
 * Rush: A Pixar Adventure
