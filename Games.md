@@ -1332,6 +1332,9 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 ========
 https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games
 * Beyond Good and Evil HD
+* Bionic Commando Rearmed 2
+* Final Fight: Double Impact
+* Portal: Still Alive
 * Freedom Cry
 * Abyss Odyssey
 * Dead Nation
