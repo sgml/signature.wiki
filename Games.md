@@ -296,6 +296,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## WII
 https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_nunchuk/
 * X-Men Destiny
+* The Simpsons Game
 * Conduit 2
 * Rodea the Sky Soldier -  ( UPC: 813633015156) https://www.gamestop.com/PickUpAtStore/Request/143248/695
 * Dragon Ball: Revenge of King Picollo - 0 ( UPC: 722674800235 ) http://www.ebgames.com/Catalog
