@@ -1429,7 +1429,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Get on da Mic
 * MTV Music Generator 2
 * Star Wars Jedi Starfighter
-* Project Eden
+* Rogue Agent
 * Ratchet Deadlocked
 * Power Rangers: Super Legends
 * Dawn of Mana
