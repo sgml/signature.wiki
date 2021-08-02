@@ -1635,3 +1635,7 @@ bagel
 honey bun
 rock candy
 fudge bar
+
+## Terms and Conditions
+* https://www.gamestop.com/warranty-terms-of-condition.html
+* https://www.gamestop.com/TermsConditions.html
