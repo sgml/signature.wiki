@@ -176,7 +176,6 @@ accessibility specialist
 * https://gsa.github.io/github-federal-stats/
 * https://ben.balter.com/2015/04/22/the-difference-between-18f-and-usds/
 * https://join.tts.gsa.gov/join/consulting-software-engineer/
-* https://gsa.github.io/github-federal-stats/
 
 ## ISV
 * https://www.appfire.com/
