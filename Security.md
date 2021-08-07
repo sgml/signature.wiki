@@ -58,6 +58,9 @@ parse with awk, no worries:
 
 http://www.quuxlabs.com/blog/2010/09/paper-token-gutenbergs-version-of-one-time-passwords/
 
+## Trusting Trust
+
+https://dwheeler.com/trusting-trust/
 
 ## References
 * https://www.owasp.org/index.php/OWASP_Periodic_Table_of_Vulnerabilities
