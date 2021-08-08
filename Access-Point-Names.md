@@ -10,3 +10,4 @@
 * http://www.idroidusa.com/downloads/V7_User_Manual_1_13_2015.pdf
 * http://www.wsrn3.org/CONTENT/Reference/Reference_Cell-Mobile-Dial-Settings.pdf
 * https://www.apnsettings.org/us/liberty-wireless/
+* https://apn-settings.com/apn-troubleshooting/
