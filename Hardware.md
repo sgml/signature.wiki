@@ -16,6 +16,14 @@
 
 1. https://www.upcitemdb.com/upc/62118687337
 
+## Best ofs
+
+1. https://www.androidcentral.com/best-rugged-android-phones
+
+1. https://www.androidcentral.com/best-tablets-kids
+
+1. https://www.androidcentral.com/best-walkie-talkie-kids
+
 ## DVD Writer
 
 1. https://www.lg.com/us/burners-drives/lg-GP50NB40-external-dvd-drive ( UPC: 058231309133 )
@@ -72,6 +80,7 @@ https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-A
 1. https://wiki.mobileread.com/wiki/PocketBook
 1. https://www.aliexpress.com/category/2204/ebook-reader.html
 
+## 
 ## Cell
 1. https://www.ebay.com/sch/i.html?_nkw=lumia+550&_sacat=0
 1. https://www.devicespecifications.com/en/model-sar/f8b83732
