@@ -6,7 +6,8 @@
 * Business Plan: craigslist
 * Competition: gametz
 * Aesthetic: indeed
-* Feedback: 
+* Feedback: https://caniuse.com/issue-list
+* Data:
     * https://twitter.com/abff
     * https://twitter.com/mvfilmfestival
     * https://twitter.com/filmblackmtl
