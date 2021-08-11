@@ -1,4 +1,10 @@
 ## Idioms
+### Convert a one member tuple to a string for use with the DBAPI:
+<pre>
+if isinstance(foo, tuple) and len(foo) == 1:
+   foo = str(foo).replace(",","")
+</pre>
+
 ### Use nested try/except blocks to swallow errors:
 <pre>
 try:
