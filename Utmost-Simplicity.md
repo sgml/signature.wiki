@@ -389,18 +389,20 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 ## Simplest Syntax
 https://logicmag.io/care/built-to-last/
 
+## Simplest Rebranding
+* Darwin Manpages: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man5/manpages.5.html
+
 ## Simplest ETL
-https://www.joeldare.com/wiki/using_awk_on_csv_files
+* https://www.joeldare.com/wiki/using_awk_on_csv_files
 
 ## Simplest Bookmarklets
-http://microformats.org/wiki/bookmarklets
+* http://microformats.org/wiki/bookmarklets
 
 ## Simplest Bookmarklet Explanation
-https://muckrack.com/bookmarklets
+* https://muckrack.com/bookmarklets
+>Add any Muck Rack bookmarklet on this page to your web browser by dragging and dropping the bookmarklet button into the bookmarks bar.
 
-Add any Muck Rack bookmarklet on this page to your web browser by dragging and dropping the bookmarklet button into the bookmarks bar.
-
-On a mobile device, tap a bookmarklet button to copy its script. Create a new bookmark and paste the script into the bookmark's URL field.
+>On a mobile device, tap a bookmarklet button to copy its script. Create a new bookmark and paste the script into the bookmark's URL field.
 
 ## Simplest HTML
 * http://dinosaur.compilertools.net/flex/manpage.html
