@@ -385,3 +385,4 @@ https://igraph.org/python/doc/abc.ABCMeta-class.html
 * https://stackoverflow.com/questions/60161503/python-importlib-loader-exec-module-to-run-a-function-of-a-py-file
 * https://pymotw.com/3/importlib/index.html
 * https://itnext.io/python-essentials-for-node-js-developers-708bb9487d70
+* https://www.w3schools.com/python/python_ref_glossary.asp
