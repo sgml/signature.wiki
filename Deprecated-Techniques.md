@@ -659,6 +659,7 @@ https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/envvars002.h
 * https://github.com/spring-projects/spring-framework/blob/master/src/docs/asciidoc/testing.adoc
 
 ## Hardware Abstraction
+* https://circleci.com/docs/2.0/java-oom/
 * https://docs.oracle.com/cd/E17802_01/products/products/javacomm/reference/api/javax/comm/ParallelPort.html
 * https://medium.com/@shehanb/java-code-snippets-send-receive-messages-using-a-hspa-dongle-thread-safe-21d702c56eec
 * http://www.kuligowski.pl/java/rs232-in-java-for-windows,1
