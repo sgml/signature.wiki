@@ -221,8 +221,10 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 * The Wonderful 101 Remastered
-* Blaster Master Zero
 * Scott Pilgrim vs. The World: The Game Complete Edition
+* AVICII Invector
+* Neon Abyss
+* Ys IX: Monstrum Nox
 * Naruto Shippuden Ultimate Ninja Storm Trilogy
 * Brothers: A Tale of Two Sons
 * Aragami
