@@ -225,7 +225,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * AVICII Invector
 * Neon Abyss
 * Ys IX: Monstrum Nox
-* Naruto Shippuden Ultimate Ninja Storm Trilogy
+* Bear With Me: The Lost Robots
+* Implosion
+* AeternoBlade II: Director's Rewind
 * Brothers: A Tale of Two Sons
 * Aragami
 * Thief Simulator
