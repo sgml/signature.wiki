@@ -1037,6 +1037,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ### Under 9 bucks
 * Ghostbusters Remastered
+* Destroy All Humans!
 * The Messenger
 * Dead Cells
 * Mirror's Edge Catalyst
