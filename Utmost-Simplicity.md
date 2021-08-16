@@ -42,6 +42,12 @@
 ## Simplest Animation
 1. https://upload.wikimedia.org/wikipedia/commons/f/fd/Animated_pendulum.svg
 
+## Simplest Accessible UX
+1. https://www.w3.org/TR/wai-aria-practices/examples/disclosure/disclosure-faq.html
+
+## Simplest FAQ
+1. https://www.w3.org/Help/about-redesign
+
 ## Simplest Analysis
 1. https://www.w3.org/2001/tag/doc/leastPower.html
 
