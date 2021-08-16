@@ -47,6 +47,7 @@
 
 ## Simplest FAQ
 1. https://www.w3.org/Help/about-redesign
+1. https://owasp.org/www-community/OWASP_Application_Security_FAQ
 
 ## Simplest Analysis
 1. https://www.w3.org/2001/tag/doc/leastPower.html
