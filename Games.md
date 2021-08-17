@@ -614,6 +614,7 @@ Virtual Console
 
 ### Action
 * Rango
+* Alice in Wonderland
 * Thor: God of Thunder
 * Iron Man
 * Toy Story 3
