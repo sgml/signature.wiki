@@ -1,10 +1,5 @@
-## CSSBootstrap
-* https://medium.com/@BMatt92656920/getting-started-with-react-webpack-bootstrap-es6-68e0d0b7b572
-* https://medium.com/@BMatt92656920/building-a-crud-application-with-react-webpack-bootstrap-2d80c45d5164
-* https://medium.com/@baphemot/understanding-reactjs-data-hydration-initialization-bacbb790c7cb
-* https://statusok200.wordpress.com/2017/01/10/dataset-in-react/
-* https://www.telerik.com/blogs/developer-digest-bootstrap-4-build-2018-and-killer-robots
-* https://www.slideshare.net/e2m/react-example-bootstrap
+## Featuritis
+* https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Main_features
 
 ## UIKit
 * https://github.com/uikit/uikit/blob/master/src/js/api/boot.js
@@ -12,9 +7,10 @@
 * https://github.com/uikit/uikit/blob/master/src/js/util/player.js
 
 # Flash to Haxe
-https://www.gamasutra.com/blogs/DougPearson/20171212/311570/Post_Mortem_The_Death_of_Flash_and_Rewriting_14_Million_Lines_of_Code.php
+* https://www.gamasutra.com/blogs/DougPearson/20171212/311570/Post_Mortem_The_Death_of_Flash_and_Rewriting_14_Million_Lines_of_Code.php
 
-https://www.gamasutra.com/blogs/AlexNichiporchik/20140312/212884/5_things_learned_Flash_to_Unity_port_of_No_Time_To_Explain.php
+# Flash to Unity
+* https://www.gamasutra.com/blogs/AlexNichiporchik/20140312/212884/5_things_learned_Flash_to_Unity_port_of_No_Time_To_Explain.php
 
 ## Server-Side Rendering
 * https://strongloop.com/strongblog/template-systems-in-node/
@@ -39,6 +35,17 @@ https://www.gamasutra.com/blogs/AlexNichiporchik/20140312/212884/5_things_learne
 * https://html.spec.whatwg.org/multipage/dom.html#the-innertext-idl-attribute
 
 ## React
+>Use pass { capture: true } as the third argument to document.addEventListener:
+
+<pre>
+document.addEventListener('click', function() {
+  // Now this event handler uses the capture phase,
+  // so it receives *all* click events below!
+}, { capture: true });
+</pre>
+
+>Note how this strategy is more resilient overall — for example, it will probably fix existing bugs in your code that happen when e.stopPropagation() is called outside of a React event handler. In other words, event propagation in React 17 works closer to the regular DOM.
+
 * https://github.com/facebook/react/blob/master/CHANGELOG.md
 * https://github.com/facebook/react/blob/master/packages/react-dom/src/__tests__/ReactFunctionComponent-test.js
 * https://reactjs.org/warnings/legacy-factories.html
