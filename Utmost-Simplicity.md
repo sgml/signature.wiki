@@ -357,6 +357,9 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 * https://libre.fm/themes/2014/css/custom.css
 * https://quirksmode.org/quirksmode.css
 
+## Simplest Typography
+* https://www.etsy.com/market/cardstock_bracelet?max=1
+
 ## Simplest Dynamic Theme Switcher
 * https://www.youtube.com/watch?v=lpDQF2lFnBU
 * https://themes.getbootstrap.com/
