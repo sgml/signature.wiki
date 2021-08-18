@@ -225,6 +225,12 @@ https://chrome.google.com/webstore/detail/arcgis-enterprise-search/nbaiplmiafhjc
 * https://www.makeuseof.com/tag/terminal-commands-chromebook/
 * https://chrome.google.com/webstore/detail/crosh-window/nhbmpbdladcchdhkemlojfjdknjadhmh
 
+## DHCP
+DHCP Lookup Failed Troubleshooting:
+* Is DHCP open to new connections?
+* Is the MAC address reserved?
+* Is the network adapter compatible with the router?
+
 ## Packet Capture/Dongle/Network Diagnostics
 * https://framebyframewifi.net/2016/05/10/chrome-os-wifi-diagnostics/
 * https://support.google.com/chromebook/answer/3463300?hl=en
