@@ -221,6 +221,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 * The Wonderful 101 Remastered
+* Fantasy Strike
+* Kirby Fighters 2
+* Persona 5 Strikers
 * Scott Pilgrim vs. The World: The Game Complete Edition
 * AVICII Invector
 * Neon Abyss
