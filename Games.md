@@ -257,7 +257,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Raji: An Ancient Epic
 * Final Fantasy Crystal Chronicles
 * Crash 4
-* Fire Emblem Warriors
 * Tennis World Tour
 * SparkLite
 * Moto Racer 4
@@ -274,7 +273,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Double Dragon & Kunio-kun: Retro Brawler Bundle
 * Rayman Legends Definitive Edition
 * Hyrule Warriors Definitive Edition
-* Fire Emblem Warriors
 * Hob Definitive Edition
 * Mega Man Zero / ZX Legacy Collection
 * Sniper Elite III
