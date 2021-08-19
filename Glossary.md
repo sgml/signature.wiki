@@ -10,6 +10,8 @@ A function is a block which has local variables that are given new values each t
 
 A message is simply a file of text that is sent from one place to another.
 
+Big O is an estimate of the worst case performance of a function assuming the algorithm will perform the maximum number of iterations.
+
 Dialects are blocks that carry condensed meaning through the use of a different grammar (ordering) of values and words. Dialect require a parser to translate them into words and values. Dialects are usually unique and well-suited to the problems they are designed to solve. For instance, the list of arguments to a function is a dialect.
 
 Photogrammetry is also commonly employed in collision engineering, especially with automobiles. When litigation for accidents occurs and engineers need to determine the exact deformation present in the vehicle, it is common for several years to have passed and the only evidence that remains is accident scene photographs taken by the police. Photogrammetry is used to determine how much the car in question was deformed, which relates to the amount of energy required to produce that deformation. The energy can then be used to determine important information about the crash (such as the velocity at time of impact). 
