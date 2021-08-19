@@ -224,6 +224,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Scott Pilgrim vs. The World: The Game Complete Edition
 * AVICII Invector
 * Neon Abyss
+* Arms
 * Ys IX: Monstrum Nox
 * Bear With Me: The Lost Robots
 * Implosion
@@ -258,7 +259,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * SparkLite
 * Moto Racer 4
 * Project Highrise Architect Edition
-* Red Faction: re-mars-tered
 * Sphinx and the Cursed Mummy
 * Legend of Kay Anniversary
 * NBA 2K Playgrounds 2
@@ -981,6 +981,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Huntdown
 * Foregone
 * Star Wars: Squadrons
+* Jedi Fallen Order
 * Nier: Automata
 * Final Fantasy Type-0 HD
 * Trine: Ultimate Collection
