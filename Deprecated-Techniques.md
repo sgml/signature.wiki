@@ -41,6 +41,7 @@
 * http://artscene.textfiles.com/ansimusic/
 
 ## C++
+* https://docs.aws.amazon.com/sdk-for-cpp/v1/developer-guide/aws-sdk-cpp-dg.pdf
 * https://www.reddit.com/r/programming/comments/2rferc/admitting_defeat_on_kr_in_learn_c_the_hard_way/
 
 ## XForms
