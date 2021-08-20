@@ -4,6 +4,14 @@
 1. https://www.panasonic.com/my/consumer/home-entertainment/blu-ray-dvd.html
 1. http://av.jpn.support.panasonic.com/support/global/cs/bd/app/
 
+## Disassembly
+* https://www.ifixit.com/Wiki/Computer_System_Cleaning
+* https://wiki.pine64.org/wiki/Pinebook_Pro
+* https://usermanual.wiki/Document/oryp5servicemanual.1175565662.pdf
+* https://docs.oracle.com/cd/E19127-01/ultra27.ws/820-6776/z40001fc1036391/index.html
+* https://support.lenovo.com/us/en/solutions/ht505031-parts-removal-and-replacement-videos-pcs-and-smart-devices
+* https://cdn.cnetcontent.com/syndication/mediaserverredirect/62e84a2212aa91371b61822994d09e50/original.pdf
+
 ## Projector
 
 1. https://www.ebay.com/sch/i.html?_nkw=6941260420877
