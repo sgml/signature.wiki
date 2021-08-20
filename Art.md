@@ -240,6 +240,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2005. Ms. Dynamite - Judgement Days
 2005. J-Live - The Hear After
 2005. AZ - A.W.O.L.
+2005. Bone Brothers
 2006. Rhymefest - Blue Collar
 2006. The Coup - Pick a Bigger Weapon
 2006. Army Of The Pharaohs – The Torture Papers
