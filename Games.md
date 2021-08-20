@@ -457,8 +457,6 @@ https://www.taminggaming.com/
 * Toy Story 3
 * Tangled
 * Happy Feet 2
-* Cars
-* Cars 2
 * Wreck-it-Ralph
 * Rise of the Guardians
 * Samurai Heroes
