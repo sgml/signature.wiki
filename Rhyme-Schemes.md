@@ -32,3 +32,13 @@ Glock blows, leave 'em baggy and collect, spot closed
 Keep a watch froze, lean on the yacht, wash clothes
 Let the chop blow, bag a half a block, plot grows, what?
 
+1. A-A-BBB-BB-CCD-D-E-EE
+
+>I couldn't get a job, nappy hair was not allowed
+My mother couldn't afford us all, she had to throw me out
+I walked the strip, with just a clip, who wanna hit
+Thank God I'm quick, I had to eat this money as good as spent
+A 'do in braids, I wasn't paid enough
+I kept 'em long 'cause I couldn't afford a hair-cut
+I got laughed at, I got jumped, I got dissed
+I got upset, I got a tick and a banana clip
