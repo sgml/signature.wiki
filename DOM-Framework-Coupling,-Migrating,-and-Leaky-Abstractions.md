@@ -37,12 +37,11 @@
 ## Vue
 >Wherever something can be easily accomplished in plain JavaScript, Vue render functions do not provide a proprietary alternative. For example, in a template using v-if and v-for:
 
-<pre>
-<ul v-if="items.length">
-  <li v-for="item in items">{{ item.name }}</li>
-</ul>
-<p v-else>No items found.</p>
-</pre>
+
+    <ul v-if="items.length">
+      <li v-for="item in items">{{ item.name }}</li>
+    </ul>
+    <p v-else>No items found.</p>
 
 >This could be rewritten with JavaScript's if/else and map() in a render function:
 
@@ -61,6 +60,9 @@ render() {
 
 >In a template it can be useful to use a <template> tag to hold a v-if or v-for directive. When migrating to a render function, the <template> tag is no longer required and can be discarded.
 
+>v-model on a component was an equivalent of passing a value prop and emitting an input event
+
+* https://www.digitalocean.com/community/tutorials/how-to-add-v-model-support-to-custom-vue-js-components
 * https://v3.vuejs.org/guide/render-function.html
 * https://cli.vuejs.org/migrating-from-v3
 * https://next.cli.vuejs.org/migrations/migrate-from-v4.html
