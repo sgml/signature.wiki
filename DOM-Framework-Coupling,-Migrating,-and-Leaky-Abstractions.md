@@ -34,6 +34,24 @@
 * http://youmightnotneedjquery.com/
 * https://html.spec.whatwg.org/multipage/dom.html#the-innertext-idl-attribute
 
+## Angular
+>Reactive forms provide synchronous access to the data model, immutability with observable operators, and change tracking through observable streams.
+
+<pre>
+import { ReactiveFormsModule } from '@angular/forms';
+
+@NgModule({
+  imports: [
+    // other imports ...
+    ReactiveFormsModule
+  ],
+})
+export class AppModule { }
+</pre>
+
+* https://github.com/angular/angular/issues/11200
+* https://angular.io/guide/reactive-forms
+
 ## Vue
 >Wherever something can be easily accomplished in plain JavaScript, Vue render functions do not provide a proprietary alternative. For example, in a template using v-if and v-for:
 
