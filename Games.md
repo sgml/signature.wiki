@@ -970,6 +970,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## PS4/Xbox1
 * It Takes Two
+* Monster Hunter: World
 * One Piece Pirate Warriors 4
 * Monster Boy and the Cursed Kingdom
 * Nier Automata
