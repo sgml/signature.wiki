@@ -1257,6 +1257,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Remember Me
 
 ### Single-Player
+* Front Mission Evolved
 * Earth Defense Force 2025
 * Persona 5
 * Steins;Gate
