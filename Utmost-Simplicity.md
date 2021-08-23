@@ -369,7 +369,7 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 ## Simplest Typography
 * https://www.etsy.com/market/cardstock_bracelet?max=1
 
-## Simplest Business
+## Simplest Club
 * https://www.recyclingcenternear.me/computer-recycling-near-me/
 * https://www.chrmbook.com/chromebook-repair/
 
