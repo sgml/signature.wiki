@@ -121,6 +121,10 @@
 ## Simplest Small Business Microsite
 1. https://goldcoincarwash.com/
 
+## Simplest Tool for Education
+1. https://codedragon.org/about
+1. https://www.quirksmode.org/js/dragdrop.html
+
 ## Simplest Sales Pitch
 1. https://www.amazon.com/stores/Twist+It+Up/page/D3357FD9-BFAB-4469-957F-956699D4FBB1?ref_=ast_bln
 
