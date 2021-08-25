@@ -498,6 +498,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 ## Build Automation
 * https://www.mkyong.com/ant/ant-spring-mvc-and-war-file-example/
+* https://stackoverflow.com/questions/52472606/unable-to-clone-a-git-repository-using-ant-target
 * https://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html
 * https://maven.apache.org/components/ref/3.5.0/maven-core/lifecycles.html
 * https://maven.apache.org/ref/3.5.0/maven-model-builder/
