@@ -29,6 +29,13 @@
 1. https://caniuse.com/
 1. https://exrx.net
 
+## Simplest Reclamation Project
+1. https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/Doc_Love
+1. http://deletionpedia.org/en/Doc_Love
+1. https://everipedia.org/wiki/lang_en/Doc_Love
+1. https://alchetron.com/Doc-Love
+1. https://gyaanipedia.fandom.com/wiki/Doc_Love
+
 ## Simplest Code
 1. https://en.wikipedia.org/wiki/Foobar
 
