@@ -221,6 +221,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 * The Wonderful 101 Remastered
+* Teenage Mutant Ninja Turtles: Shredder's Revenge
 * AeternoBlade II
 * Fantasy Strike
 * God Eater 3
