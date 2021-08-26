@@ -784,6 +784,8 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Financial Gauge
 * https://www.marketwatch.com/investing/index/vix
 
+# Simplest Dogfooding
+* https://github.com/ChromeDevTools/devtools-frontend/graphs/contributors
 
 # Events
 http://backbonejs.org/#Events-stopListening
