@@ -45,6 +45,15 @@ Working knowledge of Java and JavaScript.
 Experience with DITA and XML authoring tools such as Oxygen or Arbortext.
 Strong visualization skills and experience creating images and diagrams of complex systems.
 
+## CPQ
+* Salesforce CPQ Specialist Certification and Billing super badge is a must
+* Salesforce Sales/Service Cloud Consultant (One Required)
+* Salesforce Admin/Advanced Admin (Preferred)
+* Salesforce Platform App Builder (Required)
+* Platform Developer I or II (Required)
+* Vlocity Certified Platform Consultant (Required) 
+* Vlocity Insurance or Finance Quoting Certification is preferred
+
 ## TODOS
 * API reference and developer guide writing samples
 * sample code (gists)
