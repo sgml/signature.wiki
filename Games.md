@@ -225,6 +225,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * AeternoBlade II
 * Fantasy Strike
 * God Eater 3
+* Mickey Storm and the Cursed Mask
 * Kirby Fighters 2
 * Persona 5 Strikers
 * Scott Pilgrim vs. The World: The Game Complete Edition
