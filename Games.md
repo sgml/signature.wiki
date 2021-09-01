@@ -970,6 +970,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Amazing Spider-Man
 
 ## PS4/Xbox1
+* Marvel's Guardians of the Galaxy
 * It Takes Two
 * Monster Hunter: World
 * One Piece Pirate Warriors 4
