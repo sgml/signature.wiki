@@ -428,6 +428,9 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 ## Simplest Protocol
 * https://www.npmjs.com/package/icmp
 
+## Simplest Source Code Contributor's Guide
+https://github.com/apache/maven/blob/master/CONTRIBUTING.md
+
 ## Simplest Syntax
 https://logicmag.io/care/built-to-last/
 
