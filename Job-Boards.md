@@ -74,10 +74,14 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.indeed.com/jobs?q=html%20css%20culture%20%22pacific%20time%20zone%22&l=remote
 
 ## Niches
-* https://remoteok.io/remote-nuxt-jobs
 * https://www.codementor.io/graphene-experts
-* https://remoteok.io/remote-cypress-jobs
+* https://remoteok.io/remote-cypress+qa-jobs
 * https://www.codementor.io/etl-experts
+* https://www.freelancer.com/freelancers/skills/epub
+* https://www.upwork.com/hire/e-pub-formatting-freelancers/
+* https://www.upwork.com/services/product/kdp-formatting-or-kindle-formatting-paperback-formatting-ebook-formatting-1360462220144111616
+* https://www.fiverr.com/search/gigs?query=slack%20bot
+* https://www.fiverr.com/search/gigs?query=cfml
 
 ## Technical Writer
 * https://nodesk.co/remote-jobs/technical-writer/
@@ -158,11 +162,6 @@ accessibility specialist
 * alembic site:upwork.com
 * pdf/ua wcag site:upwork.com
 * pdf accessible site:freelancer.com
-
-## Niche
-* https://www.freelancer.com/freelancers/skills/epub
-* https://www.upwork.com/hire/e-pub-formatting-freelancers/
-* https://www.upwork.com/services/product/kdp-formatting-or-kindle-formatting-paperback-formatting-ebook-formatting-1360462220144111616
 
 ## Shortlist
 * https://www.upwork.com/freelance-jobs/e-pub-formatting/
