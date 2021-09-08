@@ -159,7 +159,13 @@ accessibility specialist
 * pdf/ua wcag site:upwork.com
 * pdf accessible site:freelancer.com
 
+## Niche
+* https://www.freelancer.com/freelancers/skills/epub
+* https://www.upwork.com/hire/e-pub-formatting-freelancers/
+* https://www.upwork.com/services/product/kdp-formatting-or-kindle-formatting-paperback-formatting-ebook-formatting-1360462220144111616
+
 ## Shortlist
+* https://www.upwork.com/freelance-jobs/e-pub-formatting/
 * https://trends.builtwith.com/websitelist/USWDS
 * https://jobs.codeforamerica.org/job-postings/1554-software-engineer
 * https://jobs.lever.co/corbalt/34a31357-1b9a-485a-98d8-371313eb4e5d
