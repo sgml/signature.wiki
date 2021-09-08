@@ -105,6 +105,7 @@ Review design frameworks and methodologies
 * Photography
 * Architecture 
 * Entrepreneurship
+* Physical Therapy
 * Urban Planning - tinyhomes.com
 * Industrial Design - benheck.com
 * Screenwriting - reality tv
@@ -149,6 +150,9 @@ database administration
 network administration
 security specialist
 accessibility specialist
+
+## Accessibility
+>A VPAT lists potential attributes of the product that affect the degree to which it is accessible. One issue is whether a software's functions can be executed from the keyboard, or whether they require the use of a mouse, because keyboards are usable by a wider spectrum of people. Because colorblindness is common, another issue is whether the device or software communicates necessary information only by differences in displayed color. Because not all users can hear, another issue is whether the device or software communicates necessary information in an auditory way. If the product can be configured to the user's preferences on these dimensions, that is usually considered a satisfactory adaptation to the Section 508 requirements. One challenge to the adoption of open-source software in the U.S. government has been that there is no vendor to provide support or write a VPAT, but a VPAT can be written by volunteers if they can find the necessary information.
 
 ## Filters
 * alembic site:upwork.com
