@@ -152,6 +152,7 @@ accessibility specialist
 
 ## Filters
 * alembic site:upwork.com
+* pdf/ua wcag site:upwork.com
 * pdf site:freelancer.com
 
 ## Shortlist
