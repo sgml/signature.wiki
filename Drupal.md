@@ -22,11 +22,14 @@
 * https://www.drupal.org/association/sustain-da-covid-19
 
 ### Projects
-* https://www.drupal.org/project/devel
+* https://www.drupal.org/association/faq
 * https://www.drupal.org/docs/contributed-modules/webform/webform-add-ons
 * https://www.drupal.org/docs/8/core/modules/search/overview
 * https://www.drupal.org/docs/8/core/modules/book/overview
+* https://www.drupal.org/core/gates
 * https://www.drupal.org/docs/8/modules/sitemap
+* https://www.drupal.org/project/devel
+* https://www.drupal.org/project/cmis
 * https://www.drupal.org/project/jsonapi_explorer
 * https://www.drupal.org/project/module_filter
 * https://www.drupal.org/project/passwordless
@@ -53,8 +56,6 @@
 * https://www.drupal.org/project/tota11y
 * https://www.drupal.org/project/ldap
 * https://www.drupal.org/project/recaptcha
-* https://www.drupal.org/core/gates
-* https://www.drupal.org/association/faq
 * https://www.drupal.org/project/mediawiki_api
 * https://www.drupal.org/project/indeed_search
 * https://www.drupal.org/project/config_ignore
