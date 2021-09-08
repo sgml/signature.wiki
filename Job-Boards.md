@@ -153,7 +153,7 @@ accessibility specialist
 ## Filters
 * alembic site:upwork.com
 * pdf/ua wcag site:upwork.com
-* pdf site:freelancer.com
+* pdf accessible site:freelancer.com
 
 ## Shortlist
 * https://trends.builtwith.com/websitelist/USWDS
