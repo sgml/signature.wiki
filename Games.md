@@ -262,6 +262,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Crash Bandicoot N. Sane Trilogy 
 * Cave Story+
 * Raji: An Ancient Epic
+* Lord  of the Rings: Gollum
 * Final Fantasy Crystal Chronicles
 * Crash 4
 * Tennis World Tour
