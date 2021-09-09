@@ -219,6 +219,10 @@ except Exception as e:
 * https://en.wikibooks.org/wiki/Python_Programming/Reflection
 * https://developer.ibm.com/tutorials/ba-metaprogramming-python/
 
+## CMIS
+* https://python.hotexamples.com/examples/cmislib.model/CmisClient/-/python-cmisclient-class-examples.html
+* https://pypi.org/project/cmislib3/
+
 ## Reflection
 * https://stackoverflow.com/qugamstions/10875442/possible-to-change-a-functions-repr-in-python
 * https://stackoverflow.com/questions/1350397/java-equivalent-of-python-repr
