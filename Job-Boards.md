@@ -77,8 +77,13 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.codementor.io/graphene-experts
 * https://remoteok.io/remote-cypress+qa-jobs
 * https://www.codementor.io/etl-experts
+* https://www.fiverr.com/search/gigs?query=trailhead
+* https://www.fiverr.com/search/gigs?query=superbadge
+* https://www.freelancer.com/jobs/?keyword=sqlalchemy
 * https://www.freelancer.com/freelancers/skills/epub
+* https://www.freelancer.com/freelancers/skills/hubspot
 * https://www.upwork.com/hire/e-pub-formatting-freelancers/
+* https://www.upwork.com/search/profiles/?q=docbook
 * https://www.upwork.com/services/product/kdp-formatting-or-kindle-formatting-paperback-formatting-ebook-formatting-1360462220144111616
 * https://www.fiverr.com/search/gigs?query=slack%20bot
 * https://www.fiverr.com/search/gigs?query=cfml
