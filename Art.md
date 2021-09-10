@@ -335,4 +335,6 @@ Jay Electronica - Act II: The Patents of Nobility
 2021. Pete Rock = Petestrumentals 3
 2021. Too Short/E-40 - Ain’t Gone Do It/Terms & Conditions
 2021. Judas and the Black Messiah: The Inspired Album
+2021. AZ - Doe or Die 2
+
 </pre>
