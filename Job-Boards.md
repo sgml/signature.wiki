@@ -84,6 +84,8 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.freelancer.com/freelancers/skills/hubspot
 * https://www.upwork.com/hire/e-pub-formatting-freelancers/
 * https://www.upwork.com/search/profiles/?q=docbook
+* https://www.upwork.com/services/search?q=pdf-ua
+* https://www.upwork.com/services/search?q=nvda
 * https://www.upwork.com/services/product/kdp-formatting-or-kindle-formatting-paperback-formatting-ebook-formatting-1360462220144111616
 * https://www.fiverr.com/search/gigs?query=slack%20bot
 * https://www.fiverr.com/search/gigs?query=cfml
