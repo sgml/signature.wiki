@@ -80,9 +80,10 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.fiverr.com/search/gigs?query=trailhead
 * https://www.fiverr.com/search/gigs?query=superbadge
 * https://www.fiverr.com/search/gigs?query=graphene
+* https://www.fiverr.com/search/gigs?query=tupac
+* https://www.fiverr.com/search/gigs?query=restoration
 * https://www.freelancer.com/jobs/?keyword=sqlalchemy
 * https://www.freelancer.com/jobs/?keyword=highcharts
-* https://www.fiverr.com/search/gigs?query=restoration
 * https://www.freelancer.com/freelancers/skills/epub
 * https://www.freelancer.com/freelancers/skills/hubspot
 * https://www.upwork.com/hire/e-pub-formatting-freelancers/
@@ -92,6 +93,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.upwork.com/services/product/kdp-formatting-or-kindle-formatting-paperback-formatting-ebook-formatting-1360462220144111616
 * https://www.fiverr.com/search/gigs?query=slack%20bot
 * https://www.fiverr.com/search/gigs?query=cfml
+* cpq site:arc.dev
 
 ## Technical Writer
 * https://nodesk.co/remote-jobs/technical-writer/
@@ -343,8 +345,6 @@ https://agency.governmentjobs.com/modesto/default.cfm?action=viewJob&jobID=26003
 http://careers-llnl.ttcportals.com/jobs/4228732-web-and-mobile-application-developers?s=Indeed&bid=326
 
 https://yahoosports-jobs.tumblr.com/post/151030528812/front-end-engineer
-
-https://www.codementor.io/freelance-jobs/coldfusion
 
 https://lp.mkdev.me/en/become-a-mentor
 
