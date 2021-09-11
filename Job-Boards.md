@@ -79,8 +79,10 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.codementor.io/etl-experts
 * https://www.fiverr.com/search/gigs?query=trailhead
 * https://www.fiverr.com/search/gigs?query=superbadge
+* https://www.fiverr.com/search/gigs?query=graphene
 * https://www.freelancer.com/jobs/?keyword=sqlalchemy
 * https://www.freelancer.com/jobs/?keyword=highcharts
+* https://www.fiverr.com/search/gigs?query=restoration
 * https://www.freelancer.com/freelancers/skills/epub
 * https://www.freelancer.com/freelancers/skills/hubspot
 * https://www.upwork.com/hire/e-pub-formatting-freelancers/
