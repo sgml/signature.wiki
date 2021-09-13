@@ -274,6 +274,9 @@
 ## Simplest Technical Writing
 1. https://www.mobygames.com/info/standards
 
+## Simplest Penny Arcade
+1. https://en.wikipedia.org/wiki/List_of_Dreamcast_homebrew_games
+
 ## Simplest State Machine
 1. https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
