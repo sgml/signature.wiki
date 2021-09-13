@@ -535,6 +535,9 @@ Example Script:
 	</script>
 </pre>
 
+## Simplest FF Roto Strategy
+* Defense vs. Position
+
 ## Simplest Message Passing
 
 1. window.postMessage
