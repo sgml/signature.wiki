@@ -771,6 +771,48 @@ PROCEDURE DIVISION USING n, from-pole, to-pole, via-pole.
 END PROGRAM move-disk.
 </pre>
 
+## Sleep
+<pre>
+var foo = {};
+
+function main()
+{
+  'use strict';
+
+  /* Initialize global state */
+  foo.bar = foo.bar || 0;
+
+  /* Initialize timer */
+  foo.bop = setInterval(foo.baz, 1000);
+}
+
+var sleep =
+  function(timer)
+  {
+    'use strict';
+    clearInterval(timer);
+    timer = setTimeout(function(){main()}, 5000);
+  };
+
+foo.baz =
+  function()
+  {
+    'use strict';
+
+    /* Update state */
+    foo.bar = Number(foo.bar + 1) || 0;
+
+    /* Log state */
+    console.log(foo.bar);
+
+    /* Check state and stop at 10 */
+    (foo.bar === 5) && sleep(foo.bop);
+    (foo.bar === 10) && clearInterval(foo.bop);
+  };
+
+main();
+</pre>
+
 # URLs
 
 https://en.wikipedia.org/wiki/List_of_/.well-known/_services_offered_by_webservers
