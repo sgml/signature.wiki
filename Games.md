@@ -1021,6 +1021,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Valkyria Chronicles 4
 * Shantae: Half-Genie Hero - Ultimate Edition
 * Shantae and the Seven Sirens
+* Shenmue I and II
 * Indivisible
 * Deus Ex: Mankind Divided
 * Project CARS
