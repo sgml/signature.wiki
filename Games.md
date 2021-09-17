@@ -641,7 +641,6 @@ Virtual Console
 * Spider-Man: The Battle for New York
 * Mini Ninjas
 * Rondo of Swords
-* Assassin's Creed 2
 * Ultimate Spider-Man
 * Tomb Raider Underworld
 * Teenage Mutant Ninja Turtles: Arcade Attack
@@ -1033,9 +1032,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Zoo Tycoon
 * Resident Evil 2
 * Devil May Cry 5
-* Phoenix Wright: Ace Attorney Trilogy
 * Control
-* Assassin's Creed III Remastered
 * Metro Exodus
 * Sherlock Holmes: Crimes & Punishments
 * Psychonauts 2
@@ -1298,7 +1295,6 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * The Disgaea Triple Play Collection
 * inFamous Collection
 * Diablo III
-* Assassin's Creed Rogue
 * BioShock Infinite: The Complete Edition
 * Grand Theft Auto IV Complete Edition
 * EA Sports Active 2.0 Bundle
@@ -1341,8 +1337,6 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Metal Gear Solid: The Legacy Collection
 * The ICO & Shadow of the Colossus Collection
 * Zone of the Enders HD Collection
-* Assassin's Creed Double Pack
-* Assassin's Creed: The Americas Collection
 * Ultimate Action Triple Pack
 * 2K Essentials Collection
 * Disney DuckTales Remastered
