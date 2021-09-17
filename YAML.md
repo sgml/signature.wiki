@@ -133,3 +133,7 @@ https://yaml.readthedocs.io/en/latest/api.html
 http://docs.racket-lang.org/yaml/
 
 https://news.ycombinator.com/item?id=17358103
+
+https://www.infoq.com/articles/tosca-docker-orchestration/
+
+https://garywoodfine.com/serverless-aws-lambda-dependency-injection/
