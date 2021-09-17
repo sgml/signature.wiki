@@ -984,7 +984,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Mark of the Ninja: Remastered
 * Shadow of the Warrior 2
 * Beyond Blue
-* Yakuza Kiwami
+* Cobra Kai
 * Shantae: Risky's Revenge
 * Huntdown
 * Foregone
