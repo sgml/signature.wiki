@@ -74,6 +74,7 @@
 duplicate bean annotation classpath circular exception definition collision injection autowire
 * https://spicefactory.github.io/manual/toc.htm
 * https://www.javatpoint.com/autowiring-in-spring
+* http://modernperlbooks.com/mt/2011/08/youre-already-using-dependency-injection.html
 * https://docs.spring.io/spring/docs/4.0.x/spring-framework-reference/html/beans.html#beans-factory-collaborators
 * https://www.codebyamir.com/blog/spring-startup-exceptions-unsatisfieddependencyexception-nosuchbeandefinitionexception
 * https://www.sourceallies.com/2011/06/testing-spring-wiring/
