@@ -975,6 +975,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## PS4/Xbox1
 * Marvel's Guardians of the Galaxy
+* Prince of Persia Remastered
 * It Takes Two
 * Monster Hunter: World
 * One Piece Pirate Warriors 4
