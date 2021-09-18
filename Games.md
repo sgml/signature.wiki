@@ -220,6 +220,9 @@ http://www.amazon.com/dp/B0001VNNE8/
 Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
+* Baldur's Gate: Dark Alliance
+* Steven Universe: Unleash the Light
+* Knockout City
 * Within the Blade
 * XIII
 * Hot Wheels
