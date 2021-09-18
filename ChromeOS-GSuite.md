@@ -128,6 +128,10 @@ Use CONCAT, INDIRECT and ROW to get the value of a column in the current row and
 
 * If there are embedded images, save as PDF to zoom in
 
+* If ther need to be variables, use a macro or embed a sheet with the variable in a cell
+
+https://webapps.stackexchange.com/questions/58965/is-there-a-way-to-insert-today-s-date-into-a-google-docs
+
 https://support.google.com/docs/answer/45893?co=GENIE.Platform%3DAndroid&hl=en
 
 https://support.google.com/docs/answer/45893
