@@ -3,7 +3,8 @@
 * Turn off circuit at circuit breaker
 * Unscrew all screws on the old switches
 * Unscrew screws attached to the new switches
-### Reinstall
+
+### Reinstallation
 * Line up the inner screws to the box and screw the new light switches into the holes using short screws
 * Line up the outer screws to plate and screw the new light switches into the plate using long screws
 * Screw the plate into the wall
