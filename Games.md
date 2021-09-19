@@ -220,8 +220,10 @@ http://www.amazon.com/dp/B0001VNNE8/
 Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
+* Steamworld Dig
 * Freedom Planet
 * Angry Video Game Nerd I & II
+* Golf Story
 * Undertale
 * Shovel Knight
 * Never Stop Sneakin
