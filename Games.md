@@ -220,6 +220,13 @@ http://www.amazon.com/dp/B0001VNNE8/
 Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
+* Freedom Planet
+* Angry Video Game Nerd I & II
+* Undertale
+* Shovel Knight
+* Never Stop Sneakin
+* Mercenary Kings
+* Retro City Rampage
 * Baldur's Gate: Dark Alliance
 * Steven Universe: Unleash the Light
 * Knockout City
@@ -234,7 +241,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Mickey Storm and the Cursed Mask
 * Kirby Fighters 2
 * Persona 5 Strikers
-* Scott Pilgrim vs. The World: The Game Complete Edition
 * AVICII Invector
 * Neon Abyss
 * Arms
@@ -979,6 +985,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 ## PS4/Xbox1
 * Marvel's Guardians of the Galaxy
 * Prince of Persia Remastered
+* Scott Pilgrim
 * It Takes Two
 * Monster Hunter: World
 * One Piece Pirate Warriors 4
