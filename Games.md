@@ -220,9 +220,11 @@ http://www.amazon.com/dp/B0001VNNE8/
 Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
+* Gunman Clive HD Collection
 * Steamworld Dig
 * Freedom Planet
 * Angry Video Game Nerd I & II
+* Pool: 8 Ball Billiards
 * Golf Story
 * Undertale
 * Shovel Knight
@@ -971,12 +973,11 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Kirby's Blowout Blast
 
 ## 3DS eShop
+* escapeVektor
 * Moon Chronicles
 * Shantae and the Pirate's Curse
-* Gunman Clive 2
 * Monster Shooter
 * Starship Damry
-* Dementium Remastered
 * Code of Princess
 * ExCave
 * Iron Combat
