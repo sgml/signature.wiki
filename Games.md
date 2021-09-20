@@ -221,6 +221,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 * Gunman Clive HD Collection
+* Dust: An Elysian Tail
 * Steamworld Dig
 * Freedom Planet
 * Angry Video Game Nerd I & II
