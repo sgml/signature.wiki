@@ -363,6 +363,7 @@ https://igraph.org/python/doc/abc.ABCMeta-class.html
 * https://runestone.academy/runestone/books/published/thinkcspy/Lists/TupleAssignment.html
 
 ## References
+* https://svn.python.org/projects/python/trunk/Lib/
 * https://en.wikipedia.org/wiki/Standard_streams#Standard_output_(stdout)
 * https://dev.to/rf_schubert/how-to-create-a-pip-package-and-host-on-private-github-repo-58pa
 * https://www.linode.com/docs/applications/project-management/how-to-create-a-private-python-package-repository/
