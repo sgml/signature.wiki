@@ -240,16 +240,15 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Hot Wheels
 * The Wonderful 101 Remastered
 * Teenage Mutant Ninja Turtles: Shredder's Revenge
-* AeternoBlade II
 * Fantasy Strike
 * God Eater 3
 * Mickey Storm and the Cursed Mask
 * Kirby Fighters 2
+* Kirby and the Forgotten Land
 * Persona 5 Strikers
 * AVICII Invector
 * Neon Abyss
 * Arms
-* Ys IX: Monstrum Nox
 * Bear With Me: The Lost Robots
 * Implosion
 * AeternoBlade II: Director's Rewind
