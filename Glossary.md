@@ -33,3 +33,85 @@ Actions are anything that modify the state. An action is required to modify obse
 Watchers are useful when you want to perform asynchronous or expensive operations in response to changing data. A watch allows us to perform an asynchronous operation (accessing an API), limit how often we perform that operation, and set intermediary states until we get a final answer. None of that would be possible with a computed property. 
 
 Getters are cached, computed properties that can be shared. You can also pass arguments to getters by returning a function. This is particularly useful when you want to query an array in the store.
+
+While it may seem as though the companies in the "leaders" category are always the best bet, Gartner advises users
+to examine all quadrants, since businesses in every category
+have their own unique strengths and weaknesses that should
+be taken into consideration.
+
+Magic Quadrants can be a useful instrument for companies who wish to analyze their competition. Magic Quadrants gives a synopses of a market's top businesses, displaying their strengths and weaknesses. Competing companies can then use that information to improve their own business in areas where others are vulnerable, giving them a unique advantage in the market.
+
+## Ability to Execute
+
+### Product or Service:
+Goods and services offered by the company that compete in the defined market. This includes current product or
+service capabilities, quality, feature sets, skills, and others.
+
+### Overall Viability:
+Viability includes an assessment of the overall financial
+health of the organization, the likelihood of the individual business to continue investing resources in product development,
+and the financial means to advance the portfolio of products.
+
+### Sales Execution & Pricing:
+The company’s capabilities in pre-sales activities and the
+structures that supports them. This includes deal management,
+pricing and negotiation, pre-sales support and the overall
+effectiveness of the sales channel(s).
+
+### Market Responsiveness and Track Record:
+Ability to respond, change direction, be flexible and
+achieve competitive success as opportunities develop,
+competitors change, customer needs evolve and market &
+economic dynamics change.
+
+### Marketing Execution:
+Often difficult to quantify, marketing execution is the clarity,
+quality, creativity and efficacy of programs designed to deliver
+the organization's message. It’s the ability to influence the
+market, promote the brand and business, increase awareness
+of the products, and establish a positive identification with the
+product, brand and organization in the minds of buyers, analysts, stake/shareholders and competitors. 
+This `mind share` is driven by a combination of publicity, advertising, promotional
+efforts, thought leadership, word-of-mouth and sales activities.
+
+### Customer Experience:
+Relationships, products and service programs that enable
+clients to be successful with the products evaluated.
+Specifically, this includes the ways customers receive technical
+support or account support. This can also include ancillary
+tools, customer support programs, availability of user groups,
+service-level agreements, and others.
+
+### Operations:
+The ability of the organization to meet its goals and commitments. Factors include the quality of the organizational
+structure including skills, experiences, programs, systems and
+other vehicles that enable the organization to operate effectively and efficiently on a long-term basis.
+
+## Completeness of Vision
+
+### Market Understanding:
+Ability of the company to understand buyers' wants and
+needs and to translate those into highly-desired products and
+services. Companies that show the highest degree of vision,
+listen and seek to fully understand buyers' wants and needs, and
+as a result, shape and add value to their products and services.
+
+### Marketing Strategy:
+A clear, differentiated set of messages that are consistently
+communicated throughout the organization and externalized
+through the web site, advertising, PR, customer programs,
+promotional efforts and positioning statements.
+
+### Sales Strategy:
+A unique strategy for selling products that uses the appropriate network of direct and indirect sales, marketing, service
+and communication affiliates that extend the scope and depth
+of market reach, skills, expertise, technologies, services.
+
+### Product Strategy:
+The company's approach to product development and delivery
+that emphasizes differentiation, functionality, methodology and
+feature set as they map to current and future requirements.
+
+### Business Model:
+The soundness and logic of the company's fundamental,
+underlying business proposition.
