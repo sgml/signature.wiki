@@ -315,6 +315,12 @@ END {
 1. PDF-based browser tooling (Printable View Component, Print to PDF)
 1. Give away ad-free tool (https://alldocs.app/about) to advertise yourself(https://twitter.com/_ueberdosis)
 
+## Simplest Funding Sources
+1. https://www.nuyorican.org/contribute
+
+## Simplest Org Chart
+1. https://archive.org/about/bios.php
+
 ## Simplest Functions
 1. Tacit Programming (no named args via Rest Parameters/Arguments Array + Array.of )
 1. Proxy for all assignment/method calls to avoid mocks
