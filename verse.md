@@ -15,3 +15,4 @@
 ### Logic <=> Lecrae
 ### Hopsin <=> Joyner Lucas
 ### Ms. Dynamite <=> Lyric Michelle
+### The Fugees <=> Tobe Nwigwe
