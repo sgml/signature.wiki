@@ -9,3 +9,5 @@
 ### Slick Rick <=> Scarface
 ### Naughty by Nature <=> 8Ball & MJG
 ### Childish Gambino <=> Big K.R.I.T.
+### Kendrick Lamar <=> Freddie Gibbs
+### J. Cole <=> Project Pat
