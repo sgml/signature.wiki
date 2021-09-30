@@ -764,3 +764,5 @@ https://www.instapaper.com/save/browser
 https://www.freecodecamp.org/news/prototyping-the-future-of-devtools-f54ba4d51891/
 
 https://www.quora.com/How-does-Ghostery-work
+
+https://stackoverflow.com/questions/44860320/how-to-center-text-inside-an-svg-path
