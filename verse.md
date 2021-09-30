@@ -14,4 +14,4 @@
 ### J. Cole <=> Big Sean
 ### Logic <=> Lecrae
 ### Hopsin <=> Joyner Lucas
-### Ms. Dynamite <=> Lauryn Hill
+### Ms. Dynamite <=> Lyric Michelle
