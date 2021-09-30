@@ -8,7 +8,7 @@
 ### Xzibit <=> Common
 ### Slick Rick <=> Scarface
 ### Naughty by Nature <=> 8Ball & MJG
-### Migos <=> Do or Die
+### Migos <=> Yin Yang Twins
 ### Childish Gambino <=> Big K.R.I.T.
 ### Kendrick Lamar <=> Freddie Gibbs
 ### J. Cole <=> Big Sean
