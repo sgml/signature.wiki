@@ -1,5 +1,11 @@
-### busta rhymes <=> luda
-### eminem <=> lil wayne
-### Mos Def <=> T.I.
+### Busta Rhymes <=> Ludacris
+### Eminem <=> Lil Wayne
+### The Game <=> T.I.
+### Lil Jon <=> DJ Khaled
 ### LL <=> Too Short
-### Twista <=> Game
+### Twista <=> Tech N9ne
+### Rick Ross <=> Future
+### Xzibit <=> Common
+### Slick Rick <=> Scarface
+### Naughty by Nature <=> 8Ball & MJG
+### Childish Gambino <=> Big K.R.I.T.
