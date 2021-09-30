@@ -8,7 +8,9 @@
 ### Xzibit <=> Common
 ### Slick Rick <=> Scarface
 ### Naughty by Nature <=> 8Ball & MJG
+### Migos <=> Do or Die
 ### Childish Gambino <=> Big K.R.I.T.
 ### Kendrick Lamar <=> Freddie Gibbs
-### J. Cole <=> Lecrae
-### Project Pat <=> 
+### J. Cole <=> Big Sean
+### Logic <=> Lecrae
+### Hopsin <=> Joyner Lucas
