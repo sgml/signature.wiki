@@ -15,4 +15,5 @@
 ### Logic <=> Lecrae
 ### Hopsin <=> Joyner Lucas
 ### Ms. Dynamite <=> Lyric Michelle
+### Jean Grae <=> Sa-Roc 
 ### The Fugees <=> Tobe Nwigwe
