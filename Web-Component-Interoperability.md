@@ -123,6 +123,9 @@ Some “falsy” values, such as the 0 number, are still rendered by React. To f
 
 Conversely, if you want a value like false, true, null, or undefined to appear in the output, you have to convert it to a string first
 
+## React
+>So if you're a new React developer who wants to do something out of the ordinary like, oh, I don't know, handle errors, then you'll need to learn this big old class-based API that you'll probably never see again in your life.
+
 ## REFERENCES
 * http://jeffcarp.github.io/frontend-hyperpolyglot/
 * https://apache.github.io/royale-docs/create-an-application/migrate-an-existing-app/migrate-from-flex.html
