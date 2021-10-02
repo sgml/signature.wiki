@@ -14,6 +14,7 @@
 ### J. Cole <=> Big Sean
 ### Logic <=> Lecrae
 ### Hopsin <=> Joyner Lucas
+### Chamillionaire <=> Killer Mike
 ### Ms. Dynamite <=> Lyric Michelle
 ### Jean Grae <=> Sa-Roc 
 ### The Fugees <=> Tobe Nwigwe
