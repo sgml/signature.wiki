@@ -286,6 +286,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2012. Chino XL - Ricanstruction: The Black Rosary
 2012. Large Professor - Professor @ Large
 2012. GOOD Music - Cruel Summer
+2012. Killer Mike - R.A.P. Music
 2013. Bun B - Trill OG: The Epilogue
 2013. Chamillionaire - Reignfall
 2013. Childish Gambino – Because The Internet
