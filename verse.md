@@ -11,10 +11,11 @@
 ### Migos <=> Yin Yang Twins
 ### Childish Gambino <=> Big K.R.I.T.
 ### Kendrick Lamar <=> Freddie Gibbs
-### J. Cole <=> Big Sean
-### Logic <=> Lecrae
+### J. Cole <=> Lecrae
+### Logic <=> Big Sean
 ### Hopsin <=> Joyner Lucas
 ### Chamillionaire <=> Killer Mike
 ### Ms. Dynamite <=> Lyric Michelle
 ### Jean Grae <=> Sa-Roc 
 ### The Fugees <=> Tobe Nwigwe
+### Wu Tang <=> Dungeon Family
