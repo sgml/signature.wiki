@@ -2,6 +2,7 @@
 ### Eminem <=> Lil Wayne
 ### The Game <=> T.I.
 ### Lil Jon <=> DJ Khaled
+### Migos <=> Yin Yang Twins
 ### LL <=> Too Short
 ### Twista <=> Tech N9ne
 ### Rick Ross <=> Future
