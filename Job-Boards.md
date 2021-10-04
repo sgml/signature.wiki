@@ -87,6 +87,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.freelancer.com/jobs/?keyword=highcharts
 * https://www.freelancer.com/freelancers/skills/epub
 * https://www.freelancer.com/freelancers/skills/hubspot
+* https://www.freelancer.com/freelancers/skills/circleci
 * https://www.upwork.com/freelance-jobs/accessibility/
 * https://www.upwork.com/freelance-jobs/hubspot/
 * https://www.upwork.com/hire/e-pub-formatting-freelancers/
