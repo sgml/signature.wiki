@@ -84,6 +84,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.fiverr.com/search/gigs?query=xslt%2Bxpath
 * https://www.fiverr.com/search/gigs?query=restoration
 * https://www.freelancer.com/jobs/?keyword=rss
+* https://www.freelancer.com/jobs/?keyword=sql
 * https://www.freelancer.com/jobs/?keyword=highcharts
 * https://www.freelancer.com/freelancers/skills/epub
 * https://www.freelancer.com/freelancers/skills/hubspot
