@@ -88,6 +88,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.freelancer.com/freelancers/skills/epub
 * https://www.freelancer.com/freelancers/skills/hubspot
 * https://www.upwork.com/freelance-jobs/accessibility/
+* https://www.upwork.com/freelance-jobs/hubspot/
 * https://www.upwork.com/hire/e-pub-formatting-freelancers/
 * https://www.upwork.com/search/profiles/?q=docbook
 * https://www.upwork.com/services/search?q=pdf-ua
