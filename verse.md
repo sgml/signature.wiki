@@ -21,3 +21,5 @@
 ### Jean Grae <=> Sa-Roc 
 ### The Fugees <=> Tobe Nwigwe
 ### Wu Tang <=> Dungeon Family
+### Naughty by Nature <=> Cypress Hill
+### Rah Digga <=> Lil Simz
