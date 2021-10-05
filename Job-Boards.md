@@ -89,16 +89,21 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.freelancer.com/freelancers/skills/epub
 * https://www.freelancer.com/freelancers/skills/hubspot
 * https://www.freelancer.com/freelancers/skills/circleci
+* https://www.freelancer.com/freelancers/skills/delphi
+* https://www.upwork.com/freelance-jobs/brightscript/
 * https://www.upwork.com/freelance-jobs/accessibility/
 * https://www.upwork.com/freelance-jobs/hubspot/
 * https://www.upwork.com/hire/e-pub-formatting-freelancers/
 * https://www.upwork.com/search/profiles/?q=docbook
 * https://www.upwork.com/services/search?q=pdf-ua
 * https://www.upwork.com/services/search?q=nvda
+* https://www.upwork.com/services/search?q=googlesheets
 * https://www.upwork.com/services/product/kdp-formatting-or-kindle-formatting-paperback-formatting-ebook-formatting-1360462220144111616
 * https://www.fiverr.com/search/gigs?query=slack%20bot
 * https://www.fiverr.com/search/gigs?query=cfml
 * https://www.fiverr.com/search/gigs?query=bigquery
+* https://www.fiverr.com/search/gigs?query=actionscript
+* https://www.fiverr.com/search/gigs?query=brightscript
 * cpq site:arc.dev
 * Salesforce visualforce site:arc.dev
 
