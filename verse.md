@@ -25,3 +25,6 @@
 ### Naughty by Nature <=> Cypress Hill
 ### Rah Digga <=> Lil Simz
 ### Project Pat <=> Freddie Foxx
+### Army of the Pharaohs <=> Boot Camp Click
+### Bone Thugz <=> Onyx
+### Digable Planets <=> Pharcyde
