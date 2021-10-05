@@ -5,6 +5,7 @@
 ### Lil Jon <=> DJ Khaled
 ### Migos <=> Yin Yang Twins
 ### LL <=> Too Short
+### E-40 <=> Bun B
 ### Twista <=> Tech N9ne
 ### Rick Ross <=> Future
 ### Xzibit <=> Common
