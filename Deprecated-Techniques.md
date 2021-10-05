@@ -25,6 +25,7 @@
 ## XML
 * http://exslt.org/
 * http://xulfr.org/wiki/E4X
+* https://developers.google.com/search/blog/2014/10/best-practices-for-xml-sitemaps-rssatom
 * https://martinfowler.com/bliki/MovingAwayFromXslt.html
 * https://wiki.tcl-lang.org/page/XPath
 * https://xbrl.us/home/use/xbrl-api-community/
