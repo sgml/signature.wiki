@@ -257,6 +257,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2007. X-Clan - Return from Mecca
 2008. T.I. - Paper Trail
 2008. E-40 - The Ball Street Journal
+2008. EPMD - We Mean Business
 2008. Immortal Technique – 3rd World
 2008. J-Live - Then What Happened
 2008. eMC - The Show
