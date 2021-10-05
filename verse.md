@@ -9,7 +9,7 @@
 ### Rick Ross <=> Future
 ### Xzibit <=> Common
 ### Slick Rick <=> Scarface
-### Naughty by Nature <=> 8Ball & MJG
+### EPMD <=> 8Ball & MJG
 ### Migos <=> Yin Yang Twins
 ### Childish Gambino <=> Big K.R.I.T.
 ### Kendrick Lamar <=> Freddie Gibbs
