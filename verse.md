@@ -23,3 +23,4 @@
 ### Wu Tang <=> Dungeon Family
 ### Naughty by Nature <=> Cypress Hill
 ### Rah Digga <=> Lil Simz
+### Project Pat <=> Freddie Foxx
