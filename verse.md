@@ -1,6 +1,7 @@
 ### Busta Rhymes <=> Ludacris
 ### Eminem <=> Lil Wayne
 ### T.I. <=> Fabolous
+### Nelly <=> Mase
 ### Redman <=> Ice Cube
 ### The Game <=> 2 Chainz
 ### Rakim <=> The D.O.C.
