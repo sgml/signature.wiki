@@ -6,6 +6,7 @@
 ### A.Z. <=> Locksmith
 ### The Game <=> 2 Chainz
 ### Rakim <=> The D.O.C.
+### Ice Cube <=> Public Enemy
 ### Lil Jon <=> DJ Khaled
 ### Migos <=> Yin Yang Twins
 ### Lupe Fiasco <=> Mos Def
@@ -31,7 +32,7 @@
 ### Naughty by Nature <=> Cypress Hill
 ### Rah Digga <=> Lil Simz
 ### Project Pat <=> Freddie Foxx
-### Army of the Pharaohs <=> Boot Camp Click
+### Army of the Pharaohs <=> Boot Camp Clik
 ### Bone Thugs <=> So Solid Crew
 ### Onyx <=> Three Six Mafia
 ### Digable Planets <=> Pharcyde
