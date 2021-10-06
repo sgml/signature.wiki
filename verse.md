@@ -30,3 +30,4 @@
 ### Bone Thugs <=> So Solid Crew
 ### Onyx <=> Three Six Mafia
 ### Digable Planets <=> Pharcyde
+### Kool G Rap <=> Spice 1
