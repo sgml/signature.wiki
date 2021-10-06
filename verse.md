@@ -6,6 +6,7 @@
 ### Rakim <=> The D.O.C.
 ### Lil Jon <=> DJ Khaled
 ### Migos <=> Yin Yang Twins
+### Lupe Fiasco <=> Mos Def
 ### LL Cool J <=> Drake
 ### E-40 <=> Bun B
 ### Too Short <=> Jazzy Jeff and the Fresh Prince
