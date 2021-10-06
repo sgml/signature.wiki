@@ -290,6 +290,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2012. GOOD Music - Cruel Summer
 2012. Killer Mike - R.A.P. Music
 2012. The Game - Jesus Piece
+2012. Drumma Boy - Welcome to My City 2
 2013. Bun B - Trill OG: The Epilogue
 2013. Chamillionaire - Reignfall
 2013. Childish Gambino – Because The Internet
