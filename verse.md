@@ -2,7 +2,8 @@
 ### Eminem <=> Lil Wayne
 ### T.I. <=> Fabolous
 ### Nelly <=> Mase
-### Redman <=> Ice Cube
+### Redman <=> Royce the 5'9"
+### A.Z. <=> Locksmith
 ### The Game <=> 2 Chainz
 ### Rakim <=> The D.O.C.
 ### Lil Jon <=> DJ Khaled
