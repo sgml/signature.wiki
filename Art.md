@@ -311,6 +311,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2015. Ludacris - Ludaversal
 2015. Project Pat - Mista Don't Play 2 Everythangs Money
 2015. Empire: Original Soundtrack from Season 1
+2015. EDIDON - The Hope Dealer, Pt. 1
 2016. Lyric Michelle - Miss Direction
 2016. Birth of a Nation Soundtrack
 2016. Us or Else: Letter to the System
