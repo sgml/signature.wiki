@@ -1,7 +1,9 @@
 ### Busta Rhymes <=> Ludacris
 ### Eminem <=> Lil Wayne
-### The Game <=> T.I.
+### T.I. <=> Fabolous
 ### Redman <=> Ice Cube
+### The Game <=> 2 Chainz
+### Rakim <=> The D.O.C.
 ### Lil Jon <=> DJ Khaled
 ### Migos <=> Yin Yang Twins
 ### LL Cool J <=> Drake
