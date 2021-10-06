@@ -83,6 +83,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.fiverr.com/search/gigs?query=tupac
 * https://www.fiverr.com/search/gigs?query=xslt%2Bxpath
 * https://www.fiverr.com/search/gigs?query=restoration
+* https://www.fiverr.com/search/gigs?query=swagger
 * https://www.freelancer.com/jobs/?keyword=rss
 * https://www.freelancer.com/jobs/?keyword=sql
 * https://www.freelancer.com/jobs/?keyword=highcharts
@@ -95,6 +96,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.upwork.com/freelance-jobs/hubspot/
 * https://www.upwork.com/hire/e-pub-formatting-freelancers/
 * https://www.upwork.com/search/profiles/?q=docbook
+* https://www.upwork.com/search/profiles/?q=xmpp
 * https://www.upwork.com/services/search?q=pdf-ua
 * https://www.upwork.com/services/search?q=nvda
 * https://www.upwork.com/services/search?q=googlesheets
