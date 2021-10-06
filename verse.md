@@ -26,5 +26,6 @@
 ### Rah Digga <=> Lil Simz
 ### Project Pat <=> Freddie Foxx
 ### Army of the Pharaohs <=> Boot Camp Click
-### Bone Thugz <=> Onyx
+### Bone Thugs <=> So Solid Crew
+### Onyx <=> Three Six Mafia
 ### Digable Planets <=> Pharcyde
