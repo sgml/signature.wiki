@@ -4,8 +4,9 @@
 ### Redman <=> Ice Cube
 ### Lil Jon <=> DJ Khaled
 ### Migos <=> Yin Yang Twins
-### LL <=> Too Short
+### LL Cool J <=> Drake
 ### E-40 <=> Bun B
+### Too Short <=> Jazzy Jeff and the Fresh Prince
 ### Twista <=> Tech N9ne
 ### Rick Ross <=> Future
 ### Xzibit <=> Common
