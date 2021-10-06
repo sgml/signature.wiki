@@ -144,6 +144,12 @@
 ## Simplest Navigation
 1. http://www.ohhla.com/anonymous/nyoil/
 
+## Simplest Quiz
+1. https://www.linkedin.com/in/lupin-third/detail/assessments/REST%20APIs/quiz-intro/
+
+## Simplest Credits
+https://www.imdb.com/title/tt8438530/fullcredits
+
 ## Simplest Slogan
 1. https://en.wikipedia.org/wiki/We_are_the_99%25
 
