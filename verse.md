@@ -8,11 +8,14 @@
 ### Rakim <=> The D.O.C.
 ### Ice Cube <=> Public Enemy
 ### Lil Jon <=> DJ Khaled
-### Migos <=> Yin Yang Twins
 ### Lupe Fiasco <=> Mos Def
 ### LL Cool J <=> Drake
 ### E-40 <=> Bun B
-### Too Short <=> Jazzy Jeff and the Fresh Prince
+### M.C. Hammer <=> DJ Jazzy Jeff and the Fresh Prince
+### Doug E. Fresh <=> Rahzel
+### Chloe Flower <=> Miri Ben-Ari
+### Lost Boys <=> Slum Village
+### Too Short <=> Master P
 ### Twista <=> Tech N9ne
 ### Rick Ross <=> Future
 ### Xzibit <=> Common
