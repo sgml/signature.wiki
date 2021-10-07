@@ -21,6 +21,9 @@
 1. WPAD
 1. XML Processing Instruction
 
+## Simplest JSON Structure
+1. https://en.wikipedia.org/wiki/Hypertext_Application_Language
+
 ## Simplest Archive
 1. https://www.versionmuseum.com/history-of/netscape-browser
 1. https://oac.cdlib.org/search
