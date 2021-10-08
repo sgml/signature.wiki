@@ -41,3 +41,4 @@
 ### Onyx <=> Three Six Mafia
 ### Digable Planets <=> Pharcyde
 ### Kool G Rap <=> Spice 1
+### Big Daddy Kane <=> KRS One
