@@ -119,7 +119,10 @@
 ## Simplest Deployment
 1. https://blog.lichter.io/posts/jamstack-nuxt-netlify/
 
-## Simplest Non-Profit Site
+## Simplest Non-Profit Software
+1. Ghost: https://news.ycombinator.com/item?id=17082228
+
+## Simplest Accessibility Example
 1. https://www.csb-cde.ca.gov/about/history/
 
 ## Simplest Headlines
