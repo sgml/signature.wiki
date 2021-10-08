@@ -106,6 +106,7 @@
 ### Migration
 * https://pantheon.io/docs/drupal-9
 * https://pantheon.io/blog/announcing-more-modern-approach-drupal-9
+* https://www.jeffgeerling.com/blog/2019/drupal-8-successes-and-failures
 * https://www.drupalasheville.com/sites/default/files/2020-07/Anyone%20Can%20Help%20Upgrade%20Drupal%20Projects%20to%20Be%20Drupal%209%20Compatible%21%20%28DCAVL%202020%29.pdf
 * https://www.drupal.org/project/social/issues/3194420
 * https://www.drupal.org/docs/develop/git/setting-up-git-for-drupal/drupal-git-usage-policies/including-3rd-party-libraries
@@ -322,9 +323,12 @@
 * https://github.com/methos2016/rasta-mouse.github.io/blob/master/writeups/index.xml
 * http://www.oneworld.net/modules/report.html
 
-
 ### Certification
 * https://www.acquia.com/customer-success/learning-services/acquia-certification-program
+
+### Industry
+* https://createdbycocoon.com/post/drupal-jobs-and-careers
+* https://www.drupal.org/systemseed
 
 ### Standards Compliance
 * https://www.drupal.org/docs/develop/standards/api-documentation-and-comment-standards
