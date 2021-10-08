@@ -15,7 +15,8 @@
 ### Doug E. Fresh <=> Rahzel
 ### Chloe Flower <=> Miri Ben-Ari
 ### Lost Boys <=> Slum Village
-### Too Short <=> Master P
+### Too Short <=> Masta Ace
+### Master P <=> Big Tymers
 ### Twista <=> Tech N9ne
 ### Rick Ross <=> Future
 ### Xzibit <=> Common
