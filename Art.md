@@ -347,4 +347,5 @@ Jay Electronica - Act II: The Patents of Nobility
 2021. Judas and the Black Messiah: The Inspired Album
 2021. AZ - Doe or Die 2
 2021. Domani - Skydive
+2021. Tech9NE - ASIN9NE
 </pre>
