@@ -56,6 +56,12 @@ sudo systemctl restart systemd-resolved
 * https://unix.stackexchange.com/questions/33339/cant-use-exclamation-mark-in-bash
 * https://www.oreilly.com/library/view/learning-the-bash/1565923472/ch01s09.html
 
+## Globbing
+* https://en.wikipedia.org/wiki/Glob_(programming)
+* https://riptutorial.com/bash/example/13122/the-----glob
+* https://metacpan.org/dist/PerlPowerTools/view/bin/glob
+* https://www.perlmonks.org/?node_id=1206848
+
 ## Co-Process
 * https://it.toolbox.com/question/using-sftp-with-a-co-process-within-ksh-051711
 * https://www.unix.com/answers-to-frequently-asked-questions/14020-automate-ftp-scripting-ftp-transfers.html
