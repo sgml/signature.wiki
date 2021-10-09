@@ -95,6 +95,9 @@
 ## Simplest Config File
 1. http://tidy.sourceforge.net/docs/tidy_man.html
 
+## Simplest Content
+1. https://nfltraderumors.co/
+
 ## Simplest Test Suite
 1. https://www-archive.mozilla.org/quality/networking/testing/datatests.html
 
