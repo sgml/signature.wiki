@@ -137,6 +137,9 @@
 ## Simplest Small Business Microsite
 1. https://goldcoincarwash.com/
 
+## Simplest SEO
+1. https://blog.feedspot.com/fantasy_football_rss_feeds/
+
 ## Simplest Tool for Education
 1. https://codedragon.org/about
 1. https://www.quirksmode.org/js/dragdrop.html
