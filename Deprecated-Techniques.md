@@ -31,6 +31,10 @@
 * https://xbrl.us/home/use/xbrl-api-community/
 * https://ec.europa.eu/isa2/news/akoma-ntoso-eu-akn4eu-version-30-has-been-published_en
 
+## RDF
+* http://dbtune.org/magnatune/
+* https://www.w3.org/RDF/Validator/
+
 ## XQuery
 * https://gist.github.com/fghber/123998fdcdf00cd30fd552dc3494c831
 * https://gist.github.com/fghber/123998fdcdf00cd30fd552dc3494c831
