@@ -439,7 +439,7 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 * https://www.quirksmode.org/js/dragdrop.html
 
 ## Simplest Advertising Model
-* https://biblehub.com
+* https://www.xml.com
 
 ## Simplest Advanced Search Forms
 * https://www.google.com/advanced_search
