@@ -43,3 +43,4 @@
 ### Kool G Rap <=> Spice 1
 ### Big Daddy Kane <=> KRS One
 ### Skillz <=> David Banner
+### Ras Kass <=> J. Live
