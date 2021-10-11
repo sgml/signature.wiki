@@ -46,6 +46,9 @@
 1. https://www.sitepoint.com/creative-commons-sources/
 1. https://www.vectorportal.com/
 
+## Simplest Comments API
+1. https://github.com/smashingmagazine/redesign/issues
+
 ## Simplest Comic Strip Generator
 1. https://scratch.mit.edu/studios/25152735/
 
