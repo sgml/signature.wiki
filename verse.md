@@ -35,6 +35,7 @@
 ### Wu Tang <=> Dungeon Family
 ### Naughty by Nature <=> Cypress Hill
 ### Rah Digga <=> Lil Simz
+### Da Brat <=> Shawnna
 ### Project Pat <=> Freddie Foxx
 ### Army of the Pharaohs <=> Boot Camp Clik
 ### Bone Thugs <=> So Solid Crew
