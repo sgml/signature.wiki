@@ -42,3 +42,4 @@
 * https://www.rv.net/forum/index.cfm/fuseaction/thread/tid/24857964/print/true.cfm
 * https://www.soundclick.com/company/about.cfm
 * https://techliquidators.com/tl/index.cfm
+* https://askjan.org/articles/Workplace-Flu-Vaccination-Requirements-and-the-ADA.cfm
