@@ -162,6 +162,11 @@
 ## Simplest Sales Pitch
 1. https://www.amazon.com/stores/Twist+It+Up/page/D3357FD9-BFAB-4469-957F-956699D4FBB1?ref_=ast_bln
 
+## Simplest Topical Sitemap
+1. https://www.agingcare.com/topics/
+
+## Simplest Interest Based Advertising
+1. https://www.joincake.com/blog/how-to-write-an-obituary/
 ## Simplest Patent
 1. https://patents.google.com/patent/US5860073/en
 
