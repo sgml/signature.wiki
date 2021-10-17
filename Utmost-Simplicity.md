@@ -49,6 +49,15 @@
 ## Simplest Comments API
 1. https://github.com/smashingmagazine/redesign/issues
 
+## Simplest Style Guide
+1. https://alistapart.com/about/style-guide/
+
+## Simplest Affiliate Link Curator
+1. https://www.racketboy.com/retro/the-rarest-most-valuable-xbox-360-games
+
+## Simplest Social Capital Exchange
+1. https://www.gametz.com
+
 ## Simplest Comic Strip Generator
 1. https://scratch.mit.edu/studios/25152735/
 
