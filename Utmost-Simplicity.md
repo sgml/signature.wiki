@@ -98,7 +98,7 @@
 ## Simplest Media Analysis
 1. https://www.promotionalcommunications.org/index.php/pc/article/view/115
 
-1. Simplest Legacy Microsite
+## Simplest Microsite
 1. https://as3mxml.com/
 
 ## Simplest Code Generation
