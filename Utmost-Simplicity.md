@@ -55,6 +55,9 @@
 ## Simplest Affiliate Link Curator
 1. https://www.racketboy.com/retro/the-rarest-most-valuable-xbox-360-games
 
+## Simplest Partner Specific Ad Layout
+1. https://css-tricks.com/
+
 ## Simplest Social Capital Exchange
 1. https://www.gametz.com
 
