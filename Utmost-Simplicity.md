@@ -98,6 +98,9 @@
 ## Simplest Media Analysis
 1. https://www.promotionalcommunications.org/index.php/pc/article/view/115
 
+1. Simplest Legacy Microsite
+1. https://as3mxml.com/
+
 ## Simplest Code Generation
 1. https://docs.github.com/en/github/working-with-github-pages/setting-a-markdown-processor-for-your-github-pages-site-using-jekyll
 
