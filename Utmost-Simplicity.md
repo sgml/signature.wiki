@@ -49,6 +49,9 @@
 ## Simplest Comments API
 1. https://github.com/smashingmagazine/redesign/issues
 
+## Simplest Commoditization
+1. https://html.com
+
 ## Simplest Style Guide
 1. https://alistapart.com/about/style-guide/
 
