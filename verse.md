@@ -1,8 +1,9 @@
-### Busta Rhymes <=> Ludacris
+### Busta Rhymes <=> Redman
 ### Eminem <=> Lil Wayne
 ### T.I. <=> Fabolous
+### Ludacris <=> Pusha T 
 ### Nelly <=> Mase
-### Redman <=> Royce the 5'9"
+### Ras Kass <=> Royce the 5'9"
 ### A.Z. <=> Locksmith
 ### The Game <=> 2 Chainz
 ### Rakim <=> The D.O.C.
@@ -44,4 +45,4 @@
 ### Kool G Rap <=> Spice 1
 ### Big Daddy Kane <=> KRS One
 ### Skillz <=> David Banner
-### Ras Kass <=> J. Live
+### Black Milk <=> J. Live
