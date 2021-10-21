@@ -23,7 +23,8 @@
 ### Twista <=> Tech N9ne
 ### Rick Ross <=> Future
 ### Xzibit <=> Beanie Sigel
-### Slick Rick <=> Scarface
+### Slick Rick <=> Doug E Fresh
+### Scarface <=> Ghostface Killah
 ### EPMD <=> 8Ball & MJG
 ### Migos <=> Ying Yang Twins
 ### Childish Gambino <=> Big K.R.I.T.
