@@ -1,7 +1,7 @@
 ### Busta Rhymes <=> Redman
 ### Eminem <=> Jay-Z
 ### Jadakiss <=> Lil Wayne
-### Nas <=> Ye
+### Nas <=> Common
 ### T.I. <=> Fabolous
 ### Ludacris <=> Pusha T 
 ### Nelly <=> Mase
@@ -22,7 +22,7 @@
 ### Master P <=> Big Tymers
 ### Twista <=> Tech N9ne
 ### Rick Ross <=> Future
-### Xzibit <=> Common
+### Xzibit <=> Beanie Sigel
 ### Slick Rick <=> Scarface
 ### EPMD <=> 8Ball & MJG
 ### Migos <=> Ying Yang Twins
@@ -48,3 +48,4 @@
 ### Big Daddy Kane <=> KRS One
 ### Skillz <=> David Banner
 ### Black Milk <=> J. Live
+### Vinnie Paz <=> Boots Riley
