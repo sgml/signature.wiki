@@ -191,6 +191,10 @@
 ## Simplest Quiz
 1. https://www.linkedin.com/in/lupin-third/detail/assessments/REST%20APIs/quiz-intro/
 
+## Simplest Querying
+1. JSON + JSONPath
+2. XML + e4x
+
 ## Simplest Credits
 https://www.imdb.com/title/tt8438530/fullcredits
 
