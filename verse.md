@@ -1,5 +1,7 @@
 ### Busta Rhymes <=> Redman
-### Eminem <=> Lil Wayne
+### Eminem <=> Jay-Z
+### Jadakiss <=> Lil Wayne
+### Nas <=> Ye
 ### T.I. <=> Fabolous
 ### Ludacris <=> Pusha T 
 ### Nelly <=> Mase
@@ -23,7 +25,7 @@
 ### Xzibit <=> Common
 ### Slick Rick <=> Scarface
 ### EPMD <=> 8Ball & MJG
-### Migos <=> Yin Yang Twins
+### Migos <=> Ying Yang Twins
 ### Childish Gambino <=> Big K.R.I.T.
 ### Kendrick Lamar <=> Freddie Gibbs
 ### J. Cole <=> Lecrae
