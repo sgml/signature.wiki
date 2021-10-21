@@ -13,3 +13,6 @@
 * https://yogiproducts.com/ingredients/
 * `Let Food Be Thy Medicine`
 * `Echinacea: One of Nature's Immune Modulators`
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870107/
+* https://www.hindawi.com/journals/ecam/2020/2560645/
+* https://dpbh.nv.gov/uploadedFiles/dpbhnvgov/content/Boards/BOH/Meetings/2021/SENEFF~1.PDF
