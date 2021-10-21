@@ -55,6 +55,9 @@
 ## Simplest Style Guide
 1. https://alistapart.com/about/style-guide/
 
+## Simplest Code Generation
+1. https://sitemap.nuxtjs.org/usage/sitemap-options/
+
 ## Simplest Affiliate Link Curator
 1. https://www.racketboy.com/retro/the-rarest-most-valuable-xbox-360-games
 
