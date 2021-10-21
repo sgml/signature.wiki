@@ -5,6 +5,7 @@
 * Wen-She decoction (WSD) - Throat
 * Cayenne Pepper - mood
 * Vitamin C - energy
+* St. John's Wart - swelling, brain
 
 ## References
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7151902/
