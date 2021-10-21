@@ -11,3 +11,4 @@
 * http://hsl4.ucdenver.edu/strauss/ayurveda20190910.pdf
 * https://yogiproducts.com/ingredients/
 * `Let Food Be Thy Medicine`
+* `Echinacea: One of Nature's Immune Modulators`
