@@ -67,6 +67,9 @@
 ## Simplest Social Capital Exchange
 1. https://www.gametz.com
 
+## Simples Cartoon Generator
+1. https://scratch.mit.edu/search/projects?q=cartoon
+
 ## Simplest Comic Strip Generator
 1. https://scratch.mit.edu/studios/25152735/
 
