@@ -10,3 +10,4 @@
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7151902/
 * http://hsl4.ucdenver.edu/strauss/ayurveda20190910.pdf
 * https://yogiproducts.com/ingredients/
+* `Let Food Be Thy Medicine`
