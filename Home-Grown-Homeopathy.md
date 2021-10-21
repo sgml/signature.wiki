@@ -1,10 +1,10 @@
-Echinacea - lungs
-Turmeric - stomach
-Ginkgo Biloba - brain 
-Ginseng - blood flow
-Wen-She decoction (WSD) - Throat
-Cayenne Pepper - mood
-Vitamin C - energy
+* Echinacea - lungs
+* Turmeric - stomach
+* Ginkgo Biloba - brain 
+* Ginseng - blood flow
+* Wen-She decoction (WSD) - Throat
+* Cayenne Pepper - mood
+* Vitamin C - energy
 
 ## References
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7151902/
