@@ -35,6 +35,10 @@
 * http://dbtune.org/magnatune/
 * https://www.w3.org/RDF/Validator/
 
+## E4X
+* https://www-archive.mozilla.org/js/language/ECMA-357.pdf
+* https://github.com/eligrey/e4x.js/
+
 ## XQuery
 * https://gist.github.com/fghber/123998fdcdf00cd30fd552dc3494c831
 * https://gist.github.com/fghber/123998fdcdf00cd30fd552dc3494c831
