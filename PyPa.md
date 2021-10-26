@@ -233,6 +233,29 @@ except Exception as e:
 * https://github.com/edgewall/trac/blob/trunk/setup.py
 * https://elder.dev/posts/open-source-virtual-background/
 
+## Sample setup.py
+
+<pre>
+from distutils.core import setup
+from setuptools import find_packages
+
+setup(
+    name="foobarbaz",
+    version="0.9.8",
+    description="utility belt",
+    author="Foo Bar Bazman",
+    author_email="foobarbaz@http://foobarbaz.example.com",
+    url="",
+    packages=find_packages(),
+    package_data={'config': ['README.md']}, # full path: ~/foobarbaz/config/README.md
+    install_requires=[
+        "hubspot-api-client==3.4.2",
+        "python-box>=5.3.0",
+        "stripe==2.42.0",
+    ],
+)
+</pre>
+
 ## decorators / mixins
 https://effectivepython.com/2019/12/18/prefer-class-decorators-over-metaclasses
 
