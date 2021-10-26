@@ -579,6 +579,9 @@ DNS
 ## Simplest Macros
 1. http://www.xmlplease.com/xml/pi/
 
+## Simplest Responsive CSS
+1. https://alistapart.com
+
 ## Simplest Curriculum
 1. https://openlibrary.org/search?mode=everything&q=manifesto&sort=new
 
