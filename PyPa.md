@@ -169,7 +169,7 @@ try:
        raise Exception(f'foo is None so the response cannot be parsed')
 except Exception as e:
    return jsonify({"exception": str(e)})
-
+</pre>
 
 ## Glossary
 * https://wiki.python.org/moin/PythonGlossary
