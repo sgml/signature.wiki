@@ -926,6 +926,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Dogfooding
 * https://github.com/ChromeDevTools/devtools-frontend/graphs/contributors
 
+# Simplest Data Model
+* https://www.w3.org/TR/tabular-data-model/
+
 # Events
 http://backbonejs.org/#Events-stopListening
 
