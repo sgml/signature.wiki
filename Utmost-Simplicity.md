@@ -94,6 +94,11 @@
 2. Call the github api
 3. Print
 
+## Simplest Accessible UX Design
+1. no colours means the site works for colourblind people
+2. text-only means it's great for blind people using voice services to access the internet
+3. a click-through menu means people who need to use custom devices to control their PCs can flick through it quickly
+
 ## Simplest Documentation
 1. https://code.visualstudio.com/Docs/languages/markdown
 1. https://www.uml-diagrams.org/package-diagrams-examples.html
