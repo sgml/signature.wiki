@@ -602,6 +602,16 @@ DNS
 ## Simplest Diagram Tool
 1. https://app.diagrams.net/
 
+
+## Simplest ROI Presentation
+1. https://about.usps.com/what-we-are-doing/pcc-week/pdf/informed-delivery-advanced-presentation-2018.pdf
+
+## Simplest Success Metrics
+1. https://www.usps.com/business/pdf/informed-delivery-year-review.pdf
+
+## Simplest Segmentation
+1. https://www.usps.com/business/pdf/Segmentation_WP.pdf
+
 ## Simplest Domain Specific Language (DSL)
 
 <pre>
