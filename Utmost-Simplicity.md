@@ -388,6 +388,9 @@ END {
 1. Proxy for all assignment/method calls to avoid mocks
 1. Date based IDs for all DOM elements to avoid inline event handlers
 
+# Simplest Brand History
+1. https://about.usps.com/publications/pub100.pdf
+
 ## Simplest SAAS
 * https://cve.mitre.org/
 * https://www.alexa.com/siteinfo/tinyurl.com
