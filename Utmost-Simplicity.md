@@ -58,6 +58,9 @@
 ## Simplest Code Generation
 1. https://sitemap.nuxtjs.org/usage/sitemap-options/
 
+## Simplest Freemium Upselling
+1. https://xml-sitemaps.com/
+
 ## Simplest Affiliate Link Curator
 1. https://www.racketboy.com/retro/the-rarest-most-valuable-xbox-360-games
 
