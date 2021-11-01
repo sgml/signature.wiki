@@ -61,6 +61,9 @@
 ## Simplest Freemium Upselling
 1. https://xml-sitemaps.com/
 
+## Simplest Ad Supported Tooling
+1. https://www.robotstxt.org/
+
 ## Simplest Affiliate Link Curator
 1. https://www.racketboy.com/retro/the-rarest-most-valuable-xbox-360-games
 
