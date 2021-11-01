@@ -583,6 +583,9 @@ DNS
 ## Simplest Sports Site
 * https://www.livesport.com/au/nba/results/
 
+## Simplest Trivia Site
+* https://dailyrapfacts.com/dictionary/
+
 ## Simplest Event Model
 * https://homepages.cwi.nl/~steven/xsltforms/
 * https://homepages.cwi.nl/~steven/forms/examples/xmlcom/clock/clock4b.xhtml
