@@ -796,6 +796,9 @@ Give back something that was stolen: https://tvnewscheck.com/article/tag/locast/
 # Simplest BASF
 https://www.imdb.com/title/tt10648356/ (Tidal Vimeo Dailymotion)
 
+# Simplest Technical Writing
+https://devtut.github.io/git/cherry-picking.html
+
 # Query Architecture 
 
 https://anyonecanlearntocode.com/blog_posts/why-vue-not-react-is-the-new-jquery
