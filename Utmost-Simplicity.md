@@ -569,6 +569,7 @@ Hypertext Application Language (HAL)
 * https://www.slideshare.net/kiphampton/magpie-13369038
 
 ## Simplest Authentication
+* SMS+OTP
 * SQLite user-auth extension: https://www.sqlite.org/src/doc/trunk/ext/userauth/user-auth.txt
 * SQLite AltHTTP daemon: https://sqlite.org/althttpd/doc/trunk/althttpd.md
 
