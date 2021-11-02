@@ -1029,6 +1029,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://www.salesforce.com/blog/2018/12/salesforce-equality-annual-update.html
 
 ## Partner Relationship Management
+* https://appexchangeguides.relayto.com/e/appexchange-partner-program-benefit-value-proposition-eeytpudsqfwza/fN9B6R4H1
 * https://www.salesforce.com/content/dam/web/en_us/www/documents/accelerators/accelerator-library.pdf
 * https://trailhead.salesforce.com/en/content/learn/modules/partner-relationship-management
 * https://trailhead.salesforce.com/en/content/learn/modules/sf_partner_community
