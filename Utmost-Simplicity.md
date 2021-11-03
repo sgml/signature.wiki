@@ -963,8 +963,11 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Dogfooding
 * https://github.com/ChromeDevTools/devtools-frontend/graphs/contributors
 
-# Simplest Data Model
+# Simplest Data Specification
 * https://www.w3.org/TR/tabular-data-model/
+
+# Simplest URL Aggregation
+* https://github.com/haiht24/python3-api-shopping
 
 # Events
 http://backbonejs.org/#Events-stopListening
