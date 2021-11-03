@@ -49,6 +49,9 @@
 ## Simplest Comments API
 1. https://github.com/smashingmagazine/redesign/issues
 
+## Simplest Components API
+1. https://developer.salesforce.com/docs/component-library/documentation/en/lwc/reference_lifecycle_hooks
+
 ## Simplest Commoditization
 1. https://html.com
 
