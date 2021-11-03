@@ -184,6 +184,9 @@
 ## Simplest SEO
 1. https://blog.feedspot.com/fantasy_football_rss_feeds/
 
+## Simplest Server API
+1. https://tiddlywiki.com/static/WebServer.html
+
 ## Simplest Recession Proofing
 1. https://www.ourbeloved.com/
 
