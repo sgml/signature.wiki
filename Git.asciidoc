@@ -122,7 +122,10 @@ Reset the local branch HEAD to the remote branch HEAD
  
 
 ## Cherry pick
-Create branch called misc/foo
+Checkout master
+Create a branch from it called misc/foo
+Cherry pick from develop
+For example:
 
     git fetch # sync to remote
     git checkout misc/foo # change branches
@@ -346,6 +349,8 @@ https://www.kernel.org/pub/software/scm/git/docs/git-checkout.html
 https://stackoverflow.com/questions/30778200/git-cli-commands-for-stage-unstage-hunks-lines-like-sourcetree
 
 https://stackoverflow.com/questions/22297284/create-a-git-diff-of-a-file-from-sourcetree
+
+https://devtut.github.io/git/cherry-picking.html#copying-a-commit-from-one-branch-to-another
 
 https://www.python.org/dev/peps/pep-0103/
 
