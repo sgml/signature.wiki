@@ -969,6 +969,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest URL Aggregation
 * https://github.com/haiht24/python3-api-shopping
 
+# Simplest Plugin Infrastructure
+* https://tiddlywiki.com/static/Community%2520Plugins.html
+
 # Events
 http://backbonejs.org/#Events-stopListening
 
