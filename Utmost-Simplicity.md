@@ -187,6 +187,21 @@
 ## Simplest Server API
 1. https://tiddlywiki.com/static/WebServer.html
 
+## Simplest API Design
+1. http://xims.info/presentations/200801107_tcpw2008-pimp_your_cms_using_webdav_and_perl/
+
+## Simplest FAQ
+1. http://www.webdav.org/other/faq.html
+
+## Simplest Tooling
+1. https://github.com/0ang3el/aem-hacker
+
+## Simplest Protocols
+1. https://www.w3.org/community/rww/wiki/ReadWrite_Protocols
+
+## Simplest Docs
+1. https://pythonawesome.com/a-lightweight-yet-complete-carddav-caldav-server-that-backs-onto-a-git-repository/
+
 ## Simplest Recession Proofing
 1. https://www.ourbeloved.com/
 
