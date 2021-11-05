@@ -182,6 +182,9 @@
 1. https://goldcoincarwash.com/
 
 ## Simplest SEO
+1. https://www.netlingo.com/contact/linktonetlingo.php
+
+## Simplest Content Generation
 1. https://blog.feedspot.com/fantasy_football_rss_feeds/
 
 ## Simplest Server API
