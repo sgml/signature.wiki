@@ -1007,6 +1007,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Plugin Infrastructure
 * https://tiddlywiki.com/static/Community%2520Plugins.html
 
+# Simplest Meta Site
+* https://www.webdesignmuseum.org/web-design-history
+
 # Events
 http://backbonejs.org/#Events-stopListening
 
