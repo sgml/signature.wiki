@@ -485,6 +485,8 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 ## Simplest Stylesheets
 * https://www.w3.org/StyleSheets/base.css
 * http://www.csszengarden.com/013/013.css
+* https://quirksmode.org/quirksmode-new.css
+* https://quirksmode.org/quirksmode.css
 * https://meyerweb.com/eric/css/edge/main.css
 * https://oddmuse.org/wiki/Cascading_Style_Sheet
 * https://stuffandnonsense.co.uk
@@ -493,7 +495,6 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 * https://www.metacrawler.com
 * https://gametz.com
 * https://libre.fm/themes/2014/css/custom.css
-* https://quirksmode.org/quirksmode.css
 
 ## Simplest Typography
 * https://www.etsy.com/market/cardstock_bracelet?max=1
