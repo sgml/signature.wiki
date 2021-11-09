@@ -1,3 +1,38 @@
+## Draft 2k17
+### Rd 1
+gb rb because the passing game is the primary tool and he catches passes well
+### Rd 2
+sea rb because the passing game is the primary tool and he catches passes well
+### Rd 3
+sea qb because he is accurate and they have a balanced attack with two good wrs and a good rb
+### Rd 4
+tb wr because he has a hof qb and he is a pro bowler
+### Rd 5
+ari wr because he has a pro bowl qb and he is a pro bowler
+### Rd 6
+ne te because they have no wrs and a rookie qb
+### Rd 7
+rams d/st because they have a good offense and pro bowlers on defense
+### Rd 8
+atl k because he is accurate and they are not a good redzone offense
+### Rd 9
+no qb because he has a pro bowl wr and a good running back
+### Rd 10
+ari rb because he is a pro bowler, has a pro bowl wr, and a pro bowl qb
+### Rd 11
+ne rb because he has a rookie qb and no good wrs
+### Rd 12
+ne wr because he is the only experienced wr on a weak offense
+### Rd 13
+ny wr because he is the most experienced wr on a mediocre offense
+### Rd 14
+ne d/st because they have a weak offense but are part of a weak division
+### Rd 15
+bal rb because they run the ball more than any other team
+### Rd 16
+jax rb because he is the most experienced rb on a weak offense
+
+
 Best Offenses (QB + WR1 + WR2 + RB)
 =============
 Los Angeles
