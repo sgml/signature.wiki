@@ -1,3 +1,9 @@
+## Full Stack
+* Front-end: ECMA-290
+* Authentication: OTP
+* Authorization: CHMOD
+* Data: CSV
+
 ## UI
 
 * http://v3.jasonsantamaria.com/
