@@ -1,4 +1,4 @@
-## Draft 2k17
+## football 2k21
 ### Rd 1
 gb rb because the passing game is the primary tool and he catches passes well
 ### Rd 2
