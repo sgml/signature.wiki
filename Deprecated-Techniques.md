@@ -333,6 +333,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 * http://sonatype.github.io/nexus-presentations/nexus-oss-advantages.pdf
 
+* https://nolanlawson.com/2016/08/15/the-cost-of-small-modules/
+
 ## UTF-16
 * https://knowledgebase.progress.com/articles/Article/P188708
 * https://www.xml.com/pub/a/2005/06/15/py-xml.html
