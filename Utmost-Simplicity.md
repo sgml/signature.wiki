@@ -139,6 +139,10 @@
 ## Simplest Content
 1. https://nfltraderumors.co/
 
+## Simplest Content Moderation (Pay to Play)
+1. https://www.outkick.com/vip/#pricing
+1. https://www.experts-exchange.com/terms.jsp
+
 ## Simplest Test Suite
 1. https://www-archive.mozilla.org/quality/networking/testing/datatests.html
 
