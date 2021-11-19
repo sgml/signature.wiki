@@ -114,6 +114,8 @@
 ## Simplest Documentation
 1. https://code.visualstudio.com/Docs/languages/markdown
 1. https://www.uml-diagrams.org/package-diagrams-examples.html
+1. https://duktape.org/guide.html
+1. https://knowledge.hubspot.com/get-started/hubspot-glossary
 
 ## Simplest Donation Request
 1. https://gunmemorial.org/donate
@@ -242,6 +244,9 @@
 ## Simplest Querying
 1. JSON + JSONPath
 2. XML + e4x
+
+## Simplest Schema Validation
+1. [json2xml.js](https://gist.github.com/ngs/864302) + [schematron.xsl](http://xml.coverpages.org/Dodds-schematron_xsltuk.html)
 
 ## Simplest Credits
 https://www.imdb.com/title/tt8438530/fullcredits
@@ -449,9 +454,6 @@ https://reactjs.org/docs/composition-vs-inheritance.html
 https://davidwalsh.name/react-force-render
 
 https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal-8-and-php-7
-
-## Simplest Documentation
-https://duktape.org/guide.html
 
 ## Simplest MVC
 https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache.html
