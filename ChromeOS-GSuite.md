@@ -39,6 +39,9 @@ https://support.zoom.us/hc/en-us/articles/201974323-Using-the-Zoom-Chrome-Extens
 * https://en.wikipedia.org/wiki/Pixel_C
 
 # Keyboard Shortcuts
+
+https://support.google.com/docs/answer/181110
+
 https://developers.google.com/web/updates/2019/03/devtools
 
 https://developers.google.com/web/tools/chrome-devtools/shortcuts
