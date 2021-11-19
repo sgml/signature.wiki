@@ -290,7 +290,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Captain Toad
 * Yooka Laylee
 * Luigi's Mansion 3
-* Splatoon
+* Rune Factory 5
+* Fate Extella Link
 * Double Dragon & Kunio-kun: Retro Brawler Bundle
 * Rayman Legends Definitive Edition
 * Hyrule Warriors Definitive Edition
@@ -925,7 +926,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Zero Escape: Virtue's Last Reward
 * Rodea the Sky Soldier
 * Spongebob Hero Pants
-* Rune Factory 4
 * Poochy & Yoshi's Woolly World
 * Frogger 3D
 * Adventure Time: The Secret of the Nameless Kingdom
