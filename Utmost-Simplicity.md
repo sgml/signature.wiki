@@ -246,7 +246,7 @@
 2. XML + e4x
 
 ## Simplest Schema Validation
-1. [json2xml.js](https://gist.github.com/ngs/864302) + [schematron.xsl](http://xml.coverpages.org/Dodds-schematron_xsltuk.html)
+1. [json2xml.js](https://gist.github.com/ngs/864302) + [schematron.xsl](http://xml.coverpages.org/Dodds-schematron_xsltuk.html) OR [jsontron](https://github.com/amer-ali/jsontron)
 
 ## Simplest Credits
 https://www.imdb.com/title/tt8438530/fullcredits
