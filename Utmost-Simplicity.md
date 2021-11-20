@@ -10,10 +10,10 @@
 
 ## Simplest Controllers
 
+1. window.prompt
 1. RegExp
 1. Excel Formulas
 1. Recursion
-1. RewriteRule
 1. SetEnv/UnsetEnv/PassEnv
 1. CSSOM
 1. SMIL
@@ -861,14 +861,15 @@ http://www.donhopkins.com/drupal/node/124
 http://www.donhopkins.com/drupal/node/69
 
 # State
-http://etutorials.org/Macromedia/Fash+remoting.+the+definitive+guide/Part+III+Advanced+Flash+Remoting/Chapter+15.+Flash+Remoting+API/DataGlue+Object/
-http://www.tomkitta.com/guides/flashMX2004.cfm
-https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/mx/binding/utils/BindingUtils.html
-https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/mx/rpc/remoting/RemoteObject.html
-https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/mx/utils/ObjectProxy.html
-https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/fl/data/DataProvider.html
-https://www.adobe.com/devnet/flex/quickstarts/using_data_providers.html
-https://jacksondunstan.com/articles/2439
+* https://developer.mozilla.org/en-US/docs/Web/API/Window/prompt
+* http://etutorials.org/Macromedia/Fash+remoting.+the+definitive+guide/Part+III+Advanced+Flash+Remoting/Chapter+15.+Flash+Remoting+API/DataGlue+Object/
+* http://www.tomkitta.com/guides/flashMX2004.cfm
+* https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/mx/binding/utils/BindingUtils.html
+* https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/mx/rpc/remoting/RemoteObject.html
+* https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/mx/utils/ObjectProxy.html
+* https://help.adobe.com/en_US/FlashPlatform/reference/actionscript/3/fl/data/DataProvider.html
+* https://www.adobe.com/devnet/flex/quickstarts/using_data_providers.html
+* https://jacksondunstan.com/articles/2439
 
 # Game Creation
 * [ActionScript for basic gaming](http://www.brandbyjosh.com/mediasite/p5_actionscript_gaming.pdf)
