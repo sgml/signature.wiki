@@ -223,6 +223,10 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Gunman Clive HD Collection
 * Dust: An Elysian Tail
 * Steamworld Dig
+* Inked: A Tale of Love
+* Unpacking
+* Unmetal
+* Ni No Kuni II: Revenant Kingdom
 * Freedom Planet
 * Angry Video Game Nerd I & II
 * Pool: 8 Ball Billiards
