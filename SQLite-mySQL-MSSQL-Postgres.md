@@ -223,3 +223,9 @@ http://www.cs.sjsu.edu/faculty/kim/nosql/contents/presentation/slides/ScalableSQ
 
 ## NoSQL / NewSQL
 * http://nosql-database.org/
+
+## MMA
+<pre>
+select
+    (regexp_replace(regexp_replace('2021-5-9', '(-)([0-9]$)', '\10\2', 'g'), '(-)([0-9]-)', '\10\2', 'g'))
+</pre>
