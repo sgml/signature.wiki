@@ -228,6 +228,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Inked: A Tale of Love
 * Unpacking
 * Unmetal
+* Cooking Mama: Cookstar
 * Ni No Kuni II: Revenant Kingdom
 * Freedom Planet
 * Angry Video Game Nerd I & II
