@@ -226,6 +226,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * River City Girls
 * Steamworld Dig
 * Inked: A Tale of Love
+* Sayonara Wild Hearts
+* Kunai
+* Raji: An Ancient Epic
 * Unpacking
 * Unmetal
 * Cooking Mama: Cookstar
@@ -247,6 +250,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Hot Wheels
 * The Wonderful 101 Remastered
 * Teenage Mutant Ninja Turtles: Shredder's Revenge
+* Creed Champions
 * Fantasy Strike
 * God Eater 3
 * Mickey Storm and the Cursed Mask
