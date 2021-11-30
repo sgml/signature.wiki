@@ -225,6 +225,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Dust: An Elysian Tail
 * Levelhead
 * River City Girls
+* Plants vs. Zombies: Battle for Neighborville Complete Edition
 * Steamworld Dig
 * Inked: A Tale of Love
 * Sayonara Wild Hearts
@@ -1001,6 +1002,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 ## PS4/Xbox1
 * Marvel's Guardians of the Galaxy
 * Prince of Persia Remastered
+* Nickelodeon All-Star Brawl
 * Scott Pilgrim
 * It Takes Two
 * Monster Hunter: World
