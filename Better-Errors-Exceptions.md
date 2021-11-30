@@ -364,6 +364,10 @@ You need to call an action to update the state properly. Update the data using m
 
 Your property is set in state, but not in a getter. Refresh the page after the change.
 
+## Localhost Flask Server
+>ERROR: graphql endpoint: http://localhost:5000/graphql  status code: 405
+The endpoint defined for the Graphene server is incorrect. Update the corresponding ENV variable to point to the correct endpoint 
+
 ## Localhost NodeJS Server
 >localhost://3000localhost:8000 URLs in the Network panel
 
