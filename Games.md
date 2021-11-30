@@ -304,7 +304,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Luigi's Mansion 3
 * Rune Factory 5
 * Fate Extella Link
-* Double Dragon & Kunio-kun: Retro Brawler Bundle
+* Beat em up Bundle
+* Earth Wars
 * Rayman Legends Definitive Edition
 * Hyrule Warriors Definitive Edition
 * Hob Definitive Edition
@@ -1041,7 +1042,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Celeste
 * Wasteland 2
 * Broken Age
-* Shaq Fu: A Legend Reborn
 * XCOM 2 Collection
 * Valkyria Chronicles 4
 * Shantae: Half-Genie Hero - Ultimate Edition
