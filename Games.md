@@ -25,7 +25,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
 ## PC
 
-* Path of Neo (https://www.ebay.com/itm/183972204906?ViewItem=&item=183972204906)
+* Path of Neo (https://www.ebay.com/sch/i.html?_nkw=path+of+neo&rt=nc&Platform=PC)
 
 
 ## Hardware
