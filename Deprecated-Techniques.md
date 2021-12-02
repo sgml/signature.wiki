@@ -7,6 +7,7 @@
 ## UI
 
 * http://v3.jasonsantamaria.com/
+* http://rickybryant.com/
 * https://foundation.mozilla.org/en/artifacts/
 * https://www.npmjs.com/package/x-tag
 * https://trends.builtwith.com/websitelist/Copyright-Year-1996
