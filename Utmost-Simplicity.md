@@ -270,6 +270,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Generator of a List of RSS Feeds
 1. https://ericgar.com/2009/12/28/xslt-for-opml-to-xhtml-list/
 
+## Simplest Game Tutorial
+1. https://www.pygame.org/docs/tut/MakeGames.html
+
 ## Simplest XML Standard
 1. https://indieweb.org/OPML
 
