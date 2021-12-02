@@ -124,6 +124,12 @@ https://www.amazon.com/hz/wishlist/ls/20LIL81AI8SW2?ref_=wl_share
 
 https://tinyurl.com/yxv67k23
 
+## Consumer
+* https://www.consumerreports.org/mattresses/how-to-score-a-mattress-deal-online-a8109787078/
+
+## Recycler
+* https://www.batteryrecyclersofamerica.com/blog/scrap-battery-prices/
+
 ## Walton Xs
 * https://seatgeek.com/heat-at-kings-tickets/1-2-2022-sacramento-california-golden-1-center/nba/r/5481470
 * https://seatgeek.com/grizzlies-at-kings-tickets/12-26-2021-sacramento-california-golden-1-center/nba/r/5481464
