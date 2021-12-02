@@ -357,6 +357,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Color Scheme
 1. https://amp.dev/documentation/examples/style-layout/dark_mode_toggle/?format=websites
 
+## Simplest Theming Library
+1. https://jqueryui.com/themeroller/
+
 ### Simplest two column layout
 1. https://www.similartech.com/compare/outbrain-vs-zergnet
 
