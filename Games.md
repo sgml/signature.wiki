@@ -263,8 +263,11 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * AVICII Invector
 * Arms
 * Tennis World Tour
+* God Eater 3
+* Mickey Storm and the Cursed Mask
+* Crash Bandicoot N. Sane Trilogy 
+* Ori and the Blind Forest: Definitive Edition
 ### E-Shop
-* Sea of Solitude
 * Street Soccer
 * Starlink Battle for Atlas
 * Gunman Clive HD Collection
@@ -294,8 +297,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Within the Blade
 * Teenage Mutant Ninja Turtles: Shredder's Revenge
 * Fantasy Strike
-* God Eater 3
-* Mickey Storm and the Cursed Mask
 * Neon Abyss
 * Bear With Me: The Lost Robots
 * Implosion
@@ -314,7 +315,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * SteamWorld Heist: Ultimate Edition
 * Owlboy
 * Monster Boy and the Cursed Kingdom 
-* Crash Bandicoot N. Sane Trilogy 
 * Cave Story+
 * Lord  of the Rings: Gollum
 * SparkLite
@@ -324,7 +324,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Hob Definitive Edition
 * Mega Man Zero / ZX Legacy Collection
 * Panzer Paladin
-* Ori and the Blind Forest: Definitive Edition
 * Bastion
 * Shantae
 * Child of Light
