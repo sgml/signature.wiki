@@ -264,6 +264,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Arms
 * Tennis World Tour
 ### E-Shop
+* Sea of Solitude
+* Street Soccer
+* Starlink Battle for Atlas
 * Gunman Clive HD Collection
 * Dust: An Elysian Tail
 * Levelhead
