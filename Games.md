@@ -238,6 +238,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Unmetal
 * Cooking Mama: Cookstar
 * Ni No Kuni II: Revenant Kingdom
+* Yooka Laylee
+* Wonder Boy
+* Kakarot
 * Freedom Planet
 * Angry Video Game Nerd I & II
 * Pool: 8 Ball Billiards
