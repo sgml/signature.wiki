@@ -39,6 +39,9 @@
 1. https://alchetron.com/Doc-Love
 1. https://gyaanipedia.fandom.com/wiki/Doc_Love
 
+## Simplest Commercialization
+1. https://www.mankier.com/1/npm
+ 
 ## Simplest Code
 1. https://en.wikipedia.org/wiki/Foobar
 
@@ -90,6 +93,9 @@
 
 ## Simplest Accessible UX
 1. https://www.w3.org/TR/wai-aria-practices/examples/disclosure/disclosure-faq.html
+
+## Simplest Accessibility Golden Rule
+1. https://www.w3.org/WAI/wcag-curric/gid10-0.htm
 
 ## Simplest FAQ
 1. https://www.w3.org/Help/about-redesign
