@@ -224,11 +224,50 @@ http://www.amazon.com/dp/B0001VNNE8/
 Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
+### Physical
+* Astral Chain
+* Crash 4
+* Plants vs. Zombies: Battle for Neighborville Complete Edition
+* Cooking Mama: Cookstar
+* Ni No Kuni II: Revenant Kingdom
+* Yooka Laylee
+* Kakarot
+* Moto Racer 4
+* Brothers: A Tale of Two Sons
+* Aragami
+* Rocket League
+* Trials of Mana
+* Project Highrise Architect Edition
+* Sphinx and the Cursed Mummy
+* Legend of Kay Anniversary
+* NBA 2K Playgrounds 2
+* Ys Origin 
+* Captain Toad
+* Yooka Laylee
+* Luigi's Mansion 3
+* Rune Factory 5
+* Fate Extella Link
+* Rayman Legends Definitive Edition
+* Hyrule Warriors Definitive Edition
+* Sniper Elite III
+* New Super Mario Bros. U Deluxe
+* Animal Crossing: New Horizons
+* The Outer Worlds
+* XIII
+* Hot Wheels
+* The Wonderful 101 Remastered
+* Creed Champions
+* Kirby Fighters 2
+* Kirby and the Forgotten Land
+* Persona 5 Strikers
+* AVICII Invector
+* Arms
+* Tennis World Tour
+### E-Shop
 * Gunman Clive HD Collection
 * Dust: An Elysian Tail
 * Levelhead
 * River City Girls
-* Plants vs. Zombies: Battle for Neighborville Complete Edition
 * Steamworld Dig
 * Inked: A Tale of Love
 * Sayonara Wild Hearts
@@ -236,11 +275,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Raji: An Ancient Epic
 * Unpacking
 * Unmetal
-* Cooking Mama: Cookstar
-* Ni No Kuni II: Revenant Kingdom
-* Yooka Laylee
 * Wonder Boy
-* Kakarot
 * Freedom Planet
 * Angry Video Game Nerd I & II
 * Pool: 8 Ball Billiards
@@ -254,25 +289,14 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Steven Universe: Unleash the Light
 * Knockout City
 * Within the Blade
-* XIII
-* Hot Wheels
-* The Wonderful 101 Remastered
 * Teenage Mutant Ninja Turtles: Shredder's Revenge
-* Creed Champions
 * Fantasy Strike
 * God Eater 3
 * Mickey Storm and the Cursed Mask
-* Kirby Fighters 2
-* Kirby and the Forgotten Land
-* Persona 5 Strikers
-* AVICII Invector
 * Neon Abyss
-* Arms
 * Bear With Me: The Lost Robots
 * Implosion
 * AeternoBlade II: Director's Rewind
-* Brothers: A Tale of Two Sons
-* Aragami
 * Thief Simulator
 * Inside
 * Mark of the Ninja Remastered
@@ -281,60 +305,31 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Samurai Jack: Battle Through Time
 * Kaze and the Wild Masks
 * Dragon Quest Builders
-* Rocket League
-* Dead by Daylight
-* Trials of Mana
 * The Turing Test
 * The End is Nigh
-* Astral Chain
 * Pumpkin Jack
 * SteamWorld Heist: Ultimate Edition
 * Owlboy
 * Monster Boy and the Cursed Kingdom 
 * Crash Bandicoot N. Sane Trilogy 
 * Cave Story+
-* Raji: An Ancient Epic
 * Lord  of the Rings: Gollum
-* Final Fantasy Crystal Chronicles
-* Crash 4
-* Tennis World Tour
 * SparkLite
-* Moto Racer 4
-* Project Highrise Architect Edition
-* Sphinx and the Cursed Mummy
-* Legend of Kay Anniversary
-* NBA 2K Playgrounds 2
 * Shovel Knight: Treasure Trove
-* Ys Origin 
-* Captain Toad
-* Yooka Laylee
-* Luigi's Mansion 3
-* Rune Factory 5
-* Fate Extella Link
 * Beat em up Bundle
 * Earth Wars
-* Rayman Legends Definitive Edition
-* Hyrule Warriors Definitive Edition
 * Hob Definitive Edition
 * Mega Man Zero / ZX Legacy Collection
-* Sniper Elite III
 * Panzer Paladin
 * Ori and the Blind Forest: Definitive Edition
-* Collection of Mana
 * Bastion
 * Shantae
 * Child of Light
 * Spiritfarer
-* DC Universe Online
 * Kirby Star Allies
-* Super Mario Maker 2
-* New Super Mario Bros. U Deluxe
-* Animal Crossing: New Horizons
-* The Outer Worlds
 
 
 ## WII U
-
 * Pac-Man and the Ghostly Adventures 2
 * Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
 * Project Zero: Maiden of Black Water
