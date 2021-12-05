@@ -230,10 +230,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Plants vs. Zombies: Battle for Neighborville Complete Edition
 * Cooking Mama: Cookstar
 * Ni No Kuni II: Revenant Kingdom
-* Yooka Laylee
 * Kakarot
 * Moto Racer 4
-* Aragami
 * Rocket League
 * Trials of Mana
 * Project Highrise Architect Edition
@@ -248,7 +246,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Fate Extella Link
 * Rayman Legends Definitive Edition
 * Hyrule Warriors Definitive Edition
-* Sniper Elite III
 * New Super Mario Bros. U Deluxe
 * Animal Crossing: New Horizons
 * The Outer Worlds
@@ -256,7 +253,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Hot Wheels
 * The Wonderful 101 Remastered
 * Creed Champions
-* Kirby Fighters 2
 * Kirby and the Forgotten Land
 * Persona 5 Strikers
 * AVICII Invector
@@ -268,8 +264,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Ori and the Blind Forest: Definitive Edition
 ### E-Shop
 * Brothers: A Tale of Two Sons
-* Street Soccer
+* Kirby Fighters 2
 * Starlink Battle for Atlas
+* Street Soccer
 * Gunman Clive HD Collection
 * Dust: An Elysian Tail
 * Levelhead
