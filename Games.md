@@ -225,13 +225,15 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 ### Physical
+* Captain Toad
+* Yooka Laylee
+* Luigi's Mansion 3
+* Kakarot
 * Astral Chain
 * Crash 4
 * Plants vs. Zombies: Battle for Neighborville Complete Edition
 * Cooking Mama: Cookstar
 * Ni No Kuni II: Revenant Kingdom
-* Kakarot
-* Moto Racer 4
 * Rocket League
 * Trials of Mana
 * Project Highrise Architect Edition
@@ -239,9 +241,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Legend of Kay Anniversary
 * NBA 2K Playgrounds 2
 * Ys Origin 
-* Captain Toad
-* Yooka Laylee
-* Luigi's Mansion 3
 * Rune Factory 5
 * Fate Extella Link
 * Rayman Legends Definitive Edition
@@ -250,7 +249,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Animal Crossing: New Horizons
 * Hot Wheels
 * The Wonderful 101 Remastered
-* Creed Champions
 * Kirby and the Forgotten Land
 * AVICII Invector
 * Arms
@@ -260,11 +258,11 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Crash Bandicoot N. Sane Trilogy 
 * Ori and the Blind Forest: Definitive Edition
 ### E-Shop
-* Super Kirby Clash
 * Journey to the Savage Planet
 * Brothers: A Tale of Two Sons
 * Kirby Fighters 2
 * Starlink Battle for Atlas
+* Moto Racer 4
 * Street Soccer
 * Gunman Clive HD Collection
 * Dust: An Elysian Tail
@@ -999,9 +997,10 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Amazing Spider-Man
 
 ## PS4/Xbox1
+* Psychonauts 2
 * Marvel's Guardians of the Galaxy
+* Creed Champions
 * Prince of Persia Remastered
-* Nickelodeon All-Star Brawl
 * Scott Pilgrim
 * It Takes Two
 * Monster Hunter: World
@@ -1018,7 +1017,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Foregone
 * Star Wars: Squadrons
 * Jedi Fallen Order
-* Nier: Automata
 * Final Fantasy Type-0 HD
 * Trine: Ultimate Collection
 * Mafia: Trilogy
@@ -1062,7 +1060,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Control
 * Metro Exodus
 * Sherlock Holmes: Crimes & Punishments
-* Psychonauts 2
 * System Shock
 * Vampire: The Masquerade – Bloodlines 2
 * Ace Combat 7: Skies Unknown
