@@ -254,7 +254,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * The Wonderful 101 Remastered
 * Creed Champions
 * Kirby and the Forgotten Land
-* Persona 5 Strikers
 * AVICII Invector
 * Arms
 * Tennis World Tour
