@@ -248,7 +248,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Hyrule Warriors Definitive Edition
 * New Super Mario Bros. U Deluxe
 * Animal Crossing: New Horizons
-* The Outer Worlds
 * XIII
 * Hot Wheels
 * The Wonderful 101 Remastered
