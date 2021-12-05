@@ -233,7 +233,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Yooka Laylee
 * Kakarot
 * Moto Racer 4
-* Brothers: A Tale of Two Sons
 * Aragami
 * Rocket League
 * Trials of Mana
@@ -268,6 +267,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Crash Bandicoot N. Sane Trilogy 
 * Ori and the Blind Forest: Definitive Edition
 ### E-Shop
+* Brothers: A Tale of Two Sons
 * Street Soccer
 * Starlink Battle for Atlas
 * Gunman Clive HD Collection
