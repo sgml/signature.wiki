@@ -263,6 +263,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Crash Bandicoot N. Sane Trilogy 
 * Ori and the Blind Forest: Definitive Edition
 ### E-Shop
+* Super Kirby Clash
 * Brothers: A Tale of Two Sons
 * Kirby Fighters 2
 * Starlink Battle for Atlas
