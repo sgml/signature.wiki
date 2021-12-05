@@ -262,6 +262,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Ori and the Blind Forest: Definitive Edition
 ### E-Shop
 * Super Kirby Clash
+* Journey to the Savage Planet
 * Brothers: A Tale of Two Sons
 * Kirby Fighters 2
 * Starlink Battle for Atlas
