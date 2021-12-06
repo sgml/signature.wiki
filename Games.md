@@ -230,9 +230,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * AeternoBlade II
 * New Super Mario Bros. U Deluxe
 * Oddworld: Stranger's Wrath
-* Zoids Wild
 * Captain Toad
-* Yooka Laylee
 * Luigi's Mansion 3
 * Kakarot
 * Astral Chain
@@ -256,6 +254,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * God Eater 3
 ### E-Shop
 * Journey to the Savage Planet
+* Yooka Laylee
 * Ori and the Blind Forest: Definitive Edition
 * Brothers: A Tale of Two Sons
 * Kirby Fighters 2
