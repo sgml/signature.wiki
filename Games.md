@@ -226,6 +226,10 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 ### Physical
 * The Wonderful 101 Remastered
+* Chronos: Before The Ashes
+* AeternoBlade II: Director's Rewind
+* Oddworld: Stranger's Wrath
+* Zoids Wild
 * Captain Toad
 * Yooka Laylee
 * Luigi's Mansion 3
@@ -289,7 +293,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Neon Abyss
 * Bear With Me: The Lost Robots
 * Implosion
-* AeternoBlade II: Director's Rewind
 * Thief Simulator
 * Inside
 * Mark of the Ninja Remastered
