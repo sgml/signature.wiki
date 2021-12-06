@@ -225,6 +225,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 ### Physical
+* The Wonderful 101 Remastered
 * Captain Toad
 * Yooka Laylee
 * Luigi's Mansion 3
@@ -234,9 +235,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Plants vs. Zombies: Battle for Neighborville Complete Edition
 * Cooking Mama: Cookstar
 * Ni No Kuni II: Revenant Kingdom
-* Rocket League
 * Trials of Mana
-* Project Highrise Architect Edition
 * Sphinx and the Cursed Mummy
 * Legend of Kay Anniversary
 * NBA 2K Playgrounds 2
@@ -248,17 +247,13 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * New Super Mario Bros. U Deluxe
 * Animal Crossing: New Horizons
 * Hot Wheels
-* The Wonderful 101 Remastered
 * Kirby and the Forgotten Land
 * AVICII Invector
 * Arms
-* Tennis World Tour
 * God Eater 3
-* Mickey Storm and the Cursed Mask
-* Crash Bandicoot N. Sane Trilogy 
-* Ori and the Blind Forest: Definitive Edition
 ### E-Shop
 * Journey to the Savage Planet
+* Ori and the Blind Forest: Definitive Edition
 * Brothers: A Tale of Two Sons
 * Kirby Fighters 2
 * Starlink Battle for Atlas
@@ -1000,9 +995,14 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Psychonauts 2
 * Marvel's Guardians of the Galaxy
 * Creed Champions
+* Tennis World Tour
 * Prince of Persia Remastered
+* Brawlout
+* Rocket League
 * Scott Pilgrim
 * It Takes Two
+* Mickey Storm and the Cursed Mask
+* Crash Bandicoot N. Sane Trilogy 
 * Monster Hunter: World
 * One Piece Pirate Warriors 4
 * Monster Boy and the Cursed Kingdom
