@@ -1000,7 +1000,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Marvel's Guardians of the Galaxy
 * Creed Champions
 * Hot Wheels Unleashed
-* Tennis World Tour
+* AO Tennis 2
 * Prince of Persia Remastered
 * Brawlout
 * Rocket League
