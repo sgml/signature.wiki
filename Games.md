@@ -262,6 +262,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Brothers: A Tale of Two Sons
 * Kirby Fighters 2
 * Starlink Battle for Atlas
+* EverSpace
 * Moto Racer 4
 * Street Soccer
 * Gunman Clive HD Collection
