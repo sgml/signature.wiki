@@ -251,7 +251,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Hyrule Warriors Definitive Edition
 * New Super Mario Bros. U Deluxe
 * Animal Crossing: New Horizons
-* Hot Wheels
 * Kirby and the Forgotten Land
 * AVICII Invector
 * Arms
@@ -1000,6 +999,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Psychonauts 2
 * Marvel's Guardians of the Galaxy
 * Creed Champions
+* Hot Wheels Unleashed
 * Tennis World Tour
 * Prince of Persia Remastered
 * Brawlout
