@@ -225,6 +225,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 ### Physical
+* Journey to the Savage Planet
 * The Wonderful 101 Remastered
 * Chronos: Before The Ashes
 * AeternoBlade II
@@ -236,7 +237,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Astral Chain
 * Crash 4
 * Plants vs. Zombies: Battle for Neighborville Complete Edition
-* Cooking Mama: Cookstar
 * Ni No Kuni II: Revenant Kingdom
 * Trials of Mana
 * Sphinx and the Cursed Mummy
@@ -253,7 +253,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Arms
 * God Eater 3
 ### E-Shop
-* Journey to the Savage Planet
 * Yooka Laylee
 * Ori and the Blind Forest: Definitive Edition
 * Brothers: A Tale of Two Sons
