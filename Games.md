@@ -227,8 +227,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### Physical
 * The Wonderful 101 Remastered
 * Chronos: Before The Ashes
-* AeternoBlade II: Director's Rewind
-* New Super Mario Bros. U
+* AeternoBlade II
+* New Super Mario Bros. U Deluxe
 * Oddworld: Stranger's Wrath
 * Zoids Wild
 * Captain Toad
