@@ -253,27 +253,27 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Arms
 * God Eater 3
 ### E-Shop
-* Yooka Laylee
-* Ori and the Blind Forest: Definitive Edition
-* Brothers: A Tale of Two Sons
-* Kirby Fighters 2
 * Starlink Battle for Atlas
 * EverSpace
+* River City Girls
+* Yooka Laylee
+* Ori and the Blind Forest: Definitive Edition
+* Freedom Planet
+* Wonder Boy
+* Raji: An Ancient Epic
+* Brothers: A Tale of Two Sons
+* Kirby Fighters 2
 * Moto Racer 4
 * Street Soccer
 * Gunman Clive HD Collection
 * Dust: An Elysian Tail
 * Levelhead
-* River City Girls
 * Steamworld Dig
 * Inked: A Tale of Love
 * Sayonara Wild Hearts
 * Kunai
-* Raji: An Ancient Epic
 * Unpacking
 * Unmetal
-* Wonder Boy
-* Freedom Planet
 * Angry Video Game Nerd I & II
 * Pool: 8 Ball Billiards
 * Golf Story
