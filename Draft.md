@@ -36,7 +36,7 @@ jax rb because he is the most experienced rb on a weak offense
 * Replace WR1 with the top WR from another team where the TE gets the most targets
 * Replace WR2 with an undrafted top TE
 * Replace RB1 with an undrafted rookie RB
-* Replace RB2 with a veteran RB2 that gets redzone touches and catches passes
+* Replace RB2 with a veteran RB2 that catches passes
 
 ## Bye Week
 * Replace Defense with a bad defense facing a bad offense
