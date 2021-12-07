@@ -626,6 +626,7 @@ Hypertext Application Language (HAL)
 
 ## Simplest Authentication
 * SMS+OTP
+* htpasswd+bcrypt: https://httpd.apache.org/docs/2.4/misc/password_encryptions.html
 * SQLite user-auth extension: https://www.sqlite.org/src/doc/trunk/ext/userauth/user-auth.txt
 * SQLite AltHTTP daemon: https://sqlite.org/althttpd/doc/trunk/althttpd.md
 
