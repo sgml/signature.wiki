@@ -256,10 +256,11 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Starlink Battle for Atlas
 * EverSpace
 * River City Girls
+* Beat em up Bundle
+* Earth Wars
 * Yooka Laylee
 * Ori and the Blind Forest: Definitive Edition
 * Freedom Planet
-* Wonder Boy
 * Raji: An Ancient Epic
 * Brothers: A Tale of Two Sons
 * Kirby Fighters 2
@@ -304,13 +305,12 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Pumpkin Jack
 * SteamWorld Heist: Ultimate Edition
 * Owlboy
+* Wonder Boy
 * Monster Boy and the Cursed Kingdom 
 * Cave Story+
 * Lord  of the Rings: Gollum
 * SparkLite
 * Shovel Knight: Treasure Trove
-* Beat em up Bundle
-* Earth Wars
 * Hob Definitive Edition
 * Mega Man Zero / ZX Legacy Collection
 * Panzer Paladin
