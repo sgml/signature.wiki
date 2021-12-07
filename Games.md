@@ -229,7 +229,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * The Wonderful 101 Remastered
 * Chronos: Before The Ashes
 * AeternoBlade II
-* New Super Mario Bros. U Deluxe
+* Bowser's Fury
 * Oddworld: Stranger's Wrath
 * Captain Toad
 * Luigi's Mansion 3
@@ -258,9 +258,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * River City Girls
 * Beat em up Bundle
 * Earth Wars
+* Freedom Planet
 * Yooka Laylee
 * Ori and the Blind Forest: Definitive Edition
-* Freedom Planet
 * Raji: An Ancient Epic
 * Brothers: A Tale of Two Sons
 * Kirby Fighters 2
@@ -316,8 +316,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Panzer Paladin
 * Bastion
 * Shantae
-* Child of Light
-* Spiritfarer
 * Kirby Star Allies
 
 
