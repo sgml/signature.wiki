@@ -32,6 +32,10 @@ bal rb because they run the ball more than any other team
 ### Rd 16
 jax rb because he is the most experienced rb on a weak offense
 
+## Trades
+* Replace WR2 with slot WR3 with the most targets
+* Replace WR3 with a TE
+* Replace injured RB with an RB on a team that targets the TE the most
 
 Best Offenses (QB + WR1 + WR2 + RB)
 =============
