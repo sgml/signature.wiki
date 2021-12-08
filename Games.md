@@ -259,6 +259,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Beat em up Bundle
 * Earth Wars
 * Freedom Planet
+* Marvel Ultimate Alliance 3: The Black Order
 * Yooka Laylee
 * Ori and the Blind Forest: Definitive Edition
 * Raji: An Ancient Epic
