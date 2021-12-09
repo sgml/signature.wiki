@@ -8,6 +8,9 @@
 
 >JavaScript Object Notation [JSON] is another example of a scalable language. Specifically, JSON provides for standalone use of a declarative subset of the literal declaration syntax from the JavaScript language. Standardization of language subsets can facilitate simple models for Web publishing, while providing for integration with more powerful language variants when necessary.
 
+## Simplest Reason to Say No
+1. You can't guarantee anything 100%
+
 ## Simplest Controllers
 
 1. window.prompt
