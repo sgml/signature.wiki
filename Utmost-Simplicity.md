@@ -210,7 +210,7 @@
 1. https://tiddlywiki.com/static/WebServer.html
 
 ## Simplest API Design
-1. http://xims.info/presentations/200801107_tcpw2008-pimp_your_cms_using_webdav_and_perl/
+1. move from http to queuing events with args
 
 ## Simplest FAQ
 1. http://www.webdav.org/other/faq.html
