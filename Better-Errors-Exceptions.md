@@ -110,6 +110,12 @@ Confirm it is installed:
 
     npm list | grep serverless
 
+>SQL Constraint Violation
+
+XRef the metadata to make sure the any key/value pairs that reference other tables is valid
+
+Remove manually entered metadata which may fail silently
+
 >SQLAlchemy Invalidrequesterror: 
 
 Fix the constructor call that references the table class to use named parameters
