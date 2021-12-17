@@ -42,6 +42,9 @@
 * http://dbtune.org/magnatune/
 * https://www.w3.org/RDF/Validator/
 
+## ECMAScript 4
+* http://archives.ecma-international.org/2006/misc/es4lang-Jan06.pdf
+
 ## E4X
 * https://www-archive.mozilla.org/js/language/ECMA-357.pdf
 * https://github.com/eligrey/e4x.js/
