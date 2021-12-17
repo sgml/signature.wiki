@@ -570,8 +570,8 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 * https://metacpan.org/release/Devel-REPL/source/lib/Devel/REPL.pm
 * https://rosettacode.org/wiki/Interactive_programming#Tcl
 
-## Simplest Protocol
-* https://www.npmjs.com/package/icmp
+## Simplest Product Marketing
+* Thin Mints = snack + family + uniforms
 
 ## Simplest Source Code Contributor's Guide
 https://github.com/apache/maven/blob/master/CONTRIBUTING.md
