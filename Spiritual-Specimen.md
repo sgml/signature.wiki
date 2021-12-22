@@ -8,6 +8,8 @@
 
 >Strengthen the limp hands and steady the feeble knees!
 
+## Ambidexterity
+
 >Be sharp! Attack on the right, or parry to your left, wherever you point your sword
 
 ## Nutrition
