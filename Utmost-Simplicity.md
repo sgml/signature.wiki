@@ -79,6 +79,9 @@
 ## Simplest Partner Specific Ad Layout
 1. https://css-tricks.com/
 
+## Simplest Pitch
+>Biodapt, Inc. manufactures performance prosthetics and adaptive equipment. The Company offers products including high impact multi-sport knee prosthetics. Biodapt provides products designed for active use in sports such as motocross, snocross, boarding, biking, weight training, and waterskiing.
+
 ## Simplest Social Capital Exchange
 1. https://www.gametz.com
 
