@@ -18,12 +18,14 @@
 
 >Do not make unlawful the wholesome things which God has made lawful for you
 
+>The mandrakes have given a fragrance, and all our fruits, new ones and old ones, my beloved, I have kept for you upon our gates
+
 ## Limiting-Stress-Elimination Hypothesis
 >what remains of this wrath you wear as an ornament
 
 >Therefore, remove anger from your heart; and keep from harming your body
 
->For my loins are full of burning pain
+>When the day's cool breeze comes up and the shadows lengthen, I will get myself to the mountain of myrrh, to the hill of frankincense
 
 ## Focus
 >She gathers her strength around her
@@ -43,4 +45,8 @@
 
 ## Discipline
 
->The one that detests discipline hates his soul and the one that hears correction possesses wisdom.
+>The one that detests discipline hates his soul and the one that hears correction possesses wisdom
+
+## Pain Tolerance
+
+>I am worn out and weak, moaning and in distress
