@@ -34,3 +34,5 @@
 
 ## Discipline
 >weighed on the scales and found lacking
+
+>The one that detests discipline hates his soul and the one that hears correction possesses wisdom.
