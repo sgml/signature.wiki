@@ -1,0 +1,24 @@
+## Core Work
+>his power in the muscles of his belly
+>his belly the work of ivory on the blowing of sapphire
+>For my loins are full of burning pain
+
+## Self-Expression
+>what remains of this wrath you wear as an ornament
+>Therefore, remove anger from your heart; and keep from harming your body
+>weighed on the scales and found lacking
+
+## Focus
+>She gathers her strength around her
+>Be sharp! Attack on the right, or parry to your left, wherever you point your sword
+
+## Planning
+>You provide a broad path for my feet
+>You are to differentiate between what's sacred and common
+>Do not make unlawful the wholesome things which God has made lawful for you
+
+## Grooming
+>On the seventh day they must shave off all their hair
+
+## Rest
+>Those who will rise early and are late to sit down eating bread, in sorrows, are worthless
