@@ -3,7 +3,10 @@
 >his belly the work of ivory on the blowing of sapphire
 >For my loins are full of burning pain
 
-## Self-Expression
+## Leg Work
+>his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
+
+## Heart on your sleeve
 >what remains of this wrath you wear as an ornament
 >Therefore, remove anger from your heart; and keep from harming your body
 >weighed on the scales and found lacking
