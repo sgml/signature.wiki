@@ -27,6 +27,8 @@
 
 >When the day's cool breeze comes up and the shadows lengthen, I will get myself to the mountain of myrrh, to the hill of frankincense
 
+>And make a fragrant blend of incense, the work of a perfumer. It is to be salted and pure and sacred
+
 ## Focus
 >She gathers her strength around her
 
