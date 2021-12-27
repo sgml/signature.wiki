@@ -8,6 +8,9 @@
 
 >Strengthen the limp hands and steady the feeble knees!
 
+## Dancing
+>Come back! Come back, young woman from Shulam! Come back! Come back so that we may look at you! Why do you look at me, the young woman from Shulam, as you look at the dance of Mahanaim?
+
 ## Ambidexterity
 
 >Be sharp! Attack on the right, or parry to your left, wherever you point your sword
@@ -37,7 +40,7 @@
 
 >You are to differentiate between what's sacred and common
 
->And this book of the Law shall not depart from your mouth, but you shall be attending to it by night and by day, and you shall keep and you shall do all that is written in it, that you will prosper and you will be successful
+>Does an axe raise itself above the one who swings it? Does a saw boast over him who saws with it? It would be like a rod waving the one who lifts it, or a staff lifting him who is not wood!
 
 ## Grooming
 
@@ -50,6 +53,8 @@
 ## Discipline
 
 >The one that detests discipline hates his soul and the one that hears correction possesses wisdom
+
+>And this book of the Law shall not depart from your mouth, but you shall be attending to it by night and by day, and you shall keep and you shall do all that is written in it, that you will prosper and you will be successful
 
 ## Pain Tolerance
 
