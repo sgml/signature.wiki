@@ -37,6 +37,8 @@
 
 >You are to differentiate between what's sacred and common
 
+>And this book of the Law shall not depart from your mouth, but you shall be attending to it by night and by day, and you shall keep and you shall do all that is written in it, that you will prosper and you will be successful
+
 ## Grooming
 
 >On the seventh day they must shave off all their hair
