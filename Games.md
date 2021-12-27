@@ -253,6 +253,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Arms
 * God Eater 3
 ### E-Shop
+* Blue Fire
 * Starlink Battle for Atlas
 * EverSpace
 * River City Girls
