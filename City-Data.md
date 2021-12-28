@@ -141,3 +141,5 @@ https://tinyurl.com/yxv67k23
 
 ### H.S
 * Jack Britt 
+
+* https://www.schooldigger.com/go/CA/schools/2361004002/school.aspx
