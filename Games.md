@@ -226,6 +226,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 ### Physical
 * Journey to the Savage Planet
+* The Forgotten City
 * The Wonderful 101 Remastered
 * Chronos: Before The Ashes
 * AeternoBlade II
