@@ -58,4 +58,6 @@
 
 ## Pain Tolerance
 
+>You will sweat all your life to earn a living; you were made out of soil, and you will once again turn into soil.
+
 >I am worn out and weak, moaning and in distress
