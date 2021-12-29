@@ -259,6 +259,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Bastion
 * Starlink Battle for Atlas
 * Asphalt 9: Legends
+* Fast RMX
 * 99 Vidas Definitive Edition
 * RWBY: Grimm Eclipse - Definitive Edition
 * Hob: Definitive Edition
