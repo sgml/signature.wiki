@@ -254,9 +254,11 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Arms
 * God Eater 3
 ### E-Shop
+* The Touryst
 * Blue Fire
 * Bastion
 * Starlink Battle for Atlas
+* Asphalt 9: Legends
 * 99 Vidas Definitive Edition
 * RWBY: Grimm Eclipse - Definitive Edition
 * Hob: Definitive Edition
