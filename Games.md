@@ -226,7 +226,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 ### Physical
 * Journey to the Savage Planet
-* The Forgotten City
 * The Wonderful 101 Remastered
 * Chronos: Before The Ashes
 * AeternoBlade II
@@ -999,6 +998,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Marvel's Guardians of the Galaxy
 * Creed Champions
 * Injustice 2 - Legendary Edition
+* The Forgotten City
 * Hot Wheels Unleashed
 * Prince of Persia Remastered
 * Brawlout
