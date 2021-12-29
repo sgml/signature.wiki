@@ -998,6 +998,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Psychonauts 2
 * Marvel's Guardians of the Galaxy
 * Creed Champions
+* Injustice 2 - Legendary Edition
 * Hot Wheels Unleashed
 * Prince of Persia Remastered
 * Brawlout
@@ -1005,9 +1006,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Scott Pilgrim
 * It Takes Two
 * Mickey Storm and the Cursed Mask
-* Crash Bandicoot N. Sane Trilogy 
 * Monster Hunter: World
-* One Piece Pirate Warriors 4
 * Monster Boy and the Cursed Kingdom
 * Nier Automata
 * Ghostrunner
@@ -1029,7 +1028,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Shadow of the Tomb Raider
 * Rise of the Tomb Raider
 * One Punch Man: A Hero Nobody Knows
-* Fallout 4
 * Control
 * RAD
 * Tropico 6
@@ -1058,8 +1056,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Styx: Shards of Darkness
 * Gravel
 * Zoo Tycoon
-* Resident Evil 2
-* Devil May Cry 5
 * Control
 * Metro Exodus
 * Sherlock Holmes: Crimes & Punishments
