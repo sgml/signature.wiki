@@ -248,6 +248,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Fate Extella Link
 * Rayman Legends Definitive Edition
 * Hyrule Warriors Definitive Edition
+* Hyrule Warriors Age of Calamity
 * Animal Crossing: New Horizons
 * Kirby and the Forgotten Land
 * AVICII Invector
