@@ -263,6 +263,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * 99 Vidas Definitive Edition
 * RWBY: Grimm Eclipse - Definitive Edition
 * Hob: Definitive Edition
+* CrossCode
+* Spiritfarer
+* Sakuna: Of Rice and Ruin
 * EverSpace
 * River City Girls
 * Beat em up Bundle
