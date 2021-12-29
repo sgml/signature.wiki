@@ -258,6 +258,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Blue Fire
 * Bastion
 * Starlink Battle for Atlas
+* 99 Vidas Definitive Edition
+* RWBY: Grimm Eclipse - Definitive Edition
+* Hob: Definitive Edition
 * EverSpace
 * River City Girls
 * Beat em up Bundle
@@ -316,11 +319,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Lord  of the Rings: Gollum
 * SparkLite
 * Shovel Knight: Treasure Trove
-* Hob Definitive Edition
 * Mega Man Zero / ZX Legacy Collection
 * Panzer Paladin
-* Bastion
-* Shantae
 * Kirby Star Allies
 
 
@@ -985,7 +985,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 ## 3DS eShop
 * escapeVektor
 * Moon Chronicles
-* Shantae and the Pirate's Curse
 * Monster Shooter
 * Starship Damry
 * Code of Princess
