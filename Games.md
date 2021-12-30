@@ -267,7 +267,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Spiritfarer
 * Sakuna: Of Rice and Ruin
 * Yooka-Laylee and the Impossible Lair
-* Catherine: Full Body
 * Blazing Chrome
 * Ion Fury
 * EverSpace
