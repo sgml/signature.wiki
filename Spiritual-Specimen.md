@@ -19,6 +19,8 @@
 
 >weighed on the scales and found lacking
 
+>Yeshua said to them, “My personal food is that I do the will of him who has sent me and finish His work
+
 >Do not make unlawful the wholesome things which God has made lawful for you
 
 >The mandrakes have given a fragrance, and all our fruits, new ones and old ones, my beloved, I have kept for you upon our gates
@@ -52,6 +54,7 @@
 
 ## Discipline
 
+
 >The one that detests discipline hates his soul and the one that hears correction possesses wisdom
 
 >And this book of the Law shall not depart from your mouth, but you shall be attending to it by night and by day, and you shall keep and you shall do all that is written in it, that you will prosper and you will be successful
@@ -61,3 +64,7 @@
 >You will sweat all your life to earn a living; you were made out of soil, and you will once again turn into soil.
 
 >I am worn out and weak, moaning and in distress
+
+>My tears have been food for me by day and by night, while they have been saying to me every day, "Where is your God?"
+
+>I sigh when food is put before me, and my groans pour out like water.
