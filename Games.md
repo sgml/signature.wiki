@@ -266,6 +266,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * CrossCode
 * Spiritfarer
 * Sakuna: Of Rice and Ruin
+* Toree 3D
+* Eastward
 * Yooka-Laylee and the Impossible Lair
 * Blazing Chrome
 * Ion Fury
