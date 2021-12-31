@@ -164,6 +164,9 @@
 ## Simplest Test Suite
 1. https://www-archive.mozilla.org/quality/networking/testing/datatests.html
 
+## Simple URL Template
+1. https://www.zabasearch.com/people/barack+obama/chicago+il/
+
 ## Simplest Full Text Search
 1. https://tools.ietf.org/rfc/rfc5147.txt
 
