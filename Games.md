@@ -922,6 +922,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Midway Arcade Treasures
 
 ## 3DS
+* Shakedown: Hawaii
 * Mario & Luigi: Dream Team
 * FIFA 13
 * Lego Jurassic World
@@ -939,7 +940,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Skylanders SuperChargers Racing
 * Disney Planes: Fire & Rescue
 * Yo-kai Watch Blasters
-* Shakedown Hawaii
 * Fantasy Life
 * Zero Escape: Virtue's Last Reward
 * Rodea the Sky Soldier
@@ -967,7 +967,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Power Rangers Super Megaforce
 * Pokémon Rumble Blast
 * Sonic Lost World
-* Shakedown: Hawaii
 * Deca Sports Extreme
 * Detective Pikachu
 * Super Mario Maker
