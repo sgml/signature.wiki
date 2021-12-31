@@ -1111,6 +1111,8 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 ## Xbox1
 https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLive&numberOfPlayers=CoopSupportLocal&category=
 * Battletoads
+* The Artful Escape
+* Sable
 * Nier Automata Become as Gods Edition
 * Disneyland Adventures
 * Ori and the Blind Forest
@@ -1122,10 +1124,8 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * Fernz Gate
 * Just Cause 4
 * Halo Wars 2
-* Battletoads
 * Streets of Rage 4
 * Cyberpunk 2077
-* Flight Simulator
 * LEGO Star Wars: The Skywalker Saga
 * The Outer Worlds
 * The Outer Wilds
