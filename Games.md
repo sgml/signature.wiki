@@ -256,6 +256,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### E-Shop
 * The Touryst
 * Ender Lilies
+* Runbow
 * Blue Fire
 * Bastion
 * Starlink Battle for Atlas
@@ -518,7 +519,6 @@ https://www.taminggaming.com/
 * Teenage Mutant Ninja Turtles
 * Ben 10 Omniverse 2
 * SpongeBob SquarePants: Plankton's Robotic Revenge
-* Turbo
 * Angry Birds Star Wars
 * Smurfs 2
 * Wipeout
@@ -926,6 +926,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## 3DS
 * Shakedown: Hawaii
+* Phineas and Ferb: Quest for Cool Stuff
 * Mario & Luigi: Dream Team
 * FIFA 13
 * Lego Jurassic World
