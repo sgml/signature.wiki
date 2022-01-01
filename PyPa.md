@@ -1,4 +1,22 @@
 ## Idioms
+
+### Use absolute imports instead of relative imports
+Instead of:
+<pre>
+
+from . import hubspot
+</pre>
+
+Use the name of the top-level directory instead:
+<pre>
+from foo.bar import hubspot
+</pre>
+
+Even if the name of the directory matches the name of the module:
+<pre>
+from foo.hubspot import hubspot
+</pre>
+
 ### Convert a one member tuple to a string for use with the DBAPI:
 <pre>
 if isinstance(foo, tuple) and len(foo) == 1:
@@ -88,7 +106,7 @@ repr => valueOf / toString
 
 assert => console.assert
 
-with => with 
+with => context scoping
 
 >The with statement makes access to named references inefficient, because the scopes for such access
 cannot be computed until runtime. 
