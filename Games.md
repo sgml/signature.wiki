@@ -28,6 +28,9 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * Path of Neo (https://www.ebay.com/sch/i.html?_nkw=path+of+neo&rt=nc&Platform=PC)
 
 
+## Prices
+* https://eshop-prices.com/games/1524-starlink-battle-for-atlas-deluxe-edition?currency=USD
+
 ## Hardware
 
 ### HDD
