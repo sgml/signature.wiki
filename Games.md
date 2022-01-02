@@ -259,6 +259,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### E-Shop
 * The Touryst
 * Ender Lilies
+* Double Dragon: Neon
 * Runbow
 * Blue Fire
 * Bastion
