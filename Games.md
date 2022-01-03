@@ -230,6 +230,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### Physical
 * Journey to the Savage Planet
 * The Wonderful 101 Remastered
+* Rune Factory 5 Earthmate Edition
 * Chronos: Before The Ashes
 * AeternoBlade II
 * Bowser's Fury
