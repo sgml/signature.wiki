@@ -461,8 +461,11 @@ END {
 1. Proxy for all assignment/method calls to avoid mocks
 1. Date based IDs for all DOM elements to avoid inline event handlers
 
-# Simplest Brand History
+## Simplest Brand History
 1. https://about.usps.com/publications/pub100.pdf
+
+## Simplest Reinvention
+* https://pdsh.fandom.com/wiki/Robin_Hood_(Legend) (Geronimo, Hercules, Robin Hood, Samson)
 
 ## Simplest SAAS
 * https://cve.mitre.org/
