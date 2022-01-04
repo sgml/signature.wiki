@@ -233,6 +233,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Ghostbusters: The Video Game Remastered
 * SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated
 * Sonic Mania Plus Team Sonic Racing Double Pack
+* Skullgirls 2nd Encore
 * Chronos: Before The Ashes
 * AeternoBlade II
 * Bowser's Fury
