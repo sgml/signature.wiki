@@ -236,6 +236,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Skullgirls 2nd Encore
 * Chronos: Before The Ashes
 * AeternoBlade II
+* Pikmin 3
 * Bowser's Fury
 * Oddworld: Stranger's Wrath
 * Captain Toad
