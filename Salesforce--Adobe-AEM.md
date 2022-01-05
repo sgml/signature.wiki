@@ -1333,6 +1333,10 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 
 ## CPQ
 * https://en.wikipedia.org/wiki/Configure,_price_and_quote
+* https://www2.deloitte.com/content/dam/Deloitte/us/Documents/human-capital/us-consulting-cpq-capabilities.pdf
+* https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/final_cpq_map.pdf
+* https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/cart_to_quote_solution_kit.pdf
+* https://marketplace.visualstudio.com/items?itemName=paustint.sfdc-qcp-vscode-extension
 * https://help.salesforce.com/articleView?id=cpq_product_fields.htm&type=5
 * https://help.salesforce.com/articleView?id=cpq_pricing_methods.htm&type=5
 * http://www.salesforcechris.com/salesforce-cpq-specialist-resource-guide/
