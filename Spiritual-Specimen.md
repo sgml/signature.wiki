@@ -58,6 +58,7 @@
 
 ## Discipline
 
+>We played wedding songs, and you didn't dance, so we played funeral songs, and you didn't mourn
 
 >The one that detests discipline hates his soul and the one that hears correction possesses wisdom
 
