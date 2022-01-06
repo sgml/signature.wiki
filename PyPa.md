@@ -17,6 +17,15 @@ Even if the name of the directory matches the name of the module:
 from foo.hubspot import hubspot
 </pre>
 
+### Check how many times a string is found in a list
+<pre>
+lst = [1, 2, 3, 'Alice', 'Alice']
+
+indices = [i for i in range(len(lst)) if lst[i]=='Alice']
+
+print(indices)
+</pre>
+
 ### Convert a one member tuple to a string for use with the DBAPI:
 <pre>
 if isinstance(foo, tuple) and len(foo) == 1:
