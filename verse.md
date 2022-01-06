@@ -54,3 +54,5 @@
 ### Vinnie Paz <=> Boots Riley
 ### Mr. Cheeks <=> Sticky Fingaz
 ### Missy Elliot <=> Nicki Minaj
+### D-Smoke <=> Snow da Product
+### 6Lack <=> NF
