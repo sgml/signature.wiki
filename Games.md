@@ -31,6 +31,10 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 ## Prices
 * https://eshop-prices.com/games/1524-starlink-battle-for-atlas-deluxe-edition?currency=USD
 
+## Exclusives
+* https://www.gamestop.com/video-games/xbox-one/products/everspace-stellar-edition---xbox-one-gamestop-exclusive/205896.html
+* https://www.gamestop.com/video-games/nintendo-switch/products/ghostbusters-the-video-game-remastered---nintendo-switch-gamestop-exclusive/11094964.html
+
 ## Hardware
 
 ### HDD
