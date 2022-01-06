@@ -35,6 +35,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
 ### HDD
 * https://www.windowscentral.com/xbox-one-external-hard-drive-guide
+* https://www.gamestop.com/gaming-accessories/memory/xbox-one/products/seagate-2tb-game-drive-for-xbox/308764.html?bt=true
 
 ### Wholesalers
 
