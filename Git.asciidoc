@@ -127,8 +127,10 @@ Create a branch from it called misc/foo
 Cherry pick from develop
 For example:
 
-    git fetch # sync to remote
-    git checkout misc/foo # change branches
+    git push # sync the branch you're working on to its remote
+    git pull # pull in the merged changes
+    git fetch 
+    git checkout master # change branches to the one you want to modify
     git cherry-pick 533c2093200 #merge; Run git status, resolve conflicts, Run git add, then commit and push
 
 ## Log Search
