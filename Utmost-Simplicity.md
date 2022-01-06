@@ -29,6 +29,7 @@
 
 ## Simplest Archive
 1. https://www.versionmuseum.com/history-of/netscape-browser
+1. http://www.oldversion.com/
 1. https://oac.cdlib.org/search
 1. https://www.carnegie-libraries.org/
 1. https://alloyui.com/rosetta-stone/
@@ -374,6 +375,11 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Color Scheme
 1. https://amp.dev/documentation/examples/style-layout/dark_mode_toggle/?format=websites
+
+## Simplest Motifs
+1. https://teamcolorcodes.com/
+1. https://usteamcolors.com/
+1. https://www.pinterest.co.uk/codeofcolors/nba-team-colors/
 
 ## Simplest Theming Library
 1. https://jqueryui.com/themeroller/
