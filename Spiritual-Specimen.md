@@ -11,6 +11,8 @@
 ## Dancing
 >Come back! Come back, young woman from Shulam! Come back! Come back so that we may look at you! Why do you look at me, the young woman from Shulam, as you look at the dance of Mahanaim?
 
+>The wind blows to the south and turns to the north; round and round it goes, ever returning on its course.
+
 ## Ambidexterity
 
 >Be sharp! Attack on the right, or parry to your left, wherever you point your sword
