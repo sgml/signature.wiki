@@ -634,7 +634,8 @@ Virtual Console
 * 9 Hours, 9 Persons, 9 Doors
 * Sid Meier's Civilization Revolution
 * Bust-a-Move DS 
-* Disgaea DS 
+* Disgaea DS
+* Ghost Trick: Phantom Detective
 * Metroid Prime Pinball
 * Ninja Gaiden DS
 * Sid Meier
@@ -642,6 +643,20 @@ Virtual Console
 * Wheel of Fortune
 * Mazes of Fate
 * Kirby: Canvas Curse
+* Secret Files: Tunguska
+* Phoenix Wright
+* Ace Attorney Investigations
+* Apollo Justice: Ace Attorney
+* Miles Edgeworth: Ace Attorney
+* Professor Layton and the Diabolical Box
+* Professor Layton and the Unwound Future
+* Women's Murder Club Games of Passion
+* Brain Age
+* Looney Tunes: Duck Amuck
+* Looney Tunes: Cartoon Conductor
+* Super Scribblenauts
+* Mario vs. Donkey Kong: Mini-Land Mayhem
+* Theatrhythm Final Fantasy
 
 ### Strategy
 * Valkyrie Profile: Covenant of the Plume
@@ -662,23 +677,6 @@ Virtual Console
 ### FPS
 * Goldeneye: Rogue Agent
 
-### Point and Click
-* Monopoly
-* Secret Files: Tunguska
-* Phoenix Wright
-* Ace Attorney Investigations
-* Apollo Justice: Ace Attorney
-* Miles Edgeworth: Ace Attorney
-* Professor Layton and the Diabolical Box
-* Professor Layton and the Unwound Future
-* Women's Murder Club Games of Passion
-* Brain Age
-* Looney Tunes: Duck Amuck
-* Looney Tunes: Cartoon Conductor
-* Super Scribblenauts
-* Mario vs. Donkey Kong: Mini-Land Mayhem
-* Theatrhythm Final Fantasy
-
 ### Action
 * Rango
 * Alice in Wonderland
@@ -697,7 +695,6 @@ Virtual Console
 * Mega Man Zero Collection
 * de Blob 2
 * Retro Game Challenge
-* Ninja Gaiden: Dragon Sword
 * Spider-Man: The Battle for New York
 * Mini Ninjas
 * Rondo of Swords
@@ -738,7 +735,6 @@ Virtual Console
 
 ### RPG
 * Lufia: Curse of the Sinistrals
-* Nine Hours, Nine Persons, Nine Doors
 * Dawn of Discovery
 * Black Sigil: Blade of the Exiled
 * Nostalgia
@@ -791,7 +787,6 @@ Virtual Console
 * Rhythm Heaven
 * Tecmo Bowl: Kickoff
 * Smackdown vs Raw 2010
-* Metroid Prime Pinball 
 
 ### Music
 * Korg DS-10 Plus
