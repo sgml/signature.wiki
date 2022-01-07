@@ -630,8 +630,20 @@ Virtual Console
 <a href="http://en.wikipedia.org/wiki/List_of_Wii_games_that_use_the_Nintendo_GameCube_controller">GCN Controller Compatible Games</a>
 
 ## NINTENDO DS
-### Strategy
+### Touch Screen Only
+* 9 Hours, 9 Persons, 9 Doors
 * Sid Meier's Civilization Revolution
+* Bust-a-Move DS 
+* Disgaea DS 
+* Metroid Prime Pinball
+* Ninja Gaiden DS
+* Sid Meier
+* Summon Night
+* Wheel of Fortune
+* Mazes of Fate
+* Kirby: Canvas Curse
+
+### Strategy
 * Valkyrie Profile: Covenant of the Plume
 * Super Robot Taisen OG Saga: Endless Frontier
 * Big Brain Academy
@@ -649,7 +661,6 @@ Virtual Console
 
 ### FPS
 * Goldeneye: Rogue Agent
-* 9 Hours, 9 Persons, 9 Doors
 
 ### Point and Click
 * Monopoly
