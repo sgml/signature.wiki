@@ -234,6 +234,10 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 ### Physical
 * Journey to the Savage Planet
+* Mighty Switch Force! Collection
+* Dragon's Dogma
+* Baldur's Gate Enhanced Collection
+* Aladdin and The Lion King
 * The Wonderful 101 Remastered
 * Ghostbusters: The Video Game Remastered
 * SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated
