@@ -682,6 +682,7 @@ Virtual Console
 * Goldeneye: Rogue Agent
 
 ### Action
+* Alex Rider: Stormbreaker
 * Rango
 * Alice in Wonderland
 * Thor: God of Thunder
@@ -716,6 +717,7 @@ Virtual Console
 * Disney Planes ( UPC: 712725023508 )
 
 ### Platform
+* Legend of Starfy
 * Henry Hatsworth
 * Wreck-it-Ralph
 * Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!!
