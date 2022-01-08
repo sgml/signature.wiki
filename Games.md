@@ -274,6 +274,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * The Touryst
 * Ender Lilies
 * Double Dragon: Neon
+* Tetris Effect: Connected
 * Runbow
 * Blue Fire
 * Bastion
