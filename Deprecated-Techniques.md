@@ -37,6 +37,7 @@
 * https://wiki.tcl-lang.org/page/XPath
 * https://xbrl.us/home/use/xbrl-api-community/
 * https://ec.europa.eu/isa2/news/akoma-ntoso-eu-akn4eu-version-30-has-been-published_en
+* https://www.xml.com/pub/a/2004/03/31/barr.html
 
 ## RDF
 * http://dbtune.org/magnatune/
