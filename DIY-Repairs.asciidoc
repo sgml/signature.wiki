@@ -15,3 +15,6 @@
 ## Battery
 * https://www.digitalsupplyusa.com/pages/s8-battery-replacement
 * https://www.ifixit.com/Guide/Samsung+Galaxy+S8+Active+Battery+Replacement/119333
+
+## Gamepad
+* https://www.sosav.com/guides/game-consoles/nintendo/nintendo-portable/nintendo-switch-lite/joystick-left/
