@@ -310,6 +310,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Levelhead
 * Steamworld Dig
 * Inked: A Tale of Love
+* Drawn to Life: Two Realms
+* Mighty Gunvolt Burst
 * Sayonara Wild Hearts
 * Kunai
 * Unpacking
