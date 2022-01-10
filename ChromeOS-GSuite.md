@@ -109,7 +109,7 @@ npchrome_frame.dll
 
 ### GMail
 
-* To use HTML mode, ust the following URL: https://mail.google.com/mail/u/0/h/1pq68r75kzvdr/?v%3Dlui
+* To use HTML mode, ust the following URL: https://support.google.com/mail/answer/15049?ctx=gmail
 
 * To make an email alias:
   * Or add a plus sign before the at-sign, such as bar++@gmail.com
