@@ -363,6 +363,7 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://help.salesforce.com/articleView?id=pardot_admin_ampsea_parent.htm&type=5
 
 ## My Domain
+* https://admin.salesforce.com/blog/2021/5-steps-to-setting-up-your-salesforce-org
 * https://help.salesforce.com/articleView?id=domain_mgmt_naked_domains.htm&type=5
 * https://help.salesforce.com/articleView?id=domain_mgmt_add.htm&type=5
 * https://help.salesforce.com/articleView?id=siteforce_publish_offline.htm&type=5
@@ -1014,6 +1015,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://developer.salesforce.com/blogs/developer-relations/2012/05/dynamic-apex-class-instantiation-in-summer-12.html
 * https://developer.salesforce.com/blogs/isv/2015/05/integrating-salesforce-primer-isvs.html
 * https://www.linkedin.com/pulse/being-platform-developer-salesforce-isv-vs-si-partner-mohith/
+* https://trailhead.salesforce.com/en/content/learn/modules/isvforce_basics/isvforce_basics_tools_resources
 * https://developer.salesforce.com/blogs/engineering/2017/06/apex-metadata-api-security.html
 * https://developer.salesforce.com/blogs/engineering/2017/05/introducing-apex-metadata-api.html
 * https://developer.salesforce.com/blogs/engineering/2017/07/build-powerful-setup-apps-new-apex-metadata-api.html
