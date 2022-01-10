@@ -66,6 +66,8 @@
 
 >And this book of the Law shall not depart from your mouth, but you shall be attending to it by night and by day, and you shall keep and you shall do all that is written in it, that you will prosper and you will be successful
 
+>Though his face is covered with fat and his waistline bulges with flesh, he will dwell in ruined cities, in abandoned houses destined to become rubble.
+
 ## Pain Tolerance
 
 >You will sweat all your life to earn a living; you were made out of soil, and you will once again turn into soil.
