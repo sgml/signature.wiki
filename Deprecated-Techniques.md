@@ -697,7 +697,7 @@ https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/envvars002.h
 * http://userguide.icu-project.org/dev/sync
 
 ## TLS
-
+* https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html
 * https://docs.oracle.com/cloud/latest/as111170/SCPRG/ssl_client.htm#SCPRG256
 * https://docs.spring.io/spring-security/site/docs/3.0.x/reference/security-filter-chain.html
 * https://stackoverflow.com/questions/41480102/how-spring-security-filter-chain-works
