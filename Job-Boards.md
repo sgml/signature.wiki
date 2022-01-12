@@ -25,10 +25,15 @@ Proven track record as a sound communicator who is detail and process-oriented
 Proven track record of driving your own personal and professional development
 Early-stage growth company experience advantageous but not essential
 
+
 ## Eng
 * building payout infrastructure
 * building financial content platform
 
+### Manager
+* influence key decisions on architecture
+* identifying and resolving performance bottlenecks for production systems
+* Ability to identify problems with requirements, identify alternatives, and help your team navigate through these issues
 
 ### Technical Writer
 What we care about:
