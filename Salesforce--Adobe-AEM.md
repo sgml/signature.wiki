@@ -2037,6 +2037,14 @@ https://github.com/americanexpress/jest-image-snapshot/issues/36
 * http://academic-alliance.salesforce.com/
 * https://www.salesforce.org/salesforces-academic-alliance/
 
+# Developer Relations
+* https://developer.salesforce.com/files/Trailhead-BASS-BecomeaSalesforceSpeakerChecklist.pdf
+* https://developer.salesforce.com/blogs/engineering/2015/06/imposter-syndrome-exist-software-engineering-roles.html
+* https://www.salesforce.com/blog/2017/07/citizen-development-it-innovation.html
+* https://www.salesforce.com/ca/blog/2015/11/blueprint-for-ab-tests.html
+* http://ieeexplore.ieee.org/document/7111910/
+* https://github.com/mwilliams/lcthw-book/blob/master/learn-c-the-hard-waych55.txt
+
 # Change Management
 https://www.salesforce.com/content/dam/web/en_us/www/documents/datasheets/ds-uas.pdf
 https://help.salesforce.com/servlet/servlet.FileDownload?file=015300000037bACAAY
