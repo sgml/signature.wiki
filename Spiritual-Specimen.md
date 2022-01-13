@@ -60,6 +60,8 @@
 
 >Those who will rise early and are late to sit down eating bread, in sorrows, are worthless
 
+>Of course, every house is built by someone, and God is really the one who built everything.
+
 ## Discipline
 
 >We played wedding songs, and you didn't dance, so we played funeral songs, and you didn't mourn
