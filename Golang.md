@@ -1,5 +1,10 @@
 * https://go.dev/play/
+* https://pkg.go.dev/about
+* https://go.dev/blog/godoc
+* https://go.dev/doc/modules/publishing
+* https://go.dev/blog/
 * https://go.dev/src/regexp/example_test.go
+* https://pkg.go.dev/errors
 * https://pkg.go.dev/time
 * https://stackoverflow.com/questions/29721449/how-can-i-print-to-stderr-in-go-without-using-log
 * https://pkg.go.dev/go/types
