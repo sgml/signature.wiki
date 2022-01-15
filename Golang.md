@@ -3,6 +3,11 @@
 * https://go.dev/blog/godoc
 * https://go.dev/doc/modules/publishing
 * https://go.dev/blog/
+* https://pkg.go.dev/encoding/csv
+* https://pkg.go.dev/encoding/json
+* https://go.dev/src/html/entity.go
+* https://pkg.go.dev/encoding/asn1
+* https://go.dev/tour/moretypes/2
 * https://go.dev/src/regexp/example_test.go
 * https://pkg.go.dev/errors
 * https://pkg.go.dev/time
