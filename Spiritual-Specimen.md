@@ -13,9 +13,19 @@
 
 >The wind blows to the south and turns to the north; round and round it goes, ever returning on its course.
 
+>Imagine! His left hand cradling my head, his right arm around my waist!
+
+## Lefthandedness
+
+>Out of all these people seven hundred choice men were left-handed; each one could sling a stone at a hair and not miss
+
+>Ehud made himself a double-edged sword 18 inches long. He strapped it to his right thigh under his clothes
+
 ## Ambidexterity
 
 >Be sharp! Attack on the right, or parry to your left, wherever you point your sword
+
+>They were equipped with bows, using both the right hand and the left to sling stones and to shoot arrows from the bow
 
 ## Nutrition
 
@@ -67,6 +77,8 @@
 >Those who will rise early and are late to sit down eating bread, in sorrows, are worthless
 
 >Of course, every house is built by someone, and God is really the one who built everything.
+
+>One hand full of rest is better than two fists full of labor and striving after wind.
 
 ## Discipline
 
