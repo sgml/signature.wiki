@@ -100,6 +100,11 @@
 
 >A carpenter takes measurements; he marks out an outline of its form; he scrapes it with chisels, and marks it with a compass. He patterns it after the human form, like a well-built human being, and puts it in a shrine.
 
+## Nocturnal Skills
+>Each of them wears a sword. They are experts at fighting, even in the dark.
+
+>In the middle of the night I wake up to praise you for your righteous judgments.
+
 ## Pain Tolerance
 
 >You will sweat all your life to earn a living; you were made out of soil, and you will once again turn into soil.
