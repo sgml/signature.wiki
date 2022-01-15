@@ -21,11 +21,13 @@
 
 >weighed on the scales and found lacking
 
->Yeshua said to them, “My personal food is that I do the will of him who has sent me and finish His work
+>Yeshua said to them, My personal food is that I do the will of Him who has sent Me and finish His work
 
 >Do not make unlawful the wholesome things which God has made lawful for you
 
 >The mandrakes have given a fragrance, and all our fruits, new ones and old ones, my beloved, I have kept for you upon our gates
+
+>Why do you spend money on what is not food, and your wages on what does not satisfy? Listen carefully to Me, and eat what is good, and you will enjoy the choicest of foods.
 
 ## Limiting-Stress-Elimination Hypothesis
 >what remains of this wrath you wear as an ornament
