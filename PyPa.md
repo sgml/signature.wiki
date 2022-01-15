@@ -105,6 +105,17 @@ except:
     baz = int(min(foo, bar))
 </pre>
 
+### Logging to stdout and stderr
+
+<pre>
+import logging
+logging.info('This is the existing protocol.')
+FORMAT = "%(asctime)-15s %(clientip)s %(user)-8s %(message)s"
+logging.basicConfig(format=FORMAT)
+d = {'clientip': '192.168.0.1', 'user': 'fbloggs'}
+logging.warning("Protocol problem: %s", "connection reset", extra=d)
+</pre>
+
 ## Fundamentals
 
 isinstance => instanceOf
