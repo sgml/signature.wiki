@@ -1,5 +1,6 @@
 * https://go.dev/play/
 * https://go.dev/src/regexp/example_test.go
+* https://stackoverflow.com/questions/29721449/how-can-i-print-to-stderr-in-go-without-using-log
 * https://pkg.go.dev/go/types
 * https://pkg.go.dev/github.com/apple/foundationdb/bindings/go/src/fdb/tuple
 * https://go.dev/src/io/io.go
