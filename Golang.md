@@ -1,6 +1,7 @@
 * https://go.dev/play/
 * https://pkg.go.dev/about
 * https://go.dev/blog/godoc
+* https://pkg.go.dev/golang.org/x/text/message
 * https://go.dev/doc/modules/publishing
 * https://go.dev/blog/
 * https://pkg.go.dev/encoding/csv
