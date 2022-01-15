@@ -29,11 +29,17 @@
 
 >They were equipped with bows, using both the right hand and the left to sling stones and to shoot arrows from the bow
 
-## Nutrition
+## Appetite Control
+
+>their god is their stomach
 
 >weighed on the scales and found lacking
 
 >Yeshua said to them, My personal food is that I do the will of Him who has sent Me and finish His work
+
+>If thou abandon thyself to mirth, and stretch forth thine hand in a quarrel, thou shalt be disgraced.
+
+## Nutrition
 
 >Do not make unlawful the wholesome things which God has made lawful for you
 
