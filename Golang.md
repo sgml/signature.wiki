@@ -1,9 +1,9 @@
 * https://go.dev/play/
 * https://pkg.go.dev/about
 * https://go.dev/blog/godoc
-* https://pkg.go.dev/golang.org/x/text/message
 * https://go.dev/doc/modules/publishing
 * https://go.dev/blog/
+* https://pkg.go.dev/golang.org/x/text/message
 * https://pkg.go.dev/encoding/csv
 * https://pkg.go.dev/encoding/json
 * https://go.dev/src/html/entity.go
@@ -20,3 +20,6 @@
 * https://astaxie.gitbooks.io/build-web-application-with-golang/content/en/09.1.html
 * https://echo.labstack.com/middleware/csrf
 * https://news.ycombinator.com/item?id=20578976
+* https://go.dev/doc/articles/go_command
+* https://pkg.go.dev/cmd/go
+* https://www.digitalocean.com/community/tutorials/creating-custom-errors-in-go
