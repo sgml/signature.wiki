@@ -8,6 +8,8 @@
 
 >Strengthen the limp hands and steady the feeble knees!
 
+>Behold, you have instructed many, and you would strengthen the hands of the weak
+
 ## Dancing
 >Come back! Come back, young woman from Shulam! Come back! Come back so that we may look at you! Why do you look at me, the young woman from Shulam, as you look at the dance of Mahanaim?
 
