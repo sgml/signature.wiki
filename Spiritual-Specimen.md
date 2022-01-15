@@ -52,13 +52,15 @@
 
 >You are to differentiate between what's sacred and common
 
->Does an axe raise itself above the one who swings it? Does a saw boast over him who saws with it? It would be like a rod waving the one who lifts it, or a staff lifting him who is not wood!
-
->For he was looking for The City which has foundations, whose builder and maker is God
-
 ## Grooming
 
 >On the seventh day they must shave off all their hair
+
+## Humility
+
+>Does an axe raise itself above the one who swings it? Does a saw boast over him who saws with it? It would be like a rod waving the one who lifts it, or a staff lifting him who is not wood!
+
+>For he was looking for The City which has foundations, whose builder and maker is God
 
 ## Rest
 
