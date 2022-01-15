@@ -1,3 +1,9 @@
+* https://go.dev/play/
+* https://go.dev/src/regexp/example_test.go
+* https://pkg.go.dev/go/types
+* https://pkg.go.dev/github.com/apple/foundationdb/bindings/go/src/fdb/tuple
+* https://go.dev/src/io/io.go
 * https://blog.risingstack.com/golang-tutorial-for-nodejs-developers-getting-started/
 * https://astaxie.gitbooks.io/build-web-application-with-golang/content/en/09.1.html
 * https://echo.labstack.com/middleware/csrf
+* https://news.ycombinator.com/item?id=20578976
