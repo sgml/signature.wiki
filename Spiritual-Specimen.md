@@ -43,6 +43,8 @@
 
 >I'll fall on him unexpectedly when he's tired and powerless, I'll frighten him, all the people will flee, and I'll attack only the king. Then I will bring back to you all the people; and when they have returned, except the one you are seeking, all the people will be at peace
 
+>Do not let all kinds of strange teachings lead you from the right way. It is good to receive inner strength from God's grace, and not by obeying rules about foods; those who obey these rules have not been helped by them.
+
 ## Planning
 >You provide a broad path for my feet
 
