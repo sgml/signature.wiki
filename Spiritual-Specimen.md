@@ -3,6 +3,8 @@
 
 >his belly the work of ivory on the blowing of sapphire
 
+>Your navel is a wine glass filled to overflowing. Your body is full and slender like a bundle of wheat bound together by lilies.
+
 ## Boxing
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
 
@@ -99,6 +101,8 @@
 >Though his face is covered with fat and his waistline bulges with flesh, he will dwell in ruined cities, in abandoned houses destined to become rubble.
 
 >A carpenter takes measurements; he marks out an outline of its form; he scrapes it with chisels, and marks it with a compass. He patterns it after the human form, like a well-built human being, and puts it in a shrine.
+
+>The bolts of your gates will be iron and bronze, and your strength will equal your days
 
 ## Nocturnal Skills
 >Each of them wears a sword. They are experts at fighting, even in the dark.
