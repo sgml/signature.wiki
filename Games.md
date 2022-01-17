@@ -955,6 +955,13 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## 3DS
 * Shakedown: Hawaii
+* Ironfall Invasion
+* Team Kirby Clash Deluxe
+* Monster Hunter Stories
+* Kirby Battle Royale
+* Mighty Switch Force
+* Pokemon Rumble World
+* Stretchmo
 * Phineas and Ferb: Quest for Cool Stuff
 * Mario & Luigi: Dream Team
 * FIFA 13
