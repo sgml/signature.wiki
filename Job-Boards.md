@@ -142,13 +142,13 @@ Review design frameworks and methodologies
 >Saxonica was founded in 2004 by Michael Kay, developer of the Saxon product, to bring what until then had been an open-source product to the commercial market. The company was created to ensure continued investment in moving the Saxon technology forwards, and remove the risk associated with using open-source software that has no support infrastructure. Over the years Saxonica has been operating, this strategy has proved successful in providing quality products and services to both the commercial and open source user communities.
 
 ## BS
-* Accounting
-* Photography
+* Accounting (financial services)
+* Photography (Commercial photography)
 * Architecture 
-* Entrepreneurship
-* Physical Therapy
+* Entrepreneurship (educational services)
+* Physical Therapy (miscellaneous personal services)
 * Urban Planning - tinyhomes.com
-* Industrial Design - benheck.com
+* Industrial Design - benheck.com (miscellaneous repair services)
 * Screenwriting - reality tv
 * Occupational therapy - defensive-driving.com
 * Radiologic technology
@@ -163,12 +163,15 @@ Review design frameworks and methodologies
 * network technician
 * gerontology
 * recording arts
+* game dev (hobby, toys and games)
 * audio engineer
 * accounting clerk
 * asl
 * esl
 * dba
 * sysadmin
+
+https://www.irs.gov/pub/irs-soi/5783paar.pdf
 
 ## Choomps
 * dog grooming
