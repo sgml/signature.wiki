@@ -360,6 +360,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://vtd-xml.sourceforge.io/
 
 ## XHTML
+* https://www.w3.org/TR/WD-wwwicn.html
 * https://www.xml.com/pub/a/2003/05/21/deviant.html
 * https://html.spec.whatwg.org/multipage/xhtml.html
 
