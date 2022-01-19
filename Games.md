@@ -237,6 +237,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Mighty Switch Force! Collection
 * Dragon's Dogma
 * Baldur's Gate Enhanced Collection
+* Mega Man Legacy Collection 1 + 2
 * Aladdin and The Lion King
 * The Wonderful 101 Remastered
 * Ghostbusters: The Video Game Remastered
@@ -324,7 +325,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Never Stop Sneakin
 * Mercenary Kings
 * Retro City Rampage
-* Baldur's Gate: Dark Alliance
 * Steven Universe: Unleash the Light
 * Knockout City
 * Within the Blade
