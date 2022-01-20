@@ -1884,6 +1884,7 @@ Format:2xx0xx000
 * https://www.salesforce.com/video/297000/
 
 ## WSDL
+* https://salesforcecodex.com/salesforce/difference-between-salesforce-wsdl-files/
 * https://help.salesforce.com/articleView?id=000004760&language=en_US&type=1
 * https://help.salesforce.com/articleView?id=000250959&language=en_US&type=1
 * https://success.salesforce.com/issues_view?id=a1p3A000000BMJWQA4
