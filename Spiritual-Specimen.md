@@ -105,9 +105,16 @@
 >The bolts of your gates will be iron and bronze, and your strength will equal your days
 
 ## Nocturnal Skills
+
 >Each of them wears a sword. They are experts at fighting, even in the dark.
 
 >In the middle of the night I wake up to praise you for your righteous judgments.
+
+## Creativity
+
+>Who else will frustrate the tokens of those that have divining spirits, and prophecies from the heart of man? turning the wise back, and making their counsel foolishness
+
+>If the spirit of him that hath power, ascend upon thee, leave not thy place: because care will make the greatest sins to cease.
 
 ## Pain Tolerance
 
