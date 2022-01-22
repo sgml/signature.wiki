@@ -76,6 +76,12 @@
 
 >On the seventh day they must shave off all their hair
 
+## Stretching
+
+>He crouches down and stretches like a lion; like a lioness, who dares to provoke him?
+
+>He will bend his back to the burden
+
 ## Humility
 
 >Does an axe raise itself above the one who swings it? Does a saw boast over him who saws with it? It would be like a rod waving the one who lifts it, or a staff lifting him who is not wood!
