@@ -686,8 +686,10 @@ Virtual Console
 
 ### FPS
 * Goldeneye: Rogue Agent
+* Call of Duty: Modern Warfare: Mobilized
 
 ### Action
+* Marvel: Ultimate Alliance 2
 * Alex Rider: Stormbreaker
 * Rango
 * Alice in Wonderland
@@ -784,7 +786,8 @@ Virtual Console
 * SimCity DS
 
 ### Racing
-* Mario Kart DS
+* Mario Kart 7
+* Madagascar Kartz
 * Ferrari Challenge
 * Race Driver GRID
 * Need for Speed: Nitro
