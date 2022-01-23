@@ -88,6 +88,8 @@
 
 >For he was looking for The City which has foundations, whose builder and maker is God
 
+>When she realized that she waited in vain, her hope was lost. She took another of her cubs and made him a young lion.
+
 ## Rest
 
 >Those who will rise early and are late to sit down eating bread, in sorrows, are worthless
