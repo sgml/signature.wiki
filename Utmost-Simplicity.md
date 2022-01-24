@@ -661,6 +661,9 @@ DNS
 ## Simplest Web Service
 * https://www.grc.com/dns/dns.htm
 
+## Simplest Search Tips
+* https://biblehub.com/tips.htm
+
 ## Simplest Sports Site
 * https://www.livesport.com/au/nba/results/
 
