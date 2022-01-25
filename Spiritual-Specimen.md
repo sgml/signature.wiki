@@ -92,6 +92,8 @@
 
 >When she realized that she waited in vain, her hope was lost. She took another of her cubs and made him a young lion.
 
+>Consider the works of God, that no man can correct whom he hath despised
+
 ## Rest
 
 >Those who will rise early and are late to sit down eating bread, in sorrows, are worthless
@@ -135,3 +137,5 @@
 >My tears have been food for me by day and by night, while they have been saying to me every day, "Where is your God?"
 
 >I sigh when food is put before me, and my groans pour out like water.
+
+>You shall not fear other gods, nor bow down to them nor serve them nor sacrifice to them
