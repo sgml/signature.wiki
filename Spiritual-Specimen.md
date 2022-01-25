@@ -76,6 +76,8 @@
 
 >On the seventh day they must shave off all their hair
 
+>Myrrh and Cassia and Storax make all your garments fragrant from The Excellent Temple, and from my presence they have gladdened you
+
 ## Stretching
 
 >He crouches down and stretches like a lion; like a lioness, who dares to provoke him?
