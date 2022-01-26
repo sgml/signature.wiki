@@ -89,6 +89,12 @@
 
 >He will bend his back to the burden
 
+## Cardio
+
+>Come away quickly, my beloved. Run like a gazelle or a young stag on the mountains of spices.
+
+>They were experts with shields and spears, as fierce looking as lions and as quick as mountain deer
+
 ## Humility
 
 >Does an axe raise itself above the one who swings it? Does a saw boast over him who saws with it? It would be like a rod waving the one who lifts it, or a staff lifting him who is not wood!
