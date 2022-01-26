@@ -70,6 +70,7 @@
 >Do not let all kinds of strange teachings lead you from the right way. It is good to receive inner strength from God's grace, and not by obeying rules about foods; those who obey these rules have not been helped by them.
 
 ## Planning
+
 >You provide a broad path for my feet
 
 >You are to differentiate between what's sacred and common
@@ -95,6 +96,12 @@
 >When she realized that she waited in vain, her hope was lost. She took another of her cubs and made him a young lion.
 
 >Consider the works of God, that no man can correct whom he hath despised
+
+## Legacy
+
+>But they that are learned shall shine as the brightness of the firmament: and they that instruct many to justice, as stars for all eternity
+
+>Your words have supported those who stumbled; you have strengthened faltering knees.
 
 ## Rest
 
