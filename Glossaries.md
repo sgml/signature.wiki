@@ -26,7 +26,7 @@
 
 ## Security
 1. https://www.gamatech.com.hk/iamglossary
-1. https://www.enterprisegrc.com/news-events/fun-stuff-puzzles-reinforcers-inspiration/sec-glossary
+1. https://www.enterprisegrc.com/services/training-professional-development/cissp-study-glossary
 1. https://docs.secureauth.com/display/SI90/SecureAuth+IdP+9.x+Web+Admin+Glossary
 1. https://pages.nist.gov/800-63-3/sp800-63-3.html
 1. https://www.jcs.mil/Portals/36/Documents/Doctrine/pubs/dictionary.pdf
