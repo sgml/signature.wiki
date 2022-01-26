@@ -43,6 +43,8 @@
 
 ## Nutrition
 
+>Better to eat vegetables with people you love than to eat the finest meat where there is hate
+
 >Do not make unlawful the wholesome things which God has made lawful for you
 
 >The mandrakes have given a fragrance, and all our fruits, new ones and old ones, my beloved, I have kept for you upon our gates
