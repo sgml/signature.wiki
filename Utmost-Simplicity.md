@@ -11,6 +11,9 @@
 ## Simplest Reason to Say No
 1. You can't guarantee anything 100%
 
+## Simplest Promotional Material
+1. "Free xyz" from Store ABC + Archive relationship (https://archive.org/details/librivoxaudio)
+
 ## Simplest Controllers
 
 1. window.prompt
