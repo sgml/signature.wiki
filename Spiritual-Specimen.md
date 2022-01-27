@@ -147,6 +147,8 @@
 
 ## Pain Tolerance
 
+>And all the trees said to a bramble: "You reign over us!"
+
 >You will sweat all your life to earn a living; you were made out of soil, and you will once again turn into soil.
 
 >I am worn out and weak, moaning and in distress
