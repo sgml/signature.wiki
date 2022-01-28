@@ -111,6 +111,10 @@
 
 >Consider the works of God, that no man can correct whom he hath despised
 
+>Whatever things you have been given for the life of this world are merely temporary gratification and vanity: that which is with God is better and more lasting - will you not use your reason?
+
+>And eat not up your property among yourselves in vanity, nor seek by it to gain the hearing of the judges that ye may knowingly devour a portion of the property of others wrongfully.
+
 ## Legacy
 
 >But they that are learned shall shine as the brightness of the firmament: and they that instruct many to justice, as stars for all eternity
