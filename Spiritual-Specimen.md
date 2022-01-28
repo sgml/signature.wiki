@@ -77,6 +77,8 @@
 
 >Do not let all kinds of strange teachings lead you from the right way. It is good to receive inner strength from God's grace, and not by obeying rules about foods; those who obey these rules have not been helped by them.
 
+>Whoever desires the harvest of the Hereafter, We will increase their harvest. And whoever desires only the harvest of this world, We will give them some of it, but they will have no share in the Hereafter.
+
 ## Planning
 
 >You provide a broad path for my feet
