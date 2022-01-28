@@ -526,6 +526,9 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 ## Simplest User Generated Terminology
 1. https://www.urbandictionary.com/define.php?term=Aaron%20Peckham
 
+## Simplest Digitized Content
+1. https://snapiphany.tumblr.com/
+n
 ## Simplest User Generated Game Content
 1. https://crosswordlabs.com/
 1. https://codepen.io/adrianroworth/pen/OpeyZq
@@ -554,6 +557,11 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 ## Simplest Non-Business Club
 * https://www.recyclingcenternear.me/computer-recycling-near-me/
 * https://www.chrmbook.com/chromebook-repair/
+
+## Simplest SEO Niche
+* https://fictionhorizon.com/15-best-black-female-superheroines/
+* https://www.legit.ng/1346107-20-iconic-black-superheroes-marvel-dc-comics.html
+* https://imagetextjournal.com/representation-matters-post-racial-tensions-in-moon-girl-and-devil-dinosaur/
 
 ## Simplest Dynamic Theme Switcher
 * https://www.youtube.com/watch?v=lpDQF2lFnBU
