@@ -57,6 +57,8 @@
 
 >Why do you spend money on what is not food, and your wages on what does not satisfy? Listen carefully to Me, and eat what is good, and you will enjoy the choicest of foods.
 
+>If you are wanting worldly life and its attraction, then come on! I'll let you enjoy them and dismiss you in a handsome fashion.
+
 ## Limiting-Stress-Elimination Hypothesis
 >what remains of this wrath you wear as an ornament
 
@@ -80,6 +82,8 @@
 >You provide a broad path for my feet
 
 >You are to differentiate between what's sacred and common
+
+>And when he had attained full strength, We brought him wise judgment and knowledge, for thus do We repay those who excel in doing good.
 
 ## Grooming
 
