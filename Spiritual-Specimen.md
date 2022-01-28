@@ -95,6 +95,8 @@
 
 >They were experts with shields and spears, as fierce looking as lions and as quick as mountain deer
 
+>It is said that one's left thigh will be the first to bear the witness
+
 ## Humility
 
 >It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair
