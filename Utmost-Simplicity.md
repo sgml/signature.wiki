@@ -14,6 +14,10 @@
 ## Simplest Promotional Material
 1. "Free xyz" from Store ABC + Archive relationship (https://archive.org/details/librivoxaudio)
 
+## Simplest Moat
+1. SWBI
+1. RGR
+
 ## Simplest Controllers
 
 1. window.prompt
