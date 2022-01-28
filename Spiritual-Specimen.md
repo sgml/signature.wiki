@@ -151,6 +151,8 @@
 
 >If the spirit of him that hath power, ascend upon thee, leave not thy place: because care will make the greatest sins to cease.
 
+>Indeed, it is We Who created humankind and fully know what their souls whisper to them, and We are closer to them than their jugular vein
+
 ## Pain Tolerance
 
 >And all the trees said to a bramble: "You reign over us!"
