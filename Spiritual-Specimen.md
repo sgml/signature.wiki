@@ -7,6 +7,8 @@
 
 >Your navel is a wine glass filled to overflowing. Your body is full and slender like a bundle of wheat bound together by lilies.
 
+>And whoever remains safe from his own greediness, it is such that will prosper.
+
 ## Boxing
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
 
