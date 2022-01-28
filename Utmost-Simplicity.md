@@ -18,6 +18,10 @@
 1. SWBI
 1. RGR
 
+## Simplest Hedge
+1. CXW
+1. GEO
+
 ## Simplest Controllers
 
 1. window.prompt
