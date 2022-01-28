@@ -41,6 +41,8 @@
 
 >weighed on the scales and found lacking
 
+>He is the One who has made the earth submissive for you, so walk on its shoulders, and eat out of His provision, and to Him will be the Resurrection.
+
 >Yeshua said to them, My personal food is that I do the will of Him who has sent Me and finish His work
 
 >If thou abandon thyself to mirth, and stretch forth thine hand in a quarrel, thou shalt be disgraced.
