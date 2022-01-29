@@ -41,6 +41,10 @@
 
 >weighed on the scales and found lacking
 
+>The weighing on that Day will be just. As for those whose scale will be heavy with good deeds, only they will be successful. But those whose scale is light, they have doomed themselves for wrongfully denying Our signs
+
+>Every person will reap only what they sowed
+
 >He is the One who has made the earth submissive for you, so walk on its shoulders, and eat out of His provision, and to Him will be the Resurrection.
 
 >Yeshua said to them, My personal food is that I do the will of Him who has sent Me and finish His work
