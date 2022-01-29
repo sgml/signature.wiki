@@ -59,6 +59,8 @@
 
 >If you are wanting worldly life and its attraction, then come on! I'll let you enjoy them and dismiss you in a handsome fashion.
 
+>Through that water I then created gardens for you, the like of palms and grapevines. You have fruits of varying colours and appearance that grow within them, like figs, pomegranates and apples, of which you eat
+
 ## Limiting-Stress-Elimination Hypothesis
 >what remains of this wrath you wear as an ornament
 
