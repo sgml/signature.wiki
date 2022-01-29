@@ -149,6 +149,8 @@
 
 >A carpenter takes measurements; he marks out an outline of its form; he scrapes it with chisels, and marks it with a compass. He patterns it after the human form, like a well-built human being, and puts it in a shrine.
 
+>Do not commit adultery and guard your chastity. No doubt, whoever guards his chastity will certainly enter Paradise.
+
 >The bolts of your gates will be iron and bronze, and your strength will equal your days
 
 ## Nocturnal Skills
