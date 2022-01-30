@@ -135,6 +135,8 @@
 
 >Your words have supported those who stumbled; you have strengthened faltering knees.
 
+>Whoever works righteousness - whether male or female - while he (or she) is a true believer verily, to him We will give a good life (in this world with respect, contentment and lawful provision), and We shall pay them certainly a reward in proportion to the best of what they used to do.
+
 ## Rest
 
 >Those who will rise early and are late to sit down eating bread, in sorrows, are worthless
