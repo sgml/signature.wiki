@@ -179,6 +179,8 @@
 
 >The bolts of your gates will be iron and bronze, and your strength will equal your days
 
+>And it is better for you that ye fast, if ye only knew
+
 ## Nocturnal Skills
 
 >Each of them wears a sword. They are experts at fighting, even in the dark.
