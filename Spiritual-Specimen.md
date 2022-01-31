@@ -95,6 +95,8 @@
 
 ## Grooming
 
+>Those people love a fleeting show, and leave a heavy day behind them. We too have created them and strengthened their sinews. Whenever We wish, We will replace them with others like them in exchange.
+
 >On the seventh day they must shave off all their hair
 
 >Myrrh and Cassia and Storax make all your garments fragrant from The Excellent Temple, and from my presence they have gladdened you
