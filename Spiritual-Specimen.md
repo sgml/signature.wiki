@@ -149,6 +149,8 @@
 
 >Whoever works righteousness - whether male or female - while he (or she) is a true believer verily, to him We will give a good life (in this world with respect, contentment and lawful provision), and We shall pay them certainly a reward in proportion to the best of what they used to do.
 
+>And what will explain to thee the path that is steep? (It is:) freeing the bondman; Or the giving of food in a day of privation To the orphan with claims of relationship, Or to the indigent (down) in the dust.
+
 ## Rest
 
 >Remember when He gave you sleep as a reassurance from Him, and sent down water from the sky to cleanse you, to remove Satan's pollution from you, to make your hearts strong and your feet firm.
