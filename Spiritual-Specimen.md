@@ -119,6 +119,8 @@
 
 >It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair
 
+>And it is God who has given you spouses from amongst yourselves and through them He has given you children and grandchildren and provided you with good things. How can they believe in falsehood and deny God’s blessings?
+
 >Does an axe raise itself above the one who swings it? Does a saw boast over him who saws with it? It would be like a rod waving the one who lifts it, or a staff lifting him who is not wood!
 
 >For he was looking for The City which has foundations, whose builder and maker is God
@@ -190,3 +192,5 @@
 >I sigh when food is put before me, and my groans pour out like water.
 
 >You shall not fear other gods, nor bow down to them nor serve them nor sacrifice to them
+
+>Bring to mind Our servant Job who cried to his Lord, "Satan has afflicted me with weariness and suffering." 'Stamp your foot! Here is cool water for you to wash in and drink'
