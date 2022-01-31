@@ -7,7 +7,7 @@
 
 >Your navel is a wine glass filled to overflowing. Your body is full and slender like a bundle of wheat bound together by lilies.
 
->And whoever remains safe from his own greediness, it is such that will prosper.
+>Verily, We created man in the best stature Then We reduced him to the lowest of the low. Save those who believe and do good works, and theirs is a reward unfailing.
 
 ## Boxing
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
@@ -38,6 +38,8 @@
 ## Appetite Control
 
 >their god is their stomach
+
+>And whoever remains safe from his own greediness, it is such that will prosper.
 
 >And you do not urge one another on (offering) food to the indigent. And you eat the heritage with indiscriminate eating, And you love wealth with an ardent love
 
