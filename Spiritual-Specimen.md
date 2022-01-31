@@ -119,6 +119,8 @@
 
 >It is said that one's left thigh will be the first to bear the witness
 
+>And be moderate in your walk, and tone down your voice; surely the most repugnant of voices is indeed that of the asses.
+
 ## Humility
 
 >It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair
@@ -136,6 +138,8 @@
 >Whatever things you have been given for the life of this world are merely temporary gratification and vanity: that which is with God is better and more lasting - will you not use your reason?
 
 >And eat not up your property among yourselves in vanity, nor seek by it to gain the hearing of the judges that ye may knowingly devour a portion of the property of others wrongfully.
+
+>Surely the present life (Literally: the lowly life, i.e., the life of this world) is only playing and diversion; and in case you believe and be pious, He will bring you your rewards and will not ask of you your riches. In case He asks you for them, and so importune you, you would be miserly, and He would bring out your malice.
 
 ## Legacy
 
