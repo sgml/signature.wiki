@@ -9,6 +9,8 @@
 
 >Verily, We created man in the best stature then We reduced him to the lowest of the low. Save those who believe and do good works, and theirs is a reward unfailing.
 
+>And (by) the winnowers with (swift) winnowing. Then (by) the runners with ease Then (by) the dividers by the Command. Surely what you are promised is indeed sincere.
+
 ## Boxing
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
 
