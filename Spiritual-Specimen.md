@@ -167,6 +167,8 @@
 
 >We played wedding songs, and you didn't dance, so we played funeral songs, and you didn't mourn
 
+>Men ! The excesses you commit will be of harm only to yourselves
+
 >The one that detests discipline hates his soul and the one that hears correction possesses wisdom
 
 >And this book of the Law shall not depart from your mouth, but you shall be attending to it by night and by day, and you shall keep and you shall do all that is written in it, that you will prosper and you will be successful
