@@ -7,7 +7,7 @@
 
 >Your navel is a wine glass filled to overflowing. Your body is full and slender like a bundle of wheat bound together by lilies.
 
->Verily, We created man in the best stature Then We reduced him to the lowest of the low. Save those who believe and do good works, and theirs is a reward unfailing.
+>Verily, We created man in the best stature then We reduced him to the lowest of the low. Save those who believe and do good works, and theirs is a reward unfailing.
 
 ## Boxing
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
@@ -125,7 +125,7 @@
 
 >It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair
 
->And it is God who has given you spouses from amongst yourselves and through them He has given you children and grandchildren and provided you with good things. How can they believe in falsehood and deny God’s blessings?
+>And it is God who has given you spouses from amongst yourselves and through them He has given you children and grandchildren and provided you with good things. How can they believe in falsehood and deny God's blessings?
 
 >Does an axe raise itself above the one who swings it? Does a saw boast over him who saws with it? It would be like a rod waving the one who lifts it, or a staff lifting him who is not wood!
 
@@ -149,7 +149,7 @@
 
 >Whoever works righteousness - whether male or female - while he (or she) is a true believer verily, to him We will give a good life (in this world with respect, contentment and lawful provision), and We shall pay them certainly a reward in proportion to the best of what they used to do.
 
->And what will explain to thee the path that is steep? (It is:) freeing the bondman; Or the giving of food in a day of privation To the orphan with claims of relationship, Or to the indigent (down) in the dust.
+>And what will explain to thee the path that is steep? (It is:) freeing the bondman; Or the giving of food in a day of privation to the orphan with claims of relationship, or to the indigent (down) in the dust.
 
 ## Rest
 
