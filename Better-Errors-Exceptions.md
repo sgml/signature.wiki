@@ -33,6 +33,10 @@ Comment out the eslint config code in nuxt.config.js when running yarn link or n
 
 ## VueJS
 
+>error  clear  vue/comment-directive
+
+The comment directive is returning a false positive. Add `'vue/comment-directive': 'off'` to eslintrc to turn off
+
 >Page level error
 
 A component method is failing. Move the method to the store as a getter and reference it as a computed property in the component
