@@ -97,6 +97,8 @@
 
 >And when he had attained full strength, We brought him wise judgment and knowledge, for thus do We repay those who excel in doing good.
 
+>The hypocrites, both men and women, are all the same: they order what is wrong and forbid what is right; they are tight-fisted. They have ignored God, so He has ignored them. The hypocrites are the disobedient ones.
+
 ## Grooming
 
 >Those people love a fleeting show, and leave a heavy day behind them. We too have created them and strengthened their sinews. Whenever We wish, We will replace them with others like them in exchange.
