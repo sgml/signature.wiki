@@ -199,6 +199,8 @@
 
 >Indeed, it is We Who created humankind and fully know what their souls whisper to them, and We are closer to them than their jugular vein
 
+>And do not follow the command of the transgressors, who spread corruption throughout the land, never setting things right
+
 ## Pain Tolerance
 
 >And all the trees said to a bramble: "You reign over us!"
