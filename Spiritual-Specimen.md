@@ -83,6 +83,8 @@
 ## Focus
 >She gathers her strength around her
 
+>Then God opened her eyes and she saw a well of water
+
 >For as he thinketh in his heart, so is he
 
 >I'll fall on him unexpectedly when he's tired and powerless, I'll frighten him, all the people will flee, and I'll attack only the king. Then I will bring back to you all the people; and when they have returned, except the one you are seeking, all the people will be at peace
