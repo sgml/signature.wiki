@@ -23,3 +23,4 @@
 * https://go.dev/doc/articles/go_command
 * https://pkg.go.dev/cmd/go
 * https://www.digitalocean.com/community/tutorials/creating-custom-errors-in-go
+* https://ieftimov.com/post/four-steps-daemonize-your-golang-programs/
