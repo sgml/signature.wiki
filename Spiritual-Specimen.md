@@ -72,13 +72,12 @@
 >Through that water I then created gardens for you, the like of palms and grapevines. You have fruits of varying colours and appearance that grow within them, like figs, pomegranates and apples, of which you eat
 
 ## Limiting-Stress-Elimination Hypothesis
+
 >what remains of this wrath you wear as an ornament
 
 >Therefore, remove anger from your heart; and keep from harming your body
 
->When the day's cool breeze comes up and the shadows lengthen, I will get myself to the mountain of myrrh, to the hill of frankincense
-
->And make a fragrant blend of incense, the work of a perfumer. It is to be salted and pure and sacred
+>And He has subjected to you whatever is in the heavens and whatever is in the earth, all together from Him. Surely in that are signs for a people who meditate.
 
 ## Focus
 >She gathers her strength around her
@@ -110,6 +109,10 @@
 >On the seventh day they must shave off all their hair
 
 >Myrrh and Cassia and Storax make all your garments fragrant from The Excellent Temple, and from my presence they have gladdened you
+
+>When the day's cool breeze comes up and the shadows lengthen, I will get myself to the mountain of myrrh, to the hill of frankincense
+
+>And make a fragrant blend of incense, the work of a perfumer. It is to be salted and pure and sacred
 
 ## Stretching
 
