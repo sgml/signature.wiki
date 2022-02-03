@@ -16,6 +16,8 @@
 * https://pkg.go.dev/go/types
 * https://pkg.go.dev/github.com/apple/foundationdb/bindings/go/src/fdb/tuple
 * https://go.dev/src/io/io.go
+* https://go.dev/blog/laws-of-reflection
+* https://tutorialedge.net/golang/go-decorator-function-pattern-tutorial/
 * https://blog.risingstack.com/golang-tutorial-for-nodejs-developers-getting-started/
 * https://astaxie.gitbooks.io/build-web-application-with-golang/content/en/09.1.html
 * https://echo.labstack.com/middleware/csrf
