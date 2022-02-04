@@ -19,6 +19,7 @@
 * https://go.dev/blog/laws-of-reflection
 * https://tutorialedge.net/golang/go-decorator-function-pattern-tutorial/
 * https://blog.risingstack.com/golang-tutorial-for-nodejs-developers-getting-started/
+* https://stackoverflow.com/questions/13422381/idiomatically-buffer-os-stdout
 * https://astaxie.gitbooks.io/build-web-application-with-golang/content/en/09.1.html
 * https://echo.labstack.com/middleware/csrf
 * https://news.ycombinator.com/item?id=20578976
