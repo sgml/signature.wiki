@@ -712,6 +712,8 @@ DNS
 ## Simplest Diagram Tool
 1. https://app.diagrams.net/
 
+## Simplest Publishing
+1. https://ia804508.us.archive.org/10/items/AaronSwartzAProgrammableWeb/Aaron%20Swartz%20%20A%20Programmable%20Web.pdf
 
 ## Simplest ROI Presentation
 1. https://about.usps.com/what-we-are-doing/pcc-week/pdf/informed-delivery-advanced-presentation-2018.pdf
