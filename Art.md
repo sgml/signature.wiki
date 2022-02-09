@@ -339,6 +339,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2019. Domani - Time Will Tell
 2019. Ras Kass - Soul on Ice 2
 2020. Childish Gambino - 3.15.20
+2020. Young Dolph - Rich Slave
 2020. Sa-Roc - The Sharecropper's Daughter
 2020. Tobe Nwigwe - The Pandemic Project
 2020. Run the Jewels - RTJ4
