@@ -38,6 +38,9 @@
 ## Simplest JSON Structure
 1. https://en.wikipedia.org/wiki/Hypertext_Application_Language
 
+## Simplest Manual Aggregation
+1. https://whosampled.com
+
 ## Simplest Archive
 1. https://www.versionmuseum.com/history-of/netscape-browser
 1. https://obamawhitehouse.archives.gov/
