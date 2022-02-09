@@ -495,6 +495,9 @@ END {
 ## Simplest Freemium Proposition
 * https://www.ghostery.com/pricing/
 
+## Simplest Freemium Recycling
+* https://www.wired.com/story/free-trial-card/
+
 ## Simplest OOP
 
 https://reactjs.org/docs/composition-vs-inheritance.html
