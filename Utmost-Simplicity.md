@@ -497,6 +497,7 @@ END {
 
 ## Simplest Freemium Recycling
 * https://www.wired.com/story/free-trial-card/
+* https://null-byte.wonderhowto.com/how-to/get-unlimited-free-trials-using-real-fake-credit-card-number-0149638/
 
 ## Simplest OOP
 
