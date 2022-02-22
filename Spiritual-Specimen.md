@@ -138,6 +138,8 @@
 
 >It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair
 
+>If I have to let him taste from Me health, riches and well-being after difficulty and sickness that afflicted him he will certainly say: This is mine, because I am worthy and deserving of it. I do not think the hour will take place. If it is assumed that the hour will take place then I will have the very best
+
 >And it is God who has given you spouses from amongst yourselves and through them He has given you children and grandchildren and provided you with good things. How can they believe in falsehood and deny God's blessings?
 
 >Does an axe raise itself above the one who swings it? Does a saw boast over him who saws with it? It would be like a rod waving the one who lifts it, or a staff lifting him who is not wood!
