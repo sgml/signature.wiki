@@ -126,6 +126,8 @@
 
 >March forth, whether you are light (being healthy, young and wealthy) or heavy (being ill, old and poor), and strive hard with your wealth and your lives in the Cause
 
+>Enactments (Reward for good or punishment for evil) have already passed away before you; so travel in the earth, then look into how was the end of the beliers. This is an evidence for mankind and a guidance and an admonition for the pious. And do not feel feeble nor grieve; and you are the most exalted in case you are believers.
+
 >Come away quickly, my beloved. Run like a gazelle or a young stag on the mountains of spices.
 
 >They were experts with shields and spears, as fierce looking as lions and as quick as mountain deer
