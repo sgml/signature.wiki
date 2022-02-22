@@ -148,6 +148,8 @@
 
 >For he was looking for The City which has foundations, whose builder and maker is God
 
+>Mankind, what has lured you away from God, your generous Lord, who created you, shaped you, proportioned you, in whatever form He chose?
+
 >When she realized that she waited in vain, her hope was lost. She took another of her cubs and made him a young lion.
 
 >Consider the works of God, that no man can correct whom he hath despised
