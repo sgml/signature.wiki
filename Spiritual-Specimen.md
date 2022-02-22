@@ -124,6 +124,8 @@
 
 ## Cardio
 
+>March forth, whether you are light (being healthy, young and wealthy) or heavy (being ill, old and poor), and strive hard with your wealth and your lives in the Cause
+
 >Come away quickly, my beloved. Run like a gazelle or a young stag on the mountains of spices.
 
 >They were experts with shields and spears, as fierce looking as lions and as quick as mountain deer
