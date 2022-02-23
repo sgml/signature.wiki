@@ -75,6 +75,8 @@
 
 >what remains of this wrath you wear as an ornament
 
+>Strangers have devoured his strength, and he knoweth it not: yea, gray hairs are here and there upon him, yet he knoweth not.
+
 >Therefore, remove anger from your heart; and keep from harming your body
 
 >And He has subjected to you whatever is in the heavens and whatever is in the earth, all together from Him. Surely in that are signs for a people who meditate.
