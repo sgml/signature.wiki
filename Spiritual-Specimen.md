@@ -188,6 +188,8 @@
 
 >Men ! The excesses you commit will be of harm only to yourselves
 
+>A muddied spring or a polluted well— that's what a righteous person is who compromises with the wicked.
+
 >The one that detests discipline hates his soul and the one that hears correction possesses wisdom
 
 >And this book of the Law shall not depart from your mouth, but you shall be attending to it by night and by day, and you shall keep and you shall do all that is written in it, that you will prosper and you will be successful
