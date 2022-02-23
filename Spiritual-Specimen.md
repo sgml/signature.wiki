@@ -208,6 +208,8 @@
 
 >And it is better for you that ye fast, if ye only knew
 
+>The presenter is then to bring a gift from the peace offering as an offering made by fire to the LORD. He is to remove the fat—the entire fat tail near the spine, the fat that covers the internal organs, all of the fat that is inside the internal organs
+
 ## Nocturnal Skills
 
 >Each of them wears a sword. They are experts at fighting, even in the dark.
