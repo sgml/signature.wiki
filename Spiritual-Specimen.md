@@ -140,7 +140,9 @@
 
 ## Love
 
-Your wives are a place of sowing of seed for you, so come to your place of cultivation however you wish and put forth [righteousness] for yourselves
+>Your wives are a place of sowing of seed for you, so come to your place of cultivation however you wish and put forth [righteousness] for yourselves
+
+>Let thy fountain of water be truly thine own; and rejoice with the wife of thy youth. Let thy loving hart and thy graceful colt company with thee, and let her be considered thine own, and be with thee at all times; for ravished with her love thou shalt be greatly increased.
 
 ## Humility
 
