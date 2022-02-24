@@ -83,6 +83,8 @@
 
 >Man should reflect on what he was created from. He is created of spouting water emerging from between the backbone and the ribs.
 
+>Another of His signs is this: you see the earth lying desolate, but when We send water down on to it, it stirs and grows. He who gives it life will certainly give life to the dead. He has power over everything.
+
 ## Focus
 >She gathers her strength around her
 
