@@ -138,6 +138,10 @@
 
 >And be moderate in your walk, and tone down your voice; surely the most repugnant of voices is indeed that of the asses.
 
+## Love
+
+Your wives are a place of sowing of seed for you, so come to your place of cultivation however you wish and put forth [righteousness] for yourselves
+
 ## Humility
 
 >It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair
