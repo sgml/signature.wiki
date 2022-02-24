@@ -43,6 +43,12 @@
 
 >And whoever remains safe from his own greediness, it is such that will prosper.
 
+>He has only forbidden you carrion, blood, pig’s meat, and animals over which any name other than God’s has been invoked. But if anyone is forced to eat such things by hunger, rather than desire or excess, he commits no sin: God is most merciful and forgiving.
+
+>Say, "O people of the Book, be not excessive in your faith unjustly, and do not follow the desires of a people who already went astray, misled many and lost the right path.
+
+>O children of Adam, take your adornment [i.e., wear your clothing] at every masjid, and eat and drink, but be not excessive. Indeed, He likes not those who commit excess.
+
 >And you do not urge one another on (offering) food to the indigent. And you eat the heritage with indiscriminate eating, And you love wealth with an ardent love
 
 >weighed on the scales and found lacking
