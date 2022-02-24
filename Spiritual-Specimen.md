@@ -255,3 +255,6 @@
 >You shall not fear other gods, nor bow down to them nor serve them nor sacrifice to them
 
 >Bring to mind Our servant Job who cried to his Lord, "Satan has afflicted me with weariness and suffering." 'Stamp your foot! Here is cool water for you to wash in and drink'
+
+Summary:
+Walk, Stretch, Run. Feed yourself like you would your own children
