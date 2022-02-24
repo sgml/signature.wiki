@@ -77,6 +77,8 @@
 
 >Through that water I then created gardens for you, the like of palms and grapevines. You have fruits of varying colours and appearance that grow within them, like figs, pomegranates and apples, of which you eat
 
+>So We have brought into being for you therewith gardens of palms and vineyards; in them you have many fruits for you, and of them you eat. And a tree that comes out (Literally: goes out) from At-Tûr of Sayna (Mount Sinai) that grows fats (i.e., oil) and seasoning for (the) eaters.
+
 ## Limiting-Stress-Elimination Hypothesis
 
 >what remains of this wrath you wear as an ornament
@@ -257,4 +259,4 @@
 >Bring to mind Our servant Job who cried to his Lord, "Satan has afflicted me with weariness and suffering." 'Stamp your foot! Here is cool water for you to wash in and drink'
 
 Summary:
-Walk, Stretch, Run. Feed yourself like you would your own children
+Walk, Stretch, Run. Feed yourself like you would your own children. And if you 
