@@ -134,6 +134,8 @@
 
 >He will bend his back to the burden
 
+>And recall when We located the House for Abraham: “Do not associate anything with Me, and cleanse My House for the circumambulators and those who stand to pray and those who kneel and prostrate.
+
 ## Cardio
 
 >March forth, whether you are light (being healthy, young and wealthy) or heavy (being ill, old and poor), and strive hard with your wealth and your lives in the Cause
@@ -179,6 +181,8 @@
 >And eat not up your property among yourselves in vanity, nor seek by it to gain the hearing of the judges that ye may knowingly devour a portion of the property of others wrongfully.
 
 >Surely the present life (Literally: the lowly life, i.e., the life of this world) is only playing and diversion; and in case you believe and be pious, He will bring you your rewards and will not ask of you your riches. In case He asks you for them, and so importune you, you would be miserly, and He would bring out your malice.
+
+>>And you will see every community kneeling down. Every community will be called to its Book (of record). Today you will be recompensed for what you used to do.
 
 ## Legacy
 
