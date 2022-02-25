@@ -136,6 +136,8 @@
 
 >And recall when We located the House for Abraham: “Do not associate anything with Me, and cleanse My House for the circumambulators and those who stand to pray and those who kneel and prostrate.
 
+>Surely We have made on their necks shackles, so they are up to the chins, so they are stiff-necked. And We have made before them (Literally: between their hands) a barrier and behind them a barrier, then We enveloped them, so they do not behold (the Truth).
+
 ## Cardio
 
 >March forth, whether you are light (being healthy, young and wealthy) or heavy (being ill, old and poor), and strive hard with your wealth and your lives in the Cause
