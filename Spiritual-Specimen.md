@@ -63,6 +63,8 @@
 
 >If thou abandon thyself to mirth, and stretch forth thine hand in a quarrel, thou shalt be disgraced.
 
+>Yet if there is an angel at their side, a messenger, one out of a thousand, sent to tell them how to be upright, and he is gracious to that person and says to God, "Spare them from going down to the pit; I have found a ransom for them—let their flesh be renewed like a child's; let them be restored as in the days of their youth"—then that person can pray to God and find favor with Him
+
 ## Nutrition
 
 >Better to eat vegetables with people you love than to eat the finest meat where there is hate
