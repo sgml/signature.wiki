@@ -242,6 +242,8 @@
 
 ## Creativity
 
+>Does man think that he will be left without purpose? Was he not a drop of emitted semen?
+
 >Who else will frustrate the tokens of those that have divining spirits, and prophecies from the heart of man? turning the wise back, and making their counsel foolishness
 
 >If the spirit of him that hath power, ascend upon thee, leave not thy place: because care will make the greatest sins to cease.
