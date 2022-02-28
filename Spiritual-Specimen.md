@@ -108,6 +108,8 @@
 
 >Whoever desires the harvest of the Hereafter, We will increase their harvest. And whoever desires only the harvest of this world, We will give them some of it, but they will have no share in the Hereafter.
 
+>Pollution has appeared on land and at sea because of what man's hands have accomplished, so he may let them taste something of what they have earned, in order that they will turn back [in repentance].
+
 ## Planning
 
 >You provide a broad path for my feet
