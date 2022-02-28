@@ -188,7 +188,7 @@
 
 >Surely the present life (Literally: the lowly life, i.e., the life of this world) is only playing and diversion; and in case you believe and be pious, He will bring you your rewards and will not ask of you your riches. In case He asks you for them, and so importune you, you would be miserly, and He would bring out your malice.
 
->>And you will see every community kneeling down. Every community will be called to its Book (of record). Today you will be recompensed for what you used to do.
+>And you will see every community kneeling down. Every community will be called to its Book (of record). Today you will be recompensed for what you used to do.
 
 ## Legacy
 
