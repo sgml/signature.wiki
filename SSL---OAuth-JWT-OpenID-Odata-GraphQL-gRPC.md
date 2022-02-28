@@ -3,6 +3,10 @@ chrome://flags/#allow-insecure-localhost
 
 ## Chrome Secure Cookie Implementation
 * https://bugs.chromium.org/p/chromium/issues/detail?id=843371
+
+## Architecture
+* https://stackoverflow.com/questions/49518174/oauth2-difference-between-callback-url-and-redirect-url
+* https://www.digitalocean.com/community/tutorials/an-introduction-to-oauth-2
  
 ## Auth Headers
 * https://blogs.oracle.com/enterprisetechtips/adding-authentication-mechanisms-to-the-glassfish-servlet-container
@@ -18,6 +22,7 @@ chrome://flags/#allow-insecure-localhost
 * https://access.redhat.com/documentation/en-us/red_hat_single_sign-on/7.0/html-single/server_administration_guide/index
 * https://www.codeproject.com/Articles/1090252/Token-Based-Authentication-using-Postman-as-Client
 * http://blog.intothesymmetry.com/2014/02/oauth-2-attacks-and-bug-bounties.html
+
 ## Porting
 * https://developer.ibm.com/open/projects/openapi-to-graphql/
 * https://jaxenter.com/openapi-to-graphql-v1-0-159822.html
