@@ -678,12 +678,10 @@ Hypertext Application Language (HAL)
 * SQLite AltHTTP daemon: https://sqlite.org/althttpd/doc/trunk/althttpd.md
 
 ## Simplest Authoring Specification
-WEBDAV
-* https://datatracker.ietf.org/doc/rfc4918/
+* WEBDAV: https://datatracker.ietf.org/doc/rfc4918/
 
 ## Simplest Transport Specification
-DNS
-* https://tools.ietf.org/html/rfc1034
+* DNS: https://tools.ietf.org/html/rfc1034
 
 ## Simplest Web Service
 * https://www.grc.com/dns/dns.htm
@@ -1082,7 +1080,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * https://github.com/ChromeDevTools/devtools-frontend/graphs/contributors
 
 # Simplest Data Specification
-* https://www.w3.org/TR/tabular-data-model/
+* Tabular Data Model: https://www.w3.org/TR/tabular-data-model/
 
 # Simplest URL Aggregation
 * https://github.com/haiht24/python3-api-shopping
