@@ -41,7 +41,7 @@
 
 >their god is their stomach
 
->Indeed, those who unjustly consume orphans’ wealth 'in fact' consume nothing but fire into their bellies. And they will be burned in a blazing Hell!
+>Indeed, those who unjustly consume orphans' wealth in fact consume nothing but fire into their bellies. And they will be burned in a blazing Hell!
 
 >And whoever remains safe from his own greediness, it is such that will prosper.
 
