@@ -228,6 +228,9 @@
 ## Simplest SEO
 1. https://www.netlingo.com/contact/linktonetlingo.php
 
+## Simplest Public Domain Content
+1. Kama Sutra
+
 ## Simplest Content Generation
 1. https://blog.feedspot.com/fantasy_football_rss_feeds/
 
