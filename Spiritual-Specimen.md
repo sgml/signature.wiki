@@ -41,6 +41,8 @@
 
 >their god is their stomach
 
+>Indeed, those who unjustly consume orphans’ wealth 'in fact' consume nothing but fire into their bellies. And they will be burned in a blazing Hell!
+
 >And whoever remains safe from his own greediness, it is such that will prosper.
 
 >He has only forbidden you carrion, blood, pig’s meat, and animals over which any name other than God’s has been invoked. But if anyone is forced to eat such things by hunger, rather than desire or excess, he commits no sin: God is most merciful and forgiving.
