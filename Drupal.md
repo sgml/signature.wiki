@@ -7,6 +7,14 @@
 * https://api.drupal.org/api/drupal/core%21CHANGELOG.txt/8.2.x
 * https://www.drupal.org/to-be-migrated
 
+### EOL
+* https://endoflife.date/drupal
+
+### Blog
+* https://www.drupal.org/about/core/blog
+* https://www.drupal.org/docs/understanding-drupal/how-drupal-9-was-made-and-what-is-included/how-and-why-we-deprecated-code
+
+###
 ### Roadmap
 * https://www.drupal.org/files/issues/2021-05-11/Drupal10MindMap-May11-2021.pdf
 
