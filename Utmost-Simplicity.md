@@ -290,7 +290,11 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://en.wikipedia.org/wiki/We_are_the_99%25
 
 ## Simplest Form Controls
+1. https://www.d3-graph-gallery.com/graph/interactivity_button.html
 1. https://gunmemorial.org/2021/11/17/adolph-robert-thornton-jr-aka-rapper-young-dolph#
+
+## Simplest Declarative UI
+1. https://github.com/Jinntec/Fore
 
 ## Simplest Form CSS
 1. https://www.ebay.com/sch/ebayadvsearch
