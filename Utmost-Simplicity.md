@@ -352,6 +352,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 # Simplest Requirements Document
 1. https://www.w3.org/WAI/GL/508/508-UAAG.html
 
+# Simplest Changelog
+1. https://www.w3.org/publishing/epub32/epub-changes.html
+
 # Simplest Requirements Redesign
 1. RSS 3.0: https://communitywiki.org/wiki/RSS_3.0
 
@@ -563,6 +566,7 @@ n
 * https://www.w3.org/TR/WCAG20-TECHS/C29.html
 
 ## Simplest Stylesheets
+* https://www.w3.org/TR/css-print/
 * https://www.w3.org/StyleSheets/base.css
 * http://www.csszengarden.com/013/013.css
 * https://quirksmode.org/quirksmode-new.css
