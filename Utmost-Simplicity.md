@@ -229,7 +229,7 @@
 1. https://www.netlingo.com/contact/linktonetlingo.php
 
 ## Simplest Public Domain Content
-1. Kama Sutra
+1. https://www.jstor.org/stable/3813180
 
 ## Simplest Content Generation
 1. https://blog.feedspot.com/fantasy_football_rss_feeds/
@@ -556,7 +556,7 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 
 ## Simplest Digitized Content
 1. https://snapiphany.tumblr.com/
-n
+
 ## Simplest User Generated Game Content
 1. https://crosswordlabs.com/
 1. https://codepen.io/adrianroworth/pen/OpeyZq
