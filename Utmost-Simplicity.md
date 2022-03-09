@@ -11,6 +11,9 @@
 ## Simplest Reason to Say No
 1. You can't guarantee anything 100%
 
+## Simplest Keynote
+1. https://www.drupal.org/blog/who-sponsors-drupal-development-2020-2021-edition
+
 ## Simplest Promotional Material
 1. "Free xyz" from Store ABC + Archive relationship (https://archive.org/details/librivoxaudio)
 
