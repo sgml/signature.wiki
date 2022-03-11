@@ -1111,6 +1111,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Meta Site
 * https://www.webdesignmuseum.org/web-design-history
 
+# Simplest Shot to the Foot
+* https://play.google.com/store/apps/details?id=com.truist.mobile
+
 # Events
 http://backbonejs.org/#Events-stopListening
 
