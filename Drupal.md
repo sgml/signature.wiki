@@ -172,6 +172,7 @@
 * https://www.drupal.org/project/book_blocks
 * https://www.drupal.org/project/similarterms
 * https://www.drupal.org/project/metatag
+* https://www.drupal.org/project/schema_metatag
 * https://www.drupal.org/project/ga
 * https://www.drupal.org/project/amp_cts
 * https://www.drupal.org/project/visitors
