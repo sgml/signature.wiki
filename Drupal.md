@@ -13,6 +13,7 @@
 ### Blog
 * https://www.drupal.org/about/core/blog
 * https://www.drupal.org/docs/understanding-drupal/how-drupal-9-was-made-and-what-is-included/how-and-why-we-deprecated-code
+* https://www.drupal.org/docs/contributed-modules/metatag/howto-programmatically-assign-meta-tags-to-an-entity
 
 ### JavaScript API
 * https://www.drupal.org/docs/drupal-apis/javascript-api/javascript-api-overview
