@@ -48,9 +48,13 @@ https://blog.jooq.org/2014/09/12/why-you-should-not-implement-layered-architectu
 https://blog.rapid7.com/2016/06/23/r7-2016-06-remote-code-execution-via-swagger-parameter-injection-cve-2016-5641/
 
 ## Recovery from Exceptions
+
 https://en.wikipedia.org/wiki/Coding_by_exception
 
+https://softwareengineering.stackexchange.com/questions/118788/is-using-nested-try-catch-blocks-an-anti-pattern
+
 ## SQL Antipatterns
+
 https://doc.lagout.org/programmation/Pragmatic%20Programmers/SQL%20Antipatterns.pdf
  
 ## Dependency Injection
