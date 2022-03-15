@@ -255,7 +255,6 @@ except Exception as e:
 * https://docs.python.org/3/reference/datamodel.html
 * https://www.python.org/doc/essays/metaclasses/
 * https://en.wikibooks.org/wiki/Python_Programming/Reflection
-* https://developer.ibm.com/tutorials/ba-metaprogramming-python/
 
 ## CMIS
 * https://python.hotexamples.com/examples/cmislib.model/CmisClient/-/python-cmisclient-class-examples.html
@@ -309,6 +308,8 @@ setup(
 * https://wiki.python.org/moin/PythonDecoratorLibrary
 
 ## metaclasses
+
+* https://developer.ibm.com/tutorials/ba-metaprogramming-python/
 
 * https://pypi.org/project/phantom-types/
 
