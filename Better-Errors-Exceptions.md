@@ -31,6 +31,10 @@ Run JSONLint to find the circular reference, then remove it
 
 Comment out the eslint config code in nuxt.config.js when running yarn link or npm link
 
+>error An unexpected error occurred: "https://registry.npmjs.org/@foo%2fbar-baz: Not found".
+
+Update the .npmrc file with the new private token: https://blog.npmjs.org/post/118393368555/deploying-with-npm-private-modules
+
 ## VueJS
 
 >error  clear  vue/comment-directive
