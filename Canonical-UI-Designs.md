@@ -67,3 +67,5 @@ Fixed: https://medium.com/@malcolmcollin/look-mom-no-storyboard-1e721101c29f
 * https://www.nngroup.com/videos/jakobs-law-internet-ux/
 
 * https://medium.com/swlh/ux-laws-with-practical-examples-c418b4738d20
+
+* https://material.io/archive/guidelines/patterns/errors.html
