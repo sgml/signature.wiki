@@ -108,7 +108,10 @@
 ## Simplest Social Capital Exchange
 1. https://www.gametz.com
 
-## Simples Cartoon Generator
+## Simplest Social Profile Exchange
+1. https://coder.social
+
+## Simplest Cartoon Generator
 1. https://scratch.mit.edu/search/projects?q=cartoon
 
 ## Simplest Comic Strip Generator
