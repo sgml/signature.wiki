@@ -638,6 +638,19 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 * https://metacpan.org/release/Devel-REPL/source/lib/Devel/REPL.pm
 * https://rosettacode.org/wiki/Interactive_programming#Tcl
 
+## Simplest Rebranding
+* https://bugs.chromium.org/p/chromium/issues/detail?id=404573&q=Pri%3D%224%22%20status%3AFixed&can=1
+
+## Simplest Product Roadmap
+* https://chromestatus.com/
+* https://www.chromium.org/developers/web-platform-status/
+```
+description
+spec
+demo
+point of contact
+```
+
 ## Simplest Product Marketing
 * Thin Mints = snack + family + uniforms
 
