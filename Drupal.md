@@ -14,7 +14,9 @@
 * https://www.drupal.org/about/core/blog
 * https://www.drupal.org/docs/understanding-drupal/how-drupal-9-was-made-and-what-is-included/how-and-why-we-deprecated-code
 
-###
+### JavaScript API
+* https://www.drupal.org/docs/drupal-apis/javascript-api/javascript-api-overview
+
 ### Roadmap
 * https://www.drupal.org/files/issues/2021-05-11/Drupal10MindMap-May11-2021.pdf
 
