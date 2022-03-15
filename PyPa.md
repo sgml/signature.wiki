@@ -295,29 +295,32 @@ setup(
 </pre>
 
 ## decorators / mixins
-https://effectivepython.com/2019/12/18/prefer-class-decorators-over-metaclasses
 
-https://flask-login.readthedocs.io/en/latest/_modules/flask_login/mixins.html
+* https://effectivepython.com/2019/12/18/prefer-class-decorators-over-metaclasses
 
-https://www.residentmar.io/2019/07/07/python-mixins.html
+* https://flask-login.readthedocs.io/en/latest/_modules/flask_login/mixins.html
+
+* https://www.residentmar.io/2019/07/07/python-mixins.html
 
 ## classes
 
-https://docs.python.org/3/c-api/method.html
+* https://docs.python.org/3/c-api/method.html
 
-https://wiki.python.org/moin/PythonDecoratorLibrary
+* https://wiki.python.org/moin/PythonDecoratorLibrary
 
 ## metaclasses
-https://pypi.org/project/phantom-types/
 
-https://stackoverflow.com/questions/44799976/python-exception-how-does-the-args-attribute-get-automatically-set
+* https://pypi.org/project/phantom-types/
 
-https://airbrake.io/blog/python-exception-handling/attributeerror
+* https://stackoverflow.com/questions/44799976/python-exception-how-does-the-args-attribute-get-automatically-set
 
-https://rszalski.github.io/magicmethods/
+* https://airbrake.io/blog/python-exception-handling/attributeerror
 
-https://igraph.org/python/doc/abc.ABCMeta-class.html
+* https://rszalski.github.io/magicmethods/
 
+* https://igraph.org/python/doc/abc.ABCMeta-class.html
+
+* https://bugs.python.org/issue5250
 
 ## pylint
 * http://pylint-messages.wikidot.com/messages:e1136
