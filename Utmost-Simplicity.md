@@ -642,6 +642,7 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 * https://bugs.chromium.org/p/chromium/issues/detail?id=404573&q=Pri%3D%224%22%20status%3AFixed&can=1
 
 ## Simplest Product Roadmap
+* https://www.atlassian.com/software/jira/guides/roadmaps/basic-roadmaps
 * https://chromestatus.com/
 * https://www.chromium.org/developers/web-platform-status/
 ```
