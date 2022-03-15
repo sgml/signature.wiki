@@ -643,6 +643,7 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 
 ## Simplest Product Roadmap
 * https://www.atlassian.com/software/jira/guides/roadmaps/basic-roadmaps
+* "Long-term agile planning with Jira Software and portfolio for jira": https://www.atlassian.com/dam/jcr:0944456e-4672-46dd-90d4-3388486f9980/Portfolio 
 * https://chromestatus.com/
 * https://www.chromium.org/developers/web-platform-status/
 ```
