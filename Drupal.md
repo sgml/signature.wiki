@@ -18,6 +18,9 @@
 * https://www.drupal.org/docs/drupal-apis/javascript-api/javascript-api-overview
 * https://www.drupal.org/docs/drupal-apis/javascript-api/ajax-forms
 
+### Low code
+* https://www.drupal.org/association/supporters/blog/high-code-vs-low-code-vs-no-code-why-choose-just-one
+* https://www.drupal.org/blog/low-code-and-no-code-tools-continue-to-drive-the-web-forward
 
 ### Roadmap
 * https://www.drupal.org/files/issues/2021-05-11/Drupal10MindMap-May11-2021.pdf
