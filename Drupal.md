@@ -253,6 +253,7 @@
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/third_party/8.8.x
 
 ### Media
+* https://drupal-media.gitbooks.io/drupal8-guide/content/
 * https://www.drupal.org/project/jsonapi/issues/2958554
 * https://www.drupal.org/project/drupal/issues/2113931
 * https://opensenselabs.com/blog/articles/top-drupal-modules-media-organisations
