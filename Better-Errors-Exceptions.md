@@ -289,6 +289,10 @@ Run `alembic current`; if it is an empty string, then:
 The constant that maps the URL of the API endpoint from the .env file to the store is undefined; add it to the local constants declaration
  
 ## Yarn
+>error An unexpected error occurred: "/root/repo/package.json: Unexpected token < in JSON at position 2"
+
+Run git checkout -p to merge a clean package.json
+
 >Can't resolve module bar for foo
 
 Open the node_modules/foo/package.json, move the dependency bar to the peerDependencies block, manually install the tarball using the npm URL(https://registry.npmjs.org/bar/latest), wget, and `tar -xvf bar.tgz`. Reload or wait for the hot reload
