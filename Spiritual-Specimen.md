@@ -156,6 +156,8 @@
 
 >It is said that one's left thigh will be the first to bear the witness
 
+>Your thighs shelter a paradise of pomegranates with rare spices — henna with nard
+ 
 >And be moderate in your walk, and tone down your voice; surely the most repugnant of voices is indeed that of the asses.
 
 ## Love
