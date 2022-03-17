@@ -11,6 +11,9 @@
 ## Simplest Reason to Say No
 1. You can't guarantee anything 100%
 
+## Simplest Synthesis
+1. https://en.wikipedia.org/wiki/Wikipedia:NOR#Synthesis_of_published_material
+
 ## Simplest Keynote
 1. https://www.drupal.org/blog/who-sponsors-drupal-development-2020-2021-edition
 
