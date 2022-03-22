@@ -277,7 +277,7 @@ Check the `install pip requirements` section in the build logs; bump the version
 2. The environment variable doesn't exist; add it to your bashrc or CI env vars; look for `os.getenv('*secret')` calls and cross-reference the names with `secretsmanager` e.g. FOO_SECRET=/foo/bar/baz
 
 ### Alembic
->"Can't locate revision"
+>Can't locate revision identified by '916aeb895155'
 
 Clear the revision out of the `alembic_version` table; replace it with the version that you want to revert to
 
