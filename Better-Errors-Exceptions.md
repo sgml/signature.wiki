@@ -93,6 +93,10 @@ Postgres library and python bindings are not installed. Run the following:
     sudo apt-get install libpq-dev
     pip install psycopg2-binary
 
+>Permission denied: '/usr/local/LICENSE.txt'
+
+The git:// URL is pointed to a branch using the `@` syntax; remove that syntax and hotfix the main branch
+
 >'ResultProxy' object is not subscriptable
 
 The resultset is a iterable object which needs to be converted into a list:
