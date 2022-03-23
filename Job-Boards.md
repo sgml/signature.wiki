@@ -204,6 +204,7 @@ accessibility specialist
 * pdf accessible site:freelancer.com
 
 ## Shortlist
+* https://losangeles.craigslist.org/search/los-angeles-ca/jjj?query=diagram%20wiring&search_distance=100
 * https://www.upwork.com/freelance-jobs/e-pub-formatting/
 * https://trends.builtwith.com/websitelist/USWDS
 * https://jobs.codeforamerica.org/job-postings/1554-software-engineer
