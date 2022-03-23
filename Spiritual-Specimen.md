@@ -274,5 +274,7 @@
 
 >Bring to mind Our servant Job who cried to his Lord, "Satan has afflicted me with weariness and suffering." 'Stamp your foot! Here is cool water for you to wash in and drink'
 
+>But as for those with sickness in their hearts, it has increased them only in wickedness upon their wickedness, and they die as disbelievers.
+
 Summary:
 Walk, Stretch, Run. Feed yourself like you would your own children. And if you train, train by intuition
