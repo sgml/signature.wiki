@@ -205,6 +205,7 @@ accessibility specialist
 
 ## Shortlist
 * https://losangeles.craigslist.org/search/los-angeles-ca/jjj?query=diagram%20wiring&search_distance=100
+* https://stockton.craigslist.org/search/stockton-ca/bbb?query=quickbooks&search_distance=50
 * https://www.upwork.com/freelance-jobs/e-pub-formatting/
 * https://www.programmableweb.com/api/obituarydatacom-rest-api
 * https://trends.builtwith.com/websitelist/USWDS
