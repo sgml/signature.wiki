@@ -379,6 +379,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Meta Specification
 1. https://datatracker.ietf.org/doc/html/rfc3552
 
+## Simplest Meta Implementation
+1. https://attic.apache.org/projects/metamodel.html
+
 ## Simplest Reverse Engineering Specification
 1. https://datatracker.ietf.org/doc/html/rfc7624
 1. https://datatracker.ietf.org/doc/html/rfc8576
