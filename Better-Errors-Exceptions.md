@@ -80,7 +80,8 @@ The name is not one of the keys within the dictionary; look at the dictionary to
 
 >TypeError: string indices must be integers
 
-Pass a list or an array rather than a dict or object
+If you know the method signature, then the type returned by a nested function is wrong
+If you do not know the method signature, then pass a list or an array rather than a dict or object
 
 >UnboundLocalError: local variable 'foo' referenced before assignment
 
