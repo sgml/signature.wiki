@@ -547,6 +547,10 @@ https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal
 ## Simplest MVC
 https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache.html
 
+## Simplest Cache
+https://httpd.apache.org/docs/current/caching.html
+
+## Simplest Application Design
 https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-applications/designing-and-optimizing-a-coldfusion-application/elements-of-a-coldfusion-application.html
 
 ## Simplest Role Based Access Control(RBAC)
