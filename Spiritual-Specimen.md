@@ -216,6 +216,8 @@
 
 ## Discipline
 
+>Successful indeed are those who purify themselves, remember the Name of their Lord, and pray. 
+
 >Success is really attained by him who purifies it, and failure is really suffered by him who pollutes it
 
 >We played wedding songs, and you didn't dance, so we played funeral songs, and you didn't mourn
