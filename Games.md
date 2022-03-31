@@ -961,6 +961,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## 3DS
 * Shakedown: Hawaii
+* Azure Striker Gunvolt
 * The Legend of Korra
 * Teenage Mutant Ninja Turtles: Master Splinter's Training Pack
 * The Peanuts Movie: Snoopy's Grand Adventure
