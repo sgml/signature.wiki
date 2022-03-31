@@ -238,6 +238,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### Physical
 * Journey to the Savage Planet
 * Mighty Switch Force! Collection
+* Mortal Kombat 11: Aftermath Kollection
 * Dragon's Dogma
 * Baldur's Gate Enhanced Collection
 * Mega Man Legacy Collection 1 + 2
