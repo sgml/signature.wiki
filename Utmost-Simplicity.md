@@ -137,6 +137,7 @@
 ## Simplest FAQ
 1. https://www.w3.org/Help/about-redesign
 1. https://owasp.org/www-community/OWASP_Application_Security_FAQ
+1. https://www.webku.net/blogspot/
 
 ## Simplest Analysis
 1. https://www.w3.org/2001/tag/doc/leastPower.html
@@ -433,6 +434,11 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Theming Library
 1. https://jqueryui.com/themeroller/
+
+## Simplest Theming UI
+1. https://support.google.com/blogger/answer/1227173
+1. https://blogger.googleblog.com/2017/03/share-your-unique-style-with-new.html
+1. https://www.youtube.com/watch?v=5b5PnRzieHI
 
 ### Simplest two column layout
 1. https://www.similartech.com/compare/outbrain-vs-zergnet
