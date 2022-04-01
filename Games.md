@@ -353,7 +353,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Wonder Boy
 * Monster Boy and the Cursed Kingdom 
 * Cave Story+
-* Lord  of the Rings: Gollum
+* Lord of the Rings: Gollum
 * SparkLite
 * Shovel Knight: Treasure Trove
 * Mega Man Zero / ZX Legacy Collection
