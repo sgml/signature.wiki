@@ -65,6 +65,7 @@ if foo:
 <pre>
    foo = {"hi":"mom","my":"name","is":"kid"}
    print(f"number of keys in foo: {len(foo)}")
+</pre>
 
 ### Use getattr to check for existence in an object
 
