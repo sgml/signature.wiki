@@ -60,6 +60,12 @@ if foo:
     print(f"foo is empty: {len(foo)}")
 </pre>
 
+### If you check the length of a dictionary, it will return the number of keys
+
+<pre>
+   foo = {"hi":"mom","my":"name","is":"kid"}
+   print(f"number of keys in foo: {len(foo)}")
+
 ### Use getattr to check for existence in an object
 
 foo = str(getattr(name, 'first_name', None))
