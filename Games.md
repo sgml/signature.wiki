@@ -236,10 +236,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 ### Physical
-* Journey to the Savage Planet
 * Mighty Switch Force! Collection
 * Mortal Kombat 11: Aftermath Kollection
-* Dragon's Dogma
 * Baldur's Gate Enhanced Collection
 * Mega Man Legacy Collection 1 + 2
 * Aladdin and The Lion King
@@ -248,7 +246,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated
 * Sonic Mania Plus Team Sonic Racing Double Pack
 * Skullgirls 2nd Encore
-* Chronos: Before The Ashes
 * AeternoBlade II
 * Pikmin 3
 * Bowser's Fury
@@ -258,7 +255,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Kakarot
 * Astral Chain
 * Crash 4
-* Plants vs. Zombies: Battle for Neighborville Complete Edition
 * Ni No Kuni II: Revenant Kingdom
 * Trials of Mana
 * Sphinx and the Cursed Mummy
@@ -1054,7 +1050,12 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## PS4/Xbox1
 * Teenage Mutant Ninja Turtles: The Cowabunga Collection
+* Journey to the Savage Planet
 * Psychonauts 2
+* Mad Max
+* Dragon's Dogma
+* Chronos: Before The Ashes
+* Plants vs. Zombies: Battle for Neighborville
 * Marvel's Guardians of the Galaxy
 * Creed Champions
 * Injustice 2 - Legendary Edition
