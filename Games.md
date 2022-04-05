@@ -249,7 +249,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * AeternoBlade II
 * Pikmin 3
 * Bowser's Fury
-* Oddworld: Stranger's Wrath
+* Oddworld Collection
 * Captain Toad
 * Luigi's Mansion 3
 * Kakarot
