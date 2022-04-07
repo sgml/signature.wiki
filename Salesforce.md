@@ -1193,6 +1193,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * oauthToken
 
 ### References
+* https://ideas.salesforce.com/s/idea/a0B8W00000GdZkoUAF/change-rest-query-api-to-accept-post-requests-for-large-soql-queries
 * https://help.salesforce.com/articleView?id=000181277&type=1
 * https://help.salesforce.com/articleView?id=000006007&type=1
 * https://developer.salesforce.com/page/Architect_Core_Resources
