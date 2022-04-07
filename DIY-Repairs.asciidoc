@@ -12,6 +12,11 @@
 ## RAM
 * https://www.windowscentral.com/how-upgrade-ram-your-lenovo-ideapad-flex-14
 
+## Leaks
+* https://www.amwater.com/vaaw/Resources/PDF/AMER0231_LeakDetectionKitWeb_Layoutopt.pdf
+* https://southendplumbingllc.com/how-to-find-a-water-leak-behind-drywall/
+* https://www.greensboro-nc.gov/departments/water-resources/get-involved/water-conservation/indoor-tips/leak-detection-and-water-use
+
 ## Battery
 * https://www.digitalsupplyusa.com/pages/s8-battery-replacement
 * https://www.ifixit.com/Guide/Samsung+Galaxy+S8+Active+Battery+Replacement/119333
