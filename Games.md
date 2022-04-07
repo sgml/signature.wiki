@@ -276,6 +276,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### E-Shop
 * The Touryst
 * Ender Lilies
+* Batman - The Enemy Within Shadows Edition
 * Double Dragon: Neon
 * Tetris Effect: Connected
 * Runbow
