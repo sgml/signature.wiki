@@ -280,3 +280,5 @@
 
 Summary:
 Walk, Stretch, Run. Feed yourself like you would your own children. And if you train, train by intuition
+
+>Chronic stress causes the muscles in the body to be in a more or less constant state of guardedness.
