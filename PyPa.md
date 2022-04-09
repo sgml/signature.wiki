@@ -216,6 +216,38 @@ except Exception as e:
    return jsonify({"exception": str(e)})
 </pre>
 
+Use re to do complex string manipulation:
+
+<pre>
+import re
+
+class Solution(object):
+    
+    def __init__(self):
+        self.email_cache = {}
+    
+    def uniqueLocalName(self, email):
+        sanitized_plus = re.sub('\+([^@]+)', '', email)
+        unsanitized_local_name, domain_name = re.split('@', sanitized_plus)
+        sanitized_local_name = re.sub(r'([^\.]+)\.?', r"\1", unsanitized_local_name)
+        sanitized_email = sanitized_local_name + '@' + domain_name
+        print(sanitized_email)
+                                 
+        if sanitized_email not in self.email_cache:
+            self.email_cache[sanitized_email] = sanitized_email
+            
+
+    def numUniqueEmails(self, emails):
+        """
+        :type emails: List[str]
+        :rtype: int
+        """
+        for email in emails:
+            self.uniqueLocalName(email)
+            
+        return len(self.email_cache.keys())
+</pre>
+
 ## Glossary
 * https://wiki.python.org/moin/PythonGlossary
 * https://wiki.c2.com/?PythonLanguage
