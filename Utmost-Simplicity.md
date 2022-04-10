@@ -164,6 +164,7 @@
 ## Simplest
 ## Simplest Donation Request
 1. https://gunmemorial.org/donate
+1. https://www.quirksmode.org/blog/archives/2021/09/new_business_wa.html
 
 ## Simplest Media Analysis
 1. https://www.promotionalcommunications.org/index.php/pc/article/view/115
