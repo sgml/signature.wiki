@@ -216,6 +216,8 @@
 
 ## Discipline
 
+>But I had no authority over you except that I invited you, and you responded to me. So do not blame me; but blame yourselves. I cannot be called to your aid, nor can you be called to my aid.
+
 >Successful indeed are those who purify themselves, remember the Name of their Lord, and pray. 
 
 >Success is really attained by him who purifies it, and failure is really suffered by him who pollutes it
