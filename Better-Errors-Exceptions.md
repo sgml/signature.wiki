@@ -58,6 +58,16 @@ The object has duplicate key names on two levels, such as `data.data`. When pass
 * https://www.php.net/manual/en/function.set-exception-handler.php
 
 ## Python
+### CircleCI
+>ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: /usr/local/foo.bar
+
+Run the following command to get ownership of the directory where permission is denied: `sudo chown -R circleci:circleci /usr/local`
+
+### Localhost
+>confluent-kafka-python requires librdkafka v1.6.0 or later
+
+Lower the version of confluent-kafka-python to one the depends on librdkafka < 1.0.0
+
 >SyntaxError Invalid syntax: print(f"{self.foo}")
 
 Upgrade python or switch to a newer version via virtualenv
