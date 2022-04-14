@@ -11,7 +11,7 @@
 ## Simplest Reason to Say No
 1. You can't guarantee anything 100%
 
-## Simplest Job Security
+## Simplest Role Reversal
 1. https://en.wikipedia.org/wiki/Jailhouse_lawyer
 
 ## Simplest Synthesis
