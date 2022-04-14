@@ -922,6 +922,9 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://www.youtube.com/watch?v=7C3-Nf-2dS8
 * https://www.youtube.com/watch?v=yuYDqFwSRIo
 
+## Kafka Integration
+* https://engineeringblog.yelp.com/2016/09/data-pipeline-salesforce-connector.html
+
 ## ServiceNow/Workday Integration
 * https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/resource-center/white-paper/wp-data-encryption-with-servicenow.pdf
 * https://www.servicenow.com/workflow/glossary.html
