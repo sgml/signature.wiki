@@ -1,5 +1,8 @@
 ## Idioms
 
+### Use comments to determine method scope
+Add comments first to avoid scope creep
+
 ### Use absolute imports instead of relative imports
 Instead of:
 <pre>
