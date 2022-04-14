@@ -290,7 +290,11 @@ Check the `install pip requirements` section in the build logs; bump the version
 ### Alembic
 >Can't locate revision identified by '916aeb895155'
 
-Clear the revision out of the `alembic_version` table; replace it with the version that you want to revert to; if that works, revert back to the original version
+Clear the revision out of the `alembic_version` table; replace it with the version that you want to revert to; if that works, but the table itself is altered, then explicitly copy the files to the alembic /versions folder
+
+>(psycopg2.errors.DuplicateColumn)
+
+If the upgrade already suceeded, then drop the table and redeploy
 
 >FAILED: Destination 7bedd7e947ad is not a valid downgrade target from current head(s)
 
