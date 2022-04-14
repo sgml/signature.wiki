@@ -11,6 +11,9 @@
 ## Simplest Reason to Say No
 1. You can't guarantee anything 100%
 
+## Simplest Job Security
+1. https://en.wikipedia.org/wiki/Jailhouse_lawyer
+
 ## Simplest Synthesis
 1. https://en.wikipedia.org/wiki/Wikipedia:NOR#Synthesis_of_published_material
 
