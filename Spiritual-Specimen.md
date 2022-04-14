@@ -250,6 +250,8 @@
 
 >In the middle of the night I wake up to praise you for your righteous judgments.
 
+>Indeed, the hours of the night are more effective for concurrence [of heart and tongue] and more suitable for words.
+
 ## Creativity
 
 >Does man think that he will be left without purpose? Was he not a drop of emitted semen?
