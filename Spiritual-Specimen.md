@@ -11,6 +11,8 @@
 
 >And (by) the winnowers with (swift) winnowing. Then (by) the runners with ease Then (by) the dividers by the Command. Surely what you are promised is indeed sincere.
 
+>We have certainly created man into hardship. Does he think that never will anyone overcome him?
+
 ## Boxing
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
 
