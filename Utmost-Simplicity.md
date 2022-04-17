@@ -372,13 +372,16 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.ncbi.nlm.nih.gov/books/NBK215073/
 1. https://catalog.loc.gov/vwebv/search?searchCode=LCCN&searchArg=91733374&searchType=1&permalink=y
 
-# Simplest Requirements Document
+## Simplest Requirement
+1. https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html
+
+## Simplest Requirements Document
 1. https://www.w3.org/WAI/GL/508/508-UAAG.html
 
-# Simplest Changelog
+## Simplest Changelog
 1. https://www.w3.org/publishing/epub32/epub-changes.html
 
-# Simplest Requirements Redesign
+## Simplest Requirements Redesign
 1. RSS 3.0: https://communitywiki.org/wiki/RSS_3.0
 
 ## Simplest Meta Specification
