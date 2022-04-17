@@ -1149,7 +1149,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Dogfooding
 * https://github.com/ChromeDevTools/devtools-frontend/graphs/contributors
 
-# Simplest Requiremnts Doc
+# Simplest Requirements Doc
 * https://www.w3.org/WAI/GL/508/508-UAAG.html
 
 # Simplest Data Specification
