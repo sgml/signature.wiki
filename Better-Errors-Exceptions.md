@@ -219,6 +219,10 @@ Use str(foo_uuid) to convert the UUID from an object to a string
 
 Convert the HTTP byte stream to JSON, using .json() for requests or .get_json() for Flask. Use foo.keys() to check for a key before referencing it, e.g. foo["bar"]
 
+> JSONDecodeError: Expecting value
+
+Check the status code of the response, and only assume it is JSON if it returns 200
+
 >unhashable type
 
 The type of data you expect is really a string; add a try/except block when assigning its value and use len() and type() to see the data that's actually returned
