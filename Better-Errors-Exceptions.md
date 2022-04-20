@@ -63,6 +63,10 @@ The object has duplicate key names on two levels, such as `data.data`. When pass
 
 Run the following command to get ownership of the directory where permission is denied: `sudo chown -R circleci:circleci /usr/local`
 
+>cannot import name 'soft_unicode' from 'markupsafe'
+
+Check the changelog to see when soft_unicode was removed (https://github.com/aws/aws-sam-cli/issues/3661)
+
 ### Localhost
 >confluent-kafka-python requires librdkafka v1.6.0 or later
 
