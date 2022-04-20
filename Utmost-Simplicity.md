@@ -212,6 +212,9 @@
 ## Simplest Error Recovery
 1. https://github.com/sgml/DidYouMean-Python
 
+## Simplest Miseducation
+1. https://stackoverflow.com/questions/487258
+
 ## Simplest Offline Sync
 1. https://xmpp.org/extensions/xep-0160.html
 
