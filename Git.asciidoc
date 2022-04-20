@@ -149,6 +149,15 @@ Interactive Patch of Selected Files or Commits
 
     git checkout -p origin/foo -- ./test #pick branch and subdirectories
 
+Manual Conflict Resolution
+
+If you are several weeks or months behind on a branch, use the following process:
+* For each conflict in each file, copy the HEAD changes and paste them to the end of the file
+* For each conflict at the end of the file, compare the fragments to the source file in the branch
+* Piece together the conflict hunks at the bottom of the file, then resolve the conflicts one by one
+* Run a linter to make sure there are no syntax errors
+* Merge the newly resolved files
+
 Auto Conflict Resolution
 
 >When you get into a failed merge state, the index/stage splits into three. The first index is the abyss. The second index is your version of things. The third is the remote version of things. From here, you can either git checkout file --ours or git checkout file --theirs. This will accept either your file or their file into the stage, overriding the merge conflict in that file. git commit and that pesky merge conflict is dead.
