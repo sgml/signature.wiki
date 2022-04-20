@@ -35,6 +35,12 @@ Comment out the eslint config code in nuxt.config.js when running yarn link or n
 
 Update the .npmrc file with the new private token: https://blog.npmjs.org/post/118393368555/deploying-with-npm-private-modules
 
+## DevTools
+
+>Error: Extension context invalidated
+
+An extension needs to be disabled
+
 ## VueJS
 
 >error  clear  vue/comment-directive
