@@ -67,6 +67,10 @@ Run the following command to get ownership of the directory where permission is 
 
 Check the changelog to see when soft_unicode was removed (https://github.com/aws/aws-sam-cli/issues/3661)
 
+>FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
+
+The bundle is too large. Use the `depcheck` module to slim down the size of the package: https://www.npmjs.com/package/depcheck
+
 ### Localhost
 >confluent-kafka-python requires librdkafka v1.6.0 or later
 
