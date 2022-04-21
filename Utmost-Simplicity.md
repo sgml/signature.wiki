@@ -378,6 +378,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest User Story
 1. https://issues.apache.org/jira/si/jira.issueviews:issue-html/SOLR-572/SOLR-572.html
 
+## Simplest Bug Report
+1. https://issues.apache.org/jira/browse/SOLR-4499
+
 ## Simplest Requirement
 1. https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html
 
