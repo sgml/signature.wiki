@@ -375,6 +375,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.ncbi.nlm.nih.gov/books/NBK215073/
 1. https://catalog.loc.gov/vwebv/search?searchCode=LCCN&searchArg=91733374&searchType=1&permalink=y
 
+## Simplest User Story
+1. https://issues.apache.org/jira/si/jira.issueviews:issue-html/SOLR-572/SOLR-572.html
+
 ## Simplest Requirement
 1. https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html
 
