@@ -561,6 +561,9 @@ END {
 * https://www.wired.com/story/free-trial-card/
 * https://null-byte.wonderhowto.com/how-to/get-unlimited-free-trials-using-real-fake-credit-card-number-0149638/
 
+## Simplest Economy
+* https://www.berkshares.org/
+
 ## Simplest OOP
 
 https://reactjs.org/docs/composition-vs-inheritance.html
