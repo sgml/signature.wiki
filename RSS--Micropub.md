@@ -24,6 +24,11 @@ https://www.mediawiki.org/wiki/Extension:WikibaseLexeme/RDF_mapping
 
 https://www.mpi.nl/world/materials/publications/levelt/Roelofs_A_Case_For_The_Lemma_Lexeme_Cognition_1998.pdf
 
+## Micropub
+
+* https://indieweb.org/Micropub-extensions
+
+* https://en.wikipedia.org/wiki/Glossary_of_blogging
 
 ## Libraries
 
