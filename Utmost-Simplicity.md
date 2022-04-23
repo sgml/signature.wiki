@@ -1006,6 +1006,9 @@ https://en.wikipedia.org/wiki/Rebol
 # Iconography
 https://glyphsearch.com/
 
+# Simplest Process Defintion
+https://gitlab.eclipse.org/eclipse/asciidoc-lang/asciidoc-lang/-/tree/main/process
+
 # Names
 https://en.wikipedia.org/wiki/Category:Computing_stubs
 https://en.wikipedia.org/wiki/Wrapper_library
