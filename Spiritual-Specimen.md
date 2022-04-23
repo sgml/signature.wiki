@@ -196,6 +196,8 @@
 
 >And you will see every community kneeling down. Every community will be called to its Book (of record). Today you will be recompensed for what you used to do.
 
+>remember thy Lord within thyself humbly and with awe
+
 ## Legacy
 
 >But they that are learned shall shine as the brightness of the firmament: and they that instruct many to justice, as stars for all eternity
