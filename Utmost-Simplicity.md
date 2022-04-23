@@ -378,6 +378,11 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest User Story
 1. https://issues.apache.org/jira/si/jira.issueviews:issue-html/SOLR-572/SOLR-572.html
 
+## Simplest UX
+1. https://www.youtube.com/watch?v=osvmY_YtolI
+1. https://www.youtube.com/watch?v=RM-Nd3XmuLk
+1. https://medium.datadriveninvestor.com/ratios-the-simplest-mental-model-to-make-you-more-successful-ae679e35dbd6
+
 ## Simplest Bug Report
 1. https://issues.apache.org/jira/browse/SOLR-4499
 
