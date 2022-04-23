@@ -30,6 +30,7 @@
 
 ## Simplest Moat
 1. https://www.pwtorchvipinfo.com/
+1. https://business.google.com/website/1vibration/
 1. SWBI
 1. RGR
 
