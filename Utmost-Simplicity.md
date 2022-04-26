@@ -102,6 +102,9 @@
 ## Simplest Freemium Upselling
 1. https://xml-sitemaps.com/
 
+## Simplest Freestyle
+1. https://www.npr.org/2016/08/12/489769830/anderson-paak-the-free-nationals-tiny-desk-concert
+
 ## Simplest Ad Supported Tooling
 1. https://www.robotstxt.org/
 
