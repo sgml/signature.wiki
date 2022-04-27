@@ -390,6 +390,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Bug Report
 1. https://issues.apache.org/jira/browse/SOLR-4499
 
+## Simplest Acceptance Criteria
+1. https://bugzilla.mozilla.org/show_bug.cgi?id=866522
+
 ## Simplest Requirement
 1. https://www.w3.org/WAI/WCAG21/Understanding/page-titled.html
 
