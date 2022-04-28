@@ -561,6 +561,11 @@ END {
 ## Simplest Reinvention
 * https://pdsh.fandom.com/wiki/Robin_Hood_(Legend) (Geronimo, Hercules, Robin Hood, Samson, Zorro)
 
+## Simplest App Feature Comparison
+* https://www.timestamp-converter.com/
+* https://time.lol/
+* https://dencode.com/
+
 ## Simplest SAAS
 * https://cve.mitre.org/
 * https://www.alexa.com/siteinfo/tinyurl.com
