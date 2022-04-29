@@ -114,6 +114,13 @@
 
 >Pollution has appeared on land and at sea because of what man's hands have accomplished, so he may let them taste something of what they have earned, in order that they will turn back [in repentance].
 
+## Grey
+>how will you guard yourselves against a Day which will turn children's hair grey?
+
+>Surely my bones have become brittle, and grey hair has spread across my head, but I have never been disappointed in my prayer to You, my Lord!
+
+>A crown of beauty are grey hairs, In the way of righteousness it is found.
+
 ## Planning
 
 >You provide a broad path for my feet
