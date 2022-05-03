@@ -50,13 +50,17 @@ To switch branches, use git checkout with no options:
 
     git checkout foo
 
-To reset existing commits and create a new branch, stash your local env, switch to the master or current top-level branch:
+To reset existing commits and create a new branch, stash your local env, create a branch from it, push the changes, switch to the current top-level branch, then pull in the latest changes:
 
     git push
     git stash 
+    git stash branch local-changes
+    git add *
+    git push
     git checkout master
+    git pull
     git checkout -b newbranch
-    git stash apply
+    git checkout -p origin/local-changes 
 
 To check in, use the following process:
 
