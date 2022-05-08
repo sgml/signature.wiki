@@ -14,6 +14,9 @@
 ## Simplest Role Reversal
 1. https://en.wikipedia.org/wiki/Jailhouse_lawyer
 
+## Simplest Rules
+1. https://official.nba.com/rule-no-4-definitions/#Dribble
+
 ## Simplest Synthesis
 1. https://en.wikipedia.org/wiki/Wikipedia:NOR#Synthesis_of_published_material
 
