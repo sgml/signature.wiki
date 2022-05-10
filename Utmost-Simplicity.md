@@ -144,6 +144,9 @@
 ## Simplest Accessibility Golden Rule
 1. https://www.w3.org/WAI/wcag-curric/gid10-0.htm
 
+## Simplest Association
+1. https://groups.google.com/g/hbrobotics
+
 ## Simplest FAQ
 1. https://www.w3.org/Help/about-redesign
 1. https://owasp.org/www-community/OWASP_Application_Security_FAQ
