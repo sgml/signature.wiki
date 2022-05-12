@@ -224,6 +224,9 @@
 ## Simplest Error Recovery
 1. https://github.com/sgml/DidYouMean-Python
 
+## Simplest Technical Documentation
+1. https://ss64.com/bash/xargs.html
+
 ## Simplest Miseducation
 1. https://stackoverflow.com/questions/487258
 
