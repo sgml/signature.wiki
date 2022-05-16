@@ -154,6 +154,7 @@ Review design frameworks and methodologies
 * Radiologic technology
 * Public relations - trapital.co
 * Criminal justice - private investigator
+* Psychology - behavior technician
 
 
 ## AA/AS
@@ -252,6 +253,9 @@ accessibility specialist
 
 ## ISV
 * https://www.appfire.com/
+
+## PT
+* https://www.indeed.com/jobs?q=%22bachelor%27s%20Degree%20in%20Psychology%22&l=Brentwood%2C%20CA&radius=5
 
 ## Bio
 
