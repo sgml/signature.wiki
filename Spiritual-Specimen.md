@@ -169,7 +169,11 @@
 
 >Your thighs shelter a paradise of pomegranates with rare spices — henna with nard
  
+## Moderation
+
 >And be moderate in your walk, and tone down your voice; surely the most repugnant of voices is indeed that of the asses.
+
+>For regulating the human (in our constitution) and rendering the (proper) service to the heavenly, there is nothing like moderation. It is only by this moderation that there is effected an early return (to man's normal state).
 
 ## Love
 
