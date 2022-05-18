@@ -9,15 +9,26 @@
 * https://www.confluent.io/hub/castorm/kafka-connect-http
 * https://rmoff.net/2021/01/11/running-a-self-managed-kafka-connect-worker-for-confluent-cloud/
 * https://developer.salesforce.com/blogs/2016/05/streaming-salesforce-events-heroku-kafka
+* https://dzone.com/articles/kafka-for-xml-message-integration-and-processing
 
 ## Use Cases
 * https://mozilla-version-control-tools.readthedocs.io/en/latest/hgmo/replication.html
 * http://www.liferaysavvy.com/2021/07/liferay-tomcat-access-logs-to-kafka.html
+* https://www.oreilly.com/library/view/mastering-kafka-streams/9781492062486/ch01.html
 
 ## Concepts
 * https://dev.to/heroku/what-is-a-commit-log-and-why-should-you-care-pib
 * https://preparingforcodinginterview.wordpress.com/2019/10/04/kafka-3-why-is-kafka-so-fast/
 * https://cwiki.apache.org/confluence/display/KAFKA/A+Guide+To+The+Kafka+Protocol
+* https://www.oreilly.com/library/view/streaming-architecture/9781491953914/ch04.html
+
+## Internals
+* https://kafka.apache.org/cve-list
+* https://jaceklaskowski.gitbooks.io/apache-kafka/content/kafka-tools-DumpLogSegments.html
+* https://logging.apache.org/log4j/2.x/log4j-users-guide.pdf
+* http://events17.linuxfoundation.org/sites/events/files/slides/developing.realtime.data_.pipelines.with_.apache.kafka_.pdf
+
 
 ## Videos
 * https://www.salesforce.com/video/1765355/
+* https://videos.confluent.io/watch/2z9vyroxjrnPHCmWPqkgPv
