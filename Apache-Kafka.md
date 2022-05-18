@@ -8,6 +8,7 @@
 * https://medium.com/geekculture/heroku-integration-capabilities-the-mini-guide-b8ce745faad1
 * https://www.confluent.io/hub/castorm/kafka-connect-http
 * https://rmoff.net/2021/01/11/running-a-self-managed-kafka-connect-worker-for-confluent-cloud/
+* https://developer.salesforce.com/blogs/2016/05/streaming-salesforce-events-heroku-kafka
 
 ## Use Cases
 * https://mozilla-version-control-tools.readthedocs.io/en/latest/hgmo/replication.html
