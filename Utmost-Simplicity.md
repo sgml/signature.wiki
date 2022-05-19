@@ -393,6 +393,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest User Story
 1. https://issues.apache.org/jira/si/jira.issueviews:issue-html/SOLR-572/SOLR-572.html
 
+## Simplest Heisenbug
+1. https://issues.apache.org/jira/browse/AIRFLOW-6754
+
 ## Simplest UX
 1. https://www.youtube.com/watch?v=osvmY_YtolI
 1. https://www.youtube.com/watch?v=RM-Nd3XmuLk
