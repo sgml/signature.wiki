@@ -1,5 +1,6 @@
 ## Examples
 * https://github.com/scholzj/kafka-test-apps/blob/main/kafka-producer.yaml
+* https://www.stardog.com/labs/blog/stream-reasoning-with-stardog/
 
 ## CLI
 * https://www.confluent.io/blog/using-apache-kafka-command-line-tools-confluent-cloud/
