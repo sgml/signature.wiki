@@ -7,6 +7,7 @@
 ## Integration
 * https://medium.com/geekculture/heroku-integration-capabilities-the-mini-guide-b8ce745faad1
 * https://www.confluent.io/hub/castorm/kafka-connect-http
+* https://docs.confluent.io/kafka-connect-aws-cloudwatch-logs/current/overview.html
 * https://rmoff.net/2021/01/11/running-a-self-managed-kafka-connect-worker-for-confluent-cloud/
 * https://developer.salesforce.com/blogs/2016/05/streaming-salesforce-events-heroku-kafka
 * https://dzone.com/articles/kafka-for-xml-message-integration-and-processing
