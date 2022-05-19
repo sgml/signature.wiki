@@ -274,6 +274,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Arms
 * God Eater 3
 ### E-Shop
+* Untitled Goose Game
 * The Touryst
 * Ender Lilies
 * Batman - The Enemy Within Shadows Edition
