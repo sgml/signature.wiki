@@ -782,6 +782,7 @@ Virtual Console
 * Golden Sun: Dark Dawn
 
 ### Simulation
+* Top Gun DS
 * MySims Skyheroes
 * IL-2 Sturmovik: Birds of Prey
 * SimCity DS
