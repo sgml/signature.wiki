@@ -1191,6 +1191,12 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * employees - chatbots, web scrapers, devops tools
 * bookkeeping - roundup / change charity
 
+# Simplest Subsidies
+* https://sites.ed.gov/whhbcu/category/funding/internship-scholarship/
+* https://satsuite.collegeboard.org/psat-nmsqt
+* https://www.loc.gov/internships-and-fellowships/?fa=subject_compensation:paid
+
+
 # Simplest Financial Gauge
 * https://www.marketwatch.com/investing/index/vix
 
