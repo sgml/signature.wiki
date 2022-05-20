@@ -21,6 +21,8 @@
 * https://www.oreilly.com/library/view/mastering-kafka-streams/9781492062486/ch01.html
 * https://www.confluent.io/kafka-summit-sf18/kafka-as-an-eventing-system-to-replatform-a-monolith-into-microservices/
 * https://towardsdatascience.com/getting-started-with-apache-kafka-in-python-604b3250aa05
+* https://blog.bosch-si.com/developer/eclipse-hono-supporting-apache-kafka-for-messaging/
+* https://github.com/eclipse/hono/issues/8
 
 ## Concepts
 * https://dev.to/heroku/what-is-a-commit-log-and-why-should-you-care-pib
@@ -46,3 +48,14 @@
 ## Videos
 * https://www.salesforce.com/video/1765355/
 * https://videos.confluent.io/watch/2z9vyroxjrnPHCmWPqkgPv
+
+## VS
+>One of Kafka's core features is the partitioning of data by means of a partition key, which can be used to select data for which the order must be maintained and data which can be processed in parallel.
+
+>A Kafka cluster consists of [brokers](https://en.wikipedia.org/wiki/Message_broker) that coordinate the writing (and reading) of data to permanent storage. With Kafka, every message is stored. Communicating via permanent storage decouples the send and receive operations from each other
+
+>The key benefits of Kafka are its scalability, its ordering guarantees, its wide-scale adoption, and wealth of commercial service offerings.
+
+>All message types are brokered. This means that messages can be delivered even if the recipient was disconnected for a moment.
+
+>The communication is also decoupled in terms of time so that direct feedback from the recipient to the sender of a message is no longer possible.
