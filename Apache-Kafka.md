@@ -18,12 +18,14 @@
 * https://mozilla-version-control-tools.readthedocs.io/en/latest/hgmo/replication.html
 * http://www.liferaysavvy.com/2021/07/liferay-tomcat-access-logs-to-kafka.html
 * https://www.oreilly.com/library/view/mastering-kafka-streams/9781492062486/ch01.html
+* https://www.confluent.io/kafka-summit-sf18/kafka-as-an-eventing-system-to-replatform-a-monolith-into-microservices/
 
 ## Concepts
 * https://dev.to/heroku/what-is-a-commit-log-and-why-should-you-care-pib
 * https://preparingforcodinginterview.wordpress.com/2019/10/04/kafka-3-why-is-kafka-so-fast/
 * https://cwiki.apache.org/confluence/display/KAFKA/A+Guide+To+The+Kafka+Protocol
 * https://www.oreilly.com/library/view/streaming-architecture/9781491953914/ch04.html
+* https://docs.datastax.com/en/kafka/doc/kafka/kafkaHowMessages.html
 
 ## Internals
 * https://kafka.apache.org/cve-list
@@ -31,6 +33,9 @@
 * https://logging.apache.org/log4j/2.x/log4j-users-guide.pdf
 * http://events17.linuxfoundation.org/sites/events/files/slides/developing.realtime.data_.pipelines.with_.apache.kafka_.pdf
 
+##  Refactoring
+* https://www.moengage.com/blog/kafka-at-moengage/
+* https://www.confluent.io/es-es/blog/kafka-without-zookeeper-a-sneak-peek/
 
 ## Videos
 * https://www.salesforce.com/video/1765355/
