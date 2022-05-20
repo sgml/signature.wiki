@@ -1,6 +1,7 @@
 ## Examples
 * https://github.com/scholzj/kafka-test-apps/blob/main/kafka-producer.yaml
 * https://www.stardog.com/labs/blog/stream-reasoning-with-stardog/
+* https://towardsdatascience.com/kafka-python-explained-in-10-lines-of-code-800e3e07dad1
 
 ## CLI
 * https://www.confluent.io/blog/using-apache-kafka-command-line-tools-confluent-cloud/
@@ -19,6 +20,7 @@
 * http://www.liferaysavvy.com/2021/07/liferay-tomcat-access-logs-to-kafka.html
 * https://www.oreilly.com/library/view/mastering-kafka-streams/9781492062486/ch01.html
 * https://www.confluent.io/kafka-summit-sf18/kafka-as-an-eventing-system-to-replatform-a-monolith-into-microservices/
+* https://towardsdatascience.com/getting-started-with-apache-kafka-in-python-604b3250aa05
 
 ## Concepts
 * https://dev.to/heroku/what-is-a-commit-log-and-why-should-you-care-pib
