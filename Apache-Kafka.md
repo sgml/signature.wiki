@@ -5,6 +5,7 @@
 
 ## CLI
 * https://www.confluent.io/blog/using-apache-kafka-command-line-tools-confluent-cloud/
+* https://greenplum.docs.pivotal.io/streaming-server/1-3-6/kafka/load-from-kafka-example.html
 
 ## Integration
 * https://medium.com/geekculture/heroku-integration-capabilities-the-mini-guide-b8ce745faad1
