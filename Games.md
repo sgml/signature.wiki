@@ -238,6 +238,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### Physical
 * Mighty Switch Force! Collection
 * Mortal Kombat 11: Aftermath Kollection
+* Resident Evil 6
 * Baldur's Gate Enhanced Collection
 * Mega Man Legacy Collection 1 + 2
 * Capcom Fighting Collection
