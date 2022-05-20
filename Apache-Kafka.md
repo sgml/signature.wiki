@@ -37,6 +37,10 @@
 * https://www.moengage.com/blog/kafka-at-moengage/
 * https://www.confluent.io/es-es/blog/kafka-without-zookeeper-a-sneak-peek/
 
+## Security
+* https://stackoverflow.com/questions/60625612/how-does-one-use-kafka-with-openid-connect
+* https://developer.ibm.com/tutorials/kafka-authn-authz/
+
 ## Videos
 * https://www.salesforce.com/video/1765355/
 * https://videos.confluent.io/watch/2z9vyroxjrnPHCmWPqkgPv
