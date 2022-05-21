@@ -242,6 +242,12 @@
 ## Simplest Directory
 1. http://bbb.org/
 
+## Simplest Reclamation Project
+1. baby belts
+
+## Simplest Unincorporation
+1. Greeting Card Collective
+
 ## Simplest Deployment
 1. https://blog.lichter.io/posts/jamstack-nuxt-netlify/
 
