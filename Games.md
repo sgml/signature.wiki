@@ -237,6 +237,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 ### Physical
 * Mighty Switch Force! Collection
+* Disaster Report 4: Summer Memories
 * Mortal Kombat 11: Aftermath Kollection
 * Resident Evil 6
 * Baldur's Gate Enhanced Collection
