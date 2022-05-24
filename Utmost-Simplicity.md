@@ -508,6 +508,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Low Level API Doc
 1. https://www.scintilla.org/ScintillaDoc.html#SCI_SETREADONLY
 
+## Simplest Low-Code Tool
+1. https://wiki.eclipse.org/EGit/User_Guide
+
 ## Simplest Social Network
 1. http://pinboard.in/tour/
 1. https://twitter.com/pinboard?lang=en
