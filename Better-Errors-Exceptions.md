@@ -357,6 +357,13 @@ node-gyp is not installed; run `sudp apt-get install -y node-gyp` then retry
 sudo apt-get install python2-7
 yarn config set python /usr/bin/python2.7
 
+>gyp ERR! node -v v16.13.1
+>gyp ERR! node-gyp -v v3.8.0
+>gyp ERR! not ok 
+
+Version mismatch between node and node-gyp; use nvm to switch to an older node version: `nvm use v12.23`
+
+
 > 404 for scoped private package
 
 Use git clone to download the private source, run npm link in the repo root path, then run npm link @foo/bar in the main repo root path and remove the dependencies from the package.json file
