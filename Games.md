@@ -279,6 +279,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Untitled Goose Game
 * The Touryst
 * Ender Lilies
+* Grim Fandango Remastered
+* Sam & Max Save The World Remastered
+* Sam & Max: Beyond Time and Space Remastered
 * Batman - The Enemy Within Shadows Edition
 * Double Dragon: Neon
 * Tetris Effect: Connected
