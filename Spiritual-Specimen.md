@@ -299,6 +299,10 @@
 
 >But as for those with sickness in their hearts, it has increased them only in wickedness upon their wickedness, and they die as disbelievers.
 
+>[And We favored you] when your sister went and said, 'Shall I direct you to someone who will be responsible for him?' So We restored you to your mother that she might be content and not grieve. And you killed someone, but We saved you from retaliation and tried you with a [severe] trial.
+
+>And We showed them not a sign except that it was greater than its sister, and We seized them with affliction that perhaps they might return [to faith].
+
 Summary:
 Walk, Stretch, Run. Feed yourself like you would your own children. And if you train, train by intuition
 
