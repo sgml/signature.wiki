@@ -646,6 +646,10 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 > Webpack relies on 101 of my packages and Babel relies on 144 of my packages.
 * https://opencollective.com/sindresorhus
 
+## Simplest Score
+* https://california.staterecords.org/stanislaus
+* https://openpolice.org/department-accessibility
+
 ## Simplest User Generated Terminology
 1. https://www.urbandictionary.com/define.php?term=Aaron%20Peckham
 
