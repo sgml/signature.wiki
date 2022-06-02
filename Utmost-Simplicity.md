@@ -836,6 +836,9 @@ Hypertext Application Language (HAL)
 ## Simplest Curriculum
 1. https://openlibrary.org/search?mode=everything&q=manifesto&sort=new
 
+## Simplest UX
+1. https://www.w3.org/html/wiki/Elements/meter
+
 ## Simplest Templating Spec
 1. http://mustache.github.io/mustache.5.html
 
