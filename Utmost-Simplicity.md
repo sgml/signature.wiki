@@ -257,8 +257,8 @@
 ## Simplest Accessibility Example
 1. https://www.csb-cde.ca.gov/about/history/
 
-## Simplest Headlines
-1. https://www.zergnet.com/
+## Simplest Headline
+1. https://www.cnet.com/tech/mobile/smartphones-may-be-leaking-out-more-radiation-than-we-think-phones/
 
 ## Simplest Law Wiki
 1. https://itlaw.wikia.org/wiki/DMCA_Safe_Harbors
