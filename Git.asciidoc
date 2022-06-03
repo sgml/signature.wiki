@@ -130,9 +130,9 @@ Reset the local branch HEAD to the remote branch HEAD
  
 
 ## Cherry pick
-Checkout master
-Create a branch from it called misc/foo
-Cherry pick from develop
+1. Checkout master
+1. Create a branch from it called misc/foo
+1. Cherry pick from develop
 For example:
 
     git push # sync the branch you're working on to its remote
@@ -140,6 +140,13 @@ For example:
     git fetch 
     git checkout master # change branches to the one you want to modify
     git cherry-pick 533c2093200 #merge; Run git status, resolve conflicts, Run git add, then commit and push
+
+## Blame
+1. Open a file
+1. Find the line
+1. Run `git blame` on it. For example:
+
+    git blame -L 374,376 schema.py 
 
 ## Log Search
 
