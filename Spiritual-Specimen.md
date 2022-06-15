@@ -116,6 +116,14 @@
 
 >Pollution has appeared on land and at sea because of what man's hands have accomplished, so he may let them taste something of what they have earned, in order that they will turn back [in repentance].
 
+>My own vineyard I had to neglect
+
+>there is no flaw in you.
+
+>drink your fill of love
+
+>for love is as strong as death
+
 ## Grey
 
 >How will you guard yourselves against a Day which will turn children's hair grey?
