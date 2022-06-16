@@ -118,6 +118,10 @@
 
 >My own vineyard I had to neglect
 
+>My vineyard is mine; I tend it myself
+
+>not to awaken or stir up love until it wants to arise!
+
 >there is no flaw in you.
 
 >drink your fill of love
