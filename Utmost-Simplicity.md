@@ -239,6 +239,10 @@
 ## Simplest UX Site
 1. https://design.firefox.com/
 
+## Simplest UX Pattern
+1. https://www.macworld.com/article/218356/lamenting_the_end_of_igoogle.html
+1. http://googlesystem.blogspot.com/2012/07/igoogle-will-be-discontinued.html
+
 ## Simplest Directory
 1. http://bbb.org/
 
