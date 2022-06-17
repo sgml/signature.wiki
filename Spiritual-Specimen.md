@@ -128,6 +128,7 @@
 
 >for love is as strong as death
 
+>If she is a wall, we will build towers of silver on her. If she is a door, we will enclo
 ## Grey
 
 >How will you guard yourselves against a Day which will turn children's hair grey?
