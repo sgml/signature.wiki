@@ -126,7 +126,7 @@
 
 >drink your fill of love
 
->for love is as strong as death
+>For love is as strong as death, Jealousy is cruel as Sheol; The flashes thereof are flashes of fire, A very flame of Jehovah
 
 >If she is a wall, we will build towers of silver on her. If she is a door, we will enclose her with panels of cedar
 
