@@ -20,6 +20,8 @@
 
 >Behold, you have instructed many, and you would strengthen the hands of the weak
 
+>And from the days of John the Immerser until now, the kingdom of the heavens suffers violence, and violent men seize it by force
+
 ## Dancing
 >Come back! Come back, young woman from Shulam! Come back! Come back so that we may look at you! Why do you look at me, the young woman from Shulam, as you look at the dance of Mahanaim?
 
@@ -47,7 +49,7 @@
 
 >And whoever remains safe from his own greediness, it is such that will prosper.
 
->He has only forbidden you carrion, blood, pig’s meat, and animals over which any name other than God’s has been invoked. But if anyone is forced to eat such things by hunger, rather than desire or excess, he commits no sin: God is most merciful and forgiving.
+>He has only forbidden you carrion, blood, pig's meat, and animals over which any name other than God's has been invoked. But if anyone is forced to eat such things by hunger, rather than desire or excess, he commits no sin: God is most merciful and forgiving.
 
 >Say, "O people of the Book, be not excessive in your faith unjustly, and do not follow the desires of a people who already went astray, misled many and lost the right path.
 
