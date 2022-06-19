@@ -172,6 +172,8 @@
 
 >He will bend his back to the burden
 
+>for you do not bow yourselves to another god&emdash;for YHWH, whose Name [is] Zealous, is a zealous God.
+
 >And recall when We located the House for Abraham: “Do not associate anything with Me, and cleanse My House for the circumambulators and those who stand to pray and those who kneel and prostrate.
 
 >Surely We have made on their necks shackles, so they are up to the chins, so they are stiff-necked. And We have made before them (Literally: between their hands) a barrier and behind them a barrier, then We enveloped them, so they do not behold (the Truth).
