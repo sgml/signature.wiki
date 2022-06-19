@@ -130,6 +130,8 @@
 
 >If she is a wall, we will build towers of silver on her. If she is a door, we will enclose her with panels of cedar
 
+>Who can withstand jealousy?
+
 ## Grey
 
 >How will you guard yourselves against a Day which will turn children's hair grey?
