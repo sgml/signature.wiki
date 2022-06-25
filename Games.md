@@ -238,6 +238,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### Physical
 * Mighty Switch Force! Collection
 * Disaster Report 4: Summer Memories
+* The Smurfs: Mission Vileaf Collector's Edition
+* Dragonball FighterZ
 * Mortal Kombat 11: Aftermath Kollection
 * Resident Evil 6
 * Baldur's Gate Enhanced Collection
@@ -1060,6 +1062,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## PS4/Xbox1
 * Teenage Mutant Ninja Turtles: The Cowabunga Collection
+* Soulcalibur VI Deluxe
 * Journey to the Savage Planet
 * Psychonauts 2
 * Mad Max
