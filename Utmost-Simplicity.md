@@ -306,6 +306,9 @@
 ## Simplest Recession Proofing
 1. https://www.ourbeloved.com/
 
+## Simplest Picture Worth a Thousand Words
+1. https://stephaniesarley.tumblr.com/
+
 ## Simplest Tool for Education
 1. https://codedragon.org/about
 1. https://www.quirksmode.org/js/dragdrop.html
