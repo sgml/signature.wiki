@@ -328,6 +328,8 @@
 
 >And We showed them not a sign except that it was greater than its sister, and We seized them with affliction that perhaps they might return [to faith].
 
+>The one believing in the Son has eternal life, but the one not obeying the Son will not see life, but the wrath of God abides on him.
+
 Summary:
 Walk, Stretch, Run. Feed yourself like you would your own children. And if you train, train by intuition
 
