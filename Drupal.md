@@ -24,6 +24,7 @@
 * https://www.drupal.org/blog/low-code-and-no-code-tools-continue-to-drive-the-web-forward
 
 ### Roadmap
+* https://dri.es/a-plan-for-drupal-11
 * https://www.drupal.org/files/issues/2021-05-11/Drupal10MindMap-May11-2021.pdf
 
 ### Tooling
