@@ -330,6 +330,8 @@
 
 >The one believing in the Son has eternal life, but the one not obeying the Son will not see life, but the wrath of God abides on him.
 
+>But cowards, traitors, perverts, murderers, the immoral, those who practice magic, those who worship idols, and all liars&mdash;the place for them is the lake burning with fire and sulfur, which is the second death.
+
 Summary:
 Walk, Stretch, Run. Feed yourself like you would your own children. And if you train, train by intuition
 
