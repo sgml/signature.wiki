@@ -127,6 +127,10 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://careers.microsoft.com/professionals/us/en/search-results?keywords=dita
 * https://writing.stackexchange.com/questions/16210/any-advice-on-how-to-learn-dita-for-technical-writing
 
+## ASL/Spanish Interpreter
+* https://www.indeed.com/jobs?q=asl%20interpreter%20spanish&l=remote
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=asl%20spanish
+
 ## Non-Profit
 * https://www.foundationlist.org/jobs/advanced-search/?query=wordpress
 * https://philanthropynewsdigest.org/jobs/(search)/?D=other&search_text=engineer
