@@ -64,6 +64,12 @@ The object has duplicate key names on two levels, such as `data.data`. When pass
 * https://www.php.net/manual/en/function.set-exception-handler.php
 
 ## Python
+
+### Graphene
+>"Expecting ':' delimiter: line 1 column 4 (char 3)"
+
+The JSON value in the GraphiQL GUI has a key with no value; remove the empty string `\"\"` and leave the JSON value as `{}`
+
 ### CircleCI
 >ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: /usr/local/foo.bar
 
