@@ -62,6 +62,7 @@
 
 ## Youth
 * http://eyesofesca.com/
+* http://worldofblackheroes.com/2011/01/25/mr-terrific-michael-holt/
 * https://urbanintellectuals.com/creator-first-pro-black-egyptian-cartoon-gives-us-scoop-successful-launch/
 * https://en.wikipedia.org/wiki/Lil_Mosey
 * https://en.wikipedia.org/wiki/Kida_Burns
