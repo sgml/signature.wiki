@@ -252,6 +252,9 @@
 ## Simplest Unincorporation
 1. Greeting Card Collective
 
+## Simplest Association
+1. Music Club: https://directory.shoutcast.com/Winamp
+
 ## Simplest Deployment
 1. https://blog.lichter.io/posts/jamstack-nuxt-netlify/
 
