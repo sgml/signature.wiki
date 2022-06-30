@@ -246,6 +246,10 @@
 
 >And what will explain to thee the path that is steep? (It is:) freeing the bondman; Or the giving of food in a day of privation to the orphan with claims of relationship, or to the indigent (down) in the dust.
 
+>He who sets me at naught and does not receive my teachings is not left without a judge: the Message which I have spoken will judge him on the last day.
+
+>Do not think that I will accuse you before the Father. There is one who accuses you: Moses, in whom you have placed your hope.
+
 ## Rest
 
 >Remember when He gave you sleep as a reassurance from Him, and sent down water from the sky to cleanse you, to remove Satan's pollution from you, to make your hearts strong and your feet firm.
