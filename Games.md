@@ -278,6 +278,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Arms
 * God Eater 3
 ### E-Shop
+* Samurai Showdown
 * Untitled Goose Game
 * The Touryst
 * Ender Lilies
