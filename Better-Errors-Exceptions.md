@@ -260,7 +260,11 @@ The path to the log file needs to be updated to be within the docker container. 
 The string literal needs double quotes with nested single quotes or vice versa:
     """select foo from bar where foo like '%{baz}%' """
 
-> List index out of range
+> IndexError: list index out of range
+
+Use len in a range check before referencing the list in a for loop:
+
+    for name in range(len(names)):
 
 Do an existence check on the list before referencing its index, then default if it does not exist:
 
