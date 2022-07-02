@@ -238,6 +238,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### Physical
 * Mighty Switch Force! Collection
 * Disaster Report 4: Summer Memories
+* Fire Emblem Warriors
 * The Smurfs: Mission Vileaf Collector's Edition
 * Dragonball FighterZ
 * Mortal Kombat 11: Aftermath Kollection
