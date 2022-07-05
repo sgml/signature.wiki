@@ -279,6 +279,9 @@
 ## Simplest SEO
 1. https://www.netlingo.com/contact/linktonetlingo.php
 
+## Simplest Public Domain UI
+1. https://www.usps.com/help/contact-us.htm
+
 ## Simplest Public Domain Content
 1. https://www.jstor.org/stable/3813180
 
