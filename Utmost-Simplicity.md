@@ -126,6 +126,9 @@
 ## Simplest Social Profile Exchange
 1. https://coder.social
 
+## Simplest Social Commentary
+1. https://flipboard.com/topic/oldtestament
+
 ## Simplest Cartoon Generator
 1. https://scratch.mit.edu/search/projects?q=cartoon
 
