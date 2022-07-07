@@ -391,6 +391,8 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.levarburtonpodcast.com/
 1. https://www.scribd.com/podcast-show/525932594/The-Skewer
 
+## Simplest Syndication
+1. https://podnews.net/article/pubsubhubbub-for-podcasters
 
 ## Simplest Passive Income
 1. Hip Hop Trivia Generator
