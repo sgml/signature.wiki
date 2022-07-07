@@ -239,7 +239,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Mighty Switch Force! Collection
 * Disaster Report 4: Summer Memories
 * Fire Emblem Warriors
-* Tokyo Mirage Sessions FE Encore
+* Tokyo Mirage Sessions #FE Encore
 * The Smurfs: Mission Vileaf Collector's Edition
 * Dragonball FighterZ
 * Mortal Kombat 11: Aftermath Kollection
