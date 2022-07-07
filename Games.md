@@ -248,7 +248,6 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Mega Man Legacy Collection 1 + 2
 * Capcom Fighting Collection
 * Aladdin and The Lion King
-* Sakuna of Rice and Ruin
 * The Wonderful 101 Remastered
 * Ghostbusters: The Video Game Remastered
 * SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated
