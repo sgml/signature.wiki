@@ -1620,6 +1620,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * The Spongebob Squarepants Movie ( UPC: 785138321639 )
 * American Dragon: Jake Long ( UPC: 712725002558 )
 * X-Men: The Official Game ( UPC: 047875814431 )
+* VeggieTales: LarryBoy and the Bad Apple
 * Mortal Komat: Deadly Alliance
 * Madagascar: Operation Penguin (https://www.gamefly.com/game/madagascar-operation-penguin/117335)
 * Nicktoons: Battle for Volcano Island 
