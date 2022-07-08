@@ -252,6 +252,8 @@
 
 ## Rest
 
+>Keep awake and pray that you may not come into the time of trial; the spirit indeed is willing, but the flesh is weak.
+
 >Remember when He gave you sleep as a reassurance from Him, and sent down water from the sky to cleanse you, to remove Satan's pollution from you, to make your hearts strong and your feet firm.
 
 >Those who will rise early and are late to sit down eating bread, in sorrows, are worthless
