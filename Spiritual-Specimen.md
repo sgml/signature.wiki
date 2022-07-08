@@ -336,6 +336,8 @@
 
 >But cowards, traitors, perverts, murderers, the immoral, those who practice magic, those who worship idols, and all liars&mdash;the place for them is the lake burning with fire and sulfur, which is the second death.
 
+>you who call on Yahweh, take no rest
+
 Summary:
 Walk, Stretch, Run. Feed yourself like you would your own children. And if you train, train by intuition
 
