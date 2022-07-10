@@ -312,6 +312,12 @@ g._foo is not defined as an attribute in the global object. Hardcode it in __ini
 
 Check the `install pip requirements` section in the build logs; bump the version of the package to clear the local cache
 
+>ImportError: cannot import name 'PROTOCOL_TLS' 
+
+Version no longer available on pypi. Upgrade urllib3:
+
+    pip install --upgrade
+
 ### botocore exceptions
 >Invalid type for parameter SecretId
 
