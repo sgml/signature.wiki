@@ -314,9 +314,9 @@ Check the `install pip requirements` section in the build logs; bump the version
 
 >ImportError: cannot import name 'PROTOCOL_TLS' 
 
-Version no longer available on pypi. Upgrade urllib3:
+Version of urllib3 is no longer available on pypi. Goto pypi.org, find the latest version, then upgrade urllib3:
 
-    pip install --upgrade
+    pip install --upgrade urllib3
 
 ### botocore exceptions
 >Invalid type for parameter SecretId
