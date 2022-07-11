@@ -237,6 +237,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 ### Physical
 * Mighty Switch Force! Collection
+* Azure Striker GUNVOLT: STRIKER PACK
 * Disaster Report 4: Summer Memories
 * Fire Emblem Warriors
 * Tokyo Mirage Sessions #FE Encore
