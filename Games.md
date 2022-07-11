@@ -441,7 +441,6 @@ https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_
 * Tiger Woods 10 -  ( UPC: 014633190199 )
 * Wii Play -  ( UPC: 045496900069 )
 * Wii Music -  ( UPC: 045496901301 )
-* Pikmin 2
 * Mini Ninjas - 0 ( UPC: 788687300148 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=74908
 * Rabbids Go Home - 0 ( UPC: 008888175537 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=74523
 * Tatsunoko vs. Capcom - 5 ( UPC: 013388350162 )
@@ -974,6 +973,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 ## 3DS
 * Shakedown: Hawaii
 * Azure Striker Gunvolt
+* Hey Pikmin
 * The Legend of Korra
 * Teenage Mutant Ninja Turtles: Master Splinter's Training Pack
 * The Peanuts Movie: Snoopy's Grand Adventure
