@@ -975,6 +975,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Azure Striker Gunvolt
 * Hey Pikmin
 * The Legend of Korra
+* Teenage Mutant Ninja Turtles: Danger of the Ooze
 * Teenage Mutant Ninja Turtles: Master Splinter's Training Pack
 * The Peanuts Movie: Snoopy's Grand Adventure
 * Ironfall Invasion
@@ -1009,7 +1010,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Frogger 3D
 * Adventure Time: The Secret of the Nameless Kingdom
 * Regular Show: Mordecai and Rigby in 8-Bit Land
-* Teenage Mutant Ninja Turtles: Danger of the Ooze
 * Pilotwings Resort
 * Kirby Planet Robobot
 * WWE All Stars
