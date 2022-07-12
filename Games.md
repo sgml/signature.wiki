@@ -974,9 +974,8 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Shakedown: Hawaii
 * Azure Striker Gunvolt
 * Hey Pikmin
+* Detective Pikachu
 * The Legend of Korra
-* Teenage Mutant Ninja Turtles: Danger of the Ooze
-* Teenage Mutant Ninja Turtles: Master Splinter's Training Pack
 * The Peanuts Movie: Snoopy's Grand Adventure
 * Ironfall Invasion
 * Team Kirby Clash Deluxe
