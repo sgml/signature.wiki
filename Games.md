@@ -1026,8 +1026,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Power Rangers Super Megaforce
 * Sonic Lost World
 * Deca Sports Extreme
-* Detective Pikachu
-* Super Mario Maker
 * Kirby: Triple Deluxe
 * Giana Sisters
 * Legend of Spyro
