@@ -531,7 +531,6 @@ https://www.taminggaming.com/
 * Samba de Amigo
 * Disney Planes
 * Disney Planes: Fire & Rescue
-* Transformers Prime
 * Toy Story 3
 * Tangled
 * Happy Feet 2
@@ -972,6 +971,12 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Midway Arcade Treasures
 
 ## 3DS
+* Pac-Man and the Ghostly Adventures 2
+* One Piece: Unlimited World Red
+* Jake Hunter Detective Story: Ghost of the Dusk 
+* Scooby Doo! & Looney Tunes Cartoon Universe: Adventure
+* Frogger 3D
+* Adventure Time: The Secret of the Nameless Kingdom
 * Shakedown: Hawaii
 * Azure Striker Gunvolt
 * Hey Pikmin
@@ -991,12 +996,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Captain America
 * Nintendogs + Cats: French Bulldog and New Friends
 * Brain Age: Concentration Training
-* Pac-Man and the Ghostly Adventures 2
-* One Piece: Unlimited World Red
-* Transformers Prime
-* Jake Hunter Detective Story: Ghost of the Dusk 
-* Scooby Doo! & Looney Tunes Cartoon Universe: Adventure
-* Nickleodeon Teenage Mutant Ninja Turtles: Master Splinter's Training Pack
 * Penguins of Madagascar
 * Skylanders (https://www.ebay.com/sch/i.html?_nkw=skylanders%20adventure%20starter%20pack%20bulk%203ds)
 * Skylanders SuperChargers Racing
@@ -1007,9 +1006,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Rodea the Sky Soldier
 * Spongebob Hero Pants
 * Poochy & Yoshi's Woolly World
-* Frogger 3D
-* Adventure Time: The Secret of the Nameless Kingdom
-* Regular Show: Mordecai and Rigby in 8-Bit Land
 * Pilotwings Resort
 * Kirby Planet Robobot
 * WWE All Stars
@@ -1017,14 +1013,12 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Ridge Racer 3D
 * Ever Oasis
 * River City: Tokyo Rumble
-* Castlevania: Lords of Shadow – Mirror of Fate
 * The Legend of Legacy
 * The Alliance Alive
 * Project X Zone
 * Tom Clancy's Ghost Recon: Shadow Wars
 * Code Name S.T.E.A.M
 * Spider-Man: Edge of Time
-* Power Rangers Super Megaforce
 * Sonic Lost World
 * Deca Sports Extreme
 * Kirby: Triple Deluxe
