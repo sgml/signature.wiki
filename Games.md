@@ -982,7 +982,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Monster Hunter Stories
 * Kirby Battle Royale
 * Mighty Switch Force
-* Pokemon Rumble World
 * Stretchmo
 * Phineas and Ferb: Quest for Cool Stuff
 * Mario & Luigi: Dream Team
@@ -1014,7 +1013,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Pilotwings Resort
 * Kirby Planet Robobot
 * WWE All Stars
-* Pokémon Rumble Blast
 * Heroes of Ruin
 * Ridge Racer 3D
 * Ever Oasis
@@ -1027,7 +1025,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Code Name S.T.E.A.M
 * Spider-Man: Edge of Time
 * Power Rangers Super Megaforce
-* Pokémon Rumble Blast
 * Sonic Lost World
 * Deca Sports Extreme
 * Detective Pikachu
