@@ -699,6 +699,7 @@ Virtual Console
 * Call of Duty: Modern Warfare: Mobilized
 
 ### Action
+* Fullmetal Alchemist
 * Marvel: Ultimate Alliance 2
 * Alex Rider: Stormbreaker
 * Rango
