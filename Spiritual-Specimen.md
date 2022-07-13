@@ -13,6 +13,8 @@
 
 >We have certainly created man into hardship. Does he think that never will anyone overcome him?
 
+> And the sons of the Elohim saw the daughters of the adam that they were good
+
 ## Boxing
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
 
