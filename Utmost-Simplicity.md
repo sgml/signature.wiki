@@ -499,6 +499,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Internationalization Functionality
 1. https://craigslist.org/
 
+## Simplest You-are-the-Product Competition
+1. Xbox sweepstakes
+
 ## Simplest Online Training
 1. https://www.section508.gov/training
 1. https://www.internetsociety.org/deploy360/ipv6/training/
