@@ -786,6 +786,9 @@ https://logicmag.io/care/built-to-last/
 ## Simplest ETL
 * https://www.joeldare.com/wiki/using_awk_on_csv_files
 
+## Simplest Book
+* Steal this Book
+
 ## Simplest Bookmarklets
 * http://microformats.org/wiki/bookmarklets
 
