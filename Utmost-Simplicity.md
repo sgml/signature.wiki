@@ -381,6 +381,10 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Game Tutorial
 1. https://www.pygame.org/docs/tut/MakeGames.html
 
+## Simplest 3D Games
+1. https://en.wikipedia.org/wiki/MIDI_Maze
+2. https://en.wikipedia.org/wiki/Tetris_(1989_video_game)
+
 ## Simplest XML Standard
 1. https://indieweb.org/OPML
 
