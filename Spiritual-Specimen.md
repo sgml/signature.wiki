@@ -252,6 +252,10 @@
 
 >Do not think that I will accuse you before the Father. There is one who accuses you: Moses, in whom you have placed your hope.
 
+## Charity
+
+>One day Elisha went to Shunem, where a rich woman lived. She invited him to a meal, and from then on every time he went to Shunem he would have his meals at her house.
+
 ## Rest
 
 >Keep awake and pray that you may not come into the time of trial; the spirit indeed is willing, but the flesh is weak.
