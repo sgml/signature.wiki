@@ -883,6 +883,9 @@ Hypertext Application Language (HAL)
 ## Simplest Diagram Tool
 1. https://app.diagrams.net/
 
+## Simplest Templating
+1. https://wordpress.com/support/post-by-email/
+
 ## Simplest Publishing
 1. https://ia804508.us.archive.org/10/items/AaronSwartzAProgrammableWeb/Aaron%20Swartz%20%20A%20Programmable%20Web.pdf
 
