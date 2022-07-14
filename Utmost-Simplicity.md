@@ -152,6 +152,7 @@
 1. https://groups.google.com/g/hbrobotics
 
 ## Simplest FAQ
+1. https://c-faq.com/
 1. https://www.w3.org/Help/about-redesign
 1. https://owasp.org/www-community/OWASP_Application_Security_FAQ
 1. https://www.webku.net/blogspot/
