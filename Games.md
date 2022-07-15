@@ -977,6 +977,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Scooby Doo! & Looney Tunes Cartoon Universe: Adventure
 * Frogger 3D
 * Adventure Time: The Secret of the Nameless Kingdom
+* Mario Tennis Open
 * Shakedown: Hawaii
 * Azure Striker Gunvolt
 * Hey Pikmin
