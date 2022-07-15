@@ -471,8 +471,6 @@ https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_
 * Ultimate Shooting Collection - 0 ( UPC: 695771900521 )
 * TrackMania -  ( UPC: 897749002972 )
 * LEGO Batman 2:DC Super Heroes -  ( UPC: 883929243372 )
-* Lego Pirates of the Caribbean -  ( UPC: 712725021153 )
-* Lego Lord of the Rings ( UPC: 883929247080 )
 * Lost in Shadow - 0 ( UPC: 083717401063 )
 * Kirby's Epic Yarn - 0 ( UPC: 045496901998 )
 * Kirby's Dream Collection ( UPC: 45496902933 )
@@ -977,7 +975,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Scooby Doo! & Looney Tunes Cartoon Universe: Adventure
 * Frogger 3D
 * Adventure Time: The Secret of the Nameless Kingdom
-* The LEGO Movie Videogame
 * Shakedown: Hawaii
 * Azure Striker Gunvolt
 * Hey Pikmin
@@ -994,6 +991,8 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Mario & Luigi: Dream Team
 * FIFA 13
 * Lego Jurassic World
+* Lego Pirates of the Caribbean
+* Lego Lord of the Rings
 * Captain America
 * Nintendogs + Cats: French Bulldog and New Friends
 * Brain Age: Concentration Training
@@ -1423,7 +1422,6 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Metal Gear Solid V: The Phantom Pain
 * Star Ocean: Second Evolution
 * The Disgaea Triple Play Collection
-* Lego Jurassic World
 * Metal Gear Solid: The Legacy Collection
 * The ICO & Shadow of the Colossus Collection
 * Zone of the Enders HD Collection
