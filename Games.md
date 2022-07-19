@@ -236,6 +236,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 ### Physical
+* Super Monkey Ball: Banana Mania
 * Mighty Switch Force! Collection
 * Azure Striker GUNVOLT: STRIKER PACK
 * Disaster Report 4: Summer Memories
