@@ -42,6 +42,12 @@ url:servlet ext:pdf site:salesforce.com
 * https://help.salesforce.com/servlet/servlet.FileDownload?file=0150M0000041d5xQAA
 * https://help.salesforce.com/servlet/servlet.FileDownload?file=0150M000002pDI8QAM
 
+## Partner WSDL
+* https://www.youtube.com/watch?v=IxjRysLXre8
+* https://developer.salesforce.com/docs/atlas.en-us.232.0.api.meta/api/sforce_api_calls_query.htm#topic-title
+* https://developer.salesforce.com/docs/atlas.en-us.232.0.api.meta/api/sforce_api_partner_queries.htm
+* https://www.forcetalks.com/salesforce-topic/what-are-enterprise-and-partner-wsdl-in-salesforce/
+
 ## DTD
 * https://github.com/salesforce/grammaticus/wiki/Entity-Definition
 * https://resources.docs.salesforce.com/sfdc/pdf/salesforce_data_loader.pdf
