@@ -47,6 +47,8 @@ url:servlet ext:pdf site:salesforce.com
 * https://developer.salesforce.com/docs/atlas.en-us.232.0.api.meta/api/sforce_api_calls_query.htm#topic-title
 * https://developer.salesforce.com/docs/atlas.en-us.232.0.api.meta/api/sforce_api_partner_queries.htm
 * https://www.forcetalks.com/salesforce-topic/what-are-enterprise-and-partner-wsdl-in-salesforce/
+* https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sample_query_calls.htm
+
 
 ## DTD
 * https://github.com/salesforce/grammaticus/wiki/Entity-Definition
@@ -1968,6 +1970,7 @@ Format:2xx0xx000
 * https://developer.salesforce.com/page/Enterprise_Query
 
 ## Connected Apps
+* https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_connector_querymore.htm
 * https://help.salesforce.com/articleView?id=connected_app_continuous_ip.htm&type=5
 * https://kb.builtwith.com/category/salesforce/
 
