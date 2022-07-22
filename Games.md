@@ -1507,6 +1507,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Grid Runner
 
 ## PSOne
+* Pac-Man World
 * Strider 2
 * Disney Kitchen
 * Silent Bomber
