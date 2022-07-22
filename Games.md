@@ -698,6 +698,8 @@ Virtual Console
 
 ### Action
 * Sonic Colors
+* Pac-Man World 3
+* Toy Story 3
 * Fullmetal Alchemist
 * Marvel: Ultimate Alliance 2
 * Alex Rider: Stormbreaker
@@ -705,7 +707,6 @@ Virtual Console
 * Alice in Wonderland
 * Thor: God of Thunder
 * Iron Man
-* Toy Story 3
 * Lilo and Stitch
 * Meet the Robinsons
 * Ratatouille
