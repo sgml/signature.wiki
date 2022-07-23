@@ -1611,6 +1611,8 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 
 ## GBA
 * Justice League Heroes: The Flash ( UPC: 788687400237 )
+* Super Dodge Ball Advance
+* FirePro Wrestling
 * The Spongebob Squarepants Movie ( UPC: 785138321639 )
 * American Dragon: Jake Long ( UPC: 712725002558 )
 * X-Men: The Official Game ( UPC: 047875814431 )
