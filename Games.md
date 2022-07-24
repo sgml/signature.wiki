@@ -1201,6 +1201,15 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * Project Sakura Wars
 * Spider-Man
 * Final Fantasy VII Remake
+* Fist of the North Star
+* Ghost of Tsushima
+* Gundam Versus
+* Infamous First Light
+* Judgement
+* Mobile Suit Gundam Extreme
+* Neptunia
+* The Order 1886
+
 
 ## PSP
 * Persona 3 Portable
