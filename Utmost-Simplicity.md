@@ -342,6 +342,7 @@
 1. https://www.joincake.com/blog/how-to-write-an-obituary/
 ## Simplest Patent
 1. https://patents.google.com/patent/US5860073/en
+1. https://patents.google.com/?inventor=Erik+S.+Cassel
 
 ## Simplest Navigation
 1. http://www.ohhla.com/anonymous/nyoil/
