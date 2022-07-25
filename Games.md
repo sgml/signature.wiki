@@ -282,6 +282,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * God Eater 3
 ### E-Shop
 * Samurai Showdown
+* Treachery in Beatdown City
+* Combat Core
 * Untitled Goose Game
 * The Touryst
 * Ender Lilies
