@@ -1265,6 +1265,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Financial Gauge
 * https://www.marketwatch.com/investing/index/vix
 
+# Simplest Hardware Gauge
+* https://p.datadoghq.com/sb/5c2fc00be-393be929c9c55c3b80b557d08c30787a?from_ts=1658158401324&to_ts=1658763201324&live=true
+
 # Simplest Dogfooding
 * https://github.com/ChromeDevTools/devtools-frontend/graphs/contributors
 
