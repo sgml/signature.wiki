@@ -109,6 +109,12 @@ Console
 - gba micro ( UPC: 045496717131 )
 - ds lite ( UPC: 045496718350 )
 
+XBox One Controller 
+- PowerA Wired Controller ( UPC: 617885017926 )
+
+Playstation 4 Controller
+- Hori Mini Wired Gamepad ( UPC: 0711719516743 )
+
 Wireless Sensor Bar
 - mad catz wireless sensebar ( UPC: 728658013448 )
 http://www.amazon.com/dp/B000V9GSEM
