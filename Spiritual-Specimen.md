@@ -298,6 +298,8 @@
 
 >And it is better for you that ye fast, if ye only knew
 
+>He will impose blame upon you for [breaking] what you intended of oaths. So its expiation is the feeding of ten needy people from the average of that which you feed your [own] families or clothing them or the freeing of a slave. But whoever cannot find [or afford it] – then a fast of three days [is required]. That is the expiation for oaths when you have sworn. But guard your oaths.
+
 >The presenter is then to bring a gift from the peace offering as an offering made by fire to the LORD. He is to remove the fat—the entire fat tail near the spine, the fat that covers the internal organs, all of the fat that is inside the internal organs
 
 ## Nocturnal Skills
