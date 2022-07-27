@@ -125,6 +125,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://developers.google.com/tech-writing/
 * https://www.w3.org/2002/05/rec-tips
 * https://careers.microsoft.com/professionals/us/en/search-results?keywords=dita
+* https://www.linkedin.com/jobs/search/?keywords=framemaker%20dita%20remote
 * https://writing.stackexchange.com/questions/16210/any-advice-on-how-to-learn-dita-for-technical-writing
 
 ## ASL/Spanish Interpreter
