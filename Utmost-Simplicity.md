@@ -72,6 +72,7 @@
 1. https://exrx.net
 
 ## Simplest Reclamation Project
+1. https://developer.apple.com/library/archive/documentation/OpenSource/Conceptual/ShellScripting/BeforeYouBegin/BeforeYouBegin.html
 1. https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/Doc_Love
 1. http://deletionpedia.org/en/Doc_Love
 1. https://everipedia.org/wiki/lang_en/Doc_Love
