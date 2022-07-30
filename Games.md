@@ -1765,3 +1765,8 @@ fudge bar
 ## Terms and Conditions
 * https://www.gamestop.com/warranty-terms-of-condition.html
 * https://www.gamestop.com/TermsConditions.html
+
+## Barter
+* https://barter.vg/
+* https://www.nintendolife.com/news/2022/01/video-game-swap-shop-thats-saving-people-thousands-reaches-business-award-finals
+* https://archive.nytimes.com/www.nytimes.com/library/tech/00/03/circuits/articles/02swap.html
