@@ -5,6 +5,7 @@
 * Go: Docker (https://www.docker.com/blog/getting-started-with-docker-for-arm-on-linux/)
 * Java: Rhino (https://github.com/mozilla/rhino)
 * JavaScript: TiddlyWiki (https://tiddlywiki.com/)
+* TypeScript: VSCodium (https://vscodium.com/)
 * C++: Scintilla (https://www.scintilla.org/)
 * Ruby: Rake (https://github.com/ruby/rake)
 * Python: turtle graphics (https://files.eric.ed.gov/fulltext/ED260800.pdf)
