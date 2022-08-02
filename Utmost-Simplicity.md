@@ -159,6 +159,7 @@
 1. https://www.w3.org/2009/06/xhtml-faq.html
 1. https://owasp.org/www-community/OWASP_Application_Security_FAQ
 1. https://www.webku.net/blogspot/
+1. https://mydoctor.kaiserpermanente.org/ncal/help/answers-to-common-questions
 
 ## Simplest Monetization
 >The rules for the Web Monetization category are exactly the same as Desktop/Mobile/Server, with one extra - include the meta tag in your website's <head>: <meta name="monetization" content="$ilp.uphold.com/paymentpointer"> To get your unique payment pointer, register on the Coil's website and then visit Settings where you'll be able to create your own wallet with Uphold - this will allow you to receive instant payments.
