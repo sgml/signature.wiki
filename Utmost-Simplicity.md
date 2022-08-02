@@ -509,6 +509,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Internationalization Functionality
 1. https://craigslist.org/
 
+## Simpest Internationalization Data Structure
+1. https://www.w3.org/TR/2022/DNOTE-string-meta-20220307/
+
 ## Simplest You-are-the-Product Competition
 1. Xbox sweepstakes
 
