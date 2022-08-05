@@ -318,6 +318,8 @@
 
 >If the spirit of him that hath power, ascend upon thee, leave not thy place: because care will make the greatest sins to cease.
 
+>Do something to show you have really given up your sins.
+
 >Indeed, it is We Who created humankind and fully know what their souls whisper to them, and We are closer to them than their jugular vein
 
 >And do not follow the command of the transgressors, who spread corruption throughout the land, never setting things right
