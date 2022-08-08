@@ -137,6 +137,10 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://philanthropynewsdigest.org/jobs/(search)/?D=other&search_text=engineer
 * https://www.idealist.org/en/careers/nonprofit-jobs-united-states-around-world
 
+## 1099
+* https://losangeles.craigslist.org/search/montebello-ca/ggg?query=roadside
+* https://www.upwork.com/services/search?q=1099
+
 ## Bullet Points
 Lead design and development for concurrent projects
 Provide technical leadership to on and offshore teams
