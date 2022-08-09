@@ -140,7 +140,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 ## 1099
 * https://losangeles.craigslist.org/search/montebello-ca/ggg?query=roadside
 * https://reno.craigslist.org/search/ggg?query=1099&is_paid=all
-* https://www.upwork.com/services/search?q=1099
+* https://www.upwork.com/services/search?q=obituary
 
 ## Bullet Points
 Lead design and development for concurrent projects
