@@ -20,6 +20,15 @@ Even if the name of the directory matches the name of the module:
 from foo.hubspot import hubspot
 </pre>
 
+### Use eval to convert a string to a list
+
+<pre>
+foo = '[[1]]'
+bar = eval(foo)
+type(bar)
+</pre>
+
+
 ### Check how many times a string is found in a list
 <pre>
 lst = [1, 2, 3, 'Alice', 'Alice']
