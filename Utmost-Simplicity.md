@@ -860,6 +860,9 @@ Hypertext Application Language (HAL)
 ## Simplest Transport Specification
 * DNS: https://tools.ietf.org/html/rfc1034
 
+## Simplest Complex Use Case Documentation
+* https://www.w3.org/TR/xmlschema-patterns/
+
 ## Simplest Web Service
 * https://www.grc.com/dns/dns.htm
 
