@@ -286,6 +286,9 @@
 ## Simplest Headline
 1. https://www.cnet.com/tech/mobile/smartphones-may-be-leaking-out-more-radiation-than-we-think-phones/
 
+## Simplest Fluid Design
+1. https://buefy.org/documentation/tabs#dynamic
+
 ## Simplest Law Wiki
 1. https://itlaw.wikia.org/wiki/DMCA_Safe_Harbors
 
@@ -475,6 +478,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Meta Implementation
 1. https://attic.apache.org/projects/metamodel.html
+
+## Simplest Meta Review
+1. https://ecommerce-platforms.com/articles/the-best-podcast-hosting-platforms
 
 ## Simplest Reverse Engineering Specification
 1. https://datatracker.ietf.org/doc/html/rfc7624
