@@ -193,6 +193,9 @@
 1. https://duktape.org/guide.html
 1. https://knowledge.hubspot.com/get-started/hubspot-glossary
 
+## Simplest Reporting
+1. https://www.bls.gov/ces/publications/length-pay-period.htm
+
 ## Simplest Bug Report
 1. https://bugzilla.mozilla.org/buglist.cgi?component=Documentation&resolution=DUPLICATE&product=Bugzilla&bug_status=RESOLVED&query_format=advanced&classification=Server%20Software
 
