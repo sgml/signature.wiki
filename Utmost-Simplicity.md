@@ -286,6 +286,9 @@
 ## Simplest Headline
 1. https://www.cnet.com/tech/mobile/smartphones-may-be-leaking-out-more-radiation-than-we-think-phones/
 
+## Simplest News Niche
+1. https://kidscreen.com/
+
 ## Simplest Fluid Design
 1. https://buefy.org/documentation/tabs#dynamic
 
