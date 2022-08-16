@@ -343,6 +343,7 @@
 
 ## Simplest Picture Worth a Thousand Words
 1. https://stephaniesarley.tumblr.com/
+1. https://www.pinterest.com/search/pins/?q=%22prince%20hall%22
 
 ## Simplest Tool for Education
 1. https://codedragon.org/about
