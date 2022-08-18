@@ -174,6 +174,9 @@
 ## Simplest Analysis
 1. https://www.w3.org/2001/tag/doc/leastPower.html
 
+## Simplest Tech Blog
+1. https://developpaper.com/source-code-analysis-of-webview-javascript-bridge/
+
 ## Simplest Debugging
 1. https://wiki.c2.com/?LetItCrash
 
