@@ -50,7 +50,8 @@
 ### Onyx <=> Three Six Mafia
 ### Digable Planets <=> Pharcyde
 ### Kool G Rap <=> Spice 1
-### Big Daddy Kane <=> KRS One
+### Big Daddy Kane <=> Big Pun
+### KRS One <=> Paris
 ### Skillz <=> David Banner
 ### Black Milk <=> J. Live
 ### Vinnie Paz <=> Boots Riley
@@ -59,4 +60,5 @@
 ### D-Smoke <=> Snow da Product
 ### 6Lack <=> NF
 ### Domani <=> Key Glock
-### 2Pac <=> Makaveli
+### Azealia Banks <=> Ice Cube
+### Makaveli <=> Rumi
