@@ -98,6 +98,8 @@ XSLT uses a hierarchy to allow parameters to be redefined:
 * the `param` value has the second highest precedence
 * the `value-of` value has the third highest precedence
 
+For example:
+
     <xsl:template match="/">
         <xsl:call-template name="blob">
             <xsl:with-param name="par" select="'some-value'"/>
