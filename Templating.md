@@ -91,6 +91,25 @@ and unescaped strings can be dangerous as well:
     }
     </style>
   
+## XSLT 
+
+XSLT uses a hierarchy to allow parameters to be redefined:
+* the `with-param` value has the highest precedence
+* the `param` value has the second highest precedence
+* the `value-of` value has the third highest precedence
+
+    <xsl:template match="/">
+        <xsl:call-template name="blob">
+            <xsl:with-param name="par" select="'some-value'"/>
+        </xsl:call-template>
+    </xsl:template>
+    
+    <xsl:template name="blob">
+        <xsl:param name="par" select="'default-value'"/>
+        <xsl:value-of select="$param"/>
+    </xsl:template>
+
+
 ## RFC 6570
 * https://docs.rs/uritemplate/0.1.2/uritemplate/
 * https://www.javadoc.io/doc/com.damnhandy/handy-uri-templates/latest/com/damnhandy/uri/template/UriTemplate.html
