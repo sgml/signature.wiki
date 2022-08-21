@@ -144,6 +144,8 @@
 
 >A crown of beauty are grey hairs, In the way of righteousness it is found.
 
+>Do not swear by your head, for you cannot make a single hair white or black.
+
 ## Planning
 
 >Teach us to number our days, that we may gain a heart of wisdom.
@@ -251,6 +253,8 @@
 >He who sets me at naught and does not receive my teachings is not left without a judge: the Message which I have spoken will judge him on the last day.
 
 >Do not think that I will accuse you before the Father. There is one who accuses you: Moses, in whom you have placed your hope.
+
+>Like a stopped up fountain and a stream of sewage, so is a righteous one that falls down before an evil one.
 
 ## Charity
 
