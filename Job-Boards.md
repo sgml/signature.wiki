@@ -197,6 +197,8 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * Candle Making
 
 ## Tillz
+* transcribe videos
+* caption images
 * recycle
 * donate blood
 * buy/sell toys
