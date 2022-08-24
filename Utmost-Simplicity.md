@@ -879,6 +879,10 @@ Hypertext Application Language (HAL)
 ## Simplest Authoring Specification
 * WEBDAV: https://datatracker.ietf.org/doc/rfc4918/
 
+## Simplest Technical Writing Volunteership
+* https://en.wikibooks.org/wiki/Special:Contributions/Cmsmcq
+* https://en.wikibooks.org/wiki/Markdown
+
 ## Simplest Transport Specification
 * DNS: https://tools.ietf.org/html/rfc1034
 
