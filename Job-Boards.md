@@ -196,6 +196,23 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * Ice Sculpter
 * Candle Making
 
+## Tillz
+* recycle
+* donate blood
+* buy/sell toys
+* find/sell coins
+* groom pets
+* wedding dj
+* wedding officiant
+* obituary writer
+* notary public
+* legal document assistance
+* census field rep
+* pest control field rep
+* substitute teacher
+* computer repair
+* buy/sell niche blogs
+
 ## Titles
 technical trainer
 technical writer
