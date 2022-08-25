@@ -366,3 +366,5 @@ Walk, Stretch, Run. Feed yourself like you would your own children. And if you t
 >Would one of you like to have a garden of palm trees and grapevines underneath which rivers flow in which he has from every fruit? But he is afflicted with old age and has weak offspring, and it is hit by a whirlwind containing fire and is burned.
 
 >Isn't this the fast that I have chosen: to break the chains of wickedness, to untie the cords of the yoke, to set the oppressed free and tear off every yoke?
+
+>Everyone has a spirit that can be refined, a body that can be trained in some manner, a suitable path to follow. You are here for no other purpose than to realize your inner divinity and manifest your innate enlightenment.
