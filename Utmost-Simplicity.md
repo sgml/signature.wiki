@@ -12,7 +12,7 @@
 1. You can't guarantee anything 100%
 
 ## Simplest UX
->a search bar, a what others have posted list, and pictures
+>a search bar, a what others have posted list, and clickbait
 
 ## Simplest Role Reversal
 1. https://en.wikipedia.org/wiki/Jailhouse_lawyer
