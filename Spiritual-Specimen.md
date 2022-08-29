@@ -306,6 +306,10 @@
 
 >The presenter is then to bring a gift from the peace offering as an offering made by fire to the LORD. He is to remove the fat—the entire fat tail near the spine, the fat that covers the internal organs, all of the fat that is inside the internal organs
 
+>only attack places that are undefended.
+
+>only hold positions that cannot be attacked.
+
 ## Nocturnal Skills
 
 >Each of them wears a sword. They are experts at fighting, even in the dark.
