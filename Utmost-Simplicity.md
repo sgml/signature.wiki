@@ -107,6 +107,9 @@
 1. https://www.ecma-international.org/wp-content/uploads/ECMA-290_1st_edition_june_1999.pdf
 1. https://developer.salesforce.com/docs/component-library/documentation/en/lwc/reference_lifecycle_hooks
 
+## Simplest Computer Science
+1. https://apps.dtic.mil/sti/pdfs/AD1161233.pdf
+
 ## Simplest Commoditization
 1. https://html.com
 
