@@ -385,6 +385,10 @@
 1. JSON + JSONPath
 2. XML + e4x
 
+## Simplest Questions
+1. https://stackoverflow.com/users/84201/jitendra-vyas?tab=questions&sort=votes
+1. http://xml.silmaril.ie/basics.html
+
 ## Simplest Schema Validation
 1. [json2xml.js](https://gist.github.com/ngs/864302) + [schematron.xsl](http://xml.coverpages.org/Dodds-schematron_xsltuk.html) OR [jsontron](https://github.com/amer-ali/jsontron)
 
