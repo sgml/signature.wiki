@@ -147,6 +147,10 @@
 ## Simplest Social Commentary
 1. https://flipboard.com/topic/oldtestament
 
+## Simplest Career
+1. https://aws.amazon.com/blogs/aws/author/jbarr/
+1. https://www.youtube.com/results?search_query=jeff+bar+interview
+
 ## Simplest Cartoon Generator
 1. https://scratch.mit.edu/search/projects?q=cartoon
 
