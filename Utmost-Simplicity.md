@@ -1337,6 +1337,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Requirements Doc
 * https://www.w3.org/WAI/GL/508/508-UAAG.html
 
+# Simplest Architecture Diagram
+* https://www.w3.org/TR/websub/#high-level-protocol-flow
+
 # Simplest Data Specification
 * Tabular Data Model: https://www.w3.org/TR/tabular-data-model/
 
