@@ -1,5 +1,12 @@
 ## Idioms
 
+### Use assert to raise errors for impossible calculations
+
+<pre>
+# no matter what, discounted prices cannot be lower than 0 or higher than the listed price
+assert 0 <= price <= product['price']
+</pre>
+
 ### Use comments to determine method scope
 Add comments first to avoid scope creep
 
