@@ -338,6 +338,8 @@
 
 >You will sweat all your life to earn a living; you were made out of soil, and you will once again turn into soil.
 
+>There is hope, however, for anyone who is among the living; for even a live dog is better than a dead lion.
+
 >I am worn out and weak, moaning and in distress
 
 >My tears have been food for me by day and by night, while they have been saying to me every day, "Where is your God?"
