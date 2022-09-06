@@ -709,6 +709,11 @@ https://davidwalsh.name/react-force-render
 
 https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal-8-and-php-7
 
+## Simplest Presentations
+
+https://www.slideshare.net/billwscott
+
+
 ## Simplest MVC
 https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache.html
 
