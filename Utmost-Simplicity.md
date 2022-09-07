@@ -701,6 +701,9 @@ END {
 ## Simplest Economy
 * https://www.berkshares.org/
 
+## Simplest Fighting Style
+* https://twitter.com/espnmma/status/1566921023987097601
+
 ## Simplest OOP
 
 https://reactjs.org/docs/composition-vs-inheritance.html
