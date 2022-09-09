@@ -111,6 +111,10 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.upwork.com/services/search?q=pdf-ua
 * https://www.upwork.com/services/search?q=nvda
 * https://www.upwork.com/services/search?q=googlesheets
+* https://www.upwork.com/services/search?q=drush
+* https://www.upwork.com/services/search?q=raspberrypi
+* https://www.upwork.com/services/search?q=emacs
+* https://www.upwork.com/services/search?q=wikidata
 * https://www.upwork.com/services/product/kdp-formatting-or-kindle-formatting-paperback-formatting-ebook-formatting-1360462220144111616
 * https://www.fiverr.com/search/gigs?query=slack%20bot
 * https://www.fiverr.com/search/gigs?query=cfml
