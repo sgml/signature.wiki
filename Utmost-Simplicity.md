@@ -225,6 +225,9 @@
 1. https://gunmemorial.org/donate
 1. https://www.quirksmode.org/blog/archives/2021/09/new_business_wa.html
 
+## Simplest Donation Income
+1. https://www.reddit.com/r/WorkOnline/comments/3nn9bc/anyone_living_off_bitcoin_or_gift_cards/
+
 ## Simplest Media Analysis
 1. https://www.promotionalcommunications.org/index.php/pc/article/view/115
 
