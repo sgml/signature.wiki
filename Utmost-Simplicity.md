@@ -1350,6 +1350,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest AR
 * https://en.wikipedia.org/wiki/1st_%26_Ten_(graphics_system)
 * https://www.bruceb.com/2016/07/augmented-reality-youve-been-using-it-all-along/
+* https://www.vox.com/2016/2/6/10919538/nfl-yellow-first-down-line-espn
 
 # Simplest Dogfooding
 * https://github.com/ChromeDevTools/devtools-frontend/graphs/contributors
