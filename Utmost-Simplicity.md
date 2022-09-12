@@ -265,6 +265,9 @@
 ## Simplest File Parsing
 1. https://www.digitalocean.com/community/tutorials/how-to-use-the-awk-language-to-manipulate-text-in-linux
 
+## Simplest Library Port
+1. https://github.com/Jermolene/TiddlyWiki5/blob/master/plugins/tiddlywiki/sax/files/lib/sax.js
+
 ## Simplest Error Recovery
 1. https://github.com/sgml/DidYouMean-Python
 
@@ -1346,6 +1349,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 
 # Simplest AR
 * https://en.wikipedia.org/wiki/1st_%26_Ten_(graphics_system)
+* https://www.bruceb.com/2016/07/augmented-reality-youve-been-using-it-all-along/
 
 # Simplest Dogfooding
 * https://github.com/ChromeDevTools/devtools-frontend/graphs/contributors
