@@ -486,6 +486,14 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest User Story
 1. https://issues.apache.org/jira/si/jira.issueviews:issue-html/SOLR-572/SOLR-572.html
+1. https://openjdk.org/jeps/357
+1. https://openjdk.org/jeps/361
+1. https://openjdk.org/jeps/369
+1. https://openjdk.org/jeps/378
+1. https://openjdk.org/jeps/392
+1. https://openjdk.org/jeps/395
+1. https://openjdk.org/jeps/408
+1. https://openjdk.org/jeps/413
 
 ## Simplest Heisenbug
 1. https://issues.apache.org/jira/browse/AIRFLOW-6754
