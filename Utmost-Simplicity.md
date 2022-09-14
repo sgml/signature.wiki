@@ -19,6 +19,10 @@
 ## Simplest Protocol Specification
 * https://webhooks.pbworks.com/w/page/13385124/FrontPage
 
+
+## Simplest Protocol Working Group
+* https://httpwg.org/specs/rfc9110.html
+
 ## Simplest Group
 * https://groups.google.com/g/webhooks
 
