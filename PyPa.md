@@ -515,3 +515,4 @@ setup(
 * https://itnext.io/python-essentials-for-node-js-developers-708bb9487d70
 * https://www.w3schools.com/python/python_ref_glossary.asp
 * https://riptutorial.com/Download/python-language.pdf
+* https://stackoverflow.com/users/20862/ignacio-vazquez-abrams
