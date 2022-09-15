@@ -284,6 +284,9 @@
 ## Simplest Miseducation
 1. https://stackoverflow.com/questions/487258
 
+## Simplest Ownership
+1. https://www.rogerebert.com/reviews/slamnation-1998
+
 ## Simplest Offline Sync
 1. https://xmpp.org/extensions/xep-0160.html
 
