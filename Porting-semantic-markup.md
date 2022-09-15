@@ -27,6 +27,8 @@ Create a new sample page in JSFiddle
 
 Create filters to replace directives
 
+Avoid the use of inline expressions in HTML; use method calls instead
+
 ## Directive Mapping Table
 1. Logo Link
 
