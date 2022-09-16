@@ -265,6 +265,9 @@
 ## Simplest Test Suite
 1. https://www-archive.mozilla.org/quality/networking/testing/datatests.html
 
+## Simplest Open Source Contribution
+1. https://github.com/sindresorhus/xml-char-classes
+
 ## Simple URL Template
 1. https://www.zabasearch.com/people/barack+obama/chicago+il/
 
