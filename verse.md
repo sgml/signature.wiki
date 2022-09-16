@@ -61,4 +61,6 @@
 ### 6Lack <=> NF
 ### Domani <=> Key Glock
 ### Azealia Banks <=> Luke
-### Makaveli <=> 
+### Dreezy <=> Dej Loaf
+### Lil Simz <=> Nitty Scott
+### Makaveli <=> Big L
