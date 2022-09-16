@@ -382,6 +382,9 @@
 ## Simplest Picture Worth a Thousand Words
 1. https://stephaniesarley.tumblr.com/
 1. https://www.pinterest.com/search/pins/?q=%22prince%20hall%22
+1. https://www.pinterest.com/search/pins/?q=surya%20bonaly
+1. https://www.pinterest.com/search/pins/?q=left%20eye
+
 
 ## Simplest Tool for Education
 1. https://codedragon.org/about
