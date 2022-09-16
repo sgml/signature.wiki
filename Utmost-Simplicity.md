@@ -779,6 +779,20 @@ https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-appli
 
 https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/RequestContext.ts
 
+## Simplest Software Engineering
+* Get data
+* Put it in a database
+* Compile code
+* Create a server based on the compiled output
+* Read the database to fill in the files and variables as the server starts
+Examples:
+* https://discuss.gradle.org/t/how-to-add-file-dynamically-in-meta-inf-folder-using-gradle/24793
+* https://likeahouseafire.com/2017/08/09/updated-using-grunt-to-create-war-jet3x/
+* https://stackoverflow.com/questions/40069605/how-to-dynamically-create-a-new-file-that-should-be-included-in-the-bundle-with
+* https://ant.apache.org/manual/api/org/apache/tools/ant/taskdefs/JDBCTask.html
+* https://github.com/gulpetl/gulp-api-adapter
+
+
 ## Simplest Information Architecture
 * afrinic.net
 
