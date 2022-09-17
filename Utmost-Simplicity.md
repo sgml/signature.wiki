@@ -761,7 +761,10 @@ https://www.slideshare.net/billwscott
 
 
 ## Simplest MVC
-https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache.html
+* https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache.html
+
+## Simples Web Framework
+* https://www.xml.com/articles/2018/11/27/introduction-xforms/
 
 ## Simplest Cache
 https://httpd.apache.org/docs/current/caching.html
