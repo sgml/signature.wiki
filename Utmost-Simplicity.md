@@ -74,6 +74,9 @@
 ## Simplest JSON Structure
 1. https://en.wikipedia.org/wiki/Hypertext_Application_Language
 
+## Simplest Type Hints
+1. https://github.com/sweattep/DefinitelyTyped/blob/master/types/backbone/index.d.ts
+
 ## Simplest Manual Aggregation
 1. https://whosampled.com
 
