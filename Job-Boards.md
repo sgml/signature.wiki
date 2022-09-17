@@ -247,6 +247,7 @@ accessibility specialist
 * https://www.cvedetails.com/vulnerability-list/vendor_id-6538/Jquery.html
 * https://www.drupal.org/project/drupal/issues/3238507
 * https://www.ibm.com/support/pages/node/6525274
+* https://www.npmjs.com/package/angular
 
 ## Filters
 * alembic site:upwork.com
