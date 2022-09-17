@@ -236,6 +236,17 @@ accessibility specialist
 ## Accessibility
 >A VPAT lists potential attributes of the product that affect the degree to which it is accessible. One issue is whether a software's functions can be executed from the keyboard, or whether they require the use of a mouse, because keyboards are usable by a wider spectrum of people. Because colorblindness is common, another issue is whether the device or software communicates necessary information only by differences in displayed color. Because not all users can hear, another issue is whether the device or software communicates necessary information in an auditory way. If the product can be configured to the user's preferences on these dimensions, that is usually considered a satisfactory adaptation to the Section 508 requirements. One challenge to the adoption of open-source software in the U.S. government has been that there is no vendor to provide support or write a VPAT, but a VPAT can be written by volunteers if they can find the necessary information.
 
+## Open Source Support for Legacy Technology (Angular.js, jQuery, jQueryUI)
+* https://www.openlogic.com/sites/default/files/pdfs/datasheet-ol-lts-angular-js_1.pdf
+* https://www.openlogic.com/blog/angularjs-vs-vuejs
+* https://www.openlogic.com/blog/spring-rce-0-day-vulnerability
+* https://www.openlogic.com/blog/why-companies-choose-openlogic-oss-support
+* https://www.objectivity.co.uk/blog/angularjs-end-of-life/
+* https://docs.angularjs.org/guide/security
+* https://security.snyk.io/package/npm/jquery
+* https://www.cvedetails.com/vulnerability-list/vendor_id-6538/Jquery.html
+* https://www.drupal.org/project/drupal/issues/3238507
+ 
 ## Filters
 * alembic site:upwork.com
 * pdf/ua wcag site:upwork.com
