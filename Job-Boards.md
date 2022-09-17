@@ -246,7 +246,8 @@ accessibility specialist
 * https://security.snyk.io/package/npm/jquery
 * https://www.cvedetails.com/vulnerability-list/vendor_id-6538/Jquery.html
 * https://www.drupal.org/project/drupal/issues/3238507
- 
+* https://www.ibm.com/support/pages/node/6525274
+
 ## Filters
 * alembic site:upwork.com
 * pdf/ua wcag site:upwork.com
