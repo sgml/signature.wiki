@@ -25,6 +25,8 @@
 
 ### Roadmap
 * https://dri.es/a-plan-for-drupal-11
+* https://www.drupal.org/project/drupal/issues/3238507
+* https://dev.acquia.com/drupal10
 * https://www.drupal.org/files/issues/2021-05-11/Drupal10MindMap-May11-2021.pdf
 
 ### Tooling
