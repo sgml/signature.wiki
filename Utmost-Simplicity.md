@@ -37,6 +37,9 @@
 ## Simplest Synthesis
 1. https://en.wikipedia.org/wiki/Wikipedia:NOR#Synthesis_of_published_material
 
+## Simplest Picture Says a Thousand Words
+https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
+
 ## Simplest Keynote
 1. https://www.drupal.org/blog/who-sponsors-drupal-development-2020-2021-edition
 
