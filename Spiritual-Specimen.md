@@ -120,6 +120,8 @@
 
 >Pollution has appeared on land and at sea because of what man's hands have accomplished, so he may let them taste something of what they have earned, in order that they will turn back [in repentance].
 
+>Or those eighteen on whom the tower in Siloam fell and killed them: do you think that they were worse offenders than all the others who lived in Jerusalem? No, I tell you; but unless you repent, you will all likewise perish.
+
 >My own vineyard I had to neglect
 
 >My vineyard is mine; I tend it myself
