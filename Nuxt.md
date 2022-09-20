@@ -82,6 +82,7 @@ https://blog.pusher.com/demystifying-page-transitions-nuxt/
 
 https://nuxt-community.github.io/nuxt-i18n/routing.html
 
+https://www.vuesnippets.com/
 
 ## Middleware
 * https://levelup.gitconnected.com/how-to-test-nuxtjs-middleware-793a4fbd039d
