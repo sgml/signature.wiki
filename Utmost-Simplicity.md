@@ -759,6 +759,9 @@ https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal
 
 https://www.slideshare.net/billwscott
 
+## Simplest Press Page
+
+https://press.stripe.com/working-in-public
 
 ## Simplest MVC
 * https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache.html
