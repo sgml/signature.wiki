@@ -117,6 +117,7 @@
 * https://www.goodreads.com/book/show/6547.The_Dead_Emcee_Scrolls
 
 ## Philosophies
+* https://www.scribd.com/article/405735842/Falling-In-Love-With-Malcolm-X-And-His-Mastery-Of-Metaphor
 * https://en.wikipedia.org/wiki/Stalking_horse
 * https://en.wikipedia.org/wiki/Psychological_manipulation
 * https://qblog.aaronsw.com/post/30628091215/the-simple-function-call
