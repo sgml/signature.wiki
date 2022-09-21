@@ -100,6 +100,7 @@
 * http://sdonline.org/36/sublimating-hiphop-rap-music-in-white-america/
 * https://www.nofi.media/2017/02/history-of-black-music-from-plantation-to-the-white-house/35687
 * https://www.thehistorymakers.org/biography/carl-ray-39
+* https://blackkudos.tumblr.com/
 * https://www.apnews.com/6ab312c39c6a45f19099e83ba7e008fc
 * https://www.theguardian.com/artanddesign/2019/sep/19/marjorie-blamey-obituary
 
