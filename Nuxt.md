@@ -1,5 +1,6 @@
 ## Markdown
 * https://content.nuxtjs.org/writing/
+* https://content.nuxtjs.org/v1/getting-started/writing/
 * https://nuxtjs.org/blog/creating-blog-with-nuxt-content
 * https://github.com/topics/nuxt-content
 
