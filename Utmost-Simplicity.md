@@ -332,6 +332,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Accessibility Example
 1. https://www.csb-cde.ca.gov/about/history/
 
+## Simplest Design System Example
+1. https://designsystem.digital.gov/documentation/migration/
+
 ## Simplest Headline
 1. https://www.cnet.com/tech/mobile/smartphones-may-be-leaking-out-more-radiation-than-we-think-phones/
 
