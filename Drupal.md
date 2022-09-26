@@ -404,7 +404,8 @@
 * https://www.nfb.org/
 * https://www.ncua.gov/
 * https://thehill.com/
-* https://wwe.com
+* https://wwe.com/
+* https://www.sportingnews.com/us
 * https://kanopy.com
 * https://au.int/
 * https://www.angieslist.com/
