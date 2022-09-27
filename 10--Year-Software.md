@@ -4,7 +4,7 @@
 * C#: BizTalk (https://docs.microsoft.com/en-us/biztalk/install-and-config-guides/whats-new-in-biztalk-server-2020)
 * Go: Docker (https://www.docker.com/blog/getting-started-with-docker-for-arm-on-linux/)
 * Java: Rhino (https://github.com/mozilla/rhino)
-* Rust: Physical Programming
+* Rust: zSNES
 * JavaScript: TiddlyWiki (https://tiddlywiki.com/)
 * TypeScript: VSCodium (https://vscodium.com/)
 * C++: Scintilla (https://www.scintilla.org/)
