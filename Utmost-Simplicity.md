@@ -1437,6 +1437,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Shot to the Foot
 * https://play.google.com/store/apps/details?id=com.truist.mobile
 
+# Simplest Native Code/JS Mobile Interop
+* https://support.google.com/faqs/answer/9095419?hl=en
+
 # Events
 http://backbonejs.org/#Events-stopListening
 
