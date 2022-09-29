@@ -1398,6 +1398,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * https://satsuite.collegeboard.org/psat-nmsqt
 * https://www.loc.gov/internships-and-fellowships/?fa=subject_compensation:paid
 
+# Simplest Nutrition
+* tuna peppers beans bananas oatmeal yogurt
+
 # Simplest Business Models with Temp Work Only:
 * Verifying restaurant details such as phone numbers or hours of operation
 * Editing and transcribing audio content
