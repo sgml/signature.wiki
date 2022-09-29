@@ -400,6 +400,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.pinterest.com/search/pins/?q=left%20eye
 1. https://www.pinterest.com/search/pins/?q=teresa%20graves
 1. https://www.pinterest.com/search/pins/?q=Afro%20art
+1. https://www.youtube.com/results?search_query=afro%2B1970s
 
 ## Simplest Tool for Education
 1. https://codedragon.org/about
