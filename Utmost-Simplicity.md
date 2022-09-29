@@ -399,6 +399,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.pinterest.com/search/pins/?q=surya%20bonaly
 1. https://www.pinterest.com/search/pins/?q=left%20eye
 1. https://www.pinterest.com/search/pins/?q=teresa%20graves
+1. https://www.pinterest.com/search/pins/?q=Afro%20art
 
 ## Simplest Tool for Education
 1. https://codedragon.org/about
