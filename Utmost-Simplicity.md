@@ -172,6 +172,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Animation
 1. https://upload.wikimedia.org/wikipedia/commons/f/fd/Animated_pendulum.svg
 
+## Simplest Spritesheet
+1. https://www.moddb.com/groups/vectorman-fan-club/images/every-frame-of-vectorman
+
 ## Simplest Reference Site
 1. https://www.w3.org/TR/wai-aria-practices/examples/
 
