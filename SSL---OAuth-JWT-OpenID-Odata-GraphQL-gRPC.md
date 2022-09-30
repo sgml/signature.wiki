@@ -57,7 +57,11 @@ chrome://flags/#allow-insecure-localhost
 * https://wikis.forgerock.org/confluence/display/openam/OpenID+Connect+-+Curl+Commands
 * https://stackoverflow.com/questions/5462950/openid-via-curl
 
-## OAuth
+## Oauth 1.0A
+* https://blog.twitter.com/developer/en_us/a/2011/improved-oauth-10a-experience
+* https://oauth.net/core/1.0a/
+
+## OAuth 2.0
 * https://developers.googleblog.com/2019/09/get-smart-about-preparing-your-app-for-OAuth-verfication.html
 * https://support.google.com/cloud/answer/6158849
 * https://developers.google.com/identity/protocols/oauth2
