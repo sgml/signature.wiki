@@ -1,3 +1,18 @@
+## Basketball 2k22
+* jamal murray 
+* kyle kuzma 
+* d'angelo russell 
+* james wiseman 
+* klay thompson
+* marcus smart 
+* o.g. anunoby 
+* pascal siakam
+* r.j. barrett 
+* ben simmons 
+* bradley beal 
+* kawhi leonard 
+* ja morant
+
 ## football 2k21
 ### Rd 1
 gb rb because the passing game is the primary tool and he catches passes well
