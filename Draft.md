@@ -2,7 +2,8 @@
 * jamal murray 
 * kyle kuzma 
 * d'angelo russell 
-* james wiseman 
+* james wiseman
+* ivica zubac 
 * klay thompson
 * marcus smart 
 * o.g. anunoby 
