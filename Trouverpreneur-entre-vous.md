@@ -20,6 +20,13 @@
 ## Licenses
 * day care operator
 * truck driver
+* certified financial planner
 
 ## AA Degrees
 * personal trainer
+* graphic designer
+* dental hygenist
+* paralegal
+* bookkeeper
+* 3d animation
+* film making
