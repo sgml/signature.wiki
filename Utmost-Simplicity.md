@@ -850,6 +850,8 @@ Examples:
 * https://quirksmode.org/quirksmode.css
 * https://meyerweb.com/eric/css/edge/main.css
 * https://oddmuse.org/wiki/Cascading_Style_Sheet
+* https://ss64.com/main.css
+* http://www.cssplay.co.uk/styles2021/home.css
 * https://stuffandnonsense.co.uk
 * https://backbonejs.org
 * https://www.dogpile.com
