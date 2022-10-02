@@ -12,6 +12,7 @@
 
 ## Certs
 * masseuse
+* midwife
 * mechanic
 * acupuncturist
 * notary
