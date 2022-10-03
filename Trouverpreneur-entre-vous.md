@@ -5,6 +5,7 @@
 * photographer - Get Out
 * choreographer - Playaz Club
 * street magician - David Blaine
+* caterer
 * ice cream lady
 * greeting card writer
 * phone actor
