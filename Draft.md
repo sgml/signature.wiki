@@ -1,6 +1,7 @@
 ## Basketball 2k22
-* jamal murray 
-* kyle kuzma 
+* jamal murray
+* kyle kuzma
+* darius garland
 * d'angelo russell 
 * james wiseman
 * ivica zubac 
