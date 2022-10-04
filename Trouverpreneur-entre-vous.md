@@ -2,6 +2,8 @@
 * barber - BarberShop
 * hairbraider - BeautyShop
 * dj - Juice
+* caregiver
+* interior designer
 * photographer - Get Out
 * choreographer - Playaz Club
 * street magician - David Blaine
