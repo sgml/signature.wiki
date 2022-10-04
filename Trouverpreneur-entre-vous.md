@@ -7,6 +7,8 @@
 * photographer - Get Out
 * choreographer - Playaz Club
 * street magician - David Blaine
+* stock trader -
+* carpenter
 * caterer
 * ice cream lady
 * greeting card writer
