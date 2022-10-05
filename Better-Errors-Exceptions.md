@@ -113,6 +113,10 @@ Run python from the root of the repo; DO NOT cd into the directory of the python
 
 Remove unindented whitespace at the end of the file below the last def or class declaration
 
+>utils is not a package
+
+Add `if __name__ == '__main__':` for running the module from the shell
+
 >KeyError: 'production'
 
 The name is not one of the keys within the dictionary; look at the dictionary to see which key names are defined, and change your variable name to match
