@@ -1,6 +1,7 @@
 ## Basketball 2k22
 * jamal murray
 * kyle kuzma
+* dejounte murray
 * darius garland
 * d'angelo russell 
 * james wiseman
@@ -10,7 +11,8 @@
 * o.g. anunoby 
 * pascal siakam
 * r.j. barrett 
-* ben simmons 
+* ben simmons
+* tyrese maxey
 * bradley beal 
 * kawhi leonard 
 * ja morant
