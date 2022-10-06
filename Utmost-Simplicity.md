@@ -1418,7 +1418,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * https://www.loc.gov/internships-and-fellowships/?fa=subject_compensation:paid
 
 # Simplest Nutrition
-* tuna peppers beans bananas oatmeal yogurt spinach tea
+* tuna peppers beans bananas oatmeal yogurt spinach oranges red peppers tea
 
 # Simplest Business Models with Temp Work Only:
 * Verifying restaurant details such as phone numbers or hours of operation
