@@ -669,6 +669,10 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. walking-in-place
 2. calf raises
 3. jumping jacks
+4. punches
+5. kicks
+6. stretches
+7. breath control
 
 ## Simplest Wiki
 1. https://trac.webkit.org/wiki
