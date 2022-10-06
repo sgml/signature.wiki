@@ -1757,6 +1757,7 @@ Format:2xx0xx000
 * https://blog.jamigibbs.com/websockets-in-salesforce-with-lightning-web-components/
 
 ## Streaming API (cometd/bayeux)
+* https://cloudshine.org/which-api-to-consider/
 * https://help.mulesoft.com/s/article/Salesforce-connector-using-the-Streaming-API-fails-to-establish-a-successful-connection-when-the-system-clock-is-not-properly-set
 * https://docs.cometd.org/current/reference/
 * https://salesforce.stackexchange.com/questions/217867/cometd-not-working-in-summer-18
