@@ -40,7 +40,7 @@
 ### The Fugees <=> Tobe Nwigwe
 ### Wu Tang <=> Dungeon Family
 ### Naughty by Nature <=> Cypress Hill
-### Rah Digga <=> Lil Simz
+### Rah Digga <=> Lauryn Hill
 ### Da Brat <=> Eve
 ### Remy Ma <=> Shawnna
 ### Blackway <=> Eno Barony
