@@ -278,6 +278,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Open Source Contribution
 1. https://github.com/sindresorhus/xml-char-classes
 
+## Simplest Open Source Contributor Guide
+1. https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Howto/Write_a_new_entry_in_the_glossary
+
 ## Simple URL Template
 1. https://www.zabasearch.com/people/barack+obama/chicago+il/
 
@@ -338,6 +341,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Design System Example
 1. https://designsystem.digital.gov/documentation/migration/
+1. https://design-system.w3.org/
+
 
 ## Simplest Headline
 1. https://www.cnet.com/tech/mobile/smartphones-may-be-leaking-out-more-radiation-than-we-think-phones/
