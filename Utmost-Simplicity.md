@@ -1248,6 +1248,10 @@ https://anyonecanlearntocode.com/blog_posts/why-vue-not-react-is-the-new-jquery
 
 https://www.quora.com/Why-did-jQuery-win
 
+# Backend Architecture
+
+Github everything, all unauthenticated; all public
+
 # Types
 https://en.wikipedia.org/wiki/Rebol
 
