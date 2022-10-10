@@ -162,6 +162,8 @@
 
 >For whatever sign We change or eliminate or cause to recede into oblivion, We bring forth a better sign, one that is identical. Do you not know that God has power over all things?
 
+>You shall not give me anything. If you will do this thing for me, I will again feed your flock and keep it.
+
 ## Grooming
 
 >Those people love a fleeting show, and leave a heavy day behind them. We too have created them and strengthened their sinews. Whenever We wish, We will replace them with others like them in exchange.
