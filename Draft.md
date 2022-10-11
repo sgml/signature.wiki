@@ -1,6 +1,7 @@
 ## Basketball 2k22
 * jamaal murray
-* jayson tatum
+* scottie barnes
+* brandon ingram
 * jaylen brown
 * ja morant
 * kawhi leonard
