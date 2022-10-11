@@ -10,6 +10,7 @@
 * darius garland
 * d'angelo russell 
 * james wiseman
+* mikal bridges
 * evan mobley
 * zion williamson
 * ivica zubac 
