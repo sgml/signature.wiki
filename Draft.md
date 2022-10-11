@@ -1,10 +1,14 @@
 ## Basketball 2k22
-* jamal murray
+* jamaal murray
+* ja morant
+* kawhi leonard
 * kyle kuzma
 * dejounte murray
 * darius garland
 * d'angelo russell 
 * james wiseman
+* evan mobley
+* zion williamson
 * ivica zubac 
 * klay thompson
 * marcus smart 
@@ -13,9 +17,9 @@
 * r.j. barrett 
 * ben simmons
 * tyrese maxey
-* bradley beal 
-* kawhi leonard 
-* ja morant
+* bradley beal
+* tyrese halliburton
+* buddy hield
 
 ## football 2k21
 ### Rd 1
