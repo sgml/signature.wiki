@@ -47,6 +47,7 @@
  
 ### C
 * **Kristaps Porzingis**
+* **Jonas Valanciunas**
 * **jarrett allen**
 
 * james wiseman
