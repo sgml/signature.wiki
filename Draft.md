@@ -24,14 +24,16 @@
 * Jordan Poole
 
 ### SF
+* **DeMar DeRozan**
 * **Andrew Wiggins**
 * **kyle kuzma**
 * **brandon ingram**
-* **keldon johnson**
+* **Jimmy Butler**
 
+* keldon johnson
+* harrison barnes
 * mikal bridges
 * OG Anunoby
-* Jimmy Butler
 
 ### PF
 * **Scottie Barnes**
