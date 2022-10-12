@@ -19,6 +19,7 @@
 * **bradley beal**
 
 * buddy hield
+* Bogdan Bogdanovic
 * r.j. barrett 
 * tyrese maxey
 * Jordan Poole
@@ -31,6 +32,7 @@
 * **Jimmy Butler**
 
 * keldon johnson
+* Dyson Daniels
 * harrison barnes
 * mikal bridges
 * OG Anunoby
