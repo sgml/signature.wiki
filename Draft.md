@@ -45,7 +45,7 @@
 * Andrew Wiggins
 * kyle kuzma
 * brandon ingram
-
+* keldon johnson
 =================
 
 * mikal bridges
