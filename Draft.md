@@ -3,8 +3,6 @@
 * LaMelo Ball
 * Tyrese Haliburton
 
-===================
-
 * Ben Simmons
 * Kyle Lowry
 * Shai Gilgeous-Alexander
@@ -15,26 +13,10 @@
 * jrue holiday
 * marcus smart 
 
-### PF
-* Scottie Barnes
-* Kevin Love
-* Domantas Sabonis
-
-===================
-
-* Jaren Jackson Jr.
-* evan mobley
-* zion williamson
-* Jabari Smith Jr
-* jalen smith
-* pascal siakam
-
 ### SG
 * desmond bane
 * jaylen brown
 * bradley beal
-
-===============
 
 * buddy hield
 * r.j. barrett 
@@ -46,17 +28,26 @@
 * kyle kuzma
 * brandon ingram
 * keldon johnson
-=================
 
 * mikal bridges
 * OG Anunoby
 * Jimmy Butler
+
+### PF
+* Scottie Barnes
+* Kevin Love
+* Domantas Sabonis
+
+* Jaren Jackson Jr.
+* evan mobley
+* zion williamson
+* Jabari Smith Jr
+* jalen smith
+* pascal siakam
  
 ### C
 * Kristaps Porzingis
 * jarrett allen
-
-====================
 
 * james wiseman
 * ivica zubac 
