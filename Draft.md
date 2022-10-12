@@ -1,6 +1,7 @@
 ## Basketball 2k22
 ### PG
 * ja morant
+* Shai Gilgeous-Alexander
 * d'angelo russell
 * darius garland
 * dejounte murray
