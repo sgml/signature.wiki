@@ -2,7 +2,9 @@
 ### PG
 * LaMelo Ball
 * Tyrese Haliburton
+
 ===================
+
 * Ben Simmons
 * Kyle Lowry
 * Shai Gilgeous-Alexander
@@ -17,7 +19,9 @@
 * Scottie Barnes
 * Kevin Love
 * Domantas Sabonis
+
 ===================
+
 * Jaren Jackson Jr.
 * evan mobley
 * zion williamson
@@ -29,7 +33,9 @@
 * desmond bane
 * jaylen brown
 * bradley beal
+
 ===============
+
 * buddy hield
 * r.j. barrett 
 * tyrese maxey
@@ -39,7 +45,9 @@
 * Andrew Wiggins
 * kyle kuzma
 * brandon ingram
+
 =================
+
 * mikal bridges
 * OG Anunoby
 * Jimmy Butler
@@ -47,7 +55,9 @@
 ### C
 * Kristaps Porzingis
 * jarrett allen
+
 ====================
+
 * james wiseman
 * ivica zubac 
 * Al Horford
