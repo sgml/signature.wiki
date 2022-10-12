@@ -1,29 +1,46 @@
 ## Basketball 2k22
-* jamaal murray
-* scottie barnes
-* brandon ingram
-* jaylen brown
+### PG
 * ja morant
-* kawhi leonard
-* kyle kuzma
-* dejounte murray
+* d'angelo russell
 * darius garland
-* d'angelo russell 
-* james wiseman
-* mikal bridges
-* evan mobley
-* zion williamson
-* ivica zubac 
-* klay thompson
+* dejounte murray
+* jamaal murray
+* monte morris
+* jrue holiday
 * marcus smart 
-* o.g. anunoby 
+
+### PF
+* Jaren Jackson Jr.
+* evan mobley
+* Scottie Barnes
+* zion williamson
+* Jabari Smith Jr
+* jalen smith
 * pascal siakam
-* r.j. barrett 
-* ben simmons
-* tyrese maxey
-* bradley beal
 * tyrese halliburton
+
+### SG
+* jaylen brown
+* bradley beal
 * buddy hield
+* r.j. barrett 
+* tyrese maxey
+* Jordan Poole
+
+### SF
+* kyle kuzma
+* brandon ingram
+* mikal bridges
+* OG Anunoby
+ 
+### C
+* jarrett allen
+* Kristaps Porzingis
+* james wiseman
+* ivica zubac 
+* ben simmons
+* Al Horford
+
 
 ## football 2k21
 ### Rd 1
