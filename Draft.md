@@ -1,45 +1,55 @@
 ## Basketball 2k22
 ### PG
-* ja morant
+* LaMelo Ball
+* Tyrese Haliburton
+===================
+* Ben Simmons
+* Kyle Lowry
 * Shai Gilgeous-Alexander
 * d'angelo russell
 * darius garland
 * dejounte murray
-* jamaal murray
 * monte morris
 * jrue holiday
 * marcus smart 
 
 ### PF
+* Scottie Barnes
+* Kevin Love
+* Domantas Sabonis
+===================
 * Jaren Jackson Jr.
 * evan mobley
-* Scottie Barnes
 * zion williamson
 * Jabari Smith Jr
 * jalen smith
 * pascal siakam
-* tyrese halliburton
 
 ### SG
+* desmond bane
 * jaylen brown
 * bradley beal
+===============
 * buddy hield
 * r.j. barrett 
 * tyrese maxey
 * Jordan Poole
 
 ### SF
+* Andrew Wiggins
 * kyle kuzma
 * brandon ingram
+=================
 * mikal bridges
 * OG Anunoby
+* Jimmy Butler
  
 ### C
-* jarrett allen
 * Kristaps Porzingis
+* jarrett allen
+====================
 * james wiseman
 * ivica zubac 
-* ben simmons
 * Al Horford
 
 
