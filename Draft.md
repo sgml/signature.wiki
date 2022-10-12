@@ -1,7 +1,7 @@
 ## Basketball 2k22
 ### PG
-* LaMelo Ball
-* Tyrese Haliburton
+*** LaMelo Ball**
+*** Tyrese Haliburton**
 
 * Ben Simmons
 * Kyle Lowry
@@ -14,9 +14,9 @@
 * marcus smart 
 
 ### SG
-* desmond bane
-* jaylen brown
-* bradley beal
+*** desmond bane**
+*** jaylen brown**
+*** bradley beal**
 
 * buddy hield
 * r.j. barrett 
@@ -24,19 +24,19 @@
 * Jordan Poole
 
 ### SF
-* Andrew Wiggins
-* kyle kuzma
-* brandon ingram
-* keldon johnson
+*** Andrew Wiggins**
+*** kyle kuzma**
+*** brandon ingram**
+*** keldon johnson**
 
 * mikal bridges
 * OG Anunoby
 * Jimmy Butler
 
 ### PF
-* Scottie Barnes
-* Kevin Love
-* Domantas Sabonis
+*** Scottie Barnes**
+*** Kevin Love**
+*** Domantas Sabonis**
 
 * Jaren Jackson Jr.
 * evan mobley
@@ -46,8 +46,8 @@
 * pascal siakam
  
 ### C
-* Kristaps Porzingis
-* jarrett allen
+*** Kristaps Porzingis**
+*** jarrett allen**
 
 * james wiseman
 * ivica zubac 
