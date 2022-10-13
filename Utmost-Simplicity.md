@@ -343,6 +343,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://designsystem.digital.gov/documentation/migration/
 1. https://design-system.w3.org/
 
+## Simplest Closed Source Analysis
+1. https://docs.oasis-open.org/tosca/ECAH-rec/v1.0/cn01/ECAH-rec-v1.0-cn01.html
 
 ## Simplest Headline
 1. https://www.cnet.com/tech/mobile/smartphones-may-be-leaking-out-more-radiation-than-we-think-phones/
