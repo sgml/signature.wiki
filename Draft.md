@@ -1,9 +1,11 @@
 ## Basketball 2k22
 ### PG
 * **LaMelo Ball**
-* **Tyrese Haliburton**
+* **Ja Morant**
+* **Steph Curry**
 
 * Ben Simmons
+* Tyrese Haliburton
 * Kyle Lowry
 * Shai Gilgeous-Alexander
 * d'angelo russell
@@ -17,6 +19,7 @@
 
 ### SG
 * **desmond bane**
+* **cam johnson**
 * **jaylen brown**
 * **matisse thybulle**
 * **fred vanvleet**
@@ -24,6 +27,8 @@
 
 * buddy hield
 * Bogdan Bogdanovic
+* norman powell
+* jerami grant
 * r.j. barrett 
 * tyrese maxey
 * Jordan Poole
