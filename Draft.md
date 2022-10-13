@@ -4,6 +4,9 @@
 * **Ja Morant**
 * **Steph Curry**
 * **Trae Young**
+* **damian lillard**
+* **kyrie irving**
+* **james harden**
 
 * Ben Simmons
 * Tyrese Haliburton
@@ -37,6 +40,7 @@
 * Gary Payton II
 
 ### SF
+* **jayson tatum**
 * **kyle kuzma**
 * **DeMar DeRozan**
 * **Andrew Wiggins**
