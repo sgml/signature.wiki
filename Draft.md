@@ -42,6 +42,7 @@
 * **Andrew Wiggins**
 * **brandon ingram**
 * **Jimmy Butler**
+* **kris middleton**
 
 * keldon johnson
 * Dyson Daniels
