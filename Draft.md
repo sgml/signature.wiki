@@ -77,10 +77,11 @@
 * marcus morris
  
 ### C
+* **Joel Embiid**
+* **Nikola Jokic**
 * **Kristaps Porzingis**
 * **Jonas Valanciunas**
 * **jarrett allen**
-* **joel embiid**
 
 * james wiseman
 * ivica zubac 
