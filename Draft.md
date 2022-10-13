@@ -23,6 +23,7 @@
 
 ### SG
 * **desmond bane**
+* **klay thompson**
 * **cam johnson**
 * **jaylen brown**
 * **matisse thybulle**
