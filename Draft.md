@@ -16,7 +16,9 @@
 ### SG
 * **desmond bane**
 * **jaylen brown**
-* **bradley beal**
+* **matisse thybulle**
+* **fred vanvleet**
+* **devin vassel**
 
 * buddy hield
 * Bogdan Bogdanovic
@@ -25,9 +27,9 @@
 * Jordan Poole
 
 ### SF
+* **kyle kuzma**
 * **DeMar DeRozan**
 * **Andrew Wiggins**
-* **kyle kuzma**
 * **brandon ingram**
 * **Jimmy Butler**
 
