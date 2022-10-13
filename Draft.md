@@ -73,11 +73,13 @@
 * **Kristaps Porzingis**
 * **Jonas Valanciunas**
 * **jarrett allen**
+* **joel embiid**
 
 * james wiseman
 * ivica zubac 
 * Al Horford
-
+* myles turner
+* bobby portis
 
 ## football 2k21
 ### Rd 1
