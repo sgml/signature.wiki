@@ -43,6 +43,8 @@
 * **Scottie Barnes**
 * **Kevin Love**
 * **Domantas Sabonis**
+* **Royce O'neal**
+* **Aaron Gordon**
 
 * Jaren Jackson Jr.
 * evan mobley
