@@ -48,6 +48,7 @@
 * Jabari Smith Jr
 * jalen smith
 * pascal siakam
+* p.j. tucker
  
 ### C
 * **Kristaps Porzingis**
