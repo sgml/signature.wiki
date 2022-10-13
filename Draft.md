@@ -28,6 +28,8 @@
 * tyrese maxey
 * Jordan Poole
 * seth curry
+* Gary Payton II
+
 ### SF
 * **kyle kuzma**
 * **DeMar DeRozan**
@@ -41,6 +43,8 @@
 * mikal bridges
 * OG Anunoby
 * kentavius caldwell pope
+* Otto Porter Jr.
+* Tim Hardaway Jr.
 
 ### PF
 * **Scottie Barnes**
