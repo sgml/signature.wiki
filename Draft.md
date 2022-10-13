@@ -48,13 +48,13 @@
 
 ### PF
 * **Scottie Barnes**
-* **Kevin Love**
+* **Jaren Jackson Jr.**
 * **Domantas Sabonis**
 * **Royce O'neal**
 * **Robert Covington**
 * **Jae Crowder**
 
-* Jaren Jackson Jr.
+* Kevin Love
 * evan mobley
 * zion williamson
 * Jabari Smith Jr
