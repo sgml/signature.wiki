@@ -346,6 +346,10 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Closed Source Analysis
 1. https://docs.oasis-open.org/tosca/ECAH-rec/v1.0/cn01/ECAH-rec-v1.0-cn01.html
 
+## Simplest Academic Whitepaper
+* http://faculty.washington.edu/wlloyd/courses/tcss562_f2020/papers/ServerlessApplications-WhyWhenandHow.pdf
+* https://www2.eecs.berkeley.edu/Pubs/TechRpts/2019/EECS-2019-3.pdf
+
 ## Simplest Headline
 1. https://www.cnet.com/tech/mobile/smartphones-may-be-leaking-out-more-radiation-than-we-think-phones/
 
