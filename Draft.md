@@ -20,6 +20,8 @@
 * marcus smart 
 * lonzo ball  
 * dennis schroder
+* reggie jackson
+* jordan clarkson
 
 ### SG
 * **desmond bane**
@@ -82,6 +84,7 @@
 * **Kristaps Porzingis**
 * **Jonas Valanciunas**
 * **jarrett allen**
+* **christian wood**
 
 * james wiseman
 * ivica zubac 
