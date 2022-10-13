@@ -12,6 +12,8 @@
 * monte morris
 * jrue holiday
 * marcus smart 
+* lonzo ball  
+* dennis schroder
 
 ### SG
 * **desmond bane**
@@ -25,7 +27,7 @@
 * r.j. barrett 
 * tyrese maxey
 * Jordan Poole
-
+* seth curry
 ### SF
 * **kyle kuzma**
 * **DeMar DeRozan**
@@ -38,6 +40,7 @@
 * harrison barnes
 * mikal bridges
 * OG Anunoby
+* kentavius caldwell pope
 
 ### PF
 * **Scottie Barnes**
@@ -54,6 +57,7 @@
 * jalen smith
 * pascal siakam
 * p.j. tucker
+* marcus morris
  
 ### C
 * **Kristaps Porzingis**
