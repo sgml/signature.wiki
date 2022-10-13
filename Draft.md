@@ -44,7 +44,8 @@
 * **Kevin Love**
 * **Domantas Sabonis**
 * **Royce O'neal**
-* **Aaron Gordon**
+* **Robert Covington**
+* **Jae Crowder**
 
 * Jaren Jackson Jr.
 * evan mobley
