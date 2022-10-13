@@ -773,6 +773,8 @@ END {
 * JSONiQ
 * EXSLT
 * JSONPath
+* CMIS for Alfresco
+
 
 ## Simplest Web App
 * https://www.timestamp-converter.com/
