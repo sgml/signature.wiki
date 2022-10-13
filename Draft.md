@@ -3,6 +3,7 @@
 * **LaMelo Ball**
 * **Ja Morant**
 * **Steph Curry**
+* **Trae Young**
 
 * Ben Simmons
 * Tyrese Haliburton
