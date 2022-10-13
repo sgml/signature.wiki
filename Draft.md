@@ -59,6 +59,7 @@
 * Tim Hardaway Jr.
 
 ### PF
+* **Giannis Antetokounmpo**
 * **Scottie Barnes**
 * **Jaren Jackson Jr.**
 * **Domantas Sabonis**
