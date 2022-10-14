@@ -774,6 +774,7 @@ END {
 * EXSLT
 * JSONPath
 * CMIS for Alfresco
+* WebSub
 
 
 ## Simplest Web App
