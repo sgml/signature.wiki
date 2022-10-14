@@ -42,6 +42,7 @@
 * Jordan Poole
 * seth curry
 * Gary Payton II
+* Derrick White
 
 ### SF
 * **jayson tatum**
@@ -58,6 +59,7 @@
 * mikal bridges
 * OG Anunoby
 * kentavius caldwell pope
+* Cam Reddish
 * Otto Porter Jr.
 * Tim Hardaway Jr.
 
