@@ -35,6 +35,7 @@
 * buddy hield
 * Bogdan Bogdanovic
 * norman powell
+* evan fournier
 * jerami grant
 * r.j. barrett 
 * tyrese maxey
@@ -76,6 +77,7 @@
 * jalen smith
 * pascal siakam
 * p.j. tucker
+* richaun holmes
 * marcus morris
  
 ### C
