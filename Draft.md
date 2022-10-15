@@ -100,6 +100,11 @@
 * **christian wood**
 
 * james wiseman
+* Kelly Olnyk
+* Kevon Looney
+* Javale McGee
+* Dwight Powell
+* Naz Reid
 * ivica zubac 
 * Al Horford
 * myles turner
