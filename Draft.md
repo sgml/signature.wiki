@@ -22,6 +22,14 @@
 * dennis schroder
 * reggie jackson
 * jordan clarkson
+* kyle anderson 
+* cade cunningham 
+* malcolm brogdon 
+* spencer dinwiddie 
+* victor oladipo 
+* alex caruso 
+* frank ntilikina
+
 
 ### SG
 * **desmond bane**
