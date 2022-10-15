@@ -116,6 +116,41 @@
 * myles turner
 * bobby portis
 
+### Rotisserie
+1. devin booker
+2. kyrie irving
+3. demar derozan
+3. jordan poole
+4. klay thompson
+5. rudy gobert
+6. nikola vucevic
+7. evan mobley
+8. deandre ayton
+9. jonas valanciunas
+10. jonathan kuminga
+11. desmond bane
+12. buddy hield
+13. seth curry
+14. fred vanvleet
+15. tyler herro
+16. jordan clarkson
+17. anfernee simmons
+18. tobias harris
+19. cameron payne
+20. tyrese maxey
+21. spencer dinwiddie
+22. jalen brunson
+23. kevin huerter  
+24. malik monk
+25. derrick white
+26. gordon hayward
+27. bojan bogdanovic
+28. jerami grant
+29. will barton
+30. dennis schroder
+31. marcus smart
+32. reggie jackson      
+
 ## football 2k21
 ### Rd 1
 gb rb because the passing game is the primary tool and he catches passes well
