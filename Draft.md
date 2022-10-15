@@ -41,6 +41,8 @@
 * **devin vassel**
 
 * buddy hield
+* pat bev
+* Anfernee Simmons
 * Bogdan Bogdanovic
 * norman powell
 * evan fournier
@@ -61,6 +63,8 @@
 * **Jimmy Butler**
 * **kris middleton**
 
+* bruce brown
+* jerami grant
 * keldon johnson
 * Dyson Daniels
 * harrison barnes
@@ -74,6 +78,7 @@
 
 ### PF
 * **Giannis Antetokounmpo**
+* **Draymond Green**
 * **Scottie Barnes**
 * **Jaren Jackson Jr.**
 * **Domantas Sabonis**
@@ -94,6 +99,7 @@
 ### C
 * **Joel Embiid**
 * **Nikola Jokic**
+* **Brook Lopez**
 * **Kristaps Porzingis**
 * **Jonas Valanciunas**
 * **jarrett allen**
