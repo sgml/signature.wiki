@@ -106,7 +106,7 @@
 * **christian wood**
 
 * james wiseman
-* Kelly Olnyk
+* Kelly Olynyk
 * Kevon Looney
 * Javale McGee
 * Dwight Powell
@@ -150,6 +150,10 @@
 30. dennis schroder
 31. marcus smart
 32. reggie jackson      
+33. marcus morris
+34. kyle kuzma
+35. jonathan kuminga
+36. royce o'neal
 
 ## football 2k21
 ### Rd 1
