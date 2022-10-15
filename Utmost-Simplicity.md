@@ -1317,20 +1317,6 @@ http://www.donhopkins.com/drupal/node/69
 * [Real World Flash Game Development](https://doc.lagout.org/programmation/Actionscript%20-%20Flash%20-%20Flex%20-%20Air/Real-World%20Flash%20Game%20Development%202e%20-%20Griffith%20-%20Focal%20%282012%29.pdf)
 * [Facilitating the Education of Game Development](https://www.gamasutra.com/features/20060510/20051104-final-thesis-nacke.pdf)
 
-# SEO
-    <title>
-        AWK on CSV
-    </title>
-    <meta name="keywords" content="awk_csv"/>
-    <link rel="contents" href="awk_csv" title="Sitemap"/>
-    <link rel="alternate" type="text/html" title="Plain HTML" href="/awk_csv"/>
-    <link rel="canonical" href="/awk_csv"/>
-    <input type="hidden" name="id" value="awk_csv" />
-    <a href="/awk_csv" class="breadcrumbs" title="awk_csv">AWK CSV</a>
-    <img src="awk_csv.png" width="2" height="1" alt="awk_csv" />
-    <script type="text/javascript">/*<![CDATA[*/var ____awk_csv = {"id":"awk_csv"};/*!]]>*/</script>
-    <bdi>awk_csv</bdi>
-
 # Tower of Hanoi
 <pre>
 IDENTIFICATION DIVISION.
