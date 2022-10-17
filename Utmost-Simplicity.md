@@ -765,6 +765,10 @@ END {
 ## Simplest Reinvention
 * https://pdsh.fandom.com/wiki/Robin_Hood_(Legend) (Geronimo, Hercules, Robin Hood, Samson, Zorro)
 
+## Simplest Web App
+* https://www.docspal.com/
+* https://www.json2yaml.com/
+
 ## Simplest Native App 
 * Show and Tell Kindergarten Calculator
 * Common Core Math
