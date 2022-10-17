@@ -155,6 +155,19 @@
 35. jonathan kuminga
 36. royce o'neal
 
+### Free Agents
+* cam johnson
+* terance mann
+* saddiq bey
+* nassir little
+* otto porter jr
+* montrezl harrell
+* aaron gordon
+* mason plumlee
+* facundo campazzo
+* gordon hayward
+* julius randle
+
 ## football 2k21
 ### Rd 1
 gb rb because the passing game is the primary tool and he catches passes well
