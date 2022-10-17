@@ -1440,6 +1440,15 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * employees - chatbots, web scrapers, devops tools
 * bookkeeping - roundup / change charity
 
+# Simplest Donation Button
+>Found this post useful? Click the icons to support this blog
+* https://2ndmostinterestingwoman.wordpress.com/
+* https://www.schneier.com/blog/archives/2018/02/harassment_by_p.html
+* https://shkspr.mobi/blog/support/
+
+# Simplest Donation Search
+* amazon wishlist "a gift" site:gov
+
 # Simplest Subsidies
 * https://sites.ed.gov/whhbcu/category/funding/internship-scholarship/
 * https://satsuite.collegeboard.org/psat-nmsqt
