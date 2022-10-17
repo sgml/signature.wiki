@@ -212,6 +212,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Tech Blog
 1. https://developpaper.com/source-code-analysis-of-webview-javascript-bridge/
 
+## Simplest Tech Stack
+1. https://builtwith.com/?https://doorlocksdirect.com/blog/
+
 ## Simplest Debugging
 1. https://wiki.c2.com/?LetItCrash
 
