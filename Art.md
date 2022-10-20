@@ -33,6 +33,9 @@
 * Gladys West
 * Katherine Johnson
 * Hedy Lamarr
+* shawn alexander allen
+* tony barnes
+* mike pondsmith
 
 ## Fractal
 
