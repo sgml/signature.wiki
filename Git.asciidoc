@@ -1,7 +1,3 @@
-## Cheatsheets
-
-git upstream site:gist.github.com -rebase
-
 ## Cheatsheet
 
 https://gist.github.com/jedmao/5053440
@@ -181,7 +177,7 @@ Auto Conflict Resolution
 
     git checkout origin/feature/baseline --ours -- ApplicationMockData.js
 
-Auto reset and merge to rollback to a commit
+Auto reset and merge to rollback to an unmerged commit
 
     git pull origin baseline
 
@@ -190,6 +186,18 @@ Auto reset and merge to rollback to a commit
     git checkout -b rebaseline
 
     git merge -s ours origin/feature/baseline
+
+Rollback a repo to a merged commit
+
+    git checkout master
+    git checkout -b rollback
+    git checkout -p rev_to_rollback_to
+
+Rollback a file to a merged commit
+
+    git checkout master
+    git checkout -b rollback
+    git checkout -p rev_to_rollback_to ./index.html
 
 # Select the files and changes you want during each prompt
 
