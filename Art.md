@@ -25,6 +25,15 @@
 * http://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/parete-sud/lunette/aminadab.html
 * http://www.abarim-publications.com/Meaning/Amminadab.html#.XbLw6OjYrnE
 
+## Technology
+* emmitt j mchenry 
+* mark dean 
+* henry t sampson 
+* jerry lawson
+* Gladys West
+* Katherine Johnson
+* Hedy Lamarr
+
 ## Fractal
 
 * http://www.fractal.org/Fractalary/Fractalary.htm
