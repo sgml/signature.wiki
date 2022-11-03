@@ -214,6 +214,8 @@
 
 >Let thy fountain of water be truly thine own; and rejoice with the wife of thy youth. Let thy loving hart and thy graceful colt company with thee, and let her be considered thine own, and be with thee at all times; for ravished with her love thou shalt be greatly increased.
 
+>He treated Abram well because of her, and Abram acquired flocks and herds, male and female donkeys, male and female slaves, and camels.
+
 ## Humility
 
 >It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair
@@ -263,6 +265,8 @@
 ## Charity
 
 >One day Elisha went to Shunem, where a rich woman lived. She invited him to a meal, and from then on every time he went to Shunem he would have his meals at her house.
+
+>He treated Abram well because of her, and Abram acquired flocks and herds, male and female donkeys, male and female slaves, and camels.
 
 ## Rest
 
