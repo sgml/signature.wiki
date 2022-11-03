@@ -921,6 +921,11 @@ Examples:
 * https://www.legit.ng/1346107-20-iconic-black-superheroes-marvel-dc-comics.html
 * https://imagetextjournal.com/representation-matters-post-racial-tensions-in-moon-girl-and-devil-dinosaur/
 
+## Simplest Business Model
+* Silhouette as a Service: https://www.fotor.com/features/silhouette-maker/
+* Emoji Table: https://commons.wikimedia.org/wiki/Emoji/Table
+* Bulk Silhouette as a Service: https://unix.stackexchange.com/questions/282561/silhouette-from-an-image
+
 ## Simplest Dynamic Theme Switcher
 * https://www.youtube.com/watch?v=lpDQF2lFnBU
 * https://themes.getbootstrap.com/
