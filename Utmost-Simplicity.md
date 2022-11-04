@@ -925,6 +925,7 @@ Examples:
 * Silhouette as a Service: https://www.fotor.com/features/silhouette-maker/
 * Emoji Table: https://commons.wikimedia.org/wiki/Emoji/Table
 * Bulk Silhouette as a Service: https://unix.stackexchange.com/questions/282561/silhouette-from-an-image
+* Silhouette Artist: https://en.wikipedia.org/wiki/Moses_Williams_(artist)
 
 ## Simplest Dynamic Theme Switcher
 * https://www.youtube.com/watch?v=lpDQF2lFnBU
