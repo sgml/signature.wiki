@@ -745,8 +745,11 @@ END {
 1. https://zedshaw.com
 
 ## Simplest Business Model
-1. PDF-based browser tooling (Printable View Component, Print to PDF)
-1. Give away ad-free tool (https://alldocs.app/about) to advertise yourself(https://twitter.com/_ueberdosis)
+1. PDF-based browser tooling (Printable View Component, Print to PDF); give away ad-free tool: https://alldocs.app/about; advertise your paid tools: https://twitter.com/_ueberdosis
+1. Silhouette as a Free Service: https://www.fotor.com/features/silhouette-maker/; 1. Bulk Silhouette as a Paid Service: https://unix.stackexchange.com/questions/282561/silhouette-from-an-image
+1. Silhouette Artist: https://en.wikipedia.org/wiki/Moses_Williams_(artist)
+1. Emoji Table as a Search Engine: https://commons.wikimedia.org/wiki/Emoji/Table
+1. Regional Music Advertiser: https://hiphopafrican.com/
 
 ## Simplest Funding Sources
 1. https://www.nuyorican.org/contribute
@@ -921,12 +924,6 @@ Examples:
 * https://www.legit.ng/1346107-20-iconic-black-superheroes-marvel-dc-comics.html
 * https://imagetextjournal.com/representation-matters-post-racial-tensions-in-moon-girl-and-devil-dinosaur/
 * https://www.youtube.com/results?search_query=sexy+mathematics+tedx
-
-## Simplest Business Model
-* Silhouette as a Service: https://www.fotor.com/features/silhouette-maker/
-* Emoji Table: https://commons.wikimedia.org/wiki/Emoji/Table
-* Bulk Silhouette as a Service: https://unix.stackexchange.com/questions/282561/silhouette-from-an-image
-* Silhouette Artist: https://en.wikipedia.org/wiki/Moses_Williams_(artist)
 
 ## Simplest Dynamic Theme Switcher
 * https://www.youtube.com/watch?v=lpDQF2lFnBU
