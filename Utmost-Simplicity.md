@@ -920,6 +920,7 @@ Examples:
 * https://fictionhorizon.com/15-best-black-female-superheroines/
 * https://www.legit.ng/1346107-20-iconic-black-superheroes-marvel-dc-comics.html
 * https://imagetextjournal.com/representation-matters-post-racial-tensions-in-moon-girl-and-devil-dinosaur/
+* https://www.youtube.com/results?search_query=sexy+mathematics+tedx
 
 ## Simplest Business Model
 * Silhouette as a Service: https://www.fotor.com/features/silhouette-maker/
