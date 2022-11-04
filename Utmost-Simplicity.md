@@ -1000,6 +1000,9 @@ https://logicmag.io/care/built-to-last/
 <pre>
 /* Remove Twitter Modal */
 document.querySelector("[data-testid='sheetDialog']").setAttribute("style","display:none")
+document.querySelector("[data-testid='mask']").setAttribute("style","display:none")
+document.querySelector("[role='group']").setAttribute("style","display:none")
+
 document.querySelector("html").removeAttribute("style")
 </pre>
 
