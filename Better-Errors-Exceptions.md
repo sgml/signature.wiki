@@ -81,7 +81,7 @@ Check the changelog to see when soft_unicode was removed (https://github.com/aws
 
 >cannot import name 'URL' from 'sqlalchemy.engine'
 
-Copy the code from the source repo: https://github.com/sqlalchemy/sqlalchemy/blob/main/lib/sqlalchemy/engine/__init__.py
+If running on CI, update the requirements.txt to trigger a new version of SQLAlchemy to be downloaded. If running locally, copy the code from the source repo: https://github.com/sqlalchemy/sqlalchemy/blob/main/lib/sqlalchemy/engine/__init__.py
 into the venv module: 
 
     vi ./env/lib/python3.7/site-packages/sqlalchemy/engine/__init__.py
