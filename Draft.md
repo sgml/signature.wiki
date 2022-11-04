@@ -90,6 +90,7 @@
 
 * Kevin Love
 * evan mobley
+* chuma okeke
 * zion williamson
 * Jabari Smith Jr
 * jalen smith
