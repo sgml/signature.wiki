@@ -996,6 +996,13 @@ https://logicmag.io/care/built-to-last/
 ## Simplest Book
 * Steal this Book
 
+## Simplest Code Sample
+<pre>
+/* Remove Twitter Modal */
+document.querySelector("[data-testid='sheetDialog']").setAttribute("style","display:none")
+document.querySelector("html").removeAttribute("style")
+</pre>
+
 ## Simplest Bookmarklets
 * http://microformats.org/wiki/bookmarklets
 
