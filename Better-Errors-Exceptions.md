@@ -84,7 +84,7 @@ Check the changelog to see when soft_unicode was removed (https://github.com/aws
 Copy the code from the source repo: https://github.com/sqlalchemy/sqlalchemy/blob/main/lib/sqlalchemy/engine/__init__.py
 into the venv module: 
 
-    vi /home/psweatte/fii-org/service.auth/env/lib/python3.7/site-packages/sqlalchemy/engine/__init__.py
+    vi ./env/lib/python3.7/site-packages/sqlalchemy/engine/__init__.py
     from .url import URL as URL
 
 
