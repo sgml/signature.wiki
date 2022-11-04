@@ -35,6 +35,16 @@ Early-stage growth company experience advantageous but not essential
 * identifying and resolving performance bottlenecks for production systems
 * Ability to identify problems with requirements, identify alternatives, and help your team navigate through these issues
 
+## Integration Engineer
+* terraform 
+* bigquery
+* bigqueryml
+* fivetran
+* dbt
+* changedatacapture
+* cloudsql
+* snowflake
+
 ### Technical Writer
 What we care about:
 You write clear concise documentation for complex technical content (from scratch and within existing docs).
