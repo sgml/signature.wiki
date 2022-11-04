@@ -1021,9 +1021,13 @@ https://logicmag.io/care/built-to-last/
 * http://www.intertwingly.net/blog/
 * http://www.feedvalidator.org
 
-## Simplest Social
+## Simplest Social News
 * thedailywtf.com
-* https://www.w3.org/community/ostatus/wiki/Workflow
+* https://twitter.com/layoffsfyi
+
+## Simplest Social Tech
+* https://indieweb.org/ActivityPub
+* https://openlibrary.org
 * https://libre.fm
 
 ## Simplest Tutorial Site
