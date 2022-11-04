@@ -63,6 +63,7 @@
 * **Jimmy Butler**
 * **kris middleton**
 
+* Dorian Finney-Smith
 * bruce brown
 * jerami grant
 * keldon johnson
