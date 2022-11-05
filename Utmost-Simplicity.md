@@ -377,6 +377,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest SEO
 1. https://www.netlingo.com/contact/linktonetlingo.php
 1. https://www.robloxcodes.io/free-items/
+1. https://developer.chrome.com/docs/crux/api/
 
 ## Simplest Public Domain UI
 1. https://www.usps.com/help/contact-us.htm
