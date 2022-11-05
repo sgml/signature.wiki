@@ -14,6 +14,8 @@ https://quotidian-ennui.github.io/blog/2019/09/04/wsl-wingit-bash/
 
 https://alchemist.digital/articles/vagrant-ansible-and-virtualbox-on-wsl-windows-subsystem-for-linux/
 
+https://adamtheautomator.com/windows-subsystem-for-linux/
+
 ## X11
 * https://virtualizationreview.com/articles/2018/01/30/hands-on-with-wsl-graphical-apps.aspx
 * https://github.com/ngageoint/opensphere/pull/712
