@@ -39,7 +39,7 @@
 
 ## References
 
-* Template Literals: https://facebook.github.io/jsx/
+* Template Literals: https://www.digitalocean.com/community/tutorials/understanding-template-literals-in-javascript
 * Namespacing: http://2ality.com/2014/12/es6-symbols.html
 * Tracing: http://2ality.com/2014/12/es6-proxies.html
 * Type Coercion: http://2ality.com/2015/11/stage3-object-entries.html
@@ -53,3 +53,10 @@
 * Require=>Import: https://www.npmjs.com/package/replace-require-with-import
 * RegExp Lookbehind Assertions: https://www.bram.us/2018/01/30/whats-new-in-ecmascript2018/
 * Template Literal Revision: https://js.checkio.org/blog/ecmascript-2018/
+* Shared Memory: https://flaviocopes.com/es2017/#shared-memory-and-atomics
+* ECMAScript-7: https://github.com/nzakas/understandinges6/blob/master/manuscript/B-ECMAScript-7.md
+* globalThis: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis
+* Nullish coalescing operator: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing
+* Weakmaps come in Handy: https://macarthur.me/posts/when-a-weakmap-came-in-handy
+* getters/setters and Proxies for Reactivity: https://vuejs.org/guide/extras/reactivity-in-depth.html#how-reactivity-works-in-vue
+* Proxy and Reflect for Reactivity: https://jefrydco.id/en/blog/create-reactivity-system-vue-3-javascript/#reflect
