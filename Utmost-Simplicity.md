@@ -750,6 +750,8 @@ END {
 1. Silhouette Artist: https://en.wikipedia.org/wiki/Moses_Williams_(artist)
 1. Emoji Table as a Search Engine: https://commons.wikimedia.org/wiki/Emoji/Table
 1. Regional Music Advertiser: https://hiphopafrican.com/
+1. Regional Fashion: https://glamofficial.wordpress.com/
+1. Sports Data Niche: https://www.lineups.com/nba/roster/phoenix-suns
 
 ## Simplest Funding Sources
 1. https://www.nuyorican.org/contribute
