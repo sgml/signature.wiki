@@ -361,6 +361,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest News Niche
 1. https://kidscreen.com/
+1. https://www.indybay.org/
 
 ## Simplest Fluid Design
 1. https://buefy.org/documentation/tabs#dynamic
@@ -756,6 +757,7 @@ END {
 
 ## Simplest Funding Sources
 1. https://www.nuyorican.org/contribute
+1. https://www.theguardian.com/lifeandstyle/2000/jul/16/foodanddrink.raceandreligion
 
 ## Simplest Org Chart
 1. https://archive.org/about/bios.php
