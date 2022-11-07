@@ -696,6 +696,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Wiki
 1. https://trac.webkit.org/wiki
 
+## Simplest Personal Site
+1. https://news.ycombinator.com/item?id=27173728
+
 ## Simplest Forums
 1. https://www.nairaland.com/
 1. https://www.mobygames.com/forums/
