@@ -936,6 +936,10 @@ Examples:
 * https://imagetextjournal.com/representation-matters-post-racial-tensions-in-moon-girl-and-devil-dinosaur/
 * https://www.youtube.com/results?search_query=sexy+mathematics+tedx
 
+## Simplest Tech Niche
+* https://www.youtube.com/results?search_query=netzero+free+internet
+* https://www.youtube.com/results?search_query=adobe+flash+eol+games
+
 ## Simplest Dynamic Theme Switcher
 * https://www.youtube.com/watch?v=lpDQF2lFnBU
 * https://themes.getbootstrap.com/
