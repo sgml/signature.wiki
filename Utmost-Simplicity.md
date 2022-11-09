@@ -174,6 +174,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Public Domain SVG
 1. https://freesvg.org/tag/silhouette
+1. https://commons.wikimedia.org/w/index.php?search=svg+logo
+1. https://freesvg.org/tag/semi-realistic-people
  
 ## Simplest Spritesheet
 1. https://spritedatabase.net/game/2744
