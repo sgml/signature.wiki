@@ -180,6 +180,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://commons.wikimedia.org/w/index.php?search=svg+logo
 1. https://freesvg.org/tag/semi-realistic-people
  
+## Simplest Private SVG
+1. https://www.youtube.com/results?search_query=inkscape+silhouette+-cameo+-wpap
+
 ## Simplest Spritesheet
 1. https://spritedatabase.net/game/2744
 1. https://www.moddb.com/groups/vectorman-fan-club/images/every-frame-of-vectorman
@@ -266,6 +269,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Input Validation
 1. https://perldoc.perl.org/Params/Check.html
+
+## Simplest Image Editing Tutorial
+1. https://www.youtube.com/results?search_query=inkscape+silhouette+-cameo+-wpap
 
 ## Simplest Data Sync
 1. https://www.rfc-editor.org/rfc/rfc8620
