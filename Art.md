@@ -72,6 +72,10 @@
 * Bishop
 * Mr. Terrific
 
+## Dramatization
+* https://www.bet.com/episodes/ynd3fb/tales-renee-season-3-ep-2
+* https://www.imdb.com/title/tt7851422/
+
 ## Youth
 * http://eyesofesca.com/
 * http://worldofblackheroes.com/2011/01/25/mr-terrific-michael-holt/
