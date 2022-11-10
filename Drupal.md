@@ -9,6 +9,7 @@
 
 ### EOL
 * https://endoflife.date/drupal
+* https://www.drupal.org/psa-2022-02-23
 
 ### Blog
 * https://www.drupal.org/about/core/blog
