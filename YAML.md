@@ -110,6 +110,8 @@ yaml +python +ruby +dump
 
 ## References
 
+https://gist.github.com/oconnor663/9aeb4ed56394cb013a20
+
 http://sweetohm.net/article/introduction-yaml.en.html
 
 https://rtfm.co.ua/en/what-is-yaml-its-overview-basic-data-types-yaml-vs-json-and-pyyaml/
