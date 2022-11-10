@@ -26,6 +26,11 @@ Proven track record of driving your own personal and professional development
 Early-stage growth company experience advantageous but not essential
 
 
+## edtech
+* khan academy: https://www.khanacademy.org/careers 
+* oreilly: https://www.oreilly.com/work-with-us/build-interactive-learning.html
+* varsitytutors: https://careers.varsitytutors.com/engineering
+
 ## Eng
 * building payout infrastructure
 * building financial content platform
