@@ -12,4 +12,4 @@
 * Python: turtle graphics (https://files.eric.ed.gov/fulltext/ED260800.pdf)
 * Python: pyGame (https://pygame.org)
 * PHP: MediaWiki (https://www.mediawiki.org/wiki/MediaWiki)
-* Lua: VLC (https://www.videolan.org/developers/vlc/share/lua/README.txt)
+* Lua: VLC (https://code.videolan.org/videolan/vlc/-/tree/master/share/lua)
