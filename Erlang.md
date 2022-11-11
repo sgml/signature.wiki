@@ -1,3 +1,5 @@
+* https://www.erlang.org/doc/getting_started/conc_prog.html
+* https://erlang.org/course/concurrent_programming.html#timeouts
 * https://www.npmjs.com/package/erlang
 * http://erlang.org/doc/man/global.html
 * https://github.com/uhub/awesome-erlang/blob/master/README.md
