@@ -671,6 +671,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ### Simplest two column layout
 1. https://www.similartech.com/compare/outbrain-vs-zergnet
 
+### Simplest comparison table
+1. https://drupalintegration.com/app/paypal
+
 ## Simplest URL Scheme
 1. https://blog.cdivilly.com/2019/02/28/uri-trailing-slashes
 
