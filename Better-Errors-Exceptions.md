@@ -506,6 +506,11 @@ Start forwarding the port in question
 * https://metacpan.org/pod/distribution/perl/pod/perlsub.pod#Overriding-Built-in-Functions
 * https://perldoc.perl.org/overload.html
 
+## Golang
+* https://go.googlesource.com/proposal/+/master/design/go2draft-error-handling-overview.md
+* https://go.googlesource.com/proposal/+/master/design/go2draft-error-values-overview.md
+* https://blog.mozilla.org/services/2014/03/12/sane-concurrency-with-go/
+
 ## Marshmallow
 * https://github.com/marshmallow-code/marshmallow/blob/dev/docs/upgrading.rst
 * https://github.com/marshmallow-code/marshmallow/blob/dev/tests/test_deserialization.py
