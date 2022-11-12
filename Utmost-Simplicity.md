@@ -256,12 +256,15 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://bugzilla.mozilla.org/buglist.cgi?component=Documentation&resolution=DUPLICATE&product=Bugzilla&bug_status=RESOLVED&query_format=advanced&classification=Server%20Software
 
 ## Simplest Donation Request
+1. https://www.themarshallproject.org/donate
 1. https://gunmemorial.org/donate
-1. https://www.quirksmode.org/blog/archives/2021/09/new_business_wa.html
 
 ## Simplest Donation Income
 1. https://www.reddit.com/r/WorkOnline/comments/3nn9bc/anyone_living_off_bitcoin_or_gift_cards/
 
+## Simplest Sponsorship Income
+1. https://www.quirksmode.org/blog/
+1. https://caniuse.com/feed/164
 ## Simplest Media Analysis
 1. https://www.promotionalcommunications.org/index.php/pc/article/view/115
 
