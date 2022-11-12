@@ -182,6 +182,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
  
 ## Simplest Private SVG
 1. https://www.youtube.com/results?search_query=inkscape+silhouette+-cameo+-wpap
+1. https://www.brandsoftheworld.com/
 
 ## Simplest Spritesheet
 1. https://spritedatabase.net/game/2744
