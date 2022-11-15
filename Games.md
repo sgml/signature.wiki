@@ -1226,6 +1226,9 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * Mobile Suit Gundam Extreme
 * Neptunia
 * The Order 1886
+* Death Stranding
+* Dreams
+* The Nathan Drake Collection
 
 
 ## PSP
