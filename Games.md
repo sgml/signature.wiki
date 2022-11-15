@@ -1069,7 +1069,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Amazing Spider-Man
 
 ## PS4/Xbox1
-* sackboy 
+* The Addams Family: Mansion Mayhem - PlayStation 
 * wonderful 101
 * totally reliable delivery service
 * last kids on earth
@@ -1216,6 +1216,7 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 
 ## PS4
 * Project Sakura Wars
+* Sackboy
 * Spider-Man
 * Final Fantasy VII Remake
 * Fist of the North Star
