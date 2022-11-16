@@ -234,7 +234,6 @@ https://sites.google.com/site/forwardvideoau/software/videoglide
 http://www.rakuten.com/prod/playstation-2-3-to-xbox360-controller-adapter/222576182.html?scid=pc_ci_adid25200
 
 - PS3 to XBoxOne Controller Adapter
-https://jira.corp.etradegrp.com/browse/MAS-3254
 
 - Hori PlayStation Gem Pad Sapphire 3
 http://www.amazon.com/HORI-PlayStation-Gem-Pad-Sapphire-3/B00EOI2MRS/
