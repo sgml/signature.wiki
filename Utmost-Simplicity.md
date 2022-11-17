@@ -773,6 +773,10 @@ END {
 ## Simplest Consulting Business
 1. https://zedshaw.com
 
+## Simplest Dollar out of 15 cents
+1. https://rewards.bing.com/redeem/000800000064
+1. https://apps.apple.com/us/app/id1227019728
+
 ## Simplest Business Model
 1. PDF-based browser tooling (Printable View Component, Print to PDF); give away ad-free tool: https://alldocs.app/about; advertise your paid tools: https://twitter.com/_ueberdosis
 1. Silhouette as a Free Service: https://www.fotor.com/features/silhouette-maker/; 1. Bulk Silhouette as a Paid Service: https://unix.stackexchange.com/questions/282561/silhouette-from-an-image
