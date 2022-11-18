@@ -493,6 +493,11 @@ Enable the Virtual Network Adapter or run docker-machine create foo to start fro
 
 Start forwarding the port in question
 
+## Web Server
+>ERR_TOO_MANY_REDIRECTS
+
+Cookies are disabled. If this is on purpose, use a browser such as Lynx which is text-based for testing
+
 ## JS
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors
 
