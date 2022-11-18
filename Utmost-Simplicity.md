@@ -16,7 +16,7 @@
 1. You can't guarantee anything 100%
 
 ## Simplest UX
->a search bar, comments, and clickbait
+>a search bar or calendar, comments, and clickbait
 * https://wikihoops.com/
 
 ## Simplest Project Roadmap
