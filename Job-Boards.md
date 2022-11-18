@@ -50,6 +50,12 @@ Early-stage growth company experience advantageous but not essential
 * cloudsql
 * snowflake
 
+## Accessibility Specialist
+* WCAG
+* VoiceOver
+* JAWS
+
+ 
 ### Technical Writer
 What we care about:
 You write clear concise documentation for complex technical content (from scratch and within existing docs).
