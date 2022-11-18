@@ -79,6 +79,10 @@
 
 >Do not make unlawful the wholesome things which God has made lawful for you
 
+>I will put my law in their minds and write it on their hearts
+
+>I myself will teach your people and give them prosperity and peace
+
 >The mandrakes have given a fragrance, and all our fruits, new ones and old ones, my beloved, I have kept for you upon our gates
 
 >Why do you spend money on what is not food, and your wages on what does not satisfy? Listen carefully to Me, and eat what is good, and you will enjoy the choicest of foods.
