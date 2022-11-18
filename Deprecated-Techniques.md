@@ -40,6 +40,94 @@
 * https://ec.europa.eu/isa2/news/akoma-ntoso-eu-akn4eu-version-30-has-been-published_en
 * https://www.xml.com/pub/a/2004/03/31/barr.html
 
+## XSLT
+```
+<?xml version="1.0" encoding="utf-8"?>
+<xsl:stylesheet version="1.0"
+            xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns="http://www.w3.org/1999/xhtml"
+            >
+<xsl:template match="node()" mode="print">
+
+        <xsl:choose>
+
+            <!-- is it element? -->
+            <xsl:when test="name()">
+                <br />
+
+                <!-- start tag -->
+                <xsl:text>&lt;</xsl:text>
+                <xsl:value-of select="name()" />
+
+                <!-- attributes -->
+                <xsl:apply-templates select="@*" mode="print" />
+
+                <xsl:choose>
+
+                    <!-- has children -->
+                    <xsl:when test="node()">
+                        <!-- closing bracket -->
+                        <xsl:text>&gt;</xsl:text>
+
+                        <!-- children -->
+                        <xsl:apply-templates mode="print" />
+
+                        <!-- end tag -->
+                        <xsl:text>&lt;/</xsl:text>
+                        <xsl:value-of select="name()" />
+                        <xsl:text>&gt;</xsl:text>
+                        <br />
+                    </xsl:when>
+
+                    <!-- is empty -->
+                    <xsl:otherwise>
+
+                        <!-- closing bracket -->
+                      <xsl:text>/&gt;</xsl:text><br />
+
+                      <br />
+                    </xsl:otherwise>
+
+                </xsl:choose>
+
+            </xsl:when>
+
+            <!-- text -->
+            <xsl:otherwise>
+                <xsl:copy />
+            </xsl:otherwise>
+
+        </xsl:choose>
+
+</xsl:template>
+
+<xsl:template match="@*" mode="print">
+    <xsl:text> </xsl:text>
+    <xsl:value-of select="name()" />
+    <xsl:text>=&quot;</xsl:text>
+    <xsl:value-of select="." />
+    <xsl:text>&quot;</xsl:text>
+</xsl:template>
+
+
+<xsl:template match="text()" mode="print">
+    <xsl:choose>
+
+      <xsl:when test="contains(parent::node()/@key, 'Availability')">
+        <xsl:value-of select="number(current()) + 1" />
+      </xsl:when>
+
+      <xsl:otherwise>
+        <xsl:value-of select="." />
+      </xsl:otherwise>
+    </xsl:choose>
+</xsl:template>
+
+<xsl:template match="/">
+  <xsl:apply-templates mode="print" />
+</xsl:template>
+
+</xsl:stylesheet>
+```
 ## RDF
 * http://dbtune.org/magnatune/
 * https://www.w3.org/RDF/Validator/
