@@ -171,6 +171,10 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.upwork.com/services/search?q=obituary
 * https://www.freelancer.com/jobs/soap-api/
 
+## Stipends
+* https://www.dol.gov/agencies/whd/fact-sheets/32-minimum-wage-youth
+* https://www.neh.gov/grants/research/summer-stipends
+
 ## Bullet Points
 Lead design and development for concurrent projects
 Provide technical leadership to on and offshore teams
