@@ -897,9 +897,15 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 ## Simplest Software Engineering
 * Get data
 * Put it in a database
-* Compile code
-* Create a server based on the compiled output
-* Read the database to fill in the files and variables as the server starts
+* Read the database 
+* Use the data to fill in the variables as the server starts
+* Produce the output in a user-friendly format
+
+## Simplest Project Management
+* Understand the system
+* Plan refactors that simplify the system
+* Increase automation, documentation, and visualization
+
 Examples:
 * https://discuss.gradle.org/t/how-to-add-file-dynamically-in-meta-inf-folder-using-gradle/24793
 * https://likeahouseafire.com/2017/08/09/updated-using-grunt-to-create-war-jet3x/
