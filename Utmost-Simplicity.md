@@ -83,6 +83,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Type Hints
 1. https://github.com/sweattep/DefinitelyTyped/blob/master/types/backbone/index.d.ts
+1. https://github.com/DefinitelyTyped/DefinitelyTyped/blob/master/types/angular/index.d.ts
 
 ## Simplest Manual Aggregation
 1. https://whosampled.com
