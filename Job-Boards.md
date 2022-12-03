@@ -201,6 +201,12 @@ Review design frameworks and methodologies
 
 https://www.irs.gov/pub/irs-soi/5783paar.pdf
 
+## Tillz
+* Cosmotology
+* Pet Grooming
+* Vet
+
+
 ## Choomps
 * dog grooming
 * water recycling
