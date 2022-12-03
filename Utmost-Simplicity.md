@@ -818,7 +818,7 @@ END {
 * Common Core Math
 * Carcinogens / Anti-Carcinogens
 * Allergies / Anti-Allergies
-* Reflexology
+* Wii Fit
 * JSON with love
 * JSONPath
 
