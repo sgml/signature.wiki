@@ -816,6 +816,9 @@ END {
 ## Simplest Native App 
 * Show and Tell Kindergarten Calculator
 * Common Core Math
+* Carcinogens / Anti-Carcinogens
+* Allergies / Anti-Allergies
+* Reflexology
 * JSON with love
 * JSONPath
 
