@@ -1708,9 +1708,10 @@ http://www.amazon.co.uk/Virtua-Tennis-3-PC-DVD/dp/B0014FUJPQ/
 MOVIES
 
 MANUALS
-https://en-americas-support.nintendo.com/app/answers/detail/a_id/16881/~/downloadable-manuals
-http://www.replacementdocs.com
-http://gamescanner.org/
+* https://en-americas-support.nintendo.com/app/answers/detail/a_id/16881/~/downloadable-manuals
+* https://www.playstation.com/en-us/support/error-codes/ps4/
+* http://www.replacementdocs.com
+* http://gamescanner.org/
 
 KINDLE
 Go to Wireless network page (where you tell it to connect and give a password). 
