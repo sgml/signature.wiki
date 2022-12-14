@@ -766,6 +766,9 @@ END {
 ## Simplest Vlog
 1. https://www.youtube.com/results?search_query=adobecoldfusion
 
+## Simplest Folder Organizational Principle
+1. Card Catalog: https://www.loc.gov/rr/main/research/cardcat.html
+
 ## Simplest Forum Organization
 1. https://developer.apple.com/support/forums-tags/
 1. https://www.developerfusion.com/t/coldfusion/forum/
