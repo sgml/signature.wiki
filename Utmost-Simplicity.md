@@ -1156,7 +1156,7 @@ Hypertext Application Language (HAL)
 1. https://www.w3.org/html/wiki/Elements/meter
 
 ## Simplest Templating Spec
-1. http://mustache.github.io/mustache.5.html
+1. https://w3c.github.io/csswg-drafts/css-variables/#defining-variables
 
 ## Simplest Spec Template
 1. https://greenbytes.de/tech/webdav/rfc2629xslt/rfc2629xslt.html
