@@ -37,6 +37,18 @@
 
     Foo.prototype = new Error();
 
+# Reflection
+
+    var dateString = "June 2013";
+    var foo = new Date(dateString);
+
+    if (dateString.match(/\s[0-31]\s/) === null)
+      {
+      Object.defineProperty(foo, 'getDate', {value: function(){return null} });
+      }
+    console.log(foo.getDate() );
+
+
 ## References
 
 * Template Literals: https://www.digitalocean.com/community/tutorials/understanding-template-literals-in-javascript
