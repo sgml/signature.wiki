@@ -16,6 +16,7 @@
 * https://gist.github.com/DaddyMoe/076a47c80a68ffb85110702d48195eb2
 * https://bender.io/2013/09/22/returning-hierarchical-data-in-a-single-sql-query/
 * https://www.postgresql.org/message-id/54C03B86.80604%40dunslane.net
+* https://stackoverflow.com/questions/71484213/postgresql-open-jsonb-column-with-slashes
 * https://linq2db.github.io/articles/sql/CTE.html
 * http://tatsuo-ishii.github.io/postgresql/current/acronyms.html
 * https://web.mit.edu/cygwin/cygwin_v1.3.2/usr/doc/postgresql-7.1.2/html/rules.html
