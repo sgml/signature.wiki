@@ -9,3 +9,12 @@
         update foo 
         set jsonb_column = replace(jsonb_column::text, 'CALIFA', 'Khalifa')::jsonb
         where foo_uuid = '7a0be34a-9095-4a4e-b07b-337a090342c7'
+
+## References
+
+* https://bender.io/2013/09/22/returning-hierarchical-data-in-a-single-sql-query/
+* https://linq2db.github.io/articles/sql/CTE.html
+* http://tatsuo-ishii.github.io/postgresql/current/acronyms.html
+* https://web.mit.edu/cygwin/cygwin_v1.3.2/usr/doc/postgresql-7.1.2/html/rules.html
+* http://web.mit.edu/11.521/www/sqlnotes/sqlhelp.html
+* http://aturing.umcs.maine.edu/~sudarshan.chawathe/200909/cos480/pgsql/doc/html/plpgsql-statements.html
