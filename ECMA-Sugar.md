@@ -73,3 +73,4 @@
 * getters/setters and Proxies for Reactivity: https://vuejs.org/guide/extras/reactivity-in-depth.html#how-reactivity-works-in-vue
 * Proxy and Reflect for Reactivity: https://jefrydco.id/en/blog/create-reactivity-system-vue-3-javascript/#reflect
 * In-Depth Perspective on Webpack Bundling (Maps and WeakMaps): https://indepth.dev/posts/1482/an-in-depth-perspective-on-webpacks-bundling-process
+* Metaprogramming: https://2ality.com/2014/12/es6-proxies.html
