@@ -12,6 +12,7 @@
 
 ## References
 
+* https://devhints.io/postgresql-json
 * https://gist.github.com/DaddyMoe/076a47c80a68ffb85110702d48195eb2
 * https://bender.io/2013/09/22/returning-hierarchical-data-in-a-single-sql-query/
 * https://linq2db.github.io/articles/sql/CTE.html
