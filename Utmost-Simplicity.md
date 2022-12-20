@@ -960,6 +960,7 @@ Examples:
 * http://www.cssplay.co.uk/styles2021/home.css
 * https://stuffandnonsense.co.uk
 * https://backbonejs.org
+* https://yui.github.io/yui2/docs/yui_2.9.0_full/assets/yui-v=3.css
 * https://www.dogpile.com
 * https://www.metacrawler.com
 * https://gametz.com
