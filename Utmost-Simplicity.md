@@ -744,6 +744,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest State Machine
 1. https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
+## Simplest AI
+1. Decision Tree: https://github.com/ArtificialIntelligenceToolkit/aiml
+
 ## Simplest Algorithm
 ### Awk Script for Word Frequency:
 <pre>
