@@ -1069,6 +1069,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## PS4/Xbox1
 * Darksiders Genesis
+* Guilty Gear Strive
 * The Addams Family: Mansion Mayhem - PlayStation 
 * wonderful 101
 * totally reliable delivery service
