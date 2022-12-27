@@ -1,6 +1,8 @@
 ## Core Work
 >his power in the muscles of his belly
 
+>The spirit is indeed willing, but the body is weak
+
 >Bend your ear and hear the words of the wise and apply your heart to knowledge. Because they are sweet, keep them in your gut, and they will form together upon your lips.
 
 >his belly the work of ivory on the blowing of sapphire
