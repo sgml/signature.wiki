@@ -311,8 +311,11 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Open Source Contributor Guide
 1. https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Howto/Write_a_new_entry_in_the_glossary
 
-## Simple URL Template
+## Simplest URL Template
 1. https://www.zabasearch.com/people/barack+obama/chicago+il/
+
+## Simplest HTML Template
+1. https://www.w3.org/WAI/ARIA/apg/example-index/table/table
 
 ## Simplest Full Text Search
 1. https://tools.ietf.org/rfc/rfc5147.txt
