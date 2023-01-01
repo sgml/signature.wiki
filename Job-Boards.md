@@ -217,6 +217,12 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * Ice Sculpter
 * Candle Making
 
+## KK
+* Tax Preparer
+* Personal Banker
+* MRI Tech
+* POS Tech
+
 ## Tillz
 * transcribe videos
 * caption images
