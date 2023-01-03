@@ -472,7 +472,7 @@ https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_
 * Trauma Team - 5 ( UPC: 730865700080 )
 * Arc Rise Fantasia - 0 ( UPC: 853466001186 )
 * Rogue Trooper: Quartz Zone Massacre - 0 ( UPC: 891563001487 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=76244
-* Sakura Wars ( UPC: 857823001499 )
+* Sakura Wars ( UPC: 857823001499 ) 
 * Red Steel 2 - 0 ( UPC: 008888174172 )
 * Fragile: Farewell Ruins of the Moon - 0 ( UPC: 853466001285 )
 * A Boy and his Blob - 0 ( UPC: 096427016120 )
@@ -1220,7 +1220,7 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * Ace Combat 6
 
 ## PS4
-* Project Sakura Wars
+* Project Sakura Wars https://www.bestbuy.com/site/sakura-wars-launch-edition-playstation-4/6403610.p?skuId=6403610
 * Sackboy
 * Spider-Man
 * Final Fantasy VII Remake
