@@ -1147,6 +1147,7 @@ Hypertext Application Language (HAL)
 ## Simplest Sports Site
 * https://www.livesport.com/au/nba/results/
 * https://www.rotowire.com/football/scoreboard.php
+* https://basketball.realgm.com/nba/current_free_agents
 
 ## Simplest Trivia Site
 * https://dailyrapfacts.com/dictionary/
