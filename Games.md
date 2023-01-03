@@ -294,6 +294,14 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Arms
 * God Eater 3
 ### E-Shop
+* world of goo
+* n++ 
+* keep talking 
+* totally reliable
+* tesla
+* tunche
+* vendetta
+
 * Samurai Showdown
 * Treachery in Beatdown City
 * Combat Core
