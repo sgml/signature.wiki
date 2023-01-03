@@ -15,6 +15,9 @@
 ## Simplest Reason to Say No
 1. You can't guarantee anything 100%
 
+## Simplest CV
+>Deep technical expertise in ET***, dev***, data e***, API i***, and web d***. Work experience as a tech lead, an individual contributor, and an independent consultant.
+
 ## Simplest UX
 >a search bar or calendar, comments, and clickbait
 * https://wikihoops.com/
