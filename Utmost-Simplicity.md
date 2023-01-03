@@ -505,6 +505,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.d3-graph-gallery.com/graph/interactivity_button.html
 1. https://gunmemorial.org/2021/11/17/adolph-robert-thornton-jr-aka-rapper-young-dolph#
 
+## Simplest Modern UX Style Guide
+1. chrome://settings
+
 ## Simplest Declarative UI
 1. https://github.com/Jinntec/Fore
 
