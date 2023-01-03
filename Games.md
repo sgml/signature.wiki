@@ -249,6 +249,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 ### Physical
+* disney illusion island
+* kirby's return to dream land deluxe
 * Super Monkey Ball: Banana Mania
 * Mighty Switch Force! Collection
 * Azure Striker GUNVOLT: STRIKER PACK
