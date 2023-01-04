@@ -1110,6 +1110,7 @@ document.querySelector("html").removeAttribute("style")
 ## Simplest Social News
 * thedailywtf.com
 * https://twitter.com/layoffsfyi
+* https://en.wikinews.org/wiki/Wikinews:Newsroom
 
 ## Simplest Social Tech
 * https://indieweb.org/ActivityPub
@@ -1565,6 +1566,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 
 # Simplest Financial Gauge
 * https://www.marketwatch.com/investing/index/vix
+* https://www.marketbeat.com/stocks/OTCMKTS/
 
 # Simplest Hardware Gauge
 * https://p.datadoghq.com/sb/5c2fc00be-393be929c9c55c3b80b557d08c30787a?from_ts=1658158401324&to_ts=1658763201324&live=true
