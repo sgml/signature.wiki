@@ -394,6 +394,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest History Lesson
 1. https://www.nytimes.com/1886/10/28/archives/indian-and-negro.html
+1. https://corpslakes.erdc.dren.mil/employees/ekip/pdfs/EKiP-Native%20Peoples.pdf
 
 ## Simplest News Niche
 1. https://kidscreen.com/
