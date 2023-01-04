@@ -3,6 +3,9 @@
 * https://www.weareteachers.com/math-card-games/
 * https://nrich.maths.org/1200
 
+## Rhetorical Math Riddles
+* https://www.mathinenglish.com/PWP/Grade2AdditionandSubtraction(II).pdf
+
 ## Celebrities
 * https://blacksoftware.com/computer-games/
 * https://www.ebony.com/news/maurice-ashley-chess-education/
