@@ -253,6 +253,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 3. a click-through menu means people who need to use custom devices to control their PCs can flick through it quickly
 
 ## Simplest Documentation
+1. https://dodiac.dtic.mil/dod-cybersecurity-policy-chart/
+1. https://www.dma.mil/Portals/0/Documents/DMAPublicWeb-Orientation-20160803.pdf?ver=2017-03-28-083402-660
 1. https://code.visualstudio.com/Docs/languages/markdown
 1. https://www.uml-diagrams.org/package-diagrams-examples.html
 1. https://duktape.org/guide.html
@@ -376,6 +378,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.csb-cde.ca.gov/about/history/
 
 ## Simplest Design System Example
+1. https://static.dma.mil/usaf/warriorgames_2016/shortcodes-tables.html
 1. https://designsystem.digital.gov/documentation/migration/
 1. https://design-system.w3.org/
 
