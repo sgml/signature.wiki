@@ -203,6 +203,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Accessibility Golden Rule
 1. https://www.w3.org/WAI/wcag-curric/gid10-0.htm
 
+## Simplest Accessibility Guide
+1. https://www.oreilly.com/online-learning/accessibility-guide.html
+
 ## Simplest Accessibility Site
 1. https://coolblindtech.com/
 
