@@ -4,6 +4,15 @@ Use the following process:
 * Use a [hosts module](https://www.npmjs.com/package/hostile) for programmatic access to the hosts file
 * Use a [proxy module](https://www.npmjs.com/package/local-ssl-proxy) to emulate SSL
 
+## Multi-tenant FAAS+BASS+PASS
+* https://global-uploads.webflow.com/5f683649f57c927210b6707e/5f8c2cbe4e5fce6e69b4b15f_TriggerMesh_CIO_Guide_to_Serverless.pdf
+* https://ceur-ws.org/Vol-2978/saerocon-paper3.pdf
+* https://go.trustradius.com/rs/827-FOI-687/images/The-Buyer%27s-Guide-to-Platform-as-a-Service-TrustRadius.pdf
+* https://dl.acm.org/doi/pdf/10.1145/3406011
+* https://www2.seas.gwu.edu/~gparmer/publications/srds19awsm.pdf
+* https://onlinelibrary.wiley.com/doi/pdf/10.1002/spe.2966
+* https://aslom.net/presentations/Rise%20of%20Containers%20and%20Serverless_%20Past,%20Present,%20Future.pdf
+
 ## AWS | sns | codecommit | codepipeline | ses
 * https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_QuerySyntax-examples.html
 * https://docs.aws.amazon.com/sns/latest/api/CommonErrors.html
