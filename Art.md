@@ -9,7 +9,7 @@
 
 ## Mathematics
 * [The Mysteries of Pi and e](https://www.khouse.org/articles/2003/482/)
-
+* [Math of the African Diaspora](http://www.math.buffalo.edu/mad/physics/)
 * https://en.wikipedia.org/wiki/Droste_effect
 * https://en.wikipedia.org/wiki/Classical_unities
 * http://www.human-resonance.org/phi.html
