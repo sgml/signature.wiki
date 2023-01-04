@@ -48,6 +48,15 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * https://www.windowscentral.com/xbox-one-external-hard-drive-guide
 * https://www.gamestop.com/gaming-accessories/memory/xbox-one/products/seagate-2tb-game-drive-for-xbox/308764.html?bt=true
 
+### CPU
+* https://www.bestbuy.com/site/searchpage.jsp?id=pcat17071&qp=category_facet%3DCPUs%20%2F%20Processors~abcat0507010&st=ryzen
+
+### GPU
+* https://www.newegg.com/p/pl?N=100007709%20601206353
+
+### PSU
+* https://www.microcenter.com/search/search_results.aspx?Ntt=evga
+
 ### Wholesalers
 
 * https://www.overstock.com/Electronics/INSTEN-Retractable-Stylus-for-Nintendo-3DS-XL-Pack-of-5/7440896/product.html?refccid=PCIOSLC7A3V3F7SIFWVOQEG3PA&searchidx=1&kwds=3ds%20nintendo&rfmt=
