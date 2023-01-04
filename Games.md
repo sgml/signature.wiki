@@ -1735,6 +1735,7 @@ MANUALS
 * https://en-americas-support.nintendo.com/app/answers/detail/a_id/16881/~/downloadable-manuals
 * https://www.playstation.com/en-us/support/hardware/play-video-music-discs-usb-drives/
 * https://www.playstation.com/en-us/support/error-codes/ps4/
+* https://www.amazon.com/gp/help/customer/display.html?nodeId=201357520
 * http://www.replacementdocs.com
 * http://gamescanner.org/
 
