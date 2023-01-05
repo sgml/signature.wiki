@@ -131,6 +131,8 @@
 * https://akala.tmstor.es/cart/product.php?id=32563
 * https://en.wikipedia.org/wiki/Care_Package_(album)
 * https://www.goodreads.com/book/show/6547.The_Dead_Emcee_Scrolls
+* https://tvtropes.org/pmwiki/pmwiki.php/Music/TupacShakur
+* https://tvtropes.org/pmwiki/pmwiki.php/YMMV/TupacShakur
 
 ## Philosophies
 * https://www.scribd.com/article/405735842/Falling-In-Love-With-Malcolm-X-And-His-Mastery-Of-Metaphor
