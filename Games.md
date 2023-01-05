@@ -1807,6 +1807,10 @@ fudge bar
 * https://www.gamestop.com/warranty-terms-of-condition.html
 * https://www.gamestop.com/TermsConditions.html
 
+## DBs
+* https://toptierlist.net
+* https://thegamesdb.net/
+
 ## Barter
 * https://barter.vg/
 * https://www.nintendolife.com/news/2022/01/video-game-swap-shop-thats-saving-people-thousands-reaches-business-award-finals
