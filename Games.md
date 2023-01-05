@@ -415,6 +415,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## WII
 https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_nunchuk/
+* New Super Mario Bros - 0 ( UPC: 045496901738 )
 * X-Men Destiny
 * The Simpsons Game
 * Conduit 2
@@ -459,7 +460,6 @@ https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_
 * Punch Out! - 0 ( UPC: 045496901493 )
 * Ice Age: Dawn of the Dinosaurs - 0 ( UPC: 047875836235 )
 * Super Paper Mario - 0 ( UPC: 045496900151 )
-* New Super Mario Bros - 0 ( UPC: 045496901738 )
 * Mario Galaxy - 0 ( UPC: 045496900434 )
 * Mario Strikers - 0 ( UPC: 045496900212 )
 * Mario Sluggers - 0 ( UPC: 045496901165 )
@@ -1007,6 +1007,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Midway Arcade Treasures
 
 ## 3DS
+* Paper Mario: Sticker Star
 * Pac-Man and the Ghostly Adventures 2
 * One Piece: Unlimited World Red
 * Jake Hunter Detective Story: Ghost of the Dusk 
