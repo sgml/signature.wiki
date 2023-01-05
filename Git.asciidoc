@@ -42,6 +42,8 @@ To list all remote branches, use git branch -r:
 
     git branch -r
 
+    git branch -r | grep localhost
+
 To switch branches, use git checkout with no options:
 
     git checkout foo
