@@ -1,4 +1,9 @@
+## Specifications
+* https://developer.roku.com/docs/specs/direct-publisher-feed-specs/feed-spec.md
+* https://developer.roku.com/docs/developer-program/dev-tools/brs-profiler-file-format.md
+
 ## Github 
+* https://github.com/rokucommunity/brighterscript/blob/master/README.md
 * https://github.com/lvcabral/brs-emu
 * https://github.com/trending/brightscript
 * https://github.com/search?q=org%3Abrightsign+brightscript&unscoped_q=brightscript
