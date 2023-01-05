@@ -315,6 +315,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Open Source Contribution
 1. https://github.com/sindresorhus/xml-char-classes
+1. https://en.wikibooks.org/wiki/HTML_5_Programming_and_Web_development/HTML_5_Elements
 
 ## Simplest Open Source Contributor Guide
 1. https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Howto/Write_a_new_entry_in_the_glossary
@@ -705,6 +706,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest URL Scheme
 1. https://blog.cdivilly.com/2019/02/28/uri-trailing-slashes
+
+## Simplest URL Relationship Documentation
+1. http://microformats.org/wiki/existing-rel-values
 
 ## Simplest DB Schema
 1. Bugzilla https://www.bugzilla.org/docs/2.16/html/dbschema.html
