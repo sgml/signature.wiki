@@ -378,6 +378,8 @@
 
 >you who call on Yahweh, take no rest
 
+>Trade till I come
+
 Summary:
 Walk, Stretch, Run. Feed yourself like you would your own children. And if you train, train by intuition
 
