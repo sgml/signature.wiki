@@ -100,6 +100,8 @@
 * https://www.drupal.org/node/1809494
 
 ### APIs
+* https://api.drupal.org/api/drupal/groups/10.x
+* https://api.drupal.org/api/drupal/groups/9.4.x
 * https://getcomposer.org/doc/03-cli.md
 * https://www.drupal.org/docs/8/modules/external-entities/example-1-wikipedia
 * https://colorfield.be/blog/react-and-drupal-8-json-api-2
