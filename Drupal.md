@@ -15,6 +15,9 @@
 ### Blog
 * https://www.drupal.org/about/core/blog
 * https://www.drupal.org/docs/understanding-drupal/how-drupal-9-was-made-and-what-is-included/how-and-why-we-deprecated-code
+
+### HTML Meta
+* https://www.drupal.org/docs/contributed-modules/metatag/features-of-metatag-for-drupal-8
 * https://www.drupal.org/docs/contributed-modules/metatag/howto-programmatically-assign-meta-tags-to-an-entity
 
 ### JavaScript API
@@ -231,12 +234,23 @@
 * https://www.javadoc.io/doc/com.infstory/drupalfit/1.0.6
 * https://github.com/lando/lando
 
+### Hooks and Callbacks
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/10
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/callbacks/10
+
+### Events
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/events/10
+* https://api.drupal.org/api/drupal/10/search/events
+
 ### Routing
-* https://www.drupal.org/project/limit_domain_access_by_role
 * https://www.drupal.org/project/login_switch
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
-* https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8
-* https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
+
+### User Roles
+* https://api.drupal.org/api/drupal/namespace/Drupal%21user/10
+* https://www.drupal.org/project/limit_domain_access_by_role
+
+### Cache API
 * https://www.drupal.org/docs/8/api/cache-api/cache-tags
 * https://dev.acquia.com/blog/coding-with-cache-tags-in-drupal-8/13/09/2018/19851
 
