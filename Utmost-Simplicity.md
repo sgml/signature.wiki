@@ -1624,6 +1624,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Shot to the Foot
 * https://play.google.com/store/apps/details?id=com.truist.mobile
 
+# Simplest Browser/Mobile Clipboard Sharing
+* Generate a QR Code from a URL: https://support.google.com/chrome/answer/9979877
+
 # Simplest Native Code/JS Mobile Interop
 * https://support.google.com/faqs/answer/9095419?hl=en
 
