@@ -10,7 +10,7 @@
 * JavaScript: TiddlyWiki (https://tiddlywiki.com/)
 * TypeScript: VSCodium (https://vscodium.com/)
 * C++: Scintilla (https://www.scintilla.org/)
-* Ruby: Rake (https://github.com/ruby/rake)
+* Ruby: kramdown (https://github.com/gettalong/kramdown)
 * Python: turtle graphics (https://files.eric.ed.gov/fulltext/ED260800.pdf)
 * Python: pyGame (https://pygame.org)
 * PHP: MediaWiki (https://www.mediawiki.org/wiki/MediaWiki)
