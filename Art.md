@@ -25,6 +25,11 @@
 * http://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/parete-sud/lunette/aminadab.html
 * http://www.abarim-publications.com/Meaning/Amminadab.html#.XbLw6OjYrnE
 
+## Fashion
+* Dapper Dan
+* Kitty Black Perkins
+* Karl Kani
+
 ## Technology
 * emmitt j mchenry 
 * mark dean 
@@ -376,6 +381,4 @@ Jay Electronica - Act II: The Patents of Nobility
 2021. Tech9NE - ASIN9NE
 2021. Lil Simz - Sometimes I Might Be Introvert
 2021. Wale - Folarin II
-2022. Cormega – The Realness II
-2022. Nas - King's Disease III
 </pre>
