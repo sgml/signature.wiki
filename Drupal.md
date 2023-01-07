@@ -15,14 +15,14 @@
 ### Blog
 * https://www.drupal.org/about/core/blog
 * https://www.drupal.org/docs/understanding-drupal/how-drupal-9-was-made-and-what-is-included/how-and-why-we-deprecated-code
-
-### HTML Meta
-* https://www.drupal.org/docs/contributed-modules/metatag/features-of-metatag-for-drupal-8
 * https://www.drupal.org/docs/contributed-modules/metatag/howto-programmatically-assign-meta-tags-to-an-entity
 
-### JavaScript API
+### JavaScript APIs
 * https://www.drupal.org/docs/drupal-apis/javascript-api/javascript-api-overview
 * https://www.drupal.org/docs/drupal-apis/javascript-api/ajax-forms
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/ajax/10
+* https://api.drupal.org/api/drupal/core%21modules%21jsonapi%21jsonapi.api.php/group/jsonapi_architecture/10
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Component%21Serialization%21Json.php/class/Json/10
 
 ### Low code
 * https://www.drupal.org/association/supporters/blog/high-code-vs-low-code-vs-no-code-why-choose-just-one
@@ -99,10 +99,9 @@
 * https://www.drupal.org/docs/drupal-apis/configuration-api/simple-configuration-api
 * https://www.drupal.org/node/1809494
 
-### APIs
-* https://api.drupal.org/api/drupal/groups/10.x
-* https://api.drupal.org/api/drupal/groups/9.4.x
+### Utility APIs
 * https://getcomposer.org/doc/03-cli.md
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/utility/10
 * https://www.drupal.org/docs/8/modules/external-entities/example-1-wikipedia
 * https://colorfield.be/blog/react-and-drupal-8-json-api-2
 * https://www.drupal.org/docs/8/modules/graphql
@@ -112,7 +111,6 @@
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21database.api.php/group/schemaapi/8.8.x
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/typed_data/8.8.x
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/utility/8.8.x
-* https://www.drupal.org/docs/8/api/cache-api/
 * https://www.drupal.org/docs/8/api/plugin-api/why-plugins
 
 ### Presentations
@@ -126,12 +124,16 @@
 * http://technomile.github.io/drupal/setup.html
 * https://github.com/aws-samples/eb-php-drupal
 
-### Render
+### Caching
+* https://www.drupal.org/docs/8/api/cache-api/
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/cache/10
 * https://www.drupal.org/docs/8/core/modules/views/disable-views-caching
 * https://webdev.iac.gatech.edu/blog/drupal-8-caching-for-dummies
 * https://www.drupal.org/docs/user_guide/en/prevent-cache-clear.html
 * https://www.drupal.org/docs/8/core/modules/dynamic-page-cache/overview
 * https://www.drupal.org/docs/8/api/cache-api/cache-tags
+
+### Render
 * https://www.drupal.org/docs/8/api/render-api/cacheability-of-render-arrays
 * https://www.drupal.org/project/drupal/issues/2225765
 
@@ -236,28 +238,18 @@
 * https://www.javadoc.io/doc/com.infstory/drupalfit/1.0.6
 * https://github.com/lando/lando
 
-### Hooks and Callbacks
-* https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/10
-* https://api.drupal.org/api/drupal/core%21core.api.php/group/callbacks/10
-
-### Events
-* https://api.drupal.org/api/drupal/core%21core.api.php/group/events/10
-* https://api.drupal.org/api/drupal/10/search/events
-
 ### Routing
+* https://www.drupal.org/project/limit_domain_access_by_role
 * https://www.drupal.org/project/login_switch
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
-
-### User Roles
-* https://api.drupal.org/api/drupal/namespace/Drupal%21user/10
-* https://www.drupal.org/project/limit_domain_access_by_role
-
-### Cache API
+* https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
 * https://www.drupal.org/docs/8/api/cache-api/cache-tags
 * https://dev.acquia.com/blog/coding-with-cache-tags-in-drupal-8/13/09/2018/19851
 
 ### Theming
 * https://groups.drupal.org/usability
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/10
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/theme_render/8.0.x
 * https://www.drupal.org/docs/8/theming/twig/twig-best-practices-preprocess-functions-and-templates
@@ -280,6 +272,7 @@
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/third_party/8.8.x
 
 ### Media
+* https://api.drupal.org/api/drupal/core%21modules%21media_library%21media_library.api.php/group/media_library_architecture/10
 * https://drupal-media.gitbooks.io/drupal8-guide/content/
 * https://www.drupal.org/project/jsonapi/issues/2958554
 * https://www.drupal.org/project/drupal/issues/2113931
@@ -455,6 +448,7 @@
 * https://medium.com/civicactions/silence-is-not-an-option-helping-doctors-without-borders-speak-up-for-vulnerable-humans-7bf5940a19cd
 
 ### Export
+* https://api.drupal.org/api/drupal/core%21modules%21migrate%21migrate.api.php/group/migration/10
 * https://www.drupal.org/project/views_data_export
 * https://www.drupal.org/project/web_page_archive
 * https://www.drupal.org/forum/support/post-installation/2019-06-28/drupal-873-site-backup
