@@ -44,6 +44,9 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
 ## Hardware
 
+### Case
+* https://drive.google.com/drive/folders/1CHDcOzoQW003g04yGKZ6YiqtiDCa51A6
+
 ### HDD
 * https://www.windowscentral.com/xbox-one-external-hard-drive-guide
 * https://www.gamestop.com/gaming-accessories/memory/xbox-one/products/seagate-2tb-game-drive-for-xbox/308764.html?bt=true
