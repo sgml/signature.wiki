@@ -24,6 +24,8 @@
 * https://api.drupal.org/api/drupal/core%21modules%21jsonapi%21jsonapi.api.php/group/jsonapi_architecture/10
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Component%21Serialization%21Json.php/class/Json/10
 
+### Graceful Degradation
+Script
 ### Low code
 * https://www.drupal.org/association/supporters/blog/high-code-vs-low-code-vs-no-code-why-choose-just-one
 * https://www.drupal.org/blog/low-code-and-no-code-tools-continue-to-drive-the-web-forward
@@ -53,6 +55,7 @@
 
 ### Projects
 * https://www.drupal.org/association/faq
+* https://www.drupal.org/project/noscript_tag
 * https://www.drupal.org/docs/contributed-modules/webform/webform-add-ons
 * https://www.drupal.org/docs/8/core/modules/search/overview
 * https://www.drupal.org/docs/8/core/modules/book/overview
@@ -134,6 +137,8 @@
 * https://www.drupal.org/docs/8/api/cache-api/cache-tags
 
 ### Render
+* https://api.drupal.org/api/drupal/namespace/Drupal%21Core%21Render%21Element/10
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21Element%21HtmlTag.php/function/HtmlTag%3A%3ApreRenderHtmlTag/9.0.x
 * https://www.drupal.org/docs/8/api/render-api/cacheability-of-render-arrays
 * https://www.drupal.org/project/drupal/issues/2225765
 
