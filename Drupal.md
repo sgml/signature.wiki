@@ -23,6 +23,7 @@
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/ajax/10
 * https://api.drupal.org/api/drupal/core%21modules%21jsonapi%21jsonapi.api.php/group/jsonapi_architecture/10
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Component%21Serialization%21Json.php/class/Json/10
+* https://www.drupal.org/project/drupal/issues/3238507
 
 ### Graceful Degradation
 Script
