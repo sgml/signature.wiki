@@ -383,4 +383,6 @@ Jay Electronica - Act II: The Patents of Nobility
 2021. Wale - Folarin II
 2022. Cormega – The Realness II
 2022. Nas - King's Disease III
+2022. Key Glock - PRE5L
+
 </pre>
