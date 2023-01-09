@@ -1211,6 +1211,9 @@ Hypertext Application Language (HAL)
 ## Simplest Publishing Platform
 1. https://ia804508.us.archive.org/10/items/AaronSwartzAProgrammableWeb/Aaron%20Swartz%20%20A%20Programmable%20Web.pdf
 
+## Simplest HTML Publishing Tool
+1. https://www.xml.com/news/2017-08-xmlmind-ebook-compiler/
+
 ## Simples Publishing Content
 >These words I am commanding you today are to be upon your hearts. And you shall teach them diligently to your children and speak of them when you sit at home and when you walk along the road, when you lie down and when you get up. Tie them as reminders on your hands and bind them on your foreheads. Write them on the doorposts of your houses and on your gates.
 
