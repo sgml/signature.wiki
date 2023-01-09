@@ -652,6 +652,10 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.rfc-editor.org/rfc/rfc8890.html
 
 ## Simplest Marketing Site
+1. https://www.thephilippines.com/
+1. https://www.scholarshipsonline.org/
+
+## Simplest Side Project
 1. https://www.npmjs.com/package/codementor/v/1.0.8
 1. https://www.patreon.com/caniuse
 1. https://bestofjs.org/hall-of-fame
