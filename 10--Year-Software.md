@@ -3,6 +3,7 @@
 * C: SQLite (https://www.sqlite.org)
 * Rust: Android Rust Modules (https://source.android.com/docs/setup/build/rust/building-rust-modules/android-rust-modules)
 * Rust: Ruffle Flash Emulator (https://ruffle.rs/)
+* Rust: Grass SASS Compiler (https://github.com/connorskees/grass)
 * C#: BizTalk (https://docs.microsoft.com/en-us/biztalk/install-and-config-guides/whats-new-in-biztalk-server-2020)
 * Go: Docker (https://www.docker.com/blog/getting-started-with-docker-for-arm-on-linux/)
 * Java: FrameMaker (https://helpx.adobe.com/framemaker/help/fm_system_requirements.html)
