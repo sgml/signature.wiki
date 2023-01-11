@@ -1202,7 +1202,10 @@ Hypertext Application Language (HAL)
 ## Simplest Templating Spec
 1. https://w3c.github.io/csswg-drafts/css-variables/#defining-variables
 
-## Simplest Spec Template
+## Simplest Templating Project Marketing
+1. http://xml.coverpages.org/xul.html
+ 
+## Simplest Testing Spec
 1. https://greenbytes.de/tech/webdav/rfc2629xslt/rfc2629xslt.html
 
 ## Simplest Diagram Tool
