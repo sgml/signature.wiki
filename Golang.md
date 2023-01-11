@@ -3,6 +3,7 @@
 * https://go.dev/blog/godoc
 * https://go.dev/doc/modules/publishing
 * https://go.dev/blog/
+* https://gobyexample.com/multiple-return-values
 * https://pkg.go.dev/golang.org/x/text/message
 * https://pkg.go.dev/encoding/csv
 * https://pkg.go.dev/encoding/json
