@@ -519,6 +519,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Declarative UI
 1. https://github.com/Jinntec/Fore
 
+## Simplest Tech Blog
+1. https://quirksmode.org/blog/
+
 ## Simplest Form CSS
 1. https://www.ebay.com/sch/ebayadvsearch
 
