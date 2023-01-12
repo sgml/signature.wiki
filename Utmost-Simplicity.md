@@ -242,6 +242,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Tech Stack
 1. https://builtwith.com/?https://doorlocksdirect.com/blog/
 
+## Simplest Tech Interview
+1. https://www.kirupa.com/codingexercises/fizzbuzz.htm
+
 ## Simplest Debugging
 1. https://wiki.c2.com/?LetItCrash
 
