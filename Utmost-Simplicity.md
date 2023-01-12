@@ -794,9 +794,6 @@ END {
 }
 </pre>
 
-## Simplest Blog
-1. https://www.petefreitag.com/category/coldfusion.cfm
-
 ## Simplest Vlog
 1. https://www.youtube.com/results?search_query=adobecoldfusion
 
