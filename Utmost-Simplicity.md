@@ -1584,7 +1584,10 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * https://www.loc.gov/internships-and-fellowships/?fa=subject_compensation:paid
 
 # Simplest Nutrition
-* tuna beans bananas oatmeal yogurt spinach oranges red peppers tea
+* tuna beans bananas pineapples honey oatmeal yogurt spinach oranges red peppers tea apple cider vinegar
+
+# Simplest Hair Care
+1. https://www.walmart.com/ip/Equate-No-Scent-Liquid-Glycerin-Oil-USP-6-fl-oz/612598672
 
 # Simplest Business Models with Temp Work Only:
 * Verifying restaurant details such as phone numbers or hours of operation
