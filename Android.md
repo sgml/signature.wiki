@@ -40,18 +40,17 @@ https://visualgdb.com/tutorials/android/virtualbox/
 
 https://linuxhint.com/install_android_virtualbox/
 
+## Async Co-Routines / Flows
 
-## React Native
+https://code.cash.app/rx-to-coroutines-concepts-cold-flows
 
-### Debugging
+https://blog.jetbrains.com/kotlin/2021/05/kotlin-coroutines-1-5-0-released/
 
-https://facebook.github.io/react-native/docs/running-on-device
+https://developer.android.com/codelabs/kotlin-coroutines
 
-https://medium.com/react-native-training/a-react-native-sound-recorder-and-player-npm-package-a5f9b3fc7eed
+https://kotlinlang.org/docs/flow.html
 
-https://www.androidcentral.com/lock-screen-customization-dead
-
-### Vanity Apps
+## Vanity Apps
 
 https://www.pdftron.com/blog/mobile/how-to-build-a-pdf-viewer-react-native/
 
