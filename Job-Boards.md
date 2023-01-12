@@ -89,6 +89,8 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.indeed.com/jobs?q=html%20css%20culture%20%22pacific%20time%20zone%22&l=remote
 
 ## Niches
+* https://www.codementor.io/android-ndk-experts
+* https://www.upwork.com/freelance-jobs/android-ndk/
 * https://www.codementor.io/graphene-experts
 * https://remoteok.io/remote-cypress+qa-jobs
 * https://www.codementor.io/etl-experts
