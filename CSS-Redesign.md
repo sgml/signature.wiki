@@ -1,3 +1,16 @@
+Refactor using the following features:
+
+* * display:revert
+* * any-link
+* * Subgrid
+* * image-set
+* * Scroll Snap
+* * line-clamp
+* * CSS contains 
+* * supports()
+* * feature query
+
+## References
 https://userstyles.org/
 
 https://2019.stateofcss.com/technologies/methodologies/
