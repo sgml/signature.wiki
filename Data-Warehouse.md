@@ -6,6 +6,7 @@
 ## NoSQL
 * http://ijariie.com/AdminUploadPdf/Study_of_NoSQL_Database_Along_With_Security_Comparison_ijariie8398.pdf
 * https://www.digitalocean.com/community/tutorials/a-comparison-of-nosql-database-management-systems-and-models
+* https://pages.awscloud.com/rs/112-TZM-766/images/Session2%20-%20QLDB_JPN_Focus_Week_Deep_Dive.pdf
 
 ### Dynamo DB
 * https://stackoverflow.com/questions/32620215/3-fields-composite-primary-key-unique-item-in-dynamodb
