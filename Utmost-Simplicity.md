@@ -172,6 +172,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://aws.amazon.com/blogs/aws/author/jbarr/
 1. https://www.youtube.com/results?search_query=jeff+bar+interview
 
+## Simplest Artistic Residency
+1. https://www.youtube.com/results?search_query=talaam+acey
+
 ## Simplest Cartoon Generator
 1. https://scratch.mit.edu/search/projects?q=cartoon
 
@@ -1059,9 +1062,6 @@ Examples:
 ## Simplest Subdomain Branding
 * http://supertux.github.io/
 
-## Simplest Rebranding
-* https://bugs.chromium.org/p/chromium/issues/detail?id=404573&q=Pri%3D%224%22%20status%3AFixed&can=1
-
 ## Simplest Product Roadmap
 * https://www.atlassian.com/software/jira/guides/roadmaps/basic-roadmaps
 * "Long-term agile planning with Jira Software and portfolio for jira": https://www.atlassian.com/dam/jcr:0944456e-4672-46dd-90d4-3388486f9980/Portfolio 
@@ -1085,6 +1085,7 @@ https://logicmag.io/care/built-to-last/
 
 ## Simplest Rebranding
 * Darwin Manpages: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man5/manpages.5.html
+* Webkit=>Blink https://bugs.chromium.org/p/chromium/issues/detail?id=404573&q=Pri%3D%224%22%20status%3AFixed&can=1
 
 ## Simplest ETL
 * https://www.joeldare.com/wiki/using_awk_on_csv_files
