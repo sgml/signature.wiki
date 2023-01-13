@@ -3,6 +3,17 @@
 * https://www.codeproject.com/Articles/1065295/SQL-Server-Table-and-Column-Naming-Conventions
 * http://www.nyu.edu/classes/jcf/CSCI-GA.2433-001_sp15/slides/session4/PracticalRelationalDatabaseDesign.pdf
 
+## NoSQL
+* http://ijariie.com/AdminUploadPdf/Study_of_NoSQL_Database_Along_With_Security_Comparison_ijariie8398.pdf
+
+### Dynamo DB
+* https://stackoverflow.com/questions/32620215/3-fields-composite-primary-key-unique-item-in-dynamodb
+* https://pages.awscloud.com/rs/112-TZM-766/images/Purpose-built-databases.pdf
+
+### Redis
+* https://masonoise.files.wordpress.com/2010/03/redis-cheatsheet-v1.pdf
+* https://assets.digitalocean.com/books/how-to-manage-a-redis-database.pdf
+
 ## Druid
 * https://github.com/apache/druid/blob/master/docs/querying/searchquery.md
 * https://druid.apache.org/faq
