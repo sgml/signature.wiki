@@ -35,13 +35,23 @@ https://medium.com/@sheribyrnehaber/this-week-in-accessibility-gomez-v-gnc-89fee
 
 https://boom-bath.glitch.me/tabindex.html
 
+## Captions
+
+* https://support.google.com/youtube/answer/2734796
+
+* https://developer.mozilla.org/en-US/docs/Plugins/Flash_to_HTML5/Video/Subtitles_captions
+
+* https://support.google.com/youtube/answer/100078
+
+* https://support.google.com/drive/answer/1372218
+
+* https://developer.mozilla.org/en-US/docs/Web/Guide/Audio_and_video_delivery/Adding_captions_and_subtitles_to_HTML5_video
+
+* https://hacks.mozilla.org/2014/07/adding-captions-and-subtitles-to-html5-video/
+
 ## Transcripts
 
-https://developer.mozilla.org/en-US/docs/Plugins/Flash_to_HTML5/Video/Subtitles_captions
-
 https://oit.colorado.edu/tutorial/captioning-making-captions-transcripts-youtube
-
-https://support.google.com/youtube/answer/2734796?hl=en
 
 https://support.google.com/youtube/answer/2734799?hl=en
 
