@@ -1006,6 +1006,29 @@ Examples:
 * https://gametz.com
 * https://libre.fm/themes/2014/css/custom.css
 
+## Simplest Print Stylesheet
+<pre>
+@page {
+    margin: 1.5cm;
+  }
+
+a[href^="http://"], a[href^="www."], a[href^="mailto:"] { 
+  word-wrap: break-word; 
+  word-break: break-all; 
+}
+
+h1,h2,h3,h4,h5,h6 {
+    break-after: avoid;
+}
+.callout, pre, blockquote {
+    border: 0px;
+}
+
+.medium-9 {
+    width: 100%;
+}
+</pre>
+
 ## Simplest Typography
 * https://www.etsy.com/market/cardstock_bracelet?max=1
 
