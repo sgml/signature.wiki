@@ -264,6 +264,10 @@ For starters, git merge -s ours xyz is not the same as git merge -X ours xyz. Th
 
 The “-s” variant creates a commit that merges current branch and “xyz”, but ignores all changes from xyz, so the resulting content would be identical to the current branch. This is useful for getting rid of unwanted branches when force-pushes and deletes are disabled. The “-X” variant only ignores changes from xyz that cause a conflict. Changes from xyz that do not cause a conflict will be included in the end result.
 
+## Merging Two Repositories
+
+* https://hacks.mozilla.org/2022/08/merging-two-github-repositories-without-losing-commit-history/
+
 ## Revert Local Git Changes
 
 To fix an invalid commit message(no iTrack, no whitespace, etc), do the following:
