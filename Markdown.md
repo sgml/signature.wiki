@@ -5,6 +5,9 @@
 ## GH Actions
 * https://donlalicon.dev/blog/nuxt-static-github-pages-action/
 
+## Creating Tools to Convert HTML to Markdown
+* https://hacks.mozilla.org/2022/09/the-100-percent-markdown-expedition/
+
 ## Nuxt Template
 * https://github.com/LloydTao/nuxt-template.github.io
 
