@@ -384,5 +384,8 @@ Jay Electronica - Act II: The Patents of Nobility
 2022. Cormega – The Realness II
 2022. Nas - King's Disease III
 2022. Key Glock - PRE5L
+2022. Joey Bada$$ - 2000
+2022. Lupe Fiasco - Drill Music in Zion
 
+ 
 </pre>
