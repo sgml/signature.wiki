@@ -1200,6 +1200,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ### Co-Op
 * A Way Out
+* Diablo IV
 * Cartoon Network: Battle Crashers
 * Sonic Mania
 * Portal Knights
