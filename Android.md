@@ -36,6 +36,15 @@ VuDroid
 * https://support.google.com/googleplay/answer/6014972?p=app_permissions&rd=1
 * https://support.google.com/chromebook/answer/1059252
 
+## Command Line Compilation
+* https://kotlinlang.org/docs/command-line.html#homebrew
+
+* https://github.com/JetBrains/kotlin/blob/master/compiler/cli/bin/kotlinc
+
+* https://www.oracle.com/webfolder/technetwork/tutorials/obe/java/RaspberryPiFX/raspberryfx.html
+
+* https://help.adobe.com/en_US/air/build/WSfffb011ac560372f2012b5a4128cca83a39-8000.html
+
 ## Virtualization
 
 https://www.androidauthority.com/install-android-pc-668643/
