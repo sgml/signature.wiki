@@ -170,6 +170,10 @@
 * facundo campazzo
 * gordon hayward
 * julius randle
+* cole anthony
+* cade cunningham
+
+
 
 ## football 2k21
 ### Rd 1
