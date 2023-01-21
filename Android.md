@@ -3,6 +3,10 @@
 ## Sample Projects
 * https://www.androidauthority.com/simple-rss-reader-full-tutorial-733245/
 * https://www.javatpoint.com/android-rss-feed-reader
+* URL Shortener: Forms
+* RSS Reader: XML
+* Calculator: Math
+* Clock: Dates and Times + Canvas
 
 ## Reference Apps
 * https://play.google.com/store/apps/collection/cluster?clp=igM4ChkKEzU3MDAzMTM2MTg3ODYxNzc3MDUQCBgDEhkKEzU3MDAzMTM2MTg3ODYxNzc3MDUQCBgDGAA%3D:S:ANO1ljLC8CY&gsr=CjuKAzgKGQoTNTcwMDMxMzYxODc4NjE3NzcwNRAIGAMSGQoTNTcwMDMxMzYxODc4NjE3NzcwNRAIGAMYAA%3D%3D:S:ANO1ljKF24s
