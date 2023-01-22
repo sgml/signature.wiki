@@ -1,6 +1,7 @@
 * Perl: Bugzilla (https://www.bugzilla.org/docs/developer.html)
 * Perl: Delta (https://www.cloudbees.com/blog/delta-coolest-tool-youve-never-heard)
 * C: SQLite (https://www.sqlite.org)
+* C: Korn Shell (http://situ.im/posts/kornshell-2020-impossible-happens)
 * C: FFMPEG (https://ffmpeg.org/doxygen/trunk/)
 * Rust: Android Rust Modules (https://source.android.com/docs/setup/build/rust/building-rust-modules/android-rust-modules)
 * Rust: Ruffle Flash Emulator (https://ruffle.rs/)
