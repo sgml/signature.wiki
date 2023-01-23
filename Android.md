@@ -6,7 +6,7 @@
 * URL Shortener: Forms
 * RSS Reader: XML
 * Calculator: Math
-* Clock: Dates and Times + Canvas
+* Clock: Dates and Times + Canvas (https://developer.android.com/reference/android/graphics/Canvas)
 
 ## Reference Apps
 * https://play.google.com/store/apps/collection/cluster?clp=igM4ChkKEzU3MDAzMTM2MTg3ODYxNzc3MDUQCBgDEhkKEzU3MDAzMTM2MTg3ODYxNzc3MDUQCBgDGAA%3D:S:ANO1ljLC8CY&gsr=CjuKAzgKGQoTNTcwMDMxMzYxODc4NjE3NzcwNRAIGAMSGQoTNTcwMDMxMzYxODc4NjE3NzcwNRAIGAMYAA%3D%3D:S:ANO1ljKF24s
