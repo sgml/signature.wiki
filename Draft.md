@@ -36,12 +36,13 @@
 * **klay thompson**
 * **cam johnson**
 * **jaylen brown**
-* **matisse thybulle**
+* **herbert jones**
 * **fred vanvleet**
 * **devin vassel**
 
 * buddy hield
 * pat bev
+* matisse thybulle
 * Anfernee Simmons
 * Bogdan Bogdanovic
 * norman powell
@@ -56,18 +57,17 @@
 
 ### SF
 * **jayson tatum**
-* **kyle kuzma**
 * **DeMar DeRozan**
 * **Andrew Wiggins**
 * **brandon ingram**
 * **Jimmy Butler**
 * **kris middleton**
+* **Dyson Daniels**
 
 * Dorian Finney-Smith
 * bruce brown
 * jerami grant
 * keldon johnson
-* Dyson Daniels
 * harrison barnes
 * mikal bridges
 * OG Anunoby
@@ -80,21 +80,22 @@
 
 ### PF
 * **Giannis Antetokounmpo**
+* **kyle kuzma**
 * **Draymond Green**
 * **Scottie Barnes**
 * **Jaren Jackson Jr.**
 * **Domantas Sabonis**
-* **Royce O'neal**
-* **Robert Covington**
-* **Jae Crowder**
+* **Pascal Siakam**
+* **Evan Mobley**
 
+* Royce O'neal
+* Robert Covington
+* Jae Crowder
 * Kevin Love
-* evan mobley
 * chuma okeke
 * zion williamson
 * Jabari Smith Jr
 * jalen smith
-* pascal siakam
 * p.j. tucker
 * richaun holmes
 * marcus morris
@@ -105,8 +106,10 @@
 * **Brook Lopez**
 * **Kristaps Porzingis**
 * **Jonas Valanciunas**
-* **jarrett allen**
-* **christian wood**
+* **Jarrett Allen**
+* **Christian Wood**
+* **Myles Turner**
+* **Ivica Zubac**
 
 * james wiseman
 * Kelly Olynyk
@@ -114,9 +117,7 @@
 * Javale McGee
 * Dwight Powell
 * Naz Reid
-* ivica zubac 
 * Al Horford
-* myles turner
 * bobby portis
 
 ### Rotisserie
