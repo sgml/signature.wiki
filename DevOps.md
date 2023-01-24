@@ -383,3 +383,35 @@ Develop on Heroku, store on Google, control on AWS, share on Azure
 * http://blog.qt.io/blog/2012/02/15/introducing-qbs/
 * http://www.jacn.net/vol3/188-IS002.pdf
 * https://news.ycombinator.com/item?id=13556914
+
+## Linux
+
+https://www.debian.org/doc/manuals/refcard/refcard
+
+https://pdfs.loadbalancer.org/loadbalanceradministrationv8.pdf
+
+https://doc.lagout.org/operating%20system%20/linux/Teach%20Yourself%20Unix%20in%2024%20Hours.pdf
+
+https://tldp.org/LDP/Bash-Beginners-Guide/Bash-Beginners-Guide.pdf
+
+https://people.computing.clemson.edu/~jmarty/courses/commonCourseContent/AdvancedModule-BashScripting/BashTutorial.pdf
+
+https://access.redhat.com/sites/default/files/attachments/12052018_systemd_6.pdf
+
+https://inst.eecs.berkeley.edu/~cs162/fa16/static/sections/section12.pdf
+
+https://www.cs.cornell.edu/courses/cs4410/2020fa/schedule/slides/LFS.pdf
+
+https://www.ibm.com/docs/en/linuxonibm/liaag/journalingfilesystem/pubjournal.pdf
+
+https://kernel.org/doc/ols/2002/ols2002-pages-117-129.pdf
+
+https://www.usenix.org/system/files/login/articles/06_lang-online.pdf
+
+https://nsrc.org/workshops/2014/btnog/raw-attachment/wiki/Track2Agenda/lvm.pdf
+
+https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/pdf/configuring_and_managing_logical_volumes/red_hat_enterprise_linux-9-configuring_and_managing_logical_volumes-en-us.pdf
+
+https://www-40.ibm.com/servers/resourcelink/svc00100.nsf/pages/zOSV2R3SA232280/$file/bpxa500_v2r3.pdf
+
+http://haifux.org/lectures/92-sil/shell.pdf
