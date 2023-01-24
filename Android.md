@@ -36,6 +36,12 @@ Text Fairy
 Tower of Hanoi
 VuDroid
 
+## On-Device Machine Learning / EdgeML
+* https://developers.google.com/learn/topics/on-device-ml
+* https://developer.android.com/ml
+* https://www.oreilly.com/library/view/ai-and-machine/9781098101732/
+* https://www.youtube.com/watch?v=Zg0t3f90n6Q
+
 ## Permissions
 * https://support.google.com/googleplay/answer/6014972?p=app_permissions&rd=1
 * https://support.google.com/chromebook/answer/1059252
