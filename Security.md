@@ -192,3 +192,31 @@ https://www.owasp.org/index.php/XSS_Filter_Evasion_Cheat_Sheet
 https://cure53.de/es6-for-penetration-testers.pdf
 
 https://github.com/facebook/react/issues/10506
+
+## Research Papers
+
+https://bok.idpro.org/article/41/galley/57/view/
+
+https://www.cisa.gov/sites/default/files/publications/Cloud%20Security%20Technical%20Reference%20Architecture.pdf
+
+https://www.hpc.mil/images/hpcdocs/ipv6/masterthesis_johannes_weber_ipv6securitytestlaboratory.pdf
+
+https://www.govinfo.gov/content/pkg/GOVPUB-C13-3cee6719f04b98ad3d753a966b662c51/pdf/GOVPUB-C13-3cee6719f04b98ad3d753a966b662c51.pdf
+
+https://www.govinfo.gov/content/pkg/GOVPUB-C13-14573868b226d8f4b535dea60dc6c1f7/pdf/GOVPUB-C13-14573868b226d8f4b535dea60dc6c1f7.pdf
+
+https://www.govinfo.gov/media/Authentication_Definitions.pdf
+
+https://apps.dtic.mil/sti/pdfs/AD1046565.pdf
+
+https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/p385_30.pdf
+
+https://www.safety.marines.mil/Risk-Management/
+
+https://www.spa.usace.army.mil/Portals/16/docs/business/smallbusiness/2021%20BOOH/B3-Cyber_Security.pdf?ver=B-E2odYFMUwjqankJCgFCA%3D%3D
+
+https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN17343_P25_2_7_Admin_FINAL.pdf
+
+https://nvlpubs.nist.gov/nistpubs/ir/2013/NIST.IR.7298r2.pdf
+
+https://www.nccoe.nist.gov/sites/default/files/legacy-files/fs-pam-fact-sheet.pdf
