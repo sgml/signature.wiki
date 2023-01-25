@@ -178,6 +178,7 @@ Develop on Heroku, store on Google, control on AWS, share on Azure
 * https://docs.docker.com/engine/reference/builder/
 * https://runnable.com/docker/advanced-docker-compose-configuration
 * https://docs.docker.com/compose/environment-variables/
+* https://aws.amazon.com/blogs/architecture/best-practices-for-developing-on-aws-lambda/
 * https://medium.com/redbubble/running-a-docker-container-as-a-non-root-user-7d2e00f8ee15
 * https://blog.gruntwork.io/why-we-use-terraform-and-not-chef-puppet-ansible-saltstack-or-cloudformation-7989dad2865c
 * https://github.com/ansible/proposals/issues/67
