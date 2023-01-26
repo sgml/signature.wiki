@@ -87,6 +87,7 @@
 * **Domantas Sabonis**
 * **Pascal Siakam**
 * **Evan Mobley**
+* **Julius Randle**
 
 * Royce O'neal
 * Robert Covington
@@ -160,6 +161,9 @@
 36. royce o'neal
 
 ### Free Agents
+* eric gordon
+* hamidou diallo
+* josh okogie
 * cam johnson
 * terance mann
 * saddiq bey
@@ -170,7 +174,6 @@
 * mason plumlee
 * facundo campazzo
 * gordon hayward
-* julius randle
 * cole anthony
 * cade cunningham
 
