@@ -88,13 +88,13 @@
 * **Pascal Siakam**
 * **Evan Mobley**
 * **Julius Randle**
+* **Zion Williamson**
 
 * Royce O'neal
 * Robert Covington
 * Jae Crowder
 * Kevin Love
 * chuma okeke
-* zion williamson
 * Jabari Smith Jr
 * jalen smith
 * p.j. tucker
