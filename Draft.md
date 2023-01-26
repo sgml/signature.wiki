@@ -39,21 +39,24 @@
 * **herbert jones**
 * **fred vanvleet**
 * **devin vassel**
+* **Buddy Hield**
+* **Jordan Poole**
+* **Anfernee Simmons**
 
-* buddy hield
-* pat bev
-* matisse thybulle
-* Anfernee Simmons
+* kevin huerter
 * Bogdan Bogdanovic
+* Eric Gordon
+* Hamidou Diallo
+* Josh Okogie
+* Gary Payton II
+* Derrick White
+* tyrese maxey
+* seth curry
+* matisse thybulle
 * norman powell
 * evan fournier
 * jerami grant
 * r.j. barrett 
-* tyrese maxey
-* Jordan Poole
-* seth curry
-* Gary Payton II
-* Derrick White
 
 ### SF
 * **jayson tatum**
@@ -64,6 +67,7 @@
 * **kris middleton**
 * **Dyson Daniels**
 
+* Royce O'neal
 * Dorian Finney-Smith
 * bruce brown
 * jerami grant
@@ -90,7 +94,6 @@
 * **Julius Randle**
 * **Zion Williamson**
 
-* Royce O'neal
 * Robert Covington
 * Jae Crowder
 * Kevin Love
