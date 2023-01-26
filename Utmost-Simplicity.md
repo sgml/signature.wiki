@@ -308,6 +308,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Config File
 1. http://tidy.sourceforge.net/docs/tidy_man.html
+1. https://vimdoc.sourceforge.net/htmldoc/
 
 ## Simplest Content
 1. https://nfltraderumors.co/
