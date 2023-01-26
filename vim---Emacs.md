@@ -47,6 +47,9 @@ C-h b
 ## Sample files
 * https://github.com/search?l=Vim+script&p=1&q=delete+cpo+exrc+backspace+nocompatible+nmap+utf-8&type=Code
 
+## Cheatsheet
+* https://www.adminschoice.com/wp-content/uploads/2009/12/vi-editor-Cheat-Sheet.pdf
+
 ## Overrides
 * https://chrisjean.com/fix-backspace-in-vim/
 
