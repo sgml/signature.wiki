@@ -1,5 +1,6 @@
 ## Basketball 2k22
 ### PG
+* **Luka Doncic**
 * **LaMelo Ball**
 * **Ja Morant**
 * **Steph Curry**
@@ -8,6 +9,7 @@
 * **kyrie irving**
 * **james harden**
 
+* Russell Westbrook
 * Ben Simmons
 * Tyrese Haliburton
 * Kyle Lowry
@@ -108,18 +110,17 @@
 * **Joel Embiid**
 * **Nikola Jokic**
 * **Brook Lopez**
-* **Kristaps Porzingis**
 * **Jonas Valanciunas**
+* **Nikola Vucevic**
 * **Jarrett Allen**
 * **Christian Wood**
 * **Myles Turner**
 * **Ivica Zubac**
 
-* james wiseman
+* Steven Adams
+* Mason Plumlee
 * Kelly Olynyk
 * Kevon Looney
-* Javale McGee
-* Dwight Powell
 * Naz Reid
 * Al Horford
 * bobby portis
