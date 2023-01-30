@@ -658,3 +658,9 @@ https://juderosario.com/2016/09/25/gitting-the-commit-message-right/
 https://help.github.com/en/articles/changing-a-commit-message
 
 http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
+
+## Git Workflows (GitFlow, GithubFlow, GitlabFlow) 
+
+* https://www.alexhyett.com/git-flow-github-flow/
+* https://www.flagship.io/git-branching-strategies/
+* https://cm-gitlab.stanford.edu/help/workflow/gitlab_flow.md
