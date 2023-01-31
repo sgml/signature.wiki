@@ -15,3 +15,8 @@
 
 ## Vendors
 * https://www.mediawiki.org/wiki/Professional_development_and_consulting
+
+## Django
+* https://github.com/django-cms/django-cms/tree/develop/docs/how_to
+* https://docs.djangoproject.com/en/4.1/misc/design-philosophies/
+* https://docs.djangoproject.com/en/4.1/ref/templates/builtins/
