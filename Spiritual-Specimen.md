@@ -290,6 +290,8 @@
 
 ## Discipline
 
+>For whom am I toiling and depriving myself of pleasure?
+
 >But I had no authority over you except that I invited you, and you responded to me. So do not blame me; but blame yourselves. I cannot be called to your aid, nor can you be called to my aid.
 
 >Successful indeed are those who purify themselves, remember the Name of their Lord, and pray. 
