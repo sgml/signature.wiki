@@ -54,7 +54,7 @@ Early-stage growth company experience advantageous but not essential
 * WCAG
 * VoiceOver
 * JAWS
-
+* WAS / CPACC
  
 ### Technical Writer
 What we care about:
