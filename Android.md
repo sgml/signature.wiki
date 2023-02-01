@@ -1,5 +1,4 @@
 +metacritic +android site:en.wikipedia.org +ios -film -office -playstation -ds -psp -vita -3ds -xbox -windows -dreamcast
-
 ## Sample Projects
 * https://www.androidauthority.com/simple-rss-reader-full-tutorial-733245/
 * https://www.javatpoint.com/android-rss-feed-reader
@@ -7,6 +6,7 @@
 * RSS Reader: XML
 * Calculator: Math
 * Clock: Dates and Times + Canvas (https://developer.android.com/reference/android/graphics/Canvas)
+* Flash Cards: https://github.com/azizkayumov/Flashcard-Maker-Android
 
 ## Reference Apps
 * https://play.google.com/store/apps/collection/cluster?clp=igM4ChkKEzU3MDAzMTM2MTg3ODYxNzc3MDUQCBgDEhkKEzU3MDAzMTM2MTg3ODYxNzc3MDUQCBgDGAA%3D:S:ANO1ljLC8CY&gsr=CjuKAzgKGQoTNTcwMDMxMzYxODc4NjE3NzcwNRAIGAMSGQoTNTcwMDMxMzYxODc4NjE3NzcwNRAIGAMYAA%3D%3D:S:ANO1ljKF24s
@@ -146,6 +146,14 @@ https://github.com/alanwoolley/CorsixTH-Android
 ## Reviews
 
 https://whatoplay.com/android/free/beat-em-up/
+
+## Terminology
+
+* https://www.chegg.com/flashcards/android-10cf4362-a285-4976-9fd1-bc13d5d3e6df/deck?trackid=e6dbca9323f6&strackid=fc953a717a69
+
+* https://www.cs.dartmouth.edu/~sergey/cs65/cheatsheets/Common-Android-Views-Cheat-Sheet.pdf
+
+* https://kotlinlang.org/docs/kotlin-reference.pdf
 
 ## Code
 
