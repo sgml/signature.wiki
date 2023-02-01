@@ -54,6 +54,7 @@ C-h b
 * https://chrisjean.com/fix-backspace-in-vim/
 
 ## References
+* https://stackoverflow.com/questions/1050640/how-to-stop-vim-from-adding-a-newline-at-end-of-file
 * https://media.readthedocs.org/pdf/vimguide/latest/vimguide.pdf
 * https://vimconfig.com/
 * https://gist.github.com/simonista/8703722
