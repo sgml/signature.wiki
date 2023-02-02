@@ -1,3 +1,11 @@
+## Unit Tests
+
+* Testing for specific strings rather than making sure key/value pairs are not undefined
+
+* Testing for numbers rather than boolean values
+
+* Testing for dates rather than an object of type date
+
 ## Annotations
 
 https://blog.softwaremill.com/the-case-against-annotations-4b2fb170ed67
