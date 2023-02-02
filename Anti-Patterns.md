@@ -4,7 +4,7 @@
 
 * Testing for numbers rather than boolean values
 
-* Testing for dates rather than an object of type date
+* Testing for a specific date rather than an object that can be used by the date constructor
 
 ## Annotations
 
