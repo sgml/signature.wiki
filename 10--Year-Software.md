@@ -6,6 +6,7 @@
 * Rust: Android Rust Modules (https://source.android.com/docs/setup/build/rust/building-rust-modules/android-rust-modules)
 * Rust: Ruffle Flash Emulator (https://ruffle.rs/)
 * Rust: Grass SASS Compiler (https://github.com/connorskees/grass)
+* Rust: Web Workers (https://nickb.dev/blog/opinionated-guide-for-web-development-with-rust-web-workers/)
 * C#: BizTalk (https://docs.microsoft.com/en-us/biztalk/install-and-config-guides/whats-new-in-biztalk-server-2020)
 * Go: Docker (https://www.docker.com/blog/getting-started-with-docker-for-arm-on-linux/)
 * Go: Mux (https://pkg.go.dev/github.com/gorilla/mux)
