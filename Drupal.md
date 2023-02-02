@@ -11,6 +11,7 @@
 * https://endoflife.date/drupal
 * https://www.drupal.org/psa-2022-02-23
 * https://www.acquia.com/blog/acquia-extends-commercial-support-drupal-7-until-2025
+* https://support-acquia.force.com/s/article/360034121053-Drupal-7-x-Extended-Support
 
 ### Blog
 * https://www.drupal.org/about/core/blog
