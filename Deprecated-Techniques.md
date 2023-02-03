@@ -468,6 +468,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 ## Templating
 * https://macromedia.fandom.com/wiki/MXML
 * https://www.baeldung.com/apache-velocity
+* https://addons.palemoon.org/addon/extensiondev/
 * http://www.balisage.net/Proceedings/vol8/html/Williams01/BalisageVol8-Williams01.html
 * https://docs.spring.io/spring/docs/3.2.x/spring-framework-reference/html/expressions.html
 * https://community.liferay.com/blogs/-/blogs/custom-velocity-tools-and-liferay-6-0
