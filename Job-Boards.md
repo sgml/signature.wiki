@@ -142,6 +142,11 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?keywords=framemaker%20dita%20remote
 * https://writing.stackexchange.com/questions/16210/any-advice-on-how-to-learn-dita-for-technical-writing
 
+## Tech Evangelist
+* https://en.wikipedia.org/wiki/Category:Technology_evangelists
+* https://www.indeed.com/jobs?q=title%3Aevangelist&l=remote
+* https://www.dice.com/career-advice/sample-resume-tech-evangelist
+
 ## ASL/Spanish Interpreter
 * https://www.indeed.com/jobs?q=asl%20interpreter%20spanish&l=remote
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=asl%20spanish
@@ -328,6 +333,10 @@ accessibility specialist
 
 ## ISV
 * https://www.appfire.com/
+
+## Niches
+* https://www.dice.com/career-advice/build-better-boolean-search-strings
+* https://www.dice.com/career-advice/ageism-exit-plan-retirement
 
 ## PT
 * https://www.indeed.com/jobs?q=%22bachelor%27s%20Degree%20in%20Psychology%22&l=Brentwood%2C%20CA&radius=5
