@@ -214,6 +214,8 @@
 
 >For regulating the human (in our constitution) and rendering the (proper) service to the heavenly, there is nothing like moderation. It is only by this moderation that there is effected an early return (to man's normal state).
 
+>He who has done an atom's weight of good will receive his rewards, and he who has done an atom's weight of evil will receive his punishments.
+
 ## Love
 
 >Your wives are a place of sowing of seed for you, so come to your place of cultivation however you wish and put forth [righteousness] for yourselves
