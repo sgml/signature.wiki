@@ -67,6 +67,9 @@
 * https://letterboxd.com/peroli/list/hip-hop-movies/
 * https://letterboxd.com/kudos/list/afrocentric-films/
 * https://en.wikipedia.org/wiki/Inside_Straight_(film)
+* https://www.moviequotes.com/s-movie/fresh/
+* https://www.thequiz.com/can-you-match-the-epic-samuel-l-jackson-quote-to-the-movie/
+* https://screenblabs.wordpress.com/2015/05/13/treasure-chest-some-things-are-always-fresh-1994/
 
 ## Comics
 * Falcon 
