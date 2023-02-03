@@ -846,6 +846,8 @@ END {
 ## Simplest Funding Sources
 1. https://www.nuyorican.org/contribute
 1. https://www.theguardian.com/lifeandstyle/2000/jul/16/foodanddrink.raceandreligion
+1. https://www.gofundme.com/f/uc5ed-the-dwayne-mcduffie-fund
+
 
 ## Simplest Org Chart
 1. https://archive.org/about/bios.php
