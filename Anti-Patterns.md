@@ -74,6 +74,8 @@ https://doc.lagout.org/programmation/Pragmatic%20Programmers/SQL%20Antipatterns.
 
 If you know you will never change the implementation or configuration of some dependency, there is no benefit in using dependency injection.
 
+https://r.je/oop-courier-anti-pattern
+
 ## Cargo Culting
 https://www.slideshare.net/BarryOSullivan18/design-patterns-the-good-the-bad-and-the-antipattern
 https://news.ycombinator.com/item?id=4549544
