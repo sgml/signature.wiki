@@ -1096,6 +1096,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Amazing Spider-Man
 
 ## PS4/Xbox1
+* Guilty Gear Xrd Revelator
 * Darksiders Genesis
 * Guilty Gear Strive
 * Knack 2
