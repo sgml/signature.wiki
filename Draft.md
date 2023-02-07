@@ -83,8 +83,6 @@
 * Cam Reddish
 * Otto Porter Jr.
 * Tim Hardaway Jr.
-* Kyle Anderson
-* Duncan Robinson
 
 ### PF
 * **Giannis Antetokounmpo**
