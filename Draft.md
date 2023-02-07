@@ -4,10 +4,11 @@
 * **LaMelo Ball**
 * **Ja Morant**
 * **Steph Curry**
+* **Fred VanVleet**
 * **Trae Young**
-* **damian lillard**
-* **kyrie irving**
-* **james harden**
+* **Damian Lillard**
+* **Kyrie Irving**
+* **James Harden**
 * **D'angelo Russell**
 * **Dejounte Murray**
 
@@ -38,8 +39,9 @@
 * **klay thompson**
 * **cam johnson**
 * **jaylen brown**
-* **herbert jones**
-* **fred vanvleet**
+* **Herbert Jones**
+* **Bradley Beal**
+* **Kelly Oubre Jr**
 * **devin vassel**
 * **Buddy Hield**
 * **Jordan Poole**
