@@ -8,15 +8,15 @@
 * **damian lillard**
 * **kyrie irving**
 * **james harden**
+* **D'angelo Russell**
+* **Dejounte Murray**
 
+* Cameron Payne
 * Russell Westbrook
-* Ben Simmons
 * Tyrese Haliburton
 * Kyle Lowry
 * Shai Gilgeous-Alexander
-* d'angelo russell
 * darius garland
-* dejounte murray
 * monte morris
 * jrue holiday
 * marcus smart 
@@ -24,7 +24,6 @@
 * dennis schroder
 * reggie jackson
 * jordan clarkson
-* kyle anderson 
 * cade cunningham 
 * malcolm brogdon 
 * spencer dinwiddie 
@@ -45,6 +44,7 @@
 * **Jordan Poole**
 * **Anfernee Simmons**
 
+* Terance Mann
 * kevin huerter
 * Bogdan Bogdanovic
 * Eric Gordon
@@ -61,23 +61,24 @@
 * r.j. barrett 
 
 ### SF
-* **jayson tatum**
+* **Jayson Tatum**
 * **DeMar DeRozan**
 * **Andrew Wiggins**
-* **brandon ingram**
+* **Brandon Ingram**
 * **Jimmy Butler**
 * **kris middleton**
+* **OG Anunoby**
 * **Dyson Daniels**
 
 * Royce O'neal
 * Dorian Finney-Smith
-* bruce brown
-* jerami grant
-* keldon johnson
-* harrison barnes
-* mikal bridges
-* OG Anunoby
-* kentavius caldwell pope
+* Bruce Brown
+* Jerami Grant
+* Keldon Johnson
+* Kyle Anderson 
+* Harrison Barnes
+* Mikal Bridges
+* Kentavius Caldwell Pope
 * Cam Reddish
 * Otto Porter Jr.
 * Tim Hardaway Jr.
@@ -96,15 +97,16 @@
 * **Julius Randle**
 * **Zion Williamson**
 
+* Jabari Smith Jr
+* Jalen Smith
+* Richaun Holmes
+* Marcus Morris
+* Chuma Okeke
+* Grant Williams
+* P.J. tucker
 * Robert Covington
 * Jae Crowder
 * Kevin Love
-* chuma okeke
-* Jabari Smith Jr
-* jalen smith
-* p.j. tucker
-* richaun holmes
-* marcus morris
  
 ### C
 * **Joel Embiid**
@@ -116,14 +118,15 @@
 * **Christian Wood**
 * **Myles Turner**
 * **Ivica Zubac**
+* **Steven Adams**
 
-* Steven Adams
+* Onyeka Okongwu
 * Mason Plumlee
 * Kelly Olynyk
 * Kevon Looney
 * Naz Reid
 * Al Horford
-* bobby portis
+* Bobby Portis
 
 ### Rotisserie
 1. devin booker
