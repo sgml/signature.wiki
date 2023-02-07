@@ -1096,6 +1096,10 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Amazing Spider-Man
 
 ## PS4/Xbox1
+* Psychonauts 2
+* Elden Ring
+* Hollow Knight
+* Red Dead Redemption 2
 * Guilty Gear Xrd Revelator
 * Darksiders Genesis
 * Guilty Gear Strive
@@ -1108,7 +1112,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Teenage Mutant Ninja Turtles: The Cowabunga Collection
 * Soulcalibur VI Deluxe
 * Journey to the Savage Planet
-* Psychonauts 2
 * Mad Max
 * Dragon's Dogma
 * Chronos: Before The Ashes
