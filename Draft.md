@@ -13,6 +13,7 @@
 
 * Cameron Payne
 * Russell Westbrook
+* Ricky Rubio
 * Tyrese Haliburton
 * Kyle Lowry
 * Shai Gilgeous-Alexander
