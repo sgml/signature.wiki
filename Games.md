@@ -316,6 +316,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * tesla
 * tunche
 * vendetta
+* crowsworn
 
 * Samurai Showdown
 * Treachery in Beatdown City
