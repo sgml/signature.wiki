@@ -1,5 +1,6 @@
 +metacritic +android site:en.wikipedia.org +ios -film -office -playstation -ds -psp -vita -3ds -xbox -windows -dreamcast
 ## Sample Projects
+* https://developer.android.com/develop/ui/views/layout/cardview
 * https://www.androidauthority.com/simple-rss-reader-full-tutorial-733245/
 * https://www.javatpoint.com/android-rss-feed-reader
 * URL Shortener: Forms
