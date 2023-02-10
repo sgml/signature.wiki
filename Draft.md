@@ -47,7 +47,6 @@
 * **Jordan Poole**
 * **Anfernee Simmons**
 
-* Terance Mann
 * kevin huerter
 * Bogdan Bogdanovic
 * Eric Gordon
@@ -56,7 +55,6 @@
 * Gary Payton II
 * Derrick White
 * tyrese maxey
-* seth curry
 * matisse thybulle
 * norman powell
 * evan fournier
