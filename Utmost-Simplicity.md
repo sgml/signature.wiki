@@ -431,6 +431,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.robloxcodes.io/free-items/
 1. https://developer.chrome.com/docs/crux/api/
 
+## Simplest Semantics
+1. https://w3c.github.io/html-reference/elements.html
+
 ## Simplest Public Domain UI
 1. https://www.usps.com/help/contact-us.htm
 
