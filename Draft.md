@@ -47,15 +47,15 @@
 * **Jordan Poole**
 * **Anfernee Simmons**
 
+* Gary Payton II
+* Derrick White
 * kevin huerter
 * Bogdan Bogdanovic
 * Eric Gordon
 * Hamidou Diallo
 * Josh Okogie
-* Gary Payton II
-* Derrick White
-* tyrese maxey
-* matisse thybulle
+* Tyrese Maxey
+* Matisse Thybulle
 * norman powell
 * evan fournier
 * jerami grant
@@ -69,9 +69,10 @@
 * **Jimmy Butler**
 * **kris middleton**
 * **OG Anunoby**
-* **Dyson Daniels**
+* **Bojan Bogdanovic**
 
 * Royce O'neal
+* Dyson Daniels
 * Dorian Finney-Smith
 * Bruce Brown
 * Jerami Grant
@@ -86,7 +87,7 @@
 
 ### PF
 * **Giannis Antetokounmpo**
-* **kyle kuzma**
+* **Kyle Kuzma**
 * **Draymond Green**
 * **Scottie Barnes**
 * **Jaren Jackson Jr.**
@@ -96,15 +97,18 @@
 * **Julius Randle**
 * **Zion Williamson**
 
+* Patrick Williams
+* Precious Achiuwa
+* Jae Crowder
 * Jabari Smith Jr
 * Jalen Smith
 * Richaun Holmes
 * Marcus Morris
 * Chuma Okeke
 * Grant Williams
-* P.J. tucker
+* P.J. Tucker
 * Robert Covington
-* Jae Crowder
+
 * Kevin Love
  
 ### C
