@@ -15,6 +15,7 @@
 * Java: Rhino (https://github.com/mozilla/rhino/blob/master/RELEASE-NOTES.md)
 * Kotlin: Apollo Android (https://www.apollographql.com/docs/kotlin/migration/1.3/)
 * Kotlin: Press (https://saket.me/category/open-source/)
+* Kotlin: Joda Time (https://kotlintesting.com/testing-timestampts-with-joda-time/)
 * ActionScript: MIT Scratch (https://scratch.mit.edu/)
 * JavaScript: TiddlyWiki (https://tiddlywiki.com/)
 * TypeScript: VSCodium (https://vscodium.com/)
