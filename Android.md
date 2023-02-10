@@ -124,6 +124,14 @@ https://play.google.com/store/apps/developer?id=Codecheck+AG
 
 https://play.google.com/store/apps/developer?id=Avni&hl=en_US
 
+## Porting to Kotlin
+* https://discuss.kotlinlang.org/t/fun-with-kotlin-extensions-kotlin-examples-from-solr-undertow-with-typesafe-config-undertow-io/475
+* https://arxiv.org/pdf/2003.12730.pdf
+* https://github.com/fbsamples/kotlin_ast_tools
+* https://www.headspin.io/blog/converting-java-tests-to-kotlin
+* https://paranoidmonoid.github.io/articles/Kotlin%20and%20friends/Migrating%20your%20tests%20to%20Kotlin
+* https://resources.jetbrains.com/storage/products/kotlinconf2018/slides/4_Best%20Practices%20for%20Unit%20Testing%20in%20Kotlin.pdf
+
 ## Reverse Engineering
 
 https://reverseengineering.stackexchange.com/questions/12393/reverse-engineering-android-vendor-system-apps
