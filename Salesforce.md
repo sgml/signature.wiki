@@ -1539,6 +1539,8 @@ Format:2xx0xx000
 ## Einstein
 * https://einstein.ai/terms-of-service
 * https://digitalcommons.bryant.edu/cgi/viewcontent.cgi?article=1149&context=mark_jou
+* https://www.youtube.com/watch?v=a_Mwbi5F9X4
+* https://help.salesforce.com/s/articleView?id=sf.bi_security_datasets_predicate_considerations.htm
 * https://itlc.it.wisc.edu/wp-content/uploads/Salesforce-Einstein-in-Higher-Ed.pdf
 * https://digital.hbs.edu/platform-digit/submission/salesforce-democratizing-ai-for-small-businesses/
 * https://digital.hbs.edu/platform-rctom/submission/salesforce-is-stealing-einsteins-thunder/
