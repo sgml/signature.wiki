@@ -49,9 +49,11 @@
 
 * Gary Payton II
 * Derrick White
-* kevin huerter
+* Kevin Huerter
 * Bogdan Bogdanovic
 * Eric Gordon
+* Seth Curry
+* Bogdan Bogdanovic
 * Hamidou Diallo
 * Josh Okogie
 * Tyrese Maxey
