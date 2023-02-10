@@ -1628,7 +1628,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * tuna beans bananas pineapples honey oatmeal yogurt spinach oranges red peppers tea pbj carrots
 
 # Simplest Hair Care
-1. https://www.walmart.com/ip/Equate-No-Scent-Liquid-Glycerin-Oil-USP-6-fl-oz/612598672
+1. shea butter/honey + olive oil
 
 # Simplest Business Models with Temp Work Only:
 * Verifying restaurant details such as phone numbers or hours of operation
