@@ -16,6 +16,7 @@
 * Kotlin: Apollo Android (https://www.apollographql.com/docs/kotlin/migration/1.3/)
 * Kotlin: Press (https://saket.me/category/open-source/)
 * Kotlin: Joda Time (https://kotlintesting.com/testing-timestampts-with-joda-time/)
+* Kotlin: Solr-Undertow (https://github.com/kohesive/solr-undertow)
 * ActionScript: MIT Scratch (https://scratch.mit.edu/)
 * JavaScript: TiddlyWiki (https://tiddlywiki.com/)
 * TypeScript: VSCodium (https://vscodium.com/)
