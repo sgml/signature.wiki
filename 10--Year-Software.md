@@ -11,6 +11,7 @@
 * C#: BizTalk (https://docs.microsoft.com/en-us/biztalk/install-and-config-guides/whats-new-in-biztalk-server-2020)
 * Go: Docker (https://www.docker.com/blog/getting-started-with-docker-for-arm-on-linux/)
 * Go: Mux (https://pkg.go.dev/github.com/gorilla/mux)
+* Go: Copy-Pasta (https://github.com/jutkko/copy-pasta)
 * Java: FrameMaker (https://helpx.adobe.com/framemaker/help/fm_system_requirements.html)
 * Java: Rhino (https://github.com/mozilla/rhino/blob/master/RELEASE-NOTES.md)
 * Kotlin: Apollo Android (https://www.apollographql.com/docs/kotlin/migration/1.3/)
