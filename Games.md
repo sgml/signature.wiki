@@ -1251,6 +1251,7 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 
 ## PS4
 * Project Sakura Wars https://www.bestbuy.com/site/sakura-wars-launch-edition-playstation-4/6403610.p?skuId=6403610
+* MediEvil
 * Guilty Gear Xrd Revelator
 * Sackboy
 * Spider-Man
@@ -1266,6 +1267,7 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * Death Stranding
 * Dreams
 * The Nathan Drake Collection
+* Persona 5 Strikers
 
 
 ## PSP
