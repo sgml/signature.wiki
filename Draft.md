@@ -13,6 +13,7 @@
 * **Dejounte Murray**
 
 * Cameron Payne
+* Killian Hayes
 * Russell Westbrook
 * Ricky Rubio
 * Tyrese Haliburton
