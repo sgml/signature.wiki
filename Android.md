@@ -148,6 +148,10 @@ https://medium.com/@agavatar/programming-with-kotlin-in-visual-studio-code-1d745
 
 https://visualstudiomagazine.com/Blogs/Data-Driver/2017/10/kotlin-visual-studio.aspx
 
+## Code Review
+
+https://medium.com/@adityanandardhane/github-copilot-for-android-developers-76f0df28b9f2
+
 ## Theme Hospital APK 
 
 http://www.armedpineapple.co.uk/2012/02/running-theme-hospital-on-android-with-corsixth/
