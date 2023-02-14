@@ -1112,6 +1112,8 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://elements.heroku.com/buttons/jdrishe/salesforce-workbench
 
 ## DML Data Deduplication
+* https://www.salesforceben.com/salesforce-duplicate-rules/
+* https://blog.bessereau.eu/assets/pdfs/salesforce_data_quality_duplicate_prevention.pdf
 * https://resources.docs.salesforce.com/198/latest/en-us/sfdc/pdf/salesforce_data_quality_duplicate_prevention.pdf
 * https://douglascayers.com/2016/03/20/salesforce-easy-ways-to-export-data-as-csv/
 * https://salesforce.stackexchange.com/questions/27686/how-can-i-convert-a-15-char-id-value-into-an-18-char-id-value/157419#157419
