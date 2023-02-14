@@ -1117,6 +1117,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 * https://resources.docs.salesforce.com/198/latest/en-us/sfdc/pdf/salesforce_data_quality_duplicate_prevention.pdf
 * https://douglascayers.com/2016/03/20/salesforce-easy-ways-to-export-data-as-csv/
 * https://salesforce.stackexchange.com/questions/27686/how-can-i-convert-a-15-char-id-value-into-an-18-char-id-value/157419#157419
+* https://www.forcetalks.com/blog/how-to-manage-duplicate-records-in-salesforce/
 
 ## Remoting
 * https://developer.salesforce.com/blogs/developer-relations/2011/02/quick-look-into-javascript-remoting.html
