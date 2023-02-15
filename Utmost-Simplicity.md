@@ -729,6 +729,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ### Simplest comparison table
 1. https://drupalintegration.com/app/paypal
 
+## Simplest Framework Comparison
+1. https://stackoverflow.com/questions/65924272/svelte-vs-markojs
+
 ## Simplest URL Scheme
 1. https://blog.cdivilly.com/2019/02/28/uri-trailing-slashes
 
