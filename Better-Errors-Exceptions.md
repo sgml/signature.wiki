@@ -43,9 +43,11 @@ An extension needs to be disabled
 
 ## VueJS
 
->error  clear  vue/comment-directive
+>error  clear  vue/*...
 
-The comment directive is returning a false positive. Add `'vue/comment-directive': 'off'` to eslintrc to turn off
+The directive is returning a false positive. Add the eslint rule in question to the `.eslintrc.js` file to turn off the false positive:
+* `'vue/multi-word-component-names': 'off',`
+* `'vue/comment-directive': 'off'`,
 
 >Page level error
 
