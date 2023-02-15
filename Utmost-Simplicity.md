@@ -1225,6 +1225,7 @@ Hypertext Application Language (HAL)
 * https://basketball.realgm.com/nba/current_free_agents
 * https://theathleteshub.org/feed/
 * https://fadeawayworld.net/nba-2k
+* https://www.eurohoops.net/feed/
 
 ## Simplest Trivia Site
 * https://dailyrapfacts.com/dictionary/
