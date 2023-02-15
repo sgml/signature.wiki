@@ -363,6 +363,12 @@ The constant that maps the URL of the API endpoint from the .env file to the sto
 
 Run git checkout -p to merge a clean package.json
 
+>node_modules/.bin/eslint foo.vue Oops...
+
+Run eslint with the reference to the target file explicitly given using the absolute path:
+
+    yarn run eslint --ext ".vue" ~/fii-org/web.support/components/Household.vue
+
 >Can't resolve module bar for foo
 
 Open the node_modules/foo/package.json, move the dependency bar to the peerDependencies block, manually install the tarball using the npm URL(https://registry.npmjs.org/bar/latest), wget, and `tar -xvf bar.tgz`. Reload or wait for the hot reload
