@@ -1223,6 +1223,8 @@ Hypertext Application Language (HAL)
 * https://www.livesport.com/au/nba/results/
 * https://www.rotowire.com/football/scoreboard.php
 * https://basketball.realgm.com/nba/current_free_agents
+* https://theathleteshub.org/feed/
+* https://fadeawayworld.net/nba-2k
 
 ## Simplest Trivia Site
 * https://dailyrapfacts.com/dictionary/
