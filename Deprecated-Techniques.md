@@ -711,6 +711,10 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * http://www.pointerunits.com/2012/11/simple-login-application-using-spring.html
 * https://crunchify.com/simplest-spring-mvc-hello-world-example-tutorial-spring-model-view-controller-tips/
 
+## MVVM
+* https://blog.hubspot.com/website/vue-js
+* https://product.hubspot.com/blog/5-rules-for-better-backbone-code
+* https://github.com/wireapp/wire-webapp/wiki/Knockout-to-React-Migration
 ## Configuration
 
 * https://www.jenkins.io/blog/2018/04/25/configuring-jenkins-pipeline-with-yaml-file/
