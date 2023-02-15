@@ -373,6 +373,10 @@ Run eslint with the reference to the target file explicitly given using the abso
 
 Open the node_modules/foo/package.json, move the dependency bar to the peerDependencies block, manually install the tarball using the npm URL(https://registry.npmjs.org/bar/latest), wget, and `tar -xvf bar.tgz`. Reload or wait for the hot reload
  
+>require-from-eslint.js not supported
+
+Update the`.eslintrc.js` file to use the new parser: `parser: '@babel/eslint-parser'`
+
 >ValidationError: Invalid options object
 
 Run yarn install first before running yarn run
