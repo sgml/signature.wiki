@@ -299,6 +299,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Code Generation
 1. https://docs.github.com/en/github/working-with-github-pages/setting-a-markdown-processor-for-your-github-pages-site-using-jekyll
+1. https://meta.stackexchange.com/questions/348746/were-switching-to-commonmark
 
 ## Simplest Input Validation
 1. https://perldoc.perl.org/Params/Check.html
