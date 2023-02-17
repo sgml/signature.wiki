@@ -427,6 +427,8 @@ Script
 * https://www.nfb.org/
 * https://www.ncua.gov/
 * https://thehill.com/
+* https://ubuntu.com
+* https://un.org
 * https://wwe.com/
 * https://rajah.com/
 * https://www.f4wonline.com
