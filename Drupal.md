@@ -218,6 +218,13 @@ Script
 * https://www.drupal.org/project/domain_wise_aggregation
 * https://www.drupal.org/project/cms_content_sync
 
+#### Opportunities to Contrib
+* https://www.drupal.org/project/microformats
+* https://www.drupal.org/project/activitypub
+* https://www.drupal.org/project/har
+* https://www.drupal.org/project/htmlmail
+* https://www.drupal.org/project/mailtoui
+
 ### Symfony Customization
 * https://www.drupal.org/project/opigno_lms/issues/3080457
 * https://www.drupal.org/project/validators
