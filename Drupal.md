@@ -224,6 +224,7 @@ Script
 * https://www.drupal.org/project/har
 * https://www.drupal.org/project/htmlmail
 * https://www.drupal.org/project/mailtoui
+* https://www.drupal.org/project/twilio
 
 ### Symfony Customization
 * https://www.drupal.org/project/opigno_lms/issues/3080457
