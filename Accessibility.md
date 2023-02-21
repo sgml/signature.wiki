@@ -35,6 +35,12 @@ https://medium.com/@sheribyrnehaber/this-week-in-accessibility-gomez-v-gnc-89fee
 
 https://boom-bath.glitch.me/tabindex.html
 
+## Semantics
+
+https://blog.hubspot.com/website/how-to-bold-in-html
+
+https://www.tempertemper.net/blog/bold-and-italics-arent-read-by-screen-readers
+
 ## Captions
 
 * https://support.google.com/youtube/answer/2734796
