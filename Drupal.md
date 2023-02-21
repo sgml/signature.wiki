@@ -225,6 +225,8 @@ Script
 * https://www.drupal.org/project/htmlmail
 * https://www.drupal.org/project/mailtoui
 * https://www.drupal.org/project/twilio
+* https://www.drupal.org/project/auc
+* https://www.drupal.org/project/webp
 
 ### Symfony Customization
 * https://www.drupal.org/project/opigno_lms/issues/3080457
