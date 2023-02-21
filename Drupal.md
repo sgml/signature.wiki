@@ -227,6 +227,8 @@ Script
 * https://www.drupal.org/project/twilio
 * https://www.drupal.org/project/auc
 * https://www.drupal.org/project/webp
+* https://www.drupal.org/project/l10n_tools
+* https://github.com/drupal-composer/drupal-l10n
 
 ### Symfony Customization
 * https://www.drupal.org/project/opigno_lms/issues/3080457
@@ -372,6 +374,12 @@ Script
 * https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21src%21Plugin%21views%21argument%21Taxonomy.php/class/Taxonomy/9.0.x
 * https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21taxonomy.module/9.0.x
 * https://www.drupal.org/docs/8/modules/yaml-content/examples-and-snippets-v8x-1x
+
+## i18N
+* https://www.drupal.org/docs/multilingual-guide/install-a-language
+* https://www.drupal.org/es/docs/user_guide/es/language-add.html
+* https://www.drupal.org/docs/user_guide/en/language-content-config.html
+* https://drupal.stackexchange.com/questions/311149/how-does-importing-a-contrib-modules-translations-work
 
 ## Tables
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21database.api.php/group/database/8.2.x
