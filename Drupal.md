@@ -6,6 +6,16 @@
 ### Changelog
 * https://api.drupal.org/api/drupal/core%21CHANGELOG.txt/8.2.x
 * https://www.drupal.org/to-be-migrated
+* https://www.drupal.org/community/contributor-guide/task/write-a-change-record-for-a-drupal-core-issue
+* 
+
+### Deprecated Things / Breaking Changes
+* https://www.drupal.org/docs/understanding-drupal/how-drupal-9-was-made-and-what-is-included/how-and-why-we-deprecated-code
+* https://www.drupal.org/docs/8/theming-drupal-8/theming-differences-between-drupal-6-7-8
+* https://www.drupal.org/list-changes/drupal/published?keywords_description=&to_branch=8.0.x
+* https://www.drupal.org/list-changes/drupal/published?keywords_description=&to_branch=9.0.x
+* https://www.drupal.org/list-changes/drupal/published?keywords_description=&to_branch=10.0.x
+* https://www.drupal.org/list-changes/drupal/published?keywords_description=&to_branch=11.0.x
 
 ### EOL
 * https://endoflife.date/drupal
@@ -237,6 +247,7 @@ Script
 * https://www.drupal.org/project/webp
 * https://www.drupal.org/project/l10n_tools
 * https://github.com/drupal-composer/drupal-l10n
+* https://www.drupal.org/docs/develop/git/using-git-to-contribute-to-drupal/creating-issue-forks-and-merge-requests
 
 ### Symfony Customization
 * https://www.drupal.org/project/opigno_lms/issues/3080457
