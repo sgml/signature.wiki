@@ -23,6 +23,11 @@
 * https://www.drupal.org/list-changes/drupal/published?keywords_description=&to_branch=10.0.x
 * https://www.drupal.org/list-changes/drupal/published?keywords_description=&to_branch=11.0.x
 
+### Migration Tools
+* https://www.drupal.org/docs/drupal-apis/migrate-api/migrate-destination-plugins-examples/migrating-configuration
+* https://www.drupal.org/docs/drupal-apis/migrate-api/executing-migrations
+* https://www.drupal.org/docs/contributed-modules/migration-tools/migrate-process-plugin-recipes
+
 ### EOL
 * https://endoflife.date/drupal
 * https://www.drupal.org/psa-2022-02-23
