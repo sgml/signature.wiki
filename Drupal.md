@@ -119,7 +119,15 @@ Script
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21database.api.php/group/schemaapi/8.8.x
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/typed_data/8.8.x
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/utility/8.8.x
+
+## Symfony Plugins vs Events vs Tagged Services
 * https://www.drupal.org/docs/8/api/plugin-api/why-plugins
+* https://x-team.com/blog/drupal-8-core-events/
+* https://www.drupal.org/docs/contributed-modules/rules-essentials/for-developers/events
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/plugin_api/10.x
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/service_tag/10.x
+* https://symfony.com/doc/current/service_container/tags.html
+* https://symfony.com/doc/current/doctrine/events.html
 
 ### Presentations
 * https://www.drupalgovcon.org/sites/default/files/session/slides/2018-08/2018%20-%20Drupal%20GovCon%20-%20D8%20Development.pdf
