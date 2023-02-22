@@ -3,6 +3,12 @@
 * title:faq site:www.drupal.org
 * dependencies composer d7 d8 development project site:drupal.org
 
+### Terminology
+* https://www.drupal.org/docs/7/understanding-drupal/glossary
+* https://www.drupal.org/docs/drupal-apis/entity-api/bundles
+* https://www.drupal.org/docs/user_guide/en/structure-taxonomy.html
+* https://www.drupal.org/docs/7/api/entity-api/an-introduction-to-entities
+
 ### Changelog
 * https://api.drupal.org/api/drupal/core%21CHANGELOG.txt/8.2.x
 * https://www.drupal.org/to-be-migrated
