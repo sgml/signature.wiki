@@ -1113,6 +1113,7 @@ https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_consid
 
 ## DML Data Deduplication
 * https://www.salesforceben.com/salesforce-duplicate-rules/
+* https://appexchange.salesforce.com/partners/servlet/servlet.FileDownload?file=00P4V00000uNuXrUAK
 * https://blog.bessereau.eu/assets/pdfs/salesforce_data_quality_duplicate_prevention.pdf
 * https://resources.docs.salesforce.com/198/latest/en-us/sfdc/pdf/salesforce_data_quality_duplicate_prevention.pdf
 * https://douglascayers.com/2016/03/20/salesforce-easy-ways-to-export-data-as-csv/
