@@ -8,6 +8,7 @@
 * https://www.drupal.org/docs/drupal-apis/entity-api/bundles
 * https://www.drupal.org/docs/user_guide/en/structure-taxonomy.html
 * https://www.drupal.org/docs/7/api/entity-api/an-introduction-to-entities
+* https://www.drupal.org/docs/develop/git/using-git-to-contribute-to-drupal/creating-issue-forks-and-merge-requests
 
 ### Changelog
 * https://api.drupal.org/api/drupal/core%21CHANGELOG.txt/8.2.x
