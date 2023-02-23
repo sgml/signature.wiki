@@ -118,6 +118,7 @@
 * **Joel Embiid**
 * **Nikola Jokic**
 * **Brook Lopez**
+* **Alperen Şengün**
 * **Jonas Valanciunas**
 * **Nikola Vucevic**
 * **Jarrett Allen**
