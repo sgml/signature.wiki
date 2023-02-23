@@ -65,11 +65,16 @@ Script
 * https://www.acquia.com/sites/default/files/legacy/documents/2020-12/DC%20-%20Acquia%20Migrate%20-%20Datasheet%20-%20Q4%202020_3.pdf
 * https://drupaltools.com/uploads/download.pdf
 
+### Privacy
+* https://www.drupal.org/drupalorg/docs/user-accounts/demographic-information
+* https://www.drupal.org/drupalorg/docs/diversity-equity-and-inclusion-resources
+
 ### Release Cycle
 * https://www.drupal.org/about/core/policies/core-release-cycles/drupal-core-release-cycle-major-minor-and-patch-releases
 * https://www.drupal.org/psa-2020-06-24
 
 ### Symfony
+* https://www.drupal.org/files/symfony2-form-vs-drupal-form-api.pdf
 * https://bref.sh/docs/frameworks/symfony.html
 * https://opensenselabs.com/blog/articles/serverless-computing-drupal
 
@@ -115,6 +120,8 @@ Script
 * https://www.drupal.org/project/mediawiki_api
 * https://www.drupal.org/project/indeed_search
 * https://www.drupal.org/project/config_ignore
+* https://opensenselabs.com/blog/articles/machine-learning-drupal
+* https://becominghuman.ai/how-to-integrate-ai-into-your-drupal-website-the-easy-way-7-drupal-8-ai-modules-at-hand-e84ded415fc4
 
 ### Type System
 * https://www.drupal.org/docs/drupal-apis/entity-api/introduction-to-entity-api-in-drupal-8
