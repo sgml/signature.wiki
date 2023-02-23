@@ -79,6 +79,11 @@ Script
 * https://bref.sh/docs/frameworks/symfony.html
 * https://opensenselabs.com/blog/articles/serverless-computing-drupal
 
+## Middleware
+* https://www.drupal.org/docs/8/api/middleware-api/overview
+* https://api.drupal.org/api/drupal/10/search/httpkernelinterface
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21StackMiddleware%21ReverseProxyMiddleware.php/class/ReverseProxyMiddleware/
+
 ### Digital Asset Manager
 * https://dri.es/the-evolution-of-acquia-product-strategy
 * https://www.drupal.org/project/dam
