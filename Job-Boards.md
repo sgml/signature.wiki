@@ -191,6 +191,7 @@ Review design frameworks and methodologies
 * Psychology - behavior technician
 
 ## Nothing
+* Book Scanner (digital preservation)
 * 3D Printer (refrigerator magnets)
 * DVD+VHS Recorder (convert Analog to Digital)
 * Chromebook repair
