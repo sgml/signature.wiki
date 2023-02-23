@@ -190,6 +190,11 @@ Review design frameworks and methodologies
 * Criminal justice - private investigator
 * Psychology - behavior technician
 
+## Nothing
+* 3D Printer (refrigerator magnets)
+* DVD+VHS Recorder (convert Analog to Digital)
+* Chromebook repair
+* Extended Support for legacy code (angular, vue, drupal, jquery, backbone, IE11: https://learn.microsoft.com/en-us/lifecycle/faq/extended-security-updates)
 
 ## AA/AS
 * kinesiology
