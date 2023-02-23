@@ -83,6 +83,9 @@ Script
 * https://www.drupal.org/docs/8/api/middleware-api/overview
 * https://api.drupal.org/api/drupal/10/search/httpkernelinterface
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21StackMiddleware%21ReverseProxyMiddleware.php/class/ReverseProxyMiddleware/
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21StackMiddleware%21NegotiationMiddleware.php/class/NegotiationMiddleware/
+* https://api.drupal.org/api/drupal/core%21modules%21system%21tests%21modules%21form_test%21src%21StackMiddleware%21FormTestMiddleware.php/class/FormTestMiddleware/
+* https://api.drupal.org/api/drupal/core%21modules%21ban%21ban.services.yml/service/ban.middleware/
 
 ### Digital Asset Manager
 * https://dri.es/the-evolution-of-acquia-product-strategy
