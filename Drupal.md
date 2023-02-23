@@ -248,6 +248,7 @@ Script
 * https://www.drupal.org/project/cms_content_sync
 
 #### Opportunities to Contrib
+* https://www.drupal.org/specbee
 * https://www.drupal.org/project/microformats
 * https://www.drupal.org/project/activitypub
 * https://www.drupal.org/project/har
