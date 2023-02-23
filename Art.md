@@ -380,7 +380,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2021. Pete Rock - Petestrumentals 3
 2021. Too Short/E-40 - Ain't Gone Do It/Terms & Conditions
 2021. Judas and the Black Messiah: The Inspired Album
-2021. AZ - Doe or Die 2
+2021. AZ - Doe or Die II
 2021. Domani - Skydive
 2021. Tech9NE - ASIN9NE
 2021. Lil Simz - Sometimes I Might Be Introvert
@@ -390,6 +390,6 @@ Jay Electronica - Act II: The Patents of Nobility
 2022. Key Glock - PRE5L
 2022. Joey Bada$$ - 2000
 2022. Lupe Fiasco - Drill Music in Zion
-
+2022. Sampa the Great - As Above, So Below
  
 </pre>
