@@ -80,6 +80,7 @@ Script
 * https://opensenselabs.com/blog/articles/serverless-computing-drupal
 
 ### Digital Asset Manager
+* https://dri.es/the-evolution-of-acquia-product-strategy
 * https://www.drupal.org/project/dam
 * https://www.drupal.org/project/media_acquiadam
 * https://www.drupal.org/docs/contributed-modules/media-acquia-dam
