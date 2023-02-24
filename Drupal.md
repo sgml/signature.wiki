@@ -10,6 +10,7 @@
 * taxonomy module
 * dynamic page cache module
 * field ui module
+* drush
 
 ### Terminology
 * https://www.drupal.org/docs/core-modules-and-themes/core-modules
@@ -249,6 +250,7 @@ Script
 
 ### Console CLI
 * https://drupalconsole.com/
+* https://www.drupal.org/docs/develop/drush
 
 ### Boilerplate
 * https://www.enik.io/drupal/boilerplate/2019/08/30/drupal-boilerplates.html
