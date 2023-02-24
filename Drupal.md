@@ -4,6 +4,8 @@
 * dependencies composer d7 d8 development project site:drupal.org
 
 ### Terminology
+* https://www.drupal.org/docs/core-modules-and-themes/core-modules
+* https://www.drupal.org/docs/8/core/modules/rest
 * https://www.drupal.org/docs/7/understanding-drupal/glossary
 * https://www.drupal.org/docs/drupal-apis/entity-api/bundles
 * https://www.drupal.org/docs/user_guide/en/structure-taxonomy.html
@@ -93,6 +95,10 @@ Script
 * https://www.drupal.org/project/media_acquiadam
 * https://www.drupal.org/docs/contributed-modules/media-acquia-dam
 * https://docs.acquia.com/dam/integrate/drupal/
+
+### Forum
+* https://www.drupal.org/project/forum
+* https://api.drupal.org/api/drupal/core%21modules%21forum%21forum.module/9.x
 
 ### Fundraising
 * https://www.drupal.org/association/sustain-da-covid-19
