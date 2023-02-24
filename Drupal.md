@@ -3,6 +3,14 @@
 * title:faq site:www.drupal.org
 * dependencies composer d7 d8 development project site:drupal.org
 
+### Core
+* node module
+* dblog module
+* search module 
+* taxonomy module
+* dynamic page cache module
+* field ui module
+
 ### Terminology
 * https://www.drupal.org/docs/core-modules-and-themes/core-modules
 * https://www.drupal.org/docs/8/core/modules/rest
@@ -15,8 +23,7 @@
 ### Changelog
 * https://api.drupal.org/api/drupal/core%21CHANGELOG.txt/8.2.x
 * https://www.drupal.org/to-be-migrated
-* https://www.drupal.org/community/contributor-guide/task/write-a-change-record-for-a-drupal-core-issue
-* 
+* https://www.drupal.org/community/contributor-guide/task/write-a-change-record-for-a-drupal-core-issue 
 
 ### Deprecated Things / Breaking Changes
 * https://www.drupal.org/docs/understanding-drupal/how-drupal-9-was-made-and-what-is-included/how-and-why-we-deprecated-code
@@ -146,6 +153,7 @@ Script
 * https://becominghuman.ai/how-to-integrate-ai-into-your-drupal-website-the-easy-way-7-drupal-8-ai-modules-at-hand-e84ded415fc4
 
 ### Type System
+* https://www.drupal.org/docs/7/nodes-content-types-and-fields/working-with-content-types-and-fields-drupal-7-and-later
 * https://www.drupal.org/docs/drupal-apis/entity-api/introduction-to-entity-api-in-drupal-8
 * https://www.drupal.org/docs/drupal-apis/entity-api
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Entity%21entity.api.php/group/entity_api/
