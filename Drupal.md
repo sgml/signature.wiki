@@ -476,10 +476,12 @@ Script
 * https://api.drupal.org/api/drupal/core%21modules%21rdf%21rdf.module/function/rdf_rdfa_attributes/8.1.x
 
 ### Example Domains
+* https://trends.builtwith.com/websitelist/Drupal-9
 * https://trends.builtwith.com/websitelist/Drupal-8
 * https://www.drupal.org/case-study/digital-democracy-redesign-drupal-8
 * https://www.drupal.org/case-study/turner-broadcasting-general-entertainment-multi-site
 * https://www.drupal.org/case-study/wwe-community
+* https://www.drupal.org/case-study/the-digital-transformation-of-londongovuk
 * https://www.drupal.org/project/openy
 * https://www.drupal.org/project/examples
 * http://www.drupalmedia.org/
