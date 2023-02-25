@@ -545,6 +545,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Form CSS
 1. https://www.ebay.com/sch/ebayadvsearch
 
+## Simplest Example of Overengineered CSS
+1. https://automatedinsights.com/customer-stories/associated-press/
+
 ## Simplest Form API
 1. https://xmpp.org/extensions/xep-0004.html
 
