@@ -373,6 +373,12 @@ Script
 * https://www.drupal.org/docs/develop/standards/css/css-architecture-for-drupal-8
 * https://www.drupal.org/docs/7/creating-accessible-themes/specifying-colors-and-contrast-for-accessibility
 
+### NPM + Decoupled Drupal
+* https://www.drupal.org/docs/8/themes/bs-base/misc/node-package-managment
+* https://events.drupal.org/prague2022/sessions/drupal-state-and-need-javascript-sdk
+* https://www.govwebworks.com/2020/02/11/how-to-simplify-drupal-builds-with-yarn-and-webpack/
+* https://www.npmjs.com/package/nuxtjs-drupal-ce
+
 ### Views RSS
 * https://yalesites.yale.edu/module-tutorials/views-rss
 * https://www.group42.ca/drupal_6_rss_omnibus
