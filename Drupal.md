@@ -105,6 +105,8 @@ Script
 ### User Login
 * https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Form%21UserLoginForm.php/10.x
 * https://www.drupal.org/docs/8/core/modules/user
+* https://www.drupal.org/docs/contributed-modules/api-authentication/jwt-authentication
+* https://www.drupal.org/project/jwt/ecosystem
 
 ### Redirects
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Action%21Plugin%21Action%21GotoAction.php/class/GotoAction/10
