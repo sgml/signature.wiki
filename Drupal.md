@@ -54,6 +54,7 @@
 ### JavaScript APIs
 * https://www.drupal.org/docs/drupal-apis/javascript-api/javascript-api-overview
 * https://www.drupal.org/docs/drupal-apis/javascript-api/ajax-forms
+* https://www.drupal.org/docs/contributed-modules/webform/webform-add-ons
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/ajax/10
 * https://api.drupal.org/api/drupal/core%21modules%21jsonapi%21jsonapi.api.php/group/jsonapi_architecture/10
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Component%21Serialization%21Json.php/class/Json/10
@@ -128,10 +129,10 @@ Script
 
 ### Projects
 * https://www.drupal.org/association/faq
+* https://www.drupal.org/project/custom_elements
 * https://www.drupal.org/project/uswds
 * https://www.drupal.org/project/noscript_tag
 * https://www.drupal.org/project/social_api
-* https://www.drupal.org/docs/contributed-modules/webform/webform-add-ons
 * https://www.drupal.org/docs/8/core/modules/search/overview
 * https://www.drupal.org/docs/8/core/modules/book/overview
 * https://www.drupal.org/core/gates
@@ -378,6 +379,8 @@ Script
 * https://events.drupal.org/prague2022/sessions/drupal-state-and-need-javascript-sdk
 * https://www.govwebworks.com/2020/02/11/how-to-simplify-drupal-builds-with-yarn-and-webpack/
 * https://www.npmjs.com/package/nuxtjs-drupal-ce
+* https://github.com/contentacms/contenta_vue_nuxt
+* https://drunomics.com/en/blog/nuxtjs-frontend-framework-decoupled-drupal-custom-elements
 
 ### Views RSS
 * https://yalesites.yale.edu/module-tutorials/views-rss
