@@ -195,7 +195,15 @@ Script
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/typed_data/8.8.x
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/utility/8.8.x
 
-## Symfony Plugins vs Events vs Tagged Services
+### Fields/Twig Templates
+* https://www.drupal.org/docs/contributed-modules/twig-tweak-2x/cheat-sheet
+* https://drupalize.me/guide/theming-cheat-sheet
+* https://gist.github.com/AnneTee/30e9de4f9fcb9eff603c7c3d90e75fb7
+* https://sarahcodes.medium.com/getting-drupal-8-field-values-in-twig-22b80cb609bd
+* https://drupalize.me/guide/theming-cheat-sheet
+* https://www.specbee.com/blogs/twig-tweak-in-drupal-9-functions-and-filters
+
+### Symfony Plugins vs Events vs Tagged Services
 * https://www.drupal.org/docs/8/api/plugin-api/why-plugins
 * https://x-team.com/blog/drupal-8-core-events/
 * https://www.drupal.org/docs/contributed-modules/rules-essentials/for-developers/events
@@ -367,6 +375,11 @@ Script
 ### Views RSS
 * https://yalesites.yale.edu/module-tutorials/views-rss
 * https://www.group42.ca/drupal_6_rss_omnibus
+
+### Tutorials
+* https://www.drupal.org/docs/creating-custom-modules/step-by-step-tutorial-hello-world
+* https://www.drupal.org/docs/develop/managing-a-drupalorg-theme-module-or-distribution-project
+* https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=extend-custom-module-development-creating-module-skeleton
 * https://cheekymonkeymedia.ca/blog/drupal-checklist-every-developer-needs
 
 ### Endpoints
@@ -441,8 +454,13 @@ Script
 * https://www.slideshare.net/AcquiaInc/entities-101-understanding-data-structures-in-drupal
 
 ### Event Handling
+* https://www.drupal.org/docs/creating-modules/subscribe-to-and-dispatch-events
 * https://www.drupal.org/docs/8/cron-automated-tasks/cron-automated-tasks-overview
 * https://www.drupal.org/docs/8/creating-custom-modules/understanding-hooks
+
+### Error Handling
+* https://www.drupal.org/docs/contributed-modules/customerror
+* https://www.drupal.org/docs/8/api/database-api/error-handling
 
 ### Exception Handling
 * https://api.drupal.org/api/drupal/8.8.x/search/exception?object_type=interface&sort_by=title_length&sort_order=ASC
