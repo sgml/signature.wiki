@@ -736,6 +736,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://wiki.base22.com/btg/how-to-setup-spring-mvc-in-a-web-app-fast-47513699.html
 * https://blogs.msdn.microsoft.com/allthingscontainer/2016/08/25/building-a-java-based-restful-service-to-run-in-dcos/
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/java-tomcat-platform-directorystructure.html
+* https://help.liferay.com/hc/en-us/articles/360028726992-Headless-REST-APIs
 * https://www.sitepoint.com/jetty-60-to-provide-new-architecture-for-ajax-apps/
 * https://docs.microsoft.com/ja-jp/previous-versions/technical-document/dd297652(v=msdn.10)
 * https://cloud.google.com/appengine/docs/flexible/java/configuring-the-web-xml-deployment-descriptor
