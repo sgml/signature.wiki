@@ -10,6 +10,7 @@
 * taxonomy module
 * dynamic page cache module
 * field ui module
+* user module
 * drush
 
 ### Terminology
@@ -58,6 +59,10 @@
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Component%21Serialization%21Json.php/class/Json/10
 * https://www.drupal.org/project/drupal/issues/3238507
 
+### PHP API
+* https://api.drupal.org/api/examples/
+* https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Form%21UserLoginForm.php/
+
 ### Graceful Degradation
 Script
 ### Low code
@@ -97,6 +102,14 @@ Script
 * https://api.drupal.org/api/drupal/core%21modules%21system%21tests%21modules%21form_test%21src%21StackMiddleware%21FormTestMiddleware.php/class/FormTestMiddleware/
 * https://api.drupal.org/api/drupal/core%21modules%21ban%21ban.services.yml/service/ban.middleware/
 
+### User Login
+* https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Form%21UserLoginForm.php/10.x
+* https://www.drupal.org/docs/8/core/modules/user
+
+### Redirects
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Action%21Plugin%21Action%21GotoAction.php/class/GotoAction/10
+* https://api.drupal.org/api/drupal/core%21includes%21install.inc/function/install_goto/10 
+
 ### Digital Asset Manager
 * https://dri.es/the-evolution-of-acquia-product-strategy
 * https://www.drupal.org/project/dam
@@ -114,6 +127,7 @@ Script
 ### Projects
 * https://www.drupal.org/association/faq
 * https://www.drupal.org/project/noscript_tag
+* https://www.drupal.org/project/social_api
 * https://www.drupal.org/docs/contributed-modules/webform/webform-add-ons
 * https://www.drupal.org/docs/8/core/modules/search/overview
 * https://www.drupal.org/docs/8/core/modules/book/overview
