@@ -132,6 +132,9 @@ Script
 * https://www.drupal.org/project/custom_elements
 * https://www.drupal.org/project/uswds
 * https://www.drupal.org/project/noscript_tag
+* https://www.drupal.org/project/entity_print
+* https://www.drupal.org/project/views_pdf
+* https://www.drupal.org/project/material_base/
 * https://www.drupal.org/project/seckit
 * https://www.drupal.org/project/social_api
 * https://www.drupal.org/docs/8/core/modules/search/overview
@@ -369,12 +372,14 @@ Script
 
 ### Theming
 * https://groups.drupal.org/usability
+* https://www.cloudways.com/blog/create-responsive-drupal-theme-with-bootstrap/
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/10
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/theme_render/8.0.x
 * https://www.drupal.org/docs/8/theming/twig/twig-best-practices-preprocess-functions-and-templates
 * https://www.drupal.org/docs/develop/standards/css/css-architecture-for-drupal-8
 * https://www.drupal.org/docs/7/creating-accessible-themes/specifying-colors-and-contrast-for-accessibility
+* https://api.drupal.org/api/drupal/core%21misc%21print.css/10.x
 
 ### NPM + Decoupled Drupal
 * https://www.drupal.org/docs/8/themes/bs-base/misc/node-package-managment
