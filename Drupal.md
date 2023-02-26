@@ -169,8 +169,7 @@ Script
 * https://www.drupal.org/project/mediawiki_api
 * https://www.drupal.org/project/indeed_search
 * https://www.drupal.org/project/config_ignore
-* https://opensenselabs.com/blog/articles/machine-learning-drupal
-* https://becominghuman.ai/how-to-integrate-ai-into-your-drupal-website-the-easy-way-7-drupal-8-ai-modules-at-hand-e84ded415fc4
+* https://www.drupal.org/project/jsonp_sparql
 
 ### Type System
 * https://www.drupal.org/docs/7/nodes-content-types-and-fields/working-with-content-types-and-fields-drupal-7-and-later
@@ -312,6 +311,8 @@ Script
 * https://www.drupal.org/project/domain
 * https://www.drupal.org/project/domain_wise_aggregation
 * https://www.drupal.org/project/cms_content_sync
+* https://opensenselabs.com/blog/articles/machine-learning-drupal
+* https://becominghuman.ai/how-to-integrate-ai-into-your-drupal-website-the-easy-way-7-drupal-8-ai-modules-at-hand-e84ded415fc4
 
 #### Opportunities to Contrib
 * https://www.drupal.org/specbee
