@@ -373,6 +373,8 @@ Script
 ### Theming
 * https://groups.drupal.org/usability
 * https://www.cloudways.com/blog/create-responsive-drupal-theme-with-bootstrap/
+* https://tomswebstuff.com/blog/super-fast-drupal-theme-development-tailwindcss
+* https://www.exemplifi.io/insights/creating-a-robust-tailwindcss-pipeline-for-custom-drupal-theme
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/10
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/theme_render/8.0.x
