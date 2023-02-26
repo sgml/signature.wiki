@@ -418,6 +418,7 @@ Script
 * https://www.drupal.org/docs/security-in-drupal/writing-secure-code-for-drupal
 * https://www.drupal.org/drupalorg/docs/build/drupalorg-bug-bounty-program
 * https://www.drupal.org/drupal-security-team
+* https://acquia.my.site.com/s/article/360004119254-How-To-enable-HSTS-for-your-Drupal-site
 * https://unit42.paloaltonetworks.com/unit42-exploit-wild-drupalgeddon2-analysis-cve-2018-7600/
 * https://pnwdrupalsummit.org/sites/default/files/slides/Site-Security-In-Drupal-8-PNWDS-2015.pdf
 * https://files.ripstech.com/slides/The_Security_State_of_Open_Source_PHP_Applications.pdf
