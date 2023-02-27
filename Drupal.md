@@ -106,6 +106,7 @@ Script
 * https://jolicode.com/blog/rate-limit-your-symfony-apis
 
 #### Dependency Injection
+* https://www.drupal.org/project/plugin_constructor_factory
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21DrupalKernel.php/class/DrupalKernel/9.3.x
 * https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Plugin!Discovery!ContainerDeriverInterface.php/interface/ContainerDeriverInterface/8.2.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21DependencyInjection%21ContainerInjectionInterface.php/interface/ContainerInjectionInterface/9.3.x
