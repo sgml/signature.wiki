@@ -9,6 +9,7 @@
 * search module 
 * taxonomy module
 * dynamic page cache module
+* contact module
 * field ui module
 * user module
 * drush
@@ -104,9 +105,10 @@ Script
 * https://api.drupal.org/api/drupal/core%21modules%21system%21tests%21modules%21form_test%21src%21StackMiddleware%21FormTestMiddleware.php/class/FormTestMiddleware/
 * https://api.drupal.org/api/drupal/core%21modules%21ban%21ban.services.yml/service/ban.middleware/
 
-### User Login
+### User Auth/Notifications
 * https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Form%21UserLoginForm.php/10.x
 * https://www.drupal.org/docs/8/core/modules/user
+* https://www.drupal.org/docs/8/core/modules/contact/overview
 * https://www.drupal.org/docs/contributed-modules/api-authentication/jwt-authentication
 * https://www.drupal.org/project/jwt/ecosystem
 
