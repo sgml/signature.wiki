@@ -711,6 +711,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Online Training
 1. https://www.section508.gov/training
 1. https://www.internetsociety.org/deploy360/ipv6/training/
+1. https://theamm.org/
 
 ## Simplest Color Scheme
 1. https://amp.dev/documentation/examples/style-layout/dark_mode_toggle/?format=websites
@@ -1235,6 +1236,9 @@ Hypertext Application Language (HAL)
 * https://theathleteshub.org/feed/
 * https://fadeawayworld.net/nba-2k
 * https://www.eurohoops.net/feed/
+* https://www.opencourt-basketball.org/feed/
+* https://sport-net.org/feed/
+
 
 ## Simplest Trivia Site
 * https://dailyrapfacts.com/dictionary/
