@@ -5,6 +5,10 @@
 
 >The seal shall be restored as clay, and shall stand as a garment
 
+>And thou hast made a flower of pure gold, and hast opened on it -- openings of a signet -- 'Holy to Jehovah;'
+
+>You were the seal of full measure, full of wisdom, and perfect in beauty
+
 >The spirit is indeed willing, but the body is weak
 
 >Bend your ear and hear the words of the wise and apply your heart to knowledge. Because they are sweet, keep them in your gut, and they will form together upon your lips.
