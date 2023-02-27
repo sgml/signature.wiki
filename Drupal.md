@@ -94,6 +94,7 @@ Script
 * https://www.drupal.org/files/symfony2-form-vs-drupal-form-api.pdf
 * https://bref.sh/docs/frameworks/symfony.html
 * https://opensenselabs.com/blog/articles/serverless-computing-drupal
+* https://jolicode.com/blog/rate-limit-your-symfony-apis
 
 ## Middleware
 * https://www.drupal.org/docs/8/api/middleware-api/overview
