@@ -60,6 +60,9 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 ### PSU
 * https://www.microcenter.com/search/search_results.aspx?Ntt=evga
 
+### USB-C Chargers
+* https://www.gamestop.com/electronics/tablets/accessories/car-accessories/products/fast-charge-usb-c-car-charger-18w/277447.html
+
 ### Wholesalers
 
 * https://www.overstock.com/Electronics/INSTEN-Retractable-Stylus-for-Nintendo-3DS-XL-Pack-of-5/7440896/product.html?refccid=PCIOSLC7A3V3F7SIFWVOQEG3PA&searchidx=1&kwds=3ds%20nintendo&rfmt=
@@ -67,6 +70,10 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 ### Case
 
 * Raidmax P805 ATX
+
+### Soundbar
+
+* https://www.gamestop.com/electronics/audio/home-audio/soundbars/products/gamestop-gaming-soundbar-with-rgb-led-usb-powered-with-aux-and-bluetooth/332823.html
 
 ## NFT
 
