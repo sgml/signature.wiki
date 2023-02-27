@@ -1,6 +1,10 @@
 ## Core Work
 >his power in the muscles of his belly
 
+>Set Me as a seal on your arm
+
+>The seal shall be restored as clay, and shall stand as a garment
+
 >The spirit is indeed willing, but the body is weak
 
 >Bend your ear and hear the words of the wise and apply your heart to knowledge. Because they are sweet, keep them in your gut, and they will form together upon your lips.
