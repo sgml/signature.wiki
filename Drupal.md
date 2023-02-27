@@ -46,6 +46,7 @@
 * https://www.drupal.org/psa-2022-02-23
 * https://www.acquia.com/blog/acquia-extends-commercial-support-drupal-7-until-2025
 * https://support-acquia.force.com/s/article/360034121053-Drupal-7-x-Extended-Support
+* https://events.drupal.org/global2020/sessions/d7-d8-end-life%E2%80%94what-does-it-mean-what-are-my-options
 
 ### Blog
 * https://www.drupal.org/about/core/blog
@@ -60,10 +61,15 @@
 * https://api.drupal.org/api/drupal/core%21modules%21jsonapi%21jsonapi.api.php/group/jsonapi_architecture/10
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Component%21Serialization%21Json.php/class/Json/10
 * https://www.drupal.org/project/drupal/issues/3238507
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21EventSubscriber%21AjaxResponseSubscriber.php/8.2.x
 
 ### PHP API
 * https://api.drupal.org/api/examples/
-* https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Form%21UserLoginForm.php/
+* https://api.drupal.org/api/drupal/classes/9.3.x
+* https://api.drupal.org/api/drupal/core%21modules%21jsonapi%21src%21Controller%21EntityResource.php/function/EntityResource%3A%3Adeserialize/9.2.x 
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Component%21Datetime%21Time.php/class/Time/9.4.x
+* https://events.drupal.org/baltimore2017/sessions/drupal-8-request-http-response
 
 ### Graceful Degradation
 Script
@@ -92,10 +98,26 @@ Script
 * https://www.drupal.org/psa-2020-06-24
 
 ### Symfony
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal.php/class/Drupal/10.x
+* https://events.drupal.org/dublin2016/sessions/robo-php-task-runner
 * https://www.drupal.org/files/symfony2-form-vs-drupal-form-api.pdf
 * https://bref.sh/docs/frameworks/symfony.html
 * https://opensenselabs.com/blog/articles/serverless-computing-drupal
 * https://jolicode.com/blog/rate-limit-your-symfony-apis
+
+#### Dependency Injection
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21DrupalKernel.php/class/DrupalKernel/9.3.x
+* https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Plugin!Discovery!ContainerDeriverInterface.php/interface/ContainerDeriverInterface/8.2.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21DependencyInjection%21ContainerInjectionInterface.php/interface/ContainerInjectionInterface/9.3.x
+* https://events.drupal.org/dublin2016/sessions/mastering-dependency-injection-d8
+* https://api.drupal.org/api/drupal/core%21core.api.php/group/container/9.3.x
+
+## Services
+* https://api.drupal.org/api/drupal/core!core.api.php/group/container/8.2.x
+* https://api.drupal.org/api/drupal/services/9.2.x
+
+## Controllers
+* https://api.drupal.org/api/drupal/core%21modules%21system%21src%21FileDownloadController.php/function/FileDownloadController%3A%3Adownload/10.0.x
 
 ## Middleware
 * https://www.drupal.org/docs/8/api/middleware-api/overview
@@ -111,6 +133,9 @@ Script
 * https://www.drupal.org/docs/8/core/modules/contact/overview
 * https://www.drupal.org/docs/contributed-modules/api-authentication/jwt-authentication
 * https://www.drupal.org/project/jwt/ecosystem
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Session%21AccountProxy.php/8.9.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Session%21SessionManager.php/class/SessionManager/8.2.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21EventSubscriber%21AuthenticationSubscriber.php/8.6.x
 
 ### Redirects
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Action%21Plugin%21Action%21GotoAction.php/class/GotoAction/10
@@ -343,6 +368,10 @@ Script
 * https://www.drupal.org/project/migrate_source_yaml
 * https://www.drupal.org/project/composer
 
+### Configuration
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Config%21Config.php/class/Config/10
+* https://api.drupal.org/api/drupal/core%21themes%21stable9%21templates%21navigation%21menu.html.twig/9.3.x
+
 ### Deployment
 * https://www.drupal.org/docs/user_guide/en/config-overview.html
 * http://www.aegirproject.org
@@ -365,13 +394,15 @@ Script
 * https://github.com/lando/lando
 
 ### Routing
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/10.x
 * https://www.drupal.org/project/limit_domain_access_by_role
 * https://www.drupal.org/project/login_switch
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
 * https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8
-* https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
 * https://www.drupal.org/docs/8/api/cache-api/cache-tags
 * https://dev.acquia.com/blog/coding-with-cache-tags-in-drupal-8/13/09/2018/19851
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21RoutePreloader.php/9.4.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21AccessAwareRouterInterface.php/interface/AccessAwareRouterInterface/8.1.x
 
 ### Theming
 * https://groups.drupal.org/usability
@@ -379,8 +410,7 @@ Script
 * https://tomswebstuff.com/blog/super-fast-drupal-theme-development-tailwindcss
 * https://www.exemplifi.io/insights/creating-a-robust-tailwindcss-pipeline-for-custom-drupal-theme
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/10
-* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/themeable/8.7.x
-* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/theme_render/8.0.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/group/theme_render/9.3.x
 * https://www.drupal.org/docs/8/theming/twig/twig-best-practices-preprocess-functions-and-templates
 * https://www.drupal.org/docs/develop/standards/css/css-architecture-for-drupal-8
 * https://www.drupal.org/docs/7/creating-accessible-themes/specifying-colors-and-contrast-for-accessibility
@@ -482,6 +512,8 @@ Script
 * https://www.drupal.org/docs/8/creating-custom-modules/understanding-hooks
 
 ### Error Handling
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21EventSubscriber%21ExceptionLoggingSubscriber.php/class/ExceptionLoggingSubscriber/8.2.x
+* https://www.drupal.org/project/csv_serialization/issues/3327819
 * https://www.drupal.org/docs/contributed-modules/customerror
 * https://www.drupal.org/docs/8/api/database-api/error-handling
 
