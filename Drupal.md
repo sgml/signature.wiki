@@ -271,6 +271,7 @@ Script
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21Element%21HtmlTag.php/function/HtmlTag%3A%3ApreRenderHtmlTag/9.0.x
 * https://www.drupal.org/docs/8/api/render-api/cacheability-of-render-arrays
 * https://www.drupal.org/project/drupal/issues/2225765
+* https://www.drupal.org/docs/contributed-modules/markdown/parsers/render-strategy
 
 ### Migration
 * https://pantheon.io/docs/drupal-9
