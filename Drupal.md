@@ -161,6 +161,7 @@ Script
 * https://www.drupal.org/association/faq
 * https://www.drupal.org/project/custom_elements
 * https://www.drupal.org/project/uswds
+* https://www.drupal.org/project/restui
 * https://www.drupal.org/project/noscript_tag
 * https://www.drupal.org/project/entity_print
 * https://www.drupal.org/project/views_pdf
