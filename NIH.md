@@ -4,6 +4,20 @@
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4897076/
 * https://www.ncbi.nlm.nih.gov/pubmed/21859351
 
+## pushups
+>This study found that push-up capacity was inversely associated with 10-year risk of CVD events among men aged 21 to 66 years. Thus, push-up capacity, a simple, no-cost measure, may provide a surrogate estimate of functional status among middle-aged men. Participants able to perform 11 or more push-ups at baseline had significantly reduced risk of subsequent CVD events
+>The results from this quality improvement initiative suggest that one-minute of daily functional exercise prescribed to older adult patients by their PCP was well-accepted with, few adverse events clearly related to the exercises program, had a good rate of adoption and 24-week adherence, and led to significant changes in 30 s push-up and squat performance. 
+
+* https://pubmed.ncbi.nlm.nih.gov/31767008/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6876100/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6533096/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6484614/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7820134/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3496010/
+* https://pubmed.ncbi.nlm.nih.gov/36497832/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8237336/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6484614/
+
 ## ebola
 * https://www.niaid.nih.gov/diseases-conditions/ebola-vaccines
 * https://www.statnews.com/2020/01/07/inside-story-scientists-produced-world-first-ebola-vaccine/
