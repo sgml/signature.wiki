@@ -70,6 +70,7 @@
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Component%21Datetime%21Time.php/class/Time/9.4.x
 * https://events.drupal.org/baltimore2017/sessions/drupal-8-request-http-response
+* https://api.drupal.org/api/drupal/core%21modules%21filter%21src%21Plugin%21FilterBase.php/class/FilterBase/9.0.x
 
 ### Graceful Degradation
 Script
@@ -311,6 +312,15 @@ Script
 * https://drupalconsole.com/
 * https://www.drupal.org/docs/develop/drush
 
+### Static Site Generation
+* https://tome.fyi/
+* https://badzilla.co.uk/Drupal8-Static
+* https://www.drupal.org/blog/how-to-decouple-drupal-in-2019
+* https://groups.drupal.org/search/site/jamstack
+
+## Offloading to serverless
+* https://www.tothenew.com/blog/how-to-use-aws-lambda-in-drupal/
+
 ### Boilerplate
 * https://www.enik.io/drupal/boilerplate/2019/08/30/drupal-boilerplates.html
 * https://github.com/docksal/boilerplate-drupal8
@@ -349,6 +359,7 @@ Script
 
 #### Opportunities to Contrib
 * https://www.drupal.org/specbee
+* https://www.drupal.org/project/markdown_exporter
 * https://www.drupal.org/project/microformats
 * https://www.drupal.org/project/activitypub
 * https://www.drupal.org/project/har
@@ -573,6 +584,7 @@ Script
 * https://www.drupal.org/case-study/turner-broadcasting-general-entertainment-multi-site
 * https://www.drupal.org/case-study/wwe-community
 * https://www.drupal.org/case-study/the-digital-transformation-of-londongovuk
+* https://www.drupal.org/case-study/magmutual-insurance-drupal-8-gatsby-redesign
 * https://www.drupal.org/project/openy
 * https://www.drupal.org/project/examples
 * http://www.drupalmedia.org/
