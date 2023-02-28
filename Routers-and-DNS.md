@@ -188,6 +188,23 @@ https://davidhamann.de/2017/09/27/vpn-connect-to-server-same-subnet/
 
 https://searchnetworking.techtarget.com/tip/Prevent-IP-address-conflicts-on-your-wireless-network-by-managing-DHCP-scopes
 
+## Gateways and NATs
+* https://portforward.com/nat-types/
+* https://www.mbreviews.com/how-to-change-nat-type/
+* https://support.xbox.com/en-US/help/hardware-network/connect-network/xbox-360-nat-error
+* https://support.xbox.com/en-US/help/hardware-network/connect-network/xbox-one-nat-error
+* https://openwrt.org/docs/guide-user/network/wan/dmz-based-bridge-mode
+* https://openwrt.org/docs/guide-user/network/switch_router_gateway_and_nat
+
+### Bridges, Access Points, and DMZ
+* https://www.dslreports.com/forum/r31600056-Vantage-Help-with-Arris-nvg443b-bridge-mode?search=%22Cascaded%20Router%22%20443b
+* https://www.cisco.com/c/en/us/support/docs/voice-unified-communications/spa8000-8-port-ip-telephony-gateway/108670-pqa-108670.html
+* https://nerdbacon.com/router-to-wireless-bridge/
+* https://nerdbacon.com/convert-router-to-bridge-v4/
+* https://www.tp-link.com/us/support/faq/717/
+* https://www.cnet.com/home/internet/how-to-turn-an-old-wi-fi-router-into-an-access-point/
+* https://lifehacker.com/how-to-extend-your-wi-fi-network-with-an-old-router-915783308
+
 ## VOIP + VPN
 
 https://support.ooma.com/home/advanced-connections-and-service-ports/
@@ -205,3 +222,7 @@ http://www.dslreports.com/faq/15643
 https://www.xfinity.com/networkmanagement
 
 * https://gilks.github.io/post/cisco-hostscan-bypass/
+
+## Glossary
+* https://www.computerhope.com/jargon/acronyms.htm
+* https://wiki.dd-wrt.com/wiki/index.php/Glossary
