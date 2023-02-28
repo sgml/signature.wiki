@@ -1657,6 +1657,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * Editing and transcribing audio content
 * Translating content from one language to another
 
+# Simplest Transcription Site
+* https://lyrics.az/
+
 # Simplest Financial Gauge
 * https://www.marketwatch.com/investing/index/vix
 * https://www.marketbeat.com/stocks/OTCMKTS/
