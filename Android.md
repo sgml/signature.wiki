@@ -38,6 +38,7 @@ Tao Te Ching+
 Text Fairy
 Tower of Hanoi
 VuDroid
+bookymcbookface
 
 ## On-Device Machine Learning / EdgeML
 * https://developers.google.com/learn/topics/on-device-ml
