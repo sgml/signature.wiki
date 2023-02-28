@@ -500,7 +500,6 @@ Script
 * https://www.drupal.org/project/drupal/issues/2985788
 * https://www.drupal.org/node/146843
 * https://docs.bitnami.com/bch/apps/drupal/configuration/configure-timezone/
-* https://www.lullabot.com/articles/the-simplest-path-to-a-drupal-local-environment
 * http://technomile.github.io/drupal/setup.html
 * https://www.drupal.org/docs/8/install
 * https://www.drupal.org/blog/three-ways-we-can-improve-drupals-evaluator-experience
@@ -661,13 +660,18 @@ Script
 * https://www.drupal.org/project/web_page_archive
 * https://www.drupal.org/forum/support/post-installation/2019-06-28/drupal-873-site-backup
 * https://www.drupal.org/pt-br/docs/user_guide/pt-br/install-dev-making.html
-* https://www.drupal.org/docs/develop/local-server-setup/linux-development-environments/set-up-a-local-development-drupal-0-9
 
-## Simplytest
+### Localhost
+* https://stephencross.com/2022/02/04/drupal-development-on-a-raspberry-pi/
+* https://opensource.com/article/22/12/ddev
+* https://www.drupal.org/docs/develop/local-server-setup/linux-development-environments/set-up-a-local-development-drupal-0-9
+* https://terracoders.com/blog/raspberry-pi-4-yes-you-can-use-it-web-development
+
+### Simplytest
 * https://simplytest.me/project/usajobs
 * https://www.drupal.org/project/commerce
 
-## Repos
+### Repos
 * https://git.drupalcode.org/project/usajobs/blob/HEAD/README.txt
 
 ## Wordpress vs Drupal
