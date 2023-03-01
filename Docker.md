@@ -202,6 +202,10 @@ https://docs.docker.com/config/daemon/
 
 https://docs.docker.com/engine/security/https/
 
+https://www.bennadel.com/blog/3419-from-noob-to-docker-on-digitalocean-with-nginx-node-js-datadog-logs-dogstatsd-and-letsencrypt-ssl-certificates.htm
+
+https://www.linkedin.com/pulse/use-apache-ssllets-encrypt-docker-leon-sczepansky/
+
 https://docs.docker.com/engine/reference/commandline/dockerd/
 
 http://dockerlabs.collabnix.com/beginners/components/daemon/
