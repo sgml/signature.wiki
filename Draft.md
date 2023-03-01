@@ -14,6 +14,7 @@
 * **Tyrese Haliburton**
 * **Shai Gilgeous-Alexander**
 
+* Derrick White
 * Kyle Lowry
 * Cameron Payne
 * Dennis Smith Jr.
@@ -52,8 +53,10 @@
 * **Anfernee Simmons**
 * **Jordan Clarkson**
 
+* Matisse Thybulle
+* Jalen Williams
+* Josh Hart
 * Gary Payton II
-* Derrick White
 * Kevin Huerter
 * Bogdan Bogdanovic
 * Austin Reaves
@@ -63,7 +66,6 @@
 * Hamidou Diallo
 * Josh Okogie
 * Tyrese Maxey
-* Matisse Thybulle
 * norman powell
 * evan fournier
 * jerami grant
@@ -78,8 +80,11 @@
 * **kris middleton**
 * **OG Anunoby**
 * **Bojan Bogdanovic**
+* **Scottie Barnes**
 
 * Franz Wagner
+* Herb Jones
+* Harrison Barnes
 * Royce O'neal
 * Dyson Daniels
 * Dorian Finney-Smith
@@ -98,7 +103,6 @@
 * **Giannis Antetokounmpo**
 * **Kyle Kuzma**
 * **Draymond Green**
-* **Scottie Barnes**
 * **Jaren Jackson Jr.**
 * **Domantas Sabonis**
 * **Pascal Siakam**
