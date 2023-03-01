@@ -36,7 +36,7 @@
 * https://www.drupal.org/list-changes/drupal/published?keywords_description=&to_branch=10.0.x
 * https://www.drupal.org/list-changes/drupal/published?keywords_description=&to_branch=11.0.x
 
-### Migration Tools
+### API Tools
 * https://www.drupal.org/docs/drupal-apis/migrate-api/migrate-destination-plugins-examples/migrating-configuration
 * https://www.drupal.org/docs/drupal-apis/migrate-api/executing-migrations
 * https://www.drupal.org/docs/contributed-modules/migration-tools/migrate-process-plugin-recipes
@@ -275,7 +275,7 @@ Script
 * https://www.drupal.org/project/drupal/issues/2225765
 * https://www.drupal.org/docs/contributed-modules/markdown/parsers/render-strategy
 
-### Migration
+### Migration/Upgrading
 * https://pantheon.io/docs/drupal-9
 * https://pantheon.io/blog/announcing-more-modern-approach-drupal-9
 * https://www.jeffgeerling.com/blog/2019/drupal-8-successes-and-failures
@@ -571,9 +571,15 @@ Script
 ### Certification
 * https://www.acquia.com/customer-success/learning-services/acquia-certification-program
 
-### Industry
+### Industry Boards
 * https://createdbycocoon.com/post/drupal-jobs-and-careers
+* https://www.drupal.org/association/careers
+* https://groups.drupal.org/consulting-and-business
+
+### Consultants
+* https://www.drupalanswers.com/
 * https://www.drupal.org/systemseed
+* https://www.linkedin.com/company/drupal-partners/
 
 ### Standards Compliance
 * https://www.drupal.org/docs/develop/standards/api-documentation-and-comment-standards
@@ -660,12 +666,13 @@ Script
 * https://www.webdevelopmentgroup.com/2018/11/top-ranked-drupal-websites/
 * https://medium.com/civicactions/silence-is-not-an-option-helping-doctors-without-borders-speak-up-for-vulnerable-humans-7bf5940a19cd
 
-### Export
+### Export/Backup
 * https://api.drupal.org/api/drupal/core%21modules%21migrate%21migrate.api.php/group/migration/10
 * https://www.drupal.org/project/views_data_export
 * https://www.drupal.org/project/web_page_archive
 * https://www.drupal.org/forum/support/post-installation/2019-06-28/drupal-873-site-backup
 * https://www.drupal.org/pt-br/docs/user_guide/pt-br/install-dev-making.html
+* https://groups.drupal.org/search/site/csv?solrsort=ds_created%20desc
 
 ### Localhost
 * https://stephencross.com/2022/02/04/drupal-development-on-a-raspberry-pi/
