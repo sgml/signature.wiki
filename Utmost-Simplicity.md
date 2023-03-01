@@ -858,6 +858,7 @@ END {
 1. PDF-based browser tooling (Printable View Component, Print to PDF); give away ad-free tool: https://alldocs.app/about; advertise your paid tools: https://twitter.com/_ueberdosis
 1. Silhouette as a Free Service: https://www.fotor.com/features/silhouette-maker/; 1. Bulk Silhouette as a Paid Service: https://unix.stackexchange.com/questions/282561/silhouette-from-an-image
 1. Silhouette Artist: https://en.wikipedia.org/wiki/Moses_Williams_(artist)
+1. Silhouette+Braille 3D Stickers: https://files.eric.ed.gov/fulltext/EJ1247154.pdf
 1. Emoji Table as a Search Engine: https://commons.wikimedia.org/wiki/Emoji/Table
 1. Regional Music Advertiser: https://hiphopafrican.com/
 1. Regional Fashion: https://glamofficial.wordpress.com/
