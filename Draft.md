@@ -52,9 +52,10 @@
 * Derrick White
 * Kevin Huerter
 * Bogdan Bogdanovic
+* Austin Reaves
+* Grayson Allen
 * Eric Gordon
 * Seth Curry
-* Bogdan Bogdanovic
 * Hamidou Diallo
 * Josh Okogie
 * Tyrese Maxey
@@ -74,6 +75,7 @@
 * **OG Anunoby**
 * **Bojan Bogdanovic**
 
+* Franz Wagner
 * Royce O'neal
 * Dyson Daniels
 * Dorian Finney-Smith
