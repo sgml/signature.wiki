@@ -372,7 +372,13 @@ Script
 * https://www.drupal.org/project/webp
 * https://www.drupal.org/project/l10n_tools
 * https://github.com/drupal-composer/drupal-l10n
-* https://www.drupal.org/docs/develop/git/using-git-to-contribute-to-drupal/creating-issue-forks-and-merge-requests
+
+### Importing/Exporting to/from Wordpress
+* https://www.drupal.org/project/migrate_plus/issues/3060320
+* https://www.drupal.org/project/wordpress_migrate/issues/3123393
+* https://www.drupalpartners.com/blog/why-how-migrate-wordpress-drupal-steps-and-advantages-wordpress-drupal-migration
+* https://www.o8.agency/blog/wordpress-drupal-migration-how-and-why
+* https://kinsta.com/blog/drupal-to-wordpress/
 
 ### Symfony Customization
 * https://www.drupal.org/project/opigno_lms/issues/3080457
