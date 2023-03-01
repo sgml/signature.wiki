@@ -11,14 +11,17 @@
 * **James Harden**
 * **D'angelo Russell**
 * **Dejounte Murray**
+* **Tyrese Haliburton**
+* **Shai Gilgeous-Alexander**
 
+* Kyle Lowry
 * Cameron Payne
+* Dennis Smith Jr.
+* Jose Alvarado
 * Killian Hayes
+* Gabe Vincent
 * Russell Westbrook
 * Ricky Rubio
-* Tyrese Haliburton
-* Kyle Lowry
-* Shai Gilgeous-Alexander
 * darius garland
 * monte morris
 * jrue holiday
@@ -26,7 +29,6 @@
 * lonzo ball  
 * dennis schroder
 * reggie jackson
-* jordan clarkson
 * cade cunningham 
 * malcolm brogdon 
 * spencer dinwiddie 
@@ -36,17 +38,19 @@
 
 
 ### SG
-* **desmond bane**
-* **klay thompson**
-* **cam johnson**
-* **jaylen brown**
+* **Desmond Bane**
+* **Tyler Herro**
+* **Klay Thompson**
+* **Cam Johnson**
+* **Jaylen Brown**
 * **Herbert Jones**
 * **Bradley Beal**
 * **Kelly Oubre Jr**
-* **devin vassel**
+* **Devin Vassel**
 * **Buddy Hield**
 * **Jordan Poole**
 * **Anfernee Simmons**
+* **Jordan Clarkson**
 
 * Gary Payton II
 * Derrick White
