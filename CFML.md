@@ -27,6 +27,12 @@
 * https://fuseless.org/
 * https://www.rasia.io/blog/your-cfml-engine-is-a-java-servlet.html
 
+## Docker
+* https://www.bennadel.com/blog/4143-securing-coldfusion-scheduled-tasks-in-a-docker-container-using-lucee-cfml-5-3-8-206.htm
+* https://gist.github.com/bennadel/1c4aca56c6e0d8e7e34381a23b4f06b2
+* https://www.carehart.org/presentations/Getting%20Started%20With%20CF's%20Docker%20Images-CFSummit%202019.pdf
+* http://www.ccfug.org/sites/ccfug/assets/File/presentations/CF%20apps%20to%20dev%20to%20production%20with%20CommandBox%20CFConfig%20Docker.pdf
+
 ## Deployment
 * https://docs.lucee.org/guides/Various/deploy-AWSElasticBeanstalk.html
 * https://docs.aws.amazon.com/cloud9/latest/user-guide/sample-java.html
