@@ -1096,6 +1096,11 @@ h1,h2,h3,h4,h5,h6 {
 ## Simplest Advertising Model
 * https://www.xml.com
 
+## Simplest SEO
+* ... for dummies
+* you think you know ...
+* are you smarter ...
+
 ## Simplest Custom Search with Advertising
 * www.kingjamesbibleonline.org/search-all.php?q=ashera
 
