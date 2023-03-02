@@ -119,6 +119,8 @@
 
 >Another of His signs is this: you see the earth lying desolate, but when We send water down on to it, it stirs and grows. He who gives it life will certainly give life to the dead. He has power over everything.
 
+>Sow in righteousness in your own interest, reap in gracious love, break up your own unprepared ground
+
 ## Focus
 >She gathers her strength around her
 
@@ -189,6 +191,7 @@
 >When the day's cool breeze comes up and the shadows lengthen, I will get myself to the mountain of myrrh, to the hill of frankincense
 
 >And make a fragrant blend of incense, the work of a perfumer. It is to be salted and pure and sacred
+
 
 ## Stretching
 
