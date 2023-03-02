@@ -374,6 +374,7 @@ Script
 * https://github.com/drupal-composer/drupal-l10n
 
 ### Importing/Exporting to/from Wordpress
+* https://www.drupalpartners.com/blog/why-how-migrate-wordpress-drupal-steps-and-advantages-wordpress-drupal-migration
 * https://www.drupal.org/project/migrate_plus/issues/3060320
 * https://www.drupal.org/project/wordpress_migrate/issues/3123393
 * https://www.drupalpartners.com/blog/why-how-migrate-wordpress-drupal-steps-and-advantages-wordpress-drupal-migration
