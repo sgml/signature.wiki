@@ -81,6 +81,10 @@ chrome://flags/#allow-insecure-localhost
 * https://help.salesforce.com/articleView?id=mobile_security_oauth.htm&type=5
 * http://mobilecaddy.net/assets/MobileCaddy_Security_Overview_v2.2.pdf
 
+## Reverse Proxy
+
+Traefik: https://www.codementor.io/@slavko/traefik-as-an-alternative-reverse-proxy-to-nginx-for-self-hosted-dockerized-applications-bm5tpcsmj
+
 ## References
 * https://www.hindawi.com/journals/misy/2018/6020461/
 * https://docs.blackberry.com/content/dam/docs-blackberry-com/release-pdfs/en/blackberry-access/latest/BlackBerry-Access-Administration-Guide-2.11.pdf
