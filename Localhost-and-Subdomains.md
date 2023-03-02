@@ -20,9 +20,6 @@
     Access-Control-Allow-Origin: localhost:8081
     Vary: Origin,Accept-Encoding,User-Agent
 
-### Traefik Reverse Proxy
-
-https://www.codementor.io/@slavko/traefik-as-an-alternative-reverse-proxy-to-nginx-for-self-hosted-dockerized-applications-bm5tpcsmj
 
 ## References
 1. http://blog.nelm.io/2011/11/cors-with-sencha-touch/
