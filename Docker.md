@@ -1,3 +1,14 @@
+# Troubleshooting
+* https://docs.docker.com/engine/install/troubleshoot/
+* https://docs.docker.com/config/daemon/troubleshoot/
+* https://docs.docker.com/storage/troubleshooting_volume_errors/
+* https://docs.docker.com/get-started/docker_cheatsheet.pdf
+
+## Optimized Images
+* Nginx: https://hub.docker.com/r/openbridge/nginx
+* Drupal: https://hub.docker.com/_/drupal
+* Wordpress: https://hub.docker.com/_/wordpress
+
 ## Commands
 ### Exec
 
