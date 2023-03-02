@@ -4,7 +4,13 @@
 * https://docs.docker.com/storage/troubleshooting_volume_errors/
 * https://docs.docker.com/get-started/docker_cheatsheet.pdf
 
-## Optimized Images
+# Internals
+* https://www.codementor.io/blog/docker-technology-5x1kilcbow
+* https://www.linkedin.com/pulse/container-internals-deep-dive-nived-velayudhan/
+* https://www.linkedin.com/pulse/docker-tales-isolation-shipment-tldr-m%C3%A1rio-j%C3%BAnior/
+* https://www.linkedin.com/pulse/docker-tales-isolation-shipment-tldr-m%C3%A1rio-j%C3%BAnior/
+
+# Optimized Images
 * Nginx: https://hub.docker.com/r/openbridge/nginx
 * Drupal: https://hub.docker.com/_/drupal
 * Wordpress: https://hub.docker.com/_/wordpress
