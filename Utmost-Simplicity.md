@@ -1657,7 +1657,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * https://www.loc.gov/internships-and-fellowships/?fa=subject_compensation:paid
 
 # Simplest Nutrition
-* tuna beans bananas pineapples honey oatmeal yogurt spinach oranges red peppers tea pbj carrots
+* tuna beans bananas pineapples honey oatmeal yogurt spinach oranges red peppers tea pbj carrots seeds
 
 # Simplest Hair Care
 1. shea butter/honey + olive oil
