@@ -4,6 +4,10 @@
 * Authorization: CHMOD
 * Data: CSV
 
+## Accessibility
+* https://catdir.loc.gov/catdir/samples/cam051/2004045705.pdf
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5540228/
+
 ## UI
 
 * http://v3.jasonsantamaria.com/
