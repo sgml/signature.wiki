@@ -114,14 +114,14 @@ Script
 * https://events.drupal.org/dublin2016/sessions/mastering-dependency-injection-d8
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/container/9.3.x
 
-## Services
+### Services
 * https://api.drupal.org/api/drupal/core!core.api.php/group/container/8.2.x
 * https://api.drupal.org/api/drupal/services/9.2.x
 
-## Controllers
+### Controllers
 * https://api.drupal.org/api/drupal/core%21modules%21system%21src%21FileDownloadController.php/function/FileDownloadController%3A%3Adownload/10.0.x
 
-## Middleware
+### Middleware
 * https://www.drupal.org/docs/8/api/middleware-api/overview
 * https://api.drupal.org/api/drupal/10/search/httpkernelinterface
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21StackMiddleware%21ReverseProxyMiddleware.php/class/ReverseProxyMiddleware/
@@ -129,7 +129,7 @@ Script
 * https://api.drupal.org/api/drupal/core%21modules%21system%21tests%21modules%21form_test%21src%21StackMiddleware%21FormTestMiddleware.php/class/FormTestMiddleware/
 * https://api.drupal.org/api/drupal/core%21modules%21ban%21ban.services.yml/service/ban.middleware/
 
-### User Auth/Notifications
+### User Auth
 * https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Form%21UserLoginForm.php/10.x
 * https://www.drupal.org/docs/8/core/modules/user
 * https://www.drupal.org/docs/8/core/modules/contact/overview
@@ -138,6 +138,14 @@ Script
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Session%21AccountProxy.php/8.9.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Session%21SessionManager.php/class/SessionManager/8.2.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21EventSubscriber%21AuthenticationSubscriber.php/8.6.x
+
+### Notifications
+
+### Database APIs
+* https://www.drupal.org/docs/drupal-apis/database-api
+* https://www.drupal.org/docs/core-modules-and-themes/core-modules/sqlite-module
+* https://www.drupal.org/project/lunr
+* https://www.drupal.org/project/search_api_lunr
 
 ### Redirects
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Action%21Plugin%21Action%21GotoAction.php/class/GotoAction/10
