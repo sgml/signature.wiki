@@ -147,6 +147,11 @@ Script
 * https://www.drupal.org/project/lunr
 * https://www.drupal.org/project/search_api_lunr
 
+### Schema API
+* https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!database.api.php/group/schemaapi/10.x
+* https://www.drupal.org/docs/drupal-apis/update-api/updating-database-schema-andor-data-in-drupal-8
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21Schema.php/class/Schema/10.x
+
 ### Redirects
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Action%21Plugin%21Action%21GotoAction.php/class/GotoAction/10
 * https://api.drupal.org/api/drupal/core%21includes%21install.inc/function/install_goto/10 
