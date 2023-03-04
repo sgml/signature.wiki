@@ -1732,3 +1732,40 @@ https://medium.com/@interdigitizer/the-tricky-part-of-creating-an-mvc-with-jquer
 https://medium.com/@pitipatdop/little-neat-trick-to-capture-click-outside-react-component-5604830beb7f
 
 https://medium.com/@pitipatdop/little-neat-trick-to-capture-click-outside-with-react-hook-ba77c37c7e82
+
+# Introspection
+
+<pre>
+function getUDFs()
+    {
+    var current;
+
+    for(current in arguments[0])
+      {
+      getUDFs.id = arguments[1]  + " => ";
+
+      if (!!arguments[0][current] || arguments[0][current] === "")
+        {
+        if (/Function|String|Object/.test(String(arguments[0][current].constructor) ) )
+          {
+          if (getUDFs.hasOwnProperty("data") )
+            {
+            getUDFs.data.push(getUDFs.id + current)
+            }
+          else
+            {
+            getUDFs.data = []
+            }
+          }
+
+        if (/Object|Function/.test(String(arguments[0][current].constructor) ) )
+         {
+         getUDFs(arguments[0][current], getUDFs.id + current)
+         }
+        }
+      }  
+     }
+
+getUDFs(document.body,"document.body");
+console.log(getUDFs.data);
+</pre>
