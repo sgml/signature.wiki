@@ -152,6 +152,7 @@ Script
 * https://www.drupal.org/docs/drupal-apis/update-api/updating-database-schema-andor-data-in-drupal-8
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21Schema.php/class/Schema/10.x
 * https://www.loghound.com/module-development/the-schema-api-defining-database-structures.html
+* https://www.drupal.org/node/1852360
 
 ### Redirects
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Action%21Plugin%21Action%21GotoAction.php/class/GotoAction/10
