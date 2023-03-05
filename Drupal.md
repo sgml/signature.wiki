@@ -142,6 +142,7 @@ Script
 ### Notifications
 * https://www.tutorialspoint.com/drupal/drupal_email_notifications.htm
 * https://www.drupal.org/docs/contributed-modules/sms-system/sms-system
+* https://www.reinisfischer.com/how-setup-web-push-notifications-drupal-or-any-site-using-pushengage
 
 ### Database APIs
 * https://www.drupal.org/docs/drupal-apis/database-api
