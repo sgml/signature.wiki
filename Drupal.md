@@ -255,6 +255,7 @@ Script
 * https://sarahcodes.medium.com/getting-drupal-8-field-values-in-twig-22b80cb609bd
 * https://drupalize.me/guide/theming-cheat-sheet
 * https://www.specbee.com/blogs/twig-tweak-in-drupal-9-functions-and-filters
+* https://www.drupal.org/docs/contributed-field-formatters/email
 
 ### Symfony Plugins vs Events vs Tagged Services
 * https://www.drupal.org/docs/8/api/plugin-api/why-plugins
