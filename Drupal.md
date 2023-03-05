@@ -140,6 +140,8 @@ Script
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21EventSubscriber%21AuthenticationSubscriber.php/8.6.x
 
 ### Notifications
+* https://www.tutorialspoint.com/drupal/drupal_email_notifications.htm
+* 
 
 ### Database APIs
 * https://www.drupal.org/docs/drupal-apis/database-api
