@@ -151,6 +151,7 @@ Script
 * https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!database.api.php/group/schemaapi/10.x
 * https://www.drupal.org/docs/drupal-apis/update-api/updating-database-schema-andor-data-in-drupal-8
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21Schema.php/class/Schema/10.x
+* https://www.loghound.com/module-development/the-schema-api-defining-database-structures.html
 
 ### Redirects
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Action%21Plugin%21Action%21GotoAction.php/class/GotoAction/10
@@ -458,6 +459,8 @@ Script
 * https://www.npmjs.com/package/nuxtjs-drupal-ce
 * https://github.com/contentacms/contenta_vue_nuxt
 * https://drunomics.com/en/blog/nuxtjs-frontend-framework-decoupled-drupal-custom-elements
+* https://www.jrockowitz.com/blog/drupal-schema-api-ui-ux
+
 
 ### Views RSS
 * https://yalesites.yale.edu/module-tutorials/views-rss
@@ -509,6 +512,8 @@ Script
 
 ### Installation
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
+* https://www.drupal.org/docs/develop/local-server-setup/linux-development-environments/set-up-a-local-development-drupal-1
+* https://www.drupal.org/docs/system-requirements/database-server-requirements
 * https://www.acquia.com/drupal/acquia-dev-desktop
 * https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-php
 * https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-cli
