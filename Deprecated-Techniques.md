@@ -624,6 +624,12 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://github.com/Komodo/KomodoEdit/pull/2656
 * https://github.com/Komodo/KomodoEdit/issues/3127
 
+## Compilers
+* http://web.archive.org/web/20221226095339/http://venge.net/graydon/talks/CompilerTalk-2019.pdf
+* https://www.oreilly.com/library/view/embedding-perl-in/0596002254/ch06.html
+* https://www.oreilly.com/library/view/c-cookbook/0596007612/ch01s25.html
+* https://www.oreilly.com/library/view/you-dont-know/9781449335571/ch01.html
+
 ## Build Automation
 * https://www.mkyong.com/ant/ant-spring-mvc-and-war-file-example/
 * https://stackoverflow.com/questions/52472606/unable-to-clone-a-git-repository-using-ant-target
