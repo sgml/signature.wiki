@@ -352,6 +352,12 @@ Script
 * https://www.drupal.org/project/issues/search?text=&projects=Drupal+core&assigned=&submitted=&project_issue_followers=&status%5B%5D=14&priorities%5B%5D=300&categories%5B%5D=1&issue_tags_op=%3D&issue_tags=
 * https://www.drupal.org/project/issues/search?text=&projects=Drupal+8&assigned=&submitted=&project_issue_followers=&status%5B%5D=1&categories%5B%5D=4&issue_tags_op=%3D&issue_tags=
 
+### Search
+* https://www.specbee.com/blogs/implement-algolia-search-in-drupal-9-part-1
+* https://www.specbee.com/blogs/how-implement-algolia-search-drupal-9-part-2
+* https://docs.platform.sh/guides/drupal9/elasticsearch.html
+* https://www.sitepoint.com/install-integrate-elasticsearch-drupal/
+
 ### Integrations
 * https://www.drupal.org/project/project_module?f%5B0%5D=im_vid_44%3A13028&f%5B1%5D=im_vid_46%3A9988&f%5B2%5D=im_vid_3%3A186018&f%5B3%5D=drupal_core%3A7234&f%5B4%5D=sm_field_project_type%3Afull&f%5B5%5D=bs_project_release_has_full%3Atrue&f%5B6%5D=sm_field_security_advisory_cover%3Acovered&text=&solrsort=ds_created+desc&op=Search
 * https://www.drupal.org/project/jsonrpc
