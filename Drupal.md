@@ -130,6 +130,7 @@ Script
 * https://api.drupal.org/api/drupal/core%21modules%21ban%21ban.services.yml/service/ban.middleware/
 
 ### User Auth
+* https://www.drupal.org/docs/contributed-modules/saml-authentication/using-drupal-aswith-a-saml-sp
 * https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Form%21UserLoginForm.php/10.x
 * https://www.drupal.org/docs/8/core/modules/user
 * https://www.drupal.org/docs/8/core/modules/contact/overview
