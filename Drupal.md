@@ -693,6 +693,7 @@ Script
 * https://www.sec.gov
 * https://pro32.ap.org
 * https://oasis-open.org
+* https://africaspace.org
 
 ### Sponsors
 * https://www.drupal.org/united-nations
