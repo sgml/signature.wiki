@@ -298,6 +298,9 @@ Script
 * https://www.drupal.org/docs/8/api/render-api/cacheability-of-render-arrays
 * https://www.drupal.org/project/drupal/issues/2225765
 * https://www.drupal.org/docs/contributed-modules/markdown/parsers/render-strategy
+* https://www.hashbangcode.com/article/drupal-9-using-lazy-builders
+* https://www.drupal.org/project/drupal/issues/3084937
+* https://www.drupal.org/docs/contributed-modules/oembed-lazyload
 
 ### Migration/Upgrading
 * https://pantheon.io/docs/drupal-9
@@ -565,6 +568,11 @@ Script
 * https://www.drupal.org/docs/creating-modules/subscribe-to-and-dispatch-events
 * https://www.drupal.org/docs/8/cron-automated-tasks/cron-automated-tasks-overview
 * https://www.drupal.org/docs/8/creating-custom-modules/understanding-hooks
+
+### Testing
+* https://drupalsun.com/nnewton/2017/04/13/drupal-load-testing-locustio
+* https://drupalsun.com/josh-estep/2020/01/28/drupal-8-load-testing-locust
+* https://www.tag1consulting.com/blog/goose-locust-inspired-load-testing-tool-rust
 
 ### Error Handling
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21EventSubscriber%21ExceptionLoggingSubscriber.php/class/ExceptionLoggingSubscriber/8.2.x
