@@ -8,6 +8,14 @@ Test          Test the program and fix and log all defects found
 Postmortem    Record actual time, defect, and size data on the plan
 </pre>
 
+<pre>
+Manager       assigns responsibility
+Owner         responsible for the success or failure
+Consultant    offers input or advice
+Helper        assists with or does some of the work
+Approver      signs off on decisions
+</pre>
+
 ## Common Mistakes
 <blockquote>
 When working on a specification, there are common mistakes an editor can make when writing conformance requirements that makes them difficult, if not impossible, to test. For technical specifications, the testability of a conformance requirement is imperative: conformance requirements eventually become the test cases that implementations rely on to claim conformance to a specification. If no implementation can claim conformance, or if aspects of the specification are not testable, then the probability of a specification becoming a ratified standard, and, more importantly, achieving interoperability among implementations, is significantly reduced.
