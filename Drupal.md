@@ -260,7 +260,9 @@ Script
 * https://drupalize.me/guide/theming-cheat-sheet
 * https://www.specbee.com/blogs/twig-tweak-in-drupal-9-functions-and-filters
 * https://www.drupal.org/docs/contributed-field-formatters/email
-
+* https://api.drupal.org/api/drupal/core!modules!system!system.module/function/system_page_attachments/10.x
+* https://www.drupal.org/forum/support/module-development-and-code-questions/2016-07-19/layout-change-in-userhtmltwig
+* 
 ### Symfony Plugins vs Events vs Tagged Services
 * https://www.drupal.org/docs/8/api/plugin-api/why-plugins
 * https://x-team.com/blog/drupal-8-core-events/
@@ -569,6 +571,7 @@ Script
 * https://www.drupal.org/project/csv_serialization/issues/3327819
 * https://www.drupal.org/docs/contributed-modules/customerror
 * https://www.drupal.org/docs/8/api/database-api/error-handling
+* https://www.drupal.org/project/infrastructure/issues/2860361
 
 ### Exception Handling
 * https://api.drupal.org/api/drupal/8.8.x/search/exception?object_type=interface&sort_by=title_length&sort_order=ASC
