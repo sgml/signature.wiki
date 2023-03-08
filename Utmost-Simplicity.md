@@ -28,6 +28,7 @@
 ## Simplest Project Roadmap
 * https://github.com/orgs/github/projects/
 * https://activestate.github.io/product-roadmap/
+* https://m.mediawiki.org/wiki/Wikimedia_Technical_Engagement
 
 ## Simplest Protocol Specification
 * https://webhooks.pbworks.com/w/page/13385124/FrontPage
