@@ -150,8 +150,9 @@ Script
 ### Database APIs
 * https://www.drupal.org/docs/drupal-apis/database-api
 * https://www.drupal.org/docs/core-modules-and-themes/core-modules/sqlite-module
-* https://www.drupal.org/project/lunr
-* https://www.drupal.org/project/search_api_lunr
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21KeyValueStore%21DatabaseStorage.php/class/DatabaseStorage/10.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Queue%21DatabaseQueue.php/class/DatabaseQueue/10.x
+
 
 ### Schema API
 * https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!database.api.php/group/schemaapi/10.x
