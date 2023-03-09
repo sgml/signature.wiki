@@ -128,6 +128,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest License Terms
 1. https://www.sitepoint.com/creative-commons-sources/
 1. https://www.vectorportal.com/
+1. https://bandcamp.com/terms_of_use
 
 ## Simplest Comments API
 1. https://github.com/smashingmagazine/redesign/issues
