@@ -63,14 +63,16 @@
 * https://www.drupal.org/project/drupal/issues/3238507
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21EventSubscriber%21AjaxResponseSubscriber.php/8.2.x
 
-### PHP API
+### PHP Classes and Services API
 * https://api.drupal.org/api/examples/
 * https://api.drupal.org/api/drupal/classes/9.3.x
+* https://api.drupal.org/api/drupal/core%21core.services.yml/10.x
 * https://api.drupal.org/api/drupal/core%21modules%21jsonapi%21src%21Controller%21EntityResource.php/function/EntityResource%3A%3Adeserialize/9.2.x 
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Component%21Datetime%21Time.php/class/Time/9.4.x
 * https://events.drupal.org/baltimore2017/sessions/drupal-8-request-http-response
 * https://api.drupal.org/api/drupal/core%21modules%21filter%21src%21Plugin%21FilterBase.php/class/FilterBase/9.0.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Url.php/class/Url/10.x
 
 ### Graceful Degradation
 Script
@@ -152,7 +154,8 @@ Script
 * https://www.drupal.org/docs/core-modules-and-themes/core-modules/sqlite-module
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21KeyValueStore%21DatabaseStorage.php/class/DatabaseStorage/10.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Queue%21DatabaseQueue.php/class/DatabaseQueue/10.x
-
+* https://api.drupal.org/api/drupal/namespace/Drupal%21Core%21Database/10.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21TypedData%21ListInterface.php/interface/ListInterface/10.x
 
 ### Schema API
 * https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!database.api.php/group/schemaapi/10.x
@@ -253,17 +256,26 @@ Script
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/typed_data/8.8.x
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/utility/8.8.x
 
-### Fields/Twig Templates
+### Field API
+* https://api.drupal.org/api/drupal/core%21modules%21field%21field.api.php/10.x
+* https://www.drupal.org/docs/contributed-field-formatters/email
+
+### Twig Templates
 * https://www.drupal.org/docs/contributed-modules/twig-tweak-2x/cheat-sheet
 * https://drupalize.me/guide/theming-cheat-sheet
 * https://gist.github.com/AnneTee/30e9de4f9fcb9eff603c7c3d90e75fb7
 * https://sarahcodes.medium.com/getting-drupal-8-field-values-in-twig-22b80cb609bd
 * https://drupalize.me/guide/theming-cheat-sheet
 * https://www.specbee.com/blogs/twig-tweak-in-drupal-9-functions-and-filters
-* https://www.drupal.org/docs/contributed-field-formatters/email
 * https://api.drupal.org/api/drupal/core!modules!system!system.module/function/system_page_attachments/10.x
 * https://www.drupal.org/forum/support/module-development-and-code-questions/2016-07-19/layout-change-in-userhtmltwig
-* 
+
+### Plugins and Decorators
+* https://www.drupal.org/docs/drupal-apis/plugin-api/drupal-plugin-discovery
+* https://www.drupal.org/docs/drupal-apis/plugin-api/discovery-decorators
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Component%21Plugin%21Discovery%21DerivativeDiscoveryDecorator.php/class/DerivativeDiscoveryDecorator/10.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Plugin%21Discovery%21ContainerDerivativeDiscoveryDecorator.php/class/ContainerDerivativeDiscoveryDecorator/10.x
+
 ### Symfony Plugins vs Events vs Tagged Services
 * https://www.drupal.org/docs/8/api/plugin-api/why-plugins
 * https://x-team.com/blog/drupal-8-core-events/
@@ -286,6 +298,7 @@ Script
 
 ### Caching
 * https://www.drupal.org/docs/8/api/cache-api/
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Cache%21ChainedFastBackend.php/class/ChainedFastBackend/10.x
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/cache/10
 * https://www.drupal.org/docs/8/core/modules/views/disable-views-caching
 * https://webdev.iac.gatech.edu/blog/drupal-8-caching-for-dummies
