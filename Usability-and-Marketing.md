@@ -13,6 +13,8 @@ Use an accordion based FAQ instead of an about us page
 Use a CSV based search box instead of a nav
 
 ## Randomized Testing
+* https://journals.sagepub.com/doi/10.1177/0956797611417632
+
 * https://www.searchdiscovery.com/blog/using-rcts-in-marketing/
 
 * https://www.forbes.com/sites/bradadgate/2020/08/03/randomized-control-testing-a-science-being-tested-to-measure-an-advertisers-roi/
