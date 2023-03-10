@@ -460,6 +460,9 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://www.w3.org/TR/WD-wwwicn.html
 * https://www.xml.com/pub/a/2003/05/21/deviant.html
 * https://html.spec.whatwg.org/multipage/xhtml.html
+* https://wiki.whatwg.org/wiki/W3C
+* https://www.w3.org/blog/2007/06/fixing-the-web-together/
+* https://lists.w3.org/Archives/Public/w3c-wai-ig/2022OctDec/0046.html
 
 ## Regexp
 * https://cran.rstudio.com/web/packages/rex/rex.pdf
