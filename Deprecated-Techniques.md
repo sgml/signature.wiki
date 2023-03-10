@@ -649,6 +649,10 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://maven.apache.org/shared/index.html
 * https://maven.apache.org/shared/maven-dependency-tree/dependencies.html
 
+## MVVM
+* https://trepo.tuni.fi/bitstream/handle/10024/130986/LuojusTuomas.pdf?sequence=2
+* https://github.com/facebook/react/issues/13029
+
 ## Annotations
 * https://docs.microsoft.com/en-us/sql/relational-databases/sqlxml/annotated-xsd-schemas/introduction-to-annotated-xsd-schemas-sqlxml-4-0?view=sql-server-2017
 * https://github.com/spring-projects/spring-framework/blob/master/spring-context/src/main/java/org/springframework/context/annotation/Bean.java
