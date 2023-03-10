@@ -398,7 +398,9 @@
 >Trade till I come
 
 Summary:
-Walk, Stretch, Run. Feed yourself like you would your own children. And if you train, train by intuition
+guard your heart, glean from rich fields, and drink water from your own well
+
+Walk, Stretch, Run. Feed yourself like you would your own children. Train every body part to be ready for whatever, whenever, wherever.
 
 >Chronic stress causes the muscles in the body to be in a more or less constant state of guardedness.
 
