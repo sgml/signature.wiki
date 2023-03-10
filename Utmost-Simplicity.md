@@ -338,7 +338,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://en.wikibooks.org/wiki/HTML_5_Programming_and_Web_development/HTML_5_Elements
 
 ## Simplest Open Source Contributor Guide
-1. https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Howto/Write_a_new_entry_in_the_glossary
+1. https://enable-javascript.com/
+1. https://www.markdownguide.org/getting-started/
 
 ## Simplest URL Template
 1. https://www.zabasearch.com/people/barack+obama/chicago+il/
