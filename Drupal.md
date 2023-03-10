@@ -475,6 +475,7 @@ Script
 
 ### Theming
 * https://groups.drupal.org/usability
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/10
 * https://www.cloudways.com/blog/create-responsive-drupal-theme-with-bootstrap/
 * https://tomswebstuff.com/blog/super-fast-drupal-theme-development-tailwindcss
 * https://www.exemplifi.io/insights/creating-a-robust-tailwindcss-pipeline-for-custom-drupal-theme
@@ -577,6 +578,11 @@ Script
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/annotation/8.7.x
 * http://api.drupalhelp.net/api/drupal/modules--block--block.api.php/function/hook_block_info/8
 * https://www.slideshare.net/AcquiaInc/entities-101-understanding-data-structures-in-drupal
+
+### Directory Structure
+* https://www.drupal.org/docs/understanding-drupal/directory-structure
+* https://www.drupal.org/docs/multisite-drupal/multisite-folder-structure-in-drupal
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21File%21FileSystem.php/class/FileSystem/10
 
 ### Event Handling
 * https://www.drupal.org/docs/creating-modules/subscribe-to-and-dispatch-events
