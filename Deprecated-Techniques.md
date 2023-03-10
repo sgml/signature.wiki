@@ -655,6 +655,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 ## MVVM
 * https://trepo.tuni.fi/bitstream/handle/10024/130986/LuojusTuomas.pdf?sequence=2
 * https://github.com/facebook/react/issues/13029
+* https://stackoverflow.com/questions/33043702/update-cachefactory-from-controller
+* https://stackoverflow.com/questions/28949838/get-keys-from-angular-cachefactory
 
 ## Annotations
 * https://docs.microsoft.com/en-us/sql/relational-databases/sqlxml/annotated-xsd-schemas/introduction-to-annotated-xsd-schemas-sqlxml-4-0?view=sql-server-2017
