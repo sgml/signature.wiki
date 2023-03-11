@@ -8,6 +8,10 @@
 * http://tapper-ware.net/data/devel/web/apps/SMIL.Stickman/index.svg
 * https://www.smashingmagazine.com/2015/09/creating-cel-animations-with-svg/
 
+## Programmatic Vector Art
+* https://mediatemple.net/blog/design-creative/randomizing-svg-shapes/
+* https://codepen.io/rfprod/pen/qZMVXj
+
 ## References
 * https://en.wikipedia.org/wiki/Nonzero-rule
 * https://davidwalsh.name/cmx-js
