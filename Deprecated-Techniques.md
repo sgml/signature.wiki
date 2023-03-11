@@ -669,6 +669,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 ## Schema
 * XML DTDs: https://www.jcp.org/dtd/
+* XML Schema Visualization Tools: https://www.xml.com/articles/2023/03/06/visualising-xml-schemas/
 * ObjectDB: https://en.wikipedia.org/wiki/ObjectDB
 * https://rkeithhill.wordpress.com/2006/08/08/xml-pretty-print-in-powershell/
 * http://www.nivot.org/blog/post/2013/05/07/PowerShell-Masochistic-Assembly-Patching-for-Guts-and-Glory
