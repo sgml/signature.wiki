@@ -117,8 +117,10 @@ Script
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/container/9.3.x
 
 ### Services
+* https://www.drupal.org/docs/drupal-apis/services-and-dependency-injection/altering-existing-services-providing-dynamic-services
 * https://api.drupal.org/api/drupal/core!core.api.php/group/container/8.2.x
 * https://api.drupal.org/api/drupal/services/9.2.x
+* https://www.drupal.org/docs/drupal-apis/services-and-dependency-injection/structure-of-a-service-file
 
 ### Controllers
 * https://api.drupal.org/api/drupal/core%21modules%21system%21src%21FileDownloadController.php/function/FileDownloadController%3A%3Adownload/10.0.x
@@ -299,6 +301,8 @@ Script
 ### Caching
 * https://www.drupal.org/docs/8/api/cache-api/
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Cache%21ChainedFastBackend.php/class/ChainedFastBackend/10.x
+* https://www.drupal.org/docs/8/api/cache-api/cache-tags
+* https://dev.acquia.com/blog/coding-with-cache-tags-in-drupal-8/13/09/2018/19851
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/cache/10
 * https://www.drupal.org/docs/8/core/modules/views/disable-views-caching
 * https://webdev.iac.gatech.edu/blog/drupal-8-caching-for-dummies
@@ -467,9 +471,8 @@ Script
 * https://www.drupal.org/project/limit_domain_access_by_role
 * https://www.drupal.org/project/login_switch
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/8.8.x
+* https://www.drupal.org/docs/drupal-apis/routing-system/providing-dynamic-routes
 * https://www.drupal.org/docs/8/api/entity-api/introduction-to-entity-api-in-drupal-8
-* https://www.drupal.org/docs/8/api/cache-api/cache-tags
-* https://dev.acquia.com/blog/coding-with-cache-tags-in-drupal-8/13/09/2018/19851
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21RoutePreloader.php/9.4.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21AccessAwareRouterInterface.php/interface/AccessAwareRouterInterface/8.1.x
 
