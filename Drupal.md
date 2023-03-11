@@ -477,6 +477,7 @@ Script
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21AccessAwareRouterInterface.php/interface/AccessAwareRouterInterface/8.1.x
 
 ### Theming
+* https://www.drupal.org/docs/7/creating-accessible-themes/tools-for-validating-accessibility
 * https://groups.drupal.org/usability
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21theme.api.php/10
 * https://www.cloudways.com/blog/create-responsive-drupal-theme-with-bootstrap/
