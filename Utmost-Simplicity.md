@@ -160,6 +160,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Affiliate Link Curator
 1. https://www.racketboy.com/retro/the-rarest-most-valuable-xbox-360-games
+1. https://www.mediawiki.org/wiki/DeadlinkChecker
 
 ## Simplest Partner Specific Ad Layout
 1. https://css-tricks.com/
