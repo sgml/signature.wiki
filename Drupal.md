@@ -69,6 +69,7 @@
 * https://api.drupal.org/api/drupal/core%21core.services.yml/10.x
 * https://api.drupal.org/api/drupal/core%21modules%21jsonapi%21src%21Controller%21EntityResource.php/function/EntityResource%3A%3Adeserialize/9.2.x 
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/hooks/8.3.x
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Component%21Utility%21Html.php/class/Html/8.2.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Component%21Datetime%21Time.php/class/Time/9.4.x
 * https://events.drupal.org/baltimore2017/sessions/drupal-8-request-http-response
 * https://api.drupal.org/api/drupal/core%21modules%21filter%21src%21Plugin%21FilterBase.php/class/FilterBase/9.0.x
