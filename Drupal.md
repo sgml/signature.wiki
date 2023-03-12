@@ -543,6 +543,7 @@ Script
 * https://www.nttsecurity.com/docs/librariesprovider3/resources/gtic-monthly-threat-report-december-2018
 * https://groups.drupal.org/security/faq-2018-002
 * https://www.drupal.org/docs/develop/security/your-drupal-site-got-hacked-now-what
+* https://www.1xinternet.de/en/blog/congratulations-your-drupal-server-has-been-compromised-hacked
 * https://www.drupal.org/node/2367319
 * https://www.drupal.org/docs/8/modules/openid-connect
 * https://www.drupal.org/docs/8/distributions/open-social/social-login
