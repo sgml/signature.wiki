@@ -423,6 +423,8 @@ Script
 * https://www.drupal.org/project/auc
 * https://www.drupal.org/project/webp
 * https://www.drupal.org/project/l10n_tools
+* https://www.drupal.org/project/xhtml
+* https://www.drupal.org/project/iframe
 * https://github.com/drupal-composer/drupal-l10n
 
 ### Importing/Exporting to/from Wordpress
