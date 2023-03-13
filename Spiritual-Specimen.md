@@ -301,6 +301,17 @@
 
 >Tomorrow will worry about itself
 
+## Laziness
+>Some people are too lazy to fix a leaky roof--then the house collapses.
+
+>Why are ye indolent
+
+>How long are you indolent and slack
+
+>the pleasure-taking and indolent shall be in want
+
+>Do not be indolent when zeal is required
+
 ## Discipline
 
 >Do not stir up nor wake the love until she pleases
