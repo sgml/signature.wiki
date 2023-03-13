@@ -417,6 +417,7 @@ Script
 * https://www.drupal.org/specbee
 * https://www.drupal.org/project/markdown_exporter
 * https://www.drupal.org/project/sfc
+* https://www.drupal.org/project/letsencrypt
 * https://www.drupal.org/project/microformats
 * https://www.drupal.org/project/activitypub
 * https://www.drupal.org/project/har
@@ -557,6 +558,7 @@ Script
 
 ### Installation
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
+* https://www.drupal.org/https-information
 * https://www.drupal.org/docs/develop/local-server-setup/linux-development-environments/set-up-a-local-development-drupal-1
 * https://www.drupal.org/docs/system-requirements/database-server-requirements
 * https://www.acquia.com/drupal/acquia-dev-desktop
