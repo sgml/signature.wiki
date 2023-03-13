@@ -320,6 +320,9 @@ Script
 * https://www.hashbangcode.com/article/drupal-9-using-lazy-builders
 * https://www.drupal.org/project/drupal/issues/3084937
 * https://www.drupal.org/docs/contributed-modules/oembed-lazyload
+* https://www.drupal.org/project/drupal/issues/3433
+* https://www.drupal.org/project/drupal/issues/3259255
+* https://www.drupal.org/project/views_rss/issues/3079683
 
 ### Migration/Upgrading
 * https://pantheon.io/docs/drupal-9
