@@ -302,6 +302,7 @@
 >Tomorrow will worry about itself
 
 ## Laziness
+
 >Some people are too lazy to fix a leaky roof--then the house collapses.
 
 >Why are ye indolent
@@ -311,6 +312,13 @@
 >the pleasure-taking and indolent shall be in want
 
 >Do not be indolent when zeal is required
+
+## Lust
+So I gave them up unto their own hearts' lust: and they walked in their own counsels.
+
+Tempted God in their heart by asking meat for their lust.
+
+Do you play the prostitute after their abominations?
 
 ## Discipline
 
