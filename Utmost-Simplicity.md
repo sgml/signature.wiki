@@ -1256,7 +1256,7 @@ Hypertext Application Language (HAL)
 * https://www.eurohoops.net/feed/
 * https://www.opencourt-basketball.org/feed/
 * https://sport-net.org/feed/
-
+* https://apnews.com/hub/nba
 
 ## Simplest Trivia Site
 * https://dailyrapfacts.com/dictionary/
