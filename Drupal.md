@@ -585,6 +585,11 @@ Script
 * https://builtwith.com/ancestry.com
 * https://css-tricks.com/what-is-a-headless-cms/
 
+### DevOps
+* https://github.com/composer/composer/releases?page=2
+* https://www.drupal.org/docs/develop/using-composer/composerjson-explained-in-relation-to-drush-make
+* https://www.drush.org/11.x/install/
+
 ### Customization
 * https://www.drupal.org/docs/8/creating-custom-modules/basic-structure
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/plugin_api/8.8.x
