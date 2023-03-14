@@ -314,6 +314,8 @@
 >Do not be indolent when zeal is required
 
 ## Lust
+I have made a covenant with my eyes not to let them lust
+
 So I gave them up unto their own hearts' lust: and they walked in their own counsels.
 
 Tempted God in their heart by asking meat for their lust.
