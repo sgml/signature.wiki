@@ -283,6 +283,8 @@
 
 ## Charity
 
+>I was eyes for the blind, I was feet for the lame, I was a father to the needy, and I investigated  the problems of those I didn't know. I broke the jaws of the unrighteous and snatched the prey from his teeth.
+
 >One day Elisha went to Shunem, where a rich woman lived. She invited him to a meal, and from then on every time he went to Shunem he would have his meals at her house.
 
 >He treated Abram well because of her, and Abram acquired flocks and herds, male and female donkeys, male and female slaves, and camels.
