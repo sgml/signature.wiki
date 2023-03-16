@@ -102,6 +102,7 @@ Script
 * https://www.drupal.org/psa-2020-06-24
 
 ### Symfony
+* https://events.drupal.org/sites/default/files/slides/creating-a-modern-web-app-using-symfony-api-platform.pdf
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal.php/class/Drupal/10.x
 * https://events.drupal.org/dublin2016/sessions/robo-php-task-runner
 * https://www.drupal.org/files/symfony2-form-vs-drupal-form-api.pdf
@@ -500,6 +501,7 @@ Script
 ### NPM + Decoupled Drupal
 * https://www.drupal.org/docs/8/themes/bs-base/misc/node-package-managment
 * https://events.drupal.org/prague2022/sessions/drupal-state-and-need-javascript-sdk
+* https://events.drupal.org/sites/default/files/slides/Decoupled%20site%20building-%20Drupal%27s%20next%20challenge%20%28DrupalCon%20Vienna%20session%29.pdf
 * https://www.govwebworks.com/2020/02/11/how-to-simplify-drupal-builds-with-yarn-and-webpack/
 * https://www.npmjs.com/package/nuxtjs-drupal-ce
 * https://github.com/contentacms/contenta_vue_nuxt
@@ -586,6 +588,7 @@ Script
 * https://css-tricks.com/what-is-a-headless-cms/
 
 ### DevOps
+* https://events.drupal.org/sites/default/files/slides/drupalcon2018_composer101.pdf
 * https://github.com/composer/composer/releases?page=2
 * https://www.drupal.org/docs/develop/using-composer/composerjson-explained-in-relation-to-drush-make
 * https://www.drush.org/11.x/install/
