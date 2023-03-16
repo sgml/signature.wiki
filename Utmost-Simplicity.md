@@ -515,6 +515,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Navigation
 1. https://www.fda.gov/about-fda/contact-fda/subscribe-podcasts-and-news-feeds
+1. https://static.dma.mil/usaf/csafreadinglist/blog.html
 1. http://www.ohhla.com/anonymous/nyoil/
 
 ## Simplest Quiz
@@ -946,6 +947,8 @@ https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal
 ## Simplest Presentations
 
 https://www.slideshare.net/billwscott
+
+https://ewn.erdc.dren.mil/wp-content/uploads/2021/04/1010_1030_Telling_the_Story_of_NNBF.pdf
 
 ## Simplest Press Page
 
