@@ -463,6 +463,16 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://wiki.whatwg.org/wiki/W3C
 * https://www.w3.org/blog/2007/06/fixing-the-web-together/
 * https://lists.w3.org/Archives/Public/w3c-wai-ig/2022OctDec/0046.html
+* https://www.w3.org/2000/xp/Group/xmlp-issues
+
+## SOAP/WSDL Web Services
+* https://www.reddit.com/r/java/comments/5ilfe2/question_why_is_soap_always_spoken_about_with/
+* https://www.somebits.com/weblog/tech/bad/whySoapSucks.html
+* https://www.reddit.com/r/webdev/comments/3dloqk/soap_can_go_die_in_a_fire/
+* https://www.w3.org/2005/06/21-xsd-user-minutes.html
+* https://www.w3.org/2002/ws/desc/4/lc-issues/
+* https://www.shlomifish.org/humour/by-others/s-stands-for-simple/
+* https://www.sciencedirect.com/science/article/pii/S0167642314001646
 
 ## Regexp
 * https://cran.rstudio.com/web/packages/rex/rex.pdf
