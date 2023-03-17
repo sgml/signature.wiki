@@ -786,3 +786,14 @@ Script
 
 ### Wiki Vs Drupal
 * https://medium.com/@coredigital/evaluating-semantic-mediawiki-and-drupal-as-a-platform-for-wiki-like-semantic-portals-4a56f5cd6d18
+
+
+Fixes performance issues
+
+Compares code to best practices
+
+Fixes Drupal core issues
+
+Develops custom middleware
+
+Uses Docker
