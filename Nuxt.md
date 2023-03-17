@@ -149,6 +149,10 @@ https://www.vuesnippets.com/
 * https://hire.jonasgalvez.com.br/2019/apr/27/nuxt-the-hard-parts/
 * https://techfindings.one/archives/tag/vue-js
 
+## Reactivity
+* https://philipdevblog.hashnode.dev/vue-3-reactivity-proxy-and-reflect
+* https://www.vuemastery.com/courses/advanced-components/evan-you-on-proxies/
+
 ## References
 * https://github.com/nuxt-community/awesome-nuxt
 * https://awesomeopensource.com/projects/nuxtjs
