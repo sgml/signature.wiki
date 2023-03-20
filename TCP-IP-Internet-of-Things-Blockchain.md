@@ -53,6 +53,8 @@
 
 ## Blockchain
 * https://geoprise.com/content/gm-x-blockchain
+* https://geoprise.com/blog/blockchain-technology-pharmaceutical-records
+* https://www.multichain.com/product-partners/
 * https://www.linkedin.com/pulse/blockchain-internet-1970s-thats-ok-hu-liang
 * https://blog.coinbase.com/blockchain-infrastructure-at-coinbase-366c09dbcef4
 * https://www.multichain.com/blog/2016/05/four-genuine-blockchain-use-cases/
