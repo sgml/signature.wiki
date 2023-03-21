@@ -1683,6 +1683,11 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * https://www.marketwatch.com/investing/index/vix
 * https://www.marketbeat.com/stocks/OTCMKTS/
 
+# Simplest Investment
+* https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf
+* https://www.msrb.org/sites/default/files/About-Municipal-Variable-Rate-Securities.pdf
+* https://www.richmondfed.org/-/media/RichmondFedOrg/publications/research/special_reports/instruments_of_the_money_market/pdf/chapter_08.pdf
+
 # Simplest Financial Plan
 * https://www.ngpf.org/blog/middle-school-tips/curriculum-insider-deep-dive-middle-school-investing/
 
