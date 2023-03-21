@@ -117,7 +117,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. http://deletionpedia.org/en/Doc_Love
 1. https://everipedia.org/wiki/lang_en/Doc_Love
 1. https://alchetron.com/Doc-Love
-1. https://gyaanipedia.fandom.com/wiki/Doc_Love
+1. https://en.wikipedia.org/wiki/Professional_wrestling_holds
 
 ## Simplest Commercialization
 1. https://www.mankier.com/1/npm
