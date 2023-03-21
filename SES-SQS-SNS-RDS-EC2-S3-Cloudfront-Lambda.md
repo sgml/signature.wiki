@@ -62,6 +62,12 @@
 * https://docs.aws.amazon.com/AWSECommerceService/latest/DG/UsingXML.html
 * https://docs.aws.amazon.com/AWSECommerceService/latest/DG/TroubleshootingApplications.html#efficiency-guidelines
 
+## SMTP
+* https://aws.amazon.com/premiumsupport/knowledge-center/route-53-mx-record-smtp-no-email/
+* https://www.nccoe.nist.gov/sites/default/files/legacy-files/dns-secure-email-sp1800-6-draft.pdf
+* https://dk-systems.com/wp-content/uploads/2019/05/notes.pdf
+* https://www.slideshare.net/rinnocente/towards-authenticatedemail-tls-spf-dkim-dmarc
+
 ## SES
 * https://docs.aws.amazon.com/ses/latest/DeveloperGuide/query-interface-responses.html
 
