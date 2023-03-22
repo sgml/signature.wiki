@@ -1,6 +1,9 @@
 MVC
-* http://www.oracle.com/technetwork/articles/java/mvc-2280472.html
-* https://www.mvc-spec.org/learn/
+* https://plainenglish.io/blog/flask-crud-application-using-mvc-architecture
+* https://medium.com/shecodeafrica/understanding-the-mvc-pattern-in-django-edda05b9f43f
+* https://medium.com/nerd-for-tech/introduction-to-ruby-on-rails-and-how-mvc-works-c56dff61dce5
+* https://dev.to/vikbert/use-d-mvc-pattern-in-symfony-application-5f90
+* https://www.tutorialspoint.com/symfony/symfony_complete_working_example.htm
 * https://github.com/openfl/openfl-samples/blob/master/script.hx
 
 MVVM
