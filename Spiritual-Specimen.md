@@ -121,6 +121,10 @@
 
 >Sow in righteousness in your own interest, reap in gracious love, break up your own unprepared ground
 
+## Aging
+
+>And he is as a skin which wears out, and like clothing which a moth eats.
+
 ## Focus
 >She gathers her strength around her
 
