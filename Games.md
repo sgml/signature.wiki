@@ -29,7 +29,16 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
 ## PC
 
+* Sekiro: Shadows Die Twice
 * Path of Neo (https://www.ebay.com/sch/i.html?_nkw=path+of+neo&rt=nc&Platform=PC)
+* Deus Ex: Human Revolution
+* Detroit: Become Human
+* Hotline Miami
+* Steins;Gate
+* Grim Fandango Remastered
+* Fallout 4
+* The Witness
+* No Man's Sky
 
 ## Parts
 
