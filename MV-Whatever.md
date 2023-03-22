@@ -7,6 +7,8 @@ MVC
 * https://github.com/openfl/openfl-samples/blob/master/script.hx
 
 MVVM
+* https://namitamalik.github.io/MVC-and-MVVM-with-AngularJS/
+* https://subscription.packtpub.com/book/web-development/9781786469946/2/ch02lvl1sec18/mvvm-architectural-pattern
 * https://moduscreate.com/blog/ext-js-to-react-handling-application-state-with-mobx/
 * https://medium.com/react-weekly/building-a-react-mobx-application-with-mvvm-ec0b3e3c8786
 * https://legacy.gitbook.com/book/developmentarc/react-indepth/discussions/18
