@@ -3,6 +3,7 @@
 * C: SQLite (https://www.sqlite.org)
 * C: Korn Shell (http://situ.im/posts/kornshell-2020-impossible-happens)
 * C: FFMPEG (https://ffmpeg.org/doxygen/trunk/)
+* Ocaml: HHVM (https://docs.hhvm.com/hack/reference/function/HH.Client.typecheck/)
 * Rust: Android Rust Modules (https://source.android.com/docs/setup/build/rust/building-rust-modules/android-rust-modules)
 * Rust: Ruffle Flash Emulator (https://ruffle.rs/)
 * Rust: Grass SASS Compiler (https://github.com/connorskees/grass)
