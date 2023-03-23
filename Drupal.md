@@ -461,6 +461,7 @@ Script
 * https://www.drupal.org/docs/user_guide/en/config-overview.html
 * http://www.aegirproject.org
 * https://www.drupal.org/docs/8/update/update-modules
+* https://circleci.com/blog/continuous-drupal-p1-maintaining-with-docker-git-composer/
 * https://hub.docker.com/_/drupal
 * https://www.fomfus.com/articles/how-to-create-a-drupal-8-project-for-heroku-part-1
 * https://devcenter.heroku.com/articles/deploying-php
