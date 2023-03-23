@@ -637,6 +637,12 @@ Script
 * https://api.drupal.org/api/drupal/vendor%21symfony%21dependency-injection%21ServiceLocator.php/8.8.x
 * https://api.drupal.org/api/drupal/vendor%21symfony%21http-foundation%21Response.php/class/Response/8.2.x
 
+### High Availability
+* https://sd.blackball.lv/library/postgresql_high_availability_cookbook_(2017).pdf
+* https://dbtut.com/index.php/2018/09/29/postgresql-database-monitoring/
+* https://www.dcine.com/2022/11/09/postgresql-lock-contention-diagnosis/
+* https://adamj.eu/tech/2022/06/20/how-to-find-and-stop-running-queries-on-postgresql/
+
 ### Semantic Web
 * https://consensus.enterprises/blog/exposing-drupal-taxonomy-data-sematic-web/
 * https://opensenselabs.com/blogs/articles/little-about-drupal-semantic-web
