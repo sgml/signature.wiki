@@ -53,6 +53,10 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
 ## Hardware
 
+### Collectibles
+* https://www.thegamer.com/old-nintendo-accessories-fortune-worthless/
+* https://www.lukiegames.com/used-nintendo-wii-fit-balance-board
+
 ### Case
 * https://drive.google.com/drive/folders/1CHDcOzoQW003g04yGKZ6YiqtiDCa51A6
 
