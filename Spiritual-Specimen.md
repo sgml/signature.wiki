@@ -184,6 +184,8 @@
 
 >You shall not give me anything. If you will do this thing for me, I will again feed your flock and keep it.
 
+>God requireth that which is past.
+
 ## Grooming
 
 >Those people love a fleeting show, and leave a heavy day behind them. We too have created them and strengthened their sinews. Whenever We wish, We will replace them with others like them in exchange.
