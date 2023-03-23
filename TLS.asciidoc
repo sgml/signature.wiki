@@ -1,2 +1,6 @@
+## Modules
 * https://www.npmjs.com/package/mkcert
 * https://www.npmjs.com/package/make-cert
+
+## How-Tos
+* https://awslabs.github.io/scale-out-computing-on-aws/security/update-soca-dns-ssl-certificate/
