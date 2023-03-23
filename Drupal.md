@@ -104,6 +104,7 @@ Script
 ### Symfony
 * https://events.drupal.org/sites/default/files/slides/creating-a-modern-web-app-using-symfony-api-platform.pdf
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal.php/class/Drupal/10.x
+* https://www.drupal.org/association/supporters/blog/why-we-use-symfony
 * https://events.drupal.org/dublin2016/sessions/robo-php-task-runner
 * https://www.drupal.org/files/symfony2-form-vs-drupal-form-api.pdf
 * https://bref.sh/docs/frameworks/symfony.html
@@ -642,6 +643,9 @@ Script
 * https://dbtut.com/index.php/2018/09/29/postgresql-database-monitoring/
 * https://www.dcine.com/2022/11/09/postgresql-lock-contention-diagnosis/
 * https://adamj.eu/tech/2022/06/20/how-to-find-and-stop-running-queries-on-postgresql/
+* https://www.drupal.org/project/drupal/issues/2371623
+* https://www.drupal.org/project/drupal/issues/3108687
+* https://www.drupal.org/project/drupal/issues/2218651
 
 ### Semantic Web
 * https://consensus.enterprises/blog/exposing-drupal-taxonomy-data-sematic-web/
