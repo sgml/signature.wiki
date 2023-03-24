@@ -646,6 +646,8 @@ Script
 * https://www.drupal.org/project/drupal/issues/2371623
 * https://www.drupal.org/project/drupal/issues/3108687
 * https://www.drupal.org/project/drupal/issues/2218651
+* https://www.drupal.org/node/425990
+* https://www.drupal.org/forum/support/post-installation/2019-02-15/drupal-site-and-admin-pages-slow-long-wait-time
 
 ### Semantic Web
 * https://consensus.enterprises/blog/exposing-drupal-taxonomy-data-sematic-web/
