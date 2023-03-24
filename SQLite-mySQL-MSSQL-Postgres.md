@@ -64,6 +64,7 @@
 * https://www.postgresql.org/docs/current/information-schema.html
 * https://www.postgresql.org/docs/9.1/sql-update.html
 * https://www.postgresql.org/docs/12/server-start.html
+* https://www.postgresonline.com/journal/archives/223-Sweat-the-small-stuff,-it-really-matters.html
 * https://github.com/dbcli/pgcli/blob/master/tests/test_sqlcompletion.py
 * https://rietta.com/blog/postgresql-currency-types/
 * https://severalnines.com/database-blog/understanding-check-constraints-postgresql
