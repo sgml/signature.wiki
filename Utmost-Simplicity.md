@@ -500,6 +500,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Learning Website
 1. https://www.mathsisfun.com/place-value.html
 
+## Simplest Local Fundraiser
+1. Fine chocolate
+
 ## Simplest Sales Pitch
 1. https://www.amazon.com/stores/Twist+It+Up/page/D3357FD9-BFAB-4469-957F-956699D4FBB1?ref_=ast_bln
 
