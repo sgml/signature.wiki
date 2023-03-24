@@ -1646,7 +1646,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 
 # Simplest Business
 * business plan - Scholarships & Student Financial Aid; Adult Education
-* financing - pay for new hardware and domain registration via bug bounties
+* financing - bug bounties focused on outdated JS frameworks (https://trends.builtwith.com/websitelist/Angular-JS)
 * office space - library
 * employees - chatbots, web scrapers, devops tools
 * bookkeeping - roundup / change charity
