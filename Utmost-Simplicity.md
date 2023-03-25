@@ -873,6 +873,8 @@ END {
 1. Regional Music Advertiser: https://hiphopafrican.com/
 1. Regional Fashion: https://glamofficial.wordpress.com/
 1. Sports Data Niche: https://www.lineups.com/nba/roster/phoenix-suns
+1. Slack Org: https://www.entrepreneur.com/living/using-slack-to-build-a-referral-network/249658
+1. Slackbot: https://mashable.com/article/paypal-slack-bot
 
 ## Simplest Funding Sources
 1. https://www.nuyorican.org/contribute
