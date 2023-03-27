@@ -195,6 +195,8 @@ Traefik: https://www.codementor.io/@slavko/traefik-as-an-alternative-reverse-pro
 * https://docs.cloudfoundry.org/api/uaa/version/74.4.0/index.html
 * https://cloud.google.com/identity-platform/docs/managing-providers-programmatically
 * https://developers.cloudflare.com/access/configuring-identity-providers/generic-oidc/
+* https://conferences.oreilly.com/velocity/vl-eu/cdn.oreillystatic.com/en/assets/1/event/302/Operating%20a%20global%20cloud%20native%20platform%20Presentation.pdf
+
 * https://wiki.egi.eu/wiki/AAI_guide_for_IdPs
 * https://medium.com/@sagarag/reloading-saml-idp-discovery-693b6bff45f0
 * https://ldapwiki.com/wiki/Openid-configuration
