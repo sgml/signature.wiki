@@ -1,3 +1,67 @@
+## JSON
+```
+The XML could be minimized to this:
+
+<names>
+ <name1>
+  <childName1/>
+  <childName2/>
+ </name1>
+
+ <name2>
+  <childName1/>
+  <childName2/>
+ </name2>
+</names>
+And the CSV to this:
+
+name1  ChildName1
+name1  ChildName2
+name2  ChildName1
+name2  ChildName2
+with a JSON serialization like this:
+
+{"names":
+ [
+  {
+  "name1":
+   [
+    {
+    "childName1":""
+    },
+    {
+    "childName2":""
+    }
+   ]
+  },
+  {
+  "name2":
+   [
+    {
+    "childName1":""
+    },
+    {
+    "childName2":""
+    }
+   ]
+  }
+ ]
+}
+In a row-oriented fashion, the XML could be:
+
+<names>
+ <name1 name="ChildName1|ChildName2">
+ <name2 name="ChildName1|ChildName2">
+</names>
+And the corresponding CSV:
+
+name1  ChildName1|ChildName2
+name2  ChildName1|ChildName2
+And the corresponding JSON:
+
+{"names": [{"name1":"ChildName1|ChildName2"},{"name2":"ChildName1|ChildName2"}]}
+```
+
 ## Specifications
 * https://www.w3.org/TR/csv2json/
 * https://www.w3.org/TR/xml-link-style/
