@@ -963,7 +963,7 @@ https://press.stripe.com/working-in-public
 ## Simplest MVC
 * https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache.html
 
-## Simples Web Framework
+## Simplest Web Framework
 * https://www.xml.com/articles/2018/11/27/introduction-xforms/
 
 ## Simplest Cache
