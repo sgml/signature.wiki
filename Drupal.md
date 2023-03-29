@@ -774,6 +774,7 @@ Script
 
 ### Sponsors
 * https://www.drupal.org/united-nations
+* https://www.drupal.org/howard-university
 * https://www.webdevelopmentgroup.com/2018/11/top-ranked-drupal-websites/
 * https://medium.com/civicactions/silence-is-not-an-option-helping-doctors-without-borders-speak-up-for-vulnerable-humans-7bf5940a19cd
 
