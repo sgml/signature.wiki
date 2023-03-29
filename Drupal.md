@@ -111,6 +111,13 @@ Script
 * https://opensenselabs.com/blog/articles/serverless-computing-drupal
 * https://jolicode.com/blog/rate-limit-your-symfony-apis
 
+### Laravel
+* https://www.drupal.org/docs/contributed-modules/drupal-oauth-oidc-login/laravel-sso-login
+* https://packagist.org/packages/symfony/doctrine-bridge
+* https://packagist.org/packages/flow-php/etl
+* https://github.com/barryvdh/laravel-form-bridge
+* https://www.symfonystation.com/Symfony-Components-Drupal
+
 #### Dependency Injection
 * https://www.drupal.org/project/plugin_constructor_factory
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21DrupalKernel.php/class/DrupalKernel/9.3.x
