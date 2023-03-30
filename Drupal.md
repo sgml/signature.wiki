@@ -64,6 +64,7 @@
 * https://www.drupal.org/docs/contributed-modules/metatag/howto-programmatically-assign-meta-tags-to-an-entity
 
 ### JavaScript APIs
+* https://www.drupal.org/node/3293812
 * https://www.drupal.org/docs/drupal-apis/javascript-api/javascript-api-overview
 * https://www.drupal.org/docs/drupal-apis/javascript-api/ajax-forms
 * https://www.drupal.org/docs/contributed-modules/webform/webform-add-ons
