@@ -21,6 +21,7 @@
 * https://opensenselabs.com/blog/articles/understanding-open-source-licenses-and-what-drupals-licensed-under
 
 ### Terminology
+* https://www.oreilly.com/library/view/programmers-guide-to/9781449343309/ch01.html
 * https://www.drupal.org/docs/core-modules-and-themes/core-modules
 * https://www.drupal.org/docs/8/core/modules/rest
 * https://www.drupal.org/docs/7/understanding-drupal/glossary
@@ -153,7 +154,6 @@ Script
 * https://www.drupal.org/docs/contributed-modules/saml-authentication/using-drupal-aswith-a-saml-sp
 * https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Form%21UserLoginForm.php/10.x
 * https://www.drupal.org/docs/8/core/modules/user
-* https://www.drupal.org/docs/8/core/modules/contact/overview
 * https://www.drupal.org/docs/contributed-modules/api-authentication/jwt-authentication
 * https://www.drupal.org/project/jwt/ecosystem
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Session%21AccountProxy.php/8.9.x
@@ -163,6 +163,11 @@ Script
 ### User Logout
 * https://api.drupal.org/api/drupal/core%21modules%21user%21user.api.php/function/hook_user_logout/10
 * https://www.drupal.org/forum/support/post-installation/2011-02-27/how-to-logout-of-drupal-with-no-link
+
+### Contact Forms
+* https://www.drupal.org/docs/8/core/modules/contact/overview
+* https://www.drupal.org/project/issues/contact
+* https://hostadvice.com/how-to/website-builders/drupal/how-to-set-up-a-custom-contact-form-in-drupal-8/
 
 ### Notifications
 * https://www.tutorialspoint.com/drupal/drupal_email_notifications.htm
@@ -680,6 +685,8 @@ Script
 * https://www.drupal.org/docs/8/modules/yaml-content/examples-and-snippets-v8x-1x
 
 ## i18N
+* https://menetray.com/en/blog/how-customize-language-selector-drupal
+* https://chromatichq.com/insights/drupal-code-standards-t-function/
 * https://www.drupal.org/docs/multilingual-guide/install-a-language
 * https://www.drupal.org/es/docs/user_guide/es/language-add.html
 * https://www.drupal.org/docs/user_guide/en/language-content-config.html
