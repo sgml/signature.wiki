@@ -12,7 +12,6 @@
 * contact module
 * field ui module
 * user module
-* drush
 
 ### Licensing
 * https://www.drupal.org/about/licensing
@@ -103,6 +102,7 @@ Script
 * https://www.acquia.com/sites/default/files/media/document/2021-04/DC%20-%20Acquia%20Migrate%20Re-platform%20-%20Datasheet%20-%20Q4%202020.pdf
 * https://www.acquia.com/sites/default/files/legacy/documents/2020-12/DC%20-%20Acquia%20Migrate%20-%20Datasheet%20-%20Q4%202020_3.pdf
 * https://drupaltools.com/uploads/download.pdf
+* https://drupalconsole.com/
 
 ### Privacy
 * https://www.drupal.org/drupalorg/docs/user-accounts/demographic-information
@@ -406,11 +406,14 @@ Script
 * https://www.drupal.org/blog/drupal-8-6-0
 * https://www.drupal.org/blog/drupal-8-7-0
 * https://drupal.stackexchange.com/questions/278021/core-doesnt-update-with-composer
-* https://alvinalexander.com/drupal/list-drush-9-commands-for-drupal-8
 
-### Console CLI
-* https://drupalconsole.com/
+### Drush
+* https://alvinalexander.com/drupal/list-drush-9-commands-for-drupal-8
 * https://www.drupal.org/docs/develop/drush
+* https://github.com/drush-ops/drush/blob/master/examples/example.site.yml
+* https://www.drush.org/11.x/install/
+* https://github.com/drush-ops/drush/issues/2743
+
 
 ### Static Site Generation
 * https://tome.fyi/
@@ -519,7 +522,6 @@ Script
 * https://www.mediacurrent.com/blog/getting-started-drupal-8-configuration
 * https://www.drupal.org/node/2603018
 * https://www.drupal.org/project/config_ignore/issues/2926737
-* https://github.com/drush-ops/drush/blob/master/examples/example.site.yml
 * http://activelamp.com/blog/devops/drupal-8-development-in-docker-redux/
 * https://docs.lando.dev/config/drupal8.html#configuration
 * https://www.drupal.org/node/2404989
@@ -646,7 +648,10 @@ Script
 * https://events.drupal.org/sites/default/files/slides/drupalcon2018_composer101.pdf
 * https://github.com/composer/composer/releases?page=2
 * https://www.drupal.org/docs/develop/using-composer/composerjson-explained-in-relation-to-drush-make
-* https://www.drush.org/11.x/install/
+* https://mikemadison.net/blog/2020/7/10/10-composer-commands-and-hacks-to-add-to-your-daily-workflow-in-2020
+* https://www.drupal.org/about/core/policies/core-dependency-policies/managing-composer-updates-for-drupal-core
+* https://www.drupal.org/docs/updating-drupal/updating-drupal-core-via-composer
+* https://www.breaktech.com/post/using-github-actions-for-continuous-integration-on-a-drupal-9-project-with-docksal
 
 ### Customization
 * https://www.drupal.org/docs/8/creating-custom-modules/basic-structure
@@ -727,7 +732,6 @@ Script
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21database.api.php/group/database/8.2.x
 * https://www.drupal.org/node/1785994
 * https://www.drupal.org/node/2360885
-* https://github.com/drush-ops/drush/issues/2743
 * https://github.com/methos2016/rasta-mouse.github.io/blob/master/writeups/index.xml
 * http://www.oneworld.net/modules/report.html
 
