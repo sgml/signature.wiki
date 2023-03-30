@@ -3,7 +3,7 @@
 * title:faq site:www.drupal.org
 * dependencies composer d7 d8 development project site:drupal.org
 
-### Core
+### Core Modules
 * node module
 * dblog module
 * search module 
@@ -13,6 +13,10 @@
 * field ui module
 * user module
 * drush
+
+### Licensing
+* https://www.drupal.org/about/licensing
+* 
 
 ### Terminology
 * https://www.drupal.org/docs/core-modules-and-themes/core-modules
