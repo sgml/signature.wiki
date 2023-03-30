@@ -242,7 +242,6 @@ Script
 * https://www.drupal.org/docs/8/core/modules/search/overview
 * https://www.drupal.org/docs/8/core/modules/book/overview
 * https://www.drupal.org/core/gates
-* https://www.drupal.org/docs/8/modules/sitemap
 * https://www.drupal.org/project/devel
 * https://www.drupal.org/project/cmis
 * https://www.drupal.org/project/jsonapi_explorer
@@ -352,6 +351,11 @@ Script
 * http://technomile.github.io/drupal/setup.html
 * https://github.com/aws-samples/eb-php-drupal
 
+### Serviec Workers
+* https://www.drupal.org/project/serviceworker/issues/2679457
+* https://www.drupal.org/docs/contributed-modules/service-worker-registration/implementing-a-custom-offline-page-with-the
+* https://www.drupal.org/project/sw_cache
+
 ### Caching
 * https://www.drupal.org/docs/8/api/cache-api/
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Cache%21ChainedFastBackend.php/class/ChainedFastBackend/10.x
@@ -437,6 +441,12 @@ Script
 * https://www.drupal.org/project/issues/search?text=&projects=Drupal+core&assigned=&submitted=&project_issue_followers=&status%5B%5D=14&priorities%5B%5D=300&categories%5B%5D=1&issue_tags_op=%3D&issue_tags=
 * https://www.drupal.org/project/issues/search?text=&projects=Drupal+8&assigned=&submitted=&project_issue_followers=&status%5B%5D=1&categories%5B%5D=4&issue_tags_op=%3D&issue_tags=
 
+### Sitemap
+* https://www.drupal.org/docs/8/modules/sitemap
+* https://www.drupal.org/node/266363
+* https://www.drupal.org/taxonomy/term/185794
+* https://www.drupal.org/project/simple_sitemap
+
 ### Search
 * https://www.specbee.com/blogs/implement-algolia-search-in-drupal-9-part-1
 * https://www.specbee.com/blogs/how-implement-algolia-search-drupal-9-part-2
@@ -455,7 +465,6 @@ Script
 * https://www.drupal.org/project/ga
 * https://www.drupal.org/project/amp_cts
 * https://www.drupal.org/project/visitors
-* https://www.drupal.org/project/simple_sitemap
 * https://www.drupal.org/project/saml_rules
 * https://www.drupal.org/project/oauth_login_oauth2
 * https://www.drupal.org/project/api_proxy
