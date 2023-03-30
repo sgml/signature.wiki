@@ -86,6 +86,7 @@
 * https://events.drupal.org/baltimore2017/sessions/drupal-8-request-http-response
 * https://api.drupal.org/api/drupal/core%21modules%21filter%21src%21Plugin%21FilterBase.php/class/FilterBase/9.0.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Url.php/class/Url/10.x
+* https://api.drupal.org/api/drupal/core%21modules%21serialization%21serialization.services.yml/10.x
 
 ### Graceful Degradation
 Script
