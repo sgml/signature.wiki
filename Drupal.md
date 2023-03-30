@@ -118,6 +118,7 @@ Script
 * https://www.drupal.org/psa-2020-06-24
 
 ### Symfony
+* "for symfony" "wrapper" site:drupal.org
 * https://events.drupal.org/sites/default/files/slides/creating-a-modern-web-app-using-symfony-api-platform.pdf
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal.php/class/Drupal/10.x
 * https://www.drupal.org/association/supporters/blog/why-we-use-symfony
