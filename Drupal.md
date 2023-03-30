@@ -5,6 +5,7 @@
 
 ### Core Modules
 * node module
+* path module
 * dblog module
 * search module 
 * taxonomy module
@@ -98,6 +99,7 @@ Script
 
 ### Commercial Tools
 * https://installatron.com/drupal
+* https://drupal9.org/drupal-support-service/on-page-drupal-seo
 * https://www.acquia.com/sites/default/files/media/document/2021-04/DC%20-%20Acquia%20Migrate%20Accelerate%20-%20Datasheet%20-%20Q4%202020%20-%20DU.pdf
 * https://www.acquia.com/sites/default/files/media/document/2021-04/DC%20-%20Acquia%20Migrate%20Re-platform%20-%20Datasheet%20-%20Q4%202020.pdf
 * https://www.acquia.com/sites/default/files/legacy/documents/2020-12/DC%20-%20Acquia%20Migrate%20-%20Datasheet%20-%20Q4%202020_3.pdf
@@ -310,6 +312,7 @@ Script
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/utility/8.8.x
 
 ### Field API
+* https://events.drupal.org/sites/default/files/slides/DrupalCon%20Seattle%202019%20-%20Custom%20Compound%20Fields.pdf
 * https://api.drupal.org/api/drupal/core%21modules%21field%21field.api.php/10.x
 * https://www.drupal.org/docs/contributed-field-formatters/email
 
@@ -378,6 +381,7 @@ Script
 * https://pantheon.io/docs/drupal-9
 * https://pantheon.io/blog/announcing-more-modern-approach-drupal-9
 * https://www.jeffgeerling.com/blog/2019/drupal-8-successes-and-failures
+* https://www.linuxjournal.com/sites/default/files/2018-11/GeekGuide-Symantec-Drupal8Migration.pdf
 * https://www.drupalasheville.com/sites/default/files/2020-07/Anyone%20Can%20Help%20Upgrade%20Drupal%20Projects%20to%20Be%20Drupal%209%20Compatible%21%20%28DCAVL%202020%29.pdf
 * https://www.drupal.org/project/social/issues/3194420
 * https://www.drupal.org/docs/develop/git/setting-up-git-for-drupal/drupal-git-usage-policies/including-3rd-party-libraries
@@ -538,6 +542,8 @@ Script
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21RoutePreloader.php/9.4.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21AccessAwareRouterInterface.php/interface/AccessAwareRouterInterface/8.1.x
 
+### Paths
+* https://www.drupal.org/docs/8/core/modules/path/overview
 ### Theming
 * https://www.drupal.org/docs/7/creating-accessible-themes/tools-for-validating-accessibility
 * https://groups.drupal.org/usability
@@ -562,14 +568,16 @@ Script
 * https://drunomics.com/en/blog/nuxtjs-frontend-framework-decoupled-drupal-custom-elements
 * https://www.jrockowitz.com/blog/drupal-schema-api-ui-ux
 
-
 ### Views RSS
 * https://yalesites.yale.edu/module-tutorials/views-rss
 * https://www.group42.ca/drupal_6_rss_omnibus
 
 ### Tutorials
+* https://www.drupal.org/ca/docs/user_guide/ca/content-create.html
 * https://www.drupal.org/docs/creating-custom-modules/step-by-step-tutorial-hello-world
+* https://www.drupal.org/files/issues/guide_1.pdf
 * https://files.nc.gov/ncdigitalcommons/DigitalCommons-TabsAccordionsTables-Training.pdf
+* https://buildmedia.readthedocs.org/media/pdf/dkan/latest/dkan.pdf
 * https://www.drupal.org/docs/develop/managing-a-drupalorg-theme-module-or-distribution-project
 * https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=extend-custom-module-development-creating-module-skeleton
 * https://cheekymonkeymedia.ca/blog/drupal-checklist-every-developer-needs
@@ -704,7 +712,8 @@ Script
 * https://www.drupal.org/node/425990
 * https://www.drupal.org/forum/support/post-installation/2019-02-15/drupal-site-and-admin-pages-slow-long-wait-time
 
-### Semantic Web
+### Semantic URLs
+* "url path settings" "drupal" seo -forum -project site:org 
 * https://consensus.enterprises/blog/exposing-drupal-taxonomy-data-sematic-web/
 * https://opensenselabs.com/blogs/articles/little-about-drupal-semantic-web
 * https://www.kalose.net/oss/drupal-8-rdf-ui-schema-org-mappings/
@@ -729,6 +738,7 @@ Script
 * https://drupal.stackexchange.com/questions/311149/how-does-importing-a-contrib-modules-translations-work
 
 ## Tables
+* https://www.drupal.org/project/drupal/issues/3263695
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21database.api.php/group/database/8.2.x
 * https://www.drupal.org/node/1785994
 * https://www.drupal.org/node/2360885
