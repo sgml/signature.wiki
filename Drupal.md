@@ -16,7 +16,9 @@
 
 ### Licensing
 * https://www.drupal.org/about/licensing
-* 
+* https://www.palantir.net/blog/how-open-source-licensing-works
+* https://www.drupal.org/docs/user_guide/en/understanding-gpl.html
+* https://opensenselabs.com/blog/articles/understanding-open-source-licenses-and-what-drupals-licensed-under
 
 ### Terminology
 * https://www.drupal.org/docs/core-modules-and-themes/core-modules
