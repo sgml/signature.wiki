@@ -192,6 +192,7 @@ Script
 * https://www.reinisfischer.com/how-setup-web-push-notifications-drupal-or-any-site-using-pushengage
 * https://drupal.stackexchange.com/questions/233409/how-do-i-use-a-template-file-for-preparing-html-message-body-for-emails
 * https://peoplesblog.co.in/articles/send-mail-with-custom-email-template-and-with-dynamic-values-via-drupal-mail-service.html
+* https://www.drupal.org/docs/contributed-modules/postoffice
 
 ### Database APIs
 * https://www.drupal.org/docs/drupal-apis/database-api
