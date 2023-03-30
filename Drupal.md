@@ -153,10 +153,17 @@ Script
 * https://api.drupal.org/api/drupal/core%21modules%21system%21tests%21modules%21form_test%21src%21StackMiddleware%21FormTestMiddleware.php/class/FormTestMiddleware/
 * https://api.drupal.org/api/drupal/core%21modules%21ban%21ban.services.yml/service/ban.middleware/
 
+### Users Table
+* https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Entity%21User.php/9
+* https://drupal.stackexchange.com/questions/228680/how-to-load-an-entity-using-the-uuid?rq=1
+* https://www.drupal.org/docs/8/core/modules/user
+* https://www.drupal.org/project/drupal/issues/3113585
+* https://www.drupal.org/project/content_sync/issues/3160466
+* https://www.drupal.org/project/drupal/issues/3057399
+
 ### User Auth
 * https://www.drupal.org/docs/contributed-modules/saml-authentication/using-drupal-aswith-a-saml-sp
 * https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Form%21UserLoginForm.php/10.x
-* https://www.drupal.org/docs/8/core/modules/user
 * https://www.drupal.org/docs/contributed-modules/api-authentication/jwt-authentication
 * https://www.drupal.org/project/jwt/ecosystem
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Session%21AccountProxy.php/8.9.x
@@ -280,6 +287,13 @@ Script
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Entity%21Entity%21EntityViewMode.php/class/EntityViewMode/8.2.x
 * https://www.drupal.org/docs/drupal-apis/configuration-api/simple-configuration-api
 * https://www.drupal.org/node/1809494
+
+### Annotations
+* https://www.drupal.org/docs/drupal-apis/entity-api/structure-of-an-entity-annotation
+* https://www.drupal.org/docs/creating-custom-modules/creating-custom-field-types-widgets-and-formatters/create-a-custom-field-type
+* https://www.drupal.org/docs/drupal-apis/plugin-api/annotations-based-plugins
+* https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Field!Annotation!FieldFormatter.php/class/FieldFormatter/10.x
+* https://www.drupal.org/docs/drupal-apis/plugin-api/create-your-own-custom-annotation-class
 
 ### Utility APIs
 * https://getcomposer.org/doc/03-cli.md
