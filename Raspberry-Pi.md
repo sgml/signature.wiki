@@ -5,6 +5,7 @@
 
 ## App Development
 * https://magpi.raspberrypi.org/articles/develop-android-app-raspberry-pi
+* https://www.wikihow.com/Make-a-Raspberry-Pi-Web-Server
 
 ## Steam
 * https://www.raspberrypi.org/blog/steam-link-raspberry-pi/
