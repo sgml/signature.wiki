@@ -97,7 +97,8 @@ Script
 * https://dev.acquia.com/drupal10
 * https://www.drupal.org/files/issues/2021-05-11/Drupal10MindMap-May11-2021.pdf
 
-### Tooling
+### Commercial Tools
+* https://installatron.com/drupal
 * https://www.acquia.com/sites/default/files/media/document/2021-04/DC%20-%20Acquia%20Migrate%20Accelerate%20-%20Datasheet%20-%20Q4%202020%20-%20DU.pdf
 * https://www.acquia.com/sites/default/files/media/document/2021-04/DC%20-%20Acquia%20Migrate%20Re-platform%20-%20Datasheet%20-%20Q4%202020.pdf
 * https://www.acquia.com/sites/default/files/legacy/documents/2020-12/DC%20-%20Acquia%20Migrate%20-%20Datasheet%20-%20Q4%202020_3.pdf
@@ -569,6 +570,8 @@ Script
 * https://www.drupal.org/docs/develop/managing-a-drupalorg-theme-module-or-distribution-project
 * https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=extend-custom-module-development-creating-module-skeleton
 * https://cheekymonkeymedia.ca/blog/drupal-checklist-every-developer-needs
+* https://haytereng.com/sites/default/files/2020-08/Matt%20Glaman-Drupal%208%20Development%20Cookbook-Packt%20Publishing%20%282016%29_0.pdf
+* https://portosrj.com.br/sites/default/files/inline-files/Drupal-8-Enterprise-web-development%20.pdf
 
 ### Endpoints
 * https://thebrainfiles.wearebrain.com/how-to-quickly-configure-drupal-as-a-decoupled-api-first-system-8730a3623388
