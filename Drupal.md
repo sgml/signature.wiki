@@ -464,6 +464,7 @@ Script
 * https://becominghuman.ai/how-to-integrate-ai-into-your-drupal-website-the-easy-way-7-drupal-8-ai-modules-at-hand-e84ded415fc4
 
 #### Opportunities to Contrib
+* https://www.drupal.org/community-initiatives
 * https://www.drupal.org/project/yaml_content
 * https://www.drupal.org/specbee
 * https://www.drupal.org/project/markdown_exporter
