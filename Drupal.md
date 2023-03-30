@@ -158,6 +158,10 @@ Script
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Session%21SessionManager.php/class/SessionManager/8.2.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21EventSubscriber%21AuthenticationSubscriber.php/8.6.x
 
+### User Logout
+* https://api.drupal.org/api/drupal/core%21modules%21user%21user.api.php/function/hook_user_logout/10
+* https://www.drupal.org/forum/support/post-installation/2011-02-27/how-to-logout-of-drupal-with-no-link
+
 ### Notifications
 * https://www.tutorialspoint.com/drupal/drupal_email_notifications.htm
 * https://www.drupal.org/docs/contributed-modules/sms-system/sms-system
