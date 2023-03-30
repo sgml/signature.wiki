@@ -22,6 +22,7 @@
 
 ### Terminology
 * https://www.oreilly.com/library/view/programmers-guide-to/9781449343309/ch01.html
+* https://evolvingweb.com/blog/structuring-content-drupal
 * https://www.drupal.org/docs/core-modules-and-themes/core-modules
 * https://www.drupal.org/docs/8/core/modules/rest
 * https://www.drupal.org/docs/7/understanding-drupal/glossary
@@ -185,6 +186,8 @@ Script
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21TypedData%21ListInterface.php/interface/ListInterface/10.x
 
 ### Schema API
+* https://gist.github.com/BBGuy/3a6663cfee360f35eb2c3b5550b2bcf0
+* https://subscription.packtpub.com/book/web-development/9781800204621/8/ch08lvl1sec54/the-schema-api
 * https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Database!database.api.php/group/schemaapi/10.x
 * https://www.drupal.org/docs/drupal-apis/update-api/updating-database-schema-andor-data-in-drupal-8
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Database%21Schema.php/class/Schema/10.x
@@ -262,6 +265,8 @@ Script
 * https://www.drupal.org/project/jsonp_sparql
 
 ### Type System
+* https://www.drupal.org/docs/user_guide/en/planning-data-types.html
+* https://understanddrupal.com/blog/drupal-migrations-reference-list-properties-content-entity/
 * https://www.drupal.org/docs/7/nodes-content-types-and-fields/working-with-content-types-and-fields-drupal-7-and-later
 * https://www.drupal.org/docs/drupal-apis/entity-api/introduction-to-entity-api-in-drupal-8
 * https://www.drupal.org/docs/drupal-apis/entity-api
@@ -624,6 +629,7 @@ Script
 
 ### Customization
 * https://www.drupal.org/docs/8/creating-custom-modules/basic-structure
+* https://www.inapps.net/custom-module-in-drupal-8-in-just-8-easy-steps/
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/plugin_api/8.8.x
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/annotation/8.7.x
 * http://api.drupalhelp.net/api/drupal/modules--block--block.api.php/function/hook_block_info/8
@@ -680,6 +686,9 @@ Script
 * https://www.drupal.org/project/schema_metatag
 
 ## Taxonomy
+* https://youtu.be/EbsXffnjsjc
+* https://drupal.stackexchange.com/questions/290681/how-can-you-reference-taxonomy-term-by-another-field-in-yaml-file
+* https://drupal.stackexchange.com/questions/314324/how-to-retrieve-all-taxonomy-term-using-json-api
 * https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21src%21Plugin%21views%21argument%21Taxonomy.php/class/Taxonomy/9.0.x
 * https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21taxonomy.module/9.0.x
 * https://www.drupal.org/docs/8/modules/yaml-content/examples-and-snippets-v8x-1x
