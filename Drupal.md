@@ -815,6 +815,7 @@ Script
 * https://wwe.com/
 * https://rajah.com/
 * https://www.f4wonline.com
+* https://www.military.com/
 * https://www.sportingnews.com/us
 * https://www.symfonystation.com/
 * https://kanopy.com
