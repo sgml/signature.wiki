@@ -23,6 +23,8 @@
 ### Terminology
 * https://www.oreilly.com/library/view/programmers-guide-to/9781449343309/ch01.html
 * https://evolvingweb.com/blog/structuring-content-drupal
+* https://digitalcommons.nc.gov/guide/glossary-drupal-and-web-terms
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2815482/
 * https://www.drupal.org/docs/core-modules-and-themes/core-modules
 * https://www.drupal.org/docs/8/core/modules/rest
 * https://www.drupal.org/docs/7/understanding-drupal/glossary
@@ -549,6 +551,7 @@ Script
 
 ### Tutorials
 * https://www.drupal.org/docs/creating-custom-modules/step-by-step-tutorial-hello-world
+* https://files.nc.gov/ncdigitalcommons/DigitalCommons-TabsAccordionsTables-Training.pdf
 * https://www.drupal.org/docs/develop/managing-a-drupalorg-theme-module-or-distribution-project
 * https://www.ibm.com/docs/en/api-connect/10.0.1.x?topic=extend-custom-module-development-creating-module-skeleton
 * https://cheekymonkeymedia.ca/blog/drupal-checklist-every-developer-needs
@@ -694,6 +697,7 @@ Script
 * https://www.drupal.org/docs/8/modules/yaml-content/examples-and-snippets-v8x-1x
 
 ## i18N
+* https://archive.org/details/Drupal8MultilingualAwesomeness
 * https://menetray.com/en/blog/how-customize-language-selector-drupal
 * https://chromatichq.com/insights/drupal-code-standards-t-function/
 * https://www.drupal.org/docs/multilingual-guide/install-a-language
