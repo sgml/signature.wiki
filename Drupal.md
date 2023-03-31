@@ -760,6 +760,10 @@ Script
 * https://www.drupal.org/node/425990
 * https://www.drupal.org/forum/support/post-installation/2019-02-15/drupal-site-and-admin-pages-slow-long-wait-time
 
+### Administration
+* https://www.drupal.org/docs/administering-a-drupal-site/node-revisions
+* 
+
 ### Semantic URLs
 * "url path settings" "drupal" seo -forum -project site:org 
 * https://consensus.enterprises/blog/exposing-drupal-taxonomy-data-sematic-web/
