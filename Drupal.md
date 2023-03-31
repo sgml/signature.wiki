@@ -260,6 +260,7 @@ Script
 * https://www.drupal.org/project/noscript_tag
 * https://www.drupal.org/project/entity_print
 * https://www.drupal.org/project/views_pdf
+* https://www.drupal.org/project/keyvalue_filestore
 * https://www.drupal.org/project/material_base/
 * https://www.drupal.org/project/seckit
 * https://www.drupal.org/project/social_api
