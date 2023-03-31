@@ -24,6 +24,7 @@
 * https://docs.backdropcms.org/documentation/taxonomy
 
 ### Terminology
+* https://www.drupal.org/docs/user_guide/en/glossary.html
 * https://www.oreilly.com/library/view/programmers-guide-to/9781449343309/ch01.html
 * https://evolvingweb.com/blog/structuring-content-drupal
 * https://digitalcommons.nc.gov/guide/glossary-drupal-and-web-terms
