@@ -13,6 +13,7 @@
 * contact module
 * field ui module
 * user module
+* path module
 
 ### Licensing
 * https://www.drupal.org/about/licensing
