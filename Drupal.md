@@ -573,6 +573,7 @@ Script
 * https://api.drupal.org/api/drupal/core%21misc%21print.css/10.x
 
 ### NPM + Decoupled Drupal
+* https://youtu.be/8BWS3cF3u-I
 * https://www.drupal.org/docs/8/themes/bs-base/misc/node-package-managment
 * https://events.drupal.org/prague2022/sessions/drupal-state-and-need-javascript-sdk
 * https://events.drupal.org/sites/default/files/slides/Decoupled%20site%20building-%20Drupal%27s%20next%20challenge%20%28DrupalCon%20Vienna%20session%29.pdf
