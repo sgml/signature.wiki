@@ -136,7 +136,8 @@ Script
 * https://github.com/barryvdh/laravel-form-bridge
 * https://www.symfonystation.com/Symfony-Components-Drupal
 
-#### Dependency Injection
+### Dependency Injection
+* https://www.drupal.org/node/3323122
 * https://www.drupal.org/project/plugin_constructor_factory
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21DrupalKernel.php/class/DrupalKernel/9.3.x
 * https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Plugin!Discovery!ContainerDeriverInterface.php/interface/ContainerDeriverInterface/8.2.x
