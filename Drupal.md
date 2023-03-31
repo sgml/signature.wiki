@@ -5,6 +5,7 @@
 
 ### Core Modules
 * node module
+* JSON-API module
 * path module
 * dblog module
 * search module 
@@ -33,6 +34,14 @@
 * https://www.drupal.org/docs/user_guide/en/structure-taxonomy.html
 * https://www.drupal.org/docs/7/api/entity-api/an-introduction-to-entities
 * https://www.drupal.org/docs/develop/git/using-git-to-contribute-to-drupal/creating-issue-forks-and-merge-requests
+
+### Data Modeling
+>The fact that taxonomy and localization are baked into Drupal's content model, gives a huge advantage over other systems that have a more limited concept of content.
+* https://www.drupal.org/node/1649688
+* https://vangarderen.net/posts/the-information-model-to-end-all-models.html
+* https://www.drupalonwindows.com/en/blog/exposing-reverse-entity-reference-fields-drupal
+* https://www.drupal.org/docs/drupal-apis/entity-api/entity-api-implements-typed-data-api
+
 
 ### Changelog
 * https://api.drupal.org/api/drupal/core%21CHANGELOG.txt/8.2.x
@@ -63,6 +72,12 @@
 * https://www.drupal.org/about/core/blog
 * https://www.drupal.org/docs/understanding-drupal/how-drupal-9-was-made-and-what-is-included/how-and-why-we-deprecated-code
 * https://www.drupal.org/docs/contributed-modules/metatag/howto-programmatically-assign-meta-tags-to-an-entity
+
+### JSON API
+* https://www.drupal.org/docs/core-modules-and-themes/core-modules/jsonapi-module/jsonapi-vs-cores-rest-module
+* https://www.drupal.org/project/jsonapi_extras
+* https://dri.es/jsonapi-lands-in-drupal-core
+* https://jsonapi.org/
 
 ### JavaScript APIs
 * https://www.drupal.org/node/3293812
@@ -325,6 +340,7 @@ Script
 ### Twig Templates
 * https://www.drupal.org/docs/contributed-modules/twig-tweak-2x/cheat-sheet
 * https://drupalize.me/guide/theming-cheat-sheet
+* https://www.micahgodbolt.com/blog/a-new-design-system-architecture
 * https://gist.github.com/AnneTee/30e9de4f9fcb9eff603c7c3d90e75fb7
 * https://sarahcodes.medium.com/getting-drupal-8-field-values-in-twig-22b80cb609bd
 * https://drupalize.me/guide/theming-cheat-sheet
@@ -845,6 +861,7 @@ Script
 * https://rajah.com/
 * https://www.f4wonline.com
 * https://www.military.com/
+* https://ir.nasdaq.com/
 * https://www.sportingnews.com/us
 * https://www.symfonystation.com/
 * https://kanopy.com
