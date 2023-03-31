@@ -703,6 +703,11 @@ Script
 * https://drupalsun.com/josh-estep/2020/01/28/drupal-8-load-testing-locust
 * https://www.tag1consulting.com/blog/goose-locust-inspired-load-testing-tool-rust
 
+### Serialization
+* https://www.drupal.org/docs/drupal-apis/serialization-api/adding-new-formats
+* https://www.lullabot.com/articles/drupal-serialization-step-by-step
+* https://redcrackle.com/blog/rest-export-views-drupal-8
+
 ### Error Handling
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21EventSubscriber%21ExceptionLoggingSubscriber.php/class/ExceptionLoggingSubscriber/8.2.x
 * https://www.drupal.org/project/csv_serialization/issues/3327819
