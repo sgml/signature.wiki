@@ -295,6 +295,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Donation Income
 1. https://www.reddit.com/r/WorkOnline/comments/3nn9bc/anyone_living_off_bitcoin_or_gift_cards/
 
+## Simplest Freelance Income
+1. https://trends.builtwith.com/websitelist/Bug-Bounty
+
 ## Simplest Sponsorship Income
 1. https://www.quirksmode.org/blog/
 1. https://caniuse.com/feed/164
