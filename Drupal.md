@@ -598,6 +598,11 @@ Script
 * https://haytereng.com/sites/default/files/2020-08/Matt%20Glaman-Drupal%208%20Development%20Cookbook-Packt%20Publishing%20%282016%29_0.pdf
 * https://portosrj.com.br/sites/default/files/inline-files/Drupal-8-Enterprise-web-development%20.pdf
 
+### Message Bus
+* https://symfony.com/doc/current/components/dependency_injection.html
+* https://www.drupal.org/docs/creating-modules/subscribe-to-and-dispatch-events
+
+
 ### Endpoints
 * https://thebrainfiles.wearebrain.com/how-to-quickly-configure-drupal-as-a-decoupled-api-first-system-8730a3623388
 * https://drupalize.me/blog/201401/introduction-restful-web-services-drupal-8
