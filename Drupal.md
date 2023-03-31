@@ -21,6 +21,7 @@
 * https://www.palantir.net/blog/how-open-source-licensing-works
 * https://www.drupal.org/docs/user_guide/en/understanding-gpl.html
 * https://opensenselabs.com/blog/articles/understanding-open-source-licenses-and-what-drupals-licensed-under
+* https://docs.backdropcms.org/documentation/taxonomy
 
 ### Terminology
 * https://www.oreilly.com/library/view/programmers-guide-to/9781449343309/ch01.html
