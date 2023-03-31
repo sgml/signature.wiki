@@ -597,6 +597,8 @@ Script
 * https://cheekymonkeymedia.ca/blog/drupal-checklist-every-developer-needs
 * https://haytereng.com/sites/default/files/2020-08/Matt%20Glaman-Drupal%208%20Development%20Cookbook-Packt%20Publishing%20%282016%29_0.pdf
 * https://portosrj.com.br/sites/default/files/inline-files/Drupal-8-Enterprise-web-development%20.pdf
+* https://www.drupal.org/docs/8/modules/yaml-content/examples-and-snippets-v8x-1x
+
 
 ### Message Bus
 * https://symfony.com/doc/current/components/dependency_injection.html
@@ -750,7 +752,7 @@ Script
 * https://drupal.stackexchange.com/questions/314324/how-to-retrieve-all-taxonomy-term-using-json-api
 * https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21src%21Plugin%21views%21argument%21Taxonomy.php/class/Taxonomy/9.0.x
 * https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21taxonomy.module/9.0.x
-* https://www.drupal.org/docs/8/modules/yaml-content/examples-and-snippets-v8x-1x
+* https://www.cmsdigital.design/drupal-byte/how-create-custom-taxonomy-term-url-using-drupal-8910
 
 ## i18N
 * https://archive.org/details/Drupal8MultilingualAwesomeness
