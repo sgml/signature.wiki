@@ -190,6 +190,7 @@ Script
 * https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Entity%21User.php/9
 * https://drupal.stackexchange.com/questions/228680/how-to-load-an-entity-using-the-uuid?rq=1
 * https://www.drupal.org/docs/8/core/modules/user
+* https://www.drupal.org/project/entity_clone
 * https://www.drupal.org/project/drupal/issues/3113585
 * https://www.drupal.org/project/content_sync/issues/3160466
 * https://www.drupal.org/project/drupal/issues/3057399
@@ -675,6 +676,9 @@ Script
 
 ### Installation
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
+* https://tickets.suresupport.com/faq/article-1733/en/installing_drupal_version_8_6_3
+* https://help.dreamhost.com/hc/en-us/articles/216691848-Drupal
+* https://www.siteground.com/tutorials/drupal/manual-installation/
 * https://www.drupal.org/https-information
 * https://www.drupal.org/docs/develop/local-server-setup/linux-development-environments/set-up-a-local-development-drupal-1
 * https://www.drupal.org/docs/system-requirements/database-server-requirements
@@ -769,7 +773,8 @@ Script
 
 ### Administration
 * https://www.drupal.org/docs/administering-a-drupal-site/node-revisions
-* 
+* https://www.drupal.org/project/scheduler
+
 
 ### Semantic URLs
 * "url path settings" "drupal" seo -forum -project site:org 
