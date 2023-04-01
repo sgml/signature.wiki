@@ -75,11 +75,18 @@
 * https://www.drupal.org/docs/understanding-drupal/how-drupal-9-was-made-and-what-is-included/how-and-why-we-deprecated-code
 * https://www.drupal.org/docs/contributed-modules/metatag/howto-programmatically-assign-meta-tags-to-an-entity
 
-### JSON API
+### JSONAPI
 * https://www.drupal.org/docs/core-modules-and-themes/core-modules/jsonapi-module/jsonapi-vs-cores-rest-module
 * https://www.drupal.org/project/jsonapi_extras
 * https://dri.es/jsonapi-lands-in-drupal-core
 * https://jsonapi.org/
+
+### HTTPClient
+* https://symfony.com/doc/current/http_client.html
+* https://webfutura.eu/drupal-http-client-self-signed
+* https://www.drupal.org/project/http_client_manager
+* https://www.drupal.org/project/http_client_manager
+* https://www.drupal.org/project/http_client_manager/issues/3221928
 
 ### JavaScript APIs
 * https://www.drupal.org/node/3293812
