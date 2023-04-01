@@ -85,7 +85,6 @@
 * https://symfony.com/doc/current/http_client.html
 * https://webfutura.eu/drupal-http-client-self-signed
 * https://www.drupal.org/project/http_client_manager
-* https://www.drupal.org/project/http_client_manager
 * https://www.drupal.org/project/http_client_manager/issues/3221928
 
 ### JavaScript APIs
@@ -514,6 +513,7 @@ Script
 * https://becominghuman.ai/how-to-integrate-ai-into-your-drupal-website-the-easy-way-7-drupal-8-ai-modules-at-hand-e84ded415fc4
 
 #### Opportunities to Contrib
+* https://www.drupal.org/project/drupal/issues/3257725
 * https://www.drupal.org/community-initiatives
 * https://www.drupal.org/project/yaml_content
 * https://www.drupal.org/specbee
