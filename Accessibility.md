@@ -1,3 +1,7 @@
+## Tools
+
+https://kb.iu.edu/d/atey
+
 ## OSX
 
 Implement the contract of the role-specific protocol (NSAccessibilityButton, NSAccessibilityImage,  NSAccessibilityGroup, etc) within the NSAccessibility protocol that best matches the behavior of the GUI element being rendered.
@@ -14,6 +18,11 @@ For GNOME applications, the GNOME Accessibility Implementation Library (GAIL) br
 ## Windows 
 
 Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automation.  The IAccessibleEx interface the bridges between the two worlds.
+
+## Browser Devtools
+* https://developer.chrome.com/docs/devtools/accessibility/reference/
+* https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/accessibility/accessibility-testing-in-devtools
+* https://firefox-source-docs.mozilla.org/devtools-user/accessibility_inspector/
 
 ## Consoles
 * https://www.boia.org/blog/xbox-accessibility-guidelines-provide-best-practices-so-more-gamers-can-play
