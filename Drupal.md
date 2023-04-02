@@ -554,12 +554,19 @@ Script
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Config%21Config.php/class/Config/10
 * https://api.drupal.org/api/drupal/core%21themes%21stable9%21templates%21navigation%21menu.html.twig/9.3.x
 
+### Docker
+* https://circleci.com/blog/continuous-drupal-p1-maintaining-with-docker-git-composer/
+* https://hub.docker.com/_/drupal
+* http://activelamp.com/blog/devops/drupal-8-development-in-docker-redux/
+* https://gist.github.com/stevewithington/7cd6aa41f2a873a9c362223d55cc9e27
+* https://www.digitalocean.com/community/tutorials/how-to-install-drupal-with-docker-compose
+* https://www.youtube.com/watch?v=KYgojRVmCf0
+* https://labs.play-with-docker.com/
+
 ### Deployment
 * https://www.drupal.org/docs/user_guide/en/config-overview.html
 * http://www.aegirproject.org
 * https://www.drupal.org/docs/8/update/update-modules
-* https://circleci.com/blog/continuous-drupal-p1-maintaining-with-docker-git-composer/
-* https://hub.docker.com/_/drupal
 * https://www.fomfus.com/articles/how-to-create-a-drupal-8-project-for-heroku-part-1
 * https://devcenter.heroku.com/articles/deploying-php
 * https://symfony.com/doc/3.4/deployment/heroku.html
@@ -569,7 +576,6 @@ Script
 * https://www.mediacurrent.com/blog/getting-started-drupal-8-configuration
 * https://www.drupal.org/node/2603018
 * https://www.drupal.org/project/config_ignore/issues/2926737
-* http://activelamp.com/blog/devops/drupal-8-development-in-docker-redux/
 * https://docs.lando.dev/config/drupal8.html#configuration
 * https://www.drupal.org/node/2404989
 * https://www.javadoc.io/doc/com.infstory/drupalfit/1.0.6
