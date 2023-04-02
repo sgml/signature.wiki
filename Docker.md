@@ -183,6 +183,12 @@ https://docs.docker.com/v17.09/engine/userguide/networking/configure-dns/
 
 https://forums.docker.com/t/docker-pull-not-using-correct-dns-server-when-private-registry-on-vpn/11117
 
+## Clustering
+
+https://www.godaddy.com/engineering/2018/05/02/kubernetes-introduction-for-developers/
+
+https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-kubernetes/#beyond-kubernetes
+
 ## File/Directory/Volume Bind Mounts
 * https://stackoverflow.com/questions/49950326/how-to-create-docker-volume-device-host-path
 * https://github.com/docker/compose/issues/4675
