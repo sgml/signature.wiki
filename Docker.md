@@ -4,6 +4,13 @@
 * https://docs.docker.com/storage/troubleshooting_volume_errors/
 * https://docs.docker.com/get-started/docker_cheatsheet.pdf
 
+# Five W's
+* https://www.freecodecamp.org/news/7-cases-when-not-to-use-docker/
+* https://news.ycombinator.com/item?id=26934953
+* https://www.reddit.com/r/docker/comments/tv7sqs/whats_the_point_of_containerizing_a_development/
+* https://accesto.com/blog/when-to-use-and-when-not-to-use-docker/
+* https://www.howtogeek.com/devops/when-not-to-use-docker-cases-where-containers-dont-help/
+
 # Internals
 * https://www.codementor.io/blog/docker-technology-5x1kilcbow
 * https://www.linkedin.com/pulse/container-internals-deep-dive-nived-velayudhan/
