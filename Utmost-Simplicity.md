@@ -745,6 +745,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://blogger.googleblog.com/2017/03/share-your-unique-style-with-new.html
 1. https://www.youtube.com/watch?v=5b5PnRzieHI
 
+### Simplest one column layout
+1. https://www.w3.org/WAI/about/projects/wai-coop/paper102.html
+
 ### Simplest two column layout
 1. https://www.similartech.com/compare/outbrain-vs-zergnet
 
