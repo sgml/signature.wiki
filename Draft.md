@@ -201,7 +201,8 @@
 * cole anthony
 * cade cunningham
 
-
+## Prototype
+* Mikal Bridges
 
 ## football 2k21
 ### Rd 1
