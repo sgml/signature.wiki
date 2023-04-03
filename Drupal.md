@@ -194,6 +194,7 @@ Script
 * https://www.drupal.org/project/content_sync/issues/3160466
 * https://www.drupal.org/project/drupal/issues/3057399
 
+
 ### User Auth
 * https://www.drupal.org/docs/contributed-modules/saml-authentication/using-drupal-aswith-a-saml-sp
 * https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Form%21UserLoginForm.php/10.x
@@ -202,6 +203,7 @@ Script
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Session%21AccountProxy.php/8.9.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Session%21SessionManager.php/class/SessionManager/8.2.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21EventSubscriber%21AuthenticationSubscriber.php/8.6.x
+* https://www.drupal.org/project/delete_all
 
 ### User Logout
 * https://api.drupal.org/api/drupal/core%21modules%21user%21user.api.php/function/hook_user_logout/10
