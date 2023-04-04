@@ -81,6 +81,11 @@
 * https://dri.es/jsonapi-lands-in-drupal-core
 * https://jsonapi.org/
 
+### REST API
+* https://www.drupal.org/node/2715637
+* https://api.drupal.org/api/drupal/core%21core.services.yml/10
+* https://www.drupal.org/docs/8/core/modules/rest/getting-started-rest-configuration-rest-request-fundamentals
+
 ### HTTPClient
 * https://symfony.com/doc/current/http_client.html
 * https://webfutura.eu/drupal-http-client-self-signed
