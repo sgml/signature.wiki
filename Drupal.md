@@ -745,6 +745,7 @@ Script
 * https://api.drupal.org/api/drupal/core%21includes%21form.inc/group/batch/10.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Queue%21Batch.php/class/Batch/10.x
 * https://www.drupal.org/docs/drupal-apis/batch-api
+* https://understanddrupal.com/lessons/drupal-migrations-understanding-the-etl-process/
 
 ### Testing
 * https://drupalsun.com/nnewton/2017/04/13/drupal-load-testing-locustio
