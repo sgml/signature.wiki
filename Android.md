@@ -2,6 +2,7 @@
 
 ## Sample Projects
 * https://developer.android.com/develop/ui/views/layout/cardview
+* https://www.digitalocean.com/community/tutorials/android-sqlite-database-example-tutorial
 * https://www.androidauthority.com/simple-rss-reader-full-tutorial-733245/
 * https://www.javatpoint.com/android-rss-feed-reader
 * URL Shortener: Forms
@@ -148,6 +149,11 @@ https://langserver.org/
 https://medium.com/@agavatar/programming-with-kotlin-in-visual-studio-code-1d745d6b4ad1
 
 https://visualstudiomagazine.com/Blogs/Data-Driver/2017/10/kotlin-visual-studio.aspx
+
+## Emulators
+
+https://www.apkonline.net/filemanagerandroidonlineemulator.php?username=1746250
+
 
 ## Code Review
 
