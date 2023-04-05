@@ -356,6 +356,7 @@ Script
 
 ### Twig Templates
 * https://www.drupal.org/docs/contributed-modules/twig-tweak-2x/cheat-sheet
+* https://www.cloudways.com/blog/debug-twig-templates-in-drupal/
 * https://drupalize.me/guide/theming-cheat-sheet
 * https://www.micahgodbolt.com/blog/a-new-design-system-architecture
 * https://gist.github.com/AnneTee/30e9de4f9fcb9eff603c7c3d90e75fb7
@@ -398,6 +399,8 @@ Script
 
 ### Caching
 * https://www.drupal.org/docs/8/api/cache-api/
+* https://www.drupal.org/node/2598914
+* https://www.drupal.org/docs/develop/development-tools/disable-caching
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Cache%21ChainedFastBackend.php/class/ChainedFastBackend/10.x
 * https://www.drupal.org/docs/8/api/cache-api/cache-tags
 * https://dev.acquia.com/blog/coding-with-cache-tags-in-drupal-8/13/09/2018/19851
@@ -756,6 +759,8 @@ Script
 * https://drupalsun.com/nnewton/2017/04/13/drupal-load-testing-locustio
 * https://drupalsun.com/josh-estep/2020/01/28/drupal-8-load-testing-locust
 * https://www.tag1consulting.com/blog/goose-locust-inspired-load-testing-tool-rust
+* https://dri.es/phpunit-tests-for-drupal
+* https://www.drupal.org/docs/automated-testing/phpunit-in-drupal/running-phpunit-tests
 
 ### Serialization
 * https://www.drupal.org/docs/drupal-apis/serialization-api/adding-new-formats
