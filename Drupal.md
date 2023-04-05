@@ -119,6 +119,7 @@
 
 ### PHP Upgrade
 * https://webinista.com/updates/php-migration-consulting/
+* https://www.php.net/releases/8.0/en.php
 * https://php.watch/versions/8.3
 * https://php.watch/versions/8.2
 * https://php.watch/versions/8.1
