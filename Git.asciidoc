@@ -659,6 +659,9 @@ https://help.github.com/en/articles/changing-a-commit-message
 
 http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
 
+## SSH
+* https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints
+
 ## Git Workflows (GitFlow, GithubFlow, GitlabFlow) 
 
 * https://www.alexhyett.com/git-flow-github-flow/
