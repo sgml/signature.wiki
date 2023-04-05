@@ -85,6 +85,10 @@
 
 ## Nutrition
 
+>Clearly, I have no help in myself; common sense has been driven from me
+
+>Is wisdom only with aged men? discernment only with long life?
+
 >Better to eat vegetables with people you love than to eat the finest meat where there is hate
 
 >Do not make unlawful the wholesome things which God has made lawful for you
