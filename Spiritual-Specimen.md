@@ -107,6 +107,8 @@
 
 >what remains of this wrath you wear as an ornament
 
+>wrath brings punishment by the sword
+
 >Strangers have devoured his strength, and he knoweth it not: yea, gray hairs are here and there upon him, yet he knoweth not.
 
 >Therefore, remove anger from your heart; and keep from harming your body
