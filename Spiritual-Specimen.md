@@ -448,3 +448,5 @@ Walk, Stretch, Run. Feed yourself like you would your own children. Train every 
 >Yall aint never heard my cries now you wonder why I want you to die
 
 >But if I tear down something and then build it again, I prove that I was wrong at first.
+
+>Exercise to feel confident and prevent disease. Your desk job is destroying your body and ruining your health.
