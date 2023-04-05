@@ -117,6 +117,12 @@
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Url.php/class/Url/10.x
 * https://api.drupal.org/api/drupal/core%21modules%21serialization%21serialization.services.yml/10.x
 
+### PHP Upgrade
+* https://webinista.com/updates/php-migration-consulting/
+* https://php.watch/versions/8.3
+* https://php.watch/versions/8.2
+* https://php.watch/versions/8.1
+
 ### Graceful Degradation
 Script
 ### Low code
