@@ -1,10 +1,27 @@
 +metacritic +android site:en.wikipedia.org +ios -film -office -playstation -ds -psp -vita -3ds -xbox -windows -dreamcast
 
+## Fundamentals
+* https://developer.android.com/guide/components/fundamentals
+* https://www.dummies.com/article/technology/programming-web-design/app-development/android-application-development-for-dummies-all-in-one-cheat-sheet-208040/
+* https://developer.android.com/guide/topics/resources/providing-resources
+
+## Toolchain
+* https://developer.android.com/tools/apksigner
+* https://developer.android.com/build/building-cmdline
+* https://developer.android.com/tools/releases/build-tools
+* https://developer.android.com/tools/bundletool
+* https://developer.android.com/guide/app-bundle/code-transparency
+* https://support.google.com/googleplay/android-developer/answer/9844679?hl=en
+* https://developer.android.com/guide/playcore
+* https://developer.android.com/studio/debug/apk-analyzer
+
 ## Sample Projects
 * https://developer.android.com/develop/ui/views/layout/cardview
 * https://www.digitalocean.com/community/tutorials/android-sqlite-database-example-tutorial
 * https://www.androidauthority.com/simple-rss-reader-full-tutorial-733245/
 * https://www.javatpoint.com/android-rss-feed-reader
+
+## Core APIs
 * URL Shortener: Forms
 * RSS Reader: XML
 * Calculator: Math
