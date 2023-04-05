@@ -193,6 +193,9 @@ Script
 ### Users Table
 * https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Entity%21User.php/9
 * https://drupal.stackexchange.com/questions/228680/how-to-load-an-entity-using-the-uuid?rq=1
+* https://www.drupal.org/project/drupal/issues/2977362
+* https://www.drupal.org/project/drupal/issues/2953748
+* https://www.drupal.org/project/prevent_user_delete_reassign
 * https://www.drupal.org/docs/8/core/modules/user
 * https://www.drupal.org/project/entity_clone
 * https://www.drupal.org/project/drupal/issues/3113585
