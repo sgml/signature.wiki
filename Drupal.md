@@ -200,6 +200,10 @@ Script
 ### Users Table
 * https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Entity%21User.php/9
 * https://drupal.stackexchange.com/questions/228680/how-to-load-an-entity-using-the-uuid?rq=1
+* https://www.drupal.org/node/3221993
+* https://www.drupal.org/node/1029506
+* https://www.drupal.org/project/drupal/issues/140860
+* https://www.drupal.org/project/drupal/issues/3244053
 * https://www.drupal.org/project/drupal/issues/2977362
 * https://www.drupal.org/project/drupal/issues/2953748
 * https://www.drupal.org/project/prevent_user_delete_reassign
@@ -211,6 +215,7 @@ Script
 
 
 ### User Auth
+* https://drupal.stackexchange.com/questions/242378/how-do-i-get-the-uuid-for-a-current-logged-in-user
 * https://www.drupal.org/docs/contributed-modules/saml-authentication/using-drupal-aswith-a-saml-sp
 * https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Form%21UserLoginForm.php/10.x
 * https://www.drupal.org/docs/contributed-modules/api-authentication/jwt-authentication
