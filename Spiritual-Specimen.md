@@ -322,6 +322,8 @@
 >Do not be indolent when zeal is required
 
 ## Lust
+It wants to rule you, but you must overcome it.
+
 I have made a covenant with my eyes not to let them lust
 
 So I gave them up unto their own hearts' lust: and they walked in their own counsels.
