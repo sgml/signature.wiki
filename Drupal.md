@@ -124,6 +124,11 @@
 * https://php.watch/versions/8.2
 * https://php.watch/versions/8.1
 
+## Composer API
+* https://github.com/composer/composer/releases
+* https://docs.gitlab.com/ee/api/packages/composer.html
+* https://getcomposer.org/doc/04-schema.md
+
 ### Graceful Degradation
 Script
 ### Low code
@@ -439,7 +444,7 @@ Script
 * https://www.drupal.org/project/drupal/issues/3259255
 * https://www.drupal.org/project/views_rss/issues/3079683
 
-### Migration/Upgrading
+### Major and Minor Version Updgrades
 * https://pantheon.io/docs/drupal-9
 * https://pantheon.io/blog/announcing-more-modern-approach-drupal-9
 * https://www.jeffgeerling.com/blog/2019/drupal-8-successes-and-failures
@@ -451,6 +456,7 @@ Script
 * https://api.drupal.org/api/drupal/core%21modules%21system%21migrations%21system_rss.yml/9.0.x
 * https://www.slideshare.net/AcquiaInc/upgrading-acquiacom-from-drupal-7-to-drupal-8-the-developer-perspective
 * https://www.slideshare.net/AcquiaInc/upgrading-acquiacom-from-drupal-7-to-drupal-8-if-we-knew-then-what-we-know-now-135771936
+* https://www.drupal.org/docs/7/converting-drupal-6-modules-to-drupal-7/converting-6x-modules-to-7x
 * https://www.slideshare.net/VicTarchenko/controller-designpatterndrupalnorthtoronto2018final
 * https://www.slideshare.net/italomairo/from-drupal-7-to-drupal-8-drupal-intensive-overview-71016961
 * https://www.slideshare.net/KrzysztofOg/migration-from-drupal-7-to-drupal-8-76907508
@@ -474,6 +480,7 @@ Script
 * https://drupal.stackexchange.com/questions/278021/core-doesnt-update-with-composer
 
 ### Drush
+* https://www.drush.org/latest/bootstrap/
 * https://alvinalexander.com/drupal/list-drush-9-commands-for-drupal-8
 * https://www.drupal.org/docs/develop/drush
 * https://github.com/drush-ops/drush/blob/master/examples/example.site.yml
@@ -576,6 +583,7 @@ Script
 * https://www.drupal.org/project/composer
 
 ### Configuration
+* https://www.drupal.org/docs/drupal-apis/configuration-api/configuration-override-system
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Config%21Config.php/class/Config/10
 * https://api.drupal.org/api/drupal/core%21themes%21stable9%21templates%21navigation%21menu.html.twig/9.3.x
 * https://groups.drupal.org/node/191283
@@ -608,6 +616,7 @@ Script
 * https://github.com/lando/lando
 
 ### Routing
+* https://www.drupal.org/docs/drupal-apis/routing-system/introductory-drupal-routes-and-controllers-example
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Routing%21routing.api.php/group/routing/10.x
 * https://www.drupal.org/project/limit_domain_access_by_role
 * https://www.drupal.org/project/login_switch
@@ -709,6 +718,8 @@ Script
 ### Installation
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
 * https://www.drupal.org/docs/user_guide/en/install-prepare.html
+* https://www.drupal.org/forum/support/installing-drupal/2022-04-05/moving-drupal-8-site-from-subfolder-to-root-folder
+* https://www.drupal.org/forum/support/post-installation/2020-08-04/what-is-meant-by-the-root-of-a-drupal-site
 * https://tickets.suresupport.com/faq/article-1733/en/installing_drupal_version_8_6_3
 * https://help.dreamhost.com/hc/en-us/articles/216691848-Drupal
 * https://www.siteground.com/tutorials/drupal/manual-installation/
@@ -739,9 +750,14 @@ Script
 * https://builtwith.com/ancestry.com
 * https://css-tricks.com/what-is-a-headless-cms/
 
+### Constants
+* https://api.drupal.org/api/drupal/core%21includes%21bootstrap.inc/10
+* https://api.drupal.org/api/drupal/constants/10
+* https://www.drupal.org/docs/8/modules/git-info-report/how-to-define-directories-outside-the-project-root
+
 ### DevOps
 * https://events.drupal.org/sites/default/files/slides/drupalcon2018_composer101.pdf
-* https://github.com/composer/composer/releases?page=2
+* https://api.drupal.org/api/drupal/core%21scripts%21run-tests.sh/10.x
 * https://www.drupal.org/docs/develop/using-composer/composerjson-explained-in-relation-to-drush-make
 * https://mikemadison.net/blog/2020/7/10/10-composer-commands-and-hacks-to-add-to-your-daily-workflow-in-2020
 * https://www.drupal.org/about/core/policies/core-dependency-policies/managing-composer-updates-for-drupal-core
