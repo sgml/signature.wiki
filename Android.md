@@ -20,6 +20,7 @@
 * https://www.digitalocean.com/community/tutorials/android-sqlite-database-example-tutorial
 * https://www.androidauthority.com/simple-rss-reader-full-tutorial-733245/
 * https://www.javatpoint.com/android-rss-feed-reader
+* https://www.digitalocean.com/community/tutorials/android-webview-example-tutorial
 
 ## Core APIs
 * URL Shortener: Forms
