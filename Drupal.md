@@ -707,6 +707,7 @@ Script
 
 ### Installation
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
+* https://www.drupal.org/docs/user_guide/en/install-prepare.html
 * https://tickets.suresupport.com/faq/article-1733/en/installing_drupal_version_8_6_3
 * https://help.dreamhost.com/hc/en-us/articles/216691848-Drupal
 * https://www.siteground.com/tutorials/drupal/manual-installation/
