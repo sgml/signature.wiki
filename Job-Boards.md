@@ -30,6 +30,7 @@ Early-stage growth company experience advantageous but not essential
 * khan academy: https://www.khanacademy.org/careers 
 * oreilly: https://www.oreilly.com/work-with-us/build-interactive-learning.html
 * varsitytutors: https://careers.varsitytutors.com/engineering
+* commonsense: https://www.commonsensemedia.org/research
 
 ## Eng
 * building payout infrastructure
