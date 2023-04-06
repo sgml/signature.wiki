@@ -936,6 +936,8 @@ Script
 * https://ir.nasdaq.com/
 * https://www.sportingnews.com/us
 * https://www.symfonystation.com/
+* https://ulpdx.org/
+* https://nul.org/
 * https://kanopy.com
 * https://au.int/
 * https://www.angieslist.com/
