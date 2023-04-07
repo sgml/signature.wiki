@@ -556,6 +556,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Declarative UI
 1. https://github.com/Jinntec/Fore
 
+## Simplest Declarative Routing
+1. https://apache.github.io/royale-docs/features/routing
+
 ## Simplest Tech Blog
 1. https://quirksmode.org/blog/
 
