@@ -54,6 +54,7 @@
 1. https://www.in.gov/sboa/5291.htm
 
 ## Architectures
+1. https://docs.getdbt.com/terms/elt
 1. https://docs.marklogic.com/guide/copyright/glossary
 1. https://techietweak.wordpress.com/2015/07/05/mdp/
 1. https://social.technet.microsoft.com/wiki/contents/articles/20580.wiki-glossary-of-technology-acronyms.aspx
