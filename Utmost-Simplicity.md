@@ -24,6 +24,7 @@
 
 ## Simplest User Centered Design
 * https://modalzmodalzmodalz.com/
+* https://speckyboy.com/how-profile-photos-can-affect-the-user-experience/
 
 ## Simplest Project Roadmap
 * https://github.com/orgs/github/projects/
