@@ -53,6 +53,12 @@
 
 >They were equipped with bows, using both the right hand and the left to sling stones and to shoot arrows from the bow
 
+## Hygeine
+
+>My wife says my breath stinks; even my children say I smell bad!
+
+>How much more will he accuse those who live in clay houses that have their foundation in the dust
+
 ## Appetite Control
 
 >their god is their stomach
