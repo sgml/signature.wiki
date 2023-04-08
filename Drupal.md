@@ -717,6 +717,7 @@ Script
 
 ### Installation
 * https://support.cpanel.net/hc/en-us/articles/360048083394-How-to-address-common-403-errors-on-your-website
+* https://httpd.apache.org/docs/2.4/howto/htaccess.html
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
 * https://www.drupal.org/docs/user_guide/en/install-prepare.html
 * https://www.drupal.org/forum/support/installing-drupal/2022-04-05/moving-drupal-8-site-from-subfolder-to-root-folder
