@@ -506,6 +506,10 @@ Enable the Virtual Network Adapter or run docker-machine create foo to start fro
 Start forwarding the port in question
 
 ## Web Server
+>500 for index.html
+
+`.htaccess` is using a directive that is not allowed in that file, but it only allowed in `httpd.conf`
+
 >ERR_TOO_MANY_REDIRECTS
 
 Cookies are disabled. If this is on purpose, use a browser such as Lynx which is text-based for testing
