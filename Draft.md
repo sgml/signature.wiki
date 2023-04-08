@@ -183,6 +183,7 @@
 34. kyle kuzma
 35. jonathan kuminga
 36. royce o'neal
+37. josh giddey
 
 ### Free Agents
 * eric gordon
