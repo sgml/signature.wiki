@@ -930,6 +930,9 @@ Script
 * https://ubuntu.com
 * https://un.org
 * https://wwe.com/
+* https://cartalk.com/
+* https://edx.org
+* https://ala.org
 * https://rajah.com/
 * https://www.f4wonline.com
 * https://www.military.com/
