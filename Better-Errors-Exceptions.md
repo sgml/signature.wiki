@@ -510,6 +510,10 @@ Start forwarding the port in question
 
 `.htaccess` is using a directive that is not allowed in that file, but it only allowed in `httpd.conf`
 
+>403 forbidden for all files
+
+`SymLinksIfOwnerMatch` is set as an option; comment it out
+
 >ERR_TOO_MANY_REDIRECTS
 
 Cookies are disabled. If this is on purpose, use a browser such as Lynx which is text-based for testing
