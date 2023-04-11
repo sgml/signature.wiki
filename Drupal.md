@@ -937,6 +937,7 @@ Script
 * https://ubuntu.com
 * https://un.org
 * https://wwe.com/
+* https://www.madmagazine.com/
 * https://cartalk.com/
 * https://edx.org
 * https://ala.org
