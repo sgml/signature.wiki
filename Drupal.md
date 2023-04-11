@@ -784,6 +784,10 @@ Script
 * https://www.drupal.org/docs/8/cron-automated-tasks/cron-automated-tasks-overview
 * https://www.drupal.org/docs/8/creating-custom-modules/understanding-hooks
 
+### Text Editing
+* admin/config/content/formats form_id: filter_format_disable_form
+* https://www.drupal.org/docs/user_guide/en/structure-text-format-config.html
+
 ### Batch / ETL
 * https://api.drupal.org/api/drupal/core%21includes%21form.inc/group/batch/10.x
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Queue%21Batch.php/class/Batch/10.x
