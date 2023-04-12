@@ -369,6 +369,12 @@ Script
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/typed_data/8.8.x
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/utility/8.8.x
 
+### Field UI
+* https://www.drupal.org/project/drupal/issues/3343940
+* http://www.drupalwatchdog.net/volume-1/issue-1/introduction-field-ui
+* https://www.drupal.org/project/drupal/issues/3318328
+* https://www.drupal.org/project/drupal/issues/2230177
+
 ### Field API
 * https://events.drupal.org/sites/default/files/slides/DrupalCon%20Seattle%202019%20-%20Custom%20Compound%20Fields.pdf
 * https://api.drupal.org/api/drupal/core%21modules%21field%21field.api.php/10.x
