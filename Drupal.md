@@ -852,6 +852,7 @@ Script
 ## Taxonomy
 * https://youtu.be/EbsXffnjsjc
 * https://drupal.stackexchange.com/questions/290681/how-can-you-reference-taxonomy-term-by-another-field-in-yaml-file
+* https://www.drupal.org/forum/support/post-installation/2017-03-21/taxonomy-vs-content-type-how-do-i-choose
 * https://drupal.stackexchange.com/questions/314324/how-to-retrieve-all-taxonomy-term-using-json-api
 * https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21src%21Plugin%21views%21argument%21Taxonomy.php/class/Taxonomy/9.0.x
 * https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21taxonomy.module/9.0.x
