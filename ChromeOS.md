@@ -251,6 +251,11 @@ DHCP Lookup Failed Troubleshooting:
 * http://docs.nwjs.io/en/latest/For%20Users/Advanced/Use%20NaCl%20in%20NW.js/
 * https://github.com/electron/electron/issues/12712
 
+## Animation and Coding
+* http://thehelpfulartteacher.blogspot.com/2018/09/can-you-create-animations-with.html
+* https://www.mrerdreich.com/resources
+* ide editor chromebook -linux -beta site:google.com
+
 ## Troubleshooting
 * https://support.google.com/chromebook/answer/6309225?hl=en
 * https://bugs.chromium.org/p/chromium/issues/detail?id=377990
