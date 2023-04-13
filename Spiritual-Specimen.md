@@ -374,6 +374,8 @@ Do you play the prostitute after their abominations?
 
 >We played wedding songs, and you didn't dance, so we played funeral songs, and you didn't mourn
 
+>Yet they don’t ask, 'Where is God my Creator, the one who gives songs in the night?'
+
 >Men ! The excesses you commit will be of harm only to yourselves
 
 >A muddied spring or a polluted well— that's what a righteous person is who compromises with the wicked.
