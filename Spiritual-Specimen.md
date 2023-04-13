@@ -34,6 +34,10 @@
 
 >And from the days of John the Immerser until now, the kingdom of the heavens suffers violence, and violent men seize it by force
 
+>Stand up like a man, and brace yourself
+
+>By pressing on them, indeed, he is drawing you away from distress
+
 ## Dancing
 >Come back! Come back, young woman from Shulam! Come back! Come back so that we may look at you! Why do you look at me, the young woman from Shulam, as you look at the dance of Mahanaim?
 
@@ -128,8 +132,6 @@
 >Don't desire the night, when people suddenly die
 
 >He does not consider those who think of themselves as wise
-
->Stand up like a man, and brace yourself
 
 >Even if her labor is in vain, it doesn't really care
 
