@@ -864,6 +864,10 @@ Script
 
 ## Taxonomy
 * https://youtu.be/EbsXffnjsjc
+* https://www.drupal.org/module-categories/taxonomy
+* https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21src%21Entity%21Vocabulary.php/class/Vocabulary/10
+* https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21src%21Entity%21Term.php/class/Term/10
+* https://www.drupal.org/docs/7/organizing-content-with-taxonomies/create-a-vocabulary
 * https://drupal.stackexchange.com/questions/290681/how-can-you-reference-taxonomy-term-by-another-field-in-yaml-file
 * https://www.drupal.org/forum/support/post-installation/2017-03-21/taxonomy-vs-content-type-how-do-i-choose
 * https://drupal.stackexchange.com/questions/314324/how-to-retrieve-all-taxonomy-term-using-json-api
