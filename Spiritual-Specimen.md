@@ -123,6 +123,16 @@
 
 >Who comprehends the strength of your anger? Your wrath matches the fear it inspires.
 
+>They may cry out, but no one answers, because of evil men's pride
+
+>Don't desire the night, when people suddenly die
+
+>He does not consider those who think of themselves as wise
+
+>Stand up like a man, and brace yourself
+
+>Even if her labor is in vain, it doesn't really care
+
 >And He has subjected to you whatever is in the heavens and whatever is in the earth, all together from Him. Surely in that are signs for a people who meditate.
 
 >Man should reflect on what he was created from. He is created of spouting water emerging from between the backbone and the ribs.
@@ -197,6 +207,8 @@
 >You shall not give me anything. If you will do this thing for me, I will again feed your flock and keep it.
 
 >God requireth that which is past.
+
+>Look at all who are proud, and bring them down
 
 ## Grooming
 
