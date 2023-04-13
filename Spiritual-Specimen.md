@@ -5,6 +5,8 @@
 
 >The seal shall be restored as clay, and shall stand as a garment
 
+>Then the earth is changed like clay under a seal
+
 >And thou hast made a flower of pure gold, and hast opened on it -- openings of a signet -- 'Holy to Jehovah;'
 
 >You were the seal of full measure, full of wisdom, and perfect in beauty
