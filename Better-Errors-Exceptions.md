@@ -514,6 +514,12 @@ Start forwarding the port in question
 
 `SymLinksIfOwnerMatch` is set as an option; comment it out
 
+>No connection could be made because the target machine actively refused it
+
+Set the host and port using different combinations, such as:
+1. Use 127.0.0.1 as database host, and port 3308 for MySQL 8+
+1. Use 127.0.0.1 as the database host, and port 5432 for Postgres 11+
+
 >ERR_TOO_MANY_REDIRECTS
 
 Cookies are disabled. If this is on purpose, use a browser such as Lynx which is text-based for testing
