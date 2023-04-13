@@ -551,6 +551,11 @@ Script
 * https://becominghuman.ai/how-to-integrate-ai-into-your-drupal-website-the-easy-way-7-drupal-8-ai-modules-at-hand-e84ded415fc4
 
 #### Opportunities to Contrib
+* Fix performance issues
+* Document best practices
+* Fix Drupal core issues
+* Develop custom middleware
+* Document Docker releases
 * https://www.drupal.org/project/markdown/issues/3283349
 * https://www.drupal.org/project/drupal/issues/3257725
 * https://www.drupal.org/community-initiatives
@@ -1017,14 +1022,4 @@ Script
 
 ### Wiki Vs Drupal
 * https://medium.com/@coredigital/evaluating-semantic-mediawiki-and-drupal-as-a-platform-for-wiki-like-semantic-portals-4a56f5cd6d18
-
-
-Fixes performance issues
-
-Compares code to best practices
-
-Fixes Drupal core issues
-
-Develops custom middleware
-
-Uses Docker
+* https://www.designveloper.com/blog/why-use-drupal/
