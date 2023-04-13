@@ -26,6 +26,7 @@
 ### Terminology
 * https://www.drupal.org/docs/user_guide/en/glossary.html
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Entity%21FieldableEntityInterface.php/function/FieldableEntityInterface%3A%3AbundleFieldDefinitions/9.0.x
+* https://www.lullabot.com/articles/what-is-the-content-construction-kit-a-view-from-the-database
 * https://api.drupal.org/api/drupal/core%21modules%21node%21src%21Entity%21Node.php/function/Node%3A%3AbaseFieldDefinitions/10
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Entity%21ContentEntityBase.php/class/ContentEntityBase/10
 * https://www.seblod.com/community/blog/what-is-seblod
@@ -47,7 +48,7 @@
 * https://vangarderen.net/posts/the-information-model-to-end-all-models.html
 * https://www.drupalonwindows.com/en/blog/exposing-reverse-entity-reference-fields-drupal
 * https://www.drupal.org/docs/drupal-apis/entity-api/entity-api-implements-typed-data-api
-
+* https://www.lullabot.com/articles/twelve-tips-planning-your-edu-drupal-development
 
 ### Changelog
 * https://api.drupal.org/api/drupal/core%21CHANGELOG.txt/8.2.x
@@ -475,6 +476,9 @@ Script
 ### Upgrade
 * https://www.drupal.org/project/usage
 * https://www.drupal.org/docs/8/upgrade/known-issues-when-upgrading-from-drupal-6-or-7-to-drupal-8
+* https://www.mediacurrent.com/blog/drupal-9-upgrade-guide-auditing-your-codebase
+* https://www.drupal.org/docs/7/converting-drupal-6-modules-to-drupal-7/updating-cck-field-modules-from-d6-to-d7
+* https://www.drupal.org/docs/7/upgrade-to-drupal-7/migrating-d6-content-construction-kit-cck-to-d7-fields
 * https://www.drupal.org/docs/8/api/migrate-api
 * https://kalamuna.atlassian.net/wiki/spaces/KALA/pages/116230409/Migrating+to+Drupal+8+from+previous+versions
 * https://www.drupal.org/docs/8/system-requirements/php-requirements
