@@ -476,6 +476,7 @@ Script
 ### Upgrade
 * https://www.drupal.org/project/usage
 * https://www.drupal.org/docs/8/upgrade/known-issues-when-upgrading-from-drupal-6-or-7-to-drupal-8
+* https://www.metaltoad.com/blog/drupal-8-migrations-part-3-migrating-taxonomies-drupal-7
 * https://www.mediacurrent.com/blog/drupal-9-upgrade-guide-auditing-your-codebase
 * https://www.drupal.org/docs/7/converting-drupal-6-modules-to-drupal-7/updating-cck-field-modules-from-d6-to-d7
 * https://www.drupal.org/docs/7/upgrade-to-drupal-7/migrating-d6-content-construction-kit-cck-to-d7-fields
