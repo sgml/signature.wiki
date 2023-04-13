@@ -25,6 +25,10 @@
 
 ### Terminology
 * https://www.drupal.org/docs/user_guide/en/glossary.html
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Entity%21FieldableEntityInterface.php/function/FieldableEntityInterface%3A%3AbundleFieldDefinitions/9.0.x
+* https://api.drupal.org/api/drupal/core%21modules%21node%21src%21Entity%21Node.php/function/Node%3A%3AbaseFieldDefinitions/10
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Entity%21ContentEntityBase.php/class/ContentEntityBase/10
+* https://www.seblod.com/community/blog/what-is-seblod
 * https://www.oreilly.com/library/view/programmers-guide-to/9781449343309/ch01.html
 * https://evolvingweb.com/blog/structuring-content-drupal
 * https://digitalcommons.nc.gov/guide/glossary-drupal-and-web-terms
