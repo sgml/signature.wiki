@@ -154,6 +154,12 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.indeed.com/jobs?q=title%3Aevangelist&l=remote
 * https://www.dice.com/career-advice/sample-resume-tech-evangelist
 
+## Data Engineer
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=jupyter%20airflow
+* https://www.upwork.com/freelance-jobs/jupyter/
+* https://www.fiverr.com/search/gigs?query=airflow%20dag
+* https://www.codementor.io/dbt-experts
+
 ## ASL/Spanish Interpreter
 * https://www.indeed.com/jobs?q=asl%20interpreter%20spanish&l=remote
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=asl%20spanish
