@@ -113,11 +113,21 @@
 
 >Why do you spend money on what is not food, and your wages on what does not satisfy? Listen carefully to Me, and eat what is good, and you will enjoy the choicest of foods.
 
+>Do not treat him harshly, but fear your God.
+
 >If you are wanting worldly life and its attraction, then come on! I'll let you enjoy them and dismiss you in a handsome fashion.
 
 >Through that water I then created gardens for you, the like of palms and grapevines. You have fruits of varying colours and appearance that grow within them, like figs, pomegranates and apples, of which you eat
 
 >So We have brought into being for you therewith gardens of palms and vineyards; in them you have many fruits for you, and of them you eat. And a tree that comes out (Literally: goes out) from At-Tûr of Sayna (Mount Sinai) that grows fats (i.e., oil) and seasoning for (the) eaters.
+
+>They all are disappointed with a people that doesn't help them, who give no assistance and no advantage, only disappointment and disgrace.
+
+>These men are filthy spots at your festive gatherings meant to foster love; they share your meals without qualm, while caring only for themselves.
+
+>However, these people insult anything they don't understand; and what they do understand naturally, without thinking, like animals &emdash; by these things they are destroyed!
+
+>These people are grumblers and complainers, they follow their evil passions, their mouths speak grandiosities, and they flatter others to gain advantage.
 
 ## Limiting-Stress-Elimination Hypothesis
 
