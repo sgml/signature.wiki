@@ -153,6 +153,8 @@
 
 >And he is as a skin which wears out, and like clothing which a moth eats.
 
+>Just as dead flies make perfumed oil stink, so a little folly outweighs wisdom and honor.
+
 ## Focus
 >She gathers her strength around her
 
@@ -413,6 +415,8 @@ Do you play the prostitute after their abominations?
 >In the middle of the night I wake up to praise you for your righteous judgments.
 
 >Indeed, the hours of the night are more effective for concurrence [of heart and tongue] and more suitable for words.
+
+>From the mouths of babies and infants at the breast you established strength because of your foes
 
 ## Creativity
 
