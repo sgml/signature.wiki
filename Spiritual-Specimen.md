@@ -470,10 +470,10 @@ Do you play the prostitute after their abominations?
 
 >Because there is no righteousness in their mouths, but evil is within them, and their throats are like opened tombs and their tongues subvert
 
-Summary:
-guard your heart, glean from rich fields, and drink water from your own well
+# Summary:
+>guard your heart, glean from rich fields, and drink water from your own well
 
-Walk, Stretch, Run. Feed yourself like you would your own children. Train every body part to be ready for whatever, whenever, wherever.
+>Walk, Stretch, Run. Feed yourself like you would your own children. Train every body part to be ready for whatever, whenever, wherever.
 
 >Chronic stress causes the muscles in the body to be in a more or less constant state of guardedness.
 
