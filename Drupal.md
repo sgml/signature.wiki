@@ -92,6 +92,7 @@
 * https://www.drupal.org/docs/8/core/modules/rest/getting-started-rest-configuration-rest-request-fundamentals
 
 ### HTTPClient
+* https://www.drupal.org/docs/getting-started/installing-drupal/trusted-host-settings
 * https://symfony.com/doc/current/http_client.html
 * https://webfutura.eu/drupal-http-client-self-signed
 * https://www.drupal.org/project/http_client_manager
@@ -778,6 +779,7 @@ Script
 * https://www.drupal.org/project/drupal/issues/3055612
 * https://www.drupal.org/project/drupal/issues/3266764
 * https://www.drupal.org/project/drupal/issues/2491989
+* https://www.drupal.org/docs/getting-started/system-requirements/setting-the-mysql-transaction-isolation-level
 
 ### Constants
 * https://api.drupal.org/api/drupal/core%21includes%21bootstrap.inc/10
