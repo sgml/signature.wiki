@@ -25,7 +25,6 @@
 
 >We have certainly created man into hardship. Does he think that never will anyone overcome him?
 
->And the sons of the Elohim saw the daughters of the adam that they were good
 
 ## Boxing
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
@@ -275,6 +274,8 @@
 >Let thy fountain of water be truly thine own; and rejoice with the wife of thy youth. Let thy loving hart and thy graceful colt company with thee, and let her be considered thine own, and be with thee at all times; for ravished with her love thou shalt be greatly increased.
 
 >He treated Abram well because of her, and Abram acquired flocks and herds, male and female donkeys, male and female slaves, and camels.
+
+>And the sons of the Elohim saw the daughters of the adam that they were good
 
 ## Humility
 
