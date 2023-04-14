@@ -401,12 +401,21 @@ setup(
 * https://www.linuxjournal.com/content/testing-your-code-pythons-pytest-part-ii
 * https://semaphoreci.com/community/tutorials/mocks-and-monkeypatching-in-python
 
+## jupyter
+* https://pypi.org/project/nba-api/
+* https://pypi.org/project/yahoo-fantasy-api/
+* https://twitter.com/py_ball_
+
 ## pandas
+* https://pbpython.com/pandas_transform.html
+* https://docs.sdv.dev/rdt/usage/hypertransformer/transformation#transform
+* https://www.justintodata.com/pandas-groupby-with-python/
 * https://www.dataquest.io/blog/pandas-big-data/
 * https://pythonspeed.com/articles/indexing-pandas-sqlite/
 * https://sdsawtelle.github.io/blog/output/large-data-files-pandas-sqlite.html
 * https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.to_pickle.html
 * https://crypto.stackexchange.com/questions/3917/how-to-avoid-a-chicken-and-egg-scenario-with-encrypting-passwords
+* https://pypi.org/project/nba-api/
 
 ## arguments
 * https://linux.die.net/diveintopython/html/power_of_introspection/optional_arguments.html
