@@ -780,6 +780,7 @@ Script
 * https://www.drupal.org/project/drupal/issues/3266764
 * https://www.drupal.org/project/drupal/issues/2491989
 * https://www.drupal.org/docs/getting-started/system-requirements/setting-the-mysql-transaction-isolation-level
+* https://www.drupal.org/project/issues/sqlsrv?text=&status=1
 
 ### Constants
 * https://api.drupal.org/api/drupal/core%21includes%21bootstrap.inc/10
