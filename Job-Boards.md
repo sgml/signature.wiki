@@ -232,7 +232,8 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * Cosmotology
 * Pet Grooming
 * Vet
-
+* Lifeguard
+* Bookkeeper
 
 ## Choomps
 * dog grooming
