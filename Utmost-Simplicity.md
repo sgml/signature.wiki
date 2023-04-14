@@ -577,7 +577,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://automatedinsights.com/customer-stories/associated-press/
 
 ## Simplest Form API
-1. https://xmpp.org/extensions/xep-0004.html
+1. http://www.aaronsw.com/2002/rss30
 
 ## Simplest Wordpress Sitemap Generation
 1. https://medium.com/@deondazy/how-to-generate-xml-sitemap-in-wordpress-without-using-a-plugin-450014521c23
