@@ -973,6 +973,8 @@ Script
 * https://wwe.com/
 * https://www.madmagazine.com/
 * https://www.thehistorymakers.org/
+* https://nppa.org/
+* https://councilofnonprofits.org/
 * https://cartalk.com/
 * https://edx.org
 * https://ala.org
