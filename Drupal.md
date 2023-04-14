@@ -972,6 +972,7 @@ Script
 * https://un.org
 * https://wwe.com/
 * https://www.madmagazine.com/
+* https://www.thehistorymakers.org/
 * https://cartalk.com/
 * https://edx.org
 * https://ala.org
