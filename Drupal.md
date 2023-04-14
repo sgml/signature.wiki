@@ -773,6 +773,12 @@ Script
 * https://builtwith.com/ancestry.com
 * https://css-tricks.com/what-is-a-headless-cms/
 
+### Database Connection Troubleshooting
+* https://www.drupal.org/project/drupal/issues/2610858
+* https://www.drupal.org/project/drupal/issues/3055612
+* https://www.drupal.org/project/drupal/issues/3266764
+* https://www.drupal.org/project/drupal/issues/2491989
+
 ### Constants
 * https://api.drupal.org/api/drupal/core%21includes%21bootstrap.inc/10
 * https://api.drupal.org/api/drupal/constants/10
