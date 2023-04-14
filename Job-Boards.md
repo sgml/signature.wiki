@@ -37,6 +37,7 @@ Early-stage growth company experience advantageous but not essential
 * building financial content platform
 
 ### Manager
+>Working remotely, small misunderstandings quickly grow into bigger problems. In distributed development teams managers must pay attention to communication practices
 * influence key decisions on architecture
 * identifying and resolving performance bottlenecks for production systems
 * Ability to identify problems with requirements, identify alternatives, and help your team navigate through these issues
