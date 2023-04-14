@@ -80,6 +80,12 @@ https://www.farmprogress.com/crops/sodicity-and-salinity-what-s-difference
 
 https://www.salineagricultureworldwide.com/saline-agriculture
 
+## Vendors
+
+* https://houseofkosher.com/#!/hb/c/384-0/c/393-384/r/91874/he/Philadelphia/kosher-beverages/kosher-soda/tuscanini-sparkling-organic-cola-93-oz
+
+* https://bulkcandystore.com/sour-cola-bottles-1-1-lb-bag/
+
 ## Services
 
 https://www.bayareaparent.com/Article/In-the-Cameras-Eye/
