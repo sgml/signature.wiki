@@ -253,6 +253,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Tech Blog
 1. https://developpaper.com/source-code-analysis-of-webview-javascript-bridge/
 
+## Simplest Non-Tech Blog
+1. http://www.omarwasow.com/
+
 ## Simplest Cover Letter
 1. http://noahstokes.com/hot-as-the-sun.php
 
