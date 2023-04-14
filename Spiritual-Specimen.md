@@ -65,6 +65,8 @@
 
 >How much more will he accuse those who live in clay houses that have their foundation in the dust
 
+>And there will be dust in place of their sweet perfume, and instead of a girdle of their loins, a sawing apron, and instead of plaited hair, baldness, and instead of their dark blue they shall be covered in sackcloth, because their beauty shall be destroyed
+
 ## Appetite Control
 
 >their god is their stomach
@@ -366,6 +368,8 @@ Do you play the prostitute after their abominations?
 
 >For whom am I toiling and depriving myself of pleasure?
 
+>A righteous man hateth lying: but a wicked man is loathsome, and cometh to shame.
+
 >But I had no authority over you except that I invited you, and you responded to me. So do not blame me; but blame yourselves. I cannot be called to your aid, nor can you be called to my aid.
 
 >Successful indeed are those who purify themselves, remember the Name of their Lord, and pray. 
@@ -464,6 +468,7 @@ Do you play the prostitute after their abominations?
 
 >Trade till I come
 
+>Because there is no righteousness in their mouths, but evil is within them, and their throats are like opened tombs and their tongues subvert
 
 Summary:
 guard your heart, glean from rich fields, and drink water from your own well
