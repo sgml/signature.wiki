@@ -407,6 +407,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://blog.lichter.io/posts/jamstack-nuxt-netlify/
 
 ## Simplest Non-Profit Software
+1. Gollum: https://github.com/gollum/gollum
+
+## Simplest Embrace and Extend Software
 1. Ghost: https://news.ycombinator.com/item?id=17082228
 
 ## Simplest Accessibility Example
