@@ -426,6 +426,12 @@ Do you play the prostitute after their abominations?
 
 ## Pain Tolerance
 
+>Satan threatens you with poverty and orders you to immorality
+
+>Indeed, those who disbelieve - never will their wealth or their children avail them
+
+>And whoever is protected from the stinginess of his soul - it is those who will be the successful.
+
 >And all the trees said to a bramble: "You reign over us!"
 
 >You will sweat all your life to earn a living; you were made out of soil, and you will once again turn into soil.
@@ -457,6 +463,7 @@ Do you play the prostitute after their abominations?
 >you who call on Yahweh, take no rest
 
 >Trade till I come
+
 
 Summary:
 guard your heart, glean from rich fields, and drink water from your own well
