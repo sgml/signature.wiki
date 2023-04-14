@@ -121,13 +121,6 @@
 
 >So We have brought into being for you therewith gardens of palms and vineyards; in them you have many fruits for you, and of them you eat. And a tree that comes out (Literally: goes out) from At-Tûr of Sayna (Mount Sinai) that grows fats (i.e., oil) and seasoning for (the) eaters.
 
->They all are disappointed with a people that doesn't help them, who give no assistance and no advantage, only disappointment and disgrace.
-
->These men are filthy spots at your festive gatherings meant to foster love; they share your meals without qualm, while caring only for themselves.
-
->However, these people insult anything they don't understand; and what they do understand naturally, without thinking, like animals &emdash; by these things they are destroyed!
-
->These people are grumblers and complainers, they follow their evil passions, their mouths speak grandiosities, and they flatter others to gain advantage.
 
 ## Limiting-Stress-Elimination Hypothesis
 
@@ -362,6 +355,14 @@
 >the pleasure-taking and indolent shall be in want
 
 >Do not be indolent when zeal is required
+
+>They all are disappointed with a people that doesn't help them, who give no assistance and no advantage, only disappointment and disgrace.
+
+>These men are filthy spots at your festive gatherings meant to foster love; they share your meals without qualm, while caring only for themselves.
+
+>However, these people insult anything they don't understand; and what they do understand naturally, without thinking, like animals &emdash; by these things they are destroyed!
+
+>These people are grumblers and complainers, they follow their evil passions, their mouths speak grandiosities, and they flatter others to gain advantage.
 
 ## Lust
 It wants to rule you, but you must overcome it.
