@@ -870,6 +870,7 @@ END {
 ## Simplest Folder Organizational Principle
 1. Card Catalog: https://www.loc.gov/rr/main/research/cardcat.html
 1. Taxonomy: https://www.army.mil/core/support/creating-content/wa/tags.html
+1. https://en.wikipedia.org/wiki/Library_catalog
 
 ## Simplest Forum Organization
 1. https://developer.apple.com/support/forums-tags/
