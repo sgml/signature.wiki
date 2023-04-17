@@ -281,6 +281,8 @@
 
 >It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair
 
+>Because of rebellion, the LORD's people and the daily sacrifice were given over to it.
+
 >If I have to let him taste from Me health, riches and well-being after difficulty and sickness that afflicted him he will certainly say: This is mine, because I am worthy and deserving of it. I do not think the hour will take place. If it is assumed that the hour will take place then I will have the very best
 
 >The only people who(truly) believe in Our signs are those who, when they are reminded of them, fall down prostrating and highly exalt their Lord with praise, and they are not arrogant.
