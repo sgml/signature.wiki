@@ -368,15 +368,16 @@
 >These people are grumblers and complainers, they follow their evil passions, their mouths speak grandiosities, and they flatter others to gain advantage.
 
 ## Lust
-It wants to rule you, but you must overcome it.
 
-I have made a covenant with my eyes not to let them lust
+>It wants to rule you, but you must overcome it.
 
-So I gave them up unto their own hearts' lust: and they walked in their own counsels.
+>I have made a covenant with my eyes not to let them lust
 
-Tempted God in their heart by asking meat for their lust.
+>So I gave them up unto their own hearts' lust: and they walked in their own counsels.
 
-Do you play the prostitute after their abominations?
+>Tempted God in their heart by asking meat for their lust.
+
+>Do you play the prostitute after their abominations?
 
 ## Discipline
 
