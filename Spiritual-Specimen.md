@@ -491,6 +491,8 @@
 
 >Because there is no righteousness in their mouths, but evil is within them, and their throats are like opened tombs and their tongues subvert
 
+>And I have laid upon thee the years of their iniquity, according to the number of the days three hundred and ninety days: and thou shalt bear the iniquity of the house of Israel.
+
 # Summary:
 >guard your heart, glean from rich fields, and drink water from your own well
 
