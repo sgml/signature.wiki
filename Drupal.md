@@ -226,6 +226,7 @@ Script
 
 
 ### User Auth
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21Element%21Email.php/function/Email%3A%3AvalidateEmail/10
 * https://drupal.stackexchange.com/questions/242378/how-do-i-get-the-uuid-for-a-current-logged-in-user
 * https://www.drupal.org/docs/contributed-modules/saml-authentication/using-drupal-aswith-a-saml-sp
 * https://api.drupal.org/api/drupal/core%21modules%21user%21src%21Form%21UserLoginForm.php/10.x
