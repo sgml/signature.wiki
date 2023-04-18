@@ -49,6 +49,7 @@
 * https://www.nature.com/news/2009/090904/full/news.2009.880.html
 
 ## GameDev
+* https://www.quikthinking.com/about.html
 * https://en.wikipedia.org/wiki/Shinji_Mikami
 * https://gamasutra.com/blogs/EduardoGraells/20141217/232531/From_Game_Balance_and_MetaGame_to_Matchup_Prediction_Understanding_the_Street_Fighter_Tier_List.php
 * https://poetrywithmathematics.blogspot.com/2010/05/epitome-eulers-identity.html
