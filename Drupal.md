@@ -973,9 +973,10 @@ Script
 * https://ubuntu.com
 * https://un.org
 * https://wwe.com/
-* https://www.acton.org/religion-liberty/volume-33-number-1/black-church-world-within-world
+* https://www.acton.org/
 * https://www.madmagazine.com/
 * https://www.thehistorymakers.org/
+* http://lambda-the-ultimate.org/
 * https://nppa.org/
 * https://councilofnonprofits.org/
 * https://cartalk.com/
