@@ -173,6 +173,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Social Capital Exchange
 1. https://www.gametz.com
 
+## Simplest Social Capital Study
+1. https://www.acton.org/religion-liberty/volume-33-number-1/black-church-world-within-world
+
 ## Simplest Social Profile Exchange
 1. https://coder.social
 
