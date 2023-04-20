@@ -449,6 +449,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Law Wiki
 1. https://itlaw.wikia.org/wiki/DMCA_Safe_Harbors
+1. https://en.wikipedia.org/wiki/Category:Philosophy_stubs
 
 ## Simplest Personal Site
 1. http://www.aaronsw.com/
