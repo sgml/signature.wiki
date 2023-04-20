@@ -31,6 +31,7 @@ Early-stage growth company experience advantageous but not essential
 * oreilly: https://www.oreilly.com/work-with-us/build-interactive-learning.html
 * varsitytutors: https://careers.varsitytutors.com/engineering
 * commonsense: https://www.commonsensemedia.org/research
+* amnesty: https://careers.amnesty.org/vacancy/find/results/
 
 ## Eng
 * building payout infrastructure
