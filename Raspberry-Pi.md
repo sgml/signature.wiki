@@ -10,6 +10,12 @@
 ## Steam
 * https://www.raspberrypi.org/blog/steam-link-raspberry-pi/
 
+## Elixir
+* https://elixir-lang.org/install.html#raspberry-pi-and-embedded-devices
+* https://snapcraft.io/install/erlang/raspbian
+* https://elinux.org/Erlang
+* https://smist08.wordpress.com/2018/02/18/erlang-on-the-raspberry-pi/
+
 ## Troubleshooting
 * https://www.raspberrypi.org/forums/viewtopic.php?p=437084
 * https://www.raspberrypi.org/documentation/configuration/led_blink_warnings.md
