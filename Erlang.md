@@ -1,3 +1,4 @@
+## Tutorials
 * https://www.erlang.org/doc/getting_started/conc_prog.html
 * https://erlang.org/course/concurrent_programming.html#timeouts
 * https://www.npmjs.com/package/@otpjs/core
@@ -11,3 +12,14 @@
 * http://erlang.org/doc/apps/stdlib/io_protocol.html
 * http://rosettacode.org/wiki/Accumulator_factory#LFE
 * https://github.com/lfe/docs/issues/95
+
+## Glossary
+
+Fault Tolerant: We create a single actor for each functional task, and each actor or thread has it's own supervisor thread. If an actor fails to execute it's task, it suspends itself and all of its children and sends an exception to its supervisor. The supervisor can then work on a recovery strategy. Actors and supervisors fail gracefully, and all the failures can be ultimately managed by the Elixir/Erlang virtual machine (called BEAM).
+
+Scalable: Because the system has a set of dedicated actors for each functional module and the actors have very little overhead associated with them, it is easy to spawn new actors with an increase in the workload for any specific module. The number of actors is only limited by the resources available on the physical machine.
+
+## References
+* https://perugini.cps.udayton.edu/teaching/courses/Spring2017/cps499/Languages/papers/Elixir.pdf
+* https://par.nsf.gov/servlets/purl/10332848
+* https://ee.usc.edu/stochastic-nets/docs/backpressure.pdf
