@@ -29,6 +29,10 @@ https://support.zoom.us/hc/en-us/articles/201974323-Using-the-Zoom-Chrome-Extens
 # Print
 * https://www.amplifiedit.com/google-cloud-print/
 
+# APK Emulators
+* https://chrome.google.com/webstore/search/android?_category=apps
+* https://theqalead.com/tools/best-android-emulator/
+
 # C202
 * https://www.ifixit.com/Wiki/Asus_Chromebook_C202_Troubleshooting
 * https://www.ifixit.com/Document/2289/.pdf
