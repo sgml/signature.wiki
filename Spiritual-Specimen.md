@@ -371,6 +371,8 @@
 
 >These people are grumblers and complainers, they follow their evil passions, their mouths speak grandiosities, and they flatter others to gain advantage.
 
+>those who follow passions want you to digress
+
 ## Lust
 
 >It wants to rule you, but you must overcome it.
