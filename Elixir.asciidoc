@@ -22,6 +22,8 @@
 
 ## Recipes
 * http://elixir-recipes.github.io/
+* 
+https://github.com/oreillymedia/etudes-for-elixir
 
 ## Templates
 * https://github.com/Financial-Times/aws-cf-elixir
