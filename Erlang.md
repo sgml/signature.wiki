@@ -19,7 +19,14 @@ Fault Tolerant: We create a single actor for each functional task, and each acto
 
 Scalable: Because the system has a set of dedicated actors for each functional module and the actors have very little overhead associated with them, it is easy to spawn new actors with an increase in the workload for any specific module. The number of actors is only limited by the resources available on the physical machine.
 
+Supervisor: a process that supervises other processes called child processes. A child process can either be another supervisor or a worker process. Worker processes are normally implemented using one of the gen_event, gen_server, or gen_statem behaviors.
+
+BIF: Built-in Function
+
+OTP: Open Telecom Platform
+
 ## References
+* https://www.erlang.org/doc/apps/stdlib/stdlib.pdf
 * https://perugini.cps.udayton.edu/teaching/courses/Spring2017/cps499/Languages/papers/Elixir.pdf
 * https://par.nsf.gov/servlets/purl/10332848
 * https://ee.usc.edu/stochastic-nets/docs/backpressure.pdf
