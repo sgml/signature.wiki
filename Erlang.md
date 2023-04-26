@@ -27,6 +27,9 @@ OTP: Open Telecom Platform
 
 ## References
 * https://www.erlang.org/doc/apps/stdlib/stdlib.pdf
+* https://www.erlang.org/doc/apps/erts/erts.pdf
+* https://www.erlang.org/docs/24/pdf/otp-system-documentation.pdf
+* https://www.erlang.org/doc/apps/kernel/kernel.pdf
 * https://perugini.cps.udayton.edu/teaching/courses/Spring2017/cps499/Languages/papers/Elixir.pdf
 * https://par.nsf.gov/servlets/purl/10332848
 * https://ee.usc.edu/stochastic-nets/docs/backpressure.pdf
