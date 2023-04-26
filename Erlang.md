@@ -9,6 +9,9 @@
 * http://rosettacode.org/wiki/Accumulator_factory#LFE
 * https://github.com/lfe/docs/issues/95
 
+## Examples
+* https://daveho.github.io/2012/12/05/parallel-mandelbrot-in-erlang.html
+* https://github.com/ghulette/mandelbrot-erlang/tree/master
 ## Glossary
 
 Fault Tolerant: We create a single actor for each functional task, and each actor or thread has it's own supervisor thread. If an actor fails to execute it's task, it suspends itself and all of its children and sends an exception to its supervisor. The supervisor can then work on a recovery strategy. Actors and supervisors fail gracefully, and all the failures can be ultimately managed by the Elixir/Erlang virtual machine (called BEAM).
