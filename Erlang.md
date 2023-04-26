@@ -1,15 +1,11 @@
 ## Tutorials
 * https://www.erlang.org/doc/getting_started/conc_prog.html
-* https://erlang.org/course/concurrent_programming.html#timeouts
 * https://www.npmjs.com/package/@otpjs/core
 * https://github.com/silviucpp/erlkaf
-* http://erlang.org/doc/man/global.html
 * https://github.com/uhub/awesome-erlang/blob/master/README.md
 * https://medium.com/erlang-battleground/distributed-caching-in-elixir-using-nebulex-9af589186caa
 * https://hexdocs.pm/mix/
-* http://erlang.org/doc/apps/xmerl/xmerl_xs_examples.html
-* http://erlang.org/doc/reference_manual/data_types.html
-* http://erlang.org/doc/apps/stdlib/io_protocol.html
+* https://underjord.io/finally-using-your-raspberry-pi-and-elixir.html
 * http://rosettacode.org/wiki/Accumulator_factory#LFE
 * https://github.com/lfe/docs/issues/95
 
@@ -30,6 +26,12 @@ OTP: Open Telecom Platform
 * https://www.erlang.org/doc/apps/erts/erts.pdf
 * https://www.erlang.org/docs/24/pdf/otp-system-documentation.pdf
 * https://www.erlang.org/doc/apps/kernel/kernel.pdf
+* http://erlang.org/doc/apps/xmerl/xmerl_xs_examples.html
+* http://erlang.org/doc/reference_manual/data_types.html
+* http://erlang.org/doc/apps/stdlib/io_protocol.html
+* https://erlang.org/course/concurrent_programming.html#timeouts
+* http://erlang.org/doc/man/global.html
+* https://www.erlang.org/doc/efficiency_guide/advanced.html
 * https://perugini.cps.udayton.edu/teaching/courses/Spring2017/cps499/Languages/papers/Elixir.pdf
 * https://par.nsf.gov/servlets/purl/10332848
 * https://ee.usc.edu/stochastic-nets/docs/backpressure.pdf
