@@ -877,6 +877,10 @@ END {
 1. https://en.wikipedia.org/wiki/Library_catalog
 1. Principle of Arrangement: https://www.archives.gov/research/alic/reference/archives-resources/principles-of-arrangement.html
 
+## Simplest Google Workspace Organization Tool
+1. https://github.com/nytimes/library
+1. https://nyt-library-demo.herokuapp.com/
+
 ## Simplest Forum Organization
 1. https://developer.apple.com/support/forums-tags/
 1. https://www.developerfusion.com/t/coldfusion/forum/
