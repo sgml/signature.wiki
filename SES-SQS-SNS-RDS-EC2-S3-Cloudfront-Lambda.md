@@ -7,6 +7,11 @@
 * https://livebook.manning.com/book/serverless-architectures-on-aws/chapter-2/108
 * https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-options.html
 
+## Design Patterns
+* https://learn.microsoft.com/en-us/azure/architecture/patterns/
+* https://www.redbooks.ibm.com/redbooks/pdfs/sg248275.pdf
+* https://www.redhat.com/architect/topics/architecture-patterns
+
 ## ARNs Dereferencing
 * https://github.com/serverless-heaven/serverless-aws-alias/issues/101
 * https://forum.serverless.com/t/unclear-how-to-reference-lambda-role-arn-in-serverless-yml/1147/3
