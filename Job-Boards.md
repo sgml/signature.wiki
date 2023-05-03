@@ -32,6 +32,8 @@ Early-stage growth company experience advantageous but not essential
 * varsitytutors: https://careers.varsitytutors.com/engineering
 * commonsense: https://www.commonsensemedia.org/research
 * amnesty: https://careers.amnesty.org/vacancy/find/results/
+* juniorachievement: https://www.linkedin.com/company/junior-achievement-usa/jobs/
+* audobonsociety: https://audobon.org/about/careers
 
 ## Eng
 * building payout infrastructure
