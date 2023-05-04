@@ -179,6 +179,13 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://developer.salesforce.com/blogs/developer-relations/2013/05/object-type-comparison-using-apex.html
 * https://help.salesforce.com/articleView?id=How-to-find-Object-Type-from-Record-ID-Prefix&language=en_US&type=1
 
+## Best Practices
+* https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/integration_patterns_and_practices.pdf
+* https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_large_data_volumes_bp.pdf
+* https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/sharing_architecture.pdf
+* https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_visualforce_best_practices.pdf
+* https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce1_guide.pdf
+
 ## Anti-Patterns
 * https://developer.salesforce.com/blogs/engineering/2014/11/salesforce-anti-patterns-a-cautionary-tale.html
 * https://resources.docs.salesforce.com/212/latest/en-us/sfdc/pdf/salesforce_developer_environment_tipsheet.pdf
