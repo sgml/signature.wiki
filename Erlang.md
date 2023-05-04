@@ -20,6 +20,8 @@ Scalable: Because the system has a set of dedicated actors for each functional m
 
 Supervisor: a process that supervises other processes called child processes. A child process can either be another supervisor or a worker process. Worker processes are normally implemented using one of the gen_event, gen_server, or gen_statem behaviors.
 
+Exceptions: A process will crash and restart after an unhandled exception. Processes can monitor other processes and detect process terminations. A run-time error can also be emulated by calling `erlang:error(Reason)` or `erlang:error(Reason, Args)`.
+
 BIF: Built-in Function
 
 OTP: Open Telecom Platform
