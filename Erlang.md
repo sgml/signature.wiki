@@ -31,6 +31,7 @@ OTP: Open Telecom Platform
 * https://www.erlang.org/doc/apps/erts/erts.pdf
 * https://www.erlang.org/docs/24/pdf/otp-system-documentation.pdf
 * https://www.erlang.org/doc/apps/kernel/kernel.pdf
+* https://www.erlang.org/doc/reference_manual/errors.html
 * http://erlang.org/doc/apps/xmerl/xmerl_xs_examples.html
 * http://erlang.org/doc/reference_manual/data_types.html
 * http://erlang.org/doc/apps/stdlib/io_protocol.html
