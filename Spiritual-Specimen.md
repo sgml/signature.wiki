@@ -11,6 +11,8 @@
 
 >You were the seal of full measure, full of wisdom, and perfect in beauty
 
+>set a seal upon their hearts and upon their hearing
+
 >The spirit is indeed willing, but the body is weak
 
 >Bend your ear and hear the words of the wise and apply your heart to knowledge. Because they are sweet, keep them in your gut, and they will form together upon your lips.
@@ -77,6 +79,8 @@
 >He has only forbidden you carrion, blood, pig's meat, and animals over which any name other than God's has been invoked. But if anyone is forced to eat such things by hunger, rather than desire or excess, he commits no sin: God is most merciful and forgiving.
 
 >Say, "O people of the Book, be not excessive in your faith unjustly, and do not follow the desires of a people who already went astray, misled many and lost the right path.
+
+>Have you seen he who has taken as his god his desire
 
 >O children of Adam, take your adornment [i.e., wear your clothing] at every masjid, and eat and drink, but be not excessive. Indeed, He likes not those who commit excess.
 
@@ -260,7 +264,9 @@
 >It is said that one's left thigh will be the first to bear the witness
 
 >Your thighs shelter a paradise of pomegranates with rare spices — henna with nard
- 
+
+>Strike your foot to the ground
+
 ## Moderation
 
 >And be moderate in your walk, and tone down your voice; surely the most repugnant of voices is indeed that of the asses.
@@ -268,6 +274,8 @@
 >For regulating the human (in our constitution) and rendering the (proper) service to the heavenly, there is nothing like moderation. It is only by this moderation that there is effected an early return (to man's normal state).
 
 >He who has done an atom's weight of good will receive his rewards, and he who has done an atom's weight of evil will receive his punishments.
+
+>the outcome of patience is ease and reward
 
 ## Love
 
