@@ -7,7 +7,7 @@
 
 >Then the earth is changed like clay under a seal
 
->And thou hast made a flower of pure gold, and hast opened on it -- openings of a signet -- 'Holy to Jehovah;'
+>You are to make an ornament of pure gold and engrave on it as on a seal
 
 >You were the seal of full measure, full of wisdom, and perfect in beauty
 
