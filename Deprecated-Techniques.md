@@ -878,7 +878,7 @@ Add this to the Task Scheduler to run after logon is successful
 ## Ant
 git:
 
-<pre>
+```
 <macrodef name = "git">
     <attribute name = "command" />
     <attribute name = "dir" default = "" />
@@ -917,7 +917,7 @@ git clone:
 
 git pull:
 <git command = "pull" dir = "repository_path" />
-</pre>
+```
 
 ### Ant Config
 * https://ant.apache.org/manual-1.9.x/running.html
