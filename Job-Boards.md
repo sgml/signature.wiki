@@ -25,6 +25,24 @@ Proven track record as a sound communicator who is detail and process-oriented
 Proven track record of driving your own personal and professional development
 Early-stage growth company experience advantageous but not essential
 
+Identify and clear bottlenecks and roadblocks to the team’s success
+Conduct weekly 1:1s with direct reports
+Performance management - providing positive and constructive feedback
+Foster Continuous Improvement mindset amongst team
+Responsible for the successful planning and delivery of projects
+Review Pull Requests and promote high code quality and testing standards on the team
+Identify areas of strategic technical debt, do the cost/benefit analysis for resolving this debt and communicate suggested timelines for prioritizing this to the management team
+Break up large features and long-term initiatives into smaller deliverables
+Collaborate with VP of Engineering on technical roadmap
+Continue to contribute to feature development and bug fixes at the level of a Sr. Software Engineer
+Exhibit high standards when Interviewing and evaluating prospective engineering candidates
+
+You will partner with business partners, product management and design to help set priorities and plan the roadmap for your team.
+You will find, hire, and develop great humans that compliment each other as a team.
+You will facilitate technical design discussions, remove blockers and align stakeholders.
+You will drive programs in engineering reliability, productivity, process, and quality.
+You will recruit and retain best-in-class engineering talent to build a diverse high performing team.
+
 
 ## edtech
 * khan academy: https://www.khanacademy.org/careers 
