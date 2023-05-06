@@ -966,7 +966,25 @@ jtidy.jar -config config.txt foo.html
 
 >Hibernate, Spring, Struts, and other frameworks reveal Java's deficiencies rather than its strengths. A future platform shouldn't need a cacophony of frameworks just to do the basics.
 
-References:
+
+## SSI
+Use FilesMatch and SetHandler and put this in .htaccess instead of httpd.conf:
+
+<pre>
+# Enable server side includes
+Options +Includes 
+
+# Handle files ending in .php, .shtml, and .html using the PHP interpreter:
+
+<FilesMatch "\.(php|shtml|html)$">
+  SetHandler application/x-httpd-php
+</FilesMatch>
+
+# Filter .php, .shtml and .html files through mod_include first
+AddOutputFilter INCLUDES .php .shtml .html
+</pre>
+
+## References:
 * https://en.wikibooks.org/wiki/Windows_Batch_Scripting
 * https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/
 * https://ss64.com/nt/goto.html
