@@ -970,21 +970,19 @@ jtidy.jar -config config.txt foo.html
 ## SSI
 Use FilesMatch and SetHandler and put this in .htaccess instead of httpd.conf:
 
-<pre>
+```
 # Enable server side includes
 Options +Includes 
 
 # Handle files ending in .php, .shtml, and .html using the PHP interpreter:
 
-<xmp>
 <FilesMatch "\.(php|shtml|html)$">
   SetHandler application/x-httpd-php
 </FilesMatch>
-</xmp>
 
 # Filter .php, .shtml and .html files through mod_include first
 AddOutputFilter INCLUDES .php .shtml .html
-</pre>
+```
 
 ## References:
 * https://en.wikibooks.org/wiki/Windows_Batch_Scripting
