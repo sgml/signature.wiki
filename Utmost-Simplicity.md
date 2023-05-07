@@ -43,6 +43,8 @@
 
 ## Simplest Role Reversal
 1. https://en.wikipedia.org/wiki/Jailhouse_lawyer
+1. https://www.plainsite.org/dockets/2ywtpv4mt/new-york-southern-district-court/shakur-et-al-v-zno-records-et-al/
+1. https://www.plainsite.org/dockets/22asf9kj5/new-york-southern-district-court/shakur-v-united-states/
 
 ## Simplest Rules
 1. https://official.nba.com/rule-no-4-definitions/#Dribble
