@@ -255,6 +255,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * Vet
 * Lifeguard
 * Bookkeeper
+* Canvassing Animal Care Specialist I
 
 ## Choomps
 * dog grooming
@@ -271,12 +272,15 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * Personal Banker
 * MRI Tech
 * POS Tech
+* substitute teacher
+* computer repair
+* buy/sell niche blogs
 
-## Tillz
+## Squatz
+* private investigator
 * transcribe videos
 * caption images
 * recycle
-* donate blood
 * buy/sell toys
 * find/sell coins
 * groom pets
@@ -287,9 +291,6 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * legal document assistance
 * census field rep
 * pest control field rep
-* substitute teacher
-* computer repair
-* buy/sell niche blogs
 
 ## Titles
 * technical trainer
