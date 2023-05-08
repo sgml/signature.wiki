@@ -57,6 +57,7 @@
 * https://strategywiki.org/wiki/Tetris_(Tengen)
 * https://harddrop.com/wiki/The_Tetris_Company
 * https://tagn.wordpress.com/2009/07/30/why-does-tetris-get-faster/
+* https://jeopardylabs.com/play/black-entertainment-history-trivia
 
 ## Film
 * https://reelgood.com/person/denzel-washington-1954
