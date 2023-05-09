@@ -256,6 +256,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * Lifeguard
 * Bookkeeper
 * Canvassing Animal Care Specialist I
+* Paramedic
 
 ## Choomps
 * dog grooming
@@ -264,6 +265,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * E-Waste Reclamation
 * Bike Repair
 * Braille Publisher
+* Graphic Designer
 * Ice Sculpter
 * Candle Making
 
