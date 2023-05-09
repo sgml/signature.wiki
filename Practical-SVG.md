@@ -3,6 +3,7 @@
 * https://svg-edit.github.io/svgedit/releases/svg-edit-2.8.1/svg-editor.html
 
 ## Animation
+* https://developer.mozilla.org/en-US/docs/Web/SVG/SVG_animation_with_SMIL
 * https://blog.tomayac.com/2019/12/01/animated-svg-favicons/
 * https://thenounproject.com/term/cartoon/
 * http://tapper-ware.net/data/devel/web/apps/SMIL.Stickman/index.svg
