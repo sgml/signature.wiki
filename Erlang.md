@@ -41,3 +41,6 @@ OTP: Open Telecom Platform
 * https://perugini.cps.udayton.edu/teaching/courses/Spring2017/cps499/Languages/papers/Elixir.pdf
 * https://par.nsf.gov/servlets/purl/10332848
 * https://ee.usc.edu/stochastic-nets/docs/backpressure.pdf
+
+## Open Source Integrations
+* https://github.com/elixir-cldr/cldr_collation
