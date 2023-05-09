@@ -7,6 +7,10 @@
 * https://tinytruthsbible.com/crafts
 * https://sundayschoolzone.com/activities-search/
 
+## Books
+* We Killed Mangy Dog and Other Mozambican Stories 
+* 
+
 ## Mathematics
 * [The Mysteries of Pi and e](https://www.khouse.org/articles/2003/482/)
 * [Math of the African Diaspora](http://www.math.buffalo.edu/mad/physics/)
