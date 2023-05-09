@@ -573,6 +573,9 @@ https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_
 
 ### KIDS
 https://www.taminggaming.com/
+
+https://en.wikipedia.org/wiki/Category:Children%27s_educational_video_games
+
 * Wild Earth: African Safari
 * JumpStart Get Moving
 * Octomania
