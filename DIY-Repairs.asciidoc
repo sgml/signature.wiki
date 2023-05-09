@@ -12,6 +12,9 @@
 ## RAM
 * https://www.windowscentral.com/how-upgrade-ram-your-lenovo-ideapad-flex-14
 
+## Cords
+* https://www.wikihow.com/Organize-Cords
+
 ## Leaks
 * https://www.amwater.com/vaaw/Resources/PDF/AMER0231_LeakDetectionKitWeb_Layoutopt.pdf
 * https://southendplumbingllc.com/how-to-find-a-water-leak-behind-drywall/
