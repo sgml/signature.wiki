@@ -44,3 +44,5 @@ OTP: Open Telecom Platform
 
 ## Open Source Integrations
 * https://github.com/elixir-cldr/cldr_collation
+
+* https://www.erlang.org/doc/tutorial/nif.html
