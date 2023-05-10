@@ -237,6 +237,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Topic Map
 1. https://github.com/topics/pdf-encryption
 
+## Simplest Accessibility Niche
+1. https://convergeaccessibility.com/2023/02/20/ask-ai-accessibility-overlays/
+
 ## Simplest FAQ
 1. https://c-faq.com/
 1. https://www.w3.org/Help/about-redesign
