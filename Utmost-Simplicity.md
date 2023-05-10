@@ -740,6 +740,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.xbrl.org/
 
 ## Simplest Internationalization Functionality
+1. https://messageformat.github.io/messageformat/v2/page-guide
+
+## Simplest Usability
 1. https://craigslist.org/
 
 ## Simpest Internationalization Data Structure
