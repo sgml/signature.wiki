@@ -496,6 +496,16 @@ Incognito Mode does not work with Google Auth
 
     PATH=${PATH%:\/home\/wrong\/dir\/}
 
+## 404s
+>NPM Module not found...
+
+Bad defaults. Add the private token. Also, remove registry.npmjs.com from `.npmrc` if you're using a private registry
+
+>Nuxt/Next JS Import not found...
+
+Wrong package version downloaded. Use foo@ver to download the exact version with the import you need. Use the CI build logs to find the version that works
+
+
 ## Localhost VM
 >VERR_INTNET_FLT_IF_NOT_FOUND
 
