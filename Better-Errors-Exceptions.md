@@ -361,6 +361,13 @@ Run `alembic current`; if it is an empty string, then:
 The constant that maps the URL of the API endpoint from the .env file to the store is undefined; add it to the local constants declaration
  
 ## Yarn
+>Slowness
+Upgrade to yarn 2: https://yarnpkg.com/getting-started/migration
+
+>Gyp error
+
+Run `yarn config list` and check the python version. If it is outdated, use `yarn set config` to point to the latest python executable on your machine
+
 >error An unexpected error occurred: "/root/repo/package.json: Unexpected token < in JSON at position 2"
 
 Run git checkout -p to merge a clean package.json
