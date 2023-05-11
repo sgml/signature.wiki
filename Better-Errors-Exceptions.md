@@ -362,7 +362,12 @@ The constant that maps the URL of the API endpoint from the .env file to the sto
  
 ## Yarn
 >Slowness
+
 Upgrade to yarn 2: https://yarnpkg.com/getting-started/migration
+
+>JavaScript heap out of memory
+
+Too many runtime dependencies. Turn off the Tailwind just-in-time (JIT) compiler
 
 >Gyp error
 
