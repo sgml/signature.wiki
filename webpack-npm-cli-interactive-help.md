@@ -469,6 +469,11 @@ https://www.smashingmagazine.com/2017/01/introduction-building-sending-html-emai
 * https://adrien.harnay.me/2017-09-12-you-might-(not)-need-a-server-side-rendering-framework/
 * https://codepen.io/reverland/post/exploring-webpack
 
+## Troubleshooting
+
+* https://gitlab.com/gitlab-org/gitlab/-/issues/344912
+* https://scoutapm.com/blog/nodejs-memory-leaks
+
 ## Error Codes
 * https://github.com/npm/cli/blob/latest/lib/utils/error-message.js
 * https://docs.npmjs.com/common-errors
