@@ -31,6 +31,14 @@ Run JSONLint to find the circular reference, then remove it
 
 Comment out the eslint config code in nuxt.config.js when running yarn link or npm link
 
+>WARNING in asset size limit: The following asset(s) exceed the recommended size limit
+
+Image or JS files are too big; replace images with compressed equivalents and split files into components with fewer dependencies
+ 
+>Module build failed
+
+There is a component which has a syntax error; remove logic from the HTML markup templates
+
 >error An unexpected error occurred: "https://registry.npmjs.org/@foo%2fbar-baz: Not found".
 
 Update the .npmrc file with the new private token: https://blog.npmjs.org/post/118393368555/deploying-with-npm-private-modules
