@@ -473,6 +473,7 @@ https://www.smashingmagazine.com/2017/01/introduction-building-sending-html-emai
 
 * https://gitlab.com/gitlab-org/gitlab/-/issues/344912
 * https://scoutapm.com/blog/nodejs-memory-leaks
+* https://www.gatsbyjs.com/docs/how-to/performance/resolving-out-of-memory-issues/
 
 ## Error Codes
 * https://github.com/npm/cli/blob/latest/lib/utils/error-message.js
