@@ -196,6 +196,10 @@
 
 >Who can withstand jealousy?
 
+>Many of the People of the Scripture wish they could turn you back to disbelief after you have believed, out of envy from themselves after the truth has become clear to them. 
+
+>And none differed over the Scripture except those who were given it - after the clear proofs came to them - out of jealous animosity among themselves.
+
 ## Grey
 
 >How will you guard yourselves against a Day which will turn children's hair grey?
