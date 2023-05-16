@@ -9,6 +9,11 @@ If you have conditions based on multiple boolean values, add up the sum of the b
 if a or b:
 # With this:
 if a + b == 1:
+
+# Replace this:
+if a and b:
+# With this:
+if a + b == 2:
 </pre>
 
 ### Use assert to raise errors for impossible calculations
@@ -16,6 +21,9 @@ if a + b == 1:
 <pre>
 # no matter what, discounted prices cannot be lower than 0 or higher than the listed price
 assert 0 <= price <= product['price']
+
+# check if the value of `a plus b` is less than 3
+assert a + b < 3, f'No, the answer is {a + b}, which means someone changed the input types from boolean to integer'
 </pre>
 
 ### Use comments to determine method scope
