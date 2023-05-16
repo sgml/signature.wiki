@@ -1,5 +1,16 @@
 ## Idioms
 
+### Use sums of boolean values instead of `and`/`or` clauses
+
+If you have conditions based on multiple boolean values, add up the sum of the boolean values rather than using complex logic:
+
+<pre>
+# Replace this:
+if a or b:
+# With this:
+if a + b == 1:
+</pre>
+
 ### Use assert to raise errors for impossible calculations
 
 <pre>
