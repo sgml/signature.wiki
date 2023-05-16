@@ -163,6 +163,8 @@
 
 >Just as dead flies make perfumed oil stink, so a little folly outweighs wisdom and honor.
 
+>when the earth has taken on its adornment and is beautified and its people suppose that they have capability over it, there comes to it Our command by night or by day, and We make it as a harvest, as if it had not flourished yesterday
+
 ## Focus
 >She gathers her strength around her
 
