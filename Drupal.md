@@ -1006,6 +1006,7 @@ Script
 * https://www.jackdaniels.com
 * https://prettygirlssweat.com
 * https://nationalinterest.org/
+* https://naacp.org
 * http://usajobs.gov/
 * https://rti.org
 * https://si.edu
