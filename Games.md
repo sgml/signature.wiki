@@ -24,10 +24,10 @@ http://experimentalgameplay.com/blog/2009/10/best-of-the-net-numbers-2/
 http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
 ## Gamification
-* https://oaktrust.library.tamu.edu/bitstream/handle/1969.1/192306/HARRISON-KELLY-RECORDOFSTUDY-2020.pdf?sequence=1
 * https://techfinancials.co.za/2021/10/26/can-gaming-transform-the-way-we-learn/
 * https://games.jmir.org/2020/1/e16254/
 * https://www.aaihs.org/gamifying-historical-events/
+* https://oaktrust.library.tamu.edu/bitstream/handle/1969.1/192306/HARRISON-KELLY-RECORDOFSTUDY-2020.pdf?sequence=1
 * https://academic.oup.com/chicago-scholarship-online/book/37766?login=false
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5120090/
 
