@@ -23,6 +23,13 @@
 http://experimentalgameplay.com/blog/2009/10/best-of-the-net-numbers-2/
 http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
+## Gamification
+* https://techfinancials.co.za/2021/10/26/can-gaming-transform-the-way-we-learn/
+* https://games.jmir.org/2020/1/e16254/
+* https://www.aaihs.org/gamifying-historical-events/
+* https://academic.oup.com/chicago-scholarship-online/book/37766?login=false
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5120090/
+
 ## Clearance
 * https://www.newegg.com/Open-Box-Clearance-Sale/EventSaleStore/ID-179
 * https://www.walmart.com/shop/deals/clearance
