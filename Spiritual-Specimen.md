@@ -387,6 +387,8 @@
 
 >those who follow passions want you to digress
 
+>So when the Horn is blown, no relationship will there be among them that Day, nor will they ask about one another.
+
 ## Lust
 
 >It wants to rule you, but you must overcome it.
