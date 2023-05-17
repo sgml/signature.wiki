@@ -16,6 +16,12 @@
 * https://learn.canvas.net/courses/1579/pages/refresher-proof
 * https://www.technologyreview.com/s/509641/the-curious-mathematics-of-domino-chain-reactions/
 
+## Geometric Shapes
+* https://numberdyslexia.com/geometry-vs-trigonometry/
+* http://www.origametry.net/projectorigami/toc.html
+* https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/glidprob.html
+* https://learnopengl.com/Getting-started/Camera
+
 ##  Greek Symbols and Terminology
 * https://www.intmath.com/blog/learn-math/math-its-all-greek-to-me-1048
 * https://byjus.com/maths/math-symbols/
