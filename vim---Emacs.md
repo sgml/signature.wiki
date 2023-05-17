@@ -31,6 +31,9 @@ Delete without copying: _d + d or the number of lines
 
 Delete the first character from diff formatted code: :1,$ s/^[+]//g
 
+### Search and Replace
+To Search for all line beginnings and replace them with a single quote, do the following: `:%s/^/'/g`
+
 ### Insertion
 Insert p tags into blank lines: :1,$ s/^$/<p>\n/g
 
