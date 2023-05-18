@@ -77,8 +77,11 @@ If you know you will never change the implementation or configuration of some de
 https://r.je/oop-courier-anti-pattern
 
 ## Cargo Culting
+
 https://www.slideshare.net/BarryOSullivan18/design-patterns-the-good-the-bad-and-the-antipattern
+
 https://news.ycombinator.com/item?id=4549544
+
 https://blog.frankel.ch/are-you-guilty-of-overengineering/
 
 ## UX
@@ -101,3 +104,6 @@ https://news.ycombinator.com/item?id=7048474
 
 https://www.reddit.com/r/userexperience/comments/8d1ajo/why_doesnt_google_implement_infinite_scroll_to/
 
+## ACID
+
+Decouple operations into separate mutations to mitigate timeout issues
