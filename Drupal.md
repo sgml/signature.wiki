@@ -87,6 +87,7 @@
 * https://jsonapi.org/
 
 ### REST API
+* https://www.drupal.org/docs/8/core/modules/rest/patch-for-updating-content-entities
 * https://www.drupal.org/node/2715637
 * https://api.drupal.org/api/drupal/core%21core.services.yml/10
 * https://www.drupal.org/docs/8/core/modules/rest/getting-started-rest-configuration-rest-request-fundamentals
@@ -567,6 +568,8 @@ Script
 * Fix Drupal core issues
 * Develop custom middleware
 * Document Docker releases
+* Optimize and document caching strategies
+* https://www.drupal.org/docs/contributed-modules/boost/
 * https://www.drupal.org/project/markdown/issues/3283349
 * https://www.drupal.org/project/drupal/issues/3257725
 * https://www.drupal.org/community-initiatives
@@ -741,6 +744,7 @@ Script
 ### Installation
 * https://support.cpanel.net/hc/en-us/articles/360048083394-How-to-address-common-403-errors-on-your-website
 * https://httpd.apache.org/docs/2.4/howto/htaccess.html
+* https://www.nginx.com/resources/wiki/start/topics/recipes/drupal/
 * https://www.drupal.org/docs/official_docs/en/_evaluator_guide.html
 * https://www.drupal.org/docs/user_guide/en/install-prepare.html
 * https://www.drupal.org/forum/support/installing-drupal/2022-04-05/moving-drupal-8-site-from-subfolder-to-root-folder
