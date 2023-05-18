@@ -86,6 +86,16 @@ Do:
     <xsl:variable name="cname" select="name() = 'foo'"/>
     <xsl:if test="$cname">
 
+### References
+
+https://www.xml.com/pub/a/2003/07/02/xslt2.html
+
+https://courses.ischool.berkeley.edu/i290-14/s05/lecture-5/allslides.html
+
+http://www.microhowto.info/howto/refer_to_the_value_of_a_stylesheet_parameter_in_xslt.html
+
+http://rcpconsulting.biz/whwItKb.html
+
 ## Cargo Culting
 
 https://www.slideshare.net/BarryOSullivan18/design-patterns-the-good-the-bad-and-the-antipattern
