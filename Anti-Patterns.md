@@ -76,6 +76,16 @@ If you know you will never change the implementation or configuration of some de
 
 https://r.je/oop-courier-anti-pattern
 
+## Templating
+
+Decouple computations from conditional logic. For example, instead of:
+   
+    <xsl:if test="name() = 'foo'"> 
+Do:
+
+    <xsl:variable name="cname" select="name() = 'foo'"/>
+    <xsl:if test="$cname">
+
 ## Cargo Culting
 
 https://www.slideshare.net/BarryOSullivan18/design-patterns-the-good-the-bad-and-the-antipattern
