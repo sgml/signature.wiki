@@ -16,6 +16,9 @@ Run npm docs webpack (https://docs.npmjs.com/cli/docs) to view the webpack docs
 
 Run npm prune (https://docs.npmjs.com/cli/prune) to remove any unused packages
 
+Run npm doctor to scan for vulnerabilities in installed packages
+
+Run npm outdated to scan for outdated packages
 Run npm dedupe (https://docs.npmjs.com/cli/dedupe) to remove any duplicate packages
 
 Run npm rebuild (https://docs.npmjs.com/cli/rebuild) to rebuild all the packages
