@@ -10,6 +10,8 @@
 
 >And when he attained his full strength and was [mentally] mature, We bestowed upon him judgement and knowledge. And thus do We reward the doers of good.
 
+>No soul will benefit from its faith as long as it had not believed before or had earned through its faith some good
+
 >You are to make an ornament of pure gold and engrave on it as on a seal
 
 >You were the seal of full measure, full of wisdom, and perfect in beauty
