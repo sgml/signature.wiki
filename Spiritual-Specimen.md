@@ -11,6 +11,8 @@
 
 >You were the seal of full measure, full of wisdom, and perfect in beauty
 
+>And indeed it is, in the Mother of the Book with Us, exalted and full of wisdom
+
 >set a seal upon their hearts and upon their hearing
 
 >The spirit is indeed willing, but the body is weak
@@ -371,6 +373,8 @@
 ## Laziness
 
 >Some people are too lazy to fix a leaky roof--then the house collapses.
+
+>they do not spend except while they are unwilling
 
 >Why are ye indolent
 
