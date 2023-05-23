@@ -1,4 +1,5 @@
 ## Core Work
+
 >his power in the muscles of his belly
 
 >Set Me as a seal on your arm
@@ -34,6 +35,7 @@
 >And [by] He who created the male and female, Indeed, your efforts are diverse.
 
 ## Boxing
+
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
 
 >Strengthen the limp hands and steady the feeble knees!
@@ -47,6 +49,7 @@
 >By pressing on them, indeed, he is drawing you away from distress
 
 ## Dancing
+
 >Come back! Come back, young woman from Shulam! Come back! Come back so that we may look at you! Why do you look at me, the young woman from Shulam, as you look at the dance of Mahanaim?
 
 >The wind blows to the south and turns to the north; round and round it goes, ever returning on its course.
@@ -210,6 +213,8 @@
 >Many of the People of the Scripture wish they could turn you back to disbelief after you have believed, out of envy from themselves after the truth has become clear to them. 
 
 >And none differed over the Scripture except those who were given it - after the clear proofs came to them - out of jealous animosity among themselves.
+
+>burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.
 
 ## Grey
 
