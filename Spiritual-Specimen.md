@@ -34,6 +34,8 @@
 
 >And [by] He who created the male and female, Indeed, your efforts are diverse.
 
+>test what is in your breasts and purify what is in your hearts
+
 ## Boxing
 
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
