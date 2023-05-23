@@ -27,6 +27,7 @@
 
 >We have certainly created man into hardship. Does he think that never will anyone overcome him?
 
+>And [by] He who created the male and female, Indeed, your efforts are diverse.
 
 ## Boxing
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
