@@ -65,13 +65,13 @@ https://online2pdf.com/
 
 ### Visualization
 1. https://labs.udacity.com/android-visualizer/
-https://cambridge-intelligence.com/visualizing-a-knowledge-graph/
-http://prefuse.org
-http://philogb.github.io/jit/
-http://en.lodlive.it
-http://www.bordercloud.com/projects.php
-http://www.ontodia.org/tutorial
-https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?hl=en-US
+1. https://cambridge-intelligence.com/visualizing-a-knowledge-graph/
+1. http://prefuse.org
+1. http://philogb.github.io/jit/
+1. http://en.lodlive.it
+1. http://www.bordercloud.com/projects.php
+1. http://www.ontodia.org/tutorial
+1. https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?hl=en-US
 
 ### Scanners
 1. https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project
