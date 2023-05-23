@@ -299,6 +299,8 @@
 
 >the outcome of patience is ease and reward
 
+>For men is a share of what they have earned, and for women is a share of what they have earned.
+
 ## Love
 
 >Your wives are a place of sowing of seed for you, so come to your place of cultivation however you wish and put forth [righteousness] for yourselves
