@@ -48,6 +48,7 @@ https://online2pdf.com/
 
 ### Time Travel Debugger
 1. https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/time-travel-debugging-overview#what-is-time-travel-debugging
+1. https://github.com/vuejs/devtools
 
 ### Screen Capture
 1. screentogif
