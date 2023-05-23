@@ -1,5 +1,9 @@
 ## Idioms
 
+### Install pip-audit
+
+Add `pip-audit` to your requirements.txt and run it as part of the CI build to find vulnerabilities in installed modules
+ 
 ### Use sums of boolean values instead of `and`/`or` clauses
 
 If you have conditions based on multiple boolean values, add up the sum of the boolean values rather than using complex logic:
