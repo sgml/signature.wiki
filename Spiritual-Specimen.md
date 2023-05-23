@@ -354,6 +354,8 @@
 
 ## Charity
 
+>Do not pick out worthless things for donation, which you yourselves would only accept with closed eyes.
+
 >And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.
 
 >I was eyes for the blind, I was feet for the lame, I was a father to the needy, and I investigated  the problems of those I didn't know. I broke the jaws of the unrighteous and snatched the prey from his teeth.
