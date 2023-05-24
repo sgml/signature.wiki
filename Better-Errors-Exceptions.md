@@ -43,6 +43,10 @@ There is a component which has a syntax error; remove logic from the HTML markup
 
 Update the .npmrc file with the new private token: https://blog.npmjs.org/post/118393368555/deploying-with-npm-private-modules
 
+>ENOSPC: no space left on device
+
+Out of disk space. Run `rm -rf` on all repos you no longer use; consider a Raspberry Pi for development
+
 ## DevTools
 
 >Error: Extension context invalidated
