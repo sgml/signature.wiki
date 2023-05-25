@@ -290,6 +290,10 @@ class Solution(object):
         return len(self.email_cache.keys())
 </pre>
 
+## Open Source Ownership and Auditing
+* https://github.com/di
+* https://github.com/pypa/pip-audit
+
 ## Glossary
 * https://wiki.python.org/moin/PythonGlossary
 * https://wiki.c2.com/?PythonLanguage
