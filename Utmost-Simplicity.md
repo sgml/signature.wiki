@@ -1076,6 +1076,10 @@ Examples:
 * http://csszengarden.com/
 * https://www.w3.org/TR/WCAG20-TECHS/C29.html
 
+## Simplest HTML Markup
+* https://periscopefilms.com/work.html
+* https://tonymarston.net/php-mysql/radicore-video-02.html
+
 ## Simplest Stylesheets
 * https://www.w3.org/TR/css-print/
 * https://addons.mozilla.org/blog/read-epub-e-books-right-in-your-browser/
