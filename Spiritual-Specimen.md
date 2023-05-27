@@ -145,6 +145,13 @@
 
 >what remains of this wrath you wear as an ornament
 
+>Do they not see that they are tried every year once or twice but then they do not repent nor do they remember?
+
+>Your vision will return to you humbled while it is fatigued.
+
+>You made us lifeless twice and gave us life twice, and we have confessed our sins. So is there to an exit any way
+
+>Those will be given their reward twice for what they patiently endured and [because] they avert evil through good, and from what We have provided them they spend
 >When he laid its foundations, it cost him the life of his oldest son
 
 >wrath brings punishment by the sword
