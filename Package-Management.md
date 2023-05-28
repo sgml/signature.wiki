@@ -7,14 +7,15 @@
 * https://metacpan.org/pod/CPAN
 * https://support.cs.utah.edu/index.php/misc/22-installing-perl-modules
 
-### Yarn
+### Yarn / NPM
 * https://classic.yarnpkg.com/lang/en/docs/envvars/
-
-### NPM
+* https://docs.npmjs.com/cli/v9/using-npm/config#environment-variables
 
 ### Serverless
 * https://www.serverless.com/framework/docs/providers/aws/guide/variables
 * https://www.serverless.com/framework/docs/environment-variables
+* https://www.serverless.com/framework/docs/providers/openwhisk/guide/variables
+
 ### PIP
 * https://pip.pypa.io/en/stable/user_guide/
 * https://pip.pypa.io/en/stable/topics/configuration/
