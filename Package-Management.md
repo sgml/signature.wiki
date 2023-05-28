@@ -9,7 +9,9 @@
 
 ### Yarn / NPM
 * https://classic.yarnpkg.com/lang/en/docs/envvars/
+* https://yarnpkg.com/getting-started/migration
 * https://docs.npmjs.com/cli/v9/using-npm/config#environment-variables
+* https://www.npmjs.com/package/npm
 
 ### Serverless
 * https://www.serverless.com/framework/docs/providers/aws/guide/variables
