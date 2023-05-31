@@ -1306,14 +1306,13 @@ Hypertext Application Language (HAL)
 
 ## Simplest Sports Site
 * https://www.livesport.com/au/nba/results/
+* https://www.eurohoops.net/en/nba-news/
 * https://www.rotowire.com/football/scoreboard.php
 * https://basketball.realgm.com/nba/current_free_agents
 * https://theathleteshub.org/feed/
 * https://fadeawayworld.net/nba-2k
-* https://www.eurohoops.net/feed/
 * https://www.opencourt-basketball.org/feed/
 * https://sport-net.org/feed/
-* https://apnews.com/hub/nba
 
 ## Simplest Trivia Site
 * https://dailyrapfacts.com/dictionary/
