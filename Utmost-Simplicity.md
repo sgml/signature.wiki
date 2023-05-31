@@ -535,6 +535,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Interest Based Advertising
 1. https://www.joincake.com/blog/how-to-write-an-obituary/
+1. https://gamefly.com/
+1. https://www.howjavascriptworks.com/
 
 ## Simplest Patent
 1. https://patents.google.com/patent/US5860073/en
@@ -1154,9 +1156,6 @@ h1,h2,h3,h4,h5,h6 {
 
 ## Simplest Drag and Drop
 * https://www.quirksmode.org/js/dragdrop.html
-
-## Simplest Advertising Model
-* https://www.xml.com
 
 ## Simplest SEO
 * ... for dummies
