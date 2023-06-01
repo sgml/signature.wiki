@@ -288,6 +288,7 @@ In the example above, Docker mapped the 8080 port inside of the container to the
 * https://www.npmjs.com/package/freemarker-parser
 
 # Middleware Security
+* https://nodejs.org/en/blog/vulnerability
 * https://sdk.gooddata.com/gooddata-ui/docs/4.1.1/ht_configure_webpack_proxy.html
 * https://superuser.com/questions/937013/override-localhost-ip-adress-in-windows-8-1/1367482#1367482
 * https://medium.com/@anandshende1994/webpack-proxy-3ab759c022db
