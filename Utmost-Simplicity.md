@@ -535,6 +535,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Interest Based Advertising
 1. https://www.joincake.com/blog/how-to-write-an-obituary/
+1. https://csnews.com/
 1. https://gamefly.com/
 1. https://www.howjavascriptworks.com/
 
