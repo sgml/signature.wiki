@@ -261,6 +261,7 @@ In the example above, Docker mapped the 8080 port inside of the container to the
 * http://ramkulkarni.com/blog/setting-up-webpack-babel-reactjs/
 
 # Migration
+* https://nodejs.org/en/download/package-manager
 * https://medium.com/@unbug/ive-completely-rewritten-two-projects-with-react-hooks-here-is-the-good-and-the-ugly-48c28a103f52
 * https://www.viget.com/articles/unpacking-the-mysteries-of-webpack-a-novices-journey/
 * https://medium.com/webpack/how-to-cope-with-broken-modules-in-webpack-4c0427fb23a
