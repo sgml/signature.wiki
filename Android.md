@@ -5,6 +5,10 @@
 * https://www.dummies.com/article/technology/programming-web-design/app-development/android-application-development-for-dummies-all-in-one-cheat-sheet-208040/
 * https://developer.android.com/guide/topics/resources/providing-resources
 
+## Workflow
+* Screen->Data Viewer->Button->Control->Next Screen
+* Screen->Screen->Data Viewer
+
 ## Toolchain
 * https://cs.android.com/android
 * https://developer.android.com/tools/apksigner
