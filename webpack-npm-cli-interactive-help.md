@@ -390,6 +390,12 @@ https://www.smashingmagazine.com/2017/01/introduction-building-sending-html-emai
 * https://github.com/evcohen/accessibility-webpack-plugin
 * https://medium.com/@shellscape/webpacks-new-cli-hotness-d6a2063168a8
 
+## Transitive Dependencies
+* https://news.ycombinator.com/item?id=23678409
+* https://www.beyondjava.net/npm-transitive-dependencies
+* https://github.blog/2023-01-19-unlocking-security-updates-for-transitive-dependencies-with-npm/
+* https://developer.gs.com/blog/posts/mystery-of-disappearing-npm-dependency
+
 # Dev Server
 * https://github.com/webpack/webpack-dev-server/blob/master/lib/Server.js#L696
 * https://github.com/webpack/webpack-dev-server/blob/master/lib/options.json
