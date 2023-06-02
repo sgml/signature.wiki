@@ -265,6 +265,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. http://www.omarwasow.com/
 
 ## Simplest Cover Letter
+1. http://www.aaronsw.com/
+
+## Simplest Joke 
 1. http://noahstokes.com/hot-as-the-sun.php
 
 ## Simplest Tech Stack
@@ -803,7 +806,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. Bugzilla https://www.bugzilla.org/docs/2.16/html/dbschema.html
 
 ## Simplest Resume
-1. http://www.aaronsw.com/
+1. https://www.linkedin.com/in/nicolesullivan/
 
 ## Simplest Naming Scheme
 1. https://en.wikipedia.org/wiki/Foobar
