@@ -14,8 +14,21 @@
   * A user who set up the contact manually
   * An import file used to create the contact programmatically
 
-* Marketing contact status is either:
+User created contacts have less precedence than imported contacts, since imports are sure to have more data
+
+## Marketing Contact Status
+Marketing contact status is either:
+
   * Marketing contact (can be contacted in bulk messages)
   * Non-marketing contact (can only be contacted via individual messages)
 
-User created contacts have less precedence than imported contacts, since imports are sure to have more data
+To set the marketing contact status in bulk, create a workflow and do the following:
+* create a filter
+* generate a list
+* add an action
+* add an action
+* select the Set marketing contact status action
+* click the Value dropdown menu
+* select the value, either marketing or non-marketing
+* click save
+
