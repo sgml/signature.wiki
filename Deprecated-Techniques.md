@@ -12,6 +12,7 @@
 
 * https://www.w3.org/Talks/Tools/
 * http://v3.jasonsantamaria.com/
+* https://www.afrostylemag.com/
 * http://rickybryant.com/
 * https://www.spacejam.com/1996/
 * https://foundation.mozilla.org/en/artifacts/
