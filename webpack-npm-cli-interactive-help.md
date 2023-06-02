@@ -4,6 +4,8 @@ Run npm ping (https://docs.npmjs.com/cli/ping) to test the connection to the URL
 
 Run npm install webpack@3 to download the main dependency, such as webpack@3
 
+Run npm ci with the foreground option set to `true` to debug preinstall and postinstall script runtime errors
+ 
 Run npm view webpack to see the release date of webpack@3
 
 Run npm view babel-loader (https://docs.npmjs.com/cli/view) to view the babel-loader release dates
