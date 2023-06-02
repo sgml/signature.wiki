@@ -454,6 +454,12 @@ https://www.smashingmagazine.com/2017/01/introduction-building-sending-html-emai
 * https://github.com/webpack/webpack/blob/master/lib/WebpackOptionsDefaulter.js
 * https://github.com/webpack/webpack/blob/master/schemas/WebpackOptions.json
 
+## Continuous Integration
+* https://assets.ctfassets.net/wfutmusr1t3h/0HWtwIjwrnhdV3m50ZV87/5d0092144f32beeec76fb26ea17abfd8/_downloads_GitHub_Actions-Cheat-Sheet-One-Pager.pdf
+* https://discuss.circleci.com/t/taking-advantage-of-npm-ci/20734/7
+* https://devblogs.microsoft.com/cse/2023/04/13/deploy-production-ready-nodejs-application-in-azure/
+* https://developer.salesforce.com/blogs/2022/01/set-up-continuous-integration-for-your-salesforce-projects
+
 ## Subsetting
 * https://webpack.js.org/plugins/copy-webpack-plugin/
 * https://www.npmjs.com/package/extract-loader
