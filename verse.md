@@ -64,4 +64,5 @@
 ### Dreezy <=> Dej Loaf
 ### Lil Simz <=> Nitty Scott
 ### Tiye Phoenix <=> Mystic
-### Makaveli <=> Big L
+### Freddie Gibbs <=> Big L
+### Makaveli <=> Young Dolph
