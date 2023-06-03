@@ -36,3 +36,8 @@ To set the marketing contact status in bulk, create a workflow and do the follow
 * click the Value dropdown menu
 * select the value, either marketing or non-marketing
 * click save
+
+
+## References
+* [Workflows FAQ](https://knowledge.hubspot.com/workflows/workflows-faq)
+* [List Criteria](https://knowledge.hubspot.com/lists/determine-your-list-criteria)
