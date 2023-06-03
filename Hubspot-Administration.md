@@ -15,13 +15,17 @@
   * A user who set up the contact manually
   * An import file used to create the contact programmatically
 
-User created contacts have less precedence than imported contacts, since imports are sure to have more data
-
 ## Marketing Contact Status
 `Marketing Contact Status` is either:
 
   * Marketing contact (can be contacted in bulk messages)
   * Non-marketing contact (can only be contacted via individual messages)
+
+## has never been any of
+* `has never been any of` is a generic filter which can be used to filter members who have never had:
+  * a marketing status of `Marketing contact`
+  * a marketing contact status source name of `User Set`
+  * a message sent status of a-z
 
 To set the marketing contact status in bulk, create a workflow and do the following:
 * create a filter
