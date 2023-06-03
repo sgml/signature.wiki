@@ -41,3 +41,4 @@ To set the marketing contact status in bulk, create a workflow and do the follow
 ## References
 * [Workflows FAQ](https://knowledge.hubspot.com/workflows/workflows-faq)
 * [List Criteria](https://knowledge.hubspot.com/lists/determine-your-list-criteria)
+* [Sakari Status Codes](https://support.sakari.io/hc/en-us/articles/360038858932-Message-Status-Types-and-Error-Codes)
