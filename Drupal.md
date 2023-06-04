@@ -1009,6 +1009,7 @@ Script
 * https://alumni.berkeley.edu/
 * https://www.howard.edu/
 * https://www.desu.edu/
+* https://www.ucsf.edu/
 * https://audobon.org/
 * https://us.sunpower.com
 * https://www.sonic.com
