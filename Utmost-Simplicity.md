@@ -320,8 +320,12 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Sponsorship Income
 1. https://www.quirksmode.org/blog/
 1. https://caniuse.com/feed/164
+
 ## Simplest Media Analysis
 1. https://www.promotionalcommunications.org/index.php/pc/article/view/115
+
+## Simple Audio Site
+1. https://www.1026thesituation.com/
 
 ## Simplest Microsite
 1. https://as3mxml.com/
