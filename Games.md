@@ -68,6 +68,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
 ### Case
 * https://drive.google.com/drive/folders/1CHDcOzoQW003g04yGKZ6YiqtiDCa51A6
+* https://www.microcenter.com/search/search_results.aspx?Ntk=all&sortby=pricelow&N=4294964318+36&myStore=true
 
 ### HDD
 * https://www.windowscentral.com/xbox-one-external-hard-drive-guide
@@ -81,6 +82,9 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
 ### PSU
 * https://www.microcenter.com/search/search_results.aspx?Ntt=evga
+
+### Monitor
+* https://www.pcliquidations.com/closeout-sale
 
 ### USB-C Chargers
 * https://www.gamestop.com/electronics/tablets/accessories/car-accessories/products/fast-charge-usb-c-car-charger-18w/277447.html
