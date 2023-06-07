@@ -311,3 +311,19 @@ https://pro32.ap.org/
 https://usatoday.com/sports/nfl/injuries/
 https://en.hispanosnba.com/stats/players/bench-players
 https://hashtagbasketball.com/advanced-nba-schedule-grid
+
+HEAT/Bulls 98
+Butler - Jordan
+Martin - Pippen
+Robinson - Kukoc
+Adebayo - Rodman
+Vincent - Harper
+Strus - Kerr
+
+NUGGETS/Jazz 98
+Murray - Stockton
+Jokic - Malone
+Gordon - Russell
+KCP - Hornacek
+Michael Porter - Ostertag
+Bruce Brown - Morris
