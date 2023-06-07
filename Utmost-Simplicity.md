@@ -1094,6 +1094,7 @@ Examples:
 * https://www.w3.org/TR/css-print/
 * https://addons.mozilla.org/blog/read-epub-e-books-right-in-your-browser/
 * https://epub.press/
+* https://blog.npmjs.org/style.css
 * https://www.w3.org/StyleSheets/base.css
 * http://www.csszengarden.com/013/013.css
 * https://quirksmode.org/quirksmode-new.css
