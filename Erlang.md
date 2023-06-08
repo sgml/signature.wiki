@@ -34,6 +34,8 @@ OTP: Open Telecom Platform
 * https://www.erlang.org/doc/reference_manual/errors.html
 * http://erlang.org/doc/apps/xmerl/xmerl_xs_examples.html
 * http://erlang.org/doc/reference_manual/data_types.html
+* https://www.erlang.org/doc/man/digraph_utils.html#depth_first_traversal
+* https://www.erlang.org/doc/man/lists.html
 * http://erlang.org/doc/apps/stdlib/io_protocol.html
 * https://erlang.org/course/concurrent_programming.html#timeouts
 * http://erlang.org/doc/man/global.html
