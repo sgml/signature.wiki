@@ -1501,10 +1501,18 @@ Format:2xx0xx000
 * https://resources.docs.salesforce.com/160/latest/en-us/sfdc/pdf/salesforce_summer09_release_notes.pdf
 * https://resources.docs.salesforce.com/144/latest/en-us/sfdc/pdf/salesforce_winter07_release_notes.pdf
 
+## Deprecation
+* https://github.com/forcedotcom/aura
+* https://help.salesforce.com/s/articleView?id=000389618&type=1
+
 ## Exporting
 * https://help.salesforce.com/articleView?id=exporting_data.htm&type=5
 * https://help.salesforce.com/articleView?id=000206083&language=en_US&type=1
 * https://help.salesforce.com/articleView?id=pardot_export_prospects.htm&type=5
+
+## GraphQL API
+* https://help.salesforce.com/s/articleView?language=en_US&id=release-notes.rn_api_graphql.htm
+* https://help.salesforce.com/s/articleView?id=sf.graphQL_requirements.htm
 
 ## Rest API
 * https://developer.salesforce.com/page/Salesforce_APIs
