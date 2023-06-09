@@ -504,78 +504,78 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 
 **Documentation**
 "Hands-on Challenge" 500 site:trailhead.salesforce.com
-https://developer.salesforce.com/docs/
-https://developer.salesforce.com/docs/atlas.en-us.salesforce_pubs_style_guide.meta/salesforce_pubs_style_guide/glossary_master.htm
-https://developer.salesforce.com/page/Earlier_Reference_Documentation
-https://developer.salesforce.com/blogs/tech-pubs/2013/05/our-award-winning-documentation-and-videos.html
-http://www.salesforce.com/assets/pdf/misc/Salesforce-Open-Source.pdf
-https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/Commerce-Cloud-Open-Source.pdf
-https://www.salesforce.com/content/dam/web/en_us/www/assets/pdf/misc/SalesforceIQ-Open-Source.pdf
-http://documentation.auraframework.org/
-https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/debug_intro.htm
-https://developer.salesforce.com/page/Sample_SOAP_Messages
-https://developer.salesforce.com/blogs/developer-relations/2015/06/salesforce-soap-api-sample-wsdls.html
-https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_calls_query.htm
-https://success.salesforce.com/issues_index?tag=Performance
-https://help.salesforce.com/articleView?id=dev_understanding_global_variables.htm&type=5
-https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/intro_api_tooling.htm
-https://developer.salesforce.com/page/Alert!_Salesforce_Event_Notification_Designs_for_Force.com_Apps
-https://developer.salesforce.com/page/Streaming_Real_Time_Data_into_Visualforce
-https://developer.salesforce.com/index.php?title=Data_Driven_Menu_with_jQuery
-https://developer.salesforce.com/blogs/developer-relations/2015/06/running-aura-app-heroku.html
-https://success.salesforce.com/issues_view?id=a1p300000008XKUAA2
-https://research.trust.salesforce.com/vulns/
-https://research.trust.salesforce.com
-https://engineering.salesforce.com/the-full-picture-on-http-2-and-hol-blocking-7f964b34d205
-https://resources.docs.salesforce.com/210/latest/en-us/sfdc/pdf/salesforce_single_sign_on.pdf
-https://developer.salesforce.com/blogs/developer-relations/2011/04/calling-the-rest-api-from-javascript-from-anywhere.html
-https://developer.salesforce.com/docs/atlas.en-us.noversion.mc-programmatic-content.meta/mc-programmatic-content/attachfile.htm
-https://developer.salesforce.com/page/Inside_OpenID_Connect_on_Force.com
-https://help.salesforce.com/articleView?id=data_sandbox_implementation_tips.htm&type=5
-https://help.salesforce.com/articleView?id=field_audit_trail.htm&type=5
-https://help.salesforce.com/articleView?id=working_with_global_publisher_layouts.htm&type=5
-https://help.salesforce.com/articleView?id=cs_about.htm&type=5
-https://help.salesforce.com/articleView?id=000198725&type=1
-https://help.salesforce.com/articleView?id=code_define_trigger.htm&type=5
-https://help.salesforce.com/articleView?id=admin_monitorsetup.htm&type=5
-https://help.salesforce.com/articleView?id=deploy_special_behavior.htm&type=5
-https://help.salesforce.com/articleView?id=data_sandbox_environments.htm&type=5
-https://help.salesforce.com/articleView?id=create_test_instance.htm&type=5
-https://help.salesforce.com/articleView?id=Updating-Hard-Coded-References-FAQ&type=1
-https://help.salesforce.com/articleView?id=changesets_about_components.htm&type=5
-https://help.salesforce.com/articleView?id=bi_limitations.htm&type=5
-https://help.salesforce.com/articleView?id=odata_reference.htm&type=5
-https://help.salesforce.com/articleView?id=bi_integrate_tranformation_overview.htm&type=5
-https://developer.salesforce.com/page/Protecting_Your_Data_in_the_Cloud
-https://developer.salesforce.com/page/Force.com_for_Google_App_Engine_User_Guide
-https://help.salesforce.com/articleView?id=000003652&type=1
-https://developer.salesforce.com/blogs/developer-relations/2014/11/salesforce-integration-architecture.html
-https://help.salesforce.com/articleView?id=000126966&type=1
-https://resources.docs.salesforce.com/204/latest/en-us/sfdc/pdf/salesforce_security_impl_guide.pdf
-https://developer.salesforce.com/docs/atlas.en-us.securityImplGuide.meta/securityImplGuide/salesforce_security_guide.htm
-https://developer.salesforce.com/page/Security_Review
-https://developer.salesforce.com/devcenter/security
-https://developer.salesforce.com/page/Security?language=en
-https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_om_outboundmessaging_security.htm
-https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_security_sharing_chapter.htm
-https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_security.htm
-https://developer.salesforce.com/blogs/developer-relations/2017/04/salesforce-data-security-model-explained-visually.html
-https://developer.salesforce.com/page/An_Overview_of_Force.com_Security
-https://developer.salesforce.com/docs/atlas.en-us.salesforce_platform_portal_implementation_guide.meta/salesforce_platform_portal_implementation_guide/sites_security.htm
-https://partners.salesforce.com/s/education/appinnovators/Security_Review
-https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/security_csp.htm
-https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/apex_crud_fls.htm
-https://developer.salesforce.com/page/Security_Design_Resources
-https://developer.salesforce.com/blogs/engineering/2017/06/apex-metadata-api-security.html
-https://help.salesforce.com/articleView?id=000206497&type=1
-https://help.salesforce.com/articleView?id=pages_page_level_security.htm&type=5
-https://help.salesforce.com/articleView?id=000004410&language=en_US&type=1
-https://help.salesforce.com/articleView?id=code_package_security.htm&type=5
-https://help.salesforce.com/articleView?id=security_transactions_creating_classic.htm&type=5
-https://help.salesforce.com/articleView?id=user_security_token.htm&type=5
-https://help.salesforce.com/articleView?id=networks_security.htm&type=5
-https://help.salesforce.com/articleView?id=bi_security_datasets_row_level.htm&type=5
-https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_considerations.htm&type=5
+* https://developer.salesforce.com/docs/
+* https://developer.salesforce.com/docs/atlas.en-us.salesforce_pubs_style_guide.meta/salesforce_pubs_style_guide/glossary_master.htm
+* https://developer.salesforce.com/page/Earlier_Reference_Documentation
+* https://developer.salesforce.com/blogs/tech-pubs/2013/05/our-award-winning-documentation-and-videos.html
+* http://www.salesforce.com/assets/pdf/misc/Salesforce-Open-Source.pdf
+* https://www.salesforce.com/content/dam/web/en_us/www/documents/legal/misc/Commerce-Cloud-Open-Source.pdf
+* https://www.salesforce.com/content/dam/web/en_us/www/assets/pdf/misc/SalesforceIQ-Open-Source.pdf
+* http://documentation.auraframework.org/
+* https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/debug_intro.htm
+* https://developer.salesforce.com/page/Sample_SOAP_Messages
+* https://developer.salesforce.com/blogs/developer-relations/2015/06/salesforce-soap-api-sample-wsdls.html
+* https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_calls_query.htm
+* https://success.salesforce.com/issues_index?tag=Performance
+* https://help.salesforce.com/articleView?id=dev_understanding_global_variables.htm&type=5
+* https://developer.salesforce.com/docs/atlas.en-us.api_tooling.meta/api_tooling/intro_api_tooling.htm
+* https://developer.salesforce.com/page/Alert!_Salesforce_Event_Notification_Designs_for_Force.com_Apps
+* https://developer.salesforce.com/page/Streaming_Real_Time_Data_into_Visualforce
+* https://developer.salesforce.com/index.php?title=Data_Driven_Menu_with_jQuery
+* https://developer.salesforce.com/blogs/developer-relations/2015/06/running-aura-app-heroku.html
+* https://success.salesforce.com/issues_view?id=a1p300000008XKUAA2
+* https://research.trust.salesforce.com/vulns/
+* https://research.trust.salesforce.com
+* https://engineering.salesforce.com/the-full-picture-on-http-2-and-hol-blocking-7f964b34d205
+* https://resources.docs.salesforce.com/210/latest/en-us/sfdc/pdf/salesforce_single_sign_on.pdf
+* https://developer.salesforce.com/blogs/developer-relations/2011/04/calling-the-rest-api-from-javascript-from-anywhere.html
+* https://developer.salesforce.com/docs/atlas.en-us.noversion.mc-programmatic-content.meta/mc-programmatic-content/attachfile.htm
+* https://developer.salesforce.com/page/Inside_OpenID_Connect_on_Force.com
+* https://help.salesforce.com/articleView?id=data_sandbox_implementation_tips.htm&type=5
+* https://help.salesforce.com/articleView?id=field_audit_trail.htm&type=5
+* https://help.salesforce.com/articleView?id=working_with_global_publisher_layouts.htm&type=5
+* https://help.salesforce.com/articleView?id=cs_about.htm&type=5
+* https://help.salesforce.com/articleView?id=000198725&type=1
+* https://help.salesforce.com/articleView?id=code_define_trigger.htm&type=5
+* https://help.salesforce.com/articleView?id=admin_monitorsetup.htm&type=5
+* https://help.salesforce.com/articleView?id=deploy_special_behavior.htm&type=5
+* https://help.salesforce.com/articleView?id=data_sandbox_environments.htm&type=5
+* https://help.salesforce.com/articleView?id=create_test_instance.htm&type=5
+* https://help.salesforce.com/articleView?id=Updating-Hard-Coded-References-FAQ&type=1
+* https://help.salesforce.com/articleView?id=changesets_about_components.htm&type=5
+* https://help.salesforce.com/articleView?id=bi_limitations.htm&type=5
+* https://help.salesforce.com/articleView?id=odata_reference.htm&type=5
+* https://help.salesforce.com/articleView?id=bi_integrate_tranformation_overview.htm&type=5
+* https://developer.salesforce.com/page/Protecting_Your_Data_in_the_Cloud
+* https://developer.salesforce.com/page/Force.com_for_Google_App_Engine_User_Guide
+* https://help.salesforce.com/articleView?id=000003652&type=1
+* https://developer.salesforce.com/blogs/developer-relations/2014/11/salesforce-integration-architecture.html
+* https://help.salesforce.com/articleView?id=000126966&type=1
+* https://resources.docs.salesforce.com/204/latest/en-us/sfdc/pdf/salesforce_security_impl_guide.pdf
+* https://developer.salesforce.com/docs/atlas.en-us.securityImplGuide.meta/securityImplGuide/salesforce_security_guide.htm
+* https://developer.salesforce.com/page/Security_Review
+* https://developer.salesforce.com/devcenter/security
+* https://developer.salesforce.com/page/Security?language=en
+* https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_om_outboundmessaging_security.htm
+* https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_security_sharing_chapter.htm
+* https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_security.htm
+* https://developer.salesforce.com/blogs/developer-relations/2017/04/salesforce-data-security-model-explained-visually.html
+* https://developer.salesforce.com/page/An_Overview_of_Force.com_Security
+* https://developer.salesforce.com/docs/atlas.en-us.salesforce_platform_portal_implementation_guide.meta/salesforce_platform_portal_implementation_guide/sites_security.htm
+* https://partners.salesforce.com/s/education/appinnovators/Security_Review
+* https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/security_csp.htm
+* https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/apex_crud_fls.htm
+* https://developer.salesforce.com/page/Security_Design_Resources
+* https://developer.salesforce.com/blogs/engineering/2017/06/apex-metadata-api-security.html
+* https://help.salesforce.com/articleView?id=000206497&type=1
+* https://help.salesforce.com/articleView?id=pages_page_level_security.htm&type=5
+* https://help.salesforce.com/articleView?id=000004410&language=en_US&type=1
+* https://help.salesforce.com/articleView?id=code_package_security.htm&type=5
+* https://help.salesforce.com/articleView?id=security_transactions_creating_classic.htm&type=5
+* https://help.salesforce.com/articleView?id=user_security_token.htm&type=5
+* https://help.salesforce.com/articleView?id=networks_security.htm&type=5
+* https://help.salesforce.com/articleView?id=bi_security_datasets_row_level.htm&type=5
+* https://help.salesforce.com/articleView?id=bi_security_datasets_predicate_considerations.htm&type=5
 * https://help.salesforce.com/articleView?id=security_networkaccess.htm&type=0
 * https://help.salesforce.com/articleView?id=siteforce_ip_set.htm&type=0
 * https://help.salesforce.com/articleView?id=sites_public_access_settings.htm&type=0
