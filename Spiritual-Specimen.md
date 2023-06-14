@@ -12,6 +12,8 @@
 
 >No soul will benefit from its faith as long as it had not believed before or had earned through its faith some good
 
+>The soul has been given it's own ears to hear things the mind does not understand.
+
 >You are to make an ornament of pure gold and engrave on it as on a seal
 
 >You were the seal of full measure, full of wisdom, and perfect in beauty
