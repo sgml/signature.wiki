@@ -939,6 +939,8 @@ Script
 * https://www.drupal.org/case-study/wwe-community
 * https://www.drupal.org/case-study/the-digital-transformation-of-londongovuk
 * https://www.drupal.org/case-study/magmutual-insurance-drupal-8-gatsby-redesign
+* https://markerseven.com/case-study/medicalert-foundation
+* https://www.earthdata.nasa.gov/esds/competitive-programs/access/drupal-central
 * https://www.drupal.org/project/openy
 * https://www.drupal.org/project/examples
 * http://www.drupalmedia.org/
@@ -951,7 +953,6 @@ Script
 * https://poets.org/
 * https://ir.avid.com/
 * https://section508.gov/
-* https://markerseven.com/case-study/medicalert-foundation
 * https://www.tntdrama.com/
 * https://www.nbc.com/
 * https://tbs.com
