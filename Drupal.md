@@ -986,13 +986,16 @@ Script
 * https://www.madmagazine.com/
 * https://www.thehistorymakers.org/
 * http://lambda-the-ultimate.org/
+* https://rajah.com/
 * https://nppa.org/
 * https://councilofnonprofits.org/
 * https://www.unesco.org/
 * https://cartalk.com/
 * https://edx.org
 * https://ala.org
-* https://rajah.com/
+* https://ed.gov 
+* https://aclu.org
+* https://atf.gov
 * https://www.f4wonline.com
 * https://www.military.com/
 * https://ir.nasdaq.com/
