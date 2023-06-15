@@ -107,6 +107,10 @@ into the venv module:
 The bundle is too large. Use the `depcheck` module to slim down the size of the package: https://www.npmjs.com/package/depcheck
 
 ### Localhost
+>python3 is already the newest version
+
+Python3 is not available on the package manager for this OS; install python manually;
+
 >confluent-kafka-python requires librdkafka v1.6.0 or later
 
 Lower the version of confluent-kafka-python to one the depends on librdkafka < 1.0.0
