@@ -408,6 +408,10 @@ setup(
 
 * https://bugs.python.org/issue5250
 
+## Installation/Upgrading cpython
+* https://computingforgeeks.com/how-to-install-python-on-debian-linux/
+* https://linuxconfig.org/how-to-change-from-default-to-alternative-python-version-on-debian-linux
+ 
 ## pylint
 * http://pylint-messages.wikidot.com/messages:e1136
 * https://github.com/PyCQA/pylint/issues/289
