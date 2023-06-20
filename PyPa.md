@@ -502,7 +502,7 @@ setup(
 * https://www.tutorialspoint.com/python/python_online_test.htm
 * https://www.w3schools.com/python/pandas/pandas_quiz.asp
 * https://www.w3schools.com/python/python_quiz.asp
-* 
+
 ## Multiprocessing
 * https://data-flair.training/blogs/python-multiprocessing/
 * https://www.blog.pythonlibrary.org/2016/08/02/python-201-a-multiprocessing-tutorial/
