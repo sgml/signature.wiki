@@ -50,8 +50,8 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * No Man's Sky
 
 ## Parts
-
 * https://www.ebay.com/sch/i.html?_nkw=ds+lite+broken&_sacat=0
+
 
 ## Prices
 * https://eshop-prices.com/games/1524-starlink-battle-for-atlas-deluxe-edition?currency=USD
@@ -61,6 +61,11 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * https://www.gamestop.com/video-games/nintendo-switch/products/ghostbusters-the-video-game-remastered---nintendo-switch-gamestop-exclusive/11094964.html
 
 ## Hardware
+
+### Troubleshooting Wifi Issues
+* Find new DNS Servers
+* Use new DNS servers
+* Restart the machine to restart downloads that stop every X minutes
 
 ### Collectibles
 * https://www.thegamer.com/old-nintendo-accessories-fortune-worthless/
