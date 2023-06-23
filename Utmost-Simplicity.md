@@ -483,12 +483,13 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest HTML Link Relationships
 Canonical and alternate relationships for mobile and XML:
-<pre>
-<link rel="canonical" href="https://www.indeed.com/q-w3c-l-remote-jobs.html">
-<link rel="alternate" href="android-app://com.indeed.android.jobsearch/https/www.indeed.com/m/jobs?q=w3c&l=remote">
-<link rel="alternate" href="ios-app://https/www.indeed.com/m/jobs?q=w3c&l=remote">
-<link rel="alternate" type="application/rss+xml" title="W3c Jobs, Employment in Remote" href="https://rss.indeed.com/rss?q=w3c&l=remote">
-</pre>
+
+<xmp>
+    <link rel="canonical" href="https://www.indeed.com/q-w3c-l-remote-jobs.html">
+    <link rel="alternate" href="android-app://com.indeed.android.jobsearch/https/www.indeed.com/m/jobs?q=w3c&l=remote">
+    <link rel="alternate" href="ios-app://https/www.indeed.com/m/jobs?q=w3c&l=remote">
+    <link rel="alternate" type="application/rss+xml" title="W3c Jobs, Employment in Remote" href="https://rss.indeed.com/rss?q=w3c&l=remote">
+</xmp>
 
 
 ## Simplest Semantics
