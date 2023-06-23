@@ -981,6 +981,9 @@ Script
 * https://un.org
 * https://www.feedingamerica.org/
 * https://www.air.org/
+* https://www.nctsn.org/
+* https://www.coloradocoalition.org/
+* https://tea.texas.gov/
 * https://redhat.com
 * https://wwe.com/
 * https://www.acton.org/
