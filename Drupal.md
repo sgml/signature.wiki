@@ -980,7 +980,7 @@ Script
 * https://ubuntu.com
 * https://un.org
 * https://www.feedingamerica.org/
-* redhat.com
+* https://redhat.com
 * https://wwe.com/
 * https://www.acton.org/
 * https://csnews.com/
