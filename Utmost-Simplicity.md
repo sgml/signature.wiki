@@ -304,6 +304,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Repackaging
 1. https://www.macrotrends.net/stocks/charts/RBLX/roblox/stock-price-history
 
+## Simplest Static Site Domain
+1. pastperf
+
 ## Simplest Bug Report
 1. https://bugzilla.mozilla.org/buglist.cgi?component=Documentation&resolution=DUPLICATE&product=Bugzilla&bug_status=RESOLVED&query_format=advanced&classification=Server%20Software
 
