@@ -184,6 +184,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Social Commentary
 1. https://flipboard.com/topic/oldtestament
 
+## Simplest Social Tag Cloud
+1. https://www.linkedin.com/feed/following/?filterType=channel
+
 ## Simplest Career
 1. https://aws.amazon.com/blogs/aws/author/jbarr/
 1. https://www.youtube.com/results?search_query=jeff+bar+interview
