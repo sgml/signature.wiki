@@ -194,6 +194,12 @@
 * https://en.wikipedia.org/wiki/Marley_Dias
 * https://en.wikipedia.org/wiki/Gitanjali_Rao_(scientist)
 
+## Singles
+* shellshocked - ninja turtles
+* sunflower - spiderverse 
+* how many times - trae songz
+
+
 ## Albums
 <pre>
 The Kingdom Come
