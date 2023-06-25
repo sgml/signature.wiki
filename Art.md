@@ -198,6 +198,7 @@
 * shellshocked - ninja turtles
 * sunflower - spiderverse 
 * how many times - trae songz
+* Welcome to Atlanta - j.d / luda
 
 
 ## Albums
