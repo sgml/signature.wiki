@@ -199,6 +199,7 @@
 * sunflower - spiderverse 
 * how many times - trae songz
 * Welcome to Atlanta - j.d / luda
+* Let's Ride - The Fast Saga
 
 
 ## Albums
