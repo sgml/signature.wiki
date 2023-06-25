@@ -988,6 +988,7 @@ Script
 * https://wwe.com/
 * https://www.acton.org/
 * https://csnews.com/
+* https://thinkpenguin.com
 * https://twit.tv/
 * https://www.madmagazine.com/
 * https://www.thehistorymakers.org/
