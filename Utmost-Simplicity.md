@@ -962,6 +962,9 @@ END {
 ## Simplest Org Chart
 1. https://archive.org/about/bios.php
 
+## Simplest Distribution
+1. https://archive.org/search?query=creator%3A%22Fugazo%22
+
 ## Simplest Functions
 1. Tacit Programming (no named args via Rest Parameters/Arguments Array + Array.of )
 1. Proxy for all assignment/method calls to avoid mocks
