@@ -122,6 +122,8 @@
 
 >Better to eat vegetables with people you love than to eat the finest meat where there is hate
 
+>Please! Try an experiment on your servants &emdash; for ten days have them give us only vegetables to eat and water to drink.
+
 >Do not make unlawful the wholesome things which God has made lawful for you
 
 >I will put my law in their minds and write it on their hearts
