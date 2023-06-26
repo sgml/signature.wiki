@@ -1402,6 +1402,9 @@ Hypertext Application Language (HAL)
 ## Simplest Segmentation
 1. https://www.usps.com/business/pdf/Segmentation_WP.pdf
 
+## Simplest Recursive Editing
+1. https://ultimatepopculture.fandom.com/wiki/Fandom_(website)#2018%E2%80%93present:_New_acquisitions
+
 ## Simplest Domain Specific Language (DSL)
 
 <pre>
