@@ -418,7 +418,7 @@
 
 >These men are filthy spots at your festive gatherings meant to foster love; they share your meals without qualm, while caring only for themselves.
 
->However, these people insult anything they don't understand; and what they do understand naturally, without thinking, like animals &emdash; by these things they are destroyed!
+>However, these people insult anything they don't understand; and what they do understand naturally, without thinking, like animals &mdash; by these things they are destroyed!
 
 >These people are grumblers and complainers, they follow their evil passions, their mouths speak grandiosities, and they flatter others to gain advantage.
 
