@@ -380,6 +380,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2018. Royce the 5'9 - Book of Ryan
 2018. Locksmith - Ali
 2018. Masta Ace & Marco Polo - A Breukelen Story
+2018. Sorry To Bother You: The Soundtrack
 2019. Little Simz - Grey Area
 2019. Gang Starr - One of the Best Yet
 2019. Bun B + Statik Selektah- TrillStatik
