@@ -400,6 +400,8 @@
 
 >Tomorrow will worry about itself
 
+>Don't be frightened by your thoughts or allow your facial expression to show it.
+
 ## Laziness
 
 >Some people are too lazy to fix a leaky roof--then the house collapses.
