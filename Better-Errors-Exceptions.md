@@ -84,6 +84,10 @@ The object has duplicate key names on two levels, such as `data.data`. When pass
 
 The JSON value in the GraphiQL GUI has a key with no value; remove the empty string `\"\"` and leave the JSON value as `{}`
 
+>XMLHttpRequest at ... from origin ... has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+
+>The connection has timed out. Try indexing the underlying table, paginating the results, or optimizing the query itself
+
 ### CircleCI
 >ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: /usr/local/foo.bar
 
