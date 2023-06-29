@@ -151,6 +151,9 @@
 * https://tvtropes.org/pmwiki/pmwiki.php/Music/TupacShakur
 * https://tvtropes.org/pmwiki/pmwiki.php/YMMV/TupacShakur
 
+## Compositions
+* christmas "sheet music" "alto saxophone" ext:pdf -squarespace -trumpet -violin -clarinet -piano
+
 ## Philosophies
 * https://www.scribd.com/article/405735842/Falling-In-Love-With-Malcolm-X-And-His-Mastery-Of-Metaphor
 * https://en.wikipedia.org/wiki/Stalking_horse
