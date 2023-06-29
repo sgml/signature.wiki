@@ -922,6 +922,9 @@ END {
 1. https://github.com/nytimes/library
 1. https://nyt-library-demo.herokuapp.com/
 
+## Simples Organizational URL Scheme
+1. https://commons.wikimedia.org/wiki/Category:Button_cells
+
 ## Simplest Forum Organization
 1. https://developer.apple.com/support/forums-tags/
 1. https://www.developerfusion.com/t/coldfusion/forum/
