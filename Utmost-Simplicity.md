@@ -398,6 +398,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Technical Documentation
 1. https://ss64.com/bash/xargs.html
 
+## Simplest Education
+1. https://apps.dtic.mil/sti/pdfs/ADA581171.pdf
+
 ## Simplest Miseducation
 1. https://stackoverflow.com/questions/487258
 
