@@ -378,6 +378,8 @@
 
 >Kind speech and forgiveness are better than charity followed by injury
 
+>Whoever gives [up his right as] charity, it is an expiation for him
+
 >Do not pick out worthless things for donation, which you yourselves would only accept with closed eyes.
 
 >And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.
