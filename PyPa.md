@@ -74,6 +74,25 @@ if isinstance(foo, tuple) and len(foo) == 1:
    foo = str(foo).replace(",","")
 </pre>
 
+### Use return statements instead of assignment statements with the `or` clause
+<pre>
+return {"foo": foo or "N/A"}
+</pre>
+
+vs
+<pre>
+try:
+   foo = bar
+except Exception as e:
+   foo = "N/A"
+   print e
+</pre>
+
+### Use specific exceptions when using except clauses
+* Use library specific exceptions instead of the generic Exception class
+* Create custom Exception classes when writing user-defined modules
+* Use Python's built-in Exception classes when you expect a specific exception
+ 
 ### Use nested try/except blocks to swallow errors:
 <pre>
 try:
@@ -531,6 +550,7 @@ setup(
 * https://mkyong.com/python/
 * https://www.askpython.com/python
 * https://runestone.academy/runestone/books/published/thinkcspy/Lists/TupleAssignment.html
+* https://6191.mit.edu/_static/spring23/resources/references/minispec_sequential.pdf
 
 ## References
 * https://svn.python.org/projects/python/trunk/Lib/
