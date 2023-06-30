@@ -380,6 +380,8 @@
 
 >Whoever gives [up his right as] charity, it is an expiation for him
 
+>the believing men and believing women, the obedient men and obedient women, the truthful men and truthful women, the patient men and patient women, the humble men and humble women, the charitable men and charitable women, the fasting men and fasting women, the men who guard their private parts and the women who do so
+
 >Do not pick out worthless things for donation, which you yourselves would only accept with closed eyes.
 
 >And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.
