@@ -63,7 +63,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 ## Hardware
 
 ### Troubleshooting Wifi Issues
-* Find new DNS Servers
+* Find new DNS Servers: https://dnschecker.org/public-dns/us
 * Use new DNS servers
 * Restart the machine to restart downloads that stop every X minutes
 
