@@ -35,6 +35,10 @@ Comment out the eslint config code in nuxt.config.js when running yarn link or n
 
 Image or JS files are too big; replace images with compressed equivalents and split files into components with fewer dependencies
  
+>Whitelisted route not detected
+
+Whitelist the undefined route in case the router function returns undefined
+
 >Module build failed
 
 There is a component which has a syntax error; remove logic from the HTML markup templates
