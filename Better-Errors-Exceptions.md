@@ -397,6 +397,10 @@ Run `yarn config list` and check the python version. If it is outdated, use `yar
 
 Run git checkout -p to merge a clean package.json
 
+>Error: Node Sass does not yet support your current environment: Linux 64-bit with Unsupported runtime (93)
+
+Change the node version. Use nvm for easy access to multiple versions of node
+
 >node_modules/.bin/eslint foo.vue Oops...
 
 Run eslint with the reference to the target file explicitly given using the absolute path:
