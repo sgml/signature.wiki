@@ -145,7 +145,9 @@
 >So We have brought into being for you therewith gardens of palms and vineyards; in them you have many fruits for you, and of them you eat. And a tree that comes out (Literally: goes out) from At-Tûr of Sayna (Mount Sinai) that grows fats (i.e., oil) and seasoning for (the) eaters.
 
 
-## Limiting-Stress-Elimination Hypothesis
+## Limiting-Stress-Elimination
+
+>I praise you seven times a day for your righteous judgments
 
 >what remains of this wrath you wear as an ornament
 
@@ -156,6 +158,7 @@
 >You made us lifeless twice and gave us life twice, and we have confessed our sins. So is there to an exit any way
 
 >Those will be given their reward twice for what they patiently endured and [because] they avert evil through good, and from what We have provided them they spend
+
 >When he laid its foundations, it cost him the life of his oldest son
 
 >wrath brings punishment by the sword
