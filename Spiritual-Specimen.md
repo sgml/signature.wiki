@@ -230,6 +230,8 @@
 
 >Many of the People of the Scripture wish they could turn you back to disbelief after you have believed, out of envy from themselves after the truth has become clear to them. 
 
+>Who brings forth what is hidden within the heavens and the earth and knows what you conceal and what you declare
+
 >And none differed over the Scripture except those who were given it - after the clear proofs came to them - out of jealous animosity among themselves.
 
 >burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.
@@ -263,6 +265,8 @@
 >God requireth that which is past.
 
 >Look at all who are proud, and bring them down
+
+>When they enter a city, they ruin it and render the honored of its people humbled
 
 ## Grooming
 
