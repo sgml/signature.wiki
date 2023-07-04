@@ -453,6 +453,8 @@
 
 >Do you play the prostitute after their abominations?
 
+>Though the lips of the forbidden woman drip honey and her speech is smoother than oil, in the end she is bitter as wormwood, sharp as a double-edged sword.
+
 ## Discipline
 
 >Do not stir up nor wake the love until she pleases
