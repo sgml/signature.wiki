@@ -17,6 +17,11 @@
 * https://forum.serverless.com/t/unclear-how-to-reference-lambda-role-arn-in-serverless-yml/1147/3
 * https://github.com/serverless/serverless/issues/2579
 
+## Scheduling Cron Jobs
+* https://www.thelambdablog.com/running-a-lambda-on-a-schedule-using-eventbridge-cron-and-rate-expressions/
+* https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer
+* https://cloud.google.com/scheduler/docs/creating
+
 ## Cost
 * https://news.ycombinator.com/item?id=17601455
 * https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/view-billing-dashboard.html
