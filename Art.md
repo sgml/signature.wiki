@@ -385,6 +385,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2018. Masta Ace & Marco Polo - A Breukelen Story
 2018. Sorry To Bother You: The Soundtrack
 2019. Little Simz - Grey Area
+2019. Flash Marley - La Madre
 2019. Gang Starr - One of the Best Yet
 2019. Bun B + Statik Selektah- TrillStatik
 2019. Big K.R.I.T - K.R.I.T. Iz Here
@@ -413,5 +414,13 @@ Jay Electronica - Act II: The Patents of Nobility
 2022. Joey Bada$$ - 2000
 2022. Lupe Fiasco - Drill Music in Zion
 2022. Sampa the Great - As Above, So Below
+2022. Little Simz - No Thank You
+2023. Killer Mike - Michael
+2023. Freddie Gibbs - Soul Sold Separately
+2023. Kari Faux - Cry 4 Help
+2023. Dax - I'll Say it 4 U
+2023. Key Glock - Glockoma 2
+2023. Kool G Rap - Last of a Dying Breed
+2023. The Alchemist - Flying High
  
 </pre>
