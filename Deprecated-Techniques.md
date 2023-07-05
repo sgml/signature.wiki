@@ -755,8 +755,9 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://blog.hubspot.com/website/vue-js
 * https://product.hubspot.com/blog/5-rules-for-better-backbone-code
 * https://github.com/wireapp/wire-webapp/wiki/Knockout-to-React-Migration
-## Configuration
 
+## Configuration
+* https://bugzilla.mozilla.org/show_bug.cgi?id=1543752
 * https://www.jenkins.io/blog/2018/04/25/configuring-jenkins-pipeline-with-yaml-file/
 * https://docs.oracle.com/javase/7/docs/technotes/tools/windows/classpath.html
 * https://maven.apache.org/examples/injecting-properties-via-settings.html
