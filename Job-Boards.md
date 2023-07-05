@@ -58,6 +58,7 @@ You will recruit and retain best-in-class engineering talent to build a diverse 
 * building financial content platform
 
 ### Manager
+* membership database manager
 >Working remotely, small misunderstandings quickly grow into bigger problems. In distributed development teams managers must pay attention to communication practices
 * influence key decisions on architecture
 * identifying and resolving performance bottlenecks for production systems
