@@ -328,6 +328,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * alembic site:upwork.com
 * pdf/ua wcag site:upwork.com
 * pdf accessible site:freelancer.com
+* "fully remote" javascript site:www.paycomonline.net
 
 ## Shortlist
 * https://losangeles.craigslist.org/search/los-angeles-ca/jjj?query=diagram%20wiring&search_distance=100
