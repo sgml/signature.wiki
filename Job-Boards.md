@@ -37,12 +37,19 @@ Collaborate with VP of Engineering on technical roadmap
 Continue to contribute to feature development and bug fixes at the level of a Sr. Software Engineer
 Exhibit high standards when Interviewing and evaluating prospective engineering candidates
 
+Experience architecting and shipping at least one large-scale production application
+2+ years experience leading, developing and mentoring engineers
+Ability to manage multiple back-end projects simultaneously as both a contributor and a manager.
+Opinionated and able to discuss/argue/articulate technology decisions, patterns and practices.
+Demonstrated skills architecting, managing, and being persuasive
+Ability and willingness to learn new technologies as needed
+Be involved in all phases of a project (design, build, test, deploy, and maintain)
+
 You will partner with business partners, product management and design to help set priorities and plan the roadmap for your team.
 You will find, hire, and develop great humans that compliment each other as a team.
 You will facilitate technical design discussions, remove blockers and align stakeholders.
 You will drive programs in engineering reliability, productivity, process, and quality.
 You will recruit and retain best-in-class engineering talent to build a diverse high performing team.
-
 
 ## edtech
 * khan academy: https://www.khanacademy.org/careers 
