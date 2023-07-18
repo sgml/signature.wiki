@@ -260,8 +260,13 @@ Jay Electronica - Act II: The Patents of Nobility
 
 ## Albums
 <pre>
+1995. Me Against the World
+1996. All Eyes On Me
+1996. 7 Day Theory
+1997. Bone Thugz - The Art of War
 1998. 2Pac - Greatest Hits
 1998. Pete Rock - Soul Survivor
+1998. Lauryn Hill - Miseducation
 1999. Prince Paul - A Prince Among Thieves
 2000. Dead Prez - Let's Get Free
 2000. Big L - The Big Picture
