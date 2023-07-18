@@ -8,6 +8,8 @@
 
 >Then the earth is changed like clay under a seal
 
+>Who walks on the wings of the wind
+
 >And when he attained his full strength and was [mentally] mature, We bestowed upon him judgement and knowledge. And thus do We reward the doers of good.
 
 >No soul will benefit from its faith as long as it had not believed before or had earned through its faith some good
