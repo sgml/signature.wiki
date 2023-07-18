@@ -645,6 +645,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Gov
 1. https://marthahelenejones.angelfire.com/
 
+## Simplest Goals
+1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3918744/
+
 ## Simplest 3D Games
 1. https://en.wikipedia.org/wiki/MIDI_Maze
 2. https://en.wikipedia.org/wiki/Tetris_(1989_video_game)
