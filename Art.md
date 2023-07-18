@@ -260,10 +260,23 @@ Jay Electronica - Act II: The Patents of Nobility
 
 ## Albums
 <pre>
+1993. DoggyStyle
+1993. Menace II Society Soundtrack
+1993. Shaq Diesel
+1993. Here Come the Lords
+1993. Illegal Business?
+1993. Comin' Out Hard
+1994. Above the Rim Soundtrack
+1994. Murder Was the Case Soundtrack
+1994. Southernplayalisticadillacmuzik
+1994. O.C. - Word...Life
+1994. Ready II Die
+1995. Friday Soundtrack
 1995. Me Against the World
 1996. All Eyes On Me
 1996. 7 Day Theory
 1997. Bone Thugz - The Art of War
+1997. Gridlock'd Soundtrack
 1998. 2Pac - Greatest Hits
 1998. Pete Rock - Soul Survivor
 1998. Lauryn Hill - Miseducation
