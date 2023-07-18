@@ -107,7 +107,14 @@ except Exception as e:
 
 ### Use finally to print logs
 <pre>
-
+    try:
+        foo = bar
+    except:
+        bar = baz
+    finally:
+        print(foo)
+        print(bar)
+        print(baz)
 </pre>
 
 ### Use the following built-ins to distinguish strings:
