@@ -1,8 +1,8 @@
-## JSON
+JSON
 
 JSON has key-value pairs, lists, strings, numbers, and booleans
 
-## References
+References
 
 * https://www.ibm.com/developerworks/data/library/techarticle/dm-1306nosqlforjson1/
 * https://www.ibm.com/developerworks/data/library/techarticle/dm-1306nosqlforjson2/
