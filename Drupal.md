@@ -960,6 +960,7 @@ Script
 * https://nba.com
 * https://linktv.org
 * https://cnbc.com
+* https://smartsheet.com
 * https://pbs.org
 * https://nasa.gov
 * https://www.afp.com/en
