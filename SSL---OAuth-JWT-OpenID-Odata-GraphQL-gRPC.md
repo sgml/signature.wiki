@@ -129,6 +129,7 @@ Traefik: https://www.codementor.io/@slavko/traefik-as-an-alternative-reverse-pro
 * https://trac.tools.ietf.org/html/rfc7521
 * https://openidconnect.herokuapp.com/
 * http://openid-connect.herokuapp.com/
+* https://www.openstreetmap.org/login#
 * https://indieweb.org/NASCAR_problem
 * https://developers.google.com/identity/protocols/OpenIDConnect
 * https://docs.microsoft.com/en-us/azure/active-directory/develop/v1-protocols-openid-connect-code
