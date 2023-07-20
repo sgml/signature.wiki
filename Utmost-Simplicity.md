@@ -931,6 +931,7 @@ END {
 ## Simples Organizational Query String/URL Pattern
 1. https://commons.wikimedia.org/wiki/Category:Button_cells
 1. https://www.wikidata.org/w/index.php?search=button+cell
+1. https://www.linkedin.com/mynetwork/network-manager/hashtags/
 
 ## Simplest Forum Organization
 1. https://developer.apple.com/support/forums-tags/
