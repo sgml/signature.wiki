@@ -21,6 +21,9 @@
 ## Simplest UX
 >a search bar or calendar, comments, and clickbait
 * https://wikihoops.com/
+>a paragraph next to an image
+* https://www.apple.com/safari/
+* https://www.google.com/chrome/
 
 ## Simplest User Centered Design
 * https://modalzmodalzmodalz.com/
