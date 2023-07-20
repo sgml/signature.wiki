@@ -115,6 +115,10 @@ into the venv module:
 The bundle is too large. Use the `depcheck` module to slim down the size of the package: https://www.npmjs.com/package/depcheck
 
 ### Localhost
+>ModuleNotFoundError: no module named ...
+
+The virtualenv is not setup: `python3 -m venv env` or the module itself is not installed `poetry add ...=123` or `pip install ...@123`
+
 >python3 is already the newest version
 
 Python3 is not available on the package manager for this OS; install python manually;
