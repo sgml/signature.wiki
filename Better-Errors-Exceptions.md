@@ -119,6 +119,10 @@ The bundle is too large. Use the `depcheck` module to slim down the size of the 
 
 The virtualenv is not setup: `python3 -m venv env` or the module itself is not installed `poetry add ...=123` or `pip install ...@123`
 
+> Unauthorized: could not verify token, AUTH: could not extract headers from token: null
+
+The token has not been created or the decode method has been called on the JWT string; use hasattr to avoid this
+
 >python3 is already the newest version
 
 Python3 is not available on the package manager for this OS; install python manually;
