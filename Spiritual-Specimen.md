@@ -325,7 +325,13 @@
 
 >the outcome of patience is ease and reward
 
+>a soft tongue breaks the bone
+
 >For men is a share of what they have earned, and for women is a share of what they have earned.
+
+>He that spares his words knows knowledge, and a patient man is wise.
+
+>I have been silent: shall I also always be silent and forbear: I have endured like a travailing woman: I will now amaze
 
 ## Love
 
