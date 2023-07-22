@@ -1135,6 +1135,7 @@ Examples:
 ## Simplest Stylesheets
 * https://www.w3.org/TR/css-print/
 * https://addons.mozilla.org/blog/read-epub-e-books-right-in-your-browser/
+* https://github.com/internetarchive/dweb-archive/blob/master/includes/src/fonts/Iconochive.less#L595
 * https://epub.press/
 * https://blog.npmjs.org/style.css
 * https://www.w3.org/StyleSheets/base.css
