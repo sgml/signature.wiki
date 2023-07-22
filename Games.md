@@ -1725,6 +1725,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 
 ## GBA
 * Justice League Heroes: The Flash ( UPC: 788687400237 )
+* Jackie Chan Adventures ( UPC: 047875802773 )
 * Super Dodge Ball Advance
 * FirePro Wrestling
 * The Spongebob Squarepants Movie ( UPC: 785138321639 )
