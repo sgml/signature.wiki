@@ -371,6 +371,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Test Suite
 1. https://www-archive.mozilla.org/quality/networking/testing/datatests.html
+1. https://www.testcookbook.com/book/common-automation-concepts/gherkin.html
 
 ## Simplest Open Source Contribution
 1. https://github.com/sindresorhus/xml-char-classes
