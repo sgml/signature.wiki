@@ -114,6 +114,12 @@ into the venv module:
 
 The bundle is too large. Use the `depcheck` module to slim down the size of the package: https://www.npmjs.com/package/depcheck
 
+### Linux
+
+>Dbeaver: Cannot open display: 
+
+Set the display by adding the following to your bashrc: `export DISPLAY=:0.0`
+
 ### Localhost
 >ModuleNotFoundError: no module named ...
 
