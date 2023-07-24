@@ -105,6 +105,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Manual Aggregation
 1. https://whosampled.com
+1. https://protopage.com
 
 ## Simplest Archive
 1. https://www.versionmuseum.com/history-of/netscape-browser
