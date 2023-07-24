@@ -1363,7 +1363,6 @@ Hypertext Application Language (HAL)
 * https://www.rotowire.com/football/scoreboard.php
 * https://basketball.realgm.com/nba/current_free_agents
 * https://theathleteshub.org/feed/
-* http://theballerlife.com/
 * https://fadeawayworld.net/nba-2k
 * https://www.opencourt-basketball.org/feed/
 * https://sport-net.org/feed/
