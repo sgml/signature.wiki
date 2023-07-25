@@ -404,6 +404,7 @@ be imported. Something is importing
 @babel/plugin-proposal-private-property-in-object without declaring it in its
 dependencies (or devDependencies) in the package.json file.
 
+Remove the lockfile and either upgrade nuxt/next, or downgrade node: https://github.com/nuxt/nuxt/issues/21489
 
 
 ## Yarn
