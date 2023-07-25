@@ -397,7 +397,15 @@ Run `alembic current`; if it is an empty string, then:
 > TypeError: Cannot read property 'includes' of undefined
 
 The constant that maps the URL of the API endpoint from the .env file to the store is undefined; add it to the local constants declaration
- 
+
+## PNPM
+> This @babel/plugin-proposal-private-property-in-object version is not meant to
+be imported. Something is importing
+@babel/plugin-proposal-private-property-in-object without declaring it in its
+dependencies (or devDependencies) in the package.json file.
+
+
+
 ## Yarn
 >Slowness
 
