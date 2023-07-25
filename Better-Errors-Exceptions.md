@@ -407,6 +407,10 @@ dependencies (or devDependencies) in the package.json file.
 
 
 ## Yarn
+>FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
+
+Run without tailwind; remove it from package.json, *.js, and *.css files: https://shopify.github.io/hydrogen-v1/tutorials/css-support/remove-tailwind
+
 >Slowness
 
 Upgrade to yarn 2: https://yarnpkg.com/getting-started/migration
