@@ -99,6 +99,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest JSON Structure
 1. https://en.wikipedia.org/wiki/Hypertext_Application_Language
 
+## Simplest Programming Language Structure
+1. https://cs.stackexchange.com/questions/29317/why-multiple-return-values-is-not-a-common-thing
+
 ## Simplest Type Hints
 1. https://github.com/sweattep/DefinitelyTyped/blob/master/types/backbone/index.d.ts
 1. https://github.com/DefinitelyTyped/DefinitelyTyped/blob/master/types/angular/index.d.ts
