@@ -1150,6 +1150,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Guilty Gear Xrd Revelator
 * Darksiders Genesis
 * Guilty Gear Strive
+* Strider
 * Knack 2
 * Overcooked
 * The Addams Family: Mansion Mayhem - PlayStation 
