@@ -359,6 +359,11 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Data Sync
 1. https://www.rfc-editor.org/rfc/rfc8620
 
+## Simplest Data Governance
+1. https://dbmstools.com/categories/data-governance-tools/postgresql
+1. https://en.wikipedia.org/wiki/Canonical_XML
+1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8075444/
+
 ## Simplest Categorization
 1. http://www.faqs.org/rfcs/np.html
 
