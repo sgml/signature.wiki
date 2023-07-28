@@ -626,3 +626,8 @@ Cookies are disabled. If this is on purpose, use a browser such as Lynx which is
 
 ## Virtualbox
 * https://dzone.com/articles/how-to-create-a-docker-machine-with-a-bridged-netw
+
+## AWS
+>"Your multi-factor authentication (MFA) token might be out of sync with our server. Enter two consecutive token codes below to resync it."
+
+Don't copy the MFA app from one device to another. Register each device separately
