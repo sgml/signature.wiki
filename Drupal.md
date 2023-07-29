@@ -991,6 +991,8 @@ Script
 * https://redhat.com
 * https://wwe.com/
 * https://www.acton.org/
+* https://score.org/
+* https://www.splcenter.org/
 * https://csnews.com/
 * https://thinkpenguin.com
 * https://twit.tv/
