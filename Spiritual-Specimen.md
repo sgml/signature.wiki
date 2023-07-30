@@ -264,6 +264,8 @@
 
 >The hypocrites, both men and women, are all the same: they order what is wrong and forbid what is right; they are tight-fisted. They have ignored God, so He has ignored them. The hypocrites are the disobedient ones.
 
+>you see the believing men and believing women, their light proceeding before them and on their right
+
 >For whatever sign We change or eliminate or cause to recede into oblivion, We bring forth a better sign, one that is identical. Do you not know that God has power over all things?
 
 >You shall not give me anything. If you will do this thing for me, I will again feed your flock and keep it.
