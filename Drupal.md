@@ -993,6 +993,7 @@ Script
 * https://www.acton.org/
 * https://score.org/
 * https://www.splcenter.org/
+* https://www.paralympic.org/
 * https://csnews.com/
 * https://thinkpenguin.com
 * https://twit.tv/
