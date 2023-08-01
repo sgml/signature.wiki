@@ -456,6 +456,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## WII U
 * Super Smash Bros Wii U
+* Tank! Tank! Tank!
 * Wii Fit U
 * Pac-Man and the Ghostly Adventures 2
 * Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
