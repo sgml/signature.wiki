@@ -90,6 +90,8 @@
 
 >Indeed, those who unjustly consume orphans' wealth in fact consume nothing but fire into their bellies. And they will be burned in a blazing Hell!
 
+>They fulfill  vows and fear a Day whose evil will be widespread. And they give food in spite of love for it to the needy, the orphan, and the captive
+
 >their tongues assert the lie that they will have the best [from Him]. Assuredly, they will have the Fire
 
 >And whoever remains safe from his own greediness, it is such that will prosper.
