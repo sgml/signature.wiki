@@ -456,6 +456,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## WII U
 * Super Smash Bros Wii U
+* Pokken Tournament
+* Mario Tennis
 * Tank! Tank! Tank!
 * Wii Fit U
 * Pac-Man and the Ghostly Adventures 2
