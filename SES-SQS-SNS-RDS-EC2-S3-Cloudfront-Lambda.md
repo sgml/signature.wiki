@@ -12,6 +12,9 @@
 * https://www.redbooks.ibm.com/redbooks/pdfs/sg248275.pdf
 * https://www.redhat.com/architect/topics/architecture-patterns
 
+## Glossary
+* https://github.com/aws/aws-sdk-js-v3/blob/main/codegen/sdk-codegen/aws-models/application-insights.json
+
 ## ARNs Dereferencing
 * https://github.com/serverless-heaven/serverless-aws-alias/issues/101
 * https://forum.serverless.com/t/unclear-how-to-reference-lambda-role-arn-in-serverless-yml/1147/3
@@ -21,6 +24,7 @@
 * https://www.thelambdablog.com/running-a-lambda-on-a-schedule-using-eventbridge-cron-and-rate-expressions/
 * https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer
 * https://cloud.google.com/scheduler/docs/creating
+* https://docs.aws.amazon.com/pdfs/scheduler/latest/APIReference/eventbridge-scheduler-api.pdf.pdf
 
 ## Cost
 * https://news.ycombinator.com/item?id=17601455
