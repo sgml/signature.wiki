@@ -455,10 +455,11 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 
 ## WII U
+* Super Smash Bros Wii U
+* Wii Fit U
 * Pac-Man and the Ghostly Adventures 2
 * Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
 * Project Zero: Maiden of Black Water
-* Affordable Space Adventures (Wii U eShop)
 * Tokyo Mirage Sessions #FE
 
 ## WII
@@ -1129,6 +1130,9 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * River City: Knights of Justice
 * RPG Maker Fes
 * Kirby's Blowout Blast
+
+## Wii U eShop
+* Affordable Space Adventures
 
 ## 3DS eShop
 * escapeVektor
