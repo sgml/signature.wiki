@@ -515,6 +515,10 @@
 
 >only hold positions that cannot be attacked.
 
+>life is but like rain which We have sent down from the sky that the plants of the earth absorb - [those] from which men and livestock eat - until, when the earth has taken on its adornment and is beautified and its people suppose that they have capability over it, there comes to it Our command by night or by day, and We make it as a harvest, as if it had not flourished yesterday.
+
+>The example of what they spend in this worldly life is like that of a wind containing frost which strikes the harvest of a people who have wronged themselves
+
 ## Nocturnal Skills
 
 >Each of them wears a sword. They are experts at fighting, even in the dark.
