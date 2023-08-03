@@ -20,6 +20,11 @@
 * https://github.com/aws/aws-sdk-js-v3/blob/main/codegen/sdk-codegen/aws-models/application-insights.json
 * https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html
  
+## Training
+* https://aws.amazon.com/training/learn-about/data-analytics/
+* https://learn.microsoft.com/en-us/training/
+* https://cloud.google.com/learn/training
+
 ## Step Functions
 * https://aws.amazon.com/blogs/compute/category/application-services/aws-step-functions/page/12/
 * https://github.com/aws-samples/the-aws-step-functions-workshop/tree/mainline
