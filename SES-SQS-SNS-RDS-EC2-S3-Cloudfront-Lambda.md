@@ -13,6 +13,7 @@
 * https://www.redhat.com/architect/topics/architecture-patterns
 * https://github.com/awslabs/aws-solutions-constructs/tree/main/source/patterns/
 * https://aws.amazon.com/blogs/compute/implementing-aws-lambda-error-handling-patterns/
+* https://catalog.workshops.aws/auto-incident-response/en-US/3-configure-response/3-2-step-functions-response/teststepfunctions
 
 ## Glossary
 * +glossary site:aws.amazon.com +blogs +category
@@ -23,6 +24,8 @@
 * https://aws.amazon.com/blogs/compute/category/application-services/aws-step-functions/page/12/
 * https://github.com/aws-samples/the-aws-step-functions-workshop/tree/mainline
 * https://github.com/search?q=%22In+the+Step+Functions+console%22+tools+language%3AMarkdown&type=code
+* https://github.com/aws-samples/aws-stepfunctions-examples/blob/main/sam/app-local-testing-mock-config/README.md
+* https://catalog.workshops.aws/auto-incident-response/en-US/3-configure-response/3-2-step-functions-response/teststepfunctions
 
 ## ARNs Dereferencing
 * https://github.com/serverless-heaven/serverless-aws-alias/issues/101
