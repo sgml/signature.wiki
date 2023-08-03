@@ -11,9 +11,17 @@
 * https://learn.microsoft.com/en-us/azure/architecture/patterns/
 * https://www.redbooks.ibm.com/redbooks/pdfs/sg248275.pdf
 * https://www.redhat.com/architect/topics/architecture-patterns
+* https://github.com/awslabs/aws-solutions-constructs/tree/main/source/patterns/
 
 ## Glossary
+* +glossary site:aws.amazon.com +blogs +category
 * https://github.com/aws/aws-sdk-js-v3/blob/main/codegen/sdk-codegen/aws-models/application-insights.json
+* https://docs.aws.amazon.com/glossary/latest/reference/glos-chap.html
+ 
+## Step Functions
+* https://aws.amazon.com/blogs/compute/category/application-services/aws-step-functions/page/12/
+* https://github.com/aws-samples/the-aws-step-functions-workshop/tree/mainline
+* https://github.com/search?q=%22In+the+Step+Functions+console%22+tools+language%3AMarkdown&type=code
 
 ## ARNs Dereferencing
 * https://github.com/serverless-heaven/serverless-aws-alias/issues/101
