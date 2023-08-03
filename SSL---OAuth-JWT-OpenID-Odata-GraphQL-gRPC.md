@@ -7,7 +7,8 @@ chrome://flags/#allow-insecure-localhost
 ## Architecture
 * https://stackoverflow.com/questions/49518174/oauth2-difference-between-callback-url-and-redirect-url
 * https://www.digitalocean.com/community/tutorials/an-introduction-to-oauth-2
- 
+* https://lms.au.af.edu/doc/api/file.oauth.html
+
 ## Auth Headers
 * https://blogs.oracle.com/enterprisetechtips/adding-authentication-mechanisms-to-the-glassfish-servlet-container
 * https://buildmedia.readthedocs.org/media/pdf/requests/latest/requests.pdf
@@ -191,7 +192,16 @@ Traefik: https://www.codementor.io/@slavko/traefik-as-an-alternative-reverse-pro
 1. https://www.microsoft.com/en-us/microsoft-365/blog/2015/05/08/11-updates-to-power-query/
 1. https://support.office.com/en-us/article/import-data-from-external-data-sources-power-query-be4330b3-5356-486c-a168-b68e9e616f5a
 
+## Flows
+* https://auth0.com/docs/get-started/authentication-and-authorization-flow/add-login-using-the-implicit-flow-with-form-post
+* https://www.irs.gov/pub/irs-pdf/p5718.pdf
+* https://auth0.com/docs/customize/integrations/cms/wordpress-plugin/integrate-with-wordpress
+* https://auth0.com/docs/secure/data-privacy-and-compliance/gdpr/gdpr-track-consent-with-custom-ui
+
 ## OIDC
+* https://auth0.com/docs/authenticate/login/oidc-conformant-authentication/oidc-adoption-apis
+* https://auth0.com/docs/authenticate/login/oidc-conformant-authentication/oidc-adoption-implicit-flow
+* https://auth0.com/docs/authenticate/login/oidc-conformant-authentication/oidc-adoption-refresh-tokens
 * https://www.smashingmagazine.com/2017/06/guide-switching-http-https/
 * https://docs.cloudfoundry.org/api/uaa/version/74.4.0/index.html
 * https://cloud.google.com/identity-platform/docs/managing-providers-programmatically
