@@ -12,6 +12,7 @@
 * https://www.redbooks.ibm.com/redbooks/pdfs/sg248275.pdf
 * https://www.redhat.com/architect/topics/architecture-patterns
 * https://github.com/awslabs/aws-solutions-constructs/tree/main/source/patterns/
+* https://aws.amazon.com/blogs/compute/implementing-aws-lambda-error-handling-patterns/
 
 ## Glossary
 * +glossary site:aws.amazon.com +blogs +category
