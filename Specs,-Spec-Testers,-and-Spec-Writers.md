@@ -12,9 +12,12 @@
 
 ## How-to
 * https://www.ietf.org/blog/how-read-rfc/
+* https://dl.acm.org/doi/pdf/10.17487/RFC1796
 
-## Taxonomy Modeling
+
+## Taxonomy / SDLC Modeling
 * https://www.w3.org/TR/wai-aria/img/rdf_model
+* https://www.ietf.org/slides/slides-edu-document-lifecycle-02.pdf
 
 ## Requirements / User Stories
 * https://datatracker.ietf.org/doc/rfc1812/?include_text=1
