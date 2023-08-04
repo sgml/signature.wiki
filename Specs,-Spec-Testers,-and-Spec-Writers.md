@@ -19,6 +19,7 @@
 ## Requirements / User Stories
 * https://datatracker.ietf.org/doc/rfc1812/?include_text=1
 * https://datatracker.ietf.org/doc/rfc7084/?include_text=1
+* https://datatracker.ietf.org/doc/html/rfc7628
 * https://www.w3.org/TR/2007/NOTE-xquery-requirements-20070323/
 * https://www.w3.org/TR/xpath-full-text-10-requirements/
 * https://www.w3.org/TR/xquery-31-requirements/
@@ -64,6 +65,8 @@
 * ClassNames: http://jedwatson.github.io/classnames/
 * XHTML2: https://www.w3.org/TR/xhtml2/
 * XSLFO: https://www.npmjs.com/package/jsx-xsl-fo
+
+## Standard Specifications
 * HTTP 1.1: http://webconcepts.info/concepts/http-status-code/
 * WEBDAV: http://webconcepts.info/concepts/http-method/
 * Services: https://tools.ietf.org/html/rfc8631
@@ -88,6 +91,8 @@
 * json-seq: https://tools.ietf.org/html/rfc7464
 * IPV6: https://tools.ietf.org/html/rfc7404
 * Font Types: https://tools.ietf.org/html/rfc8081
+
+## Patterns
 * Conditional GET: https://tools.ietf.org/html/rfc7232
 * Discovery: https://tools.ietf.org/html/rfc6415
 * Identity: https://openid.net/specs/openid-connect-scim-profile-1_0.html
@@ -96,6 +101,7 @@
 * Link Relations: http://microformats.org/wiki/existing-rel-values
 * HTML Headers: https://gethead.info/
 * Documentation: https://perldoc.perl.org/perlpodspec.html
+* http://events17.linuxfoundation.org/sites/events/files/slides/RestJSON_updated.pdf
 
 ## Adoption Rates
 
