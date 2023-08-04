@@ -116,6 +116,7 @@ Traefik: https://www.codementor.io/@slavko/traefik-as-an-alternative-reverse-pro
 * https://help.salesforce.com/articleView?id=remoteaccess_authenticate_overview.htm
 * https://www.oreilly.com/library/view/identity-and-data/9781491937006/ch04.html
 * https://tools.ietf.org/id/draft-ietf-oauth-security-topics-05.html
+* https://datatracker.ietf.org/doc/html/draft-ietf-oauth-security-topics-13.html
 * https://connect2id.com/learn/openid-connect
 * https://connect2id.com/products/server/docs/guides/login-page
 * https://www.oauth.com/oauth2-servers/authorization/the-authorization-response/
