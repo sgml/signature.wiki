@@ -84,9 +84,9 @@ The object has duplicate key names on two levels, such as `data.data`. When pass
 ## Python
 
 ### Graphene
->have a sub selection
+>must have a sub selection
 
-The resolver needs a subclass defined which enumerates the return values; for instance, if it is a List, define a Class which enumerates the type of each key/value pair returned in each index
+The query needs a nested block of fields to call the resolver. Update the query in GraphiQL by opening a curly brace after the innermost word or parentheses 
   
 >"Expecting ':' delimiter: line 1 column 4 (char 3)"
 
