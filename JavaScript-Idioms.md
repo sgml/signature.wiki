@@ -1,0 +1,54 @@
+Patterns
+try { set loading boolean to true, fetch data, set state } 
+catch { throw errors } 
+finally { reset loading boolean to false }
+Linting
+Run linting on each file before you commit it
+
+Comments
+Add logging to every variable
+
+Point out code which has complex conditional logic or regex patterns for in-depth commenting
+
+Defensive Coding
+
+Use optional chaining to do existence checking when referencing nested data
+
+        if (variables?.txa?.searchTerm) {
+
+          const response = await this.$axios.$post('/GRAPHQL_URL/', {
+
+            query,
+
+            variables,
+
+          })
+
+
+Single Responsibility
+Use dedicated functions instead of mixing templates with logic via inline ternary statements
+
+Simple Logic
+Keep assignment statements easy to reason and test by avoiding ternary statements ?: as well as inline conditional expressions using && and II. Instead, use a method call which includes a switch/case statement for code clarity and simplicity.
+
+Testability
+Add IDs and template refs for all buttons that handle events for testability and use the name of the method which handles the event as the value of the ID for ease of use
+
+Debugging
+Use dev-mode to render reactive data in the UI for debugging purposes: https://github.com/fii-org/shared.web.vue.components/commit/6e0e5a51ca72235b81146ce4c86067e53a054cc9
+
+Use the template output {{ }} to print values that need to be debugged. Wrap them in a div with an ID of hidden to make them easy to find via XPath in the developer tools
+
+Mockups
+Use web based editors to mockup things quickly:
+
+Buefy: https://codepen.io/tag/buefy
+
+Bulma: https://codepen.io/tag/bulma
+
+Tailwind: https://codepen.io/topic/tailwind/picks
+
+
+
+References
+[Vue Template Refs](https://vuejs.org/guide/essentials/template-refs.html#function-refs)
