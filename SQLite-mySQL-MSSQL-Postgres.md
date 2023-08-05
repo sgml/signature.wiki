@@ -92,7 +92,7 @@
 * https://stackoverflow.com/questions/41922828/filtering-on-postgresql-jsonb-column-doesnt-work
 <pre>
 
-
+## Aliases
 Output aliases cannot be used in the WHERE part. You have two choices: subquery or duplicate the definition.
 ```
 select jsonb_array_elements((ARRAY(select jsonb_array_elements(msg->'root') ele ))[2]::jsonb) filterin
@@ -107,6 +107,16 @@ from js) data
 WHERE filterin->>'cid'='CID1';
 ```
 </pre>
+
+## Malformed JSONB
+JSONB columns used to store metadata can be malformed JSON. Use regexp replacements to parse it. For example, this parses any value that begins with a capital letter, such as `"'Foo'"` which regexp_match returns as `"{'Foo'}"`
+
+<pre>
+select uuid, id, (regexp_replace( regexp_match(meta::text, '\u0027[A-Z][^\u0027]+.')::text, '[^A-Za-z\s]+', '','g' ) ) as name
+from accounts
+where uuid = 'fdfdfa-3r3434-sdfaf-334343'
+</pre>
+
 ## SQLite
 ### Architecture
 * https://medium.com/technology-in-essence/how-sqlite-database-works-b10ac80e4f07
