@@ -84,6 +84,10 @@ The object has duplicate key names on two levels, such as `data.data`. When pass
 ## Python
 
 ### Graphene
+>have a sub selection
+
+The resolver needs a subclass defined which enumerates the return values; for instance, if it is a List, define a Class which enumerates the type of each key/value pair returned in each index
+  
 >"Expecting ':' delimiter: line 1 column 4 (char 3)"
 
 The JSON value in the GraphiQL GUI has a key with no value; remove the empty string `\"\"` and leave the JSON value as `{}`
