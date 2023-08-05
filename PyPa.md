@@ -289,7 +289,7 @@ except Exception as e:
    return jsonify({"exception": str(e)})
 </pre>
 
-Use re to do complex string manipulation:
+Use SQL regexp methods as a first resort, and `re` as a second resort (JS as a last resort) to do complex string manipulation:
 
 <pre>
 import re
@@ -320,6 +320,36 @@ class Solution(object):
             
         return len(self.email_cache.keys())
 </pre>
+
+Always catch exceptions when creating lists of dictionaries. If an exception happens, assign it to a variable in the `except` block then return it as a `msg` key/value pair. Otherwise, use the list index as the `msg` value:
+
+<pre>
+        try:
+            results = None
+            payload = []
+            results = db_session.execute(query).fetchall()
+        except Exception as e:
+            print(f'query: {e}')
+            results = e
+        finally:
+            print(f'uuid: {uuid}')
+
+        if isinstance(results, list):
+            for idx, row in enumerate(results):
+                payload.append(
+                    {
+                        "id": str(row[0]),
+                        "msg": str(idx),
+                    }
+                )
+        else:
+                payload.append(
+                    {    
+                        "id": "",
+                        "msg": str(results),
+                    }
+                )
+</pre> 
 
 ## Open Source Ownership and Auditing
 * https://github.com/di
