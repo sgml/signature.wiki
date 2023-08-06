@@ -277,6 +277,8 @@ Jay Electronica - Act II: The Patents of Nobility
 1996. 7 Day Theory
 1997. Bone Thugz - The Art of War
 1997. Gridlock'd Soundtrack
+1997. Soul Food Soundtrack
+1997. Gang Related Soundtrack
 1998. 2Pac - Greatest Hits
 1998. Pete Rock - Soul Survivor
 1998. Lauryn Hill - Miseducation
