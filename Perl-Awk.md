@@ -10,6 +10,15 @@
 * http://search.cpan.org/dist/perl-5.27.1/ext/File-Glob/Glob.pm
 * https://research.swtch.com/glob
 
+## Bulk Edits
+* https://unix.stackexchange.com/questions/203086/how-to-remove-a-string-of-characters-after-and-before-a-specific-character
+* https://unix.stackexchange.com/questions/605561/how-to-edit-a-text-file-without-a-text-editor
+* https://www.oreilly.com/library/view/data-science-at/9781491947845/ch04.html
+* https://pynative.com/python-search-for-a-string-in-text-files/
+* https://stackoverflow.com/questions/41289455/python-search-file-for-specific-word-and-find-exact-match-and-print-line
+* https://stackoverflow.com/questions/15718068/search-file-and-find-exact-match-and-print-line
+* https://www.oreilly.com/library/view/data-science-at/9781491947845/ch04.html
+
 ## Manual Module Installation from CPAN
 * https://developer.teradata.com/blog/odbcteam/2016/02/perl-with-teradata-odbc
 * http://imagemagick.sourceforge.net/http/www/perl.html
