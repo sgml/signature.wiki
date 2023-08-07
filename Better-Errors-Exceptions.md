@@ -62,6 +62,7 @@ No more hot module reloading hooks can be created. Turn off hot module reloading
         },
         indicator: false,
 
+And also via webpack middleware: [serverSideRender](https://github.com/webpack/webpack-dev-middleware#serversiderender)
 
 ## DevTools
 
@@ -420,7 +421,10 @@ be imported. Something is importing
 @babel/plugin-proposal-private-property-in-object without declaring it in its
 dependencies (or devDependencies) in the package.json file.
 
-Remove the lockfile and either upgrade nuxt/next, or downgrade node: https://github.com/nuxt/nuxt/issues/21489
+Remove the lockfile and set node_modules to [hoist](https://www.pnpm.cn/blog/2020/10/17/node-modules-configuration-options-with-pnpm) in your `.npmrc`. For example, via pnpm: 
+
+>shamefully-hoist=true
+>lockfile=false
 
 
 ## Yarn
