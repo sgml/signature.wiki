@@ -51,6 +51,18 @@ Update the .npmrc file with the new private token: https://blog.npmjs.org/post/1
 
 Out of disk space. Run `rm -rf` on all repos you no longer use; consider a Raspberry Pi for development
 
+>ENOSPC: System limit for number of file watchers reached
+
+No more hot module reloading hooks can be created. Turn off hot module reloading:
+
+        hotMiddleware: {
+            client: {
+                autoConnect: false,
+            },
+        },
+        indicator: false,
+
+
 ## DevTools
 
 >Error: Extension context invalidated
