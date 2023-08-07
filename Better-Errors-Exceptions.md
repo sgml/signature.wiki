@@ -514,6 +514,15 @@ Switching branches in git has caused a mismatch between the source and the compi
 
 > @foo not found in registry.npmjs.org
 
+>Vue packages version mismatch:
+>vue@2.6.14
+>vue-server-renderer@2.7.14
+
+* See the root cause of the problem: `grep vue-server-renderer *`
+* Remove the root cause: `rm pnpm-lock.yaml`
+* Prevent it from happening again: `pnpm install --frozen-lockfile`
+* Fix it explicitly: `pnpm add vue-server-renderer@2.6.14`
+* Rerun the build: `pnpm run build`
 Permissions error. Clone the repo and run yarn link in the repo, then run yarn link "@foo" in the web project
 
 > Module build failed (from ./node_modules/vue-loader/lib/loaders/stylePostLoader.js):
