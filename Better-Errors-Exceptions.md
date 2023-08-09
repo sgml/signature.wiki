@@ -129,7 +129,8 @@ into the venv module:
 
 >FATAL ERROR: Reached heap limit Allocation failed - JavaScript heap out of memory
 
-The bundle is too large. Use the `depcheck` module to slim down the size of the package: https://www.npmjs.com/package/depcheck
+The bundle is too large. Use the `depcheck` module to slim down the size of the package: https://www.npmjs.com/package/depcheck. Also, remove the tmp/node-jiti directory and add `export NODE_OPTIONS=--max_old_space_size=4096` to your `.bashrc`
+
 
 ### Linux
 
