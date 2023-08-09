@@ -35,7 +35,13 @@ Use dedicated functions instead of mixing templates with logic via inline ternar
 
 ## Simple Logic
 
-Keep assignment statements easy to reason and test by avoiding ternary statements ?: as well as inline conditional expressions using && and II. Instead, use a method call which includes a switch/case statement for code clarity and simplicity.
+Avoid ternary statements ?: as well as inline conditional expressions using `&&` and `||`. 
+
+Use try/catch/finally logic for code consistency, clarity and simplicity.
+
+## Simple Traceability 
+
+Use DOM event handlers instead of components for form controls (no button components please)
 
 ## Testability
 
