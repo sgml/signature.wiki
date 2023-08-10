@@ -139,6 +139,10 @@ The bundle is too large. Use the `depcheck` module to slim down the size of the 
 Set the display by adding the following to your bashrc: `export DISPLAY=:0.0`
 
 ### Localhost
+>redirectUrl=undefined
+
+The redirectUrl is an environment variable; make sure the `.env` file is defined, or copy it: `cp .env.local .env`
+
 >ModuleNotFoundError: no module named ...
 
 The virtualenv is not setup: `python3 -m venv env` or the module itself is not installed `poetry add ...=123` or `pip install ...@123`
@@ -414,7 +418,7 @@ Run `alembic current`; if it is an empty string, then:
 ## Axios
 > TypeError: Cannot read property 'includes' of undefined
 
-The constant that maps the URL of the API endpoint from the .env file to the store is undefined; add it to the local constants declaration
+The constant from the `.env` file used by the `index.js` store is undefined; update the `.env` file to include it
 
 ## PNPM
 > This @babel/plugin-proposal-private-property-in-object version is not meant to
