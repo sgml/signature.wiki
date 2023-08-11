@@ -3,6 +3,7 @@
 * Plugins
 * Filters
 * Interpolation defaults {{ foo || true }}
+* Transclusion (Render Slots)
 * NoSuchMethod
 * Getters/Setters (Object.defineProperty)
 * Semantic HTML
@@ -20,3 +21,4 @@
 * https://v3.vuejs.org/guide/a11y-semantics.html#labels
 * https://blog.logrocket.com/whats-new-in-vuex-4/
 * https://mobx.js.org/computeds-with-args.html#computeds-with-arguments-
+* https://vuejs.org/guide/extras/render-function.html#rendering-slots
