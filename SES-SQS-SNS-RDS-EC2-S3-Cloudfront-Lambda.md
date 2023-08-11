@@ -15,6 +15,14 @@
 * https://aws.amazon.com/blogs/compute/implementing-aws-lambda-error-handling-patterns/
 * https://catalog.workshops.aws/auto-incident-response/en-US/3-configure-response/3-2-step-functions-response/teststepfunctions
 
+## Failover / Disaster Recovery
+* https://lifesciences-resources.awscloud.com/aws-storage-blog/failover-microsoft-azure-workloads-to-aws-using-aws-elastic-disaster-recovery
+* https://aws.amazon.com/blogs/architecture/disaster-recovery-dr-architecture-on-aws-part-i-strategies-for-recovery-in-the-cloud/
+* https://aws.amazon.com/blogs/architecture/creating-a-multi-region-application-with-aws-services-part-1-compute-and-security/
+* https://aws.amazon.com/blogs/apn/making-application-failover-seamless-by-failing-over-your-private-virtual-ip-across-availability-zones/
+* https://aws.amazon.com/blogs/architecture/implementing-multi-region-disaster-recovery-using-event-driven-architecture/
+* https://www.reddit.com/r/aws/comments/rbrkzg/post_aws_outage_what_changes_do_you_plan_to_make/?rdt=59130
+
 ## Glossary
 * +glossary site:aws.amazon.com +blogs +category
 * https://github.com/aws/aws-sdk-js-v3/blob/main/codegen/sdk-codegen/aws-models/application-insights.json
