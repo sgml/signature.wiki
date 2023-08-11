@@ -1109,6 +1109,9 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 * Use the data to fill in the variables as the server starts
 * Produce the output in a user-friendly format
 
+## Simplest Planning
+>In most cases, Backward compatibility is easier because it is new code that needs to handle the data written by old code but Forward compatibility can be trickier because it requires older code to ignore additions made by a newer version of the code.
+
 ## Simplest Project Management
 * Understand the system
 * Plan refactors that simplify the system
