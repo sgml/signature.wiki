@@ -115,3 +115,17 @@ feature set as they map to current and future requirements.
 ### Business Model:
 The soundness and logic of the company's fundamental,
 underlying business proposition.
+
+## Keywords
+
+* Hulu: Teen
+
+* Amazon: Included
+
+* Netflix: 1999
+
+* Max: Classic
+
+* Kanopy: Z
+
+* Hoopla: Zero 
