@@ -72,3 +72,7 @@ Discovery Services for OGSA-based Grids](http://www.cs.virginia.edu/~gsw2c/resea
 * [Prerequisites for performing top-down discovery using Service Mapping](https://docs.servicenow.com/bundle/london-it-operations-management/page/product/service-mapping/reference/prerequisites-service-mapping.html)
 
 * [XMPP Service Discovery Spec](https://xmpp.org/extensions/xep-0030.html)
+
+* https://dl.dod.cyber.mil/wp-content/uploads/devsecops/pdf/unclass-CNAP-RefDesign_ver-1.0.pdf
+
+* https://apps.dtic.mil/sti/trecms/pdf/AD1143659.pdf
