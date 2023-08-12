@@ -126,6 +126,6 @@ underlying business proposition.
 
 * Max: Classic
 
-* Kanopy: Z
+* Kanopy: Rhyme
 
 * Hoopla: Zero 
