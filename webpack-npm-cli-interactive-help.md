@@ -2,7 +2,7 @@
 
 Run npm ping (https://docs.npmjs.com/cli/ping) to test the connection to the URL of the registry
 
-Run npm install webpack@3 to download the main dependency, such as webpack@3
+Run npm install foo to download a package which is one of the main dependencies 
 
 Run npm ci with the foreground option set to `true` to debug preinstall and postinstall script runtime errors
  
@@ -268,6 +268,7 @@ In the example above, Docker mapped the 8080 port inside of the container to the
 
 # Migration
 * https://nodejs.org/en/download/package-manager
+* https://github.com/embroider-build/embroider/issues/609
 * https://blog.bitsrc.io/stop-using-npm-yarn-use-pnpm-instead-baa640698be6
 * https://pnpm.io/symlinked-node-modules-structure
 * https://medium.com/@unbug/ive-completely-rewritten-two-projects-with-react-hooks-here-is-the-good-and-the-ugly-48c28a103f52
