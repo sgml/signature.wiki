@@ -101,6 +101,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest JSON Structure
 1. https://en.wikipedia.org/wiki/Hypertext_Application_Language
 
+## Simplest Geo API
+1. https://aa.usno.navy.mil/data/api
+
 ## Simplest Programming Language Structure
 1. https://cs.stackexchange.com/questions/29317/why-multiple-return-values-is-not-a-common-thing
 
