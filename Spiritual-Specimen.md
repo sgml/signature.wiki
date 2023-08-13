@@ -159,6 +159,8 @@
 
 >Your vision will return to you humbled while it is fatigued.
 
+>As for he who thinks himself without need, To him you give attention.
+
 >You made us lifeless twice and gave us life twice, and we have confessed our sins. So is there to an exit any way
 
 >Those will be given their reward twice for what they patiently endured and [because] they avert evil through good, and from what We have provided them they spend
