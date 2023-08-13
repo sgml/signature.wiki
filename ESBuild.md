@@ -1,0 +1,5 @@
+* [ESBuild FAQ](https://esbuild.github.io/faq/#why-is-esbuild-fast)
+* [https://www.npmjs.com/package/esbuild-plugin-browserslist](ESBuild Browserlist Plugin)
+* [https://github.com/esbuild-kit/esbuild-loader](ESBuild Loader)
+* [https://nuxt.com/modules/webpack-optimisations#modifying-esbuild-behaviour](Modifying ESBuild Behavior)
+* [https://modernjs.dev/builder/en/guide/optimization/build-performance.html#using-swc-or-esbuild](SWV vs ESBuild)
