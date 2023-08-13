@@ -394,6 +394,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://github.com/sindresorhus/xml-char-classes
 1. https://en.wikibooks.org/wiki/HTML_5_Programming_and_Web_development/HTML_5_Elements
 
+## Simplest Open Source Delegation
+1. https://github.com/eslint/eslint/graphs/contributors
+
 ## Simplest Open Source Contributor Guide
 1. https://enable-javascript.com/
 1. https://www.markdownguide.org/getting-started/
