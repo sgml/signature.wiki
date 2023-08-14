@@ -1054,6 +1054,7 @@ END {
 
 ## Simplest Freemium Proposition
 * https://www.ghostery.com/pricing/
+* https://digitalcourses.afp.com/collections/
 
 ## Simplest Freemium Recycling
 * https://www.wired.com/story/free-trial-card/
