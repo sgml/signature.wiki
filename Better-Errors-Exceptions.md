@@ -552,6 +552,10 @@ Permissions error. Clone the repo and run yarn link in the repo, then run yarn l
 
 The CSS parser is failing because of a CSS syntax error. Check for a misplaced delimiter such as an orphaned comma or unmatched brace
 
+>CSS Loader has been initialized using an options object that does not match the API schema
+
+Downgrade the css-loader to an older version: `pnpm add
+
 ## Vue
 > window.foo is undefined
 
