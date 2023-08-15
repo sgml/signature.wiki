@@ -457,6 +457,10 @@ Run git checkout -p to merge a clean package.json
 
 Change the node version. Use nvm for easy access to multiple versions of node
 
+>DeprecationWarning: Use of deprecated folder mapping "./" in the "exports" field module resolution of the package at foo/package.json
+
+Add the package explicitly: `pnpm add foo`
+
 >node_modules/.bin/eslint foo.vue Oops...
 
 Run eslint with the reference to the target file explicitly given using the absolute path:
