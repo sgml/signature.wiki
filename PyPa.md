@@ -20,6 +20,13 @@ if a and b:
 if a + b == 2:
 </pre>
 
+### Raise `TypeError` or `ValueError` instead of a generic error
+
+Use `TypeError` or `ValueError` to make exceptions more specific, or define a custom Exception:
+
+    class MyException(Exception):
+        pass
+
 ### Use assert to raise errors for impossible calculations
 
 <pre>
