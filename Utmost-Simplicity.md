@@ -396,6 +396,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Open Source Delegation
 1. https://github.com/eslint/eslint/graphs/contributors
+1. https://github.com/nuxt/eslint-config
 
 ## Simplest Open Source Contributor Guide
 1. https://enable-javascript.com/
