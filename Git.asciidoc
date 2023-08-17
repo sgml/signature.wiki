@@ -7,6 +7,9 @@ https://gist.github.com/jedmao/5053440
 https://git-scm.com/docs/gitglossary
 
 ## Local Repository Guide
+
+To see all branches, use `fetch` with the `all` and `verbose` options: `git fetch --all --verbose`
+
  
 To clone a specific branch, use`--single-branch --branch <branchname> <remoterepo>:
 
