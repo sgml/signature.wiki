@@ -520,6 +520,9 @@ setup(
 ## arguments
 * https://linux.die.net/diveintopython/html/power_of_introspection/optional_arguments.html
 
+## return values
+* https://bugs.python.org/issue30220
+
 ## switch/case method dispatch table
 * python.org/dev/peps/pep-3103/
 * https://www.pydanny.com/why-doesnt-python-have-switch-case.html
