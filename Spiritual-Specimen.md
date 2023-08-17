@@ -218,6 +218,8 @@
 
 >Whoever desires the harvest of the Hereafter, We will increase their harvest. And whoever desires only the harvest of this world, We will give them some of it, but they will have no share in the Hereafter.
 
+>Do not invalidate your charities with reminders or injury as does one who spends his wealth only to be seen by the people
+
 >Pollution has appeared on land and at sea because of what man's hands have accomplished, so he may let them taste something of what they have earned, in order that they will turn back [in repentance].
 
 >Or those eighteen on whom the tower in Siloam fell and killed them: do you think that they were worse offenders than all the others who lived in Jerusalem? No, I tell you; but unless you repent, you will all likewise perish.
