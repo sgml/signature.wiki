@@ -82,6 +82,7 @@ React's key prop gives you the ability to control component instances. This allo
 * https://stackoverflow.com/questions/45437585/vue-2-vuex-mapgetters-and-pass-params
 * https://stackoverflow.com/questions/41833424/how-to-access-vuex-module-getters-and-mutations
 
+
 ### Watch
 * https://stackoverflow.com/questions/43270159/vue-js-2-how-to-watch-store-values-from-vuex
 
@@ -94,3 +95,9 @@ React's key prop gives you the ability to control component instances. This allo
 * https://blog.logrocket.com/managing-multiple-central-stores-with-vuex-74cc44646043/
 * https://blogreact.com/indexeddb-with-react/
 * https://github.com/HenrikJoreteg/redux-persist-middleware
+
+## Internals (Proxy/Reflect)
+* https://ui.toast.com/posts/en_20210413
+* https://github.com/search?q=repo%3Avuejs%2Fpinia+proxy&type=code
+* https://github.com/search?q=repo%3Avuejs%2Fvuex%20splice&type=code
+* https://github.com/vuejs/docs/issues/849
