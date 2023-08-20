@@ -37,6 +37,10 @@ React's key prop gives you the ability to control component instances. This allo
 * https://medium.com/@vivainio/mobx-with-angular-part-2-patterns-perks-and-gotchas-37e2a393e0eb
 * https://medium.com/terria/when-and-why-does-mobxs-keepalive-cause-a-memory-leak-8c29feb9ff55
 
+## Vuex to Pinia Migration
+* https://www.vuemastery.com/blog/migration/
+* https://v3-migration.vuejs.org/breaking-changes/events-api.html
+
 ## Redux
 * https://blog.grossman.io/angular-1-using-redux-architecture/
 * https://tech.webinterpret.com/why-we-decided-to-use-redux-in-our-angularjs-application/
