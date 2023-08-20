@@ -196,6 +196,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=asl%20spanish
 
 ## Non-Profit
+* https://www.ted.com/participate/translate/get-started
 * https://www.foundationlist.org/jobs/advanced-search/?query=wordpress
 * https://philanthropynewsdigest.org/jobs/(search)/?D=other&search_text=engineer
 * https://www.idealist.org/en/careers/nonprofit-jobs-united-states-around-world
