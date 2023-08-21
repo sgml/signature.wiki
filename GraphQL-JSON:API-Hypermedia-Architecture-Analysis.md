@@ -91,6 +91,11 @@ https://github.com/graphql/graphiql/issues/72
 
 https://medium.com/atheros/graphql-quick-tip-how-to-pass-variables-into-a-mutation-in-graphiql-23ecff4add57
 
+## Postman
+* https://github.com/postmanlabs/postman-docs/issues
+* https://learning.postman.com/docs/getting-started/installation/installation-and-updates/#installing-postman-on-linux
+* https://github.com/postmanlabs/postman-app-support/
+
 ## Hypermedia
 * https://jss.sitecore.com/docs/fundamentals/architecture
 * http://xahlee.info/w/steve_yegge_google_platforms_rant.html
