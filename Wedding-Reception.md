@@ -2,3 +2,4 @@
 * Where the party at
 * Crazy in Love
 * Tonight (Best You Ever Had)
+* Uptown Funk
