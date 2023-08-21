@@ -147,6 +147,10 @@ The redirectUrl is an environment variable; make sure the `.env` file is defined
 
 The virtualenv is not setup: `python3 -m venv env` or the module itself is not installed `poetry add ...=123` or `pip install ...@123`
 
+> Invalid Header padding
+
+The value of the Bearer token is missing the inital character, `ey` for example
+
 > Unauthorized: could not verify token, AUTH: could not extract headers from token: null
 
 The token has not been created or the decode method has been called on the JWT string; use hasattr to avoid this
