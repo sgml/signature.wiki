@@ -921,6 +921,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.mobygames.com/info/standards
 1. https://web.archive.org/web/*/https://daringfireball.net/
 
+## Simplest Entertainment Writing
+1. https://screenrant.com/page/about/
+
 ## Simplest Penny Arcade
 1. https://en.wikipedia.org/wiki/List_of_Dreamcast_homebrew_games
 
