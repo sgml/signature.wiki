@@ -379,7 +379,6 @@ Jay Electronica - Act II: The Patents of Nobility
 2014. Pharoahe Monch – PTSD
 2014. Beyond the Lights Soundtrack
 2015. Hopsin - Pound Syndrome
-2015. EDIDon - The Hope Dealer, Pt. 1
 2015. Hamilton (album)
 2015. Ludacris - Ludaversal
 2015. Project Pat - Mista Don't Play 2 Everythangs Money
@@ -442,5 +441,6 @@ Jay Electronica - Act II: The Patents of Nobility
 2023. Key Glock - Glockoma 2
 2023. Kool G Rap - Last of a Dying Breed
 2023. The Alchemist - Flying High
+2023. Killah Priest: Planet of the Gods
  
 </pre>
