@@ -7,6 +7,10 @@
 * https://nuxtjs.org/blog/creating-blog-with-nuxt-content
 * https://github.com/topics/nuxt-content
 
+## Cookbook
+* https://typescript.nuxtjs.org/cookbook/components/
+* https://v2.nuxt.com/docs/features/component-discovery/
+
 ## Storybook 
 * https://davidwalsh.name/?s=nuxt
 * https://github.com/nuxt-community/storybook
