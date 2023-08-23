@@ -1158,7 +1158,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Darksiders Genesis
 * Guilty Gear Strive
 * Strider
-* Knack 2
 * Overcooked
 * The Addams Family: Mansion Mayhem - PlayStation 
 * wonderful 101
@@ -1305,6 +1304,7 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * Ace Combat 6
 
 ## PS4
+* Knack II
 * Project Sakura Wars https://www.bestbuy.com/site/sakura-wars-launch-edition-playstation-4/6403610.p?skuId=6403610
 * MediEvil
 * Guilty Gear Xrd Revelator
