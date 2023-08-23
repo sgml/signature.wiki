@@ -19,6 +19,10 @@
 * https://itnext.io/python-graphql-tips-tricks-and-performance-improvements-beede1f4adb6
 * https://blog.graphqleditor.com/GraphQL-Performance-issues-and-how-to-handle-them/
 * https://www.freecodecamp.org/news/five-common-problems-in-graphql-apps-and-how-to-fix-them-ac74d37a293c/
+### Best Practices
+* https://www.apollographql.com/Apollo-graphql-at-enterprise-scale-final.pdf
+* https://owasp.org/www-chapter-vancouver/assets/presentations/2020-06_GraphQL_Security.pdf
+
 ### Implementations
 * https://www.howtographql.com/advanced/4-security/
 * https://about.sourcegraph.com/graphql/graphql-under-the-hood
