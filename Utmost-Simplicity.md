@@ -1230,6 +1230,7 @@ h1,h2,h3,h4,h5,h6 {
 * https://www.youtube.com/@espn/search?query=musecage
 
 ## Simplest Tech Niche
+* https://www.cyberciti.biz/faq/how-to-display-line-number-in-vim/
 * https://www.youtube.com/results?search_query=netzero+free+internet
 * https://www.youtube.com/results?search_query=adobe+flash+eol+games
 
