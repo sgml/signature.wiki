@@ -379,6 +379,10 @@ Nest try/except blocks to suppress:
 
 Nested double quotes or some other error, use syntax highlighter to find the root cause
 
+>foo is an invalid keyword argument for Bar
+
+If Bar is the model of a database table, the arg name does not match the column name. Update the arg name to match the column name
+
 >mutate() got an unexpected keyword argument 'foo'
 
 Add 'foo' into the signature of the `mutate` method corresponding to the class where the `foo` is instantiated
