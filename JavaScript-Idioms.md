@@ -16,6 +16,21 @@ Point out code which has complex conditional logic or regex patterns for in-dep
 
 ## Defensive Coding
 
+Use a dictionary to store a primary and secondary value for every constant since the value itself cannot change, but its children can:
+
+<pre>
+  function bindingData() {
+        const data = {}
+        if (this.foo?.data?.length) {
+            data.primary = this.foo.data
+            } else {
+               data.secondary = []
+            }
+ 
+            return data?.primary || data?.secondary
+        }
+</pre>
+
 Use optional chaining to do existence checking when referencing nested data
 
         if (variables?.txa?.searchTerm) {
