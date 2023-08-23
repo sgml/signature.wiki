@@ -33,16 +33,17 @@ Use a dictionary to store a primary and secondary value for every constant since
 
 Use optional chaining to do existence checking when referencing nested data
 
+<pre>
         if (variables?.txa?.searchTerm) {
 
-          const response = await this.$axios.$post('/GRAPHQL_URL/', {
+            const response = await this.$axios.$post('/GRAPHQL_URL/', {
 
             query,
 
             variables,
 
-          })
-
+            })
+</pre>
 
 ## Single Responsibility
 
