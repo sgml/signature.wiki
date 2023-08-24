@@ -1445,7 +1445,10 @@ Hypertext Application Language (HAL)
 ## Simplest HTML Publishing Tool
 1. https://www.xml.com/news/2017-08-xmlmind-ebook-compiler/
 
-## Simples Publishing Content
+## Simplest Open Source Library
+1. https://libexpat.github.io/
+
+## Simplest Publishing Content
 >These words I am commanding you today are to be upon your hearts. And you shall teach them diligently to your children and speak of them when you sit at home and when you walk along the road, when you lie down and when you get up. Tie them as reminders on your hands and bind them on your foreheads. Write them on the doorposts of your houses and on your gates.
 
 ## Simplest ROI Presentation
