@@ -45,6 +45,42 @@ Use optional chaining to do existence checking when referencing nested data
             })
 </pre>
 
+Use recursion to loop through objects instead of dot notation and nested `if/else`, optional chaining `foo?.bar`, or guard operator `foo && foo.bar` logic:
+
+```
+function getArrayOfObjects(obj, objName) {
+  let current
+
+  for (current in obj) {
+    if (getArrayOfObjects.id === undefined) {
+      getArrayOfObjects.id = ""
+    }
+    if (!!obj[current] || obj[current] === "") {
+      if (
+        /Function|String|Object|Array/.test(String(obj[current].constructor))
+      ) {
+        if (getArrayOfObjects?.data) {
+          getArrayOfObjects.data.push(objName + " => " + current)
+        } else {
+          getArrayOfObjects.data = []
+        }
+      }
+
+      // Make a recursive call if the constructor is an object, other return the current data structure
+      if (/String|Object|Function/.test(String(obj[current].constructor))) {
+        getArrayOfObjects(obj[current], getArrayOfObjects.id + current)
+      } else {
+        console.log(obj[current]?.length)
+        if (obj[current]?.length) {
+          if (obj[current].length > 0) {
+            getArrayOfObjects.id = obj[current]
+          }
+        }
+      }
+    }
+  }
+}
+
 ## Single Responsibility
 
 Use dedicated functions instead of mixing templates with logic via inline ternary statements
