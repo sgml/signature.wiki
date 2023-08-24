@@ -47,7 +47,7 @@ Use optional chaining to do existence checking when referencing nested data
 
 Use recursion to loop through objects instead of dot notation and nested `if/else`, optional chaining `foo?.bar`, or guard operator `foo && foo.bar` logic:
 
-```
+<pre>
 function getArrayOfObjects(obj, objName) {
   let current
 
@@ -79,6 +79,7 @@ function getArrayOfObjects(obj, objName) {
     }
   }
 }
+</pre>
 
 ## Single Responsibility
 
