@@ -1,9 +1,16 @@
 React's key prop gives you the ability to control component instances. This allows you to return the exact same element type, but force React to unmount the previous instance, and mount a new one.
 
+## Mapping
 1. AngularJS factory => VueX mutation
 1. AngularJS constant => VueX state
 1. AngularJS provider => VueX getter
 1. AngularJS controller => VueX actions
+
+## Persistence
+* https://pinia.vuejs.org/core-concepts/state.html#Subscribing-to-the-state
+* https://v2.vuejs.org/v2/cookbook/client-side-storage.html
+* https://vueuse.org/core/useStorage/
+* https://dexie.org/docs/Tutorial/Vue
 
 ## Comparisons
 * https://levelup.gitconnected.com/react-crud-app-without-and-with-redux-da4cd87f2eab
