@@ -66,7 +66,6 @@ function getArrayOfObjects(obj, objName) {
         }
       }
 
-      // Make a recursive call if the constructor is an object, other return the current data structure
       if (/String|Object|Function/.test(String(obj[current].constructor))) {
         getArrayOfObjects(obj[current], getArrayOfObjects.id + current)
       } else {
