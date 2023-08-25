@@ -47,6 +47,8 @@ React's key prop gives you the ability to control component instances. This allo
 ## Vuex to Pinia Migration
 * https://www.vuemastery.com/blog/migration/
 * https://v3-migration.vuejs.org/breaking-changes/events-api.html
+* https://pinia.vuejs.org/cookbook/options-api.html
+* https://pinia.vuejs.org/ssr/nuxt.html#Nuxt-2-without-bridge
 
 ## Redux
 * https://blog.grossman.io/angular-1-using-redux-architecture/
