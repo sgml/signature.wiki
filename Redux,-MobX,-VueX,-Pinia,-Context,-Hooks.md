@@ -33,7 +33,7 @@ React's key prop gives you the ability to control component instances. This allo
 * https://medium.com/@CKGrafico/does-your-next-project-need-flux-redux-vuex-mobx-or-not-ee54bb6c29a2
 
 ## Migration
-* https://blog.imaginea.com/migrating-between-redux-and-vuex-part-1/
+* https://nuxt.com/docs/bridge/overview
 * https://www.codementor.io/@petarvukasinovic/redux-vs-vuex-for-state-management-in-vue-js-n10yd7g2f
 * https://dev.to/edrpls/migrating-a-large-flux-app-toredux-without-everything-falling-apart-133g
 
