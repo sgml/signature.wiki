@@ -218,6 +218,8 @@ with => context scoping
 >The with statement makes access to named references inefficient, because the scopes for such access
 cannot be computed until runtime. 
 
+Use a break to get out of a loop, especially if it uses recursive calls
+
 Use the following pattern to create a switch/case statement:
 
 <pre>
@@ -416,6 +418,7 @@ Always catch exceptions when creating lists of dictionaries. If an exception hap
 ## Reflection
 * https://stackoverflow.com/qugamstions/10875442/possible-to-change-a-functions-repr-in-python
 * https://stackoverflow.com/questions/1350397/java-equivalent-of-python-repr
+* https://chrispenner.ca/posts/python-tail-recursion
 
 ## Sample Projects
 * https://github.com/pallets/flask/blob/master/setup.py
