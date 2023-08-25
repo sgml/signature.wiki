@@ -137,7 +137,10 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Commercialization
 1. https://www.mankier.com/1/npm
- 
+
+## Simplest Fair Use
+1. https://nohomers.net/
+
 ## Simplest Code
 1. https://en.wikipedia.org/wiki/Foobar
 
