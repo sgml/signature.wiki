@@ -157,7 +157,11 @@ https://www.shacknews.com/article/95843/back-to-the-future-the-noble-quest-for-g
 
 Radeon RX 570 +upc +ebay
 
+* UPCs: 0824142148068, 0840777077337, 0840777266045, 0824142154816, 0840777077979, 0804052091906
+
 Radeon RX 5300 +upc +ebay
+
+* UPCs: 
 
 ### Developer Docs
 
