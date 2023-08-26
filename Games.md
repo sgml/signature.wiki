@@ -155,7 +155,9 @@ https://www.shacknews.com/article/95843/back-to-the-future-the-noble-quest-for-g
 
 ### Graphics Cards
 
-Radeon 7750 (UPC: 840777057346)
+Radeon RX 570 +upc +ebay
+
+Radeon RX 5300 +upc +ebay
 
 ### Developer Docs
 
