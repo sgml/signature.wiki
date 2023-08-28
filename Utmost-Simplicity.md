@@ -1827,6 +1827,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Hair Care
 1. shea butter/honey + olive oil
 
+# Simplest Data Modeling Standard
+1. https://inria.hal.science/hal-03282774/document
+
 # Simplest Business Models with Temp Work Only:
 * Verifying restaurant details such as phone numbers or hours of operation
 * Editing and transcribing audio content
