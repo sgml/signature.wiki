@@ -96,6 +96,9 @@ React's key prop gives you the ability to control component instances. This allo
 * https://stackoverflow.com/questions/41833424/how-to-access-vuex-module-getters-and-mutations
 
 
+### Style Guide
+* https://vuejs.org/style-guide/rules-use-with-caution.html#implicit-parent-child-communication
+
 ### Watch
 * https://stackoverflow.com/questions/43270159/vue-js-2-how-to-watch-store-values-from-vuex
 
