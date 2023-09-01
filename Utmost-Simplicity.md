@@ -430,6 +430,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Developer Advocacy
 1. https://phabricator.wikimedia.org/tag/tech-docs-team/
 1. https://www.mediawiki.org/wiki/Documentation/Style_guide
+1. https://www.mediawiki.org/wiki/Talk:Wikimedia_Technical_Documentation_Team
 
 ## Simplest Education
 1. https://apps.dtic.mil/sti/pdfs/ADA581171.pdf
