@@ -4,6 +4,8 @@ try { set loading boolean to true, fetch data, set state }
 catch { throw errors } 
 finally { reset loading boolean to false }
 
+function foo(a,b,c) { return a + b + c > 3 } // instead of a && b && c
+
 ## Linting
 
 Run linting on each file before you commit it
