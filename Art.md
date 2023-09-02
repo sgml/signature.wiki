@@ -313,6 +313,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2005. J-Live - The Hear After
 2005. AZ - A.W.O.L.
 2005. Bone Brothers
+2005. Badaazzz Soundtrack
 2006. Rhymefest - Blue Collar
 2006. The Coup - Pick a Bigger Weapon
 2006. Army Of The Pharaohs – The Torture Papers
@@ -354,6 +355,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2011. Immortal Technique - The Martyr
 2011. Saigon – The Greatest Story Never Told
 2011. Outlawz - Perfect Timing
+2011. Soundtrack to the Struggle
 2012. Big K.R.I.T - Live from the Underground
 2012. The Coup - Sorry to Bother You
 2012. Chino XL - Ricanstruction: The Black Rosary
