@@ -554,6 +554,14 @@
 
 >Satan threatens you with poverty and orders you to immorality
 
+>Patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous.
+
+>We seized them with poverty and hardship that perhaps they might humble themselves
+
+>With hardship ease
+
+>Restrain anger
+
 >Indeed, those who disbelieve - never will their wealth or their children avail them
 
 >And whoever is protected from the stinginess of his soul - it is those who will be the successful.
