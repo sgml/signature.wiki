@@ -115,6 +115,12 @@ Need to follow the suggestions listed: indexing, paginate the results or optimiz
 
 The GraphQL request headers are not set properly; fix the payload by setting the content-type to application/json and try again
 
+>expected type "DateTime", found "2023-9-15T00:00:00"
+
+Pad the month with a leading zero; in JavaScript for example:
+
+    String(foo.getUTCMonth()).replace(/^([0-9])$/, "0$1")
+
 ### CircleCI
 >ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: /usr/local/foo.bar
 
