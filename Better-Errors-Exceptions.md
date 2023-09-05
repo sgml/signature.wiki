@@ -109,6 +109,12 @@ The JSON value in the GraphiQL GUI has a key with no value; remove the empty str
 
 >The connection has timed out. Try indexing the underlying table, paginating the results, or optimizing the query itself
 
+Need to follow the suggestions listed: indexing, paginate the results or optimize the query
+
+>Expected Name, found String "query"...
+
+The GraphQL request is not formatted properly; fix the payload and try again
+
 ### CircleCI
 >ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: /usr/local/foo.bar
 
