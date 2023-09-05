@@ -139,6 +139,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Commercialization
 1. https://www.mankier.com/1/npm
 1. https://wiki.debian.org/LTS/Extended
+1. https://xlts.dev/angularjs
 
 ## Simplest Fair Use
 1. https://nohomers.net/
