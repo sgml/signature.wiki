@@ -113,7 +113,7 @@ Need to follow the suggestions listed: indexing, paginate the results or optimiz
 
 >Expected Name, found String "query"...
 
-The GraphQL request is not formatted properly; fix the payload and try again
+The GraphQL request headers are not set properly; fix the payload by setting the content-type to application/json and try again
 
 ### CircleCI
 >ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied: /usr/local/foo.bar
