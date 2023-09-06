@@ -10,6 +10,10 @@ function foo(a,b,c) { return a + b + c > 3 } // instead of a && b && c
 
 Run linting on each file before you commit it
 
+## Debugging
+
+Use test specs to debug your use of reusable components to make sure your assumptions are correct
+
 ## Exceptions
 
 Use the `pause on caught exceptions` feature in the developer tools to catch type mismatches
