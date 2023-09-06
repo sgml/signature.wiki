@@ -618,6 +618,19 @@ Canonical and alternate relationships for mobile and XML:
 1. https://static.dma.mil/usaf/csafreadinglist/blog.html
 1. http://www.ohhla.com/anonymous/nyoil/
 
+## Simplest CSS Only Components
+1. breadcrumb
+3. slider
+4. dropdown
+5. spinner
+6. tooltip 
+7. skeleton
+
+## Simplest JS Only Components
+1. Dynamic Table
+2. Datepicker
+3. Progressbar
+
 ## Simplest Quiz
 1. https://www.linkedin.com/in/lupin-third/detail/assessments/REST%20APIs/quiz-intro/
 
