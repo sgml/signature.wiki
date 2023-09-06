@@ -24,6 +24,8 @@
 >a paragraph next to an image
 * https://www.apple.com/safari/
 * https://www.google.com/chrome/
+>role based editor
+* https://github.com/features/code-review
 
 ## Simplest User Centered Design
 * https://modalzmodalzmodalz.com/
