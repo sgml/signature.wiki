@@ -990,6 +990,7 @@ Script
 * https://dcpcsb.org
 * https://redhat.com
 * https://wwe.com/
+* https://www.goal.com/
 * https://www.acton.org/
 * https://score.org/
 * https://www.splcenter.org/
