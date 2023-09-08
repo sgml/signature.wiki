@@ -72,6 +72,14 @@ You will recruit and retain best-in-class engineering talent to build a diverse 
 * identifying and resolving performance bottlenecks for production systems
 * Ability to identify problems with requirements, identify alternatives, and help your team navigate through these issues
 
+## Information Architect
+* Design data architecture for the data warehouse in consultation with business users and data engineers
+* Create data models
+* Define data standards for the organization
+* Define reference architecture, which is a pattern others can follow to create and improve data systems
+* Troubleshoot Cru enterprise data stack, data ecosystem, data quality, and process issues and recommend improvements, optimizations, and solutions as necessary
+* Assist in creating roadmaps for information systems, evaluating information technologies, and filling gaps
+
 ## Manager of Data Engineering and Analytics
 * Airflow
 * fivetran
