@@ -80,6 +80,19 @@ You will recruit and retain best-in-class engineering talent to build a diverse 
 * Troubleshoot Cru enterprise data stack, data ecosystem, data quality, and process issues and recommend improvements, optimizations, and solutions as necessary
 * Assist in creating roadmaps for information systems, evaluating information technologies, and filling gaps
 
+## Product Taxonomist
+* Strong expertise in information architecture, taxonomy development, and ontology modeling.
+* Proficiency in using taxonomy management tools and software.
+* Experience with data modeling and database management concepts.
+* Solid understanding of data integration techniques and technologies.
+* Familiarity with content management systems (CMS) and their integration with taxonomy systems.
+* Strong analytical and problem-solving skills, with the ability to translate business requirements into technical solutions.
+* Excellent communication skills, including the ability to explain complex technical concepts to non-technical stakeholders.
+* Strong project management skills, including the ability to lead and prioritize tasks in a dynamic environment.
+* Knowledge of industry standards and best practices related to taxonomy, metadata, and data classification.
+* Experience with natural language processing (NLP) and semantic technologies is a plus.
+
+
 ## Manager of Data Engineering and Analytics
 * Airflow
 * fivetran
