@@ -34,6 +34,7 @@ React's key prop gives you the ability to control component instances. This allo
 
 ## Migration
 * https://nuxt.com/docs/bridge/overview
+* https://vuex.vuejs.org/guide/migrating-to-4-0-from-3-x.html
 * https://www.codementor.io/@petarvukasinovic/redux-vs-vuex-for-state-management-in-vue-js-n10yd7g2f
 * https://dev.to/edrpls/migrating-a-large-flux-app-toredux-without-everything-falling-apart-133g
 
