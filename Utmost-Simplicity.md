@@ -1126,6 +1126,9 @@ https://press.stripe.com/working-in-public
 ## Simplest Cache
 https://httpd.apache.org/docs/current/caching.html
 
+## Simplest LAMP Stack site
+https://www.aodeadpool.org/
+
 ## Simplest Application Design
 https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-applications/designing-and-optimizing-a-coldfusion-application/elements-of-a-coldfusion-application.html
 
