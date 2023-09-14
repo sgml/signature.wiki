@@ -8,8 +8,6 @@
 
 >Then the earth is changed like clay under a seal
 
->Who walks on the wings of the wind
-
 >And when he attained his full strength and was [mentally] mature, We bestowed upon him judgement and knowledge. And thus do We reward the doers of good.
 
 >No soul will benefit from its faith as long as it had not believed before or had earned through its faith some good
@@ -92,6 +90,12 @@
 
 >The house of Israel has surrounded me with deceit. But Judah still walks with God
 
+>Who walks on the wings of the wind
+
+>He is the One who has made the earth submissive for you, so walk on its shoulders, and eat out of His provision, and to Him will be the Resurrection.
+
+>And be moderate in your walk, and tone down your voice; surely the most repugnant of voices is indeed that of the asses.
+
 ## Appetite Control
 
 >their god is their stomach
@@ -119,8 +123,6 @@
 >The weighing on that Day will be just. As for those whose scale will be heavy with good deeds, only they will be successful. But those whose scale is light, they have doomed themselves for wrongfully denying Our signs
 
 >Every person will reap only what they sowed
-
->He is the One who has made the earth submissive for you, so walk on its shoulders, and eat out of His provision, and to Him will be the Resurrection.
 
 >Yeshua said to them, My personal food is that I do the will of Him who has sent Me and finish His work
 
@@ -332,8 +334,6 @@
 >Strike your foot to the ground
 
 ## Moderation
-
->And be moderate in your walk, and tone down your voice; surely the most repugnant of voices is indeed that of the asses.
 
 >For regulating the human (in our constitution) and rendering the (proper) service to the heavenly, there is nothing like moderation. It is only by this moderation that there is effected an early return (to man's normal state).
 
