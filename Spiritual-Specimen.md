@@ -84,6 +84,14 @@
 
 >And there will be dust in place of their sweet perfume, and instead of a girdle of their loins, a sawing apron, and instead of plaited hair, baldness, and instead of their dark blue they shall be covered in sackcloth, because their beauty shall be destroyed
 
+## Walking
+
+>And do not walk upon the earth exultantly
+
+>And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them, they say peace
+
+>The house of Israel has surrounded me with deceit. But Judah still walks with God
+
 ## Appetite Control
 
 >their god is their stomach
