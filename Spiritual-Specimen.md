@@ -292,6 +292,8 @@
 
 >When they enter a city, they ruin it and render the honored of its people humbled
 
+>We did not create the heavens and earth and that between them in play
+
 ## Grooming
 
 >Those people love a fleeting show, and leave a heavy day behind them. We too have created them and strengthened their sinews. Whenever We wish, We will replace them with others like them in exchange.
