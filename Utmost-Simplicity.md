@@ -1403,6 +1403,12 @@ Hypertext Application Language (HAL)
 * SQLite user-auth extension: https://www.sqlite.org/src/doc/trunk/ext/userauth/user-auth.txt
 * SQLite AltHTTP daemon: https://sqlite.org/althttpd/doc/trunk/althttpd.md
 
+## Simplest API Auth Documentation
+* https://getpocket.com/developer/docs/authentication
+* https://blog.hubspot.com/website/curl-command
+* https://legacydocs.hubspot.com/docs/methods/auth/oauth-overview
+
+
 ## Simplest Authoring Specification
 * WEBDAV: https://datatracker.ietf.org/doc/rfc4918/
 
