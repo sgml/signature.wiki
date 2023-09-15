@@ -619,6 +619,8 @@
 >And I have laid upon thee the years of their iniquity, according to the number of the days three hundred and ninety days: and thou shalt bear the iniquity of the house of Israel.
 
 # Summary:
+>the life of this world is but amusement and diversion and  adornment and boasting to one another and competition in increase of wealth and children
+
 >guard your heart, glean from rich fields, and drink water from your own well
 
 >Walk, Stretch, Run. Feed yourself like you would your own children. Train every body part to be ready for whatever, whenever, wherever.
