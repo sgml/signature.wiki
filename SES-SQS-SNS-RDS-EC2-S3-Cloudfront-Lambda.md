@@ -130,6 +130,10 @@
 * https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
 * https://coderwall.com/p/3vqf2g/send-emails-via-amazon-ses-with-bash-and-curl
 
+## SNS
+* https://docs.aws.amazon.com/sns/latest/dg/channels-sms-awssupport-long-code.html
+* https://docs.aws.amazon.com/cli/latest/reference/sns/
+
 ## IAM
 * https://securityriskadvisors.com/blog/aws-iam-exploitation/
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-user_externalid.html
