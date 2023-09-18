@@ -453,6 +453,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Thesaurus
 1. https://www.antonym.com/
+1. https://en.wiktionary.org/wiki/Antonym
 
 ## Simplest UX Site
 1. https://design.firefox.com/
