@@ -1439,6 +1439,7 @@ Hypertext Application Language (HAL)
 * https://www.nbadraft.net/
 * https://www.rotowire.com/football/scoreboard.php
 * https://basketball.realgm.com/nba/current_free_agents
+* https://www.sportsnet.ca/football/nfl/scores/
 * https://theathleteshub.org/feed/
 * https://fadeawayworld.net/nba-2k
 * https://www.opencourt-basketball.org/feed/
