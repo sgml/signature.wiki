@@ -449,19 +449,6 @@ setup(
 )
 </pre>
 
-## decorators / mixins
-
-* https://effectivepython.com/2019/12/18/prefer-class-decorators-over-metaclasses
-
-* https://flask-login.readthedocs.io/en/latest/_modules/flask_login/mixins.html
-
-* https://www.residentmar.io/2019/07/07/python-mixins.html
-
-## classes
-
-* https://docs.python.org/3/c-api/method.html
-
-* https://wiki.python.org/moin/PythonDecoratorLibrary
 
 ## metaclasses
 
@@ -559,11 +546,17 @@ setup(
 * https://docs.python.org/3/library/string.html
 
 ## Async
-* https://testdriven.io/blog/fastapi-crud/
+* https://peps.python.org/pep-3148/
 * https://wiki.python.org/moin/Generators
-* https://asgi.readthedocs.io/en/latest/introduction.html
 * https://www.trek10.com/blog/aws-lambda-python-asyncio/
 * https://stackoverflow.com/questions/39038358/function-chaining-in-python
+
+## Decorators / Mixins
+* https://peps.python.org/pep-3107/
+* https://effectivepython.com/2019/12/18/prefer-class-decorators-over-metaclasses
+* https://flask-login.readthedocs.io/en/latest/_modules/flask_login/mixins.html
+* https://www.residentmar.io/2019/07/07/python-mixins.html
+* https://wiki.python.org/moin/PythonDecoratorLibrary
 
 ## Patterns
 * https://google.github.io/styleguide/pyguide.html
@@ -590,9 +583,11 @@ setup(
 * https://github.com/jpadilla/pyjwt/issues?q=is%3Aissue+bearer+
 * https://stackoverflow.com/questions/37975523/pyjwt-raises-an-error-on-decode
 
-## WSGI
+## WSGI/ASGI
 * https://www.python.org/dev/peps/pep-3333/#the-start-response-callable
 * https://www.mediawiki.org/wiki/Toolserver:Python_WSGI
+* https://testdriven.io/blog/fastapi-crud/
+* https://asgi.readthedocs.io/en/latest/introduction.html
 * https://buildmedia.readthedocs.org/media/pdf/trac/latest/trac.pdf
 * https://programming.vip/docs/exception-handling-of-flask-development-skills.html
 
