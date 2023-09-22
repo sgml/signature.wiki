@@ -419,6 +419,10 @@
 
 >the believing men and believing women, the obedient men and obedient women, the truthful men and truthful women, the patient men and patient women, the humble men and humble women, the charitable men and charitable women, the fasting men and fasting women, the men who guard their private parts and the women who do so
 
+>Except the observers of prayer - Those who are constant in their prayer, And those within whose wealth is a known right For the one who asks, And those who believe in the Day of Recompense Indeed, the punishment of their Lord is not that from which one is safe
+
+>Indeed, the punishment of their Lord is not that from which one is safe, And those who guard their private parts, Except from their wives or those their right hands possess, for indeed, they are not to be blamed, But whoever seeks beyond that, then they are the transgressors
+
 >Do not pick out worthless things for donation, which you yourselves would only accept with closed eyes.
 
 >And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.
