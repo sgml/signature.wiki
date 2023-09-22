@@ -423,6 +423,8 @@
 
 >Indeed, the punishment of their Lord is not that from which one is safe, And those who guard their private parts, Except from their wives or those their right hands possess, for indeed, they are not to be blamed, But whoever seeks beyond that, then they are the transgressors
 
+>And those who are to their trusts and promises attentive, And those who [carefully] maintain their prayer, They will be in gardens, honored.
+
 >Do not pick out worthless things for donation, which you yourselves would only accept with closed eyes.
 
 >And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.
