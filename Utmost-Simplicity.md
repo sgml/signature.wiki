@@ -1889,9 +1889,10 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * https://www.ngpf.org/blog/middle-school-tips/curriculum-insider-deep-dive-middle-school-investing/
 
 # Simplest Hardware Gauge
-* https://p.datadoghq.com/sb/5c2fc00be-393be929c9c55c3b80b557d08c30787a?from_ts=1658158401324&to_ts=1658763201324&live=true
+* https://people.richland.edu/dkirby/compcases.htm
 
 # Simplest AR
+* https://p.datadoghq.com/sb/5c2fc00be-393be929c9c55c3b80b557d08c30787a?from_ts=1658158401324&to_ts=1658763201324&live=true
 * https://en.wikipedia.org/wiki/1st_%26_Ten_(graphics_system)
 * https://www.bruceb.com/2016/07/augmented-reality-youve-been-using-it-all-along/
 * https://www.vox.com/2016/2/6/10919538/nfl-yellow-first-down-line-espn
