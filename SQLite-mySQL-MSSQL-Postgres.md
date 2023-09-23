@@ -86,6 +86,10 @@
 * https://wiki.postgresql.org/wiki/PostgreSQL_Clients#JackDB
 * https://wiki.postgresql.org/wiki/Don%27t_Do_This
 
+### Postgres Extensions
+* https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-versions.html
+* https://www.postgresql.org/download/products/6-postgresql-extensions/
+
 ### JSONB
 * https://www.postgresql.org/docs/11/release-11.html
 * https://www.postgresql.org/docs/11/functions-textsearch.html
