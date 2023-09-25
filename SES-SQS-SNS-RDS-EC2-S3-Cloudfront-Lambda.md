@@ -9,6 +9,8 @@
 
 ## Design Patterns
 * https://learn.microsoft.com/en-us/azure/architecture/patterns/
+* https://docs.aws.amazon.com/whitepapers/latest/aws-serverless-data-analytics-pipeline/logical-architecture-of-modern-data-lake-centric-analytics-platforms.html
+* https://docs.aws.amazon.com/wellarchitected/latest/analytics-lens/best-practice-6.2-understand-the-business-requirements-of-analytics-and-etl-jobs..html
 * https://www.redbooks.ibm.com/redbooks/pdfs/sg248275.pdf
 * https://www.redhat.com/architect/topics/architecture-patterns
 * https://github.com/awslabs/aws-solutions-constructs/tree/main/source/patterns/
