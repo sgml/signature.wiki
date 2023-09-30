@@ -1437,6 +1437,7 @@ Hypertext Application Language (HAL)
 ## Simplest Sports Site
 * https://www.livesport.com/au/nba/results/
 * https://www.eurohoops.net/en/nba-news/
+* https://m.basketnews.com/
 * https://www.nbadraft.net/
 * https://www.rotowire.com/football/scoreboard.php
 * https://basketball.realgm.com/nba/current_free_agents
