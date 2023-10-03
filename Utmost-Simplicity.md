@@ -508,6 +508,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://corpslakes.erdc.dren.mil/employees/ekip/pdfs/EKiP-Native%20Peoples.pdf
 
 ## Simplest News Niche
+1. https://www.rapreviews.com/category/year-in-review/
 1. https://kidscreen.com/
 1. https://www.indybay.org/
 
