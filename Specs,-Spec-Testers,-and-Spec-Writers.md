@@ -75,11 +75,15 @@
 * text/css: https://www.rfc-editor.org/rfc/rfc2318.html
 * HTTP 1.1: http://webconcepts.info/concepts/http-status-code/
 * WEBDAV: http://webconcepts.info/concepts/http-method/
+* Protocols: https://www.rfc-editor.org/info/rfc9205
+* URIs: https://www.rfc-editor.org/info/rfc8820
+* Terminology: https://www.rfc-editor.org/info/rfc8499
 * Services: https://tools.ietf.org/html/rfc8631
 * JSON: https://www.loc.gov/preservation/digital/formats/fdd/fdd000381.shtml
-* JWT: https://www.rfc-editor.org/rfc/rfc8725.html
+* JWT: https://www.rfc-editor.org/info/rfc8725
 * iGov: https://openid.net/specs/openid-igov-openid-connect-1_0.html
 * TCP/IP: https://www.w3.org/People/Frystyk/thesis/TcpIp.html
+* OAuth 2: https://www.rfc-editor.org/info/rfc8252
 * UDP: https://tools.ietf.org/html/rfc8085
 * IoT: https://tools.ietf.org/html/rfc8352
 * DNS: https://tools.ietf.org/html/rfc8324
