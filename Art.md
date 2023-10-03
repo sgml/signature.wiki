@@ -441,6 +441,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2022. Lupe Fiasco - Drill Music in Zion
 2022. Sampa the Great - As Above, So Below
 2022. Little Simz - No Thank You
+2022. Black Thought and Danger Mouse - Cheat Codes
 2023. Killer Mike - Michael
 2023. Freddie Gibbs - Soul Sold Separately
 2023. Kari Faux - Cry 4 Help
