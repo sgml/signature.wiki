@@ -1007,6 +1007,9 @@ END {
 1. https://developer.apple.com/support/forums-tags/
 1. https://www.developerfusion.com/t/coldfusion/forum/
 
+## Simplest Business Documentation
+1. https://trustee.ietf.org/documents/trust-legal-provisions/
+
 ## Simplest Business Toolkit
 >Backup unlimited PCs, Macs, iPhones, iPads and Android devices into a single account.
 
