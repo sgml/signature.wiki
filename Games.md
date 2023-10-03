@@ -52,6 +52,11 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 ## Parts
 * https://www.ebay.com/sch/i.html?_nkw=ds+lite+broken&_sacat=0
 * https://liquidations.walmart.com/
+* https://systemliquidation.com/
+* https://www.directliquidation.com/liquidation-102/buy-pallets-liquidated-computers-need/
+* https://www.liquidation.com/c/buyer/index.html
+* https://www.pcliquidations.com/sell-computers
+* https://www.instructables.com/Dumpster-Diving-The-Right-Way/
 
 ## Prices
 * https://eshop-prices.com/games/1524-starlink-battle-for-atlas-deluxe-edition?currency=USD
