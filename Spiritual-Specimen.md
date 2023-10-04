@@ -413,6 +413,8 @@
 
 ## Charity
 
+>Race toward forgiveness
+
 >Kind speech and forgiveness are better than charity followed by injury
 
 >Whoever gives [up his right as] charity, it is an expiation for him
