@@ -117,6 +117,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://whosampled.com
 1. https://protopage.com
 1. https://www.govloop.com/
+1. https://www.ctvnews.ca/entertainment
 
 ## Simplest Archive
 1. https://www.versionmuseum.com/history-of/netscape-browser
