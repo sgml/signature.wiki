@@ -117,7 +117,6 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://whosampled.com
 1. https://protopage.com
 1. https://www.govloop.com/
-1. https://www.ctvnews.ca/entertainment
 
 ## Simplest Archive
 1. https://www.versionmuseum.com/history-of/netscape-browser
@@ -1452,6 +1451,10 @@ Hypertext Application Language (HAL)
 * https://fadeawayworld.net/nba-2k
 * https://www.opencourt-basketball.org/feed/
 * https://sport-net.org/feed/
+
+## Simplest News Site
+1. https://www.ctvnews.ca
+1. https://thenet.ng/
 
 ## Simplest Trivia Site
 * https://dailyrapfacts.com/dictionary/
