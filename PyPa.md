@@ -360,6 +360,10 @@ Always catch exceptions when creating lists of dictionaries. If an exception hap
                 )
 </pre> 
 
+Run things locally to get stack traces that are obscured by the logging needle in a haystack problem. 
+
+Use Slack webhooks as a poor man's Persistent Logger
+
 ## Open Source Ownership and Auditing
 * https://github.com/di
 * https://github.com/pypa/pip-audit
