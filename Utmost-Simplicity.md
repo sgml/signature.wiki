@@ -339,6 +339,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://bugzilla.mozilla.org/buglist.cgi?component=Documentation&resolution=DUPLICATE&product=Bugzilla&bug_status=RESOLVED&query_format=advanced&classification=Server%20Software
 
 ## Simplest Donation Request
+1. https://donate.wikimedia.org/wiki/Ways_to_Give
 1. https://www.themarshallproject.org/donate
 1. https://gunmemorial.org/donate
 
