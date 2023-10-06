@@ -1344,6 +1344,9 @@ https://logicmag.io/care/built-to-last/
 ## Simplest ETL
 * https://www.joeldare.com/wiki/using_awk_on_csv_files
 
+## Simplest Book Editing Process
+* http://quirksmode.org/cssbook.html
+
 ## Simplest Book Archiving
 * https://cdn.instructables.com/ORIG/FW6/LIY5/3HGEQHOAVCW/FW6LIY53HGEQHOAVCW.pdf
 * https://www.oreilly.com/openbook/
