@@ -174,8 +174,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://sitemap.nuxtjs.org/usage/sitemap-options/
 
 ## Simplest Freemium Upselling
-1. https://app.slack.com/plans/T03J53G25
 1. https://xml-sitemaps.com/
+1. https://slack.com/pricing
 
 ## Simplest Freestyle
 1. https://www.npr.org/2016/08/12/489769830/anderson-paak-the-free-nationals-tiny-desk-concert
