@@ -701,3 +701,7 @@ Cookies are disabled. If this is on purpose, use a browser such as Lynx which is
 >"Your multi-factor authentication (MFA) token might be out of sync with our server. Enter two consecutive token codes below to resync it."
 
 Don't copy the MFA app from one device to another. Register each device separately
+
+>Unable to apply step "error" to input
+
+The input is an array, so dereference the index by changing `$.error` to `$[0].error`
