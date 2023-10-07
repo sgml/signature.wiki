@@ -567,6 +567,11 @@ setup(
 * https://www.tutorialspoint.com/python_design_patterns/index.htm
 * https://pymotw.com/2/abc/
 
+## Parsers
+* https://pypi.org/project/yamlpath/
+* https://pypi.org/project/jsonpath/
+* https://pypi.org/project/toml-cli/
+
 ## Quiz
 * https://www.vskills.in/practice/python-oop-test
 * https://www.tutorialspoint.com/python3/python_online_quiz.htm
