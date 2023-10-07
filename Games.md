@@ -777,6 +777,7 @@ Virtual Console
 * Theatrhythm Final Fantasy
 
 ### Strategy
+* Final Fantasy Tactics A2: Grimoire of the Rift
 * Valkyrie Profile: Covenant of the Plume
 * Super Robot Taisen OG Saga: Endless Frontier
 * Big Brain Academy
