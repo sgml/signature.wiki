@@ -297,6 +297,13 @@ If SQLAlchemy, the query returned no records; otherwise the dot notation parent 
 >TypeError: argument of type 'NoneType' is not iterable
 
 A list is expected, but the value is None; trace the method calls to the one which maps keys to values via a dict or a yaml config and make sure each key exists 
+
+>Cannot parse "serverless.yml": bad indentation of a mapping entry in "/root/repo/serverless.yml" (149:21)
+
+Check indentation using the yamlpath module: 
+
+    pip install yamlpath
+    yaml-validate /path/to/any/files.yaml
  
 >TypeError: Object of type BaseQuery is not JSON serializable: 
 
