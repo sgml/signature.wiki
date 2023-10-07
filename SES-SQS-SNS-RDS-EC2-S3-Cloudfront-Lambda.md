@@ -36,6 +36,7 @@
 * https://cloud.google.com/learn/training
 
 ## Step Functions
+* https://github.com/search?q=ErrorEquals+catch+task+language%3AYML+awslabs&type=code
 * https://aws.amazon.com/blogs/compute/category/application-services/aws-step-functions/page/12/
 * https://github.com/aws-samples/the-aws-step-functions-workshop/tree/mainline
 * https://github.com/search?q=%22In+the+Step+Functions+console%22+tools+language%3AMarkdown&type=code
