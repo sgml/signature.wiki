@@ -220,6 +220,7 @@
 * https://aws.amazon.com/blogs/security/how-to-rotate-your-twitter-api-key-and-bearer-token-automatically-with-aws-secrets-manager/
 
 ## API Gateway
+* https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-known-issues.html
 * https://www.alexdebrie.com/posts/lambda-custom-authorizers/
 * https://aws.amazon.com/blogs/compute/control-access-to-your-apis-using-amazon-api-gateway-resource-policies/
 * https://securityboulevard.com/2019/02/aws-security-best-practices-for-api-gateway/
