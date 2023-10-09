@@ -572,6 +572,8 @@
 
 ## Pain Tolerance
 
+>You are to say everything I order you
+
 >Satan threatens you with poverty and orders you to immorality
 
 >Patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous.
