@@ -172,6 +172,7 @@
 * https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
 
 ## Cloudwatch
+* https://docs.aws.amazon.com/step-functions/latest/dg/cloudwatch-log-level.html
 * https://blog.papertrailapp.com/better-logging-for-lambda-functions/?
 
 ## Cloudfront
