@@ -220,6 +220,12 @@ Traefik: https://www.codementor.io/@slavko/traefik-as-an-alternative-reverse-pro
 * https://developer.okta.com/docs/api/resources/oidc
 * https://www.gartner.com/reviews/market/access-management/compare/okta-vs-ping-identity
 
+## Browser Tooling
+* https://samltool.io/
+* https://jwt.io/
+* https://developers.google.com/oauthplayground/
+* https://auth0.com/docs/libraries
+
 ## Comparisons
 * https://stackoverflow.com/questions/50687332/odata-vs-graphql
 * https://blog.logrocket.com/5-reasons-you-shouldnt-be-using-graphql-61c7846e7ed3/
