@@ -1719,10 +1719,16 @@ Github everything, all unauthenticated; all public
 https://elixirforum.com/t/can-we-beat-kafka-if-we-build-it-in-elixir/13714/11
 
 # Types
+
 https://en.wikipedia.org/wiki/Rebol
 
 # Iconography
+
 https://glyphsearch.com/
+
+# Simplest Github Project
+
+https://harsh98trivedi.github.io/Multiplication-Table-Generator/
 
 # Simplest Process Defintion
 https://gitlab.eclipse.org/eclipse/asciidoc-lang/asciidoc-lang/-/tree/main/process
