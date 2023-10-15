@@ -298,6 +298,18 @@ except Exception as e:
    return jsonify({"exception": str(e)})
 </pre>
 
+Use the build environment variable to return try/except data in responses when for QA/Test environments:
+
+<pre>
+try:
+    foo()
+except Exception as e:
+    if BUILD_ENV == 'develop':
+        return {"error": e, status: 500}
+    else:
+        return {"data": [], status: 500}
+</pre>
+  
 Use SQL regexp methods as a first resort, and `re` as a second resort (JS as a last resort) to do complex string manipulation:
 
 <pre>
