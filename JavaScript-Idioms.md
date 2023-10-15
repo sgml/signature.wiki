@@ -29,6 +29,10 @@ Begin each separate word in a name with a capital letter, as in FindLastRecord a
     Avoid using names in an inner scope that are the same as names in an outer scope. Errors can result if the wrong variable is accessed. If a conflict occurs between a variable and the keyword of the same name, you must identify the keyword by preceding it with the appropriate type library. For example, if you have a variable called Date, you can use the intrinsic Date function only by calling [DateTime.Date](https://learn.microsoft.com/en-us/dotnet/api/system.datetime.date).
 ```
 
+## Async
+
+Use the async await pattern if calls are non-blocking; make sure you do not await a non-async function, it will fail silently
+
 ## Linting
 
 Run linting on each file before you commit it
