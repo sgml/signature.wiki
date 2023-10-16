@@ -40,6 +40,8 @@ assert a + b < 3, f'No, the answer is {a + b}, which means someone changed the i
 ### Use comments to determine method scope
 Add comments first to avoid scope creep
 
+Add a README and link to it in the comments for mission critical details
+Money 
 ### Use absolute imports instead of relative imports
 Instead of:
 <pre>
