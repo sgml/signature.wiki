@@ -608,6 +608,9 @@ Canonical and alternate relationships for mobile and XML:
 1. https://www.mathsisfun.com/place-value.html
 
 ## Simplest Local Fundraiser
+1. https://www.hellafunny.com/
+
+## Simplest Premium Niche
 1. Fine chocolate
 
 ## Simplest Sales Pitch
