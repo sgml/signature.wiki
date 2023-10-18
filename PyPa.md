@@ -80,7 +80,12 @@ print(indices)
 ### Convert a one member tuple to a string for use with the DBAPI:
 <pre>
 if isinstance(foo, tuple) and len(foo) == 1:
-   foo = str(foo).replace(",","")
+   bar = str(foo).replace(",","")
+</pre>
+
+### Convert a multi member tuple to a dict for use with the DBAPI:
+<pre>
+   baz = [dict(bar) for bar in foo]
 </pre>
 
 ### Use return statements instead of assignment statements with the `or` clause
