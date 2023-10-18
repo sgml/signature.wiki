@@ -542,6 +542,8 @@ solano: community-college bio-rad thatsmybank statefundca
 
 ## Bookmarks
 
+https://www.makeuseof.com/projects-donate-to-better-internet/
+
 https://agency.governmentjobs.com/modesto/default.cfm?action=viewJob&jobID=2600387
 
 https://www.paycomonline.net/v4/ats/web.php/jobs?clientkey=28620672D234BF368306CEB4A2746667
