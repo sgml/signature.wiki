@@ -294,6 +294,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2001. Sticky Fingaz - Black Trash: The Autobiography of Kirk Jones
 2001. Dungeon Family - Even in Darkness
 2001. Left Eye - Supernova
+2001. What's the Worst that Could Happen Soundtrack
 2002. J Live - All of the Above
 2002. Ms. Dynamite - A Little Deeper
 2002. Eminem - The Eminem Show
@@ -385,6 +386,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2014. Ghostface Killah – 36 Seasons
 2014. Pharoahe Monch – PTSD
 2014. Beyond the Lights Soundtrack
+2014. Ghostface Killah - 36 Seasons
 2015. Hopsin - Pound Syndrome
 2015. Hamilton (album)
 2015. Ludacris - Ludaversal
