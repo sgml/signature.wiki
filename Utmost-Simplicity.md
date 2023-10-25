@@ -558,7 +558,7 @@ Canonical and alternate relationships for mobile and XML:
 1. https://www.usps.com/help/contact-us.htm
 
 ## Simplest Public Domain Content
-1. https://www.jstor.org/stable/3813180
+1. https://www.truepeoplesearch.com/removal/removalrecord?recordid=prn8u9082n6rrll09n92
 
 ## Simplest Content Generation
 1. https://blog.feedspot.com/fantasy_football_rss_feeds/
@@ -1000,6 +1000,7 @@ END {
 
 ## Simplest Vlog
 1. https://www.youtube.com/results?search_query=adobecoldfusion
+
 
 ## Simplest Folder Organizational Principle
 1. Card Catalog: https://www.loc.gov/rr/main/research/cardcat.html
@@ -1526,6 +1527,7 @@ Hypertext Application Language (HAL)
 
 ## Simplest Success Metrics
 1. https://www.usps.com/business/pdf/informed-delivery-year-review.pdf
+1. https://www.jstor.org/stable/3813180
 
 ## Simplest Segmentation
 1. https://www.usps.com/business/pdf/Segmentation_WP.pdf
