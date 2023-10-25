@@ -1442,6 +1442,9 @@ Hypertext Application Language (HAL)
 ## Simplest Audio Franchise
 * WWE Catchphrases
 
+## Simplest Media Training
+* https://video.ibm.com/recorded/132789022
+
 ## Simplest Technical Writing Volunteership
 * https://en.wikibooks.org/wiki/Special:Contributions/Cmsmcq
 * https://en.wikibooks.org/wiki/Markdown
