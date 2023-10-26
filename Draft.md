@@ -107,7 +107,7 @@
 
 * Franz Wagner
 * Herb Jones
-* Harrison Barnes
+* Jeremy Sochan
 * Royce O'neal
 * Dyson Daniels
 * Dorian Finney-Smith
