@@ -92,6 +92,8 @@
 * r.j. barrett 
 
 ### SF
+* **Kawhi Leonard**
+* **Paul George**
 * **Anthony Edwards**
 * **Jayson Tatum**
 * **DeMar DeRozan**
