@@ -14,7 +14,9 @@
 
 ## Books
 * We Killed Mangy Dog and Other Mozambican Stories 
-* 
+
+## Vinyl
+* https://94hiphop.com/?s=makaveli 
 
 ## Mathematics
 * [The Mysteries of Pi and e](https://www.khouse.org/articles/2003/482/)
