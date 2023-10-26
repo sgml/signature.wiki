@@ -1,5 +1,6 @@
 ## Basketball 2k22
 ### PG
+* **Jamal Murray**
 * **Luka Doncic**
 * **LaMelo Ball**
 * **Ja Morant**
@@ -14,6 +15,9 @@
 * **Tyrese Haliburton**
 * **Shai Gilgeous-Alexander**
 
+* Markelle Fultz
+* Jrue Holiday
+* Scoot Henderson
 * Derrick White
 * Kyle Lowry
 * Cameron Payne
@@ -38,7 +42,22 @@
 * frank ntilikina
 
 
+### C
+* Bam Adebayo
+* **Joel Embiid**
+* **Nikola Jokic**
+* **Brook Lopez**
+* **Alperen Şengün**
+* **Jonas Valanciunas**
+* **Nikola Vucevic**
+* **Jarrett Allen**
+* **Christian Wood**
+* **Myles Turner**
+* **Ivica Zubac**
+* **Steven Adams**
+
 ### SG
+* **Devin Booker**
 * **Desmond Bane**
 * **Tyler Herro**
 * **Klay Thompson**
@@ -54,6 +73,7 @@
 * **Jordan Clarkson**
 
 * Matisse Thybulle
+* Shaedon Sharpe
 * Jalen Williams
 * Josh Hart
 * Gary Payton II
@@ -72,6 +92,7 @@
 * r.j. barrett 
 
 ### SF
+* **Anthony Edwards**
 * **Jayson Tatum**
 * **DeMar DeRozan**
 * **Andrew Wiggins**
@@ -124,19 +145,6 @@
 
 * Kevin Love
  
-### C
-* **Joel Embiid**
-* **Nikola Jokic**
-* **Brook Lopez**
-* **Alperen Şengün**
-* **Jonas Valanciunas**
-* **Nikola Vucevic**
-* **Jarrett Allen**
-* **Christian Wood**
-* **Myles Turner**
-* **Ivica Zubac**
-* **Steven Adams**
-
 * Onyeka Okongwu
 * Bismack Biyombo
 * Mason Plumlee
