@@ -881,6 +881,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Color Scheme
 1. https://amp.dev/documentation/examples/style-layout/dark_mode_toggle/?format=websites
 
+## Simplest Text Based Gaming Font
+1. https://en.wikipedia.org/wiki/You_Don%27t_Know_Jack_(1999_video_game)
+
 ## Simplest Motifs
 1. https://teamcolorcodes.com/
 1. https://usteamcolors.com/
