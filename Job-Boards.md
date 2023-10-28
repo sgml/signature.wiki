@@ -205,6 +205,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://en.wikipedia.org/wiki/Category:Technology_evangelists
 * https://www.indeed.com/jobs?q=title%3Aevangelist&l=remote
 * https://www.dice.com/career-advice/sample-resume-tech-evangelist
+* https://jobs.blackenterprise.com/jobs/results/keyword/sodexo+google?page=2
 
 ## Data Engineer
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=jupyter%20airflow
@@ -225,7 +226,6 @@ Strong visualization skills and experience creating images and diagrams of compl
 ## Part-Time
 * https://www.roberthalf.com/us/en/jobs/all/it?&remote=Yes&emptype=Temp
 * http://rss.indeed.com/rss?q=it&l=remote&sc=0kf%3Ajt%28parttime%29%3B
-* https://jobs.blackenterprise.com/jobs/results/title/part+time/California?radius=150&sort=scorelocation%20desc&wfh=1
 
 ## 1099
 * https://losangeles.craigslist.org/search/montebello-ca/ggg?query=roadside
