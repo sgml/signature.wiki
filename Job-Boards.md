@@ -225,6 +225,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 ## Part-Time
 * https://www.roberthalf.com/us/en/jobs/all/it?&remote=Yes&emptype=Temp
 * http://rss.indeed.com/rss?q=it&l=remote&sc=0kf%3Ajt%28parttime%29%3B
+* https://jobs.blackenterprise.com/jobs/results/title/part+time/California?radius=150&sort=scorelocation%20desc&wfh=1
 
 ## 1099
 * https://losangeles.craigslist.org/search/montebello-ca/ggg?query=roadside
