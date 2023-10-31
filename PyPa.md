@@ -102,6 +102,8 @@ except Exception as e:
    print e
 </pre>
 
+Use asyncio instead of threads to avoid running out of processes
+
 ### Use specific exceptions when using except clauses
 * Use library specific exceptions instead of the generic Exception class
 * Create custom Exception classes when writing user-defined modules
