@@ -665,6 +665,7 @@ Canonical and alternate relationships for mobile and XML:
 ## Simplest Schema Validation
 1. [json2xml.js](https://gist.github.com/ngs/864302) + [schematron.xsl](http://xml.coverpages.org/Dodds-schematron_xsltuk.html) OR [jsontron](https://github.com/amer-ali/jsontron)
 1. https://spec.openapis.org/oas/v3.0.3
+1. https://www.npmjs.com/package/lossless-json
 
 ## Simplest Credits
 https://www.imdb.com/title/tt8438530/fullcredits
