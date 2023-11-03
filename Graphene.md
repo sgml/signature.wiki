@@ -1,3 +1,5 @@
+Standard query validators can be used to test enforcement of security best practices such as the enforcement of a maximum depth for any operation in a GraphQL document or verifying that your schema cannot be introspected.
+
 * Create a function:
 ```
 def resolve_bar(
@@ -30,9 +32,15 @@ Translates to
 
 ```baz:String```
 
+## References
+
+https://github.com/graphql/graphql-spec
+
 https://github.com/graphql-python/graphene/issues/268
 
 https://buildmedia.readthedocs.org/media/pdf/graphene-python/stable/graphene-python.pdf
+
+https://readthedocs.org/projects/graphene-python/downloads/pdf/stable/
 
 https://docs.graphene-python.org/en/latest/types/mutations/
 
