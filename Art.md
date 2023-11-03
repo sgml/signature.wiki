@@ -428,6 +428,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2020. Tobe Nwigwe - The Pandemic Project
 2020. Run the Jewels - RTJ4
 2020. Paris - Safe Space Invader
+2020. Public Enemy - When the Grid Goes Down
 2021. Tierra Whack - Rap?
 2021. Devin the Dude - Soulful Distance
 2021. Pete Rock - Petestrumentals 3
@@ -446,6 +447,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2022. Sampa the Great - As Above, So Below
 2022. Little Simz - No Thank You
 2022. Black Thought and Danger Mouse - Cheat Codes
+2022. Chill Rob G - Empires Crumble
 2023. Killer Mike - Michael
 2023. Freddie Gibbs - Soul Sold Separately
 2023. Kari Faux - Cry 4 Help
