@@ -456,5 +456,8 @@ Jay Electronica - Act II: The Patents of Nobility
 2023. Kool G Rap - Last of a Dying Breed
 2023. The Alchemist - Flying High
 2023. Killah Priest: Planet of the Gods
- 
+2023. Lloyd Banks
+2023. Black Thought
+2023. T-Pain
+2023. Logic
 </pre>
