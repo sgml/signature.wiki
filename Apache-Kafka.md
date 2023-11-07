@@ -60,3 +60,19 @@
 >All message types are brokered. This means that messages can be delivered even if the recipient was disconnected for a moment.
 
 >The communication is also decoupled in terms of time so that direct feedback from the recipient to the sender of a message is no longer possible.
+
+## References
+
+[Kafka Protocol](https://kafka.apache.org/protocol.html)
+
+[Kafka Security Vulnerabilities](https://kafka.apache.org/cve-list.html)
+
+[Kafka Presentations](https://cwiki.apache.org/confluence/display/KAFKA/Kafka+papers+and+presentations)
+
+[Cluster Linking Failover](https://docs.confluent.io/cloud/current/multi-cloud/cluster-linking/dr-failover.html)
+
+[Confluent Client Reference](https://docs.confluent.io/platform/current/control-center/installation/clients.html)
+
+[Consumer Configs](https://docs.confluent.io/platform/current/installation/configuration/consumer-configs.html)
+
+[Confluent Security Advisories](https://support.confluent.io/hc/en-us/sections/360008413952-Security-Advisories-and-Security-Release-Notes)
