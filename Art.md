@@ -305,6 +305,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2002. Jurassic 5 - Power in Numbers
 2002. Halftooth Records Presents: You Don't Know The Half
 2002. Bad Company Soundtrack
+2002. MTV Unplugged No. 2.0
 2003. T.I. - Trap Muzik
 2003. Prince Paul - Politics of the Business
 2003. Dead Prez - Turn Off The Radio Vol. 2
@@ -455,9 +456,10 @@ Jay Electronica - Act II: The Patents of Nobility
 2023. Key Glock - Glockoma 2
 2023. Kool G Rap - Last of a Dying Breed
 2023. The Alchemist - Flying High
-2023. Killah Priest: Planet of the Gods
-2023. Lloyd Banks
-2023. Black Thought
-2023. T-Pain
-2023. Logic
+2023. Killah Priest - Planet of the Gods
+2023. Lloyd Banks - The Course of the Inevitable III: Pieces of My Pain
+2023. Black Thought - Glorious Game
+2023. Hopsin - Minor Disturbance
+2023. T-Pain - On Top of the Covers
+2023. Logic - College Park
 </pre>
