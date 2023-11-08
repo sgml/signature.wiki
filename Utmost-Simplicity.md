@@ -1146,13 +1146,14 @@ https://ewn.erdc.dren.mil/wp-content/uploads/2021/04/1010_1030_Telling_the_Story
 https://press.stripe.com/working-in-public
 
 ## Simplest MVC
-* https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache.html
-
-## Simplest Web Framework
 * https://www.xml.com/articles/2018/11/27/introduction-xforms/
 
+## Simplest Web Server
+* https://github.com/tiny-http/tiny-http
+
 ## Simplest Cache
-https://httpd.apache.org/docs/current/caching.html
+* https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache.html
+* https://httpd.apache.org/docs/current/caching.html
 
 ## Simplest LAMP Stack site
 https://www.aodeadpool.org/
