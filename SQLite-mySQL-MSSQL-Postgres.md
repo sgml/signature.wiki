@@ -5,7 +5,8 @@
 * https://hasura.io/blog/building-a-ui-for-postgresql-database-migrations/
 * https://spin.atomicobject.com/2019/03/26/postgresql-database-client/
 
-## ANSI SQL 
+## ANSI SQL
+* https://www.oreilly.com/library/view/sql-in-a/9780596155322/ch04s01s01.html
 * https://modern-sql.com/blog/2017-06/whats-new-in-sql-2016
 * https://cs.ulb.ac.be/public/_media/teaching/infoh415/tempfeaturessql2011.pdf
 * https://www.oracle.com/technetwork/database/database-technologies/rdb/0307-sql1999-130211.pdf
