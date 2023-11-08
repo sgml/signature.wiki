@@ -56,6 +56,15 @@
 * tony barnes
 * mike pondsmith
 
+## Proverbs
+### Born Day
+
+Aug 11 Remix: https://en.wikipedia.org/wiki/August_11
+
+### Bitter Bars
+
+Thought I was a donut, you tried to glaze me
+
 ## Fractal
 
 * http://www.fractal.org/Fractalary/Fractalary.htm
