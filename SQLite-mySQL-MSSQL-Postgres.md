@@ -183,6 +183,7 @@ where uuid = 'fdfdfa-3r3434-sdfaf-334343'
 * https://www.percona.com/blog/2013/01/16/sphinx-search-performance-optimization-multi-threaded-search/
 
 ## MSSQL
+* https://learn.microsoft.com/en-us/sql/relational-databases/user-defined-functions/deterministic-and-nondeterministic-functions
 * https://www.sqlskills.com/blogs/erin/sql-server-maintenance-plans-and-parallelism-index-rebuild/
 * https://sqlperformance.com/2013/08/t-sql-queries/parallel-select-into
 * https://www.red-gate.com/simple-talk/sql/learn-sql-server/understanding-and-using-parallelism-in-sql-server/
