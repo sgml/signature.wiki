@@ -7,6 +7,9 @@
 * Bobby Womack: Understanding
 * Marvin Gaye: Here My Dear
 
+## Live Albums
+* MTV Unplugged: Summer Solstice
+
 ## Arts and Crafts
 * https://www.twinkl.com/resources/usa-resources/christian-education-usa/bible-stories-christian-education-usa
 * https://tinytruthsbible.com/crafts
