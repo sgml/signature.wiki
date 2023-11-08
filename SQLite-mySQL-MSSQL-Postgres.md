@@ -167,6 +167,7 @@ where uuid = 'fdfdfa-3r3434-sdfaf-334343'
 
 ### Internals
 * https://www.sqlite.org/inmemorydb.html
+* https://sqlite.org/deterministic.html
 
 ## MySQL
 * https://jugad2.blogspot.com/2014/03/database-to-json-in-python.html
