@@ -1432,6 +1432,10 @@ Hypertext Application Language (HAL)
 * http://stateless.co/hal_specification.html
 * https://www.slideshare.net/kiphampton/magpie-13369038
 
+## Simples Hype
+
+Turtles all the way down: https://arstechnica.com/information-technology/2023/04/developer-creates-self-healing-programs-that-fix-themselves-thanks-to-gpt-4/
+
 ## Simplest Authentication
 * SMS+OTP
 * htpasswd+bcrypt: https://httpd.apache.org/docs/2.4/misc/password_encryptions.html
