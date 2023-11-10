@@ -562,6 +562,9 @@ Canonical and alternate relationships for mobile and XML:
 ## Simplest Public Domain Content
 1. https://www.truepeoplesearch.com/removal/removalrecord?recordid=prn8u9082n6rrll09n92
 
+## Simplest Content Duplication
+1. example.com, example.org, example.edu, example.net
+
 ## Simplest Content Generation
 1. https://blog.feedspot.com/fantasy_football_rss_feeds/
 
@@ -738,7 +741,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.scribd.com/podcast-show/525932594/The-Skewer
 
 ## Simplest Syndication
-1. https://podnews.net/article/pubsubhubbub-for-podcasters
+1. 1. https://podnews.net/article/pubsubhubbub-for-podcasters
 
 ## Simplest Passive Income
 1. Hip Hop Trivia Generator
