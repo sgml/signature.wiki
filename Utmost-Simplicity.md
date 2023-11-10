@@ -222,6 +222,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Cartoon Generator
 1. https://scratch.mit.edu/search/projects?q=cartoon
+1. site:archive.org "public domain cartoons"
 
 ## Simplest Comic Strip Generator
 1. https://scratch.mit.edu/studios/25152735/
