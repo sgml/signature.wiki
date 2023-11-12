@@ -295,6 +295,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Non-Tech Blog
 1. http://www.omarwasow.com/
 
+## Simplest Niche Website
+1. https://www.time.gov/
+
 ## Simplest Cover Letter
 1. http://www.aaronsw.com/
 
