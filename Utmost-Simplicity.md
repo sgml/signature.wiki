@@ -1323,6 +1323,9 @@ h1,h2,h3,h4,h5,h6 {
 ## Simplest Custom Search with Advertising
 * www.kingjamesbibleonline.org/search-all.php?q=ashera
 
+## Simplest Custom Web Business
+* https://www.funeraltech.com/
+
 ## Simplest Advanced Search Forms
 * https://www.google.com/advanced_search
 * https://search.yahoo.com//web/advanced
