@@ -1019,6 +1019,7 @@ END {
 ## Simplest Folder Organizational Principle
 1. Card Catalog: https://www.loc.gov/rr/main/research/cardcat.html
 1. Taxonomy: https://www.army.mil/core/support/creating-content/wa/tags.html
+1. Ontology: https://www.wikidata.org/wiki/Q302817
 1. https://en.wikipedia.org/wiki/Library_catalog
 1. Principle of Arrangement: https://www.archives.gov/research/alic/reference/archives-resources/principles-of-arrangement.html
 
