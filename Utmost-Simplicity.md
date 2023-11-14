@@ -474,6 +474,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.macworld.com/article/218356/lamenting_the_end_of_igoogle.html
 1. http://googlesystem.blogspot.com/2012/07/igoogle-will-be-discontinued.html
 
+## Simplest Contingency Plan
+1. A subscription service should be backed up by an on-demand service if an outage occurs which blocks normal communications (CircleCI <=> Github Actions).
+
 ## Simplest Directory
 1. http://bbb.org/
 
