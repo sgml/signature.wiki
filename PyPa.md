@@ -381,6 +381,19 @@ Always catch exceptions when creating lists of dictionaries. If an exception hap
                 )
 </pre> 
 
+Use an enum class to store constants:
+
+<pre>
+class Day(IntEnum):
+    MONDAY = 0
+    TUESDAY = 1
+    WEDNESDAY = 2
+    THURSDAY = 3
+    FRIDAY = 4
+    SATURDAY = 5
+    SUNDAY = 6
+</pre>
+
 Run things locally to get stack traces that are obscured by the logging needle in a haystack problem. 
 
 Use Slack webhooks as a poor man's Persistent Logger
