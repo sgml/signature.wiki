@@ -1478,6 +1478,9 @@ Turtles all the way down: https://arstechnica.com/information-technology/2023/04
 ## Simplest Transport Specification
 * DNS: https://tools.ietf.org/html/rfc1034
 
+## Simplest Organized Confusion
+* https://aws.amazon.com/sns/sms-pricing/
+
 ## Simplest Complex Use Case Documentation
 * https://www.w3.org/TR/xmlschema-patterns/
 
