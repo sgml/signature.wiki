@@ -410,6 +410,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * https://www.usajobs.gov/Search/?l=Menlo%20Park%2C%20California&k=cybersecurity
 * https://www.usajobs.gov/Search/Results?k=machine%20ml&p=1
 * https://www.clearancejobs.com/jobs?remote=1&keywords=airflow
+* https://www.calcareers.ca.gov/CalHRPublic/Search/JobSearchResults.aspx#kw=telework&teltypeid=3
 
 ## Bootcamps
 * https://studywebdevelopment.com/best-coding-bootcamps.html
