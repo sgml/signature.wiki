@@ -455,7 +455,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://apps.dtic.mil/sti/pdfs/ADA581171.pdf
 
 ## Simplest Commodity Instruction Manual
-1. patio umbrella ext:pdf
+1. outdoor clockwise umbrella crank ext:pdf -cantilever
 
 ## Simplest Miseducation
 1. https://stackoverflow.com/questions/487258
