@@ -363,6 +363,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Sponsorship Income
 1. https://www.quirksmode.org/blog/
+1. https://front-end.social/@ppk/
 1. https://caniuse.com/feed/164
 
 ## Simplest Media Analysis
