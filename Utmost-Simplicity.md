@@ -586,7 +586,8 @@ Canonical and alternate relationships for mobile and XML:
 1. https://tiddlywiki.com/static/WebServer.html
 
 ## Simplest API Design
-1. move from http to queuing events with args
+1. https://svelte.dev/examples/event-modifiers
+1. Queuing events
 
 ## Simplest API Layout
 1. https://api-explorer.alfresco.com/api-explorer/
