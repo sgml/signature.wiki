@@ -132,6 +132,18 @@ Use try/catch/finally logic for code consistency, clarity and simplicity.
 
 Use DOM event handlers instead of components for form controls (no button components please)
 
+    <div id="previous-page" @click="changePage">
+
+    changePage(event) {
+      try {
+          console.log('event: ', event)
+          const bar = foo + (event.target.id == 'baz') ? 1 : -1
+      } catch (e) {
+          console.log(e)
+      } finally {
+          console.log(event)
+      }
+ 
 ## Testability
 
 Add IDs and template refs for all buttons that handle events for testability and use the name of the method which handles the event as the value of the ID for ease of use
