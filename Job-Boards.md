@@ -410,6 +410,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * https://www.usajobs.gov/Search/?l=Menlo%20Park%2C%20California&k=cybersecurity
 * https://www.usajobs.gov/Search/Results?k=machine%20ml&p=1
 * https://www.nuljobsnetwork.com/company/california-department-of-public-health-cdph-16715
+* https://www.nuljobsnetwork.com/jobs?latitude=38.5815700&longitude=-121.4944000&keywords=database
 * https://www.clearancejobs.com/jobs?remote=1&keywords=airflow
 * https://www.calcareers.ca.gov/CalHRPublic/Search/JobSearchResults.aspx#kw=telework&teltypeid=3
 
