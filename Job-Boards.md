@@ -7,6 +7,33 @@ Automate announcements related to changes in the dependencies of each project, e
 ### PROGRAMMER ANALYST I/II COMPREHENSIVE DUTIES:
 Gathers and analyzes information regarding customer systems and requirements and develops or modifies automated systems to fulfill these needs. Conducts feasibility studies and develops system, time, equipment and cost requirements. Using computer generated techniques, simulates hardware and software problems, tests and evaluates alternative solutions, and recommends and implements appropriate applications design. Develops program logic and processing steps; codes programs in varied languages. Plans and develops test data to validate new or modified programs; designs input and output forms and documents. Troubleshoots software problems as needed, for customers, other agencies and information systems personnel. Writes program documentation, customer procedures and instructions; assists customer departments and staff in implementing new or modified programs and applications; tracks and evaluates project and systems progress. Writes utility programs to support and validate adopted systems and programs. Confers with user department staff regarding assigned functional program areas. Maintains records and prepares periodic and special reports of work performed. Maintains current knowledge of technology and new computer customer applications. Contributes to the efficiency and effectiveness of the unit's service to its customers by offering suggestions and directing or participating as an active member of a work team. Uses standard office equipment in the course of the work; may drive a personal or County motor vehicle or be able to provide for appropriate transportation between various work sites, depending upon departments and/or projects assigned.
 
+### Project Manager
+
+The Technology Refresh Project Manager will ensure that no hardware or software shall reach technological end-of-life (EOL) and all IT hardware and software technical refreshment (tech refresh) projects must be complete and reach full operational capability (FOC) six (6) months before any hardware or /software reaches its technological EOL. This includes all network infrastructures, blade servers, routers, switches, operating systems, data base software, web software, and application software. 
+ 
+Responsibilities:
+
+    Owns the entire Technical Refresh process for hardware devices and software products.
+    Documents all hardware and software in operation and identify each items manufacturer's stated technological end of life date. The items documented must be consistent with the Asset inventory as reflected in the Asset Management Report.
+    Gathers technology-specific requirements that drive business justifications.
+    Owns conversations with technical subject matter experts (SMEs) to gather technical. information on a specific product (hardware and software).
+    Establishes vendor relationships and gathers information on different technologies through both product documentation and technical conversations.
+    Documents technology advantages by performing an Analysis of Alternatives (AoA) on the specific technology requirements.
+    Provides a recommendation based off pre-selected factors like price, capability, scalability, sustainment, knowledge ramp-up, and other criteria used in AoA.
+    Provides a written plan/schedule for all items to be technically refreshed twelve (12) months in advance of the completion requirement. The plan/schedule at a minimum will include a POA&M, critical path, labor, and dependencies. The plan/schedule must clearly identify all items that must be procured as GFE so the Government can execute any required procurement actions without delay to the technical refreshment.
+    Assists in providing the information needed to create a Purchase Agreement between ONR and the technology vendor.
+    Creates, tracks, and monitors the timeline on each identified technology to ensure Technical Refresh efforts are launched 18 months ahead of the end-of-life (EOL) date and completed no later than 6 months before the EOL date.
+    Tracks and monitors the implementation of each Technical Refresh effort to ensure it is completed no later than 6 months before the end-of-life (EOL) date.  
+
+Required Experience:
+
+    Bachelor’s degree from an accredited institution.
+    8 years of relevant experience 
+    Experience leading tech refresh efforts
+    Experience with Tech Refresh documentation such as Analysis of Alternatives (AoA), Statements of Work (SOW)
+    Ability to communicate verbally, and in written form at all levels of the program including client leadership.
+
+
 ### Backend
 Bachelor's degree in Engineering, Computer Science or related field or equivalent experience. Other relevant professional certifications welcomed.
 5+ years Python experience (v3, asyncio, Poetry)
@@ -232,6 +259,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * http://rss.indeed.com/rss?q=it&l=remote&sc=0kf%3Ajt%28parttime%29%3B
 
 ## 1099
+* https://www.nuljobsnetwork.com/e-tiag-jobs.html
 * https://losangeles.craigslist.org/search/montebello-ca/ggg?query=roadside
 * https://reno.craigslist.org/search/ggg?query=1099&is_paid=all
 * https://www.upwork.com/services/search?q=obituary
