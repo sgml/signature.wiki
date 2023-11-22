@@ -440,6 +440,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * https://www.nuljobsnetwork.com/company/california-department-of-public-health-cdph-16715
 * https://www.nuljobsnetwork.com/jobs?latitude=38.5815700&longitude=-121.4944000&keywords=database
 * https://www.clearancejobs.com/jobs?remote=1&keywords=airflow
+* https://www.clearancejobs.com/jobs?clearance=8&remote=1&keywords=postgresql&conceptID=4410353
 * https://www.calcareers.ca.gov/CalHRPublic/Search/JobSearchResults.aspx#kw=telework&teltypeid=3
 
 ## Bootcamps
