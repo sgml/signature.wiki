@@ -361,6 +361,8 @@
 
 >And the sons of the Elohim saw the daughters of the adam that they were good
 
+>nor [is it] for you to exchange them
+
 ## Humility
 
 >It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair
