@@ -19,6 +19,13 @@
 * Line up the outer screws to plate and screw the new light switches into the plate using long screws
 * Screw the plate into the wall
 
+## Patio Umbrella
+* Untie the knot with a pair of vice grips
+* Screw in the pulley for the rope
+* Unscrew the base for the rope
+* Loosen the rope
+* Screw in the base for the rope
+
 ## RAM
 * https://www.windowscentral.com/how-upgrade-ram-your-lenovo-ideapad-flex-14
 
