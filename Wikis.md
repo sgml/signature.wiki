@@ -25,6 +25,13 @@ https://www.mediawiki.org/wiki/Offline_content_generator/Architecture
 
 https://www.mediawiki.org/wiki/MediaWiki_architecture_document/text/revision_2
 
+### OAuth
+
+https://www.mediawiki.org/wiki/OAuth/Owner-only_consumers
+
+https://www.mediawiki.org/wiki/OAuth/For_Developers
+
+https://www.mediawiki.org/wiki/Extension:PluggableAuth
 
 ## TiddlyWiki
 https://tiddlywiki.com/static/Page%2520and%2520tiddler%2520layout%2520customisation.html
