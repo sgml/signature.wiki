@@ -4,6 +4,13 @@ WebHooks are HTTP POSTs bound to a URL which will fire a callback to respond to 
 
 Event Subscription via URL => Timestamp Change Event => HTTP POST callback => Synchronization 
 
+## Proxy Use Cases
+* [Bot Detection](https://auth0.com/docs/secure/attack-protection/bot-detection)
+
+* [Suspicious IP Throttling](https://auth0.com/docs/secure/attack-protection/suspicious-ip-throttling)
+
+* [Brute Force Protection](https://auth0.com/docs/secure/attack-protection/brute-force-protection)
+
 ## WebSub
 
 Publish the feed to superfeedr
