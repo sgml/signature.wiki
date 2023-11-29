@@ -221,6 +221,10 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Topic Map
 1. https://www.linkedin.com/pulse/topics/engineering-s166/
 
+## Simplest Cartoon
+1. Tire Man: https://commons.wikimedia.org/wiki/File:Tire_man_front_view_animation.png
+2. Stick Man: https://commons.wikimedia.org/wiki/File:Stickman_waving.gif
+
 ## Simplest Cartoon Generator
 1. https://scratch.mit.edu/search/projects?q=cartoon
 1. site:archive.org "public domain cartoons"
