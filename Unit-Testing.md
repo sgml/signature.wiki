@@ -4,6 +4,8 @@
 
 >The way end-to-end testing you need to turn the key and drive around the block.
 
+>Avoid adding tests which may return false positives or false negatives in the future. To do this, prefer tests based on numbers rather than complex boolean logic.
+
 Mockgen:
     var mock = 'window.name'.replace('.', '":{"').replace(/^/,'{"').replace(/$/,'":""}}')
 
