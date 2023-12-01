@@ -476,4 +476,5 @@ Jay Electronica - Act II: The Patents of Nobility
 2023. T-Pain - On Top of the Covers
 2023. Logic - College Park
 2023. Paul Wall & Terminology - Start, Finish, Repeat
+2023. Gucci Mane - Breath of Fresh Air
 </pre>
