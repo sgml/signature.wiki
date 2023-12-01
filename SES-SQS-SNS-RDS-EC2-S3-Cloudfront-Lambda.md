@@ -169,6 +169,7 @@
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/APITroubleshooting.html
 * https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/APITroubleshooting.html
 * https://aws.amazon.com/blogs/database/category/database/amazon-rds/rds-for-postgresql/
+* https://aws.amazon.com/blogs/aws/automatic-restore-testing-and-validation-is-now-available-in-aws-backup/
 
 ## EC2
 * https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
