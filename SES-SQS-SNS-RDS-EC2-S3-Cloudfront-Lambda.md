@@ -9,6 +9,7 @@
 
 ## Design Patterns
 * https://learn.microsoft.com/en-us/azure/architecture/patterns/
+* https://docs.aws.amazon.com/solutions/latest/constructs/welcome.html
 * https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-patterns.html
 * https://github.com/aws-samples/step-functions-workflows-collection/blob/main/saga-pattern-sam/template.yaml
 * https://docs.aws.amazon.com/whitepapers/latest/aws-serverless-data-analytics-pipeline/logical-architecture-of-modern-data-lake-centric-analytics-platforms.html
