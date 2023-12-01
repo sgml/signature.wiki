@@ -365,6 +365,8 @@
 
 ## Humility
 
+>Is it you who produced its tree, or are We the producer?
+
 >It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair
 
 >Because of rebellion, the LORD's people and the daily sacrifice were given over to it.
