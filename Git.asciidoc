@@ -6,6 +6,10 @@ https://gist.github.com/jedmao/5053440
 
 https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows
 
+## Security
+
+https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions
+
 ## Terminology
 
 https://git-scm.com/docs/gitglossary
