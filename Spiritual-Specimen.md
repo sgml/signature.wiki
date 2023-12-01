@@ -491,6 +491,10 @@
 
 >Tempted God in their heart by asking meat for their lust.
 
+>And the example of a bad word is like a bad tree, uprooted from the surface of the earth, not having any stability.
+
+>O Adam, shall I direct you to the tree of eternity and possession that will not deteriorate?
+
 >Do you play the prostitute after their abominations?
 
 >He was of the jinn and departed from the command of his Lord
