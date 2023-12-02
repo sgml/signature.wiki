@@ -1,4 +1,4 @@
-naomi achsah keturah kezia jael asherah alizia zulaikha
+naomi achsah keturah kezia jael asherah alizia zulaikha serah Sheerah
 
 blanche k bruce 
 p.b.s. pinchback
