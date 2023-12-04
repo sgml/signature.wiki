@@ -990,6 +990,8 @@ Script
 * https://dcpcsb.org
 * https://redhat.com
 * https://wwe.com/
+* https://builtin.com/
+* https://kidney.org
 * https://www.emmys.com/
 * https://www.goal.com/
 * https://www.acton.org/
@@ -1010,6 +1012,7 @@ Script
 * https://edx.org
 * https://ala.org
 * https://ed.gov 
+* https://osha.gov
 * https://aclu.org
 * https://atf.gov
 * https://www.f4wonline.com
