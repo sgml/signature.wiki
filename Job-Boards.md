@@ -124,6 +124,10 @@ You will recruit and retain best-in-class engineering talent to build a diverse 
 * Experience with natural language processing (NLP) and semantic technologies is a plus.
 
 
+## Thesaurus
+1. HTML/CSS/JavaScript -> Jamstack/Gatsby/Vercel
+2. AJAX/Promises/RIA -> apollo
+
 ## Manager of Data Engineering and Analytics
 * Airflow
 * fivetran
@@ -265,6 +269,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.upwork.com/services/search?q=obituary
 * https://www.freelancer.com/jobs/soap-api/
 * https://builtin.com/jobs/remote/dev-engineering?search=w3c
+* https://builtin.com/jobs/remote?search=apollo
 
 ## Stipends
 * https://www.dol.gov/agencies/whd/fact-sheets/32-minimum-wage-youth
