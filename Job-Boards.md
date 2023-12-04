@@ -127,6 +127,8 @@ You will recruit and retain best-in-class engineering talent to build a diverse 
 ## Thesaurus
 1. HTML/CSS/JavaScript -> Jamstack/Gatsby/Vercel
 2. AJAX/Promises/RIA -> apollo
+3. Postgres/Oracle/MySQL -> OLTP/SPARQL/SSIS
+
 
 ## Manager of Data Engineering and Analytics
 * Airflow
