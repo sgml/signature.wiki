@@ -519,6 +519,7 @@ setup(
 ## pytest
 * https://docs.pytest.org/en/7.1.x/example/simple.html
 * https://docs.pytest.org/en/7.1.x/how-to/assert.html
+* https://the-examples-book.com/programming-languages/python/pytest
 * https://github.com/pytest-dev/pytest/blob/master/testing/test_monkeypatch.py#L49
 * https://docs.pytest.org/en/5.4.3/monkeypatch.html?highlight=patch
 * http://docs.activestate.com/activepython/3.5/pkg/pytest/contents.html
