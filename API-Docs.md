@@ -13,8 +13,12 @@
 * https://github.com/octokit/core.js#readme
 * https://medium.com/@jpoehnelt/secrets-sync-github-action-d185963f4f3e
 
+# Shortcut
+* https://developer.shortcut.com/api/webhook/v1#Events
+* https://developer.shortcut.com/api/rest/v3
 
 # Slack
+* https://api.slack.com/interactivity/slash-commands#creating_commands
 * https://get.slack.help/hc/en-us/articles/202528808-Search-in-Slack-#use-search-modifiers
 * https://slack.com/blog/productivity/automate-tasks-in-slack-with-workflow-builder
 * https://api.slack.com/messaging/webhooks
