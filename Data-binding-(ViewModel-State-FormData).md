@@ -35,6 +35,19 @@ Combine that with <label> elements as proxies to hide/show on demand, and nested
         </div>
     </div>
 
+
+## Vue
+
+v-model is just syntax sugar for: `:value="modelValue" @input="modelValue = $event.target.value"`
+
+So:
+
+    <input :value="value" @input="value = $event.target.value">
+
+Equals:
+
+    <input v-model="value">
+
 ## React
 
 Sometimes we think about components as being “special cases” of other components. For example, we might say that a WelcomeDialog is a special case of Dialog.
