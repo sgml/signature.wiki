@@ -20,6 +20,15 @@ if a and b:
 if a + b == 2:
 </pre>
 
+### Raise if you do not get the type you expected
+
+Use `type` to verify assumptions; if they are not true, raise an exception:
+
+<pre>
+    if bool(type(meta) is dict) + bool(type(meta) is list) !== 1
+        raise Exception('Wrong')
+</pre>
+
 ### Raise `TypeError` or `ValueError` instead of a generic error
 
 Use `TypeError` or `ValueError` to make exceptions more specific, or define a custom Exception:
