@@ -601,6 +601,7 @@ setup(
 ## Patterns
 * https://google.github.io/styleguide/pyguide.html
 * https://www.tutorialspoint.com/python_design_patterns/index.htm
+* https://peps.python.org/pep-0484/
 * https://pymotw.com/2/abc/
 
 ## Parsers
