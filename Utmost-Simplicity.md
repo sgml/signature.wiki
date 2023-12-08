@@ -847,6 +847,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Meta Review
 1. https://ecommerce-platforms.com/articles/the-best-podcast-hosting-platforms
 
+## Simplest Meta Wiki
+1. https://meta.wikimedia.org/wiki/Category:Essays_related_to_MediaWiki
+
 ## Simplest Spec Review
 1. https://www6.ietf.org/iesg/appeal/otis-2013-05-30.txt
 
