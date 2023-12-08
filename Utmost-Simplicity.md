@@ -532,6 +532,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Radio 
 1. https://radiokingston.org/en/about
 
+## Simplest Mashup
+1. https://www.youtube.com/@konsolekingz
+
 ## Simplest History Lesson
 1. https://www.nytimes.com/1886/10/28/archives/indian-and-negro.html
 1. https://corpslakes.erdc.dren.mil/employees/ekip/pdfs/EKiP-Native%20Peoples.pdf
