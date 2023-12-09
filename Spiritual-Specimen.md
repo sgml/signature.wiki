@@ -497,6 +497,8 @@
 
 >And the example of a bad word is like a bad tree, uprooted from the surface of the earth, not having any stability.
 
+>We have bestowed upon you clothing to conceal your private parts and as adornment. But the clothing of righteousness - that is best.
+
 >O Adam, shall I direct you to the tree of eternity and possession that will not deteriorate?
 
 >Do you play the prostitute after their abominations?
