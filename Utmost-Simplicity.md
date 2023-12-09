@@ -1261,6 +1261,7 @@ Examples:
 * https://www.w3.org/TR/WCAG20-TECHS/C29.html
 
 ## Simplest HTML Markup
+* https://www.afroliciousmusic.com/
 * https://www.stanvote.com/past-results/11-03-2020-results.htm
 * https://periscopefilms.com/work.html
 * https://tonymarston.net/php-mysql/radicore-video-02.html
