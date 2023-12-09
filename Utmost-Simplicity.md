@@ -1068,11 +1068,13 @@ END {
 ## Simplest Business Toolkit
 >Backup unlimited PCs, Macs, iPhones, iPads and Android devices into a single account.
 
+## Simplest Business Elevator Pitch
+1. https://www.guidestar.org/profile/20-2914212
 1. https://smallbusiness.yahoo.com/advisor/business-tools
-1. https://github.com/liferay/yui3/commits/master
 
 ## Simplest Consulting Business
-1. https://zedshaw.com
+1. https://web.archive.org/web/20130101074558/http://zedshaw.com/#/start
+1. https://github.com/liferay/yui3/commits/master
 
 ## Simplest Dollar out of 15 cents
 1. https://rewards.bing.com/redeem/000800000064
