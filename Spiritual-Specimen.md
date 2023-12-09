@@ -653,6 +653,8 @@
 
 >guard your heart, glean from rich fields, and drink water from your own well
 
+>only accepts from the righteous
+
 >Walk, Stretch, Run. Feed yourself like you would your own children. Train every body part to be ready for whatever, whenever, wherever.
 
 >Chronic stress causes the muscles in the body to be in a more or less constant state of guardedness.
