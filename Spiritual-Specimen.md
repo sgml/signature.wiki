@@ -493,6 +493,8 @@
 
 >Tempted God in their heart by asking meat for their lust.
 
+>I will come to them from before them and from behind them and on their right and on their left, and You will not find most of them grateful
+
 >And the example of a bad word is like a bad tree, uprooted from the surface of the earth, not having any stability.
 
 >O Adam, shall I direct you to the tree of eternity and possession that will not deteriorate?
