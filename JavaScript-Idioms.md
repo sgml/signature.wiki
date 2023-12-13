@@ -120,7 +120,31 @@ function getArrayOfObjects(obj, objName) {
 
 ## Single Responsibility
 
-Use dedicated functions instead of mixing templates with logic via inline ternary statements
+Use dedicated functions instead of mixing templates with logic. Instead of this: 
+
+    <div>
+        <Foo />
+    <div :else>
+        <Bar />
+    </div>
+
+Do this:
+
+    <component :is="dyn">
+
+    <script>
+    import Foo
+    import Bar
+
+    function dyn(){
+        if(a) {
+           return 'foo'
+        } else {
+           return 'bar'
+        }
+    }
+            
+Use simple if/else logic instead of inline ternary statements
 
 ## Simple Logic
 
