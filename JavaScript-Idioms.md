@@ -152,6 +152,8 @@ Avoid ternary statements ?: as well as inline conditional expressions using `
 
 Use try/catch/finally logic for code consistency, clarity and simplicity.
 
+Use screenreader only classes to hide unconditional HTML for debugging purposes
+
 ## Simple Traceability 
 
 Use DOM event handlers instead of components for form controls (no button components please)
