@@ -195,3 +195,5 @@ Tailwind: https://codepen.io/topic/tailwind/picks
 
 References
 [Vue Template Refs](https://vuejs.org/guide/essentials/template-refs.html#function-refs)
+
+[Vue Dynamic Async Components](https://v2.vuejs.org/v2/guide/components-dynamic-async.html)
