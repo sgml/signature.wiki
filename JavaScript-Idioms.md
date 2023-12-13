@@ -144,7 +144,40 @@ Do this:
         }
     }
             
-Use simple if/else logic instead of inline ternary statements
+Use `let` and simple if/else logic instead of `const` and inline ternary statements
+
+      let foo = null
+      let bar = null
+      let baz = null
+
+      try {
+          if(locale === 'en'){
+              foo = 'Arabic'
+              bar = 'Phonetic'
+              baz = 'Egyptian'
+          } else {
+              foo = 'Latin'
+              bar = 'Etruscan'
+              baz = 'Raetic'
+          }
+      } catch(e) {
+          console.log('Error assigning value: ', e)
+      }
+          
+      const summary = [
+        {
+          key: 'book',
+          value: foo
+        },
+        {
+          key: 'scroll',
+          value: bar
+        },
+        {
+          key: 'stone tablet',
+          value: baz
+        }
+      ]
 
 ## Simple Logic
 
