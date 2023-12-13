@@ -146,6 +146,7 @@ Do this:
             
 Use `let` and simple if/else logic instead of `const` and inline ternary statements
 
+      const locale = 'en'
       let foo = null
       let bar = null
       let baz = null
@@ -162,6 +163,10 @@ Use `let` and simple if/else logic instead of `const` and inline ternary stateme
           }
       } catch(e) {
           console.log('Error assigning value: ', e)
+      } finally {
+          console.log('foo: ', foo)
+          console.log('bar: ', bar)
+          console.log('baz: ', baz)
       }
           
       const summary = [
