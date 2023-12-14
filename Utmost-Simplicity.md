@@ -1367,6 +1367,7 @@ h1,h2,h3,h4,h5,h6 {
 * https://www.startpage.com/en/advanced-search.html
 
 ## Simplest Help Pages
+* https://firefox-source-docs.mozilla.org/devtools-user/network_monitor/request_list/#filtering-by-properties
 * https://en.wikipedia.org/wiki/Wikipedia:Advanced_source_searching
 * https://www.reddit.com/wiki/search
 * http://help.bing.microsoft.com/#apex/18/en-us/10002/0
