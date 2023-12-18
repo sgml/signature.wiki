@@ -45,6 +45,47 @@
 
     <button on:click={increment} on:click={track}>Click me!</button>
 
+# Sleep
+
+    var foo = {};
+
+    function main()
+    {
+      'use strict';
+
+      /* Initialize global state */
+      foo.bar = foo.bar || 0;
+
+      /* Initialize timer */
+      foo.bop = setInterval(foo.baz, 1000);
+    }
+
+    sleep =
+      function(timer)
+      {
+        'use strict';
+        clearInterval(timer);
+        timer = setTimeout(function(){main()}, 5000);
+      };
+
+    foo.baz =
+      function()
+      {
+        'use strict';
+
+        /* Update state */
+        foo.bar = Number(foo.bar + 1) || 0;
+
+        /* Log state */
+        console.log(foo.bar);
+
+        /* Check state and stop at 10 */
+        (foo.bar === 5) && sleep(foo.bop);
+        (foo.bar === 10) && clearInterval(foo.bop);
+      };
+
+    main();
+
 # Prototypal Inheritance
 
     Foo = function(message){
