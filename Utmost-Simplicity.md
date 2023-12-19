@@ -316,6 +316,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. http://noahstokes.com/hot-as-the-sun.php
 
 ## Simplest Tech Stack
+1. SQLiteManager
 1. https://builtwith.com/?https://doorlocksdirect.com/blog/
 1. Store the data URI in a documentFragment, then wrap it in a function
 
