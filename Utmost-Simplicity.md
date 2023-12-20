@@ -1757,6 +1757,10 @@ https://www.sqlite.org/requirements.html
 
 https://sqlite.org/fts5.html
 
+# Extensions
+
+https://sqlite.org/src/file/ext/misc/
+
 # Spreadsheet-style programming
 
 https://en.wikipedia.org/wiki/Datalog
