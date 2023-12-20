@@ -238,6 +238,10 @@ Circular import of a file(logging.py) or directory(logging/__init.py) named logg
 
 libffi is not installed. Run apt-cache search libffi | grep dev, then install one of the packages
 
+>Invalid principal in policy: "SERVICE":"states.#{AWS::Region}.amazonaws.com"
+
+The variable is not being interpreted; use a different syntax; search for examples on Github
+
 >Serverless plugin "serverless-python-requirements" not found
 
 Install the plugin:
