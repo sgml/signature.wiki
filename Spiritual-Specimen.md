@@ -341,6 +341,8 @@
 
 >He who has done an atom's weight of good will receive his rewards, and he who has done an atom's weight of evil will receive his punishments.
 
+>But let your ‘Yes’ be ‘Yes,’ and your ‘No,’ ‘No.’ For whatever is more than these is from the evil one.
+
 >the outcome of patience is ease and reward
 
 >a soft tongue breaks the bone
