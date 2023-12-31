@@ -166,6 +166,7 @@
 * https://serverless.com/plugins/serverless-pseudo-parameters/
 
 ## RDS
+* https://aws.amazon.com/blogs/security/improve-security-of-amazon-rds-master-database-credentials-using-secrets-manager/
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/APITroubleshooting.html
 * https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/APITroubleshooting.html
 * https://aws.amazon.com/blogs/database/category/database/amazon-rds/rds-for-postgresql/
