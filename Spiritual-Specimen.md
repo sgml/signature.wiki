@@ -676,3 +676,5 @@
 >But if I tear down something and then build it again, I prove that I was wrong at first.
 
 >Exercise to feel confident and prevent disease. Your desk job is destroying your body and ruining your health.
+
+>Or those eighteen upon whom the tower of Shilokha fell and killed them; do you think that they were sinners more so than all the children of men
