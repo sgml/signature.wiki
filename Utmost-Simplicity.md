@@ -764,6 +764,10 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest XML Standard
 1. https://indieweb.org/OPML
 
+## Simplest Unstructured Text Standard
+1. https://pe.usps.com/text/pub28/
+1. https://pe.usps.com/cpim/ftp/pubs/pub28/pub28.pdf
+
 ## Simplest XML Sitemap Content
 1. https://apnews.com/sitemap/sitemap_index.xml
 
