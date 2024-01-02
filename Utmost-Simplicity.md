@@ -1969,10 +1969,16 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * https://www.loc.gov/internships-and-fellowships/?fa=subject_compensation:paid
 
 # Simplest Nutrition
-* tuna beans bananas pineapples honey oatmeal yogurt spinach oranges red peppers tea pbj carrots seeds kombuncha misosoup darkchocolate curry
+* tuna beans bananas pineapples honey oatmeal yogurt spinach tomatoes oranges red peppers tea pbj carrots seeds kombuncha misosoup darkchocolate curry
 
 # Simplest Hair Care
 1. shea butter/honey + olive oil
+
+Simplest Trimming
+* Separate the wheat from the chaff
+
+Simplest Knotting
+* Take three cords, wrap the left around the middle, then the right around the middle; repeat until done
 
 # Simplest Data Modeling Standard
 1. https://inria.hal.science/hal-03282774/document
