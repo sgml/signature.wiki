@@ -767,6 +767,8 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Unstructured Text Standard
 1. https://pe.usps.com/text/pub28/
 1. https://pe.usps.com/cpim/ftp/pubs/pub28/pub28.pdf
+1. https://public.dhe.ibm.com/software/globalization/icu/3.6/icu-3_6-userguide.pdf
+
 
 ## Simplest XML Sitemap Content
 1. https://apnews.com/sitemap/sitemap_index.xml
