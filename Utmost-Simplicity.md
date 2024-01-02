@@ -550,7 +550,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.indybay.org/
 
 ## Simplest Fluid Design
-1. https://buefy.org/documentation/tabs#dynamic
+1. https://news.ycombinator.com/
+1. https://bulma.io/documentation/layout/tiles/
 
 ## Simplest Law Wiki
 1. https://itlaw.wikia.org/wiki/DMCA_Safe_Harbors
