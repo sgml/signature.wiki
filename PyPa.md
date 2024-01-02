@@ -2,7 +2,7 @@
 
 ### Pattern Matching
 
-Use RegExp for strings and JSONPath(https://pypi.org/project/jsonpath/) for everything else to avoid complex if/else/elif or case logic
+Use RegExp for strings and JSONPath(https://pypi.org/project/jsonpath/) and JSONPointer (https://pypi.org/project/jsonpointer/) for everything else to avoid complex if/else/elif or case logic
 
 ### Install pip-audit
 
