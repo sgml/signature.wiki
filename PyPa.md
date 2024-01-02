@@ -1,5 +1,9 @@
 ## Idioms
 
+### Pattern Matching
+
+Use RegExp for strings and JSONPath(https://pypi.org/project/jsonpath/) for everything else to avoid complex if/else/elif or case logic
+
 ### Install pip-audit
 
 Add `pip-audit` to your requirements.txt and run it as part of the CI build to find vulnerabilities in installed modules
