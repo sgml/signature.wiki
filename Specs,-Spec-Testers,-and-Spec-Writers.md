@@ -73,8 +73,9 @@
 * Data URIs: https://datatracker.ietf.org/doc/html/rfc2397
 * CSS: https://www.w3.org/Style/CSS/Disclosures.en.html
 * text/css: https://www.rfc-editor.org/rfc/rfc2318.html
-* HTTP 1.1: http://webconcepts.info/concepts/http-status-code/
-* WEBDAV: http://webconcepts.info/concepts/http-method/
+* HTTP 1.1 Status Codes: http://webconcepts.info/concepts/http-status-code/
+* HTTP Request Methods: http://webconcepts.info/concepts/http-method/
+* WEBDAV Sync: https://datatracker.ietf.org/doc/html/rfc6578
 * HTTP APIs: https://www.rfc-editor.org/info/rfc9457
 * Protocols: https://www.rfc-editor.org/info/rfc9205
 * URIs: https://www.rfc-editor.org/info/rfc8820
