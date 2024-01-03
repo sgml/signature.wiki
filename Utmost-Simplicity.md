@@ -1800,7 +1800,7 @@ https://www.quora.com/Why-did-jQuery-win
 
 # Backend Architecture
 
-Github everything, all unauthenticated; all public
+Postgres, cron, Github everything, all unauthenticated; all public
 
 # Middleware
 
