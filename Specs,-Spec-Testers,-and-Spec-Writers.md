@@ -75,6 +75,7 @@
 * text/css: https://www.rfc-editor.org/rfc/rfc2318.html
 * HTTP 1.1: http://webconcepts.info/concepts/http-status-code/
 * WEBDAV: http://webconcepts.info/concepts/http-method/
+* HTTP APIs: https://www.rfc-editor.org/info/rfc9457
 * Protocols: https://www.rfc-editor.org/info/rfc9205
 * URIs: https://www.rfc-editor.org/info/rfc8820
 * Terminology: https://www.rfc-editor.org/info/rfc8499
