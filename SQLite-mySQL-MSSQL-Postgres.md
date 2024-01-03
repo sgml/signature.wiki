@@ -62,6 +62,7 @@
 * https://www.tutorialspoint.com/sqlalchemy/sqlalchemy_dialects.htm
 
 ## Postgres
+* https://github.com/citusdata/pg_cron
 * https://github.com/search?q=%22func.jsonb_set%22&type=code
 * https://www.postgresql.org/docs/current/information-schema.html
 * https://www.postgresql.org/docs/9.1/sql-update.html
