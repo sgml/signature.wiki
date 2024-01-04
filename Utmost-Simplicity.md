@@ -373,6 +373,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Bug Bounty
 1. https://trends.builtwith.com/websitelist/Angular-JS
 
+## Simplest Bug Fix for Slowness
+1. https://www.citusdata.com/blog/2016/03/30/five-ways-to-paginate/
+
 ## Simplest Sponsorship Income
 1. https://www.quirksmode.org/blog/
 1. https://front-end.social/@ppk/
