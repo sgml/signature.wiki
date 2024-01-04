@@ -8,6 +8,24 @@ function foo(a,b,c) { return a + b + c > 3 } // instead of a && b && c
 
 ## Names
 
+Use generic schema.org names for JSON keys (Context, ID, Type):
+
+    {
+    "@context": {
+            "name": "http://xmlns.com/foaf/0.1/name",
+            "homepage": {
+                "@id": "http://xmlns.com/foaf/0.1/workplaceHomepage",
+                "@type": "@id"
+            },
+            "Person": "http://xmlns.com/foaf/0.1/Person"
+        },
+        "@id": "https://www.linkeddatatools.com/johndoe",
+        "@type": "Person",
+        "name": "John Doe",
+        "homepage": "https://www.linkeddatatools.com/"
+    }
+
+
 Use VBScript Naming Conventions:
 ```
 Begin each separate word in a name with a capital letter, as in FindLastRecord and RedrawMyForm.
