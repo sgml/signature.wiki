@@ -4,6 +4,10 @@
 
 Use RegExp for strings and JSONPath(https://pypi.org/project/jsonpath/) and JSONPointer (https://pypi.org/project/jsonpointer/) for everything else to avoid complex if/else/elif or case logic
 
+### Type Checking
+
+Use multiple dispatch(https://pypi.org/project/multipledispatch/) instead of if/else/elif or case logic to handle method calls which need to handle both structured and unstructured data
+
 ### Install pip-audit
 
 Add `pip-audit` to your requirements.txt and run it as part of the CI build to find vulnerabilities in installed modules
