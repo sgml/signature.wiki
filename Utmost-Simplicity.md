@@ -1550,6 +1550,8 @@ Turtles all the way down: https://arstechnica.com/information-technology/2023/04
 * https://fadeawayworld.net/nba-2k
 * https://www.opencourt-basketball.org/feed/
 * https://sport-net.org/feed/
+* https://www.comingsoon.net/wrestling
+
 
 ## Simplest News Site
 1. https://www.ctvnews.ca
