@@ -4,6 +4,10 @@
 
 Use RegExp for strings and JSONPath(https://pypi.org/project/jsonpath/) and JSONPointer (https://pypi.org/project/jsonpointer/) for everything else to avoid complex if/else/elif or case logic
 
+### Boxing
+
+Use autoboxing via the box module(https://pypi.org/project/python-box/) to normalize access to nested key/value pairs
+
 ### Type Checking
 
 Use multiple dispatch(https://pypi.org/project/multipledispatch/) instead of if/else/elif or case logic to handle method calls which need to handle both structured and unstructured data
@@ -644,6 +648,9 @@ SymbolTable is a subclass of dict and a subtype of Dict[str, List[Node]].
 
 ## return values
 * https://bugs.python.org/issue30220
+
+## internal boxing and unboxing
+* https://mail.python.org/pipermail/python-dev/2015-March/138669.html
 
 ## switch/case method dispatch table
 * python.org/dev/peps/pep-3103/
