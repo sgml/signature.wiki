@@ -1495,9 +1495,11 @@ Hypertext Application Language (HAL)
 * http://stateless.co/hal_specification.html
 * https://www.slideshare.net/kiphampton/magpie-13369038
 
-## Simples Hype
 
-Turtles all the way down: https://arstechnica.com/information-technology/2023/04/developer-creates-self-healing-programs-that-fix-themselves-thanks-to-gpt-4/
+## Simplest Self-Deprecating Hype
+
+* Turtles all the way down: https://arstechnica.com/information-technology/2023/04/developer-creates-self-healing-programs-that-fix-themselves-thanks-to-gpt-4/
+* Wikis all the way down: https://en.wikipedia.org/wiki/Category:Free_wiki_software
 
 ## Simplest Authentication
 * SMS+OTP
