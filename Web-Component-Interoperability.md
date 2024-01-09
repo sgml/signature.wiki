@@ -128,7 +128,6 @@ Conversely, if you want a value like false, true, null, or undefined to appear i
 
 ## Progressively Enhanced Web Component
 ### HTML
-<pre>
     <multistep-form>
 
 	<form action="https://postman-echo.com/post" method="post">
@@ -208,7 +207,6 @@ Conversely, if you want a value like false, true, null, or undefined to appear i
 	
 	</form>
     </multistep-form>
-</pre>
 
 ### CSS
 <pre>
