@@ -126,6 +126,168 @@ Conversely, if you want a value like false, true, null, or undefined to appear i
 ## React
 >So if you're a new React developer who wants to do something out of the ordinary like, oh, I don't know, handle errors, then you'll need to learn this big old class-based API that you'll probably never see again in your life.
 
+## Progressively Enhanced Web Component
+### HTML
+<pre>
+    <multistep-form>
+
+	<form action="https://postman-echo.com/post" method="post">
+		
+	<fieldset>
+		<legend>Your Info</legend>
+		<p>
+		<label for="firstname">
+			First Name: 
+		</label>
+		<input type="text" id="firstname" name="firstname">
+		</p>
+		<p>
+		<label for="lastname">
+			Last Name: 
+		</label>
+		<input type="text" id="lastname" name="lastname">
+		</p>
+		<p>
+		<label for="email">
+			Email: 
+		</label>
+		<input type="email" id="email" name="email">
+		</p>
+	</fieldset>
+
+	<fieldset>
+		<legend>Payment Info</legend>
+		<p>
+		<label for="ccnumber">
+			Credit Card Number: 
+		</label>
+		<input type="text" id="ccnumber" name="ccnumber">
+		</p>
+		<p>
+		<label for="ccv">
+			CCV: 
+		</label>
+		<input type="text" id="ccv" name="ccv">
+		</p>
+		<p>
+		<label for="expdate">
+			Expiration Date: 
+		</label>
+		<input type="text" id="expdate" name="expdate">
+		</p>
+	</fieldset>
+
+	<fieldset>
+		<legend>Shipping Info</legend>
+		<p>
+		<label for="street">
+			Street: 
+		</label>
+		<input type="text" id="street" name="street">
+		</p>
+		<p>
+		<label for="City">
+			City: 
+		</label>
+		<input type="text" id="city" name="city">
+		</p>
+		<p>
+		<label for="state">
+			State: 
+		</label>
+		<input type="text" id="state" name="state">
+		</p>
+		<p>
+		<label for="postalcode">
+			Postal Code: 
+		</label>
+		<input type="text" id="postalcode" name="postalcode">
+		</p>
+		<input type="submit">
+	</fieldset>
+	
+	</form>
+    </multistep-form>
+</pre>
+
+### CSS
+<pre>
+label {
+	display: inline-block;
+	width: 140px;
+}
+</pre>
+
+### JavaScript
+<pre>
+class MultistepForm extends HTMLElement {
+
+	constructor() {
+
+		super();
+
+		const shadow = this.attachShadow({mode:'open'});
+
+		this.totalSets = this.querySelectorAll('fieldset').length;
+		this.current = 0;
+		
+		const wrapper = document.createElement('div');
+
+		wrapper.innerHTML = `
+		<slot></slot>
+		<p>
+		<button id="prevButton">Previous</button> 
+		Step <span id="currentSetNum">1</span> of <span id="totalPictures">${this.totalSets}</span>
+		<button id="nextButton">Next</button> 
+		</p>
+		`;
+
+		this.$nextButton = wrapper.querySelector('#nextButton');
+		this.$prevButton = wrapper.querySelector('#prevButton');
+	
+		this.$currentSetNum = wrapper.querySelector('#currentSetNum');
+
+		shadow.appendChild(wrapper);
+
+	}
+	
+	connectedCallback() {
+		this.$nextButton.addEventListener('click', e => this.nextSet(e));
+		this.$prevButton.addEventListener('click', e => this.prevSet(e));
+		this.$sets = this.querySelectorAll('fieldset');
+
+		this.$sets.forEach(s => {
+			s.style.display='none';
+		});
+
+		this.updateDisplay();
+	}
+
+	nextSet() {
+		if(this.current+1 == this.totalSets) return; 
+		this.current++;
+		this.updateDisplay();
+	}
+
+	prevSet() {
+		if(this.current == 0) return; 
+		this.current--;
+		this.updateDisplay();
+	}
+
+	updateDisplay() {
+		this.$sets.forEach((s, x) => {
+			if(x === this.current) this.$sets[x].style.display = 'block';
+			else this.$sets[x].style.display = 'none';
+		});
+		this.$currentSetNum.innerText = this.current+1;
+	}
+
+}
+
+customElements.define('multistep-form', MultistepForm);
+</pre>
+
 ## REFERENCES
 * http://jeffcarp.github.io/frontend-hyperpolyglot/
 * https://apache.github.io/royale-docs/create-an-application/migrate-an-existing-app/migrate-from-flex.html
