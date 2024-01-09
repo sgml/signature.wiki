@@ -69,6 +69,7 @@
 * https://www.postgresql.org/docs/12/server-start.html
 * https://www.postgresql.org/about/news/postgresql-14-released-2318/
 * https://www.postgresql.org/docs/current/auth-password.html
+* https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Appendix.PostgreSQL.CommonDBATasks.Roles.html
 * https://www.postgresonline.com/journal/archives/223-Sweat-the-small-stuff,-it-really-matters.html
 * https://github.com/dbcli/pgcli/blob/master/tests/test_sqlcompletion.py
 * https://rietta.com/blog/postgresql-currency-types/
