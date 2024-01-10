@@ -33,6 +33,10 @@ Finally, insert a background-image rule for the body element at the end of the s
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Content_negotiation/List_of_default_Accept_values
 * https://www.quora.com/What-are-the-pros-and-cons-of-media-queries-vs-http-user-agent?share=1
 
+## Videos
+* https://www.youtube.com/watch?v=C0c_HYBq2EM
+* https://www.youtube.com/watch?v=ue-Z_HxS3cc
+
 ## References
 * https://dxr.mozilla.org/mozilla-release/source/layout/style/res/html.css
 * https://svn.webkit.org/repository/webkit/trunk/Source/WebCore/css/html.css
