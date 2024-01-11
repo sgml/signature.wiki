@@ -17,6 +17,7 @@
 
 ## Taxonomy / SDLC Modeling
 * https://www.w3.org/TR/wai-aria/img/rdf_model
+* https://www.w3.org/TR/xhtml-rdfa/
 * https://www.ietf.org/slides/slides-edu-document-lifecycle-02.pdf
 
 ## Requirements / User Stories
