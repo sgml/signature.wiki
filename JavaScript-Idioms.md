@@ -1,8 +1,10 @@
 ## Overuse
 
-Use CSS for deterministic UI
+Use CSS for creating deterministic UI
+
 Use URLs for tracking history
-Use HTML for metadata
+
+Use HTML for storing metadata
 
 ## Patterns
 
