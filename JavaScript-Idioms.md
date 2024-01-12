@@ -1,3 +1,9 @@
+## Overuse
+
+Use CSS for deterministic UI
+Use URLs for tracking history
+Use HTML for metadata
+
 ## Patterns
 
 try { set loading boolean to true, fetch data, set state } 
