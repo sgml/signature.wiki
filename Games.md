@@ -1645,6 +1645,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 ## PSOne
 * Pac-Man World
 * Strider 2
+* Torneko: The Last Hope
 * Disney Kitchen
 * Silent Bomber
 * Bomberman Land
@@ -1720,7 +1721,6 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Kirby's Dream Land 3
 * Illusion of Gaia
 * Marvel Super Heroes in War of the Gems
-* Torneko: The Last Hope
 
 ## Genesis
 * Liberty or Death
@@ -1747,6 +1747,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 
 ## GBA
 * Justice League Heroes: The Flash ( UPC: 788687400237 )
+* Bruce Lee: Return of the Legend
 * Jackie Chan Adventures ( UPC: 047875802773 )
 * Super Dodge Ball Advance
 * FirePro Wrestling
