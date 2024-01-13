@@ -663,8 +663,8 @@ Canonical and alternate relationships for mobile and XML:
 1. https://www.joincake.com/blog/how-to-write-an-obituary/
 1. https://www.codeproject.com/Articles/80314/How-to-Connect-to-a-SiteMinder-Protected-Resource
 1. https://www.blackdoctor.org
-1. https://csnews.com/
-1. https://gamefly.com/
+1. https://www.csnews.com/
+1. https://www.gamefly.com/
 1. https://www.howjavascriptworks.com/
 
 ## Simplest Patent
