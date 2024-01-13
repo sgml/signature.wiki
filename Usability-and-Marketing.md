@@ -6,7 +6,7 @@ Use builtwith to see what the top site uses for speed and SEO
 
 Use multipage questionnaires instead of a contact us page
 
-Use a modal widget instead of an image gallery
+Use a hide/show toggle and a table instead of a modal and a set of divs for an image gallery
 
 Use an accordion based FAQ instead of an about us page
 
