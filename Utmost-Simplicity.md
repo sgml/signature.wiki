@@ -856,6 +856,10 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Requirements Redesign
 1. RSS 3.0: https://communitywiki.org/wiki/RSS_3.0
 
+## Simplest Requirements Refactoring
+1. https://www.npmjs.com/package/json-templates
+
+
 ## Simplest Meta Specification
 1. https://datatracker.ietf.org/doc/html/rfc3552
 
