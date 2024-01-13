@@ -2010,6 +2010,7 @@ Simplest Knotting
 * Verifying restaurant details such as phone numbers or hours of operation
 * Editing and transcribing audio content
 * Translating content from one language to another
+* Fix bugs in your JavaScript, HTML, CSS
 
 # Simplest Transcription Site
 * https://lyrics.az/
