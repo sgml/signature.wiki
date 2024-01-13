@@ -1011,6 +1011,7 @@ Script
 * https://cartalk.com/
 * https://edx.org
 * https://ala.org
+* https://www.dol.gov
 * https://ed.gov 
 * https://osha.gov
 * https://aclu.org
