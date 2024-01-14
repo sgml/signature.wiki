@@ -1,4 +1,4 @@
-## Usings Dynamic Lists to create Static Lists
+## Using Dynamic Lists to create Static Lists
 * Create a Workflow
 * Use a Dynamic List
 * Filter by the First Letter of the First Name
@@ -42,3 +42,5 @@ To set the marketing contact status in bulk, create a workflow and do the follow
 * [Workflows FAQ](https://knowledge.hubspot.com/workflows/workflows-faq)
 * [List Criteria](https://knowledge.hubspot.com/lists/determine-your-list-criteria)
 * [Sakari Status Codes](https://support.sakari.io/hc/en-us/articles/360038858932-Message-Status-Types-and-Error-Codes)
+* [API Catalog](https://api.hubspot.com/api-catalog-public/v1/apis)
+* [Hubspot OpenAPI Specifications](https://community.hubspot.com/t5/APIs-Integrations/OPEN-API-Specification-URL-is-fix-with-pattern-or-not/m-p/589537#M51416)
