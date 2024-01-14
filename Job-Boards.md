@@ -199,6 +199,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.fiverr.com/search/gigs?query=restoration
 * https://www.fiverr.com/search/gigs?query=swagger
 * https://www.fiverr.com/search/gigs?query=encryptpdf
+* https://www.freelancer.com/jobs/?keyword=terraform
 * https://www.freelancer.com/jobs/?keyword=rss
 * https://www.freelancer.com/jobs/?keyword=sql
 * https://www.freelancer.com/jobs/?keyword=highcharts
