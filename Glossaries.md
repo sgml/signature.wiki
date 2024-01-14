@@ -114,6 +114,13 @@
 * https://www.edmunds.com/glossary/
 
 
+## Marketing:
+* https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2017/07/XMI_EconomicsOfNetPromoterScore-2017.pdf
+* https://www.qualtrics.com/m/assets/wp-content/uploads/2018/08/AI-in-MR-Final.pdf
+* https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2018/05/XMI_MakingAICustomerCentric.pdf?ty=mktocd-thank-you
+* https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2021/03/XMInstitute_Worksheet_PersonaTemplate.pdf?ty=mktocd-thank-you
+* https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2023/05/XM-Masters-Handbook-v2.1.pdf
+
 ## Algorithms
 * https://www.searchenginejournal.com/seo-101/seo-glossary-terms-definitions/
 * https://morningscore.io/seo-glossary/
