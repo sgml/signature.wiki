@@ -598,6 +598,8 @@
 
 >Satan threatens you with poverty and orders you to immorality
 
+>The one overcoming will inherit all things, and I will be his God, and he will be My son.
+
 >Patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous.
 
 >We seized them with poverty and hardship that perhaps they might humble themselves
