@@ -678,3 +678,9 @@
 >Exercise to feel confident and prevent disease. Your desk job is destroying your body and ruining your health.
 
 >Or those eighteen upon whom the tower of Shilokha fell and killed them; do you think that they were sinners more so than all the children of men
+
+>I beat my body and bring it into submission
+
+>Obedience is better than sacrifice, and submission is better than offering 
+
+>be still, to thee shall be his submission, and thou shalt rule over him.
