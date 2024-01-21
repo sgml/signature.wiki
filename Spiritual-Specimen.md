@@ -497,6 +497,8 @@
 
 >I will come to them from before them and from behind them and on their right and on their left, and You will not find most of them grateful
 
+>And none rejects Our signs except everyone treacherous and ungrateful.
+
 >And the example of a bad word is like a bad tree, uprooted from the surface of the earth, not having any stability.
 
 >We have bestowed upon you clothing to conceal your private parts and as adornment. But the clothing of righteousness - that is best.
