@@ -688,3 +688,5 @@
 >judge concerning that over which they dispute among themselves and then find within themselves no discomfort from what you have judged and submit in submission.
 
 >Indeed kings - when they enter a city, they ruin it and render the honored of its people humbled
+
+>Satan has made their deeds pleasing to them and averted them from [His] way
