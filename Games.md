@@ -38,7 +38,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * https://www.gamestop.com/video-games?pmax=10.00&pmin=0.00&prefn1=lifecycleStatus&prefv1=Shop%20Clearance&view=new&tileView=list&hybrid=true
 
 ## PC
-
+* A Plague Tale: Requiem
 * Sekiro: Shadows Die Twice
 * Path of Neo (https://www.ebay.com/sch/i.html?_nkw=path+of+neo&rt=nc&Platform=PC)
 * Deus Ex: Human Revolution
@@ -317,6 +317,11 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 ### Physical
 * disney illusion island
+* bayonetta 3
+* live a live 
+* xenoblade chronicles 3
+* Mario Strikers
+* Fire Emblem Warriors
 * kirby's return to dream land deluxe
 * Super Monkey Ball: Banana Mania
 * Mighty Switch Force! Collection
