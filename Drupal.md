@@ -74,6 +74,7 @@
 * https://www.acquia.com/blog/acquia-extends-commercial-support-drupal-7-until-2025
 * https://support-acquia.force.com/s/article/360034121053-Drupal-7-x-Extended-Support
 * https://events.drupal.org/global2020/sessions/d7-d8-end-life%E2%80%94what-does-it-mean-what-are-my-options
+* https://www.drupal.org/community-initiatives/drupal-7-soft-landing-initiative/understanding-your-options-as-a-drupal-7-site-owner
 
 ### Blog
 * https://www.drupal.org/about/core/blog
