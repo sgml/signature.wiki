@@ -169,6 +169,10 @@ Radeon RX 5300 +upc +ebay
 
 * UPCs: 
 
+Radeon RX 6400 +upc +ebay
+
+* UPCs: 4713436174110
+
 ### Developer Docs
 
 https://hwdocs.webs.com/ps2
