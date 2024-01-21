@@ -684,3 +684,5 @@
 >Obedience is better than sacrifice, and submission is better than offering 
 
 >be still, to thee shall be his submission, and thou shalt rule over him.
+
+>judge concerning that over which they dispute among themselves and then find within themselves no discomfort from what you have judged and submit in submission.
