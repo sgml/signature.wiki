@@ -110,6 +110,8 @@ yaml +python +ruby +dump
 
 ## References
 
+https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html
+
 https://gist.github.com/oconnor663/9aeb4ed56394cb013a20
 
 http://sweetohm.net/article/introduction-yaml.en.html
