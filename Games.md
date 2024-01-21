@@ -317,6 +317,10 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 ### Physical
 * disney illusion island
+* blue fire
+* the forgotten city 
+* game builder garage
+* boomerang x
 * bayonetta 3
 * live a live 
 * xenoblade chronicles 3
