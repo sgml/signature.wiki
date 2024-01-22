@@ -600,6 +600,10 @@ Permissions error. Clone the repo and run yarn link in the repo, then run yarn l
 
 The version of `vue-loader` is newer than the version of webpack, so you need to downgrade it to make the API signatures match. Find a [vue-loader version via npm](https://www.npmjs.com/package/vue-loader?activeTab=versions) using the [tag history](https://github.com/vuejs/vue-loader/tags?after=v17.0.0)
  
+>vue-loader vue-style-loader "TypeError: Cannot read properties of undefined (reading 'styles')"
+Downgrade vue-loader to the next lower major version; rebuild; repeat until it works
+
+
 >CSS Loader has been initialized using an options object that does not match the API schema
 
 Downgrade the css-loader to an older version: `pnpm add
