@@ -165,9 +165,9 @@ Radeon RX 570 +upc +ebay
 
 * UPCs: 0824142148068, 0840777077337, 0840777266045, 0824142154816, 0840777077979, 0804052091906
 
-Radeon RX 5300 +upc +ebay
+Radeon RX 5300 +upc +ebay: 
 
-* UPCs: 
+* UPCs: https://www.techpowerup.com/gpu-specs/radeon-rx-5300-oem.c3584, https://www.techpowerup.com/gpu-specs/radeon-pro-5300.c3665
 
 Radeon RX 6400 +upc +ebay
 
