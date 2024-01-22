@@ -169,9 +169,9 @@ Radeon RX 5300 +upc +ebay:
 
 * UPCs: https://www.techpowerup.com/gpu-specs/radeon-rx-5300-oem.c3584, https://www.techpowerup.com/gpu-specs/radeon-pro-5300.c3665
 
-Radeon RX 6400 +upc +ebay
+gtx1650 upc ebay
 
-* UPCs: 4713436174110
+* UPCs: 0192876295779
 
 ### Developer Docs
 
