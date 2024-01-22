@@ -95,6 +95,11 @@
 * https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-versions.html
 * https://www.postgresql.org/download/products/6-postgresql-extensions/
 
+### PGBouncer
+* https://docs.vmware.com/en/VMware-Greenplum/5/greenplum-database/utility_guide-admin_utilities-pgbouncer-admin.html
+* http://www.pgbouncer.org/changelog.html
+* https://nvd.nist.gov/vuln/detail/CVE-2021-3935
+
 ### JSONB
 * https://www.postgresql.org/docs/11/release-11.html
 * https://www.postgresql.org/docs/11/functions-textsearch.html
