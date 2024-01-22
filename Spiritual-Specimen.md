@@ -203,6 +203,10 @@
 
 >the righteous children of men who know righteousness endure.
 
+>Lo this have I found, said Ecclesiastes, weighing one thing after another, that I might find out the account
+
+>Substance got in haste shall be diminished: but that which by little and little is gathered with the hand shall increase.
+
 ## Aging
 
 >Is wisdom only with aged men? discernment only with long life?
