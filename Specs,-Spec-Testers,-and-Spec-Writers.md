@@ -71,6 +71,7 @@
 * XSLFO: https://www.npmjs.com/package/jsx-xsl-fo
 
 ## Standard Specifications
+* Reporting: https://ecqi.healthit.gov/qrda
 * Data URIs: https://datatracker.ietf.org/doc/html/rfc2397
 * CSS: https://www.w3.org/Style/CSS/Disclosures.en.html
 * text/css: https://www.rfc-editor.org/rfc/rfc2318.html
