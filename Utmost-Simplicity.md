@@ -2027,6 +2027,13 @@ Simplest Knotting
 # Simplest Financial Plan
 * https://www.ngpf.org/blog/middle-school-tips/curriculum-insider-deep-dive-middle-school-investing/
 
+# Simplest Penny a day Plan
+* Floating Rate Municipal Income ETF
+* Variable Rate Demand Obligations
+* https://www.moodys.com/sites/products/productattachments/moodys%20rating%20symbols%20and%20definitions.pdf
+* https://www.bpa.gov/-/media/Aep/about/internal-policy-library/policy-231-5-interest-rate-hedging.pdf
+* https://www.moodysanalytics.com/-/media/products/Moodys-Rating-Symbols-and-Definitions.pdf
+
 # Simplest Hardware Gauge
 * https://people.richland.edu/dkirby/compcases.htm
 
