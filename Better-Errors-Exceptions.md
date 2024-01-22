@@ -568,6 +568,15 @@ Newer JS syntax in a dependency module is conflicting with old JS syntax in a de
 
 Switching branches in git has caused a mismatch between the source and the compiled objects. Stop nuxt, kill the node process, remove the `.nuxt` folder, and run `yarn build`. Then run `yarn run dev`
 
+>Module parse failed: Unexpected token...
+>You may need an appropriate loader to handle
+
+Update `nuxt.config.js` by adding the [transpile](https://v2.nuxt.com/docs/configuration-glossary/configuration-build/#transpile) option. In there, copy and paste the name of the packages which need to be transpiled from the `node-modules` error message into an array. For example:
+
+       profile: true,
+       cssSourceMap: false,
+       transpile: ['query-string','filter-obj'],
+
 > @foo not found in registry.npmjs.org
 
 >Vue packages version mismatch:
