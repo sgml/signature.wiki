@@ -40,6 +40,8 @@
 
 >test what is in your breasts and purify what is in your hearts
 
+>beautiful in appearance, and skilled in all wisdom, and possessing knowledge, and acquainted with prudence
+
 ## Boxing
 
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
