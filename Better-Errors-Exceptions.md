@@ -598,7 +598,7 @@ Permissions error. Clone the repo and run yarn link in the repo, then run yarn l
 >TypeError: Cannot read properties of undefined (reading 'styles')
 >    at Object.loader (/home/think/fii-org/web.ops/node_modules/.pnpm/vue-loader@17.4.2_vue@2.7.16_webpack@4.47.0/node_modules/vue-loader/dist/index.js:96:34)
 
-The version of `vue-loader` is newer than the version of webpack, so you need to downgrade it to make the API signatures match.
+The version of `vue-loader` is newer than the version of webpack, so you need to downgrade it to make the API signatures match. Find a [vue-loader version via npm](https://www.npmjs.com/package/vue-loader?activeTab=versions) using the [tag history](https://github.com/vuejs/vue-loader/tags?after=v17.0.0)
  
 >CSS Loader has been initialized using an options object that does not match the API schema
 
