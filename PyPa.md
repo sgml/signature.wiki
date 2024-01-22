@@ -248,7 +248,10 @@ with => context scoping
 >The with statement makes access to named references inefficient, because the scopes for such access
 cannot be computed until runtime. 
 
-Use a break to get out of a loop, especially if it uses recursive calls
+Use strict standards for loops:
+* use a break to get out of a loop, especially if it uses recursive calls
+* check a loop variable is a list before iterating
+* check a loop variable has more than the zero index before iterating; otherwise change the type to a dictionary
 
 Use the following pattern to create a switch/case statement:
 
