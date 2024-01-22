@@ -167,7 +167,13 @@ Radeon RX 570 +upc +ebay
 
 Radeon RX 5300 +upc +ebay: 
 
-* UPCs: https://www.techpowerup.com/gpu-specs/radeon-rx-5300-oem.c3584, https://www.techpowerup.com/gpu-specs/radeon-pro-5300.c3665
+* UPCs: 
+
+https://www.techpowerup.com/gpu-specs/radeon-rx-5300-oem.c3584
+
+https://www.techpowerup.com/gpu-specs/radeon-pro-5300.c3665
+
+https://technical.city/en/video/Radeon-RX-5300
 
 gtx1650 upc ebay
 
