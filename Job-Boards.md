@@ -10,7 +10,14 @@ Gathers and analyzes information regarding customer systems and requirements and
 ### Project Manager
 
 The Technology Refresh Project Manager will ensure that no hardware or software shall reach technological end-of-life (EOL) and all IT hardware and software technical refreshment (tech refresh) projects must be complete and reach full operational capability (FOC) six (6) months before any hardware or /software reaches its technological EOL. This includes all network infrastructures, blade servers, routers, switches, operating systems, data base software, web software, and application software. 
- 
+
+REST API
+LinkedInAPI, FastAPI and PostgresML 
+
+https://www.indeed.com/career-advice/resumes-cover-letters/rest-api-resume
+
+Couch in the terms "flask or fastapi"
+
 Responsibilities:
 
     Owns the entire Technical Refresh process for hardware devices and software products.
