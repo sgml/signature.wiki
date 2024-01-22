@@ -326,6 +326,11 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * game builder garage
 * boomerang x
 * bayonetta 3
+* Trine 5: A Clockwork Conspiracy
+* Bayonetta Origins
+* The Making of Karateka
+* Super Mario Bros. Wonder
+* Metroid Prime Remastered
 * live a live 
 * xenoblade chronicles 3
 * Mario Strikers
