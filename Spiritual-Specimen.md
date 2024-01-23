@@ -212,6 +212,12 @@ or if impurity has stuck to my hand, then may another eat what I have sown,
 
 >Substance got in haste shall be diminished: but that which by little and little is gathered with the hand shall increase.
 
+>I am black but lovely
+
+>For the hurt of the daughter of my people am I hurt; I am black;
+
+>Do not stare at me because I am swarthy
+
 ## Aging
 
 >Is wisdom only with aged men? discernment only with long life?
