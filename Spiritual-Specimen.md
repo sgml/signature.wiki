@@ -10,6 +10,9 @@
 
 >And when he attained his full strength and was [mentally] mature, We bestowed upon him judgement and knowledge. And thus do We reward the doers of good.
 
+>if my heart has followed my eyes,
+or if impurity has stuck to my hand, then may another eat what I have sown,
+
 >No soul will benefit from its faith as long as it had not believed before or had earned through its faith some good
 
 >The soul has been given it's own ears to hear things the mind does not understand.
