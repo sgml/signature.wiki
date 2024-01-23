@@ -110,6 +110,10 @@ Use optional chaining to do existence checking when referencing nested data
 
 Use recursion to loop through objects instead of dot notation and nested `if/else`, optional chaining `foo?.bar`, or guard operator `foo && foo.bar` logic:
 
+## Array Generics
+
+Use a generic method to loop through arrays of objects:
+
 <pre>
 function getArrayOfObjects(obj, objName) {
   let current
@@ -141,6 +145,14 @@ function getArrayOfObjects(obj, objName) {
       }
     }
   }
+}
+</pre>
+
+Use a generic function for parsing arrays instead of array specific methods:
+
+<pre>
+function arrayChecker(arr) {
+    console.assert([].every(function(){}))
 }
 </pre>
 
