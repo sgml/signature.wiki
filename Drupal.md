@@ -2,6 +2,7 @@
 * project references resources field overview roadmap -issues domain:www.drupal.org
 * title:faq site:www.drupal.org
 * dependencies composer d7 d8 development project site:drupal.org
+* drupal apply career site:org -site:drupal.org
 
 ### Core Modules
 * node module
