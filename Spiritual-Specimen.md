@@ -378,6 +378,10 @@ or if impurity has stuck to my hand, then may another eat what I have sown,
 
 >Is it you who produced its tree, or are We the producer?
 
+>Although I trained and strengthened their arms, they plot evil against Me. They turn, but not to the Most High; they are like a faulty bow. Their leaders will fall
+
+>What will you say when He sets over you close allies whom you yourself trained? Will not pangs of anguish grip you, as they do a woman in labor
+
 >It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair
 
 >Because of rebellion, the LORD's people and the daily sacrifice were given over to it.
@@ -664,6 +668,10 @@ or if impurity has stuck to my hand, then may another eat what I have sown,
 >The one believing in the Son has eternal life, but the one not obeying the Son will not see life, but the wrath of God abides on him.
 
 >But cowards, traitors, perverts, murderers, the immoral, those who practice magic, those who worship idols, and all liars&mdash;the place for them is the lake burning with fire and sulfur, which is the second death.
+
+>Each one betrays his friend; no one tells the truth. They have taught their tongues to lie; they wear themselves out committing iniquity.
+
+>That afterwards their children might learn to fight with their enemies, and to be trained up to war
 
 >you who call on Yahweh, take no rest
 
