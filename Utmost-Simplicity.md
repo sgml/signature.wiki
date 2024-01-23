@@ -1037,8 +1037,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest State Machine
 1. https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
-## Simplest AI
+## Simplest AI/ML
 1. Decision Tree: https://github.com/ArtificialIntelligenceToolkit/aiml
+2. NLP: https://biblescan.com/search.php?q=%22i+am+black%22
 
 ## Simplest Algorithm
 ### Awk Script for Word Frequency:
