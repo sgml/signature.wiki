@@ -425,6 +425,8 @@
 
 >Like a stopped up fountain and a stream of sewage, so is a righteous one that falls down before an evil one.
 
+>Because you have let slip from your hand the man I had devoted to destruction, your life will be exchanged for his life, and your people for his people
+
 ## Charity
 
 >Race toward forgiveness
@@ -524,6 +526,14 @@
 >Do not stir up nor wake the love until she pleases
 
 >For whom am I toiling and depriving myself of pleasure?
+
+>His eyes were not dim nor his natural vigor diminished
+
+>Foolishness is bound up in the heart of a child, but the rod of discipline drives it far from him.
+
+>Whoever loves discipline loves knowledge
+
+>Blessed is the one whom God corrects; so do not despise the discipline of the Almighty
 
 >A righteous man hateth lying: but a wicked man is loathsome, and cometh to shame.
 
