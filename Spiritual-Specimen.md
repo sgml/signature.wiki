@@ -212,7 +212,7 @@ or if impurity has stuck to my hand, then may another eat what I have sown,
 
 >Substance got in haste shall be diminished: but that which by little and little is gathered with the hand shall increase.
 
->the Hebrew text literally reads “black am I and beautiful” (שְׁחוֹרָ֤ה אֲנִי֙ וְֽנָאוָ֔ה).
+>the Hebrew text literally reads "black am I and beautiful" (שְׁחוֹרָ֤ה אֲנִי֙ וְֽנָאוָ֔ה).
 
 >For the hurt of the daughter of my people am I hurt; I am black;
 
