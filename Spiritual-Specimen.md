@@ -8,6 +8,8 @@
 
 >You clothed me with skin and flesh, and you knit my bones and sinews together.
 
+>Encourage the exhausted, and strengthen the feeble.
+
 >Set Me as a seal on your arm
 
 >The seal shall be restored as clay, and shall stand as a garment
