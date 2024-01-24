@@ -2,6 +2,10 @@
 
 >his power in the muscles of his belly
 
+>I will attach tendons to you and make flesh come upon you and cover you with skin; I will put breath in you, and you will come to life. Then you will know that I am the LORD.’”
+
+>You clothed me with skin and flesh, and you knit my bones and sinews together.
+
 >Set Me as a seal on your arm
 
 >The seal shall be restored as clay, and shall stand as a garment
