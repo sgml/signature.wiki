@@ -43,7 +43,7 @@ Use `type` to verify assumptions; if they are not true, raise an exception:
 
 ### Raise `TypeError` or `ValueError` instead of a generic error
 
-Use `TypeError` or `ValueError` to make exceptions more specific, or define a custom Exception:
+Use `NameError`, `TypeError` or `ValueError` to make exceptions more specific for class, type, or value related code respectively:
 
     class MyException(Exception):
         pass
