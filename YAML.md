@@ -100,6 +100,8 @@ http://yaml-online-parser.appspot.com/
 
 https://yamllint.com
 
+https://github.com/mikestead/hx-yaml/blob/master/src/yaml/Parser.hx
+
 ## Queries
 
 +pyyaml "yaml lists" +dump
