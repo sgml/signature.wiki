@@ -1,3 +1,9 @@
+##Emulation Layers
+* vaniquery
+* react2vue
+* vue2react
+* grunt2gulp: https://runkit.com/embed/6c6pd8r0k9zk
+ 
 ## Proxy Objects
 * https://javascript.info/proxy
 * https://www.phpied.com/intercepting-new-image-src-requests/
