@@ -72,6 +72,7 @@
 
 ## Standard Specifications
 * Reporting: https://ecqi.healthit.gov/qrda
+* Certificate Status: https://www.ietf.org/rfc/rfc2560.txt
 * Data URIs: https://datatracker.ietf.org/doc/html/rfc2397
 * CSS: https://www.w3.org/Style/CSS/Disclosures.en.html
 * text/css: https://www.rfc-editor.org/rfc/rfc2318.html
