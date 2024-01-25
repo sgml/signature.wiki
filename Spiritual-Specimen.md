@@ -281,6 +281,20 @@ or if impurity has stuck to my hand, then may another eat what I have sown,
 
 >burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.
 
+## Youth
+
+You have abandoned your first love
+
+Let your heart give you joy in the days of your youth
+
+Do not be unfaithful to the wife of your youth
+
+Remember the days of your youth 
+
+Remember your Creator in the days of your youth
+
+Rejoice in the wife of your youth
+
 ## Grey
 
 >How will you guard yourselves against a Day which will turn children's hair grey?
