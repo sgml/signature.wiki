@@ -1142,6 +1142,13 @@ END {
 * https://www.docspal.com/
 * https://www.json2yaml.com/
 
+## Simplest App Code+Data
+* YAML Failsafe Schema
+* XML Processing Instructions
+* Secure JSONP
+* PubSubHubBub
+* AHAH
+
 ## Simplest Native App 
 * Show and Tell Kindergarten Calculator
 * Common Core Math
