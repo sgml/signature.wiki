@@ -8,6 +8,8 @@ Use RegExp for strings and JSONPath(https://pypi.org/project/jsonpath/) and JSON
 
 Use autoboxing via the box module(https://pypi.org/project/python-box/) to normalize access to nested key/value pairs
 
+Use __getattr__ to access methods within the box-python lib(https://github.com/cdgriffith/Box/blob/master/test/test_box.py#L856)
+
 ### Type Checking
 
 Use multiple dispatch(https://pypi.org/project/multipledispatch/) instead of if/else/elif or case logic to handle method calls which need to handle both structured and unstructured data
