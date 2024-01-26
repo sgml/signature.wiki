@@ -568,6 +568,10 @@ Rejoice in the wife of your youth
 
 >Do not stir up nor wake the love until she pleases
 
+>through painful toil you will eat food
+
+>He will comfort us in the labor and painful toil of our hands caused by the ground the LORD has cursed.
+
 >For whom am I toiling and depriving myself of pleasure?
 
 >His eyes were not dim nor his natural vigor diminished
