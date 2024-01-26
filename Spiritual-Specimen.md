@@ -57,7 +57,9 @@ or if impurity has stuck to my hand, then may another eat what I have sown,
 
 >Seven times a day I have praised you for your righteous judgements
 
->Stand at my gates daily
+>watch at my doors day by day
+
+>On the seventh day, they got up at daybreak and marched around the city seven times in the same manner, except that on that day they circled the city seven times.
 
 ## Boxing
 
