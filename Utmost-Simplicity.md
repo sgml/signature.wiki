@@ -2007,6 +2007,8 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 
 # Simplest Nutrition
 * tuna beans bananas pineapples honey oatmeal yogurt spinach tomatoes oranges red peppers tea pbj carrots seeds kombuncha misosoup darkchocolate curry
+* Make fruits and vegetables at least 1/2 of any meal
+* portobella
 
 # Simplest Hair Care
 1. shea butter/honey + olive oil
