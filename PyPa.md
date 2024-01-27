@@ -1,5 +1,9 @@
 ## Idioms
 
+### String Concat
+
+Use `''.join(foo, bar)` instead of `foo + bar` to distinguish string manipulation from arithmetic and for easier portability to other languages
+
 ### Pattern Matching
 
 Use RegExp for strings and JSONPath(https://pypi.org/project/jsonpath/) and JSONPointer (https://pypi.org/project/jsonpointer/) for everything else to avoid complex if/else/elif or case logic
