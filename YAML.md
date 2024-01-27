@@ -112,6 +112,8 @@ yaml +python +ruby +dump
 
 ## References
 
+https://www.earthdata.nasa.gov/s3fs-public/imported/YAML%201.2%20Spec.pdf
+
 https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html
 
 https://gist.github.com/oconnor663/9aeb4ed56394cb013a20
