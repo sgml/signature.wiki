@@ -218,6 +218,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://aws.amazon.com/blogs/aws/author/jbarr/
 1. https://www.youtube.com/results?search_query=jeff+bar+interview
 
+## Simplest Career Change
+1. https://en.wikipedia.org/wiki/Diamond_Dallas_Page#Lawsuits
+
 ## Simplest Volunteering
 1. https://en.wikipedia.org/w/index.php?title=Molly_Holzschlag&action=history
 
@@ -1143,11 +1146,11 @@ END {
 * https://www.json2yaml.com/
 
 ## Simplest App Code+Data
-* YAML Failsafe Schema
-* XML Processing Instructions
-* Secure JSONP
-* PubSubHubBub
-* AHAH
+* [YAML Fail safe Schema](https://www.earthdata.nasa.gov/s3fs-public/imported/YAML%201.2%20Spec.pdf)
+* [XML Processing Instructions](https://www.ncbi.nlm.nih.gov/books/NBK569513/)
+* [Secure JSONP](https://github.com/forcedotcom/Secure-JSONP)
+* [AHAH](http://microformats.org/wiki/rest/ahah)
+* [Stack](https://news.ycombinator.com/item?id=34950843)
 
 ## Simplest Native App 
 * Show and Tell Kindergarten Calculator
