@@ -1575,6 +1575,9 @@ Hypertext Application Language (HAL)
 1. https://www.ctvnews.ca
 1. https://thenet.ng/
 
+## Simplest News Archive
+* https://www.sportsnet.ca/wwe/
+
 ## Simplest Trivia Site
 * https://dailyrapfacts.com/dictionary/
 
