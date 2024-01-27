@@ -35,6 +35,10 @@ or if impurity has stuck to my hand, then may another eat what I have sown,
 
 >The spirit is indeed willing, but the body is weak
 
+>the body in all things, not outwardly
+
+>All that your hand finds to do, with your power do
+
 >Bend your ear and hear the words of the wise and apply your heart to knowledge. Because they are sweet, keep them in your gut, and they will form together upon your lips.
 
 >his belly the work of ivory on the blowing of sapphire
