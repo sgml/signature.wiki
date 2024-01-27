@@ -57,6 +57,12 @@ or if impurity has stuck to my hand, then may another eat what I have sown,
 
 >beautiful in appearance, and skilled in all wisdom, and possessing knowledge, and acquainted with prudence
 
+>not with outward observation
+
+>Stop judging by outward appearances
+
+>who conceals his violence by outward appearances
+
 >And if he sins against you seven times in a day and seven times in the day returns to you and says, 'I am sorry', forgive him
 
 >Seven times a day I have praised you for your righteous judgements
