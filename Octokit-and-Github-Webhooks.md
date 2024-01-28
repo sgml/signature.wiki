@@ -87,3 +87,7 @@ client_payload = {"key": "value"}  # optional
 status_code = trigger_event(user, repo, token, event_type, client_payload)
 print(f"Response status code: {status_code}")
 </pre>
+
+## References
+* https://docs.github.com/en/rest/repos/repos?apiVersion=2022-11-28#create-a-repository-dispatch-event
+* https://personal.utdallas.edu/~shao/papers/du_acsac20.pdf
