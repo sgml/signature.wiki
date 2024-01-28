@@ -720,7 +720,7 @@ ASAT
 
 ## Data Sources
 
-https://arc.dev/developer-blog/python-developer-job-boards/
+https://developer.usajobs.gov/
 
 https://rss.feedspot.com/python_rss_feeds/
 
