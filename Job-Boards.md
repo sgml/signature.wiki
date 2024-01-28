@@ -725,3 +725,5 @@ https://arc.dev/developer-blog/python-developer-job-boards/
 https://rss.feedspot.com/python_rss_feeds/
 
 https://www.python.org/jobs/feed/rss/
+
+https://jsonresume.org
