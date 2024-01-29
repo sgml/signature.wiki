@@ -47,7 +47,9 @@ or if impurity has stuck to my hand, then may another eat what I have sown,
 
 >Verily, We created man in the best stature then We reduced him to the lowest of the low. Save those who believe and do good works, and theirs is a reward unfailing.
 
->And (by) the winnowers with (swift) winnowing. Then (by) the runners with ease Then (by) the dividers by the Command. Surely what you are promised is indeed sincere.
+>the winnowers with winnowing
+
+>the runners with ease 
 
 >We have certainly created man into hardship. Does he think that never will anyone overcome him?
 
@@ -599,6 +601,8 @@ Rejoice in the wife of your youth
 >Successful indeed are those who purify themselves, remember the Name of their Lord, and pray. 
 
 >Success is really attained by him who purifies it, and failure is really suffered by him who pollutes it
+
+>Surely what you are promised is indeed sincere
 
 >We played wedding songs, and you didn't dance, so we played funeral songs, and you didn't mourn
 
