@@ -2065,6 +2065,7 @@ Simplest Knotting
 # Simplest Dogfooding
 * https://github.com/ChromeDevTools/devtools-frontend/graphs/contributors
 * https://www.linkedin.com/search/results/content/?fromOrganization=%5B%221337%22%5D&keywords=linkedin&origin=FACETED_SEARCH&sid=%3API
+* https://www.linkedin.com/search/results/content/?keywords=pearl%20fryar
 * https://www.tumblr.com/photomatt
 
 # Simplest Culinary Backporting
