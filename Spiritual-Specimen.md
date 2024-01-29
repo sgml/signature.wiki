@@ -315,6 +315,8 @@ Remember your Creator in the days of your youth
 
 Rejoice in the wife of your youth
 
+Hold not to marriage bonds with disbelieving women, but ask for what you have spent and let them ask for what they have spent
+
 ## Grey
 
 >How will you guard yourselves against a Day which will turn children's hair grey?
