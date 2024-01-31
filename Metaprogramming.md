@@ -2,6 +2,7 @@
 * vaniquery
 * react2vue
 * vue2react
+* react2webcomponents: https://github.com/bitovi/react-to-web-component
 * grunt2gulp: https://runkit.com/embed/6c6pd8r0k9zk
  
 ## Proxy Objects
