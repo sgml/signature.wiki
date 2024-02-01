@@ -1,3 +1,9 @@
+## Caching
+
+* Event based cache invalidation that fails silently
+
+* Time based cached invalidation that is not based on UTC
+
 ## Unit Tests
 
 * Testing for specific strings rather than making sure key/value pairs are not undefined
