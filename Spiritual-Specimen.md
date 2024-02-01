@@ -365,6 +365,7 @@ Hold not to marriage bonds with disbelieving women, but ask for what you have sp
 
 >And make a fragrant blend of incense, the work of a perfumer. It is to be salted and pure and sacred
 
+>You stiff-necked people! Your hearts and ears are still uncircumcised. You are just like your ancestors: You always resist the Holy Spirit!
 
 ## Stretching
 
@@ -779,3 +780,5 @@ Hold not to marriage bonds with disbelieving women, but ask for what you have sp
 >Indeed kings - when they enter a city, they ruin it and render the honored of its people humbled
 
 >Satan has made their deeds pleasing to them and averted them from [His] way
+
+>Your blood be on your own heads! I am innocent of it. From now on I will go to the Gentiles.
