@@ -19,7 +19,8 @@
 >And when he attained his full strength and was [mentally] mature, We bestowed upon him judgement and knowledge. And thus do We reward the doers of good.
 
 >if my heart has followed my eyes,
-or if impurity has stuck to my hand, then may another eat what I have sown,
+>or if impurity has stuck to my hand,
+>then may another eat what I have sown,
 
 >No soul will benefit from its faith as long as it had not believed before or had earned through its faith some good
 
@@ -128,6 +129,7 @@ or if impurity has stuck to my hand, then may another eat what I have sown,
 >He is the One who has made the earth submissive for you, so walk on its shoulders, and eat out of His provision, and to Him will be the Resurrection.
 
 >And be moderate in your walk, and tone down your voice; surely the most repugnant of voices is indeed that of the asses.
+
 
 ## Appetite Control
 
@@ -367,6 +369,10 @@ Hold not to marriage bonds with disbelieving women, but ask for what you have sp
 
 >You stiff-necked people! Your hearts and ears are still uncircumcised. You are just like your ancestors: You always resist the Holy Spirit!
 
+>Whoever He wants to misguide - He makes his breast tight and constricted as though he were climbing into the sky.
+
+>We repaid them for their injustice. And indeed, We are truthful.
+
 ## Stretching
 
 >He crouches down and stretches like a lion; like a lioness, who dares to provoke him?
@@ -398,6 +404,12 @@ Hold not to marriage bonds with disbelieving women, but ask for what you have sp
 ## Moderation
 
 >For regulating the human (in our constitution) and rendering the (proper) service to the heavenly, there is nothing like moderation. It is only by this moderation that there is effected an early return (to man's normal state).
+
+And if only they upheld [the law of] the Torah, the Gospel, and what has been revealed to them from their Lord, they would have consumed [provision] from above them and from beneath their feet. Among them are a moderate community
+
+And [they are] those who, when they spend, do so not excessively or sparingly but are ever, between that, [justly] moderate
+
+Then we caused to inherit the Book those We have chosen of Our servants; and among them is he who wrongs himself, and among them is he who is moderate, and among them is he who is foremost in good deeds
 
 >He who has done an atom's weight of good will receive his rewards, and he who has done an atom's weight of evil will receive his punishments.
 
@@ -529,9 +541,11 @@ Hold not to marriage bonds with disbelieving women, but ask for what you have sp
 
 ## Laziness
 
->Some people are too lazy to fix a leaky roof--then the house collapses.
+>they come not to prayer except while they are lazy
 
 >they do not spend except while they are unwilling
+
+>Some people are too lazy to fix a leaky roof--then the house collapses.
 
 >Why are ye indolent
 
