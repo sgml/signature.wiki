@@ -8,6 +8,8 @@
 
 >maintain yourselves 
 
+>a community which guides by truth and by it establishes justice.
+
 >emigrate for the cause
 
 >emigrate therein
