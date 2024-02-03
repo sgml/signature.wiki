@@ -2,6 +2,8 @@
 
 >Never will I allow to be lost the work of [any] worker among you, whether male or female; you are of one another. So those who emigrated or were evicted from their homes or were harmed in My cause or fought or were killed - I will surely remove from them their misdeeds
 
+>fight in His cause in a row as though they are a [single] structure joined firmly.
+
 >ordered armed struggle to test some of you
 
 >his power in the muscles of his belly
