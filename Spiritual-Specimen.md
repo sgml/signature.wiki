@@ -10,6 +10,8 @@
 
 >And for every nation is a messenger
 
+>And establish weight in justice and do not make deficient the balance
+
 >He begins the [process of] creation and then repeats it that He may reward those who have believed and done righteous deeds, in justice
 
 >do not let the hatred of a people prevent you from being just
