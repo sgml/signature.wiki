@@ -50,7 +50,7 @@
 
 >The spirit is indeed willing, but the body is weak
 
->the body in all things, not outwardly
+>the body in all things
 
 >All that your hand finds to do, with your power do
 
