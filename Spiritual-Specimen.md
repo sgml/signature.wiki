@@ -8,6 +8,8 @@
 
 >maintain yourselves 
 
+>weigh with an even balance
+
 >And for every nation is a messenger
 
 >And establish weight in justice and do not make deficient the balance
