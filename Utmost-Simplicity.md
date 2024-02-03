@@ -1085,6 +1085,9 @@ END {
 1. https://developer.apple.com/support/forums-tags/
 1. https://www.developerfusion.com/t/coldfusion/forum/
 
+## Simplest App Store Optimization
+1. 1878 antijoy
+
 ## Simplest Business Documentation
 1. https://trustee.ietf.org/documents/trust-legal-provisions/
 
