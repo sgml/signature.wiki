@@ -8,6 +8,8 @@
 
 >maintain yourselves 
 
+>do not let the hatred of a people prevent you from being just
+
 >a community which guides by truth and by it establishes justice.
 
 >emigrate for the cause
