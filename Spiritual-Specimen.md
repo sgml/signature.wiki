@@ -14,6 +14,10 @@
 
 >And fear a Day when no soul will suffice for another soul at all, and no compensation will be accepted from it, nor will any intercession benefit it, nor will they be aided.
 
+>judge between them or turn away from them. And if you turn away from them – never will they harm you at all. And if you judge, judge between them with justice
+
+>do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness
+
 >his power in the muscles of his belly
 
 >I will attach tendons to you and make flesh come upon you and cover you with skin; I will put breath in you, and you will come to life. Then you will know that I am the LORD.’”
