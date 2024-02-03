@@ -6,6 +6,8 @@
 
 >ordered armed struggle to test some of you
 
+>maintain yourselves 
+
 >emigrate for the cause
 
 >emigrate therein
