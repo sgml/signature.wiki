@@ -6,9 +6,7 @@
 
 >ordered armed struggle to test some of you
 
->maintain yourselves 
-
->weigh with an even balance
+>maintain yourselves
 
 >And for every nation is a messenger
 
@@ -19,6 +17,8 @@
 >He begins the [process of] creation and then repeats it that He may reward those who have believed and done righteous deeds, in justice
 
 >do not let the hatred of a people prevent you from being just
+
+>Be just; that is nearer to righteousness
 
 >full measure and weight in justice and do not deprive the people of their due and do not commit abuse on the earth
 
