@@ -6,6 +6,10 @@
 
 >ordered armed struggle to test some of you
 
+>emigrate for the cause
+
+>emigrate therein
+
 >And fear a Day when no soul will suffice for another soul at all, and no compensation will be accepted from it, nor will any intercession benefit it, nor will they be aided.
 
 >his power in the muscles of his belly
