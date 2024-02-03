@@ -6,6 +6,8 @@
 
 >ordered armed struggle to test some of you
 
+>And fear a Day when no soul will suffice for another soul at all, and no compensation will be accepted from it, nor will any intercession benefit it, nor will they be aided.
+
 >his power in the muscles of his belly
 
 >I will attach tendons to you and make flesh come upon you and cover you with skin; I will put breath in you, and you will come to life. Then you will know that I am the LORD.’”
