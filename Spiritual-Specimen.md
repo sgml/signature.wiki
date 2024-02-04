@@ -435,6 +435,8 @@ Hold not to marriage bonds with disbelieving women, but ask for what you have sp
 
 >It is said that one's left thigh will be the first to bear the witness
 
+>their hands will speak to Us, and their legs will bear witness
+
 >Your thighs shelter a paradise of pomegranates with rare spices — henna with nard
 
 >Strike your foot to the ground
