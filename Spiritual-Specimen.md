@@ -836,3 +836,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Satan has made their deeds pleasing to them and averted them from [His] way
 
 >Your blood be on your own heads! I am innocent of it. From now on I will go to the Gentiles.
+
+>My Lord, cause me to enter a sound entrance and to exit a sound exit and grant me from Yourself a supporting authority.
+
+>Never would I prostrate to a human whom You created out of clay from an altered black mud.
