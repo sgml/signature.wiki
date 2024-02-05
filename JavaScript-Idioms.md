@@ -6,6 +6,8 @@ Use URLs for tracking history
 
 Use HTML for storing metadata
 
+Use callbacks `(onclick=foo())` even if templates can include inline logic `(<input :if="a + b > 0">)`
+
 ## Patterns
 
 try { set loading boolean to true, fetch data, set state } 
