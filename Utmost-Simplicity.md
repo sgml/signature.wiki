@@ -103,6 +103,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. XML Processing Instruction
 
 ## Simplest JSON Structure
+`{"comment":"foo","meta":"length === 3"}`
+
 1. https://en.wikipedia.org/wiki/Hypertext_Application_Language
 
 ## Simplest Geo API
