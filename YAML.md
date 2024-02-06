@@ -114,6 +114,10 @@ yaml +python +ruby +dump
 
 https://www.earthdata.nasa.gov/s3fs-public/imported/YAML%201.2%20Spec.pdf
 
+https://builtin.com/software-engineering-perspectives/yaml-vs-json
+
+https://www.snaplogic.com/blog/json-vs-yaml-whats-the-difference-and-which-one-is-right-for-your-enterprise
+
 https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html
 
 https://gist.github.com/oconnor663/9aeb4ed56394cb013a20
