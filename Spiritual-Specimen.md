@@ -6,6 +6,20 @@
 
 >ordered armed struggle to test some of you
 
+>establish prayer and give zakah
+
+>remove from you the impurity
+
+>The enjoyment of this world is little, and the Hereafter is better
+
+>My mercy encompasses all things
+
+>enjoin what is right and forbid what is wrong
+
+>excellent is the protector, and excellent is the helper
+
+>men whom neither commerce nor sale distracts
+
 >maintain yourselves
 
 >And for every nation is a messenger
@@ -178,6 +192,8 @@
 >They fulfill vows and fear a Day whose evil will be widespread. And they give food in spite of love for it to the needy, the orphan, and the captive
 
 >their tongues assert the lie that they will have the best [from Him]. Assuredly, they will have the Fire
+
+>truth, and to establish prayer and to give zakah. And that is the correct religion.
 
 >And whoever remains safe from his own greediness, it is such that will prosper.
 
@@ -481,6 +497,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 ## Humility
 
+>Race toward forgiveness
+
 >Is it you who produced its tree, or are We the producer?
 
 >Although I trained and strengthened their arms, they plot evil against Me. They turn, but not to the Most High; they are like a faulty bow. Their leaders will fall
@@ -541,7 +559,9 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 ## Charity
 
->Race toward forgiveness
+>Whatever you give for interest to increase within the wealth of people will not increase
+
+>Whatever good you put forward for yourselves - you will find it
 
 >Kind speech and forgiveness are better than charity followed by injury
 
