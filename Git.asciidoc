@@ -155,6 +155,10 @@ For example:
     git checkout master # change branches to the one you want to modify
     git cherry-pick 533c2093200 #merge; Run git status, resolve conflicts, Run git add, then commit and push
 
+If you pull all cherry pick files this way, you can create a yaml file and parse them using `tac`, `awk`, and `xargs`:
+
+    tac commits.yaml | awk '// {print $2}' | xargs git cherry-pick
+
 ## Blame
 1. Open a file
 1. Find the line
