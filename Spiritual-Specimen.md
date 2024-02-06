@@ -417,6 +417,8 @@ Hold not to marriage bonds with disbelieving women, but ask for what you have sp
 
 >He will bend his back to the burden
 
+>they prostrated
+
 >for you do not bow yourselves to another god&mdash;for YHWH, whose Name [is] Zealous, is a zealous God.
 
 >And recall when We located the House for Abraham: “Do not associate anything with Me, and cleanse My House for the circumambulators and those who stand to pray and those who kneel and prostrate.
