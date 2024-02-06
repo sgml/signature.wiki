@@ -8,11 +8,9 @@
 
 >establish prayer and give zakah
 
+>repent, establish prayer, and give zakah
+
 >remove from you the impurity
-
->The enjoyment of this world is little, and the Hereafter is better
-
->My mercy encompasses all things
 
 >enjoin what is right and forbid what is wrong
 
@@ -862,3 +860,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >My Lord, cause me to enter a sound entrance and to exit a sound exit and grant me from Yourself a supporting authority.
 
 >Never would I prostrate to a human whom You created out of clay from an altered black mud.
+
+>The enjoyment of this world is little, and the Hereafter is better
+
+>My mercy encompasses all things
