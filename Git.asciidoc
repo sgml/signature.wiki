@@ -164,7 +164,7 @@ For example:
 
 ## Log Search
 
-    git log --since 2017-08-06 --remotes='*' --author=Sweatte*
+    git log --since 2017-08-06 --remotes='*' --author=Foo* | grep commit
 
 Interactive Patch of Selected Files or Commits
  
