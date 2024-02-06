@@ -397,7 +397,7 @@ https://github.com/git/git/blob/master/Documentation/git-grep.txt
 
 https://www.endpoint.com/blog/2010/04/26/make-git-grep-recurse-into-submodules
 
-URL Paths
+## URL Paths
 
 https://github.com/foo/bar/compare/master...develop
 
