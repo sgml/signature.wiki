@@ -4,6 +4,9 @@
 
 >fight in His cause in a row as though they are a [single] structure joined firmly.
 
+>between that an [intermediate] way
+
+
 >ordered armed struggle to test some of you
 
 >establish prayer and give zakah
