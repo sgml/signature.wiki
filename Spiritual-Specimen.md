@@ -12,6 +12,8 @@
 
 >ordered armed struggle to test some of you
 
+>We give the people a taste of mercy after adversity has touched them, at once they conspire against Our verses
+
 >establish prayer and give zakah
 
 >repent, establish prayer, and give zakah
