@@ -8,6 +8,8 @@
 
 >And they ask you what they should spend. Say, "The excess"
 
+>Then He keeps those for which He has decreed death and releases the others for a specified term.
+
 >ordered armed struggle to test some of you
 
 >establish prayer and give zakah
