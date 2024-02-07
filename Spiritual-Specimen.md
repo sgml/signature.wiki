@@ -643,6 +643,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 ## Lust
 
+>The True men of old did not dream when they slept, had no anxiety when they awoke, and did not care that their food should be pleasant. Their breathing came deep and silently. The breathing of the true man comes (even) from his heels, while men generally breathe (only) from their throats. When men are defeated in argument, their words come from their gullets as if they were vomiting. Where lusts and desires are deep, the springs of the Heavenly are shallow
+
 >It wants to rule you, but you must overcome it.
 
 >I have made a covenant with my eyes not to let them lust
