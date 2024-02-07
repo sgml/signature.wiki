@@ -6,6 +6,7 @@
 
 >between that an [intermediate] way
 
+>And they ask you what they should spend. Say, "The excess"
 
 >ordered armed struggle to test some of you
 
