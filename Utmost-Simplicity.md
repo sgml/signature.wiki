@@ -985,6 +985,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Naming Scheme
 1. https://en.wikipedia.org/wiki/Foobar
 
+## Simplest Naming Convention
+1. Biblical Ontology
+
 ## Simplest Low Level API Doc
 1. https://www.scintilla.org/ScintillaDoc.html#SCI_SETREADONLY
 
