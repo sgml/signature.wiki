@@ -6,6 +6,8 @@
 
 >So pray to your Lord and sacrifice
 
+>Evict them from your city! Indeed, they are men who keep themselves pure.
+
 >Never will I allow to be lost the work of [any] worker among you, whether male or female; you are of one another. So those who emigrated or were evicted from their homes or were harmed in My cause or fought or were killed - I will surely remove from them their misdeeds
 
 >fight in His cause in a row as though they are a [single] structure joined firmly.
@@ -829,6 +831,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >those who do not believe in the Hereafter is the description of evil
 
 >And I have laid upon thee the years of their iniquity, according to the number of the days three hundred and ninety days: and thou shalt bear the iniquity of the house of Israel.
+
+>We give you drink from what is in their bellies - between excretion and blood - pure milk,
+
+>Have you killed a pure soul for other than [having killed] a soul?
 
 # Summary:
 >the life of this world is but amusement and diversion and  adornment and boasting to one another and competition in increase of wealth and children
