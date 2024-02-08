@@ -338,3 +338,60 @@ Gordon - Russell
 KCP - Hornacek
 Michael Porter - Ostertag
 Bruce Brown - Morris
+
+## Trade Deadline 2k24
+<pre>
+[
+    {
+        "Brooklyn Nets": "three future second-round picks",
+        "Memphis Grizzlies": "Pick swap with Phoenix",
+        "Phoenix Suns": "F Royce O'neale, F David Roddy"
+    },
+    {
+        "Dallas Mavericks": "F PJ Washington, two future second-round picks",
+        "Charlotte Hornets": "F Grant Williams, G Seth Curry, and a 2027 first-round pick (top-two protected)"
+    },
+    {
+        "Brooklyn Nets": "G Dennis Schroder, F Thaddeus Young",
+        "Toronto Raptors": "G Spencer Dinwiddie, G Dennis Smith Jr."
+    },
+    {
+        "Detroit Pistons": "G Quentin Grimes, G Evan Fournier, G Malachi Flynn, G Ryan Arcidiacono, and two future second-round pick",
+        "New York Knicks": "G Alec Burks, F Bojan Bogdanovic"
+    },
+    {
+        "Philadelphia 76ers": "2028 second-round pick",
+        "Detroit Pistons": "F Danuel House, and a 2024 second-round pick (via New York)"
+    },
+    {
+        "Charlotte Hornets": "G Tre Mann, G Vasilije Micic, F Davis Bertans, and draft compensation",
+        "Oklahoma City Thunder": "F Gordon Hayward"
+    },
+    {
+        "Utah Jazz": "G Kira Lewis Jr., F Otto Porter Jr., and a 2024 first-round pick (worst of OKC/LAC/HOU/UTA - currently 29th)",
+        "Toronto Raptors": "F Kelly Olynyk, and G Ochai Agbaji"
+    },
+    {
+        "Philadelphia 76ers": "G Buddy Hield",
+        "Indiana Pacers": "F Marcus Morris, F Furkan Korkmaz, 2024 second-round pick (via Toronto), 2029 second-round pick (via Portland), and a 2029 second-round pick (via Los Angeles Clipper)"
+    },
+    {
+        "Boston Celtics": "F Xavier Tillman",
+        "Memphis Grizzlies": "F Lamar Stevens, and a 2027 second-round pick (via Atlanta), 2030 second-round pick (via Dallas)"
+    },
+    {
+        "Detroit Pistons": "G Shake Milton, F Troy Brown Jr., and a 2030 second-round pick",
+        "Minnesota Timberwolves": "G Monte Morris"
+    },
+    {
+        "Detroit Pistons": "F Simone Fontecchio",
+        "Utah Jazz": "F Kevin Knox II, 2024 second-round pick, and the draft rights to Gabriele Procida"
+    }
+]
+</pre>
+
+=== Prompt
+Convert the following text after the line containing equal signs to JSON by doing the following:
+1. Take each line that has the a colon, and use the text before the colon except the word 'receive' as a key. Use the text after the colon as the value. 
+2. Use the lines that contain 'More' or 'more' as a delimiter, and replace them with a comma 
+URL: sportsnet
