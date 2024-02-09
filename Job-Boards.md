@@ -265,6 +265,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 
 ## Non-Profit
 * https://www.ted.com/participate/translate/get-started
+* https://www.codepath.org/
 * https://www.foundationlist.org/jobs/advanced-search/?query=wordpress
 * https://philanthropynewsdigest.org/jobs/(search)/?D=other&search_text=engineer
 * https://www.idealist.org/en/careers/nonprofit-jobs-united-states-around-world
