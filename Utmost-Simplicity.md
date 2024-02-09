@@ -72,6 +72,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://twitter.com/WWE
 1. https://twitter.com/hashtag/billbixby
 
+## Simplest Oxymoron
+1. Backless turtleneck
+
 ### Simplest CRUD Freemium App
 1. Retro Game Collector
 
