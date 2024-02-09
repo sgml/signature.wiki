@@ -195,6 +195,10 @@ Remove unindented whitespace at the end of the file below the last def or class 
 
 Add `if __name__ == '__main__':` for running the module from the shell
 
+>ERROR: Cannot install -r /root/.cache/serverless-python-requirements/24a3f062a8ff9c9ab2e069aa76d73f32dc17014ed59b0925194e0b6769716f5b_x86_64_slspyc/requirements.txt (line 22) and loguru==0.5.2 because these package versions have conflicting dependencies.
+
+Update the underlying requirements.txt or poetry.lock files to make sure any cached dependencies are updated. Use `poetry lock --no-update` to do so without upgrading packages
+
 >KeyError: 'production'
 
 The name is not one of the keys within the dictionary; look at the dictionary to see which key names are defined, and change your variable name to match
