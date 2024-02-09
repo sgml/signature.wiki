@@ -146,6 +146,10 @@ The bundle is too large. Use the `depcheck` module to slim down the size of the 
 
 ### Linux
 
+>Syntax error near unexpected token
+
+A whitespace character is found where an underscore is expected in a `.bashrc` or `.profile` file
+
 >Dbeaver: Cannot open display: 
 
 Set the display by adding the following to your bashrc: `export DISPLAY=:0.0`
