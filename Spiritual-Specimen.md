@@ -800,6 +800,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >You shall not fear other gods, nor bow down to them nor serve them nor sacrifice to them
 
+>We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits
+
+>gives wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask [for help], and for freeing slaves; [and who] establishes prayer and gives zakah; [those who] fulfill their promise when they promise; and [those who] are patient in poverty and hardship and during battle
+
 >Bring to mind Our servant Job who cried to his Lord, "Satan has afflicted me with weariness and suffering." 'Stamp your foot! Here is cool water for you to wash in and drink'
 
 >But as for those with sickness in their hearts, it has increased them only in wickedness upon their wickedness, and they die as disbelievers.
