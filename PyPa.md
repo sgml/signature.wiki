@@ -481,6 +481,30 @@ SymbolTable is a subclass of dict and a subtype of Dict[str, List[Node]].
 
 Use Slack webhooks as a poor man's Persistent Logger
 
+## Marshmallow
+<pre>
+from marshmallow import Schema, fields
+
+class RSSItemSchema(Schema):
+    title = fields.String()
+    link = fields.Url()
+    description = fields.String()
+    pubDate = fields.DateTime()
+    guid = fields.String()
+</pre>
+
+<pre>
+from marshmallow import Schema, fields
+
+class SAMLAssertionSchema(Schema):
+    issuer = fields.String()
+    subject = fields.String()
+    audience = fields.String()
+    conditions = fields.String()
+    authn_statement = fields.String()
+    attribute_statement = fields.String()
+</pre>
+
 ## Open Source Ownership and Auditing
 * https://github.com/di
 * https://github.com/pypa/pip-audit
