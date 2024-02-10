@@ -28,6 +28,8 @@
 
 >remove from you the impurity
 
+>whatever purifies you is the right path
+
 >enjoin what is right and forbid what is wrong
 
 >excellent is the protector, and excellent is the helper
