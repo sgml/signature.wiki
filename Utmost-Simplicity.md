@@ -1053,6 +1053,24 @@ https://www.imdb.com/title/tt8438530/fullcredits
 2. NLP: https://biblescan.com/search.php?q=%22i+am+black%22
 
 ## Simplest Algorithm
+### YAML to CSS:
+<pre>
+import yaml
+
+# Load your YAML file
+with open('variables.yaml', 'r') as file:
+    data = yaml.safe_load(file)
+
+# Convert YAML data to CSS variables
+css_variables = ":root {\n"
+for key, value in data.items():
+    css_variables += f"  --{key}: {value};\n"
+css_variables += "}"
+
+# Print CSS variables
+print(css_variables)
+</pre>
+
 ### Awk Script for Word Frequency:
 <pre>
 BEGIN {
