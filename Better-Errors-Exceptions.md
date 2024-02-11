@@ -647,7 +647,11 @@ Also, ensure that the file is in UTF-8 format
 
 >Failed to start daemon: error while opening volume store metadata database (/var/lib/docker/volumes/metadata.db): timeout
 
+[You can try stopping all Docker processes and then restarting Docker](https://stackoverflow.com/questions/43537790/docker-fails-to-start-due-to-volume-store-metadata-database-timeout)
+
 >Failed to initialize: failed to retrieve context tls info: tls: failed to find any PEM data in certificate input
+
+[If the key file has issues, you might need to add an empty line at the top of the file](https://stackoverflow.com/questions/57596920/failed-to-find-any-pem-data-in-key)[4](https://stackoverflow.com/questions/57596920/failed-to-find-any-pem-data-in-key).
 
 > Unable to configure handler 'Processor'
 
