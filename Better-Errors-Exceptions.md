@@ -361,10 +361,6 @@ Check the status code of the response, and only assume it is JSON if it returns 
 
 The type of data you expect is really a string; add a try/except block when assigning its value and use len() and type() to see the data that's actually returned
 
-> Unable to configure handler 'Processor'
-
-The path to the log file needs to be updated to be within the docker container. Look for a default path that starts with `~/` or `home` and change it
-
 > Unmatched quote
 
 The string literal needs double quotes with nested single quotes or vice versa:
@@ -640,6 +636,18 @@ You need to call an action to update the state properly. Update the data using m
 > Property or method "foo" is not defined on the instance but referenced during render
 
 Your property is set in state, but not in a getter. Refresh the page after the change.
+
+## Localhost Docker Server
+
+>Can't open "extfile.cnf" for reading, No such file or directory
+
+>Failed to start daemon: error while opening volume store metadata database (/var/lib/docker/volumes/metadata.db): timeout
+
+>Failed to initialize: failed to retrieve context tls info: tls: failed to find any PEM data in certificate input
+
+> Unable to configure handler 'Processor'
+
+The path to the log file needs to be updated to be within the docker container. Look for a default path that starts with `~/` or `home` and change it
 
 ## Localhost Flask Server
 >ERROR: graphql endpoint: http://localhost:5000/graphql  status code: 405
