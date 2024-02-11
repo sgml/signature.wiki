@@ -641,6 +641,10 @@ Your property is set in state, but not in a getter. Refresh the page after the c
 
 >Can't open "extfile.cnf" for reading, No such file or directory
 
+This error usually occurs when the extfile.cnf file is not found in the expected location or is [not properly formatted](https://stackoverflow.com/questions/72402569/problem-with-generating-signed-certificate-for-docker-when-using-extfile-cnf)
+Make sure the file is in the correct location and contains only two lines: subjectAltName = DNS:... and extendedKeyUsage = 
+Also, ensure that the file is in UTF-8 format
+
 >Failed to start daemon: error while opening volume store metadata database (/var/lib/docker/volumes/metadata.db): timeout
 
 >Failed to initialize: failed to retrieve context tls info: tls: failed to find any PEM data in certificate input
