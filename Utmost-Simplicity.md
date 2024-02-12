@@ -244,6 +244,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. site:archive.org "public domain cartoons"
 
 ## Simplest Comic Strip Generator
+1. https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.xkcd.html
 1. https://scratch.mit.edu/studios/25152735/
 
 ## Simplest Animation
