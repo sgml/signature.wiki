@@ -675,6 +675,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 ## Discipline
 
+>Love is the art of dissolving your ego
+
 >Do not stir up nor wake the love until she pleases
 
 >through painful toil you will eat food
