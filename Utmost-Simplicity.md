@@ -737,6 +737,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Declarative Routing
 1. https://apache.github.io/royale-docs/features/routing
 
+## Simplest Data-Driven Coding
+1. Bash + Awk + VimScript
+
 ## Simplest Tech Blog
 1. https://quirksmode.org/blog/
 
