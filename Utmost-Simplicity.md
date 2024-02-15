@@ -659,6 +659,9 @@ Canonical and alternate relationships for mobile and XML:
 ## Simplest Local Fundraiser
 1. https://www.hellafunny.com/
 
+## Simplest Geolocated News
+1. https://bvmsports.com/
+
 ## Simplest Premium Niche
 1. Fine chocolate
 
