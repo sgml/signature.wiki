@@ -321,6 +321,15 @@ Check indentation using the yamlpath module:
 
 Object needs to be iterated through and appended to a list
 
+>TypeError: Object of type datetime is not JSON serializable
+
+Convert to `isoformat`: 
+
+    def serialize_date(x):
+        if isinstance(x, datetime.datetime):
+            return x.isoformat()
+    raise TypeError("Unknown type")
+
 >sqlalchemy.exc.InvalidRequestError: Table 'XXXX' is already defined for this MetaData instance: 
 
 The sqlalchemy Class for this table is duplicated; comment it out the Class definition to see the real error;
