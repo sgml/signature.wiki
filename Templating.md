@@ -19,6 +19,7 @@ The [W3 Word Processor Filters page](http://www.w3.org/Tools/Word_proc_filters.h
 * https://symfony.com/doc/current/http_cache/esi.html
 * https://www.fastly.com/blog/using-esi-part-1-simple-edge-side-include/
 * https://www.w3.org/TR/esi-invp
+* https://nanojsx.io/
 * https://www.w3.org/TR/edge-arch/
 * https://www.npmjs.com/package/xmlpug
 * https://www.npmjs.com/package/json-transforms
