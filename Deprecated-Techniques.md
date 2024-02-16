@@ -495,6 +495,12 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 ## Templating
 * https://macromedia.fandom.com/wiki/MXML
+* https://airsdk.dev/docs/building/actionscript-compilers/application-compiler
+* https://github.com/apache/royale-asjs/blob/develop/frameworks/mxml-2009-manifest.xml
+* https://sourceforge.net/adobe/flexsdk/wiki/MXML%202009/
+* https://apache.github.io/royale-docs/compiler/compiler-options
+* https://programtalk.com/vs/?source=flex-falcon/compiler/src/main/java/org/apache/flex/compiler/mxml/IMXMLLanguageConstants.java
+* https://programtalk.com/vs/?source=flex-falcon/compiler/src/test/java/org/apache/flex/compiler/internal/parsing/mxml/MXMLTokenizerTests.java
 * https://www.baeldung.com/apache-velocity
 * https://addons.palemoon.org/addon/extensiondev/
 * http://www.balisage.net/Proceedings/vol8/html/Williams01/BalisageVol8-Williams01.html
