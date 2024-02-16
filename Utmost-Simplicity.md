@@ -1239,6 +1239,10 @@ https://davidwalsh.name/react-force-render
 
 https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal-8-and-php-7
 
+# Simplest Middleware Modeling
+* XML Events: https://www.w3.org/TR/xml-events/
+* DOM Level 2 Events: https://www.w3.org/TR/DOM-Level-2-Events/
+
 ## Simplest Presentations
 
 https://www.slideshare.net/billwscott
@@ -1869,9 +1873,7 @@ https://www.quora.com/Why-did-jQuery-win
 
 cron, Github everything, all unauthenticated; all public
 
-# Middleware
-
-* XML Events: https://www.w3.org/TR/xml-events/
+## Streaming
 * Elixir vs Kafka: https://elixirforum.com/t/can-we-beat-kafka-if-we-build-it-in-elixir/13714/11
 
 # Types
