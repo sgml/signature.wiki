@@ -1678,6 +1678,7 @@ Hypertext Application Language (HAL)
 1. https://ultimatepopculture.fandom.com/wiki/Fandom_(website)#2018%E2%80%93present:_New_acquisitions
 
 ## Simplest Domain Specific Language (DSL)
+* https://ballerina.io/learn/health-tool/
 
 <pre>
 Example Script: 
