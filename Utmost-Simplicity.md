@@ -1871,7 +1871,8 @@ cron, Github everything, all unauthenticated; all public
 
 # Middleware
 
-https://elixirforum.com/t/can-we-beat-kafka-if-we-build-it-in-elixir/13714/11
+* XML Events: https://www.w3.org/TR/xml-events/
+* Elixir vs Kafka: https://elixirforum.com/t/can-we-beat-kafka-if-we-build-it-in-elixir/13714/11
 
 # Types
 
