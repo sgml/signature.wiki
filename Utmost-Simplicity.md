@@ -1110,10 +1110,12 @@ END {
 1. https://github.com/nytimes/library
 1. https://nyt-library-demo.herokuapp.com/
 
-## Simples Organizational Query String/URL Pattern
+## Simplest Organizational Query String/URL Pattern
+1. https://www.linkedin.com/search/results/content/?contentType=%22videos%22&datePosted=%22past-week%22&keywords=%23kelvinkiptum&origin=FACETED_SEARCH&sid=QYi&sortBy=%22date_posted%22
 1. https://commons.wikimedia.org/wiki/Category:Button_cells
 1. https://www.wikidata.org/w/index.php?search=button+cell
 1. https://www.linkedin.com/mynetwork/network-manager/hashtags/
+
 
 ## Simplest Forum Organization
 1. https://developer.apple.com/support/forums-tags/
