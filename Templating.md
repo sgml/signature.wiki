@@ -112,6 +112,18 @@ For example:
         <xsl:value-of select="$param"/>
     </xsl:template>
 
+UIML is an abstraction which can be used to generate XSLT, JSX, or any other tag based language easily using XSLT. Here is 'Hello World':
+
+    <uiml>
+      <part class="HelloWorld">
+        <content>
+          <data>
+            <![CDATA[Hello, World!]]>
+          </data>
+        </content>
+      </part>
+    </uiml>
+
 
 ## RFC 6570
 * https://docs.rs/uritemplate/0.1.2/uritemplate/
