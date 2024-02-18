@@ -790,8 +790,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://public.dhe.ibm.com/software/globalization/icu/3.6/icu-3_6-userguide.pdf
 
 
-## Simplest XML Sitemap Content
+## Simplest HTMML/XML Sitemap Content
 1. https://apnews.com/sitemap/sitemap_index.xml
+1. https://help.imdb.com/article/imdb/general-information/imdb-site-index/GNCX7BHNSPBTFALQ#so
 
 ## Simplest Podcast
 1. https://www.levarburtonpodcast.com/
