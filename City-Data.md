@@ -100,7 +100,17 @@ https://www.yelp.com/biz/mccoy-tires-modesto-2?rh_type=service_attribute&rh_iden
 
 https://www.yelp.com/biz/oil-changers-livermore
 
+
 "patterson ca" title:computer repair
+
+## Amenities
+
+https://pinballmap.com/map?address=Turlock%2C+CA
+
+https://bestof209.com/2021-2/#Entertainment
+
+https://www.209magazine.com/featured/climbing-walls/
+
 
 ## School
 
