@@ -1503,6 +1503,9 @@ https://logicmag.io/care/built-to-last/
 * https://cdn.instructables.com/ORIG/FW6/LIY5/3HGEQHOAVCW/FW6LIY53HGEQHOAVCW.pdf
 * https://www.oreilly.com/openbook/
 
+## Simplest Music Sample
+* August 11th, 1873
+
 ## Simplest Code Sample
 <pre>
 /* Remove Twitter Modal */
