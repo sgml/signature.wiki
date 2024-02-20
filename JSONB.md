@@ -4,6 +4,12 @@
         FROM foo
         where baz = 'bop'
 
+* Find a string in a JSONB array:
+
+    SELECT 1
+    FROM jsonb_each_text(tags) AS j(key, value)
+    WHERE j.value ~ 'already'
+
 * Find/Replace JSON Text
 
         update foo 
