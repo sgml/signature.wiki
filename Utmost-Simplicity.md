@@ -33,6 +33,10 @@
 * https://modalzmodalzmodalz.com/
 * https://speckyboy.com/how-profile-photos-can-affect-the-user-experience/
 
+> If a user partially completes a form and needs help to finish the task, a standard link to content on another page can present a major problem.
+
+Use a save button which saves each step rather than a modal
+
 ## Simplest Project Roadmap
 * https://github.com/orgs/github/projects/
 * https://activestate.github.io/product-roadmap/
