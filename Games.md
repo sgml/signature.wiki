@@ -743,6 +743,7 @@ WIIWARE
 
 Virtual Console
 ======
+* Ninja Gaiden Arcade
 * Ninja Spirit
 * Ristar
 * Vectorman
