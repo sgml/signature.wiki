@@ -250,28 +250,28 @@ Use DOM event handlers instead of components for form controls (no button compon
  
 ## Modernization
 
-const { parse, replace, generate } = require('abstract-syntax-tree');
+    const { parse, replace, generate } = require('abstract-syntax-tree');
 
-// Read the old source code
-const oldSourceCode = fs.readFileSync('old.js', 'utf8');
+    // Read the old source code
+    const oldSourceCode = fs.readFileSync('old.js', 'utf8');
 
-// Parse the source code into an AST
-const ast = parse(oldSourceCode);
+    // Parse the source code into an AST
+    const ast = parse(oldSourceCode);
 
-// Replace jQuery window statements with native JavaScript window statements
-replace(ast, {
-    enter(node) {
-        if (node.type === 'MemberExpression' && node.object.name === '$' && node.property.name === 'window') {
-            node.object.name = 'window';
+    // Replace jQuery window statements with native JavaScript window statements
+    replace(ast, {
+        enter(node) {
+            if (node.type === 'MemberExpression' && node.object.name === '$' && node.property.name === 'window') {
+                node.object.name = 'window';
+            }
         }
-    }
-});
+    });
 
-// Generate the new source code from the AST
-const newSourceCode = generate(ast);
+    // Generate the new source code from the AST
+    const newSourceCode = generate(ast);
 
-// Write the new source code
-fs.writeFileSync('new.js', newSourceCode);
+    // Write the new source code
+    fs.writeFileSync('new.js', newSourceCode);
 
 ## Testability
 
