@@ -175,6 +175,8 @@
 
 >Ehud made himself a double-edged sword 18 inches long. He strapped it to his right thigh under his clothes
 
+>But as for he who is given his record in his left hand, he will say, "Oh, I wish I had not been given my record
+
 ## Ambidexterity
 
 >Be sharp! Attack on the right, or parry to your left, wherever you point your sword
