@@ -686,6 +686,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Do not stir up nor wake the love until she pleases
 
+>Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.
+
+>And they who give what they give while their hearts are fearful because they will be returning to their Lord - It is those who hasten to good deeds, and they outstrip [others] therein.
+
 >through painful toil you will eat food
 
 >He will comfort us in the labor and painful toil of our hands caused by the ground the LORD has cursed.
