@@ -505,6 +505,48 @@ class SAMLAssertionSchema(Schema):
     attribute_statement = fields.String()
 </pre>
 
+## Abstract Syntax Tree
+
+<pre>
+import ast
+import astunparse
+
+class PrintVisitor(ast.NodeTransformer):
+    def visit_Print(self, node):
+        # Replace the old print statement with a new print function
+        new_node = ast.Expr(
+            value=ast.Call(
+                func=ast.Name(id='print', ctx=ast.Load()),
+                args=node.values,
+                keywords=[],
+            )
+        )
+        return ast.copy_location(new_node, node)
+
+def convert_print_statements(source_code):
+    # Parse the source code into an AST
+    tree = ast.parse(source_code)
+
+    # Transform the AST
+    PrintVisitor().visit(tree)
+
+    # Generate the new source code from the AST
+    new_source_code = astunparse.unparse(tree)
+
+    return new_source_code
+
+# Read the old source code
+with open('old.py', 'r') as f:
+    old_source_code = f.read()
+
+# Convert the print statements
+new_source_code = convert_print_statements(old_source_code)
+
+# Write the new source code
+with open('new.py', 'w') as f:
+    f.write(new_source_code)
+</pre>
+
 ## Open Source Ownership and Auditing
 * https://github.com/di
 * https://github.com/pypa/pip-audit
