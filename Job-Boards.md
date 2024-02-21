@@ -731,3 +731,7 @@ https://rss.feedspot.com/python_rss_feeds/
 https://www.python.org/jobs/feed/rss/
 
 https://jsonresume.org
+
+## Extended Support Business
+
+AngularJS; Coldfusion; Drupal 7; Vue 2; jQuery; Bootstrap; Buefy;
