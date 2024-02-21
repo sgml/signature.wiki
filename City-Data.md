@@ -114,11 +114,27 @@ https://www.209magazine.com/featured/climbing-walls/
 
 ## School
 
-https://docs.google.com/document/d/1UeLx1ZMFYVkAy4VlBwcJOA_NCG77n1poUrno8p1rHio/edit
+* https://www.cde.ca.gov/sp/eo/mt/
+
+* https://www.cde.ca.gov/sp/gt/
+
+* https://docs.google.com/document/d/1UeLx1ZMFYVkAy4VlBwcJOA_NCG77n1poUrno8p1rHio/edit
 
 * https://www.patterson.k12.ca.us/departments/administrative_services/information_technology
 
 * https://www.patterson.k12.ca.us/departments/educational_services/student_services/s_s_t
+
+* https://www.cde.ca.gov/re/pn/fb/cdecalendar.asp
+
+## Contests
+
+* https://www.stanislauslibrary.org/tk_teen.shtm
+
+* https://www.cde.ca.gov/sp/eo/mt/
+
+* https://www.cde.ca.gov/nr/el/le/yr23ltr1019.asp
+
+* https://www.cde.ca.gov/search/searchresults.asp?q=contests
 
 ## Camp
 
@@ -145,6 +161,7 @@ https://www.amazon.com/hz/wishlist/ls/20LIL81AI8SW2?ref_=wl_share
 https://tinyurl.com/yxv67k23
 
 ## Consumer
+
 * https://www.consumerreports.org/mattresses/how-to-score-a-mattress-deal-online-a8109787078/
 
 ## Recycler
