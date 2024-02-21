@@ -248,6 +248,31 @@ Use DOM event handlers instead of components for form controls (no button compon
           console.log(event)
       }
  
+## Modernization
+
+const { parse, replace, generate } = require('abstract-syntax-tree');
+
+// Read the old source code
+const oldSourceCode = fs.readFileSync('old.js', 'utf8');
+
+// Parse the source code into an AST
+const ast = parse(oldSourceCode);
+
+// Replace jQuery window statements with native JavaScript window statements
+replace(ast, {
+    enter(node) {
+        if (node.type === 'MemberExpression' && node.object.name === '$' && node.property.name === 'window') {
+            node.object.name = 'window';
+        }
+    }
+});
+
+// Generate the new source code from the AST
+const newSourceCode = generate(ast);
+
+// Write the new source code
+fs.writeFileSync('new.js', newSourceCode);
+
 ## Testability
 
 Add IDs and template refs for all buttons that handle events for testability and use the name of the method which handles the event as the value of the ID for ease of use
