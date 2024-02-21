@@ -104,6 +104,8 @@
 
 >The spirit is indeed willing, but the body is weak
 
+>And do not give the weak-minded your property
+
 >the body in all things
 
 >All that your hand finds to do, with your power do
