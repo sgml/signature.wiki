@@ -223,6 +223,10 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Social Tag Cloud
 1. https://www.linkedin.com/feed/following/?filterType=channel
 
+## Simplest Social Query String
+1. https://www.linkedin.com/search/results/content/?contentType=%22videos%22&datePosted=%22past-week%22&keywords=%23kelvinkiptum&origin=FACETED_SEARCH&sid=QYi&sortBy=%22date_posted%22
+1. https://www.linkedin.com/search/results/content/?keywords=funeral%20burial&origin=FACETED_SEARCH&sid=dec&sortBy=%22date_posted%22
+
 ## Simplest Career
 1. https://aws.amazon.com/blogs/aws/author/jbarr/
 1. https://www.youtube.com/results?search_query=jeff+bar+interview
@@ -1117,7 +1121,6 @@ END {
 1. https://nyt-library-demo.herokuapp.com/
 
 ## Simplest Organizational Query String/URL Pattern
-1. https://www.linkedin.com/search/results/content/?contentType=%22videos%22&datePosted=%22past-week%22&keywords=%23kelvinkiptum&origin=FACETED_SEARCH&sid=QYi&sortBy=%22date_posted%22
 1. https://commons.wikimedia.org/wiki/Category:Button_cells
 1. https://www.wikidata.org/w/index.php?search=button+cell
 1. https://www.linkedin.com/mynetwork/network-manager/hashtags/
