@@ -111,6 +111,7 @@ Thought I was a donut, you tried to glaze me
 * https://www.bet.com/episodes/ynd3fb/tales-renee-season-3-ep-2
 * https://www.imdb.com/title/tt7851422/
 
+
 ## Youth
 * https://ynrichkids.com/album/a-bunch-of-kids-makin-noise-vol-1-hosted-by-dj-advance
 * http://eyesofesca.com/
@@ -225,6 +226,8 @@ Thought I was a donut, you tried to glaze me
 * Let's Ride - The Fast Saga
 * The Payback/Untouchable - Django Unchained
 
+## Regions
+* https://shop.rapbay.com/
 
 ## Albums
 <pre>
