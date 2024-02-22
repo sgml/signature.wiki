@@ -212,6 +212,8 @@
 
 >their god is their stomach
 
+>O you who have believed, do not consume one another's wealth unjustly but only [in lawful] business by mutual consent. 
+
 >Indeed, those who unjustly consume orphans' wealth in fact consume nothing but fire into their bellies. And they will be burned in a blazing Hell!
 
 >They fulfill vows and fear a Day whose evil will be widespread. And they give food in spite of love for it to the needy, the orphan, and the captive
