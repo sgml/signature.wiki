@@ -450,8 +450,6 @@ Hold not to marriage bonds with disbelieving women, but ask for what you have sp
 
 >You stiff-necked people! Your hearts and ears are still uncircumcised. You are just like your ancestors: You always resist the Holy Spirit!
 
->Whoever He wants to misguide - He makes his breast tight and constricted as though he were climbing into the sky.
-
 >We repaid them for their injustice. And indeed, We are truthful.
 
 ## Stretching
@@ -565,6 +563,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >And you will see every community kneeling down. Every community will be called to its Book (of record). Today you will be recompensed for what you used to do.
 
 >remember thy Lord within thyself humbly and with awe
+
+>Come not near to me, for I am holier than thou
+
+>Whoever He wants to misguide - He makes his breast tight and constricted as though he were climbing into the sky.
 
 ## Legacy
 
