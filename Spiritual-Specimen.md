@@ -2,6 +2,8 @@
 
 >Your wealth and your children are but a trial
 
+>You will surely be tested in your possessions and in yourselves
+
 >Indeed, this was the clear trial. And We ransomed him with a great sacrifice
 
 >So pray to your Lord and sacrifice
