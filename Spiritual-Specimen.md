@@ -907,3 +907,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >The enjoyment of this world is little, and the Hereafter is better
 
 >My mercy encompasses all things
+
+>do not give the weak-minded your property, 
+
+>will not return it to you unless you are constantly standing over him [demanding it]. That is because they say, "There is no blame upon us concerning the unlearned."
