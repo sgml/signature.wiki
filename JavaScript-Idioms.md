@@ -273,6 +273,27 @@ Use DOM event handlers instead of components for form controls (no button compon
     // Write the new source code
     fs.writeFileSync('new.js', newSourceCode);
 
+## Tracing
+
+<pre>
+function traceMethodCalls(obj) {
+    const handler = {
+        get(target, propKey, receiver) {
+            const targetValue = Reflect.get(target, propKey, receiver);
+            if (typeof targetValue === 'function') {
+                return function (...args) {
+                    console.log('CALL', propKey, args);
+                    return targetValue.apply(this, args); // (A)
+                }
+            } else {
+                return targetValue;
+            }
+        }
+    };
+    return new Proxy(obj, handler);    
+}
+</pre>
+
 ## Testability
 
 Add IDs and template refs for all buttons that handle events for testability and use the name of the method which handles the event as the value of the ID for ease of use
