@@ -17,3 +17,50 @@
 ## Stack Trace Customization
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error/stack
 * https://docs.python.org/2/library/traceback.html
+
+
+## Examples
+### Java
+
+<pre>
+public class ExtractCommentsDoclet {
+    public static boolean start(RootDoc root) throws IOException {
+        for (ClassDoc c : root.classes()) {
+            print(c.qualifiedName(), c.commentText());
+            for (FieldDoc f : c.fields(false)) {
+                print(f.qualifiedName(), f.commentText());
+            }
+            for (MethodDoc m : c.methods(false)) {
+                print(m.qualifiedName(), m.commentText());
+                if (m.commentText() != null && m.commentText().length() > 0) {
+                    for (ParamTag p : m.paramTags())
+                        print(m.qualifiedName() + "@" + p.parameterName(), p.parameterComment());
+                    for (Tag t : m.tags("return")) {
+                        if (t.text() != null && t.text().length() > 0)
+                            print(m.qualifiedName() + "@return", t.text());
+                    }
+                }
+            }
+        }
+        return true;
+    }
+
+    private static void print(String name, String comment) throws IOException {
+        if (comment != null && comment.length() > 0) {
+            new FileWriter(name + ".txt").append(comment).close();
+        }
+    }
+}
+</pre>
+
+### JavaScript
+<pre>
+const fs = require('fs');
+const extract = require('extract-comments');
+
+fs.readFile('/path/to/your/file.js', 'utf8', function(err, data) {
+  if (err) throw err;
+  const comments = extract(data);
+  console.log(comments);
+});
+</pre>
