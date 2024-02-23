@@ -268,6 +268,8 @@
 
 >If you are wanting worldly life and its attraction, then come on! I'll let you enjoy them and dismiss you in a handsome fashion.
 
+>show me what they have created from the earth
+
 >Through that water I then created gardens for you, the like of palms and grapevines. You have fruits of varying colours and appearance that grow within them, like figs, pomegranates and apples, of which you eat
 
 >The waters nourished it, deep springs made it grow tall; their streams flowed all around its base and sent their channels to all the trees of the field.
@@ -604,6 +606,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And those who are to their trusts and promises attentive, And those who [carefully] maintain their prayer, They will be in gardens, honored.
 
+>do not promise them secretly
+
 >Do not pick out worthless things for donation, which you yourselves would only accept with closed eyes.
 
 >And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.
@@ -617,6 +621,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 ## Rest
 
 >Keep awake and pray that you may not come into the time of trial; the spirit indeed is willing, but the flesh is weak.
+
+>When their time has come, then they will not remain behind an hour, nor will they precede 
 
 >Remember when He gave you sleep as a reassurance from Him, and sent down water from the sky to cleanse you, to remove Satan's pollution from you, to make your hearts strong and your feet firm.
 
@@ -761,6 +767,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >life is but like rain which We have sent down from the sky that the plants of the earth absorb - [those] from which men and livestock eat - until, when the earth has taken on its adornment and is beautified and its people suppose that they have capability over it, there comes to it Our command by night or by day, and We make it as a harvest, as if it had not flourished yesterday.
 
 >The example of what they spend in this worldly life is like that of a wind containing frost which strikes the harvest of a people who have wronged themselves
+
+>Then is he whom We have promised a good promise which he will obtain like he for whom We provided enjoyment of worldly life [but] then he is, on the Day of Resurrection, among those presented [for punishment in Hell]?
 
 ## Nocturnal Skills
 
