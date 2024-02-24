@@ -303,6 +303,8 @@
 
 >Therefore, remove anger from your heart; and keep from harming your body
 
+>Most of them are defiantly disobedient. They will not harm you except for [some] annoyance.
+
 >Who comprehends the strength of your anger? Your wrath matches the fear it inspires.
 
 >They may cry out, but no one answers, because of evil men's pride
