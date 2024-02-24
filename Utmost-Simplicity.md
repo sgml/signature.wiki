@@ -1274,6 +1274,7 @@ https://press.stripe.com/working-in-public
 
 ## Simplest Cache
 * https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache.html
+* https://www.newline.co/ng-book/p/Caching/
 * https://httpd.apache.org/docs/current/caching.html
 
 ## Simplest LAMP Stack site
