@@ -8,6 +8,8 @@
 
 >So pray to your Lord and sacrifice
 
+>those who purify themselves
+
 >Evict them from your city! Indeed, they are men who keep themselves pure.
 
 >Never will I allow to be lost the work of [any] worker among you, whether male or female; you are of one another. So those who emigrated or were evicted from their homes or were harmed in My cause or fought or were killed - I will surely remove from them their misdeeds
@@ -583,6 +585,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >He who sets me at naught and does not receive my teachings is not left without a judge: the Message which I have spoken will judge him on the last day.
 
 >Do not think that I will accuse you before the Father. There is one who accuses you: Moses, in whom you have placed your hope.
+
+>Moses said to his people, "O my people, why do you harm me while you certainly know that I am the messenger
 
 >Like a stopped up fountain and a stream of sewage, so is a righteous one that falls down before an evil one.
 
