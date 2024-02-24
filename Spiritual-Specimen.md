@@ -516,6 +516,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Your wives are a place of sowing of seed for you, so come to your place of cultivation however you wish and put forth [righteousness] for yourselves
 
+>do not keep them, intending harm, to transgress [against them]. And whoever does that has certainly wronged himself.
+
 >Let thy fountain of water be truly thine own; and rejoice with the wife of thy youth. Let thy loving hart and thy graceful colt company with thee, and let her be considered thine own, and be with thee at all times; for ravished with her love thou shalt be greatly increased.
 
 >He treated Abram well because of her, and Abram acquired flocks and herds, male and female donkeys, male and female slaves, and camels.
