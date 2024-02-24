@@ -6,6 +6,8 @@
 
 >Indeed, this was the clear trial. And We ransomed him with a great sacrifice
 
+>O you who have believed, persevere and endure and remain stationed
+
 >So pray to your Lord and sacrifice
 
 >those who purify themselves
