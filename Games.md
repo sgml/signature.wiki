@@ -40,6 +40,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 ## PC
 * A Plague Tale: Requiem
 * Sekiro: Shadows Die Twice
+* Atomic Heart
 * Path of Neo (https://www.ebay.com/sch/i.html?_nkw=path+of+neo&rt=nc&Platform=PC)
 * Deus Ex: Human Revolution
 * Detroit: Become Human
