@@ -572,6 +572,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And you will see every community kneeling down. Every community will be called to its Book (of record). Today you will be recompensed for what you used to do.
 
+>your Lord is swift in penalty; but indeed, He is Forgiving and Merciful.
+
 >remember thy Lord within thyself humbly and with awe
 
 >Come not near to me, for I am holier than thou
