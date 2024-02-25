@@ -600,6 +600,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 ## Charity
 
+>Among you are those who truly deserve benefaction; they have been restrained from earning their livelihood because they participated in the war of belief against unbelief
+
 >Whatever you give for interest to increase within the wealth of people will not increase
 
 >Whatever good you put forward for yourselves - you will find it
