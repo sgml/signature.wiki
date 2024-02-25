@@ -732,6 +732,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >A righteous man hateth lying: but a wicked man is loathsome, and cometh to shame.
 
+>hateful to you disbelief, defiance and disobedience
+
 >But I had no authority over you except that I invited you, and you responded to me. So do not blame me; but blame yourselves. I cannot be called to your aid, nor can you be called to my aid.
 
 >Successful indeed are those who purify themselves, remember the Name of their Lord, and pray. 
