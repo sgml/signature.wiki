@@ -694,6 +694,8 @@ https://workfromhomehappiness.com/international-work-from-home-jobs/
 
 https://remotewoman.com/
 
+https://members.womenwhocode.com/jobs?what=data
+
 https://hypepotamus.com/people/fireside-chat-with-dr-paul-q-judge/
 
 >So have something very specific in mind when you approach people, because often they want to help but they are just limited in time. With some people there will be a match and with some people there won’t be a match, but if you meet with enough people then you will stumble upon your match. Someone who is interested enough in what you do that they will actually call you back.
