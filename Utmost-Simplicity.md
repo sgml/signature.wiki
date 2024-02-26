@@ -790,6 +790,11 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://en.wikipedia.org/wiki/MIDI_Maze
 2. https://en.wikipedia.org/wiki/Tetris_(1989_video_game)
 
+## Simplest 2D Games
+1. Dino Run
+2. Retro Bowl
+3. Tower of Hanoi
+
 ## Simplest XML Standard
 1. https://indieweb.org/OPML
 
