@@ -12,6 +12,8 @@
 
 >those who purify themselves
 
+>three times of privacy for you. There is no blame upon you nor upon them beyond these 
+
 >Evict them from your city! Indeed, they are men who keep themselves pure.
 
 >Never will I allow to be lost the work of [any] worker among you, whether male or female; you are of one another. So those who emigrated or were evicted from their homes or were harmed in My cause or fought or were killed - I will surely remove from them their misdeeds
@@ -312,6 +314,8 @@
 >They may cry out, but no one answers, because of evil men's pride
 
 >Don't desire the night, when people suddenly die
+
+>no physical desire
 
 >He does not consider those who think of themselves as wise
 
@@ -870,6 +874,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >But cowards, traitors, perverts, murderers, the immoral, those who practice magic, those who worship idols, and all liars&mdash;the place for them is the lake burning with fire and sulfur, which is the second death.
 
 >Each one betrays his friend; no one tells the truth. They have taught their tongues to lie; they wear themselves out committing iniquity.
+
+>most of them do not use reason
 
 >That afterwards their children might learn to fight with their enemies, and to be trained up to war
 
