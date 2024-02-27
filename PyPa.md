@@ -658,6 +658,15 @@ class SymbolTable(Dict[str, List[Node]]):
 SymbolTable is a subclass of dict and a subtype of Dict[str, List[Node]].
 </pre>
 
+### Callable vs Non-Callable Native Properties
+
+<pre>
+my_string = "Hello, World!"
+string_methods = [method for method in dir(my_string) if callable(getattr(my_string, method))]
+print("String methods:")
+for method in string_methods:
+    print(method)
+</pre>
 
 ### Method Tracing
 
