@@ -812,6 +812,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.levarburtonpodcast.com/
 1. https://www.scribd.com/podcast-show/525932594/The-Skewer
 
+## Simplest Anti-Podcast
+1. 2pacalypse Now
+
 ## Simplest Syndication
 1. 1. https://podnews.net/article/pubsubhubbub-for-podcasters
 
