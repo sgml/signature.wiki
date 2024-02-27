@@ -28,6 +28,9 @@
 
 ## RAM
 * https://www.windowscentral.com/how-upgrade-ram-your-lenovo-ideapad-flex-14
+* Lenovo IdeaPad C340-14IWL
+* https://www.ifixit.com/Device/Lenovo_Ideapad_C340-14IWL
+* sm30n76487
 
 ## Cords
 * https://www.wikihow.com/Organize-Cords
