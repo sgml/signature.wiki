@@ -1663,6 +1663,9 @@ Hypertext Application Language (HAL)
 ## Simplest Responsive CSS
 1. https://alistapart.com
 
+## Simplest Blog
+1. http://www.aaronsw.com/weblog/
+
 ## Simplest Curriculum
 1. https://openlibrary.org/search?mode=everything&q=manifesto&sort=new
 
