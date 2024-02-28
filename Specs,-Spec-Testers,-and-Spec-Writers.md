@@ -72,6 +72,7 @@
 
 ## Standard Specifications
 * Reporting: https://ecqi.healthit.gov/qrda
+* Debian List Files: https://repolib.readthedocs.io/en/latest/deb822-format.html
 * Certificate Status: https://www.ietf.org/rfc/rfc2560.txt
 * Data URIs: https://datatracker.ietf.org/doc/html/rfc2397
 * URI Templates: https://datatracker.ietf.org/doc/html/rfc6570
