@@ -709,6 +709,8 @@ https://hypepotamus.com/people/fireside-chat-with-dr-paul-q-judge/
 >If I find myself halfway working and then watching TV, then that just doesn't work and I might as well go and play. If I find myself halfway playing, I might as well go home and write some code and just really maximize whatever you are doing. Then in terms of relationships, they just have to understand that this is a lifestyle. Right now I work with people who have wives and kids and so the startup lifestyle does not have to mean that you stay up coding till 2 or 3am every night.[Manager of Data Engineering and Analytics](https://www.indeed.com/rc/clk?jk=e7acefcdc5f9a2fb&fccid=ad617426eeff56a4&vjs=3)
 
 ## Simple Certifications
+### Offensive Security
+OSCP
 ### AWS
 Cloud Practitioner
 ### Finance
