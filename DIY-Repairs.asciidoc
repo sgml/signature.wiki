@@ -45,6 +45,11 @@
 * https://www.digitalsupplyusa.com/pages/s8-battery-replacement
 * https://www.ifixit.com/Guide/Samsung+Galaxy+S8+Active+Battery+Replacement/119333
 
+## Printer (CUPS/pdftops Error)
+* Download PDF
+* Print to File
+* Select SVG
+* Print SVG
 ## Gamepad
 * https://www.sosav.com/guides/game-consoles/nintendo/nintendo-portable/nintendo-switch-lite/joystick-left/
 * https://www.nintendolife.com/news/2019/09/second_nintendo_switch_lite_teardown_hints_at_different_analogue_stick_design
