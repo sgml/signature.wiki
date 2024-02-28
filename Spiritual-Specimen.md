@@ -32,6 +32,8 @@
 
 >establish prayer and give zakah
 
+>you train
+
 >repent, establish prayer, and give zakah
 
 >remove from you the impurity
