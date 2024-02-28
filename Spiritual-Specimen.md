@@ -28,6 +28,10 @@
 
 >ordered armed struggle to test some of you
 
+>fear them not, but fear Me
+
+>neither desiring it or transgressing its limit
+
 >We give the people a taste of mercy after adversity has touched them, at once they conspire against Our verses
 
 >establish prayer and give zakah
