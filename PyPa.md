@@ -21,6 +21,25 @@ Use multiple dispatch(https://pypi.org/project/multipledispatch/) instead of if/
 ### Install pip-audit
 
 Add `pip-audit` to your requirements.txt and run it as part of the CI build to find vulnerabilities in installed modules
+
+### Clean up Dependencies
+
+* Move `devdependencies` to `dependencies` if they are only needed for runtime (boto3, jinja)
+* Move `dependencies` to `devdependencies` if they are only needed for build time and testing(pytest, urllib3)
+* Make sure there is no overlap between `dependencies` and `devdependencies`
+* Pin dependencies using `<` if there are compatibility issues
+
+### Optimize Deployment
+* Modules should be zipped to compress the deployed package
+* Make sure lockfiles are in the deployed package
+
+### Optimize Configuration
+* Make sure variable interpolation is using the correct syntax for XML/JSON/YAML files
+* Use functions instead of any other data type if there is an option
+* Make sure quotation marks are consistent (double vs single, unix vs windows)
+* Use a list instead of a dictionary if the spec requires a list
+ 
+ 
  
 ### Use sums of boolean values instead of `and`/`or` clauses
 
