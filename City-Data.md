@@ -122,6 +122,10 @@ https://www.209magazine.com/featured/climbing-walls/
 
 * https://www.cde.ca.gov/sp/gt/
 
+* https://www.cde.ca.gov/ci/ma/cf/documents/mathfwappendixa.pdf
+
+* https://www.stanunion.k12.ca.us/District/52-Untitled.html
+
 * https://docs.google.com/document/d/1UeLx1ZMFYVkAy4VlBwcJOA_NCG77n1poUrno8p1rHio/edit
 
 * https://www.patterson.k12.ca.us/departments/administrative_services/information_technology
