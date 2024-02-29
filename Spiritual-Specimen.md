@@ -1,6 +1,10 @@
 ## Core Work
 
+>No person is charged with more than his capacity
+
 >Your wealth and your children are but a trial
+
+>And if there should come to you guidance from Me - then whoever follows My guidance will neither go astray [in the world] nor suffer [in the Hereafter].
 
 >You will surely be tested in your possessions and in yourselves
 
