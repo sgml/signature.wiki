@@ -547,6 +547,17 @@ with open('new.py', 'w') as f:
     f.write(new_source_code)
 </pre>
 
+## Docstrings
+
+Use curly braces to do variable substitution within docstrings
+<pre>
+name = "Foo"
+bar = f"""
+Hi, {name}!
+"""
+print(bar)
+</pre>
+
 ## Open Source Ownership and Auditing
 * https://github.com/di
 * https://github.com/pypa/pip-audit
