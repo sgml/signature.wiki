@@ -269,6 +269,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.foundationlist.org/jobs/advanced-search/?query=wordpress
 * https://philanthropynewsdigest.org/jobs/(search)/?D=other&search_text=engineer
 * https://www.idealist.org/en/careers/nonprofit-jobs-united-states-around-world
+* https://www.guidestar.org/search?q=afro
 
 ## Part-Time
 * https://www.roberthalf.com/us/en/jobs/all/it?&remote=Yes&emptype=Temp
