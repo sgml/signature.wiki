@@ -219,3 +219,11 @@ UIML is an abstraction which can be used to generate XSLT, JSX, or any other tag
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Property_accessors
 * https://ocramius.github.io/blog/intercepting-public-property-access-in-php/
 * https://wiki.php.net/rfc/write_once_properties
+
+
+## XBL
+* https://www.w3.org/TR/2012/NOTE-xbl-20120524/
+* https://www.w3.org/TR/xbl-primer/
+* https://www.w3.org/2008/webapps/wiki/XBL
+* https://www.w3.org/TR/2001/NOTE-xbl-20010223/
+* https://lists.w3.org/Archives/Public/public-appformats/2006Feb/att-0000/XBL-UCs-and-Reqs-2006-02-10-DRAFT.html
