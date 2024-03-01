@@ -227,3 +227,4 @@ UIML is an abstraction which can be used to generate XSLT, JSX, or any other tag
 * https://www.w3.org/2008/webapps/wiki/XBL
 * https://www.w3.org/TR/2001/NOTE-xbl-20010223/
 * https://lists.w3.org/Archives/Public/public-appformats/2006Feb/att-0000/XBL-UCs-and-Reqs-2006-02-10-DRAFT.html
+* https://wiki.whatwg.org/wiki/Component_Model_Use_Cases
