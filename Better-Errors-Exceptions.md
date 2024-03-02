@@ -151,6 +151,10 @@ Find the path:`/usr/pgadmin4/bin/pgadmin4`
 Add the path to a function: function pgadmin(){/usr/pgadmin4/bin/pgadmin4}
 Run the function
 
+>pgadmin: server could not be contacted
+
+Configure the web server for pgadmin: `sudo /usr/pgadmin4/bin/setup-web.sh`
+
 ### Linux
 
 >Syntax error near unexpected token
