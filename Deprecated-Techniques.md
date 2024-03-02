@@ -509,6 +509,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://extensions.xwiki.org/xwiki/bin/view/Extension/Velocity%20Module
 * https://docs.atlassian.com/software/jira/docs/api/7.6.1/com/atlassian/jira/util/velocity/
 * http://www.sergiy.ca/how-to-create-custom-tools-for-apache-velocity/ 
+* https://github.com/facebook/react/blob/main/scripts/jest/TestFlags.js#L92
 
 ## Data Mining
 * https://softwareengineering.stackexchange.com/questions/167175/whats-the-normal-way-machine-learning-algorithms-are-integrated-into-normal-pro/167211#167211
