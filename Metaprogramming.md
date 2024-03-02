@@ -5,6 +5,13 @@
 * react2webcomponents: https://github.com/bitovi/react-to-web-component
 * grunt2gulp: https://runkit.com/embed/6c6pd8r0k9zk
  
+## Custom RegExp Replacement via the Symbol API
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/replace
+
+## Reflect API
+* https://dev.to/this-is-learning/the-reflect-api-the-swiss-army-knife-every-javascript-developer-needs-512k
+* https://github.com/yeungon/In-JavaScript-we-trust
+
 ## Proxy Objects
 * https://javascript.info/proxy
 * https://www.phpied.com/intercepting-new-image-src-requests/
