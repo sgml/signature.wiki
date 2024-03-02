@@ -115,6 +115,18 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 1. https://en.wikipedia.org/wiki/Hypertext_Application_Language
 
+## Simplest HTML Export JSON Structure
+```
+{
+    "title": "\"A free, open source wiki revisited\" by Mark Gibbs, NetworkWorld",
+    "created": "20160204225047445",
+    "modified": "20160204225307847",
+    "tags": "Articles",
+    "type": "text/vnd.tiddlywiki",
+    "url": "http://www.networkworld.com/article/3028098/open-source-tools/tiddlywiki-a-free-open-source-wiki-revisited.html",
+    "text": "..."
+  }
+```
 ## Simplest Geo API
 1. https://aa.usno.navy.mil/data/api
 
