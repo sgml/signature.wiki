@@ -147,6 +147,10 @@ The bundle is too large. Use the `depcheck` module to slim down the size of the 
 
 >E: Package 'pgadmin4' has no installation candidate
 
+Find the path:`/usr/pgadmin4/bin/pgadmin4`
+Add the path to a function: function pgadmin(){/usr/pgadmin4/bin/pgadmin4}
+Run the function
+
 ### Linux
 
 >Syntax error near unexpected token
