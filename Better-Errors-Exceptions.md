@@ -165,6 +165,14 @@ sudo unlink python3
 sudo ln -s /usr/bin/python3.14 python3
 </pre>
 
+>No module named typer
+Go to pgadmin directory and start the virtualenv. Install the module named typer
+<pre>
+cd /usr/pgadmin4
+source venv/bin/activate
+pip install typer
+</pre>
+
 ### Linux
 
 >Syntax error near unexpected token
