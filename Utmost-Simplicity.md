@@ -1179,6 +1179,9 @@ END {
 1. https://w3c.github.io/
 
 ## Simplest Business Model
+1. Private Email
+1. Anonymous Email
+1. E-waste Carpool
 1. PDF-based browser tooling (Printable View Component, Print to PDF); give away ad-free tool: https://alldocs.app/about; advertise your paid tools: https://twitter.com/_ueberdosis
 1. Silhouette as a Free Service: https://www.fotor.com/features/silhouette-maker/; 1. Bulk Silhouette as a Paid Service: https://unix.stackexchange.com/questions/282561/silhouette-from-an-image
 1. Silhouette Artist: https://en.wikipedia.org/wiki/Moses_Williams_(artist)
