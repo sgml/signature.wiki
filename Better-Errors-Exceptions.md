@@ -159,9 +159,11 @@ Configure the web server for pgadmin: `sudo /usr/pgadmin4/bin/setup-web.sh`
 >Error setting up server mode. Please examine the output above.
 
 The path to python cannot be found. Update the virtualenv symbolic link:
->cd /usr/pgadmin4/venv/bin
->sudo unlink python3
->sudo ln -s /usr/bin/python3.14 python3
+<pre>
+cd /usr/pgadmin4/venv/bin
+sudo unlink python3
+sudo ln -s /usr/bin/python3.14 python3
+</pre>
 
 ### Linux
 
