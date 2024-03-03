@@ -173,6 +173,10 @@ source venv/bin/activate
 pip install typer
 </pre>
 
+>ModuleNotFoundError: No module named 'pip'
+
+Multiple installations of `pip`; do not use `sudo` with `pip`
+
 ### Linux
 
 >Syntax error near unexpected token
