@@ -253,6 +253,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Artistic Residency
 1. https://www.youtube.com/results?search_query=talaam+acey
 
+## Simplest Music Production
+1. https://open.spotify.com/artist/2l2rbFL1UgLKUaZx3hz52d/discography/album
+
 ## Simplest Topic Map
 1. https://www.linkedin.com/pulse/topics/engineering-s166/
 
