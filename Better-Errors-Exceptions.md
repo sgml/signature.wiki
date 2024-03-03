@@ -155,6 +155,11 @@ Run the function
 
 Configure the web server for pgadmin: `sudo /usr/pgadmin4/bin/setup-web.sh`
 
+>/usr/pgadmin4/bin/setup-web.sh: line 75: /usr/pgadmin4/venv/bin/python3: No such file or directory
+>Error setting up server mode. Please examine the output above.
+
+The path to python cannot be found. Open setup-web.sh and add a virtualenv call there
+
 ### Linux
 
 >Syntax error near unexpected token
