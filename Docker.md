@@ -281,3 +281,28 @@ https://serverfault.com/questions/681571/docker-exposed-ports-accessible-from-ou
   "DOCKER_STORAGE_DRIVER": "Specifies the storage driver for managing container filesystems (e.g., 'overlay2', 'aufs', 'zfs')."
 }
 </pre>
+
+<pre>
+{
+  "options": {
+    "-inform": "DER|PEM|NET",
+    "-outform": "DER|PEM|NET",
+    "-in": "filename",
+    "-out": "filename",
+    "-md2|-md5|-sha1|-mdc2": "digest to use",
+    "-engine": "id",
+    "-text": "prints out the certificate in text form",
+    "-certopt": "customizes the output format used with -text"
+  },
+  "descriptions": {
+    "-inform": "Specifies the input format (DER, PEM, or NET)",
+    "-outform": "Specifies the output format (DER, PEM, or NET)",
+    "-in": "Input filename to read a certificate from",
+    "-out": "Output filename to write to",
+    "-md2|-md5|-sha1|-mdc2": "Digest options for signing or display",
+    "-engine": "Specifies an engine by its unique id",
+    "-text": "Displays full certificate details",
+    "-certopt": "Customizes the output format used with -text"
+  }
+}
+</pre>
