@@ -443,6 +443,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Categorization
 1. http://www.faqs.org/rfcs/np.html
+1. https://id.loc.gov/authorities/genreForms/gf2014026552.json
+1. https://id.loc.gov/resources/instances/12267039.json
 
 ## Simplest Config File
 1. http://tidy.sourceforge.net/docs/tidy_man.html
