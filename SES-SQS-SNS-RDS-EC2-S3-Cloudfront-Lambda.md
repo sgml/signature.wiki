@@ -21,6 +21,7 @@
 * https://catalog.workshops.aws/auto-incident-response/en-US/3-configure-response/3-2-step-functions-response/teststepfunctions
 
 ## Failover / Disaster Recovery
+* https://cloudvisor.co/aws-guides/aws-secrets-manager/
 * https://lifesciences-resources.awscloud.com/aws-storage-blog/failover-microsoft-azure-workloads-to-aws-using-aws-elastic-disaster-recovery
 * https://aws.amazon.com/blogs/architecture/disaster-recovery-dr-architecture-on-aws-part-i-strategies-for-recovery-in-the-cloud/
 * https://aws.amazon.com/blogs/architecture/creating-a-multi-region-application-with-aws-services-part-1-compute-and-security/
