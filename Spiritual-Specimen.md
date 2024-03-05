@@ -303,6 +303,9 @@
 
 >Do they not see that they are tried every year once or twice but then they do not repent nor do they remember?
 
+>you took them in mockery to the point that they made you forget My remembrance, and you used to laugh at them.
+>Indeed, I have rewarded them this Day for their patient endurance - that they are the attainers [of success].
+
 >Your vision will return to you humbled while it is fatigued.
 
 >As for he who thinks himself without need, To him you give attention.
