@@ -939,3 +939,22 @@ print(iseven(7))
 * https://www.w3schools.com/python/python_ref_glossary.asp
 * https://riptutorial.com/Download/python-language.pdf
 * https://stackoverflow.com/users/20862/ignacio-vazquez-abrams
+
+## ASCII Art
+<pre>
++-------------------+       +-------------------+       +-------------------+
+|                   |       |                   |       |                   |
+|   Cron Job        | ----> |   Shell Script    | ----> |   Boto3 Script    |
+|                   |       |                   |       |                   |
++-------------------+       +-------------------+       +-------------------+
+        |                           |                           |
+        |                           |                           |
+        |                           |                           |
+        v                           v                           v
++-------------------+       +-------------------+       +-------------------+
+|                   |       |                   |       |                   |
+|   Execute Shell   | ----> |   Execute Boto3   | ----> |   Interact with   |
+|   Script          |       |   Script          |       |   SQLite Database |
+|                   |       |                   |       |                   |
++-------------------+       +-------------------+       +-------------------+
+</pre>
