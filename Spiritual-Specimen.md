@@ -252,6 +252,10 @@
 
 >And you do not urge one another on (offering) food to the indigent. And you eat the heritage with indiscriminate eating, And you love wealth with an ardent love
 
+>Indeed, those who committed crimes used to laugh at those who believed. 
+
+>So Today those who believed are laughing at the disbelievers
+
 >weighed on the scales and found lacking
 
 >The weighing on that Day will be just. As for those whose scale will be heavy with good deeds, only they will be successful. But those whose scale is light, they have doomed themselves for wrongfully denying Our signs
