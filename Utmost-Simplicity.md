@@ -2156,6 +2156,7 @@ Simplest Knotting
 
 # Simplest Hardware Gauge
 * https://people.richland.edu/dkirby/compcases.htm
+* https://en.wikipedia.org/wiki/Linux_for_PlayStation_2
 
 # Simplest AR
 * https://p.datadoghq.com/sb/5c2fc00be-393be929c9c55c3b80b557d08c30787a?from_ts=1658158401324&to_ts=1658763201324&live=true
