@@ -791,6 +791,9 @@ print(iseven(7))
 * https://github.com/serverstf/python-valve/blob/master/tests/test_api.py
 * https://www.linuxjournal.com/content/testing-your-code-pythons-pytest-part-ii
 * https://semaphoreci.com/community/tutorials/mocks-and-monkeypatching-in-python
+
+## Mock Servers
+* https://github.com/alm0ra/mockafka-py 
 * https://s3.amazonaws.com/assets.datacamp.com/production/course_15974/slides/chapter2.pdf
 
 ## jupyter
