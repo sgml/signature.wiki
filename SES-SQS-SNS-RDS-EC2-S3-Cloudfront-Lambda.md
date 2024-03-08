@@ -59,6 +59,25 @@
 * https://cloud.google.com/scheduler/docs/creating
 * https://docs.aws.amazon.com/pdfs/scheduler/latest/APIReference/eventbridge-scheduler-api.pdf.pdf
 
+<pre>
++-------------------+        +-------------------+        +-------------------+
+|                   |        |                   |        |                   |
+|   EventBridge     |        |   Lambda Function |        |   API Gateway     |
+|   (Cron Job)      |        |                   |        |                   |
+|                   |        |                   |        |                   |
+|   +------------+  |        |   +------------+  |        |   +------------+  |
+|   |            |  |        |   |            |  |        |   |            |  |
+|   |  Schedule  |  |        |   |  Execute   |  |        |   |  Receive   |  |
+|   | Expression |  |        |   |  Business  |  |        |   |  HTTP      |  |
+|   | (e.g.,     |  |        |   |  Logic     |  |        |   |  Request   |  |
+|   |  "cron(0   |  |        |   |            |  |        |   |            |  |
+|   |  * * * ?") |  |        |   |            |  |        |   |            |  |
+|   |            |  |        |   |            |  |        |   |            |  |
+|   +------------+  |        |   +------------+  |        |   +------------+  |
+|                   |        |                   |        |                   |
++-------------------+        +-------------------+        +-------------------+
+</pre>
+
 ## Cost
 * https://news.ycombinator.com/item?id=17601455
 * https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/view-billing-dashboard.html
