@@ -89,6 +89,37 @@ export default {
 };
 </script>
 ```
+### Decoupling
+```
+<template>
+  <div>
+    <ul>
+      <li v-for="user in $store.state.users" :key="user.id">{{ user.name }}</li>
+    </ul>
+    <button @click="addNewUser">Add User</button>
+  </div>
+</template>
+
+<script>
+export default {
+  methods: {
+    addNewUser() {
+      const newUser = { id: 1, name: 'John Doe', email: 'john@example.com' };
+      this.$store.commit('addUsers', newUser);
+    },
+  },
+};
+</script>
+```
+import Vue from 'vue';
+import App from './App.vue';
+import store from './store'; // Adjust the path based on your project structure
+
+new Vue({
+  render: (h) => h(App),
+  store, // Attach the store to Vue
+}).$mount('#app');
+```
 
 ## References
 * https://dev.to/amcdnl/react-hooks-the-journey-of-mixins-to-hooks-2jch
