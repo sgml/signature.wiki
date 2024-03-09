@@ -335,15 +335,16 @@ self.myapp = myapp; // All the methods in myapp will be exposed globally
 myapp.sum = function(a, b) {
     return a + b;
 };
+</pre>
 
      // test.html (your test runner for the front end)
     <html>
-    <body>
-        <script src="app.js"></script>
-        <script src="test.js"></script>
-    </body>
+        <body>
+            <script src="app.js"></script>
+            <script src="test.js"></script>
+        </body>
     </html>
-</pre>
+
 ## Debugging
 
 Use dev-mode to render reactive data in the UI for debugging purposes: https://github.com/fii-org/shared.web.vue.components/commit/6e0e5a51ca72235b81146ce4c86067e53a054cc9
