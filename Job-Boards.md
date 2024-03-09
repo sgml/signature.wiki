@@ -264,6 +264,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=asl%20spanish
 
 ## Non-Profit
+* https://www.indeed.com/companies/best-Nonprofit-&-NGO-companies-in-California
 * https://www.ted.com/participate/translate/get-started
 * https://www.codepath.org/
 * https://www.foundationlist.org/jobs/advanced-search/?query=wordpress
