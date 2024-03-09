@@ -298,6 +298,52 @@ function traceMethodCalls(obj) {
 
 Add IDs and template refs for all buttons that handle events for testability and use the name of the method which handles the event as the value of the ID for ease of use
 
+Use assert as a test runner:
+
+<pre>
+// main.js
+const obj = {};
+obj.sum = (a, b) => {
+    return a + b;
+};
+module.exports = obj;
+
+// test.js
+const main = require('./main.js');
+const assert = require('assert');
+
+const it = (desc, fn) => {
+    try {
+        fn();
+        console.log('\x1b[32m%s\x1b[0m', `\u2714 ${desc}`);
+    } catch (error) {
+        console.log('\n');
+        console.log('\x1b[31m%s\x1b[0m', `\u2718 ${desc}`);
+        console.error(error);
+    }
+};
+
+it('should return the sum of two numbers', () => {
+    assert.strictEqual(main.sum(5, 10), 15);
+});
+</pre>
+
+And call it using a script tag:
+<pre>
+// app.js
+self.myapp = myapp; // All the methods in myapp will be exposed globally
+myapp.sum = function(a, b) {
+    return a + b;
+};
+
+     // test.html (your test runner for the front end)
+    <html>
+    <body>
+        <script src="app.js"></script>
+        <script src="test.js"></script>
+    </body>
+    </html>
+</pre>
 ## Debugging
 
 Use dev-mode to render reactive data in the UI for debugging purposes: https://github.com/fii-org/shared.web.vue.components/commit/6e0e5a51ca72235b81146ce4c86067e53a054cc9
