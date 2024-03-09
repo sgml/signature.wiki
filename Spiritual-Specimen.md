@@ -301,6 +301,10 @@
 
 ## Limiting-Stress-Elimination
 
+>Direct your face
+
+>No change
+
 >I praise you seven times a day for your righteous judgments
 
 >what remains of this wrath you wear as an ornament
