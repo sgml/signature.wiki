@@ -577,6 +577,21 @@ Hi, {name}!
 print(bar)
 </pre>
 
+## Index out of range
+Use a try/catch block, an initial assignment statement, and a nested try/catch block to test and log index access:
+
+<pre>
+try:
+     foo = None
+
+        try:
+            foo = results["data"]
+        except (KeyError, Exception) as e:
+            logging.warning(f"failed to get results for: {results}")
+        finally:
+            foo = foo or {"ok": False}
+</pre>
+
 ## Open Source Ownership and Auditing
 * https://github.com/di
 * https://github.com/pypa/pip-audit
