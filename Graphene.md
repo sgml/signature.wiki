@@ -1,8 +1,24 @@
 Pagination
 
 <pre>
+import graphene
+from graphene_sqlalchemy import SQLAlchemyObjectType
+from .models import Pattern  # Import your actual model
 
+class PatternType(SQLAlchemyObjectType):
+    class Meta:
+        model = Pattern
+
+class Query(graphene.ObjectType):
+    patterns = graphene.List(PatternType, page=graphene.Int(), per_page=graphene.Int())
+
+    def resolve_patterns(self, info, page=1, per_page=20):
+        # Fetch paginated patterns
+        return Pattern.query.paginate(page, per_page, False).items
+
+schema = graphene.Schema(query=Query)
 </pre>
+
 Standard query validators can be used to test enforcement of security best practices such as the enforcement of a maximum depth for any operation in a GraphQL document or verifying that your schema cannot be introspected.
 
 * Create a function:
@@ -40,6 +56,8 @@ Translates to
 ## References
 
 https://github.com/graphql/graphql-spec
+
+https://github.com/graphql-python/swapi-graphene/blob/master/starwars/schema.py
 
 https://github.com/graphql-python/graphene/issues/268
 
