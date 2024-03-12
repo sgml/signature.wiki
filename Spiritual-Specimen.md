@@ -437,7 +437,8 @@ Hold not to marriage bonds with disbelieving women, but ask for what you have sp
 
 ## Grey
 
->How will you guard yourselves against a Day which will turn children's hair grey?
+>But Pharaoh disobeyed the Messenger, so we seized him with a ruinous seizure
+>Then how can you fear, if you disbelieve, a Day that will make the children white-haired?
 
 >Surely my bones have become brittle, and grey hair has spread across my head, but I have never been disappointed in my prayer to You, my Lord!
 
