@@ -12,6 +12,8 @@
 
 >It's a simple protocol built on webhooks. These webhooks are provided by 3rd parties, known as hubs.
 
+>Evaluation by others is not a guide for me
+
 ## Simplest Reason to Say No
 1. You can't guarantee anything 100%
 
@@ -1598,6 +1600,9 @@ document.querySelector("html").removeAttribute("style")
 * https://indieweb.org/ActivityPub
 * https://openlibrary.org
 * https://libre.fm
+
+## Simplest Non-Social Search
+* -attraction -threads -vk -twitter -instagram -quotefancy -pinterest -facebook -tumblr
 
 ## Simplest Tutorial Site
 1. https://drupalize.me
