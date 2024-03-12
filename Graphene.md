@@ -1,3 +1,8 @@
+Pagination
+
+<pre>
+
+</pre>
 Standard query validators can be used to test enforcement of security best practices such as the enforcement of a maximum depth for any operation in a GraphQL document or verifying that your schema cannot be introspected.
 
 * Create a function:
