@@ -1205,6 +1205,10 @@ END {
 1. Slack Org: https://www.entrepreneur.com/living/using-slack-to-build-a-referral-network/249658
 1. Slackbot: https://mashable.com/article/paypal-slack-bot
 
+## Simplest Emoji Talk:
+
+🍨 🍕 📺 🎆 🕹 🗽 ⛄ 🎤 🥋 🎁 🎳 🃏 
+
 ## Simplest Funding Sources
 1. https://www.nuyorican.org/contribute
 1. https://www.theguardian.com/lifeandstyle/2000/jul/16/foodanddrink.raceandreligion
