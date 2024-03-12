@@ -421,19 +421,19 @@
 
 ## Youth
 
-You have abandoned your first love
+>You have abandoned your first love
 
-Let your heart give you joy in the days of your youth
+>Let your heart give you joy in the days of your youth
 
-Do not be unfaithful to the wife of your youth
+>Do not be unfaithful to the wife of your youth
 
-Remember the days of your youth 
+>Remember the days of your youth 
 
-Remember your Creator in the days of your youth
+>Remember your Creator in the days of your youth
 
-Rejoice in the wife of your youth
+>Rejoice in the wife of your youth
 
-Hold not to marriage bonds with disbelieving women, but ask for what you have spent and let them ask for what they have spent
+>Hold not to marriage bonds with disbelieving women, but ask for what you have spent and let them ask for what they have spent
 
 ## Grey
 
