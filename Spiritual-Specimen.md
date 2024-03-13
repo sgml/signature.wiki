@@ -848,6 +848,9 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And do not follow the command of the transgressors, who spread corruption throughout the land, never setting things right
 
+>They do not observe toward a believer any pact of kinship or covenant of protection. And it is they who are the transgressors.
+
+>Then they approached one another, blaming each other. They said, "O woe to us; indeed we were transgressors.
 
 ## Pain Tolerance
 
