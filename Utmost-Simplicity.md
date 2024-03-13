@@ -916,7 +916,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Requirements Refactoring
 1. https://www.npmjs.com/package/json-templates
-
+1. https://github.com/jashkenas/underscore/commit/985fce601cd38d0a793dff4eff19531b9d6bfe33
 
 ## Simplest Meta Specification
 1. https://datatracker.ietf.org/doc/html/rfc3552
