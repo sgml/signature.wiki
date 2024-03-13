@@ -8,6 +8,17 @@ Use HTML for storing metadata
 
 Use callbacks `<input onclick=foo()>` even if templates can include inline logic `<input :click="a + b > 0 ? go() : stay()">`
 
+## Decoupling
+
+Split out the following JavaScript constructs into files:
+1. Constants
+1. API Endpoints/GraphQL Queries
+1. Templating Logic
+1. JSON Schema Definition
+1. DOM Event Callback Functions (Load/Unload)
+1. AJAX Event Callback Functions (Request/Response)
+1. Persistence (LocalStorage/Caching/Store Libraries)
+
 ## Patterns
 
 try { set loading boolean to true, fetch data, set state } 
