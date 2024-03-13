@@ -14,6 +14,8 @@
 
 >So pray to your Lord and sacrifice
 
+>supplicate earnestly [together] and invoke
+
 >those who purify themselves
 
 >three times of privacy for you. There is no blame upon you nor upon them beyond these 
