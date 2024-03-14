@@ -168,9 +168,13 @@ If you pull all cherry pick files this way, you can create a yaml file and parse
 
 ## Log Search
 
+### Search by Date and Author
     git log --since 2017-08-06 --remotes='*' --author=Foo* | grep commit
 
-Interactive Patch of Selected Files or Commits
+### Search and format non-merge commits
+    git log --pretty=format:"%h%x09%an%x09%ad%x09%s" --no-merges | awk '!/Merge/'
+
+## Interactive Patch of Selected Files or Commits
  
     git pull origin develop
 
