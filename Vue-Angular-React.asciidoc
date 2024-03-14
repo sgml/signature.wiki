@@ -111,6 +111,9 @@ export default {
 };
 </script>
 ```
+
+### Store as a source of truth
+```
 import Vue from 'vue';
 import App from './App.vue';
 import store from './store'; // Adjust the path based on your project structure
@@ -119,6 +122,41 @@ new Vue({
   render: (h) => h(App),
   store, // Attach the store to Vue
 }).$mount('#app');
+```
+
+### Object.defineProperty as a getter/setter pattern
+```
+<template>
+    <div>
+        <p>First Name: {{ firstName }}</p>
+        <p>Last Name: {{ lastName }}</p>
+        <p>Full Name: {{ fullName }}</p>
+    </div>
+</template>
+
+<script>
+export default {
+    data() {
+        return {
+            firstName: 'John',
+            lastName: 'Doe',
+        };
+    },
+    computed: {
+        fullName: {
+            get() {
+                return `${this.firstName} ${this.lastName}`;
+            },
+            set(value) {
+                // You can handle setting the full name here if needed
+                const [first, last] = value.split(' ');
+                this.firstName = first;
+                this.lastName = last;
+            },
+        },
+    },
+};
+</script>
 ```
 
 ## References
