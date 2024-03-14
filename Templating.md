@@ -112,6 +112,19 @@ For example:
         <xsl:value-of select="$param"/>
     </xsl:template>
 
+Modes in XSLT allow us to invoke templates based on matching XPath selectors, which is a form of delegation:
+
+    <xsl:template match="/">
+        <!-- Apply templateA -->
+        <xsl:apply-templates mode="templateA"/>
+    </xsl:template>
+
+    <xsl:template match="someElement" mode="templateA">
+        <!-- Your templateA logic here -->
+    </xsl:template>
+
+## UIML
+ 
 UIML is an abstraction which can be used to generate XSLT, JSX, or any other tag based language easily using XSLT. Here is 'Hello World':
 
     <uiml>
