@@ -1192,6 +1192,13 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Nano Assault EX
 * Amazing Spider-Man
 
+## XBox360
+* Super Robot Wars XO
+* Bully: Scholarship Edition
+* BattleZone
+* Ace Combat 6
+* Alan Wake
+
 ## PS4/Xbox1
 * Armored Core VI
 * Psychonauts 2
@@ -1549,7 +1556,6 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Armored Core IV
 * Dynasty Warriors 7
 * The Witch and the Hundred Knight
-* Bully: Scholarship Edition
 * Inversion
 * Tomb Raider Collection
 * The Disgaea Triple Play Collection
