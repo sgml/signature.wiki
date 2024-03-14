@@ -10,6 +10,16 @@
 
 >You will surely be tested in your possessions and in yourselves
 
+>When you pray, do not be like the hypocrites
+
+>When you fast, do not look somber as the hypocrites do
+
+>When therefore you give alms, do not sound a trumpet before you, as the hypocrites 
+
+>God will strike you, you hypocrite! You sit there and judge me by Moses' Teachings and yet you break those teachings by ordering these men to strike me!
+
+>Come near to God, and he will come near to you. Wash your hands, you sinners! Purify your hearts, you hypocrites!
+
 >Indeed, this was the clear trial. And We ransomed him with a great sacrifice
 
 >O you who have believed, persevere and endure and remain stationed
