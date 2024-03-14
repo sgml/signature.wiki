@@ -1,5 +1,7 @@
 ## Core Work
 
+>the hypocrites are liars
+
 >No person is charged with more than his capacity
 
 >Your wealth and your children are but a trial
