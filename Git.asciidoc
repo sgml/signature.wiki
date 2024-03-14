@@ -172,7 +172,7 @@ If you pull all cherry pick files this way, you can create a yaml file and parse
     git log --since 2017-08-06 --remotes='*' --author=Foo* | grep commit
 
 ### Search and format non-merge commits
-    git log --pretty=format:"%h%x09%an%x09%ad%x09%s" --no-merges | awk '!/Merge/'
+    git log --pretty=format:"%h%x09%an%x09%ad%x09%s" --no-merges --since 2024-03-01 --author Foo | awk '!/Merge/'
 
 ## Interactive Patch of Selected Files or Commits
  
