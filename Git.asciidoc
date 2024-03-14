@@ -17,14 +17,18 @@ https://git-scm.com/docs/gitglossary
 
 ## Local Repository Guide
 
-To see all branches, use `fetch` with the `all` and `verbose` options: `git fetch --all --verbose`
+To see all branches, use `fetch` with the `all` and `verbose` options: 
 
- 
-To clone a specific branch, use`--single-branch --branch <branchname> <remoterepo>:
+    git fetch --all --verbose
 
-<pre>
-git clone --single-branch --branch foo git@github.com:foo-bar/baz.git
-</pre>
+To see all branches by name, use `branch` with the `-r` option, pipe to `grep`, and use `sed` to strip the word `origin`:
+
+    git branch -r | grep 'foo' | sed 's/origin\///'
+
+## Cloning and Remote Upstreaming
+To clone a specific branch, use `--single-branch --branch <branchname> <remoterepo>:
+
+    git clone --single-branch --branch foo git@github.com:foo-bar/baz.git
 
 To sync a new repo, make a new folder and go to it:
 
@@ -72,6 +76,7 @@ To reset existing commits and create a new branch, stash your local env, create 
     git checkout -b newbranch
     git checkout -p origin/local-changes 
 
+## Checkin
 To check in, use the following process:
 
  
