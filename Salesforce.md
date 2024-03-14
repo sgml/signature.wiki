@@ -1341,6 +1341,21 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://developer.salesforce.com/docs/component-library/bundle/lightning-spinner/example
 * https://developer.salesforce.com/blogs/tag/lightning-web-components
 
+### Generate
+<pre>
+sf lightning generate component --type lwc --name myLightningWebComponent --output-dir force-app/main/default/lwc
+</pre>
+
+### Build
+<pre>
+sf build:lwc -p force-app/main/default/lwc/myLightningWebComponent
+</pre>
+
+### Zip
+<pre>
+zip -r myLightningWebComponent.zip force-app/main/default/lwc/myLightningWebComponent
+</pre>
+
 ## Background Utilities
 * https://releasenotes.docs.salesforce.com/en-us/winter19/release-notes/rn_console_background_utility_items.htm
 * https://www.salesforce.com/blog/2018/04/introducing-proactive-monitoring.html
