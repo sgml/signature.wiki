@@ -10,6 +10,9 @@ Use HTML for storing metadata
 
 Use callbacks `<input onclick=foo()>` even if templates can include inline logic `<input :click="a + b > 0 ? go() : stay()">`
 
+## Type Checking
+Use [multimethods](https://www.npmjs.com/package/@arrows/multimethod) or [multiple-dispatch](https://github.com/seikho/multiple-dispatch) to encapsulate type checking of API request/response payloads
+
 ## Decoupling
 
 Split out the following JavaScript constructs into files:
