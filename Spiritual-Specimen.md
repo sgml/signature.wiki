@@ -324,6 +324,8 @@
 
 >Do not treat him harshly, but fear your God.
 
+>O mankind, fear your Lord. 
+
 >If you are wanting worldly life and its attraction, then come on! I'll let you enjoy them and dismiss you in a handsome fashion.
 
 >show me what they have created from the earth
