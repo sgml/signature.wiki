@@ -16,6 +16,9 @@
 
 >And know that your properties and your children are but a trial 
 
+>And We gave them of signs that in which there was a clear trial.
+
+
 >We saved you from retaliation and tried you with a [severe] trial.
 
 >Every soul will taste death. And We test you with evil and with good as trial; and to Us you will be returned.
