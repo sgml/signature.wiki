@@ -18,6 +18,21 @@ Use __getattr__ to access methods within the box-python lib(https://github.com/c
 
 Use multiple dispatch(https://pypi.org/project/multipledispatch/) instead of if/else/elif or case logic to handle method calls which need to handle both structured and unstructured data
 
+### State
+
+Use the [truths](https://pypi.org/project/truths/) module to encapsulate boolean logic:
+
+```
+from truths import Truths
+
+# Define your Boolean expressions
+expressions = ['(a and b)', 'a and b or x', 'a and (b or x) or d']
+
+# Generate the truth table
+my_table = Truths(['a', 'b', 'x', 'd'], expressions)
+print(my_table)
+```
+
 ### Install pip-audit
 
 Add `pip-audit` to your requirements.txt and run it as part of the CI build to find vulnerabilities in installed modules
