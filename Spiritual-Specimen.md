@@ -18,6 +18,7 @@
 
 >And We gave them of signs that in which there was a clear trial.
 
+>And when adversity touches man, he calls upon Us; then when We bestow on him a favor from Us, he says, "I have only been given it because of [my] knowledge." Rather, it is a trial, but most of them do not know.
 
 >We saved you from retaliation and tried you with a [severe] trial.
 
