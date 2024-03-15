@@ -4,6 +4,12 @@
 
 >No person is charged with more than his capacity
 
+>And that to your Lord is the finality
+
+> teach them the Book and wisdom and purify them.
+
+>Moses said to him, "May I follow you on [the condition] that you teach me from what you have been taught of sound judgement"
+
 >Your wealth and your children are but a trial
 
 >And if there should come to you guidance from Me - then whoever follows My guidance will neither go astray [in the world] nor suffer [in the Hereafter].
