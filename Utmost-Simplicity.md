@@ -960,8 +960,8 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.patreon.com/caniuse
 1. https://bestofjs.org/hall-of-fame
 
-## Simplest Temp Only Tech Job
-* Salesforce QA Engineer
+## Simplest Temp Tech Job
+* Salesforce QA Engineer + Clearance
 
 ## Simplest Salesmanship Questions
 1. "what does it do for me"
