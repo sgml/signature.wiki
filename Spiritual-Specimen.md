@@ -6,11 +6,21 @@
 
 >And that to your Lord is the finality
 
-> teach them the Book and wisdom and purify them.
+>teach them the Book and wisdom and purify them.
+
+>the two angels do not teach anyone unless they say, "We are a trial, so do not disbelieve
 
 >Moses said to him, "May I follow you on [the condition] that you teach me from what you have been taught of sound judgement"
 
 >Your wealth and your children are but a trial
+
+>And know that your properties and your children are but a trial 
+
+>We saved you from retaliation and tried you with a [severe] trial.
+
+>Every soul will taste death. And We test you with evil and with good as trial; and to Us you will be returned.
+
+>every soul will be put to trial for what it did previously
 
 >And if there should come to you guidance from Me - then whoever follows My guidance will neither go astray [in the world] nor suffer [in the Hereafter].
 
