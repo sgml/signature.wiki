@@ -801,6 +801,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Game Database
 1. https://www.2kratings.com/teams/free-agency
 
+## Simplest Archive Database
+1. Delisted Financial Instrument (Stock, Bond, ETF) Database
+
 ## Simplest Game Development Team
 1. https://www.udemy.com/course/mit-scratch-master-class-beginner-to-advanced-level/
 
