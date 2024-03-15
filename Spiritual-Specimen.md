@@ -160,7 +160,9 @@
 
 >the winnowers with winnowing
 
->the runners with ease 
+>the runners with ease
+
+>And whoever fears Allah - He will make for him of his matter ease.
 
 >We have certainly created man into hardship. Does he think that never will anyone overcome him?
 
