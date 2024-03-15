@@ -92,6 +92,21 @@ Add logging to every variable
 
 Point out code which has complex conditional logic or regex patterns for in-depth commenting
 
+### JSDoc
+
+Use JSDoc annotations to do regular expression checking:
+
+```
+/**
+ * @param {RegExp} regex - Regular expression to test
+ * @param {string} input - Input string to match against
+ * @returns {boolean} - Whether the input matches the regex
+ */
+function testRegex(regex, input) {
+    return regex.test(input);
+}
+```
+
 ## Defensive Coding
 
 Use a dictionary to store a primary and secondary value for every constant since the value itself cannot change, but its children can:
