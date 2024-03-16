@@ -1783,6 +1783,8 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Red Zone
 
 ## GBA
+* X-Men: The Official Game ( UPC: 047875814431 )
+* Final Fantasy IV
 * Justice League Heroes: The Flash ( UPC: 788687400237 )
 * Bruce Lee: Return of the Legend
 * Jackie Chan Adventures ( UPC: 047875802773 )
@@ -1790,7 +1792,6 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * FirePro Wrestling
 * The Spongebob Squarepants Movie ( UPC: 785138321639 )
 * American Dragon: Jake Long ( UPC: 712725002558 )
-* X-Men: The Official Game ( UPC: 047875814431 )
 * VeggieTales: LarryBoy and the Bad Apple
 * Mortal Komat: Deadly Alliance
 * Madagascar: Operation Penguin (https://www.gamefly.com/game/madagascar-operation-penguin/117335)
