@@ -33,14 +33,18 @@ To clone a specific branch, use `--single-branch --branch <branchname> <remotere
 To sync a new repo, make a new folder and go to it:
 
 <pre>
-mkdir selenium
-cd selenium
+mkdir foobarbaz
+cd foobarbaz
 Create the directories, initialize the local git repo, and copy the code locally, create a branch:
 
     mkdir framework
     cd framework
     git init
-    git remote add origin https://bitbucket.com/framework.git
+    git clone ssh:foobarbaz.git
+    git remote remove origin
+    git remote add origin git@github.com:myname/foobar.git
+    git branch --set-upstream-to=origin/master master
+    git push --set-upstream origin master
 
 To view remotes:
 
