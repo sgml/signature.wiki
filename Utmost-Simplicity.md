@@ -427,6 +427,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Microsite
 1. https://as3mxml.com/
 
+## Simplest S3 Compatible Data Source
+1. https://archive.org/developers/ias3.html?highlight=api
+
 ## Simplest Code Generation
 1. https://docs.github.com/en/github/working-with-github-pages/setting-a-markdown-processor-for-your-github-pages-site-using-jekyll
 1. https://meta.stackexchange.com/questions/348746/were-switching-to-commonmark
