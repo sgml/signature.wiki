@@ -10,6 +10,8 @@
 
 >the two angels do not teach anyone unless they say, "We are a trial, so do not disbelieve
 
+>Establish prayer and spend [in His cause] out of what We have provided them, secretly and publicly, [can] expect a profit that will never perish
+
 >Moses said to him, "May I follow you on [the condition] that you teach me from what you have been taught of sound judgement"
 
 >Your wealth and your children are but a trial
