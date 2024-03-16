@@ -743,10 +743,11 @@ https://jsonresume.org
 
 ## Extended Support Business
 
-AngularJS; Coldfusion; Drupal 7; Vue 2; jQuery; Bootstrap; XML/XSLT/XPath(DataPower)
+AngularJS; Coldfusion; Drupal 7; Vue 2; jQuery; Bootstrap; XML/XSLT/XPath(DataPower); Perl
 
 * https://www.ibm.com/support/pages/known-limitations-xquery-datapower-appliances
 * https://www.ibm.com/docs/en/datapower-gateway/10.0.1?topic=docker-creating-datapower-application
+* https://jobs.perl.org/search?q=postgresql&location=&offsite=only
 * https://github.com/ibm-datapower/datapower-tutorials/
 
 
