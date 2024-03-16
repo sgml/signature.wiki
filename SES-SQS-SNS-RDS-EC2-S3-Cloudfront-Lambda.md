@@ -124,6 +124,7 @@
 
 ## Product Advertising
 * https://docs.aws.amazon.com/AWSECommerceService/latest/DG/Locales.html
+* https://webservices.amazon.com/paapi5/documentation/use-cases/search-with-external-identifiers.html
 * https://docs.aws.amazon.com/AWSECommerceService/latest/DG/ErrorMessages.html
 * https://docs.aws.amazon.com/AWSECommerceService/latest/DG/UsingXML.html
 * https://docs.aws.amazon.com/AWSECommerceService/latest/DG/TroubleshootingApplications.html#efficiency-guidelines
