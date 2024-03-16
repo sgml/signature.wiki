@@ -16,6 +16,7 @@
 * **Shai Gilgeous-Alexander**
 
 * Markelle Fultz
+* Mike Conley
 * Jrue Holiday
 * Scoot Henderson
 * Derrick White
