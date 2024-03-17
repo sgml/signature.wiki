@@ -680,6 +680,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Among you are those who truly deserve benefaction; they have been restrained from earning their livelihood because they participated in the war of belief against unbelief
 
+>godless men should not rule or lay snares for the people. 
+
 >Whatever you give for interest to increase within the wealth of people will not increase
 
 >Whatever good you put forward for yourselves - you will find it
@@ -859,6 +861,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >life is but like rain which We have sent down from the sky that the plants of the earth absorb - [those] from which men and livestock eat - until, when the earth has taken on its adornment and is beautified and its people suppose that they have capability over it, there comes to it Our command by night or by day, and We make it as a harvest, as if it had not flourished yesterday.
 
 >The example of what they spend in this worldly life is like that of a wind containing frost which strikes the harvest of a people who have wronged themselves
+
+>Suppose someone says to God, 'I have endured my punishment; I will offend no more. Teach me what I cannot see; if I have done wrong, I will not do it again.'
 
 >Then is he whom We have promised a good promise which he will obtain like he for whom We provided enjoyment of worldly life [but] then he is, on the Day of Resurrection, among those presented [for punishment in Hell]?
 
