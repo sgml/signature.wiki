@@ -276,6 +276,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://scratch.mit.edu/studios/25152735/
 
 ## Simplest Animation
+1. SVG + Unicode text + keyframe animation: https://stackoverflow.com/questions/33563586/css-keyframes-animation-with-transform-not-working-on-svg + https://stackoverflow.com/questions/190396/adding-html-entities-using-css-content
 1. https://upload.wikimedia.org/wikipedia/commons/f/fd/Animated_pendulum.svg
 
 ## Simplest Public Domain SVG
