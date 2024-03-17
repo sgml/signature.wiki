@@ -2,6 +2,8 @@
 
 >the hypocrites are liars
 
+>Behold, these wicked ones are prosperous in the world and are strong in power.
+
 >No person is charged with more than his capacity
 
 >And that to your Lord is the finality
