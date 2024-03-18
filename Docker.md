@@ -1,8 +1,10 @@
 # Daemon
 * https://docs.docker.com/engine/reference/commandline/dockerd/
+* https://docs.docker.com/config/daemon/remote-access/
 
 # Client
 * https://docs.docker.com/engine/reference/commandline/cli/
+* https://docs.docker.com/desktop/networking/#use-cases-and-workarounds
 
 # Troubleshooting
 * https://docs.docker.com/engine/install/troubleshoot/
