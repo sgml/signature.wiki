@@ -2126,6 +2126,10 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Donation Search
 * amazon wishlist "a gift" site:gov
 
+# Simplest Trivia Niche
+* Name that Ad lib
+* Name that creator
+
 # Simplest Subsidies
 * https://sites.ed.gov/whhbcu/category/funding/internship-scholarship/
 * https://satsuite.collegeboard.org/psat-nmsqt
