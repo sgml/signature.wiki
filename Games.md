@@ -1059,7 +1059,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * The Incredibles: Rise of the Underminer
 * Kirby's Air Ride
 * Battalion Wars
-* Naruto: Clash of Ninja
+* Naruto: Clash of Ninja ( UPC: 0053941702014 )
 * Bomberman Generations  - $10 ( UPC: 096427012863 )
 * Bomberman Jetters 
 * Tales of Symphonia - $20 ( UPC: 722674300025 )
