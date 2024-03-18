@@ -10,6 +10,8 @@
 
 >teach them the Book and wisdom and purify them.
 
+>who is not partial to princes and does not favor rich over poor
+
 >the two angels do not teach anyone unless they say, "We are a trial, so do not disbelieve
 
 >Establish prayer and spend [in His cause] out of what We have provided them, secretly and publicly, [can] expect a profit that will never perish
