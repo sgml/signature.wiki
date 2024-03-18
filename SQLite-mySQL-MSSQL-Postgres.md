@@ -300,3 +300,28 @@ http://www.cs.sjsu.edu/faculty/kim/nosql/contents/presentation/slides/ScalableSQ
 select
     (regexp_replace(regexp_replace('2021-5-9', '(-)([0-9]$)', '\10\2', 'g'), '(-)([0-9]-)', '\10\2', 'g'))
 </pre>
+
+## Write Ahead Log
+<pre>
++----------------+     +-----------------+     +-----------------+
+|                |     |                 |     |                 |
+|  Transaction   |     |  Write-Ahead    |     |  Database Disk  |
+|    (Begin)     | --> |      Log        | --> |     Storage     |
+|                |     |                 |     |                 |
++----------------+     +-----------------+     +-----------------+
+       |                     |                       |
+       |                     |                       |
++----------------+     +-----------------+     +-----------------+
+|                |     |                 |     |                 |
+|  Transaction   |     |  Write-Ahead    |     |  Database Disk  |
+|    (Commit)    | --> |      Log        | --> |     Storage     |
+|                |     |                 |     |                 |
++----------------+     +-----------------+     +-----------------+
+</pre>
+
+Process:
+* A transaction is first recorded in memory
+* Any CRUD mutations are written to the Write-Ahead Log (WAL) from memory next
+* Finally, the transaction is committed to the database storage, and the changes are flushed from the WAL
+
+If a crash occurs, all committed transactions can be replayed from the WAL to bring the database back to a consistent state
