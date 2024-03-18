@@ -1,4 +1,5 @@
 * https://en.wikipedia.org/wiki/Category:Public-domain_software_with_source_code
+* https://cris.unibo.it/retrieve/e1dcb338-2de1-7715-e053-1705fe0a6cc9/FAIA-346-FAIA210319.pdf
 * https://developer.mozilla.org/en-US/docs/Web/API/Event/Comparison_of_Event_Targets
 * https://www.oreilly.com/library/view/effective-awk-programming/9781491904930/ch04.html
 * http://write.flossmanuals.net/command-line/awk/
