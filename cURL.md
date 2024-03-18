@@ -1,5 +1,6 @@
 * https://ec.haxx.se/
 * http://conqueringthecommandline.com/book/curl
+* https://codingnconcepts.com/postman/how-to-generate-curl-command-from-postman/
 * https://webplatform.github.io/docs/WPD/Projects/SSO/OAuth2_handshake_process_in_a_few_cURL_calls/
 * https://wordpress.stackexchange.com/questions/213006/how-to-use-oauth-authentication-with-rest-api-via-curl-commands
 * https://salesforce.stackexchange.com/questions/89423/obtain-enterprise-wsdl-via-curl
