@@ -614,6 +614,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://en.wikipedia.org/wiki/Category:Software_development_philosophies
 
 ## Simplest Personal Site
+1. https://www.schneier.com/
 1. http://www.aaronsw.com/
 
 ## Simplest Small Business Microsite
