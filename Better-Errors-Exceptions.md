@@ -275,6 +275,10 @@ The number of indices in the tuple does not match the method signature
 
 Circular import of a file(logging.py) or directory(logging/__init.py) named logging. Rename the file or directory in question to resolve this
 
+>AttributeError: 'function' object has no attribute 'trace'
+
+The wrapper function is not returning the method itself, it is calling it. Change the return value to fix this
+
 >Running setup.py install for cffi ... error
 
 libffi is not installed. Run apt-cache search libffi | grep dev, then install one of the packages
