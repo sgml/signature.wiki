@@ -158,7 +158,8 @@ You will recruit and retain best-in-class engineering talent to build a diverse 
 * VoiceOver
 * JAWS
 * WAS / CPACC
- 
+* https://www.w3.org/careers/2024-web-technical-specialist/
+
 ### Technical Writer
 What we care about:
 You write clear concise documentation for complex technical content (from scratch and within existing docs).
