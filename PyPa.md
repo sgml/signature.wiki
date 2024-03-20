@@ -728,6 +728,32 @@ for method in string_methods:
     print(method)
 </pre>
 
+### Wrapper Method
+Use a class to return a method wrapped in your own library rather than a method to avoid returning a function that has to be called rather than a class which includes the method as a property:
+
+<pre>
+import bar
+
+def foo:
+    return bar
+
+# import foo
+# foo = foo()
+# baz = foo.bar(True)
+</pre>
+
+<pre>
+import bar
+
+class Foo:
+    def __init__(self):
+        self.bar = bar
+
+## import Foo
+foo = Foo()
+baz = foo.bar(True)
+</pre>
+
 ### Method Tracing
 
 <pre>
@@ -991,3 +1017,7 @@ print(iseven(7))
 |                   |       |                   |       |                   |
 +-------------------+       +-------------------+       +-------------------+
 </pre>
+
+## Prompt
+
+>Other than lists, strings, tuples, dictionaries, integers, classes, functions, and metaclasses, what other data structures are in Python core without the use of module import statements?
