@@ -1,3 +1,8 @@
+## Backdrop CMS
+* https://docs.backdropcms.org/documentation/taxonomy
+* https://docs.backdropcms.org/converting-from-drupal
+* https://docs.backdropcms.org/documentation/upgrading-from-drupal-7
+
 ### Search Queries
 * project references resources field overview roadmap -issues domain:www.drupal.org
 * title:faq site:www.drupal.org
@@ -22,7 +27,6 @@
 * https://www.palantir.net/blog/how-open-source-licensing-works
 * https://www.drupal.org/docs/user_guide/en/understanding-gpl.html
 * https://opensenselabs.com/blog/articles/understanding-open-source-licenses-and-what-drupals-licensed-under
-* https://docs.backdropcms.org/documentation/taxonomy
 
 ### Terminology
 * https://www.drupal.org/docs/user_guide/en/glossary.html
