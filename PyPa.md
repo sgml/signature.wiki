@@ -37,6 +37,10 @@ print(my_table)
 
 Add `pip-audit` to your requirements.txt and run it as part of the CI build to find vulnerabilities in installed modules
 
+### Upgrade poetry
+
+Run `poetry lock --no-update` to update poetry
+
 ### Clean up Dependencies
 
 * Move `devdependencies` to `dependencies` if they are only needed for runtime (boto3, jinja)
