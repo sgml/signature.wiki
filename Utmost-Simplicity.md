@@ -788,6 +788,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://quirksmode.org/blog/
 1. https://jermolene.com/
 1. https://dri.es/blog
+1. https://www.schneier.com/
 
 ## Simplest Form CSS
 1. https://www.ebay.com/sch/ebayadvsearch
