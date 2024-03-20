@@ -342,9 +342,12 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Tech Blog
 1. https://developpaper.com/source-code-analysis-of-webview-javascript-bridge/
+1. Tony Marston
+
 
 ## Simplest Non-Tech Blog
 1. http://www.omarwasow.com/
+1. Where R They Now
 
 ## Simplest Niche Website
 1. https://www.time.gov/
@@ -783,6 +786,8 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Tech Blog
 1. https://quirksmode.org/blog/
+1. https://jermolene.com/
+1. https://dri.es/blog
 
 ## Simplest Form CSS
 1. https://www.ebay.com/sch/ebayadvsearch
