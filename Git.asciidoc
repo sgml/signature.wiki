@@ -136,6 +136,10 @@ Diff current remote to an older branch:
 
     git diff FETCH_HEAD...feature/MAS-2782 --diff-filter=A
 
+Diff last two revisions:
+ 
+    git diff 7194f404d5dccbb177bf4ea5aefa4d60081def31..452db42589004b3b2838933d6fcb6e046f980f28
+
 One file copy from one commit to the local branch:    
     
     git show [commit hash] -- /foo/bar/baz.js > /foo/bar/baz.js
