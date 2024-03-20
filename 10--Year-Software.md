@@ -29,3 +29,4 @@
 * PHP: DokuWiki (https://github.com/dokuwiki/dokuwiki/graphs/contributors)
 * PHP: Intl (https://www.php.net/manual/en/book.intl.php)
 * Lua: VLC (https://code.videolan.org/videolan/vlc/-/tree/master/share/lua)
+* Emoji: Emojicode (https://www.emojicode.org/)
