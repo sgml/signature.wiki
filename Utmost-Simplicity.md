@@ -1129,6 +1129,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. Decision Tree: https://github.com/ArtificialIntelligenceToolkit/aiml
 2. NLP: https://biblescan.com/search.php?q=%22i+am+black%22
 
+## Simplest Anti-AI/ML:
+>who were the last 50 players to play fullback in the NFL since 2010?
+
 ## Simplest Algorithm
 ### YAML to CSS:
 <pre>
