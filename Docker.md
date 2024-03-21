@@ -1,3 +1,22 @@
+# Cookbook
+<pre>
+# Status
+systemctl status docker.service
+
+# Stop
+ps axf | grep docker | grep -v grep | awk '{print "kill -9 " $1}' | sudo sh
+systemctl stop docker
+
+# Start
+systemctl start docker
+
+# Verify Certificate Chain
+openssl verify -CAfile RootCert.pem -untrusted Intermediate.pem UserCert.pem
+
+# Verify Self-Signed Certificate
+openssl verify -CAfile test.crt test.crt
+</pre>
+
 # Daemon
 * https://docs.docker.com/engine/reference/commandline/dockerd/
 * https://docs.docker.com/config/daemon/remote-access/
