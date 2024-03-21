@@ -17,6 +17,19 @@ openssl verify -CAfile RootCert.pem -untrusted Intermediate.pem UserCert.pem
 openssl verify -CAfile test.crt test.crt
 </pre>
 
+# QA
+Error guessing is a testing technique that leverages the tester’s experience, intuition, and knowledge of the system to predict where defects might occur. Here's a general methodology:
+
+* Leverage Experience: Testers use their past experience with similar applications or common error patterns to guess where errors might occur in the current application.
+
+* Understand the System: Testers need a good understanding of the system, its context, and its users. This knowledge can help them predict what might go wrong.
+
+* Identify Risky Areas: Certain parts of an application might be more prone to errors. These could be complex features, areas where new changes have been made, or parts of the application that have had issues in the past.
+
+* Design Test Cases: Based on their guesses, testers design and execute test cases specifically to expose potential errors.
+
+* Learn and Adapt: As testers find defects, they learn more about the system’s behavior and can refine their error guessing strategy.
+
 # Daemon
 * https://docs.docker.com/engine/reference/commandline/dockerd/
 * https://docs.docker.com/config/daemon/remote-access/
