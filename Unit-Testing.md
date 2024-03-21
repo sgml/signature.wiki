@@ -1,3 +1,17 @@
+## Testing import statements
+
+<pre>
+import unittest
+
+class TestImport(unittest.TestCase):
+    def test_import(self):
+        with self.assertRaises(ImportError):
+            import non_existent_module
+
+if __name__ == '__main__':
+    unittest.main()
+</pre>
+
 >The way unit testing works you have to take the entire engine apart and put it back multiple time until you find where the weird noise is coming from.
 
 >The way integration testing works you have to swap old parts for new parts and see if the engine sounds the same with either one. 
