@@ -84,6 +84,7 @@
 * https://totesamaymay-archive.tumblr.com/
 * http://daviduhayesgames.yolasite.com/spider-man.php
 * http://www.spiderfan.org/review/comics/spiderman_amazing/004.html
+* https://www.emerald.com/insight/content/doi/10.1108/IJIS-08-2023-0173/full/html
 
 # Bug Bias
 * https://bugbounty.linecorp.com/en/
