@@ -134,6 +134,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Geo API
 1. https://aa.usno.navy.mil/data/api
 
+## Simplest Geo Definition
+1. https://docs.precisely.com/docs/sftw/spectrum/22.1/en/webhelp/AddressingGuide/Shared/source/DPV/DPV.html
+
 ## Simplest Property API
 1. https://assignment-api.uspto.gov/documentation-patent/
 
