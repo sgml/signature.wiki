@@ -812,6 +812,28 @@ print(iseven(7))
 
 ## metaclasses
 
+Creating a metaclass can allow you to add behavior to a class, for example, adding dot notation to a dictionary:
+
+<pre>
+class DotDict(dict):
+    def __getattr__(self, attr):
+        return self.get(attr)
+
+    def __setattr__(self, key, value):
+        self[key] = value
+
+    def __delattr__(self, item):
+        if item in self:
+            del self[item]
+</pre>
+
+which can be used like this:
+
+<pre>
+d = DotDict()
+d.foo = 'bar'  # equivalent to d['foo'] = 'bar'
+print(d.foo)  # equivalent to print(d['foo'])
+</pre>
 * https://developer.ibm.com/tutorials/ba-metaprogramming-python/
 
 * https://pypi.org/project/phantom-types/
