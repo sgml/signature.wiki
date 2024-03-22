@@ -355,8 +355,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Cover Letter
 1. http://www.aaronsw.com/
+1. Philip Emeagwali
 
-## Simplest Joke 
+## Simplest Joke
 1. http://noahstokes.com/hot-as-the-sun.php
 
 ## Simplest Tech Stack
