@@ -61,6 +61,7 @@
 * https://www.drupal.org/community/contributor-guide/task/write-a-change-record-for-a-drupal-core-issue 
 
 ### Deprecated Things / Breaking Changes
+* https://www.drupal.org/node/3379306
 * https://www.drupal.org/docs/understanding-drupal/how-drupal-9-was-made-and-what-is-included/how-and-why-we-deprecated-code
 * https://www.drupal.org/docs/8/theming-drupal-8/theming-differences-between-drupal-6-7-8
 * https://www.drupal.org/list-changes/drupal/published?keywords_description=&to_branch=8.0.x
