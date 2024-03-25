@@ -195,6 +195,8 @@ https://tinyurl.com/yxv67k23
 
 * https://www.schooldigger.com/go/CA/schools/2361004002/school.aspx
 
+* https://www.mjc.edu/studentservices/enrollment/applyforadmission.php
+
 ### Recycling
 * https://www.ci.ceres.ca.us/DocumentCenter/View/3423/Stanislaus-County-Recycle-Guide
 * https://www.stancounty.com/er/pdf/recycling-guide.pdf
