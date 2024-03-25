@@ -732,6 +732,7 @@ Canonical and alternate relationships for mobile and XML:
 1. https://www.csnews.com/
 1. https://www.gamefly.com/
 1. https://www.howjavascriptworks.com/
+1. https://www.linkedin.com/posts/rixforensica_voicecomparison-effectivevoiceanalysis-activity-7166793873120342016-jRk7
 
 ## Simplest Patent
 1. https://patents.google.com/patent/US5860073/en
