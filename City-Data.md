@@ -197,6 +197,10 @@ https://tinyurl.com/yxv67k23
 
 * https://www.mjc.edu/studentservices/enrollment/applyforadmission.php
 
+* https://www.avc.edu/sites/default/files/studentservices/2021%20Special%20Admit%20Form_Revised%20list%20of%20basic%20classes_AY.pdf
+
+* https://www.sbcc.edu/dualenrollment/files/SBCCDualEnrollmentPolicyManual2014.pdf
+
 ### Recycling
 * https://www.ci.ceres.ca.us/DocumentCenter/View/3423/Stanislaus-County-Recycle-Guide
 * https://www.stancounty.com/er/pdf/recycling-guide.pdf
