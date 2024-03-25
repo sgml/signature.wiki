@@ -4,6 +4,7 @@
 * https://gaming.feedspot.com/retro_gaming_blogs/
 
 ## Linux
+* Neocolonialism
 * Reventure
 * And Yet It Moves 
 * Cave Story 
@@ -1355,6 +1356,7 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * Ace Combat 6
 
 ## PS4
+* Volume
 * Knack II
 * Project Sakura Wars https://www.bestbuy.com/site/sakura-wars-launch-edition-playstation-4/6403610.p?skuId=6403610
 * MediEvil
