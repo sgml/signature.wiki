@@ -1643,6 +1643,7 @@ document.querySelector("html").removeAttribute("style")
 
 ## Simplest Non-Social Search
 * -attraction -threads -vk -twitter -instagram -quotefancy -pinterest -facebook -tumblr
+* nes emulator region free
 
 ## Simplest Tutorial Site
 1. https://drupalize.me
