@@ -8,6 +8,8 @@
 
 >And that to your Lord is the finality
 
+>A time for war, and a time for peace
+
 >teach them the Book and wisdom and purify them.
 
 >who is not partial to princes and does not favor rich over poor
