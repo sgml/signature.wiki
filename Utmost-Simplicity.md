@@ -1703,6 +1703,7 @@ Hypertext Application Language (HAL)
 
 ## Simplest Search Tips
 * https://biblehub.com/tips.htm
+* https://www.kingjamesbibleonline.org/search-advanced.php
 
 ## Simplest Sports Site
 * https://www.livesport.com/au/nba/results/
