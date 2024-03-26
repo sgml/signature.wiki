@@ -6,6 +6,8 @@
 
 >No person is charged with more than his capacity
 
+>A man cannot serve two masters
+
 >And that to your Lord is the finality
 
 >A time for war, and a time for peace
