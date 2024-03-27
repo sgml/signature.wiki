@@ -97,8 +97,14 @@ https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-A
 1. https://www.consumerreports.org/smartphones/how-to-unlock-phone-verizon-att-tmobile-sprint/
 1. https://www.samsung.com/ca/support/mobile-devices/galaxy-smartphone-how-to-enter-an-unlock-code/
 1. https://forums.att.com/conversations/other-phones-devices/how-to-unlock-your-att-phone/5defc295bad5f2f606ddc2ce
+### SAR Rate
+1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180217/
+1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7187827/
+1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180217/
+1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9287836/
+1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8916741/
 
-Hotspot
+## Hotspot
 1. https://www.t-mobile.com/tablet/franklin-t9-mobile-hotspot?sku=610214660763
 
 Ring
