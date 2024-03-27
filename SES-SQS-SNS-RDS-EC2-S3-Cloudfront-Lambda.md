@@ -235,7 +235,7 @@
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp_use-resources.html
 * https://kb.indexexchange.com/Reporting/Client_Audit_Logs/Code_Examples.htm
 
-## S3
+## S3 / ETL
 * https://docs.aws.amazon.com/AmazonS3/latest/dev/notification-content-structure.html
 * https://docs.aws.amazon.com/AmazonS3/latest/dev/ways-to-add-notification-config-to-bucket.html
 * https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-auth-using-authorization-header.html
@@ -245,6 +245,8 @@
 * https://webinista.com/updates/restore-deleted-s3-object-versions/
 * https://github.com/aws-amplify/amplify-js/issues/3243
 * https://docs.aws.amazon.com/AmazonS3/latest/dev/UsingSOAPOperations.html
+* 
+https://docs.aws.amazon.com/athena/latest/ug/glue-recreate-db-and-tables-cli.html
 
 ## Secrets Manager
 * https://aws.amazon.com/blogs/security/how-to-rotate-your-twitter-api-key-and-bearer-token-automatically-with-aws-secrets-manager/
