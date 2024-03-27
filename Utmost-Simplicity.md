@@ -22,6 +22,9 @@
 ## Simplest CV
 >Deep technical expertise in ET***, dev***, data e***, API i***, and web d***. Work experience as a tech lead, an individual contributor, and an independent consultant.
 
+## Simplest Business
+* Latasha Harlins Calendar
+
 ## Simplest UX
 >trivia game
 * https://play.google.com/store/search?q=you%20don%27t%20know%20jack&c=apps
