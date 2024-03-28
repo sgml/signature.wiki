@@ -264,9 +264,11 @@ https://docs.aws.amazon.com/athena/latest/ug/glue-recreate-db-and-tables-cli.htm
 * https://serverless.com/framework/docs/providers/aws/events/apigateway/
 * https://gist.github.com/crypticmind/c75db15fd774fe8f53282c3ccbe3d7ad
 
-## Cognito
+## Cognito / Lambda Proxy
 * https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html
 * https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html
+* https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-lambda-authorizer.html
+* https://docs.aws.amazon.com/apigateway/latest/developerguide/set-up-lambda-proxy-integrations.html
 * https://swagger.io/docs/specification/authentication/bearer-authentication/
 
 ## Route 53
