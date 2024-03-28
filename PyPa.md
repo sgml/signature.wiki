@@ -186,6 +186,11 @@ except Exception as e:
     print("outer")</pre>
 </pre>
 
+### Use raise and except to make non-200 responses throw exceptions
+<pre>
+
+</pre>
+
 ### Use finally to print logs
 <pre>
     try:
