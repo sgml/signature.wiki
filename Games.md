@@ -1683,6 +1683,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Grid Runner
 
 ## PSOne
+* Romance of the Three Kingdoms IV
 * Pac-Man World
 * Strider 2
 * Torneko: The Last Hope
