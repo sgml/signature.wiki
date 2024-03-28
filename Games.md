@@ -1826,6 +1826,9 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 
 ## NES
 * Romance of the Three Kingdoms
+* Star Trek: The Next Generation
+* Krusty's Fun House
+* Bomberman II
 * Adventures of Bayou Billy
 * Little Nemo: The Dream Master
 * Vice: Project Doom
