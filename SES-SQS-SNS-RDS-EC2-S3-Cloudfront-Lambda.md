@@ -41,6 +41,7 @@
 
 ## Step Functions
 * https://states-language.net/
+* https://docs.aws.amazon.com/step-functions/latest/dg/concepts-error-handling.html
 * https://github.com/search?q=ErrorEquals+catch+task+language%3AYML+awslabs&type=code
 * https://aws.amazon.com/blogs/compute/category/application-services/aws-step-functions/page/12/
 * https://github.com/aws-samples/the-aws-step-functions-workshop/tree/mainline
