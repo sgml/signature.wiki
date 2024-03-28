@@ -1786,8 +1786,13 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * The Adventures of Batman & Robin
 * Red Zone
 
+## C64/128
+* Amaurote
+
 ## GBA
+* Max Payne
 * X-Men: The Official Game ( UPC: 047875814431 )
+* Top Gun: Firestorm Advance
 * Final Fantasy IV
 * Justice League Heroes: The Flash ( UPC: 788687400237 )
 * Bruce Lee: Return of the Legend
