@@ -23,6 +23,9 @@
 * https://slack.com/blog/productivity/automate-tasks-in-slack-with-workflow-builder
 * https://api.slack.com/messaging/webhooks
 
+# Bible API
+* https://api.biblesupersearch.com/
+
 # References
 * https://github.com/zloirock/core-js
 * http://www.drdobbs.com/tools/testing-complex-software-automatically/240169188
