@@ -1790,7 +1790,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Amaurote
 
 ## GBA
-* Max Payne
+* Urbz: Sims in the City ( UPC: 0014633148565 )
 * X-Men: The Official Game ( UPC: 047875814431 )
 * Top Gun: Firestorm Advance
 * Final Fantasy IV
