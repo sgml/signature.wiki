@@ -170,6 +170,12 @@ https://www.amazon.com/hz/wishlist/ls/20LIL81AI8SW2?ref_=wl_share
 
 https://tinyurl.com/yxv67k23
 
+## Community Service
+
+* https://www.gsul.org/elevate-youth-california/
+* https://www.ci.patterson.ca.us/438/Youth-Action-Commission
+* https://turlock.younglife.org/
+
 ## Consumer
 
 * https://www.consumerreports.org/mattresses/how-to-score-a-mattress-deal-online-a8109787078/
