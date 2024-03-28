@@ -1791,6 +1791,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 
 ## GBA
 * Urbz: Sims in the City ( UPC: 0014633148565 )
+* Desert Strike ( UPC: 0014633145403 )
 * X-Men: The Official Game ( UPC: 047875814431 )
 * Top Gun: Firestorm Advance
 * Final Fantasy IV
