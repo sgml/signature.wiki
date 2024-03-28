@@ -255,6 +255,8 @@ https://docs.aws.amazon.com/athena/latest/ug/glue-recreate-db-and-tables-cli.htm
 ## API Gateway
 * https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-known-issues.html
 * https://docs.aws.amazon.com/apigateway/latest/developerguide/configure-api-gateway-lambda-authorization-with-console.html
+* https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-method-settings-method-request.html
+* https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-set-up-simple-proxy.html
 * https://www.alexdebrie.com/posts/lambda-custom-authorizers/
 * https://aws.amazon.com/blogs/compute/control-access-to-your-apis-using-amazon-api-gateway-resource-policies/
 * https://securityboulevard.com/2019/02/aws-security-best-practices-for-api-gateway/
