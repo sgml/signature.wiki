@@ -26,6 +26,9 @@
 # Bible API
 * https://api.biblesupersearch.com/
 
+Internet Archive
+* https://archive.org/developers/ias3.html
+
 # References
 * https://github.com/zloirock/core-js
 * http://www.drdobbs.com/tools/testing-complex-software-automatically/240169188
