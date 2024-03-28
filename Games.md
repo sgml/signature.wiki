@@ -1825,7 +1825,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Shantae
 
 ## NES
-* Nobunaga's Ambition
+* Romance of the Three Kingdoms
 * Adventures of Bayou Billy
 * Little Nemo: The Dream Master
 * Vice: Project Doom
