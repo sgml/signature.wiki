@@ -1828,6 +1828,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 
 ## GBC
 * The Final Fantasy Legend
+* Star Trek: 25th Anniversary
 * Cannon Fodder
 * Woody Woodpecker
 * Mega Man
@@ -1840,7 +1841,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 ## NES
 * Snake Rattle and Roll
 * Romance of the Three Kingdoms
-* Star Trek: The Next Generation
+* Star Trek: 25th Anniversary
 * Krusty's Fun House
 * Bomberman II
 * Adventures of Bayou Billy
