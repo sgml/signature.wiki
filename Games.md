@@ -1109,6 +1109,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## 3DS
 * Paper Mario: Sticker Star
+* Jett Rocket II: The Wrath of Taikai
 * Pac-Man and the Ghostly Adventures 2
 * One Piece: Unlimited World Red
 * Jake Hunter Detective Story: Ghost of the Dusk 
@@ -1835,6 +1836,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Shantae
 
 ## NES
+* Snake Rattle and Roll
 * Romance of the Three Kingdoms
 * Star Trek: The Next Generation
 * Krusty's Fun House
