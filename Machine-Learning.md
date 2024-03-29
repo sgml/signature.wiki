@@ -290,3 +290,11 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://www.quantamagazine.org/machine-learnings-amazing-ability-to-predict-chaos-20180418/
 * https://en.wikipedia.org/wiki/Trivia
 * https://en.wikipedia.org/wiki/Shahnameh
+
+## Deepfakes
+* https://apps.dtic.mil/sti/citations/trecms/AD1180860
+* https://apps.dtic.mil/sti/trecms/pdf/AD1180860.pdf
+* https://apps.dtic.mil/sti/trecms/pdf/AD1178469.pdf
+* https://www.darpa.mil/news-events/2024-03-14
+* https://www.youtube.com/watch?v=10ENWUrzj-o
+* https://www.darpa.mil/news-events/2023-06-16
