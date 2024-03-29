@@ -881,6 +881,7 @@ Virtual Console
 * Power Rangers Samurai
 
 ### Adventure
+* Syberia
 * Spectrobes: Beyond the Portals
 * Kingdom Hearts 358/2 Days
 * Mario &amp; Luigi: Partners in Time
@@ -1794,6 +1795,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Desert Strike ( UPC: 0014633145403 )
 * X-Men: The Official Game ( UPC: 047875814431 )
 * Top Gun: Firestorm Advance ( UPC: 0091493543778 )
+* Disney's Treasure Planet
 * Worms World Party
 * Final Fantasy IV
 * Justice League Heroes: The Flash ( UPC: 788687400237 )
