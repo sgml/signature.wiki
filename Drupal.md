@@ -28,6 +28,10 @@
 * https://www.drupal.org/docs/user_guide/en/understanding-gpl.html
 * https://opensenselabs.com/blog/articles/understanding-open-source-licenses-and-what-drupals-licensed-under
 
+### Community Lead Documentation
+* https://www.drupal.org/docs/user_guide/en/index.html
+* https://www.drupal.org/u/jhodgdon
+
 ### Terminology
 * https://www.drupal.org/docs/user_guide/en/glossary.html
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Entity%21FieldableEntityInterface.php/function/FieldableEntityInterface%3A%3AbundleFieldDefinitions/9.0.x
