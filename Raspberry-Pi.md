@@ -7,6 +7,9 @@
 * https://magpi.raspberrypi.org/articles/develop-android-app-raspberry-pi
 * https://www.wikihow.com/Make-a-Raspberry-Pi-Web-Server
 
+## Data Modeling
+* https://www.geeky-gadgets.com/easy-way-to-run-speedy-small-language-models-on-a-raspberry-pi/
+
 ## Steam
 * https://www.raspberrypi.org/blog/steam-link-raspberry-pi/
 
