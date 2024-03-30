@@ -1147,6 +1147,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Anti-AI/ML:
 >who were the last 50 players to play fullback in the NFL since 2010?
+>who is the third all-time leading scorer for every NBA team?
 
 ## Simplest Algorithm
 ### YAML to CSS:
