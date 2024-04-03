@@ -1793,6 +1793,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 
 ## C64/128
 * Amaurote
+* X-Men Madness
 
 ## GBA
 * Urbz: Sims in the City ( UPC: 0014633148565 )
