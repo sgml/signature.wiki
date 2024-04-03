@@ -1840,6 +1840,8 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Shantae
 
 ## NES
+* Metal Gear
+* Earthbound
 * Snake Rattle and Roll
 * Romance of the Three Kingdoms
 * Star Trek: 25th Anniversary
