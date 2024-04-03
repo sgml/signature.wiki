@@ -16,6 +16,8 @@
 
 >who is not partial to princes and does not favor rich over poor
 
+>No respecter of persons
+
 >the two angels do not teach anyone unless they say, "We are a trial, so do not disbelieve
 
 >I will certainly resist him all the days of his life
