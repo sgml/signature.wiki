@@ -509,6 +509,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## WII
 https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_nunchuk/
+* Yoga Wii
 * New Super Mario Bros - 0 ( UPC: 045496901738 )
 * X-Men Destiny
 * The Simpsons Game
