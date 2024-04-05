@@ -785,6 +785,7 @@ Virtual Console
 ## NINTENDO DS
 ### Touch Screen Only
 * 9 Hours, 9 Persons, 9 Doors
+* Simcity
 * Sid Meier's Civilization Revolution
 * Bust-a-Move DS 
 * Disgaea DS
@@ -1803,6 +1804,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Gunship
 
 ## GBA
+* The Sims 2
 * Urbz: Sims in the City ( UPC: 0014633148565 )
 * Desert Strike ( UPC: 0014633145403 )
 * X-Men: The Official Game ( UPC: 047875814431 )
