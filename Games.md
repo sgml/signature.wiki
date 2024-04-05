@@ -1797,6 +1797,9 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * X-Men Madness
 * Diplomacy
 * Defender of the Crown
+* Project Stealth Fighter
+* Red Storm Rising
+* Gunship
 
 ## GBA
 * Urbz: Sims in the City ( UPC: 0014633148565 )
