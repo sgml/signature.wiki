@@ -138,6 +138,8 @@ https://www.209magazine.com/featured/climbing-walls/
 
 * https://www.stanislauslibrary.org/tk_teen.shtm
 
+* https://www.stancoe.org/districts/student-events
+
 * https://www.cta.org/?s=contest&button=
 
 * https://www.cde.ca.gov/sp/eo/mt/
