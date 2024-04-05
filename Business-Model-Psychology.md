@@ -434,6 +434,9 @@
 * https://www.marketing-schools.org/types-of-marketing/consumer-generated-marketing.html
 * https://en.wikipedia.org/wiki/Wynn_Handman
 
+# Personal Bias
+* https://psycnet.apa.org/doiLanding?doi=10.1037%2F0003-066X.62.7.625
+
 # Loyalty Bias
 * http://www.affiliateprograms.com/video-game-affiliate-programs/
 * https://cse.google.com/cse/
