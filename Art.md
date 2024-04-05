@@ -284,6 +284,7 @@ Jay Electronica - Act II: The Patents of Nobility
 ## Albums
 <pre>
 1993. DoggyStyle
+1993. Enter the Wu-Tang
 1993. Menace II Society Soundtrack
 1993. Shaq Diesel
 1993. Here Come the Lords
@@ -294,6 +295,7 @@ Jay Electronica - Act II: The Patents of Nobility
 1994. Southernplayalisticadillacmuzik
 1994. O.C. - Word...Life
 1994. Ready II Die
+1994. Scarface - The Diary
 1995. Friday Soundtrack
 1995. Me Against the World
 1996. All Eyes On Me
