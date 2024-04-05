@@ -4,6 +4,7 @@
 * https://gaming.feedspot.com/retro_gaming_blogs/
 
 ## Linux
+* Imperialism
 * Neocolonialism
 * Reventure
 * And Yet It Moves 
@@ -1794,6 +1795,8 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 ## C64/128
 * Amaurote
 * X-Men Madness
+* Diplomacy
+* Defender of the Crown
 
 ## GBA
 * Urbz: Sims in the City ( UPC: 0014633148565 )
