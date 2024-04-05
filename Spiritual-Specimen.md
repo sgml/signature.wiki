@@ -284,6 +284,8 @@
 
 >O you who have believed, do not consume one another's wealth unjustly but only [in lawful] business by mutual consent. 
 
+>Your rich commerce led you to violence, and you sinned
+
 >Indeed, those who unjustly consume orphans' wealth in fact consume nothing but fire into their bellies. And they will be burned in a blazing Hell!
 
 >A father of the fatherless, and a defender of the widows, is God in His holy habitation
