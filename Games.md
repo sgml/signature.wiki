@@ -1809,6 +1809,8 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Project Stealth Fighter
 * Red Storm Rising
 * Gunship
+* M.U.L.E.
+* The Hunt for Red October
 
 ## GBA
 * The Sims 2
