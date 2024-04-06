@@ -172,8 +172,8 @@ https://www.amazon.com/hz/wishlist/ls/20LIL81AI8SW2?ref_=wl_share
 
 https://tinyurl.com/yxv67k23
 
-## Community Service
-
+## Community Services / Community Center
+* https://www.pattersonca.gov/218/Recreation-Community-Services
 * https://www.gsul.org/elevate-youth-california/
 * https://www.ci.patterson.ca.us/438/Youth-Action-Commission
 * https://turlock.younglife.org/
