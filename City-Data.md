@@ -177,6 +177,7 @@ https://tinyurl.com/yxv67k23
 * https://www.gsul.org/elevate-youth-california/
 * https://www.ci.patterson.ca.us/438/Youth-Action-Commission
 * https://turlock.younglife.org/
+* https://www.pattersonca.gov/AgendaCenter/ViewFile/Agenda/_04112024-1236
 
 ## Consumer
 
