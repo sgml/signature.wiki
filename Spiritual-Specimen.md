@@ -844,7 +844,9 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Yet they don’t ask, 'Where is God my Creator, the one who gives songs in the night?'
 
->Men ! The excesses you commit will be of harm only to yourselves
+>Men! The excesses you commit will be of harm only to yourselves
+
+>the love of most will grow cold
 
 >A muddied spring or a polluted well— that's what a righteous person is who compromises with the wicked.
 
