@@ -104,6 +104,11 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. SWBI
 1. RGR
 
+## Simplest Long Tail
+1. Soundtracks
+1. Licensed Game
+1. emoji poem
+
 ## Simplest Hedge
 1. CXW
 1. GEO
