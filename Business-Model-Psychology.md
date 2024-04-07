@@ -3,6 +3,7 @@
 >>I work at one such large org. We would pay good money for a 5 year support contract for a fixed version of a framework getting backported security (and maybe a few feature) updates.
 
 ## Knowledge Bias
+* https://www.linkedin.com/pulse/how-people-steal-million-dollars-from-data-modeling-budget-without-j70gc?trk=public_post_main-feed-card_feed-article-content
 * https://en.wikipedia.org/wiki/Jeopardy!_audition_process
 * https://www.chicagotribune.com/business/blue-sky/ct-mitra-dutta-uic-gender-diversity-bsi-20150915-story.html
 * https://www.apnews.com/BusinessWire/d5d005bb970341028eb9c5cf1e6ce59b
