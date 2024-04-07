@@ -1439,6 +1439,7 @@ Examples:
 * https://www.w3.org/TR/WCAG20-TECHS/C29.html
 
 ## Simplest HTML Markup
+* http://planet4589.org/space/jsr/jsr.html
 * https://www.afroliciousmusic.com/
 * https://nesdir.github.io/
 * https://www.livewellbakeoften.com/wprm_print/16161
