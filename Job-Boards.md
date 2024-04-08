@@ -181,7 +181,8 @@ Experience with DITA and XML authoring tools such as Oxygen or Arbortext.
 Strong visualization skills and experience creating images and diagrams of complex systems.
 
 
-## TODOS
+## Sales
+* it's very difficult to sell significant numbers of anything at more than $500
 * API reference and developer guide writing samples
 * sample code (gists)
 * sample apps (jsfiddle)
