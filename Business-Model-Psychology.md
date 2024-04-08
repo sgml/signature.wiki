@@ -531,6 +531,7 @@
 * http://blacktherapistnetwork.com/
 * https://www.thoughtco.com/african-american-architects-builders-of-america-177886
 * http://atlantametroblackdentist.com/
+
 ## Culture:
 * https://newsone.com/3884862/nicaila-matthews-okome-muoyo-okome-color-noir-app/
 * http://www.historyworkshop.org.uk/radical-objects-the-black-fist-afro-comb/
@@ -539,9 +540,11 @@
 * https://www.sfchronicle.com/bayarea/article/Black-Panther-volunteer-still-serving-hungry-kids-14900129.php
 * Date/Time: https://playback.fm/
 * Geolocation: http://www.fanmail.biz/
+
 ## Muscles:
 * http://legacy.ymaa.com/articles/muscle-tendon-changing-and-brain-marrow-washing-qigong
 * https://petarsmi.com/en/2016/12/22/in-qigong-we-use-tendons/
+
 ## Resumes:
 * https://www.quora.com/What-are-the-top-10-online-recruitment-portals
 * https://www.reviews.com/job-sites/
@@ -569,6 +572,7 @@
 # Health Bias
 * https://rechargingqigong.com/acupuncture/how-to-protect-yourself-from-cancer/
 * https://www.apnews.com/7ba023de672548959b7b01ea5e4b2bf4
+* https://arxiv.org/pdf/2212.06696.pdf
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3180298/
 * https://cosmicktraveler.wordpress.com/2017/10/15/calcite-crystals-in-the-pineal-gland/
 * https://sites.google.com/site/naomiastral/ancient-kemet/the-pineal-gland---dmt---melanin-myth
