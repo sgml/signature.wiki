@@ -100,6 +100,15 @@ https://www.yelp.com/biz/mccoy-tires-modesto-2?rh_type=service_attribute&rh_iden
 
 https://www.yelp.com/biz/oil-changers-livermore
 
+## Realty
+
+* https://valleyheritagerealty.com/
+
+* https://gregnunes.com/
+
+* https://donlonrealty.com/
+
+## Business
 
 "patterson ca" title:computer repair
 
@@ -181,11 +190,11 @@ https://tinyurl.com/yxv67k23
 * https://turlock.younglife.org/
 * https://www.pattersonca.gov/AgendaCenter/ViewFile/Agenda/_04112024-1236
 
-## Consumer
+## Consumer Psychology
+
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9582945/
 
 * https://www.consumerreports.org/mattresses/how-to-score-a-mattress-deal-online-a8109787078/
-
-* https://valleyheritagerealty.com/
 
 ## Recycler
 * https://www.batteryrecyclersofamerica.com/blog/scrap-battery-prices/
