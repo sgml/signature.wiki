@@ -185,6 +185,7 @@ where uuid = 'fdfdfa-3r3434-sdfaf-334343'
 
 ### Usage
 * https://www.twosixlabs.com/sqlite-as-a-shell-script/
+* https://aws.amazon.com/blogs/aws/another_databas/
 * https://kailaspatil.blogspot.com/2013/07/python-script-to-convert-json-file-into.html
 * https://www.phparch.com/2011/11/full-text-search-with-sqlite/
 * https://www.tutorialspoint.com/sqlite/sqlite_perl.htm
