@@ -1158,6 +1158,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >who were the last 50 players to play fullback in the NFL since 2010?
 >who is the third all-time leading scorer for every NBA team?
 >write a few lines in the style of talaam acey
+>how does the socratic method help distinguish fact from opinion?
 
 ## Simplest Algorithm
 ### YAML to CSS:
