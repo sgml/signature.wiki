@@ -1,3 +1,11 @@
+FII - SQL
+E*Trade - XSLT
+ITSourceTEK - SQL
+Robert Half - SQL
+Avid - Coldfusion
+E-agency - Coldfusion
+Cisco - Perl
+
 ## Cover L8R
 
 Automate announcements related to changes in the dependencies of each project, especially when changes take place during times of the year when many people go on holiday or vacation. This will also let the rest of the organization plan accordingly to minimize risk in case there are unforseen consequences.
