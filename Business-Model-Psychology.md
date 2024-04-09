@@ -1,6 +1,6 @@
 >Open-source maintainers should totally leverage this opportunity to make their projects sustainable. Sell your backports. Enterprises want them.
 
->>I work at one such large org. We would pay good money for a 5 year support contract for a fixed version of a framework getting backported security (and maybe a few feature) updates.
+>I work at one such large org. We would pay good money for a 5 year support contract for a fixed version of a framework getting backported security (and maybe a few feature) updates.
 
 ## Knowledge Bias
 * https://www.linkedin.com/pulse/how-people-steal-million-dollars-from-data-modeling-budget-without-j70gc?trk=public_post_main-feed-card_feed-article-content
