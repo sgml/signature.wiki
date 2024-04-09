@@ -143,6 +143,14 @@ https://www.209magazine.com/featured/climbing-walls/
 
 * https://www.cde.ca.gov/re/pn/fb/cdecalendar.asp
 
+## Colleges
+
+* CSU Fresno
+* Fayetteville State
+* The University of Texas at El Paso
+* Huston Tillotson University
+* Broward College
+
 ## Tests
 
 * https://www.collegesimply.com/colleges/search?sort=&place=&fr=&fm=sat&lm=&years=4&type=public&type=private&gpa=3.5&sat=1250&act=28&admit=safety&field=&major=&radius=300&zip=&state=&size=&tuition-fees=10000&net-price=
