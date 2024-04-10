@@ -1687,6 +1687,8 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Wargames
 * Spy Hunnter
 * Zaxxon
+* River Raid
+* Burger Time
 
 ## Saturn
 * Super Puzzle Fighter II Turbo
@@ -1803,6 +1805,8 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 ## C64/128
 * Lemmings
 * Amaurote
+* Ghetto Blaster
+* Street Beat
 * X-Men Madness
 * Diplomacy
 * Defender of the Crown
