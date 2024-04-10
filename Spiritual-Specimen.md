@@ -696,6 +696,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Because you have let slip from your hand the man I had devoted to destruction, your life will be exchanged for his life, and your people for his people
 
+>do not throw [yourselves] with your [own] hands into destruction [by refraining]. And do good
+
 ## Charity
 
 >Among you are those who truly deserve benefaction; they have been restrained from earning their livelihood because they participated in the war of belief against unbelief
@@ -973,6 +975,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >The one believing in the Son has eternal life, but the one not obeying the Son will not see life, but the wrath of God abides on him.
 
 >But cowards, traitors, perverts, murderers, the immoral, those who practice magic, those who worship idols, and all liars&mdash;the place for them is the lake burning with fire and sulfur, which is the second death.
+
+>What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is.
 
 >Each one betrays his friend; no one tells the truth. They have taught their tongues to lie; they wear themselves out committing iniquity.
 
