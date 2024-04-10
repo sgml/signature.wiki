@@ -47,6 +47,7 @@
 
 ## Literature
 * Benjamin Zephaniah: https://www.ukfuneralvideoservices.com/blog/the-funeral-of-benjamin-zephaniah
+* Dub poet: https://missransom.files.wordpress.com/2012/02/online-poetry-anthology-reduced.pdf
 
 ## Technology
 * emmitt j mchenry 
