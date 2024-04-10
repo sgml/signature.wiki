@@ -1,5 +1,7 @@
 ## Core Work
 
+>Pray that you will not give in to temptation
+
 >the hypocrites are liars
 
 >Behold, these wicked ones are prosperous in the world and are strong in power.
