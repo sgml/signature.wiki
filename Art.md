@@ -45,6 +45,9 @@
 * Kitty Black Perkins
 * Karl Kani
 
+## Literature
+* Benjamin Zephaniah: https://www.ukfuneralvideoservices.com/blog/the-funeral-of-benjamin-zephaniah
+
 ## Technology
 * emmitt j mchenry 
 * mark dean 
