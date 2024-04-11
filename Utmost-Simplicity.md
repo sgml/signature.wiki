@@ -1159,6 +1159,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >who is the third all-time leading scorer for every NBA team?
 >write a few lines in the style of talaam acey
 >how does the socratic method help distinguish fact from opinion?
+https://discover.dtic.mil/results/?q=chatgpt
 
 ## Simplest Algorithm
 ### YAML to CSS:
