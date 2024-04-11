@@ -1,5 +1,9 @@
 ## Idioms
 
+### Logging
+
+Log all method locals and method args
+
 ### String Concat
 
 Use `''.join(foo, bar)` instead of `foo + bar` to distinguish string manipulation from arithmetic and for easier portability to other languages
