@@ -1721,6 +1721,7 @@ Hypertext Application Language (HAL)
 ## Simplest Web Service
 * https://www.grc.com/dns/dns.htm
 * https://webstatsdomain.org/d/json.org
+* https://www.jsonlint.com
 
 ## Simplest Search Tips
 * https://biblehub.com/tips.htm
