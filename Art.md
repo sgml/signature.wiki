@@ -168,6 +168,10 @@ Thought I was a donut, you tried to glaze me
 * https://jamaicans.com/the-top-10-ziggy-marley-songs/
 * https://www.dusablemuseum.org/
 
+## Composers
+* Benjamin Wright Jr. (https://online.berklee.edu/takenote/28-black-musicians-whose-names-you-should-know/)
+* Larry Levan
+
 ## Hip Hop
 * https://www.datpiff.com/Ms-Dynamite-A-Little-Darker-mixtape.1089.html
 * https://akala.tmstor.es/cart/product.php?id=32563
