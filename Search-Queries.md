@@ -36,6 +36,8 @@ pyyaml dumps ext:pdf
 
 +component +util +src +test title:structure +react +images +css +sass
 
+MadeinTYO -instagram -spotify -iheart -reddit -wikipedia -twitter -soundcloud -tidal -apple -youtube -facebook -genius 
+
 ratio dividend adr otcpk site:seekingalpha.com "strong fundamentals"
 
 master build.xml gnu readme site:github.com ant
