@@ -2282,6 +2282,7 @@ Simplest Knotting
 
 # Simplest Browser/Mobile Clipboard Sharing
 * Generate a QR Code from a URL: https://support.google.com/chrome/answer/9979877
+* Email
 
 # Simplest Native Code/JS Mobile Interop
 * https://support.google.com/faqs/answer/9095419?hl=en
