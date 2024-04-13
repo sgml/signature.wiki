@@ -7,6 +7,12 @@ document.querySelector("#load_more").click()
 var clickInterval = window.setInterval(click1000, 1000);
 </pre>
 
+#Anti-Modal
+
+```
+$("div[name='trap-focus']").remove()
+document.body.removeAttribute("class")
+```
 
 ## References
 
