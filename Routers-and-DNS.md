@@ -16,6 +16,12 @@ netsh int ip reset
 netsh winsock reset c:\winsocklog.txt
 </pre>
 
+## Testing
+
+* https://www.speedguide.net/speedtest/results.php?test=1712982927
+
+## References
+
 https://techcommunity.microsoft.com/t5/windows-insider-program/system-reports-no-internet-despite-having-active-connection/m-p/687560/page/2
 
 https://www.guidetotcpip.com/wp-content/uploads/files/Appendices/tcpip5e_CommandLineIPUtils.pdf
