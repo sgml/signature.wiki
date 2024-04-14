@@ -1113,6 +1113,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Midway Arcade Treasures
 
 ## 3DS
+* Mutant Mudds
 * Paper Mario: Sticker Star
 * Jett Rocket II: The Wrath of Taikai
 * Pac-Man and the Ghostly Adventures 2
