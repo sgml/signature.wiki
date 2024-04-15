@@ -165,6 +165,8 @@ https://www.209magazine.com/featured/climbing-walls/
 
 * https://www.stancoe.org/districts/student-events
 
+* https://www.cerescourier.com/news/local/blaker-kinser-team-wins-first-county-academic-pentathlon/
+
 * https://www.cta.org/?s=contest&button=
 
 * https://www.cde.ca.gov/sp/eo/mt/
@@ -172,6 +174,14 @@ https://www.209magazine.com/featured/climbing-walls/
 * https://www.cde.ca.gov/nr/el/le/yr23ltr1019.asp
 
 * https://www.cde.ca.gov/search/searchresults.asp?q=contests
+
+Contact:
+
+Cheryl Goulart: Phone: (209) 238-1710 Email: [cgoulart@stancoe.org](mailto:cgoulart@stancoe.org)
+
+Leisa Turner: Phone (209) 238-1715 Email: [lturner@stancoe.org](mailto:lturner@stancoe.org)
+
+Casey White: Phone: (209) 238-1705 Email:  [cwhite@stancoe.org](mailto:cwhite@stancoe.org)
 
 ## Camp
 
