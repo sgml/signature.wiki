@@ -2,5 +2,6 @@
 * https://developers.google.com/adwords/api/docs/reference/archived-release-notes
 * https://support.google.com/adsense/answer/2369326?hl=en
 * https://www.sitepoint.com/sending-emails-gmail-javascript-api/
-* https://support.google.com/a/answer/178723?hl=en
+* https://support.google.com/a/answer/178723
 * https://support.google.com/a/answer/2956491
+* https://support.google.com/mail/answer/10957
