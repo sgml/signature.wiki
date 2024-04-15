@@ -1557,6 +1557,7 @@ h1,h2,h3,h4,h5,h6 {
 * https://www.funeraltech.com/
 
 ## Simplest Advanced Search Forms
+* https://support.google.com/drive/answer/2375114?hl=en&co=GENIE.Platform%3DDesktop#zippy=%2Cadvanced-search-in-google-drive
 * https://www.google.com/advanced_search
 * https://search.yahoo.com//web/advanced
 * https://www.startpage.com/en/advanced-search.html
