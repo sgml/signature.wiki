@@ -812,6 +812,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Love is the art of dissolving your ego
 
+>By myself I can do nothing
+
+>I do nothing for my own pleasure
+
 >Do not stir up nor wake the love until she pleases
 
 >Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.
