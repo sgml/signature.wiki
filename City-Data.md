@@ -207,7 +207,7 @@ https://www.amazon.com/hz/wishlist/ls/20LIL81AI8SW2?ref_=wl_share
 
 https://tinyurl.com/yxv67k23
 
-## Community Services / Community Center
+## Community Services / Community Center / Pet Adoption
 * https://www.pattersonca.gov/218/Recreation-Community-Services
 * https://www.pattersonca.gov/sitemap
 * https://pattersonwestleychamber.org/events
@@ -215,6 +215,8 @@ https://tinyurl.com/yxv67k23
 * https://www.ci.patterson.ca.us/438/Youth-Action-Commission
 * https://turlock.younglife.org/
 * https://www.pattersonca.gov/AgendaCenter/ViewFile/Agenda/_04112024-1236
+* https://www.cityofturlock.org/animalservices/shelteranimals/adoptionfees.asp
+* https://www.petfinder.com/cat/lily-71215706/ca/merced/kitten-tales-rescue-ca2986/
 
 ## Consumer Psychology
 
