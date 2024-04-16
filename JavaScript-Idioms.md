@@ -91,7 +91,9 @@ Use the `pause on caught exceptions` feature in the developer tools to catch typ
 
 ## Comments
 
-Add logging to every variable
+Add logging to every local variable and argument
+
+Add logging to every function and loop
 
 Point out code which has complex conditional logic or regex patterns for in-depth commenting
 
