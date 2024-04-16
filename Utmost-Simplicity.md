@@ -1010,6 +1010,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Temp Tech Job
 * Salesforce QA Engineer + Clearance
 
+## Simplest Recursive Job
+* https://www.indeed.com/press/releases
+
 ## Simplest Salesmanship Questions
 1. "what does it do for me"
 2. "how does it make me feel"
