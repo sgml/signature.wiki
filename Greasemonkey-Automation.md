@@ -11,7 +11,7 @@ var clickInterval = window.setInterval(click1000, 1000);
 
 ```
 $("div[name='trap-focus']").remove()
-document.body.removeAttribute("class")
+document.body.removeAttribute("style")
 ```
 
 ## References
