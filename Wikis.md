@@ -7,6 +7,8 @@ https://docs.gitlab.com/ee/api/wikis.html
 To following the changelog of a wiki, use the following pattern:
 https://en.wikipedia.org/w/index.php?title=[WIKI_PAGE_TITLE]&action=history&feed=rss
 
+https://techblog.wikimedia.org/2023/05/08/around-the-world-how-wikipedia-became-a-multi-datacenter-deployment/
+
 https://www.wikihow.com/Category:Wikipedia
 
 https://en.wikipedia.org/wiki/Wikipedia:Syndication
