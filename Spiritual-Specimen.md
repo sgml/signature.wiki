@@ -308,6 +308,8 @@
 
 >O children of Adam, take your adornment [i.e., wear your clothing] at every masjid, and eat and drink, but be not excessive. Indeed, He likes not those who commit excess.
 
+>We have made that which is on the earth adornment for it that We may test them [as to] which of them is best in deed.
+
 >And you do not urge one another on (offering) food to the indigent. And you eat the heritage with indiscriminate eating, And you love wealth with an ardent love
 
 >Indeed, those who committed crimes used to laugh at those who believed. 
