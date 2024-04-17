@@ -272,6 +272,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Career Change
 1. https://en.wikipedia.org/wiki/Diamond_Dallas_Page#Lawsuits
+1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8638882/
+1. https://www.pinterest.com/search/pins/?q=Street%20musician
+
 
 ## Simplest Volunteering
 1. https://en.wikipedia.org/w/index.php?title=Molly_Holzschlag&action=history
