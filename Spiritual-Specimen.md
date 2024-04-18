@@ -2,6 +2,10 @@
 
 >Pray that you will not give in to temptation
 
+>[The time of] their account has approached for the people, while they are in heedlessness turning away.
+
+>No mention comes to them anew from their Lord except that they listen to it while they are at play
+
 >the hypocrites are liars
 
 >Behold, these wicked ones are prosperous in the world and are strong in power.
