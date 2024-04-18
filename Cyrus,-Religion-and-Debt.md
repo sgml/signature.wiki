@@ -46,6 +46,8 @@ https://en.wikipedia.org/wiki/Euphemius_(Sicily)
 
 https://en.wikipedia.org/wiki/Science_and_technology_in_the_Ottoman_Empire
 
+https://corpus.quran.com/search.jsp?q=Play
+
 ## Names
 elisheba keziah mahlah
 
