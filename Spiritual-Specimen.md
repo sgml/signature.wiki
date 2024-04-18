@@ -198,8 +198,6 @@
 
 >the runners with ease
 
->And whoever fears Allah - He will make for him of his matter ease.
-
 >We have certainly created man into hardship. Does he think that never will anyone overcome him?
 
 >And [by] He who created the male and female, Indeed, your efforts are diverse.
