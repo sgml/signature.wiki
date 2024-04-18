@@ -22,6 +22,7 @@ netsh winsock reset c:\winsocklog.txt
 * https://www.xfinity.com/support/repair/internet
 * https://speedtest.xfinity.com/
 * https://webrtc.github.io/samples/
+* https://webrtc.github.io/test-pages/
 
 ## References
 
