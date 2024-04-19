@@ -1,7 +1,8 @@
 ## Code Review
-URL: https://github.com/pplu/aws-sdk-perl/blob/32162669277ccc789e113361d7802af83ecfeb98/builder-lib/Paws/API/Builder.pm#L31C3-L31C123
-Question: `what does this line in builder-lib directory on the perl sdk for AWS do?`
-Code: has service_full_name => (is => 'ro', lazy => 1, default => sub { $_[0]->api_struct->{metadata}->{ serviceFullName } });
+* URL: https://github.com/pplu/aws-sdk-perl/blob/32162669277ccc789e113361d7802af83ecfeb98/builder-lib/Paws/API/Builder.pm#L31C3-L31C123
+* Question: `what does this line in builder-lib directory on the perl sdk for AWS do?`
+* Code: has service_full_name => (is => 'ro', lazy => 1, default => sub { $_[0]->api_struct->{metadata}->{ serviceFullName } });
+
 ### Answer from AI
 
 This line of code is defining an attribute service_full_name for a Perl object using the Moose object system. Here's what each part does:
