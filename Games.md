@@ -1823,6 +1823,9 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * M.U.L.E.
 * The Hunt for Red October
 * Test Drive II (https://www.amazon.com/s?k=test+drive+ii+accolade)
+* Jeopardy
+* Monopoly
+* Wheel of Fortune
 
 ## GBA
 * The Sims 2
