@@ -982,6 +982,7 @@ print(d.foo)  # equivalent to print(d['foo'])
 
 ## Lazy Eval
 * https://stackoverflow.com/questions/21377020/python-how-to-do-lazy-debug-logging/22204021
+* https://pypi.org/project/elk/
 * https://news.ycombinator.com/item?id=19991634
 
 ## JWT
