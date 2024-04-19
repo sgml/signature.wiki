@@ -1390,6 +1390,8 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 
 
 ## PSP
+* Persona 2
+* Chinatown Wars
 * Persona 3 Portable
 * Lord of Arcana
 * Ace Combat X: Skies of Deception
