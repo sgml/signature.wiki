@@ -1809,6 +1809,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Red Zone
 
 ## C64/128
+* Platoon
 * Mario Bros
 * Arctic Fox
 * Marble Madness
@@ -1832,6 +1833,10 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 ### C64 Homebrew
 * https://www.lemon64.com/forum/viewtopic.php?t=71196
 * https://github.com/spiroharvey/c64/blob/main/asm/C64%20Assembly%20Coding%20Guide.md
+
+### C64 Community
+* https://buymeacoffee.com/kimlemon
+* https://www.patreon.com/Bastichb64k
 
 ## GBA
 * The Sims 2
