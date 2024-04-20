@@ -1810,6 +1810,8 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 
 ## C64/128
 * Mario Bros
+* Arctic Fox
+* Marble Madness
 * Lemmings
 * Amaurote
 * Ghetto Blaster
