@@ -1814,9 +1814,9 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Marble Madness
 * Lemmings
 * Amaurote
+* Moonfall
 * Ghetto Blaster
 * Street Beat
-* X-Men Madness
 * Diplomacy
 * Defender of the Crown
 * Project Stealth Fighter
@@ -1828,6 +1828,10 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Jeopardy
 * Monopoly
 * Wheel of Fortune
+
+### C64 Homebrew
+* https://www.lemon64.com/forum/viewtopic.php?t=71196
+* https://github.com/spiroharvey/c64/blob/main/asm/C64%20Assembly%20Coding%20Guide.md
 
 ## GBA
 * The Sims 2
