@@ -696,6 +696,7 @@ Script
 * https://www.group42.ca/drupal_6_rss_omnibus
 
 ### Tutorials
+* https://www.dailymotion.com/search/drupal/videos?duration=mins_30_60
 * https://www.drupal.org/ca/docs/user_guide/ca/content-create.html
 * https://www.drupal.org/docs/creating-custom-modules/step-by-step-tutorial-hello-world
 * https://www.drupal.org/files/issues/guide_1.pdf
