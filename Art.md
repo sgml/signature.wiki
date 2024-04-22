@@ -49,6 +49,9 @@
 * Benjamin Zephaniah: https://www.ukfuneralvideoservices.com/blog/the-funeral-of-benjamin-zephaniah
 * Dub poet: https://missransom.files.wordpress.com/2012/02/online-poetry-anthology-reduced.pdf
 
+## Jazz
+* https://paulmullins.wordpress.com/2015/01/19/punk-archaeology-and-the-mainstream/
+
 ## Technology
 * emmitt j mchenry 
 * mark dean 
