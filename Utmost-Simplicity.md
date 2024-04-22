@@ -1168,6 +1168,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Anti-AI/ML:
 >who were the last 50 players to play fullback in the NFL since 2010?
+>who has the most points over the final 10 games of the season in NBA history?
 >who is the third all-time leading scorer for every NBA team?
 >write a few lines in the style of talaam acey
 >how does the socratic method help distinguish fact from opinion?
