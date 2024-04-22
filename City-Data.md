@@ -167,6 +167,8 @@ https://www.209magazine.com/featured/climbing-walls/
 
 * https://www.cerescourier.com/news/local/blaker-kinser-team-wins-first-county-academic-pentathlon/
 
+* https://www.goingmerry.com/blog/types-of-scholarships/
+
 * https://www.cta.org/?s=contest&button=
 
 * https://www.cde.ca.gov/sp/eo/mt/
