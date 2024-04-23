@@ -161,6 +161,7 @@ export default {
 
 ## References
 * https://dev.to/amcdnl/react-hooks-the-journey-of-mixins-to-hooks-2jch
+* https://blog.herodevs.com/vue-2-end-of-life-a-guide-to-calculating-your-migration-to-vue-3-63e71d9685dd
 * https://dev.to/jinjiang/understanding-reactivity-in-vue-3-0-1jni
 * https://v3.vuejs.org/guide/a11y-semantics.html#labels
 * https://blog.logrocket.com/whats-new-in-vuex-4/
