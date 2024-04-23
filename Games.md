@@ -1815,6 +1815,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Arctic Fox
 * Marble Madness
 * Rocky Horror Show
+* King of Chicago
 * Lemmings
 * Amaurote
 * Moonfall
