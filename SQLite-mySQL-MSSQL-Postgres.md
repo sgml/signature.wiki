@@ -1,6 +1,10 @@
 ## Keywords
 * https://docs.data.world/documentation/sql/concepts/advanced/WITH.html%20
 
+##Command Line
+### Psql
+* https://www.manniwood.com/2005_01_01/best_way_to_execute_sql_scripts_using_psql.html
+
 ## GUIs
 * https://hasura.io/blog/building-a-ui-for-postgresql-database-migrations/
 * https://spin.atomicobject.com/2019/03/26/postgresql-database-client/
