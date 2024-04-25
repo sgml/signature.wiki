@@ -3,6 +3,7 @@
 
 ## Command Line
 ### Psql
+* https://www.pgadmin.org/docs/pgadmin4/development/psql_tool.html
 * https://www.manniwood.com/2005_01_01/best_way_to_execute_sql_scripts_using_psql.html
 * https://www.postgresql.org/docs/current/backup-dump.html
 
