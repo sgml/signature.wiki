@@ -17,6 +17,7 @@
 
 ## Books
 * We Killed Mangy Dog and Other Mozambican Stories 
+* https://grolierclub.wordpress.com/2020/10/20/research-resources-for-black-book-collectors-and-book-collecting/
 
 ## Vinyl
 * https://94hiphop.com/?s=makaveli 
