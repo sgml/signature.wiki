@@ -1174,6 +1174,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >what are the best selling movie soundtracks released in the month of May between 1990 and 2010?
 >write a few lines in the style of talaam acey
 >how does the socratic method help distinguish fact from opinion?
+>what unix commands have only existed since 2000?
 >troubleshooting when ping works but ssh times out for ip addresses?
 https://discover.dtic.mil/results/?q=chatgpt
 
