@@ -1035,6 +1035,18 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://riptutorial.com/Download/python-language.pdf
 * https://stackoverflow.com/users/20862/ignacio-vazquez-abrams
 
+## ipinfo API Design
+
+<pre>
+use Geo::IPinfo;
+my $access_token = 'your_api_token_here';
+my $ipinfo = Geo::IPinfo->new($access_token);
+my $ip_address = '216.239.36.21';
+my $details = $ipinfo->info($ip_address);
+my $city = $details->city;  # Emeryville
+my $loc = $details->loc;    # 37.8342,-122.2900
+</pre>
+
 ## ASCII Art
 <pre>
 +-------------------+       +-------------------+       +-------------------+
