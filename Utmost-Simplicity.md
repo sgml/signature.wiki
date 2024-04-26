@@ -741,6 +741,7 @@ Canonical and alternate relationships for mobile and XML:
 
 ## Simplest Sales Pitch
 1. https://www.amazon.com/stores/Twist+It+Up/page/D3357FD9-BFAB-4469-957F-956699D4FBB1?ref_=ast_bln
+1. https://www.gunviolencearchive.org/methodology
 
 ## Simplest Topical Sitemap
 1. https://www.agingcare.com/topics/
