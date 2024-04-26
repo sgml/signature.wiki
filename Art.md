@@ -50,6 +50,7 @@
 ## Literature
 * Benjamin Zephaniah: https://www.ukfuneralvideoservices.com/blog/the-funeral-of-benjamin-zephaniah
 * Dub poet: https://missransom.files.wordpress.com/2012/02/online-poetry-anthology-reduced.pdf
+* Rasta: https://news.google.com/search?q=benjamin+zephaniah&hl=en-GB&gl=GB&ceid=GB:en
 
 ## Jazz
 * https://paulmullins.wordpress.com/2015/01/19/punk-archaeology-and-the-mainstream/
