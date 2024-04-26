@@ -1,4 +1,4 @@
-##Emulation Layers
+## Emulation Layers
 * vaniquery
 * react2vue
 * vue2react
@@ -11,6 +11,29 @@
 ## Reflect API
 * https://dev.to/this-is-learning/the-reflect-api-the-swiss-army-knife-every-javascript-developer-needs-512k
 * https://github.com/yeungon/In-JavaScript-we-trust
+
+## Imperative vs Declarative
+
+### cfml
+
+    <Cfloop from="1" to="100" index="i">
+        <Cfif i mod 15 eq 0>FizzBuzz
+        <Cfelseif i mod 5 eq 0>Fizz
+        <Cfelseif i mod 3 eq 0>Buzz
+            <Cfelse><Cfoutput>#i# </Cfoutput>
+        </Cfif>      
+    </Cfloop>
+
+### cfscript version
+
+    <cfscript>
+        result = "";
+        for(i=1;i<=100;i++){
+            result=ListAppend(result, (i%15==0) ? "FizzBuzz": (i%5==0) ? "Buzz" : (i%3 eq 0)? "Fizz" : i );
+        }
+        WriteOutput(result);
+    </cfscript>
+
 
 ## Proxy Objects
 * https://javascript.info/proxy
