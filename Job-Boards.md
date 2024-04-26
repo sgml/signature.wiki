@@ -143,7 +143,7 @@ You will recruit and retain best-in-class engineering talent to build a diverse 
 1. HTML/CSS/JavaScript -> Jamstack/Gatsby/Vercel
 2. AJAX/Promises/RIA -> apollo
 3. Postgres/Oracle/MySQL -> OLTP/SPARQL/SSIS
-
+4. Data Visualization -> PostGIS/GeoServer/Postgres
 
 ## Manager of Data Engineering and Analytics
 * Airflow
@@ -202,6 +202,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.indeed.com/jobs?q=html%20css%20culture%20%22pacific%20time%20zone%22&l=remote
 
 ## Niches
+* https://www.linkedin.com/mwlite/search/jobs?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
 * https://www.codementor.io/android-ndk-experts
 * https://www.upwork.com/freelance-jobs/android-ndk/
 * https://www.codementor.io/graphene-experts
