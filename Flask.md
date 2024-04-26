@@ -12,6 +12,8 @@ Flask uses thread-local objects internally so that you don’t have to pass obje
 
 https://flask.palletsprojects.com/en/1.1.x/design/
 
+https://flask.palletsprojects.com/en/3.0.x/shell/
+
 https://pythonbasics.org/flask-rest-api/
 
 https://sodocumentation.net/flask/topic/1789/working-with-json
