@@ -991,6 +991,10 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://datatracker.ietf.org/doc/html/rfc7624
 1. https://datatracker.ietf.org/doc/html/rfc8576
 
+## Simplest Reverse Engineering Open Source Game
+1. https://www.linux.com/news/original-simcity-now-open-source-micropolis/
+1. https://en.wikipedia.org/wiki/0_A.D._(video_game)
+
 ## Simplest Specification Implementation
 1. https://ruby-doc.org/stdlib/libdoc/rss/rdoc/RSS.html
 
