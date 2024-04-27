@@ -734,6 +734,9 @@ Canonical and alternate relationships for mobile and XML:
 ## Simplest Local Fundraiser
 1. https://www.hellafunny.com/
 
+## Simplest Online Fundraiser
+1. https://meta.miraheze.org/wiki/Finance
+
 ## Simplest Geolocated News
 1. https://bvmsports.com/
 
