@@ -1208,6 +1208,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Super Robot Wars XO
 * Bully: Scholarship Edition
 * BattleZone
+* Raiden IV
 * Ace Combat 6
 * Alan Wake
 
