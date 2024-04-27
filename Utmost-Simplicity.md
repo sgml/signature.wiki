@@ -97,6 +97,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ### Simplest CRUD Freemium App
 1. Retro Game Collector
+1. Social Bookmarking
 
 ## Simplest Promotional Material
 1. "Free xyz" from Store ABC + Archive relationship (https://archive.org/details/librivoxaudio)
