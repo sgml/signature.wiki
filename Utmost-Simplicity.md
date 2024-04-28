@@ -376,6 +376,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Niche Website
 1. https://www.time.gov/
+1. https://www.imfdb.org/index.php?search=Shakur
 
 ## Simplest Cover Letter
 1. http://www.aaronsw.com/
