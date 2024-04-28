@@ -1823,6 +1823,9 @@ Hypertext Application Language (HAL)
 1. https://ia804508.us.archive.org/10/items/AaronSwartzAProgrammableWeb/Aaron%20Swartz%20%20A%20Programmable%20Web.pdf
 
 ## Simplest HTML Publishing Tool
+1. https://trends.builtwith.com/websitelist/GoDaddy-Website-Builder/Entire-Internet
+
+## Simplest Compiler
 1. https://www.xml.com/news/2017-08-xmlmind-ebook-compiler/
 
 ## Simplest Open Source Library
