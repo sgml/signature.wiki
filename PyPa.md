@@ -1069,3 +1069,24 @@ my $loc = $details->loc;    # 37.8342,-122.2900
 ## Prompt
 
 >Other than lists, strings, tuples, dictionaries, integers, classes, functions, and metaclasses, what other data structures are in Python core without the use of module import statements?
+
+## Utility Functionality
+
+### Definition
+
+def run_if_main():
+    # Your code here
+    print("This code runs only if the script is executed directly.")
+
+if __name__ == "__main__":
+    run_if_main()
+
+### Usage
+
+# another_module.py
+from my_utils import run_if_main
+
+# Other code here
+
+# Call the utility function
+run_if_main()
