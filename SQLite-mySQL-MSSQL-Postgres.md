@@ -7,6 +7,7 @@
 * https://www.manniwood.com/2005_01_01/best_way_to_execute_sql_scripts_using_psql.html
 * https://www.postgresql.org/docs/current/backup-dump.html
 * https://www.postgresql.org/docs/current/app-psql.html
+* https://cloud.ibm.com/docs/databases-for-postgresql?topic=databases-for-postgresql-connecting-psql
 
 ## GUIs
 * https://hasura.io/blog/building-a-ui-for-postgresql-database-migrations/
