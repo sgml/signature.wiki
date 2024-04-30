@@ -204,6 +204,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 ## Niches
 * https://projects.eclipse.org/projects/locationtech
 * https://www.linkedin.com/mwlite/search/jobs?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
+* https://www.linkedin.com/jobs/search/?keywords=pytest AND sdlc
 * https://www.indeed.com/jobs?q=title%3Agis+title%3Adata&l=ca
 * https://www.codementor.io/android-ndk-experts
 * https://www.upwork.com/freelance-jobs/android-ndk/
