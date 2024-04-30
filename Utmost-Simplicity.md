@@ -1762,6 +1762,7 @@ Hypertext Application Language (HAL)
 ## Simplest Sports Site
 * https://www.livesport.com/au/nba/results/
 * https://www.eurohoops.net/en/nba-news/
+* https://www.overtimeheroics.net/basketball/wnba/
 * https://m.basketnews.com/
 * https://www.nbadraft.net/
 * https://www.rotowire.com/football/scoreboard.php
