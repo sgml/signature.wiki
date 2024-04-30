@@ -87,6 +87,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Keynote
 1. https://www.drupal.org/blog/who-sponsors-drupal-development-2020-2021-edition
 
+## Simples Hashtag
+1. ifyouwantsomethingdonerightyouvegottodoityourself
+
 ## Simplest Anachronism
 1. https://twitter.com/tmnt
 1. https://twitter.com/WWE
