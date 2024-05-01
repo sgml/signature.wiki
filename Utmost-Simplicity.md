@@ -25,8 +25,8 @@
 ## Simplest CV
 >Deep technical expertise in ET***, dev***, data e***, API i***, and web d***. Work experience as a tech lead, an individual contributor, and an independent consultant.
 
-## Simplest Business
-* Latasha Harlins Calendar
+## Simplest Business Model
+>started selling t-shirts on the site, and am currently shipping t-shirts and drawing this comic full-time. It's immensely fun and I really appreciate y'all's support
 
 ## Simplest UX
 >trivia game
