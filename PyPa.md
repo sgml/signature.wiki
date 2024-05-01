@@ -906,6 +906,9 @@ print(d.foo)  # equivalent to print(d['foo'])
 ## arguments
 * https://linux.die.net/diveintopython/html/power_of_introspection/optional_arguments.html
 
+## special methods
+* https://www.pythonlikeyoumeanit.com/Module4_OOP/Special_Methods.html
+
 ## return values
 * https://bugs.python.org/issue30220
 
