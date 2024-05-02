@@ -2226,6 +2226,11 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * portobella
 * take mini breaks every hour
 
+#Simplest Exercise
+1. Jumping Jacks
+2. Swimming
+3. Yard Work
+
 # Simplest Hair Care
 1. shea butter/honey + olive oil
 
