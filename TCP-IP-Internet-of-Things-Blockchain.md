@@ -4,6 +4,11 @@
 * https://www.vice.com/en_us/article/epg4xm/amazon-ring-camera-security
 * https://randomnerdtutorials.com/security-access-using-mfrc522-rfid-reader-with-arduino/
 
+## Embedded C Real-Time OS
+* https://www.elinux.org/images/e/e5/Multi-core_application_development_with_Zephyr_RTOS_-_2019.10.23.pdf
+* https://www.boston-engineering.com/wp-content/uploads/2023/07/Porting-from-FreeRTOS-to-Zephyr_Boston-Engineering.pdf
+* https://zephyrproject.org/wp-content/uploads/sites/38/2023/05/Zephyr-Overview-2023Q1-Master.pdf
+* https://www.esbf.org/wp-content/uploads/2019/08/201908_RW.pdf
 
 ## Protocols
 * https://tools.ietf.org/html/rfc7228
