@@ -959,6 +959,7 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://flask-login.readthedocs.io/en/latest/_modules/flask_login/mixins.html
 * https://www.residentmar.io/2019/07/07/python-mixins.html
 * https://wiki.python.org/moin/PythonDecoratorLibrary
+* https://pypi.org/project/fastapi-shell/
 
 ## Patterns
 * https://google.github.io/styleguide/pyguide.html
