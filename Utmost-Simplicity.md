@@ -1190,6 +1190,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >how does the socratic method help distinguish fact from opinion?
 >what unix commands have only existed since 2000?
 >troubleshooting when ping works but ssh times out for ip addresses?
+>who has the lowest assist-to-turnover ratio in NBA history?
 https://discover.dtic.mil/results/?q=chatgpt
 
 ## Simplest Algorithm
