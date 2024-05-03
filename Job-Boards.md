@@ -206,6 +206,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/mwlite/search/jobs?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
 * https://www.linkedin.com/jobs/search/?keywords=pytest AND sdlc
 * https://www.linkedin.com/jobs/search/?keywords=python AND democracy
+* https://www.linkedin.com/jobs/search/?keywords=itil AND itsm NOT servicenow NOT atlassian NOT jira NOT consultant NOT consultancy NOT contract NOT operations NOT staff NOT senior NOT manager NOT services NOT applications NOT leader NOT director NOT specialist NOT lead NOT technical NOT support NOT technology NOT administrator NOT analyst NOT strategy NOT head NOT ops NOT healthcare NOT officer NOT desktop NOT migration NOT supervisor NOT windows NOT cloud NOT aws
 * https://www.indeed.com/jobs?q=title%3Agis+title%3Adata&l=ca
 * https://www.codementor.io/android-ndk-experts
 * https://www.upwork.com/freelance-jobs/android-ndk/
