@@ -1835,6 +1835,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Jeopardy
 * Monopoly
 * Wheel of Fortune
+* The Last Ninja
 
 ### C64 Homebrew
 * https://www.lemon64.com/forum/viewtopic.php?t=71196
