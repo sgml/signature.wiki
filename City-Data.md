@@ -123,6 +123,8 @@ https://www.209magazine.com/featured/climbing-walls/
 
 ## School
 
+* https://resources.finalsite.net/images/v1701905552/pattersonk12caus/ndmhpv8c3rtmnpyp5zu9/PHSCourseCatalog2022-2023Final.pdf
+
 * https://www2.cde.ca.gov/cacs/
 
 * https://www.cde.ca.gov/re/cc/
