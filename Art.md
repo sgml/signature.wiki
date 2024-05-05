@@ -95,6 +95,7 @@ Thought I was a donut, you tried to glaze me
 * https://www.lyrics.com/serp.php?st=asiatic
 
 ## Film
+* https://blackdoctor.org/category/lifestyle/celebrity-passing/
 * https://reelgood.com/person/denzel-washington-1954
 * https://www.themoviedb.org/documentation/api?language=en-US
 * https://apnews.com/a1bd7432780b420faf0389912ce0091a
