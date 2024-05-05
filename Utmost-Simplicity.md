@@ -38,7 +38,13 @@
 * https://www.livescience.com/health/anatomy/whats-the-largest-muscle-in-the-body-and-the-smallest
 * https://www.taekwondo-training.com/taekwondo-training/compared-to-other-martial-arts/bruce-lee-jeet-kune-do/jeet-kune-do-terminology
 
-Simplest Click Navigation
+## Simplest Office Organization
+* Keyboard in your lap
+* Monitor on your desk
+* Tower under your desk
+* Nothing else
+
+## Simplest Click Navigation
 >a paragraph next to an image
 * https://www.apple.com/safari/
 * https://www.google.com/chrome/
