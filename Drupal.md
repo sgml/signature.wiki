@@ -879,6 +879,7 @@ Script
 
 ### Administration
 * https://www.drupal.org/docs/administering-a-drupal-site/node-revisions
+* https://herchel.com/articles/polishing-drupals-admin-ui
 * https://www.drupal.org/project/scheduler
 
 
