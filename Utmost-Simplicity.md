@@ -1312,6 +1312,11 @@ END {
 ## Simplest Org Chart
 1. https://archive.org/about/bios.php
 
+### Simplest Open Source Project
+1. Finance Director
+1. Partnership Director
+1. Operations Manager
+
 ## Simplest Distribution
 1. https://archive.org/search?query=creator%3A%22Fugazo%22
 
