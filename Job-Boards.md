@@ -512,6 +512,11 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 ## ISV
 * https://www.appfire.com/
 
+## Commissioned Code
+* https://help.ko-fi.com/hc/en-us/articles/360016170433-What-are-Ko-fi-Commissions
+* https://www.loc.gov/digital-strategy/
+* https://www.loc.gov/strategic-plan/
+
 ## Niches
 * https://www.dice.com/career-advice/build-better-boolean-search-strings
 * https://www.dice.com/career-advice/ageism-exit-plan-retirement
