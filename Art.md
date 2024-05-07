@@ -12,6 +12,7 @@
 
 ## Arts and Crafts
 * https://www.twinkl.com/resources/usa-resources/christian-education-usa/bible-stories-christian-education-usa
+* https://blkwomen.art/
 * https://tinytruthsbible.com/crafts
 * https://sundayschoolzone.com/activities-search/
 
