@@ -2,6 +2,8 @@
 
 >Pray that you will not give in to temptation
 
+>work in gold and in silver in brass, in iron, in stone, and in timber
+
 >[The time of] their account has approached for the people, while they are in heedlessness turning away.
 
 >No mention comes to them anew from their Lord except that they listen to it while they are at play
