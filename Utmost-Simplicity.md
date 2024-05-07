@@ -879,6 +879,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3918744/
 1. https://blogs.loc.gov/thesignal/2023/11/why-experiment-machine-learning-at-the-library-of-congress/
 1. https://www.loc.gov/digital-strategy/
+1. https://www.loc.gov/static/portals/digital-strategy/documents/Library-of-Congress-Digital-Strategy-v1.1.1.pdf
 
 ## Simplest 3D Games
 1. https://en.wikipedia.org/wiki/MIDI_Maze
