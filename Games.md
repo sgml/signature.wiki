@@ -333,6 +333,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 ### Physical
+* Super Mario RPG
+* Shiren the Wanderer
+* Broforce
 * Front Mission 1st: Limited Edition - Nintendo Switch
 * disney illusion island
 * blue fire
