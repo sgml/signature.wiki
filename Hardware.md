@@ -4,6 +4,15 @@
 1. https://www.panasonic.com/my/consumer/home-entertainment/blu-ray-dvd.html
 1. http://av.jpn.support.panasonic.com/support/global/cs/bd/app/
 
+## WebCam
+### Turn off hardware acceleration
+1. https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066515
+1. https://support.google.com/chrome/a/answer/9303118?hl=en
+1. https://support.google.com/chromebook/answer/9145439?hl=en
+
+## Microphone
+1. Use analog audio
+
 ## Disassembly
 * https://www.ifixit.com/Wiki/Computer_System_Cleaning
 * https://wiki.pine64.org/wiki/Pinebook_Pro
