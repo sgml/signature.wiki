@@ -5,3 +5,9 @@
 * https://knowledge.hubspot.com/crm-setup/troubleshoot-import-errors
 
 
+## Idioms
+### Legacy Contacts API
+* set both the formSubmissionMode=none and the showListMemberships=false URL params to minimize the signal/noise ratio in the API response
+* set the propertyMode=value_only URL param to only return the current property value; unset it to return the history of the property over time
+### V3 Search API
+* The token search filters only accept alphanumeric values, which is different from the Hubspot GUI, which accepts all characters
