@@ -104,7 +104,13 @@ assert 0 <= price <= product['price']
 
 # check if the value of `a plus b` is less than 3
 assert a + b < 3, f'No, the answer is {a + b}, which means someone changed the input types from boolean to integer'
+
+# assert a numeric string is numberic
+def add_dollar_sign(numeric_string):
+    assert numeric_string.isnumeric(), 'Not a numeric string'
+    return '$' + numeric_string
 </pre>
+
 
 ### Use __init__ to share globals
 <pre>
