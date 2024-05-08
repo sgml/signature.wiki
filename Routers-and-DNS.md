@@ -24,6 +24,14 @@ netsh winsock reset c:\winsocklog.txt
 * https://webrtc.github.io/samples/
 * https://webrtc.github.io/test-pages/
 
+## DNS
+
+* https://www.ibm.com/topics/primary-dns
+
+## MAC Binding
+* https://www.makeuseof.com/what-is-mac-binding-how-does-it-work/
+* https://www.tp-link.com/us/support/faq/170/
+
 ## References
 
 https://techcommunity.microsoft.com/t5/windows-insider-program/system-reports-no-internet-despite-having-active-connection/m-p/687560/page/2
