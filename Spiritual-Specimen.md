@@ -8,6 +8,8 @@
 
 >let his flesh become fresh with youth; let him return to the days of his youthful vigor
 
+>giving wisdom to little ones
+
 >And none rejects Our signs except everyone treacherous and ungrateful.
 
 >work in gold and in silver in brass, in iron, in stone, and in timber
