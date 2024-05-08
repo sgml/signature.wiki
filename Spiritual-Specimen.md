@@ -950,6 +950,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Satan threatens you with poverty and orders you to immorality
 
+>Turn your eyes away from me, for they have overcome me
+
 >The one overcoming will inherit all things, and I will be his God, and he will be My son.
 
 >Patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous.
