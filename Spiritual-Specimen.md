@@ -2,6 +2,8 @@
 
 >Pray that you will not give in to temptation
 
+>Deliver my soul from the wicked
+
 >O you who have believed, do not betray
 
 >it is sung by children and babies. You are safe and secure from all your enemies; you stop anyone who opposes you.
