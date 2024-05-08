@@ -4,6 +4,8 @@
 
 >work in gold and in silver in brass, in iron, in stone, and in timber
 
+>choose you this day whom ye will serve;
+
 >[The time of] their account has approached for the people, while they are in heedlessness turning away.
 
 >No mention comes to them anew from their Lord except that they listen to it while they are at play
