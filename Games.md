@@ -335,6 +335,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 ### Physical
+* El Shaddai Remastered
 * Super Mario RPG
 * Shiren the Wanderer
 * Broforce
