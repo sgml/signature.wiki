@@ -106,6 +106,24 @@ assert 0 <= price <= product['price']
 assert a + b < 3, f'No, the answer is {a + b}, which means someone changed the input types from boolean to integer'
 </pre>
 
+### Use __init__ to share globals
+<pre>
+"""
+Foo
+"""
+import os
+from foo import Foo
+import requests
+
+foo_api_secrets = get_secret("foo")
+foo_token = foo_secrets["token"]
+foo = Foo(token=foo_token)
+</pre>
+
+<pre>
+from util.foo import foo
+</pre>
+
 ### Use comments to determine method scope
 Add comments first to avoid scope creep
 
@@ -1039,6 +1057,7 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://www.w3schools.com/python/python_ref_glossary.asp
 * https://riptutorial.com/Download/python-language.pdf
 * https://stackoverflow.com/users/20862/ignacio-vazquez-abrams
+
 
 ## ipinfo API Design
 
