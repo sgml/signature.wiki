@@ -2,6 +2,10 @@
 
 >Pray that you will not give in to temptation
 
+>O you who have believed, do not betray
+
+>And none rejects Our signs except everyone treacherous and ungrateful.
+
 >work in gold and in silver in brass, in iron, in stone, and in timber
 
 >choose you this day whom ye will serve;
