@@ -4,6 +4,8 @@
 
 >O you who have believed, do not betray
 
+>it is sung by children and babies. You are safe and secure from all your enemies; you stop anyone who opposes you.
+
 >And none rejects Our signs except everyone treacherous and ungrateful.
 
 >work in gold and in silver in brass, in iron, in stone, and in timber
