@@ -8,6 +8,8 @@
 
 >it is sung by children and babies. You are safe and secure from all your enemies; you stop anyone who opposes you.
 
+>Your navel is a rounded bowl that never lacks mixed wine.
+
 >let his flesh become fresh with youth; let him return to the days of his youthful vigor
 
 >giving wisdom to little ones
