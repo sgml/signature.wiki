@@ -161,6 +161,7 @@
 
 ## SNS
 * https://docs.aws.amazon.com/sns/latest/dg/channels-sms-awssupport-long-code.html
+* https://repost.aws/knowledge-center/sns-best-practices-global-sms-messaging
 * https://docs.aws.amazon.com/cli/latest/reference/sns/
 
 ## IAM
