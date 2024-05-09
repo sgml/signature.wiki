@@ -410,6 +410,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### E-Shop
 * El Shaddai HD Remaster
 * Nintendo World Championships
+* Astebreed
 * world of goo
 * human: fall flat
 * n++ 
