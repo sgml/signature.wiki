@@ -385,6 +385,10 @@
 
 >No change
 
+>invent for themselves
+
+>made many inventions
+
 >I praise you seven times a day for your righteous judgments
 
 >what remains of this wrath you wear as an ornament
