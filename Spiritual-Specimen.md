@@ -387,7 +387,7 @@
 
 >invent for themselves
 
->made many inventions
+>an image formed by the art and imagination of man
 
 >I praise you seven times a day for your righteous judgments
 
