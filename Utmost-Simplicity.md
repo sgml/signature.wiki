@@ -1456,6 +1456,7 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 >In most cases, Backward compatibility is easier because it is new code that needs to handle the data written by old code but Forward compatibility can be trickier because it requires older code to ignore additions made by a newer version of the code.
 
 ## Simplest Project Management
+* https://www.unblocked.fm/episodes/christian-helvin-tithely-from-engineering-line-manager-to-director/
 * Understand the system
 * Plan refactors that simplify the system
 * Increase automation, documentation, and visualization
