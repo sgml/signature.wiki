@@ -1,6 +1,6 @@
 ## Overuse
 
-Use Backbone as a model for a generic caching layer instead of library specific persistence methods (component props, slots, store APIs, etc.)
+Use [Backbone](http://backbonejs.org/) as a model for a generic caching layer instead of library specific persistence methods (component props, slots, store APIs, etc.)
 
 Use CSS for creating deterministic UI
 
