@@ -337,6 +337,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### Physical
 * Super Mario RPG
 * Funko Fusion
+* Sonic X Shadow Generations
 * Shiren the Wanderer
 * Broforce
 * Teenage Mutant Ninja Turtles: Splintered Fate
@@ -410,6 +411,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * God Eater 3
 ### E-Shop
 * El Shaddai HD Remaster
+* Bo: Path of the Teal Lotus
 * Nintendo World Championships
 * Astebreed
 * world of goo
