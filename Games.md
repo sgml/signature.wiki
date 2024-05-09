@@ -338,6 +338,13 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Super Mario RPG
 * Shiren the Wanderer
 * Broforce
+* Teenage Mutant Ninja Turtles: Splintered Fate
+* World of Goo 2
+* Shadow of the Ninja - Reborn
+* Flashback 2
+* Blazing Strike
+* Fantasy Life i: The Girl Who Steals Time
+* Ys X: Nordics
 * Metal Gear Solid: Master Collection Vol.1
 * Front Mission 1st: Limited Edition - Nintendo Switch
 * disney illusion island
