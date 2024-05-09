@@ -336,6 +336,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## Switch
 ### Physical
 * Super Mario RPG
+* Funko Fusion
 * Shiren the Wanderer
 * Broforce
 * Teenage Mutant Ninja Turtles: Splintered Fate
