@@ -26,6 +26,10 @@ Use multiple dispatch(https://pypi.org/project/multipledispatch/) instead of if/
 
 Use the [truths](https://pypi.org/project/truths/) module to encapsulate boolean logic:
 
+### Data
+
+Use [featuretools](https://pypi.org/project/featuretools/) to generate mock data
+
 ```
 from truths import Truths
 
