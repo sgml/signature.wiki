@@ -409,6 +409,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * God Eater 3
 ### E-Shop
 * El Shaddai HD Remaster
+* Nintendo World Championships
 * world of goo
 * human: fall flat
 * n++ 
