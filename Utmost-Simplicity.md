@@ -725,6 +725,7 @@ Canonical and alternate relationships for mobile and XML:
 
 ## Simplest Recession Proofing
 1. https://www.ourbeloved.com/
+1. https://news.ycombinator.com/threads?id=BrendanEich
 
 ## Simplest Picture Worth a Thousand Words
 1. https://stephaniesarley.tumblr.com/
