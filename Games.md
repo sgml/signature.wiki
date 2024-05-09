@@ -412,6 +412,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### E-Shop
 * El Shaddai HD Remaster
 * Bo: Path of the Teal Lotus
+* Neva
 * Nintendo World Championships
 * Astebreed
 * world of goo
