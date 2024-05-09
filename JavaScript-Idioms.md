@@ -83,6 +83,15 @@ Run linting on each file before you commit it
 
 ## Debugging
 
+Use a search to find missing key/value pairs as follows:
+* Lookup a string value
+* Copy the key name of the string value
+* Lookup the key name
+* Copy the method(s) that use the key name
+* Add if/else logic to fix the bug in question
+* Add/Update tests to verify the new logic
+* Verify tests in the CI/CD tool
+
 Use test specs to debug your use of reusable components to make sure your assumptions are correct
 
 ## Exceptions
