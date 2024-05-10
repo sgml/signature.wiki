@@ -6,6 +6,10 @@
 
 >O you who have believed, do not betray
 
+>Everyone who is arrogant in heart is an abomination to the Lord; be assured, he will not go unpunished
+
+>Do not look on his appearance or on the height of his stature, because I have rejected him. For the Lord sees not as man sees: man looks on the outward appearance, but the Lord looks on the heart.
+
 >it is sung by children and babies. You are safe and secure from all your enemies; you stop anyone who opposes you.
 
 >Your navel is a rounded bowl that never lacks mixed wine.
