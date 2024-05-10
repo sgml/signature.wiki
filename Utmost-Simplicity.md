@@ -1202,6 +1202,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >what unix commands have only existed since 2000?
 >troubleshooting when ping works but ssh times out for ip addresses?
 >who has the lowest assist-to-turnover ratio in NBA history?
+>are there celebrities who have died from covid-19 since june 2023?
 https://discover.dtic.mil/results/?q=chatgpt
 
 ## Simplest Algorithm
