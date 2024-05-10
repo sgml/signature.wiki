@@ -204,6 +204,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 ## Niches
 * https://projects.eclipse.org/projects/locationtech
 * https://www.linkedin.com/mwlite/search/jobs?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
+* https://www.linkedin.com/mwlite/search/jobs?keyword=Postgres+AND+backup+AND+dba+NOT+db2+NOT+oracle&geoId=102095887&locationName=California%2C+United+States
 * https://www.linkedin.com/jobs/search/?keywords=pytest AND sdlc
 * https://www.linkedin.com/jobs/search/?keywords=python AND democracy
 * https://www.linkedin.com/jobs/search/?keywords=lucee
