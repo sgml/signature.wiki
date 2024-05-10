@@ -1002,6 +1002,40 @@ Options +Includes
 AddOutputFilter INCLUDES .php .shtml .html
 ```
 
+## Flash Drawing API Animation
+<pre>
+stage.frameRate = 31;
+
+var currentDegrees:Number = 0;
+var radius:Number = 40;
+var satelliteRadius:Number = 6;
+
+var container:Sprite = new Sprite();
+container.x = stage.stageWidth / 2;
+container.y = stage.stageHeight / 2;
+addChild(container);
+var satellite:Shape = new Shape();
+container.addChild(satellite);
+
+addEventListener(Event.ENTER_FRAME, doEveryFrame);
+
+function doEveryFrame(event:Event):void
+{
+    currentDegrees += 4;
+    var radians:Number = getRadians(currentDegrees);
+    var posX:Number = Math.sin(radians) * radius;
+    var posY:Number = Math.cos(radians) * radius;
+    satellite.graphics.clear();
+    satellite.graphics.beginFill(0);
+    satellite.graphics.drawCircle(posX, posY, satelliteRadius);
+}
+
+function getRadians(degrees:Number):Number
+{
+    return degrees * Math.PI / 180;
+}
+</pre>
+
 ## References:
 * https://en.wikibooks.org/wiki/Windows_Batch_Scripting
 * https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/
