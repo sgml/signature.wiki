@@ -159,6 +159,9 @@
 * https://gist.github.com/fghber/123998fdcdf00cd30fd552dc3494c831
 * https://dbpedia.org/page/JSONiq
 
+## JSONPath
+* https://mvnrepository.com/artifact/com.jayway
+
 ## Technical Documentation
 * wikibooks
 * slideshare
@@ -531,6 +534,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * http://blogs.adobe.com/flashplayer/2015/10/flash-player-guidance-for-internet-explorer-11-and-microsoft-edge.html#sthash.JYi4Gtlb.leyHme55.dpbs
 * https://www.adobe.com/devnet/flashplayer/articles/flash_player_admin_guide.html
 * https://helpx.adobe.com/air/archived-docs-download.html
+* https://github.com/airsdk/airsdk.dev/tree/4d27ea9286962e9c8cea5dcb7f9f2cd449d2813a
+* https://blog.axway.com/learning-center/software-development/api-development/prepare-your-apps-for-appcelerator-end-of-support
 
 ## MHTML
 * https://docs.microsoft.com/en-us/previous-versions//ms531423(v=vs.85)
