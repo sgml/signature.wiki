@@ -190,6 +190,7 @@
 * https://serverless.com/plugins/serverless-pseudo-parameters/
 
 ## RDS
+* https://stackoverflow.com/questions/68407226/amazon-rds-how-can-i-limit-the-rds-instance-access-to-aws-lambda-functions-and
 * https://aws.amazon.com/blogs/security/improve-security-of-amazon-rds-master-database-credentials-using-secrets-manager/
 * https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-extensions.html
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/PostgreSQL_pg_cron.html
