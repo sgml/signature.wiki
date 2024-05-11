@@ -6,6 +6,8 @@
 
 >O you who have believed, do not betray
 
+>God is not a man that He would lie, neither a son of man to be advised; He says and he does and his word stands for eternities
+
 >Everyone who is arrogant in heart is an abomination to the Lord; be assured, he will not go unpunished
 
 >Do not look on his appearance or on the height of his stature, because I have rejected him. For the Lord sees not as man sees: man looks on the outward appearance, but the Lord looks on the heart.
