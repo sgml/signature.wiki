@@ -155,6 +155,7 @@
 * https://github.com/eligrey/e4x.js/
 
 ## XQuery
+* https://www.xml.com/pub/a/2007/07/26/xquery-libferris-and-virtual-filesystems.html
 * https://gist.github.com/fghber/123998fdcdf00cd30fd552dc3494c831
 * https://gist.github.com/fghber/123998fdcdf00cd30fd552dc3494c831
 * https://dbpedia.org/page/JSONiq
