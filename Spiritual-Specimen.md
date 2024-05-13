@@ -930,6 +930,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 ## Nocturnal Skills
 
+>keeping the lamp burning every night in the sacred tent
+
 >Each of them wears a sword. They are experts at fighting, even in the dark.
 
 >In the middle of the night I wake up to praise you for your righteous judgments.
