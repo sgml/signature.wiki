@@ -136,9 +136,6 @@
 * https://dk-systems.com/wp-content/uploads/2019/05/notes.pdf
 * https://www.slideshare.net/rinnocente/towards-authenticatedemail-tls-spf-dkim-dmarc
 
-## SES
-* https://docs.aws.amazon.com/ses/latest/DeveloperGuide/query-interface-responses.html
-
 ## SQS
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/APIReference/CommonErrors.html
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-api-responses.html
@@ -156,8 +153,10 @@
 * https://www.red-gate.com/simple-talk/cloud/cloud-development/combining-amazon-aurora-lambda-and-sqs-to-go-beyond-the-native-capabilities-of-mysql/
 
 ## SES
+* https://aws.amazon.com/blogs/messaging-and-targeting/email-authenctication-dmarc-policy/
 * https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
 * https://coderwall.com/p/3vqf2g/send-emails-via-amazon-ses-with-bash-and-curl
+* https://docs.aws.amazon.com/ses/latest/DeveloperGuide/query-interface-responses.html
 
 ## SNS
 * https://docs.aws.amazon.com/sns/latest/dg/channels-sms-awssupport-long-code.html
