@@ -21,6 +21,11 @@
 * https://stackoverflow.com/questions/22765834/insert-a-line-break-in-mailto-body
 * https://support.google.com/mail/thread/22778647?hl=en
 
+## DMARC
+* https://www.esecurityplanet.com/compliance/getting-dmarc-right/
+* https://usa.kaspersky.com/blog/how-to-cure-dmarc/23047/
+* https://dmarcian.com/life-after-reject/
+
 ## DKIM
 * https://help.yahoo.com/kb/new-mail-for-desktop/pop-access-settings-instructions-yahoo-mail-sln4724.html
 * https://www.internet.nl/
