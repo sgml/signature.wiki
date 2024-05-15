@@ -138,6 +138,8 @@
 
 >And for every nation is a messenger
 
+>[Every] matter [proceeding] from Us. Indeed, We were to send [a messenger]
+
 >And establish weight in justice and do not make deficient the balance
 
 >Weigh with an even balance
