@@ -411,6 +411,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * God Eater 3
 ### E-Shop
 * El Shaddai HD Remaster
+* Puzzle Bobble Everybubble!
 * Bo: Path of the Teal Lotus
 * Neva
 * Nintendo World Championships
