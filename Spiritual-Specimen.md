@@ -178,6 +178,8 @@
 
 >You clothed me with skin and flesh, and you knit my bones and sinews together.
 
+>The man said, "I have remained a day or part of a day." He said, "Rather, you have remained one hundred years. Look at your food and your drink; it has not changed with time. 
+
 >Encourage the exhausted, and strengthen the feeble.
 
 >Set Me as a seal on your arm
