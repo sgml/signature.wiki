@@ -966,7 +966,17 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 ## Pain Tolerance
 
+>Provide a way out
+
 >You are to say everything I order you
+
+>who is able to build him a house
+
+>I have much more to tell you, but now it would be too much for you to bear.
+
+>For my sins overwhelm me; like a heavy load, they are too much for me to bear.
+
+>Will you be silent and make us suffer more than we can bear?
 
 >Satan threatens you with poverty and orders you to immorality
 
