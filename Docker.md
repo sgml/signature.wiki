@@ -302,6 +302,33 @@ https://serverfault.com/questions/681571/docker-exposed-ports-accessible-from-ou
 
 >This process worked well for a few years, but at some point, it stopped working seamlessly. Even after manual attempts to recover, there would still be an intermittent but frequent symptom where it seemed like the app was still trying to reach the old crashed container, or something like that. I spent a bit of time looking at it, but soon decided it would be easier to switch to a new cluster than debug that years-old setup.
 
+## Git Commit in a Docker Container
+<pre>
+
+# Once you're in the container, you can install git.
+apt-get update
+apt-get install -y git
+
+# Configure your Git user (replace with your own name and email).
+git config --global user.name "Your Name"
+git config --global user.email "youremail@example.com"
+
+# Clone your repository (replace with your repository's URL).
+git clone https://github.com/username/repository.git
+
+# Navigate into your repository.
+cd repository
+
+# Make changes to your files here.
+
+# Stage and commit your changes.
+git add .
+git commit -m "Your commit message"
+
+# Push your changes (replace 'main' with your branch name if different).
+git push origin main
+</pre>
+
 ## Environment Variables
 <pre>
 {
