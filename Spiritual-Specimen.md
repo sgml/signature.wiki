@@ -662,6 +662,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 ## Humility
 
+>if you have raced with men on foot, and they have wearied you, how will you compete with horses?
+
 >Race toward forgiveness
 
 >Is it you who produced its tree, or are We the producer?
