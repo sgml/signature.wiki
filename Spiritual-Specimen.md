@@ -336,7 +336,7 @@
 
 >Have you seen he who has taken as his god his desire
 
->O children of Adam, take your adornment [i.e., wear your clothing] at every masjid, and eat and drink, but be not excessive. Indeed, He likes not those who commit excess.
+>eat and drink, but be not excessive. Indeed, He likes not those who commit excess.
 
 >We have made that which is on the earth adornment for it that We may test them [as to] which of them is best in deed.
 
