@@ -121,6 +121,10 @@ Thought I was a donut, you tried to glaze me
 * Bishop
 * Mr. Terrific
 
+## Animation
+1.  https://blackgirlnerds.com/5-black-owned-animation-studios/
+
+
 ## Dramatization
 * https://www.bet.com/episodes/ynd3fb/tales-renee-season-3-ep-2
 * https://www.imdb.com/title/tt7851422/
