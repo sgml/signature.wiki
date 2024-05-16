@@ -1048,6 +1048,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Each one betrays his friend; no one tells the truth. They have taught their tongues to lie; they wear themselves out committing iniquity.
 
+>And not alike are the two bodies of water. One is fresh and sweet, palatable for drinking, and one is salty and bitter.
+
 >most of them do not use reason
 
 >That afterwards their children might learn to fight with their enemies, and to be trained up to war
