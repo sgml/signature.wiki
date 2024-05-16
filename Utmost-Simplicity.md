@@ -1269,6 +1269,12 @@ END {
 ## Simplest App Store Optimization
 1. 1878 antijoy
 
+## Simplest Performance Optimization
+1. Open DevTools
+1. Select Trottling
+1. Select GPRS
+1. Go to https://www.example.com
+
 ## Simplest Business Documentation
 1. https://trustee.ietf.org/documents/trust-legal-provisions/
 
