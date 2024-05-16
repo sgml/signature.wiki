@@ -432,6 +432,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Static Site Domain
 1. pastperf
+1. dotcom.com
 
 ## Simplest Bug Report
 1. https://bugzilla.mozilla.org/buglist.cgi?component=Documentation&resolution=DUPLICATE&product=Bugzilla&bug_status=RESOLVED&query_format=advanced&classification=Server%20Software
