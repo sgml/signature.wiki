@@ -796,15 +796,17 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >they come not to prayer except while they are lazy
 
+>The lazy hunter doesn't roast his game, but to a diligent person, his wealth is precious
+
 >they do not spend except while they are unwilling
 
->Some people are too lazy to fix a leaky roof--then the house collapses.
+>Some people are too lazy to fix a leaky roof &mdash; then the house collapses.
 
 >Why are ye indolent
 
 >How long are you indolent and slack
 
->the pleasure-taking and indolent shall be in want
+>the pleasure &mdash; taking and indolent shall be in want
 
 >Do not be indolent when zeal is required
 
@@ -840,7 +842,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And the example of a bad word is like a bad tree, uprooted from the surface of the earth, not having any stability.
 
->We have bestowed upon you clothing to conceal your private parts and as adornment. But the clothing of righteousness - that is best.
+>We have bestowed upon you clothing to conceal your private parts and as adornment. But the clothing of righteousness &mdash; that is best.
 
 >O Adam, shall I direct you to the tree of eternity and possession that will not deteriorate?
 
@@ -920,7 +922,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >We will not exchange our oath for a price, even if he should be a near relative
 
->The presenter is then to bring a gift from the peace offering as an offering made by fire to the LORD. He is to remove the fat—the entire fat tail near the spine, the fat that covers the internal organs, all of the fat that is inside the internal organs
+>The presenter is then to bring a gift from the peace offering as an offering made by fire to the LORD. He is to remove the fat &mdash; the entire fat tail near the spine, the fat that covers the internal organs, all of the fat that is inside the internal organs
 
 >But there is no blame upon you, if you are troubled by rain or are ill, for putting down your arms, but take precaution.
 
@@ -928,7 +930,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >only hold positions that cannot be attacked.
 
->life is but like rain which We have sent down from the sky that the plants of the earth absorb - [those] from which men and livestock eat - until, when the earth has taken on its adornment and is beautified and its people suppose that they have capability over it, there comes to it Our command by night or by day, and We make it as a harvest, as if it had not flourished yesterday.
+>life is but like rain which We have sent down from the sky that the plants of the earth absorb &mdash; [those] from which men and livestock eat &mdash; until, when the earth has taken on its adornment and is beautified and its people suppose that they have capability over it, there comes to it Our command by night or by day, and We make it as a harvest, as if it had not flourished yesterday.
 
 >The example of what they spend in this worldly life is like that of a wind containing frost which strikes the harvest of a people who have wronged themselves
 
