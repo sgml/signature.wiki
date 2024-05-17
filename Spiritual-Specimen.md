@@ -277,7 +277,8 @@
 
 >I have pledged to You what is in my womb, consecrated
 
->
+>And leave the sea in stillness. Indeed, they are an army to be drowned.
+
 ## Lefthandedness
 
 >Out of all these people seven hundred choice men were left-handed; each one could sling a stone at a hair and not miss
