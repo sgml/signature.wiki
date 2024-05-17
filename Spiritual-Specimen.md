@@ -6,6 +6,8 @@
 
 >O you who have believed, do not betray
 
+>do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul 
+
 >God is not a man that He would lie, neither a son of man to be advised; He says and he does and his word stands for eternities
 
 >well nourished in body, bones rich with marrow. the picture of good health, vigorous and fit. 
@@ -1053,6 +1055,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is.
 
 >Each one betrays his friend; no one tells the truth. They have taught their tongues to lie; they wear themselves out committing iniquity.
+
+>those who, when they spend, do so not excessively or sparingly but are ever, between that
 
 >And not alike are the two bodies of water. One is fresh and sweet, palatable for drinking, and one is salty and bitter.
 
