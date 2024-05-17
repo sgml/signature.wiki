@@ -275,6 +275,9 @@
 
 >Imagine! His left hand cradling my head, his right arm around my waist!
 
+>I have pledged to You what is in my womb, consecrated
+
+>
 ## Lefthandedness
 
 >Out of all these people seven hundred choice men were left-handed; each one could sling a stone at a hair and not miss
@@ -971,6 +974,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Indeed, man transgresses because he sees himself self-sufficient.
 
 >And do not follow the command of the transgressors, who spread corruption throughout the land, never setting things right
+
+>And even if We gave them mercy and removed what was upon them of affliction, they would persist in their transgression, wandering blindly.
 
 >They do not observe toward a believer any pact of kinship or covenant of protection. And it is they who are the transgressors.
 
