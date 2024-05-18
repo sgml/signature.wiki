@@ -15,6 +15,7 @@
 * https://blkwomen.art/
 * https://tinytruthsbible.com/crafts
 * https://sundayschoolzone.com/activities-search/
+* https://hyperallergic.com/912600/the-anti-spectacle-of-the-black-avante-garde-aliyyah-abdur-rahman-millennial-style/
 
 ## Books
 * We Killed Mangy Dog and Other Mozambican Stories 
