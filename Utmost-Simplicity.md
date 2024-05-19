@@ -666,6 +666,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Small Business Microsite
 1. https://goldcoincarwash.com/
+1. https://newerawindows.com/Content/our-story.html
 
 ## Simplest SEO
 1. https://www.netlingo.com/contact/linktonetlingo.php
