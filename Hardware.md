@@ -287,6 +287,12 @@ Cisco
 * https://www.cisco.com/c/en/us/td/docs/wireless/access_point/1560/installation/guide/1560hig/1560_axa.pdf
 * https://www.cisco.com/c/dam/en/us/td/docs/video/access_edge/Optoelectronics/Prisma_D_PON/4028196_D.pdf
 
+Modem
+
+1. https://images.thdstatic.com/catalog/pdfImages/ff/ff8d1490-aa0d-401d-9b31-0b6a7589ef90.pdf
+1. https://www.modemguides.com/wp-content/uploads/2021/02/SB8200-MANUAL.pdf
+1. https://assets.xfinity.com/assets/dotcom/projects_2/my_device/Full-List-of-Compatible-Devices.pdf
+
 Hotspot
 
 1. https://turbofuture.com/computers/Use-a-4g-Hotspot-for-Internet-in-Your-Home-Network
