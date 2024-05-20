@@ -700,6 +700,9 @@ Canonical and alternate relationships for mobile and XML:
 ## Simplest Content Generation
 1. https://blog.feedspot.com/fantasy_football_rss_feeds/
 
+## Simplest Content Reuse
+1. https://www.uscourts.gov/news/rss
+
 ## Simplest Server API
 1. https://tiddlywiki.com/static/WebServer.html
 
