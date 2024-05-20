@@ -2287,6 +2287,7 @@ Simplest Knotting
 * https://www.marketbeat.com/stocks/OTCMKTS/
 
 # Simplest Investment
+* https://www.govinfo.gov/content/pkg/FR-2024-03-25/pdf/2024-06167.pdf
 * https://www.msrb.org/sites/default/files/2022-08/MSRB-Glossary-of-Municipal-Securities-Terms-Third_Edition-August-2013.pdf
 * https://www.msrb.org/sites/default/files/About-Municipal-Variable-Rate-Securities.pdf
 * https://www.richmondfed.org/-/media/RichmondFedOrg/publications/research/special_reports/instruments_of_the_money_market/pdf/chapter_08.pdf
