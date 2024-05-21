@@ -2265,6 +2265,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * Make fruits and vegetables at least 1/2 of any meal
 * portobella
 * take mini breaks every hour
+* https://www.creators.com/read/c-force/05/24/the-things-well-try-to-reinforce-healthy-eating
 
 #Simplest Exercise
 1. Jumping Jacks
