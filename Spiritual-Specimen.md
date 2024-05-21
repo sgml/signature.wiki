@@ -152,6 +152,8 @@
 
 >do not let the hatred of a people prevent you from being just
 
+>We have cast among them animosity and hatred until the Day of Resurrection
+
 >Be just; that is nearer to righteousness
 
 >full measure and weight in justice and do not deprive the people of their due and do not commit abuse on the earth
