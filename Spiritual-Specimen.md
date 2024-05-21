@@ -1050,6 +1050,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And We showed them not a sign except that it was greater than its sister, and We seized them with affliction that perhaps they might return [to faith].
 
+>Every time a nation enters, it will curse its sister until, when they have all overtaken one another therein, the last of them will say about the first of them "Our Lord, these had misled us, so give them a double punishment of the Fire. He will say, "For each is double, but you do not know."
+
 >wherein you will abide eternally. That is what is the great attainment
 
 >He details the signs
