@@ -1297,6 +1297,11 @@ END {
 1. https://web.archive.org/web/20130101074558/http://zedshaw.com/#/start
 1. https://github.com/liferay/yui3/commits/master
 
+## Simplest Opportunistic Volunteerism
+1. https://tvtropes.org/pmwiki/query.php?type=wl
+1. https://www.openstreetmap.org/user/GrumpyGorilla/diary/404118
+1. https://citizendium.org/wiki/CZ:Personnel
+
 ## Simplest Dollar out of 15 cents
 1. https://rewards.bing.com/redeem/000800000064
 1. https://apps.apple.com/us/app/id1227019728
