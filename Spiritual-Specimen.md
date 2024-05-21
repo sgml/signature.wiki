@@ -78,6 +78,8 @@
 
 >And if there should come to you guidance from Me - then whoever follows My guidance will neither go astray [in the world] nor suffer [in the Hereafter].
 
+>whoever He sends astray - you will never find for them protectors
+
 >You will surely be tested in your possessions and in yourselves
 
 >When you pray, do not be like the hypocrites
