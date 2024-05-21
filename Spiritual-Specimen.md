@@ -252,6 +252,8 @@
 
 >Seven times a day I have praised you for your righteous judgements
 
+>And indeed, every time I invited them that You may forgive them, they put their fingers in their ears, covered themselves with their garments, persisted, and were arrogant 
+
 >watch at my doors day by day
 
 >On the seventh day, they got up at daybreak and marched around the city seven times in the same manner, except that on that day they circled the city seven times.
