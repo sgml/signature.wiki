@@ -844,6 +844,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Tempted God in their heart by asking meat for their lust.
 
+>Every time their skins are roasted through We will replace them with other skins so they may taste the punishment
+
 >I will come to them from before them and from behind them and on their right and on their left, and You will not find most of them grateful
 
 >And none rejects Our signs except everyone treacherous and ungrateful.
