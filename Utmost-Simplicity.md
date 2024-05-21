@@ -497,6 +497,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://id.loc.gov/authorities/genreForms/gf2014026552.json
 1. https://id.loc.gov/resources/instances/12267039.json
 
+## Simplest Loaded Word
+1. https://en.m.wikipedia.org/wiki/African_Australians
+
 ## Simplest Config File
 1. http://tidy.sourceforge.net/docs/tidy_man.html
 1. https://vimdoc.sourceforge.net/htmldoc/
