@@ -356,6 +356,8 @@
 
 >So Today those who believed are laughing at the disbelievers
 
+>If you ridicule us, then we will ridicule you just as you ridicule.
+
 >weighed on the scales and found lacking
 
 >The weighing on that Day will be just. As for those whose scale will be heavy with good deeds, only they will be successful. But those whose scale is light, they have doomed themselves for wrongfully denying Our signs
