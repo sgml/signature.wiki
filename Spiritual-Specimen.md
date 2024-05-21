@@ -332,6 +332,8 @@
 
 >Indeed, those who unjustly consume orphans' wealth in fact consume nothing but fire into their bellies. And they will be burned in a blazing Hell!
 
+>Every time they want to get out of Hellfire from anguish, they will be returned to it
+
 >A father of the fatherless, and a defender of the widows, is God in His holy habitation
 
 >They fulfill vows and fear a Day whose evil will be widespread. And they give food in spite of love for it to the needy, the orphan, and the captive
