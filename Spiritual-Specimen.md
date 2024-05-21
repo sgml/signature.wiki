@@ -756,6 +756,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >do not throw [yourselves] with your [own] hands into destruction [by refraining]. And do good
 
+>Every time there came to a nation its messenger, they denied him, so We made them follow one another [to destruction]
+
 ## Charity
 
 >Among you are those who truly deserve benefaction; they have been restrained from earning their livelihood because they participated in the war of belief against unbelief
