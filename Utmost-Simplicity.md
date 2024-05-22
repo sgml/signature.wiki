@@ -2343,6 +2343,9 @@ Simplest Knotting
 # Simplest Architecture Diagram
 * https://www.w3.org/TR/websub/#high-level-protocol-flow
 
+# Simplest Data Outsourcing:
+* https://www.datarep.com
+
 # Simplest Data Specification
 * Tabular Data Model: https://www.w3.org/TR/tabular-data-model/
 
