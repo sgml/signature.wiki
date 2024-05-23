@@ -179,6 +179,13 @@ If you pull all cherry pick files this way, you can create a yaml file and parse
 
     git blame -L 374,376 schema.py 
 
+## Web Search
+
+### Search by Path
+Find all Vue.js files in the `pages` path with the word 'organization':
+
+    repo:example.org/web.foo organization language:Vue path:pages
+
 ## Log Search
 
 ### Search by Date and Author
