@@ -4,6 +4,8 @@
 * https://community.hubspot.com/t5/APIs-Integrations/Bulk-Import-CRM-Data-help/m-p/355354
 * https://knowledge.hubspot.com/crm-setup/troubleshoot-import-errors
 
+##  Blogs
+* https://developers.hubspot.com/blog/coding-for-marketers-your-guide-to-coding-on-hubspots-cms-hub
 
 ## Idioms
 ### Legacy Contacts API
