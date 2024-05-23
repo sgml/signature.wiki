@@ -322,6 +322,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://commons.wikimedia.org/w/index.php?search=svg+logo
 1. https://freesvg.org/tag/semi-realistic-people
  
+## Simplest Public Storytelling
+1. https://www.gwichin.ca/about-the-gwichin
+
 ## Simplest Privacy Policy
 1. https://www.distractify.com/s/privacy-policy
 
