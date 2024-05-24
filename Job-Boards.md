@@ -97,6 +97,9 @@ You will facilitate technical design discussions, remove blockers and align stak
 You will drive programs in engineering reliability, productivity, process, and quality.
 You will recruit and retain best-in-class engineering talent to build a diverse high performing team.
 
+martech:
+* https://kyungmin.com/c-v
+*
 ## edtech
 * khan academy: https://www.khanacademy.org/careers 
 * oreilly: https://www.oreilly.com/work-with-us/build-interactive-learning.html
