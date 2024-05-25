@@ -205,7 +205,8 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.indeed.com/jobs?q=html%20css%20culture%20%22pacific%20time%20zone%22&l=remote
 
 ## Niches
-* https://projects.eclipse.org/projects/locationtech
+* https://getrecharge.com/careers/
+*  https://projects.eclipse.org/projects/locationtech
 * https://www.linkedin.com/mwlite/search/jobs?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
 * https://www.linkedin.com/mwlite/search/jobs?keyword=Marketing+AND+automation+AND+hubspot&geoId=103644278&locationName=United+States
 * https://www.linkedin.com/mwlite/search/jobs?keyword=Postgres+AND+backup+AND+dba+NOT+db2+NOT+oracle&geoId=102095887&locationName=California%2C+United+States
