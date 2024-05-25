@@ -220,6 +220,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.indeed.com/jobs?q=hubspot+title%253Aadministrator++-salesforce+-servicenow&l=remote
 * https://www.codementor.io/android-ndk-experts
 * https://www.upwork.com/freelance-jobs/android-ndk/
+* https://www.linkedin.com/mwlite/search/jobs?keyword=Newsroom+AND+data+AND+visualization&geoId=&locationName=Remote
 * https://www.codementor.io/graphene-experts
 * https://remoteok.io/remote-cypress+qa-jobs
 * https://www.codementor.io/etl-experts
