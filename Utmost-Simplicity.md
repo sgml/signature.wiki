@@ -452,6 +452,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest API Reskin
 1. https://teddit.net/r/100yearsago
+1. https://www.propublica.org/datastore/apis
 
 ## Simplest Freelance Income
 1. https://trends.builtwith.com/websitelist/Bug-Bounty
