@@ -1220,6 +1220,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >are there celebrities who have died from covid-19 since june 2023?
 >who said, quote "Out of all of them came much talk. Out of none of them came any effective solutions"
 >who said, "root lil pig or die"
+>What is a derogatory statement referring to someone who makes inaccurate assumptions without second-guessing or thinking through those assumptions
 
 https://discover.dtic.mil/results/?q=chatgpt
 
