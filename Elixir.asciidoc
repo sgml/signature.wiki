@@ -7,6 +7,10 @@
 
 ## Jobs
 * https://elixirforum.com/c/community/elixir-jobs/16
+* https://www.monterail.com/blog/famous-companies-using-elixir
+* https://docs.moodle.org/dev/index.php?title=MoodleNet/tech/stack&oldid=54610
+* https://www.freshcodeit.com/blog/leading-companies-using-elixir-7-use-cases
+* https://serokell.io/blog/elixir-companies
 
 ## Comparison
 * https://www.nickaws.net/elixir/2019/04/29/Goodbye-Joe.html
