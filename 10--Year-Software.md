@@ -9,6 +9,7 @@
 * Rust: Grass SASS Compiler (https://github.com/connorskees/grass)
 * Rust: Web Workers (https://nickb.dev/blog/opinionated-guide-for-web-development-with-rust-web-workers/)
 * Rust: XML Pull Parser (https://mainmatter.com/blog/2020/12/31/xml-and-rust/)
+* Rust: Tiddly App Engine Server (https://github.com/rsc/tiddly)
 * C#: BizTalk (https://docs.microsoft.com/en-us/biztalk/install-and-config-guides/whats-new-in-biztalk-server-2020)
 * Go: Docker (https://www.docker.com/blog/getting-started-with-docker-for-arm-on-linux/)
 * Go: Mux (https://pkg.go.dev/github.com/gorilla/mux)
