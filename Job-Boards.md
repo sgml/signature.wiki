@@ -99,7 +99,8 @@ You will recruit and retain best-in-class engineering talent to build a diverse 
 
 martech:
 * https://kyungmin.com/c-v
-*
+* https://www.orionreed.com/
+
 ## edtech
 * khan academy: https://www.khanacademy.org/careers 
 * oreilly: https://www.oreilly.com/work-with-us/build-interactive-learning.html
