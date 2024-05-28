@@ -1728,6 +1728,8 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 
 ## PSOne
 * Star Trek Invasion
+* RollCage
+* RollCage Stage II
 * Romance of the Three Kingdoms IV
 * Pac-Man World
 * Strider 2
@@ -1756,6 +1758,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Rocket: Robot on Wheels
 
 ## PS2
+* Sky Odyssey
 * SNK Arcade Classics Vol. 1
 * Get on da Mic
 * MTV Music Generator 2
@@ -1779,7 +1782,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Persona 4 ( UPC: 730865530304 )
 * Persona 3: FES ( UPC: 730865530267 )
 * Persona 3 ( UPC: 730865530212 )
-* Valkyrie Profile 2: Silmeria ( UPC: 662248906102 )
+* Valkyrie Profile 2: Silmeria ( UPC: 662248906102 ) (https://www.play-asia.com/valkyrie-profile-2-silmeria/13/7019yt)
 * Dokapon Kingdom ( UPC: 730865530281 )
 * Mister Mosquito
 * Warship Gunner 2
