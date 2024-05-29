@@ -1755,6 +1755,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Ogre Battle 64 ( UPC: 730865730032 )
 * Monopoly
 * Lode Runner 3-D
+* Mischief Makers
 * Rocket: Robot on Wheels
 
 ## PS2
