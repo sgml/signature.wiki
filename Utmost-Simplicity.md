@@ -876,6 +876,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.wikihow.com/Program-a-Game-in-Python-with-Pygame
 
 ## Simplest Game
+1. https://www.yardbarker.com/nba/articles/the_2014_15_golden_state_warriors_quiz/s1__20265055
 1. https://xkcd.com/2916/
 
 ## Simplest Game Database
