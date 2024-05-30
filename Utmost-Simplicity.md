@@ -295,6 +295,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Artistic Residency
 1. https://www.youtube.com/results?search_query=talaam+acey
 
+## Simplest Uncommissioned Art
+1. https://www.youtube.com/channel/UCR6Wh5V0ow1LgbHtoFUea-Q/about#stickfightthegame
+
 ## Simplest Music Production
 1. https://open.spotify.com/artist/2l2rbFL1UgLKUaZx3hz52d/discography/album
 
