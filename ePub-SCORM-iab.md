@@ -10,6 +10,7 @@ There is the Sigil ePub editor, the ePub edition of the BlueGriffon editor, and 
 
 And here are a couple of tutorials:
 
+ * [Hoopla Digital: Electronic Publishing Genre](https://www.hoopladigital.com/genre/917231521?kindId=5)
  * [Build a digital book with ePub](http://www.ibm.com/developerworks/xml/tutorials/x-epubtut/)
  * [Create rich-layout publications in ePub3 with HTML5, CSS3, and MathML](http://www.ibm.com/developerworks/web/library/x-richlayoutepub/index.html)
  * [Polish the ePub](http://www.ibm.com/developerworks/opensource/library/x-polishepubs/index.html)
