@@ -850,6 +850,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >These are those who did not defile themselves with women, for they remained virgins. They follow the Lamb wherever he goes. They were purchased from among mankind and offered as firstfruits
 
+>no sexual relations and no disobedience and no disputing
+
 >I have made a covenant with my eyes not to let them lust
 
 >So I gave them up unto their own hearts' lust: and they walked in their own counsels.
