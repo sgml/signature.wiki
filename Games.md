@@ -410,6 +410,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Arms
 * God Eater 3
 ### E-Shop
+* Tales of Kenzera: Zau
 * El Shaddai HD Remaster
 * Puzzle Bobble Everybubble!
 * Bo: Path of the Teal Lotus
@@ -1228,6 +1229,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 ## Xbox
 * Sid Meier's Pirates!
 * Sphinx and the Cursed Mummy
+* Chicken Little
 
 ## XBox360
 * Super Robot Wars XO
