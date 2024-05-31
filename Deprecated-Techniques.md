@@ -662,6 +662,17 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://github.com/Komodo/KomodoEdit/pull/2656
 * https://github.com/Komodo/KomodoEdit/issues/3127
 
+### Eclipse
+1. **DockFX**¹: A fully featured docking library for the JavaFX platform.
+2. **Eclipse Corrosion**¹: Rust edition in Eclipse IDE.
+3. **Bazel Eclipse**¹: This repo holds two IDE projects. One is the Eclipse Feature for developing Bazel projects in Eclipse. The other is the Bazel Java Language Server, which is a build integration for IDEs such as VS Code.
+4. **KaiZen-OpenAPI-Editor**¹: Eclipse Editor for the Swagger-OpenAPI Description Language.
+5. **Google Cloud Eclipse**¹: Google Cloud Platform plugin for Eclipse.
+6. **Swing Paint Application**¹: A Basic Paint Application based on Java Swing.
+7. **Texlipse**¹: Eclipse Texlipse.
+8. **Pitclipse**¹: Mutation testing for Java in Eclipse IDE. Based on PIT (Pitest).
+9. **Eclipse Discord Integration**¹: Discord's Rich Presence Integration within Eclipse IDE.
+
 ## Compilers
 * http://web.archive.org/web/20221226095339/http://venge.net/graydon/talks/CompilerTalk-2019.pdf
 * https://www.oreilly.com/library/view/embedding-perl-in/0596002254/ch06.html
