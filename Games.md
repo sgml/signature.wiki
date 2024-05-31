@@ -1072,6 +1072,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Beambox
 
 ## GAMECUBE
+* Disney's The Haunted Mansion
 * Carmen Sandiego: The Secret of the Stolen Drums ( UPC: 5060031061925 )
 * Fight Night Round 2
 * Rayman Arena
@@ -1224,6 +1225,10 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Liberation Maiden
 * Nano Assault EX
 * Amazing Spider-Man
+
+## Xbox
+* Sid Meier's Pirates!
+* Sphinx and the Cursed Mummy
 
 ## XBox360
 * Super Robot Wars XO
