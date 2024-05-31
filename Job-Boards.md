@@ -23,6 +23,7 @@ REST API
 LinkedInAPI, FastAPI and PostgresML 
 
 https://www.indeed.com/career-advice/resumes-cover-letters/rest-api-resume
+https://www.linkedin.com/jobs/search/?f_WT=2&keywords=full AND stack AND software AND engineer AND flask&location=United States
 
 Couch in the terms "flask or fastapi"
 
