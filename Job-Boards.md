@@ -209,9 +209,10 @@ Strong visualization skills and experience creating images and diagrams of compl
 ## Niches
 * https://getrecharge.com/careers/
 *  https://projects.eclipse.org/projects/locationtech
-* https://www.linkedin.com/mwlite/search/jobs?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
-* https://www.linkedin.com/mwlite/search/jobs?keyword=Marketing+AND+automation+AND+hubspot&geoId=103644278&locationName=United+States
-* https://www.linkedin.com/mwlite/search/jobs?keyword=Postgres+AND+backup+AND+dba+NOT+db2+NOT+oracle&geoId=102095887&locationName=California%2C+United+States
+* https://www.linkedin.com/jobs/search?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
+* https://www.linkedin.com/jobs/search/?keywords=Marketing+AND+automation+AND+hubspot&geoId=103644278&locationName=United+States
+* https://www.linkedin.com/jobs/search/?keywords=Postgres+AND+backup+AND+dba+NOT+db2+NOT+oracle
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=clearance AND postgresql AND data&location=United States
 * https://www.linkedin.com/jobs/search/?keywords=pytest AND sdlc
 * https://www.linkedin.com/jobs/search/?keywords=python AND democracy
 * https://www.linkedin.com/jobs/search/?keywords=lucee
