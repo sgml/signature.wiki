@@ -1068,6 +1068,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >But cowards, traitors, perverts, murderers, the immoral, those who practice magic, those who worship idols, and all liars&mdash;the place for them is the lake burning with fire and sulfur, which is the second death.
 
+>nor will they steal, nor will they commit unlawful sexual intercourse, nor will they kill their children, nor will they bring forth a slander they have invented between their arms and legs, nor will they disobey you in what is right
+
 >What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is.
 
 >Each one betrays his friend; no one tells the truth. They have taught their tongues to lie; they wear themselves out committing iniquity.
