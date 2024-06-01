@@ -45,6 +45,11 @@ netsh winsock reset c:\winsocklog.txt
 * https://webrtc.github.io/samples/
 * https://webrtc.github.io/test-pages/
 
+## MTU
+* https://www.baeldung.com/linux/maximum-transmission-unit-change-size
+* https://netbeez.net/blog/network-performance-analysis/
+* https://netbeez.net/blog/linux-network-path-analysis-mtr/
+
 ## DNS
 
 * https://www.ibm.com/topics/primary-dns
