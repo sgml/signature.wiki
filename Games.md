@@ -959,6 +959,7 @@ Virtual Console
 * MySims Skyheroes
 * IL-2 Sturmovik: Birds of Prey
 * SimCity DS
+* Burger Island
 
 ### Racing
 * Mario Kart 7
