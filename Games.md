@@ -1926,6 +1926,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Shantae
 
 ## NES
+* golgo 13: top secret episode
 * Metal Gear
 * Earthbound
 * Snake Rattle and Roll
