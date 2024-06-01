@@ -1,3 +1,4 @@
+## MTU and DNS Optimization
 * ping the IP address of your current DNS with an explicit MTU
 * repeat with a lower MTU if there is packet loss
 * keep repeating, lowering the MTU by 100 each time, until there is no packet loss
@@ -10,6 +11,7 @@
 * Manually set the DNS server on the client to fail fast
 * Reset TCP/IP
 
+### Linux
 <pre>
 ping -c 4 -M do -s 1500 208.201.224.33
 
@@ -17,6 +19,11 @@ ping -c 4 -M do -s 1400 208.201.224.33
 
 ping -c 4 -M do -s 1300 208.201.224.33
 
+sudo ip link set dev wlp1s0 mtu 1200
+</pre>
+
+### Windows
+<pre>
 ipconfig /flushdns
 
 ipconfig /registerdns
