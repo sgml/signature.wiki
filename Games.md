@@ -409,8 +409,10 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * AVICII Invector
 * Arms
 * God Eater 3
+
 ### E-Shop
 * Tales of Kenzera: Zau
+* Star Wars: Dark Forces Remaster
 * El Shaddai HD Remaster
 * Puzzle Bobble Everybubble!
 * Bo: Path of the Teal Lotus
