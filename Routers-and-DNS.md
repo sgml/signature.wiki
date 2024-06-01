@@ -2,6 +2,11 @@
 * repeat with a lower MTU if there is packet loss
 * keep repeating, lowering the MTU by 100 each time, until there is no packet loss
 * save the MTU on the router and/or modem
+* trace the route to each DNS server based on these lists:
+  * https://dnschecker.org/dns/United-States-of-America/Comcast
+  * https://dnsmap.io/articles/most-popular-dns-servers
+  * https://dnschecker.org/public-dns/us
+* Set the DNS servers to the ones with the lowest number of hops
 * Manually set the DNS server on the client to fail fast
 * Reset TCP/IP
 
