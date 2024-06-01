@@ -1,8 +1,17 @@
-* ping the IP address of your current DNS
-* Hardcore the client DNS server to point to the router to fail fast
+* ping the IP address of your current DNS with an explicit MTU
+* repeat with a lower MTU if there is packet loss
+* keep repeating, lowering the MTU by 100 each time, until there is no packet loss
+* save the MTU on the router and/or modem
+* Manually set the DNS server on the client to fail fast
 * Reset TCP/IP
 
 <pre>
+ping -c 4 -M do -s 1500 208.201.224.33
+
+ping -c 4 -M do -s 1400 208.201.224.33
+
+ping -c 4 -M do -s 1300 208.201.224.33
+
 ipconfig /flushdns
 
 ipconfig /registerdns
