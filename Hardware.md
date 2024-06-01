@@ -293,6 +293,7 @@ Modems
 1. https://images.thdstatic.com/catalog/pdfImages/ff/ff8d1490-aa0d-401d-9b31-0b6a7589ef90.pdf
 1. https://www.modemguides.com/wp-content/uploads/2021/02/SB8200-MANUAL.pdf
 1. https://assets.xfinity.com/assets/dotcom/projects_2/my_device/Full-List-of-Compatible-Devices.pdf
+1. https://support.pingidentity.com/s/article/How-to-test-MTU
 
 Hotspot
 
