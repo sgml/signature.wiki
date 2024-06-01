@@ -1762,6 +1762,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Goemon's Great Adventure ( UPC: 083717180142 )
 * Looney Toons: Duck Dodgers ( UPC: 020295120115 )
 * Ogre Battle 64 ( UPC: 730865730032 )
+* WWF Wrestlemania 2000
 * Monopoly
 * Lode Runner 3-D
 * Mischief Makers
