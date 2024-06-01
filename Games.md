@@ -1847,6 +1847,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Platoon
 * Tetris
 * Mario Bros
+* Maniac Mansion
 * Arctic Fox
 * Marble Madness
 * Tau Ceti
