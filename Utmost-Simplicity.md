@@ -1190,6 +1190,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://help.archive.org/help/forums-a-basic-guide/
 1. https://duc.avid.com/
 1. https://www.mobygames.com/forums/
+1. https://devforum.roblox.com/t/introducing-assistant-in-studio-beta/2725977/51?page=3
 
 ## Simplest Technical Writing
 1. https://www.mobygames.com/info/standards
