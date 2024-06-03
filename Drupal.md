@@ -726,6 +726,7 @@ Script
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/third_party/8.8.x
 
 ### Media
+* https://www.drupal.org/project/scald
 * https://api.drupal.org/api/drupal/core%21modules%21media_library%21media_library.api.php/group/media_library_architecture/10
 * https://drupal-media.gitbooks.io/drupal8-guide/content/
 * https://www.drupal.org/project/jsonapi/issues/2958554
