@@ -6,3 +6,5 @@ https://hiphopdx.com/news/id.32987/title.shock-g-recalls-tupacs-final-moments
 https://hiphopdx.com/news/id.28281/title.redman-details-origins-of-got-my-mind-made-up-collaboration-with-tupac
 https://hiphopdx.com/news/id.29425/title.freddie-foxxx-says-tupacs-anger-towards-the-notorious-b-i-g-was-unnecessary
 https://hiphopdx.com/news/id.43358/title.tupac-shakurs-estate-to-partner-with-steve-mcqueen-for-full-length-documentary
+Dennis Haysbert
+Keith David
