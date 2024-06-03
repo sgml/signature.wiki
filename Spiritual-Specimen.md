@@ -260,6 +260,8 @@
 
 ## Boxing
 
+>punish them by your hands
+
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
 
 >Strengthen the limp hands and steady the feeble knees!
@@ -789,6 +791,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.
 
 >I was eyes for the blind, I was feet for the lame, I was a father to the needy, and I investigated  the problems of those I didn't know. I broke the jaws of the unrighteous and snatched the prey from his teeth.
+
+>you healed the blind and the leper
 
 >One day Elisha went to Shunem, where a rich woman lived. She invited him to a meal, and from then on every time he went to Shunem he would have his meals at her house.
 
