@@ -18,6 +18,7 @@
 * Java: FrameMaker (https://helpx.adobe.com/framemaker/help/fm_system_requirements.html)
 * Java: Rhino (https://github.com/mozilla/rhino/blob/master/RELEASE-NOTES.md)
 * Java: Liferay Portal (https://github.com/topics/liferay-portal)
+* Java: Healenium (https://github.com/healenium) 
 * Kotlin: Apollo Android (https://www.apollographql.com/docs/kotlin/migration/1.3/)
 * Kotlin: Press (https://saket.me/category/open-source/)
 * Kotlin: Joda Time (https://kotlintesting.com/testing-timestampts-with-joda-time/)
