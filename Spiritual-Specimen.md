@@ -962,6 +962,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >The example of what they spend in this worldly life is like that of a wind containing frost which strikes the harvest of a people who have wronged themselves
 
+>do not offend
+
 >Suppose someone says to God, 'I have endured my punishment; I will offend no more. Teach me what I cannot see; if I have done wrong, I will not do it again.'
 
 >Then is he whom We have promised a good promise which he will obtain like he for whom We provided enjoyment of worldly life [but] then he is, on the Day of Resurrection, among those presented [for punishment in Hell]?
