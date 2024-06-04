@@ -1104,7 +1104,11 @@ Script
 * https://wordpress.org/support/article/configuring-automatic-background-updates/
 * https://www.linuxjournal.com/content/drupal-framework-why-everyone-needs-understand
 
-### Wiki Vs Drupal
+### Drupal Wiki Module
+* https://www.drupal.org/project/project_wiki
+* https://www.youtube.com/watch?v=66QyW3sL3Kw
+
+### Vs Drupal
 * https://medium.com/@coredigital/evaluating-semantic-mediawiki-and-drupal-as-a-platform-for-wiki-like-semantic-portals-4a56f5cd6d18
 * https://www.designveloper.com/blog/why-use-drupal/
 
