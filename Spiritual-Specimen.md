@@ -238,6 +238,8 @@
 
 >And [by] He who created the male and female, Indeed, your efforts are diverse.
 
+>Indeed, He begins the [process of] creation and then repeats it that He may reward those who have believed and done righteous deeds, in justice. But those who disbelieved will have a drink of scalding water and a painful punishment for what they used to deny.
+
 >test what is in your breasts and purify what is in your hearts
 
 >beautiful in appearance, and skilled in all wisdom, and possessing knowledge, and acquainted with prudence
@@ -365,6 +367,10 @@
 >So Today those who believed are laughing at the disbelievers
 
 >If you ridicule us, then we will ridicule you just as you ridicule.
+
+>Have you seen the one who denies the Recompense? For that is the one who drives away the orphan
+
+>But you do not honor the orphan. And you do not encourage one another to feed the poor.
 
 >weighed on the scales and found lacking
 
