@@ -372,6 +372,8 @@
 
 >But you do not honor the orphan. And you do not encourage one another to feed the poor.
 
+>Indeed, those who do not expect the meeting with Us and are satisfied with the life of this world and feel secure therein and those who are heedless of Our signs. For those their refuge will be the Fire because of what they used to earn.
+
 >weighed on the scales and found lacking
 
 >The weighing on that Day will be just. As for those whose scale will be heavy with good deeds, only they will be successful. But those whose scale is light, they have doomed themselves for wrongfully denying Our signs
