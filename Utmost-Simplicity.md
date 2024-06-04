@@ -1102,6 +1102,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Text Based Gaming Font
 1. https://en.wikipedia.org/wiki/You_Don%27t_Know_Jack_(1999_video_game)
+1. https://fonts.google.com/knowledge/using_variable_fonts_on_the_web/interactive_animations_with_variable_fonts
 
 ## Simplest Motifs
 1. https://teamcolorcodes.com/
