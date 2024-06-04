@@ -586,6 +586,8 @@
 
 >The hypocrites, both men and women, are all the same: they order what is wrong and forbid what is right; they are tight-fisted. They have ignored God, so He has ignored them. The hypocrites are the disobedient ones.
 
+>My Lord, save me from the wrongdoing people.
+
 >you would certainly have recognized them by their marks and most certainly you can recognize them by the intent of (their) speech
 
 >a changeable man does not reign
