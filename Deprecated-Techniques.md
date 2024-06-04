@@ -639,6 +639,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 ## IDE
 * https://www.activestate.com/blog/activestate-komodo-ide-now-open-source/
+* https://downloads.activestate.com/Komodo/releases/12.0.1/index.html
 * https://developer.apple.com/library/archive/technotes/tn2339/_index.html
 * https://dbeaver.com/docs/wiki/Localization/
 * https://wiki.eclipse.org/Performance_Bloopers
