@@ -112,6 +112,7 @@
 
 ### JavaScript APIs
 * https://www.drupal.org/node/3293812
+* https://www.drupal.org/docs/develop/external-libraries-in-core/external-javascript-libraries
 * https://www.drupal.org/docs/drupal-apis/javascript-api/javascript-api-overview
 * https://www.drupal.org/docs/drupal-apis/javascript-api/ajax-forms
 * https://www.drupal.org/docs/drupal-apis/ajax-api
