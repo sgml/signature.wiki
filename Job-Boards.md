@@ -769,6 +769,8 @@ https://hypepotamus.com/people/fireside-chat-with-dr-paul-q-judge/
 OSCP
 ### AWS
 Cloud Practitioner
+### Mulesoft
+MuleSoft Certified Developer
 ### Finance
 Chartered Financial Analyst
 ### Google
@@ -782,6 +784,8 @@ ASAT
 ### SAS
 SAS Certified Base Programmer Credential
 https://learn.sas.com/totara/program/view.php?id=28
+
+
 ## Data Sources
 
 https://developer.usajobs.gov/
