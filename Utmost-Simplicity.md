@@ -2346,6 +2346,7 @@ Simplest Knotting
 
 ## Simplest Infographics
 * https://www.intel.gov/evolution-of-espionage/revolutionary-war/culper-spy-ring
+* https://gifcities.org/?q=rvd
 
 # Simplest Dogfooding
 * https://github.com/ChromeDevTools/devtools-frontend/graphs/contributors
