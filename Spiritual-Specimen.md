@@ -742,6 +742,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >your Lord is swift in penalty; but indeed, He is Forgiving and Merciful.
 
+>In long-suffering is prosperity
+
+>A merciful man is long-suffering
+
 >remember thy Lord within thyself humbly and with awe
 
 >Come not near to me, for I am holier than thou
