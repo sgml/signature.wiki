@@ -628,6 +628,54 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Accessibility Example
 1. https://www.csb-cde.ca.gov/about/history/
 
+## Simplest Parser with Example Data
+RSS + RFC822
+<pre>
+title
+    The title of the item.
+description
+    A short description of the item.
+link
+    A link to the item.
+generator
+    The person or program that generated the item.
+errorsto
+    An email address, optionally followed by a space and a name, of the person to send error reports about the feed to.
+creator
+    An email address, optionally followed by a space and a name, of the person who created the item.
+    created 
+    The date (in [W3CDTF format](http://www.w3.org/TR/NOTE-datetime)) the item was created.
+last-modified
+    The date (in [W3CDTF format](http://www.w3.org/TR/NOTE-datetime)) the item was modified.
+language
+    The language of the item, using the language tag format specified in [RFC 3066](http://www.ietf.org/rfc/rfc3066.txt).
+rights
+    The copyright statement for the item.
+license
+    A URI for the copyright license of the item.
+guid
+    A globally unique identifier for the item.
+uri
+    A globally unique identifier in the form of a URI for the item.
+subject
+    The topic of the item.
+</pre>
+
+Example:
+<pre>
+title: Spec Introduced
+creator: foo@bar.baz Foo Bar
+created: 2002-09-06
+link: http://www.example.com/2002/rss30
+errorsTo: bop@foo.bar Bop Bar
+language: en-US
+guid: 00795648-C1E0-11D6-9AA6-003065F376B6
+description: 
+ The spec was introduced to the world.
+ 
+ A few people noticed.
+</pre>
+
 ## Simplest Design System Example
 1. https://static.dma.mil/usaf/warriorgames_2016/shortcodes-tables.html
 1. https://designsystem.digital.gov/documentation/migration/
