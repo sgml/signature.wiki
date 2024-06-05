@@ -1806,6 +1806,11 @@ document.querySelector("html").removeAttribute("style")
 * https://openlibrary.org
 * https://libre.fm
 
+## Simplest Social Content Farmer
+* https://bugs.mysql.com/search.php?cmd=display&status=All&severity=all&reporter=2848900
+* https://www.percona.com/blog/author/roel_van_de_paar/
+* https://github.com/RoelVdP
+
 ## Simplest Non-Social Search
 * -attraction -threads -vk -twitter -instagram -quotefancy -pinterest -facebook -tumblr
 * nes emulator region free
