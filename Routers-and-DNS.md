@@ -40,6 +40,7 @@ netsh winsock reset c:\winsocklog.txt
 ## Testing
 
 * https://www.speedguide.net/speedtest/results.php?test=1712982927
+* https://netbeez.net/blog/testing-packet-loss/
 * https://www.xfinity.com/support/repair/internet
 * https://speedtest.xfinity.com/
 * https://webrtc.github.io/samples/
