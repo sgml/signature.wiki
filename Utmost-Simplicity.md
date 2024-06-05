@@ -1264,6 +1264,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 2. NLP: https://biblescan.com/search.php?q=%22i+am+black%22
 3. Prompt: who is the fullback with the most yardage in the NFL since 2010?
 4. what famous african american musicians who are not singers or instrument players were born between 1955 and 1960?
+5. CodeGen: write a parser for rfc 822 in awk
 
 ## Simplest Anti-AI/ML:
 >who were the last 50 players to play fullback in the NFL since 2010?
