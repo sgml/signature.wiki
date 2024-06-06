@@ -727,6 +727,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 ## Auth
 * https://www.keycloak.org/docs/latest/server_admin/
+* https://www.tumblr.com/oauth/apps
 
 ## Pattern Matching
 * http://www.tbray.org/ongoing/When/200x/2003/03/16/XML-Prog
