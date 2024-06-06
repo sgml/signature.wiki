@@ -1273,6 +1273,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >who is the third all-time leading scorer for every NBA team?
 >what are the best selling movie soundtracks released in the month of May between 1990 and 2010?
 >write a few lines in the style of talaam acey
+>Converting Spreadsheets to Databases
 >how does the socratic method help distinguish fact from opinion?
 >what unix commands have only existed since 2000?
 >what project on github uses AIML(Artificial Intelligence Markup Language)?
@@ -1283,6 +1284,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >who said, quote "Out of all of them came much talk. Out of none of them came any effective solutions"
 >who said, "root lil pig or die"
 >What is a derogatory statement referring to someone who makes inaccurate assumptions without second-guessing or thinking through those assumptions
+>First shell command to be ported from linux to windows
 
 https://discover.dtic.mil/results/?q=chatgpt
 
