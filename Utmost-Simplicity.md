@@ -2416,6 +2416,9 @@ Simplest Knotting
 # Simplest Architecture Diagram
 * https://www.w3.org/TR/websub/#high-level-protocol-flow
 
+# Simplest Dataset Import/Export:
+* https://data.world/datasets/hbcu
+
 # Simplest Data Outsourcing:
 * https://www.datarep.com
 
