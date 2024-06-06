@@ -2134,6 +2134,12 @@ https://en.wikipedia.org/wiki/Datalog
 
 https://sites.google.com/site/pydatalog/
 
+https://blaze.today/blog/spreadsheet-to-database/
+
+https://excel-dashboards.com/blogs/blog/excel-tutorial-turn-excel-spreadsheet-into-database
+
+https://www.retable.io/blog/how-to-convert-spreadsheets-to-databases
+
 # Game Architecture (Scoring, Interaction, Binding)
 
 https://www.xml.com/articles/2019/05/20/game-xforms/
