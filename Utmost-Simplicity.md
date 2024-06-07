@@ -1830,6 +1830,8 @@ Hypertext Application Language (HAL)
 * http://stateless.co/hal_specification.html
 * https://www.slideshare.net/kiphampton/magpie-13369038
 
+## Simplest Language Preference UI
+* https://usahello.org/#gref
 
 ## Simplest Self-Deprecating Hype
 
