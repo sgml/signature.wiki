@@ -182,6 +182,8 @@
 
 ## XForms
 * https://en.wikibooks.org/wiki/XForms/Validate_with_schema_types
+* https://en.wikibooks.org/wiki/XForms/Read_Only
+* https://github.com/betterFORM/betterFORM?tab=jinntec/fore
 
 ## Microformats
 * http://www.kevinmarks.com/microformatschema.html
