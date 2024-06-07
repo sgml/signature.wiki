@@ -632,7 +632,15 @@
 
 >they prostrated
 
+>they prostrated themselves and did Him homage
+
+>Then he said, "Blessed be that man by God." And they bowed and prostrated themselves.
+
+>And seeing them, he rose up and went to meet them: and worshipped prostrate to the ground
+
 >And you laugh and do not weep. While you are proudly sporting? So prostrate
+
+>And the man bowed his head, and prostrated himself before the LORD.
 
 >for you do not bow yourselves to another god&mdash;for YHWH, whose Name [is] Zealous, is a zealous God.
 
