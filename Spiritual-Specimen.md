@@ -513,6 +513,8 @@
 
 >Do not let all kinds of strange teachings lead you from the right way. It is good to receive inner strength from God's grace, and not by obeying rules about foods; those who obey these rules have not been helped by them.
 
+>A wise man shall not boast in his wisdom, and the mighty man shall not boast in his might, neither shall the rich man boast in his wealth
+
 >Whoever desires the harvest of the Hereafter, We will increase their harvest. And whoever desires only the harvest of this world, We will give them some of it, but they will have no share in the Hereafter.
 
 >Do not invalidate your charities with reminders or injury as does one who spends his wealth only to be seen by the people
@@ -731,6 +733,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >And it is God who has given you spouses from amongst yourselves and through them He has given you children and grandchildren and provided you with good things. How can they believe in falsehood and deny God's blessings?
 
 >Does an axe raise itself above the one who swings it? Does a saw boast over him who saws with it? It would be like a rod waving the one who lifts it, or a staff lifting him who is not wood!
+
+>But -- in this let the boaster boast himself, In understanding and knowing Me, For I am
 
 >For he was looking for The City which has foundations, whose builder and maker is God
 
