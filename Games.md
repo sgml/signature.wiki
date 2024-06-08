@@ -335,6 +335,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 ### Physical
+* Lego Horizons
 * Super Mario RPG
 * Funko Fusion
 * Sonic X Shadow Generations
