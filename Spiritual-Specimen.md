@@ -140,6 +140,8 @@
 
 >men whom neither commerce nor sale distracts
 
+>who is idle and disruptive
+
 >maintain yourselves
 
 >And for every nation is a messenger
