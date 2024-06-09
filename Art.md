@@ -403,6 +403,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2009. Raekwon – Only Built For Cuban Links Pt. 2
 2009. Ryan Leslie – Transition
 2009. Afro Samurai Resurrection Soundtrack
+2009. Mos Def - The Ecstatic
 2010. Kanye West - My Beautiful Dark Twisted Fantasy
 2010. Scarface - Emeritus
 2010. AZ - Doe Or Die: 15th Anniversary Edition
@@ -500,6 +501,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2022. Joey Bada$$ - 2000
 2022. Lupe Fiasco - Drill Music in Zion
 2022. Sampa the Great - As Above, So Below
+2022. Black Star - No Fear of Time
 2022. Little Simz - No Thank You
 2022. Black Thought and Danger Mouse - Cheat Codes
 2022. Chill Rob G - Empires Crumble
