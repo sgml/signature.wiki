@@ -103,6 +103,11 @@ Thought I was a donut, you tried to glaze me
 * https://reelgood.com/ca/person/clifton-powell-1956?filter-sort=3
 * https://www.kanopy.com/en/hayward/category/80278
 * https://www.kanopy.com/en/hayward/category/66124
+* https://www.kanopy.com/en/hayward/category/31530
+* https://www.kanopy.com/en/hayward/category/24
+* https://www.kanopy.com/en/hayward/category/49044
+* https://www.kanopy.com/en/hayward/category/11447
+* https://www.kanopy.com/en/hayward/category/13308
 * https://www.themoviedb.org/documentation/api?language=en-US
 * https://apnews.com/a1bd7432780b420faf0389912ce0091a
 * https://letterboxd.com/breakyoselffool/list/classic-black-cinema/
