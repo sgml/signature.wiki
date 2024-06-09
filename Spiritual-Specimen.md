@@ -174,6 +174,8 @@
 
 >And if they seek help of you for the religion, then you must help, except against a people between yourselves and whom is a treaty
 
+>Day after day men came to help
+
 >And fear a Day when no soul will suffice for another soul at all, and no compensation will be accepted from it, nor will any intercession benefit it, nor will they be aided.
 
 >judge between them or turn away from them. And if you turn away from them – never will they harm you at all. And if you judge, judge between them with justice
