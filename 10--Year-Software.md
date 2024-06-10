@@ -5,6 +5,7 @@
 * C: FFMPEG (https://ffmpeg.org/doxygen/trunk/)
 * C: libSDL ( http://www.libsdl.org/languages.php )
 * Ocaml: HHVM (https://docs.hhvm.com/hack/reference/function/HH.Client.typecheck/)
+* Mainframe: Hercules Simulator (http://www.hercules-390.org/)
 * Rust: Android Rust Modules (https://source.android.com/docs/setup/build/rust/building-rust-modules/android-rust-modules)
 * Rust: Ruffle Flash Emulator (https://ruffle.rs/)
 * Rust: Grass SASS Compiler (https://github.com/connorskees/grass)
