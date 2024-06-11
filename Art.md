@@ -331,6 +331,15 @@ Jay Electronica - Act II: The Patents of Nobility
 1995. Me Against the World
 1996. All Eyes On Me
 1996. 7 Day Theory
+1996. Lost Boyz - Legal Drug Money
+1996. Ice T - Return of the Real
+1996. Above the Law - Time Will Reveal
+1996. Richie Rich - Seasoned Veteran
+1996. Outkast - ATLiens
+1996. Redman - Muddy Waters
+1996. Foxxy Brown - Ill Nana
+1996. Too Short - Gettin' It
+1996. Shaquille O'neal - You Can't Stop the Reign
 1997. Bone Thugz - The Art of War
 1997. Gridlock'd Soundtrack
 1997. Soul Food Soundtrack
