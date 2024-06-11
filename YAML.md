@@ -116,6 +116,10 @@ yaml +python +ruby +dump
 
 ## References
 
+https://metacpan.org/pod/Text::FrontMatter::YAML
+
+https://pypi.org/project/python-frontmatter/
+
 https://www.earthdata.nasa.gov/s3fs-public/imported/YAML%201.2%20Spec.pdf
 
 https://builtin.com/software-engineering-perspectives/yaml-vs-json
