@@ -210,6 +210,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://getrecharge.com/careers/
 * https://projects.eclipse.org/projects/locationtech
 * https://www.indeed.com/cmp/Internet-Archive/jobs
+* https://www.indeed.com/jobs?q=sql+k-12+data&l=remote
 * https://www.edjoin.org/Home/JobDescriptions?id=921&jobType=certificated
 * https://www.linkedin.com/jobs/search?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=oauth AND american
