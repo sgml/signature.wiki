@@ -1236,6 +1236,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://news.ycombinator.com/item?id=27173728
 
 ## Simplest Forums
+1. https://en.wikipedia.org/wiki/Wikipedia:Village_pump_(miscellaneous)
 1. https://archive.org/iathreads/forum-display.php?forum=general
 1. https://help.archive.org/help/forums-a-basic-guide/
 1. https://duc.avid.com/
