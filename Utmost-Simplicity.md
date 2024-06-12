@@ -1755,6 +1755,9 @@ https://logicmag.io/care/built-to-last/
 ## Simplest ETL
 * https://www.joeldare.com/wiki/using_awk_on_csv_files
 
+## Simplest E-Book
+* https://www.hoopladigital.com/audiobook/sun-tzu-book-of-quotes-100-selected-quotes-quotes-station/15314776
+
 ## Simplest Book Editing Process
 * http://quirksmode.org/cssbook.html
 
