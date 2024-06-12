@@ -103,6 +103,8 @@ martech:
 * https://www.orionreed.com/
 
 ## edtech
+* montessori:
+https://www.causeiq.com/organizations/california-montessori-project,680472923/
 * khan academy: https://www.khanacademy.org/careers 
 * oreilly: https://www.oreilly.com/work-with-us/build-interactive-learning.html
 * varsitytutors: https://careers.varsitytutors.com/engineering
