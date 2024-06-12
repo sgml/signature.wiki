@@ -734,6 +734,9 @@ description:
 1. https://goldcoincarwash.com/
 1. https://newerawindows.com/Content/our-story.html
 
+## Simplest Security Model
+* https://ikiwiki.info/security/
+
 ## Simplest SEO
 1. https://www.netlingo.com/contact/linktonetlingo.php
 1. https://www.robloxcodes.io/free-items/
