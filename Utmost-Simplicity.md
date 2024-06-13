@@ -1889,6 +1889,7 @@ Hypertext Application Language (HAL)
 * https://www.kingjamesbibleonline.org/search-advanced.php
 
 ## Simplest Sports Site
+* https://jrgiantsdugout.org/page/3100/content/18845
 * https://www.livesport.com/au/nba/results/
 * https://www.eurohoops.net/en/nba-news/
 * https://www.overtimeheroics.net/basketball/wnba/
