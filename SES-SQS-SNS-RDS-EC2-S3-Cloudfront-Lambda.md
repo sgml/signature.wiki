@@ -1,11 +1,13 @@
 ## Overview
 * https://docs.aws.amazon.com/general/latest/gr/glos-chap.html
+* https://docs.aws.amazon.com/prescriptive-guidance/latest/migration-retiring-applications/apg-gloss.html
 * https://stackoverflow.com/questions/51149679/
 * https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html
 * https://serverless-stack.com/chapters/what-is-an-arn.html
 * https://aws.amazon.com/answers/networking/aws-multiple-region-multi-vpc-connectivity/
 * https://livebook.manning.com/book/serverless-architectures-on-aws/chapter-2/108
 * https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-options.html
+* https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/resilience-lifecycle-framework/resilience-lifecycle-framework.pdf
 
 ## Design Patterns
 * https://learn.microsoft.com/en-us/azure/architecture/patterns/
@@ -152,9 +154,13 @@
 * https://www.slideshare.net/AmazonWebServices/speed-and-reliability-at-any-scale-amazon-sqs-and-database-services-svc206-aws-reinvent-2013-28430970
 * https://www.red-gate.com/simple-talk/cloud/cloud-development/combining-amazon-aurora-lambda-and-sqs-to-go-beyond-the-native-capabilities-of-mysql/
 
+## DynamoDB
+* https://docs.aws.amazon.com/code-library/latest/ug/python_3_dynamodb_code_examples.html
+* https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
+* https://docs.aws.amazon.com/whitepapers/latest/reactive-systems-on-aws/service-introduction.html
+
 ## SES
 * https://aws.amazon.com/blogs/messaging-and-targeting/email-authenctication-dmarc-policy/
-* https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
 * https://coderwall.com/p/3vqf2g/send-emails-via-amazon-ses-with-bash-and-curl
 * https://docs.aws.amazon.com/ses/latest/DeveloperGuide/query-interface-responses.html
 
@@ -167,6 +173,7 @@
 * https://securityriskadvisors.com/blog/aws-iam-exploitation/
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-user_externalid.html
+* https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/strategy-cloud-operating-model/strategy-cloud-operating-model.pdf
 
 ## WAF
 * https://aws.amazon.com/blogs/security/how-financial-institutions-can-approve-aws-services-for-highly-confidential-data/
@@ -215,6 +222,7 @@
 
 ## Cloudformation
 * https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-getatt.html
+* https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/least-privilege-cloudformation/least-privilege-cloudformation.pdf
 * https://stackoverflow.com/questions/34237218/user-is-not-authorized-to-perform-cloudformationcreatestack
 * https://serverless.com/blog/serverless-workaround-cloudformation-200-resource-limit/
 * https://aws.amazon.com/blogs/architecture/serverless-dynamic-web-pages-in-aws-provisioned-with-cloudformation/
@@ -254,6 +262,7 @@ https://docs.aws.amazon.com/athena/latest/ug/glue-recreate-db-and-tables-cli.htm
 
 ## Secrets Manager
 * https://aws.amazon.com/blogs/security/how-to-rotate-your-twitter-api-key-and-bearer-token-automatically-with-aws-secrets-manager/
+* https://docs.aws.amazon.com/whitepapers/latest/aws-caf-for-ai/security-perspective-compliance-and-assurance-of-aiml-systems.html
 
 ## API Gateway
 * https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-known-issues.html
