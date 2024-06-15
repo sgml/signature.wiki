@@ -6,6 +6,8 @@ http://www.stancounty.com/er/hazmat/e-waste-recycle.shtm
 
 http://www.stanislauslibrary.org/stan_read_write.shtm
 
+https://www.mlb.com/giants/community/fund/junior-giants/scholars
+
 https://data.huffingtonpost.com/
 
 https://www.ci.patterson.ca.us/AgendaCenter
