@@ -33,6 +33,9 @@ Error guessing is a testing technique that leverages the tester’s experience, 
 # Daemon
 * https://docs.docker.com/engine/reference/commandline/dockerd/
 * https://docs.docker.com/config/daemon/remote-access/
+* 
+https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html
+* https://dl.dod.cyber.mil/wp-content/uploads/devsecops/pdf/Final_DevSecOps_Enterprise_Container_Hardening_Guide_1.2.pdf
 
 # Client
 * https://docs.docker.com/engine/reference/commandline/cli/
