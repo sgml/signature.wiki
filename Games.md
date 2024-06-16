@@ -413,6 +413,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ### E-Shop
 * Tales of Kenzera: Zau
+* Last Day of June
 * Star Wars: Dark Forces Remaster
 * El Shaddai HD Remaster
 * Puzzle Bobble Everybubble!
