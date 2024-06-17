@@ -790,6 +790,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >do not throw [yourselves] with your [own] hands into destruction [by refraining]. And do good
 
+>Do not be afraid; from now on, you will be catching men for salvation.
+
 >Every time there came to a nation its messenger, they denied him, so We made them follow one another [to destruction]
 
 ## Charity
