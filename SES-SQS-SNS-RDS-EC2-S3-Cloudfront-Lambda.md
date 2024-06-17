@@ -221,6 +221,8 @@
 * https://aws.amazon.com/blogs/startups/how-to-accelerate-your-wordpress-site-with-amazon-cloudfront/
 
 ## Cloudformation
+* https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-validate-template.html
+* https://towardsthecloud.com/validating-cloudformation-templates-codepipeline
 * https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-getatt.html
 * https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/least-privilege-cloudformation/least-privilege-cloudformation.pdf
 * https://stackoverflow.com/questions/34237218/user-is-not-authorized-to-perform-cloudformationcreatestack
