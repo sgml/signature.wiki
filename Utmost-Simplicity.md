@@ -1335,6 +1335,7 @@ END {
 1. Taxonomy: https://www.army.mil/core/support/creating-content/wa/tags.html
 1. Ontology: https://www.wikidata.org/wiki/Q302817
 1. Profile: https://www.wikidata.org/wiki/Q5205376
+1. Categorization: https://www.wikidata.org/wiki/Q7486753
 1. https://en.wikipedia.org/wiki/Library_catalog
 1. Principle of Arrangement: https://www.archives.gov/research/alic/reference/archives-resources/principles-of-arrangement.html
 
