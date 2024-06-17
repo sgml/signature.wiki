@@ -5,8 +5,11 @@ chrome://flags/#allow-insecure-localhost
 * https://bugs.chromium.org/p/chromium/issues/detail?id=843371
 
 ## Architecture
+* https://www.youtube.com/watch?v=3zEZ6d9PVZ8&t=30s
 * https://stackoverflow.com/questions/49518174/oauth2-difference-between-callback-url-and-redirect-url
 * https://www.digitalocean.com/community/tutorials/an-introduction-to-oauth-2
+* https://apps.dtic.mil/sti/pdfs/ADA602429.pdf
+* https://apps.dtic.mil/sti/tr/pdf/ADA519567.pdf
 * https://lms.au.af.edu/doc/api/file.oauth.html
 
 ## Auth Headers
