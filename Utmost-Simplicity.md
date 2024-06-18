@@ -1890,8 +1890,11 @@ Hypertext Application Language (HAL)
 * https://biblehub.com/tips.htm
 * https://www.kingjamesbibleonline.org/search-advanced.php
 
-## Simplest Sports Site
+## Simplest Newsletter
+* https://www.nikehoopsummit.com/images/USAB%20Nike%20Hoop%20Summit%20Rosters%202023.pdf
 * https://www.mcdonaldsallamerican.com/content/dam/sites/allamerican/Content/Sponsor/MediaCenter/BackgroundInformation/FactSheetandTrivia.pdf
+
+## Simplest Sports Site
 * https://jrgiantsdugout.org/page/3100/content/18845
 * https://www.livesport.com/au/nba/results/
 * https://www.eurohoops.net/en/nba-news/
