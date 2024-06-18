@@ -17,6 +17,7 @@
 * Go: Mux (https://pkg.go.dev/github.com/oa/mux)
 * Go: Copy-Pasta (https://github.com/jutkko/copy-pasta)
 * Go: Negroni (https://github.com/urfave/negroni)
+* Go: GraphQL-Go (https://pkg.go.dev/github.com/graphql-go/graphql)
 * Java: FrameMaker (https://helpx.adobe.com/framemaker/help/fm_system_requirements.html)
 * Java: Rhino (https://github.com/mozilla/rhino/blob/master/RELEASE-NOTES.md)
 * Java: Liferay Portal (https://github.com/topics/liferay-portal)
