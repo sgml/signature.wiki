@@ -22,6 +22,8 @@
 
 >Your navel is a rounded bowl that never lacks mixed wine.
 
+>grain shall make the young men flourish, and new wine the virgins.
+
 >let his flesh become fresh with youth; let him return to the days of his youthful vigor
 
 >giving wisdom to little ones
