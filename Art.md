@@ -333,6 +333,7 @@ Jay Electronica - Act II: The Patents of Nobility
 1996. 7 Day Theory
 1996. Lost Boyz - Legal Drug Money
 1996. Ice T - Return of the Real
+1996. Heltah Skeltah - Nocturnal
 1996. Above the Law - Time Will Reveal
 1996. Richie Rich - Seasoned Veteran
 1996. Outkast - ATLiens
