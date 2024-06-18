@@ -1891,6 +1891,7 @@ Hypertext Application Language (HAL)
 * https://www.kingjamesbibleonline.org/search-advanced.php
 
 ## Simplest Sports Site
+* https://www.mcdonaldsallamerican.com/content/dam/sites/allamerican/Content/Sponsor/MediaCenter/BackgroundInformation/FactSheetandTrivia.pdf
 * https://jrgiantsdugout.org/page/3100/content/18845
 * https://www.livesport.com/au/nba/results/
 * https://www.eurohoops.net/en/nba-news/
