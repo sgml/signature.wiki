@@ -6,6 +6,8 @@
 
 >O you who have believed, do not betray
 
+>they desire chastity
+
 >do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul 
 
 >God is not a man that He would lie, neither a son of man to be advised; He says and he does and his word stands for eternities
@@ -839,6 +841,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Remember when He gave you sleep as a reassurance from Him, and sent down water from the sky to cleanse you, to remove Satan's pollution from you, to make your hearts strong and your feet firm.
 
 >Those who will rise early and are late to sit down eating bread, in sorrows, are worthless
+
+>And whoever denies the faith - his work has become worthless
 
 >Of course, every house is built by someone, and God is really the one who built everything.
 
