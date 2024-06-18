@@ -892,6 +892,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >These are those who did not defile themselves with women, for they remained virgins. They follow the Lamb wherever he goes. They were purchased from among mankind and offered as firstfruits
 
+>kingdom of heaven will be like ten virgins who took their lamps and went to meet the bridegroom
+
 >no sexual relations and no disobedience and no disputing
 
 >I have made a covenant with my eyes not to let them lust
