@@ -242,6 +242,10 @@
 
 >the runners with ease
 
+>Never will fleeing benefit you if you should flee from death or killing; and then [if you did], you would not be given enjoyment [of life] except for a little.
+
+>He will let you enjoy a good provision for a specified term and give every doer of favor his favor. But if you turn away, then indeed, I fear for you the punishment of a great Day.
+
 >We have certainly created man into hardship. Does he think that never will anyone overcome him?
 
 >And [by] He who created the male and female, Indeed, your efforts are diverse.
