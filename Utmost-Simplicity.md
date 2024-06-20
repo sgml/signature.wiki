@@ -2200,6 +2200,8 @@ https://glyphsearch.com/
 
 https://harsh98trivedi.github.io/Multiplication-Table-Generator/
 
+https://wiki.creativecommons.org/wiki/Source_Repository_Information
+
 # Simplest Process Defintion
 https://gitlab.eclipse.org/eclipse/asciidoc-lang/asciidoc-lang/-/tree/main/process
 
