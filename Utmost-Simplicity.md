@@ -391,6 +391,10 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://developpaper.com/source-code-analysis-of-webview-javascript-bridge/
 1. https://humanwhocodes.com/blog/
 1. Tony Marston
+1. https://quirksmode.org/blog/
+1. https://jermolene.com/
+1. https://dri.es/blog
+1. https://www.schneier.com/
 
 
 ## Simplest Non-Tech Blog
@@ -908,12 +912,6 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Data-Driven Coding
 1. Bash + Awk + VimScript
-
-## Simplest Tech Blog
-1. https://quirksmode.org/blog/
-1. https://jermolene.com/
-1. https://dri.es/blog
-1. https://www.schneier.com/
 
 ## Simplest Form CSS
 1. https://www.ebay.com/sch/ebayadvsearch
