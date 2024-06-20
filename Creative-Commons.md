@@ -1,0 +1,1 @@
+https://legaldb.creativecommons.org/cases/?tags%5B%5D=NonCommercial
