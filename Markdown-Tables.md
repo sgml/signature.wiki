@@ -43,6 +43,8 @@
 
 * https://tools.ietf.org/html/rfc7764
 
+* https://help.shortcut.com/hc/en-us/articles/206271675-Using-Markdown-in-Shortcut
+
 * https://wilsonmar.github.io/markdown-text-for-github-from-html/
 
 * https://www.fastcompany.com/3015487/john-gruber-and-jeff-atwood-explain-why-markdown-is-still-growing-up
