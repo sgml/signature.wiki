@@ -714,6 +714,7 @@ description:
 
 ## Simplest Non-Commercial Wiki
 1. http://www.mixtapedia.org/dj-clue
+1. https://wiki.creativecommons.org/wiki/Curry_v._Audax
 1. https://tiki.org/tiki-index.php?page=Software%20Overview%20and%20Model&redirectpage=Features
 
 ## Simplest Law Wiki
