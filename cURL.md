@@ -1,3 +1,13 @@
+## Example Code
+<pre>
+curl -X POST \
+  -H "Content-Type: application/json" \
+  -H "Shortcut-Token: $SHORTCUT_API_TOKEN" \
+  -d '{ "archived": false, "created_at_end": "2016-12-31T12:30:00Z", "created_at_start": "2016-12-31T12:30:00Z", "includes_description": true, "story_type": "bug" "workflow_state_types": ["backlog"] }' \
+  -L "https://api.app.shortcut.com/api/v3/stories/search"
+</pre>
+
+## References
 * https://ec.haxx.se/
 * http://conqueringthecommandline.com/book/curl
 * https://codingnconcepts.com/postman/how-to-generate-curl-command-from-postman/
