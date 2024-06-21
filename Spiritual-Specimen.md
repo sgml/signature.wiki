@@ -2,6 +2,8 @@
 
 >Pray that you will not give in to temptation
 
+>you see their eyes overflowing with tears because of what they have recognized of the truth
+
 >Deliver my soul from the wicked
 
 >O you who have believed, do not betray
