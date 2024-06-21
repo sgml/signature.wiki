@@ -388,6 +388,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.w3.org/2001/tag/doc/leastPower.html
 
 ## Simplest Tech Blog
+1. http://intertwingly.net/blog/
 1. https://developpaper.com/source-code-analysis-of-webview-javascript-bridge/
 1. https://humanwhocodes.com/blog/
 1. Tony Marston
