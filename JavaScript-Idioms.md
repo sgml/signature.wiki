@@ -10,6 +10,10 @@ Use HTML for storing metadata
 
 Use callbacks `<input onclick=foo()>` even if templates can include inline logic `<input :click="a + b > 0 ? go() : stay()">`
 
+## Underuse
+
+Use named functions and move anonymous functions, inline functions, and ternary logic out of templates BEFORE doing any refactoring or wholesale framework migration
+
 ## Static File Generation
 Use `pnpm generate` to test whether or not there are syntax errors during static file generation
 
