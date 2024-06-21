@@ -3,6 +3,9 @@
 * https://go.dev/blog/godoc
 * https://go.dev/doc/modules/publishing
 * https://go.dev/blog/
+* https://google.github.io/styleguide/go/
+* https://go.dev/doc/effective_go
+* https://github.com/golang/go/issues/30208
 * https://gobyexample.com/multiple-return-values
 * https://pkg.go.dev/golang.org/x/text/message
 * https://pkg.go.dev/encoding/csv
