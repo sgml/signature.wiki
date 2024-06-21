@@ -222,6 +222,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=oauth AND american
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=sql AND pst AND manager
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=graphql AND grpc AND kafka
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=edi AND xml AND xslt
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=NLP AND machine AND learning NOT ai NOT artificial NOT genai NOT llm NOT engineer NOT large
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=pipeline AND kafka
 * https://www.linkedin.com/jobs/search/?currentJobId=3938826300&f_WT=2&keywords=java%20AND%20legacy
