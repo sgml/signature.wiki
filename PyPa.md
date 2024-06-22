@@ -964,6 +964,7 @@ print(d.foo)  # equivalent to print(d['foo'])
 ## Recipes
 * https://code.activestate.com/recipes/580616-python-method-chaining-examples/
 * https://dbader.org/blog/records-structs-and-data-transfer-objects-in-python
+* https://pypi.org/project/dokuwiki/
 
 ## site-packages
 * https://stackoverflow.com/questions/14295680/unable-to-import-a-module-that-is-definitely-installed
