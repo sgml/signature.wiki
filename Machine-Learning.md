@@ -276,6 +276,7 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://www.freecodecamp.org/news/how-to-use-ai-to-play-sonic-the-hedgehog-its-neat-9d862a2aef98/
 
 ## Prediction
+* https://www.hackerfactor.com/GenderGuesser.php#Analyze
 * https://dalibornasevic.com/posts/61-intro-to-machine-learning-in-ruby
 * http://blogs.perl.org/users/sergey_kolychev/2017/02/machine-learning-in-perl.html
 * https://www.andrewthompson.co/2012/12/prototyping-with-googles-prediction-api.html
