@@ -828,6 +828,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And those who are to their trusts and promises attentive, And those who [carefully] maintain their prayer, They will be in gardens, honored.
 
+>seek between
+
 >do not promise them secretly
 
 >Do not pick out worthless things for donation, which you yourselves would only accept with closed eyes.
