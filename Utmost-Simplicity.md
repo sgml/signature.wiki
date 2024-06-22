@@ -1518,6 +1518,8 @@ https://ewn.erdc.dren.mil/wp-content/uploads/2021/04/1010_1030_Telling_the_Story
 https://press.stripe.com/working-in-public
 
 ## Simplest MVC
+* SQLite=>JSP=>Scriptlet
+* https://lcdev.dk/2011/09/26/using-sqlite-with-jsp/
 * https://www.xml.com/articles/2018/11/27/introduction-xforms/
 
 ## Simplest Web Server
