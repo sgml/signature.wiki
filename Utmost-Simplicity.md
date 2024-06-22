@@ -1215,6 +1215,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest No-Code Tool
 1. https://www.indeed.com/cmp/Retool
 
+## Simplest Network Hardware Tutorial
+1. https://www.wikihow.com/Test-Network-and-Internet-Latency-(Lag)-in-Microsoft-Windows
+
 ## Simplest Social Network
 1. http://pinboard.in/tour/
 1. https://twitter.com/pinboard?lang=en
