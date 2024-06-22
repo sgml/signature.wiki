@@ -30,6 +30,10 @@ docker_host docker_cert_path docker_opts docker_config ext:pdf
 
 last ones left instrumental
 
+## DNS
+
+"latency" "dns servers" test maximum -reddit -spiceworks  -quora -google -forum -community -thread
+
 ## Web
 
 pyyaml dumps ext:pdf
