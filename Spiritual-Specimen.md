@@ -754,6 +754,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Mankind, what has lured you away from God, your generous Lord, who created you, shaped you, proportioned you, in whatever form He chose?
 
+>he represented himself to her as a well-proportioned man.
+
 >When she realized that she waited in vain, her hope was lost. She took another of her cubs and made him a young lion.
 
 >Consider the works of God, that no man can correct whom he hath despised
@@ -1151,6 +1153,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >We give you drink from what is in their bellies - between excretion and blood - pure milk,
 
 >Have you killed a pure soul for other than [having killed] a soul?
+
+>not one of you would have been pure
 
 # Summary:
 >the life of this world is but amusement and diversion and  adornment and boasting to one another and competition in increase of wealth and children
