@@ -1,3 +1,8 @@
+## Example Code
+```
+openssl s_client -connect ssl.servername.com:443
+```
+
 ## Modules
 * https://www.npmjs.com/package/mkcert
 * https://www.npmjs.com/package/make-cert
