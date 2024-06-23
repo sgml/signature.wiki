@@ -710,6 +710,7 @@ description:
 
 ## Simplest News Niche
 1. https://www.rapreviews.com/category/year-in-review/
+1. https://economictimes.indiatimes.com/topic/tupac-shakur
 1. https://kidscreen.com/
 1. https://www.indybay.org/
 1. https://m.imdb.com/news/top/
