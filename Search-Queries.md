@@ -42,6 +42,8 @@ pyyaml dumps ext:pdf
 
 MadeinTYO -instagram -spotify -iheart -reddit -wikipedia -twitter -soundcloud -tidal -apple -youtube -facebook -genius 
 
+2pac -imdb -wikipedia -twitter -instagram -youtube -apple -tiktok -genius -soundcloud -facebook -vk
+
 ratio dividend adr otcpk site:seekingalpha.com "strong fundamentals"
 
 master build.xml gnu readme site:github.com ant
