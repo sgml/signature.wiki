@@ -42,7 +42,7 @@ pyyaml dumps ext:pdf
 
 MadeinTYO -instagram -spotify -iheart -reddit -wikipedia -twitter -soundcloud -tidal -apple -youtube -facebook -genius 
 
-2pac -imdb -wikipedia -twitter -instagram -youtube -apple -tiktok -genius -soundcloud -facebook -vk
+2pac -imdb -wikipedia -twitter -instagram -youtube -apple -tiktok -genius -soundcloud -facebook -vk -spotify -reddit -quora -nytimes
 
 ratio dividend adr otcpk site:seekingalpha.com "strong fundamentals"
 
