@@ -860,6 +860,7 @@ Canonical and alternate relationships for mobile and XML:
 1. https://patents.google.com/?inventor=Erik+S.+Cassel
 
 ## Simplest Navigation
+1. https://www.albumoftheyear.org/artist/3484-prince/
 1. https://www.fda.gov/about-fda/contact-fda/subscribe-podcasts-and-news-feeds
 1. https://static.dma.mil/usaf/csafreadinglist/blog.html
 1. http://www.ohhla.com/anonymous/nyoil/
