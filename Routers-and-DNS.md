@@ -40,6 +40,8 @@ netsh winsock reset c:\winsocklog.txt
 ## Testing
 
 * https://www.speedguide.net/speedtest/results.php?test=1712982927
+* https://www.ibm.com/blog/using-dig-trace/
+* https://docs.oracle.com/en-us/iaas/Content/DNS/Tasks/testingdnsusingdig.htm
 * https://netbeez.net/blog/testing-packet-loss/
 * https://www.xfinity.com/support/repair/internet
 * https://speedtest.xfinity.com/
@@ -54,10 +56,14 @@ netsh winsock reset c:\winsocklog.txt
 ## DNS
 
 * https://www.ibm.com/topics/primary-dns
+* https://www.catchpoint.com/dns-monitoring/slow-dns
 
 ## MAC Binding
 * https://www.makeuseof.com/what-is-mac-binding-how-does-it-work/
 * https://www.tp-link.com/us/support/faq/170/
+
+## DHCP
+* https://blog.apnic.net/tag/dhcp/
 
 ## References
 
