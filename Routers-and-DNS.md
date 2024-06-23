@@ -42,6 +42,7 @@ netsh winsock reset c:\winsocklog.txt
 * https://www.speedguide.net/speedtest/results.php?test=1712982927
 * https://www.ibm.com/blog/using-dig-trace/
 * https://docs.oracle.com/en-us/iaas/Content/DNS/Tasks/testingdnsusingdig.htm
+* https://www.baeldung.com/linux/dns-speed-test
 * https://netbeez.net/blog/testing-packet-loss/
 * https://www.xfinity.com/support/repair/internet
 * https://speedtest.xfinity.com/
