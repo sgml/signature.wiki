@@ -16,3 +16,4 @@
 * https://github.com/Jermolene/TiddlyWiki5/issues/3945
 * https://tiddlywiki.com/static/Examples.html
 * https://talk.tiddlywiki.org/t/a-small-tool-to-import-links-to-files-instead-of-files/5653/4
+* https://talk.tiddlywiki.org/t/copy-info-from-web-site-to-tiddlywiki-using-bookmarklet-and-json-tiddler-dropzone/6659
