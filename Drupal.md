@@ -1005,6 +1005,7 @@ Script
 * https://dcpcsb.org
 * https://redhat.com
 * https://wwe.com/
+* http://2pac.ru
 * https://builtin.com/
 * https://kidney.org
 * https://www.emmys.com/
