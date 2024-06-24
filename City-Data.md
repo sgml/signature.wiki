@@ -213,6 +213,10 @@ https://www.amazon.com/hz/wishlist/ls/20LIL81AI8SW2?ref_=wl_share
 
 https://tinyurl.com/yxv67k23
 
+## Summer 
+
+https://www.bowlero.com/location/bowlero-manteca/leagues
+
 ## Community Services / Community Center / Pet Adoption
 * https://www.pattersonca.gov/218/Recreation-Community-Services
 * https://www.pattersonca.gov/sitemap
