@@ -17,3 +17,11 @@
 * https://tiddlywiki.com/static/Examples.html
 * https://talk.tiddlywiki.org/t/a-small-tool-to-import-links-to-files-instead-of-files/5653/4
 * https://talk.tiddlywiki.org/t/copy-info-from-web-site-to-tiddlywiki-using-bookmarklet-and-json-tiddler-dropzone/6659
+
+## Code
+* https://github.com/search?q=repo%3AJermolene%2FTiddlyWiki5+application%2Fjson+language%3AJavaScript&type=code&l=JavaScript&p=1
+* https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/deserializers.js
+* https://github.com/Jermolene/TiddlyWiki5/blob/master/editions/tw5.com/tiddlers/filters/slugify%20Operator.tid
+* https://github.com/Jermolene/TiddlyWiki5/blob/master/editions/test/tiddlers/tests/test-filters.js
+* https://github.com/Jermolene/TiddlyWiki5/blob/master/editions/test/tiddlers/tests/test-parsetextreference.js
+* https://github.com/Jermolene/TiddlyWiki5/blob/master/editions/test/tiddlers/tests/test-json-filters.js
