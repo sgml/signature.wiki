@@ -93,6 +93,7 @@ https://www.realtor.com/realestateandhomes-search/Beckley_WV/beds-3/baths-2/pric
 
 ## Simplest Synthesis
 1. https://www.wikihow.com/Start-a-Newsletter
+1. https://www.wikihow.com/Category:DJing
 1. https://en.wikipedia.org/wiki/Wikipedia:NOR#Synthesis_of_published_material
 
 ## Simplest Picture Says a Thousand Words
