@@ -1064,6 +1064,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.w3.org/WAI/GL/508/508-UAAG.html
 
 ## Simplest Changelog
+1. https://www.tumblr.com/changes
 1. https://www.w3.org/publishing/epub32/epub-changes.html
 
 ## Simplest Requirements Redesign
