@@ -856,6 +856,11 @@ Script
 * https://www.lullabot.com/articles/drupal-serialization-step-by-step
 * https://redcrackle.com/blog/rest-export-views-drupal-8
 
+### Database Logging (dblog)
+* https://www.drupal.org/docs/8/core/modules/dblog
+* https://api.drupal.org/api/drupal/core%21modules%21dblog%21dblog.module/10
+* https://stackoverflow.com/questions/67812209/how-do-i-control-drupal-8-monolog-dblog-log-levels
+
 ### Error Handling
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21EventSubscriber%21ExceptionLoggingSubscriber.php/class/ExceptionLoggingSubscriber/8.2.x
 * https://www.drupal.org/project/csv_serialization/issues/3327819
