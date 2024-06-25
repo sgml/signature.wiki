@@ -444,6 +444,7 @@ Script
 * https://www.drupal.org/project/sw_cache
 
 ### Caching
+* https://www.siteground.com/kb/how_to_enable_caching_in_drupal/
 * https://www.drupal.org/docs/8/api/cache-api/
 * https://www.drupal.org/node/2598914
 * https://www.drupal.org/docs/develop/development-tools/disable-caching
