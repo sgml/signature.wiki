@@ -696,6 +696,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >He who has done an atom's weight of good will receive his rewards, and he who has done an atom's weight of evil will receive his punishments.
 
+>We touch with Our mercy whom We will, and We do not allow to be lost the reward of those who do good.
+
 >But let your ‘Yes’ be ‘Yes,’ and your ‘No,’ ‘No.’ For whatever is more than these is from the evil one.
 
 >the outcome of patience is ease and reward
