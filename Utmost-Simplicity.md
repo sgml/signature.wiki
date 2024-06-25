@@ -289,6 +289,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.indeed.com/jobs?q=%22html+email%22
 1. https://aws.amazon.com/blogs/aws/author/jbarr/
 1. https://www.youtube.com/results?search_query=jeff+bar+interview
+1. https://www.youtube.com/results?search_query=youtube+relaxng+schematron
 
 ## Simplest Career Change
 1. https://en.wikipedia.org/wiki/Diamond_Dallas_Page#Lawsuits
