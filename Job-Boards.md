@@ -646,6 +646,10 @@ https://www.quora.com/Can-you-give-me-a-list-of-marketplaces-like-ThemeForest-or
 
 ## Searches
 
+indeed: xacml
+
+indeed: mqtt
+
 upwork: coldfusion mediawiki joomla perl vbscript sqlite xslt
 
 https://www.portnov.com/free-sample-resumes/free-technical-support-resume-samples
