@@ -250,6 +250,12 @@ Genesis Controller
 
 http://www.sega-16.com/2004/08/genesis-accessory-peripheral-guide/
 
+## Accessibility
+* https://learn.microsoft.com/en-us/uwp/api/windows.gaming.input.forcefeedback?view=winrt-26100
+* https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API
+* https://developer.android.com/develop/ui/views/haptics/haptics-apis
+* https://www.amazon.com/dp/B0CLQ63Y8L/
+
 PlayStation Controller
 - Dualshock 3
 
