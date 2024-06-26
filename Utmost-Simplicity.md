@@ -174,7 +174,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Geo Definition
 1. https://docs.precisely.com/docs/sftw/spectrum/22.1/en/webhelp/AddressingGuide/Shared/source/DPV/DPV.html
 
-## Simplest Property API
+## Simplest Physical Hardware API
+1. https://www.w3.org/TR/vibration/
 1. https://assignment-api.uspto.gov/documentation-patent/
 
 ## Simplest Programming Language Structure
