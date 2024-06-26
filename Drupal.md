@@ -908,6 +908,8 @@ Script
 
 ## Taxonomy
 * https://youtu.be/EbsXffnjsjc
+* https://www.drupal.org/project/sioc
+* https://www.drupal.org/docs/8/modules/skosmos-feeds/basic-usage
 * https://www.drupal.org/module-categories/taxonomy
 * https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21src%21Entity%21Vocabulary.php/class/Vocabulary/10
 * https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21src%21Entity%21Term.php/class/Term/10
