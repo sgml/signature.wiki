@@ -106,6 +106,7 @@
 1. https://markets.cboe.com/us/equities/market_statistics/
 1. http://cfe.cboe.com/market-data/historical-data-archive
 1. https://www.cboe.com/LearnCenter/pdf/understandingindexoptions.pdf
+1. https://merchantservices.chase.com/support/faqs/glossary
 1. https://legaldictionary.net/blue-sky-laws/
 1. https://www.seclaw.com/secpub/
 
