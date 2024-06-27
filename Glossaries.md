@@ -106,16 +106,18 @@
 1. https://markets.cboe.com/us/equities/market_statistics/
 1. http://cfe.cboe.com/market-data/historical-data-archive
 1. https://www.cboe.com/LearnCenter/pdf/understandingindexoptions.pdf
-1. https://merchantservices.chase.com/support/faqs/glossary
 1. https://legaldictionary.net/blue-sky-laws/
 1. https://www.seclaw.com/secpub/
+
+## Credit Cards
+1. https://merchantservices.chase.com/support/faqs/glossary
+1. https://www.portico.fiservapps.com/PEZ-Zone/Help/PorticoHelp/Authorizing_ATM_Transactions.htm
 
 ## DIY
 * https://www.morehandles.co.uk/glossary
 * https://www.edmunds.com/glossary/
 
-
-## Marketing:
+## Marketing
 * https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2017/07/XMI_EconomicsOfNetPromoterScore-2017.pdf
 * https://www.qualtrics.com/m/assets/wp-content/uploads/2018/08/AI-in-MR-Final.pdf
 * https://www.qualtrics.com/m/www.xminstitute.com/wp-content/uploads/2018/05/XMI_MakingAICustomerCentric.pdf?ty=mktocd-thank-you
