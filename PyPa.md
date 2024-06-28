@@ -116,6 +116,16 @@ def add_dollar_sign(numeric_string):
 </pre>
 
 
+### Combine logging with uncaught exceptions to trace unexpected errors
+<pre>
+def excepthook(*args):
+  logging.getLogger().error('Uncaught exception:', exc_info=args)
+
+sys.excepthook = excepthook
+
+assert 1==2, 'Something went wrong'
+</pre>
+
 ### Use __init__ to share globals
 <pre>
 """
