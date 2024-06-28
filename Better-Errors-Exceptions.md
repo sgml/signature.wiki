@@ -94,6 +94,21 @@ The object has duplicate key names on two levels, such as `data.data`. When pass
 * https://www.php.net/manual/en/function.set-error-handler
 * https://www.php.net/manual/en/function.set-exception-handler.php
 
+<pre>
+<?php
+function customErrorHandler($errno, $errstr, $errfile, $errline) {
+    // Handle the error here (e.g., log it, display a message, etc.)
+    echo "Error: $errstr in $errfile on line $errline\n";
+}
+
+// Set the custom error handler
+set_error_handler("customErrorHandler");
+
+// Trigger an error (for testing)
+trigger_error("This is a custom error", E_USER_ERROR);
+?>
+</pre>
+
 ## Python
 
 ### Graphene
@@ -765,6 +780,16 @@ Cookies are disabled. If this is on purpose, use a browser such as Lynx which is
 ## JS
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors
 
+<pre>
+process.on('uncaughtException', (err) => {
+    console.error('Uncaught exception:', err);
+    // Add your desired behavior here (e.g., logging, handling the error).
+});
+
+// Trigger an error (for testing)
+throw new Error('This is a custom error');
+</pre>
+
 ## Ruby
 * https://shime.sh/deep-dive-into-did-you-mean
 * https://bugs.ruby-lang.org/issues/11252
@@ -774,6 +799,26 @@ Cookies are disabled. If this is on purpose, use a browser such as Lynx which is
 * https://www.effectiveperlprogramming.com/2011/05/override-die-with-end-or-coreglobaldie/
 * https://metacpan.org/pod/distribution/perl/pod/perlsub.pod#Overriding-Built-in-Functions
 * https://perldoc.perl.org/overload.html
+
+<pre>
+#!/usr/bin/perl
+use strict;
+use warnings;
+
+sub custom_die_handler {
+    my ($message) = @_;
+    print "Custom die handler: $message\n";
+    # Add your desired behavior here (e.g., logging, handling the error).
+}
+
+# Set the custom die handler
+$SIG{__DIE__} = \&custom_die_handler;
+
+# Trigger an error (for testing)
+die "This is a custom error";
+
+# Rest of your Perl code...
+</pre>
 
 ## Golang
 * https://go.googlesource.com/proposal/+/master/design/go2draft-error-handling-overview.md
