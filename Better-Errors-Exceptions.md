@@ -95,18 +95,18 @@ The object has duplicate key names on two levels, such as `data.data`. When pass
 * https://www.php.net/manual/en/function.set-exception-handler.php
 
 <pre>
-<?php
-function customErrorHandler($errno, $errstr, $errfile, $errline) {
-    // Handle the error here (e.g., log it, display a message, etc.)
-    echo "Error: $errstr in $errfile on line $errline\n";
-}
+    <?php
+    function customErrorHandler($errno, $errstr, $errfile, $errline) {
+        // Handle the error here (e.g., log it, display a message, etc.)
+        echo "Error: $errstr in $errfile on line $errline\n";
+    }
 
-// Set the custom error handler
-set_error_handler("customErrorHandler");
+    // Set the custom error handler
+    set_error_handler("customErrorHandler");
 
-// Trigger an error (for testing)
-trigger_error("This is a custom error", E_USER_ERROR);
-?>
+    // Trigger an error (for testing)
+    trigger_error("This is a custom error", E_USER_ERROR);
+    ?>
 </pre>
 
 ## Python
