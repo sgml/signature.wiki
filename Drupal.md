@@ -10,6 +10,7 @@
 * drupal apply career site:org -site:drupal.org
 
 ### Core Modules
+* kernel module
 * node module
 * JSON-API module
 * path module
@@ -90,6 +91,11 @@
 * https://www.drupal.org/about/core/blog
 * https://www.drupal.org/docs/understanding-drupal/how-drupal-9-was-made-and-what-is-included/how-and-why-we-deprecated-code
 * https://www.drupal.org/docs/contributed-modules/metatag/howto-programmatically-assign-meta-tags-to-an-entity
+
+### Kernel
+* https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21DrupalKernel.php/11.x
+* https://www.specbee.com/blogs/write-your-first-test-case-using-phpunit-kernel-in-drupal
+* https://www.youtube.com/watch?v=BapNmChEoeY
 
 ### JSONAPI
 * https://www.drupal.org/docs/core-modules-and-themes/core-modules/jsonapi-module/jsonapi-vs-cores-rest-module
@@ -179,6 +185,7 @@ Script
 
 ### Symfony
 * "for symfony" "wrapper" site:drupal.org
+* https://www.drupal.org/project/drupal/issues/1920902
 * https://events.drupal.org/sites/default/files/slides/creating-a-modern-web-app-using-symfony-api-platform.pdf
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal.php/class/Drupal/10.x
 * https://www.drupal.org/association/supporters/blog/why-we-use-symfony
@@ -853,6 +860,7 @@ Script
 * https://understanddrupal.com/lessons/drupal-migrations-understanding-the-etl-process/
 
 ### Testing
+* https://api.drupal.org/api/drupal/modules!simpletest!drupal_web_test_case.php/7.x
 * https://drupalsun.com/nnewton/2017/04/13/drupal-load-testing-locustio
 * https://drupalsun.com/josh-estep/2020/01/28/drupal-8-load-testing-locust
 * https://www.tag1consulting.com/blog/goose-locust-inspired-load-testing-tool-rust
@@ -871,6 +879,9 @@ Script
 
 ### Error Handling
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21EventSubscriber%21ExceptionLoggingSubscriber.php/class/ExceptionLoggingSubscriber/8.2.x
+* https://www.drupal.org/project/drupal/issues/3211131
+* https://www.drupal.org/project/drupal/issues/1158322
+* https://www.drupal.org/project/drupal/issues/2408013
 * https://www.drupal.org/project/csv_serialization/issues/3327819
 * https://www.drupal.org/docs/contributed-modules/customerror
 * https://www.drupal.org/docs/8/api/database-api/error-handling
