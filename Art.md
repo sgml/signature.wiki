@@ -191,6 +191,8 @@ Thought I was a donut, you tried to glaze me
 * https://jamaicans.com/the-top-10-ziggy-marley-songs/
 * https://www.dusablemuseum.org/
 * https://www.kanopy.com/en/hayward/category/6543
+* https://www.whitesfh867.com/obituary/Faye-Childs
+* https://aalbc.com/authors/author.php?author_name=Faye+Childs
 
 ## Composers
 * Benjamin Wright Jr. (https://online.berklee.edu/takenote/28-black-musicians-whose-names-you-should-know/)
