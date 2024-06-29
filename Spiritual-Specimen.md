@@ -146,6 +146,10 @@
 
 >men whom neither commerce nor sale distracts
 
+>better than diversion and than a transaction
+
+>the best of providers
+
 >who is idle and disruptive
 
 >maintain yourselves
