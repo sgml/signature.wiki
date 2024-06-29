@@ -1344,6 +1344,7 @@ END {
 
 
 ## Simplest Folder Organizational Principle
+1. MVC: https://vitalflux.com/web-application-folder-structure-spring-mvc-web-projects/
 1. Card Catalog: https://www.loc.gov/rr/main/research/cardcat.html
 1. Taxonomy: https://www.army.mil/core/support/creating-content/wa/tags.html
 1. Ontology: https://www.wikidata.org/wiki/Q302817
