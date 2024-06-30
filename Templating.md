@@ -144,7 +144,41 @@ UIML is an abstraction which can be used to generate XSLT, JSX, or any other tag
 * https://medialize.github.io/URI.js/uri-template.html
 * https://godoc.org/google.golang.org/api/internal/third_party/uritemplates#example-Expand
 
-**References**
+## Transclusion
+
+Slots in web components vs XSLT transclusion
+### Slots in Web Components
+<pre>
+     <my-component>
+       <p slot="mySlot">Content to be transcluded</p>
+     </my-component>
+
+     <script>
+       this.shadowRoot.addEventListener('slotchange', (event) => {
+         const slotContent = event.target.assignedNodes();
+         // Handle the slot content as needed
+       });
+    </script>
+</pre>
+
+### XSLT
+<pre>
+     <!-- doc1.xml -->
+     <chapter>
+       <title>doc1.xml</title>
+       <p>First paragraph</p>
+       <transclusion src="doc2.xml"/>
+       <p>Last paragraph</p>
+     </chapter>
+
+     <!-- XSLT stylesheet -->
+     <xsl:template match="transclusion">
+       <xsl:copy-of select="document(@src)"/>
+     </xsl:template>
+</pre>
+
+
+## References
 
 * [JSP JSTL - OWASP](https://www.owasp.org/index.php/JSP_JSTL)
 
