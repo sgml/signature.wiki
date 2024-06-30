@@ -148,7 +148,7 @@ UIML is an abstraction which can be used to generate XSLT, JSX, or any other tag
 
 Slots in web components vs XSLT transclusion
 ### Slots in Web Components
-<pre>
+
      <my-component>
        <p slot="mySlot">Content to be transcluded</p>
      </my-component>
@@ -159,10 +159,9 @@ Slots in web components vs XSLT transclusion
          // Handle the slot content as needed
        });
     </script>
-</pre>
 
 ### XSLT
-<pre>
+
      <!-- doc1.xml -->
      <chapter>
        <title>doc1.xml</title>
@@ -175,7 +174,6 @@ Slots in web components vs XSLT transclusion
      <xsl:template match="transclusion">
        <xsl:copy-of select="document(@src)"/>
      </xsl:template>
-</pre>
 
 
 ## References
