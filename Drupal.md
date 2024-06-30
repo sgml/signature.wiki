@@ -840,9 +840,38 @@ Script
 * https://www.slideshare.net/AcquiaInc/entities-101-understanding-data-structures-in-drupal
 
 ### Directory Structure
+* https://www.drupal.org/docs/core-modules-and-themes/basic-structure-of-drupal
 * https://www.drupal.org/docs/understanding-drupal/directory-structure
 * https://www.drupal.org/docs/multisite-drupal/multisite-folder-structure-in-drupal
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21File%21FileSystem.php/class/FileSystem/10
+* https://drupal.stackexchange.com/questions/317498/
+
+#### Directory Definitions
+<pre>
+   - `/core`: Contains all files required by Drupal's out-of-the-box usage (core), except for files explicitly included in the base directory.
+   - `/libraries`: Holds third-party external libraries used by Drupal (e.g., WYSIWYG editors).
+   - `/modules`: Houses custom and contributed modules (split into `contrib` and `custom` subdirectories).
+   - `/profile`: Contains contributed and custom installation profiles.
+   - `/themes`: Stores contributed and custom themes and subthemes (subthemes require the base theme to be installed here).
+
+   - `sites/[domain OR default]` folder:
+     - `/modules` and `/themes`: Site-specific modules and themes.
+     - `/files`: Stores site-specific files, including user-uploaded content and configuration.
+   
+   - `/core` directory:
+     - `/assets`: External libraries used by core (e.g., jQuery, underscore).
+     - `/includes`: Base-level functionality used throughout Drupal.
+     - `/lib`: Drupal core classes.
+     - `/misc`: Frontend code dependencies.
+     - `/modules`: Drupal's core modules.
+     - `/profiles`: Core installation profiles (e.g., Minimal, Standard).
+     - `/scripts`: Command-line interface (CLI) scripts for developers.
+     - `/tests`: Drupal core tests.
+     - `/themes`: Drupal core themes.
+
+   - `/vendor`: External PHP packages managed by Composer.
+   - `/web`: Parent directory for base-level and core directories.
+</pre>
 
 ### Event Handling
 * https://www.drupal.org/docs/creating-modules/subscribe-to-and-dispatch-events
