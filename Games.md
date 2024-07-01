@@ -45,6 +45,8 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * https://www.gamestop.com/video-games?pmax=10.00&pmin=0.00&prefn1=lifecycleStatus&prefv1=Shop%20Clearance&view=new&tileView=list&hybrid=true
 
 ## PC
+* Armored Core VI
+* Viewfinder
 * A Plague Tale: Requiem
 * Sekiro: Shadows Die Twice
 * Atomic Heart
