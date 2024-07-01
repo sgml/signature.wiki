@@ -1,3 +1,6 @@
+## openssl
+* https://www.feistyduck.com/library/openssl-cookbook/online/openssl-command-line/creating-certificate-signing-requests.html
+
 ## Chrome SSL Flags
 chrome://flags/#allow-insecure-localhost
 
