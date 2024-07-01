@@ -217,6 +217,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.edjoin.org/Home/JobDescriptions?id=921&jobType=certificated
 * https://www.linkedin.com/jobs/search/?keywords=tls AND ssl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=xacml
+* https://www.linkedin.com/jobs/search/?keywords=nltk AND python NOT spark NOT tensorflow NOT senior NOT generative NOT scientist NOT mlai
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=selenium AND dice NOT hybrid NOT nj NOT ny
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=java AND geocoding
 * https://www.linkedin.com/jobs/search?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
