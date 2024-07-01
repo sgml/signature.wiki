@@ -341,6 +341,7 @@ https://www.smashingmagazine.com/2017/01/introduction-building-sending-html-emai
 * https://material.io/develop/web/docs/getting-started/
 * https://getbootstrap.com/docs/4.0/getting-started/webpack/
 * https://tailwindcss.nuxtjs.org/tailwind/config/#overwriting-the-configuration
+* https://github.com/tailwindlabs/tailwindcss/discussions/12294
 * https://blog.pagepro.co/2016/11/22/creating-amp-boilerplate-with-sass/
 * https://github.com/JedWatson/react-select/issues/1324
 * https://github.com/JedWatson/react-select/issues/176
