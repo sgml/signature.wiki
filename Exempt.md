@@ -66,6 +66,7 @@ https://taxpayeradvocate.irs.gov/
 https://www.irs.gov/taxpayer-advocate
 https://www.irs.gov/newsroom/tool-on-irsgov-helps-taxpayers-research-charities-before-making-donations
 
+https://www.irs.gov/charities-non-profits/charitable-remainder-trusts
 https://www.irs.gov/pub/irs-wd/201610017.pdf
 https://www.irs.gov/pub/irs-drop/rr99-44.pdf
 https://www.irs.gov/pub/irs-wd/0529004.pdf
