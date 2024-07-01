@@ -497,6 +497,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2020. Run the Jewels - RTJ4
 2020. Paris - Safe Space Invader
 2020. Public Enemy - When the Grid Goes Down
+2020. Dej Loaf - Sell Sole II
 2021. Dave - We're All Alone In This Together
 2021. Tierra Whack - Rap?
 2021. Devin the Dude - Soulful Distance
