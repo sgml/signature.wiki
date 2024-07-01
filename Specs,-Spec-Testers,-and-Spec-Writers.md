@@ -107,6 +107,7 @@
 * GeoJSON: https://tools.ietf.org/html/rfc8142
 * ASCII Art: https://tools.ietf.org/html/rfc8140
 * PDF: https://tools.ietf.org/html/rfc8118
+* json-canon: https://www.rfc-editor.org/rfc/rfc8785
 * json-seq: https://tools.ietf.org/html/rfc7464
 * IPV6: https://tools.ietf.org/html/rfc7404
 * Font Types: https://tools.ietf.org/html/rfc8081
