@@ -362,6 +362,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Accessibility Guide
 1. https://www.oreilly.com/online-learning/accessibility-guide.html
+1. https://weather.com/accessibility-statement
 1. https://www.caniplaythat.com
 
 ## Simplest Accessibility Site
