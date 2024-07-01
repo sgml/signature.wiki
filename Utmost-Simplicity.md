@@ -1745,6 +1745,9 @@ h1,h2,h3,h4,h5,h6 {
 * https://metacpan.org/release/Devel-REPL/source/lib/Devel/REPL.pm
 * https://rosettacode.org/wiki/Interactive_programming#Tcl
 
+## Simplest Release Notes
+* https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/127
+
 ## Simplest Domain Branding
 * https://brand.linkedin.com/en-us
 
