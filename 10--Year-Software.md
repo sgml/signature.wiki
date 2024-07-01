@@ -4,6 +4,7 @@
 * C: Korn Shell (http://situ.im/posts/kornshell-2020-impossible-happens)
 * C: FFMPEG (https://ffmpeg.org/doxygen/trunk/)
 * C: libSDL ( http://www.libsdl.org/languages.php )
+* C: OpenSSL
 * Ocaml: HHVM (https://docs.hhvm.com/hack/reference/function/HH.Client.typecheck/)
 * Mainframe: Hercules Simulator (http://www.hercules-390.org/)
 * Rust: Android Rust Modules (https://source.android.com/docs/setup/build/rust/building-rust-modules/android-rust-modules)
@@ -32,6 +33,7 @@
 * JavaScript: TiddlyWiki (https://tiddlywiki.com/)
 * TypeScript: VSCodium (https://vscodium.com/)
 * C++: Scintilla (https://www.scintilla.org/)
+* C++: GameMaker
 * Ruby: kramdown (https://github.com/gettalong/kramdown)
 * Python: turtle graphics (https://files.eric.ed.gov/fulltext/ED260800.pdf)
 * Python: pyGame (https://pygame.org)
