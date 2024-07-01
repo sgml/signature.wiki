@@ -21,6 +21,9 @@
 ## Simplest Reason to Say No
 1. You can't guarantee anything 100%
 
+## Simplest Reason to Say Yes
+1. How do we build technology that is accessible, especially search?
+
 ## Simplest Trojan Horse
 1. Office Suite Feature Deprecation: https://support.google.com/jamboard/answer/14084927
 
