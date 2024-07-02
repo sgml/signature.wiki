@@ -1899,6 +1899,11 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * https://buymeacoffee.com/kimlemon
 * https://www.patreon.com/Bastichb64k
 
+## NGPC
+* Ogre Battle Gaiden: Prince of Zenobia
+* Neo Turf Masters
+* Cool Boarders Pocket 
+
 ## GBA
 * The Sims 2
 * Urbz: Sims in the City ( UPC: 0014633148565 )
