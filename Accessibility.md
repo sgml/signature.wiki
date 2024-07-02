@@ -80,6 +80,8 @@ https://www.edx.org/course/web-accessibility-introduction
 
 ## References
 
+* https://developer.ibm.com/tutorials/build-accessible-applications-equal-access-toolkit/
+
 * https://www.w3.org/TR/core-aam-1.2/
 
 * https://www.w3.org/TR/graphics-aria-1.0/
