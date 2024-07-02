@@ -196,6 +196,7 @@
 * https://serverless.com/plugins/serverless-pseudo-parameters/
 
 ## RDS
+* https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_Events.Messages.html#USER_Events.Messages.instance
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Maintenance.html
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Overview.DBInstance.Modifying.html
 * https://stackoverflow.com/questions/68407226/amazon-rds-how-can-i-limit-the-rds-instance-access-to-aws-lambda-functions-and
