@@ -46,6 +46,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
 ## PC
 * Armored Core VI
+* Alien Hominid Invasion
 * Viewfinder
 * A Plague Tale: Requiem
 * Sekiro: Shadows Die Twice
