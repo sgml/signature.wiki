@@ -1091,6 +1091,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Beambox
 
 ## GAMECUBE
+* Alien Hominid
 * Disney's The Haunted Mansion ( UPC: 0739069630155 )
 * Carmen Sandiego: The Secret of the Stolen Drums ( UPC: 5060031061925 )
 * Fight Night Round 2
