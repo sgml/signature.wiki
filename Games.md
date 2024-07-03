@@ -2078,6 +2078,7 @@ fudge bar
 * https://docs.unrealengine.com/4.27/en-US/AnimatingObjects/Paper2D/Sprites/Collision/
 * https://tutorialedge.net/gamedev/aabb-collision-detection-tutorial/
 * https://github.com/zfoley/AABB-Collision-Detection/tree/master/src
+* https://github.com/snowkit/differ
 
 ## Barter
 * https://barter.vg/
