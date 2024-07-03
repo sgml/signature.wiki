@@ -115,6 +115,8 @@ CREATE TRIGGER emp_stamp BEFORE INSERT OR UPDATE ON emp
 ## Postgres
 * https://github.com/citusdata/pg_cron
 * https://github.com/search?q=%22func.jsonb_set%22&type=code
+* https://www.crunchydata.com/blog/postgresl-unlogged-tables
+* https://wiki.postgresql.org/wiki/PostgreSQL_derived_databases
 * https://www.postgresql.org/docs/current/information-schema.html
 * https://www.postgresql.org/docs/9.1/sql-update.html
 * https://www.postgresql.org/docs/12/server-start.html
