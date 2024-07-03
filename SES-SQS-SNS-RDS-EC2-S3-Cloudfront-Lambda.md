@@ -170,6 +170,7 @@
 * https://docs.aws.amazon.com/cli/latest/reference/sns/
 
 ## IAM
+* https://docs.aws.amazon.com/prescriptive-guidance/latest/terraform-aws-provider-best-practices/security.html
 * https://securityriskadvisors.com/blog/aws-iam-exploitation/
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-user_externalid.html
