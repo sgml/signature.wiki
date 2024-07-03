@@ -473,6 +473,13 @@ Script
 * https://www.drupal.org/docs/8/api/cache-api/cache-tags
 
 ### Render
+* https://www.drupal.org/project/drupal/issues/3349447
+* https://www.drupal.org/project/drupal/issues/2989324
+* https://www.drupal.org/project/slick/issues/3300414
+* https://events.drupal.org/sites/default/files/slides/Get%20a%20perfect%20100%20in%20Google%20PageSpeed%20%26%20what%20will%20happen%20if%20you%20don%27t.pdf
+* https://www.drupal.org/node/3173719
+* https://www.drupal.org/project/ideas/issues/2702061
+* https://www.drupal.org/u/andy-blum/issue-credits/3060
 * https://api.drupal.org/api/drupal/namespace/Drupal%21Core%21Render%21Element/10
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Render%21Element%21HtmlTag.php/function/HtmlTag%3A%3ApreRenderHtmlTag/9.0.x
 * https://www.drupal.org/docs/8/api/render-api/cacheability-of-render-arrays
