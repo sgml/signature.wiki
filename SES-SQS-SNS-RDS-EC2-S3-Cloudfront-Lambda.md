@@ -1,6 +1,5 @@
 ## Overview
 * https://docs.aws.amazon.com/general/latest/gr/glos-chap.html
-* https://docs.aws.amazon.com/prescriptive-guidance/latest/migration-retiring-applications/apg-gloss.html
 * https://stackoverflow.com/questions/51149679/
 * https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html
 * https://serverless-stack.com/chapters/what-is-an-arn.html
@@ -8,6 +7,16 @@
 * https://livebook.manning.com/book/serverless-architectures-on-aws/chapter-2/108
 * https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-options.html
 * https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/resilience-lifecycle-framework/resilience-lifecycle-framework.pdf
+
+## Lifecycle
+* https://docs.aws.amazon.com/prescriptive-guidance/latest/migration-app-retirement-best-practices/welcome.html
+* https://docs.aws.amazon.com/prescriptive-guidance/latest/migration-retiring-applications/welcome.html
+* https://docs.aws.amazon.com/prescriptive-guidance/latest/migration-retiring-applications/apg-gloss.html
+
+## Migration
+* https://docs.aws.amazon.com/prescriptive-guidance/latest/red-hat-openshift-on-aws-implementation/introduction.html
+* https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/migrate-data-from-microsoft-azure-blob-to-amazon-s3-by-using-rclone.html
+* https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/move-mainframe-files-directly-to-amazon-s3-using-transfer-family.html
 
 ## Design Patterns
 * https://learn.microsoft.com/en-us/azure/architecture/patterns/
