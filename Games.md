@@ -2074,6 +2074,11 @@ fudge bar
 * https://toptierlist.net
 * https://thegamesdb.net/
 
+## Game Engine Docs
+* https://docs.unrealengine.com/4.27/en-US/AnimatingObjects/Paper2D/Sprites/Collision/
+* https://tutorialedge.net/gamedev/aabb-collision-detection-tutorial/
+* https://github.com/zfoley/AABB-Collision-Detection/tree/master/src
+
 ## Barter
 * https://barter.vg/
 * https://www.nintendolife.com/news/2022/01/video-game-swap-shop-thats-saving-people-thousands-reaches-business-award-finals
