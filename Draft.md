@@ -73,6 +73,7 @@
 * **Anfernee Simmons**
 * **Jordan Clarkson**
 
+* De'Anthony Melton
 * Matisse Thybulle
 * Shaedon Sharpe
 * Jalen Williams
@@ -106,6 +107,9 @@
 * **Bojan Bogdanovic**
 * **Scottie Barnes**
 
+* Isaac Okoro
+* Derrick Jones
+* Isaiah Joe
 * Franz Wagner
 * Herb Jones
 * Jeremy Sochan
