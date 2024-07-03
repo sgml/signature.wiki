@@ -1737,6 +1737,8 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * https://wiibrew.org/wiki/List_of_all_homebrew
 
 ## Colecovision
+* Buck Rogers: Planet of Zoom
+* Congo Bongo
 * Turbo
 * Donkey Kong Jr.
 * Wargames
