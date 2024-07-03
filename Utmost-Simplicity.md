@@ -1522,6 +1522,7 @@ https://davidwalsh.name/react-force-render
 https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal-8-and-php-7
 
 # Simplest Middleware Modeling
+* Services APIs: https://www.3dbrew.org/wiki/Services_API
 * XML Events: https://www.w3.org/TR/xml-events/
 * DOM Level 2 Events: https://www.w3.org/TR/DOM-Level-2-Events/
 
