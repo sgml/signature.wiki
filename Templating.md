@@ -273,3 +273,6 @@ Slots in web components vs XSLT transclusion
 * https://www.w3.org/TR/2001/NOTE-xbl-20010223/
 * https://lists.w3.org/Archives/Public/public-appformats/2006Feb/att-0000/XBL-UCs-and-Reqs-2006-02-10-DRAFT.html
 * https://wiki.whatwg.org/wiki/Component_Model_Use_Cases
+
+## CSS
+* https://www.linkedin.com/pulse/drawing-architecture-streetscapes-print-web-michael-weldon
