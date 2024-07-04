@@ -34,6 +34,8 @@
 
 >work in gold and in silver in brass, in iron, in stone, and in timber
 
+>Who do I send? And who goes for Us?
+
 >choose you this day whom ye will serve;
 
 >[The time of] their account has approached for the people, while they are in heedlessness turning away.
