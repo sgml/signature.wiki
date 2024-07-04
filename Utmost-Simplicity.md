@@ -581,6 +581,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Error Recovery
 1. https://github.com/sgml/DidYouMean-Python
 
+## Simplest Error Codes
+1. https://senders.yahooinc.com/smtp-error-codes/
+
 ## Simplest Technical Documentation
 1. https://ss64.com/bash/xargs.html
 
