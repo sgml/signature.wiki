@@ -396,6 +396,11 @@ Script
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/typed_data/8.8.x
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/utility/8.8.x
 
+### Field Validation
+* https://www.drupal.org/docs/extending-drupal/contributed-modules/contributed-module-documentation/field-validation/field-validation
+* https://www.drupal.org/project/drupal/issues/895052
+* https://www.drupal.org/project/drupal/issues/3415582
+
 ### Field UI
 * https://www.drupal.org/project/drupal/issues/3343940
 * http://www.drupalwatchdog.net/volume-1/issue-1/introduction-field-ui
