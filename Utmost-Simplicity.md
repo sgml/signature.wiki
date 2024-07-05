@@ -1216,6 +1216,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. Bugzilla https://www.bugzilla.org/docs/2.16/html/dbschema.html
 
 ## Simplest Resume
+1. http://microformats.org/wiki/h-resume
 1. https://www.linkedin.com/in/nicolesullivan/
 
 ## Simplest Naming Scheme
