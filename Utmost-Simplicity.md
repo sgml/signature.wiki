@@ -1090,6 +1090,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Meta Implementation
 1. https://skosmos.org/
 1. https://vocabularies.unesco.org/exports/thesaurus/latest/unesco-thesaurus.rdf
+1. https://rdflib.readthedocs.io/en/stable/
 1. https://www.w3.org/1999/11/xslt10.dtd
 1. https://attic.apache.org/projects/metamodel.html
 
