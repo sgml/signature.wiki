@@ -1785,6 +1785,10 @@ point of contact
 ## Simplest Product Marketing
 * Thin Mints = snack + family + uniforms
 
+## Simplest Mess
+* 
+https://www.sportico.com/law/analysis/2022/nfl-team-succession-1234687557/
+
 ## Simplest Source Code Contributor's Guide
 https://github.com/apache/maven/blob/master/CONTRIBUTING.md
 
