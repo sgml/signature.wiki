@@ -109,6 +109,9 @@
 * https://api.drupal.org/api/drupal/core%21core.services.yml/10
 * https://www.drupal.org/docs/8/core/modules/rest/getting-started-rest-configuration-rest-request-fundamentals
 
+### GraphQL
+* https://drupal-graphql.gitbook.io/graphql
+
 ### HTTPClient
 * https://www.drupal.org/docs/getting-started/installing-drupal/trusted-host-settings
 * https://symfony.com/doc/current/http_client.html
@@ -397,7 +400,11 @@ Script
 * https://api.drupal.org/api/drupal/core%21core.api.php/group/utility/8.8.x
 
 ### Field Validation
+* https://drupaljournal.com/article/drupal-9/entity-field-validators-and-constraints-drupal
+* https://www.webomelette.com/entity-validation-migrations-drupal-88
+* https://drupal.tv/index.php/external-video/2023-10-20/drupals-next-leap-configuration-validation
 * https://www.drupal.org/docs/extending-drupal/contributed-modules/contributed-module-documentation/field-validation/field-validation
+* https://www.drupal.org/files/issues/2019-06-26/drupal-2476569-38-ajax-validation.patch
 * https://www.drupal.org/project/drupal/issues/895052
 * https://www.drupal.org/project/drupal/issues/3415582
 
