@@ -1088,6 +1088,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://datatracker.ietf.org/doc/html/rfc3552
 
 ## Simplest Meta Implementation
+1. https://www.ietf.org/archive/id/draft-eastlake-cturi-09.html
 1. https://skosmos.org/
 1. https://vocabularies.unesco.org/exports/thesaurus/latest/unesco-thesaurus.rdf
 1. https://rdflib.readthedocs.io/en/stable/
