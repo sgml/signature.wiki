@@ -812,6 +812,15 @@ ASAT
 SAS Certified Base Programmer Credential
 https://learn.sas.com/totara/program/view.php?id=28
 
+## Resume
+
+Made some money.
+
+Learned the Internet business.
+
+Learned to be humble.
+
+Flew a lot of airplanes.
 
 ## Data Sources
 
