@@ -1170,7 +1170,13 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >We give you drink from what is in their bellies - between excretion and blood - pure milk,
 
+>the cattle and the sheep We prohibited to them their fat, except what adheres to their backs or the entrails or what is joined with bone
+
 >Have you killed a pure soul for other than [having killed] a soul?
+
+>He was created from a fluid
+
+>wretched is the resting place. This - so let them taste it - is scalding water
 
 >not one of you would have been pure
 
