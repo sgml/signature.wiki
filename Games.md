@@ -1155,6 +1155,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Midway Arcade Treasures
 
 ## 3DS
+* Mario https://www.gamestop.com/search/?q=3ds+mario&lang=default&start=0&sz=20
 * Mutant Mudds
 * Yoshi's New Island
 * Stella Glow
