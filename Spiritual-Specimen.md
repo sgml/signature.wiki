@@ -132,6 +132,8 @@
 
 >We give the people a taste of mercy after adversity has touched them, at once they conspire against Our verses
 
+>who is more unjust than one who denies the verses
+
 >establish prayer and give zakah
 
 >you train
