@@ -1151,6 +1151,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 
 ## Simplest Specification Marketing Site
+1. https://contentgraz.github.io/dita-ot-site/2.3/user-guide/extended-functionality.html
 1. https://www.xbrl.org/
 
 ## Simplest Internationalization Functionality
