@@ -48,6 +48,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * Ion Fury
 * Armored Core VI
 * Alien Hominid Invasion
+* Journey (https://www.myabandonware.com/game/the-journey-of-iesir-clc)
 * Viewfinder
 * A Plague Tale: Requiem
 * Sekiro: Shadows Die Twice
@@ -1700,7 +1701,6 @@ https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games
 * Lara Croft and the Guardian of Light
 
 ## PC
-===
 * Virtua Tennis 3 ( UPC: 5060138430792 )
 * NBA 2K9 ( UPC: 710425315046 )
 * The Force Unleashed: Ultimate Sith Edition ( UPC: 618870122410 )
