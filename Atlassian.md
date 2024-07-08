@@ -1,4 +1,5 @@
 ## JIRA
+1. https://support.atlassian.com/jira-software-cloud/docs/markdown-and-keyboard-shortcuts/
 1. https://confluence.atlassian.com/jirakb/search-for-inactive-users-346947771.html
 1. https://media.readthedocs.org/pdf/jira/stable/jira.pdf
 1. http://scriptrunner-docs.connect.adaptavist.com/jiracloud/jql-aliases.html
