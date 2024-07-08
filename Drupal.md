@@ -409,6 +409,9 @@ Script
 * https://www.drupal.org/project/drupal/issues/3415582
 
 ### Field UI
+* https://docs.google.com/document/d/1-PIljzK18K0pTT58xD8XKXKqisGabCth1HYTTMSOhXQ/edit#heading=h.ljspun254fqn
+* https://www.drupal.org/project/content_model_documentation
+* https://groups.drupal.org/node/160144
 * https://www.drupal.org/project/drupal/issues/3343940
 * http://www.drupalwatchdog.net/volume-1/issue-1/introduction-field-ui
 * https://www.drupal.org/project/drupal/issues/3318328
