@@ -1288,7 +1288,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 4. punches
 5. kicks
 6. stretches
-7. breath control
+7. squat jumps
 
 ## Simplest Wiki
 1. https://trac.webkit.org/wiki
