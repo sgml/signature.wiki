@@ -898,6 +898,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >They all are disappointed with a people that doesn't help them, who give no assistance and no advantage, only disappointment and disgrace.
 
+>you recognize in the faces of those who disbelieve disapproval
+
 >These men are filthy spots at your festive gatherings meant to foster love; they share your meals without qualm, while caring only for themselves.
 
 >However, these people insult anything they don't understand; and what they do understand naturally, without thinking, like animals &mdash; by these things they are destroyed!
