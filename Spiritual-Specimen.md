@@ -1020,6 +1020,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >But there is no blame upon you, if you are troubled by rain or are ill, for putting down your arms, but take precaution.
 
+>Would you not fight a people who broke their oaths
+
 >only attack places that are undefended.
 
 >only hold positions that cannot be attacked.
