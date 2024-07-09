@@ -57,6 +57,8 @@ Translates to
 
 https://github.com/graphql/graphql-spec
 
+https://docs.graphene-python.org/en/latest/_modules/graphene/types/scalars/#Boolean
+
 https://github.com/graphql-python/swapi-graphene/blob/master/starwars/schema.py
 
 https://github.com/graphql-python/graphene/issues/268
