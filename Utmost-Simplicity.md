@@ -171,6 +171,36 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
     "text": "..."
   }
 ```
+
+## Simplest JSON Thesaurus Abstraction
+```
+{
+  "trust_name": "Charitable Trust",
+  "purpose": "To support education and healthcare initiatives",
+  "assets": [
+    {
+      "type": "Cash",
+      "amount": 100000
+    },
+    {
+      "type": "Stocks",
+      "amount": 50000
+    }
+  ],
+  "beneficiaries": [
+    {
+      "name": "Local schools",
+      "percentage_share": 60
+    },
+    {
+      "name": "Community health clinics",
+      "percentage_share": 40
+    }
+  ],
+  "tax_exempt": true
+}
+```
+
 ## Simplest Geo API
 1. https://aa.usno.navy.mil/data/api
 
