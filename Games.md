@@ -430,6 +430,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### E-Shop
 * Tales of Kenzera: Zau
 * Last Day of June
+* Lorelei and the Laser Eyes
 * Star Wars: Dark Forces Remaster
 * El Shaddai HD Remaster
 * Puzzle Bobble Everybubble!
@@ -1264,6 +1265,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## PS4/Xbox1
 * Armored Core VI
+* Sayonara Wild Hearts
 * Psychonauts 2
 * Elden Ring
 * Hollow Knight
