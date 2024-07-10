@@ -10,6 +10,10 @@ wiki:yes deleted:1
 
 ## Amazon
 
+### Basic
+https://www.amazon.com/s?k=bezos&low-price=&high-price=7
+
+### Advanced
 https://www.amazon.com/s?i=stripbooks&rh=p_30%3AO%27Reilly+Media&s=price&Adv-Srch-Books-Submit.x=22&Adv-Srch-Books-Submit.y=11&field-datemod=12&field-dateop=After&field-dateyear=2015
 
 ## Github
