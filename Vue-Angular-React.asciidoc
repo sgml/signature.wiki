@@ -112,7 +112,7 @@ export default {
 </script>
 ```
 
-### Store as a source of truth
+### Store as a source of truth (PouchDB as the API)
 ```
 import Vue from 'vue';
 import App from './App.vue';
@@ -124,6 +124,29 @@ new Vue({
 }).$mount('#app');
 ```
 
+### Mock data
+```
+{
+  "channel": {
+    "title": "W3C Blog",
+    "link": "https://www.w3.org/blog/",
+    "description": "W3C's official blog",
+    "items": [
+      {
+        "title": "Post Title 1",
+        "link": "https://www.w3.org/blog/post1",
+        "description": "Foo"
+      },
+      {
+        "title": "Post Title 2",
+        "link": "https://www.w3.org/blog/post2",
+        "description": "Bar"
+      }
+    ]
+  }
+}
+```
+  
 ### Object.defineProperty as a getter/setter pattern
 ```
 <template>
