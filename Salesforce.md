@@ -1410,6 +1410,7 @@ zip -r myLightningWebComponent.zip force-app/main/default/lwc/myLightningWebComp
 * https://trailhead.salesforce.com/content/learn/modules/setup-quick-look/learn-to-use-setup-and-the-object-manager
 * https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_partner_objects.htm
 * https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/field_types.htm
+* https://salesforce.stackexchange.com/questions/17660/create-a-record-in-an-object-with-lookup-fields-through-java-soap
 
 ### Date Fields
 * https://trailblazer.salesforce.com/ideaView?id=08730000000750AAAQ
