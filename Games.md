@@ -1004,6 +1004,7 @@ Virtual Console
 * Rhapsody: A Musical Adventure
 
 ### KIDS
+* Mario Party DS
 * Personal Trainer: Math
 * Math Blaster in the Prime Adventure
 * Mister Slime
