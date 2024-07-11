@@ -551,6 +551,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://en.wikipedia.org/wiki/Canonical_XML
 1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8075444/
 
+## Simplest Anonymous Celebrity
+1. https://texashistory.unt.edu/ark:/67531/metapth523617/
+
 ## Simplest Categorization
 1. http://www.faqs.org/rfcs/np.html
 1. https://www.statista.com/markets/424/internet/
@@ -1328,6 +1331,8 @@ https://www.imdb.com/title/tt8438530/fullcredits
 3. Prompt: who is the fullback with the most yardage in the NFL since 2010?
 4. what famous african american musicians who are not singers or instrument players were born between 1955 and 1960?
 5. CodeGen: write a parser for rfc 822 in awk
+6. what is an example of using algebra instead of calculus to calculate rates of change in SQL
+7.
 
 ## Simplest Anti-AI/ML:
 >who were the last 50 players to play fullback in the NFL since 2010?
