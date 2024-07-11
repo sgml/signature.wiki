@@ -2527,6 +2527,7 @@ Simplest Knotting
 * Tabular Data Model: https://www.w3.org/TR/tabular-data-model/
 
 # Simplest URL Aggregation
+* https://www.searchapi.io/docs/amazon-search
 * https://github.com/haiht24/python3-api-shopping
 
 # Simplest Plugin Infrastructure
