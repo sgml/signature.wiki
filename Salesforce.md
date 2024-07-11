@@ -1406,15 +1406,21 @@ zip -r myLightningWebComponent.zip force-app/main/default/lwc/myLightningWebComp
 ## Automation
 * http://resources.docs.salesforce.com/200/12/en-us/sfdc/pdf/salesforce_vpm_implementation_guide.pdf
 
-## Date Fields
+## Object Manager
+* https://trailhead.salesforce.com/content/learn/modules/setup-quick-look/learn-to-use-setup-and-the-object-manager
+* https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/sforce_api_partner_objects.htm
+* https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/field_types.htm
+
+### Date Fields
 * https://trailblazer.salesforce.com/ideaView?id=08730000000750AAAQ
 * https://help.mulesoft.com/s/article/Millisecond-precision-salesforce
 
-## Custom Fields
+### Custom Fields
 * https://help.salesforce.com/articleView?id=sf.adding_fields.htm&type=5
 * https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/custom_fields.htm
+* https://help.salesforce.com/s/articleView?id=sfdo.EDA_Add_Custom_Picklist_Values.htm&type=5
 
-## Formula Fields
+### Formula Fields
 * https://resources.docs.salesforce.com/214/latest/en-us/sfdc/pdf/salesforce_useful_formula_fields.pdf
 * https://resources.docs.salesforce.com/204/latest/en-us/sfdc/pdf/salesforce_formula_size_tipsheet.pdf
 * https://help.salesforce.com/articleView?id=useful_advanced_formulas_commission.htm&type=5
