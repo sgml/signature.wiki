@@ -757,8 +757,8 @@ description:
 ## Simplest News Niche
 1. https://www.rapreviews.com/category/year-in-review/
 1. https://economictimes.indiatimes.com/topic/tupac-shakur
+1. https://www.postnewsgroup.com/rooted-in-tradition-the-intricate-history-of-black-hair-braiding/
 1. https://kidscreen.com/
-1. https://tubitv.com/series/4508/mani
 1. https://www.indybay.org/
 1. https://m.imdb.com/news/top/
 
