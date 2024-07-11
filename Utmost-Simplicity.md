@@ -874,6 +874,9 @@ Canonical and alternate relationships for mobile and XML:
 ## Simplest Learning Website
 1. https://www.mathsisfun.com/place-value.html
 
+## Simplest Geometry
+1. https://www.opengeomatics.ca/types-of-data.html
+
 ## Simplest Local Fundraiser
 1. https://www.hellafunny.com/
 
