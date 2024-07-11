@@ -1,3 +1,4 @@
+* https://www.oshkoshpubliclibrary.org/sites/oshkoshpubliclibrary.org/files/Trust%20Fund%20Investment%20&%20Management.pdf
 * https://oge.gov/Web/oge.nsf/Resources/Qualified+Trusts
 * https://en.wikipedia.org/wiki/Blind_trust
 * https://thelawdictionary.org/article/what-is-a-blind-trust-and-how-does-it-work-for-lottery-winners/
