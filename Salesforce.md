@@ -12,7 +12,7 @@ Proven ability to manage and resolve complex and ambiguous technical issues
 Creativity & Critical Thinking
 Excellent verbal and written communication skills
 
-**Job**
+## Job
 * https://www.upwork.com/o/jobs/browse/?q=visualforce
 * https://www.upwork.com/o/jobs/browse/t/0/skill/salesforce-com/?client_hires=0&duration_v3=months&sort=recency&workload=as_needed
 * https://www.reddit.com/r/salesforce/comments/9nby0z/cant_use_mason_frank_to_find_job_is_there_a_trick/
@@ -489,7 +489,7 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://github.com/wilsonmar/Salesforce
 * https://github.com/mulesoft?utf8=%E2%9C%93&q=&type=&language=css
 
-**Tutorials**
+## Tutorials
 * https://github.com/developerforce/lightning-app-builder-tutorial/blob/gh-page2/print.md
 * https://developer.salesforce.com/page/Developing_Cloud_Apps_—_Coding_Optional
 * https://developer.salesforce.com/page/Establish_Business_Logic
@@ -1052,6 +1052,10 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 ## EEO
 * https://www.salesforce.com/blog/2018/12/salesforce-equality-annual-update.html
 
+## Data Quality
+* https://appexchange.salesforce.com/partners/servlet/servlet.FileDownload?file=00P3A00000ZaQYEUA3
+* https://github.com/search?q=repo%3Asalesforce%2Fgrammaticus+%22label+generator%22&type=code
+
 ## Partner Relationship Management
 * https://appexchangeguides.relayto.com/e/appexchange-partner-program-benefit-value-proposition-eeytpudsqfwza/fN9B6R4H1
 * https://www.salesforce.com/content/dam/web/en_us/www/documents/accelerators/accelerator-library.pdf
@@ -1153,6 +1157,13 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://help.salesforce.com/articleView?id=pages_dev_mode.htm&type=0
 * https://help.salesforce.com/articleView?id=pages_limits.htm&type=5
 * https://help.salesforce.com/articleView?id=custommetadatatypes_limits.htm&type=5
+
+## Standard Objects
+* https://help.salesforce.com/s/articleView?id=sf.glossary.htm&type=5
+* https://help.salesforce.com/s/articleView?id=sf.essentials_glossary.htm&type=5
+* https://practifisuccess.zendesk.com/hc/en-us/articles/4404062724879-Practifi-Salesforce-Object-List
+* https://help.salesforce.com/s/articleView?id=sf.sharing_across_objects.htm&type=5
+* https://help.salesforce.com/s/articleView?id=sf.standard_profiles.htm&type=5
 
 ## Custom Objects and Custom Settings
 * https://help.salesforce.com/articleView?id=cs_limits.htm&type=0
