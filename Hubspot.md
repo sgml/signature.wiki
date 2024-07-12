@@ -9,6 +9,18 @@
 * https://developers.hubspot.com/beta-docs/guides/api/crm/objects/custom-objects?uuid=e74719b8-a4d7-4485-a9a2-2edd5025a077
 * https://developers.hubspot.com/beta-docs/reference/api/crm/associations/association-details/v3
 
+## HubDB CMS API
+* https://developers.hubspot.com/docs/cms/data/hubdb
+* https://developers.hubspot.com/beta-docs/guides/cms/storage/hubdb/overview
+* https://developers.hubspot.com/beta-docs/guides/api/cms/hubdb
+
+## Hubspot Markup Language: HubL/JinJava
+* https://developers.hubspot.com/docs/cms/hubl
+* https://knowledge.hubspot.com/help-and-resources/hubspot-language-offerings
+* https://community.hubspot.com/t5/Share-Your-Work/How-to-create-Hubspot-test-dummy-data/m-p/547034
+* https://product.hubspot.com/blog/jinjava-a-jinja-for-your-java
+* https://github.com/HubSpot/jinjava/blob/b0f8c994f6ccb5aa8b6997895fb2c867c9ee723b/README.md
+
 ##  Blogs
 * https://developers.hubspot.com/blog/coding-for-marketers-your-guide-to-coding-on-hubspots-cms-hub
 
