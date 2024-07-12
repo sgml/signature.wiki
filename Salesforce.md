@@ -141,6 +141,8 @@ https://trailhead.salesforce.com/en/content/learn/projects/quick-start-apex-codi
 https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 
 ## OAuth/SAML
+* https://help.salesforce.com/s/articleView?id=sf.connected_app_create_api_integration.htm
+* https://help.salesforce.com/s/articleView?id=sf.nc_create_edit_oath_browser_ext_cred.htm
 * https://trailhead.salesforce.com/users/strailhead/trailmixes/architect-identity-and-access-management
 * https://help.salesforce.com/articleView?id=sf.sso_saml_assertion_examples.htm
 * https://help.salesforce.com/articleView?id=000221207&type=1
