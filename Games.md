@@ -1160,6 +1160,8 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## 3DS
 * Centipede Infestation
+* Zero Escape
+* Jake Hunter
 * Mario https://www.gamestop.com/search/?q=3ds+mario&lang=default&start=0&sz=20
 * Michael Jackson The Experience
 * Mutant Mudds
