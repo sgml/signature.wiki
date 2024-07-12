@@ -356,6 +356,8 @@
 
 >their god is their stomach
 
+>gentleness and self-control. Against such things there is no law.
+
 >O you who have believed, do not consume one another's wealth unjustly but only [in lawful] business by mutual consent. 
 
 >Your rich commerce led you to violence, and you sinned
@@ -831,6 +833,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Kind speech and forgiveness are better than charity followed by injury
 
 >Whoever gives [up his right as] charity, it is an expiation for him
+
+>The example of those who disbelieve in their Lord is [that] their deeds are like ashes which the wind blows forcefully on a stormy day; they are unable [to keep] from what they earned a [single] thing. That is what is extreme error.
 
 >the believing men and believing women, the obedient men and obedient women, the truthful men and truthful women, the patient men and patient women, the humble men and humble women, the charitable men and charitable women, the fasting men and fasting women, the men who guard their private parts and the women who do so
 
