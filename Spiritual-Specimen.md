@@ -856,7 +856,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >One day Elisha went to Shunem, where a rich woman lived. She invited him to a meal, and from then on every time he went to Shunem he would have his meals at her house.
 
->He treated Abram well because of her, and Abram acquired flocks and herds, male and female donkeys, male and female slaves, and camels.
+>what is the difficult pass? It is the freeing of a slave
 
 ## Rest
 
