@@ -696,6 +696,19 @@ try:
 ## command-line args
 * https://opensource.com/article/17/3/python-tricks-artists-interactivity-Python-scripts
 
+## Executable Scripts as Modules
+
+Separate the `__main__` logic for the module itself. For example:
+
+<pre>
+def my_function():
+    # Your function implementation here
+
+if __name__ == "__main__":
+    # Code to run when the script is executed directly
+    print("This will only run if you run the script explicitly, not import it")
+</pre>
+
 
 ## Activestate
 * https://medium.com/better-programming/how-do-you-split-a-list-into-evenly-sized-chunks-952c4c22e762
