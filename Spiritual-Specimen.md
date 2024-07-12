@@ -358,6 +358,8 @@
 
 >gentleness and self-control. Against such things there is no law.
 
+>And if you [must] turn away from the needy awaiting mercy from your Lord which you expect, then speak to them a gentle word.
+
 >O you who have believed, do not consume one another's wealth unjustly but only [in lawful] business by mutual consent. 
 
 >Your rich commerce led you to violence, and you sinned
