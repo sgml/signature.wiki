@@ -878,6 +878,7 @@ Virtual Console
 * Call of Duty: Modern Warfare: Mobilized
 
 ### Action
+* Aliens: Infestation
 * Sonic Colors
 * Pac-Man World 3
 * Toy Story 3
