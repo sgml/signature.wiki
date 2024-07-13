@@ -1211,6 +1211,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Isn't this the fast that I have chosen: to break the chains of wickedness, to untie the cords of the yoke, to set the oppressed free and tear off every yoke?
 
+>Those who were oppressed will say to those who were arrogant
+
 >I will put my law within them and write it on their hearts.
 
 >Everyone has a spirit that can be refined, a body that can be trained in some manner, a suitable path to follow. You are here for no other purpose than to realize your inner divinity and manifest your innate enlightenment.
