@@ -930,6 +930,7 @@ Virtual Console
 * Power Rangers Samurai
 
 ### Adventure
+* Spiderman: Shattered Dimensions
 * Syberia
 * Spectrobes: Beyond the Portals
 * Kingdom Hearts 358/2 Days
@@ -975,6 +976,7 @@ Virtual Console
 * Golden Sun: Dark Dawn
 
 ### Simulation
+* Disney Planes
 * Top Gun DS
 * MySims Skyheroes
 * IL-2 Sturmovik: Birds of Prey
