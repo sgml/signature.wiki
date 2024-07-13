@@ -703,7 +703,6 @@ https://en.wikipedia.org/wiki/Category:Children%27s_educational_video_games
 * Meet the Robinsons
 * Looney Tunes Acme Arsenal 
 * Nicktoons MLB
-* Green Lantern - Rise of the Manhunters
 * Samba de Amigo
 * Disney Planes
 * Disney Planes: Fire & Rescue
@@ -879,6 +878,8 @@ Virtual Console
 
 ### Action
 * Aliens: Infestation
+* Green Lantern - Rise of the Manhunters
+* Eragon
 * Sonic Colors
 * Pac-Man World 3
 * Toy Story 3
