@@ -1,10 +1,6 @@
 ## Async
 
 
-<pre>
-
-</pre>
-
 ## Promisified setTimeout
 <pre>
 async function wait(ms) {
