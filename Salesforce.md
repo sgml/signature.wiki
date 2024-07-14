@@ -1813,6 +1813,7 @@ Format:2xx0xx000
 * https://blog.jamigibbs.com/websockets-in-salesforce-with-lightning-web-components/
 
 ## Streaming API (cometd/bayeux)
+* https://www.forcetalks.com/blog/how-to-integrate-salesforce-streaming-api-with-net-core-application/
 * https://cloudshine.org/which-api-to-consider/
 * https://help.mulesoft.com/s/article/Salesforce-connector-using-the-Streaming-API-fails-to-establish-a-successful-connection-when-the-system-clock-is-not-properly-set
 * https://docs.cometd.org/current/reference/
