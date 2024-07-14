@@ -1274,6 +1274,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Alan Wake
 
 ## PS4/Xbox1
+* Metro Exodus
 * Armored Core VI
 * Sayonara Wild Hearts
 * Psychonauts 2
