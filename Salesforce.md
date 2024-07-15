@@ -1812,7 +1812,15 @@ Format:2xx0xx000
 * https://developer.salesforce.com/blogs/developer-relations/2012/11/real-time-push-notifications-from-force-com-to-heroku-using-websockets.html
 * https://blog.jamigibbs.com/websockets-in-salesforce-with-lightning-web-components/
 
+## Pub/Sub API (Protocol Buffers)
+* https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_pubsub_api.htm
+* https://developer.salesforce.com/docs/platform/pub-sub-api/guide/intro.html
+* https://github.com/forcedotcom/pub-sub-api/blob/main/pubsub_api.proto
+* https://developer.salesforce.com/docs/platform/pub-sub-api/guide/other-code-examples.html
+* https://help.salesforce.com/s/articleView?id=release-notes.rn_pub_sub_api_ga.htm&release=240&type=5
+
 ## Streaming API (cometd/bayeux)
+* https://developer.salesforce.com/docs/atlas.en-us.platform_events.meta/platform_events/platform_events_subscribe_cometd.htm
 * https://www.forcetalks.com/blog/how-to-integrate-salesforce-streaming-api-with-net-core-application/
 * https://cloudshine.org/which-api-to-consider/
 * https://help.mulesoft.com/s/article/Salesforce-connector-using-the-Streaming-API-fails-to-establish-a-successful-connection-when-the-system-clock-is-not-properly-set
