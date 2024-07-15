@@ -1167,7 +1167,6 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Zero Escape
 * Jake Hunter
 * Scribblenauts Unlimited
-* Arkham BlackGate
 * Mario https://www.gamestop.com/search/?q=3ds+mario&lang=default&start=0&sz=20
 * Michael Jackson The Experience
 * Mutant Mudds
@@ -1715,6 +1714,7 @@ https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games
 * Lara Croft and the Guardian of Light
 
 ## PC
+* Arkham Origins: Blackgate Deluxe Edition
 * Virtua Tennis 3 ( UPC: 5060138430792 )
 * NBA 2K9 ( UPC: 710425315046 )
 * The Force Unleashed: Ultimate Sith Edition ( UPC: 618870122410 )
