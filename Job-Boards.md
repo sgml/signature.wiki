@@ -292,6 +292,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.fiverr.com/search/gigs?query=bigquery
 * https://www.fiverr.com/search/gigs?query=actionscript
 * https://www.fiverr.com/search/gigs?query=brightscript
+* https://www.linkedin.com/search/results/all/?keywords=brightscript
 * cpq site:arc.dev
 * Salesforce visualforce site:arc.dev
 
