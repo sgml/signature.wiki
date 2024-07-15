@@ -1541,6 +1541,7 @@ Format:2xx0xx000
 * https://help.salesforce.com/s/articleView?id=000389618&type=1
 
 ## Exporting
+* https://help.salesforce.com/s/articleView?id=000383962&type=1
 * https://help.salesforce.com/articleView?id=exporting_data.htm&type=5
 * https://help.salesforce.com/articleView?id=000206083&language=en_US&type=1
 * https://help.salesforce.com/articleView?id=pardot_export_prospects.htm&type=5
