@@ -1128,6 +1128,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >You shall not fear other gods, nor bow down to them nor serve them nor sacrifice to them
 
+>gods which create nothing, while they are created, and possess not for themselves any harm or benefit
+
 >We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits
 
 >gives wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask [for help], and for freeing slaves; [and who] establishes prayer and gives zakah; [those who] fulfill their promise when they promise; and [those who] are patient in poverty and hardship and during battle
