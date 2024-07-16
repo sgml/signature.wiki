@@ -1923,7 +1923,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Cool Boarders Pocket 
 
 ## GBA
-* The Sims 2
+* Ultimate Card Games
 * Max Payne
 * Urbz: Sims in the City ( UPC: 0014633148565 )
 * Desert Strike ( UPC: 0014633145403 )
