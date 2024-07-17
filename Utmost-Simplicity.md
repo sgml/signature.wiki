@@ -540,6 +540,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Input Validation
 1. https://perldoc.perl.org/Params/Check.html
 
+## Simplest Anonymous Images
+1. https://openverse.org/search/?q=silhouette%20mirage
+ 
 ## Simplest Image Editing Tutorial
 1. https://www.youtube.com/results?search_query=inkscape+silhouette+-cameo+-wpap
 
