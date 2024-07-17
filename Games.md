@@ -558,6 +558,7 @@ https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_
 * New Super Mario Bros - 0 ( UPC: 045496901738 )
 * X-Men Destiny
 * The Simpsons Game
+* Conduit
 * Conduit 2
 * Rodea the Sky Soldier -  ( UPC: 813633015156) https://www.gamestop.com/PickUpAtStore/Request/143248/695
 * Dragon Ball: Revenge of King Picollo - 0 ( UPC: 722674800235 ) http://www.ebgames.com/Catalog
