@@ -1862,6 +1862,8 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Liberty or Death
 * Syndicate
 * Seaquest DSV
+* Animaniacs
+* Spot Goes to Hollywood
 * Theme Park
 * Herzog Zwei
 * Star Trek: The Next Generation: Echoes From the Past
