@@ -1692,9 +1692,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Tales of Symphonia Chronicles & Tales of Graces F Dual Pack
 * Borderlands Triple Pack
 
-### PSN
-========
-https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games
+### PSN (https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games)
 * Beyond Good and Evil HD
 * Bionic Commando Rearmed 2
 * Final Fight: Double Impact
