@@ -1164,6 +1164,8 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## 3DS
 * Centipede Infestation
+* Adventure Time: Finn & Jake Investigations
+* Kung Fu Panda: Showdown of Legendary Legends
 * Zero Escape
 * Jake Hunter
 * Scribblenauts Unlimited
