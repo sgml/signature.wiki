@@ -1,3 +1,13 @@
+## Geometric Mean
+<pre>
+Imagine you're analyzing the annual returns of an investment portfolio. The geometric mean would provide a more accurate representation of the overall growth rate over multiple years, factoring in compounding effects.
+
+---------------------------------------------------------------------------
+SELECT EXP(SUM(LN(value)) / COUNT(value)) AS geometric_mean
+FROM your_table;
+</pre>
+
+## References
 * https://makezine.com/2018/05/24/john-collins-paper-airplanes-interview/
 * https://www.nationalmuseum.af.mil/Portals/7/documents/education/similar_paper_airplanes_lesson_plan.pdf
 * https://docs.kde.org/trunk5/en/kdeedu/kig/kig.pdf
