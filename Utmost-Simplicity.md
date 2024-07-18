@@ -1968,6 +1968,7 @@ Hypertext Application Language (HAL)
 * https://www.w3.org/TR/xmlschema-patterns/
 
 ## Simplest Web Service
+* https://time.gov
 * https://www.grc.com/dns/dns.htm
 * https://webstatsdomain.org/d/json.org
 * https://www.jsonlint.com
