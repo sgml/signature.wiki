@@ -1294,7 +1294,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.basictraining.af.mil/Portals/75/documents/Preparing%20for%20the%20Air%20Force/Are%20You%20Ready%20for%20Basic%20Training-7%20May%2015.pdf?ver=2016-09-09-142628-220
 
 ## Simplest Solo Workout
-1. walking-in-place
+1. run up the stairs 
 2. calf raises
 3. jumping jacks
 4. punches
