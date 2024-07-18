@@ -24,7 +24,7 @@
 
 ## Inventions
 * https://kb.osu.edu/server/api/core/bitstreams/365cd02a-fb6f-58fe-b44c-bd16f4b3ff85/content
-* https://web.archive.org/web/20240000000000*/historymakers.com
+* https://web.archive.org/web/20240000000000*/www.thehistorymakers.org
 
 ## Vinyl
 * https://94hiphop.com/?s=makaveli 
