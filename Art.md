@@ -22,6 +22,10 @@
 * https://grolierclub.wordpress.com/2020/10/20/research-resources-for-black-book-collectors-and-book-collecting/
 * https://www.amazon.com/s?k=american+negro+reference&s=date-desc-rank
 
+## Inventions
+* https://kb.osu.edu/server/api/core/bitstreams/365cd02a-fb6f-58fe-b44c-bd16f4b3ff85/content
+* https://web.archive.org/web/20240000000000*/historymakers.com
+
 ## Vinyl
 * https://94hiphop.com/?s=makaveli 
 * https://web.archive.org/web/*/https://www.hiphopsite.com/
