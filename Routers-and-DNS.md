@@ -3,6 +3,8 @@
 * repeat with a lower MTU if there is packet loss
 * keep repeating, lowering the MTU by 100 each time, until there is no packet loss
 * save the MTU on the router and/or modem
+* ping example.com with the new MTU
+* repeat as before until there is no packet loss
 * trace the route to each DNS server based on these lists:
   * https://dnschecker.org/dns/United-States-of-America/Comcast
   * https://dnsmap.io/articles/most-popular-dns-servers
@@ -38,7 +40,7 @@ netsh winsock reset c:\winsocklog.txt
 </pre>
 
 ## Testing
-
+* [Network Time Protocol](https://tf.nist.gov/tf-cgi/servers.cgi)
 * https://www.speedguide.net/speedtest/results.php?test=1712982927
 * https://www.ibm.com/blog/using-dig-trace/
 * https://docs.oracle.com/en-us/iaas/Content/DNS/Tasks/testingdnsusingdig.htm
