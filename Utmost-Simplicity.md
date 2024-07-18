@@ -2456,7 +2456,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * https://www.loc.gov/internships-and-fellowships/?fa=subject_compensation:paid
 
 # Simplest Nutrition
-* tuna beans bananas pineapples honey oatmeal yogurt spinach tomatoes oranges red peppers tea pbj carrots seeds kombuncha green tea edamame darkchocolate curry
+* tuna beans bananas pineapples honey oatmeal yogurt spinach tomatoes oranges red peppers tea pbj carrots seeds kombuncha green tea edamame darkchocolate curry flaxseed
 * Make fruits and vegetables at least 1/2 of any meal
 * portobella
 * take mini breaks every hour
