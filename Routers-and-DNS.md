@@ -1,7 +1,7 @@
 ## MTU and DNS Optimization
 * ping the IP address of your current DNS with an explicit MTU
 * repeat with a lower MTU if there is packet loss
-* keep repeating, lowering the MTU by 100 each time, until there is no packet loss
+* keep repeating, lowering the MTU by 50 each time, until there is no packet loss
 * save the MTU on the router and/or modem
 * ping example.com with the new MTU
 * repeat as before until there is no packet loss
