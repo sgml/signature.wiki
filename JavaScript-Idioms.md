@@ -8,6 +8,8 @@ Use URLs for tracking history
 
 Use HTML for storing metadata
 
+Use constants instead of calling endpoints for database values that do not change, such as statuses
+
 Use callbacks `<input onclick=foo()>` even if templates can include inline logic `<input :click="a + b > 0 ? go() : stay()">`
 
 ## Underuse
