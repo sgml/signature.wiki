@@ -376,7 +376,7 @@
 
 >their tongues assert the lie that they will have the best [from Him]. Assuredly, they will have the Fire
 
->truth, and to establish prayer and to give zakah. And that is the correct religion.
+>inclining to truth, and to establish prayer and to give zakah. And that is the correct religion.
 
 >And whoever remains safe from his own greediness, it is such that will prosper.
 
@@ -897,6 +897,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >they do not spend except while they are unwilling
 
 >Some people are too lazy to fix a leaky roof &mdash; then the house collapses.
+
+>And fight against the disbelievers collectively as they fight against you collectively.
 
 >Why are ye indolent
 
