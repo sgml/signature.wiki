@@ -841,3 +841,7 @@ Don't copy the MFA app from one device to another. Register each device separate
 >Unable to apply step "error" to input
 
 The input is an array, so dereference the index by changing `$.error` to `$[0].error`
+
+>Unable to import `app.app`
+
+The lockfile and the pip dependencies are out of sync. Re-deploy the code and compare to other branches to fix this
