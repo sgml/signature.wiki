@@ -997,6 +997,7 @@ Virtual Console
 * DIRT 2
 
 ### Sports
+* Rafa Nadal Tennis
 * Sega Superstars Tennis
 * Peggle
 * Rhythm Heaven
