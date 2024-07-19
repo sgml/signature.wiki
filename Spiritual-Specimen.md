@@ -453,6 +453,8 @@
 
 >Direct your face
 
+>Then is one who walks fallen on his face better guided or one who walks erect on a straight path?
+
 >No change
 
 >invent for themselves
