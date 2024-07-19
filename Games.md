@@ -1869,6 +1869,9 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Seaquest DSV
 * Animaniacs
 * Spot Goes to Hollywood
+* Shadown Squadron
+* Skeleton Krew
+* Zaxxon's Motherbase 2000
 * Theme Park
 * MUSHA
 * Herzog Zwei
