@@ -252,6 +252,8 @@
 
 >I have winnowed them
 
+>the wind carried him down into a remote place
+
 >the runners with ease
 
 >Never will fleeing benefit you if you should flee from death or killing; and then [if you did], you would not be given enjoyment [of life] except for a little.
