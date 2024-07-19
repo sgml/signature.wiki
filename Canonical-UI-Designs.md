@@ -4,6 +4,8 @@ Help: https://www.craigslist.org/about/help/user_accounts?lang=en&cc=us
 
 Payments: https://developers.google.com/web/fundamentals/payments/merchant-guide/payment-request-ux-considerations
 
+Cards: https://www.example.com
+
 Forms: 
 
 https://www.worldcat.org/advancedsearch
