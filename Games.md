@@ -1848,6 +1848,8 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Wings 2: Aces High
 * Front Mission
 * Syndicate
+* Ogre Battle March of the Black Queen
+* Populus
 * Shadowrun
 * Last Action Hero
 * Theme Park
@@ -1865,7 +1867,9 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Animaniacs
 * Spot Goes to Hollywood
 * Theme Park
+* MUSHA
 * Herzog Zwei
+* Ranger X
 * Star Trek: The Next Generation: Echoes From the Past
 * Light Crusader
 * Aerobiz Supersonic
@@ -1879,7 +1883,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 * Sylvester and Tweety in Cagey Capers
 * Sparkster
 * Greatest Heavyweights
-* Ranger X
+* Ristar
 * The Adventures of Batman & Robin
 * Red Zone
 
