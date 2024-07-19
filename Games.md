@@ -1169,6 +1169,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Centipede Infestation
 * Adventure Time: Finn & Jake Investigations
 * Kung Fu Panda: Showdown of Legendary Legends
+* Dead or Alive Dimensions
 * Zero Escape
 * Jake Hunter
 * Scribblenauts Unlimited
