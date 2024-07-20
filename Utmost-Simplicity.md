@@ -1143,6 +1143,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Meta Wiki
 1. https://meta.wikimedia.org/wiki/Category:Essays_related_to_MediaWiki
+1. https://nintendo.fandom.com/wiki/List_of_games_re-released_onto_Nintendo_systems
 1. https://en.wikipedia.org/wiki/List_of_children%27s_podcasts
 
 ## Simplest Spec Review
