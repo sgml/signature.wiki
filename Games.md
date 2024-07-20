@@ -431,6 +431,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ### E-Shop
 * Tales of Kenzera: Zau
+* Chrono Cross
 * Last Day of June
 * Lorelei and the Laser Eyes
 * Star Wars: Dark Forces Remaster
