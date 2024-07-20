@@ -355,6 +355,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Lego Horizons
 * Super Mario RPG
 * Funko Fusion
+* Disgaea 1 Complete
 * Sonic X Shadow Generations
 * Shiren the Wanderer
 * Broforce
@@ -1517,7 +1518,6 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * Kingdom Hearts: Birth by Sleep
 * Tom Clancy's Ghost Recon: Future Soldier
 * Ace Combat: Joint Assault
-* Disgaea Infinite
 * Ys: The Oath in Felghana
 * Valkyria Chronicles II 
 * Zettai Hero Project: Unlosing Ranger vs. Darkdeath Evilman Review
