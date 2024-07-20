@@ -60,6 +60,23 @@ Use generic schema.org names for JSON keys (Context, ID, Type):
         "homepage": "https://www.linkeddatatools.com/"
     }
 
+Use a custom JSON parser
+
+```
+function customReviver(key, value) {
+    if (key === 'email' || key === 'phone') {
+        // Modify the value as needed
+        // For example, return a boolean value
+        return value === 'true';
+    }
+    return value; // Pass through unmodified values
+}
+
+const jsonString = '"{\\"email\\": true, \\"phone\\": true}}"';
+const parsedObject = JSON.parse(jsonString, customReviver);
+
+console.log(parsedObject); // Outputs: { email: true, phone: true }
+```
 
 Use VBScript Naming Conventions:
 ```
