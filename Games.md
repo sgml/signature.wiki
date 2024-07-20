@@ -382,13 +382,11 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * live a live 
 * xenoblade chronicles 3
 * Mario Strikers
-* Fire Emblem Warriors
 * kirby's return to dream land deluxe
 * Super Monkey Ball: Banana Mania
 * Mighty Switch Force! Collection
 * Azure Striker GUNVOLT: STRIKER PACK
 * Disaster Report 4: Summer Memories
-* Fire Emblem Warriors
 * Tokyo Mirage Sessions #FE Encore
 * The Smurfs: Mission Vileaf Collector's Edition
 * Dragonball FighterZ
@@ -1940,6 +1938,7 @@ http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titl
 
 ## GBA
 * Ultimate Card Games
+* Fire Emblem: The Binding Blade
 * Kirby and the Amazing Mirror
 * Max Payne
 * Urbz: Sims in the City ( UPC: 0014633148565 )
