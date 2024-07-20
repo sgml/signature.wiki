@@ -832,7 +832,6 @@ Virtual Console
 ### Touch Screen Only
 * 9 Hours, 9 Persons, 9 Doors
 * Simcity
-* Sid Meier's Civilization Revolution
 * Bust-a-Move DS 
 * Disgaea DS
 * Ghost Trick: Phantom Detective
@@ -859,6 +858,8 @@ Virtual Console
 * Theatrhythm Final Fantasy
 
 ### Strategy
+* Sid Meier's Civilization Revolution
+* Bleach: The 3rd Phantom
 * Stark Trek: Tactical Assault
 * Final Fantasy Tactics A2: Grimoire of the Rift
 * Valkyrie Profile: Covenant of the Plume
