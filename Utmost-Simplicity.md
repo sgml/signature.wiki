@@ -1145,6 +1145,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://meta.wikimedia.org/wiki/Category:Essays_related_to_MediaWiki
 1. https://nintendo.fandom.com/wiki/List_of_games_re-released_onto_Nintendo_systems
 1. https://en.wikipedia.org/wiki/List_of_children%27s_podcasts
+1. https://bulbapedia.bulbagarden.net/wiki/Software_region
 
 ## Simplest Spec Review
 1. https://www6.ietf.org/iesg/appeal/otis-2013-05-30.txt
