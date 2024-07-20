@@ -1700,6 +1700,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Beyond Good and Evil HD
 * Bionic Commando Rearmed 2
 * Final Fight: Double Impact
+* Game Dev Story
 * Portal: Still Alive
 * Freedom Cry
 * Abyss Odyssey
