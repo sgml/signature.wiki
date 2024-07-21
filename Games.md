@@ -1720,6 +1720,8 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 
 ## PC
 * Arkham Origins: Blackgate Deluxe Edition
+* Human Fall Flat
+* Ratchet and Clank: Rift Apart 
 * Virtua Tennis 3 ( UPC: 5060138430792 )
 * NBA 2K9 ( UPC: 710425315046 )
 * The Force Unleashed: Ultimate Sith Edition ( UPC: 618870122410 )
