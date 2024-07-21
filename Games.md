@@ -354,6 +354,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### Physical
 * Lego Horizons
 * Super Mario RPG
+* DKC: Tropical Freeze
 * Funko Fusion
 * Disgaea 1 Complete
 * Sonic X Shadow Generations
