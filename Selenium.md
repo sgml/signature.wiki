@@ -65,6 +65,7 @@ https://examples.javacodegeeks.com/core-java/selenium-grid-docker-tutorial/
 * https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/10142843/
 
 ## References
+* https://stackoverflow.com/questions/46671365/automate-infinitely-scrolling-webpage-using-selenium-web-driver-in-java
 * https://automationtrekker.home.blog/2019/02/02/test-case-and-page-object-creation-using-record-and-playback/
 * https://stackoverflow.com/questions/6875876/selenium-ide-pass-a-variable-to-open-url
 * https://techdocs.broadcom.com/us/en/ca-enterprise-software/it-operations-management/app-synthetic-monitor/SaaS/using/Build-WebDriver-Scripts.html
