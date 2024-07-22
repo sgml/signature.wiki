@@ -1,3 +1,7 @@
+## Meta
+* "deed of trust" "trust deed" ext:pdf -mortgage -title site:org
+
+## References
 * https://www.oshkoshpubliclibrary.org/sites/oshkoshpubliclibrary.org/files/Trust%20Fund%20Investment%20&%20Management.pdf
 * https://oge.gov/Web/oge.nsf/Resources/Qualified+Trusts
 * https://en.wikipedia.org/wiki/Blind_trust
