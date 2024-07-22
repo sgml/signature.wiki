@@ -2,6 +2,11 @@
 * "deed of trust" "trust deed" ext:pdf -mortgage -title site:org
 
 ## References
+* https://d10ou7l0uhgg4f.cloudfront.net/Uploads/TrustDeedAndExecution.pdf
+* https://www.fisa.net.za/wp-content/uploads/2021/02/Phia-vd-Spuy-Trusts-FISA-presentation-Feb-2021.pdf
+* https://assets.thebraintumourcharity.org/live/media/filer_public/99/61/99610f69-4f23-4c79-8a9b-89494b9c5c4c/discretionary-trusts-v2-factsheet.pdf
+* http://www.dre.ca.gov/files/pdf/re35.pdf
+* http://www.peteroconnorfoundation.org/wp-content/uploads/2015/06/trust-deed.pdf
 * https://www.oshkoshpubliclibrary.org/sites/oshkoshpubliclibrary.org/files/Trust%20Fund%20Investment%20&%20Management.pdf
 * https://oge.gov/Web/oge.nsf/Resources/Qualified+Trusts
 * https://en.wikipedia.org/wiki/Blind_trust
