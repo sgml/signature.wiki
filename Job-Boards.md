@@ -323,6 +323,8 @@ Strong visualization skills and experience creating images and diagrams of compl
 
 ## Non-Profit
 * https://free.law/hiring
+* https://unjobs.org/themes/aws/4
+* https://unjobs.org/themes/big-data
 * https://jed.pinpointhq.com/en/postings/561d5ca7-ebd3-4817-b4bc-4f00e4fe716a/applications/new
 * https://www.indeed.com/companies/best-Nonprofit-&-NGO-companies-in-California
 * https://www.ted.com/participate/translate/get-started
