@@ -1181,6 +1181,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Temp Tech Job
 * Salesforce QA Engineer + Clearance
+* https://www.mobygames.com/person/77744/elizabeth-cummins/
 
 ## Simplest Recursive Job
 * https://www.indeed.com/press/releases
