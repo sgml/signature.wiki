@@ -877,6 +877,8 @@ Virtual Console
 * Pokémon Conquest
 
 ### FPS
+* C.O.R.E.
+* Mazes of Fate
 * Goldeneye: Rogue Agent
 * Call of Duty: Modern Warfare: Mobilized
 
@@ -1106,6 +1108,8 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## GAMECUBE
 * Alien Hominid
+* WWE Wrestlemania XIX
+* Naruto: Clash of Ninja
 * Disney's The Haunted Mansion ( UPC: 0739069630155 )
 * Carmen Sandiego: The Secret of the Stolen Drums ( UPC: 5060031061925 )
 * Fight Night Round 2
@@ -1462,6 +1466,7 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 
 
 ## PSP
+* Air Conflicts: Aces of World War II
 * Def Jam Fight for NY: The Takeover 
 * Persona 2
 * Chinatown Wars
