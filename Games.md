@@ -47,7 +47,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
 ## PC
 * Ion Fury
-* Armored Core VI
+* Armored Core VI: Fires of Rubicon
 * Sackboy: A Big Adventure
 * Alien Hominid Invasion
 * Journey (https://www.myabandonware.com/game/the-journey-of-iesir-clc)
