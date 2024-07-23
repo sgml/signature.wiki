@@ -1950,6 +1950,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Ultimate Card Games
 * Fire Emblem: The Binding Blade
 * Kirby and the Amazing Mirror
+* Hey Arnold: The Movie
 * Max Payne
 * Urbz: Sims in the City ( UPC: 0014633148565 )
 * Desert Strike ( UPC: 0014633145403 )
