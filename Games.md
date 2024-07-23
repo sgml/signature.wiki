@@ -1743,23 +1743,23 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Attack on Pearl Harbor ( UPC: 894388002011 )
 
 ## Mods
-http://swfans.wikia.com/wiki/The_Sith_Lords_Restored_Content_Mod
-http://www.gamercize.net/
-https://sites.google.com/site/ashholt/ps2softmod
+* http://swfans.wikia.com/wiki/The_Sith_Lords_Restored_Content_Mod
+* http://www.gamercize.net/
+* https://sites.google.com/site/ashholt/ps2softmod
 
 ## Flash Backup
-https://sites.google.com/site/completesg/how-to-use/triiforce
-http://www.sosuke.com/ezflash/wiki/index.php/EZFlash_4
+* https://sites.google.com/site/completesg/how-to-use/triiforce
+* http://www.sosuke.com/ezflash/wiki/index.php/EZFlash_4
 
 ## Gameboy Homebrew
-http://www.gunmanclive.com/gameboy/
-http://gbdk.sourceforge.net/
+* http://www.gunmanclive.com/gameboy/
+* http://gbdk.sourceforge.net/
 
 ## Dreamcast Homebrew
-http://www.dreamcast-scene.com/
-http://mc.pp.se/dc/sw.html
-https://en.wikipedia.org/wiki/List_of_commercially_released_independently_developed_Dreamcast_games
-http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titles-the-dreamcast-keeps-on-living
+* http://www.dreamcast-scene.com/
+* http://mc.pp.se/dc/sw.html
+* https://en.wikipedia.org/wiki/List_of_commercially_released_independently_developed_Dreamcast_games
+* http://www.racketboy.com/retro/sega/dreamcast/2015-dreamcast-homebrew-indie-titles-the-dreamcast-keeps-on-living
 
 ## Wii Homebrew
 * https://html.com/blog/best-wii-homebrew-games/
