@@ -1,6 +1,10 @@
 ## Keywords
 * https://docs.data.world/documentation/sql/concepts/advanced/WITH.html%20
 
+## Fuzzy Matching
+* https://www.postgresql.org/docs/current/fuzzystrmatch.html
+* https://www.sqlite.org/afl/doc/trunk/README.md
+
 ## Command Line
 ### Psql
 * https://www.pgadmin.org/docs/pgadmin4/development/psql_tool.html
