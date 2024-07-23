@@ -101,6 +101,7 @@ Thought I was a donut, you tried to glaze me
 * https://tagn.wordpress.com/2009/07/30/why-does-tetris-get-faster/
 * https://jeopardylabs.com/play/black-entertainment-history-trivia
 * https://www.lyrics.com/serp.php?st=asiatic
+* https://blavity.com/categories/news/hbcu
 
 ## Film
 * https://blackdoctor.org/category/lifestyle/celebrity-passing/
