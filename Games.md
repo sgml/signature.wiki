@@ -1064,6 +1064,7 @@ http://wiki.akkit.org/Downloadable_DS_Demos
 http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## ANDROID
+* Fire Emblem Heroes
 * Collection of SaGa: Final Fantasy Legend
 * Dan the Man
 * One Piece: Fighting Path
