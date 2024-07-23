@@ -3,6 +3,7 @@
 * https://humanbenchmark.com/dashboard/reactiontime
 * https://classicreload.com/one-must-fall-2097.html
 * https://gaming.feedspot.com/retro_gaming_blogs/
+* https://www.mobygames.com/info/api/
 
 ## Linux
 * Imperialism
