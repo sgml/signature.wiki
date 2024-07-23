@@ -2,6 +2,7 @@
 * "deed of trust" "trust deed" ext:pdf -mortgage -title site:org
 
 ## References
+* https://www.americanbar.org/groups/real_property_trust_estate/resources/estate-planning/glossary/
 * https://d10ou7l0uhgg4f.cloudfront.net/Uploads/TrustDeedAndExecution.pdf
 * https://www.fisa.net.za/wp-content/uploads/2021/02/Phia-vd-Spuy-Trusts-FISA-presentation-Feb-2021.pdf
 * https://assets.thebraintumourcharity.org/live/media/filer_public/99/61/99610f69-4f23-4c79-8a9b-89494b9c5c4c/discretionary-trusts-v2-factsheet.pdf
