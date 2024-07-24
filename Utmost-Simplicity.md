@@ -1302,12 +1302,16 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Solo Workout
 1. run up the stairs 
-2. calf raises
+2. touch the ceiling
 3. jumping jacks
 4. punches
 5. kicks
-6. stretches
+6. dance
 7. squat jumps
+
+## Simplest Stretches
+* https://exrx.net/WeightExercises/TibialisAnterior/DBSingleLegRevCalfRaise
+* https://exrx.net/Stretches/WristFlexors/Seated
 
 ## Simplest Wiki
 1. https://trac.webkit.org/wiki
