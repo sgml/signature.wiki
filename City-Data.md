@@ -110,6 +110,8 @@ https://www.yelp.com/biz/oil-changers-livermore
 
 * https://donlonrealty.com/
 
+* https://www.redfin.com/city/3787/WV/Charleston/filter/min-price=250k,max-price=350k,min-beds=5
+
 ## Business
 
 "patterson ca" title:computer repair
