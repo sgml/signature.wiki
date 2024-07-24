@@ -1948,6 +1948,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Cool Boarders Pocket 
 
 ## GBA
+* Chessmaster
 * Ultimate Card Games
 * Fire Emblem: The Binding Blade
 * Kirby and the Amazing Mirror
