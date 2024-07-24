@@ -32,6 +32,11 @@
 * https://www.w3.org/TR/2018/NOTE-web-payments-use-cases-20180719/
 * https://www.w3.org/TR/pwp-ucr/
 * http://microformats.org/wiki/process
+* https://indieweb.org/Micropub
+* https://indieweb.org/Webmention
+* https://indieweb.org/WebSub
+* https://indieweb.org/webhook
+* https://www.standardwebhooks.com/
 
 ## Architecture Diagrams
 * https://www.oreilly.com/library/view/exist/9781449337094/ch04.html
