@@ -1595,6 +1595,25 @@ https://www.slideshare.net/billwscott
 
 https://ewn.erdc.dren.mil/wp-content/uploads/2021/04/1010_1030_Telling_the_Story_of_NNBF.pdf
 
+## Simplest Presentation Outline
+
+<pre>
+{
+    "ERROR|SCREENSHOT": [
+        [
+            "data",
+            "experiments",
+            "constraints"
+        ],
+        [
+            "validation",
+            "impact",
+            "lessons"
+        ]
+    ]
+}
+</pre>
+
 ## Simplest Press Page
 
 https://press.stripe.com/working-in-public
