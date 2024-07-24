@@ -886,6 +886,9 @@ Canonical and alternate relationships for mobile and XML:
 ## Simplest Local Fundraiser
 1. https://www.hellafunny.com/
 
+## Simplest Local News
+1. https://celebritytv.mobi/tag?tag=New%20York
+
 ## Simplest Online Fundraiser
 1. https://meta.miraheze.org/wiki/Finance
 
