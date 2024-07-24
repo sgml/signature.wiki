@@ -914,6 +914,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >They all are disappointed with a people that doesn't help them, who give no assistance and no advantage, only disappointment and disgrace.
 
+>So woe to those who pray [But] who are heedless of their prayer Those who make show [of their deeds] And withhold [simple] assistance.
+
+>What is this book that leaves nothing small or great except that it has enumerated it?
+
 >you recognize in the faces of those who disbelieve disapproval
 
 >These men are filthy spots at your festive gatherings meant to foster love; they share your meals without qualm, while caring only for themselves.
