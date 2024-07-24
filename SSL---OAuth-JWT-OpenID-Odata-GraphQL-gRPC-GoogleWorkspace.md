@@ -174,6 +174,8 @@ Traefik: https://www.codementor.io/@slavko/traefik-as-an-alternative-reverse-pro
 * https://www.diva-portal.org/smash/get/diva2:1773681/FULLTEXT02.pdf
 * https://github.com/googleapis/google-api-python-client/blob/main/tests/test_mocks.py
 * https://github.com/googleapis/google-api-python-client/blob/main/docs/oauth-installed.md
+* https://googleapis.github.io/google-api-python-client/docs/epy/googleapiclient.errors-module.html
+* https://github.com/googleworkspace/python-samples/tree/main/sheets/snippets
 
 ## PowerBI
 1. https://www.cloudfronts.com/salesforce-object-connecting-inside-powerbi/
