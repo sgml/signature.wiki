@@ -170,6 +170,11 @@ Traefik: https://www.codementor.io/@slavko/traefik-as-an-alternative-reverse-pro
 * https://ldapwiki.com/wiki/Openid-configuration
 * https://developer.okta.com/blog/2017/07/25/oidc-primer-part-1
 
+## Google APIs
+* https://www.diva-portal.org/smash/get/diva2:1773681/FULLTEXT02.pdf
+* https://github.com/googleapis/google-api-python-client/blob/main/tests/test_mocks.py
+* https://github.com/googleapis/google-api-python-client/blob/main/docs/oauth-installed.md
+
 ## PowerBI
 1. https://www.cloudfronts.com/salesforce-object-connecting-inside-powerbi/
 1. http://blog.pragmaticworks.com/tales-from-sales-hurdles-with-salesforce-connectors-in-power-bi
