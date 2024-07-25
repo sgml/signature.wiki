@@ -1,4 +1,13 @@
 ## JIRA
+### Database Schemas
+* https://dac-static.atlassian.com/server/jira/platform/attachments/jira-7-9-2-database-schema.pdf?_v=1.976.0
+* https://dac-lf.prod.atl-paas.net/server/jira/platform/attachments/4227160/45525621.pdf
+* https://dac-lf.prod.atl-paas.net/server/jira/platform/attachments/4227160/22184109.pdf
+* https://dac-lf.prod.atl-paas.net/server/jira/platform/attachments/4227160/12812303.pdf
+* https://dac-static.atlassian.com/server/jira/platform/attachments/jira_8.13_database_schema.pdf?_v=1.976.0
+* https://dac-static.atlassian.com/server/jira/platform/attachments/jira_8.20_database_schema.pdf?_v=1.976.0
+* https://dac-static.atlassian.com/server/jira/platform/attachments/jira_9.0_database_schema.pdf?_v=1.976.0
+### Documentation
 1. https://support.atlassian.com/jira-software-cloud/docs/markdown-and-keyboard-shortcuts/
 1. https://developer.atlassian.com/cloud/jira/platform/rest/v2/api-group-issue-fields/#api-group-issue-fields
 1. https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-custom-field-contexts/#api-group-issue-custom-field-contexts
