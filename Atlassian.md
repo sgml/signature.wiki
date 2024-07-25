@@ -1,5 +1,8 @@
 ## JIRA
 1. https://support.atlassian.com/jira-software-cloud/docs/markdown-and-keyboard-shortcuts/
+1. https://developer.atlassian.com/cloud/jira/platform/rest/v2/api-group-issue-fields/#api-group-issue-fields
+1. https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-custom-field-contexts/#api-group-issue-custom-field-contexts
+1. https://developer.atlassian.com/platform/forge/manifest-reference/modules/jira-custom-field/
 1. https://confluence.atlassian.com/jirakb/search-for-inactive-users-346947771.html
 1. https://media.readthedocs.org/pdf/jira/stable/jira.pdf
 1. http://scriptrunner-docs.connect.adaptavist.com/jiracloud/jql-aliases.html
