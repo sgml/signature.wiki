@@ -1315,7 +1315,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 * https://exrx.net/Stretches/HipExternalRotators/LyingPiriformisMod
 * https://exrx.net/WeightExercises/TibialisAnterior/DBSingleLegRevCalfRaise
 * https://exrx.net/Stretches/WristFlexors/Seated
-* https://exrx.net/Articulations/Hip
+* https://exrx.net/Stretches/PectoralisMinor/Doorway
 * https://exrx.net/Kinesiology/Posture
 
 ## Simplest Nutrition Analysis
