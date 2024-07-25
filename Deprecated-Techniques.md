@@ -9,7 +9,7 @@
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5540228/
 
 ## UI
-
+* https://celebritytv.mobi/
 * https://www.w3.org/Talks/Tools/
 * http://v3.jasonsantamaria.com/
 * https://www.afrostylemag.com/
