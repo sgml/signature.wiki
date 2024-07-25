@@ -599,6 +599,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest URL Template
 1. https://www.zabasearch.com/people/barack+obama/chicago+il/
+1. https://thatsthem.com/phone/555-257-9685
 
 ## Simplest HTML Template
 1. https://www.w3.org/WAI/ARIA/apg/example-index/table/table
