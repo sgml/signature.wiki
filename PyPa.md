@@ -1,5 +1,9 @@
 ## Idioms
 
+### Linting
+
+Use a minimum set of things to exclude from pylint, for example: `#pylint: disable=no-member, invalid-name, line-too-long`
+
 ### Logging
 
 Log all method locals and method args
