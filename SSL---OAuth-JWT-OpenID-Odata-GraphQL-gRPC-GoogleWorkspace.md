@@ -178,6 +178,7 @@ Traefik: https://www.codementor.io/@slavko/traefik-as-an-alternative-reverse-pro
 * https://github.com/googleworkspace/python-samples/tree/main/sheets/snippets
 * https://developers.google.com/sheets/api/samples/
 * https://developers.google.com/sheets/api/reference/rest/v4/ValueInputOption
+* https://googleapis.github.io/google-api-python-client/docs/dyn/sheets_v4.spreadsheets.html
 
 ## PowerBI
 1. https://www.cloudfronts.com/salesforce-object-connecting-inside-powerbi/
