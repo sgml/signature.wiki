@@ -179,6 +179,9 @@ Traefik: https://www.codementor.io/@slavko/traefik-as-an-alternative-reverse-pro
 * https://developers.google.com/sheets/api/samples/
 * https://developers.google.com/sheets/api/reference/rest/v4/ValueInputOption
 * https://googleapis.github.io/google-api-python-client/docs/dyn/sheets_v4.spreadsheets.html
+### Billing
+* https://cloud.google.com/security/products/recaptcha
+
 
 ## PowerBI
 1. https://www.cloudfronts.com/salesforce-object-connecting-inside-powerbi/
