@@ -1318,6 +1318,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 * https://exrx.net/Stretches/PectoralisMinor/Doorway
 * https://exrx.net/Kinesiology/Posture
 
+## Simplest Rotations
+* https://exrx.net/Articulations/Spine
+* https://exrx.net/Kinesiology/Glossary
 ## Simplest Nutrition Analysis
 * https://exrx.net/Nutrition/BPA
 * https://exrx.net/Nutrition/ChronicInflammation
