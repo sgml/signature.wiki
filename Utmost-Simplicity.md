@@ -1589,9 +1589,16 @@ END {
 
 https://reactjs.org/docs/composition-vs-inheritance.html
 
-https://davidwalsh.name/react-force-render
+### Simplest S.O.L.I.D.
+1. Single Responsibility Principle: `http://www.example.com#login`
 
-https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal-8-and-php-7
+2. Open/Closed Principle: `http://www.example.com?redirectURL=`
+
+3. Liskov Substitution Principle: `http://www.example.com` === `http://www.example.edu`
+
+4. Interface Segregation Principle: `http://www.example.com?noop=undocumented_key_value_pair`
+
+5. Dependency Inversion Principle: `http://www/example.com/404` === `http://www.example.com/foobarbaz`
 
 # Simplest Middleware Modeling
 * Services APIs: https://www.3dbrew.org/wiki/Services_API
