@@ -1313,6 +1313,12 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Stretches
 * https://exrx.net/WeightExercises/TibialisAnterior/DBSingleLegRevCalfRaise
 * https://exrx.net/Stretches/WristFlexors/Seated
+* https://exrx.net/Articulations/Hip
+* https://exrx.net/Kinesiology/Posture
+
+## Simplest Nutrition Analysis
+* https://exrx.net/Nutrition/BPA
+* https://exrx.net/Nutrition/ChronicInflammation
 
 ## Simplest Wiki
 1. https://trac.webkit.org/wiki
