@@ -445,6 +445,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Niche Website
 1. https://www.time.gov/
 1. https://www.imfdb.org/index.php?search=Shakur
+1. https://www.stopthebreaks.com
 
 ## Simplest Cover Letter
 1. http://www.aaronsw.com/
@@ -2576,6 +2577,7 @@ Simplest Knotting
 * Tabular Data Model: https://www.w3.org/TR/tabular-data-model/
 
 # Simplest URL Aggregation
+* https://www.newsnow.com/us/US/States/California/California+Crime
 * https://www.searchapi.io/docs/amazon-search
 * https://github.com/haiht24/python3-api-shopping
 
