@@ -1306,12 +1306,13 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. run up the stairs 
 2. touch the ceiling
 3. jumping jacks
-4. punches
+4. [walking lunge](https://exrx.net/Stretches/Miscellaneous/WalkingLunge)
 5. kicks
-6. dance
+6. kip up
 7. squat jumps
 
 ## Simplest Stretches
+* https://exrx.net/Stretches/HipExternalRotators/LyingPiriformisMod
 * https://exrx.net/WeightExercises/TibialisAnterior/DBSingleLegRevCalfRaise
 * https://exrx.net/Stretches/WristFlexors/Seated
 * https://exrx.net/Articulations/Hip
