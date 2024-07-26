@@ -9,3 +9,9 @@ Only return stack traces in local or based on an environment variable
 Make sure HTTP Security Headers are present (strict-transport-security, nosniff)
 
 Make sure the acceptable token (access vs refresh) for an endpoint is specified
+
+References
+
+https://www.searchapi.io/docs/amazon-search
+
+https://www.cockroachlabs.com/docs/stable/start-a-local-cluster.html
