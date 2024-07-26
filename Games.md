@@ -431,6 +431,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ### E-Shop
 * Tales of Kenzera: Zau
+* Picklock
+* 890b
+* Zel
 * Chrono Cross
 * Last Day of June
 * Lorelei and the Laser Eyes
