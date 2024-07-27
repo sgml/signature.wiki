@@ -10,6 +10,10 @@ wiki:yes deleted:1
 
 ## Amazon
 
+### RDS
+
+site:amazon.com "create database" "create extension" aws-cli psql
+
 ### Basic
 https://www.amazon.com/s?k=bezos&low-price=5&high-price=7
 
