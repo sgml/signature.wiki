@@ -1,10 +1,15 @@
 React's key prop gives you the ability to control component instances. This allows you to return the exact same element type, but force React to unmount the previous instance, and mount a new one.
 
 ## Mapping
+Start with a Database Abstraction, such as PouchDB, then create a plugin for it. From there, use the Interceptor Pattern to migrate from one framework to another:
 1. AngularJS factory => VueX mutation
 1. AngularJS constant => VueX state
 1. AngularJS provider => VueX getter
 1. AngularJS controller => VueX actions
+
+## PouchDB
+1. https://pouchdb.com/external.html#framework_adapters
+1. https://github.com/ActiveEngagement/pinia-pouchdb-plugin/blob/master/README.md
 
 ## Persistence
 * https://pinia.vuejs.org/core-concepts/state.html#Subscribing-to-the-state
