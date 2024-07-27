@@ -2285,6 +2285,8 @@ https://sqlite.org/fts5.html
 
 https://sqlite.org/src/file/ext/misc/
 
+https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/protocol_handlers
+
 # Spreadsheet-style programming
 
 https://en.wikipedia.org/wiki/Datalog
