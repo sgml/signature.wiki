@@ -219,6 +219,8 @@
 * https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/APITroubleshooting.html
 * https://aws.amazon.com/blogs/database/category/database/amazon-rds/rds-for-postgresql/
 * https://aws.amazon.com/blogs/aws/automatic-restore-testing-and-validation-is-now-available-in-aws-backup/
+* https://aws.amazon.com/blogs/database/implement-uuidv7-in-amazon-rds-for-postgresql-using-trusted-language-extensions/
+* https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PostgreSQL.S3Import.html
 
 ## EC2
 * https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
