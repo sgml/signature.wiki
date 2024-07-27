@@ -7,6 +7,7 @@
 ## Desktop/Laptop
 
 1. https://www.amazon.com/s?k=lenovo&i=computers&rh=n%3A565098%2Cp_85%3A2470955011%2Cp_36%3A-110000%2Cp_6%3AATVPDKIKX0DER&s=price-desc-rank&dc&crid=5K2T91MXPES4
+1. https://www.amazon.com/s?k=all-in-one+lenovo+terabyte+32
 1. https://www.microcenter.com/search/search_results.aspx?N=0&NTX=mode+MatchPartial&NTT=radeon&NTK=all&sortby=pricehigh
 
 ## WebCam
