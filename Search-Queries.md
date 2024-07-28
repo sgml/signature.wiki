@@ -14,6 +14,8 @@ wiki:yes deleted:1
 
 site:amazon.com "create database" "create extension" aws-cli psql
 
+"pg_dump" "pg_restore" "databases" url port 5403 postgresql site:amazon.com -neptune -dms
+
 ### Basic
 https://www.amazon.com/s?k=bezos&low-price=5&high-price=7
 
