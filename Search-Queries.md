@@ -45,6 +45,10 @@ last ones left instrumental
 
 "latency" "dns servers" test maximum -reddit -spiceworks  -quora -google -forum -community -thread
 
+## SMS MMS
+
+forwarding tmomail.net site:t-mobile.com
+
 ## Web
 
 pyyaml dumps ext:pdf
