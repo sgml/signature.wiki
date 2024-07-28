@@ -34,6 +34,20 @@
 
 >work in gold and in silver in brass, in iron, in stone, and in timber
 
+>cast away stones
+
+>time to dance
+
+>time to heal
+
+>time to plant
+
+>time to embrace
+
+>time to search
+
+>time to throw away
+
 >Who do I send? And who goes for Us?
 
 >choose you this day whom ye will serve;
