@@ -1659,6 +1659,10 @@ https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-appli
 
 ## Simplest Role Based Access Control(RBAC)
 
+https://meta.wikimedia.org/wiki/User_groups
+
+## Simplest Custom Error Codes
+<pre>
     protected static defaultErrorStatusCodes = [
         { error: Errors.ResourceNotFound,               code: HTTPCodes.NotFound },
         { error: Errors.Locked,                         code: HTTPCodes.Locked },
@@ -1670,6 +1674,7 @@ https://helpx.adobe.com/coldfusion/developing-applications/developing-cfml-appli
         { error: Errors.InsufficientStorage,            code: HTTPCodes.InsufficientStorage },
         { error: Errors.Forbidden,                      code: HTTPCodes.Forbidden }
     ];
+</pre>
 
 https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/RequestContext.ts
 
