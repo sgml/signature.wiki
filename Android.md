@@ -5,6 +5,11 @@
 * https://www.dummies.com/article/technology/programming-web-design/app-development/android-application-development-for-dummies-all-in-one-cheat-sheet-208040/
 * https://developer.android.com/guide/topics/resources/providing-resources
 
+## T-Mobile
+* https://www.t-mobile.com/support/plans-features/consumer-versus-non-consumer-text-messaging
+* https://community.t-mobile.com/accounts-services-4/attmomail-net-forwarding-via-gmail-46637
+* https://www.t-mobile.com/support/devices/device-troubleshooting/messaging-and-email-troubleshooting
+
 ## Workflow
 * Screen->Data Viewer->Button->Control->Next Screen
 * Screen->Screen->Data Viewer
