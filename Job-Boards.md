@@ -6,6 +6,21 @@ Avid - Coldfusion
 E-agency - Coldfusion
 Cisco - Perl
 
+## Skills
+DevOps
+Design Systems
+Android/IOS ( JavascriptInterface, WebViewJavaScriptBridge )
+Unit/Integration Testing
+Transformation Tools ( agGrid, d3, HighCharts, XSLT )
+Instrumentation ( A/B Testing, Funnels, Tag Management ) 
+SDLC ( Requirements Documentation, MVPs,  SIT/UAT/PRD testing )
+Server Configuration
+Shell Scripting ( KornShell, Bash, PowerShell )
+Performance Testing ( Benchmark.js, Lighthouse )
+Accessibility ( AxE, NVDA, VoiceOver, TalkBack )
+API Load Testing ( cURL, pyTest )
+Change Management (BMC Remedy, Flow Diagrams, Code Review)
+
 ## Cover L8R
 
 Automate announcements related to changes in the dependencies of each project, especially when changes take place during times of the year when many people go on holiday or vacation. This will also let the rest of the organization plan accordingly to minimize risk in case there are unforseen consequences.
