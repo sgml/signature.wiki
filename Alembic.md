@@ -6,7 +6,7 @@ To copy new data to the local db instance:
 * Test with the new data
 
 ## Tutorials
-
+* https://github.com/sqlalchemy/alembic/blob/main/docs/build/cookbook.rst#run-multiple-alembic-environments-from-one-ini-file
 * https://medium.com/the-andela-way/alembic-how-to-add-a-non-nullable-field-to-a-populated-table-998554003134
 * https://python.hotexamples.com/examples/alembic.op/-/create_unique_constraint/python-create_unique_constraint-function-examples.html
 * https://www.kimsereylam.com/sqlalchemy/2019/10/18/get-started-with-alembic.html
