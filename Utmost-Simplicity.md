@@ -1276,6 +1276,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Naming Scheme
 1. https://en.wikipedia.org/wiki/Foobar
+1. Profile URL Slug: ada-lovelace-19001225-19500704
 
 ## Simplest Naming Convention
 1. Biblical Ontology (https://www.creationwiki.org/Ontology)
