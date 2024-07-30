@@ -6,6 +6,18 @@ http://www.stancounty.com/er/hazmat/e-waste-recycle.shtm
 
 http://www.stanislauslibrary.org/stan_read_write.shtm
 
+https://www.stanislauslibrary.org/search/?site=stanislauslibrary&q=steam
+
+https://www.stanislauslibrary.org/about_friends_patterson.shtm
+
+https://www.stanislauslibrary.org/tk_teen.shtm#section2
+
+https://www.stanislauslibrary.org/e-resources_tutorials.shtm
+
+https://www.stanislauslibrary.org/library_app_information.shtm
+
+https://www.stanislauslibrary.org/pdf/patterson/june24.pdf
+
 https://www.mlb.com/giants/community/fund/junior-giants/scholars
 
 https://data.huffingtonpost.com/
