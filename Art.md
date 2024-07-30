@@ -269,6 +269,9 @@ Thought I was a donut, you tried to glaze me
 ## Regions
 * https://shop.rapbay.com/
 
+## Poe
+* https://www.deezer.com/us/artist/390990
+
 ## Albums
 <pre>
 The Kingdom Come
