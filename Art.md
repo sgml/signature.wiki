@@ -29,6 +29,7 @@
 ## Vinyl
 * https://94hiphop.com/?s=makaveli 
 * https://web.archive.org/web/*/https://www.hiphopsite.com/
+* https://www.shopduckdown.com/store/
 
 ## Mathematics
 * [The Mysteries of Pi and e](https://www.khouse.org/articles/2003/482/)
