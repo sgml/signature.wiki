@@ -5,6 +5,7 @@ https://gist.github.com/jedmao/5053440
 ### CircleCI
 
 * https://circleci.com/docs/api/v2/index.html#operation/GetDecisionLog
+
 * 
 https://discuss.circleci.com/t/rotating-all-of-the-organizations-deploy-keys/45949
 
