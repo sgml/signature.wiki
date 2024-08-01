@@ -2,6 +2,12 @@
 
 https://gist.github.com/jedmao/5053440
 
+### CircleCI
+
+* https://circleci.com/docs/api/v2/index.html#operation/GetDecisionLog
+*
+
+
 ## Events
 
 https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows
