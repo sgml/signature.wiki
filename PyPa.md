@@ -1,5 +1,9 @@
 ## Idioms
 
+### Passing
+
+Use `pass` in an `if/else` block as a placeholder when you need to distinguish between a function and a procedure
+
 ### Linting
 
 Use a minimum set of things to exclude from pylint, for example: `#pylint: disable=no-member, invalid-name, line-too-long`
