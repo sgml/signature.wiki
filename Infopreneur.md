@@ -34,3 +34,10 @@ https://en.wiktionary.org/wiki/infopreneur#English
 
 https://aboutus.com/Jjg.net
 
+## Design
+
+https://blog.hubspot.com/website/modal-web-design
+
+https://heymichellemac.com/modals-on-mobile-devices
+
+https://alistapart.com/article/accessibility-the-missing-ingredient/
