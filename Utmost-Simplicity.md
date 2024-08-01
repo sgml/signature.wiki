@@ -429,6 +429,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Tech Blog
 1. https://weston.ruter.net/
 1. http://intertwingly.net/blog/
+1. https://stackoverflow.com/questions/721090/what-is-the-difference-between-a-function-and-a-procedure
 1. https://developpaper.com/source-code-analysis-of-webview-javascript-bridge/
 1. https://humanwhocodes.com/blog/
 1. Tony Marston
