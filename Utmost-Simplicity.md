@@ -1896,6 +1896,8 @@ https://www.sportico.com/law/analysis/2022/nfl-team-succession-1234687557/
 ## Simplest Source Code Contributor's Guide
 https://github.com/apache/maven/blob/master/CONTRIBUTING.md
 
+https://pypi.org/project/rinohtype/
+
 ## Simplest Syntax
 https://logicmag.io/care/built-to-last/
 
