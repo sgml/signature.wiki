@@ -361,6 +361,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * SAS
 * Golden1 Credit Union
 * The Scratch Foundation
+* site:org github "first issues" ext:pdf +apache -arxiv -oadoi  -acm
 
 ## Part-Time
 * https://www.roberthalf.com/us/en/jobs/all/it?&remote=Yes&emptype=Temp
