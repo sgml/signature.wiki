@@ -1310,8 +1310,8 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. run up the stairs 
 2. touch the ceiling
 3. jumping jacks
-4. Chair lifts
-5. kicks
+4. Pound the table
+5. Stomp your feet
 6. kip up
 7. squat jumps
 
