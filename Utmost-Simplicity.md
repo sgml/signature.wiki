@@ -2596,8 +2596,9 @@ Simplest Knotting
 # Simplest Architecture Diagram
 * https://www.w3.org/TR/websub/#high-level-protocol-flow
 
-# Simplest Dataset Import/Export:
+# Simplest Long Tail Niche Dataset Import/Export:
 * https://data.world/datasets/hbcu
+* https://en.wikipedia.org/wiki/Category:South_Carolina_State_University_alumni
 
 # Simplest Data Outsourcing:
 * https://www.datarep.com
