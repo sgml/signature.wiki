@@ -355,6 +355,7 @@ Jay Electronica - Act II: The Patents of Nobility
 1996. Too Short - Gettin' It
 1996. Shaquille O'neal - You Can't Stop the Reign
 1997. Bone Thugz - The Art of War
+1997. O.C. - Jewelz
 1997. Gridlock'd Soundtrack
 1997. Soul Food Soundtrack
 1997. Gang Related Soundtrack
@@ -362,6 +363,7 @@ Jay Electronica - Act II: The Patents of Nobility
 1998. Pete Rock - Soul Survivor
 1998. Lauryn Hill - Miseducation
 1999. Prince Paul - A Prince Among Thieves
+1999. Gang Starr - Full Clip
 2000. Dead Prez - Let's Get Free
 2000. Big L - The Big Picture
 2001. Masta Ace - Disposable Arts
