@@ -1310,7 +1310,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. run up the stairs 
 2. touch the ceiling
 3. jumping jacks
-4. [walking lunge](https://exrx.net/Stretches/Miscellaneous/WalkingLunge)
+4. Chair lifts
 5. kicks
 6. kip up
 7. squat jumps
