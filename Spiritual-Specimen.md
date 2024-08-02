@@ -286,11 +286,17 @@
 
 >test what is in your breasts and purify what is in your hearts
 
+>And remember the name of your Lord and devote yourself to Him with [complete] devotion.
+
 >beautiful in appearance, and skilled in all wisdom, and possessing knowledge, and acquainted with prudence
 
 >not with outward observation
 
 >Stop judging by outward appearances
+
+>what comes to you of evil, [O man], is from yourself. 
+
+>order that there not be upon the believers any discomfort
 
 >who conceals his violence by outward appearances
 
