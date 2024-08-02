@@ -874,6 +874,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Do not pick out worthless things for donation, which you yourselves would only accept with closed eyes.
 
+>pick up your mat
+
+>Those who want to come with me must say no to the things they want, pick up
+
 >You will never achieve righteousness until you donate some of what you cherish.
 
 >And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.
