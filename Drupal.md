@@ -1083,9 +1083,11 @@ Script
 * https://dcpcsb.org
 * https://redhat.com
 * https://wwe.com/
+* https://www.soundonsound.com
 * http://2pac.ru
 * https://www.tomkentradio.com/
 * https://builtin.com/
+* https://www.aspca.org/
 * https://kidney.org
 * https://www.emmys.com/
 * https://www.goal.com/
