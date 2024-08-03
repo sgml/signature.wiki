@@ -549,4 +549,5 @@ Jay Electronica - Act II: The Patents of Nobility
 2023. Paul Wall & Terminology - Start, Finish, Repeat
 2023. Gucci Mane - Breath of Fresh Air
 2024. Locksmith - No Atheists in Foxholes
+2024. Killer Mike - Songs for Sinners & Saints
 </pre>
