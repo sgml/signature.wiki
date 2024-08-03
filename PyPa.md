@@ -36,6 +36,8 @@ Use the [truths](https://pypi.org/project/truths/) module to encapsulate boolean
 
 ### Data
 
+Use [adapters](https://pypi.org/project/pyDataBridge/) to maintain API conpatibility layers
+
 Use [featuretools](https://pypi.org/project/featuretools/) to generate mock data
 
 ```
