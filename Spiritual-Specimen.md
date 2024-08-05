@@ -1281,6 +1281,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Your blood be on your own heads! I am innocent of it. From now on I will go to the Gentiles.
 
+>But whoever earns an offense or a sin and then blames it on an innocent [person] has taken upon himself a slander and manifest sin.
+
 >My Lord, cause me to enter a sound entrance and to exit a sound exit and grant me from Yourself a supporting authority.
 
 >Never would I prostrate to a human whom You created out of clay from an altered black mud.
