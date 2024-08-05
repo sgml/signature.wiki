@@ -1296,3 +1296,21 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Aaron had stripped them by occasion of the shame of the filth, and had set them naked among their enemies
 
 >preached to those souls who were held in Sheol
+
+>no injustice to the worlds
+
+>O you who have believed, do not consume one another's wealth unjustly but only [in lawful] business by mutual consent. And do not kill yourselves [or one another]. 
+
+>whoever does that in aggression and injustice - then We will drive him into a Fire.
+
+>And those whose scales are light - they are the ones who will lose themselves for what injustice they were doing
+
+>But he who does of righteous deeds while he is a believer - he will neither fear injustice nor deprivation.
+
+>an injustice and a lie
+
+>selves were convinced thereof, out of injustice and haughtiness. So see how was the end of the corrupters.
+
+>Whichever of the two terms I complete - there is no injustice to me
+
+>This Day every soul will be recompensed for what it earned. No injustice today!
