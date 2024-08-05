@@ -1310,7 +1310,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Solo Workout
 1. run up the stairs
-2. touch the ceiling
+2. cat naps
 3. jumping jacks
 4. pound the pavement
 5. Stomp your feet
