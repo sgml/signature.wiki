@@ -469,6 +469,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2014. Pharoahe Monch – PTSD
 2014. Beyond the Lights Soundtrack
 2014. Ghostface Killah - 36 Seasons
+2014. E-40 - Sharp On All 4 Corners
 2015. Hopsin - Pound Syndrome
 2015. Hamilton (album)
 2015. Ludacris - Ludaversal
