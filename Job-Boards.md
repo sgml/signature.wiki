@@ -268,6 +268,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.indeed.com/jobs?q=skos
 * https://www.indeed.com/jobs?q=title%3Agis+title%3Adata&l=ca
 * https://www.indeed.com/jobs?q=hubspot+title%253Aadministrator++-salesforce+-servicenow&l=remote
+* https://www.techjobscalifornia.com/?page=1&sort=DateAdded&keywords=xslt
 * https://www.codementor.io/android-ndk-experts
 * https://www.upwork.com/freelance-jobs/android-ndk/
 * https://www.linkedin.com/mwlite/search/jobs?keyword=Newsroom+AND+data+AND+visualization&geoId=&locationName=Remote
