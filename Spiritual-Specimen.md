@@ -1104,6 +1104,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Who else will frustrate the tokens of those that have divining spirits, and prophecies from the heart of man? turning the wise back, and making their counsel foolishness
 
+>their killing of the prophets without right and their saying, "Our hearts are wrapped".
+
 >If the spirit of him that hath power, ascend upon thee, leave not thy place: because care will make the greatest sins to cease.
 
 >Do something to show you have really given up your sins.
