@@ -1312,8 +1312,8 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. run up the stairs
 2. cat naps
 3. jumping jacks
-4. pound the pavement
-5. Stomp your feet
+4. juggling
+5. Stomp your feet / pound the steering wheel
 6. kip up
 7. squat jumps
 
