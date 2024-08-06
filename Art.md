@@ -552,3 +552,31 @@ Jay Electronica - Act II: The Patents of Nobility
 2024. Locksmith - No Atheists in Foxholes
 2024. Killer Mike - Songs for Sinners & Saints
 </pre>
+
+<pre>
+{
+    "2020s": [
+        {
+            "north": [
+                "tierra whack",
+                "joey badass",
+                "chris rivers",
+                "symba",
+                "big sean",
+                "dej loaf",
+                "dreezy"
+            ]
+        },
+        {
+            "south": [
+                "domani",
+                "kari faux",
+                "big k.r.i.t.",
+                "lyric michelle",
+                "Cyhi the Prynce",
+                "key glock"
+            ]
+        }
+    ]
+}
+</pre>
