@@ -26,6 +26,8 @@
 
 >grain shall make the young men flourish, and new wine the virgins.
 
+>be the ones who abstain
+
 >let his flesh become fresh with youth; let him return to the days of his youthful vigor
 
 >giving wisdom to little ones
@@ -262,7 +264,7 @@
 
 >his belly the work of ivory on the blowing of sapphire
 
->Your navel is a wine glass filled to overflowing. Your body is full and slender like a bundle of wheat bound together by lilies.
+>Your body is full and slender like a bundle of wheat bound together by lilies.
 
 >Verily, We created man in the best stature then We reduced him to the lowest of the low. Save those who believe and do good works, and theirs is a reward unfailing.
 
