@@ -482,6 +482,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2016. Masta Ace - The Falling Season
 2016. Skepta ‎- Konnichiwa
 2017. Hopsin - No Shame
+2017. Cyhi - No Dope on Sundays
 2017. Project Pat - M.O.B.
 2017. Brother Ali - All the Beauty in This Whole Life
 2017. Joey Bada$$ - All Amerikkkan Bada$$
