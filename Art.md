@@ -413,6 +413,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2007. Afro Samurai: The Album
 2007. Never Forget: A Journey of Revelations
 2007. X-Clan - Return from Mecca
+2007. DJ Drama - Gangsta Grillz the Album
 2008. T.I. - Paper Trail
 2008. E-40 - The Ball Street Journal
 2008. EPMD - We Mean Business
