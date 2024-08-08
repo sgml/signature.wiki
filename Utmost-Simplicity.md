@@ -1313,7 +1313,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 2. cat naps
 3. jumping jacks
 4. juggling
-5. Stomp your feet / pound the steering wheel
+5. bridge pushups
 6. kip up
 7. squat jumps
 
