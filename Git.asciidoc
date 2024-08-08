@@ -7,6 +7,10 @@ https://gist.github.com/jedmao/5053440
 
 * https://discuss.circleci.com/t/rotating-all-of-the-organizations-deploy-keys/45949
 
+### Shortcut
+
+* https://help.shortcut.com/hc/en-us/articles/360043138032-Set-Up-GitHub-Enterprise-Integration
+
 ## Events
 
 https://docs.github.com/en/actions/using-workflows/events-that-trigger-workflows
