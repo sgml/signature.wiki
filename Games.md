@@ -1021,6 +1021,8 @@ Virtual Console
 * Rhapsody: A Musical Adventure
 
 ### KIDS
+* Brain Age: Train Your Brain
+* Big Brain Academy 
 * Mario Party DS
 * Personal Trainer: Math
 * Math Blaster in the Prime Adventure
