@@ -159,6 +159,9 @@ Add comments first to avoid scope creep
 
 Add a README and link to it in the comments for mission critical details
 Money 
+
+Use Markdown within comments to add complex mixed content, like tables
+
 ### Use absolute imports instead of relative imports
 Instead of:
 <pre>
@@ -1041,6 +1044,7 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://www.tutorialspoint.com/python/python_online_test.htm
 * https://www.w3schools.com/python/pandas/pandas_quiz.asp
 * https://www.w3schools.com/python/python_quiz.asp
+* https://pbpython.com/markdown-email.html
 
 ## Multiprocessing
 * https://data-flair.training/blogs/python-multiprocessing/
