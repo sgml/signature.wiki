@@ -12,6 +12,8 @@
 
 * https://static.www.nfl.com/image/upload/league/xtgdzineti21ywo7lrza.pdf
 
+* https://ir.law.fsu.edu/cgi/viewcontent.cgi?article=1031&context=lr&httpsredir=1&referer=
+
 * https://www.irs.gov/instructions/i1023
 
 * https://en.wikipedia.org/wiki/All_Things_Ransome
