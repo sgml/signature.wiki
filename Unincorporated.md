@@ -10,6 +10,8 @@
 
 * https://www.irs.gov/instructions/i1023
 
+* https://en.wikipedia.org/wiki/All_Things_Ransome
+
 * https://oag.ca.gov/system/files/attachments/press_releases/04-018.pdf
 
 * https://en.wikipedia.org/wiki/Re_Bucks_Constabulary_Widows_and_Orphans_Fund_Friendly_Society_(No_2)
