@@ -8,6 +8,8 @@
 
 ## References
 
+* https://www.onlabor.org/wp-content/uploads/2017/04/co_.pdf
+
 * https://www.irs.gov/instructions/i1023
 
 * https://en.wikipedia.org/wiki/All_Things_Ransome
@@ -23,3 +25,7 @@
 * https://apecondorcetsydney.wordpress.com/wp-content/uploads/2015/03/unincorporated-non-profit-associations.pdf
 
 * https://www.arnoldporter.com/-/media/files/perspectives/publications/2010/06/supreme-court-rules-that-nfl-and-its-teams-canno__/files/newsletter-item/fileattachment/advisorysupreme_court_rules_that_nfl_and_its_tea__.pdf
+
+* https://footballplayershealth.harvard.edu/wp-content/uploads/2016/11/12_Pt3_NFL_NFLPA_Clubs.pdf
+
+* https://www.thejoltnews.com/stories/football-and-non-profits,4983
