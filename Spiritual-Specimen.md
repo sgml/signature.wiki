@@ -392,6 +392,8 @@
 
 >Your rich commerce led you to violence, and you sinned
 
+>save the needy from the sword of their mouth, and the poor from the hand of the violent
+
 >Indeed, those who unjustly consume orphans' wealth in fact consume nothing but fire into their bellies. And they will be burned in a blazing Hell!
 
 >Every time they want to get out of Hellfire from anguish, they will be returned to it
