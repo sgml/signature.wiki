@@ -269,6 +269,7 @@ Thought I was a donut, you tried to glaze me
 
 ## Regions
 * https://shop.rapbay.com/
+* https://www.amazon.com/music/player/albums/B000QZQYVI
 
 ## Poe
 * https://www.deezer.com/us/artist/390990
@@ -388,6 +389,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2003. Killah Priest - Black August
 2003. Freddie Foxxx - Konexion
 2003. Killer Mike - Monster
+2003. CunninLynguists - Southernunderground
 2004. Masta Ace - A Long Hot Summer
 2004. Kanye West - The College Dropout
 2004. Erick Sermon - Chilltown N.Y.
@@ -406,6 +408,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2006. Wordsworth - Mirror Music
 2006. Method Man - 4:21: The Day After
 2006. Project Pat - Crook by da Book: The Fed Story
+2006. CunninLynguists - A Piece of Strange
 2006. Idlewild Soundtrack
 2006. Waist Deep Soundtrack
 2007. Chamillionaire - Ultimate Victory
@@ -444,6 +447,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2011. Immortal Technique - The Martyr
 2011. Saigon – The Greatest Story Never Told
 2011. Outlawz - Perfect Timing
+2011. CunninLynguists - Oneirology
 2011. Soundtrack to the Struggle
 2012. Big K.R.I.T - Live from the Underground
 2012. The Coup - Sorry to Bother You
