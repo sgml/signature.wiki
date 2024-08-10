@@ -10,6 +10,9 @@
 1. https://www.amazon.com/s?k=all-in-one+lenovo+terabyte+32
 1. https://www.microcenter.com/search/search_results.aspx?N=0&NTX=mode+MatchPartial&NTT=radeon&NTK=all&sortby=pricehigh
 
+## Monitor
+1. https://www.pcswaps.com/search?search=monitor
+
 ## WebCam
 ### Turn off hardware acceleration
 1. https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066515
@@ -112,6 +115,7 @@ https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-A
 1. https://www.consumerreports.org/smartphones/how-to-unlock-phone-verizon-att-tmobile-sprint/
 1. https://www.samsung.com/ca/support/mobile-devices/galaxy-smartphone-how-to-enter-an-unlock-code/
 1. https://forums.att.com/conversations/other-phones-devices/how-to-unlock-your-att-phone/5defc295bad5f2f606ddc2ce
+
 ### SAR Rate
 1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180217/
 1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7187827/
@@ -164,7 +168,7 @@ Bluetooth
 SMTP Server
 1. https://askleo.com/someones-sending-email-address-stop/
 
-RFID
+## RFID
 
 1. https://www.pretzellogix.net/2015/08/15/the-best-bluetooth-rfid-finder-for-iphone-android-smartphone/
 1. http://eie.uonbi.ac.ke/sites/default/files/cae/engineering/eie/INTELLIGENT%20KEY%20FINDER.pdf
@@ -172,7 +176,7 @@ RFID
 1. http://www.ahg.com/business-mobile-apps-blog/mobile-asset-tracking-technologies.html
 1. https://telecoms.com/category/5g/
 
-RJ45
+## RJ45
 
 1. https://en.wikipedia.org/wiki/HomePlug
 1. https://lifehacker.com/how-to-wire-your-house-with-cat5-or-cat6-ethernet-cable-480020760
@@ -181,7 +185,8 @@ RJ45
 1. http://www.siemon.com/us/white_papers/97-10-02-presentation.asp
 1. https://en.wikipedia.org/wiki/Structured_cabling#Standards
 
-IP Camera
+## IP Camera
+
 1. https://www.hometips.com/diy-how-to/hardwire-home-surveillance-cameras.html
 1. https://reolink.com/how-to-run-security-camera-wires/
 1. https://www.ezwatch.com/security-cameras/wiring-power-security-cameras
