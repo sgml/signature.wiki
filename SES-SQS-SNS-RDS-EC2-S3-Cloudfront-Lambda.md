@@ -71,6 +71,7 @@
 * https://learn.microsoft.com/en-us/azure/azure-functions/functions-bindings-timer
 * https://cloud.google.com/scheduler/docs/creating
 * https://docs.aws.amazon.com/pdfs/scheduler/latest/APIReference/eventbridge-scheduler-api.pdf.pdf
+* https://github.com/webdav-serverless/webdav-serverless
 
 <pre>
 +-------------------+        +-------------------+        +-------------------+
