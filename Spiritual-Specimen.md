@@ -1322,3 +1322,5 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Whichever of the two terms I complete - there is no injustice to me
 
 >This Day every soul will be recompensed for what it earned. No injustice today!
+
+>Property that comes by evil will decrease
