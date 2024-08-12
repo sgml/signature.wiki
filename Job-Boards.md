@@ -304,6 +304,8 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.freelancer.com/freelancers/skills/circleci
 * https://www.freelancer.com/freelancers/skills/delphi
 * https://www.fiverr.com/search/gigs?query=filemaker
+* https://www.fiverr.com/search/gigs?query=foxpro
+* https://www.upwork.com/freelance-jobs/crystal-reports/
 * https://www.upwork.com/freelance-jobs/brightscript/
 * https://www.upwork.com/freelance-jobs/civicrm/
 * https://www.upwork.com/freelance-jobs/accessibility/
