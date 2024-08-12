@@ -33,6 +33,11 @@
 http://experimentalgameplay.com/blog/2009/10/best-of-the-net-numbers-2/
 http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
+## Religious
+* El Shaddai
+* Darksiders Genesis
+* That Dragon, Cancer
+
 ## Gamification
 * https://techfinancials.co.za/2021/10/26/can-gaming-transform-the-way-we-learn/
 * https://games.jmir.org/2020/1/e16254/
@@ -1298,6 +1303,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Alan Wake
 
 ## PS4/Xbox1
+* Nier Replicant ver.1.22474487139
 * Metro Exodus
 * Armored Core VI
 * Sayonara Wild Hearts
