@@ -116,6 +116,8 @@
 
 >Come near to God, and he will come near to you. Wash your hands, you sinners! Purify your hearts, you hypocrites!
 
+>seek the means [of nearness] to Him and strive in His cause that you may succeed.
+
 >Indeed, this was the clear trial. And We ransomed him with a great sacrifice
 
 >O you who have believed, persevere and endure and remain stationed
@@ -973,6 +975,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >I have made a covenant with my eyes not to let them lust
 
 >So I gave them up unto their own hearts' lust: and they walked in their own counsels.
+
+>So for their breaking of the covenant We cursed them and made their hearts hard.
 
 >Tempted God in their heart by asking meat for their lust.
 
