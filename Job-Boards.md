@@ -222,6 +222,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 ## Demand
 * https://blavity.applytojob.com/apply/mRzzRpqUBz/Senior-Fullstack-Software-Engineer?source=INDE
 * https://www.indeed.com/jobs?q=html%20css%20culture%20%22pacific%20time%20zone%22&l=remote
+* https://news.ycombinator.com/submitted?id=whoishiring
 
 ## Niches
 * https://getrecharge.com/careers/
