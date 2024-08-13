@@ -242,6 +242,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=cockroachdb
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=database AND administrator AND california
 * https://www.linkedin.com/jobs/search/?f_WT=3&keywords=postgres AND sacramento
+* https://www.linkedin.com/jobs/search/?keywords=coldfusion AND oregon
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=oauth AND american
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=sql AND pst AND manager
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=graphql AND grpc AND kafka
