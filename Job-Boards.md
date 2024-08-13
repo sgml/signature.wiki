@@ -269,6 +269,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=technical AND project AND manager AND xsl AND google
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=mlops AND etl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=html AND CSS NOT email AND california AND specialist
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=servicenow AND perl
 * https://www.linkedin.com/jobs/search/?keywords=itil AND itsm NOT servicenow NOT atlassian NOT jira NOT consultant NOT consultancy NOT contract NOT operations NOT staff NOT senior NOT manager NOT services NOT applications NOT leader NOT director NOT specialist NOT lead NOT technical NOT support NOT technology NOT administrator NOT analyst NOT strategy NOT head NOT ops NOT healthcare NOT officer NOT desktop NOT migration NOT supervisor NOT windows NOT cloud NOT aws
 * https://www.linkedin.com/jobs/search/?f_JT=P&f_TPR=r2592000&f_WT=2&geoId=103644278&keywords=educator
 * https://www.linkedin.com/jobs/search/?keywords=kafka AND oracle&location=California
