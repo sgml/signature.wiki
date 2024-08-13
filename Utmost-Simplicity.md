@@ -1853,6 +1853,7 @@ h1,h2,h3,h4,h5,h6 {
 * https://www.startpage.com/en/advanced-search.html
 
 ## Simplest Help Pages
+* https://www.linkedin.com/help/lms/answer/a524335
 * https://firefox-source-docs.mozilla.org/devtools-user/network_monitor/request_list/#filtering-by-properties
 * https://en.wikipedia.org/wiki/Wikipedia:Advanced_source_searching
 * https://www.reddit.com/wiki/search
