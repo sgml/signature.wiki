@@ -984,6 +984,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Data-Driven Coding
 1. Bash + Awk + VimScript
 
+## Simplest Form Javascript
+1. input[disabled] by default, checkbox to enable, input onchange, submit onclick, event handlers, URL CRUD (https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState)
+
 ## Simplest Form CSS
 1. https://www.ebay.com/sch/ebayadvsearch
 
