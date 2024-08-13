@@ -223,7 +223,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://blavity.applytojob.com/apply/mRzzRpqUBz/Senior-Fullstack-Software-Engineer?source=INDE
 * https://www.indeed.com/jobs?q=html%20css%20culture%20%22pacific%20time%20zone%22&l=remote
 * https://news.ycombinator.com/submitted?id=whoishiring
-* "Python, Flask" site:greenhouse.io -kubernetes -snowflake -databricks -waitlist -analyst -redis -gcp -greylock -Andreessen -venture -ventures
+* python hadoop site:greenhouse.io -docker -defi -ethereum -react -labs -kubernetes -mysql -oracle -llm -machine -learning -ml -ai -venture -ventures -greylock -horowitz -y-combinator -react.js -scientist -crm -angular -react.js -physics -intern -scipy -executive -mysql -snowflake -langchain -machine -oracle -ruby -airflow -elasticsearch -mongodb
 
 ## Niches
 * https://getrecharge.com/careers/
