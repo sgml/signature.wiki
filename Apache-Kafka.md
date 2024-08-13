@@ -73,6 +73,14 @@
 
 [Confluent Client Reference](https://docs.confluent.io/platform/current/control-center/installation/clients.html)
 
+[Data Contracts](https://docs.confluent.io/cloud/current/sr/fundamentals/data-contracts.html)
+
+[Schema Management](https://docs.confluent.io/cloud/current/sr/schemas-manage.html#sr-prv)
+
+[Data Contracts](https://docs.confluent.io/cloud/current/sr/fundamentals/data-contracts.html)
+
+[Stream Governance](https://registry.terraform.io/providers/confluentinc/confluent/1.16.0/docs/data-sources/confluent_stream_governance_cluster)
+
 [Consumer Configs](https://docs.confluent.io/platform/current/installation/configuration/consumer-configs.html)
 
 [Confluent Security Advisories](https://support.confluent.io/hc/en-us/sections/360008413952-Security-Advisories-and-Security-Release-Notes)
