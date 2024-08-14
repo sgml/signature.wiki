@@ -766,6 +766,8 @@ description:
 1. https://corpslakes.erdc.dren.mil/employees/ekip/pdfs/EKiP-Native%20Peoples.pdf
 
 ## Simplest News Niche
+1. https://factcheck.afp.com/
+1. https://celebritytv.mobi/search?search=cancer
 1. https://www.rapreviews.com/category/year-in-review/
 1. https://economictimes.indiatimes.com/topic/tupac-shakur
 1. https://www.postnewsgroup.com/rooted-in-tradition-the-intricate-history-of-black-hair-braiding/
