@@ -1400,6 +1400,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >who said, "root lil pig or die"
 >What is a derogatory statement referring to someone who makes inaccurate assumptions without second-guessing or thinking through those assumptions
 >First shell command to be ported from linux to windows
+>besides military, what other industries have complexes?
 
 https://discover.dtic.mil/results/?q=chatgpt
 
