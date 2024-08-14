@@ -1880,6 +1880,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Front Mission
 * Syndicate
 * Ogre Battle March of the Black Queen
+* The Simpsons: Bart's Nightmare
 * Populus
 * Shadowrun
 * Last Action Hero
