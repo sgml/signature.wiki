@@ -1025,6 +1025,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Gov
 1. https://marthahelenejones.angelfire.com/
 
+## Part-Time
+1. https://www.linkedin.com/jobs/search/?f_WT=2&keywords=part AND time AND JIRA
+
 ## Simplest Goals
 1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3918744/
 1. https://blogs.loc.gov/thesignal/2023/11/why-experiment-machine-learning-at-the-library-of-congress/
