@@ -461,6 +461,14 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * Bookkeeper
 * Canvassing Animal Care Specialist I
 * Paramedic
+* financial planner
+* private investigator
+* nutritionist 
+* speech pathologist 
+* physical therapist
+* acupuncturist
+* deejay
+* multimedia engineer
 
 ## Choomps
 * dog grooming
