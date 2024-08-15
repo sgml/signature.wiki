@@ -885,6 +885,8 @@ print(iseven(7))
 
 ## metaclasses
 
+Use tuples to return multiple values and implement multiple dispatch based on the method signature of a class method
+
 Creating a metaclass can allow you to add behavior to a class, for example, adding dot notation to a dictionary:
 
 <pre>
