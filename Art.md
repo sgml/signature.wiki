@@ -2,6 +2,8 @@
 
 >In the original language of the Bible, boastful testimony declares: "How right they are to adore you! I am dark and comely. O ye daughters of Jerusalem." That simple "and" was changed to a "but."
 
+>Prince: Albums Still Matter, Like Books and Black Lives
+
 ## Reality R&B
 * Bobby Womack: Facts of Life
 * Bobby Womack: Understanding
