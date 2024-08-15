@@ -1717,6 +1717,9 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 * https://www.openssl.org/blog/blog/2024/06/25/issue-cleanup/
 
 ## Simplest Project Management
+* Only use email for external communication
+* Only use email for external communication
+* Only use email for external communication
 * https://www.unblocked.fm/episodes/christian-helvin-tithely-from-engineering-line-manager-to-director/
 * Understand the system
 * Plan refactors that simplify the system
