@@ -260,6 +260,7 @@
 * https://github.com/serverless/serverless/issues/5855
 
 ## Boto
+* https://boto3.amazonaws.com/v1/documentation/api/latest/guide/configuration.html
 * https://buildmedia.readthedocs.org/media/pdf/boto/latest/boto.pdf
 * https://boto3.amazonaws.com/v1/documentation/api/latest/reference/core/resources.html
 * https://boto3.amazonaws.com/v1/documentation/api/latest/guide/clients.html
