@@ -41,6 +41,8 @@ employee discounts
 
 
 https://www.irs.gov/charities-non-profits/exempt-organizations-revenue-rulings
+
+https://www.irs.gov/charities-non-profits/exempt-organizations-revenue-rulings
 https://www.irs.gov/pub/irs-tege/eotopice88.pdf
 https://www.irs.gov/pub/irs-tege/p4838.pdf
 http://archive.icann.org/en/tlds/org/applications/dotorgfoundation/docs/ntee.html
