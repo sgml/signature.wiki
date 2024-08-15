@@ -1082,6 +1082,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >life is but like rain which We have sent down from the sky that the plants of the earth absorb &mdash; [those] from which men and livestock eat &mdash; until, when the earth has taken on its adornment and is beautified and its people suppose that they have capability over it, there comes to it Our command by night or by day, and We make it as a harvest, as if it had not flourished yesterday.
 
+>As rain in a desert And dew on a thirsty land
+
 >The example of what they spend in this worldly life is like that of a wind containing frost which strikes the harvest of a people who have wronged themselves
 
 >do not offend
