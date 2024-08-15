@@ -31,11 +31,22 @@ Error guessing is a testing technique that leverages the tester’s experience, 
 * Learn and Adapt: As testers find defects, they learn more about the system’s behavior and can refine their error guessing strategy.
 
 # Daemon
+* https://docs.docker.com/reference/cli/dockerd/
 * https://docs.docker.com/engine/reference/commandline/dockerd/
 * https://docs.docker.com/config/daemon/remote-access/
 * 
 https://cheatsheetseries.owasp.org/cheatsheets/Docker_Security_Cheat_Sheet.html
 * https://dl.dod.cyber.mil/wp-content/uploads/devsecops/pdf/Final_DevSecOps_Enterprise_Container_Hardening_Guide_1.2.pdf
+
+# Engine
+* https://docs.docker.com/engine/network/
+* https://www.docker.com/blog/how-docker-desktop-networking-works-under-the-hood/
+* https://docs.docker.com/security/faqs/networking-and-vms/
+
+# Mutual TLS
+* https://github.com/Hakky54/mutual-tls-ssl
+* https://github.com/disyam/postgres-mtls
+* https://github.com/containerd/containerd/discussions/5790
 
 # Client
 * https://docs.docker.com/engine/reference/commandline/cli/
