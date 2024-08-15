@@ -40,6 +40,8 @@ employee discounts
 >Consultation, training, and other forms of management assistance services to nonprofit groups within the Education major group area.
 
 
+https://secure.ssa.gov/poms.nsf/lnx/0301901540
+
 https://www.irs.gov/charities-non-profits/exempt-organizations-revenue-rulings
 
 https://www.irs.gov/charities-non-profits/exempt-organizations-revenue-rulings
