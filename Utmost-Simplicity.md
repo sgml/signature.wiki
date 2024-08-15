@@ -141,6 +141,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Controllers
 
+1. cookies
+1. CSS Print Stylesheets
 1. window.prompt
 1. iframed form
 1. RegExp
