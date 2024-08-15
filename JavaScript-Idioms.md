@@ -300,6 +300,12 @@ Use try/catch/finally logic for code consistency, clarity and simplicity.
 
 Use screenreader only classes to hide unconditional HTML for debugging purposes
 
+## Simple Forms
+
+Use a subset of form controls (select, radio, checkbox), no default values, and no hardcoded options
+
+Use an accordion to hide search boxes and other input fields by default to allow the JavaScript code to load before interaction is allowed
+
 ## Simple Traceability 
 
 Use DOM event handlers instead of components for form controls (no button components please)
