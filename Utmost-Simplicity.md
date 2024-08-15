@@ -1384,7 +1384,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 4. what famous african american musicians who are not singers or instrument players were born between 1955 and 1960?
 5. CodeGen: write a parser for rfc 822 in awk
 6. what is an example of using algebra instead of calculus to calculate rates of change in SQL
-7.
+7. How can you create a python method which takes the database connection string returned from aws secrets manager cli, parses it, and returns a string which can be passed to the psql client?
 
 ## Simplest Anti-AI/ML:
 >who were the last 50 players to play fullback in the NFL since 2010?
@@ -1405,6 +1405,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >What is a derogatory statement referring to someone who makes inaccurate assumptions without second-guessing or thinking through those assumptions
 >First shell command to be ported from linux to windows
 >besides military, what other industries have complexes?
+>how can you create a tic tac toe game purely using HTML and CSS without JavaScript?
 
 https://discover.dtic.mil/results/?q=chatgpt
 
