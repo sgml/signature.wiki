@@ -1244,6 +1244,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >not one of you would have been pure
 
+>Because we have prepared our heart to pray to LORD JEHOVAH, God of our fathers, and the holy place is no purer than we are!
+
 # Summary:
 >the life of this world is but amusement and diversion and  adornment and boasting to one another and competition in increase of wealth and children
 
