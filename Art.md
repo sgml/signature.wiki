@@ -498,6 +498,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2017. Cyhi the Prynce - No Dope on Sundays
 2017. Lecrae - All Things Work Together
 2017. Big Boi - Boomiverse
+2017. J.I.D - The Never Story
 2018. Tobe Nwigwe - The Originals
 2018. J. Cole - KOD
 2018. Royce the 5'9 - Book of Ryan
