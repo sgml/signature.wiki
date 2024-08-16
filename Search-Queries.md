@@ -59,6 +59,8 @@ pyyaml dumps ext:pdf
 
 MadeinTYO -instagram -spotify -iheart -reddit -wikipedia -twitter -soundcloud -tidal -apple -youtube -facebook -genius 
 
+tandagod site:org
+
 2pac -imdb -wikipedia -twitter -instagram -youtube -apple -tiktok -genius -soundcloud -facebook -vk -spotify -reddit -quora -nytimes
 
 chrome site:bvcs.org
