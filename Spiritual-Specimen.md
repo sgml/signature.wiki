@@ -634,6 +634,8 @@
 
 >Surely my bones have become brittle, and grey hair has spread across my head, but I have never been disappointed in my prayer to You, my Lord!
 
+>Also another phenomenon I saw in regard to the lightnings: how some of the stars arise and become lightnings and cannot part with their new form.
+
 >A crown of beauty are grey hairs, In the way of righteousness it is found.
 
 >Do not swear by your head, for you cannot make a single hair white or black.
