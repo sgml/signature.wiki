@@ -558,6 +558,8 @@ Jay Electronica - Act II: The Patents of Nobility
 2023. Logic - College Park
 2023. Paul Wall & Terminology - Start, Finish, Repeat
 2023. Gucci Mane - Breath of Fresh Air
+2023. Conway the Machine - Won't He Do It
+2023. Conway the Machine x 38 Spesh - Speshal Machinery
 2024. Locksmith - No Atheists in Foxholes
 2024. Killer Mike - Songs for Sinners & Saints
 2024. 38 Spesh - Mother & Gun
