@@ -94,6 +94,8 @@
 
 >And when adversity touches man, he calls upon Us; then when We bestow on him a favor from Us, he says, "I have only been given it because of [my] knowledge." Rather, it is a trial, but most of them do not know.
 
+>through this their knowledge they are perishing, and through this power it is consuming
+
 >We saved you from retaliation and tried you with a [severe] trial.
 
 >Every soul will taste death. And We test you with evil and with good as trial; and to Us you will be returned.
@@ -236,7 +238,7 @@
 
 >Then the earth is changed like clay under a seal
 
->And when he attained his full strength and was [mentally] mature, We bestowed upon him judgement and knowledge. And thus do We reward the doers of good.
+>And when he attained his full strength and was [mentally] mature, We bestowed upon him judgement
 
 >if my heart has followed my eyes,
 >or if impurity has stuck to my hand,
