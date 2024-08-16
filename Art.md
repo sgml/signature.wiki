@@ -542,6 +542,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2022. Little Simz - No Thank You
 2022. Black Thought and Danger Mouse - Cheat Codes
 2022. Chill Rob G - Empires Crumble
+2022. White Men Can't Jump Soundtrack
 2023. Killer Mike - Michael
 2023. Freddie Gibbs - Soul Sold Separately
 2023. Kari Faux - Cry 4 Help
@@ -559,6 +560,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2023. Gucci Mane - Breath of Fresh Air
 2024. Locksmith - No Atheists in Foxholes
 2024. Killer Mike - Songs for Sinners & Saints
+2024. 38 Spesh - Mother & GUn
 </pre>
 
 <pre>
