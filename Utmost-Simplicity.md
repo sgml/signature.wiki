@@ -1412,6 +1412,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >besides military, what other industries have complexes?
 >how can you create a tic tac toe game purely using HTML and CSS without JavaScript?
 >How can organizations eliminate the need for email and move exclusively to instant messaging and video conferencing for real-time communication?
+>besides Ext JS, is there any JavaScript library that has more than 15 years of Github commits?
 
 https://discover.dtic.mil/results/?q=chatgpt
 
