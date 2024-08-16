@@ -292,6 +292,8 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.codementor.io/graphene-experts
 * https://remoteok.io/remote-cypress+qa-jobs
 * https://www.codementor.io/etl-experts
+* https://www.fiverr.com/search/gigs?query=keycloak
+* https://www.fiverr.com/search/gigs?query=geocoding
 * https://www.fiverr.com/search/gigs?query=bugs%20xml
 * https://www.fiverr.com/search/gigs?query=trailhead
 * https://www.fiverr.com/search/gigs?query=superbadge
@@ -315,8 +317,11 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.freelancer.com/freelancers/skills/delphi
 * https://www.fiverr.com/search/gigs?query=filemaker
 * https://www.fiverr.com/search/gigs?query=foxpro
+* https://www.upwork.com/freelance-jobs/coldfusion/
+* https://www.upwork.com/freelance-jobs/delphi/
 * https://www.upwork.com/freelance-jobs/crystal-reports/
 * https://www.upwork.com/freelance-jobs/brightscript/
+* https://www.upwork.com/freelance-jobs/emberjs/
 * https://www.upwork.com/freelance-jobs/civicrm/
 * https://www.upwork.com/freelance-jobs/accessibility/
 * https://www.upwork.com/freelance-jobs/hubspot/
