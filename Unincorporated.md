@@ -35,3 +35,5 @@
 * https://footballplayershealth.harvard.edu/wp-content/uploads/2016/11/12_Pt3_NFL_NFLPA_Clubs.pdf
 
 * https://www.thejoltnews.com/stories/football-and-non-profits,4983
+
+* https://ohio4h.org/sites/ohio4h/files/imce/2023%20Revisions%204-H%20Club%20Constitution%204.2023.pdf
