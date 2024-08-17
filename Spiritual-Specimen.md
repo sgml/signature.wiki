@@ -1338,3 +1338,5 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >This Day every soul will be recompensed for what it earned. No injustice today!
 
 >Property that comes by evil will decrease
+
+>no man shall see as I have seen
