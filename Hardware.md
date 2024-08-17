@@ -106,7 +106,11 @@ https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-A
 1. https://wiki.mobileread.com/wiki/PocketBook
 1. https://www.aliexpress.com/category/2204/ebook-reader.html
 
-## 
+## Hotspot
+
+1. https://www.verizon.com/support/verizon-jetpack-mifi-8800l/
+1. https://ss7.vzw.com/is/content/VerizonWireless/Devices/Verizon/Jetpack%20MiFi%208800L/User%20Manual/verizon-jetpack-mifi-8800l-um.pdf
+
 ## Cell
 1. https://www.ebay.com/sch/i.html?_nkw=lumia+550&_sacat=0
 1. https://www.devicespecifications.com/en/model-sar/f8b83732
@@ -115,6 +119,7 @@ https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-A
 1. https://www.consumerreports.org/smartphones/how-to-unlock-phone-verizon-att-tmobile-sprint/
 1. https://www.samsung.com/ca/support/mobile-devices/galaxy-smartphone-how-to-enter-an-unlock-code/
 1. https://forums.att.com/conversations/other-phones-devices/how-to-unlock-your-att-phone/5defc295bad5f2f606ddc2ce
+
 
 ### SAR Rate
 1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180217/
