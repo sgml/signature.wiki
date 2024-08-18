@@ -119,6 +119,7 @@
 
 ## Patterns
 * Conditional GET: https://tools.ietf.org/html/rfc7232
+* Media Types: https://www.rfc-editor.org/rfc/rfc6129.html
 * Discovery: https://tools.ietf.org/html/rfc6415
 * Identity: https://openid.net/specs/openid-connect-scim-profile-1_0.html
 * Cross-Domain: https://tools.ietf.org/html/rfc7642
