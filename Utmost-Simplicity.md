@@ -1779,6 +1779,7 @@ Examples:
 
 ## Simplest Stylesheets
 * https://www.w3.org/TR/css-print/
+* https://www.balisage.net/balisage3.css
 * https://addons.mozilla.org/blog/read-epub-e-books-right-in-your-browser/
 * https://protopage.com/web/style/protopage19.61.css
 * https://github.com/internetarchive/dweb-archive/blob/master/includes/src/fonts/Iconochive.less#L595
