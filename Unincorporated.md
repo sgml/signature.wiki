@@ -1,3 +1,5 @@
+>The problem of the property rights of unincorporated a~ciations is frequently avoided by the designation of a trustee to hold the association's property in trust for the purposes of the assoeiation. This avoids the uncertainty of legal ownership that has sometimes resulted in decisions holding that deeds to unincorporated associations are void
+
 >When they have a sponsor, they come up with a topic that relates to the advertiser or use product placement strategies. 
 
 >Don't try to reinvent the wheel. Find a specific solution, to a specific problem for a specific audience.
