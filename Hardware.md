@@ -320,6 +320,12 @@ Hotspot
 1. https://www.makeuseof.com/tag/usb-tethering-fix-laptops-bad-wifi-connection/
 1. https://www.quora.com/How-do-I-use-Android-as-a-WiFi-repeater
 
+Repeater
+
+1. https://static.tp-link.com/2020/202005/20200527/RE220(US)%201.0%20Datasheet.pdf
+1. https://static.tp-link.com/res/down/doc/RE380D(US)_V1_QIG.pdf
+1. https://static.tp-link.com/res/down/doc/TL-WA850RE(EU)_V2_QIG.pdf
+
 Safety
 
 https://www.cpsc.gov/safety-education/safety-guides/home/indoor-air-pollution-introduction-health-professionals
