@@ -161,6 +161,11 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 1. https://en.wikipedia.org/wiki/Hypertext_Application_Language
 
+## Simplest HTML embed metadata
+```
+[archiveorg lost-people-magic-and-the-legacy-of-slavery-in-madagascar-david-graeber-z-library width=560 height=384 frameborder=0 webkitallowfullscreen=true mozallowfullscreen=true]
+```
+
 ## Simplest HTML Export JSON Structure
 ```
 {
