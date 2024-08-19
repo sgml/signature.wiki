@@ -237,6 +237,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.indeed.com/jobs?q=aws+python+-title%3Aconsultant+-title%3Ascientist+-title%3Aanalyst+-title%3Avice+-title%3Ascientist+-title%3Asecurity+-title%3Adirector+-title%3Aanalytics+-title%3Alead+-title%3Ahead+-title%3Amanager+-title%3Aadministrator+-title%3Aarchitect+-title%3Aengineer+-health+-healthcare+-fast+-startup+-tableau+-vmware+-cyber&l=remote
 * https://www.edjoin.org/Home/JobDescriptions?id=921&jobType=certificated
 * https://www.linkedin.com/jobs/search/?keywords=tls AND ssl
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=tls
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=xacml
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=remote AND college AND california
 * https://www.linkedin.com/jobs/search/?keywords=nltk AND python NOT spark NOT tensorflow NOT senior NOT generative NOT scientist NOT mlai
