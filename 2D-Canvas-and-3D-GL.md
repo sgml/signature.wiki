@@ -5,6 +5,10 @@
 * https://mrdoob.com/
 * https://www.highcharts.com/blog/tutorials/highcharts-high-performance-boost-module/
 
+### Unity
+* https://docs.unity3d.com/Manual/class-VideoPlayer.html
+* https://docs.unity3d.com/Manual/class-AudioSource.html
+
 ## 2D
 ### Roblox
 * https://create.roblox.com/docs/reference/engine/classes/ScreenGui
