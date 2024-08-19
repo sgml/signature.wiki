@@ -12,6 +12,8 @@
 
 * http://www.clrc.ca.gov/pub/Printed-Reports/Pub074.pdf
 
+* https://www.oag.ca.gov/system/files/media/Guide%20for%20Charities.pdf
+
 * https://www2.fundsforngos.org/latest-funds-for-ngos/applications-open-for-competitive-grants-program/
 
 * https://4h.extension.wisc.edu/files/2021/07/WI-4-H-Articles-of-Organization-8.2021-Fillable-PDF.pdf
