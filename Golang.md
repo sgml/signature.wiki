@@ -2,6 +2,7 @@
 * https://pkg.go.dev/about
 * https://go.dev/blog/godoc
 * https://go.dev/doc/modules/publishing
+* https://go.dev/doc/go1.22
 * https://go.dev/blog/
 * https://google.github.io/styleguide/go/
 * https://go.dev/doc/effective_go
