@@ -169,6 +169,8 @@
 * https://docs.aws.amazon.com/code-library/latest/ug/python_3_dynamodb_code_examples.html
 * https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
 * https://docs.aws.amazon.com/whitepapers/latest/reactive-systems-on-aws/service-introduction.html
+* https://github.com/awslabs/amazon-dynamodb-lock-client
+* https://aws.amazon.com/blogs/database/building-distributed-locks-with-the-dynamodb-lock-client/
 
 ## SES
 * https://aws.amazon.com/blogs/messaging-and-targeting/email-authenctication-dmarc-policy/
