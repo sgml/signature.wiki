@@ -260,7 +260,8 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=NLP AND machine AND learning NOT ai NOT artificial NOT genai NOT llm NOT engineer NOT large
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=pipeline AND kafka
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=legacy AND javascript
-* https://www.linkedin.com/jobs/search/?currentJobId=3938826300&f_WT=2&keywords=java%20AND%20legacy
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=java%20AND%20legacy
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=J2EE AND MAVEN AND RDBMS AND remote
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=modernization AND california
 * https://www.linkedin.com/jobs/search/?currentJobId=3941315138&geoId=92000000&keywords=ocaml%20AND%20clojure&location=Worldwide
 * https://www.linkedin.com/jobs/search/?keywords=Marketing+AND+automation+AND+hubspot&geoId=103644278&locationName=United+States
