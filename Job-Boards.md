@@ -23,6 +23,7 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 
 ## Achievements
 * https://automattic.com/application-tips/
+* https://jenny.cool/resume/
 
 ## Cover L8R
 
