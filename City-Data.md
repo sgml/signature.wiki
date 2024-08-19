@@ -18,6 +18,10 @@ https://www.stanislauslibrary.org/library_app_information.shtm
 
 https://www.stanislauslibrary.org/pdf/patterson/june24.pdf
 
+https://www.patterson.k12.ca.us/district/calendars
+
+https://www.patterson.k12.ca.us/students-families/parent-handbook
+
 https://www.mlb.com/giants/community/fund/junior-giants/scholars
 
 https://data.huffingtonpost.com/
