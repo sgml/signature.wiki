@@ -12,6 +12,12 @@
 
 * https://unincorporatedassociations.com/
 
+* https://lrb.hawaii.gov/wp-content/uploads/1996_Volunteerism.pdf
+
+* https://northcountycycleclub.org/pdf/BoardDocs2018-03-12/unincorporated-association.pdf
+
+* https://famousamosingredientsforsuccess.com/
+
 * https://www.cftc.gov/PressRoom/SpeechesTestimony/mersingerstatement092222
 
 * https://www.avvo.com/attorneys/90245-ca-james-kawahito-158376.html
