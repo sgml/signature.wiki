@@ -2374,6 +2374,8 @@ https://devtut.github.io/git/cherry-picking.html
 
 https://anyonecanlearntocode.com/blog_posts/why-vue-not-react-is-the-new-jquery
 
+https://lit.dev/docs/tools/adding-lit/
+
 https://www.quora.com/Why-did-jQuery-win
 
 # Backend Architecture
