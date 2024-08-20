@@ -942,6 +942,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >How long are you indolent and slack
 
+>who withholds his sword from bloodshed
+
 >the pleasure &mdash; taking and indolent shall be in want
 
 >Do not be indolent when zeal is required
