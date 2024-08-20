@@ -361,6 +361,8 @@
 
 >They were equipped with bows, using both the right hand and the left to sling stones and to shoot arrows from the bow
 
+>You should have struck the ground five or six times
+
 ## Hygeine
 
 >My wife says my breath stinks; even my children say I smell bad!
