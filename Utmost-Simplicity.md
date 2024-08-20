@@ -1420,6 +1420,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >How can organizations eliminate the need for email and move exclusively to instant messaging and video conferencing for real-time communication?
 >besides Ext JS, is there any JavaScript library that has more than 15 years of Github commits?
 >what is the relationship between mtu and rts/cts?
+>what is the difference between JSON Schema and XML schema?
 
 https://discover.dtic.mil/results/?q=chatgpt
 
