@@ -49,6 +49,7 @@ netsh winsock reset c:\winsocklog.txt
 ## Testing
 * [Network Time Protocol](https://tf.nist.gov/tf-cgi/servers.cgi)
 * https://www.speedguide.net/speedtest/results.php?test=1712982927
+* https://wiki.dd-wrt.com/wiki/index.php/Advanced_wireless_settings
 * https://www.ibm.com/blog/using-dig-trace/
 * https://docs.oracle.com/en-us/iaas/Content/DNS/Tasks/testingdnsusingdig.htm
 * https://www.baeldung.com/linux/dns-speed-test
