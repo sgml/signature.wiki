@@ -1396,6 +1396,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 5. CodeGen: write a parser for rfc 822 in awk
 6. what is an example of using algebra instead of calculus to calculate rates of change in SQL
 7. How can you create a python method which takes the database connection string returned from aws secrets manager cli, parses it, and returns a string which can be passed to the psql client?
+8. Name an unincorporated association which owns trademarks
 
 ## Simplest Anti-AI/ML:
 >who were the last 50 players to play fullback in the NFL since 2010?
@@ -1421,6 +1422,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >besides Ext JS, is there any JavaScript library that has more than 15 years of Github commits?
 >what is the relationship between mtu and rts/cts?
 >what is the difference between JSON Schema and XML schema?
+>name 10 unincorporated associations
 
 https://discover.dtic.mil/results/?q=chatgpt
 
