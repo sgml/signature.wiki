@@ -1006,6 +1006,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Data-Driven Coding
 1. Bash + Awk + VimScript
 
+## Simplest Framework Agnostic JavaScript
+1. https://lit.dev/docs/tools/adding-lit/
+
 ## Simplest Form Javascript
 1. input[disabled] by default, checkbox to enable, input onchange, submit onclick, event handlers, URL CRUD (https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState)
 
