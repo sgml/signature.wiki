@@ -690,6 +690,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Unincorporation
 1. Greeting Card Collective
 1. Freelance Photographer
+1. International Day of the World’s Indigenous People
+1. Emancipation Day
 
 ## Simplest Association
 1. Music Club: https://directory.shoutcast.com/Winamp
