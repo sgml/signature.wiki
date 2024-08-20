@@ -883,6 +883,21 @@ def isodd(n):
 print(iseven(7))
 </pre>
 
+## System Level Exception Handling
+<pre>
+import sys
+
+def custom_exception_hook(exctype, value, traceback):
+    print(f"Caught {exctype.__name__}: {value}")
+    # Handle the exception or perform other actions here
+
+# Set the custom exception hook
+sys.excepthook = custom_exception_hook
+
+# Your code goes here...
+# Any unhandled exceptions will now be caught by the custom_exception_hook.
+</pre>
+
 ## metaclasses
 
 Use tuples to return multiple values and implement multiple dispatch based on the method signature of a class method
