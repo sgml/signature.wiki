@@ -14,6 +14,12 @@
 * Manually set the DNS server on the client to fail fast
 * Reset TCP/IP
 
+## RTS, Beacon and DTIM
+* Cut RTS in half 2346 / 2 = 1173
+* Set Beacon to both the min and max
+* Multiply DTIM by 2
+
+
 ### Linux
 <pre>
 ping -c 4 -M do -s 1500 208.201.224.33
