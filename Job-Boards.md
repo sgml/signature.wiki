@@ -502,6 +502,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * Candle Making
 
 ## KK
+* Architect
 * Tax Preparer
 * Personal Banker
 * MRI Tech
