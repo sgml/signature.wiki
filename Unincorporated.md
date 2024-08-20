@@ -12,6 +12,10 @@
 
 * https://unincorporatedassociations.com/
 
+* https://bpd.cdn.sos.ca.gov/other/forms/ua-100.pdf
+
+* https://www.techcu.com/uploadedFiles/_Techcu/Content/PDFs/Association-Member-Handout.pdf
+
 * https://lrb.hawaii.gov/wp-content/uploads/1996_Volunteerism.pdf
 
 * https://northcountycycleclub.org/pdf/BoardDocs2018-03-12/unincorporated-association.pdf
