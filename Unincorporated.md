@@ -10,6 +10,12 @@
 
 ## References
 
+* https://unincorporatedassociations.com/
+
+* https://www.cftc.gov/PressRoom/SpeechesTestimony/mersingerstatement092222
+
+* https://www.avvo.com/attorneys/90245-ca-james-kawahito-158376.html
+
 * http://www.clrc.ca.gov/pub/Printed-Reports/Pub074.pdf
 
 * https://www.oag.ca.gov/system/files/media/Guide%20for%20Charities.pdf
