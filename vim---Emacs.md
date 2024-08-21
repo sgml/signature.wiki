@@ -27,20 +27,18 @@ imap <Up> <Up>
 #### Registration
 
 To register the Vim script with Vim, follow these steps:
-- Save the Script:
-Save the Vim script (the one I provided earlier) to a file with a .vim extension. For example, you can save it as fstring_conversion.vim.
-- Open Vim:
-Open Vim by running vim in your terminal.
-- Edit Your .vimrc File:
-Add the following line to your ~/.vimrc (or ~/_vimrc on Windows) file:
+* Save the Script: Save the Vim script (the one I provided earlier) to a file with a .vim extension. For example, you can save it as `fstring_conversion.vim`.
 
-source /path/to/your/fstring_conversion.vim
+* Open Vim: Open Vim by running vim in your terminal.
 
-Replace /path/to/your/fstring_conversion.vim with the actual path to the script file.
-- Reload Your .vimrc:
-After saving the changes to your .vimrc file, reload it in Vim by typing:
+* Edit Your .vimrc File:
+Add the following line to your `~/.vimrc` : `source /path/to/your/fstring_conversion.vim`
 
-:source ~/.vimrc
+* Replace `/path/to/your/fstring_conversion.vim` with the actual path to the script file.
+
+* Reload Your .vimrc:
+
+* After saving the changes to your `.vimrc` file, reload it in Vim by typing: `:source ~/.vimrc`
 
 #### Usage
 
