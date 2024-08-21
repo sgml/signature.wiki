@@ -15,12 +15,18 @@
 * Reset TCP/IP
 
 ## RTS, Beacon and DTIM
+### RTS
 * Cut RTS in half 2346 / 2 = 1173, then retest
 * Cut RTS in a third 2346 / 3 = 782, then retest
 * If download speed is unaffected, reset to 2346
-* Set Beacon to both the min and max
-* Multiply DTIM by 2
-
+### Beacon
+* Set Beacon to the min, then retest
+* Set Beacon to the max, then retest
+* If download speed is unaffected, then reset to the default
+### DTIM
+* Set DTIM to double 1 * 2 = 2, then retest
+* Set DTIM to quadruple 1 * 4 = 4, then retest
+* If download speed is unaffected, reset to 1
 
 ### Linux
 <pre>
