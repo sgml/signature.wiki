@@ -831,6 +831,34 @@ foo = Foo()
 baz = foo.bar(True)
 </pre>
 
+### Import Error Handling
+<pre>
+import traceback
+import importlib
+
+def find_bar_variable(module_path):
+    try:
+        # Import the module dynamically
+        module = importlib.import_module(module_path)
+
+        # Check if 'bar' is a callable attribute (method or function)
+        if hasattr(module, 'bar') and callable(getattr(module, 'bar')):
+            # Call the 'bar' method and print the returned value
+            result = getattr(module, 'bar')()
+            print(f"Variable returned by 'bar': {result}")
+        else:
+            print("Method 'bar' not found in the module.")
+    except Exception as e:
+        print(f"Exception occurred: {e}")
+        traceback.print_exc()
+    finally:
+        print(f"Call Stack: {traceback.print_stack()}")
+
+# Example usage:
+module_path = 'your_module_name'  # Replace with the actual module name or file path
+find_bar_variable(module_path)
+</pre>
+
 ### Method Tracing
 
 <pre>
