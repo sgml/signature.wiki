@@ -84,6 +84,10 @@ netsh winsock reset c:\winsocklog.txt
 ## DHCP
 * https://blog.apnic.net/tag/dhcp/
 
+## Router
+
+* https://www.tp-link.com/us/home-networking/wifi-router/archer-ax50/
+
 ## References
 
 https://techcommunity.microsoft.com/t5/windows-insider-program/system-reports-no-internet-despite-having-active-connection/m-p/687560/page/2
