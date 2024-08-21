@@ -2383,6 +2383,8 @@ https://lit.dev/docs/tools/adding-lit/
 
 https://www.quora.com/Why-did-jQuery-win
 
+https://alloyui.com/rosetta-stone/
+
 # Backend Architecture
 
 cron, Github everything, all unauthenticated; all public
