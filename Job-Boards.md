@@ -265,6 +265,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=legacy AND javascript
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=java%20AND%20legacy
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=J2EE AND MAVEN AND RDBMS AND remote
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=mongodb AND rdbms AND analytics
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=groovy%20AND%20junit
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=modernization AND california
 * https://www.linkedin.com/jobs/search/?currentJobId=3941315138&geoId=92000000&keywords=ocaml%20AND%20clojure&location=Worldwide
