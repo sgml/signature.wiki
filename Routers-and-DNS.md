@@ -15,7 +15,9 @@
 * Reset TCP/IP
 
 ## RTS, Beacon and DTIM
-* Cut RTS in half 2346 / 2 = 1173
+* Cut RTS in half 2346 / 2 = 1173, then retest
+* Cut RTS in a third 2346 / 3 = 782, then retest
+* If download speed is unaffected, reset to 2346
 * Set Beacon to both the min and max
 * Multiply DTIM by 2
 
