@@ -22,6 +22,52 @@ nmap l <Right>
 imap <Up> <Up>
 </pre>
 
+### Vim Script
+
+#### Registration
+
+To register the Vim script with Vim, follow these steps:
+- Save the Script:
+Save the Vim script (the one I provided earlier) to a file with a .vim extension. For example, you can save it as fstring_conversion.vim.
+- Open Vim:
+Open Vim by running vim in your terminal.
+- Edit Your .vimrc File:
+Add the following line to your ~/.vimrc (or ~/_vimrc on Windows) file:
+
+source /path/to/your/fstring_conversion.vim
+
+Replace /path/to/your/fstring_conversion.vim with the actual path to the script file.
+- Reload Your .vimrc:
+After saving the changes to your .vimrc file, reload it in Vim by typing:
+
+:source ~/.vimrc
+
+#### Usage
+
+* Open your Python file in Vim.
+* Place the cursor on the line with the f-string you want to convert.
+* execute the call command with the name of the function:
+
+    :call ConvertFStringToPercentOperator()
+
+#### Syntax
+<pre>
+" Find variables within f-strings and rewrite using '%'
+function! ConvertFStringToPercentOperator()
+    let l:line_number = 1
+    while l:line_number <= line('$')
+        let l:line = getline(l:line_number)
+        if l:line =~# "print(f'\([^']*\)')"
+            let l:variable_name = matchstr(l:line, "'\([^']*\)'")
+            let l:replacement = printf("'%s: %%s'", l:variable_name)
+            let l:line = substitute(l:line, "'\([^']*\)'", l:replacement, "")
+            call setline(l:line_number, l:line)
+        endif
+        let l:line_number += 1
+    endwhile
+endfunction
+</pre>
+
 ### Deletion
 Delete between quotes: d/' + enter
 
