@@ -50,7 +50,7 @@ After saving the changes to your .vimrc file, reload it in Vim by typing:
 
     :call ConvertFStringToPercentOperator()
 
-#### Syntax
+#### Visual Mode Syntax
 <pre>
 " Find variables within f-strings and rewrite using '%'
 function! ConvertFStringToPercentOperator()
@@ -66,6 +66,18 @@ function! ConvertFStringToPercentOperator()
         let l:line_number += 1
     endwhile
 endfunction
+</pre>
+
+#### Standalone Syntax
+<pre>
+" Open the file
+edit path/to/your/file.txt
+
+" Search for f-strings and replace them
+%s/print(f'\([^']*\): \({[^}]*}\)')/print("\1: %s", \2)/g
+
+" Save and close the file
+wq
 </pre>
 
 ### Deletion
