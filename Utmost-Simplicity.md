@@ -2615,6 +2615,11 @@ Simplest Knotting
 # Simplest Financial Plan
 * https://www.ngpf.org/blog/middle-school-tips/curriculum-insider-deep-dive-middle-school-investing/
 
+# Simplest Meta Web Framework
+* https://jakelazaroff.com/words/web-components-eliminate-javascript-framework-lock-in/
+* https://stenciljs.com/docs/faq
+* https://www.lwc.dev/guide/lifecycle
+
 # Simplest Penny a day Plan
 * Floating Rate Municipal Income ETF
 * Variable Rate Demand Obligations
