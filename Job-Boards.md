@@ -286,6 +286,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=html AND CSS NOT email AND california AND specialist
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=servicenow AND perl
 * https://www.linkedin.com/jobs/search/?f_WT=2&&keywords=jira AND jupyter
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=jupyter AND foundation
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=jira AND eclipse AND california
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=sdk AND eclipse
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=pdf AND temporary AND accessibility AND adobe AND accessibility AND digital NOT engineer
