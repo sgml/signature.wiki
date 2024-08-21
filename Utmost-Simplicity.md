@@ -500,6 +500,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Reporting
 1. https://www.bls.gov/ces/publications/length-pay-period.htm
 
+1. https://www.ask.com/web?q=Xbrl
+
 ## Simplest Repackaging
 1. https://www.macrotrends.net/stocks/charts/RBLX/roblox/stock-price-history
 
