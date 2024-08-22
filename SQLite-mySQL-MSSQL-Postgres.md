@@ -15,7 +15,15 @@
 * https://www.postgresql.org/docs/current/app-psql.html
 * https://cloud.ibm.com/docs/databases-for-postgresql?topic=databases-for-postgresql-connecting-psql
 * https://severalnines.com/blog/backup-postgresql-using-pgdump-and-pgdumpall/
-
+### pg_dump / pg_restore
+* https://linux.die.net/man/1/pg_dump
+* https://www.postgresql.org/docs/current/app-pgrestore.html
+* https://guillaume-martin.github.io/postgresql-backup.html
+* https://simplebackups.com/blog/postgresql-pgdump-and-pgrestore-guide-examples/
+* https://mr-khan.gitlab.io/postgresql/2018/05/02/database-backup-restore-postgresql.html
+### Host-Based Authentication (hba)
+* https://www.postgresql.org/docs/current/auth-pg-hba-conf.html
+* https://docs.digitalocean.com/products/databases/postgresql/how-to/migrate/
 ## GUIs
 * https://hasura.io/blog/building-a-ui-for-postgresql-database-migrations/
 * https://spin.atomicobject.com/2019/03/26/postgresql-database-client/
