@@ -1,3 +1,4 @@
+## (X)FDF/DDX
 * https://www.adobe.com/content/dam/acom/en/devnet/pdf/pdfs/PDF32000_2008.pdf
 * https://pdfkit.org/docs/annotations.html
 * https://helpx.adobe.com/pdf/aem-forms/6-3/ddxRef.pdf
@@ -28,3 +29,7 @@
 * https://www.dst.defence.gov.au/sites/default/files/publications/documents/DSTO-TR-2730.pdf
 * https://github.com/mozilla/pdf.js/issues/7613
 * https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=PDF
+
+## AEM CRX
+* https://experienceleague.adobe.com/en/docs/experience-manager-65/content/implementing/deploying/upgrading/using-crx2oak
+* https://jackrabbit.apache.org/oak/docs/migration.html
