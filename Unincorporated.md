@@ -12,6 +12,10 @@
 
 * https://unincorporatedassociations.com/
 
+* http://www.clrc.ca.gov/pub/Printed-Reports/REC-UnincAssn.pdf
+
+* http://www.clrc.ca.gov/pub/Misc-Report/TR-NonprofitTortLiability.pdf
+
 * https://bpd.cdn.sos.ca.gov/other/forms/ua-100.pdf
 
 * https://www.techcu.com/uploadedFiles/_Techcu/Content/PDFs/Association-Member-Handout.pdf
