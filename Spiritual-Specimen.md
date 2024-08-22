@@ -1040,6 +1040,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >hateful to you disbelief, defiance and disobedience
 
+>divining arrows. That is grave disobedience.
+
 >But I had no authority over you except that I invited you, and you responded to me. So do not blame me; but blame yourselves. I cannot be called to your aid, nor can you be called to my aid.
 
 >Successful indeed are those who purify themselves, remember the Name of their Lord, and pray. 
