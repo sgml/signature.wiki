@@ -482,6 +482,8 @@
 
 >O mankind, fear your Lord. 
 
+>mankind was created weak.
+
 >If you are wanting worldly life and its attraction, then come on! I'll let you enjoy them and dismiss you in a handsome fashion.
 
 >show me what they have created from the earth
