@@ -128,6 +128,8 @@
 
 >supplicate earnestly [together] and invoke
 
+>My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy
+
 >those who purify themselves
 
 >three times of privacy for you. There is no blame upon you nor upon them beyond these 
