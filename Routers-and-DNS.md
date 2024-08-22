@@ -13,7 +13,11 @@
 * Set the DNS servers to the ones with the lowest number of hops
 * Manually set the DNS server on the client to fail fast
 * Reset TCP/IP
+* Ideal: 950
 
+## WebRTC
+* URL: lens.meet.l.google.com
+* Ping and traceroute
 ## RTS, Beacon and DTIM
 ### RTS
 * Cut RTS in half 2346 / 2 = 1173, then retest
