@@ -100,6 +100,10 @@ netsh winsock reset c:\winsocklog.txt
 
 ## References
 
+https://documentation.extremenetworks.com/wireless/UG/Wireless/User_Guide/r_radio-properties-advanced.shtml
+
+http://ftp.hp.com/pub/networking/software/06-C03-RadioPortConfig.pdf
+
 https://techcommunity.microsoft.com/t5/windows-insider-program/system-reports-no-internet-despite-having-active-connection/m-p/687560/page/2
 
 https://www.guidetotcpip.com/wp-content/uploads/files/Appendices/tcpip5e_CommandLineIPUtils.pdf
