@@ -9,3 +9,6 @@
 * https://www.hbcustartup.com/
 * https://hbcutimes.com/
 * https://peopleofcolorintech.com/
+
+### Scholarships
+* https://scholarships360.org/scholarships/scholarships-for-middle-school-students/
