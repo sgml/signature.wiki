@@ -391,6 +391,10 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.indeed.com/jobs?q=asl%20interpreter%20spanish&l=remote
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=asl%20spanish
 
+## Subcontractors
+* https://www.linkedin.com/company/damco-solutions/jobs/
+* https://www.indeed.com/cmp/Ntt-Data/jobs
+
 ## Non-Profit
 * https://free.law/hiring
 * https://unjobs.org/themes/aws/4
