@@ -16,9 +16,13 @@
 * Ideal: 950
 
 ## WebRTC
+* Find the endpoint URL
+  * Google: lens.meet.l.google.com
+* Run ping and traceroute
+* Update DNS to reduce the number of hops to 12 or less
 ### Google
-* URL: lens.meet.l.google.com
-* Ping and traceroute
+* https://support.google.com/a/answer/7582554?
+* https://support.google.com/a/answer/1279090?
 ### Zoom
 * https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060548
 * https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063568
