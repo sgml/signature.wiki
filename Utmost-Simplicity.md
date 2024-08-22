@@ -2247,6 +2247,7 @@ Hypertext Application Language (HAL)
 
 ## Simplest Publishing Platform
 1. https://ia804508.us.archive.org/10/items/AaronSwartzAProgrammableWeb/Aaron%20Swartz%20%20A%20Programmable%20Web.pdf
+1. https://jeangrae.substack.com/p/mondays
 
 ## Simplest HTML Publishing Tool
 1. https://trends.builtwith.com/websitelist/GoDaddy-Website-Builder/Entire-Internet
