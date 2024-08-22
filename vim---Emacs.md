@@ -1,4 +1,6 @@
 ## Vim
+### Troubleshooting
+* sudo apt-get install vim-gui-common
 <pre>
 set nocompatible
 " set nocompatible fixes arrow keys in insert mode
