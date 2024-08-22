@@ -18,7 +18,19 @@ Use `''.join(foo, bar)` instead of `foo + bar` to distinguish string manipulatio
 
 ### Pattern Matching
 
-Use RegExp for strings and JSONPath(https://pypi.org/project/jsonpath/) and JSONPointer (https://pypi.org/project/jsonpointer/) for everything else to avoid complex if/else/elif or case logic
+Use the `split` and `replace` methods in tandem multiple times for simple pattern matching. For example:
+<pre>
+# Split the connection string into components
+# example:
+# postgresql://fakeuser:fakepassword@example.com:5432/fakedbname
+_, username, password_and_host, port_and_dbname = self.cstring.split(':')
+username = username.replace("//","")
+password, host = password_and_host.split('@')
+port, dbname = port_and_dbname.split('/')
+# Copy password to paste during interactive prompt
+</pre>
+
+Use the `RegExp` module for complex strings and JSONPath(https://pypi.org/project/jsonpath/) and JSONPointer (https://pypi.org/project/jsonpointer/) for everything else to avoid complex if/else/elif or case logic
 
 ### Boxing
 
