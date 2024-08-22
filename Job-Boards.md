@@ -248,6 +248,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=java AND spring
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=geospatial AND golang AND kafka
 * https://www.linkedin.com/jobs/search?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=clojure
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=cockroachdb
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=database AND administrator AND california
 * https://www.linkedin.com/jobs/search/?f_WT=3&keywords=postgres AND sacramento
@@ -737,7 +738,7 @@ indeed: xacml
 
 indeed: mqtt
 
-upwork: coldfusion mediawiki joomla perl vbscript sqlite xslt
+upwork: coldfusion mediawiki joomla perl vbscript sqlite xslt clojure
 
 https://www.portnov.com/free-sample-resumes/free-technical-support-resume-samples
 
