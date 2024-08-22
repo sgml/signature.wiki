@@ -609,6 +609,8 @@
 
 >Who can withstand jealousy?
 
+>Indeed, some assumption is sin. And do not spy or backbite each other. Would one of you like to eat the flesh of his brother when dead? 
+
 >Many of the People of the Scripture wish they could turn you back to disbelief after you have believed, out of envy from themselves after the truth has become clear to them. 
 
 >Who brings forth what is hidden within the heavens and the earth and knows what you conceal and what you declare
