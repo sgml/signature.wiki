@@ -620,11 +620,15 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * https://www.calcareers.ca.gov/CalHRPublic/Search/JobSearchResults.aspx#kw=telework&teltypeid=3
 * https://jems.careerwebsite.com/jobs/?keywords=server
 
-## Bootcamps
+## Bootcamp as a Service
 * https://studywebdevelopment.com/best-coding-bootcamps.html
 * https://careerkarma.com/blog/thinkful-vs-general-assembly/
 * https://www.thinkful.com/bootcamps/
 * http://www.oecd.org/els/emp/Backtowork-report.pdf
+
+## Training as a Service
+* https://community.boomi.com/s/training
+* https://boomi.com/services/training/
 
 ## Fed
 * https://gsa.github.io/github-federal-stats/
