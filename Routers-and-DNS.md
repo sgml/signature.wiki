@@ -16,8 +16,13 @@
 * Ideal: 950
 
 ## WebRTC
+### Google
 * URL: lens.meet.l.google.com
 * Ping and traceroute
+### Zoom
+* https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060548
+* https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063568
+
 ## RTS, Beacon and DTIM
 ### RTS
 * Cut RTS in half 2346 / 2 = 1173, then retest
