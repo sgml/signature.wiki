@@ -1800,6 +1800,7 @@ Examples:
 * https://www.balisage.net/balisage3.css
 * https://addons.mozilla.org/blog/read-epub-e-books-right-in-your-browser/
 * https://protopage.com/web/style/protopage19.61.css
+* http://www.sampling-love.com/splglv.css
 * https://github.com/internetarchive/dweb-archive/blob/master/includes/src/fonts/Iconochive.less#L595
 * https://epub.press/
 * https://blog.npmjs.org/style.css
