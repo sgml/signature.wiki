@@ -721,3 +721,7 @@ http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
 * https://www.alexhyett.com/git-flow-github-flow/
 * https://www.flagship.io/git-branching-strategies/
 * https://cm-gitlab.stanford.edu/help/workflow/gitlab_flow.md
+
+## Github API
+* https://gist.github.com/victorbordo/5581fdfb89ed93bf3eb2b478529b9e38
+* https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories
