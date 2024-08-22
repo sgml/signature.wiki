@@ -50,6 +50,8 @@ or a HTTP header response, as per RFC 7231:
 
 **References**
 
+* [Paginated APIs with Python: Four ways!](https://gist.github.com/jsoma/31381299e075e45a4b0520663cca7498)
+
 * [Service Discovery in a Microservices Architecture - NGINX](https://www.nginx.com/blog/service-discovery-in-a-microservices-architecture/)
 
 * [Choosing A Service Discovery System – WorkMarket Engineering](https://workmarket.tech/choosing-a-service-discovery-system-1979ee55c728)
