@@ -82,6 +82,14 @@
 
 >Establish prayer and spend [in His cause] out of what We have provided them, secretly and publicly, [can] expect a profit that will never perish
 
+>And do not weaken in pursuit of the enemy. If you should be suffering - so are they suffering as you are suffering
+
+>if the fly should steal away from them a [tiny] thing, they could not recover it from him. Weak are the pursuer and pursued.
+
+>we do not understand much of what you say, and indeed, we consider you among us as weak. And if not for your family, we would have stoned you 
+
+>weaken the plot of the disbelievers
+
 >And those who have responded to their lord and established prayer and whose affair is [determined by] consultation among themselves, and from what We have provided them, they spend. And those who, when tyranny strikes them, they defend themselves, And the retribution for an evil act is an evil one like it, but whoever pardons and makes reconciliation - his reward is due
 
 >Moses said to him, "May I follow you on [the condition] that you teach me from what you have been taught of sound judgement"
