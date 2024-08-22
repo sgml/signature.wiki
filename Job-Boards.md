@@ -29,6 +29,10 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 
 Automate announcements related to changes in the dependencies of each project, especially when changes take place during times of the year when many people go on holiday or vacation. This will also let the rest of the organization plan accordingly to minimize risk in case there are unforseen consequences.
 
+## Interview
+
+* https://www.v01.io/posts/2024-hiring-remote-team-process/
+
 ## EXAMPLES OF DUTIES
 
 ### PROGRAMMER ANALYST I/II COMPREHENSIVE DUTIES:
