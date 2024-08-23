@@ -694,6 +694,8 @@
 
 >The hypocrites, both men and women, are all the same: they order what is wrong and forbid what is right; they are tight-fisted. They have ignored God, so He has ignored them. The hypocrites are the disobedient ones.
 
+>Oh, I wish I had been with them so I could have attained a great attainment.
+
 >My Lord, save me from the wrongdoing people.
 
 >My Lord, build for me near You a house in Paradise and save me
