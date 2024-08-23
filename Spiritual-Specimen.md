@@ -146,6 +146,8 @@
 
 >Never will I allow to be lost the work of [any] worker among you, whether male or female; you are of one another. So those who emigrated or were evicted from their homes or were harmed in My cause or fought or were killed - I will surely remove from them their misdeeds
 
+>And excellent is the reward of [righteous] workers.
+
 >And those who harm believing men and believing women for [something] other than what they have earned have certainly born upon themselves a slander and manifest sin.
 
 >O you who have believed, if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful.
