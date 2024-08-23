@@ -359,6 +359,8 @@
 
 ## Lefthandedness
 
+>His left hand should be under my head
+
 >Out of all these people seven hundred choice men were left-handed; each one could sling a stone at a hair and not miss
 
 >Ehud made himself a double-edged sword 18 inches long. He strapped it to his right thigh under his clothes
@@ -626,6 +628,20 @@
 >Indeed, some assumption is sin. And do not spy or backbite each other. Would one of you like to eat the flesh of his brother when dead? 
 
 >Many of the People of the Scripture wish they could turn you back to disbelief after you have believed, out of envy from themselves after the truth has become clear to them. 
+
+>I wish you were either one or the other
+
+>how I wish you would listen to me!
+
+>Go, and I wish you well.
+
+>O God, how I wish you would kill the wicked!
+
+> I wish you would keep silent
+
+>I wish you peace and prosperity.
+
+>Oh, how I wish you would kiss me passionately
 
 >Who brings forth what is hidden within the heavens and the earth and knows what you conceal and what you declare
 
