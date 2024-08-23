@@ -538,6 +538,8 @@
 
 >When he laid its foundations, it cost him the life of his oldest son
 
+>Oh, I wish I had died before this and was in oblivion, forgotten.
+
 >wrath brings punishment by the sword
 
 >Strangers have devoured his strength, and he knoweth it not: yea, gray hairs are here and there upon him, yet he knoweth not.
