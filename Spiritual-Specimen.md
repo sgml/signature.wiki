@@ -350,6 +350,8 @@
 
 >Come back! Come back, young woman from Shulam! Come back! Come back so that we may look at you! Why do you look at me, the young woman from Shulam, as you look at the dance of Mahanaim?
 
+>Dancing for two army camps
+
 >How can a young man keep his way pure? By guarding it according to Your word.
 >With all my heart I have sought You; do not let me stray from Your commandments.
 
@@ -360,6 +362,8 @@
 >I have pledged to You what is in my womb, consecrated
 
 >And leave the sea in stillness. Indeed, they are an army to be drowned.
+
+>Formidable as an army
 
 ## Lefthandedness
 
@@ -761,6 +765,8 @@
 >And the man bowed his head, and prostrated himself before the LORD.
 
 >for you do not bow yourselves to another god&mdash;for YHWH, whose Name [is] Zealous, is a zealous God.
+
+>Zeal for Your house
 
 >And recall when We located the House for Abraham: “Do not associate anything with Me, and cleanse My House for the circumambulators and those who stand to pray and those who kneel and prostrate.
 
