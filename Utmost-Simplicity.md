@@ -599,6 +599,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Test Suite
 1. https://www-archive.mozilla.org/quality/networking/testing/datatests.html
 1. https://www.testcookbook.com/book/common-automation-concepts/gherkin.html
+1. https://github.com/graphql/graphql-js/blob/main/src/jsutils/__tests__/didYouMean-test.ts#L25
 
 ## Simplest Open Source Contribution
 1. https://www.craigslist.org/about/thanks
