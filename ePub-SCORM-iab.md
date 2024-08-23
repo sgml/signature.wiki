@@ -19,6 +19,8 @@ And here are a couple of tutorials:
 ## ePub Generation Tools
 * https://www.xml.com/news/2018-08-xmlmind-ebook-compiler-v13/
 * https://www.adobe.com/uk/acrobat/resources/document-files/ebook-files/mobi.html
+* https://teipublisher.com/exist/apps/tei-publisher-home/index.html
+* https://tei-c.org/release/xml/tei/stylesheet/epub3/tei-to-epub3.xsl
 
 ## ePub Specifications
 * http://www.idpf.org/epub/linking/cfi/epub-cfi.html
