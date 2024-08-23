@@ -505,6 +505,10 @@
 
 >invent for themselves
 
+>In whatever form He willed has He assembled you
+
+>He said, "Our Lord is He who gave each thing its form and then guided [it]."
+
 >an image formed by the art and imagination of man
 
 >I praise you seven times a day for your righteous judgments
