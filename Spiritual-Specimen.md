@@ -672,6 +672,8 @@
 
 >My Lord, save me from the wrongdoing people.
 
+>My Lord, build for me near You a house in Paradise and save me
+
 >you would certainly have recognized them by their marks and most certainly you can recognize them by the intent of (their) speech
 
 >a changeable man does not reign
