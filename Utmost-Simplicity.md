@@ -621,8 +621,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.markdownguide.org/getting-started/
 
 ## Simplest URL Template
-1. https://www.zabasearch.com/people/barack+obama/chicago+il/
 1. https://thatsthem.com/phone/555-257-9685
+1. https://www.google.com/maps/place/1000+Pennsylvania+Avenue+,+Washington,+DC+20224/
 
 ## Simplest HTML Template
 1. https://www.w3.org/WAI/ARIA/apg/example-index/table/table
