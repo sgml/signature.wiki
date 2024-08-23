@@ -834,6 +834,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Race toward forgiveness
 
+>I wish my people could know Of how my Lord has forgiven me and placed me among the honored.
+
 >Is it you who produced its tree, or are We the producer?
 
 >Although I trained and strengthened their arms, they plot evil against Me. They turn, but not to the Most High; they are like a faulty bow. Their leaders will fall
