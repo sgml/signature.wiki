@@ -1004,6 +1004,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >So woe to those who pray [But] who are heedless of their prayer Those who make show [of their deeds] And withhold [simple] assistance.
 
+>Oh, woe to me! I wish I had not taken that one as a friend.
+
 >What is this book that leaves nothing small or great except that it has enumerated it?
 
 >you recognize in the faces of those who disbelieve disapproval
