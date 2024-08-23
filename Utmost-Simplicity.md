@@ -2,6 +2,8 @@
 
 >"To get portable behavior, you need a maintainable program standard that runs on most computer systems"
 
+>Copy me sloppily
+
 >"If something can be derived, store it as a function instead of a variable"
 
 >"There should be a single 'source of truth'"
