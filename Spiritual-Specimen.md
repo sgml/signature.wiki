@@ -361,6 +361,8 @@
 
 >His left hand should be under my head
 
+>But as for he who is given his record in his left hand, he will say, "Oh, I wish I had not been given my record
+
 >Out of all these people seven hundred choice men were left-handed; each one could sling a stone at a hair and not miss
 
 >Ehud made himself a double-edged sword 18 inches long. He strapped it to his right thigh under his clothes
@@ -453,6 +455,8 @@
 >weighed on the scales and found lacking
 
 >The weighing on that Day will be just. As for those whose scale will be heavy with good deeds, only they will be successful. But those whose scale is light, they have doomed themselves for wrongfully denying Our signs
+
+>He will say, "Oh, I wish I had sent ahead [some good] for my life."
 
 >Every person will reap only what they sowed
 
