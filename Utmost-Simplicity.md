@@ -1101,6 +1101,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://lit.dev/docs/tools/adding-lit/
 
 ## Simplest Form Javascript
+1. https://www.youtube.com/watch?v=2yYY7GJAbOo
 1. input[disabled] by default, checkbox to enable, input onchange, submit onclick, event handlers, URL CRUD (https://developer.mozilla.org/en-US/docs/Web/API/History/replaceState)
 
 ## Simplest Form CSS
