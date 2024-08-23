@@ -168,6 +168,8 @@
 
 >who is more unjust than one who denies the verses
 
+>We have heard. If we willed, we could say [something] like this. This is not but legends of the former peoples.
+
 >establish prayer and give zakah
 
 >you train
