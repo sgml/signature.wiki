@@ -113,6 +113,8 @@ https://www.techrepublic.com/article/what-is-the-difference-between-dockerfile-a
 
 ## YAML
 
+https://github.com/compose-spec/compose-spec/blob/main/spec.md
+
 https://docs.docker.com/config/containers/live-restore/
 
 https://docs.docker.com/compose/compose-file/
