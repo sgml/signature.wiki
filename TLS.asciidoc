@@ -9,3 +9,8 @@ openssl s_client -connect ssl.servername.com:443
 
 ## How-Tos
 * https://awslabs.github.io/scale-out-computing-on-aws/security/update-soca-dns-ssl-certificate/
+
+## Man pages
+* https://manpages.ubuntu.com/manpages/jammy/man1/rclone.1.html
+* https://cloud.google.com/beyondcorp-enterprise/docs/understand-mtls
+* https://security.stackexchange.com/questions/192505/differentiating-server-and-client-in-mutual-tls-authentication
