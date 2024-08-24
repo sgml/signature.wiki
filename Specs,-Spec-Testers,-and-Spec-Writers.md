@@ -93,6 +93,7 @@
 * URIs: https://www.rfc-editor.org/info/rfc8820
 * Terminology: https://www.rfc-editor.org/info/rfc8499
 * Services: https://tools.ietf.org/html/rfc8631
+* Mutual TLS: https://datatracker.ietf.org/doc/html/rfc8120
 * JSON: https://www.loc.gov/preservation/digital/formats/fdd/fdd000381.shtml
 * JWT: https://www.rfc-editor.org/info/rfc8725
 * iGov: https://openid.net/specs/openid-igov-openid-connect-1_0.html
