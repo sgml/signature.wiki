@@ -1444,6 +1444,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Stretches
 * https://exrx.net/Stretches/HipExternalRotators/LyingPiriformisMod
 * https://exrx.net/WeightExercises/TibialisAnterior/DBSingleLegRevCalfRaise
+* https://exrx.net/WeightExercises/OlympicLifts/JumpShrug
 * https://exrx.net/Stretches/WristFlexors/Seated
 * https://exrx.net/Stretches/PectoralisMinor/Doorway
 * https://exrx.net/Kinesiology/Posture
