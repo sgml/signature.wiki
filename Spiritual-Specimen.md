@@ -521,6 +521,8 @@
 
 >In whatever form He willed has He assembled you
 
+>formidable as an army
+
 >He said, "Our Lord is He who gave each thing its form and then guided [it]."
 
 >an image formed by the art and imagination of man
