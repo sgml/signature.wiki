@@ -250,6 +250,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=security AND cyber NOT analyst NOT engineer NOT specialist NOT pentester NOT hunter NOT administrator NOT lead NOT manager NOT director NOT penetration NOT healthcare NOT architect NOT hybrid NOT travel AND jquery AND senior AND junior AND testing NOT teksystems NOT summithr NOT nj NOT atika NOT marlee NOT lane NOT syntricate NOT hatch NOT perimattic
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=java AND geocoding
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=java AND spring
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=soa AND soap AND service
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=geospatial AND golang AND kafka
 * https://www.linkedin.com/jobs/search?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=clojure
