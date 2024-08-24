@@ -562,8 +562,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Anonymous Images
 1. https://openverse.org/search/?q=silhouette%20mirage
 1. https://en.wikipedia.org/wiki/Special:Contributions/73.90.114.253
-1. https://en.wikipedia.org/wiki/Special:Contributions/73.90.114.253
-1. https://en.wikipedia.org/wiki/Special:Contributions/73.90.114.253
+1. https://en.wikipedia.org/wiki/Special:Contributions/73.90.116.100
  
 ## Simplest Image Editing Tutorial
 1. https://www.youtube.com/results?search_query=inkscape+silhouette+-cameo+-wpap
