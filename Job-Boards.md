@@ -243,6 +243,8 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?keywords=tls AND ssl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=tls
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=xacml
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=osgi AND jquery
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=osgi
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=remote AND college AND california
 * https://www.linkedin.com/jobs/search/?keywords=nltk AND python NOT spark NOT tensorflow NOT senior NOT generative NOT scientist NOT mlai
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=selenium AND dice NOT hybrid NOT nj NOT ny
