@@ -9,6 +9,7 @@ openssl s_client -connect ssl.servername.com:443
 
 ## How-Tos
 * https://awslabs.github.io/scale-out-computing-on-aws/security/update-soca-dns-ssl-certificate/
+* https://thoughts-about-code.blogspot.com/2021/12/creating-a-ca-for-mtls-with-openssl.html
 
 ## Man pages
 * https://manpages.ubuntu.com/manpages/jammy/man1/rclone.1.html
