@@ -6,6 +6,7 @@
 * https://www.mobygames.com/info/api/
 
 ## Linux
+* Black Mesa
 * Imperialism
 * Clustertruck
 * Crimson Fields
