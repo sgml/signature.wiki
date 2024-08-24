@@ -164,6 +164,8 @@
 
 >fear them not, but fear Me
 
+>And he said to a son of man: ‘the awe of God is wisdom, and to depart from evil is understanding’
+
 >neither desiring it or transgressing its limit
 
 >We give the people a taste of mercy after adversity has touched them, at once they conspire against Our verses
