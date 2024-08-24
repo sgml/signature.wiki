@@ -645,6 +645,8 @@
 
 >Many of the People of the Scripture wish they could turn you back to disbelief after you have believed, out of envy from themselves after the truth has become clear to them. 
 
+>Or do they envy people
+
 >I wish you were either one or the other
 
 >how I wish you would listen to me!
