@@ -1,3 +1,10 @@
+## Defaults
+>In all versions of XForms the state of all instances is saved at start-up to enable the reset action. Now it is possible to define at which point the instances are saved with the retain action, and also to reset one or more instances rather than all of them. 
+
+>XForms tries to be representation-neutral, and so avoids using naming that suggests a particular representation
+
+>The rendering has to be done in the browser. The data source is markup in an otherwise static HTML page.
+
 ## Relationships
 <pre>
 var cartoon = {"george jetson":{"son":"elroy","daughter":"judy"} }
@@ -64,3 +71,11 @@ cartoon["george jetson"].son.toString()
     </body>
     </html>
 </pre>
+
+## References
+
+* https://www.balisage.net/Proceedings/vol21/html/Pemberton02/BalisageVol21-Pemberton02.html
+
+* https://homepages.cwi.nl/~steven/Talks/2017/06-10-iot/game-demo.html
+
+* https://www.balisage.net/Proceedings/vol26/html/Walsh01/BalisageVol26-Walsh01.html
