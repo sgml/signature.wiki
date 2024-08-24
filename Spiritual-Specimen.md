@@ -700,6 +700,8 @@
 
 ## Planning
 
+>And no aged person is granted [additional] life nor is his lifespan lessened but that it is in a register. Indeed
+
 >Teach us to number our days, that we may gain a heart of wisdom.
 
 >You provide a broad path for my feet
