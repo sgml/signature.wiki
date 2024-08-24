@@ -320,6 +320,8 @@
 
 >beautiful in appearance, and skilled in all wisdom, and possessing knowledge, and acquainted with prudence
 
+>Prudence shines from the face of the wise. The eyes of the foolish are on the ends of the earth.
+
 >not with outward observation
 
 >Stop judging by outward appearances
