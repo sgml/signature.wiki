@@ -206,6 +206,8 @@
 
 >He begins the [process of] creation and then repeats it that He may reward those who have believed and done righteous deeds, in justice
 
+>begins creation and then repeats it? Indeed
+
 >do not let the hatred of a people prevent you from being just
 
 >We have cast among them animosity and hatred until the Day of Resurrection
