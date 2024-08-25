@@ -878,6 +878,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >If I have to let him taste from Me health, riches and well-being after difficulty and sickness that afflicted him he will certainly say: This is mine, because I am worthy and deserving of it. I do not think the hour will take place. If it is assumed that the hour will take place then I will have the very best
 
+>God rescues the afflicted by their affliction and opens their ears in oppression.
+
 >Truly I tell you, some who are standing here will not taste death before they see the Son of Man coming in his kingdom.
 
 >The only people who(truly) believe in Our signs are those who, when they are reminded of them, fall down prostrating and highly exalt their Lord with praise, and they are not arrogant.
