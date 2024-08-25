@@ -900,6 +900,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Whatever things you have been given for the life of this world are merely temporary gratification and vanity: that which is with God is better and more lasting - will you not use your reason?
 
+>So eat of what they catch for you, and mention the name
+
 >And eat not up your property among yourselves in vanity, nor seek by it to gain the hearing of the judges that ye may knowingly devour a portion of the property of others wrongfully.
 
 >Surely the present life (Literally: the lowly life, i.e., the life of this world) is only playing and diversion; and in case you believe and be pious, He will bring you your rewards and will not ask of you your riches. In case He asks you for them, and so importune you, you would be miserly, and He would bring out your malice.
