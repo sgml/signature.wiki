@@ -1096,6 +1096,16 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 ## Discipline
 
+>He openeth also their ear to discipline
+
+>Surely it is meet to be said unto God, I have borne chastisement, I will not offend anymore
+
+>Let me not, I pray you, accept any man's person, neither let me give flattering titles unto man.
+
+>Behold, God exalteth by His power: who teacheth like him?
+
+>He sealeth up the hand of every man; that all men may know his work.
+
 >Love is the art of dissolving your ego
 
 >By myself I can do nothing
