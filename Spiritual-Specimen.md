@@ -864,6 +864,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And the sons of the Elohim saw the daughters of the adam that they were good
 
+>a donkey who carries volumes [of books]
+
 >nor [is it] for you to exchange them
 
 ## Humility
