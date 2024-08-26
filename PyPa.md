@@ -743,6 +743,7 @@ if __name__ == "__main__":
 
 ## Recipes
 * http://code.activestate.com/recipes/496716-a-dict-proxy-metaclass/
+* https://medium.com/@hrishikesh.pandey9955/how-to-escape-the-circular-import-in-python-5a0f986ddf55
 * https://docs.python.org/3/reference/datamodel.html
 * https://www.python.org/doc/essays/metaclasses/
 * https://en.wikibooks.org/wiki/Python_Programming/Reflection
