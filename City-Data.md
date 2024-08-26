@@ -145,6 +145,8 @@ https://www.209magazine.com/featured/climbing-walls/
 
 * https://resources.finalsite.net/images/v1701905552/pattersonk12caus/ndmhpv8c3rtmnpyp5zu9/PHSCourseCatalog2022-2023Final.pdf
 
+* https://www.cde.ca.gov/SchoolDirectory/Results?title=California School Directory&search=2&counties=50&status=1&page=0&items=25&hidecriteria=False&isstaticreport=False
+
 * https://www2.cde.ca.gov/cacs/
 
 * https://www.cde.ca.gov/re/cc/
