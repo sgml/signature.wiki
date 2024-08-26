@@ -18,6 +18,8 @@
 
 >swear not to any oath
 
+>there is no oath in me
+
 >do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul 
 
 >God is not a man that He would lie, neither a son of man to be advised; He says and he does and his word stands for eternities
