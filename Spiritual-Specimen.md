@@ -10,6 +10,14 @@
 
 >they desire chastity
 
+>distribute the books in your handwriting
+
+>it is intended that a man be tried in this world
+
+>bow not to things made by man
+
+>swear not to any oath
+
 >do not approach immoralities - what is apparent of them and what is concealed. And do not kill the soul 
 
 >God is not a man that He would lie, neither a son of man to be advised; He says and he does and his word stands for eternities
