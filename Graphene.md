@@ -83,6 +83,11 @@ https://pypi.org/project/graphene/
 
 https://docs.graphene-python.org/projects/sqlalchemy/en/latest/
 
+https://shopify.dev/docs/api/usage/pagination-graphql
+
+https://shopify.dev/docs/apps/build/graphql
+
+https://shopify.dev/docs/api/admin-graphql
 https://serverless.com/blog/running-scalable-reliable-graphql-endpoint-with-serverless/
 
 https://jeffersonheard.github.io/python/graphql/2018/12/08/graphene-python.html
