@@ -123,6 +123,7 @@ C-h b
 * https://chrisyeh96.github.io/2017/12/18/vimrc.html
 * http://vimdoc.sourceforge.net/htmldoc/vimfaq.html
 * https://github.com/iggredible/Learn-Vim/blob/master/ch28_vimscript_functions.md
+* https://public.dhe.ibm.com/software/dw/linux/l-vim-script-2/l-vim-script-2-pdf.pdf
 * https://www.gnu.org/software/emacs/refcards/pdf/refcard.pdf
 * https://www.gnu.org/software/emacs/manual/html_node/emacs/Misc-Help.html
 * http://blog.dreasgrech.com/2010/06/vims-black-hole-register.html
