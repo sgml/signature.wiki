@@ -264,6 +264,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=sql AND pst AND manager
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=graphql AND grpc AND kafka
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=edi AND xml AND xslt
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=lisp AND xslt
 * https://www.linkedin.com/jobs/search/?keywords=delphi
 * https://www.linkedin.com/jobs/search/?geoId=104634067&keywords=shopify
 * https://www.linkedin.com/jobs/search/?f_WT=2&geoId=102095887&keywords=get AND it AND recruit
