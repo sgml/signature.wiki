@@ -12,6 +12,8 @@
 
 * https://unincorporatedassociations.com/
 
+* https://www.llcuniversity.com/llc-annual-fees-by-state/
+
 * http://www.clrc.ca.gov/pub/Printed-Reports/REC-UnincAssn.pdf
 
 * http://www.clrc.ca.gov/pub/Misc-Report/TR-NonprofitTortLiability.pdf
