@@ -1,4 +1,5 @@
 ## openssl
+* https://www.ibm.com/docs/en/hpvs/1.2.x?topic=reference-openssl-configuration-examples
 * https://www.feistyduck.com/library/openssl-cookbook/online/openssl-command-line/creating-certificate-signing-requests.html
 * https://www.openssl.org/docs/man1.0.2/man5/config.html
 * https://www.openssl.org/docs/man3.0/man7/openssl-env.html
