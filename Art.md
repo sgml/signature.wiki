@@ -378,6 +378,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2002. J Live - All of the Above
 2002. Ms. Dynamite - A Little Deeper
 2002. Eminem - The Eminem Show
+2002. Canibus - Mic Club: The Curriculum
 2002. Scarface - The Fix
 2002. AZ - Aziatic
 2002. Jurassic 5 - Power in Numbers
