@@ -9,6 +9,10 @@
 * https://developers.hubspot.com/beta-docs/guides/api/crm/objects/custom-objects?uuid=e74719b8-a4d7-4485-a9a2-2edd5025a077
 * https://developers.hubspot.com/beta-docs/reference/api/crm/associations/association-details/v3
 
+## Custom Search API
+* https://github.com/search?q=PublicObjectSearchRequest+filter+property+operator+%22not%22+language%3APython&type=code&l=Python
+* https://github.com/HubSpot/hubspot-api-python/issues/49
+
 ## HubDB CMS API
 * https://developers.hubspot.com/docs/cms/data/hubdb
 * https://developers.hubspot.com/beta-docs/guides/cms/storage/hubdb/overview
