@@ -381,6 +381,16 @@ https://dev.to/krnsk0/a-thorough-introduction-to-git-s-interactive-patch-mode-4b
 
 https://git-scm.com/docs/git-apply
 
+## Naming Conventions
+
+* bugfix/: bug fixes
+* hotfix/: hot fixes for production
+* release/: code for new feature releases
+* chore/: documentation, copy, and image
+* experiment/: demos
+* wip/: drafts
+* improvement/: refactoring
+
 ## History
 
 https://www.theregister.co.uk/2005/04/14/torvalds_attacks_tridgell/
@@ -412,6 +422,9 @@ https://thenewstack.io/microsoft-forged-scalable-git/
 http://help.manuscript.com/7984/mercurial-branches-versus-kiln-branches
 
 ## Architecture
+
+https://graphite.dev/guides/git-branch-naming-conventions
+
 https://docs.microsoft.com/en-us/archive/msdn-magazine/2017/august/devops-git-internals-architecture-and-index-files
 
 https://wiki.gentoo.org/wiki/Git
