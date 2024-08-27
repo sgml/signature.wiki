@@ -514,6 +514,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Bug Report
 1. https://bugzilla.mozilla.org/buglist.cgi?component=Documentation&resolution=DUPLICATE&product=Bugzilla&bug_status=RESOLVED&query_format=advanced&classification=Server%20Software
 
+## Simplest Bug Bounty
+1. https://nvd.nist.gov/vuln/detail/CVE-2024-42005
+
 ## Simplest Donation Request
 1. https://donate.wikimedia.org/wiki/Ways_to_Give
 1. https://www.themarshallproject.org/donate
