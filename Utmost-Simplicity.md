@@ -921,6 +921,10 @@ Canonical and alternate relationships for mobile and XML:
 ## Simplest Local Fundraiser
 1. https://www.hellafunny.com/
 
+## Simplest Non-Local Funder
+1. 
+https://www.dissentmagazine.org/article/family-capitalism-and-the-small-business-insurrection/
+
 ## Simplest Local News
 1. https://celebritytv.mobi/tag?tag=New%20York
 1. https://localnewsmatters.org/tag/oscar-grant/
