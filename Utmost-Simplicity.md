@@ -516,6 +516,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Bug Bounty
 1. https://nvd.nist.gov/vuln/detail/CVE-2024-42005
+1. https://www.djangoproject.com/weblog/2024/aug/06/security-releases/
 
 ## Simplest Donation Request
 1. https://donate.wikimedia.org/wiki/Ways_to_Give
