@@ -875,6 +875,12 @@ module_path = 'your_module_name'  # Replace with the actual module name or file 
 find_bar_variable(module_path)
 </pre>
 
+### Class and Method Definitions
+
+* DECOUPLE, Decouple, decouple
+* Use Class definitions to organize state, define naming conventions, and enforce the order of operations
+* Use arguments to make things testable
+
 ### Method Tracing
 
 <pre>
