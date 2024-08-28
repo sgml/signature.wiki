@@ -548,6 +548,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2022. Black Thought and Danger Mouse - Cheat Codes
 2022. Chill Rob G - Empires Crumble
 2022. White Men Can't Jump Soundtrack
+2022. Meth Lab Season 3: The Rehab
 2023. Killer Mike - Michael
 2023. Freddie Gibbs - Soul Sold Separately
 2023. Kari Faux - Cry 4 Help
