@@ -52,3 +52,4 @@
 * https://askjan.org/articles/Workplace-Flu-Vaccination-Requirements-and-the-ADA.cfm
 * https://www.petefreitag.com/category/coldfusion.cfm
 * https://www.govdeals.com/index.cfm
+* https://www.carehart.org/blog/client/index.cfm
