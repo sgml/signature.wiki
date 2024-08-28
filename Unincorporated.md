@@ -12,6 +12,8 @@
 
 * https://unincorporatedassociations.com/
 
+* https://charitylawyerblog.com/2021/11/22/unincorporated-nonprofit-association/
+
 * https://www.llcuniversity.com/llc-annual-fees-by-state/
 
 * http://www.clrc.ca.gov/pub/Printed-Reports/REC-UnincAssn.pdf
