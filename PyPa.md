@@ -42,6 +42,9 @@ Use __getattr__ to access methods within the box-python lib(https://github.com/c
 
 Use multiple dispatch(https://pypi.org/project/multipledispatch/) instead of if/else/elif or case logic to handle method calls which need to handle both structured and unstructured data
 
+### Safe Subset
+Use a [safe subset](https://restrictedpython.readthedocs.io/en/latest/idea.html)
+
 ### State
 
 Use the [truths](https://pypi.org/project/truths/) module to encapsulate boolean logic:
