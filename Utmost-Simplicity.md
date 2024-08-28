@@ -463,6 +463,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.time.gov/
 1. https://www.imfdb.org/index.php?search=Shakur
 1. https://www.stopthebreaks.com
+1. 
+https://sourceforge.net/projects/duplexpr/
 
 ## Simplest Cover Letter
 1. http://www.aaronsw.com/
