@@ -619,6 +619,7 @@ https://sourceforge.net/projects/duplexpr/
 1. https://github.com/wayfair/git-parse
 1. https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/parsers/csvparser.js
 1. https://github.com/liferay/liferay-portal/graphs/contributors?from=2020-12-06&to=2020-12-22&type=c
+1. https://github.com/liferay/clay/graphs/contributors
 1. https://en.wikibooks.org/wiki/HTML_5_Programming_and_Web_development/HTML_5_Elements
 
 ## Simplest Open Source Delegation
