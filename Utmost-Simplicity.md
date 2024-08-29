@@ -862,6 +862,7 @@ Canonical and alternate relationships for mobile and XML:
 ## Simplest Public Domain Content
 1. https://www.truepeoplesearch.com/removal/removalrecord?recordid=prn8u9082n6rrll09n92
 1. http://www.patentbuddy.com/Patent/US-5813142-A?ft=true&sr=true
+1. https://newbible.biz/matt.htm
 
 ## Simplest Content Duplication
 1. example.com, example.org, example.edu, example.net
