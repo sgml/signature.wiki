@@ -8,13 +8,16 @@
 
 >Will stepping back from full-time to part-time lead to less stress?
 
+>an unincorporated nonprofit association may purchase insurance
+
 ## Examples
 
-* https://www.fsf.org
-* https://www.eff.org
-* https://www.aclu.org
-* https://www.opensource.org
-* https://www.arrl.org
+* https://truegrist.ca/
+* https://www.hbrobotics.org/
+* https://sunybroome.campuslabs.com/engage/organization/speakersofthehouse/documents/view/402288
+* https://www.usjf.com/wp-content/uploads/2018/09/bylaws.pdf
+* https://ak-static-int.nba.com/wp-content/uploads/sites/3/2015/12/NBA-Constitution-and-By-Laws.pdf
+* https://geyservilleplanningcommittee.com/wp-content/uploads/2021/11/Planning-Articles.pdf
 
 ## References
 
@@ -73,6 +76,10 @@
 * https://apecondorcetsydney.wordpress.com/wp-content/uploads/2015/03/unincorporated-non-profit-associations.pdf
 
 * https://www.arnoldporter.com/-/media/files/perspectives/publications/2010/06/supreme-court-rules-that-nfl-and-its-teams-canno__/files/newsletter-item/fileattachment/advisorysupreme_court_rules_that_nfl_and_its_tea__.pdf
+
+* https://dodobrands.io/files/dp_global_group_limited-stamped_amendedma.pdf
+
+* https://typeset.io/pdf/doctoring-the-law-of-nonprofit-associations-with-a-band-aid-363u9nxlbj.pdf
 
 * https://footballplayershealth.harvard.edu/wp-content/uploads/2016/11/12_Pt3_NFL_NFLPA_Clubs.pdf
 
