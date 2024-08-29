@@ -65,6 +65,17 @@
 ## Widgets
 * https://www.oembed.com/
 
+## Bloggers
+* CFML - https://www.bennadel.com/
+* PHP - https://tonymarston.net/php-mysql/index.php
+* Python - https://web.archive.org/web/00000000000000*/ivazquez.net
+* Perl - http://damian.conway.org/Resources/
+* Ruby - http://intertwingly.net/blog/
+* Golang - https://www.jerf.org/iri/categories/golang/
+* Elixir - https://brainlid.org/
+* Java - https://www.loicmathieu.fr/wordpress/en/
+* C# - https://codeblog.jonskeet.uk/category/csharp/
+
 ## Log Formats
 * https://www.graylog.org/post/log-formats-a-complete-guide
 
