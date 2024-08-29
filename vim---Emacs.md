@@ -80,6 +80,12 @@ edit path/to/your/file.txt
 wq
 </pre>
 
+Run it as follows:
+
+<pre>
+vim -c 'source example.vim' -c 'qa'
+</pre>
+
 ### Deletion
 Delete between quotes: d/' + enter
 
@@ -126,6 +132,7 @@ C-h b
 * https://public.dhe.ibm.com/software/dw/linux/l-vim-script-2/l-vim-script-2-pdf.pdf
 * https://www.gnu.org/software/emacs/refcards/pdf/refcard.pdf
 * https://www.gnu.org/software/emacs/manual/html_node/emacs/Misc-Help.html
+* https://www.linux.com/news/turn-vim-bash-ide/
 * http://blog.dreasgrech.com/2010/06/vims-black-hole-register.html
 * https://www.brianstorti.com/vim-registers/
 * http://vimdoc.sourceforge.net/htmldoc/usr_41.html#script
