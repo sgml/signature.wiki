@@ -617,7 +617,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 1. https://alexschroeder.ch/wiki/Oddmuse
 
 ## Naming Conventions
-
+* https://www.jerf.org/iri/post/2950/
 * https://maven.apache.org/plugins/maven-install-plugin/examples/specific-local-repo.html
 * http://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html
 * https://maven.apache.org/guides/mini/guide-3rd-party-jars-remote.html
