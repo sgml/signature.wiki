@@ -81,6 +81,11 @@ netsh winsock reset c:\winsocklog.txt
 * https://webrtc.github.io/samples/
 * https://webrtc.github.io/test-pages/
 
+## Administration
+* https://www.tp-link.com/us/support/faq/2584/
+* https://www.tp-link.com/us/support/faq/1482/
+* https://www.tp-link.com/us/support/download/archer-ax50/#FAQs
+
 ## MTU
 * https://www.baeldung.com/linux/maximum-transmission-unit-change-size
 * https://netbeez.net/blog/network-performance-analysis/
