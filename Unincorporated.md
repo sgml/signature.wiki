@@ -14,6 +14,10 @@
 
 * https://truegrist.ca/
 * https://www.hbrobotics.org/
+* https://toastmasterscdn.azureedge.net/medias/files/resource-library-pdfs/charter-forms/spanish/sp-ato-6a---club-constitution-ffe.pdf
+* https://toastmasterscdn.azureedge.net/medias/files/resource-library-pdfs/charter-forms/spanish/sp-ato-6a---club-constitution-ffe.pdf
+* https://www.toastmasters.org/resources/governing-documents
+* https://www.toastmasters.org/leadership-central/governing-documents
 * https://sunybroome.campuslabs.com/engage/organization/speakersofthehouse/documents/view/402288
 * https://www.usjf.com/wp-content/uploads/2018/09/bylaws.pdf
 * https://ak-static-int.nba.com/wp-content/uploads/sites/3/2015/12/NBA-Constitution-and-By-Laws.pdf
