@@ -143,8 +143,13 @@ Thought I was a donut, you tried to glaze me
 * Mr. Terrific
 
 ## Animation
-1.  https://blackgirlnerds.com/5-black-owned-animation-studios/
+1. https://blackgirlnerds.com/5-black-owned-animation-studios/
 
+## Games
+1. https://universityobserver.ie/changing-the-game-the-best-blackowned-gaming-companies/
+1. https://kotaku.com/el-paso-elsewhere-strange-scaffold-black-in-gaming-1851352903
+1. https://www.gamedeveloper.com/business/are-game-studios-suddenly-abandoning-black-developers-
+1. https://www.fivethingsonfriday.com/archive/five-things-on-friday-383/
 
 ## Dramatization
 * https://www.bet.com/episodes/ynd3fb/tales-renee-season-3-ep-2
