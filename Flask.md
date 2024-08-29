@@ -80,6 +80,10 @@ https://stackoverflow.com/questions/10999990/get-raw-post-body-in-python-flask-r
 
 https://stackoverflow.com/questions/10434599/get-the-data-received-in-a-flask-request
 
+## Patterns
+* https://github.com/uwcirg/script-fhir-facade/blob/develop/script_facade/app.py
+* https://github.com/xiaobing88/Python-little-code/blob/master/23_flask/flask_blog/Lib/site-packages/pip/_vendor/requests/models.py#L265
+
 ## pytest-flask
 * https://stackoverflow.com/questions/45703591/how-to-send-post-data-to-flask-using-pytest-flask
 * https://stackoverflow.com/questions/30249082/python-flask-test-client-doesnt-have-request-authorization-with-pytest
