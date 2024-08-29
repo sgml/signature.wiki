@@ -8,6 +8,14 @@
 
 >Will stepping back from full-time to part-time lead to less stress?
 
+## Examples
+
+* https://www.fsf.org
+* https://www.eff.org
+* https://www.aclu.org
+* https://www.opensource.org
+* https://www.arrl.org
+
 ## References
 
 * https://unincorporatedassociations.com/
