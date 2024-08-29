@@ -92,6 +92,11 @@ Thought I was a donut, you tried to glaze me
 * https://www.nature.com/news/2009/090904/full/news.2009.880.html
 
 ## GameDev
+* [Neil Jones](https://www.aerialknight.com/about.html)
+* [Chase Bethea](https://chasebethea.com/consulting/)
+* [Shawn Alexander Allen](https://beatdowncity.com/)
+* [Neil Jones](https://deadartgames.weebly.com/team.html)
+* [Xalavier Nelson Jr](https://www.strangescaffold.com/about/)
 * https://www.indeed.com/cmp/Nerjyzed-Entertainment/reviews
 * https://www.herinteractive.com/2021/02/history-of-video-games/
 * https://www.quikthinking.com/about.html
