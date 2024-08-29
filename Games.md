@@ -6,7 +6,11 @@
 * https://www.mobygames.com/info/api/
 
 ## Linux
+### Steam
+https://repo.steampowered.com/steam/
+### Games
 * Sunset
+* Jitsu Squad
 * Black Mesa
 * Imperialism
 * Clustertruck
