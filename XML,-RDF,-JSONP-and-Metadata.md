@@ -1,5 +1,7 @@
 * https://wikidata-exports.toolforge.org/rdf/
 
+* https://jsontypedef.com/
+
 * http://www.perfectxml.com/
 
 * https://xmlsummerschool.com/faculty-2019/
