@@ -59,6 +59,8 @@
 * https://github.com/features/code-review
 
 ## Simplest User Centered Design
+* https://github.com/cubiclesoft/js-fileexplorer
+* https://www.allabtjava.com/2017/10/file-managerfile-explorer-with-swing.html
 * https://modalzmodalzmodalz.com/
 * https://speckyboy.com/how-profile-photos-can-affect-the-user-experience/
 
@@ -1613,6 +1615,9 @@ END {
 
 ## Simplest Business Documentation
 1. https://trustee.ietf.org/documents/trust-legal-provisions/
+1. https://www.calhr.ca.gov/workforce-planning/Documents/Steering%20Committee%20Roles%20and%20Responsibilities.pdf
+1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5533282/
+1. https://www.mycg.uscg.mil/News/Article/2902048/unlock-powerful-di-resources-provided-by-the-ilead-council/
 
 ## Simplest Business Toolkit
 >Backup unlimited PCs, Macs, iPhones, iPads and Android devices into a single account.
