@@ -18,6 +18,25 @@ Use `''.join(foo, bar)` instead of `foo + bar` to distinguish string manipulatio
 
 ### Pattern Matching
 
+Use polymorphism to implement the multiple dispatch pattern:
+<pre>
+class Animal:
+    def speak(self):
+        pass
+
+class Dog(Animal):
+    def speak(self):
+        return "Woof!"
+
+class Cat(Animal):
+    def speak(self):
+        return "Meow!"
+
+def make_animal_speak(animal: Animal):
+    return animal.speak()
+</pre>
+
+
 Use the `split` and `replace` methods in tandem multiple times for simple pattern matching. For example:
 <pre>
 # Split the connection string into components
