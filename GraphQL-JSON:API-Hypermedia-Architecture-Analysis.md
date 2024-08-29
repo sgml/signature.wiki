@@ -95,7 +95,25 @@ https://github.com/graphql/graphiql/issues/72
 
 https://medium.com/atheros/graphql-quick-tip-how-to-pass-variables-into-a-mutation-in-graphiql-23ecff4add57
 
-## Postman
+## HTTP JSON API
+### Code
+<pre>
+from requests_ratelimiter import LimiterSession
+import time
+
+# Create a session with a rate limit of 5 requests per second
+session = LimiterSession(per_second=5)
+
+def send_requests():
+    for i in range(20):
+        response = session.get('https://httpbin.org/get')
+        print(f'Request {i+1}: {response.status_code}')
+        time.sleep(1)  # Optional: Add additional sleep if needed
+
+send_requests()
+</pre>
+
+### Postman
 * https://github.com/postmanlabs/postman-docs/issues
 * https://learning.postman.com/docs/getting-started/installation/installation-and-updates/#installing-postman-on-linux
 * https://github.com/postmanlabs/postman-app-support/
