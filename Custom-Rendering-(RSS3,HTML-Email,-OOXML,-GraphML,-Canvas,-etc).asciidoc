@@ -1,6 +1,6 @@
 ## Charting
-. https://bl.ocks.org/nitaku/08ea8fb868ce5bd7661f90fca1881faf
-. https://medium.com/@PepsRyuu/why-i-no-longer-use-d3-js-b8288f306c9a
+* https://bl.ocks.org/nitaku/08ea8fb868ce5bd7661f90fca1881faf
+* https://medium.com/@PepsRyuu/why-i-no-longer-use-d3-js-b8288f306c9a
 * https://github.com/6pac/SlickGrid/wiki
 
 ## Music XML
@@ -12,21 +12,21 @@
 * https://github.com/rokudev/SDK-Development-Guide/blob/master/parsing-feed.md
 
 ## HTML Screencaps
-. https://www.w3.org/TR/mediacapture-fromelement/
-. https://developers.google.com/web/updates/2016/10/capture-stream
-. https://stackoverflow.com/questions/14595541/capture-div-into-image-using-html2canvas
-. https://gist.github.com/PaulKinlan/def79b32a6cfec88f7b61e531523c743
+* https://www.w3.org/TR/mediacapture-fromelement/
+* https://developers.google.com/web/updates/2016/10/capture-stream
+* https://stackoverflow.com/questions/14595541/capture-div-into-image-using-html2canvas
+* https://gist.github.com/PaulKinlan/def79b32a6cfec88f7b61e531523c743
 
 ## HTML Animation
-. https://stackoverflow.com/questions/49119264/javascript-canvas-animation-stick-figure-movement
-. https://upload.wikimedia.org/wikipedia/commons/f/fd/Animated_pendulum.svg
-. https://bl.ocks.org/vasturiano/17fd83953443cb6b4b76fecac5779797
-. http://javascriptkit.com/dhtmltutors/css3-animation-swing.shtml
-. https://codepen.io/kh-mamun/pen/PWgzJe
-. https://cssanimation.rocks/clocks/
+* https://stackoverflow.com/questions/49119264/javascript-canvas-animation-stick-figure-movement
+* https://upload.wikimedia.org/wikipedia/commons/f/fd/Animated_pendulum.svg
+* https://bl.ocks.org/vasturiano/17fd83953443cb6b4b76fecac5779797
+* http://javascriptkit.com/dhtmltutors/css3-animation-swing.shtml
+* https://codepen.io/kh-mamun/pen/PWgzJe
+* https://cssanimation.rocks/clocks/
 
 ## HTML Gaming
-http://d3tetris.herokuapp.com/
+* http://d3tetris.herokuapp.com/
 
 ## DOM Renderers
 * https://blog.atulr.com/react-custom-renderer-1/
