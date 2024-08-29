@@ -15,7 +15,7 @@
 * https://truegrist.ca/
 * https://www.hbrobotics.org/
 * https://toastmasterscdn.azureedge.net/medias/files/resource-library-pdfs/charter-forms/spanish/sp-ato-6a---club-constitution-ffe.pdf
-* https://toastmasterscdn.azureedge.net/medias/files/resource-library-pdfs/charter-forms/spanish/sp-ato-6a---club-constitution-ffe.pdf
+* https://toastmasterscdn.azureedge.net/medias/files/membership-files/482-toastmasters-international-service-chartv2.pdf
 * https://www.toastmasters.org/resources/governing-documents
 * https://www.toastmasters.org/leadership-central/governing-documents
 * https://sunybroome.campuslabs.com/engage/organization/speakersofthehouse/documents/view/402288
