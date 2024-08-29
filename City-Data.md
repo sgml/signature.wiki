@@ -250,6 +250,7 @@ https://sf.funcheap.com/?s=livermore
 * https://www.pattersonca.gov/AgendaCenter/ViewFile/Agenda/_04112024-1236
 * https://www.cityofturlock.org/animalservices/shelteranimals/adoptionfees.asp
 * https://www.petfinder.com/cat/lily-71215706/ca/merced/kitten-tales-rescue-ca2986/
+* http://k6man.org/location
 
 ## Consumer Psychology
 
