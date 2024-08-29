@@ -1509,7 +1509,8 @@ https://www.imdb.com/title/tt8438530/fullcredits
 5. CodeGen: write a parser for rfc 822 in awk
 6. what is an example of using algebra instead of calculus to calculate rates of change in SQL
 7. How can you create a python method which takes the database connection string returned from aws secrets manager cli, parses it, and returns a string which can be passed to the psql client?
-8. Name an unincorporated association which owns trademarks
+8. Name an unincorporated association
+9. what do languages without if/else or switch/case statements do as an alternative?
 
 ## Simplest Anti-AI/ML:
 >who were the last 50 players to play fullback in the NFL since 2010?
