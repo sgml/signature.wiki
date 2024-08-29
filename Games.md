@@ -6,6 +6,7 @@
 * https://www.mobygames.com/info/api/
 
 ## Linux
+* Sunset
 * Black Mesa
 * Imperialism
 * Clustertruck
