@@ -10,6 +10,9 @@
 * https://www.postgresql.org/docs/release/14.0/
 * https://aws.amazon.com/blogs/database/scram-authentication-in-rds-for-postgresql-13/
 * https://www.percona.com/blog/postgresql-14-and-recent-scram-authentication-changes-should-i-migrate-to-scram/
+### testgres
+* https://postgrespro.github.io/testgres/
+* https://pypi.org/project/testgres/
 ### Psql
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
 * https://docs.digitalocean.com/products/databases/postgresql/how-to/migrate/
