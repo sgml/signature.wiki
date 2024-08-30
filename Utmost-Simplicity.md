@@ -335,6 +335,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.linkedin.com/search/results/content/?keywords=funeral%20burial&origin=FACETED_SEARCH&sid=dec&sortBy=%22date_posted%22
 
 ## Simplest Career
+1. https://apps.dtic.mil/sti/pdfs/ADA428144.pdf
 1. https://www.indeed.com/jobs?q=%22html+email%22
 1. https://aws.amazon.com/blogs/aws/author/jbarr/
 1. https://www.youtube.com/results?search_query=jeff+bar+interview
