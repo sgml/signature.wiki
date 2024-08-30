@@ -18,9 +18,12 @@
 
 ## Geometric Shapes
 * https://numberdyslexia.com/geometry-vs-trigonometry/
-* http://www.origametry.net/projectorigami/toc.html
 * https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/glidprob.html
 * https://learnopengl.com/Getting-started/Camera
+
+## Origami
+* http://www.origametry.net/projectorigami/toc.html
+* https://choosewashingtonstate.com/microfliers-uses-origami-to-shape-shift/
 
 ##  Greek Symbols and Terminology
 * https://www.intmath.com/blog/learn-math/math-its-all-greek-to-me-1048
