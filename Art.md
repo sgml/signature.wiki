@@ -173,6 +173,7 @@ Thought I was a donut, you tried to glaze me
 
 ## OGs
 * https://www.blkmktvintage.com/collections/frontpage
+* https://c3teachers.org/wp-content/uploads/2021/08/Constructing-Freedom-Reconstruction-final-draft.docx.pdf
 * http://www.claytonmuseum.org/about
 * https://medium.com/@93/chi-modu-fed003924f9
 * https://www.runnersworld.com/runners-stories/a20866241/102-year-old-track-star/
