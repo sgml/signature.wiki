@@ -1754,6 +1754,8 @@ END {
 
 https://reactjs.org/docs/composition-vs-inheritance.html
 
+https://stackoverflow.com/questions/1198755/xml-schemas-with-multiple-inheritance/14657447#14657447
+
 ### Simplest S.O.L.I.D.
 1. Single Responsibility Principle: `http://www.example.com#login`
 
@@ -1769,6 +1771,7 @@ https://reactjs.org/docs/composition-vs-inheritance.html
 * Services APIs: https://www.3dbrew.org/wiki/Services_API
 * XML Events: https://www.w3.org/TR/xml-events/
 * DOM Level 2 Events: https://www.w3.org/TR/DOM-Level-2-Events/
+* XML Schema Pub/Sub: https://stackoverflow.com/questions/2290360/xsd-how-to-allow-elements-in-any-order-any-number-of-times/12012599#12012599
 
 ## Simplest Presentations
 
