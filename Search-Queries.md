@@ -97,6 +97,8 @@ json asynchronous domain:salesforce.com ext:pdf
 
 "Kevin Gaines" "frank lyga" wrightway foia
 
+"Ammon Watson" -facebook -twitter -wsvn -msn -nbc -miamiherald -cbs 
+
 black panther -mashable -twitter -imdb -wiki -cnbc -complex -vice -spotify -popsugar -looper -amazon -facebook -wikipedia -today -huffpost -instagram -youtube -cnn -aple -uk -aol -abcnews
 
 plugin autoload title:vim +vimrc -vundle -pathogen -manager -personal +wiki
