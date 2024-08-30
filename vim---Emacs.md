@@ -122,6 +122,7 @@ C-h b
 
 ## References
 * https://stackoverflow.com/questions/1050640/how-to-stop-vim-from-adding-a-newline-at-end-of-file
+* https://askubuntu.com/questions/284957/vi-getting-multiple-sorry-the-command-is-not-available-in-this-version-af
 * https://media.readthedocs.org/pdf/vimguide/latest/vimguide.pdf
 * https://kb.iu.edu/search?q=vi+editor&s=15
 * https://vimconfig.com/
