@@ -445,6 +445,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### E-Shop
 * Tales of Kenzera: Zau
 * Picklock
+* Shadow of the Ninja – Reborn
 * 890b
 * Zel
 * Chrono Cross
