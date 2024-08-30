@@ -386,6 +386,11 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://soft-builder.com/en/docs/Alfresco/index.html
 * https://hub.alfresco.com/t5/alfresco-content-services-forum/alfresco-database-schema-diagram-erd/td-p/134381
 
+## FoxPro
+* https://servoy.com/blog/all-about-visual-foxpro-and-switching-to-modern-alternative
+* https://west-wind.com/wconnect/weblog/ShowEntry.blog?id=9171
+* https://community.fabric.microsoft.com/t5/Desktop/Accessing-data-in-Visual-FoxPro-database-from-64-bit-Power-BI/td-p/2954436
+
 ## AutoIt/AutoHotKey
 * https://www.autoitscript.com/wiki/Associative_Arrays
 
