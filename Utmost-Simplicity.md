@@ -943,6 +943,9 @@ https://www.dissentmagazine.org/article/family-capitalism-and-the-small-business
 ## Simplest Geolocated News
 1. https://bvmsports.com/
 
+## Simplest Geolocation API Test
+1. https://geo.mycyber.org/USA/johnston-atoll-1/
+
 ## Simplest Premium Niche
 1. Fine chocolate
 
