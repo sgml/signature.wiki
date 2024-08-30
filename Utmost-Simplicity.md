@@ -289,6 +289,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://sitemap.nuxtjs.org/usage/sitemap-options/
 
 ## Simplest Freemium Upselling
+1. https://obitsarchive.com/obituaries?lname=shakur
 1. https://xml-sitemaps.com/
 1. https://slack.com/pricing
 
