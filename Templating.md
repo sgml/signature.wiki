@@ -176,6 +176,11 @@ Slots in web components vs XSLT transclusion
      </xsl:template>
 
 
+### MediaWiki
+
+* https://en.wikipedia.org/wiki/Template:Citation_Style_documentation/url
+* https://en.wikipedia.org/wiki/Category:Documentation_assistance_templates
+* https://www.mediawiki.org/wiki/Help:TemplateData
 ## References
 
 * [JSP JSTL - OWASP](https://www.owasp.org/index.php/JSP_JSTL)
