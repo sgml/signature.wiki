@@ -429,6 +429,10 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.roberthalf.com/us/en/jobs/all/it?&remote=Yes&emptype=Temp
 * http://rss.indeed.com/rss?q=it&l=remote&sc=0kf%3Ajt%28parttime%29%3B
 
+## Bug Bounty
+* https://hackerone.com/django?type=team
+* https://hackerone.com/dyson?type=team
+
 ## 1099
 * https://www.nuljobsnetwork.com/e-tiag-jobs.html
 * https://losangeles.craigslist.org/search/montebello-ca/ggg?query=roadside
