@@ -52,13 +52,11 @@
 * Nothing else
 
 ## Simplest Click Navigation
->a paragraph next to an image
-* https://www.apple.com/safari/
-* https://www.google.com/chrome/
->role based editor
+>a paragraph next to an image href
 * https://github.com/features/code-review
 
 ## Simplest User Centered Design
+* https://en.m.wikipedia.org/wiki/Windows_File_Manager
 * https://github.com/cubiclesoft/js-fileexplorer
 * https://www.allabtjava.com/2017/10/file-managerfile-explorer-with-swing.html
 * https://modalzmodalzmodalz.com/
