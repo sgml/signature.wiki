@@ -1809,6 +1809,7 @@ https://press.stripe.com/working-in-public
 * https://github.com/tiny-http/tiny-http
 
 ## Simplest Cache
+* https://transcoding.org/javascript/get-element-by-xpath/
 * https://helpx.adobe.com/coldfusion/cfml-reference/coldfusion-tags/tags-c/cfcache.html
 * https://docs.hhvm.com/hack/reference/function/HH.Client.typecheck/
 * https://www.newline.co/ng-book/p/Caching/
