@@ -21,6 +21,8 @@
 * https://severalnines.com/blog/backup-postgresql-using-pgdump-and-pgdumpall/
 ### pg_dump / pg_restore
 * https://gist.github.com/valferon/4d6ebfa8a7f3d4e84085183609d10f14?permalink_comment_id=3939020
+* https://www.postgresqltutorial.com/postgresql-administration/postgresql-backup-database/
+* https://severalnines.com/blog/backup-postgresql-using-pgdump-and-pgdumpall/
 * https://linux.die.net/man/1/pg_dump
 * https://www.postgresql.org/docs/current/app-pgrestore.html
 * https://guillaume-martin.github.io/postgresql-backup.html
