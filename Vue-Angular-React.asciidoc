@@ -183,6 +183,7 @@ export default {
 ```
 
 ## References
+* https://transcoding.org/javascript/get-element-by-xpath/
 * https://dev.to/amcdnl/react-hooks-the-journey-of-mixins-to-hooks-2jch
 * https://blog.herodevs.com/vue-2-end-of-life-a-guide-to-calculating-your-migration-to-vue-3-63e71d9685dd
 * https://dev.to/jinjiang/understanding-reactivity-in-vue-3-0-1jni
