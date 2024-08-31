@@ -59,6 +59,8 @@ pyyaml dumps ext:pdf
 
 MadeinTYO -instagram -spotify -iheart -reddit -wikipedia -twitter -soundcloud -tidal -apple -youtube -facebook -genius 
 
+"fatman scoop" -instagram -nbc -hollywood -rollingstone -nypost -apple -twitter -facebook -tiktok -threads -youtube
+
 tandagod site:org
 
 2pac -imdb -wikipedia -twitter -instagram -youtube -apple -tiktok -genius -soundcloud -facebook -vk -spotify -reddit -quora -nytimes
