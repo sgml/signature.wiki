@@ -433,6 +433,8 @@ Strong visualization skills and experience creating images and diagrams of compl
 ## Bug Bounty
 * https://hackerone.com/django?type=team
 * https://hackerone.com/dyson?type=team
+* https://yeswehack.com/programs?reward-min=100&reward-max=1000&page=1
+* https://www.openbugbounty.org/bugbounty/bn-mossifer/
 
 ## 1099
 * https://www.nuljobsnetwork.com/e-tiag-jobs.html
