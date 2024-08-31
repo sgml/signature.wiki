@@ -12,6 +12,7 @@
 * https://celebritytv.mobi/
 * https://www.w3.org/Talks/Tools/
 * http://v3.jasonsantamaria.com/
+* http://gnosis.org/welcome.html
 * https://www.afrostylemag.com/
 * https://www.espn.com/magazine/vol3no7gugliotta.html
 * https://hollywoodreelindependentfilmfestival.com/main/archive.php
