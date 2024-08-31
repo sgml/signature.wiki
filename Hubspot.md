@@ -29,6 +29,9 @@
 * https://developers.hubspot.com/blog/coding-for-marketers-your-guide-to-coding-on-hubspots-cms-hub
 
 ## Idioms
+### IDS
+* IDs go by the name `vid`, `id, and `hs_object_id` in the legacy API, modern contacts API, and modern properties API respectively
+
 ### Legacy Contacts API
 * set both the formSubmissionMode=none and the showListMemberships=false URL params to minimize the signal/noise ratio in the API response
 * set the propertyMode=value_only URL param to only return the current property value; unset it to return the history of the property over time
