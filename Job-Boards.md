@@ -294,6 +294,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=technical AND project AND manager AND xsl AND google
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=mlops AND etl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=html AND CSS NOT email AND california AND specialist
+* https://www.linkedin.com/jobs/search/?f_JT=P&f_TPR=r86400&f_WT=2&keywords=python AND CSS
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=servicenow AND perl
 * https://www.linkedin.com/jobs/search/?f_JT=P&f_WT=2&keywords=flask AND jinja
 * https://www.linkedin.com/jobs/search/?f_WT=2&&keywords=jira AND jupyter
