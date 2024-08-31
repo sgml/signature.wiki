@@ -2245,6 +2245,7 @@ Hypertext Application Language (HAL)
 * https://dailyrapfacts.com/dictionary/
 
 ## Simplest Event Model
+* https://johnresig.com/blog/javascript-getters-and-setters/
 * https://homepages.cwi.nl/~steven/xsltforms/
 * https://homepages.cwi.nl/~steven/forms/examples/xmlcom/clock/clock4b.xhtml
 
