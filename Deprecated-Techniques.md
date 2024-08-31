@@ -1,4 +1,5 @@
 ## Full Stack
+* IDE: Microsoft Frontpage
 * Front-end: ECMA-290
 * Authentication: OTP
 * Authorization: CHMOD
