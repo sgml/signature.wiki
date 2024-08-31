@@ -616,6 +616,7 @@ https://sourceforge.net/projects/duplexpr/
 ## Simplest Open Source Contribution
 1. https://www.craigslist.org/about/thanks
 1. https://github.com/sindresorhus/xml-char-classes
+* https://pydev.sourceforge.net/history_pydev.html
 1. https://prettier.io/docs/en/plugins#community-plugins
 1. https://www.npmjs.com/package/jquery-validation
 1. https://github.com/wayfair/git-parse
