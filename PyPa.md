@@ -1007,9 +1007,20 @@ print(d.foo)  # equivalent to print(d['foo'])
 
 * https://bugs.python.org/issue5250
 
+## 2to3
+
+2to3 is one good example of a good use of `eval`
+
+* https://github.com/erdc/python/blob/master/Doc/library/2to3.rst
+* https://github.com/nvaccess/2to3/tree/master/lib2to3
+* https://devtut.github.io/python/dynamic-code-execution-with-exec-and-eval.html#evaluating-a-string-containing-a-python-literal-with-ast-literal-eval
+* https://stackoverflow.com/questions/12168978/evalinput-in-python-2to3
+
 ## Installation/Upgrading cpython
 * https://computingforgeeks.com/how-to-install-python-on-debian-linux/
 * https://linuxconfig.org/how-to-change-from-default-to-alternative-python-version-on-debian-linux
+* https://www.activestate.com/blog/maintain-or-migrate-the-python-2-migration-conundrum-in-2022/
+* https://www.activestate.com/blog/maintain-or-migrate-the-python-2-migration-conundrum-in-2022/
  
 ## pylint
 * http://pylint-messages.wikidot.com/messages:e1136
@@ -1067,6 +1078,7 @@ print(d.foo)  # equivalent to print(d['foo'])
 
 ## switch/case method dispatch table
 * python.org/dev/peps/pep-3103/
+* https://daobook.github.io/peps/pep-0238/
 * https://www.pydanny.com/why-doesnt-python-have-switch-case.html
 * https://www.python.org/dev/peps/pep-3103/
 * https://www.journaldev.com/15642/python-switch-case
