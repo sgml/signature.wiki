@@ -94,6 +94,10 @@
 
 >I will certainly resist him all the days of his life
 
+>Moreover, I gave them statutes that were not good and rules by which they could not have life (Ezekiel 20)
+
+>For the mystery of lawlessness is already at work. Only he who now restrains it will do so until he is out of the way.
+
 >Establish prayer and spend [in His cause] out of what We have provided them, secretly and publicly, [can] expect a profit that will never perish
 
 >And do not weaken in pursuit of the enemy. If you should be suffering - so are they suffering as you are suffering
