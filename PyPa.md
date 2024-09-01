@@ -1242,6 +1242,9 @@ my $loc = $details->loc;    # 37.8342,-122.2900
 
 ## Utility Functionality
 
+### lib 2to3
+* https://github.com/python/cpython/issues/84540
+
 ### Definition
 
 def run_if_main():
