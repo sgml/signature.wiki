@@ -1918,6 +1918,11 @@ Examples:
 * http://csszengarden.com/
 * https://www.w3.org/TR/WCAG20-TECHS/C29.html
 
+## Simplest Semantic Content
+* address
+* blockquote
+* sample
+
 ## Simplest HTML Markup
 * http://planet4589.org/space/jsr/jsr.html
 * https://www.afroliciousmusic.com/
