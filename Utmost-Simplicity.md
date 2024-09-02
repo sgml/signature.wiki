@@ -1819,6 +1819,12 @@ https://press.stripe.com/working-in-public
 * https://lcdev.dk/2011/09/26/using-sqlite-with-jsp/
 * https://www.xml.com/articles/2018/11/27/introduction-xforms/
 
+## Simplest CRUD
+* Every doc is a delta
+* SQLite as a cache, SQLite as an archive
+* https://loune.net/2017/04/using-aws-s3-as-a-database-with-pouchdb/
+* https://pouchdb.com/guides/conflicts.html
+
 ## Simplest Web Server
 * https://github.com/tiny-http/tiny-http
 
