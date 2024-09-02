@@ -280,6 +280,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=modernization AND california
 * https://www.linkedin.com/jobs/search/?currentJobId=3941315138&geoId=92000000&keywords=ocaml%20AND%20clojure&location=Worldwide
 * https://www.linkedin.com/jobs/search/?keywords=Marketing+AND+automation+AND+hubspot&geoId=103644278&locationName=United+States
+* https://www.linkedin.com/jobs/search/?f_JT=P&f_WT=2&keywords=stripe
 * https://www.linkedin.com/jobs/search/?keywords=Postgres+AND+backup+AND+dba+NOT+db2+NOT+oracle
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=clearance AND postgresql AND data&location=United States
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=backup AND postgres AND mysql
