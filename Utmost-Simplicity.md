@@ -510,6 +510,8 @@ https://sourceforge.net/projects/duplexpr/
 
 1. https://www.ask.com/web?q=Xbrl
 
+1. https://www.ask.com/web?q=fhir
+
 ## Simplest Repackaging
 1. https://www.macrotrends.net/stocks/charts/RBLX/roblox/stock-price-history
 
