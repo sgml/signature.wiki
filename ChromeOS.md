@@ -1,5 +1,9 @@
 The Chromium developer how-tos and Group Policy presentations outline all of these:
 
+# USB Installer
+* https://support.google.com/chromeosflex/answer/11541904?hl=en
+* 
+
 # File System
 * [How to Run Google Chrome OS From a USB Drive](https://www.makeuseof.com/tag/download-google-chrome-os-and-run-on-a-real-computer/)
 * [Chrome Group Policy](http://www.scribd.com/doc/163766676)
