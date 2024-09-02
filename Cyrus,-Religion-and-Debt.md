@@ -48,6 +48,11 @@ https://en.wikipedia.org/wiki/Science_and_technology_in_the_Ottoman_Empire
 
 https://corpus.quran.com/search.jsp?q=Play
 
+## Analysis
+
+http://www.biblebc.com/Psalm%20119%20-%20Walking%20in%20the%20Word%20-%20Sample.pdf
+
+
 ## Names
 elisheba keziah mahlah
 
