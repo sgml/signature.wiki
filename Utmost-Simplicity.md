@@ -1890,6 +1890,7 @@ Examples:
 ## Simplest Marketing
 > Webpack relies on 101 of my packages and Babel relies on 144 of my packages.
 * https://opencollective.com/sindresorhus
+* https://en.wikipedia.org/wiki/Sleeper_hit
 
 ## Simplest Score
 * https://california.staterecords.org/stanislaus
