@@ -2712,6 +2712,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * take mini breaks every hour
 * https://www.creators.com/read/c-force/05/24/the-things-well-try-to-reinforce-healthy-eating
 
+# Simplest Sense of Urgency
+1. https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)
+
 # Simplest Hair Care
 1. shea butter/honey + olive oil
 
