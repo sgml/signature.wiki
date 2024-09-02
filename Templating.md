@@ -123,6 +123,40 @@ Modes in XSLT allow us to invoke templates based on matching XPath selectors, wh
         <!-- Your templateA logic here -->
     </xsl:template>
 
+The `for-each` loop control of XSLT uses the `position()` method to capture the index, and the current()` method to capture its value.
+Enumerate these items:
+
+    <items>
+        <item>Apple</item>
+        <item>Banana</item>
+        <item>Cherry</item>
+    </items>
+
+Using a template:
+
+    <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+        <xsl:template match="/">
+            <enumerated-items>
+                <xsl:for-each select="items/item">
+                    <enumerated-item>
+                        <xsl:number value="position()" />
+                        <xsl:value-of select="current()" />
+                    </enumerated-item>
+                </xsl:for-each>
+            </enumerated-items>
+        </xsl:template>
+    </xsl:stylesheet>
+
+XSLT will transform it to:
+
+    <enumerated-items>
+        <enumerated-item>1 Apple</enumerated-item>
+        <enumerated-item>2 Banana</enumerated-item>
+        <enumerated-item>3 Cherry</enumerated-item>
+    </enumerated-items>
+
+And now the data is annotated with the index and you can see the total count at a glance.
+
 ## UIML
  
 UIML is an abstraction which can be used to generate XSLT, JSX, or any other tag based language easily using XSLT. Here is 'Hello World':
