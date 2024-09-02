@@ -6,6 +6,8 @@
 
 >"If something can be derived, store it as a function instead of a variable"
 
+>Stores a copy of a page on the server and/or client computer, to improve page rendering performance.
+
 >"There should be a single 'source of truth'"
 
 >"It does not matter how slowly you go as long as you do not stop"
