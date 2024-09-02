@@ -86,6 +86,8 @@
 
 >teach them the Book and wisdom and purify them.
 
+>the Book and wisdom and has taught you that which you did not know.
+
 >who is not partial to princes and does not favor rich over poor
 
 >No respecter of persons
