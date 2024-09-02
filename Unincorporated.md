@@ -23,6 +23,14 @@
 * https://ak-static-int.nba.com/wp-content/uploads/sites/3/2015/12/NBA-Constitution-and-By-Laws.pdf
 * https://geyservilleplanningcommittee.com/wp-content/uploads/2021/11/Planning-Articles.pdf
 
+### History
+* https://en.wikipedia.org/wiki/Re_Recher%27s_Will_Trusts
+* https://en.wikipedia.org/wiki/California_State_Student_Association
+* https://en.wikipedia.org/wiki/British_Druid_Order
+* https://en.wikipedia.org/wiki/Dead_Bees_records
+* https://en.wikipedia.org/wiki/Catholic_Child_Welfare_Society_v_Institute_of_the_Brothers_of_the_Christian_Schools
+* https://en.wikipedia.org/wiki/Friends_of_the_British_Library
+* https://en.wikipedia.org/wiki/Council_for_Higher_Education_in_Newark
 ## References
 
 * https://unincorporatedassociations.com/
