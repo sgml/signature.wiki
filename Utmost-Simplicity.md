@@ -2712,6 +2712,19 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * take mini breaks every hour
 * https://www.creators.com/read/c-force/05/24/the-things-well-try-to-reinforce-healthy-eating
 
+# Simplest Anti-Nutrition
+* Coffee Creamer
+* Canned Soup
+* Diet Sodas
+* Sugar-Free Snacks
+* Salami
+* Hot Dogs
+* Sausage
+* Microwave Popcorn
+* Soy Sauce
+* Protein Bars
+ 
+
 # Simplest Sense of Urgency
 1. https://en.wikipedia.org/wiki/Father_of_the_Bride_Part_3(ish)
 
