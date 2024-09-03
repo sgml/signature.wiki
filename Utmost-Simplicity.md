@@ -1923,7 +1923,8 @@ Examples:
 ## Simplest Semantic Content
 * address
 * blockquote
-* sample
+* samp
+* dd/dt
 
 ## Simplest HTML Markup
 * http://planet4589.org/space/jsr/jsr.html
