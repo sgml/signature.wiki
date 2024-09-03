@@ -7,6 +7,9 @@ openssl s_client -connect ssl.servername.com:443
 * https://www.npmjs.com/package/mkcert
 * https://www.npmjs.com/package/make-cert
 
+## Tools
+* https://ssl-config.mozilla.org/
+
 ## How-Tos
 * https://awslabs.github.io/scale-out-computing-on-aws/security/update-soca-dns-ssl-certificate/
 * https://thoughts-about-code.blogspot.com/2021/12/creating-a-ca-for-mtls-with-openssl.html
