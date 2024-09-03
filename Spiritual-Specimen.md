@@ -108,6 +108,8 @@
 
 >we do not understand much of what you say, and indeed, we consider you among us as weak. And if not for your family, we would have stoned you 
 
+>nine family heads causing corruption
+
 >weaken the plot of the disbelievers
 
 >And those who have responded to their lord and established prayer and whose affair is [determined by] consultation among themselves, and from what We have provided them, they spend. And those who, when tyranny strikes them, they defend themselves, And the retribution for an evil act is an evil one like it, but whoever pardons and makes reconciliation - his reward is due
