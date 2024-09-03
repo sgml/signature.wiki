@@ -14,6 +14,8 @@
 
 >it is intended that a man be tried in this world
 
+>send an arbitrator from his people and an arbitrator from her people
+
 >bow not to things made by man
 
 >swear not to any oath
