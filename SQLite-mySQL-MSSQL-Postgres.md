@@ -6,6 +6,8 @@
 * https://www.sqlite.org/afl/doc/trunk/README.md
 
 ## Postgres
+### Reliability
+* https://www.postgresql.org/docs/current/wal-reliability.html
 ### Password Encryption
 * https://www.postgresql.org/docs/release/14.0/
 * https://aws.amazon.com/blogs/database/scram-authentication-in-rds-for-postgresql-13/
