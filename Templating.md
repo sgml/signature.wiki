@@ -215,6 +215,33 @@ Slots in web components vs XSLT transclusion
 * https://en.wikipedia.org/wiki/Template:Citation_Style_documentation/url
 * https://en.wikipedia.org/wiki/Category:Documentation_assistance_templates
 * https://www.mediawiki.org/wiki/Help:TemplateData
+
+### Declarative Markup
+
+    <h2 id="page-one">foo</h2>
+    <!-- content block -->
+    <h2 class="footer">bar</h2>
+    <h2 id="page-two" class="page-break">baz</h2>
+    <!-- content block -->
+    <h2 class="footer">bop</h2>
+    <h2 id="page-three" class="page-break">buzz</h2>
+    <!-- content block -->
+    <h2 class="footer">blip</h2>
+    <h2 id="page-four" class="page-break">bloop</h2>
+    <!-- content block -->
+    <h2 class="footer">blarg</h2>
+    <h2 id="page-five" class="page-break">blech</h2>
+
+
+    @media print {
+        #page1, #page2, #page3, #page4, #page5 {
+            page-break-after: always;
+        }
+        #page5 {
+            page-break-after: auto; /* No page break after the last page */
+        }
+    }
+
 ## References
 
 * [JSP JSTL - OWASP](https://www.owasp.org/index.php/JSP_JSTL)
