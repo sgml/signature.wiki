@@ -263,6 +263,23 @@ Use asyncio instead of threads to avoid running out of processes
 * Create custom Exception classes when writing user-defined modules
 * Use Python's built-in Exception classes when you expect a specific exception
  
+### Custom Exception
+<pre>
+import argparse
+
+class MyArgumentParser(argparse.ArgumentParser):
+    def error(self, message):
+        raise argparse.ArgumentError(None, message)
+
+parser = MyArgumentParser(description="Example parser")
+parser.add_argument('arg', type=str, help='An argument')
+
+try:
+    args = parser.parse_args()
+except argparse.ArgumentError as e:
+    print(f"Argument error: {e}")
+</pre>
+
 ### Use nested try/except blocks to swallow errors:
 <pre>
 try:
