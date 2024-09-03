@@ -1447,6 +1447,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >do not give the weak-minded your property, 
 
+>justice, mercy, trust
+
+>First clean the inside of the cup, so that the outside may be clean too
+
 >will not return it to you unless you are constantly standing over him [demanding it]. That is because they say, "There is no blame upon us concerning the unlearned."
 
 >Aaron had stripped them by occasion of the shame of the filth, and had set them naked among their enemies
