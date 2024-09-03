@@ -423,6 +423,8 @@
 
 >You should have struck the ground five or six times
 
+>let not [your] dissension from me cause you to be struck
+
 ## Hygeine
 
 >My wife says my breath stinks; even my children say I smell bad!
