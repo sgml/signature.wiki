@@ -446,3 +446,5 @@ References
 [Vue Dynamic Async Components](https://v2.vuejs.org/v2/guide/components-dynamic-async.html)
 
 [How to Use Typescript to Point to a Function](https://www.pluralsight.com/resources/blog/guides/how-to-use-typescript-to-point-to-a-function-with-and-without-interface)
+
+[Is there a way to apply CSS style on a datalist ](https://stackoverflow.com/questions/13693482/is-there-a-way-to-apply-a-css-style-on-html5-datalist-options)
