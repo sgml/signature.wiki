@@ -898,6 +898,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >offer sacrifices day after day
 
+>Which is more important? the sacrifice? or the altar which makes the sacrifice holy?
+
 >If I have to let him taste from Me health, riches and well-being after difficulty and sickness that afflicted him he will certainly say: This is mine, because I am worthy and deserving of it. I do not think the hour will take place. If it is assumed that the hour will take place then I will have the very best
 
 >God rescues the afflicted by their affliction and opens their ears in oppression.
