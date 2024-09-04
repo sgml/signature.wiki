@@ -464,6 +464,8 @@
 
 >Indeed, those who unjustly consume orphans' wealth in fact consume nothing but fire into their bellies. And they will be burned in a blazing Hell!
 
+>those who abide eternally in the Fire and are given to drink scalding water that will sever their intestines
+
 >Every time they want to get out of Hellfire from anguish, they will be returned to it
 
 >A father of the fatherless, and a defender of the widows, is God in His holy habitation
