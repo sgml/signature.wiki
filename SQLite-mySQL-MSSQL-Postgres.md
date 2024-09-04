@@ -36,6 +36,9 @@
 ### Host-Based Authentication (hba)
 * https://www.postgresql.org/docs/current/auth-pg-hba-conf.html
 * https://docs.digitalocean.com/products/databases/postgresql/how-to/migrate/
+### postgresql.conf
+* https://wiki.postgresql.org/images/5/59/FlexiblePostgreSQLConfiguration.pdf
+* https://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server
 ## GUIs
 * https://hasura.io/blog/building-a-ui-for-postgresql-database-migrations/
 * https://spin.atomicobject.com/2019/03/26/postgresql-database-client/
