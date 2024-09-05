@@ -39,6 +39,9 @@
 ### postgresql.conf
 * https://wiki.postgresql.org/images/5/59/FlexiblePostgreSQLConfiguration.pdf
 * https://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server
+### PostGIS
+* http://www.postgis.us/chapters
+* https://www.youtube.com/watch?v=xnF0PqMB3cI
 ## GUIs
 * https://hasura.io/blog/building-a-ui-for-postgresql-database-migrations/
 * https://spin.atomicobject.com/2019/03/26/postgresql-database-client/
