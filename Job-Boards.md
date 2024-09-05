@@ -256,6 +256,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=geospatial AND golang AND kafka
 * https://www.linkedin.com/jobs/search/?keywords=programming AND language AND golang NOT kubernetes NOT typescript
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=saml AND golang
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=go AND microservices
 * https://www.linkedin.com/jobs/search?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=clojure
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=cockroachdb
