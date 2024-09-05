@@ -624,6 +624,7 @@ https://sourceforge.net/projects/duplexpr/
 ## Simplest Open Source Contribution
 1. https://www.craigslist.org/about/thanks
 1. https://github.com/sindresorhus/xml-char-classes
+1. https://en.m.wikipedia.org/wiki/Race_condition#Data_race
 * https://pydev.sourceforge.net/history_pydev.html
 1. https://prettier.io/docs/en/plugins#community-plugins
 1. https://www.npmjs.com/package/jquery-validation
