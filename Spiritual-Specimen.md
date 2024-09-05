@@ -8,6 +8,8 @@
 
 >O you who have believed, do not betray
 
+>invite the poor, the crippled, the lame, the blind
+
 >they desire chastity
 
 >distribute the books in your handwriting
