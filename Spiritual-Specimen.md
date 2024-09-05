@@ -972,6 +972,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Moses said to his people, "O my people, why do you harm me while you certainly know that I am the messenger
 
+>So whoever will see does so for [the benefit of] his soul, and whoever is blind [does harm] against it. And [say], "I am not a guardian over you."
+
 >Like a stopped up fountain and a stream of sewage, so is a righteous one that falls down before an evil one.
 
 >Because you have let slip from your hand the man I had devoted to destruction, your life will be exchanged for his life, and your people for his people
