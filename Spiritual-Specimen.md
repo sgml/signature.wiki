@@ -1004,6 +1004,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And those who are to their trusts and promises attentive, And those who [carefully] maintain their prayer, They will be in gardens, honored.
 
+>Thus saith Jehovah: Cursed is the man that trusteth in man, and maketh flesh his arm, and whose heart departeth
+
 >seek between
 
 >do not promise them secretly
