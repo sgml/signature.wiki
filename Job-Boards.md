@@ -47,6 +47,7 @@ LinkedInAPI, FastAPI and PostgresML
 
 https://www.indeed.com/career-advice/resumes-cover-letters/rest-api-resume
 https://www.linkedin.com/jobs/search/?f_WT=2&keywords=full AND stack AND software AND engineer AND flask&location=United States
+https://support.indeed.com/hc/en-us/articles/204488950-Improving-Your-Job-Searches-Tips-and-Help
 
 Couch in the terms "flask or fastapi"
 
