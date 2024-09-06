@@ -1061,6 +1061,10 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://www.linuxjournal.com/content/testing-your-code-pythons-pytest-part-ii
 * https://semaphoreci.com/community/tutorials/mocks-and-monkeypatching-in-python
 
+## unittest lib
+* https://github.com/microformats/xoxo/blob/master/testxoxo.py
+* https://gist.github.com/jaysonrowe/4057289
+
 ## Mock Servers
 * https://github.com/alm0ra/mockafka-py 
 * https://s3.amazonaws.com/assets.datacamp.com/production/course_15974/slides/chapter2.pdf
