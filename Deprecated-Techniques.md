@@ -691,6 +691,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 9. **Eclipse Discord Integration**¹: Discord's Rich Presence Integration within Eclipse IDE.
 
 ## Compilers
+* https://docs.oracle.com/cd/E13222_01/wls/docs81/perform/JVMTuning.html
 * http://web.archive.org/web/20221226095339/http://venge.net/graydon/talks/CompilerTalk-2019.pdf
 * https://www.oreilly.com/library/view/embedding-perl-in/0596002254/ch06.html
 * https://www.oreilly.com/library/view/c-cookbook/0596007612/ch01s25.html
@@ -774,12 +775,11 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 
 ## MVC
-
-* https://wiki.eclipse.org/Jetty/Tutorial/Jetty_and_Maven_HelloWorld
+* https://wiki.base22.com/btg/how-to-setup-spring-mvc-in-a-web-app-fast-47513699.html
+* https://www.digitalocean.com/community/tutorials/spring-mvc-tutorial
+* https://www.digitalocean.com/community/tutorials/spring-validation-example-mvc-validator
 * https://www.tutorialspoint.com/spring/spring_web_mvc_framework.htm
 * https://github.com/fernandospr/spring-jetty-example/search?q=RequestMapping&unscoped_q=RequestMapping
-* https://www.eclipse.org/jetty/documentation/9.4.x/security-reports.html
-* https://www.eclipse.org/jetty/documentation/current/override-web-xml.html
 * https://www.in28minutes.com/spring-boot-maven-eclipse-troubleshooting-guide-and-faq#q---how-do-i-solve-errors-related-to-component-scan
 * http://www.mkyong.com/spring-mvc/spring-mvc-hello-world-example/
 * http://www.mkyong.com/spring3/spring-3-mvc-hello-world-example-annotation/
@@ -818,7 +818,9 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://javaee.github.io/servlet-spec/downloads/servlet-3.1/Proposed%20Final%20Draft/servlet-3_1-PFD-draft.pdf
 * https://www.uml-diagrams.org/examples/java-servlet-30-api-package-diagram-example.html
 * https://static.javadoc.io/javax.servlet/javax.servlet-api/3.1.0/index-all.html
-* https://wiki.base22.com/btg/how-to-setup-spring-mvc-in-a-web-app-fast-47513699.html
+* https://wiki.eclipse.org/Jetty/Tutorial/Jetty_and_Maven_HelloWorld
+* https://www.eclipse.org/jetty/documentation/9.4.x/security-reports.html
+* https://www.eclipse.org/jetty/documentation/current/override-web-xml.html
 * https://blogs.msdn.microsoft.com/allthingscontainer/2016/08/25/building-a-java-based-restful-service-to-run-in-dcos/
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/java-tomcat-platform-directorystructure.html
 * https://help.liferay.com/hc/en-us/articles/360028726992-Headless-REST-APIs
