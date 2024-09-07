@@ -1,4 +1,4 @@
-## Core Work
+## ## Core Work
 
 >Pray that you will not give in to temptation
 
@@ -1301,6 +1301,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Will you be silent and make us suffer more than we can bear?
 
 >Satan threatens you with poverty and orders you to immorality
+
+>Indeed, you commit such immorality as no one has preceded you with from among the worlds
 
 >Turn your eyes away from me, for they have overcome me
 
