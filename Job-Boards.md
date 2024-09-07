@@ -29,6 +29,8 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 * SCORM
 * Tomcat
 * SPARQL
+* cPanel
+* Nginx
 
 ## Ac2hievements
 * https://automattic.com/application-tips/
