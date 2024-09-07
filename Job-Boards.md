@@ -28,7 +28,7 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 * Liferay
 * SCORM
 * Tomcat
-* XMLRPC
+* SPARQL
 
 ## Ac2hievements
 * https://automattic.com/application-tips/
