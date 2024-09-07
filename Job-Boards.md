@@ -21,6 +21,11 @@ Accessibility ( AxE, NVDA, VoiceOver, TalkBack )
 API Load Testing ( cURL, pyTest )
 Change Management (BMC Remedy, Flow Diagrams, Code Review)
 
+### Old School
+* Marklogic
+* Freemarker
+* Alfresco
+
 ## Achievements
 * https://automattic.com/application-tips/
 * https://jenny.cool/resume/
