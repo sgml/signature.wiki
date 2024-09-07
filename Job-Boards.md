@@ -24,15 +24,18 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 ### Old School
 * Marklogic
 * Freemarker
-* Alfresco
-* Liferay
+* Alfresco Liferay
 * SCORM
-* Tomcat
+* Tomcat Nginx Websphere
 * SPARQL
 * cPanel
-* Nginx
+* Filemaker
+* Clojure
+* JSONP
+* GWT Swing
+* QT
 
-## Ac2hievements
+## Achievements
 * https://automattic.com/application-tips/
 * https://jenny.cool/resume/
 
