@@ -26,6 +26,9 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 * Freemarker
 * Alfresco
 * Liferay
+* SCORM
+* Tomcat
+* WSDL
 
 ## Ac2hievements
 * https://automattic.com/application-tips/
