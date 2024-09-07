@@ -1,8 +1,10 @@
-## ## Core Work
+## Core Work
 
 >Pray that you will not give in to temptation
 
 >you see their eyes overflowing with tears because of what they have recognized of the truth
+
+>do not approach prayer while you are intoxicated until you know what you are saying or in a state of janabah
 
 >Deliver my soul from the wicked
 
@@ -85,6 +87,8 @@
 >A man cannot serve two masters
 
 >And that to your Lord is the finality
+
+>mankind, fear your Lord. Indeed, the convulsion of the [final] Hour is a terrible thing.
 
 >A time for war, and a time for peace
 
