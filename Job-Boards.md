@@ -25,8 +25,9 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 * Marklogic
 * Freemarker
 * Alfresco
+* Liferay
 
-## Achievements
+## Ac2hievements
 * https://automattic.com/application-tips/
 * https://jenny.cool/resume/
 
