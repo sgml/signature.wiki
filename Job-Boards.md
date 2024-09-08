@@ -34,6 +34,8 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 * JSONP
 * GWT Swing
 * QT
+* ActiveX
+* 
 
 ## Achievements
 * https://automattic.com/application-tips/
