@@ -2,6 +2,10 @@
 
 >Pray that you will not give in to temptation
 
+>Charm is deceptive, and beauty is fleeting
+
+>she laughs at the time to come
+
 >you see their eyes overflowing with tears because of what they have recognized of the truth
 
 >do not approach prayer while you are intoxicated until you know what you are saying or in a state of janabah
