@@ -27,7 +27,7 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 * Alfresco Liferay
 * SCORM
 * Tomcat Nginx Websphere
-* SPARQL
+* SPARQL neo4j
 * cPanel
 * Filemaker
 * Clojure
