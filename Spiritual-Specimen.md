@@ -1238,6 +1238,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Would you not fight a people who broke their oaths
 
+>they will abrogate and change everything
+
 >only attack places that are undefended.
 
 >only hold positions that cannot be attacked.
