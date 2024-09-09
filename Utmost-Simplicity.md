@@ -1929,6 +1929,7 @@ Examples:
 * dd/dt
 
 ## Simplest HTML Markup
+* https://microformats.org/wiki/xoxo
 * http://planet4589.org/space/jsr/jsr.html
 * https://www.afroliciousmusic.com/
 * https://nesdir.github.io/
