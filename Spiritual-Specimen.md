@@ -1100,6 +1100,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >These people are grumblers and complainers, they follow their evil passions, their mouths speak grandiosities, and they flatter others to gain advantage.
 
+>and the rumour of this having come, the multitude came together, and was confounded, because they were each one hearing them speaking in his proper dialect
+
 >those who follow passions want you to digress
 
 >So when the Horn is blown, no relationship will there be among them that Day, nor will they ask about one another.
