@@ -2,6 +2,8 @@
 
 >Pray that you will not give in to temptation
 
+>Keep your lives free from the love of money and be content with what you have
+
 >Charm is deceptive, and beauty is fleeting
 
 >she laughs at the time to come
