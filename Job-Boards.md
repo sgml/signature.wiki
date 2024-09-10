@@ -34,9 +34,9 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 * JSONP
 * GWT Swing
 * QT
-* ActiveX
-* RabbitMQ
-*PowerBuilder
+* ActiveX PowerBuilder
+* RabbitMQ ActiveMQ
+* PeopleSoft
 
 ## Achievements
 * https://automattic.com/application-tips/
