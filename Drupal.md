@@ -4,6 +4,11 @@
 * https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal-8-and-php-7
 * https://docs.backdropcms.org/documentation/upgrading-from-drupal-7
 
+## YAD7
+* https://yad7.org/
+* https://hkern0.com/drupal-7
+* https://github.com/geru/yad7
+
 ### Search Queries
 * project references resources field overview roadmap -issues domain:www.drupal.org
 * title:faq site:www.drupal.org
