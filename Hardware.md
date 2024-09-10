@@ -14,6 +14,9 @@
 ## Monitor
 1. https://www.pcswaps.com/search?search=monitor
 
+## Fans
+* https://www.newegg.com/p/pl?d=coolermaster&Submit=ENE&pageTitle=coolermaster&Order=1&N=8000+4808
+
 ## WebCam
 ### Turn off hardware acceleration
 1. https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0066515
