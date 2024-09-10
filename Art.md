@@ -410,7 +410,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2004. Kanye West - The College Dropout
 2004. Erick Sermon - Chilltown N.Y.
 2004. K-Os - Joyful Rebellion
-2004. Estelle – The 18th Day
+2004. Estelle - The 18th Day
 2005. The Game - The Documentary
 2005. Ms. Dynamite - Judgement Days
 2005. J-Live - The Hear After
