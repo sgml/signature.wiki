@@ -663,6 +663,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * https://www.usajobs.gov/Search/Results/?g=14&g=15&ps=1&p=1&k=&rmi=true&smin=151010&smax=223830&gs=false
 * https://www.usajobs.gov/Search/Results?k=machine%20ml&p=1
 * https://www.nuljobsnetwork.com/company/california-department-of-public-health-cdph-16715
+* https://www.nuljobsnetwork.com/jobs?keywords=database&location_remote_option_filter=remote
 * https://www.nuljobsnetwork.com/jobs?latitude=38.5815700&longitude=-121.4944000&keywords=database
 * https://www.clearancejobs.com/jobs?remote=1&keywords=airflow
 * https://www.clearancejobs.com/jobs?clearance=8&remote=1&keywords=postgresql&conceptID=4410353
