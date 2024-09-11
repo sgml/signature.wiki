@@ -12,6 +12,8 @@
 ## UI
 * https://celebritytv.mobi/
 * https://blog.userland.tech/
+* https://members.tripod.com/~borf_books/TabHeads/TH2202.html
+* https://regimentalrogue.tripod.com/quotes/quotes_ncos6.htm
 * https://www.w3.org/Talks/Tools/
 * http://v3.jasonsantamaria.com/
 * http://gnosis.org/welcome.html
