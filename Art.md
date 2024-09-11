@@ -483,6 +483,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2013. Run The Jewels
 2013. Fast & Furious 6 Soundtrack
 2013. Eve - Lip Lock
+2014. Skillz and Bink! - Made in Virginia
 2014. Logic - Under Pressure
 2014. Locksmith - A Thousand Cuts
 2014. Run the Jewels - RTJ2
