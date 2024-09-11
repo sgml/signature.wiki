@@ -5,6 +5,7 @@
 * https://go.dev/doc/go1.22
 * https://go.dev/blog/
 * https://google.github.io/styleguide/go/
+* https://go.dev/doc/modules/managing-dependencies
 * https://go.dev/doc/effective_go
 * https://github.com/golang/go/issues/30208
 * https://gobyexample.com/multiple-return-values
