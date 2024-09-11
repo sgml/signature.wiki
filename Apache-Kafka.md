@@ -41,6 +41,7 @@
 ##  Refactoring
 * https://www.moengage.com/blog/kafka-at-moengage/
 * https://www.confluent.io/es-es/blog/kafka-without-zookeeper-a-sneak-peek/
+* https://www.confluent.io/blog/apache-flink-apache-kafka-streams-comparison-guideline-users/
 
 ## Security
 * https://stackoverflow.com/questions/60625612/how-does-one-use-kafka-with-openid-connect
