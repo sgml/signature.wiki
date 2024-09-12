@@ -25,6 +25,66 @@ var searchengine =
 };
 </pre>
 
+## Comparison
+Here's a comparison of the Python clients for Druid and Elasticsearch:
+
+### **Elasticsearch Python Client**
+- **Library**: `elasticsearch-py`
+- **Installation**: 
+  ```bash
+  pip install elasticsearch
+  ```
+- **Features**:
+  - **Low-level client**: Provides a thin wrapper around Elasticsearch's REST API, allowing for maximum flexibility.
+  - **High-level client**: `elasticsearch-dsl` offers a more Pythonic way to interact with Elasticsearch, mirroring its JSON DSL.
+  - **Async support**: Can be used with `asyncio` for asynchronous operations.
+  - **Extensive documentation**: Well-documented with numerous examples and a large community.
+- **Example Usage**:
+  ```python
+  from datetime import datetime
+  from elasticsearch import Elasticsearch
+
+  client = Elasticsearch("http://localhost:9200")
+  doc = {
+      "author": "kimchy",
+      "text": "Elasticsearch: cool. bonsai cool.",
+      "timestamp": datetime.now(),
+  }
+  resp = client.index(index="test-index", id=1, document=doc)
+  print(resp["result"])
+  ```
+
+### **Druid Python Client**
+- **Library**: `pydruid`
+- **Installation**: 
+  ```bash
+  pip install pydruid
+  ```
+- **Features**:
+  - **SQLAlchemy support**: Integrates with SQLAlchemy for ORM capabilities.
+  - **Pandas integration**: Can convert query results directly into Pandas DataFrames.
+  - **Real-time and batch ingestion**: Supports both real-time and batch data ingestion.
+  - **Documentation**: Adequate documentation, though not as extensive as Elasticsearch's.
+- **Example Usage**:
+  ```python
+  from pydruid.client import PyDruid
+
+  client = PyDruid("http://localhost:8888", "druid/v2/sql")
+  query = "SELECT * FROM my_table WHERE __time >= CURRENT_TIMESTAMP - INTERVAL '1' DAY"
+  result = client.sql(query)
+  print(result)
+  ```
+
+### **Summary**
+- **Elasticsearch**: The `elasticsearch-py` client is highly flexible and well-documented, suitable for a wide range of search and analytics use cases. It also offers a high-level client (`elasticsearch-dsl`) for more convenient usage.
+- **Druid**: The `pydruid` client is tailored for real-time analytics and integrates well with data science tools like Pandas and SQLAlchemy. It is ideal for time-series and OLAP workloads.
+
+Both clients have their strengths, so the best choice depends on your specific requirements. Are you looking for more search-oriented capabilities or real-time analytics?
+
+Source: Conversation with Copilot, 9/12/2024
+(1) Python Elasticsearch Client — Python Elasticsearch client 8.15.1 .... https://elasticsearch-py.readthedocs.io/en/v8.15.1/.
+(2) Apache Druid vs Elasticsearch. https://druid.apache.org/docs/latest/comparisons/druid-vs-elasticsearch/.
+(3) Elasticsearch and Druid - Imply. https://imply.io/blog/elasticsearch-and-druid/.
 
 ## References
 https://wiki.apache.org/solr/UnicodeCollation
