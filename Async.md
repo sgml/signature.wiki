@@ -1,6 +1,7 @@
 ## Low-Level OS Async
 * https://darkcoding.net/software/epoll-the-api-that-powers-the-modern-internet/
 
+* https://long-zhou.github.io/2012/12/21/epoll-vs-kqueue.html
 
 ## Promisified setTimeout
 <pre>
