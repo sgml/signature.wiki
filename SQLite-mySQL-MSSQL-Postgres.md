@@ -226,6 +226,8 @@ where uuid = 'fdfdfa-3r3434-sdfaf-334343'
 *  https://stackoverflow.com/questions/54229962/how-to-programmatically-convert-multiple-db-files-to-csv-in-python-or-r/54230111
 * https://quality.mozilla.org/2013/04/volume-testing-the-import-feature-of-the-firefox-os-contacts-app/
 
+### Restoration
+* https://sqlite.org/recovery.html
 ### Usage
 * https://www.twosixlabs.com/sqlite-as-a-shell-script/
 * https://aws.amazon.com/blogs/aws/another_databas/
