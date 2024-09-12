@@ -2,7 +2,7 @@
 
 Use [Backbone](http://backbonejs.org/) as a model for a generic caching layer instead of library specific persistence methods (component props, slots, store APIs, etc.)
 
-Use CSS for creating deterministic UI
+Use CSS for creating UI; do not depend on it (zindex esp)
 
 Use URLs for tracking history
 
