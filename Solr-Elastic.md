@@ -1,3 +1,8 @@
+## Elastic
+* https://www.elastic.co/guide/en/cloud-enterprise/current/ece-hardware-prereq.html
+* https://opster.com/guides/elasticsearch/capacity-planning/elasticsearch-minimum-requirements/
+* https://reintech.io/blog/elasticsearch-capacity-planning-hardware-guide
+
 ## Indexing Metadata
 
 Use a JSON structure with a key for each thing you have and each thing you need to match via a string method. For example:
