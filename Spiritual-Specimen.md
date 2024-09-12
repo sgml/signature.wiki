@@ -657,6 +657,8 @@
 >when the earth has taken on its adornment and is beautified and its people suppose that they have capability over it, there comes to it Our command by night or by day, and We make it as a harvest, as if it had not flourished yesterday
 
 ## Focus
+>We will strengthen your arm through your brother
+
 >She gathers her strength around her
 
 >Then God opened her eyes and she saw a well of water
