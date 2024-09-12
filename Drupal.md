@@ -902,6 +902,7 @@ Script
 </pre>
 
 ### Event Handling
+* https://www.drupal.org/node/39172
 * https://www.drupal.org/docs/creating-modules/subscribe-to-and-dispatch-events
 * https://www.drupal.org/docs/8/cron-automated-tasks/cron-automated-tasks-overview
 * https://www.drupal.org/docs/8/creating-custom-modules/understanding-hooks
