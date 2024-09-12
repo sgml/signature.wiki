@@ -1,4 +1,5 @@
 ## Elastic
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10337356/
 * https://www.elastic.co/guide/en/cloud-enterprise/current/ece-hardware-prereq.html
 * https://opster.com/guides/elasticsearch/capacity-planning/elasticsearch-minimum-requirements/
 * https://reintech.io/blog/elasticsearch-capacity-planning-hardware-guide
