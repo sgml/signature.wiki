@@ -320,6 +320,11 @@ https://www.xfinity.com/networkmanagement
 
 * https://gilks.github.io/post/cisco-hostscan-bypass/
 
+## Podcasts
+* https://weworkremotely.com/the-remote-show-podcast/
+* https://tunein.com/podcasts/Technology-Podcasts/Codeish-p1214694/
+* https://sharkbytes.transistor.fm/
+
 ## Glossary
 * https://www.computerhope.com/jargon/acronyms.htm
 * https://wiki.dd-wrt.com/wiki/index.php/Glossary
