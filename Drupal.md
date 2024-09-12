@@ -115,6 +115,9 @@
 * https://api.drupal.org/api/drupal/core%21core.services.yml/10
 * https://www.drupal.org/docs/8/core/modules/rest/getting-started-rest-configuration-rest-request-fundamentals
 
+### SOAP / WSDL
+* https://www.drupal.org/project/wsdl_docs
+
 ### GraphQL
 * https://drupal-graphql.gitbook.io/graphql
 
