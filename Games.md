@@ -10,6 +10,7 @@
 https://repo.steampowered.com/steam/
 ### Games
 * Sunset
+* Aurion: Legacy of the Kori-Odan
 * Jitsu Squad
 * Black Mesa
 * Imperialism
