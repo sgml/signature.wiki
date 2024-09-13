@@ -1,4 +1,6 @@
 * https://www.perlmonks.org/?node_id=695773
+* https://wiki.c2.com/?MetaObjectProtocol
+* https://blogs.perl.org/users/btyler/2013/10/a-metaobject-protocol-for-core-perl-5-translated-from-russian.html
 * https://hacks.mozilla.org/2015/07/es6-in-depth-proxies-and-reflect/
 * https://www.oracle.com/corporate/features/nashorn-javascript-engine-jdk9.html
 * http://2ality.com/2014/12/es6-proxies.html
