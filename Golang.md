@@ -1,5 +1,6 @@
 ## Examples
 * https://universalglue.dev/posts/csv-to-sqlite/
+* https://go.dev/blog/laws-of-reflection
 * https://reintech.io/blog/a-guide-to-gos-xml-package-parsing-and-marshaling-xml-data
 * https://github.com/tiaguinho/gosoap
 * https://medium.com/@matryer/5-simple-tips-and-tricks-for-writing-unit-tests-in-golang-619653f90742#.mjytgulbg
@@ -7,6 +8,7 @@
 
 ## References
 * https://go.dev/play/
+* https://pkg.go.dev/reflect
 * https://pkg.go.dev/about
 * https://go.dev/blog/godoc
 * https://go.dev/doc/modules/publishing
