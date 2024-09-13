@@ -2,6 +2,7 @@
 * https://universalglue.dev/posts/csv-to-sqlite/
 * https://reintech.io/blog/a-guide-to-gos-xml-package-parsing-and-marshaling-xml-data
 * https://github.com/tiaguinho/gosoap
+* https://medium.com/@matryer/5-simple-tips-and-tricks-for-writing-unit-tests-in-golang-619653f90742#.mjytgulbg
 * https://pkg.go.dev/golang.org/x/text/message
 
 ## References
