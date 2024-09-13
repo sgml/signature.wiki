@@ -1,6 +1,7 @@
 ## Examples
 * https://universalglue.dev/posts/csv-to-sqlite/
-
+* https://reintech.io/blog/a-guide-to-gos-xml-package-parsing-and-marshaling-xml-data
+* 
 
 ## References
 * https://go.dev/play/
