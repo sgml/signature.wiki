@@ -1289,6 +1289,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Requirements Redesign
 1. RSS 3.0: https://communitywiki.org/wiki/RSS_3.0
+1. Epic Poem: https://en.wikipedia.org/wiki/Omeros
 
 ## Simplest Requirements Refactoring
 1. https://www.npmjs.com/package/json-templates
