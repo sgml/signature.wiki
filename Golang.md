@@ -1,3 +1,8 @@
+## Examples
+* https://universalglue.dev/posts/csv-to-sqlite/
+
+
+## References
 * https://go.dev/play/
 * https://pkg.go.dev/about
 * https://go.dev/blog/godoc
