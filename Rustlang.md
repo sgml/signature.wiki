@@ -1,6 +1,7 @@
 ## Runtime
 
 * https://doc.rust-lang.org/reference/runtime.html
+* https://www.osohq.com/post/rust-reflection-pt-1
 
 ## Compiletime
 
