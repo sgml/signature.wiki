@@ -2105,6 +2105,7 @@ https://logicmag.io/care/built-to-last/
 ## Simplest Rebranding
 * Darwin Manpages: https://developer.apple.com/library/archive/documentation/System/Conceptual/ManPages_iPhoneOS/man5/manpages.5.html
 * Webkit=>Blink https://bugs.chromium.org/p/chromium/issues/detail?id=404573&q=Pri%3D%224%22%20status%3AFixed&can=1
+* BreezeWiki: https://breezewiki.com/2pac/wiki/Tupac_Shakur_Wiki
 
 ## Simplest ETL
 * https://www.joeldare.com/wiki/using_awk_on_csv_files
