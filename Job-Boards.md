@@ -326,6 +326,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_JT=P&f_TPR=r86400&f_WT=2&keywords=python AND CSS
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=servicenow AND perl
 * https://www.linkedin.com/jobs/search/?f_JT=P&f_WT=2&keywords=flask AND jinja
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=insomnia
 * https://www.linkedin.com/jobs/search/?f_WT=2&&keywords=jira AND jupyter
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=jupyter AND foundation
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=jupyter AND go AND pytorch
