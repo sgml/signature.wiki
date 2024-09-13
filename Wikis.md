@@ -6,6 +6,8 @@ https://docs.gitlab.com/ee/api/wikis.html
 
 https://gitdab.com/cadence/breezewiki/src/branch/main/src/dispatcher-tree.rkt
 
+https://docs.breezewiki.com/Developing_BreezeWiki.html
+
 ## MediaWiki
 
 To following the changelog of a wiki, use the following pattern:
