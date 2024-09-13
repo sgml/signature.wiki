@@ -405,6 +405,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2003. Killah Priest - Black August
 2003. Freddie Foxxx - Konexion
 2003. Killer Mike - Monster
+2003. Bubba Sparxx - Deliverance
 2003. CunninLynguists - Southernunderground
 2004. Masta Ace - A Long Hot Summer
 2004. Kanye West - The College Dropout
