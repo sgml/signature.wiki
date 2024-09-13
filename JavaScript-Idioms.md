@@ -22,6 +22,33 @@ Use `pnpm generate` to test whether or not there are syntax errors during static
 ## Type Checking
 Use [multimethods](https://www.npmjs.com/package/@arrows/multimethod) or [multiple-dispatch](https://github.com/seikho/multiple-dispatch) to encapsulate type checking of API request/response payloads
 
+## Reflection
+Use reflection accept any data type as an arg, then to do different things based on the type, which is Postel's law:
+
+<pre>
+/* Define mapping */
+var app = {"emit": emit};
+
+/* Define interface */
+function emit(){}
+
+function \u1000missing(object, method, fallback)
+  {
+  /* Existence check */
+  if (/function/.test(object[method]) ) 
+    {
+    object[method]();
+    }
+  /* reify */
+  else
+    {
+    object[fallback](method)
+    }    
+  }
+
+\u1000missing(app,"isReady","emit")
+</pre>
+
 ## Decoupling
 
 Split out the following JavaScript constructs into files:
