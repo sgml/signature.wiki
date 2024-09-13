@@ -1,3 +1,11 @@
+[Puffin Browser: Puffin uses cloud servers to compress web pages, which can significantly speed up browsing and reduce data usage](https://www.puffin.com/)
+
+https://www.opera.com/browsers/opera-mini
+
+https://investor.opera.com/node/7511/pdf
+
+https://www.mobileuserexperience.com/mexdesign/opera.pdf
+
 http://wapreview.com/
 
 https://dev.opera.com/articles/opera-mini-content-authoring-guidelines/
