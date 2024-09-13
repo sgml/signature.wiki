@@ -114,6 +114,39 @@ python yaml recipes activestate
 
 yaml +python +ruby +dump
 
+## Scripts
+
+### Spellcheck against a dictionary
+<pre>
+import yaml
+
+# Function to check if a key contains any of the specified words
+def contains_keywords(key, keywords):
+    return any(keyword in key for keyword in keywords)
+
+# Load the YAML file
+with open('your_file.yaml', 'r') as file:
+    data = yaml.safe_load(file)
+
+# Keywords to check for
+keywords = ["foo", "bar", "une"]
+
+# Function to recursively check keys in the YAML data
+def check_keys(data, keywords):
+    if isinstance(data, dict):
+        for key, value in data.items():
+            if contains_keywords(key, keywords):
+                print(f"Key '{key}' contains one of the keywords.")
+            check_keys(value, keywords)
+    elif isinstance(data, list):
+        for item in data:
+            check_keys(item, keywords)
+
+# Check the keys in the loaded YAML data
+check_keys(data, keywords)
+</pre>
+
+
 ## References
 
 https://metacpan.org/pod/Text::FrontMatter::YAML
