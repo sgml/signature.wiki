@@ -461,6 +461,7 @@
 
 >And be moderate in your walk, and tone down your voice; surely the most repugnant of voices is indeed that of the asses.
 
+>It is a cow which is neither old nor virgin, but median between that
 
 ## Appetite Control
 
