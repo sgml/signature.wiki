@@ -588,6 +588,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2024. Locksmith - No Atheists in Foxholes
 2024. Killer Mike - Songs for Sinners & Saints
 2024. 38 Spesh - Mother & Gun
+2024. Nxlog - Why Lawd
 </pre>
 
 <pre>
