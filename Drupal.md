@@ -120,6 +120,8 @@
 
 ### GraphQL
 * https://drupal-graphql.gitbook.io/graphql
+* https://www.thedroptimes.com/32302/exploring-graphql-integration-in-drupal-10
+* https://www.drupal.org/project/migrate_source_graphql
 
 ### HTTPClient
 * https://www.drupal.org/docs/getting-started/installing-drupal/trusted-host-settings
