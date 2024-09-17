@@ -623,6 +623,7 @@ https://sourceforge.net/projects/duplexpr/
 
 ## Simplest Open Source Contribution
 1. https://www.craigslist.org/about/thanks
+1. https://511.org/about/faq/open-data
 1. https://github.com/sindresorhus/xml-char-classes
 1. https://github.com/scripting/outlineBrowser
 1. https://en.m.wikipedia.org/wiki/Race_condition#Data_race
