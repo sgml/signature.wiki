@@ -130,6 +130,8 @@
 
 >And those who have responded to their lord and established prayer and whose affair is [determined by] consultation among themselves, and from what We have provided them, they spend. And those who, when tyranny strikes them, they defend themselves, And the retribution for an evil act is an evil one like it, but whoever pardons and makes reconciliation - his reward is due
 
+>Whoever is faithful with little is faithful with much also, and whoever does evil with a little also does evil with much
+
 >Moses said to him, "May I follow you on [the condition] that you teach me from what you have been taught of sound judgement"
 
 >Your wealth and your children are but a trial
