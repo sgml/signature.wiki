@@ -149,6 +149,7 @@ Thought I was a donut, you tried to glaze me
 1. https://blackgirlnerds.com/5-black-owned-animation-studios/
 
 ## Games
+1. https://www.wilsoncenter.org/blog-post/games-round-black-history
 1. https://universityobserver.ie/changing-the-game-the-best-blackowned-gaming-companies/
 1. https://kotaku.com/el-paso-elsewhere-strange-scaffold-black-in-gaming-1851352903
 1. https://www.gamedeveloper.com/business/are-game-studios-suddenly-abandoning-black-developers-
