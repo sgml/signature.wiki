@@ -434,6 +434,7 @@ Script
 * https://www.drupal.org/docs/contributed-field-formatters/email
 
 ### Twig Templates
+* https://github.com/gnikolovski/hierarchical_taxonomy_menu
 * https://www.drupal.org/docs/contributed-modules/twig-tweak-2x/cheat-sheet
 * https://www.cloudways.com/blog/debug-twig-templates-in-drupal/
 * https://drupalize.me/guide/theming-cheat-sheet
