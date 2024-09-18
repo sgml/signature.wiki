@@ -1,6 +1,7 @@
 ## Examples
 * https://universalglue.dev/posts/csv-to-sqlite/
 * https://go.dev/blog/laws-of-reflection
+* https://www.digitalocean.com/community/tutorials/how-to-use-struct-tags-in-go
 * https://reintech.io/blog/a-guide-to-gos-xml-package-parsing-and-marshaling-xml-data
 * https://github.com/tiaguinho/gosoap
 * https://medium.com/@matryer/5-simple-tips-and-tricks-for-writing-unit-tests-in-golang-619653f90742#.mjytgulbg
