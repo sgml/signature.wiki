@@ -938,7 +938,15 @@ https://hypepotamus.com/people/fireside-chat-with-dr-paul-q-judge/
 ### Offensive Security
 OSCP
 ### AWS
-Cloud Practitioner
+#### Cloud Practitioner
+* https://www.udemy.com/course/aws-certified-cloud-practitioner-practice-test/
+* https://www.udemy.com/course/practice-exams-aws-certified-cloud-practitioner/
+* https://www.udemy.com/course/aws-certified-cloud-practitioner-practice-exam-new/
+#### Data Engineer
+* https://www.classcentral.com/course/exam-prep-official-practice-question-set-aws-certified-data-engineer-associate-dea-c01-english-264809
+* https://www.udemy.com/course/practice-exams-aws-certified-data-engineer-associate-r/
+* https://www.udemy.com/course/practice-exams-amazon-aws-certified-data-engineer/
+####
 ### Mulesoft
 MuleSoft Certified Developer
 ### Finance
