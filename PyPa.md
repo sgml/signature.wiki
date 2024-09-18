@@ -1,5 +1,20 @@
 ## Idioms
 
+### Function Simplicity
+<pre>
+import logging
+
+def foo(arg):
+    """
+    Keep it Simple, do one thing and do it well
+    """
+    if bool(arg):
+        # Call and endpoint using arg
+    else:
+        logging.error(arg)
+        raise(arg)
+<pre>
+
 ### Passing
 
 Use `pass` in an `if/else` block as a placeholder when you need to distinguish between a function and a procedure
