@@ -1,5 +1,7 @@
 naomi achsah keturah kezia jael asherah alizia zulaikha serah Sheerah
 
+eden myra tamar samaria Phut
+
 blanche k bruce 
 p.b.s. pinchback
 rufus herron
