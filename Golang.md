@@ -7,6 +7,12 @@
 * https://medium.com/@matryer/5-simple-tips-and-tricks-for-writing-unit-tests-in-golang-619653f90742#.mjytgulbg
 * https://pkg.go.dev/golang.org/x/text/message
 
+## Template Strings
+* https://developer.hashicorp.com/nomad/tutorials/templates/go-template-syntax
+* https://golangdocs.com/templates-in-golang
+* https://www.npmjs.com/package/@ctrl/golang-template
+* https://www.npmjs.com/package/mya-golang-template
+
 ## GRPC
 * https://docs.insomnia.rest/insomnia/grpc
 * https://grpc.io/docs/guides/auth/
