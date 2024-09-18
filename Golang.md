@@ -19,6 +19,7 @@
 * https://github.com/jcmturner/grpckrb
 
 ## References
+* https://go.dev/ref/mod
 * https://go.dev/play/
 * https://pkg.go.dev/reflect
 * https://pkg.go.dev/about
