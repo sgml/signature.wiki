@@ -435,6 +435,7 @@ Script
 
 ### Twig Templates
 * https://github.com/gnikolovski/hierarchical_taxonomy_menu
+* https://www.drupal.org/project/twig_render_this
 * https://www.drupal.org/docs/contributed-modules/twig-tweak-2x/cheat-sheet
 * https://www.cloudways.com/blog/debug-twig-templates-in-drupal/
 * https://drupalize.me/guide/theming-cheat-sheet
@@ -969,6 +970,7 @@ Script
 
 ### Administration
 * https://www.drupal.org/docs/administering-a-drupal-site/node-revisions
+* https://www.drupal.org/node/1897420
 * https://herchel.com/articles/polishing-drupals-admin-ui
 * https://www.drupal.org/project/scheduler
 
@@ -983,6 +985,7 @@ Script
 
 ## Taxonomy
 * https://docs.backdropcms.org/documentation/taxonomy
+* https://gist.github.com/BBGuy/5eff0092b73ef446ffdce02b2a3c32b4
 * https://youtu.be/EbsXffnjsjc
 * https://www.drupal.org/project/sioc
 * https://www.drupal.org/docs/8/modules/skosmos-feeds/basic-usage
@@ -1027,6 +1030,7 @@ Script
 * https://www.drupalanswers.com/
 * https://www.drupal.org/systemseed
 * https://www.linkedin.com/company/drupal-partners/
+* https://www.drupal.org/studio-present
 
 ### Standards Compliance
 * https://www.drupal.org/docs/develop/standards/api-documentation-and-comment-standards
