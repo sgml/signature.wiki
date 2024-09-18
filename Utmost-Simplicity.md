@@ -1522,6 +1522,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://ko-fi.com/paulhitz
 
 ## Simplest State Machine
+1. https://github.com/EasyPost/toggles
 1. https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
 ## Simplest AI/ML
