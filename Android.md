@@ -10,6 +10,10 @@
 * https://community.t-mobile.com/accounts-services-4/attmomail-net-forwarding-via-gmail-46637
 * https://www.t-mobile.com/support/devices/device-troubleshooting/messaging-and-email-troubleshooting
 
+### RCS
+* https://www.android.com/google-messages/
+* https://www.android.com/get-the-message/
+
 ## Workflow
 * Screen->Data Viewer->Button->Control->Next Screen
 * Screen->Screen->Data Viewer
