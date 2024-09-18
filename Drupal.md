@@ -986,6 +986,7 @@ Script
 * https://www.drupal.org/project/schema_metatag
 
 ## Taxonomy
+* https://drupal.harvardsites.harvard.edu/resource/taxonomy-best-practices
 * https://evolvingweb.com/blog/how-organize-your-drupal-content-taxonomies
 * https://blog.fastdot.com/drupal-hosting-tutorials/how-to-use-tags-in-drupal-for-better-content-organization/
 * https://gist.github.com/BBGuy/5eff0092b73ef446ffdce02b2a3c32b4
