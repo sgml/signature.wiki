@@ -1,5 +1,7 @@
 ## Backdrop CMS
 * https://github.com/platformsh-templates/backdrop
+* https://docs.backdropcms.org/documentation/taxonomy
+* https://www.drupal.org/docs/7/organizing-content-with-taxonomies/guidelines-for-taxonomy-design
 * https://docs.backdropcms.org/converting-from-drupal
 * https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal-8-and-php-7
 * https://docs.backdropcms.org/documentation/upgrading-from-drupal-7
@@ -984,7 +986,8 @@ Script
 * https://www.drupal.org/project/schema_metatag
 
 ## Taxonomy
-* https://docs.backdropcms.org/documentation/taxonomy
+* https://evolvingweb.com/blog/how-organize-your-drupal-content-taxonomies
+* https://blog.fastdot.com/drupal-hosting-tutorials/how-to-use-tags-in-drupal-for-better-content-organization/
 * https://gist.github.com/BBGuy/5eff0092b73ef446ffdce02b2a3c32b4
 * https://youtu.be/EbsXffnjsjc
 * https://www.drupal.org/project/sioc
