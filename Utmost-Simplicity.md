@@ -829,11 +829,14 @@ description:
 
 ## Simplest Non-Commercial Wiki
 1. http://www.mixtapedia.org/dj-clue
+1. https://www.cookipedia.co.uk/recipes_wiki/Plums
+1. https://practicalplants.org/wiki/prunus_cerasifera/
 1. https://wiki.creativecommons.org/wiki/Curry_v._Audax
 1. https://tiki.org/tiki-index.php?page=Software%20Overview%20and%20Model&redirectpage=Features
 
 ## Simplest Law Wiki
 1. https://itlaw.wikia.org/wiki/DMCA_Safe_Harbors
+1. https://murderpedia.org/female.S/s/sykes-corrine.htm
 1. https://islam.fandom.com/wiki/Islamic_contributions_to_Medieval_Europe
 
 ## Simplest Music Samples
