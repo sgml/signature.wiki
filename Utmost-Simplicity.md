@@ -122,6 +122,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://en.m.wikipedia.org/wiki/Parody_religion
 
 ### Simplest CRUD Freemium App
+1. Logging (https://en.wikipedia.org/wiki/NXLog)
 1. Retro Game Collector
 1. Social Bookmarking
 
