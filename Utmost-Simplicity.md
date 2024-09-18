@@ -2208,7 +2208,7 @@ Hypertext Application Language (HAL)
 * https://usahello.org/#gref
 
 ## Simplest Self-Deprecating Hype
-
+* Containers are not the answer: https://www.infoworld.com/article/2337720/when-containers-are-not-the-answer.html
 * Turtles all the way down: https://arstechnica.com/information-technology/2023/04/developer-creates-self-healing-programs-that-fix-themselves-thanks-to-gpt-4/
 * Wikis all the way down: https://en.wikipedia.org/wiki/Category:Free_wiki_software
 
