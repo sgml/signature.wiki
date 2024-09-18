@@ -171,6 +171,10 @@ Traefik: https://www.codementor.io/@slavko/traefik-as-an-alternative-reverse-pro
 * https://ldapwiki.com/wiki/Openid-configuration
 * https://developer.okta.com/blog/2017/07/25/oidc-primer-part-1
 
+## Google WorkSpace Marketplace
+* https://workspace.google.com/marketplace/app/email_to_text_%E2%80%94_send_sms_messages_from_g/135822310631
+* https://workspace.google.com/marketplace/app/butils/436756636448
+
 ## Google APIs
 * https://www.diva-portal.org/smash/get/diva2:1773681/FULLTEXT02.pdf
 * https://github.com/googleapis/google-api-python-client/blob/main/tests/test_mocks.py
