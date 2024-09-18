@@ -241,6 +241,8 @@ https://tinyurl.com/yxv67k23
 
 https://www.bowlero.com/location/bowlero-manteca/leagues
 
+https://www.sacramentopoetrycenter.com/october-literary-events-in-sacramento/
+
 https://sf.funcheap.com/?s=livermore
 
 ## Community Services / Community Center / Pet Adoption
