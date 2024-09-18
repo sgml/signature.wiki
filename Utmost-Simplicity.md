@@ -249,6 +249,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://exrx.net
 
 ## Simplest Reclamation Project
+1. https://en.wikipedia.org/wiki/Category:Party_games
 1. https://developer.apple.com/library/archive/documentation/OpenSource/Conceptual/ShellScripting/BeforeYouBegin/BeforeYouBegin.html
 1. https://sarissa.sourceforge.io/
 1. https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/Doc_Love
