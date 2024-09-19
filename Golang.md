@@ -6,6 +6,48 @@
 * https://github.com/tiaguinho/gosoap
 * https://medium.com/@matryer/5-simple-tips-and-tricks-for-writing-unit-tests-in-golang-619653f90742#.mjytgulbg
 * https://pkg.go.dev/golang.org/x/text/message
+### Sample Code
+<pre>
+Sure! Here's an example of how you can use the Go HubSpot API client to get a contact by ID:
+
+First, make sure you have the `go-hubspot` package installed. You can do this by running:
+
+```bash
+go get github.com/belong-inc/go-hubspot
+```
+
+Then, you can use the following code to get a contact:
+
+```go
+package main
+
+import (
+    "fmt"
+    "log"
+
+    "github.com/belong-inc/go-hubspot"
+)
+
+func main() {
+    // Initialize the HubSpot client with your private app access token
+    client, err := hubspot.NewClient(hubspot.SetPrivateAppToken("YOUR_ACCESS_TOKEN"))
+    if err != nil {
+        log.Fatalf("Error creating HubSpot client: %v", err)
+    }
+
+    // Get a contact by ID
+    contactID := "yourContactID"
+    contact, err := client.CRM().Contacts().GetByID(contactID)
+    if err != nil {
+        log.Fatalf("Error getting contact: %v", err)
+    }
+
+    // Print the contact details
+    fmt.Printf("Contact ID: %s\n", contact.ID)
+    fmt.Printf("Contact Name: %s\n", contact.Properties["firstname"])
+}
+```
+</pre>
 
 ## Template Strings
 * https://developer.hashicorp.com/nomad/tutorials/templates/go-template-syntax
