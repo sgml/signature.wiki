@@ -639,6 +639,7 @@ https://sourceforge.net/projects/duplexpr/
 1. https://github.com/liferay/liferay-portal/graphs/contributors?from=2020-12-06&to=2020-12-22&type=c
 1. https://github.com/liferay/clay/graphs/contributors
 1. https://en.wikibooks.org/wiki/HTML_5_Programming_and_Web_development/HTML_5_Elements
+1. pylint--list-msgs2json
 
 ## Simplest Open Source Delegation
 1. https://github.com/eslint/eslint/graphs/contributors
