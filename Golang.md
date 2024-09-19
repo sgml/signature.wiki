@@ -42,6 +42,7 @@ func main() {
 * https://golangdocs.com/templates-in-golang
 * https://www.npmjs.com/package/@ctrl/golang-template
 * https://www.npmjs.com/package/mya-golang-template
+* https://github.com/TimoKats/mdrss
 
 ## GRPC
 * https://docs.insomnia.rest/insomnia/grpc
