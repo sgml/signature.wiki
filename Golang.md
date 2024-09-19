@@ -8,17 +8,6 @@
 * https://pkg.go.dev/golang.org/x/text/message
 ### Sample Code
 <pre>
-Sure! Here's an example of how you can use the Go HubSpot API client to get a contact by ID:
-
-First, make sure you have the `go-hubspot` package installed. You can do this by running:
-
-```bash
-go get github.com/belong-inc/go-hubspot
-```
-
-Then, you can use the following code to get a contact:
-
-```go
 package main
 
 import (
