@@ -615,7 +615,8 @@ https://sourceforge.net/projects/duplexpr/
 ## Simplest Content
 1. https://nfltraderumors.co/
 
-## Simplest Content Moderation (Pay to Play)
+## Simplest Content Moderation
+1. https://front-end.social/about
 1. https://www.outkick.com/vip/#pricing
 1. https://www.experts-exchange.com/terms.jsp
 
