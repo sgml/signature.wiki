@@ -1,3 +1,7 @@
+## OpenAPI Hubspot
+* http://api.hubspot.com/public/api/spec/v1/specs
+* https://developers.hubspot.com/beta-docs/reference/api/deprecated/overview
+
 ## Imports
 * https://developers.hubspot.com/docs/api/crm/imports#endpoint?spec=POST-/crm/v3/imports/
 * https://community.hubspot.com/t5/APIs-Integrations/Bulk-Import-Date-Format-Problem/td-p/419793
