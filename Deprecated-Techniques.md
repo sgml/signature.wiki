@@ -630,6 +630,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * http://www.blackwasp.co.uk/FindAllSubclasses.aspx
 
 ## Perl + Emacs
+1. https://rachelandrew.co.uk/archives/2023/12/31/1996/
 1. https://alexschroeder.ch/wiki/Oddmuse
 
 ## Naming Conventions
