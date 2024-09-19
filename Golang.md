@@ -35,7 +35,6 @@ func main() {
     fmt.Printf("Contact ID: %s\n", contact.ID)
     fmt.Printf("Contact Name: %s\n", contact.Properties["firstname"])
 }
-```
 </pre>
 
 ## Template Strings
