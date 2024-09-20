@@ -7,10 +7,18 @@
 * https://www.sqlite.org/afl/doc/trunk/README.md
 
 ## Postgres
+### Release Notes
+* https://www.postgresql.org/docs/release/14.0/
+* https://www.postgresql.org/docs/release/15.0/
+* https://www.postgresql.org/docs/release/16.0/
+### Extensions
+* https://wiki.postgresql.org/wiki/Extensions
+* https://wiki.postgresql.org/wiki/Building_and_Installing_PostgreSQL_Extension_Modules
+* https://www.postgresql.org/docs/current/extend-pgxs.html
 ### Reliability
 * https://www.postgresql.org/docs/current/wal-reliability.html
 ### Password Encryption
-* https://www.postgresql.org/docs/release/14.0/
+* https://www.postgresql.org/docs/current/pgcrypto.html
 * https://aws.amazon.com/blogs/database/scram-authentication-in-rds-for-postgresql-13/
 * https://www.percona.com/blog/postgresql-14-and-recent-scram-authentication-changes-should-i-migrate-to-scram/
 ### testgres
