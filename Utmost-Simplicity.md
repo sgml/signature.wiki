@@ -548,6 +548,7 @@ https://sourceforge.net/projects/duplexpr/
 
 ## Simplest Freelance Income
 1. https://trends.builtwith.com/websitelist/Bug-Bounty
+1. https://www.gregpalast.com/vigilantes-inc-free-download/
 
 ## Simplest Bug Bounty
 1. https://trends.builtwith.com/websitelist/Angular-JS
