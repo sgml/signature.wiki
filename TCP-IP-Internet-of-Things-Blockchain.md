@@ -39,6 +39,8 @@
 * http://xml.coverpages.org/xmpp.html
 * https://tools.ietf.org/html/rfc6120#page-68
 * https://developer.cisco.com/docs/jabber-bots/#!cisco-jabber-bot-sdk-introduction/what-is-botkit
+* https://www.cisco.com/c/dam/en/us/td/docs/telepresence/infrastructure/vcs/config_guide/X8-5/XMPP-Federation-with-Cisco-VCS-and-IM-and-Presence-Service.pdf
+* https://www.cisco.com/c/en/us/td/docs/switches/datacenter/dfa/configuration/b-dfa-configuration/b-dfa-configuration_chapter_01010.pdf
 * https://jaxl.readthedocs.io/en/latest/users/xmpp_examples.html
 * https://opkode.com/blog/strophe_converse_sasl_external/
 * https://www.keensoft.es/en/how-to-develop-a-javascript-chat-client/
