@@ -426,6 +426,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 
 ## Data Engineer
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=jupyter%20airflow
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=etl AND dice AND airflow
 * https://www.upwork.com/freelance-jobs/jupyter/
 * https://www.fiverr.com/search/gigs?query=airflow%20dag
 * https://www.codementor.io/dbt-experts
