@@ -1,3 +1,4 @@
+## JSONAPI
 * https://jsonapi.org/format/
 * https://www.drupal.org/docs/8/modules/jsonapi/filtering
 * http://apisjson.org/
@@ -19,3 +20,10 @@
 * https://www.ibm.com/developerworks/library/wa-use-swagger-to-document-and-define-restful-apis/
 * https://devcenter.heroku.com/articles/json-schema-for-platform-api
 * https://www.perl.com/article/mock-apis-for-free-using-json-schemas/
+
+## Open Data
+* https://data.census.gov/table?q=Income%20by%20Zip%20code%20tabulation%20area
+* https://hub.arcgis.com/maps/5720c574527645f1aeb96bdadd175bda/explore?location=41.763936%2C-72.678000%2C11.46
+* https://data.census.gov/table?q=Income%20by%20Zip%20code%20tabulation%20area
+* https://data.lacounty.gov/
+* https://data.seattle.gov/
