@@ -272,6 +272,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=java AND geocoding
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=java AND spring
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=soa AND soap AND service
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=openapi AND rest AND database
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=geospatial AND golang AND kafka
 * https://www.linkedin.com/jobs/search/?keywords=programming AND language AND golang NOT kubernetes NOT typescript
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=gke AND GKE
