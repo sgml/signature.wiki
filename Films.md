@@ -2,3 +2,7 @@
 * Nerve Wreck
 * First Call
 * The Art of Grieving
+* Empire Records
+* Earth Mama
+* Kingdom of the Planet of the Apes
+* Prey
