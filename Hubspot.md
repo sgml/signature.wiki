@@ -2,6 +2,14 @@
 * http://api.hubspot.com/public/api/spec/v1/specs
 * https://developers.hubspot.com/beta-docs/reference/api/deprecated/overview
 
+## Error Codes
+* urllib3.exceptions.MaxRetryError
+* urllib3.exceptions.NewConnectionError
+* socket.gaierror: [Errno -2] Name or service not known
+
+## Properties
+* 'hs_object_source': 'IMPORT'
+
 ## Imports
 * https://developers.hubspot.com/docs/api/crm/imports#endpoint?spec=POST-/crm/v3/imports/
 * https://community.hubspot.com/t5/APIs-Integrations/Bulk-Import-Date-Format-Problem/td-p/419793
