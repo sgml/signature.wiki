@@ -495,16 +495,22 @@ Jay Electronica - Act II: The Patents of Nobility
 2014. Logic - Under Pressure
 2014. Locksmith - A Thousand Cuts
 2014. Run the Jewels - RTJ2
-2014. DJ Premier + Royce Da 5’9 – PRhyme
 2014. Ras Kass + Apollo Brown – Blasphemy
 2014. Ghostface Killah – 36 Seasons
 2014. Pharoahe Monch – PTSD
 2014. Beyond the Lights Soundtrack
 2014. Ghostface Killah - 36 Seasons
 2014. E-40 - Sharp On All 4 Corners
+2015. DJ Premier + Royce Da 5'9 – PRhyme Deluxe
 2015. Hopsin - Pound Syndrome
+2015. Locksmith - Lofty Goals
+2015. Scarface - Deeply Rooted
+2015. Andy Mineo - Uncomfortable
+2015. Lil Simz - A Curious Tale of Persons + Trials
+2015. J-Live - His Own Self
 2015. Hamilton (album)
 2015. Ludacris - Ludaversal
+2015. K-Def & 45 King - Back to the Beat Volume 2
 2015. Project Pat - Mista Don't Play 2 Everythangs Money
 2015. Empire: Original Soundtrack from Season 1
 2015. EDIDON - The Hope Dealer, Pt. 1
