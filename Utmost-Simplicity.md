@@ -1733,6 +1733,7 @@ END {
 * https://www.json2yaml.com/
 
 ## Simplest App Code+Data
+* [Dhall Total Programming Language](https://dhall-lang.org/)
 * [YAML Fail safe Schema](https://www.earthdata.nasa.gov/s3fs-public/imported/YAML%201.2%20Spec.pdf)
 * [XML Processing Instructions](https://www.ncbi.nlm.nih.gov/books/NBK569513/)
 * [Secure JSONP](https://github.com/forcedotcom/Secure-JSONP)
