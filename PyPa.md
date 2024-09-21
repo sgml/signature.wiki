@@ -312,7 +312,7 @@ except Exception as e:
 
 </pre>
 
-### Use finally to print logs
+### Use finally to print logs and timing statistics
 <pre>
     try:
         foo = bar
