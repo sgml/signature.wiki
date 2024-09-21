@@ -274,11 +274,9 @@ Develop on Heroku, store on Google, control on AWS, share on Azure
 **References**
 
 * [The Relationship between devops and continuous delivery](https://go.forrester.com/blogs/11-09-09-the_relationship_between_dev_ops_and_continuous_delivery_a_conversation_with_jez_humble_of_thought/)
-
 * [Dockerizing a Node.js web app | Node.js](https://nodejs.org/en/docs/guides/nodejs-docker-webapp/)
-
 * [DNS | Node.js Documentation](https://nodejs.org/api/dns.html)
-
+* [PKL-Lang](https://pkl-lang.org/blog/introducing-pkl.html)
 * [TLS (SSL) | Node.js Documentation](https://nodejs.org/api/tls.html)
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5335972/
 * https://cloud.oracle.com/networking/vcn/faq
