@@ -469,7 +469,7 @@ If you bind a default value to a lambda, it will be bound to the method:
 
     f = lambda x=x: x
 
-Decorating a Python method with `staticmethod` ensures that `self` will not be provided as an argument. staticmethods. Unlike other methods in Python, the first argument is always the class object.
+Decorating a Python method with `staticmethod` ensures that `self` will not be provided as an argument. Unlike other methods in Python, the first argument is always the class object.
 
 Use the following argument to the print statement to clear the output buffer: `flush=true`
 <pre>
@@ -574,6 +574,29 @@ Always catch exceptions when creating lists of dictionaries. If an exception hap
                     }
                 )
 </pre> 
+
+Use a decorator to create a repeatable method for timing:
+<pre>
+import time
+
+def timer(func):
+    def wrapper(*args, **kwargs):
+        start_time = time.time()
+        result = func(*args, **kwargs)
+        end_time = time.time()
+        print(f"Time taken to run {func.__name__}: {end_time - start_time:.4f} seconds")
+        return result
+    return wrapper
+
+@timer
+def example_method():
+    # Simulate a task taking some time
+    time.sleep(2)
+    print("Method execution complete.")
+
+# Call the method
+example_method()
+</pre>
 
 Use an enum class to store constants:
 
