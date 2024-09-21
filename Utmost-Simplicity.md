@@ -2132,6 +2132,7 @@ https://logicmag.io/care/built-to-last/
 
 ## Simplest E-Book
 * https://www.hoopladigital.com/audiobook/sun-tzu-book-of-quotes-100-selected-quotes-quotes-station/15314776
+* https://humanwhocodes.com/blog/2021/03/two-approaches-win-argument-software-engineer/
 
 ## Simplest Book Editing Process
 * http://quirksmode.org/cssbook.html
