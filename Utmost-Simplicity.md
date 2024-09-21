@@ -450,6 +450,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.w3.org/2001/tag/doc/leastPower.html
 
 ## Simplest Tech Blog
+1. https://www.haskellforall.com/
 1. https://weston.ruter.net/
 1. http://intertwingly.net/blog/
 1. https://stackoverflow.com/questions/721090/what-is-the-difference-between-a-function-and-a-procedure
