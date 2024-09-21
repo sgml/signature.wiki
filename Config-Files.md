@@ -1,3 +1,15 @@
+## Dhall Configuration Language
+* 
+<pre>
+let User = { name : Text, age : Natural }
+
+let users : List User = 
+  [ { name = "Alice", age = 30 }
+  , { name = "Bob", age = 25 }
+  ]
+
+in users
+</pre>
 * http://doc.qt.io/qt-5/qsettings.html
 * https://metacpan.org/pod/Config::Any
 * https://www.ibm.com/developerworks/library/x-androidstorage/
