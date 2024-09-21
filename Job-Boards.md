@@ -290,6 +290,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?keywords=coldfusion AND oregon
 * https://www.linkedin.com/jobs/search/?f_JT=P&f_WT=2&keywords=coldfusion
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=oauth AND american
+* https://www.linkedin.com/jobs/search/?f_WT=2keywords="Remote (US Only)" AND sql
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=sql AND pst AND manager
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=graphql AND grpc AND kafka
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=edi AND xml AND xslt
