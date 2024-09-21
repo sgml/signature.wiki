@@ -266,6 +266,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=python and hawaii
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=remote AND college AND california
 * https://www.linkedin.com/jobs/search/?keywords=nltk AND python NOT spark NOT tensorflow NOT senior NOT generative NOT scientist NOT mlai
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=(selenium OR cypress) AND dice
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=selenium AND dice NOT hybrid NOT nj NOT ny
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=selenium AND part AND quality
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=security AND cyber NOT analyst NOT engineer NOT specialist NOT pentester NOT hunter NOT administrator NOT lead NOT manager NOT director NOT penetration NOT healthcare NOT architect NOT hybrid NOT travel AND jquery AND senior AND junior AND testing NOT teksystems NOT summithr NOT nj NOT atika NOT marlee NOT lane NOT syntricate NOT hatch NOT perimattic
