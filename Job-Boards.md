@@ -346,6 +346,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?keywords=kafka AND oracle&location=California
 * https://www.linkedin.com/jobs/search/?keywords=osb AND california
 * https://www.roberthalf.com/us/en/jobs/pleasanton-ca/jquery
+* https://www.dice.com/jobs?q=jquery&filters.workplaceTypes=Remote
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=oracle AND apex AND dice
 * https://www.indeed.com/jobs?q=skos
 * https://www.indeed.com/jobs?q=title%3Agis+title%3Adata&l=ca
