@@ -321,6 +321,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?keywords=lucee
 * https://www.linkedin.com/jobs/search/?keywords=elt AND fivetran
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=lucene AND oauth
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=druid
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=wireframing AND designer AND robert
 * https://www.linkedin.com/jobs/search/?f_SB2=6&f_WT=2&keywords="technical lead"
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=technical AND project AND manager AND xsl AND google
