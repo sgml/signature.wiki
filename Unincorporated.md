@@ -10,6 +10,8 @@
 
 >an unincorporated nonprofit association may purchase insurance
 
+>If a child under age 18 is employed by his or her parent in an unincorporated business, the earnings are exempt from FICA tax.
+
 ## Examples
 
 * https://truegrist.ca/
@@ -38,6 +40,10 @@
 ## References
 
 * https://unincorporatedassociations.com/
+
+* https://code.dccouncil.gov/us/dc/council/code/titles/29/chapters/11
+
+* https://www.sbam.org/tax-and-financial-benefits-of-hiring-your-child-to-fill-a-summer-job/
 
 * https://charitylawyerblog.com/2021/11/22/unincorporated-nonprofit-association/
 
