@@ -475,6 +475,10 @@ If Bar is the model of a database table, the arg name does not match the column 
 
 Add 'foo' into the signature of the `mutate` method corresponding to the class where the `foo` is instantiated
 
+>ConnectionResetError
+
+Change power management settings to avoid suspending your machine when it is idle
+
 >AttributeError: '_AppCtxGlobals' object has no attribute '_foo'
 
 g._foo is not defined as an attribute in the global object. Hardcode it in __init__.py.
