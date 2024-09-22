@@ -96,6 +96,8 @@ https://www.gamefly.com/product/kmd-universal-emergency-battery-bank/5022557
 * https://www.amazon.com/Canon-Color-imageCLASS-MF656Cdw-Wireless/dp/B0BSMZVH26/
 * https://www.amazon.com/s?k=l2750dw
 * https://www.amazon.com/Epson-Wireless-Cartridge-Free-Supertank-Printing/dp/B096N85ZHW
+* https://en.canon-cna.com/support/consumer/products/printers/i-sensys/mf-series/i-sensys-mf742cdw.html?type=drivers&os=Linux%20(64-bit)
+
 ## Saturn Controller for PC
 
 https://www.gamefly.com/product/cirka-saturn-style-usb-controller-for-pc-mac-black/5024168
