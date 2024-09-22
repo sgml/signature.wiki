@@ -1,5 +1,4 @@
 ## Dhall Configuration Language
-* 
 <pre>
 let User = { name : Text, age : Natural }
 
@@ -10,6 +9,12 @@ let users : List User =
 
 in users
 </pre>
+
+## Total Programming Languages
+* https://pkl-lang.org/blog/introducing-pkl.html
+* https://dhall-lang.org/
+
+## Config APIs
 * http://doc.qt.io/qt-5/qsettings.html
 * https://metacpan.org/pod/Config::Any
 * https://www.ibm.com/developerworks/library/x-androidstorage/
@@ -23,3 +28,13 @@ in users
 
 ## cron/crontab
 * https://www.cyberciti.biz/faq/crontab-every-10-min/
+
+## References
+* https://github.com/apple/pkl
+* https://dhall-lang.org/
+* https://lobste.rs/s/srsoer/introducing_pkl_programming_language
+* https://dhall-lang.org/
+* https://nickel-lang.org/
+* https://jsonnet.org/
+* https://cuelang.org/
+* https://newspeaklanguage.org
