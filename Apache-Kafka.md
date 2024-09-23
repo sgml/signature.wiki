@@ -7,7 +7,12 @@
 * https://www.confluent.io/blog/using-apache-kafka-command-line-tools-confluent-cloud/
 * https://greenplum.docs.pivotal.io/streaming-server/1-3-6/kafka/load-from-kafka-example.html
 
+## Glossary
+* https://docs.confluent.io/kafka-connectors/aws-lambda/current/_glossary.html
+
 ## Integration
+* https://docs.confluent.io/kafka-connectors/github/current/configuration_options.html
+* https://docs.confluent.io/kafka-connectors/aws-lambda/current/lambda_sink_connector_config.html
 * https://medium.com/geekculture/heroku-integration-capabilities-the-mini-guide-b8ce745faad1
 * https://www.confluent.io/hub/castorm/kafka-connect-http
 * https://docs.confluent.io/kafka-connect-aws-cloudwatch-logs/current/overview.html
