@@ -1136,10 +1136,9 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://mail.python.org/pipermail/python-dev/2015-March/138669.html
 
 ## switch/case method dispatch table
-* python.org/dev/peps/pep-3103/
+* https://www.python.org/dev/peps/pep-3103/
 * https://daobook.github.io/peps/pep-0238/
 * https://www.pydanny.com/why-doesnt-python-have-switch-case.html
-* https://www.python.org/dev/peps/pep-3103/
 * https://www.journaldev.com/15642/python-switch-case
 
 ## Performance Profiling
@@ -1190,6 +1189,7 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://pymotw.com/2/abc/
 
 ## Parsers
+* https://peps.python.org/pep-0305/
 * https://pypi.org/project/yamlpath/
 * https://pypi.org/project/jsonpath/
 * https://pypi.org/project/toml-cli/
