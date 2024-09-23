@@ -2058,6 +2058,7 @@ h1,h2,h3,h4,h5,h6 {
 * www.kingjamesbibleonline.org/search-all.php?q=ashera
 * https://sarata.com/bible/verses/about/swear.html
 * https://www.spglobal.com/_assets/documents/ratings/research/101591713.pdf
+* https://www.linkedin.com/groups/25827/results/content/?keywords=xml
 
 ## Simplest Custom Web Business
 * https://www.funeraltech.com/
