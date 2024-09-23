@@ -325,6 +325,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?keywords=elt AND fivetran
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=lucene AND oauth
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=(lucene OR solr) AND dice
+* https://www.linkedin.com/jobs/search/?f_JT=F&f_WT=2&geoId=90000049&keywords=(solr OR lucene OR jmeter OR freemarker OR ant OR maven OR camel OR CXF OR druid OR flink OR groovy OR hive OR jackrabbit)
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=druid
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=wireframing AND designer AND robert
 * https://www.linkedin.com/jobs/search/?f_SB2=6&f_WT=2&keywords="technical lead"
