@@ -233,6 +233,9 @@
 ## EC2
 * https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
 
+## Kubernetes / Fargate
+* https://aws.amazon.com/blogs/containers/shipping-logs-to-third-parties-with-kinesis-data-firehose-and-fluent-bit-for-amazon-eks-on-aws-fargate/
+
 ## Cloudwatch
 * https://docs.aws.amazon.com/step-functions/latest/dg/cloudwatch-log-level.html
 * https://blog.papertrailapp.com/better-logging-for-lambda-functions/?
