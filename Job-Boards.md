@@ -349,6 +349,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.roberthalf.com/us/en/jobs/pleasanton-ca/jquery
 * https://www.dice.com/jobs?q=jquery&filters.workplaceTypes=Remote
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=oracle AND apex AND dice
+* https://www.indeed.com/jobs?q=title%253A(elastic+or+elasticsearch+or+elk+or+solr+or+lucene+or+druid)&l=remote
 * https://www.indeed.com/jobs?q=skos
 * https://www.indeed.com/jobs?q=title%3Agis+title%3Adata&l=ca
 * https://www.indeed.com/jobs?q=hubspot+title%253Aadministrator++-salesforce+-servicenow&l=remote
