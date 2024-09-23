@@ -396,6 +396,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Politic
 1. https://en.wikipedia.org/wiki/Legal_Marijuana_Now_Party
+1. https://law.stackexchange.com/questions/71034/
 
 ## Simplest Private SVG
 1. https://www.youtube.com/results?search_query=inkscape+silhouette+-cameo+-wpap
