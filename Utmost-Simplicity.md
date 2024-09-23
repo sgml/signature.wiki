@@ -448,6 +448,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Analysis
 1. https://www.w3.org/2001/tag/doc/leastPower.html
+1. https://ell.stackexchange.com/search?q=shakur
 
 ## Simplest Tech Blog
 1. https://www.haskellforall.com/
