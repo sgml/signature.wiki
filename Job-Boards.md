@@ -283,6 +283,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=golang elastic
 * https://www.linkedin.com/jobs/search?locationName=Remote&geoId=&keyword=Geoserver%20NOT%20arcgis
 * https://www.linkedin.com/mwlite/search/jobs?keyword=Drupal&geoId=90000049&locationName=Los+Angeles+Metropolitan+Area
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=(matlab OR fortran OR r) AND postgres
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=clojure
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=cockroachdb
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=database AND administrator AND california
