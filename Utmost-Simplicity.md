@@ -1371,6 +1371,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Recursive Job
 * https://www.indeed.com/press/releases
+* https://hackajob.com/company/hackajob?hsLang=en
 
 ## Simplest Salesmanship Questions
 1. "what does it do for me"
