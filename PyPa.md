@@ -307,6 +307,17 @@ except Exception as e:
     print("outer")</pre>
 </pre>
 
+### Use urllib3.exceptions.ConnectionResetError in an except block to implement a retry mechanism
+<pre>
+except urllib3.exceptions.ConnectionResetError:
+     print(f"ConnectionResetError encountered. Retrying {retries}/{max_retries}...")
+     time.sleep(retry_delay)
+     if retries < max_retries:
+         foo(bar, baz)
+     else:
+         raise("Max retries reached. Stopping")
+</pre>
+
 ### Use raise and except to make non-200 responses throw exceptions
 <pre>
 
