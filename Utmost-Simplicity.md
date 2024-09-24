@@ -1232,16 +1232,16 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. 2pacalypse Now
 
 ## Simplest Syndication
-1. 1. https://podnews.net/article/pubsubhubbub-for-podcasters
+1. https://podnews.net/article/pubsubhubbub-for-podcasters
+1. Dr. Ruth
+1. Doc Love
 
 ## Simplest Passive Income
 1. Hip Hop Trivia Generator
 
 ## Simplest Active Income
-1. DITA Technical Writer https://rss.indeed.com/rss?q=xml+dita+-healthcare+-boomi+-saas+-spring+-jquery+-illustrator+-c%23+-marketing+-manager+-azure+-php&l=remote
-
-## Simplest Active Income
-1. Newsletter
+1. DITA Technical Writer: https://rss.indeed.com/rss?q=xml+dita+-healthcare+-boomi+-saas+-spring+-jquery+-illustrator+-c%23+-marketing+-manager+-azure+-php&l=remote
+1. Digital Greeting Cards
 
 ## Simplest HTML Sitemap
 1. https://www.cnn.com/article/sitemap-2019-11.html
