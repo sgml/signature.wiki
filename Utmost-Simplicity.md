@@ -2574,6 +2574,8 @@ https://alloyui.com/rosetta-stone/
 
 cron, Github everything, all unauthenticated; all public
 
+* https://web.archive.org/save/https://darkcoding.net/software/epoll-the-api-that-powers-the-modern-internet/
+
 ## Streaming
 * Elixir vs Kafka: https://elixirforum.com/t/can-we-beat-kafka-if-we-build-it-in-elixir/13714/11
 
