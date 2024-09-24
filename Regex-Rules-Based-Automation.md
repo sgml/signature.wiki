@@ -14,6 +14,9 @@ function mapper(match, offset, fullstring)
 "####\\##\\#".replace(/#(?=#|$)/g, mapper).replace(/\\./g, replacer); //012#5#8
 </pre>
 
+## UUID Regex
+Find: `([a-z0-9-]{36})`
+Replace: `"$1"`
 ## References
 * https://www.hackerearth.com/practice/machine-learning/advanced-techniques/regular-expressions-string-manipulation-r/tutorial/
 * https://blog.ouseful.info/2013/05/22/notes-on-narrative-science-and-automated-insight/
