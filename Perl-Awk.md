@@ -1,6 +1,45 @@
 ## mkdir for each line of a README
      mkdir $(awk '{print $1}' Hub/README.md)
 
+## Exponential Backoff
+<pre>
+use strict;
+use warnings;
+use Time::HiRes qw(sleep);
+
+sub exponential_backoff {
+    my ($max_retries, $initial_delay, $max_delay) = @_;
+    my $attempt = 0;
+
+    while ($attempt < $max_retries) {
+        eval {
+            # Place your code that might fail here
+            # For example, a network request
+            die "Simulated failure" if rand() < 0.7; # Simulate a failure 70% of the time
+            print "Operation succeeded\n";
+            return; # Exit if the operation is successful
+        };
+
+        if ($@) {
+            $attempt++;
+            my $delay = $initial_delay * (2 ** ($attempt - 1));
+            $delay = $max_delay if $delay > $max_delay;
+            print "Attempt $attempt failed. Retrying in $delay seconds...\n";
+            sleep($delay);
+        }
+    }
+
+    die "Operation failed after $max_retries attempts\n";
+}
+
+# Example usage
+my $max_retries = 5;
+my $initial_delay = 1; # in seconds
+my $max_delay = 16; # in seconds
+
+exponential_backoff($max_retries, $initial_delay, $max_delay);
+</pre>
+
 ## Glob/Map/Grep
 * http://blogs.perl.org/users/sid_burn/2014/03/the-mapgrepsort-dead-end-street.html
 * http://www.softpanorama.org/Scripting/Perlorama/Functions/grep_and_map.shtml
