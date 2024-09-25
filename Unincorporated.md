@@ -15,6 +15,7 @@
 ## Examples
 * "is an informal unincorporated" "18"
 * https://truegrist.ca/
+* https://sites.google.com/alaska.edu/uaf-aic/resources/alaskas-entrepreneurial-ecosystem
 * https://www.hbrobotics.org/
 * https://toastmasterscdn.azureedge.net/medias/files/resource-library-pdfs/charter-forms/spanish/sp-ato-6a---club-constitution-ffe.pdf
 * https://toastmasterscdn.azureedge.net/medias/files/membership-files/482-toastmasters-international-service-chartv2.pdf
