@@ -21,6 +21,8 @@
 ## Examples
 * "is an informal unincorporated" "18"
 * https://truegrist.ca/
+* https://open.mitchellhamline.edu/cgi/viewcontent.cgi?article=1446&context=wmlr
+* https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/ByChapter/Chapter_59B.pdf
 * https://orlando.prelive.opencities.com/files/sharedassets/public/v/1/neighborhoods-team/ilead-guides/2022_sustainingyourneighborhoodassociation.pdf
 * https://drakelawreview.org/wp-content/uploads/2015/07/irvol55-3_hastings.pdf
 * https://www.courts.ca.gov/documents/10-s219783-ac-north-coast-rivers-alliance-041315.pdf
