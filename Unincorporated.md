@@ -17,7 +17,9 @@
 * https://truegrist.ca/
 * https://sites.google.com/alaska.edu/uaf-aic/resources/alaskas-entrepreneurial-ecosystem
 * https://www.apsva.us/wp-content/uploads/2019/11/Evaluation-of-Services-for-Students-with-Disabilities-and-Those-Requiring-Intervention-FINAL-1.pdf
+* https://indianlawlive.net/2021/03/13/vesting-of-property-in-societies-and-clubs/
 * https://www.hbrobotics.org/
+* https://interactive.wusa9.com/pdfs/Coachella-lawsuit-against-Moechella.pdf
 * https://toastmasterscdn.azureedge.net/medias/files/resource-library-pdfs/charter-forms/spanish/sp-ato-6a---club-constitution-ffe.pdf
 * https://toastmasterscdn.azureedge.net/medias/files/membership-files/482-toastmasters-international-service-chartv2.pdf
 * https://www.toastmasters.org/resources/governing-documents
