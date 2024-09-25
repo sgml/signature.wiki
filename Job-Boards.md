@@ -193,6 +193,16 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 3. Postgres/Oracle/MySQL -> OLTP/SPARQL/SSIS
 4. Data Visualization -> PostGIS/GeoServer/Postgres
 
+## OTJ Training
+1. Amplitude
+1. Stripe
+1. Apollo
+1. Hubspot
+1. Postman
+1. Hackerrank
+1. Mixpanel
+1. Datadog
+
 ## Manager of Data Engineering and Analytics
 * Airflow
 * fivetran
