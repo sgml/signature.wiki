@@ -1,3 +1,5 @@
+>the Uniform Unincorporated Nonprofit Association Act
+
 >The problem of the property rights of unincorporated a~ciations is frequently avoided by the designation of a trustee to hold the association's property in trust for the purposes of the assoeiation. This avoids the uncertainty of legal ownership that has sometimes resulted in decisions holding that deeds to unincorporated associations are void
 
 >When they have a sponsor, they come up with a topic that relates to the advertiser or use product placement strategies. 
@@ -20,6 +22,7 @@
 * "is an informal unincorporated" "18"
 * https://truegrist.ca/
 * https://orlando.prelive.opencities.com/files/sharedassets/public/v/1/neighborhoods-team/ilead-guides/2022_sustainingyourneighborhoodassociation.pdf
+* https://drakelawreview.org/wp-content/uploads/2015/07/irvol55-3_hastings.pdf
 * https://www.courts.ca.gov/documents/10-s219783-ac-north-coast-rivers-alliance-041315.pdf
 * https://www.archives.gov/files/research/investigations/watergate/roadmap/docid-70105876.pdf
 * https://www.irs.gov/pub/irs-wd/1123041.pdf
@@ -52,7 +55,10 @@
 * https://en.wikipedia.org/wiki/Catholic_Child_Welfare_Society_v_Institute_of_the_Brothers_of_the_Christian_Schools
 * https://en.wikipedia.org/wiki/Friends_of_the_British_Library
 * https://en.wikipedia.org/wiki/Council_for_Higher_Education_in_Newark
+
 ## References
+
+* https://www.uniformlaws.org/search?executeSearch=true&SearchTerm=nonprofit&l=1
 
 * https://unincorporatedassociations.com/
 
