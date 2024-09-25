@@ -165,6 +165,11 @@
 * https://www.slideshare.net/AmazonWebServices/speed-and-reliability-at-any-scale-amazon-sqs-and-database-services-svc206-aws-reinvent-2013-28430970
 * https://www.red-gate.com/simple-talk/cloud/cloud-development/combining-amazon-aurora-lambda-and-sqs-to-go-beyond-the-native-capabilities-of-mysql/
 
+## SQLite / S3Select
+* https://faculty.washington.edu/wlloyd/courses/tcss562/tutorials/TCSS562_f2021_tutorial_6.pdf
+* https://github.com/s3lite/s3lite
+* https://aws.amazon.com/blogs/storage/querying-data-without-servers-or-databases-using-amazon-s3-select/
+
 ## DynamoDB
 * https://docs.aws.amazon.com/code-library/latest/ug/python_3_dynamodb_code_examples.html
 * https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
