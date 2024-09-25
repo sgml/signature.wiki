@@ -12,10 +12,20 @@
 
 >If a child under age 18 is employed by his or her parent in an unincorporated business, the earnings are exempt from FICA tax.
 
+>Unless the governing documents provide otherwise, and regardless of whether the association is incorporated or unincorporated, the association may exercise the powers granted to a nonprofit mutual benefit corporation
+
+>n unincorporated association organized in the United States
+
 ## Examples
 * "is an informal unincorporated" "18"
 * https://truegrist.ca/
+* https://orlando.prelive.opencities.com/files/sharedassets/public/v/1/neighborhoods-team/ilead-guides/2022_sustainingyourneighborhoodassociation.pdf
+* https://www.courts.ca.gov/documents/10-s219783-ac-north-coast-rivers-alliance-041315.pdf
+* https://www.irs.gov/pub/irs-wd/1123041.pdf
+* https://policy.defense.gov/portals/11/Documents/hdasa/references/50%20USC%20403-a.pdf
 * https://sites.google.com/alaska.edu/uaf-aic/resources/alaskas-entrepreneurial-ecosystem
+* https://static1.squarespace.com/static/57505fdd3c44d8be3c15f9bc/t/660da1a8f7671458357849bc/1712169385658/Odds%26Ends.pdf
+* https://midwestburners.com/org-and-board/articles-of-association/
 * https://www.apsva.us/wp-content/uploads/2019/11/Evaluation-of-Services-for-Students-with-Disabilities-and-Those-Requiring-Intervention-FINAL-1.pdf
 * https://indianlawlive.net/2021/03/13/vesting-of-property-in-societies-and-clubs/
 * https://www.hbrobotics.org/
