@@ -9,6 +9,19 @@
 * https://foundeo.com/
 * https://fixinator.app/
 
+## Hosting
+Here are some shared hosting providers that support ColdFusion, Lucee, or Railo:
+
+1. Hostek: Known for its excellent support and reliability, Hostek offers shared hosting plans that support ColdFusion and Lucee.
+2. VivioTech: This provider supports both Lucee and Railo, and has contributed significantly to the open-source CFML community.
+3. HostMySite: Another reliable option for ColdFusion hosting¹.
+4. Newtek: Although they have paused offering new ColdFusion support, they still support existing customers¹.
+5. DailyRazor: Offers shared hosting plans that support ColdFusion¹.
+
+(3) Lucee Shared Hosting - Lucee or Railo | HOSTEK. https://hostek.com/hosting/lucee/vps/lucee-vps-hosting-shared.
+(4) undefined. https://www.hostmysite.com/.
+(5) undefined. https://www.newtekwebhosting.com/.
+
 ## Hiring
 * https://jooble.org/jobs-coldfusion-remote?p=2
 * https://dev.lucee.org/c/jobs
@@ -53,3 +66,6 @@
 * https://www.petefreitag.com/category/coldfusion.cfm
 * https://www.govdeals.com/index.cfm
 * https://www.carehart.org/blog/client/index.cfm
+
+## Comparisons
+* Lucee vs. ColdFusion vs. Railo - (The Ultimate Battle) - IT Landmark. https://www.itlandmark.com/blog/lucee-vs-coldfusion-vs-railo-which-one-to-choose-and-why/
