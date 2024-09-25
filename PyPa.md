@@ -23,6 +23,8 @@ Use `pass` in an `if/else` block as a placeholder when you need to distinguish b
 
 Use a minimum set of things to exclude from pylint, for example: `#pylint: disable=no-member, invalid-name, line-too-long`
 
+Use a comment to setup pylint rules for a single file; use [pylintrc](https://stackoverflow.com/questions/28829236/is-it-possible-to-ignore-one-single-specific-line-with-pylint) to do it for all files
+
 ### Logging
 
 Log all method locals and method args
