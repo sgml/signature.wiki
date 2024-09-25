@@ -836,6 +836,7 @@ description:
 1. https://bulma.io/documentation/layout/tiles/
 
 ## Simplest Non-Commercial Wiki
+1. https://wiki.mozilla.org/Special:RecentChanges
 1. http://www.mixtapedia.org/dj-clue
 1. https://www.cookipedia.co.uk/recipes_wiki/Plums
 1. https://simpsonswiki.com/wiki/Category:Rappers
