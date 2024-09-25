@@ -16,7 +16,9 @@
 
 >Unless the governing documents provide otherwise, and regardless of whether the association is incorporated or unincorporated, the association may exercise the powers granted to a nonprofit mutual benefit corporation
 
->n unincorporated association organized in the United States
+>we're representing individual owners suing their neighbors to enforce the documents
+
+>unincorporated association organized in the United States
 
 ## Examples
 * "is an informal unincorporated" "18"
