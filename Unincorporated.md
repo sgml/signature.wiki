@@ -13,7 +13,7 @@
 >If a child under age 18 is employed by his or her parent in an unincorporated business, the earnings are exempt from FICA tax.
 
 ## Examples
-
+* "is an informal unincorporated" "18"
 * https://truegrist.ca/
 * https://www.hbrobotics.org/
 * https://toastmasterscdn.azureedge.net/medias/files/resource-library-pdfs/charter-forms/spanish/sp-ato-6a---club-constitution-ffe.pdf
