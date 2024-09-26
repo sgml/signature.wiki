@@ -1246,6 +1246,7 @@ print(d.foo)  # equivalent to print(d['foo'])
 
 ## References
 * https://svn.python.org/projects/python/trunk/Lib/
+* https://urllib3.readthedocs.io/en/stable/reference/urllib3.exceptions.html
 * https://en.wikipedia.org/wiki/Standard_streams#Standard_output_(stdout)
 * https://dev.to/rf_schubert/how-to-create-a-pip-package-and-host-on-private-github-repo-58pa
 * https://www.linode.com/docs/applications/project-management/how-to-create-a-private-python-package-repository/
