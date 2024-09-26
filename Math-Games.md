@@ -3,6 +3,9 @@
 * https://www.weareteachers.com/math-card-games/
 * https://nrich.maths.org/1200
 
+## Trivia
+* https://brilliant.org/wiki/change-the-subject-of-a-formula/
+
 ## Rhetorical Math Riddles
 * https://www.mathinenglish.com/PWP/Grade2AdditionandSubtraction(II).pdf
 
@@ -15,6 +18,11 @@
 * http://mathandmultimedia.com/2010/09/27/mathematical-induction/
 * https://learn.canvas.net/courses/1579/pages/refresher-proof
 * https://www.technologyreview.com/s/509641/the-curious-mathematics-of-domino-chain-reactions/
+
+## Deduction
+* https://serc.carleton.edu/mathyouneed/equations/index.html
+* https://www.mathcentre.ac.uk/resources/uploaded/hobsonajjustthemaths20021296smcetp.pdf
+* https://math.berkeley.edu/~gbergman/245/2.4/Ch.8.pdf
 
 ## Geometric Shapes
 * https://numberdyslexia.com/geometry-vs-trigonometry/
