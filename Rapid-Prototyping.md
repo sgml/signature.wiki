@@ -1,4 +1,25 @@
 >“Think about the ideal way to write a web app.Write the code to make it happen."
+
+## Vendor Lock-in Tooling
+>Here are some tools from Microsoft, IBM, Google, and Amazon that compare to Oracle APEX in terms of low-code development and rapid application building:
+
+### Microsoft
+**Power Apps**: A low-code platform that allows users to create custom apps quickly. It integrates well with other Microsoft services like Azure, Office 365, and Dynamics 365.
+
+### IBM
+**IBM App Connect**: While primarily an integration tool, it also offers low-code capabilities for building applications that connect various data sources and services.
+
+### Google
+**Google AppSheet**: A no-code platform that enables users to create mobile and web applications directly from data sources like Google Sheets, Excel, and SQL databases.
+
+### Amazon
+**AWS Honeycode**: A fully managed service that allows users to build mobile and web applications without writing any code. It integrates seamlessly with other AWS services.
+
+
+(5) 3 strongest Oracle Apex alternatives & competitors - UI Bakery. https://uibakery.io/blog/oracle-apex-alternatives.
+(7) Oracle APEX Alternatives: 25+ Database Management Tools & Similar Apps .... https://alternativeto.net/software/oracle-apex/.
+(8) What are some alternatives to Oracle APEX? - StackShare. https://stackshare.io/oracle-apex/alternatives.
+
 ## Basic MVC
 * Push to github (model)
 * Pull from github API (controller)
