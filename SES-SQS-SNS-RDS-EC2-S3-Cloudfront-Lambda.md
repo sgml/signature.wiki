@@ -93,6 +93,7 @@
 </pre>
 
 ## Cost
+* https://aws.amazon.com/rds/postgresql/pricing/
 * https://news.ycombinator.com/item?id=17601455
 * https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/view-billing-dashboard.html
 * https://aws.amazon.com/blogs/mt/introducing-service-quotas-view-and-manage-your-quotas-for-aws-services-from-one-central-location/
