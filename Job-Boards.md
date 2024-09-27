@@ -579,6 +579,15 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * deejay
 * multimedia engineer
 
+## Etc.
+* pawn
+* giveblood
+* notary
+* lottery
+* music visualizations
+* comedy
+* greetingcards
+
 ## Choomps
 * dog grooming
 * water recycling
