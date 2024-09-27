@@ -30,6 +30,8 @@
 
 ## Examples
 * "is an informal unincorporated" "18"
+* https://vittana.org/16-biggest-pros-and-cons-of-an-unincorporated-town
+* https://lawpath.com.au/blog/how-to-start-an-association
 * https://truegrist.ca/
 * https://www.nro.net/wp-content/uploads/ARIN-Memo-re-NRO-Status-as-an-Unincorporated-Association.pdf
 * https://open.mitchellhamline.edu/cgi/viewcontent.cgi?article=1446&context=wmlr
