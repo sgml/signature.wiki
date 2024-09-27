@@ -747,6 +747,10 @@ with open('new.py', 'w') as f:
     f.write(new_source_code)
 </pre>
 
+## List to CSV
+
+Wrap each list item in braces: `writer.writerow([uuid_str])`
+
 ## Docstrings
 
 Use curly braces to do variable substitution within docstrings
