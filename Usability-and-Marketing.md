@@ -13,6 +13,9 @@ Use an accordion based FAQ instead of an about us page
 Use a CSV based search box instead of a nav
 
 ## Scraping
+* https://crawlbase.com/blog/scraping-github-repositories-and-profiles/
+* https://brightdata.com/blog/how-tos/how-to-scrape-github-repositories-in-python
+* https://github.com/rocheio/wiki-table-scrape
 * GitHub - oxylabs/wikipedia-scraper: Use our API to collect public data .... https://github.com/oxylabs/wikipedia-scraper.
 * How to Automate Your GitHub Wiki – The Renegade Coder. https://therenegadecoder.com/code/how-to-automate-your-github-wiki/.
 * GitHub - noahtren/wikipedia-analysis: Scraping pages with wikimedia API .... https://github.com/noahtren/wikipedia-analysis.
