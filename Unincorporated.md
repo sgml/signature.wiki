@@ -26,6 +26,8 @@
 
 >symbiotic unincorporated association
 
+>the lobby legally unincorporated itself
+
 ## Examples
 * "is an informal unincorporated" "18"
 * https://truegrist.ca/
