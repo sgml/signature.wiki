@@ -1425,6 +1425,12 @@ zip -r myLightningWebComponent.zip force-app/main/default/lwc/myLightningWebComp
 * https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/field_types.htm
 * https://salesforce.stackexchange.com/questions/17660/create-a-record-in-an-object-with-lookup-fields-through-java-soap
 
+### Validation Rules
+* https://trailhead.salesforce.com/content/learn/projects/improve-data-quality-for-a-cleaning-supply-app/create-a-validation-rule
+* https://trailhead.salesforce.com/content/learn/modules/validation-rules/get-started-with-validation-rules
+* https://www.salesforceben.com/validation-rules-in-salesforce/
+* https://cloudcoach.com/blog/make-your-project-work-for-you-validation-rules/
+
 ### Date Fields
 * https://trailblazer.salesforce.com/ideaView?id=08730000000750AAAQ
 * https://help.mulesoft.com/s/article/Millisecond-precision-salesforce
