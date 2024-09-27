@@ -12,6 +12,13 @@ Use an accordion based FAQ instead of an about us page
 
 Use a CSV based search box instead of a nav
 
+## Scraping
+* GitHub - oxylabs/wikipedia-scraper: Use our API to collect public data .... https://github.com/oxylabs/wikipedia-scraper.
+* How to Automate Your GitHub Wiki – The Renegade Coder. https://therenegadecoder.com/code/how-to-automate-your-github-wiki/.
+* GitHub - noahtren/wikipedia-analysis: Scraping pages with wikimedia API .... https://github.com/noahtren/wikipedia-analysis.
+* How to use Wikipedia API with Python (with Examples). https://www.jcchouinard.com/wikipedia-api/.
+* goldsmith/Wikipedia: A Pythonic wrapper for the Wikipedia API - GitHub. https://github.com/goldsmith/Wikipedia.
+
 ## Randomized Testing
 * https://journals.sagepub.com/doi/10.1177/0956797611417632
 
