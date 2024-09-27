@@ -31,6 +31,7 @@
 * https://github.com/eclipse/hono/issues/8
 
 ## Concepts
+* https://www.confluent.io/de-de/blog/enabling-exactly-once-kafka-streams/
 * https://dev.to/heroku/what-is-a-commit-log-and-why-should-you-care-pib
 * https://preparingforcodinginterview.wordpress.com/2019/10/04/kafka-3-why-is-kafka-so-fast/
 * https://cwiki.apache.org/confluence/display/KAFKA/A+Guide+To+The+Kafka+Protocol
