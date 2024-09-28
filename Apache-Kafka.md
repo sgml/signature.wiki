@@ -11,6 +11,7 @@
 * https://docs.confluent.io/kafka-connectors/aws-lambda/current/_glossary.html
 
 ## Integration
+* https://www.confluent.io/blog/how-to-share-kafka-connectors-on-confluent-hub/
 * https://docs.confluent.io/kafka-connectors/github/current/configuration_options.html
 * https://docs.confluent.io/kafka-connectors/aws-lambda/current/lambda_sink_connector_config.html
 * https://medium.com/geekculture/heroku-integration-capabilities-the-mini-guide-b8ce745faad1
