@@ -37,6 +37,7 @@
 * https://truegrist.ca/
 * https://www.nro.net/wp-content/uploads/ARIN-Memo-re-NRO-Status-as-an-Unincorporated-Association.pdf
 * https://open.mitchellhamline.edu/cgi/viewcontent.cgi?article=1446&context=wmlr
+* https://www.millerthomson.com/en/insights/social-impact-newsletter/governance-considerations-for-unincorporated-associations-that-will-pay-off-in-the-long-run/
 * https://openyls.law.yale.edu/bitstream/handle/20.500.13051/2738/32_Unincorporated_Associations_as_Parties_to_Action.pdf?sequence=2&isAllowed=y
 * https://www.millerthomson.com/en/insights/social-impact-newsletter/governance-considerations-for-unincorporated-associations-that-will-pay-off-in-the-long-run/
 * https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/ByChapter/Chapter_59B.pdf
