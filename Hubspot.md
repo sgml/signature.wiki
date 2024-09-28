@@ -16,6 +16,10 @@
 * https://community.hubspot.com/t5/APIs-Integrations/Bulk-Import-CRM-Data-help/m-p/355354
 * https://knowledge.hubspot.com/crm-setup/troubleshoot-import-errors
 
+### Duplicates
+* https://blog.insycle.com/picking-master-record-crm-deduplication
+* https://blog.hubspot.com/customers/data-duplication-and-hubspot-impact-your-business
+
 ## Custom Objects
 * https://www.hq-digital.com/blog/custom-associations-between-native-hubspot-objects
 * https://developers.hubspot.com/beta-docs/guides/api/crm/objects/custom-objects?uuid=e74719b8-a4d7-4485-a9a2-2edd5025a077
