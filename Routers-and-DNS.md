@@ -109,6 +109,9 @@ netsh winsock reset c:\winsocklog.txt
 
 ## References
 
+
+https://www.xfinity.com/support/status
+
 https://documentation.extremenetworks.com/wireless/UG/Wireless/User_Guide/r_radio-properties-advanced.shtml
 
 http://ftp.hp.com/pub/networking/software/06-C03-RadioPortConfig.pdf
