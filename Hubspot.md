@@ -41,6 +41,11 @@
 * https://product.hubspot.com/blog/jinjava-a-jinja-for-your-java
 * https://github.com/HubSpot/jinjava/blob/b0f8c994f6ccb5aa8b6997895fb2c867c9ee723b/README.md
 
+## Hubspot App Marketplace
+* https://www.hubspot.com/app-partner-case-studies/aircall
+* https://www.hubspot.com/app-partner-case-studies/rollworks
+* https://www.hubspot.com/app-partner-case-studies/quotapath
+
 ## Hubspot Rate Limits and API Request Monitoring
 * https://developers.hubspot.com/changelog/2018-11-06-rate-limit-information-headers-will-be-included-in-http-responses
 * https://legacydocs.hubspot.com/docs/methods/get-account-details
