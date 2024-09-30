@@ -2758,6 +2758,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 
 # Simplest Subsidies
 * https://sites.ed.gov/whhbcu/category/funding/internship-scholarship/
+* https://blavity.com/tags/hbcu-funding
 * https://satsuite.collegeboard.org/psat-nmsqt
 * https://www.loc.gov/internships-and-fellowships/?fa=subject_compensation:paid
 
