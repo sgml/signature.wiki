@@ -7,6 +7,12 @@
 6. Use wikimedia commons for SVG letters to splice into logos. For example: svg "letter w" site:commons.wikimedia.org
 7. Use bootstrap components for rapid prototyping
 
+## Google Docs and Sheets RegExp
+* UUID4 search and replace ending with @example.org domain name
+<pre>
+Find: ([a-z0-9]{8}-[^@]+)
+Replace: $1@example.org
+</pre>
 ## Regex Utils
 ### SVG encoding
 
