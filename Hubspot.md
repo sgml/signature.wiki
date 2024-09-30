@@ -42,6 +42,7 @@
 * https://github.com/HubSpot/jinjava/blob/b0f8c994f6ccb5aa8b6997895fb2c867c9ee723b/README.md
 
 ## Hubspot App Marketplace
+* https://developers.hubspot.com/beta-docs/guides/apps/public-apps/overview
 * https://www.hubspot.com/app-partner-case-studies/aircall
 * https://www.hubspot.com/app-partner-case-studies/rollworks
 * https://www.hubspot.com/app-partner-case-studies/quotapath
