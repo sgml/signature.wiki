@@ -51,9 +51,15 @@
 ### PostGIS
 * http://www.postgis.us/chapters
 * https://www.youtube.com/watch?v=xnF0PqMB3cI
-## GUIs
+### GUIs
 * https://hasura.io/blog/building-a-ui-for-postgresql-database-migrations/
 * https://spin.atomicobject.com/2019/03/26/postgresql-database-client/
+### RegExp
+<pre>
+# UUID4 RegExp: wrap with paren on the outside to deferences the first index. Indices start at one
+
+(REGEXP_MATCH(foo, '[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}'))[1] 
+</pre>
 
 ## ANSI SQL
 * https://www.oreilly.com/library/view/sql-in-a/9780596155322/ch04s01s01.html
