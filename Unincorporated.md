@@ -41,6 +41,8 @@ of reporting the same to any other person, persons, political party,
 unincorporated association or corporation, or for the purpose of
 publishing the same orally, by radio, or in written or printed form.
 
+>A nonprofit association could be composed of other nonprofit associations 
+
 ## Examples
 * "is an informal unincorporated" "18"
 * https://vittana.org/16-biggest-pros-and-cons-of-an-unincorporated-town
