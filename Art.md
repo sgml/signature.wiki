@@ -23,6 +23,7 @@
 * We Killed Mangy Dog and Other Mozambican Stories 
 * https://grolierclub.wordpress.com/2020/10/20/research-resources-for-black-book-collectors-and-book-collecting/
 * https://www.amazon.com/s?k=american+negro+reference&s=date-desc-rank
+* https://searchworks.stanford.edu/catalog?q=clay+sr%2C+roy
 
 ## Inventions
 * https://kb.osu.edu/server/api/core/bitstreams/365cd02a-fb6f-58fe-b44c-bd16f4b3ff85/content
