@@ -57,6 +57,7 @@
 ## DVD Writer
 
 1. https://www.lg.com/us/burners-drives/lg-GP50NB40-external-dvd-drive ( UPC: 058231309133 )
+1. https://www.microcenter.com/search/search_results.aspx?N=&cat=&Ntt=dvd&searchButton=search
 
 ## Disc Repair
 
@@ -315,7 +316,7 @@ Cisco
 * https://www.cisco.com/c/en/us/td/docs/wireless/access_point/1560/installation/guide/1560hig/1560_axa.pdf
 * https://www.cisco.com/c/dam/en/us/td/docs/video/access_edge/Optoelectronics/Prisma_D_PON/4028196_D.pdf
 
-Modems
+## Modems
 
 1. https://d15yx0mnc9teae.cloudfront.net/sites/default/files/Motorola_SB6141_manual.pdf
 1. https://images.thdstatic.com/catalog/pdfImages/ff/ff8d1490-aa0d-401d-9b31-0b6a7589ef90.pdf
@@ -323,7 +324,7 @@ Modems
 1. https://assets.xfinity.com/assets/dotcom/projects_2/my_device/Full-List-of-Compatible-Devices.pdf
 1. https://support.pingidentity.com/s/article/How-to-test-MTU
 
-Hotspot
+## Hotspot
 
 1. https://turbofuture.com/computers/Use-a-4g-Hotspot-for-Internet-in-Your-Home-Network
 1. https://community.jisc.ac.uk/system/files/222/How%20to%20correctly%20mount%20wireless%20Access%20Points.pdf
@@ -332,7 +333,7 @@ Hotspot
 1. https://www.makeuseof.com/tag/usb-tethering-fix-laptops-bad-wifi-connection/
 1. https://www.quora.com/How-do-I-use-Android-as-a-WiFi-repeater
 
-Repeater
+## Repeater
 
 
 1. https://static.tp-link.com/upload/manual/2021/202109/20210927/7106509362_RE220&RE200_QIG_V1.pdf
@@ -341,7 +342,7 @@ Repeater
 1. https://www.ebay.com/sch/i.html?_nkw=860011434580
 1. https://barcodeindex.com/upc/860011434580
 
-Safety
+## Safety
 
 https://www.cpsc.gov/safety-education/safety-guides/home/indoor-air-pollution-introduction-health-professionals
 https://www.cpsc.gov/s3fs-public/pdfs/blk_media_5015.pdf
@@ -349,6 +350,6 @@ https://www.cpsc.gov/s3fs-public/NIOSH2007107.pdf
 https://www.cpsc.gov/s3fs-public/fluxma_1.pdf
 https://www.cpsc.gov/s3fs-public/homesmokealarm.pdf
 
-Mower
+## Mower
 
 1. https://thewirecutter.com/reviews/best-reel-mower/
