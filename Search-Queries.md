@@ -55,6 +55,8 @@ forwarding tmomail.net site:t-mobile.com
 
 pyyaml dumps ext:pdf
 
+object element datauri rfc2397 bugzilla
+
 +component +util +src +test title:structure +react +images +css +sass
 
 MadeinTYO -instagram -spotify -iheart -reddit -wikipedia -twitter -soundcloud -tidal -apple -youtube -facebook -genius 
