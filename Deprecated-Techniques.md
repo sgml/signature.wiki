@@ -9,6 +9,10 @@
 * https://catdir.loc.gov/catdir/samples/cam051/2004045705.pdf
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5540228/
 
+## Embedded Content
+* https://bugzilla.mozilla.org/show_bug.cgi?id=404780
+* https://issues.chromium.org/issues/40190162
+
 ## UI
 * https://celebritytv.mobi/
 * https://blog.userland.tech/
