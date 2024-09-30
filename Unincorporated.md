@@ -32,6 +32,15 @@
 
 >the lobby legally unincorporated itself
 
+>The word "poll" means any request for information, verbal or
+written, which by its language or form of expression requires or
+implies the necessity of an answer, where the request is made with
+the intent of compiling the result of the answers obtained, either for
+the personal use of the person making the request, or for the purpose
+of reporting the same to any other person, persons, political party,
+unincorporated association or corporation, or for the purpose of
+publishing the same orally, by radio, or in written or printed form.
+
 ## Examples
 * "is an informal unincorporated" "18"
 * https://vittana.org/16-biggest-pros-and-cons-of-an-unincorporated-town
