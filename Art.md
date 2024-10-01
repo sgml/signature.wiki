@@ -95,6 +95,11 @@ Thought I was a donut, you tried to glaze me
 * http://thevscn.blogspot.com/2013/02/the-heart-plan-mandelbrot-set-and-torus.html
 * https://www.nature.com/news/2009/090904/full/news.2009.880.html
 
+## SysEng
+* https://www.infoworld.com/article/2262310/hidden-figures-7-black-programmers-you-should-know.html
+* https://www.mailgun.com/blog/company/black-history-month-tech/
+* https://mn.gov/mnit/media/blog/?id=38-420269
+
 ## GameDev
 * [Neil Jones](https://www.aerialknight.com/about.html)
 * [Chase Bethea](https://chasebethea.com/consulting/)
