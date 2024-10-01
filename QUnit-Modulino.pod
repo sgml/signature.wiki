@@ -107,3 +107,80 @@ void(function foo()
  
   }())
 </pre>
+
+## QUnit Bookmarklet
+
+<pre>
+To achieve this, you can create a bookmarklet that loads QUnit, runs the tests, and checks the specified conditions on the element with the ID `foo`. Here's a step-by-step guide:
+
+1. **Create the Bookmarklet**:
+   - A bookmarklet is a small JavaScript code snippet that you can save as a bookmark in your browser. When clicked, it will execute the code.
+
+2. **Load QUnit**:
+   - Ensure QUnit is loaded into the page. You can do this by dynamically injecting the QUnit script and stylesheet.
+
+3. **Run Tests**:
+   - Define and run the tests using QUnit to check the conditions on the element with the ID `foo`.
+
+Here's a sample implementation:
+
+```javascript
+javascript:(function() {
+    // Load QUnit CSS
+    var qunitCss = document.createElement('link');
+    qunitCss.rel = 'stylesheet';
+    qunitCss.href = 'https://code.jquery.com/qunit/qunit-2.22.0.css';
+    document.head.appendChild(qunitCss);
+
+    // Load QUnit JS
+    var qunitJs = document.createElement('script');
+    qunitJs.src = 'https://code.jquery.com/qunit/qunit-2.22.0.js';
+    qunitJs.onload = function() {
+        // Create QUnit container
+        var qunitDiv = document.createElement('div');
+        qunitDiv.id = 'qunit';
+        document.body.appendChild(qunitDiv);
+
+        var qunitFixture = document.createElement('div');
+        qunitFixture.id = 'qunit-fixture';
+        document.body.appendChild(qunitFixture);
+
+        // Define and run tests
+        QUnit.module('DOM Tests', function() {
+            QUnit.test('Check element with ID foo', function(assert) {
+                var foo = document.getElementById('foo');
+                assert.ok(foo, 'Element with ID foo exists');
+
+                // Check if it has more than one child
+                assert.ok(foo.children.length > 1, 'Element has more than one child');
+
+                // Check if it has more than one grandchild
+                var grandchildren = Array.from(foo.children).reduce((count, child) => count + child.children.length, 0);
+                assert.ok(grandchildren > 1, 'Element has more than one grandchild');
+
+                // Check if it has more than one great-grandchild
+                var greatGrandchildren = Array.from(foo.children).reduce((count, child) => {
+                    return count + Array.from(child.children).reduce((subCount, grandchild) => subCount + grandchild.children.length, 0);
+                }, 0);
+                assert.ok(greatGrandchildren > 1, 'Element has more than one great-grandchild');
+            });
+        });
+
+        QUnit.start();
+    };
+    document.head.appendChild(qunitJs);
+})();
+```
+
+### How to Use:
+1. Copy the entire code snippet above.
+2. Create a new bookmark in your browser.
+3. Paste the code into the URL field of the bookmark.
+4. Save the bookmark.
+5. Navigate to the page where you want to run the tests.
+6. Click the bookmarklet to load QUnit and run the tests on the element with the ID `foo`.
+
+This bookmarklet will dynamically load QUnit, create the necessary QUnit elements, and run the specified tests on the element with the ID `foo`. If you have any questions or need further assistance, feel free to ask!
+
+https://github.com/simplabs/qunit-dom-codemod.
+</pre>
