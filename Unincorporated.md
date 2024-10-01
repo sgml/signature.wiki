@@ -43,6 +43,8 @@ publishing the same orally, by radio, or in written or printed form.
 
 >A nonprofit association could be composed of other nonprofit associations 
 
+>its property is held in a trust in favor of its objectives
+
 ## Examples
 * "is an informal unincorporated" "18"
 * https://vittana.org/16-biggest-pros-and-cons-of-an-unincorporated-town
