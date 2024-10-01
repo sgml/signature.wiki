@@ -534,6 +534,7 @@ https://sourceforge.net/projects/duplexpr/
 1. https://bugzilla.mozilla.org/buglist.cgi?component=Documentation&resolution=DUPLICATE&product=Bugzilla&bug_status=RESOLVED&query_format=advanced&classification=Server%20Software
 
 ## Simplest Bug Bounty
+1. Change the system clock; change the date to the future in the form field; change the date to the past in the developer tools
 1. https://nvd.nist.gov/vuln/detail/CVE-2024-42005
 1. https://www.djangoproject.com/weblog/2024/aug/06/security-releases/
 
