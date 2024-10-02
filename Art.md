@@ -79,6 +79,9 @@ https://en.m.wikipedia.org/wiki/Elliott_Wilson_(journalist)
 * shawn alexander allen
 * tony barnes
 * mike pondsmith
+* roy clay sr.
+
+* https://www.blavity.com/tags/technology
 
 ## Proverbs
 ### Born Day
