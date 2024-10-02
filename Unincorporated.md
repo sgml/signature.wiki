@@ -2,6 +2,8 @@
 
 >there are no statutory corporate filing obligations
 
+>Due to ongoing punitive actions against strikes, the federation collapsed and was later replaced by a more informal annual meeting of local trades councils.
+
 >the court can not
 compel a voluntary unincorporated association to admit the plaintiff
 to membership, and that the plaintiff had a remedy within the
