@@ -1,3 +1,21 @@
+## Frumentius
+
+Frumentius, also known as **Abba Selama, Kesaté Birhan** ("Father of Peace, Revealer of Light"), played a pivotal role in the establishment of Christianity in Ethiopia. Here's a bit more about him:
+
+### Early Life and Journey to Ethiopia
+* Frumentius was a Syrian Greek from Tyre (modern-day Lebanon).
+* As a young man, he traveled to Ethiopia with his brother Aedesius. Their ship was attacked, and they were taken captive and brought to the court of the Ethiopian King, Ella Amida.
+
+### Role in Ethiopia
+* Frumentius and his brother gained the trust of the king and were given significant responsibilities. After the king's death, Frumentius served as a regent for the young prince, Ezana.
+* During his regency, Frumentius began to spread Christianity, establishing the first Christian communities in Ethiopia.
+
+### Ordination and Legacy
+* Frumentius traveled to Alexandria, where he was ordained as the first Bishop of Aksum by St. Athanasius, the Patriarch of Alexandria.
+* He returned to Ethiopia and continued his missionary work, converting many to Christianity and establishing the Ethiopian Orthodox Tewahedo Church. He is revered as a saint in the Ethiopian Orthodox Church.
+
+## Mythical Debt
+
 >The Egyptian religion was a strange mixture of pantheism and animal worship, the gods being adored in the form of animals. While the educated classes resolved their manifold deities into manifestations of one omnipresent and omnipotent divine power, the lower classes regarded the animals as incarnations of the gods.
 
 >Under the Old Empire, Ptah, the Creator, the god of Memphis, was at the head of the Pantheon; afterwards Amon, the god of Thebes, took his place. Amon, like most of the other gods, was identified with Ra, the sun-god of Heliopolis.
