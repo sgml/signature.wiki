@@ -54,7 +54,7 @@ publishing the same orally, by radio, or in written or printed form.
 
 >register a trademark or file a patent as a non-resident of a country
 
->Introverts unite! Join fellow readers for a quiet and cozy gathering – where the joy of reading meets the bliss of silence! Because sometimes the best stories are told in silence. 
+>Introverts unite! Join fellow readers for a quiet and cozy gathering &mdash; where the joy of reading meets the bliss of silence! Because sometimes the best stories are told in silence. 
 
 ## Examples
 * "is an informal unincorporated" "18"
