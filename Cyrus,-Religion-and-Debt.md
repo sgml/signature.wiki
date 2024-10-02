@@ -37,24 +37,25 @@ naturally as good as every one else and the distinction of the
 five moral constants is gone. Each has only natural love 
 toward others, regardless of artificial rites and justice.
 
-http://www.ijbssnet.com/journals/Vol._1_No._3_December_2010/22.pdf
-http://www.ifes.org/sites/default/files/seher_a_new_dawn_breaks_oct_2016.pdf
-http://uselesstree.typepad.com/useless_tree/2008/10/the-tao-of-debt.html
-https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=1254&context=soss_research
-https://theorthodoxlife.wordpress.com/2014/01/27/the-lord-of-quantum-mechanics-and-teleportation/
-https://www.apnews.com/721ff3e714e44d63aa8d9cff861517de
-https://medium.com/sant-mat-meditation-and-spirituality/evidence-that-jesus-and-the-original-aramaic-christians-were-vegetarians-b8784ac42506
-https://www.forbes.com/sites/startswithabang/2018/02/13/chaos-theory-the-butterfly-effect-and-the-computer-glitch-that-started-it-all/
-https://plato.stanford.edu/entries/chaos/
-https://fs.blog/2017/08/the-butterfly-effect/
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2446457/
-http://mpe.dimacs.rutgers.edu/2013/03/17/chaos-in-an-atmosphere-hanging-on-a-wall/
-https://www.pbs.org/tpt/slavery-by-another-name/themes/peonage/
-https://curiosity.com/topics/the-butterfly-effect-is-why-its-impossible-to-predict-the-weather-curiosity/
-https://history.aip.org/climate/chaos.htm
-https://www.popsci.com/is-climate-too-complex-to-model-or-predict
-http://www.marcandangel.com/2014/01/29/10-painfully-obvious-truths-everyone-forgets-too-soon/
-https://en.wikipedia.org/wiki/Amplituhedron
+## References
+* http://www.ijbssnet.com/journals/Vol._1_No._3_December_2010/22.pdf
+* http://www.ifes.org/sites/default/files/seher_a_new_dawn_breaks_oct_2016.pdf
+* http://uselesstree.typepad.com/useless_tree/2008/10/the-tao-of-debt.html
+* https://ink.library.smu.edu.sg/cgi/viewcontent.cgi?article=1254&context=soss_research
+* https://theorthodoxlife.wordpress.com/2014/01/27/the-lord-of-quantum-mechanics-and-teleportation/
+* https://www.apnews.com/721ff3e714e44d63aa8d9cff861517de
+* https://medium.com/sant-mat-meditation-and-spirituality/evidence-that-jesus-and-the-original-aramaic-christians-were-vegetarians-b8784ac42506
+* https://www.forbes.com/sites/startswithabang/2018/02/13/chaos-theory-the-butterfly-effect-and-the-computer-glitch-that-started-it-all/
+* https://plato.stanford.edu/entries/chaos/
+* https://fs.blog/2017/08/the-butterfly-effect/
+* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2446457/
+* http://mpe.dimacs.rutgers.edu/2013/03/17/chaos-in-an-atmosphere-hanging-on-a-wall/
+* https://www.pbs.org/tpt/slavery-by-another-name/themes/peonage/
+* https://curiosity.com/topics/the-butterfly-effect-is-why-its-impossible-to-predict-the-weather-curiosity/
+* https://history.aip.org/climate/chaos.htm
+* https://www.popsci.com/is-climate-too-complex-to-model-or-predict
+* http://www.marcandangel.com/2014/01/29/10-painfully-obvious-truths-everyone-forgets-too-soon/
+* https://en.wikipedia.org/wiki/Amplituhedron
 
 ## Malta
 
