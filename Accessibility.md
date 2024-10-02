@@ -20,6 +20,7 @@ For GNOME applications, the GNOME Accessibility Implementation Library (GAIL) br
 Microsoft Windows SDK includes all the tools necessary for MSAA and/or UI Automation.  The IAccessibleEx interface the bridges between the two worlds.
 
 ## Browser Devtools
+* https://www.linkedin.com/blog/engineering/accessibility/automated-accessibility-testing
 * https://developer.chrome.com/docs/devtools/accessibility/reference/
 * https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/accessibility/accessibility-testing-in-devtools
 * https://firefox-source-docs.mozilla.org/devtools-user/accessibility_inspector/
