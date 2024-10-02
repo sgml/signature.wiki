@@ -20,6 +20,9 @@
 * https://elinux.org/Erlang
 * https://smist08.wordpress.com/2018/02/18/erlang-on-the-raspberry-pi/
 
+## Circuits and Pins
+* https://forums.ni.com/t5/Hobbyist-Toolkit/Digital-Input-on-Raspberry-Pi/m-p/4216081
+
 ## Troubleshooting
 * https://www.raspberrypi.org/forums/viewtopic.php?p=437084
 * https://www.raspberrypi.org/documentation/configuration/led_blink_warnings.md
