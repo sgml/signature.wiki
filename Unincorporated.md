@@ -52,6 +52,8 @@ publishing the same orally, by radio, or in written or printed form.
 
 >its property is held in a trust in favor of its objectives
 
+>register a trademark or file a patent as a non-resident of a country
+
 ## Examples
 * "is an informal unincorporated" "18"
 * https://vittana.org/16-biggest-pros-and-cons-of-an-unincorporated-town
