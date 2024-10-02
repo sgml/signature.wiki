@@ -434,6 +434,9 @@ Strong visualization skills and experience creating images and diagrams of compl
 * cpq site:arc.dev
 * Salesforce visualforce site:arc.dev
 
+## Windows Administrator
+* https://www.ziprecruiter.com/Salaries/Windows-Developer-Salary
+* https://www.dice.com/career-advice/microsoft-and-crowdstrike-outage-fail-lesson-for-tech-pros
 
 ## Technical Writer
 * https://nodesk.co/remote-jobs/technical-writer/
