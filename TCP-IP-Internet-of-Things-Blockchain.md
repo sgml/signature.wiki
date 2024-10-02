@@ -34,6 +34,7 @@
 * https://www.codeproject.com/Articles/1195419/Reverse-tunneling-port-forwarding-with-Node-js
 
 ## Implementations
+* https://www.dice.com/career-advice/state-of-windows-desktop-development-in-2023
 * https://packagist.org/packages/fabiang/xmpp
 * https://w3c.github.io/wot-security/
 * http://xml.coverpages.org/xmpp.html
