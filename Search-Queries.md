@@ -105,6 +105,8 @@ json asynchronous domain:salesforce.com ext:pdf
 
 "jack kirby" "bill finger" "joe shuster" domain:edu
 
+"box 42, folder 3" "ROD-L Electronics Incorporated 1978"
+
 "Kevin Gaines" "frank lyga" wrightway foia
 
 "Ammon Watson" -facebook -twitter -wsvn -msn -nbc -miamiherald -cbs 
