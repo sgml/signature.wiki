@@ -1023,6 +1023,24 @@ https://www.python.org/jobs/feed/rss/
 
 https://jsonresume.org
 
+## Perl
+* https://www.ziprecruiter.com/Jobs/Webmin
+* https://www.ziprecruiter.com/Jobs/Cpanel
+* https://www.indeed.com/cmp/Cpanel
+
+## Job Hosting Jobs
+* https://www.indeed.com/cmp/Dice.com
+* https://www.indeed.com/cmp/Ziprecruiter
+* https://www.indeed.com/cmp/Indeed
+* https://www.indeed.com/cmp/Linkedin
+* https://www.ziprecruiter.com/Jobs/Ziprecruiter
+* https://www.dice.com/jobs?q=ziprecruiter
+
+## Coldfusion
+* https://www.ziprecruiter.com/Jobs/Lucee
+* https://www.dice.com/jobs?q=coldfusion
+* https://www.indeed.com/jobs?q=%22adobe+coldfusion%22
+
 ## Extended Support Business
 
 AngularJS; Coldfusion; Drupal 7; Vue 2; jQuery; Bootstrap; XML/XSLT/XPath(DataPower); Perl
