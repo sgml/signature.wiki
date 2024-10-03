@@ -22,6 +22,8 @@
 
 >Evaluation by others is not a guide for me
 
+>Any system can be overwhelmed by swarm tactics
+
 ## Simplest Reason to Say No
 1. You can't guarantee anything 100%
 
