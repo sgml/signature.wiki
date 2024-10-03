@@ -2306,6 +2306,7 @@ Hypertext Application Language (HAL)
 ## Simplest News Site
 1. https://www.ctvnews.ca
 1. https://thenet.ng/
+1. https://amnon.jakony.biz
 
 ## Simplest News Archive
 * https://www.sportsnet.ca/wwe/
