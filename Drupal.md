@@ -212,6 +212,9 @@ Script
 * https://jolicode.com/blog/rate-limit-your-symfony-apis
 
 ### Laravel
+* https://www.drupal.org/project/fluent
+* https://www.dirzon.com/file/telegram/progerbooks/Drupal%2010%20Module%20Development.pdf
+* https://www.fldrupal.camp/sites/default/files/2022-02/FLDC22_%20Virtual%20Conferences_%20How%20we%20used%20Drupal%20to%20save%20the%20company%21%20%28Sharable%29.pdf
 * https://www.drupal.org/docs/contributed-modules/drupal-oauth-oidc-login/laravel-sso-login
 * https://packagist.org/packages/symfony/doctrine-bridge
 * https://packagist.org/packages/flow-php/etl
