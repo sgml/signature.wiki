@@ -169,6 +169,10 @@ Thought I was a donut, you tried to glaze me
 * https://www.bet.com/episodes/ynd3fb/tales-renee-season-3-ep-2
 * https://www.imdb.com/title/tt7851422/
 
+## Diasporization
+* https://afropop.org/audio-programs/african-sounds-of-the-indian-subcontinent
+* https://theconversation.com/the-incredible-story-of-how-east-african-culture-shaped-the-music-of-a-state-in-india-198412
+* https://www.wits.ac.za/news/latest-news/opinion/2023/2023-02/how-east-africans-shaped-the-music-in-india.html
 
 ## Youth
 * https://ynrichkids.com/album/a-bunch-of-kids-makin-noise-vol-1-hosted-by-dj-advance
