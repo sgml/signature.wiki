@@ -18,7 +18,7 @@
 ### Functions
 * https://www.slingacademy.com/article/ways-to-fix-postgresql-invalid-datetime-format-error/
 * https://stackoverflow.com/questions/38142623/how-to-convert-a-xml-into-jsonb-within-postgres
-
+* https://www.2ndquadrant.com/en/blog/postgresql-anti-patterns-unnecessary-jsonhstore-dynamic-columns/
 ### Reliability
 * https://www.postgresql.org/docs/current/wal-reliability.html
 ### Password Encryption
