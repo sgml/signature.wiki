@@ -1,7 +1,7 @@
 ## Full Stack
 * IDE: Microsoft Frontpage
 * Front-end: ECMA-290
-* Authentication: OTP
+* Authentication: Siteminder
 * Authorization: CHMOD
 * Data: CSV
 
@@ -782,6 +782,10 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://docs.oracle.com/javase/9/docs/api/jdk.javadoc-summary.html
 * https://ftpdocs.broadcom.com/cadocs/0/CA%20SiteMinder%20r12%20SP3-ENU/Bookshelf_Files/programming-reference/javadoc-sm/index.html
 
+## Siteminder
+* https://docs.oracle.com/cd/E19316-01/820-4729/ggplu/index.html
+* https://nvd.nist.gov/vuln/detail/CVE-2007-5923
+* https://www.nccoe.nist.gov/sites/default/files/2023-07/zta-nist-sp-1800-35b-preliminary-draft-3.pdf
 
 ## MVC
 * https://wiki.base22.com/btg/how-to-setup-spring-mvc-in-a-web-app-fast-47513699.html
