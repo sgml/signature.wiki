@@ -252,6 +252,7 @@ duplicate bean annotation classpath circular exception definition collision inje
 * https://resources.whitesourcesoftware.com/blog-whitesource/apache-struts-spring-vulnerabilities
 * http://www.devx.com/print/Java/Article/29208
 * https://www.codeproject.com/Articles/1239668/A-Note-on-Webpack-Maven
+* https://medium.com/@jsilvax/introducing-webpack-into-an-existing-java-based-web-app-ff53f14d37ec
 * https://auth0.com/blog/integrating-node-dot-js-build-tools-with-maven/
 * https://guides.gradle.org/running-webpack-with-gradle/
 * http://lvtutorial.com/spring-mvc/angularjs-spring-mvc-crud-example.html
@@ -905,11 +906,11 @@ https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/envvars002.h
 * https://bugs.openjdk.java.net/browse/JDK-8068373
 * https://bugs.openjdk.java.net/browse/JDK-8145469
 
-## Installation
+## Visual Basic / VBA
 
 * http://blog.danbrust.net/2015/09/14/installing-visual-basic-studio-6-on-windows-10/
 
-* https://medium.com/@jsilvax/introducing-webpack-into-an-existing-java-based-web-app-ff53f14d37ec
+* https://www.codeproject.com/script/Content/Tag.aspx?tags=VB
 
 ## APIs
 
