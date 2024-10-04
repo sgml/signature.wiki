@@ -290,6 +290,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?keywords=programming AND language AND golang NOT kubernetes NOT typescript
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=gke AND GKE
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=saml AND golang
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=(keycloak AND javascript)
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=go AND microservices
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=golang ios
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=golang elastic
