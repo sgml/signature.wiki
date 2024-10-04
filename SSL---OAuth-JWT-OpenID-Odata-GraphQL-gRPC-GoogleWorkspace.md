@@ -49,6 +49,10 @@ chrome://flags/#allow-insecure-localhost
 * https://developers.google.com/web/fundamentals/push-notifications/web-push-protocol
 * https://github.com/parse-community/parse-server/issues/6849
 
+## Keycloak
+* https://www.keycloak.org/docs-api/21.0.1/javadocs/constant-values.html
+* https://www.baeldung.com/java-keycloak-search-users
+* https://www.keycloak.org/operator/advanced-configuration
 
 ## Polyglot
 * http://wildermuth.com/2019/12/07/Should-We-Be-Thinking-of-APIs-in-a-more-Polyglot-Way
