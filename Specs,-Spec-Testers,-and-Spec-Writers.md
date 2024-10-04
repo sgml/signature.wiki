@@ -100,6 +100,7 @@
 * HTTP 1.1 Status Codes: http://webconcepts.info/concepts/http-status-code/
 * HTTP Request Methods: http://webconcepts.info/concepts/http-method/
 * WEBDAV Sync: https://datatracker.ietf.org/doc/html/rfc6578
+* JCR to WEBDAV: https://www.rfc-editor.org/rfc/rfc5829
 * HTTP APIs: https://www.rfc-editor.org/info/rfc9457
 * Protocols: https://www.rfc-editor.org/info/rfc9205
 * URIs: https://www.rfc-editor.org/info/rfc8820
