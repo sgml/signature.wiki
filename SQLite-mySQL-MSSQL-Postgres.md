@@ -17,8 +17,11 @@
 * https://www.postgresql.org/docs/current/extend-pgxs.html
 ### Functions
 * https://www.slingacademy.com/article/ways-to-fix-postgresql-invalid-datetime-format-error/
-* https://stackoverflow.com/questions/38142623/how-to-convert-a-xml-into-jsonb-within-postgres
 * https://www.2ndquadrant.com/en/blog/postgresql-anti-patterns-unnecessary-jsonhstore-dynamic-columns/
+### JSON/JSONB/HBase/XML
+* https://stackoverflow.com/questions/38142623/how-to-convert-a-xml-into-jsonb-within-postgres
+* https://news.ycombinator.com/item?id=12408634
+* https://community.cloudera.com/t5/Support-Questions/How-to-put-Json-data-as-a-Json-format-in-HBase/td-p/196339
 ### Reliability
 * https://www.postgresql.org/docs/current/wal-reliability.html
 ### Password Encryption
