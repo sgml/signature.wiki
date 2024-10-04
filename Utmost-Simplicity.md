@@ -856,7 +856,7 @@ description:
 
 ## Simplest Music Samples
 1. https://en.wikipedia.org/wiki/Category:19th-century_American_women_singers
-1. Filling a cup, slamming a door, banging a table, humming
+1. Filling a cup, slamming a door, banging a table, humming soldiers
 
 ## Simplest Philosophy Wiki
 1. https://en.wikipedia.org/wiki/Category:Philosophy_stubs
