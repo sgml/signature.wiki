@@ -22,6 +22,7 @@
 * https://stackoverflow.com/questions/38142623/how-to-convert-a-xml-into-jsonb-within-postgres
 * https://news.ycombinator.com/item?id=12408634
 * https://community.cloudera.com/t5/Support-Questions/How-to-put-Json-data-as-a-Json-format-in-HBase/td-p/196339
+* https://www.citusdata.com/blog/2016/07/14/choosing-nosql-hstore-json-jsonb/
 ### Reliability
 * https://www.postgresql.org/docs/current/wal-reliability.html
 ### Password Encryption
