@@ -1057,6 +1057,7 @@ Script
 * https://www.drupal.org/case-study/wwe-community
 * https://www.drupal.org/case-study/the-digital-transformation-of-londongovuk
 * https://www.drupal.org/case-study/magmutual-insurance-drupal-8-gatsby-redesign
+* https://digital.georgia.gov/case-studies-0/legacy-case-studies/drupal-cms-migration-case-study
 * https://markerseven.com/case-study/medicalert-foundation
 * https://www.earthdata.nasa.gov/esds/competitive-programs/access/drupal-central
 * https://www.drupal.org/project/openy
