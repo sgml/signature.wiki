@@ -15,6 +15,10 @@
 * https://wiki.postgresql.org/wiki/Extensions
 * https://wiki.postgresql.org/wiki/Building_and_Installing_PostgreSQL_Extension_Modules
 * https://www.postgresql.org/docs/current/extend-pgxs.html
+### Functions
+* https://www.slingacademy.com/article/ways-to-fix-postgresql-invalid-datetime-format-error/
+* https://stackoverflow.com/questions/38142623/how-to-convert-a-xml-into-jsonb-within-postgres
+
 ### Reliability
 * https://www.postgresql.org/docs/current/wal-reliability.html
 ### Password Encryption
