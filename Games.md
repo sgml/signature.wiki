@@ -367,6 +367,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 ### Physical
+* Princess Peach: Showtime! 
+* The Legend of Zelda: Echoes of Wisdom
 * Lego Horizons
 * Super Mario RPG
 * DKC: Tropical Freeze
