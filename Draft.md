@@ -94,6 +94,8 @@
 * r.j. barrett 
 
 ### SF
+* Mikal Bridges
+* **OG Anunoby**
 * **Kawhi Leonard**
 * **Paul George**
 * **Anthony Edwards**
@@ -103,7 +105,6 @@
 * **Brandon Ingram**
 * **Jimmy Butler**
 * **kris middleton**
-* **OG Anunoby**
 * **Bojan Bogdanovic**
 * **Scottie Barnes**
 
