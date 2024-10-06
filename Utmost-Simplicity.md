@@ -638,13 +638,14 @@ https://sourceforge.net/projects/duplexpr/
 1. https://github.com/sindresorhus/xml-char-classes
 1. https://github.com/scripting/outlineBrowser
 1. https://en.m.wikipedia.org/wiki/Race_condition#Data_race
-* https://pydev.sourceforge.net/history_pydev.html
+1. https://pydev.sourceforge.net/history_pydev.html
 1. https://prettier.io/docs/en/plugins#community-plugins
 1. https://www.npmjs.com/package/jquery-validation
 1. https://github.com/wayfair/git-parse
 1. https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/parsers/csvparser.js
 1. https://github.com/liferay/liferay-portal/graphs/contributors?from=2020-12-06&to=2020-12-22&type=c
 1. https://github.com/liferay/clay/graphs/contributors
+1. https://github.com/johnno1962/SwiftTrace/graphs/contributors
 1. https://en.wikibooks.org/wiki/HTML_5_Programming_and_Web_development/HTML_5_Elements
 1. pylint--list-msgs2json
 
