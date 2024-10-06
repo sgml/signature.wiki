@@ -44,6 +44,12 @@ func main() {
 * https://www.npmjs.com/package/mya-golang-template
 * https://github.com/TimoKats/mdrss
 
+## WebAssembly
+* https://eli.thegreenplace.net/2024/notes-on-running-go-in-the-browser-with-webassembly/
+* https://divan.dev/talks/2018/kiev/WebGLGo.pdf
+* https://par.nsf.gov/servlets/purl/10220886
+* https://webengineshackfest.org/2021/slides/irreducible-control-flow-in-webassembly-by-conrad-watt.pdf
+
 ## GRPC
 * https://docs.insomnia.rest/insomnia/grpc
 * https://grpc.io/docs/guides/auth/
