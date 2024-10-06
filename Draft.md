@@ -128,6 +128,7 @@
 * Tim Hardaway Jr.
 
 ### PF
+* Domantis Sabonis
 * **Giannis Antetokounmpo**
 * **Kyle Kuzma**
 * **Draymond Green**
