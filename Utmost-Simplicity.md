@@ -1596,7 +1596,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >create ascii art spelling the word kombuncha
 >create a .wav file of a hummingbird
 >can you dig it?
-
+>are there typescript typedefs for jsont?
 https://discover.dtic.mil/results/?q=chatgpt
 
 ## Simplest Algorithm
