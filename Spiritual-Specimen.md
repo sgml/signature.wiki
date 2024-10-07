@@ -459,6 +459,8 @@
 
 >And there will be dust in place of their sweet perfume, and instead of a girdle of their loins, a sawing apron, and instead of plaited hair, baldness, and instead of their dark blue they shall be covered in sackcloth, because their beauty shall be destroyed
 
+>he prunes so that it will be even more fruitful
+
 ## Walking
 
 >And do not walk upon the earth exultantly
