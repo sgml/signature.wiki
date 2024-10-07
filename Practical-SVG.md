@@ -30,3 +30,22 @@
 * https://codeburst.io/animating-react-components-with-css-and-styled-components-cc5a0585f105
 * https://developer.mozilla.org/en-US/docs/Web/SVG/Scripting
 * https://dev.opera.com/articles/photoshop-like-effects-in-svg/
+
+## Sample Code
+```
+<svg width="200" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Head -->
+  <circle cx="100" cy="50" r="20" stroke="black" stroke-width="2" fill="none" />
+  
+  <!-- Body -->
+  <line x1="100" y1="70" x2="100" y2="150" stroke="black" stroke-width="2" />
+  
+  <!-- Arms -->
+  <line x1="100" y1="90" x2="60" y2="120" stroke="black" stroke-width="2" />
+  <line x1="100" y1="90" x2="140" y2="120" stroke="black" stroke-width="2" />
+  
+  <!-- Legs -->
+  <line x1="100" y1="150" x2="70" y2="200" stroke="black" stroke-width="2" />
+  <line x1="100" y1="150" x2="130" y2="200" stroke="black" stroke-width="2" />
+</svg>
+```
