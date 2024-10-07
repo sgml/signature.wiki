@@ -1568,6 +1568,8 @@ https://www.imdb.com/title/tt8438530/fullcredits
 8. Name an unincorporated association
 9. what do languages without if/else or switch/case statements do as an alternative?
 10. how do i prevent high concurrency using pouchdb?
+11. write the svg code to produce a stick figure
+
 
 ## Simplest Anti-AI/ML:
 >who were the last 50 players to play fullback in the NFL since 2010?
@@ -1599,6 +1601,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >create a .wav file of a hummingbird
 >can you dig it?
 >are there typescript typedefs for jsont?
+>create a stickman with SVG Paths only
 https://discover.dtic.mil/results/?q=chatgpt
 
 ## Simplest Algorithm
