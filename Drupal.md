@@ -2,6 +2,7 @@
 * https://github.com/platformsh-templates/backdrop
 * https://docs.backdropcms.org/documentation/taxonomy
 * https://www.drupal.org/docs/7/organizing-content-with-taxonomies/guidelines-for-taxonomy-design
+* https://www.drupal.org/project/illuminate
 * https://docs.backdropcms.org/converting-from-drupal
 * https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal-8-and-php-7
 * https://docs.backdropcms.org/documentation/upgrading-from-drupal-7
