@@ -639,6 +639,7 @@ https://sourceforge.net/projects/duplexpr/
 1. https://github.com/sindresorhus/xml-char-classes
 1. https://github.com/scripting/outlineBrowser
 1. https://en.m.wikipedia.org/wiki/Race_condition#Data_race
+1. https://github.com/apache/royale-typedefs/graphs/contributors
 1. https://pydev.sourceforge.net/history_pydev.html
 1. https://prettier.io/docs/en/plugins#community-plugins
 1. https://www.npmjs.com/package/jquery-validation
