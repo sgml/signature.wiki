@@ -4,7 +4,13 @@
 
 >Take your stand daily
 
+>exalted and full
+
+>let him say 'No' to himself
+
 >Keep your lives free from the love of money and be content with what you have
+
+>The truth has come, and falsehood can neither begin [anything] nor repeat [it].
 
 >And every small and great [thing] is inscribed
 
