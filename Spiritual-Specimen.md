@@ -12,6 +12,8 @@
 
 >The truth has come, and falsehood can neither begin [anything] nor repeat [it].
 
+>Except those [poets] who believe and do righteous deeds and remember
+
 >And every small and great [thing] is inscribed
 
 >Charm is deceptive, and beauty is fleeting
