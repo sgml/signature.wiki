@@ -1301,6 +1301,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >only attack places that are undefended.
 
+>at least defend
+
 >only hold positions that cannot be attacked.
 
 >My dove, my undefiled, is but one
