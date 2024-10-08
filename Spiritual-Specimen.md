@@ -10,6 +10,8 @@
 
 >let him say 'No' to himself
 
+>Others have done the hard labor
+
 >Keep your lives free from the love of money and be content with what you have
 
 >The truth has come, and falsehood can neither begin [anything] nor repeat [it].
