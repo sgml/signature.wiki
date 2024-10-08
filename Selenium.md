@@ -26,6 +26,43 @@
 </TestCase>
 ```
 
+## Python Webdriver
+<pre>
+from selenium import webdriver
+from selenium.webdriver.common.keys import Keys
+import time
+
+def attach_to_browser(browser_name):
+    options = None
+    if browser_name == "chrome":
+        options = webdriver.ChromeOptions()
+        options.add_experimental_option("debuggerAddress", "127.0.0.1:9222")
+        driver = webdriver.Chrome(options=options)
+    elif browser_name == "firefox":
+        options = webdriver.FirefoxOptions()
+        options.set_preference("devtools.debugger.remote-enabled", True)
+        options.set_preference("devtools.debugger.prompt-connection", False)
+        driver = webdriver.Firefox(options=options)
+    elif browser_name == "edge":
+        options = webdriver.EdgeOptions()
+        options.add_experimental_option("debuggerAddress", "127.0.0.1:9222")
+        driver = webdriver.Edge(options=options)
+    else:
+        raise ValueError("Unsupported browser!")
+    return driver
+
+def scroll_page(driver):
+    body = driver.find_element_by_tag_name('body')
+    while True:
+        body.send_keys(Keys.PAGE_DOWN)
+        time.sleep(15)
+
+if __name__ == "__main__":
+    browser_name = input("Enter the browser name (chrome, firefox, edge): ").lower()
+    driver = attach_to_browser(browser_name)
+    scroll_page(driver)
+</pre>
+
 ## Dockerizing
 
 https://developers.google.com/web/tools/puppeteer/troubleshooting
