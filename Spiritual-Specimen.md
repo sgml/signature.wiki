@@ -1115,6 +1115,28 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Oh, woe to me! I wish I had not taken that one as a friend.
 
+>Woe to him who says to wood, Come to life! ' Or to lifeless stone, Wake up! 
+
+>Woe to him who gives drink to his neighbors, pouring it from the wineskin till they are drunk, so that he can gaze on their naked bodies!
+
+>Woe to him who strives with him who formed him, a pot among earthen pots
+
+>Woe to the one who says to a father, ‘What have you begotten?’ or to a mother, ‘What have you brought to birth?’
+
+>Woe to him who builds his house by unjust gain
+
+>Woe to him who builds his palace by unrighteousness, his upper rooms by injustice, making his own people work for nothing, not paying them for their labor.
+
+>Woe to him who builds a city with bloodshed and establishes a town by injustice!
+
+>Woe to him who piles up stolen goods and makes himself wealthy by extortion!
+
+>Woe to him who is alone when he falls and has not another to lift him up
+
+>Woe to the world because of scandals. For it must needs be that scandals come: but nevertheless woe to that man by whom the scandal cometh
+
+>It would be to his advantage that he have a millstone hung around his neck and he be thrown into the sea, rather than that he ensnare one of these little ones. 
+
 >What is this book that leaves nothing small or great except that it has enumerated it?
 
 >you recognize in the faces of those who disbelieve disapproval
