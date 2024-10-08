@@ -1035,6 +1035,7 @@ https://jsonresume.org
 * https://www.ziprecruiter.com/Jobs/Webmin
 * https://www.ziprecruiter.com/Jobs/Cpanel
 * https://www.indeed.com/cmp/Cpanel
+* https://arc.dev/remote-jobs/perl
 
 ## Job Hosting Jobs
 * https://www.indeed.com/cmp/Dice.com
