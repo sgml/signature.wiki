@@ -4,6 +4,8 @@
 
 >Take your stand daily
 
+>Stop sinning
+
 >exalted and full
 
 >let him say 'No' to himself
