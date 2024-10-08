@@ -138,11 +138,12 @@
 * Discovery: https://tools.ietf.org/html/rfc6415
 * Identity: https://openid.net/specs/openid-connect-scim-profile-1_0.html
 * Cross-Domain: https://tools.ietf.org/html/rfc7642
-* Authentication: https://infosec.mozilla.org/guidelines/iam/saml.html
+* SAML: https://infosec.mozilla.org/guidelines/iam/saml.html
 * Link Relations: http://microformats.org/wiki/existing-rel-values
 * HTML Headers: https://gethead.info/
 * Documentation: https://perldoc.perl.org/perlpodspec.html
-* http://events17.linuxfoundation.org/sites/events/files/slides/RestJSON_updated.pdf
+* REST: http://events17.linuxfoundation.org/sites/events/files/slides/RestJSON_updated.pdf
+* Security Hardening: https://pages.nist.gov/800-63-3/sp800-63b.html
 
 ## Adoption Rates
 
