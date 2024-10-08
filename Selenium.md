@@ -26,6 +26,10 @@
 </TestCase>
 ```
 
+## Debugger Protocol
+### Firefox
+`firefox.exe -start-debugger-server 9222`
+
 ## Python Webdriver
 <pre>
 from selenium import webdriver
