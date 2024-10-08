@@ -10,6 +10,7 @@
 ## Data Modeling
 * https://www.geeky-gadgets.com/easy-way-to-run-speedy-small-language-models-on-a-raspberry-pi/
 * https://www.creativeapplications.net/python/the-case-for-a-small-language-model-generative-ai-and-authorship/
+* https://www.geeky-gadgets.com/easy-way-to-run-speedy-small-language-models-on-a-raspberry-pi/
 
 ## Steam
 * https://www.raspberrypi.org/blog/steam-link-raspberry-pi/
