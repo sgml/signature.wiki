@@ -1307,6 +1307,12 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Suppose someone says to God, 'I have endured my punishment; I will offend no more. Teach me what I cannot see; if I have done wrong, I will not do it again.'
 
+>we don't want to offend them
+
+>blessed is the one who is not offended by me
+
+>These things have I spoken unto you, that ye should not be offended
+
 >Then is he whom We have promised a good promise which he will obtain like he for whom We provided enjoyment of worldly life [but] then he is, on the Day of Resurrection, among those presented [for punishment in Hell]?
 
 ## Nocturnal Skills
