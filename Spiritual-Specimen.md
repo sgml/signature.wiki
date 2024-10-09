@@ -1575,3 +1575,5 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Property that comes by evil will decrease
 
 >no man shall see as I have seen
+
+>judge men, that those who do not see may see, and that those who do see may become blind.
