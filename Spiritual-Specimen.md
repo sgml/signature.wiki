@@ -10,6 +10,8 @@
 
 >let him say 'No' to himself
 
+>be broken
+
 >who hates his life in this world
 
 >I do not judge as people judge
