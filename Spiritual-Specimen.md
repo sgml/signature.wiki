@@ -10,6 +10,11 @@
 
 >let him say 'No' to himself
 
+>who hates his life in this world
+
+>I do not judge as people judge
+
+>
 >Others have done the hard labor
 
 >Keep your lives free from the love of money and be content with what you have
@@ -1182,6 +1187,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >So for their breaking of the covenant We cursed them and made their hearts hard.
 
 >Tempted God in their heart by asking meat for their lust.
+
+>They are grown gross and fat
+
+>I will seek the lost, and I will bring back the strayed, and I will bind up the injured, and I will strengthen the weak, and the fat and the strong I will destroy
 
 >Every time their skins are roasted through We will replace them with other skins so they may taste the punishment
 
