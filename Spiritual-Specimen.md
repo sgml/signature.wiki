@@ -59,6 +59,8 @@
 
 >God is not a man that He would lie, neither a son of man to be advised; He says and he does and his word stands for eternities
 
+>the sayings that I speak to you are spirit
+
 >well nourished in body, bones rich with marrow. the picture of good health, vigorous and fit. 
 
 >Everyone who is arrogant in heart is an abomination to the Lord; be assured, he will not go unpunished
