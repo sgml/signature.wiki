@@ -1168,6 +1168,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Example of Overengineered CSS
 1. https://automatedinsights.com/customer-stories/associated-press/
 
+## Simplest Query API
+1. https://www.discogs.com/developers/
+
 ## Simplest Form API
 1. http://www.aaronsw.com/2002/rss30
 
