@@ -854,6 +854,8 @@
 
 >And seeing them, he rose up and went to meet them: and worshipped prostrate to the ground
 
+>For The Spirit is God, and it is fitting that those who worship him worship in The Spirit and in The Truth.
+
 >And you laugh and do not weep. While you are proudly sporting? So prostrate
 
 >And the man bowed his head, and prostrated himself before the LORD.
