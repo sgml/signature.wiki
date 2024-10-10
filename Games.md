@@ -9,6 +9,9 @@
 ### Steam
 https://repo.steampowered.com/steam/
 ### Games
+https://www.thegamer.com/best-modern-ascii-games/
+* Stone Story RPG
+* Dwarf Fortress
 * Sunset
 * Aurion: Legacy of the Kori-Odan
 * Jitsu Squad
