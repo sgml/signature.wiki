@@ -95,6 +95,7 @@ netsh winsock reset c:\winsocklog.txt
 
 * https://www.ibm.com/topics/primary-dns
 * https://www.catchpoint.com/dns-monitoring/slow-dns
+* https://public-dns.info/
 
 ## MAC Binding
 * https://www.makeuseof.com/what-is-mac-binding-how-does-it-work/
