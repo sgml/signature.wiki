@@ -16,7 +16,6 @@
 
 >I do not judge as people judge
 
->
 >Others have done the hard labor
 
 >Keep your lives free from the love of money and be content with what you have
@@ -1518,6 +1517,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Is it not to share your bread with the hungry and bring the homeless poor into your house; when you see the naked, to cover him, and not to hide yourself from your own flesh?
 
 >Those who were oppressed will say to those who were arrogant
+
+>Indeed, He does not like the arrogant.
 
 >I will put my law within them and write it on their hearts.
 
