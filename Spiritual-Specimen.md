@@ -12,6 +12,12 @@
 
 >be broken
 
+>Who finds a diligent woman?
+
+>Who finds much booty?
+
+>But the narrow gate and the road that lead to life are full of trouble. Only a few people find the narrow gate.
+
 >who hates his life in this world
 
 >I do not judge as people judge
