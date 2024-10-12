@@ -5,6 +5,9 @@
 * https://gaming.feedspot.com/retro_gaming_blogs/
 * https://www.mobygames.com/info/api/
 
+## Art
+* https://www.textartcopy.com/index.html
+
 ## Linux
 ### Accessible
 * NightJar
