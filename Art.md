@@ -4,6 +4,8 @@
 
 >Prince: Albums Still Matter, Like Books and Black Lives
 
+>Facts themselves cannot be copyrighted. Copyright does not extend to facts, ideas, systems, or methods of operation. Original expressions are the prerequesite.
+
 ## Reality R&B
 * Bobby Womack: Facts of Life
 * Bobby Womack: Understanding
