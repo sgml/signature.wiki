@@ -6,6 +6,10 @@
 * https://www.mobygames.com/info/api/
 
 ## Linux
+### Accessible
+* NightJar
+* A Blind Legend
+
 ### Steam
 https://repo.steampowered.com/steam/
 ### Games
