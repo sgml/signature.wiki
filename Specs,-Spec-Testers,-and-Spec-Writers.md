@@ -54,6 +54,7 @@
 * https://developer.mozilla.org/en-US/docs/Archive/Web_Standards/Choosing_Standards_Compliance_Over_Proprietary_Practices
 * https://enterprisearchitecture.dk/links/files/FEA-RM_TRMv1.pdf
 * https://www.colleaga.org/sites/default/files/attachments/Standards-Catalogue-v1_0%281%29%5B1%5D.pdf
+* http://mementoweb.org/depot/native/archiveis/
 
 ## Naming Conventions
 * https://en.wikipedia.org/wiki/List_of_computing_and_IT_abbreviations
