@@ -1105,6 +1105,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And whoever denies the faith - his work has become worthless
 
+>You have enjoyed your portion as those before you enjoyed their portion, and you have engaged [in vanities] like that in which they engaged. [It is] those whose deeds have become worthless in this world
+
 >Of course, every house is built by someone, and God is really the one who built everything.
 
 >One hand full of rest is better than two fists full of labor and striving after wind.
