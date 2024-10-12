@@ -4,6 +4,8 @@
 
 >Take your stand daily
 
+>those who are to their trusts and promises attentive
+
 >Stop sinning
 
 >exalted and full
