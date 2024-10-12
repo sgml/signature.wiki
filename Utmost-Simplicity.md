@@ -275,6 +275,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.sitepoint.com/creative-commons-sources/
 1. https://www.vectorportal.com/
 1. https://bandcamp.com/terms_of_use
+1. https://copyrightalliance.org/faqs/what-can-you-copyright/
+1. https://fairuse.stanford.edu/overview/faqs/copyright-basics/
 
 ## Simplest Comments API
 1. https://github.com/smashingmagazine/redesign/issues
