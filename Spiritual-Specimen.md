@@ -821,6 +821,8 @@
 
 >For whatever sign We change or eliminate or cause to recede into oblivion, We bring forth a better sign, one that is identical. Do you not know that God has power over all things?
 
+>over all things, a Keeper.
+
 >You shall not give me anything. If you will do this thing for me, I will again feed your flock and keep it.
 
 >God requireth that which is past.
