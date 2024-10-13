@@ -880,6 +880,7 @@ description:
 
 ## Simplest Security Model
 * https://ikiwiki.info/security/
+* https://openrss.org/blog/how-google-helped-destroy-adoption-of-rss-feeds
 
 ## Simplest SEO
 1. https://www.netlingo.com/contact/linktonetlingo.php
