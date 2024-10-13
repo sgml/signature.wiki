@@ -683,6 +683,8 @@
 
 >For the hurt of the daughter of my people am I hurt; I am black;
 
+>And We did certainly create man out of clay from an altered black mud
+
 >Do not stare at me because I am swarthy
 
 ## Aging
