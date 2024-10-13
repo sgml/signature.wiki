@@ -6,13 +6,14 @@
 ### Personification
 >Before I was aware, my soul set me Upon the chariots of my princely people.
 
+### References
 
-http://poetscollective.org/poetryforms/ghazal/
-
-https://pennyspoetry.fandom.com/wiki/How_to_write_a_ghazal
-
-https://theunpoetspoems.wordpress.com/poetry-forms/
-
-https://en.wikipedia.org/wiki/Kshetrayya
-
-https://en.wikipedia.org/wiki/Category:Bharatanatyam
+* https://screenrant.com/best-films-adapted-from-poems/
+* https://www.mentalfloss.com/article/55466/
+* https://poets.org/text/poem-screenplay-six-video-collaborations.
+* https://poets.org/text/poetry-film-radio-tv.
+* http://poetscollective.org/poetryforms/ghazal/
+* https://pennyspoetry.fandom.com/wiki/How_to_write_a_ghazal
+* https://theunpoetspoems.wordpress.com/poetry-forms/
+* https://en.wikipedia.org/wiki/Kshetrayya
+* https://en.wikipedia.org/wiki/Category:Bharatanatyam
