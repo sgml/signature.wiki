@@ -450,6 +450,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 1. https://codeburst.io/web-monetization-api-a-new-web-monetization-alternative-eb72b5c58bd6
 1. https://itch.io/jam/the-web-monetization-challenge-2020
+1. 
+https://www.xml.com/articles/2023/03/06/visualising-xml-schemas/
 
 ## Simplest Analysis
 1. https://www.w3.org/2001/tag/doc/leastPower.html
