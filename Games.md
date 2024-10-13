@@ -17,6 +17,7 @@
 https://repo.steampowered.com/steam/
 ### Games
 https://www.thegamer.com/best-modern-ascii-games/
+* Yar's Rising
 * Stone Story RPG
 * Dwarf Fortress
 * Sunset
