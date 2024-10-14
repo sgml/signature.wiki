@@ -1,3 +1,21 @@
+## Format
+
+* headings
+* bullet points
+* bold
+* italics
+* blockquotes
+
+### Searchability
+* internal anchors
+* hashtags
+* copy/paste
+
+### Accessibility
+* Accessibility
+* Multilingual Options
+* Contextual Games (Sports Quizzes, Music Trivia, Sample Job Questions)
+
 ## Ontology
 
 https://www.archives.gov/social-media/rss-feeds.html
@@ -37,6 +55,11 @@ https://www.npmjs.com/package/xth
 https://www.npmjs.com/package/xml-renderer
 
 https://github.com/TheCraigHewitt/Seriously-Simple-Podcasting/blob/master/templates/feed-stylesheet.xsl
+
+## Media RSS
+* https://blog.hubspot.com/marketing/blog-vs-podcast
+* https://hostadvice.com/blog/blogging/blog-vs-podcast/
+* https://www.rssboard.org/media-rss
 
 ## Bookmarks
 * http://rssfeeds.packersnews.com/packersnews/home&x=1
