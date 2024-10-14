@@ -221,6 +221,7 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 
 ## Fantasy Football
 * https://archive.fantasysports.yahoo.com/nfl/2016/560404/
+* https://www.nfl.com/playerhealthandsafety/resources/press-releases/top-finishers-in-nfl-data-challenge-improve-league-s-ability-to-predict-injuries
 
 ## Dictionaries
 * https://www.tutorialspoint.com/adobe_robohelp/adobe_robohelp_creating_indexes_keywords.htm
