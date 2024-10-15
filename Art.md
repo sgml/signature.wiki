@@ -111,6 +111,7 @@ Thought I was a donut, you tried to glaze me
 * [Shawn Alexander Allen](https://beatdowncity.com/)
 * [Neil Jones](https://deadartgames.weebly.com/team.html)
 * [Xalavier Nelson Jr](https://www.strangescaffold.com/about/)
+* [Abubakar Salim](https://en.wikipedia.org/wiki/Abubakar_Salim)
 * https://www.indeed.com/cmp/Nerjyzed-Entertainment/reviews
 * https://www.herinteractive.com/2021/02/history-of-video-games/
 * https://www.quikthinking.com/about.html
