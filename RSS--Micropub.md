@@ -60,6 +60,7 @@ https://github.com/TheCraigHewitt/Seriously-Simple-Podcasting/blob/master/templa
 * https://blog.hubspot.com/marketing/blog-vs-podcast
 * https://hostadvice.com/blog/blogging/blog-vs-podcast/
 * https://www.rssboard.org/media-rss
+* https://www.mnot.net/rss/tutorial/#format-versions-and-modules
 
 ## Bookmarks
 * http://rssfeeds.packersnews.com/packersnews/home&x=1
