@@ -56,6 +56,8 @@
 
 >it is intended that a man be tried in this world
 
+>I only intend reform as much as I am able.
+
 >send an arbitrator from his people and an arbitrator from her people
 
 >bow not to things made by man
