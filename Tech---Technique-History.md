@@ -277,3 +277,19 @@ https://en.wikipedia.org/wiki/Lucio_Urtubia
 http://wearebqm.com/portfolio/
 
 https://allaboutethio.com/
+
+https://www.legacy.com/us/obituaries/sfgate/name/arthur-fong-obituary?id=19503733
+
+https://www.asianconnections.com/item/meeting-and-googling-a-real-asian-pioneer
+
+https://www.hp.com/hpinfo/abouthp/histnfacts/publications/measure/
+
+https://www.hpmemoryproject.org/timeline/john_minck/inside_hp_03.htm
+
+https://hbr.org/2018/05/asian-americans-are-the-least-likely-group-in-the-u-s-to-be-promoted-to-management
+
+https://www.siliconvalleycf.org/annual-reports/donor/donor-stories-gee
+
+https://www.diversitywoman.com/dwm/buck-gee/
+
+https://www.committee100.org/members/buckgee/
