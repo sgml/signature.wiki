@@ -9,6 +9,9 @@
 ## Rhetorical Math Riddles
 * https://www.mathinenglish.com/PWP/Grade2AdditionandSubtraction(II).pdf
 
+## Radical Expressions and Exponents
+* https://www.chilimath.com/lessons/intermediate-algebra/simplifying-radical-expressions/
+
 ## Celebrities
 * https://blacksoftware.com/computer-games/
 * https://www.ebony.com/news/maurice-ashley-chess-education/
