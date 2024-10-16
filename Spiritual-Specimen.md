@@ -400,6 +400,8 @@
 
 >test what is in your breasts and purify what is in your hearts
 
+>Purify My House
+
 >And remember the name of your Lord and devote yourself to Him with [complete] devotion.
 
 >beautiful in appearance, and skilled in all wisdom, and possessing knowledge, and acquainted with prudence
