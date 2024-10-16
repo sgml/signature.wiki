@@ -117,6 +117,8 @@ plugin autoload title:vim +vimrc -vundle -pathogen -manager -personal +wiki
 
 humorous visual financial education
 
+"syncopated algebra" ext:pdf islam
+
 title:kubernetes +security ext:pdf -domain:com
 
 +co-op +ps3  title:playstation +drop-in site:gamestop.com
