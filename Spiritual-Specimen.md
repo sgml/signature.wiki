@@ -214,6 +214,8 @@
 
 >those who purify themselves
 
+>And whoever purifies himself only purifies himself for [the benefit of] his soul
+
 >three times of privacy for you. There is no blame upon you nor upon them beyond these 
 
 >Evict them from your city! Indeed, they are men who keep themselves pure.
