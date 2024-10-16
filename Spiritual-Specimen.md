@@ -264,6 +264,8 @@
 
 >repent, establish prayer, and give zakah
 
+>believe in the unseen, establish prayer, and spend out of what We have provided for them
+
 >remove from you the impurity
 
 >whatever purifies you is the right path
