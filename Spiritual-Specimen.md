@@ -182,6 +182,10 @@
 
 >Every soul will taste death. And We test you with evil and with good as trial; and to Us you will be returned.
 
+>establish prayer and fear Him. And it is He to whom you will be gathered.
+
+>But those who hold fast to the Book and establish prayer - indeed, We will not allow to be lost the reward of the reformers
+
 >every soul will be put to trial for what it did previously
 
 >And if there should come to you guidance from Me - then whoever follows My guidance will neither go astray [in the world] nor suffer [in the Hereafter].
@@ -1234,6 +1238,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >They are grown gross and fat
 
 >I will seek the lost, and I will bring back the strayed, and I will bind up the injured, and I will strengthen the weak, and the fat and the strong I will destroy
+
+>And their prayer at the House was not except whistling and handclapping. So taste the punishment for what you disbelieved.
 
 >Every time their skins are roasted through We will replace them with other skins so they may taste the punishment
 
