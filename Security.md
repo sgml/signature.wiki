@@ -19,6 +19,13 @@
 parse with awk, no worries:
 * https://www.gnu.org/software/gawk/manual/html_node/Splitting-By-Content.html
 * http://www.theunixschool.com/2012/06/awk-10-examples-to-group-data-in-csv-or.html
+### Process offline in batches; only use SMTP
+* https://www.theguardian.com/technology/2008/oct/17/richard-stallman-computer-programming
+* https://news.ycombinator.com/item?id=37699851
+* https://cdevroe.com/2010/01/24/richard-stallman-s-approach-to-email/
+
+### Fax Machine CVE
+* https://www.goldfax.com/pdf/7_ways_your_fax_machine_is_putting_you_at_risk-dpdwhitepaper.pdf
 
 ## Man-in-the-Middle
 * https://www.schneier.com/blog/archives/2017/07/a_man-in-the-mi.html
