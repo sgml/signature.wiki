@@ -4,7 +4,7 @@ Be explicit in code about the data retention, data structure, and data schema fo
 >If there are bugs in the system, such as false positives for invalid names or false negatives for duplicate names, then decide early on whether or not to fix the bugs or to buy or build a new system.
 
 ## Self Management
-* https://www.trec.org/wp-content/uploads/2020/05/DARCI-Decision-Making-Model-v520.pdf https://t4pacenter.ed.gov/docs/ResourceLibrary/T4PA_RptQualityOutcomes_508c.pdf
+* https://t4pacenter.ed.gov/docs/ResourceLibrary/T4PA_RptQualityOutcomes_508c.pdf
 * https://qualitycharters.org/wp-content/uploads/2017/10/Project-Management-101_Handout.pdf
 * https://www.trec.org/wp-content/uploads/2020/05/DARCI-Decision-Making-Model-v520.pdf
 * https://www.justice.gov/ovw/file/1225331/dl?inline=
