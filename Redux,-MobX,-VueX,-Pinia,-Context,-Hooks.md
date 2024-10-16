@@ -7,6 +7,36 @@ Start with a Database Abstraction, such as PouchDB, then create a plugin for it.
 1. AngularJS provider => VueX getter
 1. AngularJS controller => VueX actions
 
+## Adapter Pattern
+
+<pre>
+import Vue from 'vue';
+import Vuex from 'vuex';
+import { createPinia, defineStore } from 'pinia';
+
+export function createStore(version) {
+    if (version === 'vue2') {
+        Vue.use(Vuex);
+        return new Vuex.Store({
+            state: {},
+            mutations: {},
+            actions: {},
+            getters: {}
+        });
+    } else if (version === 'vue3') {
+        const pinia = createPinia();
+        return defineStore('main', {
+            state: () => ({}),
+            actions: {},
+            getters: {}
+        })();
+    } else {
+        throw new Error('Invalid version specified. Use "vue2" or "vue3".');
+    }
+}
+
+</pre>
+
 ## PouchDB
 1. https://pouchdb.com/external.html#framework_adapters
 1. https://github.com/ActiveEngagement/pinia-pouchdb-plugin/blob/master/README.md
