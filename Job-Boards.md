@@ -321,6 +321,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?keywords=(ruby AND portfolio)
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=NLP AND machine AND learning NOT ai NOT artificial NOT genai NOT llm NOT engineer NOT large
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=pipeline AND kafka
+* https://www.linkedin.com/jobs/search/?keywords=raspberry
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=legacy AND javascript
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=java%20AND%20legacy
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=J2EE AND MAVEN AND RDBMS AND remote
@@ -1053,6 +1054,10 @@ https://jsonresume.org
 * https://www.dice.com/jobs?q=coldfusion
 * https://www.indeed.com/jobs?q=%22adobe+coldfusion%22
 * java "coldfusion" site:greenhouse.io
+
+## FoxPro
+
+## PowerBuilder
 
 ## Extended Support Business
 
