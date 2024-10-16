@@ -1159,6 +1159,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >who withholds his sword from bloodshed
 
+>we will not withhold the testimony
+
 >the pleasure &mdash; taking and indolent shall be in want
 
 >Do not be indolent when zeal is required
