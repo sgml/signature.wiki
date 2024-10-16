@@ -51,6 +51,7 @@
 ## XML
 * http://exslt.org/
 * http://xulfr.org/wiki/E4X
+* http://web.mit.edu/ghudson/dev/nokrb/third/firefox/extensions/transformiix/docs/readme.html
 * https://developers.google.com/search/blog/2014/10/best-practices-for-xml-sitemaps-rssatom
 * https://martinfowler.com/bliki/MovingAwayFromXslt.html
 * https://wiki.tcl-lang.org/page/XPath
