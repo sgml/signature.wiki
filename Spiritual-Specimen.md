@@ -4,6 +4,10 @@
 
 >Take your stand daily
 
+>good deeds do away with misdeeds
+
+>prevent evil with good
+
 >those who are to their trusts and promises attentive
 
 >Stop sinning
