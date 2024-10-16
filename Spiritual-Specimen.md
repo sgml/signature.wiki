@@ -1441,6 +1441,9 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Indeed, those who disbelieve - never will their wealth or their children avail them
 
+>And when you travel throughout the land, there is no blame upon you for shortening the prayer, [especially] if you fear that those who disbelieve may disrupt [or attack] you. Indeed, the disbelievers are ever to you a clear enemy.
+
+
 >And whoever is protected from the stinginess of his soul - it is those who will be the successful.
 
 >And all the trees said to a bramble: "You reign over us!"
