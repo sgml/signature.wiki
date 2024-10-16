@@ -991,6 +991,11 @@ https://hypepotamus.com/people/fireside-chat-with-dr-paul-q-judge/
 ## Simple Certifications
 ### Offensive Security
 OSCP
+### Architecture
+OpenGroup: TOGAF
+Oasis: TOSCA
+Mozilla: X-Tag
+
 ### AWS
 #### Cloud Practitioner
 * https://www.udemy.com/course/aws-certified-cloud-practitioner-practice-test/
