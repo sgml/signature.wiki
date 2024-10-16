@@ -266,6 +266,8 @@
 
 >believe in the unseen, establish prayer, and spend out of what We have provided for them
 
+>establish prayer and give zakah and bow with those who bow
+
 >remove from you the impurity
 
 >whatever purifies you is the right path
