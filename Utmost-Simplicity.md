@@ -473,6 +473,7 @@ https://www.xml.com/articles/2023/03/06/visualising-xml-schemas/
 
 ## Simplest Non-Tech Blog
 1. http://www.omarwasow.com/
+1. https://mathewingram.com/
 1. Where R They Now
 1. Oil and Water Parenting
 
