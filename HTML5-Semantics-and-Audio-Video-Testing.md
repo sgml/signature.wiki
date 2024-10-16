@@ -4,6 +4,8 @@ http://web-platform-tests.live/
 
 https://html5test.com/
 
+https://www.codeproject.com/Articles/146409/Semantic-HTML5-Page-Layout
+
 https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Visualizations_with_Web_Audio_API
 
 https://developer.mozilla.org/en-US/docs/Web/API/Screen_Capture_API/Using_Screen_Capture
