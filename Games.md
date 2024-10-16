@@ -291,6 +291,11 @@ http://www.sega-16.com/2004/08/genesis-accessory-peripheral-guide/
 * https://developer.android.com/develop/ui/views/haptics/haptics-apis
 * https://www.amazon.com/dp/B0CLQ63Y8L/
 
+## List Unpacking
+* https://blog.hubspot.com/blog/tabid/6307/bid/32105/the-top-10-qualities-of-high-quality-list-posts.aspx
+* https://www.wikihow.com/Write-a-Listicle
+* https://en.wiktionary.org/wiki/listicle
+
 PlayStation Controller
 - Dualshock 3
 
