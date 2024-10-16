@@ -316,6 +316,8 @@
 
 >Who took their religion as distraction and amusement and whom the worldly life deluded
 
+>seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive
+
 >And if they seek help of you for the religion, then you must help, except against a people between yourselves and whom is a treaty
 
 >Day after day men came to help
