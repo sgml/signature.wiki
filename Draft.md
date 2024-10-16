@@ -73,6 +73,8 @@
 * **Anfernee Simmons**
 * **Jordan Clarkson**
 
+* Ben Mathurin
+* Brandon Miller
 * De'Anthony Melton
 * Matisse Thybulle
 * Shaedon Sharpe
