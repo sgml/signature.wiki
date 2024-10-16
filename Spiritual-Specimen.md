@@ -316,6 +316,8 @@
 
 >Who took their religion as distraction and amusement and whom the worldly life deluded
 
+>And when you call to prayer, they take it in ridicule and amusement. That is because they are a people who do not use reason.
+
 >seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive
 
 >And if they seek help of you for the religion, then you must help, except against a people between yourselves and whom is a treaty
@@ -424,13 +426,19 @@
 
 >And indeed, every time I invited them that You may forgive them, they put their fingers in their ears, covered themselves with their garments, persisted, and were arrogant 
 
+>the hypocrites [think to] deceive
+
 >watch at my doors day by day
 
 >On the seventh day, they got up at daybreak and marched around the city seven times in the same manner, except that on that day they circled the city seven times.
 
+
 ## Boxing
 
 >punish them by your hands
+
+>fighting was ordained for them
+
 
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
 
@@ -1424,6 +1432,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Will you be silent and make us suffer more than we can bear?
 
 >Satan threatens you with poverty and orders you to immorality
+
+>Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance
 
 >Indeed, you commit such immorality as no one has preceded you with from among the worlds
 
