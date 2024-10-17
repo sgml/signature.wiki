@@ -186,3 +186,65 @@ Update the key on a component method to force a re-render.
 * https://blog.jfo.click/how-react-do/
 * https://blog.scalac.io/2015/04/02/clojurescript-reactjs-reagent.html
 * https://www.slideshare.net/ronalfy/introduction-to-react-for-jquery-developers-75536302
+
+## Examples
+<pre>
+// Foo.vue
+<template>
+  <div>
+    <Bar />
+  </div>
+</template>
+
+<script>
+import Bar from './Bar.vue';
+
+export default {
+  components: {
+    Bar
+  }
+};
+</script>
+
+// Bar.vue
+<template>
+  <span>Content</span>
+</template>
+
+<script>
+export default {
+  name: 'Bar'
+};
+</script>
+
+// Foo.spec.js
+import { shallowMount } from '@vue/test-utils';
+import Foo from '@/components/Foo.vue';
+import Bar from '@/components/Bar.vue';
+
+describe('Foo.vue', () => {
+  it('renders a div with a nested span', () => {
+    const wrapper = shallowMount(Foo, {
+      stubs: {
+        Bar
+      }
+    });
+    expect(wrapper.find('div').exists()).toBe(true);
+    expect(wrapper.find('div span').exists()).toBe(true);
+  });
+});
+<pre>
+
+<pre>
+test:
+  description: "renders a div with a nested span"
+  setup:
+    component: "Foo"
+    stubs:
+      - "Bar"
+  assertions:
+    - find: "div"
+      exists: true
+    - find: "div span"
+      exists: true
+</pre>
