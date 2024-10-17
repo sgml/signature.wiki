@@ -477,7 +477,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 ## Non-Profit
 * https://free.law/hiring
 * https://calmatters.org/about/jobs/
-* https://carpentries.org/about/
+* https://carpentries.org/community/
 * https://codidact.org
 * https://unjobs.org/themes/aws/4
 * https://unjobs.org/themes/big-data
