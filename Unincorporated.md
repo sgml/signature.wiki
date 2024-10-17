@@ -41,6 +41,8 @@ organization itself, which he must exhaust before
 
 >the lobby legally unincorporated itself
 
+>The CFTC claims that it ‘is not a novel proposition’ that individuals who use the same software can be deemed members of an unincorporated association by virtue of that software use. Not only is this a novel proposition, it is unprecedented. It would likely surprise Microsoft Word users to learn that editing the same document as another person is enough to form an unincorporated association”
+
 >The word "poll" means any request for information, verbal or
 written, which by its language or form of expression requires or
 implies the necessity of an answer, where the request is made with
@@ -180,3 +182,5 @@ publishing the same orally, by radio, or in written or printed form.
 * https://www.thejoltnews.com/stories/football-and-non-profits,4983
 
 * https://ohio4h.org/sites/ohio4h/files/imce/2023%20Revisions%204-H%20Club%20Constitution%204.2023.pdf
+
+* https://finance.yahoo.com/news/cftc-bypassed-legal-requirement-trying-162901142.html
