@@ -56,6 +56,7 @@
 * **Myles Turner**
 * **Ivica Zubac**
 * **Steven Adams**
+* **Zack Edey**
 
 ### SG
 * **Devin Booker**
