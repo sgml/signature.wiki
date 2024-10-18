@@ -24,6 +24,9 @@
 ## Circuits and Pins
 * https://forums.ni.com/t5/Hobbyist-Toolkit/Digital-Input-on-Raspberry-Pi/m-p/4216081
 
+## AntiMalware
+* https://raspberrypi.stackexchange.com/questions/120179/
+
 ## Troubleshooting
 * https://www.raspberrypi.org/forums/viewtopic.php?p=437084
 * https://www.raspberrypi.org/documentation/configuration/led_blink_warnings.md
