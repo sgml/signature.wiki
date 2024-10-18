@@ -110,6 +110,8 @@
 * **Bojan Bogdanovic**
 * **Scottie Barnes**
 
+* Ausar Thompson
+* Amen Thompson
 * Isaac Okoro
 * Derrick Jones
 * Isaiah Joe
@@ -142,6 +144,7 @@
 * **Julius Randle**
 * **Zion Williamson**
 
+* Chet Holmgren
 * Patrick Williams
 * Precious Achiuwa
 * Jae Crowder
