@@ -403,6 +403,7 @@ Jay Electronica - Act II: The Patents of Nobility
 1998. 2Pac - Greatest Hits
 1998. Pete Rock - Soul Survivor
 1998. Lauryn Hill - Miseducation
+1999. MF Doom - Operation Doomsday
 1999. Prince Paul - A Prince Among Thieves
 1999. Gang Starr - Full Clip
 2000. Dead Prez - Let's Get Free
