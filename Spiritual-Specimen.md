@@ -715,6 +715,8 @@
 
 >Do not stare at me because I am swarthy
 
+>who is among those who eat the flesh of pigs, rats and other unclean things
+
 ## Aging
 
 >Is wisdom only with aged men? discernment only with long life?
