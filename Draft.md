@@ -56,7 +56,7 @@
 * **Myles Turner**
 * **Ivica Zubac**
 * **Steven Adams**
-* **Zack Edey**
+* **Zach Edey**
 
 ### SG
 * **Devin Booker**
@@ -71,7 +71,7 @@
 * **Devin Vassel**
 * **Buddy Hield**
 * **Jordan Poole**
-* **Anfernee Simmons**
+* **Anfernee Simons**
 * **Jordan Clarkson**
 
 * Ben Mathurin
@@ -330,6 +330,10 @@ Glenn Robinson III
 Shelvin Mack
 Tony Parker
 
+## Watchlist
+lowry alvarado hield wiggins westbrook mathurin thybulle okoro o'neale daniels looney
+
+## References
 https://www.si.com/nfl/scoreboard
 https://pro32.ap.org/
 https://usatoday.com/sports/nfl/injuries/
