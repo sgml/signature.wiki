@@ -1568,6 +1568,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest State Machine
 1. https://github.com/EasyPost/toggles
 1. https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
+1. https://www.armyupress.army.mil/Portals/7/military-review/Archives/English/MA-24/Military-Review-March-April-2024-Book-pdfua1.pdf
 
 ## Simplest AI/ML
 1. Decision Tree: https://github.com/ArtificialIntelligenceToolkit/aiml
