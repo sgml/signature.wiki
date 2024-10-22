@@ -110,6 +110,7 @@
 * **kris middleton**
 * **Bojan Bogdanovic**
 * **Scottie Barnes**
+* **Josh Giddey**
 
 * Ausar Thompson
 * Amen Thompson
