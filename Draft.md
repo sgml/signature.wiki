@@ -157,9 +157,9 @@
 * Grant Williams
 * P.J. Tucker
 * Robert Covington
-
+* Harrison Barnes
+* Rui Hachimura
 * Kevin Love
- 
 * Onyeka Okongwu
 * Bismack Biyombo
 * Mason Plumlee
@@ -168,6 +168,11 @@
 * Naz Reid
 * Al Horford
 * Bobby Portis
+* P.J. Washington
+* Paul Reed
+* Aaron Nesmith
+* Obi Toppin
+* Kyle Anderson
 
 ### Rotisserie
 1. devin booker
