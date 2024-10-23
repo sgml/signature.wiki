@@ -14,6 +14,7 @@
 * Rust: XML Pull Parser (https://mainmatter.com/blog/2020/12/31/xml-and-rust/)
 * Rust: Tiddly App Engine Server (https://github.com/rsc/tiddly)
 * C#: BizTalk (https://docs.microsoft.com/en-us/biztalk/install-and-config-guides/whats-new-in-biztalk-server-2020)
+* C#: Stride (https://www.stride3d.net/)
 * Go: VFS (https://github.com/C2FO/vfs)
 * Go: Boomer (https://github.com/myzhan/boomer)
 * Go: Docker (https://www.docker.com/blog/getting-started-with-docker-for-arm-on-linux/)
