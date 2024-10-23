@@ -4,6 +4,8 @@ http://unicode.org/reports/tr23/
 
 http://www.unicode-symbol.com/block/Braille.html
 
+https://logosconcarne.com/2021/11/15/the-blessing-of-unicode/
+
 https://en.wikipedia.org/wiki/Unicode_equivalence
 
 https://www.w3.org/International/questions/qa-html-encoding-declarations
