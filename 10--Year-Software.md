@@ -39,6 +39,7 @@
 * C++: Scintilla (https://www.scintilla.org/)
 * C++: GameMaker
 * Ruby: kramdown (https://github.com/gettalong/kramdown)
+* Ruby: TaskJuggler (https://taskjuggler.org/)
 * Python: turtle graphics (https://files.eric.ed.gov/fulltext/ED260800.pdf)
 * Python: pyGame (https://pygame.org)
 * PHP: DokuWiki (https://github.com/dokuwiki/dokuwiki/graphs/contributors)
