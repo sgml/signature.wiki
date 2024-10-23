@@ -535,7 +535,12 @@ Remove the lockfile and set node_modules to [hoist](https://www.pnpm.cn/blog/202
 ## Yarn
 >FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
 
-Run without tailwind; remove it from package.json, *.js, and *.css files: https://shopify.github.io/hydrogen-v1/tutorials/css-support/remove-tailwind
+Run without tailwind; remove it from package.json, *.js, and *.css files: 
+
+<pre>
+grep -rl tailwind *.css
+grep -rl tailwind *.js
+</pre>
 
 >Slowness
 
@@ -803,6 +808,9 @@ throw new Error('This is a custom error');
 * https://www.effectiveperlprogramming.com/2011/05/override-die-with-end-or-coreglobaldie/
 * https://metacpan.org/pod/distribution/perl/pod/perlsub.pod#Overriding-Built-in-Functions
 * https://perldoc.perl.org/overload.html
+
+## Tailwind
+* https://shopify.github.io/hydrogen-v1/tutorials/css-support/remove-tailwind
 
 <pre>
 #!/usr/bin/perl
