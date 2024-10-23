@@ -542,6 +542,28 @@ grep -rl tailwind *.css
 grep -rl tailwind *.js
 </pre>
 
+### Tailwind Decoupling Script
+<pre>
+import re
+
+def comment_out_tailwind_rules(file_path):
+    with open(file_path, 'r') as file:
+        css_content = file.read()
+
+    # Regex pattern for Tailwind CSS prefixes or suffixes (e.g., .tw-, -tw, etc.)
+    tailwind_pattern = re.compile(r'^\s*\.(tw-\S+|\S+-tw)[^{]*{[^}]*}', re.MULTILINE)
+
+    # Comment out matching rules
+    commented_css_content = tailwind_pattern.sub(lambda match: f'/* {match.group(0)} */', css_content)
+
+    with open(file_path, 'w') as file:
+        file.write(commented_css_content)
+
+# Example usage
+css_file_path = 'path/to/your/styles.css'
+comment_out_tailwind_rules(css_file_path)
+</pre>
+
 >Slowness
 
 Upgrade to yarn 2: https://yarnpkg.com/getting-started/migration
