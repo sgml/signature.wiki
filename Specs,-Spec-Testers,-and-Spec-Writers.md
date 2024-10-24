@@ -103,6 +103,7 @@
 * WEBDAV Sync: https://datatracker.ietf.org/doc/html/rfc6578
 * JCR to WEBDAV: https://www.rfc-editor.org/rfc/rfc5829
 * HTTP APIs: https://www.rfc-editor.org/info/rfc9457
+* Grants and Authorization: https://www.rfc-editor.org/rfc/rfc9635
 * Protocols: https://www.rfc-editor.org/info/rfc9205
 * URIs: https://www.rfc-editor.org/info/rfc8820
 * Terminology: https://www.rfc-editor.org/info/rfc8499
