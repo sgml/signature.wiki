@@ -521,6 +521,7 @@ https://sourceforge.net/projects/duplexpr/
 1. https://www.uml-diagrams.org/package-diagrams-examples.html
 1. https://duktape.org/guide.html
 1. https://knowledge.hubspot.com/get-started/hubspot-glossary
+1. https://linkedin.github.io/future-of-skills/
 
 ## Simplest Reporting
 1. https://www.bls.gov/ces/publications/length-pay-period.htm
