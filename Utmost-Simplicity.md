@@ -2404,6 +2404,7 @@ Hypertext Application Language (HAL)
 
 ## Simplest Open Source Library
 1. https://libexpat.github.io/
+1. https://www.xml.com/articles/2022/06/23/cals-table-viewer-visual-studio-code/
 
 ## Simplest Publishing Content
 >These words I am commanding you today are to be upon your hearts. And you shall teach them diligently to your children and speak of them when you sit at home and when you walk along the road, when you lie down and when you get up. Tie them as reminders on your hands and bind them on your foreheads. Write them on the doorposts of your houses and on your gates.
