@@ -298,6 +298,8 @@
 
 >And for every nation is a messenger
 
+>who has sent His Messenger with guidance and the religion of truth to manifest it
+
 >[Every] matter [proceeding] from Us. Indeed, We were to send [a messenger]
 
 >And establish weight in justice and do not make deficient the balance
