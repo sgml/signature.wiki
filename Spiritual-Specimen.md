@@ -8,6 +8,8 @@
 
 >prevent evil with good
 
+>fear privation
+
 >those who are to their trusts and promises attentive
 
 >Stop sinning
