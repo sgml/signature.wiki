@@ -14,6 +14,7 @@
 * https://issues.chromium.org/issues/40190162
 
 ## UI
+* https://qwipster.net/joeblack.htm
 * https://celebritytv.mobi/
 * https://blog.userland.tech/
 * https://members.tripod.com/~borf_books/TabHeads/TH2202.html
