@@ -17,6 +17,9 @@
 * https://www.ebony.com/news/maurice-ashley-chess-education/
 * https://mashupmath.com/blog/famous-african-american-mathematicians
 
+## Algebra Sequences
+* https://www.mathsisfun.com/numbers/fibonacci-sequence.html
+
 ## Induction
 * http://mathandmultimedia.com/2010/09/27/mathematical-induction/
 * https://learn.canvas.net/courses/1579/pages/refresher-proof
