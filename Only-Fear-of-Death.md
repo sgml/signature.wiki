@@ -8,3 +8,4 @@
 
 ## Mother of the Book
 * He brings the living out of the dead and brings the dead out of the living
+* with Him are the keys of the unseen; none knows them except Him
