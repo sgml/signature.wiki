@@ -70,6 +70,9 @@ https://en.m.wikipedia.org/wiki/Elliott_Wilson_(journalist)
 ## Jazz
 * https://paulmullins.wordpress.com/2015/01/19/punk-archaeology-and-the-mainstream/
 
+## Pages
+* https://www.reverbnation.com/lyricmichelle/songs
+
 ## Technology
 * emmitt j mchenry 
 * mark dean 
