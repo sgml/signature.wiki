@@ -836,6 +836,7 @@ description:
 
 ## Simplest News Niche
 1. https://factcheck.afp.com/
+1. https://ground.news/
 1. https://celebritytv.mobi/search?search=cancer
 1. https://www.rapreviews.com/category/year-in-review/
 1. https://economictimes.indiatimes.com/topic/tupac-shakur
