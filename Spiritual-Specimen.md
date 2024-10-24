@@ -246,6 +246,8 @@
 
 >And they ask you what they should spend. Say, "The excess"
 
+>those who spend their wealth in the way
+
 >Then He keeps those for which He has decreed death and releases the others for a specified term.
 
 >ordered armed struggle to test some of you
