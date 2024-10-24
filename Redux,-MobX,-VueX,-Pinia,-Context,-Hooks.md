@@ -41,6 +41,12 @@ export function createStore(version) {
 1. https://pouchdb.com/external.html#framework_adapters
 1. https://github.com/ActiveEngagement/pinia-pouchdb-plugin/blob/master/README.md
 
+## Utility-First Libraries
+1. [Tachyons](https://tachyons.io/)
+1. [shed.css](https://tedconf.github.io/shed-css/docs.html)
+1. [Expressive CSS](https://johnpolacek.github.io/expressive-css/)
+1. [BassCSS](https://basscss.com/)
+
 ## Persistence
 * https://pinia.vuejs.org/core-concepts/state.html#Subscribing-to-the-state
 * https://v2.vuejs.org/v2/cookbook/client-side-storage.html
