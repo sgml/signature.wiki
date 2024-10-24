@@ -141,6 +141,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. Soundtracks
 1. Licensed Game
 1. emoji poem
+1. Movie Review
 
 ## Simplest Hedge
 1. CXW
@@ -2907,6 +2908,7 @@ Simplest Knotting
 * https://www.w3.org/TR/websub/#high-level-protocol-flow
 
 # Simplest Long Tail Niche Dataset Import/Export:
+* https://qwipster.net/
 * https://data.world/datasets/hbcu
 * https://en.wikipedia.org/wiki/Category:South_Carolina_State_University_alumni
 
