@@ -308,6 +308,9 @@ https://searchnetworking.techtarget.com/tip/Prevent-IP-address-conflicts-on-your
 * https://www.cnet.com/home/internet/how-to-turn-an-old-wi-fi-router-into-an-access-point/
 * https://lifehacker.com/how-to-extend-your-wi-fi-network-with-an-old-router-915783308
 
+## IP Addresses
+* https://ipinstructor.com/working-ip-addresses-for-popular-websites/
+
 ## VOIP + VPN
 
 https://support.ooma.com/home/advanced-connections-and-service-ports/
