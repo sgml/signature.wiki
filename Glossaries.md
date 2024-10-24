@@ -2,6 +2,10 @@
 1. https://docs.perl6.org/language/glossary
 1. https://docs.python.org/3/glossary.html
 1. https://www.apollographql.com/docs/resources/graphql-glossary/
+1. https://natmed-advisor.therapeuticresearch.com/en/Home/NMC?referer=kaiser/intranet.urls
+1. https://healthy.kaiserpermanente.org/health-wellness/drug-encyclopedia
+1. https://mydoctor.kaiserpermanente.org/ncal/article/ace-resources-for-parents-and-caregivers-csa-pediatrics-1890916
+1. https://mydoctor.kaiserpermanente.org/ncal/article/physician-directory-glossary-855745
 1. https://console.bluemix.net/docs/overview/glossary/glossary.html#glossary
 1. https://auth0.com/identity-glossary
 1. https://docs.microsoft.com/en-us/azure/active-directory/develop/developer-glossary
