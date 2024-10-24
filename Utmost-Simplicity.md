@@ -706,6 +706,9 @@ https://sourceforge.net/projects/duplexpr/
 ## Simplest Commodity Instruction Manual
 1. outdoor clockwise umbrella crank ext:pdf -cantilever
 
+## Simplest Specialized Instruction Manual
+1. https://nscainc.com/wp-content/uploads/pdf/ROD_M500BVS5.pdf
+
 ## Simplest Miseducation
 1. https://stackoverflow.com/questions/487258
 
