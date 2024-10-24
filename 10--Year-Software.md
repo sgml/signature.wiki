@@ -13,7 +13,9 @@
 * Rust: Web Workers (https://nickb.dev/blog/opinionated-guide-for-web-development-with-rust-web-workers/)
 * Rust: XML Pull Parser (https://mainmatter.com/blog/2020/12/31/xml-and-rust/)
 * Rust: Tiddly App Engine Server (https://github.com/rsc/tiddly)
+* Rust: rustls-libssl (https://www.memorysafety.org/blog/rustls-nginx-compatibility-layer/)
 * C#: BizTalk (https://docs.microsoft.com/en-us/biztalk/install-and-config-guides/whats-new-in-biztalk-server-2020)
+* C#: csclip (https://github.com/kiennq/csclip)
 * C#: Stride (https://www.stride3d.net/)
 * Go: VFS (https://github.com/C2FO/vfs)
 * Go: Boomer (https://github.com/myzhan/boomer)
@@ -29,7 +31,7 @@
 * Java: Rhino (https://github.com/mozilla/rhino/blob/master/RELEASE-NOTES.md)
 * Java: Liferay Portal (https://github.com/topics/liferay-portal)
 * Java: Healenium (https://github.com/healenium) 
-* Android: https://github.com/XilinJia/Podcini
+* Android: Podcini (https://github.com/XilinJia/Podcini)
 * Kotlin: Apollo Android (https://www.apollographql.com/docs/kotlin/migration/1.3/)
 * Kotlin: Press (https://saket.me/category/open-source/)
 * Kotlin: Joda Time (https://kotlintesting.com/testing-timestampts-with-joda-time/)
