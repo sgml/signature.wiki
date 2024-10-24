@@ -1473,6 +1473,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And when you travel throughout the land, there is no blame upon you for shortening the prayer, [especially] if you fear that those who disbelieve may disrupt [or attack] you. Indeed, the disbelievers are ever to you a clear enemy.
 
+>who disbelieved among the People of the Scripture and the polytheists
 
 >And whoever is protected from the stinginess of his soul - it is those who will be the successful.
 
