@@ -1885,6 +1885,7 @@ https://press.stripe.com/working-in-public
 
 ## Simplest MVC
 * Code=>Github Actions=>Post by Mail
+* HTML Static List=>JSON Array=>try/catch + map/reduce/filter + memoization
 * SQLite=>JSP=>Scriptlet
 * https://lcdev.dk/2011/09/26/using-sqlite-with-jsp/
 * https://www.xml.com/articles/2018/11/27/introduction-xforms/
