@@ -143,25 +143,21 @@
 * **Domantas Sabonis**
 * **Pascal Siakam**
 * **Evan Mobley**
+* **Onyeka Okongwu**
 * **Julius Randle**
 * **Zion Williamson**
+* **Chet Holmgren**
 
-* Chet Holmgren
 * Patrick Williams
 * Precious Achiuwa
-* Jae Crowder
 * Jabari Smith Jr
 * Jalen Smith
-* Richaun Holmes
-* Marcus Morris
 * Chuma Okeke
 * Grant Williams
-* P.J. Tucker
 * Robert Covington
 * Harrison Barnes
 * Rui Hachimura
 * Kevin Love
-* Onyeka Okongwu
 * Bismack Biyombo
 * Mason Plumlee
 * Kelly Olynyk
