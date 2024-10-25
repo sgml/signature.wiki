@@ -236,6 +236,13 @@
 ## Prototype
 * Mikal Bridges
 
+## Sixth Man
+* Malik Monk
+* Jordan Clarkson
+* Naz Reid
+* Jaden McDaniels
+
+
 ## football 2k21
 ### Rd 1
 gb rb because the passing game is the primary tool and he catches passes well
