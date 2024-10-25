@@ -248,6 +248,20 @@
 * Royce O'Neale
 * Kyle Anderson
 * Derrick White
+* Jalen Johnson
+* Alperen Sengun
+* Trey Murphy
+
+
+
+
+
+
+
+
+
+
+
 
 ## football 2k21
 ### Rd 1
