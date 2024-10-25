@@ -238,6 +238,8 @@
 
 ## Sixth Man
 * Malik Monk
+* Caris LeVert
+* Luguentz Dort
 * Jordan Clarkson
 * Naz Reid
 * Jaden McDaniels
