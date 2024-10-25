@@ -33,6 +33,10 @@
 * https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/migrate-data-from-microsoft-azure-blob-to-amazon-s3-by-using-rclone.html
 * https://docs.aws.amazon.com/prescriptive-guidance/latest/patterns/move-mainframe-files-directly-to-amazon-s3-using-transfer-family.html
 
+## Sitemap Scraping
+* https://aws.amazon.com/blogs/aws/using_aws_and_x/
+* https://docs.aws.amazon.com/sitemap_index.xml
+
 ## Design Patterns
 * https://learn.microsoft.com/en-us/azure/architecture/patterns/
 * https://docs.aws.amazon.com/solutions/latest/constructs/welcome.html
@@ -253,7 +257,10 @@
 ## EC2
 * https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
 
-## Kubernetes / Fargate
+## Kubernetes / Fargate / ECS
+* https://docs.aws.amazon.com/AmazonECS/latest/developerguide/api_failures_messages.html
+* https://docs.aws.amazon.com/AmazonECS/latest/developerguide/platform-versions-changelog.html
+* https://docs.aws.amazon.com/AmazonECS/latest/developerguide/windows_task_definitions.html
 * https://aws.amazon.com/blogs/containers/shipping-logs-to-third-parties-with-kinesis-data-firehose-and-fluent-bit-for-amazon-eks-on-aws-fargate/
 
 ## Cloudwatch
