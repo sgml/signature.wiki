@@ -240,6 +240,7 @@
 * Malik Monk
 * Caris LeVert
 * Luguentz Dort
+* Kentavious Caldwell-Pope
 * Jordan Clarkson
 * Naz Reid
 * Jaden McDaniels
