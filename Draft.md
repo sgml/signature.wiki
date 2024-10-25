@@ -1,3 +1,8 @@
+## Criteria
+* Best Rebounding Point Guards
+* Best Passing Forwards
+* Best Scoring Centers
+
 ## Basketball 2k22
 ### PG
 * **Jamal Murray**
