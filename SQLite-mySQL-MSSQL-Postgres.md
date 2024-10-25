@@ -394,3 +394,10 @@ Process:
 * Finally, the transaction is committed to the database storage, and the changes are flushed from the WAL
 
 If a crash occurs, all committed transactions can be replayed from the WAL to bring the database back to a consistent state
+
+## Comparison
+<pre>
+,Teradata,Oracle
+Use Case,"Large-scale data warehousing and analytics","Wide range of applications including transaction processing, data warehousing, and enterprise applications"
+Architecture,"Massively Parallel Processing (MPP)","Shared-nothing"
+</pre>
