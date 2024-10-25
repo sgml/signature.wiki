@@ -227,6 +227,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://assignment-api.uspto.gov/documentation-patent/
 
 ## Simplest Programming Language Structure
+1. https://wiki.openoffice.org/wiki/Documentation/BASIC_Guide
 1. https://cs.stackexchange.com/questions/29317/why-multiple-return-values-is-not-a-common-thing
 
 ## Simplest Type Hints
