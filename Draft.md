@@ -245,8 +245,9 @@
 * Jaime Jaquez Jr.
 * Spencer Dinwiddie
 * Dillon Brooks
-* Royce O'neale
-
+* Royce O'Neale
+* Kyle Anderson
+* Derrick White
 
 ## football 2k21
 ### Rd 1
