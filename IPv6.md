@@ -11,6 +11,7 @@
 * https://github.com/falling-sky
 
 ## FAQs
+* https://www.theregister.com/2024/10/23/ipv6_relevance/
 * https://www.nist.gov/programs-projects/usgv6-program
 * https://www.tp-link.com/us/support/faq/881/
 * https://insights.sei.cmu.edu/sei_blog/2018/10/ipv6-adoption-is-your-isp-ready-to-support-ipv6.html
