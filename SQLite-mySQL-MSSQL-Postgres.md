@@ -361,6 +361,16 @@ http://www.cs.sjsu.edu/faculty/kim/nosql/contents/presentation/slides/ScalableSQ
 ## Excel
 * https://www.loopandbreak.com/calculate-ratio-from-two-numbers/
 
+## XSLT / XQuery Integration
+* https://www.postgresql.org/docs/current/xml2.html
+* https://www.postgresql.org/docs/current/docguide-toolsets.html
+* https://docs.teradata.com/r/Enterprise_IntelliFlex_VMware/XML-Data-Type/XML-Operations/XML-Type-Usage-Examples/Example-XQuery-Query
+* https://documentation.sas.com/doc/en/pgmsascdc/9.4_3.5/proc/p1239s1xykyixpn1hlvlkvlhvl9e.htm
+
+## Write Ahead Log / Change Data Capture
+* https://www.postgresql.org/docs/17/wal-intro.html
+* https://partnerintelligence.teradata.com/Partner-Intelligence-Assets/General%20Resources/071024%20Critical%20Success%20Factors%20Deploying%20Pervasive%20BI%20EB5408-%20FINAL_3252010132115.pdf
+
 ## NoSQL / NewSQL
 * http://nosql-database.org/
 
