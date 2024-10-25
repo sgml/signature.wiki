@@ -28,6 +28,12 @@ https://docs.microsoft.com/en-us/windows/win32/taskschd/task-scheduler-schema
 
 https://superuser.com/questions/1480118/how-can-i-configure-microsoft-windows-so-that-each-time-microsoft-windows-gets-l
 
+## AutoIT
+
+https://www.autoitscript.com/autoit3/docs/intro/ComRef.htm
+
+https://www.autoitscript.com/autoit3/docs/intro/64-bit_support.htm
+
 ## Reference
 
 * http://docs.activestate.com/activeperl/5.10/Windows/WindowsScriptHost.html#elemjob
