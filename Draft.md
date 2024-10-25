@@ -241,6 +241,11 @@
 * Jordan Clarkson
 * Naz Reid
 * Jaden McDaniels
+* Dennis Schröder
+* Jaime Jaquez Jr.
+* Spencer Dinwiddie
+* Dillon Brooks
+* Royce O'neale
 
 
 ## football 2k21
