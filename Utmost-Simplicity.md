@@ -603,6 +603,9 @@ https://sourceforge.net/projects/duplexpr/
 ## Simplest Image Editing Tutorial
 1. https://www.youtube.com/results?search_query=inkscape+silhouette+-cameo+-wpap
 
+## Simplest IDE
+1. https://www.openoffice.org/specs/ide/
+
 ## Simplest Data Sync
 1. https://www.rfc-editor.org/rfc/rfc8620
 
