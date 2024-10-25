@@ -190,8 +190,8 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 ## Thesaurus
 1. HTML/CSS/JavaScript -> Jamstack/Gatsby/Vercel
 2. AJAX/Promises/RIA -> apollo
-3. Postgres/Oracle/MySQL -> OLTP/SPARQL/SSIS
-4. Data Visualization -> PostGIS/GeoServer/Postgres
+3. Postgres/Oracle/MySQL/Teradata/Sybase -> OLAP/OLTP/SSIS
+4. Data Visualization -> PostGIS/GeoServer/Postgres/SPARQL
 
 ## OTJ Training
 1. Amplitude
@@ -368,6 +368,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=pdf AND temporary AND accessibility AND adobe AND accessibility AND digital NOT engineer
 * https://www.linkedin.com/jobs/search/?keywords=itil AND itsm NOT servicenow NOT atlassian NOT jira NOT consultant NOT consultancy NOT contract NOT operations NOT staff NOT senior NOT manager NOT services NOT applications NOT leader NOT director NOT specialist NOT lead NOT technical NOT support NOT technology NOT administrator NOT analyst NOT strategy NOT head NOT ops NOT healthcare NOT officer NOT desktop NOT migration NOT supervisor NOT windows NOT cloud NOT aws
 * https://www.linkedin.com/jobs/search/?f_JT=P&f_TPR=r2592000&f_WT=2&geoId=103644278&keywords=educator
+* https://www.linkedin.com/jobs/search/?keywords=teradata
 * https://www.linkedin.com/jobs/search/?keywords=kafka AND oracle&location=California
 * https://www.linkedin.com/jobs/search/?keywords="latitude inc" AND california
 * https://www.linkedin.com/jobs/search/?keywords=osb AND california
