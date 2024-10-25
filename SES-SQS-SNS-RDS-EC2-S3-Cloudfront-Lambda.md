@@ -258,6 +258,8 @@
 * https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
 
 ## Kubernetes / Fargate / ECS
+* https://github.com/getmoto/moto/blob/master/tests/test_ecs/test_ecs_boto3.py
+* http://docs.getmoto.org/en/latest/docs/services/ecs.html
 * https://docs.aws.amazon.com/AmazonECS/latest/developerguide/api_failures_messages.html
 * https://docs.aws.amazon.com/AmazonECS/latest/developerguide/platform-versions-changelog.html
 * https://docs.aws.amazon.com/AmazonECS/latest/developerguide/windows_task_definitions.html
