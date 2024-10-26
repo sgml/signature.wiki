@@ -249,10 +249,12 @@ Strong visualization skills and experience creating images and diagrams of compl
 
 ## Sales
 * it's very difficult to sell significant numbers of anything at more than $500
-* API reference and developer guide writing samples
+* API reference and developer guide writing 
+## samples
 * sample code (gists)
-* sample apps (jsfiddle)
+* sample apps (runkit)
 * READMEs
+* https://www.codementor.io/projects/tool/slack-bot-drink-water-reminder-atx32cnbx1
 
 
 ## Demand
