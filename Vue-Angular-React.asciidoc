@@ -112,6 +112,37 @@ export default {
 </script>
 ```
 
+### Mocking
+```
+import Vue from 'vue';
+import { mount } from '@vue/test-utils';
+import HelloWorld from './HelloWorld.vue';
+
+Vue.config.silent = true;
+Vue.config.ignoredElements = ['nuxt-link'];
+
+Vue.config.stubs['nuxt-link'] = {
+  template: '<a><slot></slot></a>',
+};
+
+Vue.config.stubs['no-ssr'] = {
+  template: '<span><slot></slot></span>',
+};
+
+test('renders hello world', () => {
+  const wrapper = mount(HelloWorld);
+  expect(wrapper.text()).toBe('Hello World');
+});
+
+/*
+    Vue.config.silent: Silences console logs during tests.
+
+    Vue.config.ignoredElements: Ignores Nuxt-specific components like nuxt-link.
+
+    Vue.config.stubs: Mocks Nuxt components with simple templates.
+*/
+```
+
 ### Store as a source of truth (PouchDB as the API)
 ```
 import Vue from 'vue';
@@ -183,6 +214,8 @@ export default {
 ```
 
 ## References
+* https://dev.to/bawa_geek/how-to-setup-jest-testing-in-nuxt-js-project-5c84
+* https://github.com/openearth/v-blockly/blob/master/src/VBlockly.vue
 * https://transcoding.org/javascript/get-element-by-xpath/
 * https://dev.to/amcdnl/react-hooks-the-journey-of-mixins-to-hooks-2jch
 * https://blog.herodevs.com/vue-2-end-of-life-a-guide-to-calculating-your-migration-to-vue-3-63e71d9685dd
