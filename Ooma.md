@@ -1,3 +1,7 @@
+## Manual
+* https://support.ooma.com/home/configuring-quality-of-service/
+* https://support.ooma.com/home/learning-more-about-ooma-quality-of-service-qos/
+
 ## Wired Connection
 * Plug ethernet cable into Home network
 * Go to the IP Address listed as the Gateway
