@@ -92,7 +92,7 @@ netsh winsock reset c:\winsocklog.txt
 * https://netbeez.net/blog/linux-network-path-analysis-mtr/
 
 ## DNS
-
+* https://humanwhocodes.com/blog/2024/05/someone-temporarily-took-over-subdomain/
 * https://www.ibm.com/topics/primary-dns
 * https://www.catchpoint.com/dns-monitoring/slow-dns
 * https://public-dns.info/
