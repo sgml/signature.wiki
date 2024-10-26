@@ -184,3 +184,11 @@ publishing the same orally, by radio, or in written or printed form.
 * https://ohio4h.org/sites/ohio4h/files/imce/2023%20Revisions%204-H%20Club%20Constitution%204.2023.pdf
 
 * https://finance.yahoo.com/news/cftc-bypassed-legal-requirement-trying-162901142.html
+
+* http://kenyalaw.org/caselaw/cases/view/106816
+
+* https://www.supremecourt.gov/pdfs/journals/scannedjournals/1955_journal.pdf
+
+* https://ia601701.us.archive.org/12/items/knightsofengland02shawuoft/knightsofengland02shawuoft.pdf
+
+* https://upload.wikimedia.org/wikipedia/commons/4/4b/California_Digital_Library_%28IA_alphabeticalacco00blomrich%29.pdf
