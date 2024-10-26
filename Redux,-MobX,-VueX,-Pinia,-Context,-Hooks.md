@@ -160,3 +160,26 @@ export function createStore(version) {
 * https://github.com/search?q=repo%3Avuejs%2Fpinia+proxy&type=code
 * https://github.com/search?q=repo%3Avuejs%2Fvuex%20splice&type=code
 * https://github.com/vuejs/docs/issues/849
+
+## Mocking
+<pre>
+import Vue from 'vue';
+import { mount } from '@vue/test-utils';
+import HelloWorld from './HelloWorld.vue';
+
+Vue.config.silent = true;
+Vue.config.ignoredElements = ['nuxt-link'];
+
+Vue.config.stubs['nuxt-link'] = {
+  template: '<a><slot></slot></a>',
+};
+
+Vue.config.stubs['no-ssr'] = {
+  template: '<span><slot></slot></span>',
+};
+
+test('renders hello world', () => {
+  const wrapper = mount(HelloWorld);
+  expect(wrapper.text()).toBe('Hello World');
+});
+</pre>
