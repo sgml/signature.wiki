@@ -248,15 +248,24 @@
 * Jaime Jaquez Jr.
 * Spencer Dinwiddie
 * Dillon Brooks
-* Royce O'Neale
 * Kyle Anderson
 * Derrick White
 * Jalen Johnson
 * Alperen Sengun
 * Trey Murphy
+* Donte' DiVincenzo
 
-
-
+## Seventh Man
+* Duncan Robinson
+* Royce O'Neale
+* Isaiah Jackson
+* Caleb Martin 
+* Marcus Smart
+* Al Horford
+* Bobby Portis
+* Clint Capela
+* Bobby Sexton
+* Jonas Valencunis
 
 
 
