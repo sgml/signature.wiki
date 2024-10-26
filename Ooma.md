@@ -1,3 +1,9 @@
+## Wired Connection
+* Plug ethernet cable into Home network
+* Go to the IP Address listed as the Gateway
+* Set up Static routing
+* Set up DHCP servers
+
 <pre>
 Complete Ooma Star Codes:
 
