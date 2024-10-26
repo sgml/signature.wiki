@@ -1061,6 +1061,16 @@ https://jsonresume.org
 * https://www.ziprecruiter.com/Jobs/Ziprecruiter
 * https://www.dice.com/jobs?q=ziprecruiter
 
+## Cobol
+* https://www.dice.com/jobs?q=COBOL&countryCode=US&radius=30&radiusUnit=mi&page=1&pageSize=20&filters.workplaceTypes=Remote&language=en
+
+## Fortran
+* https://www.freelancer.com/job-search/fortran/
+* https://www.freelancer.com/jobs/fortran/
+
+## R
+* https://www.upwork.com/freelance-jobs/r/
+
 ## Coldfusion
 * https://www.ziprecruiter.com/Jobs/Lucee
 * https://www.dice.com/jobs?q=coldfusion
