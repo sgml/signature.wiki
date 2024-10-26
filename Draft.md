@@ -60,6 +60,7 @@
 * **Christian Wood**
 * **Myles Turner**
 * **Ivica Zubac**
+* **Walker Kessler**
 * **Steven Adams**
 * **Zach Edey**
 
