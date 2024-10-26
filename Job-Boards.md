@@ -1067,6 +1067,7 @@ https://jsonresume.org
 ## Fortran
 * https://www.freelancer.com/job-search/fortran/
 * https://www.freelancer.com/jobs/fortran/
+* https://www.ziprecruiter.com/Jobs/Fortran/--in-California
 
 ## R
 * https://www.upwork.com/freelance-jobs/r/
