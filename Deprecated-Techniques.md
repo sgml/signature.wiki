@@ -69,6 +69,43 @@
 * https://www.balisage.net/Proceedings/vol10/html/Graham01/BalisageVol10-Graham01.html
 
 ## XSLT
+### ISO 8601
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+    <xsl:template match="/">
+        <xsl:variable name="isoDate" select="'2023-12-31T23:59:59Z'" />
+        
+        <xsl:variable name="year" select="substring($isoDate, 1, 4)" />
+        <xsl:variable name="month" select="substring($isoDate, 6, 2)" />
+        <xsl:variable name="day" select="substring($isoDate, 9, 2)" />
+        <xsl:variable name="hour" select="substring($isoDate, 12, 2)" />
+        <xsl:variable name="minute" select="substring($isoDate, 15, 2)" />
+        <xsl:variable name="second" select="substring($isoDate, 18, 2)" />
+        <xsl:variable name="timezone" select="substring($isoDate, 20, 1)" />
+
+        <xsl:variable name="isValid">
+            <xsl:choose>
+                <xsl:when test="string-length($isoDate) = 20 and $year >= 1000 and $year &lt;= 9999 and 
+                    $month &gt;= 01 and $month &lt;= 12 and $day &gt;= 01 and $day &lt;= 31 and
+                    $hour &gt;= 00 and $hour &lt;= 23 and $minute &gt;= 00 and $minute &lt;= 59 and
+                    $second &gt;= 00 and $second &lt;= 59 and ($timezone = 'Z' or $timezone = '')">
+                    <xsl:text>true</xsl:text>
+                </xsl:when>
+                <xsl:otherwise>
+                    <xsl:text>false</xsl:text>
+                </xsl:otherwise>
+            </xsl:choose>
+        </xsl:variable>
+
+        <result>
+            <xsl:value-of select="$isValid" />
+        </result>
+    </xsl:template>
+</xsl:stylesheet>
+```
+
+### Code Gen
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <xsl:stylesheet version="1.0"
