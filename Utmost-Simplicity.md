@@ -679,6 +679,9 @@ https://sourceforge.net/projects/duplexpr/
 ## Simplest HTML Template
 1. https://www.w3.org/WAI/ARIA/apg/example-index/table/table
 
+## Simplest HTML5 Interactive Content
+1. https://www.encodedna.com/html5/display-html-meter-element-vertically.htm
+
 ## Simplest Full Text Search
 1. https://tools.ietf.org/rfc/rfc5147.txt
 
