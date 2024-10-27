@@ -87,6 +87,7 @@ https://en.m.wikipedia.org/wiki/Elliott_Wilson_(journalist)
 * roy clay sr.
 
 * https://www.blavity.com/tags/technology
+* https://bcc.blackplanet.com/
 * https://www.techadv.com/blog/black-leaders-tech
 * https://wia.org/black-history-month-2023/10/
 * https://cmd-it.org/2022-news/8-black-pioneers-in-computing-in-tech/
