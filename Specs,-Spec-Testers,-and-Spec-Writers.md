@@ -95,6 +95,8 @@
 * Certificate Status: https://www.ietf.org/rfc/rfc2560.txt
 * Data URIs: https://datatracker.ietf.org/doc/html/rfc2397
 * URI Templates: https://datatracker.ietf.org/doc/html/rfc6570
+* SMS: 
+https://www.rfc-editor.org/rfc/rfc5724
 * Multipart Forms: https://www.ietf.org/rfc/rfc7578.txt
 * CSS: https://www.w3.org/Style/CSS/Disclosures.en.html
 * text/css: https://www.rfc-editor.org/rfc/rfc2318.html
