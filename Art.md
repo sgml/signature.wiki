@@ -658,3 +658,9 @@ Jay Electronica - Act II: The Patents of Nobility
     ]
 }
 </pre>
+
+## GO DJ
+
+<pre>
+grandmaster flash => jammaster j => the 45 king => dj quik => dj drama => dj khaled
+</pre>
