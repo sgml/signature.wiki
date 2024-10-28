@@ -4,3 +4,9 @@
 * https://www.afceurope.com/seaside.html
 * http://patshaughnessy.net/2013/4/3/ruby-2-0-works-hard-so-you-can-be-lazy
 * https://www.honeybadger.io/blog/using-lazy-enumerators-to-work-with-large-files-in-ruby/
+* https://www.bizjournals.com/cincinnati/inno/stories/news/2024/06/12/cincom-systems-sold-partnerone-tom-nies-retires.html
+* https://dodsoco.ogc.osd.mil/Portals/102/Documents/Conflicts/2024%2025K%20FY2023.pdf
+* https://apps.dtic.mil/sti/tr/pdf/ADA324919.pdf
+* https://www.cincomsmalltalk.com/main/about-us/smalltalks-past/
+* https://www.cincomsmalltalk.com/main/download/nc-license-agreement/
+* https://tomnies.cincom.com/
