@@ -447,6 +447,11 @@ https://www.endpoint.com/blog/2010/04/26/make-git-grep-recurse-into-submodules
 
 https://github.com/foo/bar/compare/master...develop
 
+## Github Actions
+
+https://briangrinstead.com/blog/publishing-vite-project-to-github-pages/
+
+
 ## References
 
 https://git-scm.com/docs/git-stash
