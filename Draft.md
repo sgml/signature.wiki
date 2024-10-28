@@ -82,6 +82,7 @@
 * **Anfernee Simons**
 * **Jordan Clarkson**
 
+* Andrew Nembhard
 * Ben Mathurin
 * Brandon Miller
 * De'Anthony Melton
