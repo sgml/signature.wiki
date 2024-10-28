@@ -42,6 +42,7 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://docs.aws.amazon.com/silk/latest/developerguide/machine-learning.html
 
 ## Concepts
+* https://developers.google.com/machine-learning/glossary/generative
 * http://people.csail.mit.edu/phw/mit.html
 * https://web.archive.org/web/20240923014939/https://media.licdn.com/dms/image/v2/D4E22AQGaPFklcD4qHg/feedshare-shrink_800/feedshare-shrink_800/0/1725535189735?e=1729728000&v=beta&t=oYF0O87cI6zVZS9F-rAF5A9V-nI13ScqS5IPsz2oA1o
 * https://ml-cheatsheet.readthedocs.io/en/latest/nn_concepts.html
