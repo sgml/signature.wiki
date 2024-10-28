@@ -1045,6 +1045,15 @@ Use tuples to return multiple values and implement multiple dispatch based on th
 
 Creating a metaclass can allow you to add behavior to a class, for example, adding dot notation to a dictionary:
 
+## 1st party vs 3rd party libraries
+
+* Look for a first party library first
+* If there is one, try it
+* If not, look for a third party library second
+* If there is one, try it
+* Otherwise, build one yourself
+* Open source it
+
 <pre>
 class DotDict(dict):
     def __getattr__(self, attr):
