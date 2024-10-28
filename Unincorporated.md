@@ -62,6 +62,8 @@ publishing the same orally, by radio, or in written or printed form.
 
 ## Examples
 * "is an informal unincorporated" "18"
+* https://www.heart.org/-/media/data-import/downloadables/5/8/6/how-to-start-a-walking-club-ucm_463349.pdf
+* https://www.calbike.org/wp-content/uploads/2022/05/BicycleTourismReport_2021_Final.pdf
 * https://vittana.org/16-biggest-pros-and-cons-of-an-unincorporated-town
 * https://harleyliberty.com/2018/12/05/mongols-defense-a-club-cant-conspire-with-itself-the-jury-has-the-case-savethepatch/feed/
 * https://lawpath.com.au/blog/how-to-start-an-association
