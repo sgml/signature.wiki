@@ -9,4 +9,7 @@
 * https://apps.dtic.mil/sti/tr/pdf/ADA324919.pdf
 * https://www.cincomsmalltalk.com/main/about-us/smalltalks-past/
 * https://www.cincomsmalltalk.com/main/download/nc-license-agreement/
+* https://www.cincomsmalltalk.com/main/what-happened-to-smalltalk/
+* https://www.linkedin.com/pulse/cincom-smalltalk-helps-texas-instruments-meet-defense-jeremy-jordan
+* https://www.cincomsmalltalk.com/main/info/resources/videos/getting-started-in-smalltalk-a-simple-visualworks-app/
 * https://tomnies.cincom.com/
