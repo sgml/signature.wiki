@@ -10,6 +10,13 @@
 ## Art
 * https://www.textartcopy.com/index.html
 
+## ASIC Specifications
+* https://www.copetti.org/writings/consoles/wiiu/
+* https://gbatemp.net/threads/components-used-on-the-switch-mostly-the-motherboard-and-main-console.525026/
+* https://www.techpowerup.com/284590/valve-steam-deck-soc-detailed-amd-brings-zen2-and-rdna2-to-the-table
+* https://www.raspberrypi.com/news/how-raspberry-pi-built-a-silicon-design-team-magpimonday/
+* https://forum.beyond3d.com/threads/3do-mx-successor-to-the-m2-cpu-and-128-bit-asic.45377/
+
 ## Linux
 ### Accessible
 * NightJar
