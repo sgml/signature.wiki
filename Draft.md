@@ -20,6 +20,7 @@
 * **Tyrese Haliburton**
 * **Shai Gilgeous-Alexander**
 
+* Dyson Daniels
 * Markelle Fultz
 * Mike Conley
 * Jrue Holiday
@@ -49,7 +50,7 @@
 
 
 ### C
-* Bam Adebayo
+* **Bam Adebayo**
 * **Joel Embiid**
 * **Nikola Jokic**
 * **Brook Lopez**
@@ -63,6 +64,7 @@
 * **Walker Kessler**
 * **Steven Adams**
 * **Zach Edey**
+* **Santi Aldama**
 
 ### SG
 * **Devin Booker**
@@ -127,7 +129,6 @@
 * Herb Jones
 * Jeremy Sochan
 * Royce O'neal
-* Dyson Daniels
 * Dorian Finney-Smith
 * Bruce Brown
 * Jerami Grant
