@@ -26,6 +26,9 @@
 ## Microphone
 1. Use analog audio
 
+## Smart Watch
+1. https://www.yourstride.com/blog/how-does-fall-detection-work/
+
 ## Disassembly
 * https://www.ifixit.com/Wiki/Computer_System_Cleaning
 * https://wiki.pine64.org/wiki/Pinebook_Pro
