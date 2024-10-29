@@ -102,6 +102,10 @@ Use the following code for <a href="https://dev.to/luispa/lets-try-react-without
 
 * Use <a href="https://www.npmjs.com/package/styled-components">styled-components</a> rather than inline styles
 
+## Apache Module
+
+* https://github.com/rclone/rclone/issues/2380
+
 ### References
 
 * [Webpack and npm for Simple Java 8 Web Apps](https://www.stubbornjava.com/posts/webpack-and-npm-for-simple-java-8-web-apps) 
