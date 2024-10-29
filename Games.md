@@ -395,6 +395,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### Physical
 * Princess Peach: Showtime! 
 * The Legend of Zelda: Echoes of Wisdom
+* Xenoblade Chronicles X: Definitive Edition
 * Lego Horizons
 * Super Mario RPG
 * DKC: Tropical Freeze
@@ -595,6 +596,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ## WII U
 * Super Smash Bros Wii U
+* Twilight Princess HD
 * Pokken Tournament
 * Mario Tennis
 * Mario vs. Donkey Kong Tipping Stars
