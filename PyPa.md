@@ -1149,6 +1149,42 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://crypto.stackexchange.com/questions/3917/how-to-avoid-a-chicken-and-egg-scenario-with-encrypting-passwords
 * https://pypi.org/project/nba-api/
 
+### Example
+<pre>
+import os
+import pandas as pd
+
+def concatenate_csv_files(starting_value, file_path):
+    # List all files in the given directory
+    all_files = os.listdir(file_path)
+    
+    # Filter files that start with the specified value and end with .csv
+    csv_files = [file for file in all_files if file.startswith(starting_value) and file.endswith('.csv')]
+    
+    # Sort the list of files by name
+    csv_files.sort()
+
+    # List to hold DataFrames
+    dataframes = []
+    
+    # Read each CSV file and append the DataFrame to the list
+    for file in csv_files:
+        df = pd.read_csv(os.path.join(file_path, file))
+        dataframes.append(df)
+    
+    # Concatenate all DataFrames
+    final_df = pd.concat(dataframes, ignore_index=True)
+    
+    # Output the final DataFrame to a CSV file
+    output_file = os.path.join(file_path, 'output.csv')
+    final_df.to_csv(output_file, index=False)
+    
+    print(f"Concatenated {len(csv_files)} files into {output_file}")
+
+# Example usage
+concatenate_csv_files('data_', '/path/to/your/csv/files')
+</pre>
+
 ## arguments
 * https://linux.die.net/diveintopython/html/power_of_introspection/optional_arguments.html
 
