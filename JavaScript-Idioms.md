@@ -14,7 +14,11 @@ Use callbacks `<input onclick=foo()>` even if templates can include inline logic
 
 ## Underuse
 
-Use named functions and move anonymous functions, inline functions, and ternary logic out of templates BEFORE doing any refactoring or wholesale framework migration
+Use named functions
+
+Use refactoring tools such as the [JS Refactoring Assistant](https://marketplace.visualstudio.com/items?itemName=p42ai.refactor) to move anonymous functions, inline functions, and ternary logic out of templates BEFORE doing any refactoring or wholesale framework migration
+
+Use anything but fat arrow functions(farts)
 
 ## Static File Generation
 Use `pnpm generate` to test whether or not there are syntax errors during static file generation
