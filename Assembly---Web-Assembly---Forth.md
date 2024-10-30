@@ -8,6 +8,7 @@
 * https://hacks.mozilla.org/2018/07/introducing-the-d-web/
 * https://blog.ircmaxell.com/2019/04/compilers-ffi.html
 * https://android-developers.googleblog.com/2015/07/game-performance-data-oriented.html
+* https://apachecon.com/acna2022/slides/01_Gonz%c3%a1lez_mod-wasm_Bringing_WebAssembly.pdf
 * http://cggallant.blogspot.com/2018/01/webassembly-caching-when-using.html
 * https://en.wikipedia.org/wiki/Fork_bomb
 * http://files.catwell.info/misc/mirror/lua-5.2-bytecode-vm-dirk-laurie/lua52vm.html
