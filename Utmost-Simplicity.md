@@ -339,6 +339,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Social Tag Cloud
 1. https://www.linkedin.com/feed/following/?filterType=channel
 
+## Simplest Cloud Service
+1. https://crosscopy.io/docs/intro/
+
 ## Simplest Social Query String
 1. https://www.linkedin.com/search/results/content/?contentType=%22videos%22&datePosted=%22past-week%22&keywords=%23kelvinkiptum&origin=FACETED_SEARCH&sid=QYi&sortBy=%22date_posted%22
 * https://www.linkedin.com/search/results/content/?contentType=%22videos%22&keywords=carl%20weathers&origin=FACETED_SEARCH&sid=A-Y&sortBy=%22date_posted%22
