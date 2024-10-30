@@ -208,6 +208,7 @@ Thought I was a donut, you tried to glaze me
 ## OGs
 * https://www.blkmktvintage.com/collections/frontpage
 * https://www.blackenterprise.com/tag/obituary/
+* https://amsterdamnews.com/news/2018/11/15/diana-sands-talented-actress-and-founder-third-wor/
 * https://c3teachers.org/wp-content/uploads/2021/08/Constructing-Freedom-Reconstruction-final-draft.docx.pdf
 * https://repository.uclawsf.edu/cgi/viewcontent.cgi?article=1149&context=hastings_race_poverty_law_journal
 * http://www.claytonmuseum.org/about
