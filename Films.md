@@ -8,3 +8,6 @@
 * Prey
 * Cleopatra Jones and the Casino of Gold
 * Claudine
+* Georgia, Georgia
+* Honeybaby, Honeybaby
+* Third World Cinema
