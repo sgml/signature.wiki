@@ -1,4 +1,5 @@
 1. http://blog.rangle.io/how-to-track-analytics-with-redux-and-google-tag-manager/
+1. https://github.com/DavidWells/analytics/tree/master/packages/analytics-util-listener
 1. https://www.npmjs.com/package/react-redux-analytics-sitecatalyst
 1. https://it.toolbox.com/blogs/vincentwong/compare-6-types-and-14-data-visualization-tools-091618
 1. https://www.srijan.net/company/technology/data-visualization
