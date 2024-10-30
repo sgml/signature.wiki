@@ -1,3 +1,3 @@
-** The Player
-** Perfect Alibi
-** Let It Ride 
+* The Player
+* Perfect Alibi
+* Let It Ride 
