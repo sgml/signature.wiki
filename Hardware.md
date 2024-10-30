@@ -14,6 +14,9 @@
 ## Monitor
 1. https://www.pcswaps.com/search?search=monitor
 
+## HDMI
+1. https://www.monoprice.com/product?p_id=44834
+
 ## Fans
 * https://www.newegg.com/p/pl?d=coolermaster&Submit=ENE&pageTitle=coolermaster&Order=1&N=8000+4808
 
@@ -205,6 +208,7 @@ SMTP Server
 1. https://diy.stackexchange.com/questions/7270/how-do-i-run-ethernet-cable-through-a-wall-cavity
 1. http://www.siemon.com/us/white_papers/97-10-02-presentation.asp
 1. https://en.wikipedia.org/wiki/Structured_cabling#Standards
+1. https://www.monoprice.com/product?p_id=36211
 
 ## IP Camera
 
