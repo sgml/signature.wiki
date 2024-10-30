@@ -2920,7 +2920,11 @@ Simplest Knotting
 
 # Simplest Culinary Backporting
 * Vegan Sloppy Joes: https://www.edenfoods.com/recipes/view.php?recipes_id=1333
-* 
+
+# Simplest Port from Perl
+* https://docstore.mik.ua/orelly/linux/cgi/ch06_02.htm
+* https://metacpan.org/pod/Apache::SSI
+* https://metacpan.org/pod/HTML::Macro
 
 # Simplest Requirements Doc
 * https://www.w3.org/WAI/GL/508/508-UAAG.html
