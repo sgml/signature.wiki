@@ -3,3 +3,4 @@
 * https://medevel.com/15-os-webdav-servers/
 * https://maven.apache.org/wagon/wagon-providers/wagon-webdav-jackrabbit/index.html
 * https://developer.mozilla.org/en-US/docs/Glossary/WebDAV
+* https://github.com/Jahia/jcr-webdav/blob/master/README.md
