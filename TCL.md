@@ -35,6 +35,10 @@ http://core.tcl.tk/tcllib/doc/trunk/embedded/www/tcllib/files/modules/http/autop
 
 http://core.tcl.tk/tcllib/doc/trunk/embedded/www/tcllib/files/modules/cmdline/cmdline.html
 
+# HTTPD
+
+https://tcl.tk/software/tclhttpd/
+
 # Routers
 https://www.cisco.com/c/en/us/support/docs/customer-collaboration/unified-customer-voice-portal-901/200909-Overview-of-CVP-Gateway-TCL-Files.html
 
