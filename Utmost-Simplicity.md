@@ -2316,6 +2316,9 @@ Hypertext Application Language (HAL)
 ## Simplest Complex Use Case Documentation
 * https://www.w3.org/TR/xmlschema-patterns/
 
+## Simplest Marketplace Paid App
+* https://apps.shopify.com/smart-rss-feed
+
 ## Simplest Web Service
 * https://time.gov
 * https://www.grc.com/dns/dns.htm
