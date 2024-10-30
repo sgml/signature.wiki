@@ -2831,11 +2831,17 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 
 # Simplest Nutrition
 * tuna string-beans bananas pineapples honey oatmeal yogurt spinach tomatoes oranges red peppers tea pbj carrots sunflower-seeds kombuncha green tea edamame dark chocolate curry flax jello blueberries sardines artichokes ginger buttermilk pancakes
-
 * Make fruits and vegetables at least 1/2 of any meal
 * portobella
 * take mini breaks every hour
 * https://www.creators.com/read/c-force/05/24/the-things-well-try-to-reinforce-healthy-eating
+
+# Simplest Carcinogens
+* Full-fat dairy products (e.g., cream, whole milk, full-fat cheeses)
+* Fried foods (e.g., French fries, hamburgers)
+* Greasy snacks (e.g., potato chips)
+* High-fat condiments (e.g., mayonnaise)
+* Processed meats (bacon, sausage, cold cuts)
 
 # Simplest Anti-Nutrition
 * Coffee Creamer
