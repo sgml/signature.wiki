@@ -253,7 +253,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://exrx.net
 
 ## Simplest Reclamation Project
-1. https://en.wikipedia.org/wiki/Category:Party_games
+1. https://pypi.org/project/uritemplate/
+1. https://pypi.org/project/uri-template/
 1. https://developer.apple.com/library/archive/documentation/OpenSource/Conceptual/ShellScripting/BeforeYouBegin/BeforeYouBegin.html
 1. https://sarissa.sourceforge.io/
 1. https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/Doc_Love
@@ -1211,6 +1212,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.wikihow.com/Program-a-Game-in-Python-with-Pygame
 
 ## Simplest Game
+1. 1. https://en.wikipedia.org/wiki/Category:Party_games
 1. https://www.yardbarker.com/nba/articles/the_2014_15_golden_state_warriors_quiz/s1__20265055
 1. https://xkcd.com/2916/
 
