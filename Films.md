@@ -6,3 +6,5 @@
 * Earth Mama
 * Kingdom of the Planet of the Apes
 * Prey
+* Cleopatra Jones and the Casino of Gold
+* Claudine
