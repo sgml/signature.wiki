@@ -11,3 +11,4 @@
 1. https://success.ensighten.com/hc/en-us/articles/115005860903-Delay-Server-Component
 1. https://success.ensighten.com/hc/en-us/articles/201254664-Ensighten-Adobe-Experience-Manager
 1. https://success.ensighten.com/hc/en-us/articles/208124323-Error-Catching-e-gif
+1. https://support.google.com/a/answer/9097931?hl=en
