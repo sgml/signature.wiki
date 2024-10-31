@@ -615,6 +615,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 * https://www-archive.mozilla.org/projects/xslt/test
 
+* https://github.com/mootools/mootools-core/blob/master/package.json
+
 ## Integration Testing
 
 * https://docs.katalon.com/katalon-studio/docs/run-test-case-external-data.html#create-a-new-test-suite-with-test-case-variables
