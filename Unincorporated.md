@@ -196,3 +196,5 @@ publishing the same orally, by radio, or in written or printed form.
 * https://upload.wikimedia.org/wikipedia/commons/4/4b/California_Digital_Library_%28IA_alphabeticalacco00blomrich%29.pdf
 
 * https://electionbuddy.com/blog/2023/07/28/how-to-start-an-unincorporated-association/
+
+* https://www.preparingyou.com/wiki/Unincorporated_association
