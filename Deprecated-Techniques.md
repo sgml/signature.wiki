@@ -780,7 +780,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * http://people.w3.org/mike/bugs/es5-spec/
 
 ## Schema
-* XML DTDs: https://www.jcp.org/dtd/
+* XML DTD Specs: https://www.jcp.org/dtd/
+* DTD Parser: ttps://github.com/eclipse-ee4j/jaxb-dtd-parser/tree/master/dtd-parser
 * XML Schema Visualization Tools: https://www.xml.com/articles/2023/03/06/visualising-xml-schemas/
 * ObjectDB: https://en.wikipedia.org/wiki/ObjectDB
 * https://rkeithhill.wordpress.com/2006/08/08/xml-pretty-print-in-powershell/
