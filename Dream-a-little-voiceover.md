@@ -1,0 +1,1 @@
+>Of you have a chronic need for something: 1-800-NOT-DAVE. Because if I give it, and you dont return it, first comes me, the  your wife, then you boss, then the boys...it just aint pretty, capice?!
