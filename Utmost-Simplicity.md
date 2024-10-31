@@ -652,6 +652,7 @@ https://sourceforge.net/projects/duplexpr/
 1. [AJAXSLT](https://github.com/DesignLiquido/xslt-processor)
 1. [XSLTForms](https://github.com/AlainCouthures/xsltforms)
 1. [Nuxt Feed Module](https://nuxt.com/modules/feed)
+1. https://www.techdirt.com/2024/10/29/some-slightly-biased-thoughts-on-the-state-of-decentralized-social-media/
 1. https://www.craigslist.org/about/thanks
 1. https://511.org/about/faq/open-data
 1. https://github.com/sindresorhus/xml-char-classes
