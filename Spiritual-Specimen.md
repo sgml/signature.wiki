@@ -334,6 +334,8 @@
 
 >And when you call to prayer, they take it in ridicule and amusement. That is because they are a people who do not use reason.
 
+>>when you are disengaged, then work hard
+
 >seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive
 
 >And if they seek help of you for the religion, then you must help, except against a people between yourselves and whom is a treaty
