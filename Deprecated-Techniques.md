@@ -781,7 +781,8 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 
 ## Schema
 * XML DTD Specs: https://www.jcp.org/dtd/
-* DTD Parser: ttps://github.com/eclipse-ee4j/jaxb-dtd-parser/tree/master/dtd-parser
+* Jax-B DTD Parser: https://github.com/eclipse-ee4j/jaxb-dtd-parser/tree/master/dtd-parser
+* Standalone DTD Parser: https://github.com/ccodere/DTDParser
 * XML Schema Visualization Tools: https://www.xml.com/articles/2023/03/06/visualising-xml-schemas/
 * ObjectDB: https://en.wikipedia.org/wiki/ObjectDB
 * https://rkeithhill.wordpress.com/2006/08/08/xml-pretty-print-in-powershell/
