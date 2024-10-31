@@ -40,6 +40,8 @@ https://benchmark-management.com/is-the-office-building-dead/
 
 https://ca-patterson.civicplus.com/FAQ.aspx
 
+https://california.hometownlocator.com/maps/feature-map,ftc,1,fid,226793,n,laird%20slough.cfm
+
 https://krebsonsecurity.com/2017/10/usps-informed-delivery-is-stalkers-dream/
 
 http://www.capradio.org/articles/2017/07/31/stockton-co-working-space-to-offer-business-incubator-program-for-startups/
