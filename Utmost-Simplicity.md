@@ -253,6 +253,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://exrx.net
 
 ## Simplest Reclamation Project
+1. https://shaka-project.github.io/shaka-packager/docs/d1/d31/classshaka_1_1xml_1_1XmlNode.html
 1. https://pypi.org/project/uritemplate/
 1. https://pypi.org/project/uri-template/
 1. https://developer.apple.com/library/archive/documentation/OpenSource/Conceptual/ShellScripting/BeforeYouBegin/BeforeYouBegin.html
