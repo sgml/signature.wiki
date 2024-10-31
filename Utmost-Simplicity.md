@@ -2134,6 +2134,7 @@ h1,h2,h3,h4,h5,h6 {
 * https://www.startpage.com/en/advanced-search.html
 
 ## Simplest Help Pages
+* https://www.amazon.com/gp/help/customer/display.html?help_keywords=chat
 * https://www.linkedin.com/help/lms/answer/a524335
 * https://www.linkedin.com/help/linkedin/answer/a524411?hcppcid=search
 * https://help.vivaldi.com/desktop/shortcuts/keyboard-shortcuts/
