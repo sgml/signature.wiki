@@ -49,6 +49,7 @@
 * https://www.jibbering.com/faq/
 * https://simpl.info/websql/
 * https://designingwebinterfaces.com/tag/yui
+* https://liferay.dev/blogs/-/blogs/using-extjs-with-liferay
 
 ## XML
 * http://exslt.org/
