@@ -1640,6 +1640,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 >are blog networks, webrings, and content networks synonymous?
 >what is the sixth highest grossing film of the 1970s with a black female star?
 >is there a python library which implements a subset of CFML?
+>compare jest and jasmine integration for the following frameworks:1. Dojo2. Sencha3. YUI4. Apache Royale5. KnockoutJS6. Mootools7. Spry
 https://discover.dtic.mil/results/?q=chatgpt
 
 ## Simplest Algorithm
