@@ -32,4 +32,5 @@
 
 ## AEM CRX
 * https://experienceleague.adobe.com/en/docs/experience-manager-65/content/implementing/deploying/upgrading/using-crx2oak
+* https://www.gspann.com/resources/blogs/integration-of-custom-javascript-applications-with-aem-made-easy-with-spa-2.0/
 * https://jackrabbit.apache.org/oak/docs/migration.html
