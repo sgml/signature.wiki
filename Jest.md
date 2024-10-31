@@ -2,6 +2,8 @@
 * JavaScript: `getbytestid`
 
 References
+* https://jest-bot.github.io/jest/docs/migration-guide.html
+* jscodemods
 * https://www.npmjs.com/package/jest-electron
 * https://alfredo-perez.dev/setup-jest-in-angular-18
 * https://blog.angular.dev/moving-angular-cli-to-jest-and-web-test-runner-ef85ef69ceca
