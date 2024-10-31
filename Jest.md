@@ -10,3 +10,4 @@ References
 * https://www.npmjs.com/package/jest-json
 * https://ninkovic.dev/blog/2020/testing-web-components-with-jest-and-lit-element
 * https://www.salesforceben.com/how-to-use-jest-for-lightning-web-component-testing/
+* https://www.jeffryhouser.com/index.cfm/2022/10/5/How-do-I-test-a-private-static-method-in-TypeScript
