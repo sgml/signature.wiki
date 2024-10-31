@@ -6,3 +6,4 @@ References
 * https://jestjs.io/docs/configuration
 * https://www.npmjs.com/package/jest-json
 * https://ninkovic.dev/blog/2020/testing-web-components-with-jest-and-lit-element
+* https://www.salesforceben.com/how-to-use-jest-for-lightning-web-component-testing/
