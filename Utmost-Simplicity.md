@@ -637,6 +637,8 @@ https://sourceforge.net/projects/duplexpr/
 
 ## Simplest Content
 1. https://nfltraderumors.co/
+1. https://www.wikihow.com/Be-a-Good-Parent
+1. https://talk.gunmemorial.org/t/
 
 ## Simplest Content Moderation
 1. https://front-end.social/about
