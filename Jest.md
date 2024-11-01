@@ -3,6 +3,21 @@
 * JavaScript object: `getbytestid`
 * node cli command: `node ./node_modules/jest/bin/jest.js <path-to-your-file>.js`
 
+## Examples
+### Vue
+```
+test('Vue global object should have more than one key', () => {
+  let keyCount = 0;
+  
+  for (let key in global.Vue) {
+    if (global.Vue.hasOwnProperty(key)) {
+      keyCount++;
+    }
+  }
+
+  expect(keyCount).toBeGreaterThan(1);
+})
+```
 
 ## References
 * https://jest-bot.github.io/jest/docs/migration-guide.html
