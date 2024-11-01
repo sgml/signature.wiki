@@ -1499,6 +1499,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >There is hope, however, for anyone who is among the living; for even a live dog is better than a dead lion.
 
+>So his example is like that of the dog: if you chase him, he pants, or if you leave him, he [still] pants. That is the example of the people who denied Our signs. So relate the stories that perhaps they will give thought.
+
 >I am worn out and weak, moaning and in distress
 
 >My tears have been food for me by day and by night, while they have been saying to me every day, "Where is your God?"
