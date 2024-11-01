@@ -207,3 +207,5 @@ publishing the same orally, by radio, or in written or printed form.
 * https://www.netlawman.co.uk/ia/unincorporated-associations
 
 * https://www.electoral-reform.org.uk/there-is-a-dangerous-loophole-in-our-political-financing-rules/
+
+* https://money.stackexchange.com/questions/49079/if-i-receive-donations-to-keep-a-server-running-do-i-need-to-pay-any-taxes
