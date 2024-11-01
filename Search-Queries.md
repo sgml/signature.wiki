@@ -111,6 +111,8 @@ json asynchronous domain:salesforce.com ext:pdf
 
 "Ammon Watson" -facebook -twitter -wsvn -msn -nbc -miamiherald -cbs 
 
+"Latasha Harlins" site:genius.com
+
 black panther -mashable -twitter -imdb -wiki -cnbc -complex -vice -spotify -popsugar -looper -amazon -facebook -wikipedia -today -huffpost -instagram -youtube -cnn -aple -uk -aol -abcnews
 
 plugin autoload title:vim +vimrc -vundle -pathogen -manager -personal +wiki
