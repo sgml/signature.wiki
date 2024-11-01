@@ -20,6 +20,7 @@
 * **Tyrese Haliburton**
 * **Shai Gilgeous-Alexander**
 
+* Jaden Ivey
 * Dyson Daniels
 * Markelle Fultz
 * Mike Conley
@@ -65,6 +66,7 @@
 * **Steven Adams**
 * **Zach Edey**
 * **Santi Aldama**
+* **Nick Richards**
 
 ### SG
 * **Devin Booker**
