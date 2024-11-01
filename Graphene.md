@@ -57,6 +57,8 @@ Translates to
 
 https://github.com/graphql/graphql-spec
 
+https://medium.com/@ryk.kiel/graphql-and-fastapi-the-ultimate-combination-for-building-apis-with-python-f4391bf5505c
+
 https://docs.graphene-python.org/en/latest/_modules/graphene/types/scalars/#Boolean
 
 https://github.com/graphql-python/swapi-graphene/blob/master/starwars/schema.py
