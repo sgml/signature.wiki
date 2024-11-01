@@ -163,6 +163,7 @@ Update the key on a component method to force a re-render.
 1. https://mobx.js.org/refguide/api.html#enforceactions
 
 ## Axios
+1. https://github.com/softonic/axios-retry
 1. https://codereviewvideos.com/blog/7-things-i-learned-adding-jest-existing-project/
 1. https://www.leighhalliday.com/testing-asynchronous-components-mocks-jest
 1. https://github.com/axios/axios/blob/master/test/specs/options.spec.js
