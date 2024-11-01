@@ -324,6 +324,7 @@ https://docs.aws.amazon.com/athena/latest/ug/glue-recreate-db-and-tables-cli.htm
 
 ## API Gateway
 * https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-known-issues.html
+* https://github.com/aws-samples/Implementing-custom-domain-names-for-Amazon-API-Gateway-private-endpoints
 * https://docs.aws.amazon.com/apigateway/latest/developerguide/configure-api-gateway-lambda-authorization-with-console.html
 * https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-method-settings-method-request.html
 * https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-set-up-simple-proxy.html
