@@ -64,9 +64,11 @@
 * **Ivica Zubac**
 * **Walker Kessler**
 * **Steven Adams**
-* **Zach Edey**
-* **Santi Aldama**
-* **Nick Richards**
+
+* Daniel Gafford
+* Zach Edey
+* Santi Aldama
+* Nick Richards
 
 ### SG
 * **Devin Booker**
