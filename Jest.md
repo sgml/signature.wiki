@@ -1,7 +1,10 @@
-* HTML: `"data-testid"`
-* JavaScript: `getbytestid`
+## Syntax
+* HTML attribute: `"data-testid"`
+* JavaScript object: `getbytestid`
+* node cli command: `node ./node_modules/jest/bin/jest.js <path-to-your-file>.js`
 
-References
+
+## References
 * https://jest-bot.github.io/jest/docs/migration-guide.html
 * jscodemods
 * https://www.npmjs.com/package/jest-electron
