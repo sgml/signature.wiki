@@ -932,6 +932,7 @@ Script
 * https://understanddrupal.com/lessons/drupal-migrations-understanding-the-etl-process/
 
 ### Testing
+* https://www.oomphinc.com/inside-oomph/javascript-unit-testing-drupal-8-jest/
 * https://api.drupal.org/api/drupal/modules!simpletest!drupal_web_test_case.php/7.x
 * https://drupalsun.com/nnewton/2017/04/13/drupal-load-testing-locustio
 * https://drupalsun.com/josh-estep/2020/01/28/drupal-8-load-testing-locust
