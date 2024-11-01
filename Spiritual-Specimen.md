@@ -1469,6 +1469,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Indeed, you commit such immorality as no one has preceded you with from among the worlds
 
+>And We made them a precedent and an example for the later peoples
+
 >Turn your eyes away from me, for they have overcome me
 
 >The one overcoming will inherit all things, and I will be his God, and he will be My son.
