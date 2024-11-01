@@ -234,6 +234,8 @@
 
 >Never will I allow to be lost the work of [any] worker among you, whether male or female; you are of one another. So those who emigrated or were evicted from their homes or were harmed in My cause or fought or were killed - I will surely remove from them their misdeeds
 
+>do not invalidate your charities with reminders or injury
+
 >And excellent is the reward of [righteous] workers.
 
 >And those who harm believing men and believing women for [something] other than what they have earned have certainly born upon themselves a slander and manifest sin.
@@ -863,6 +865,8 @@
 
 >you see the believing men and believing women, their light proceeding before them and on their right
 
+>The example of His light is like a niche within which is a lamp, the lamp is within glass
+
 >For whatever sign We change or eliminate or cause to recede into oblivion, We bring forth a better sign, one that is identical. Do you not know that God has power over all things?
 
 >over all things, a Keeper.
@@ -1359,6 +1363,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >The bolts of your gates will be iron and bronze, and your strength will equal your days
 
+>Wherever he directs him, he brings no good. Is he equal to one who commands justice, while he is on a straight path?
+
 >And it is better for you that ye fast, if ye only knew
 
 >He will impose blame upon you for [breaking] what you intended of oaths. So its expiation is the feeding of ten needy people from the average of that which you feed your [own] families or clothing them or the freeing of a slave. But whoever cannot find [or afford it] – then a fast of three days [is required]. That is the expiation for oaths when you have sworn. But guard your oaths.
@@ -1528,6 +1534,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >What they have crafted is but the trick of a magician, and the magician will not succeed wherever he is.
 
 >Each one betrays his friend; no one tells the truth. They have taught their tongues to lie; they wear themselves out committing iniquity.
+
+>They were under two of Our righteous servants but betrayed them
+
+>And We have not made the keepers of the Fire except angels. And We have not made their number except as a trial for those who disbelieve 
 
 >those who, when they spend, do so not excessively or sparingly but are ever, between that
 
