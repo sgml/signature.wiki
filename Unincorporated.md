@@ -210,4 +210,10 @@ publishing the same orally, by radio, or in written or printed form.
 
 * https://www.electoral-reform.org.uk/there-is-a-dangerous-loophole-in-our-political-financing-rules/
 
+* https://www.fema.gov/grants/preparedness/nonprofit-security
+
+* https://en.wikipedia.org/wiki/Voluntary_sector
+
+* https://www.federalregister.gov/documents/2020/12/17/2020-27084/equal-participation-of-faith-based-organizations-in-the-federal-agencies-programs-and-activities
+
 * https://money.stackexchange.com/questions/49079/if-i-receive-donations-to-keep-a-server-running-do-i-need-to-pay-any-taxes
