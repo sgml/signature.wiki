@@ -4,6 +4,9 @@
 * node cli command: `node ./node_modules/jest/bin/jest.js <path-to-your-file>.js`
 
 ## Examples
+### Command Line
+Use the following pattern: `npx jest tests/myTest.spec.js src/mySource.js`
+
 ### Vue
 ```
 test('Vue global object should have more than one key', () => {
