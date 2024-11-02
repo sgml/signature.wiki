@@ -125,6 +125,7 @@
 * **Scottie Barnes**
 * **Josh Giddey**
 
+* Gradey Dick
 * Ausar Thompson
 * Amen Thompson
 * Isaac Okoro
