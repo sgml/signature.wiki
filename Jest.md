@@ -86,6 +86,31 @@ if (require.main === module) {
 module.exports = foo;
 ```
 
+### CoffeeScript
+#### Transformer
+```
+// coffeeTransformer.js
+const coffee = require('coffeescript');
+
+module.exports = {
+  process(src, filename) {
+    return coffee.compile(src, { bare: true });
+  },
+};
+```
+
+#### jest.config.js for transformer
+```
+// jest.config.js
+module.exports = {
+  transform: {
+    '^.+\\.coffee$': 'coffeeTransformer.js',
+    '^.+\\.ssi$': 'ssiTransformer.js',
+  },
+  moduleFileExtensions: ['js', 'jsx', 'coffee', 'ssi'],
+};
+```
+
 ## References
 * https://jest-bot.github.io/jest/docs/migration-guide.html
 * jscodemods
