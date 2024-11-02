@@ -36,6 +36,31 @@ describe('MyComponent', () => {
 });
 ```
 
+### Vue foobar test
+#### Source file
+```
+// foo.js
+function foo() {
+  return true;
+}
+
+module.exports = foo;
+```
+
+#### Test file
+```
+// bar.js
+const foo = require('./foo');
+
+test('bar', () => {
+  expect(foo()).toBe(true);
+});
+```
+
+#### Runner
+
+`npx jest bar.js`
+
 ## References
 * https://jest-bot.github.io/jest/docs/migration-guide.html
 * jscodemods
