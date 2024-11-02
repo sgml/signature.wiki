@@ -1,6 +1,9 @@
 ## Featuritis
 * https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Main_features
 
+## Test Suites
+* https://web.dev/learn/testing/assertions/tools?hl=en
+
 ## UIKit
 * https://github.com/uikit/uikit/blob/master/src/js/api/boot.js
 * https://github.com/uikit/uikit/blob/master/src/js/util/fastdom.js
