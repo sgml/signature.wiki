@@ -6,3 +6,9 @@
 * SD Cards
 * USB Drives
 * SSD Drives
+
+## Universal
+* AC Adapters
+* Keyboard
+* Mouse
+* External Drives
