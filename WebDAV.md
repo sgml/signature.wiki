@@ -5,3 +5,7 @@
 * https://maven.apache.org/wagon/wagon-providers/wagon-webdav-jackrabbit/index.html
 * https://developer.mozilla.org/en-US/docs/Glossary/WebDAV
 * https://github.com/Jahia/jcr-webdav/blob/master/README.md
+
+## WebDAV
+* https://openmeetings.apache.org/CalDAVandGCal.html
+* https://hop.apache.org/manual/latest/hop-tools/hop-conf/hop-conf.html
