@@ -51,6 +51,9 @@
 * https://designingwebinterfaces.com/tag/yui
 * https://liferay.dev/blogs/-/blogs/using-extjs-with-liferay
 
+## CoffeeScript
+* https://dev.to/alexandras_dev/decaffeinating-2020-migrating-our-coffeescript-app-to-typescript-4lbo
+
 ## XML
 * http://exslt.org/
 * http://xulfr.org/wiki/E4X
@@ -590,6 +593,9 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://www.jacksondunstan.com/articles/702
 * https://www.h3xed.com/programming/actionscript-3-array-vs-vector-performance
 * https://gametuts.org/shufflerandomize-arrayvector-in-as3/
+
+## Flex
+* https://apache.github.io/royale-docs/presentations/MovingaFlexAppToRoyale-ApacheCon2020.pdf
 
 ## Flash
 * http://blogs.adobe.com/flashplayer/2015/10/flash-player-guidance-for-internet-explorer-11-and-microsoft-edge.html#sthash.JYi4Gtlb.leyHme55.dpbs
