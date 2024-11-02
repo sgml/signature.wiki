@@ -61,6 +61,31 @@ test('bar', () => {
 
 `npx jest bar.js`
 
+
+### Modulino Test
+```
+// foo-bar.js
+function foo() {
+  return true;
+}
+
+function runTests() {
+  const result = foo();
+  if (result === true) {
+    console.log('Test passed');
+  } else {
+    console.log('Test failed');
+  }
+}
+
+// Only run tests if this script is executed directly
+if (require.main === module) {
+  runTests();
+}
+
+module.exports = foo;
+```
+
 ## References
 * https://jest-bot.github.io/jest/docs/migration-guide.html
 * jscodemods
