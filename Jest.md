@@ -7,7 +7,7 @@
 ### Command Line
 Use the following pattern: `npx jest tests/myTest.spec.js src/mySource.js`
 
-### Vue
+### Vue global test
 ```
 test('Vue global object should have more than one key', () => {
   let keyCount = 0;
@@ -20,6 +20,20 @@ test('Vue global object should have more than one key', () => {
 
   expect(keyCount).toBeGreaterThan(1);
 })
+```
+
+### Vue compiler test
+```
+import { mount } from '@vue/test-utils';
+import MyComponent from '@/components/MyComponent.vue';
+
+describe('MyComponent', () => {
+  it('renders correctly', async () => {
+    const wrapper = mount(MyComponent);
+    await wrapper.vm.$nextTick();
+    expect(wrapper.find('div').text()).toBe('Expected Text');
+  });
+});
 ```
 
 ## References
