@@ -27,6 +27,9 @@
 ## Vue 2 to Svelte
 * https://blog.vuejs.org/posts/on-migration
 
+## Polymer.js to Lit.js
+* https://lit.dev/articles/lit-for-polymer-users/
+
 ## Server-Side Rendering
 * https://strongloop.com/strongblog/template-systems-in-node/
 * https://www.npmjs.com/package/jsoniq
