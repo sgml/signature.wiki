@@ -441,8 +441,6 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.fiverr.com/search/gigs?query=cfml
 * https://www.fiverr.com/search/gigs?query=bigquery
 * https://www.fiverr.com/search/gigs?query=actionscript
-* https://www.fiverr.com/search/gigs?query=brightscript
-* https://www.linkedin.com/search/results/all/?keywords=brightscript
 * https://haxe.org/foundation/jobs.html
 * https://ng.jooble.org/SearchResult?rgns=Remote&ukw=pst
 * cpq site:arc.dev
@@ -451,6 +449,11 @@ Strong visualization skills and experience creating images and diagrams of compl
 ## Windows Administrator
 * https://www.ziprecruiter.com/Salaries/Windows-Developer-Salary
 * https://www.dice.com/career-advice/microsoft-and-crowdstrike-outage-fail-lesson-for-tech-pros
+
+## Roku / BrightScript
+* https://www.fiverr.com/search/gigs?query=brightscript
+* https://www.linkedin.com/search/results/all/?keywords=brightscript
+* https://www.ziprecruiter.com/jobs-search?search=roku&location=Remote+(USA)
 
 ## Technical Writer
 * https://nodesk.co/remote-jobs/technical-writer/
