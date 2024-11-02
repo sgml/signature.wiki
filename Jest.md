@@ -156,6 +156,7 @@ module.exports = checkEnvironment;
 
 ## References
 * https://jest-bot.github.io/jest/docs/migration-guide.html
+* https://dev.to/pustovalov_p/reducing-jest-memory-usage-1ina
 * https://github.com/haoqunjiang/vite-jest#readme
 * https://vitest.dev/guide/comparisons.html
 * https://cathalmacdonnacha.com/migrating-from-jest-to-vitest
