@@ -110,6 +110,49 @@ module.exports = {
   moduleFileExtensions: ['js', 'jsx', 'coffee', 'ssi'],
 };
 ```
+### Test for window or globals
+```
+// env-check.js
+function checkEnvironment() {
+  const env = {
+    hasGlobal: typeof global !== 'undefined',
+    hasWindow: typeof window !== 'undefined'
+  };
+
+  return env;
+}
+
+function runTests() {
+  let testFramework;
+  try {
+    // Attempt to require Jest
+    testFramework = require('@jest/globals');
+  } catch (e) {
+    // Fallback to Vitest if Jest is not available
+    testFramework = require('vitest');
+  }
+
+  const { describe, it, expect } = testFramework;
+
+  describe('Environment Check', () => {
+    it('should detect the global object', () => {
+      const env = checkEnvironment();
+      expect(env.hasGlobal).toBe(true);
+    });
+
+    it('should detect the window object', () => {
+      const env = checkEnvironment();
+      expect(env.hasWindow).toBe(true);
+    });
+  });
+}
+
+if (require.main === module) {
+  runTests();
+}
+
+module.exports = checkEnvironment;
+```
 
 ## References
 * https://jest-bot.github.io/jest/docs/migration-guide.html
@@ -128,3 +171,4 @@ module.exports = {
 * https://www.jeffryhouser.com/index.cfm/2022/10/5/How-do-I-test-a-private-static-method-in-TypeScript
 * https://cheatcode.co/blog/how-to-write-test-and-publish-an-npm-package
 * https://bambielli.com/til/2017-12-14-mocking-node-modules-with-jest/
+* https://saucelabs.com/resources/blog/vitest-vs-jest-comparison
