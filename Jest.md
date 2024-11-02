@@ -113,6 +113,8 @@ module.exports = {
 
 ## References
 * https://jest-bot.github.io/jest/docs/migration-guide.html
+* https://github.com/haoqunjiang/vite-jest#readme
+* https://vitest.dev/guide/comparisons.html
 * jscodemods
 * https://www.npmjs.com/package/jest-electron
 * https://alfredo-perez.dev/setup-jest-in-angular-18
