@@ -53,6 +53,7 @@
 
 ## CoffeeScript
 * https://dev.to/alexandras_dev/decaffeinating-2020-migrating-our-coffeescript-app-to-typescript-4lbo
+* https://github.com/uhub/awesome-coffeescript
 
 ## XML
 * http://exslt.org/
