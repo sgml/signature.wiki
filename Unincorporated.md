@@ -60,6 +60,8 @@ publishing the same orally, by radio, or in written or printed form.
 
 >Introverts unite! Join fellow readers for a quiet and cozy gathering &mdash; where the joy of reading meets the bliss of silence! Because sometimes the best stories are told in silence. 
 
+>Generally, donations of gift cards, gift certificates, checks, cash, or services are not subject to tax
+
 ## Examples
 * "is an informal unincorporated" "18"
 * https://www.heart.org/-/media/data-import/downloadables/5/8/6/how-to-start-a-walking-club-ucm_463349.pdf
