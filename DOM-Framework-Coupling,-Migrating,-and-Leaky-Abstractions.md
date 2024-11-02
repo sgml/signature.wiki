@@ -12,6 +12,21 @@
 # Flash to Unity
 * https://www.gamasutra.com/blogs/AlexNichiporchik/20140312/212884/5_things_learned_Flash_to_Unity_port_of_No_Time_To_Explain.php
 
+# React to Vue 2
+* https://dev.to/vonagedev/migrating-react-components-to-vue-js-1b4
+
+# Ember to Vue 2
+* https://www.reddit.com/r/vuejs/comments/80cbam/migrating_from_emberjs_to_vuejs/?rdt=44572
+
+# Angular.js to Vue 2
+* https://www.holistics.io/blog/why-and-how-we-migrated-from-angularjs-to-vuejs/
+
+## jQuery to Vue 3
+* https://www.telerik.com/blogs/how-to-migrate-jquery-vue-3
+
+## Vue 2 to Svelte
+* https://blog.vuejs.org/posts/on-migration
+
 ## Server-Side Rendering
 * https://strongloop.com/strongblog/template-systems-in-node/
 * https://www.npmjs.com/package/jsoniq
