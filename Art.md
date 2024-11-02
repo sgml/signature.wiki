@@ -189,6 +189,11 @@ Thought I was a donut, you tried to glaze me
 * https://www.wits.ac.za/news/latest-news/opinion/2023/2023-02/how-east-africans-shaped-the-music-in-india.html
 * https://afropop.org/articles/south-africa-in-the-house
 
+## Reality
+* https://www.leftvoice.org/we-had-to-tear-this-mothafucka-up-the-legacy-of-the-l-a-uprising/
+* https://la.curbed.com/2017/4/27/15442350/1992-los-angeles-riots-rebuild-la
+* https://2paclegacy.net/tupac-gets-involved-in-the-la-riots/
+
 ## Youth
 * https://ynrichkids.com/album/a-bunch-of-kids-makin-noise-vol-1-hosted-by-dj-advance
 * https://afrotech.com/jaylen-brown-launches-oakland-xchange
