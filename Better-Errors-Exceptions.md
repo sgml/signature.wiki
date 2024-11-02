@@ -602,6 +602,12 @@ Open the node_modules/foo/package.json, move the dependency bar to the peerDepen
 
 Update the`.eslintrc.js` file to use the new parser: `parser: '@babel/eslint-parser'`
 
+>Module /home/think/fii-org/web.ops/node_modules/.pnpm/babel-jest@27.5.1_@babel+core@7.26.0/node_modules/babel-jest/build/index.js in the transform option was not found.
+
+Use npm list to see if the module exists locally: `npm list babel-jest`
+
+If not, uninstall any versions with a different version number and reinstall the version in question
+
 >ValidationError: Invalid options object
 
 Run yarn install first before running yarn run
