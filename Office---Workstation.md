@@ -12,3 +12,4 @@
 * Keyboard
 * Mouse
 * External Drives
+* Cables
