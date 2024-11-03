@@ -5,7 +5,7 @@
 
 ## Examples
 ### Command Line
-Use the following pattern: `npx jest tests/myTest.spec.js src/mySource.js`
+Use the following pattern: `npx jest ./tests/myTest.spec.js src/mySource.js`
 
 ### Vue global test
 ```
@@ -59,7 +59,7 @@ test('bar', () => {
 
 #### Runner
 
-`npx jest bar.js`
+`npx jest ./bar.js`
 
 
 ### Modulino Test
