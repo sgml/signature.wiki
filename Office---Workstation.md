@@ -1,6 +1,7 @@
 ## Outdated
 * IDE HDDs
 * Floppy Disks
+* VCR
 
 ## Modern
 * SD Cards
