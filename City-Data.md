@@ -264,6 +264,7 @@ https://sf.funcheap.com/?s=livermore
 * https://www.almanacnews.com/news/2013/03/29/east-palo-alto-reopens-skateboard-park/
 * https://www.paloaltoonline.com/news/2017/02/23/city-to-honor-distinguished-african-american-leaders/
 * https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/human-relations-commission/2020/december-17-2020-hrc-agenda-item-2-report.pdf
+* https://catalog.epacommunityarchive.org/concern/photograph_gallery_works/3n203z262?locale=en
 * https://www.gsul.org/elevate-youth-california/
 * https://www.ci.patterson.ca.us/438/Youth-Action-Commission
 * https://turlock.younglife.org/
