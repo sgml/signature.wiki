@@ -13,3 +13,5 @@
 * Mouse
 * External Drives
 * Cables
+* Headphones
+* Webcams
