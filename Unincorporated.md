@@ -1,3 +1,5 @@
+>all political parties are unincorporated associations
+
 >the Uniform Unincorporated Nonprofit Association Act
 
 >there are no statutory corporate filing obligations
