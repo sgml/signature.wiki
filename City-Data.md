@@ -260,6 +260,10 @@ https://sf.funcheap.com/?s=livermore
 * https://www.pattersonca.gov/218/Recreation-Community-Services
 * https://www.pattersonca.gov/sitemap
 * https://pattersonwestleychamber.org/events
+* https://www.almanacnews.com/wp-content/uploads/2024/10/2024_10_04.alm_.section1.pdf
+* https://www.almanacnews.com/news/2013/03/29/east-palo-alto-reopens-skateboard-park/
+* https://www.paloaltoonline.com/news/2017/02/23/city-to-honor-distinguished-african-american-leaders/
+* https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/agendas-minutes/human-relations-commission/2020/december-17-2020-hrc-agenda-item-2-report.pdf
 * https://www.gsul.org/elevate-youth-california/
 * https://www.ci.patterson.ca.us/438/Youth-Action-Commission
 * https://turlock.younglife.org/
