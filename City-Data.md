@@ -260,6 +260,8 @@ https://sf.funcheap.com/?s=livermore
 * https://www.pattersonca.gov/218/Recreation-Community-Services
 * https://www.pattersonca.gov/sitemap
 * https://pattersonwestleychamber.org/events
+* https://www.countyoffice.org/ca-stanislaus-county-ymca/
+* https://www.countyoffice.org/ca-stanislaus-county-animal-shelters/
 * https://www.almanacnews.com/wp-content/uploads/2024/10/2024_10_04.alm_.section1.pdf
 * https://www.almanacnews.com/news/2013/03/29/east-palo-alto-reopens-skateboard-park/
 * https://www.paloaltoonline.com/news/2017/02/23/city-to-honor-distinguished-african-american-leaders/
