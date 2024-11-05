@@ -1910,6 +1910,9 @@ https://press.stripe.com/working-in-public
 
 ## Simplest MVC
 * Code=>Github Actions=>Post by Mail
+* Old String => RegExp/glob/tr => New String
+* Old Array => Map/Reduce/Filter => New Array
+* Old DataFrame => Pandas => New DataFrame 
 * HTML Static List=>JSON Array=>try/catch + map/reduce/filter + memoization
 * SQLite=>JSP=>Scriptlet
 * https://lcdev.dk/2011/09/26/using-sqlite-with-jsp/
