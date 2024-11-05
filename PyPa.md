@@ -1138,6 +1138,11 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://pypi.org/project/yahoo-fantasy-api/
 * https://twitter.com/py_ball_
 
+## numpy
+* https://numpy.org/doc/2.0/reference/generated/numpy.genfromtxt.html
+* https://cs231n.github.io/python-numpy-tutorial/
+* https://www.r-bloggers.com/2012/06/comparing-performance-in-r-foreachdosnow-sas-and-numpy-mkl/
+
 ## pandas
 * https://pbpython.com/pandas_transform.html
 * https://docs.sdv.dev/rdt/usage/hypertransformer/transformation#transform
