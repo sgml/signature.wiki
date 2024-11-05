@@ -1287,6 +1287,10 @@ concatenate_csv_files('data_', '/path/to/your/csv/files')
 * https://buildmedia.readthedocs.org/media/pdf/trac/latest/trac.pdf
 * https://programming.vip/docs/exception-handling-of-flask-development-skills.html
 
+## SSI
+* https://modpython.org/live/current/doc-html/ssi.html
+* https://stackoverflow.com/questions/31767482/
+
 ## Sample Code
 * https://mkyong.com/python/
 * https://www.askpython.com/python
