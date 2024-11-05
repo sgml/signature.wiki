@@ -391,6 +391,40 @@ https://git-scm.com/docs/git-apply
 * wip/: drafts
 * improvement/: refactoring
 
+## Search for Comments
+<pre>
+import subprocess
+import sys
+
+def fetch_comments_by_user(user):
+    try:
+        # Run the git log command to get commit messages by the specific user
+        result = subprocess.run(
+            ["git", "log", "--author={}".format(user), "--pretty=format:%H - %s"],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True
+        )
+
+        if result.returncode != 0:
+            print("Error:", result.stderr)
+            return
+
+        # Print the commit messages
+        commits = result.stdout.split("\n")
+        for commit in commits:
+            print(commit)
+    except Exception as e:
+        print("An error occurred:", e)
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        print("Usage: python fetch_comments.py <user>")
+    else:
+        user = sys.argv[1]
+        fetch_comments_by_user(user)
+</pre>
+
 ## History
 
 https://www.theregister.co.uk/2005/04/14/torvalds_attacks_tridgell/
