@@ -13,7 +13,7 @@ def foo(arg):
     else:
         logging.error(arg)
         raise(arg)
-<pre>
+</pre>
 
 ### Passing
 
