@@ -25,6 +25,7 @@
 * https://www.citusdata.com/blog/2016/07/14/choosing-nosql-hstore-json-jsonb/
 ### Reliability
 * https://www.postgresql.org/docs/current/wal-reliability.html
+* https://wiki.postgresql.org/wiki/Operations_cheat_sheet
 ### Password Encryption
 * https://www.postgresql.org/docs/current/pgcrypto.html
 * https://aws.amazon.com/blogs/database/scram-authentication-in-rds-for-postgresql-13/
