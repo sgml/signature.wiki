@@ -1022,6 +1022,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >The only people who(truly) believe in Our signs are those who, when they are reminded of them, fall down prostrating and highly exalt their Lord with praise, and they are not arrogant.
 
+>to the right and to the left, prostrating
+
 >And it is God who has given you spouses from amongst yourselves and through them He has given you children and grandchildren and provided you with good things. How can they believe in falsehood and deny God's blessings?
 
 >Does an axe raise itself above the one who swings it? Does a saw boast over him who saws with it? It would be like a rod waving the one who lifts it, or a staff lifting him who is not wood!
