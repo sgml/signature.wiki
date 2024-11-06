@@ -260,6 +260,7 @@ https://sf.funcheap.com/?s=livermore
 * https://www.pattersonca.gov/218/Recreation-Community-Services
 * https://www.pattersonca.gov/sitemap
 * https://pattersonwestleychamber.org/events
+* https://www.paloaltoonline.com/wp-content/uploads/2019/02/2019_02_22.paw_.section1.pdf
 * https://www.countyoffice.org/ca-stanislaus-county-ymca/
 * https://www.countyoffice.org/ca-stanislaus-county-animal-shelters/
 * https://www.almanacnews.com/wp-content/uploads/2024/10/2024_10_04.alm_.section1.pdf
