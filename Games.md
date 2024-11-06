@@ -24,6 +24,7 @@
 ### Accessible
 * NightJar
 * A Blind Legend
+* [Bury Me, My Love](https://burymemylove.arte.tv/)
 
 ### Steam
 https://repo.steampowered.com/steam/
