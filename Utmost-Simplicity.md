@@ -735,7 +735,7 @@ https://sourceforge.net/projects/duplexpr/
 1# . https://www.rogerebert.com/reviews/slamnation-1998
 1. https://web.archive.org/web/20001216071800/http://switchouse.com/useragreement.html
 1. https://en.m.wikipedia.org/wiki/Scots_property_law
-
+1. https://tvtropes.org/pmwiki/review_comments.php?id=1018
 
 ## Simplest Offline Sync
 1. https://xmpp.org/extensions/xep-0160.html
