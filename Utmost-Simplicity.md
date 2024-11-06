@@ -365,6 +365,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Volunteering
 1. https://en.wikipedia.org/w/index.php?title=Molly_Holzschlag&action=history
+1. https://www.mozilla.org/en-US/about/manifesto/details/
 
 ## Simplest Artistic Residency
 1. https://www.youtube.com/results?search_query=talaam+acey
