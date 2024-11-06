@@ -273,6 +273,7 @@ Thought I was a donut, you tried to glaze me
 * https://www.goodreads.com/book/show/6547.The_Dead_Emcee_Scrolls
 * https://tvtropes.org/pmwiki/pmwiki.php/Music/TupacShakur
 * https://tvtropes.org/pmwiki/pmwiki.php/YMMV/TupacShakur
+* https://2paclegacy.net/2pac-pre-death-row-approximate-recording-dates-complete-producer-credits/
 
 ## Compositions
 * christmas "sheet music" "alto saxophone" ext:pdf -squarespace -trumpet -violin -clarinet -piano
