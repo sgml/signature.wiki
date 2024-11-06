@@ -214,6 +214,7 @@ Thought I was a donut, you tried to glaze me
 * https://www.blkmktvintage.com/collections/frontpage
 * https://www.blackenterprise.com/tag/obituary/
 * https://www.blackenterprise.com/silicon-valley-black-chamber-commerce/
+* https://www.youtube.com/watch?v=uRSv9HLitX0
 * https://www.blackenterprise.com/techconnext-summit-a-forefather-to-the-modern-day-personal-computer-reflects-on-his-impactful-career/
 * https://science.nasa.gov/people/webb-people-greg-robinson/
 * https://amsterdamnews.com/news/2018/11/15/diana-sands-talented-actress-and-founder-third-wor/
