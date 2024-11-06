@@ -2326,6 +2326,7 @@ Hypertext Application Language (HAL)
 
 ## Simplest Technical Writing Volunteership
 * https://en.wikibooks.org/wiki/Special:Contributions/Cmsmcq
+* https://en.m.wikinews.org/wiki/Special:NewPages
 * https://en.wikibooks.org/wiki/Markdown
 
 ## Simplest Transport Specification
