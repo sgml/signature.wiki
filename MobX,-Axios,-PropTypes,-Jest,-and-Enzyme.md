@@ -12,7 +12,8 @@ Update the key on a component method to force a re-render.
 1. https://github.com/mobxjs/mobx/issues/1316
 1. https://github.com/moroshko/react-autosuggest/issues/362
 
-## Spy Limitations
+## Spy Customization and Limitations
+1. https://github.com/posva/vuex-mock-store?tab=readme-ov-file#providing-custom-spies
 1. https://stackoverflow.com/questions/41150475/how-to-fake-being-offline-in-jasmine
 1. https://github.com/facebook/jest/issues/6798
 1. https://github.com/facebook/jest/issues/6798
