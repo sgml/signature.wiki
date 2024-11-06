@@ -496,6 +496,11 @@
 * https://quizlet.com/53255283/aikido-the-art-of-peace-by-morihei-ueshiba-o-sensei-flash-cards/
 * https://www.elise.com/q/quotes/ueshibaq.htm
 
+# Trauma Bias
+* https://vimeo.com/169279090
+* https://educationnorthwest.org/sites/default/files/factsheet10.pdf
+* https://www.youtube.com/watch?v=JfdoJxPjp1k
+
 # Recycling Bias
 * https://en.wikipedia.org/wiki/Informal_economy
 * https://www.tandfonline.com/doi/full/10.1080/00076791.2018.1543041
