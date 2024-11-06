@@ -10,6 +10,9 @@
 ## Glossary
 * https://docs.confluent.io/kafka-connectors/aws-lambda/current/_glossary.html
 
+## Flink
+* https://cwiki.apache.org/confluence/display/Flink/FLIP-188%3A+Introduce+Built-in+Dynamic+Table+Storage#FLIP188:IntroduceBuiltinDynamicTableStorage-Retention
+
 ## Integration
 * https://www.confluent.io/blog/how-to-share-kafka-connectors-on-confluent-hub/
 * https://docs.confluent.io/kafka-connectors/github/current/configuration_options.html
