@@ -12,6 +12,7 @@
 
 ## Flink
 * https://cwiki.apache.org/confluence/display/Flink/FLIP-188%3A+Introduce+Built-in+Dynamic+Table+Storage#FLIP188:IntroduceBuiltinDynamicTableStorage-Retention
+* https://www.alibabacloud.com/blog/introduction-to-unified-batch-and-stream-processing-of-apache-flink_601407
 
 ## Integration
 * https://www.confluent.io/blog/how-to-share-kafka-connectors-on-confluent-hub/
