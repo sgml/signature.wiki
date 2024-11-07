@@ -524,6 +524,7 @@ https://sourceforge.net/projects/duplexpr/
 ## Simplest Documentation
 1. https://dodiac.dtic.mil/dod-cybersecurity-policy-chart/
 1. https://www.dma.mil/Portals/0/Documents/DMAPublicWeb-Orientation-20160803.pdf?ver=2017-03-28-083402-660
+1. https://weeklyworker.co.uk/worker/265/a-covert-coalition/
 1. https://code.visualstudio.com/Docs/languages/markdown
 1. https://decisiondeskhq.com/services/about-us/
 1. https://www.uml-diagrams.org/package-diagrams-examples.html
