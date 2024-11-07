@@ -723,6 +723,10 @@ https://sourceforge.net/projects/duplexpr/
 
 ## Simplest Education
 1. https://apps.dtic.mil/sti/pdfs/ADA581171.pdf
+1. https://theleaven.org/new-students-at-vaticans-school-for-artisans-include-an-american/
+1. https://en.wikipedia.org/wiki/Ten_Thousand_Villages
+1. https://comicsillustrated.com/letterers-the-unsung-heroes/
+1. https://oralhistory.org/
 
 ## Simplest Commodity Instruction Manual
 1. outdoor clockwise umbrella crank ext:pdf -cantilever
