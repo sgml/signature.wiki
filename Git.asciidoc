@@ -762,6 +762,8 @@ https://juderosario.com/2016/09/25/gitting-the-commit-message-right/
 
 https://help.github.com/en/articles/changing-a-commit-message
 
+https://tickets.suresupport.com/faq/article-1905/en/using_git_to_push_changes_to_your_live_website
+
 http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
 
 ## SSH
