@@ -5,6 +5,8 @@
 * C: FFMPEG (https://ffmpeg.org/doxygen/trunk/)
 * C: libSDL ( http://www.libsdl.org/languages.php )
 * C: OpenSSL
+* Erlang: ssl_verify_fun ( https://hex.pm/packages/ssl_verify_fun )
+* Erlang: lager ( https://hex.pm/packages/lager )
 * Ocaml: HHVM (https://docs.hhvm.com/hack/reference/function/HH.Client.typecheck/)
 * Ocaml: dune-glob (https://ocaml.org/p/dune-glob/latest/doc/index.html)
 * Mainframe: Hercules Simulator (http://www.hercules-390.org/)
