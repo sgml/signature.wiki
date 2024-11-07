@@ -9,6 +9,7 @@
 * Erlang: lager ( https://hex.pm/packages/lager )
 * Ocaml: HHVM (https://docs.hhvm.com/hack/reference/function/HH.Client.typecheck/)
 * Ocaml: dune-glob (https://ocaml.org/p/dune-glob/latest/doc/index.html)
+* Ocaml: emoji ( https://ocaml.org/p/emoji/latest/doc/Emoji/index.html )
 * Mainframe: Hercules Simulator (http://www.hercules-390.org/)
 * Rust: Android Rust Modules (https://source.android.com/docs/setup/build/rust/building-rust-modules/android-rust-modules)
 * Rust: Ruffle Flash Emulator (https://ruffle.rs/)
