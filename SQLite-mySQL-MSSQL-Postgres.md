@@ -24,6 +24,7 @@
 * https://community.cloudera.com/t5/Support-Questions/How-to-put-Json-data-as-a-Json-format-in-HBase/td-p/196339
 * https://www.citusdata.com/blog/2016/07/14/choosing-nosql-hstore-json-jsonb/
 ### Reliability
+* https://aws.amazon.com/blogs/database/determining-the-optimal-value-for-shared_buffers-using-the-pg_buffercache-extension-in-postgresql/
 * https://www.postgresql.org/docs/current/wal-reliability.html
 * https://wiki.postgresql.org/wiki/Operations_cheat_sheet
 ### Password Encryption
