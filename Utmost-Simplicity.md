@@ -2138,6 +2138,16 @@ h1,h2,h3,h4,h5,h6 {
 ## Simplest Custom Web Business
 * https://www.funeraltech.com/
 
+## Simplest Language Specialization
+Based on the number of GitHub projects, here is the reordered list from least to greatest:
+* XSLT
+* Erlang
+* OCaml
+* ColdFusion
+* TCL
+* Perl
+* Golang
+
 ## Simplest Advanced Search Forms
 * https://www.amazon.com/advanced-search/books
 * https://support.google.com/drive/answer/2375114?hl=en&co=GENIE.Platform%3DDesktop#zippy=%2Cadvanced-search-in-google-drive
