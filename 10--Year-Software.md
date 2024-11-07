@@ -11,6 +11,7 @@
 * Ocaml: dune-glob (https://ocaml.org/p/dune-glob/latest/doc/index.html)
 * Ocaml: emoji ( https://ocaml.org/p/emoji/latest/doc/Emoji/index.html )
 * Ocaml: refl ( https://github.com/thierry-martinez/refl )
+* Ocaml: ppx_deriving ( https://opam.ocaml.org/packages/ppx_deriving/ )
 * Mainframe: Hercules Simulator (http://www.hercules-390.org/)
 * Rust: Android Rust Modules (https://source.android.com/docs/setup/build/rust/building-rust-modules/android-rust-modules)
 * Rust: Ruffle Flash Emulator (https://ruffle.rs/)
