@@ -116,6 +116,30 @@ publishing the same orally, by radio, or in written or printed form.
 * https://en.wikipedia.org/wiki/Friends_of_the_British_Library
 * https://en.wikipedia.org/wiki/Council_for_Higher_Education_in_Newark
 
+## Data
+```
+{
+  "case_name": "Barr v. United Methodist Church",
+  "plaintiffs": [
+    "Frank T. Barr",
+    "et al."
+  ],
+  "defendant": "United Methodist Church",
+  "interveners": [
+    "George Hall",
+    "et al."
+  ],
+  "summary": {
+    "description": "The case involved a class action lawsuit brought by approximately 1,950 present and former residents of retirement homes operated by Pacific Homes Corporation. The plaintiffs alleged that the United Methodist Church, along with other defendants, was financially responsible for the operations of Pacific Homes and sought equitable relief or damages for the alleged breach of continuing care agreements.",
+    "key_issues": [
+      "The legal standing of the United Methodist Church to be sued",
+      "The financial responsibility of the church for the operations of Pacific Homes"
+    ],
+    "court_ruling": "The court ruled that the United Methodist Church could be sued, reversing the trial court's decision to quash service of summons on the church."
+  }
+}
+```
+
 ## References
 
 * https://www.uniformlaws.org/search?executeSearch=true&SearchTerm=nonprofit&l=1
@@ -204,8 +228,7 @@ publishing the same orally, by radio, or in written or printed form.
 
 * https://www.preparingyou.com/wiki/Unincorporated_association
 
-* https://nonprofitlaw.cleo.on.ca/start-a-nonprofit/unincorporated-associations/
-
+* https://nonprofitlaw.cleo.on.ca/start-a-nonprofit/unincorporated-associations
 
 * https://www.kingsleynapley.co.uk/insights/blogs/public-law-blog/the-high-court-confirms-that-unincorporated-associations-may-participate-in-both-judicial-review-claims-and-statutory-challenges
 
