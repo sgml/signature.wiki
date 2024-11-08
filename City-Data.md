@@ -177,6 +177,10 @@ https://www.209magazine.com/featured/climbing-walls/
 
 * https://factsmgt.com/wp-content/uploads/Accessing-FACTS-LMS-editable.pdf
 
+
+## HS GATE
+* https://www.patterson.k12.ca.us/fs/resource-manager/view/da22f494-89df-4ccb-8d11-bd0d4f6d1b61
+
 ## Colleges
 
 * CSU Fresno
