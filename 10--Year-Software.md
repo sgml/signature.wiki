@@ -38,6 +38,7 @@
 * Java: Rhino (https://github.com/mozilla/rhino/blob/master/RELEASE-NOTES.md)
 * Java: Liferay Portal (https://github.com/topics/liferay-portal)
 * Java: Healenium (https://github.com/healenium) 
+* Java: Apache Atlas (https://datarundown.com/data-governance-tools/)
 * Android: Podcini (https://github.com/XilinJia/Podcini)
 * Kotlin: Apollo Android (https://www.apollographql.com/docs/kotlin/migration/1.3/)
 * Kotlin: Press (https://saket.me/category/open-source/)
