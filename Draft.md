@@ -89,6 +89,9 @@
 * Andrew Nembhard
 * Ben Mathurin
 * Brandon Miller
+* Christian Braun
+* Tre Mann
+* Brandin Podziemski
 * De'Anthony Melton
 * Matisse Thybulle
 * Shaedon Sharpe
