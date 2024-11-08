@@ -470,6 +470,9 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.dice.com/career-advice/sample-resume-tech-evangelist
 * https://jobs.blackenterprise.com/jobs/results/keyword/sodexo+google?page=2
 
+## Legacy Integration Specialist
+* https://stackoverflow.com/questions/16674494/how-to-convert-xslt-version-2-0-to-version-1-0
+
 ## Data Engineer
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=jupyter%20airflow
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=etl AND dice AND airflow
