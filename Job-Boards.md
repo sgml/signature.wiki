@@ -472,6 +472,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 
 ## Legacy Integration Specialist
 * https://stackoverflow.com/questions/16674494/how-to-convert-xslt-version-2-0-to-version-1-0
+* https://www.indeed.com/jobs?q=title%3Aintegration+legacy&l=Remote&
 
 ## Data Engineer
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=jupyter%20airflow
