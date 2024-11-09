@@ -98,6 +98,7 @@
 * Temporal URIs: https://www.w3.org/2007/08/video/positions/temporalURI.pdf
 * SMS: 
 https://www.rfc-editor.org/rfc/rfc5724
+* Fragments: https://issues.chromium.org/issues/40542495
 * Multipart Forms: https://www.ietf.org/rfc/rfc7578.txt
 * CSS: https://www.w3.org/Style/CSS/Disclosures.en.html
 * text/css: https://www.rfc-editor.org/rfc/rfc2318.html
@@ -179,6 +180,7 @@ https://www.rfc-editor.org/rfc/rfc5724
 * https://tools.ietf.org/html/rfc7231
 * https://tools.ietf.org/html/rfc7903
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/MIME_types
+* https://developer.mozilla.org/en-US/docs/Web/HTTP/Content_negotiation
 * https://trends.builtwith.com/docinfo/Purl
 * https://caniuse.com/#feat=css-containment
 * https://caniuse.com/#feat=css-read-only-write
