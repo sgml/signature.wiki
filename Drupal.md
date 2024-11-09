@@ -119,8 +119,14 @@
 * https://api.drupal.org/api/drupal/core%21core.services.yml/10
 * https://www.drupal.org/docs/8/core/modules/rest/getting-started-rest-configuration-rest-request-fundamentals
 
+### FTP
+* https://www.drupal.org/project/file_transfer_wrapper
+* https://www.drupal.org/node/1608658
+* https://www.drupal.org/project/sftp_export
+
 ### SOAP / WSDL
 * https://www.drupal.org/project/wsdl_docs
+* https://www.drupal.org/project/drupal/issues/777578
 
 ### GraphQL
 * https://drupal-graphql.gitbook.io/graphql
