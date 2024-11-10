@@ -1238,3 +1238,49 @@ Script
 
 ## Non-Profits
 * https://careers.unitedway.org/job/drupal-developer
+
+## Drupal Module Upgrader
+```
+Sure! Here is the updated YAML with a new step at the end for setting up environment variables for DMU:
+
+```
+drupal_module_upgrader_installation:
+  steps:
+    - step: "Install Drush"
+      description: "Ensure you have a modern version of Drush installed. Check the installation documentation on the Drush website for guidance."
+      url: "https://www.drush.org/latest/install/"
+
+    - step: "Install Composer"
+      description: "DMU requires Composer. Make sure you have Composer installed on your system."
+      url: "https://getcomposer.org/download/"
+
+    - step: "Download DMU"
+      command: "drush dl drupalmoduleupgrader"
+      description: "Navigate to your Drupal 8 web root and run the command to download the DMU module."
+      url: "https://www.drupal.org/project/drupalmoduleupgrader"
+
+    - step: "Install Dependencies"
+      command: "cd drupalmoduleupgrader && composer install"
+      description: "Navigate to the DMU directory and run Composer to install the required dependencies."
+
+    - step: "Enable DMU"
+      command: "drush en drupalmoduleupgrader -y"
+      description: "Enable the DMU module using Drush."
+
+    - step: "Analyze or Upgrade"
+      description: "Move your Drupal 7 module into the Drupal 8 modules directory."
+      analyze_command: "drush dmu -analyze MODULE_NAME"
+      upgrade_command: "drush dmu -upgrade MODULE_NAME"
+      analyze_description: "To analyze the module and generate a report."
+      upgrade_description: "To upgrade the module."
+
+    - step: "Set Environment Variables for DMU"
+      description: "Configure the necessary environment variables for Drupal Module Upgrader."
+      environment_variables:
+        - name: "DMU_ROOT"
+          value: "The root directory of the Drupal installation."
+        - name: "DMU_MODULES"
+          value: "The directory containing the Drupal modules to be upgraded."
+        - name: "DMU_BACKUP"
+          value: "The directory where backups of the modules will be stored."
+```
