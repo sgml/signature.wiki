@@ -1241,9 +1241,6 @@ Script
 
 ## Drupal Module Upgrader
 ```
-Sure! Here is the updated YAML with a new step at the end for setting up environment variables for DMU:
-
-```
 drupal_module_upgrader_installation:
   steps:
     - step: "Install Drush"
