@@ -213,6 +213,22 @@ export default {
 </script>
 ```
 
+## React Native Issues
+```
+performance_issues:
+  - title: "Performance Issues with React Native Bridgeless Architecture"
+    github_issue: "https://github.com/facebook/react-native/issues/47490"
+    description: "This issue discusses performance problems introduced by the bridgeless architecture in React Native 0.74 and later versions, particularly for apps with complex logic and high demands for UI responsiveness."
+
+  - title: "App performance degraded when React Native version updated"
+    github_issue: "https://github.com/facebook/react-native/issues/36123"
+    description: "This issue highlights performance degradation experienced by users when upgrading from React Native 0.68.0 to 0.71.2, including navigation and UI interaction issues."
+
+  - title: "React Native Performance Profiling"
+    github_issue: "https://github.com/facebook/react-native/issues/15371"
+    description: "This issue discusses the loss of important performance profiling tools with the introduction of React 16 and React Native 0.45.1, and the challenges in profiling performance bottlenecks."
+```
+
 ## References
 * https://dev.to/bawa_geek/how-to-setup-jest-testing-in-nuxt-js-project-5c84
 * https://github.com/openearth/v-blockly/blob/master/src/VBlockly.vue
