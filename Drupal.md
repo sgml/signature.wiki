@@ -127,6 +127,8 @@
 ### SOAP / WSDL
 * https://www.drupal.org/project/wsdl_docs
 * https://www.drupal.org/project/drupal/issues/777578
+* https://www.drupal.org/project/wsclient/issues/2020963
+* https://www.drupal.org/project/wsclient/issues/1132926
 
 ### GraphQL
 * https://drupal-graphql.gitbook.io/graphql
