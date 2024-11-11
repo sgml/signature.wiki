@@ -264,6 +264,17 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://news.ycombinator.com/submitted?id=whoishiring
 * python hadoop site:greenhouse.io -docker -defi -ethereum -react -labs -kubernetes -mysql -oracle -llm -machine -learning -ml -ai -venture -ventures -greylock -horowitz -y-combinator -react.js -scientist -crm -angular -react.js -physics -intern -scipy -executive -mysql -snowflake -langchain -machine -oracle -ruby -airflow -elasticsearch -mongodb
 
+## Physical Mail
+```
+postal_mail_difficult_to_digitize:
+  legal_documents: "Original signatures, seals, and notarizations are often required, making digital versions insufficient."
+  physical_objects: "Items such as packages, parcels, and promotional materials cannot be digitized."
+  handwritten_letters: "Personal letters and notes with unique handwriting are difficult to replicate digitally."
+  certified_registered_mail: "Services providing proof of mailing and delivery with physical signatures are challenging to replicate digitally."
+  printed_photographs: "While they can be scanned, the physical quality and emotional attachment to printed photos make them less ideal for full digitization."
+  official_certificates_diplomas: "Original physical copies are often required for verification and authenticity."
+```
+
 ## Niches
 * https://getrecharge.com/careers/
 * https://projects.eclipse.org/projects/locationtech
