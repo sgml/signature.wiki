@@ -1,9 +1,20 @@
-### Videos
+## Videos
 1. [Apache Atlas Introduction: Need for Governance and Metadata Management](https://www.youtube.com/watch?v=6vNJOHDE15g)
 2. [Installation & Configuration of Apache ATLAS Part 2](https://www.youtube.com/watch?v=wb27XKmTDDk)
 3. [Installation & Configuration of Apache ATLAS Part 1](https://www.youtube.com/watch?v=BuCgnhCVUqw)
 4. [Data Governance using Apache ATLAS](https://www.youtube.com/watch?v=bzvLTqVMHf8)
 5. [Apache Atlas: A Hands-on Course](https://www.udemy.com/course/apache-atlas-a-hands-on-course/)
+
+## Prerequisites
+```
+data_governance_limits:
+  data_quality: "Automation relies on high-quality data. Inaccurate or incomplete data can lead to errors and poor decision-making."
+  complexity: "Data governance involves complex processes and policies, making automation difficult with diverse data sources and systems."
+  human_oversight: "Human oversight is necessary for complex decision-making, exception handling, and ensuring compliance with regulations."
+  integration: "Integrating automated tools with existing systems and processes can be challenging, especially with legacy systems."
+  scalability: "Maintaining the scalability of automated governance tools as data volumes grow can be difficult."
+  security: "Ensuring automated processes are secure and comply with data protection regulations is crucial."
+```
 
 ## Apache Atlas
 ### Comparison Chart
