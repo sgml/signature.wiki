@@ -125,6 +125,9 @@
 
 ## Performance
 * https://docs.aws.amazon.com/lambda/latest/dg/python-tracing.html
+* https://docs.aws.amazon.com/lambda/latest/operatorguide/execution-environments.html
+* https://conermurphy.com/blog/pre-warming-lambda-functions-eventbridge-rules
+* https://docs.aws.amazon.com/lambda/latest/dg/provisioned-concurrency.html
 * https://devops.stackexchange.com/questions/255/how-to-performance-test-aws-lambda-functions
 * https://serverless.zone/my-accidental-3-5x-speed-increase-of-aws-lambda-functions-6d95351197f3
 * https://blog.cloudflare.com/serverless-performance-with-cpu-bound-tasks/
