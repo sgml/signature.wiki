@@ -84,7 +84,14 @@
 
 1. https://www.newegg.com/silicon-power-model-sp010tbphda60s3k-1tb/p/N82E16822301022
 
+## Mini Keyboard
+1. https://www.techradar.com/news/best-mini-keyboards-the-best-60-and-75-keyboards-for-gaming
+1. https://www.realgear.net/best-compact-gaming-keyboards/
+
 ## Antenna
+1. https://www.ifixit.com/News/32011/how-to-make-a-hardcore-hdtv-antenna-from-scraps
+1. https://www.techhive.com/article/583544/the-best-tv-antennas.html
+1. https://www.tomsguide.com/us/best-tv-antennas,review-2354.html
 1. https://cordcutter.plex.tv/hardware-for-cord-cutters/choose-the-right-over-the-air-antenna/
 1. https://www.instructables.com/id/Indoors-Fractal-HDTV-Antenna/
 1. https://www.wikihow.com/Build-Antennas
