@@ -753,6 +753,8 @@ https://sourceforge.net/projects/duplexpr/
 
 ## Simplest Offline Sync
 1. https://xmpp.org/extensions/xep-0160.html
+1. https://learn.microsoft.com/en-us/previous-versions/ms531424(v=vs.85)
+1. https://github.com/wycats/jquery-offline
 
 ## Simplest Thesaurus
 1. https://www.antonym.com/
