@@ -1314,6 +1314,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >through painful toil you will eat food
 
+>do not exchange My
+
 >We wish to eat from it and let our hearts be reassured and know that you have been truthful to us and be among its witnesses.
 
 >He will comfort us in the labor and painful toil of our hands caused by the ground the LORD has cursed.
