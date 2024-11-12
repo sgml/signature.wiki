@@ -303,3 +303,25 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://www.darpa.mil/news-events/2024-03-14
 * https://www.youtube.com/watch?v=10ENWUrzj-o
 * https://www.darpa.mil/news-events/2023-06-16
+
+## Bad Data
+```
+create_llm_with_bad_quality_data:
+  steps_and_pitfalls:
+    data_collection:
+      poor_data_sources: "Using unreliable or unverified sources can result in collecting irrelevant or incorrect information."
+      lack_of_diversity: "If the data lacks diversity in language, style, and context, the model will struggle to generalize and understand different inputs."
+    data_preprocessing:
+      minimal_cleaning: "Not cleaning or preprocessing data properly leads to noisy inputs, including spelling mistakes, grammatical errors, and inconsistent formatting."
+      biased_data: "Training with biased data can reinforce harmful stereotypes and provide skewed responses."
+    model_training:
+      overfitting: "Training with poor quality data can cause overfitting, where the model performs well on the training data but poorly on new, unseen data."
+      low_accuracy: "The model will have low accuracy and poor generalization capabilities due to the flawed input data."
+    evaluation_and_tuning:
+      inaccurate_evaluation: "Evaluating the model with low-quality validation data results in misleading performance metrics."
+      poor_tuning: "Inadequate hyperparameter tuning can further degrade the model's performance."
+  consequences:
+    unreliable_outputs: "The model will generate inaccurate and unreliable responses, undermining its usefulness."
+    reinforcement_of_biases: "Using biased data can perpetuate and amplify existing biases."
+    increased_risks: "Deploying such a model can lead to misinformation and ethical concerns."
+```
