@@ -1982,6 +1982,7 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 
 ## Simplest Issue Backlog Cleanup
 * https://www.openssl.org/blog/blog/2024/06/25/issue-cleanup/
+* https://workspace.google.com/solutions/ai/project-management/
 
 ## Simplest Project Management
 * Only use email for external communication
