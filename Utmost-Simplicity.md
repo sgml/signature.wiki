@@ -549,6 +549,7 @@ https://sourceforge.net/projects/duplexpr/
 1. dotcom.com
 
 ## Simplest Bug Report
+1. https://github.com/jquery/jquery/issues/1735
 1. https://bugzilla.mozilla.org/buglist.cgi?component=Documentation&resolution=DUPLICATE&product=Bugzilla&bug_status=RESOLVED&query_format=advanced&classification=Server%20Software
 
 ## Simplest Bug Bounty
