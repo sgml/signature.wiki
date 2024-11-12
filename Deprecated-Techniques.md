@@ -5,6 +5,25 @@
 * Authorization: CHMOD
 * Data: CSV
 
+## Web Apps
+```
+IE6_Technologies:
+  XML_Data_Islands: 
+    Modern_Equivalent: HTML5_Local_Storage
+  UserData: 
+    Modern_Equivalent: IndexedDB
+  ActiveXObjects: 
+    Modern_Equivalent: Web_Components
+  CSS_2_1: 
+    Modern_Equivalent: CSS3
+  VML_Vector_Markup_Language: 
+    Modern_Equivalent: SVG_Scalable_Vector_Graphics
+  DHTML_Dynamic_HTML: 
+    Modern_Equivalent: JavaScript_ES6+
+  OLE_Automation: 
+    Modern_Equivalent: WebAssembly
+```
+
 ## Accessibility
 * https://catdir.loc.gov/catdir/samples/cam051/2004045705.pdf
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5540228/
