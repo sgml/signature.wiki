@@ -743,6 +743,10 @@
 
 >She gathers her strength around her
 
+>When my father and my mother "" Have forsaken me, then YHWH gathers me
+
+>commune with me like your father
+
 >Then God opened her eyes and she saw a well of water
 
 >For as he thinketh in his heart, so is he
