@@ -496,6 +496,10 @@ postal_mail_difficult_to_digitize:
 * https://www.fiverr.com/search/gigs?query=airflow%20dag
 * https://www.codementor.io/dbt-experts
 
+## DevOps Engineer
+* https://www.linkedin.com/jobs/search/?f_JT=C&f_WT=2&keywords=yaml
+* https://www.indeed.com/jobs?q=%22github+actions%22+gitlab&l=remote
+
 ## ASL/Spanish Interpreter
 * https://www.indeed.com/jobs?q=asl%20interpreter%20spanish&l=remote
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=asl%20spanish
