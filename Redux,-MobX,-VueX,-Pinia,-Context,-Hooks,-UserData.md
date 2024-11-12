@@ -1,4 +1,30 @@
-React's key prop gives you the ability to control component instances. This allows you to return the exact same element type, but force React to unmount the previous instance, and mount a new one.
+## UserData Behavior
+UserData predates all other offline data stores:
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <title>UserData Example</title>
+      <script>
+        function saveData() {
+          var el = document.getElementById('dataElement');
+          el.setAttribute('data', document.getElementById('input').value);
+          el.save('myStore');
+        }
+
+        function loadData() {
+          var el = document.getElementById('dataElement');
+          el.load('myStore');
+          document.getElementById('input').value = el.getAttribute('data');
+        }
+      </script>
+    </head>
+    <body onload="loadData()">
+      <input type="text" id="input" />
+      <button onclick="saveData()">Save</button>
+      <span id="dataElement" style="behavior:url('#default#userData')"></span>
+    </body>
+    </html>
 
 ## Mapping
 Start with a Database Abstraction, such as PouchDB, then create a plugin for it. From there, use the Interceptor Pattern to migrate from one framework to another:
