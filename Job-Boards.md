@@ -500,6 +500,10 @@ postal_mail_difficult_to_digitize:
 * https://www.linkedin.com/jobs/search/?f_JT=C&f_WT=2&keywords=yaml
 * https://www.indeed.com/jobs?q=%22github+actions%22+gitlab&l=remote
 
+## Data Center Engineer
+* https://www.indeed.com/jobs?q=datacenter+remote+certified&l=California
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=datacenter
+
 ## ASL/Spanish Interpreter
 * https://www.indeed.com/jobs?q=asl%20interpreter%20spanish&l=remote
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=asl%20spanish
