@@ -2204,6 +2204,7 @@ Based on the number of GitHub projects, here is the reordered list from least to
 
 ## Simplest Product Roadmap
 * https://handbook.login.gov/articles/definition-of-done.html
+* https://www.mulberrytech.com/dsssl/dsssldoc/handbook.html
 * https://www.atlassian.com/software/jira/guides/roadmaps/basic-roadmaps
 * "Long-term agile planning with Jira Software and portfolio for jira": https://www.atlassian.com/dam/jcr:0944456e-4672-46dd-90d4-3388486f9980/Portfolio 
 * https://chromestatus.com/
