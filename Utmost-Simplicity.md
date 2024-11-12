@@ -1006,6 +1006,7 @@ https://web.mit.edu/ghudson/dev/nokrb/third/firefox/extensions/transformiix/docs
 
 ## Simplest Local Fundraiser
 1. https://www.hellafunny.com/
+1. https://www.olympicclubfoundation.org/annualcampaign
 
 ## Simplest Non-Local Funder
 1. 
@@ -2367,6 +2368,7 @@ Hypertext Application Language (HAL)
 * https://www.kingjamesbibleonline.org/search-advanced.php
 
 ## Simplest Newsletter
+* https://www.olympicclubfoundation.org/wings
 * https://www.nikehoopsummit.com/images/USAB%20Nike%20Hoop%20Summit%20Rosters%202023.pdf
 * https://www.mcdonaldsallamerican.com/content/dam/sites/allamerican/Content/Sponsor/MediaCenter/BackgroundInformation/FactSheetandTrivia.pdf
 
