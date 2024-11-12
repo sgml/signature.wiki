@@ -164,6 +164,12 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. WPAD
 1. XML Processing Instruction
 
+## Simplest Mini Languages
+1. SSI
+1. Excel Macros
+1. XSLT Simplified Syntax
+1. DSSSL
+ 
 ## Simplest JSON Structure
 `{"comment":"foo","meta":"length === 3"}`
 
