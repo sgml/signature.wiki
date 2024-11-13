@@ -2016,6 +2016,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 
 ## GBA
 * Chessmaster
+* I Spy Challenger
 * Ultimate Card Games
 * Fire Emblem: The Binding Blade
 * Kirby and the Amazing Mirror
