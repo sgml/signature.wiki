@@ -69,6 +69,10 @@ export default defineConfig(({ mode }) => {
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Content_negotiation/List_of_default_Accept_values
 * https://www.quora.com/What-are-the-pros-and-cons-of-media-queries-vs-http-user-agent?share=1
 
+## Postprocessing
+* [PostCSS API](https://postcss.org/api/)
+* [PostCSS Plugin Guidelines](https://postcss.org/docs/postcss-plugin-guidelines)
+
 ## Videos
 * https://www.youtube.com/watch?v=C0c_HYBq2EM
 * https://www.youtube.com/watch?v=ue-Z_HxS3cc
