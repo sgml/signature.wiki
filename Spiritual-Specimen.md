@@ -166,6 +166,8 @@
 
 >nine family heads causing corruption
 
+>a man's enemies are they of his own household.
+
 >weaken the plot of the disbelievers
 
 >fight against the disbelievers collectively as they fight against you collectively
