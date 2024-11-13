@@ -20,7 +20,10 @@
 * **Tyrese Haliburton**
 * **Shai Gilgeous-Alexander**
 
+* Tyus Jones
+* Koby White
 * Jaden Ivey
+* Scotty Pippen Jr.
 * Dyson Daniels
 * Markelle Fultz
 * Mike Conley
