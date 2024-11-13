@@ -4,6 +4,7 @@
 3. [Installation & Configuration of Apache ATLAS Part 1](https://www.youtube.com/watch?v=BuCgnhCVUqw)
 4. [Data Governance using Apache ATLAS](https://www.youtube.com/watch?v=bzvLTqVMHf8)
 5. [Apache Atlas: A Hands-on Course](https://www.udemy.com/course/apache-atlas-a-hands-on-course/)
+6. [Apache Atlas Wiki](https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=61319195)
 
 ## Prerequisites
 ```
