@@ -1,3 +1,4 @@
+## People of the Book
 * Psalm 102:26
 * Job 14:4
 * Job 14:15
@@ -5,6 +6,8 @@
 * Song of Solomon 5:3
 * John 13:10
 * Luke 7:38
+* Mark 8:27
+* Malachi 4:5
 
 ## Mother of the Book
 * He brings the living out of the dead and brings the dead out of the living
