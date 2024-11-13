@@ -1530,6 +1530,10 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. Form Field (https://www.ietf.org/rfc/rfc1867.txt)
 1. Apache HTTP Modules (https://httpd.apache.org/docs/current/mod/)
 
+## Simples High Level API Doc
+1. https://www.gnu.org/software/emacs/manual/html_node/elisp/Parsing-Program-Source.html
+1. https://en.wikipedia.org/wiki/List_of_Apache_modules
+
 ## Simplest Low Level API Doc
 1. https://www.scintilla.org/ScintillaDoc.html#SCI_SETREADONLY
 
@@ -2118,6 +2122,7 @@ h1,h2,h3,h4,h5,h6 {
 * https://fictionhorizon.com/15-best-black-female-superheroines/
 * https://www.legit.ng/1346107-20-iconic-black-superheroes-marvel-dc-comics.html
 * https://imagetextjournal.com/representation-matters-post-racial-tensions-in-moon-girl-and-devil-dinosaur/
+* https://www.scholastic.com/content/dam/teachers/blogs/alycia-zimmerman/migrated-files/blank_multiplication_table.pdf
 * https://www.youtube.com/results?search_query=sexy+mathematics+tedx
 * https://www.youtube.com/@espn/search?query=musecage
 
