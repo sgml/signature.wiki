@@ -2963,6 +2963,7 @@ Simplest Knotting
 
 # Simplest Hardware Gauge
 * https://people.richland.edu/dkirby/compcases.htm
+* https://www.slideshare.net/slideshow/microkernel-evolution/19018410
 * https://en.wikipedia.org/wiki/Linux_for_PlayStation_2
 
 # Simplest AR
