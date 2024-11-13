@@ -468,6 +468,11 @@ postal_mail_difficult_to_digitize:
 * https://www.linkedin.com/search/results/all/?keywords=brightscript
 * https://www.ziprecruiter.com/jobs-search?search=roku&location=Remote+(USA)
 
+## Roblox
+* https://www.ziprecruiter.com/Jobs/Roblox
+* https://www.linkedin.com/jobs/search/?f_WT=2&geoId=92000000&keywords=roblox
+* https://www.indeed.com/jobs?q=title%253Aroblox&l=remote
+
 ## Technical Writer
 * https://nodesk.co/remote-jobs/technical-writer/
 * https://developers.google.com/tech-writing/
