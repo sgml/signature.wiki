@@ -470,7 +470,12 @@ Bulma: https://codepen.io/tag/bulma
 
 Tailwind: https://codepen.io/topic/tailwind/picks
 
+## CLI
+Use CLI commands to decouple HTML, JS, CSS, transpilers, and preprocessors
 
+### Tailwind CLI
+`npx tailwindcss -i ./styles.css -o ./output.css --minify`
+ 
 References
 [Vue Template Refs](https://vuejs.org/guide/essentials/template-refs.html#function-refs)
 
