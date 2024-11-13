@@ -9,7 +9,7 @@ CQRS means that your read and write models become separate. Instead of interacti
 | **mod_headers**          | **rack-headers**             | [**Drupal Header module**](https://www.drupal.org/project/header) | **django-headers**    | **spring-webmvc**          |
 | **mod_security**         | **rack-security**            | Drupal uses .htaccess for security | **django-security**   | **spring-security**        |
 | **mod_proxy**            | **rack-proxy**               | N/A                   | **django-proxy**      | **spring-proxy**           |
-| **mod_filter**           | **rack-filter**              | [**Drupal Filter module**](https://www.drupal.org/project/filter) | **django-filter**     | **spring-filter**          |
+| **mod_filter**           | **rack-filter**              | [**Drupal Filter module**](https://www.drupal.org/project/form_filter_fields) | **django-filter**     | **spring-filter**          |
 | **mod_cache**            | **rack-cache**               | [**Drupal Cache API**](https://www.drupal.org/docs/8/api/cache-api/cache-api-overview) | **django-cache**      | **spring-cache**           |
 | **mod_dav**              | **N/A**                      | [**Drupal WebDAV module**](https://www.drupal.org/project/webdav) | **django-dav**        | **N/A**                    |
 | **mod_env**              | **rack-env**                 | [**Drupal Environment Indicator**](https://www.drupal.org/project/environment_indicator) | **django-environ**    | **spring-env**             |
