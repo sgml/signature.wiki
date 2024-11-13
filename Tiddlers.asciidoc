@@ -30,3 +30,37 @@
 * https://github.com/Jermolene/TiddlyWiki5/blob/master/editions/test/tiddlers/tests/test-filters.js
 * https://github.com/Jermolene/TiddlyWiki5/blob/master/editions/test/tiddlers/tests/test-parsetextreference.js
 * https://github.com/Jermolene/TiddlyWiki5/blob/master/editions/test/tiddlers/tests/test-json-filters.js
+
+## Customization
+```
+customMediaType:
+  title: "Custom Media Type"
+  type: "application/vnd.tiddlywiki"
+
+customMediaTypeTemplate:
+  content: |
+    <div class="custom-media-type">
+      <h1>{{!!title}}</h1>
+      <div class="media-content">
+        {{!!media}}
+      </div>
+    </div>
+
+storyTiddlerTemplate:
+  cascadeRule: "[all[is[type[CustomMediaType]]]then[CustomMediaTypeTemplate]]"
+
+customMediaTypeStyles:
+  content: |
+    .custom-media-type {
+      border: 1px solid #ccc;
+      padding: 10px;
+      margin: 10px;
+    }
+    .custom-media-type .media-content {
+      display: flex;
+      align-items: center;
+    }
+    .custom-media-type .media-content img {
+      max-width: 100%;
+    }
+```
