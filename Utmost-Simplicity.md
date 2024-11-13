@@ -2432,6 +2432,7 @@ Hypertext Application Language (HAL)
 ## Simplest Blog
 1. http://www.aaronsw.com/weblog/
 1. https://www.rogerebert.com/reviews/memento-2001
+1. https://www.foundsf.org/index.php?title=The_Olympic_Club
 
 ## Simplest Curriculum
 1. https://openlibrary.org/search?mode=everything&q=manifesto&sort=new
