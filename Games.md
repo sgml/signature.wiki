@@ -750,6 +750,8 @@ https://www.taminggaming.com/
 
 https://en.wikipedia.org/wiki/Category:Children%27s_educational_video_games
 
+* Berenstain Bears and the Spooky Old Tree
+* The Hardy Boys: Hidden Theft
 * Wild Earth: African Safari
 * JumpStart Get Moving
 * Octomania
