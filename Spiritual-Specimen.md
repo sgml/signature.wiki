@@ -1342,6 +1342,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And they who give what they give while their hearts are fearful because they will be returning to their Lord - It is those who hasten to good deeds, and they outstrip [others] therein.
 
+
 >through painful toil you will eat food
 
 >do not exchange My
@@ -1517,6 +1518,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >The one overcoming will inherit all things, and I will be his God, and he will be My son.
 
 >Patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous.
+
+>Is there a man here who is afraid and fainthearted? He should go back home; otherwise his fear may demoralize his comrades as well.
 
 >We seized them with poverty and hardship that perhaps they might humble themselves
 
