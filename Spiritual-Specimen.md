@@ -364,6 +364,8 @@
 
 >Encourage the exhausted, and strengthen the feeble.
 
+>do not dispute and [thus] lose courage and [then] your strength would depart; and be patient.
+
 >Set Me as a seal on your arm
 
 >The seal shall be restored as clay, and shall stand as a garment
@@ -383,6 +385,8 @@
 >You are to make an ornament of pure gold and engrave on it as on a seal
 
 >You were the seal of full measure, full of wisdom, and perfect in beauty
+
+>like those before you; they were stronger than you in power and more abundant in wealth and children
 
 >And indeed it is, in the Mother of the Book with Us, exalted and full of wisdom
 
