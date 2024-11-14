@@ -805,6 +805,8 @@
 
 >Indeed, some assumption is sin. And do not spy or backbite each other. Would one of you like to eat the flesh of his brother when dead? 
 
+>But whoever overlooks from his brother anything, then there should be a suitable follow-up and payment to him with good conduct. This is an alleviation from your Lord and a mercy. But whoever transgresses after that will have a painful punishment.
+
 >Many of the People of the Scripture wish they could turn you back to disbelief after you have believed, out of envy from themselves after the truth has become clear to them. 
 
 >Or do they envy people
