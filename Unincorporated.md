@@ -243,3 +243,5 @@ publishing the same orally, by radio, or in written or printed form.
 * https://www.federalregister.gov/documents/2020/12/17/2020-27084/equal-participation-of-faith-based-organizations-in-the-federal-agencies-programs-and-activities
 
 * https://money.stackexchange.com/questions/49079/if-i-receive-donations-to-keep-a-server-running-do-i-need-to-pay-any-taxes
+
+* https://static1.squarespace.com/static/5a21e09ef14aa1da2b4a0285/t/61f863582c1b0a1336575e6a/1643668312630/2022+Grant+Application.pdf
