@@ -1,6 +1,7 @@
 The [W3 Word Processor Filters page](http://www.w3.org/Tools/Word_proc_filters.html) should answer most of these questions. For more details, here some resources on the evolution of separating content from presentation:
 
  * [Groff Mission Statement (pdf)](http://www.gnu.org/software/groff/groff-mission-statement.pdf)
+ * [BBCode Guide](https://www.bbcode.org/how-to-use-bbcode-a-complete-guide.php)
  * [The Roots of SGML -- A Personal Recollection](http://www.sgmlsource.com/history/roots.htm)
  * [Java FAQ](http://www.cafeaulait.org/javafaq.html)
  * [Charles Goldfarb — the Godfather of Markup Languages](http://history-computer.com/Internet/Birth/Goldfarb.html)
