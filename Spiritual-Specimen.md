@@ -831,6 +831,8 @@
 
 >burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.
 
+>are by debt burdened down?
+
 ## Youth
 
 >You have abandoned your first love
@@ -1329,6 +1331,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >And I do not ask you for it any payment. My payment is only from the Lord of the worlds.
 
 >Follow those who do not ask of you [any] payment, and they are [rightly] guided.
+
+>I do not ask you for this message any payment
 
 >hope of those who inherit eternal life
 
