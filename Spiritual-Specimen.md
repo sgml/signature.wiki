@@ -2,6 +2,8 @@
 
 >Pray that you will not give in to temptation
 
+>not like the exultant
+
 >Take your stand daily
 
 >good deeds do away with misdeeds
