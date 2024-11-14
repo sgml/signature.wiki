@@ -1700,3 +1700,5 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >no man shall see as I have seen
 
 >judge men, that those who do not see may see, and that those who do see may become blind.
+
+>>Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us.
