@@ -1328,6 +1328,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And I do not ask you for it any payment. My payment is only from the Lord of the worlds.
 
+>Follow those who do not ask of you [any] payment, and they are [rightly] guided.
+
 >hope of those who inherit eternal life
 
 >And they who give what they give while their hearts are fearful because they will be returning to their Lord - It is those who hasten to good deeds, and they outstrip [others] therein.
