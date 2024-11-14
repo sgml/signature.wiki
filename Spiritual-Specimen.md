@@ -4,6 +4,8 @@
 
 >not like the exultant
 
+>I am not of the pretentious
+
 >Take your stand daily
 
 >good deeds do away with misdeeds
@@ -585,6 +587,8 @@
 >And whoever remains safe from his own greediness, it is such that will prosper.
 
 >He has only forbidden you carrion, blood, pig's meat, and animals over which any name other than God's has been invoked. But if anyone is forced to eat such things by hunger, rather than desire or excess, he commits no sin: God is most merciful and forgiving.
+
+>And whoever commits a good deed - We will increase for him good therein. Indeed,
 
 >Say, "O people of the Book, be not excessive in your faith unjustly, and do not follow the desires of a people who already went astray, misled many and lost the right path.
 
@@ -1630,6 +1634,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Chronic stress causes the muscles in the body to be in a more or less constant state of guardedness.
 
 >On the Day you see it every nursing mother will be distracted from that [child] she was nursing, and every pregnant woman will abort her pregnancy, and you will see the people [appearing] intoxicated while they are not intoxicated; 
+
+>And if they should be pregnant, then spend on them until they give birth
 
 >I speak to them in parables
 
