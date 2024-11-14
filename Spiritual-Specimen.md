@@ -134,6 +134,12 @@
 
 >No person is charged with more than his capacity
 
+>not charge a soul except [with that within] its capacity
+
+>No mother should be harmed through her child, and no father through his child. And upon the [father's] heir is [a duty] like that [of the father].
+
+>And we will surely be patient against whatever harm you should cause us.
+
 >A man cannot serve two masters
 
 >And that to your Lord is the finality
@@ -776,6 +782,8 @@
 >Pollution has appeared on land and at sea because of what man's hands have accomplished, so he may let them taste something of what they have earned, in order that they will turn back [in repentance].
 
 >Or those eighteen on whom the tower in Siloam fell and killed them: do you think that they were worse offenders than all the others who lived in Jerusalem? No, I tell you; but unless you repent, you will all likewise perish.
+
+>You have encompassed all things in mercy and knowledge, so forgive those who have repented and followed Your way and protect them from the punishment of Hellfire.
 
 >My own vineyard I had to neglect
 
@@ -1701,4 +1709,6 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >judge men, that those who do not see may see, and that those who do see may become blind.
 
->>Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us.
+>Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us.
+
+>Whoever is guided is only guided for [the benefit of] his soul. And whoever errs only errs against it. And no bearer of burdens will bear the burden of another. And never would We punish until We sent a messenger.
