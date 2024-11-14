@@ -261,6 +261,7 @@ Thought I was a donut, you tried to glaze me
 * https://www.kanopy.com/en/hayward/category/6543
 * https://www.whitesfh867.com/obituary/Faye-Childs
 * https://aalbc.com/authors/author.php?author_name=Faye+Childs
+* https://commons.m.wikimedia.org/wiki/Category:Female_African_American_models
 
 ## Composers
 * Benjamin Wright Jr. (https://online.berklee.edu/takenote/28-black-musicians-whose-names-you-should-know/)
