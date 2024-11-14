@@ -4,6 +4,10 @@
 * https://nrich.maths.org/1200
 * https://www.mathplayground.com/
 
+## Game Engines
+* https://docs.projectalice.io/setup/alice-cli.html
+* https://www.mathjax.org/
+
 ## Trivia
 * https://brilliant.org/wiki/change-the-subject-of-a-formula/
 
