@@ -1326,6 +1326,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.
 
+>And I do not ask you for it any payment. My payment is only from the Lord of the worlds.
+
 >hope of those who inherit eternal life
 
 >And they who give what they give while their hearts are fearful because they will be returning to their Lord - It is those who hasten to good deeds, and they outstrip [others] therein.
