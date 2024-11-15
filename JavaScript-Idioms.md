@@ -138,6 +138,10 @@ Use the async await pattern if calls are non-blocking; make sure you do not awai
 
 Run linting on each file before you commit it
 
+## Defensive Programming
+* Use a constants file instead of string sprawl
+* Use a custom Error object to handle map/filter/reduce errors
+
 ## Debugging
 
 Use a search to find missing key/value pairs as follows:
