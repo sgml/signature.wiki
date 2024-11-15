@@ -173,6 +173,9 @@ UIML is an abstraction which can be used to generate XSLT, JSX, or any other tag
     </uiml>
 
 
+## XSLT Processor Interop
+* https://stackoverflow.com/questions/1575111/can-an-xslt-insert-the-current-date
+
 ## RFC 6570
 * https://docs.rs/uritemplate/0.1.2/uritemplate/
 * https://www.javadoc.io/doc/com.damnhandy/handy-uri-templates/latest/com/damnhandy/uri/template/UriTemplate.html
