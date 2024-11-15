@@ -91,6 +91,7 @@
 
 * Andrew Nembhard
 * Ben Mathurin
+* Isaiah Joe
 * Brandon Miller
 * Christian Braun
 * Tre Mann
@@ -132,11 +133,11 @@
 * **Josh Giddey**
 
 * Gradey Dick
+* Caleb Martin
 * Ausar Thompson
 * Amen Thompson
 * Isaac Okoro
 * Derrick Jones
-* Isaiah Joe
 * Franz Wagner
 * Herb Jones
 * Jeremy Sochan
