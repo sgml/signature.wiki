@@ -2392,6 +2392,7 @@ Hypertext Application Language (HAL)
 
 ## Simplest Newsletter
 * https://www.olympicclubfoundation.org/wings
+* https://www.cfbreak.com/
 * https://www.nikehoopsummit.com/images/USAB%20Nike%20Hoop%20Summit%20Rosters%202023.pdf
 * https://www.mcdonaldsallamerican.com/content/dam/sites/allamerican/Content/Sponsor/MediaCenter/BackgroundInformation/FactSheetandTrivia.pdf
 
