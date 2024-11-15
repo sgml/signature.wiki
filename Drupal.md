@@ -450,33 +450,29 @@ Script
 
 
 ### XSLT Integration
-#### Drush
+#### Custom Module Directory and File Structure
 ```
-drush dl xsl_engine
-drush en xsl_engine -y
+drupal-project/
+└── modules/
+    └── custom/
+        └── xslt_processor/
+            ├── src/
+            │   ├── Controller/
+            │   ├── Plugin/
+            │   │   └── Field/
+            │   │       └── Formatter/
+            │   └── StackMiddleware/
+            │       └── XmlMiddleware.php
+            ├── xslt_processor.info.yml
+            ├── xslt_processor.services.yml
+            └── xslt_processor.module
+
 ```
-#### Config
-```
-// settings.php or a custom module.
-$conf['xsl_engine_stylesheet'] = 'path/to/your_stylesheet.xsl';
-$conf['xsl_engine_enable'] = TRUE;
-```
-#### Middleware YAML
-```
-# mymodule.services.yml
-# Reference: https://www.drupal.org/docs/8/api/services-and-dependency-injection/services-and-dependency-injection-in-drupal-8
-services:
-  mymodule.middleware:
-    class: Drupal\mymodule\StackMiddleware\XmlMiddleware
-    arguments: ['@http_kernel']
-    tags:
-      - { name: http_middleware, priority: 100 }
-```
-#### Middleware Class Service
+#### XML Middleware
 ```
 // src/StackMiddleware/XmlMiddleware.php
 // Reference: https://www.drupal.org/docs/8/api/services-and-dependency-injection/middleware-api
-namespace Drupal\mymodule\StackMiddleware;
+namespace Drupal\xslt_processor\StackMiddleware;
 
 use Symfony\Component\HttpKernel\HttpKernelInterface;
 use Symfony\Component\HttpFoundation\Request;
@@ -496,38 +492,59 @@ class XmlMiddleware implements HttpKernelInterface {
     if ($response->headers->get('Content-Type') === 'application/xml') {
       $xslt = new \XSLTProcessor();
       $xsl = new \DOMDocument();
-      $xsl->load('path/to/your_stylesheet.xsl');
+      $xsl->load('modules/custom/xslt_processor/identity_stylesheet.xsl');
 
-      // Import stylesheet
       $xslt->importStylesheet($xsl);
       $xml = new \DOMDocument();
       $xml->loadXML($response->getContent());
 
-      // Set XSLT version as a parameter
       $xslt_version = $xsl->documentElement->getAttribute('version');
       $xslt->setParameter('', 'xslt_processor_version', $xslt_version);
 
-      // Transform XML
       $transformed = $xslt->transformToXML($xml);
       $response->setContent($transformed);
       $response->headers->set('Content-Length', strlen($transformed));
 
-      \Drupal::logger('mymodule')->info('XSLT Processor Version: @version', ['@version' => $xslt_version]);
+      \Drupal::logger('xslt_processor')->info('XSLT Processor Version: @version', ['@version' => $xslt_version]);
     }
 
     return $response;
   }
 }
-
-#### Middleware Registration
 ```
-# mymodule.services.yml
+#### XSLTProcessor
+```
+php_xsltprocessor:
+  description: "The XSLTProcessor class in PHP allows setting parameters programmatically, which can be useful for command-line scripts."
+  usage: |
+    $xsltProcessor = new XSLTProcessor();
+    $xsltProcessor->setParameter('name', 'value');
+  params:
+    - xsl:param
+    - xsl:value-of
+  reference: "https://www.php.net/manual/en/class.xsltprocessor.php"
+```
+#### XSLT Processor Service YAML Config
+```
+# xslt_processor.services.yml
 services:
-  mymodule.middleware:
-    class: Drupal\mymodule\StackMiddleware\XmlMiddleware
+  xslt_processor.middleware:
+    class: Drupal\xslt_processor\StackMiddleware\XmlMiddleware
     arguments: ['@http_kernel']
     tags:
       - { name: http_middleware, priority: 100 }
+```
+#### XSLT Processor Module Information Declaration
+```
+# xslt_processor.info.yml
+name: 'XSLT Processor'
+type: module
+description: 'Integrate XSLTProcessor with Drupal 11 for XML transformations.'
+core_version_requirement: ^8 || ^9 || ^10 || ^11
+package: Custom
+dependencies:
+  - drupal:field
+  - drupal:twig_tweak
 ```
 #### Custom Preprocessor Module
 ```
@@ -650,10 +667,13 @@ function mymodule_preprocess_node(&$variables) {
   echo $html;
 ?>
 ```
-#### Reference
-* https://www.drupal.org/project/xsl_engine
+#### References
+* https://csrc.nist.gov/pubs/conference/2021/08/02/clientside-xslt-validation-and-data-security/final
+* https://loadforge.com/guides/drupal-module-and-theme-optimization-best-practices
 
 ### Twig Templates
+* https://www.drupal.org/docs/develop/theming-drupal/twig-in-drupal/debugging-twig-templates
+* https://www.drupal.org/docs/develop/theming-drupal/twig-in-drupal/debugging-compiled-twig-templates
 * https://github.com/gnikolovski/hierarchical_taxonomy_menu
 * https://www.drupal.org/project/twig_render_this
 * https://www.drupal.org/docs/contributed-modules/twig-tweak-2x/cheat-sheet
