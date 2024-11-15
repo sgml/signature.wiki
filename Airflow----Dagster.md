@@ -6,6 +6,9 @@
 * https://peterlyons.com/problog/2017/12/how-to-use-docker-to-run-local-databases/
 * https://cwiki.apache.org/confluence/display/AIRFLOW/Airflow+Release+Planning+and+Supported+Release+Lifetime
 
+## Dagster
+* https://github.com/runodp/dagster-odp/blob/main/docs/concepts/concepts.md
+
 ## Bash script
 * https://github.com/evonnec/intel-data-mgmt-for-rt-models/blob/master/bash_scripts/airflow_run.sh
 
