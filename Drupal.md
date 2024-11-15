@@ -461,39 +461,169 @@ drush en xsl_engine -y
 $conf['xsl_engine_stylesheet'] = 'path/to/your_stylesheet.xsl';
 $conf['xsl_engine_enable'] = TRUE;
 ```
-#### Custom Module
+#### Middleware Class Service
+```
+// src/StackMiddleware/XmlMiddleware.php
+namespace Drupal\mymodule\StackMiddleware;
+
+use Symfony\Component\HttpKernel\HttpKernelInterface;
+use Symfony\Component\HttpFoundation\Request;
+use Symfony\Component\HttpFoundation\Response;
+use Symfony\Component\HttpKernel\HttpKernel;
+
+class XmlMiddleware implements HttpKernelInterface {
+  protected $httpKernel;
+
+  public function __construct(HttpKernelInterface $httpKernel) {
+    $this->httpKernel = $httpKernel;
+  }
+
+  public function handle(Request $request, int $type = HttpKernel::MAIN_REQUEST, bool $catch = true): Response {
+    $response = $this->httpKernel->handle($request, $type, $catch);
+
+    if ($response->headers->get('Content-Type') === 'application/xml') {
+      $xslt = new \XSLTProcessor();
+      $xsl = new \DOMDocument();
+      $xsl->load('path/to/your_stylesheet.xsl');
+
+      // Import stylesheet
+      $xslt->importStylesheet($xsl);
+      $xml = new \DOMDocument();
+      $xml->loadXML($response->getContent());
+
+      // Set XSLT version as a parameter
+      $xslt_version = $xsl->documentElement->getAttribute('version');
+      $xslt->setParameter('', 'xslt_processor_version', $xslt_version);
+
+      // Transform XML
+      $transformed = $xslt->transformToXML($xml);
+      $response->setContent($transformed);
+      $response->headers->set('Content-Length', strlen($transformed));
+
+      \Drupal::logger('mymodule')->info('XSLT Processor Version: @version', ['@version' => $xslt_version]);
+    }
+
+    return $response;
+  }
+}
+
+#### Middleware Registration
+```
+# mymodule.services.yml
+services:
+  mymodule.middleware:
+    class: Drupal\mymodule\StackMiddleware\XmlMiddleware
+    arguments: ['@http_kernel']
+    tags:
+      - { name: http_middleware, priority: 100 }
+```
+#### Custom Preprocessor Module
 ```
 // mymodule.module
 function mymodule_preprocess_node(&$variables) {
   $node = $variables['node'];
-  $xml = new SimpleXMLElement('<node/>');
-  $xml->addChild('title', $node->title);
-  $xml->addChild('body', $node->body['und'][0]['value']);
-  // Add other fields as needed.
-  $variables['node_xml'] = $xml->asXML();
 
-  // Check and log the XSLT processor version
-  $xslt_processor = new XSLTProcessor();
-  $stylesheet = new DOMDocument();
-  $stylesheet->load('path/to/your_stylesheet.xsl');
-  $xslt_processor->importStylesheet($stylesheet);
-  $xslt_version = $xslt_processor->getParameter('', 'version');
-  watchdog('mymodule', 'XSLT Processor Version: @version', ['@version' => $xslt_version], WATCHDOG_INFO);
+  // Convert node to XML
+  $xml = new \DOMDocument();
+  $xml_node = $xml->createElement("node");
+  $xml->appendChild($xml_node);
+
+  $title = $xml->createElement("title", htmlspecialchars($node->title->value));
+  $xml_node->appendChild($title);
+
+  $body = $xml->createElement("body", htmlspecialchars($node->body->value));
+  $xml_node->appendChild($body);
+
+  // Add XSLT processor version
+  $xslt_processor_version = '1.0'; // Static value for demonstration, replace with actual logic
+  $version = $xml->createElement("xslt_processor_version", htmlspecialchars($xslt_processor_version));
+  $xml_node->appendChild($version);
+
+  $variables['node_xml'] = $xml->saveXML();
 }
-
-// Hook the preprocess function into the Drupal theme system.
+```
+#### Identity Stylesheet
+```
+<!-- path/to/identity_stylesheet.xsl -->
+<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+  <xsl:template match="node()|@*">
+    <xsl:copy>
+      <xsl:apply-templates select="node()|@*"/>
+    </xsl:copy>
+  </xsl:template>
+</xsl:stylesheet>
+```
+#### Theme Hook
+```
+// mymodule.module
+// mymodule.module
+/**
+ * Implements hook_theme().
+ */
 function mymodule_theme() {
   return [
     'node__content' => [
       'variables' => ['node_xml' => NULL],
+      'template' => 'node--content',
+      'base hook' => 'page',  // Reference to the default theme base hook for Drupal 11
     ],
   ];
+}
+
+/**
+ * Preprocess function for nodes.
+ */
+function mymodule_preprocess_node(&$variables) {
+  $node = $variables['node'];
+
+  // Convert node to XML
+  $xml = new \DOMDocument();
+  $xml_node = $xml->createElement("node");
+  $xml->appendChild($xml_node);
+
+  $title = $xml->createElement("title", htmlspecialchars($node->title->value));
+  $xml_node->appendChild($title);
+
+  $body = $xml->createElement("body", htmlspecialchars($node->body->value));
+  $xml_node->appendChild($body);
+
+  // Add XSLT processor version
+  $xslt_processor_version = '1.0'; // Static value for demonstration
+  $version = $xml->createElement("xslt_processor_version", htmlspecialchars($xslt_processor_version));
+  $xml_node->appendChild($version);
+
+  $variables['node_xml'] = $xml->saveXML();
 }
 ```
 #### Output
 ```
-// node.tpl.php
-<?php print $node_xml; ?>
+// node--content.tpl.php
+<?php
+  // Load the XML content
+  $xml = new DOMDocument();
+  $xml->loadXML($node_xml);
+
+  // Initialize the XSLT processor
+  $xslt = new XSLTProcessor();
+  $xsl = new DOMDocument();
+  $xsl->load('path/to/identity_stylesheet.xsl');
+
+  // Import the stylesheet
+  $xslt->importStylesheet($xsl);
+
+  // Transform the XML
+  $transformed = $xslt->transformToXML($xml);
+
+  // Use heredoc for HTML content
+  $html = <<<HTML
+  <h1>XSLT Processor Version: {$xml->getElementsByTagName('xslt_processor_version')->item(0)->nodeValue}</h1>
+  <h2>Title: {$xml->getElementsByTagName('title')->item(0)->nodeValue}</h2>
+  <p>Body: {$xml->getElementsByTagName('body')->item(0)->nodeValue}</p>
+  HTML;
+
+  // Output the transformed content
+  echo $html;
+?>
 ```
 #### Reference
 * https://www.drupal.org/project/xsl_engine
