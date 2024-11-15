@@ -7,6 +7,7 @@
 * C: OpenSSL
 * Erlang: ssl_verify_fun ( https://hex.pm/packages/ssl_verify_fun )
 * Erlang: lager ( https://hex.pm/packages/lager )
+* Haskell: Elm Compiler ( https://github.com/elm/compiler )
 * Ocaml: HHVM (https://docs.hhvm.com/hack/reference/function/HH.Client.typecheck/)
 * Ocaml: dune-glob (https://ocaml.org/p/dune-glob/latest/doc/index.html)
 * Ocaml: emoji ( https://ocaml.org/p/emoji/latest/doc/Emoji/index.html )
