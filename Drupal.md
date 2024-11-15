@@ -461,9 +461,21 @@ drush en xsl_engine -y
 $conf['xsl_engine_stylesheet'] = 'path/to/your_stylesheet.xsl';
 $conf['xsl_engine_enable'] = TRUE;
 ```
+#### Middleware YAML
+```
+# mymodule.services.yml
+# Reference: https://www.drupal.org/docs/8/api/services-and-dependency-injection/services-and-dependency-injection-in-drupal-8
+services:
+  mymodule.middleware:
+    class: Drupal\mymodule\StackMiddleware\XmlMiddleware
+    arguments: ['@http_kernel']
+    tags:
+      - { name: http_middleware, priority: 100 }
+```
 #### Middleware Class Service
 ```
 // src/StackMiddleware/XmlMiddleware.php
+// Reference: https://www.drupal.org/docs/8/api/services-and-dependency-injection/middleware-api
 namespace Drupal\mymodule\StackMiddleware;
 
 use Symfony\Component\HttpKernel\HttpKernelInterface;
@@ -553,6 +565,17 @@ function mymodule_preprocess_node(&$variables) {
   </xsl:template>
 </xsl:stylesheet>
 ```
+#### Theme YAML
+```
+# mymodule.theme.yml
+# Reference: https://www.drupal.org/docs/8/theming/twig/create-and-register-a-theme-suggestion-in-a-module
+theme:
+  node__content:
+    variables:
+      node_xml: NULL
+    template: node--content
+    base hook: page  # Reference to the default theme base hook for Drupal 11
+```
 #### Theme Hook
 ```
 // mymodule.module
@@ -573,6 +596,7 @@ function mymodule_theme() {
 /**
  * Preprocess function for nodes.
  */
+// Reference: https://www.drupal.org/docs/8/theming/twig/create-and-register-a-theme-suggestion-in-a-module
 function mymodule_preprocess_node(&$variables) {
   $node = $variables['node'];
 
@@ -595,9 +619,10 @@ function mymodule_preprocess_node(&$variables) {
   $variables['node_xml'] = $xml->saveXML();
 }
 ```
-#### Output
+#### Template File Output
 ```
 // node--content.tpl.php
+// Reference: https://www.drupal.org/docs/8/theming/twig/create-and-register-a-theme-suggestion-in-a-module
 <?php
   // Load the XML content
   $xml = new DOMDocument();
