@@ -8,6 +8,30 @@
 * https://docs.projectalice.io/setup/alice-cli.html
 * https://www.mathjax.org/
 
+## Game Aggregators
+```
+backlinks_to_arkadium:
+  - name: CrazyGames
+    url: https://www.crazygames.com
+    description: A popular site for high-quality browser games.
+
+  - name: AddictingGames
+    url: https://www.addictinggames.com
+    description: Offers thousands of free online games.
+
+  - name: Agame
+    url: https://www.agame.com
+    description: Features thousands of free online games for all ages.
+
+  - name: USA Today Games
+    url: https://www.usatoday.com/games
+    description: Provides a variety of free games, quizzes, and puzzles.
+
+  - name: GamesGames
+    url: https://www.gamesgames.com
+    description: A site with a wide range of online games, including racing, sports, and solitaire.
+```
+
 ## Trivia
 * https://brilliant.org/wiki/change-the-subject-of-a-formula/
 
