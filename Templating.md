@@ -244,7 +244,7 @@ Slots in web components vs XSLT transclusion
     }
 
 ### Semantic Markup
-<xmp>
+```
 <!doctype html>
 <html lang="en">
   <head>
@@ -347,7 +347,7 @@ Slots in web components vs XSLT transclusion
     </div>
   </body>
 </html>
-</xmp>
+```
 ## References
 
 * [JSP JSTL - OWASP](https://www.owasp.org/index.php/JSP_JSTL)
