@@ -1,3 +1,5 @@
+https://thrift.apache.org/lib/haxe.html
+
 https://haxe.org/manual/macro.html
 
 https://try.haxe.org/
