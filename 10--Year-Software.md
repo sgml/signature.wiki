@@ -37,6 +37,8 @@
 * Go: GraphQL-Go (https://pkg.go.dev/github.com/graphql-go/graphql)
 * Go: mTLS Golang (https://github.com/haoel/mTLS)
 * Go: The state tool (https://www.activestate.com/blog/universal-package-managers-meet-the-state-tool/)
+* Java: DBeaver ( https://marketplace.eclipse.org/content/dbeaver )
+* Java: YAML Editor ( https://github.com/de-jcup/eclipse-yaml-editor )
 * Java: FrameMaker (https://helpx.adobe.com/framemaker/help/fm_system_requirements.html)
 * Java: Rhino (https://github.com/mozilla/rhino/blob/master/RELEASE-NOTES.md)
 * Java: Liferay Portal (https://github.com/topics/liferay-portal)
