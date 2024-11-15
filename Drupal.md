@@ -448,6 +448,56 @@ Script
 * https://api.drupal.org/api/drupal/core%21modules%21field%21field.api.php/10.x
 * https://www.drupal.org/docs/contributed-field-formatters/email
 
+
+### XSLT Integration
+#### Drush
+```
+drush dl xsl_engine
+drush en xsl_engine -y
+```
+#### Config
+```
+// settings.php or a custom module.
+$conf['xsl_engine_stylesheet'] = 'path/to/your_stylesheet.xsl';
+$conf['xsl_engine_enable'] = TRUE;
+```
+#### Custom Module
+```
+// mymodule.module
+function mymodule_preprocess_node(&$variables) {
+  $node = $variables['node'];
+  $xml = new SimpleXMLElement('<node/>');
+  $xml->addChild('title', $node->title);
+  $xml->addChild('body', $node->body['und'][0]['value']);
+  // Add other fields as needed.
+  $variables['node_xml'] = $xml->asXML();
+
+  // Check and log the XSLT processor version
+  $xslt_processor = new XSLTProcessor();
+  $stylesheet = new DOMDocument();
+  $stylesheet->load('path/to/your_stylesheet.xsl');
+  $xslt_processor->importStylesheet($stylesheet);
+  $xslt_version = $xslt_processor->getParameter('', 'version');
+  watchdog('mymodule', 'XSLT Processor Version: @version', ['@version' => $xslt_version], WATCHDOG_INFO);
+}
+
+// Hook the preprocess function into the Drupal theme system.
+function mymodule_theme() {
+  return [
+    'node__content' => [
+      'variables' => ['node_xml' => NULL],
+    ],
+  ];
+}
+```
+#### Output
+```
+// node.tpl.php
+<?php print $node_xml; ?>
+```
+#### Reference
+* https://www.drupal.org/project/xsl_engine
+
 ### Twig Templates
 * https://github.com/gnikolovski/hierarchical_taxonomy_menu
 * https://www.drupal.org/project/twig_render_this
