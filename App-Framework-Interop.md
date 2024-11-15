@@ -104,6 +104,9 @@ end
 </xsl:stylesheet>
 ```
 
+### Caching
+* https://guides.rubyonrails.org/v8.0/autoloading_and_reloading_constants.html
+
 ### References
 * https://rubygarage.org/blog/ruby-on-rails-and-symfony-comparison
 * https://steelkiwi.com/blog/ruby-django-laravel-frameworks-comparison/
