@@ -243,6 +243,111 @@ Slots in web components vs XSLT transclusion
         }
     }
 
+### Semantic Markup
+<xmp>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Social Network Timeline</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-gray-100 p-6">
+    <div class="max-w-4xl mx-auto">
+      <h1 class="text-3xl font-bold mb-6">
+        Timeline of Social Network Domain Launches
+      </h1>
+      <div class="space-y-4">
+        <div class="flex items-center">
+          <span class="w-40">Friendster (2002)</span>
+          <meter
+            value="2002"
+            min="2000"
+            max="2022"
+            class="w-full h-6 bg-gray-200 border-2 border-gray-300 rounded"
+          ></meter>
+        </div>
+        <div class="flex items-center">
+          <span class="w-40">LinkedIn (2003)</span>
+          <meter
+            value="2003"
+            min="2000"
+            max="2022"
+            class="w-full h-6 bg-gray-200 border-2 border-gray-300 rounded"
+          ></meter>
+        </div>
+        <div class="flex items-center">
+          <span class="w-40">MySpace (2003)</span>
+          <meter
+            value="2003"
+            min="2000"
+            max="2022"
+            class="w-full h-6 bg-gray-200 border-2 border-gray-300 rounded"
+          ></meter>
+        </div>
+        <div class="flex items-center">
+          <span class="w-40">Facebook (2004)</span>
+          <meter
+            value="2004"
+            min="2000"
+            max="2022"
+            class="w-full h-6 bg-gray-200 border-2 border-gray-300 rounded"
+          ></meter>
+        </div>
+        <div class="flex items-center">
+          <span class="w-40">Twitter (2006)</span>
+          <meter
+            value="2006"
+            min="2000"
+            max="2022"
+            class="w-full h-6 bg-gray-200 border-2 border-gray-300 rounded"
+          ></meter>
+        </div>
+        <div class="flex items-center">
+          <span class="w-40">Instagram (2010)</span>
+          <meter
+            value="2010"
+            min="2000"
+            max="2022"
+            class="w-full h-6 bg-gray-200 border-2 border-gray-300 rounded"
+          ></meter>
+        </div>
+        <div class="flex items-center">
+          <span class="w-40">Pinterest (2010)</span>
+          <meter
+            value="2010"
+            min="2000"
+            max="2022"
+            class="w-full h-6 bg-gray-200 border-2 border-gray-300 rounded"
+          ></meter>
+        </div>
+        <div class="flex items-center">
+          <span class="w-40">Snapchat (2011)</span>
+          <meter
+            value="2011"
+            min="2000"
+            max="2022"
+            class="w-full h-6 bg-gray-200 border-2 border-gray-300 rounded"
+          ></meter>
+        </div>
+        <div class="flex items-center">
+          <span class="w-40">TikTok (2016)</span>
+          <meter
+            value="2016"
+            min="2000"
+            max="2022"
+            class="w-full h-6 bg-gray-200 border-2 border-gray-300 rounded"
+          ></meter>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+</xmp>
 ## References
 
 * [JSP JSTL - OWASP](https://www.owasp.org/index.php/JSP_JSTL)
