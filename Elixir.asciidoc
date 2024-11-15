@@ -13,6 +13,10 @@
 * https://elixirmerge.com/p/how-glific-utilized-elixir-for-social-sector-communication
 * https://elixir-lang.org/blog/2020/10/27/delivering-social-change-with-elixir-at-change.org/
 * https://best-of-web.builder.io/library/elixir-lang/elixir
+* https://underjord.io/overview-elixir.html
+* https://www.codementor.io/@mail84/why-the-elixir-language-has-great-potential-8uexemahz
+* https://www.squash.io/implementing-enterprise-functionalities-in-phoenix-apps-using-elixir/
+* https://bytegoblin.io/blog/the-benefits-of-using-elixir-for-backend-development-our-perspective.mdx
 
 ## Jobs
 * https://elixirforum.com/c/community/elixir-jobs/16
