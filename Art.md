@@ -680,3 +680,22 @@ Jay Electronica - Act II: The Patents of Nobility
 <pre>
 grandmaster flash => jammaster j => the 45 king => dj quik => dj drama => dj khaled => Lady Du
 </pre>
+
+## Casts
+```
+claudine:
+  year: 1974
+  cast:
+    - Tamu Blackwell
+    - Yvette Curtis
+    - Socorro Stephens
+    - Roxie Roker
+    - Elisa Loti
+
+sounder:
+  year: 1972
+  cast:
+    - Carmen Mathews
+    - Yvonne Jarrell
+    - Sylvia Kuumba Williams
+```
