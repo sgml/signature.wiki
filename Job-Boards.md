@@ -803,9 +803,43 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * https://www.loc.gov/digital-strategy/
 * https://www.loc.gov/strategic-plan/
 
-## Niches
+## SubNiches
 * https://www.dice.com/career-advice/build-better-boolean-search-strings
 * https://www.dice.com/career-advice/ageism-exit-plan-retirement
+
+### Locals
+```
+tech_companies:
+  - name: Agency Revolution
+    url: https://www.agencyrevolution.com
+    description: Develops automated insurance marketing software.
+    location: Bend, Oregon
+    employees: 67
+
+  - name: LeadMethod
+    url: https://www.leadmethod.com
+    description: Develops distributor relationship management software.
+    location: Bend, Oregon
+    employees: 89
+
+  - name: GreenLoop IT Solutions
+    url: https://www.greenloopit.com
+    description: Managed IT services provider.
+    location: Phoenix, Arizona (with facilities in Bend and Hillsboro, Oregon)
+    employees: 45
+
+  - name: Instructional Technologies, Inc.
+    url: https://www.instructiontech.net
+    description: Provides online interactive content solutions and training automation.
+    location: Vancouver, Washington
+    employees: 70
+
+  - name: Wpsitemanagement
+    url: https://www.wpsitemanagement.com
+    description: Offers WordPress site management services.
+    location: Oroville, California
+    employees: 27
+```
 
 ## PT
 * https://www.indeed.com/jobs?q=%22bachelor%27s%20Degree%20in%20Psychology%22&l=Brentwood%2C%20CA&radius=5
