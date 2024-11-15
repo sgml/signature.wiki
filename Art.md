@@ -212,6 +212,7 @@ Thought I was a donut, you tried to glaze me
 
 ## OGs
 * https://www.blkmktvintage.com/collections/frontpage
+* https://originalblackwoman.wordpress.com/
 * https://www.blackenterprise.com/tag/obituary/
 * https://www.blackenterprise.com/silicon-valley-black-chamber-commerce/
 * https://www.youtube.com/watch?v=uRSv9HLitX0
