@@ -54,6 +54,7 @@
 * ActionScript: Apache Royale (https://royale.apache.org/royale-commercial-support/)
 * JavaScript: TiddlyWiki (https://tiddlywiki.com/)
 * TypeScript: VSCodium (https://vscodium.com/)
+* TypeScript: ESLintConfig (https://github.com/ArkadiumInc/eslint-config)
 * C++: Scintilla (https://www.scintilla.org/)
 * C++: GameMaker
 * Ruby: kramdown (https://github.com/gettalong/kramdown)
