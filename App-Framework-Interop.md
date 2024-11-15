@@ -21,6 +21,89 @@ CQRS means that your read and write models become separate. Instead of interacti
 | **mod_wsgi**             | **Phusion Passenger**        | N/A                   | **django-wsgi**       | **spring-wsgi**            |
 
 
+### Rails Middleware for XSLT
+#### Implementation
+```
+# lib/middleware/xslt_renderer.rb
+class XsltRenderer
+  def initialize(app)
+    @app = app
+  end
+
+  def call(env)
+    status, headers, response = @app.call(env)
+
+    if headers['Content-Type'] == 'application/xml'
+      xslt = Nokogiri::XSLT(File.read('path/to/your_stylesheet.xsl'))
+      xml = Nokogiri::XML(response.body)
+      
+      # Check and get the version of the XSLT processor
+      xslt_processor_version = xslt.doc.xpath('/xsl:stylesheet/@version', 'xsl' => 'http://www.w3.org/1999/XSL/Transform').text
+
+      # Set the version as a parameter
+      transformed_response = xslt.transform(xml, 'xslt_processor_version' => xslt_processor_version).to_s
+
+      Rails.logger.info "XSLT Processor Version: #{xslt_processor_version}"
+
+      headers['Content-Length'] = transformed_response.bytesize.to_s
+      [status, headers, [transformed_response]]
+    else
+      [status, headers, response]
+    end
+  end
+end
+```
+#### Config
+```
+# config/application.rb
+config.middleware.use "XsltRenderer"
+```
+#### Custom Model
+```
+# app/models/book.rb
+class Book < ApplicationRecord
+  def to_xml(options = {})
+    Nokogiri::XML::Builder.new do |xml|
+      xml.book {
+        xml.title title
+        xml.author author
+        xml.published_at published_at
+      }
+    end.to_xml
+  end
+end
+```
+#### Data Model
+```
+# app/models/book.rb
+class Book < ApplicationRecord
+  def to_xml(options = {})
+    Nokogiri::XML::Builder.new do |xml|
+      xml.book {
+        xml.title title
+        xml.author author
+        xml.published_at published_at
+      }
+    end.to_xml
+  end
+end
+```
+#### Output
+```
+<!-- path/to/your_stylesheet.xsl -->
+<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+  <xsl:param name="xslt_processor_version"/>
+  <xsl:template match="/">
+    <html>
+      <body>
+        <h1>XSLT Processor Version: <xsl:value-of select="$xslt_processor_version"/></h1>
+        <!-- Add other transformation logic here -->
+      </body>
+    </html>
+  </xsl:template>
+</xsl:stylesheet>
+```
+
 ### References
 * https://rubygarage.org/blog/ruby-on-rails-and-symfony-comparison
 * https://steelkiwi.com/blog/ruby-django-laravel-frameworks-comparison/
