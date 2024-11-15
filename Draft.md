@@ -134,6 +134,7 @@
 
 * Gradey Dick
 * Caleb Martin
+* Tari Eason
 * Ausar Thompson
 * Amen Thompson
 * Isaac Okoro
