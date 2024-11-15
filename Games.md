@@ -4,6 +4,7 @@
 * https://ascii.co.uk/animated-art/retro-games-lemmings-animated-ascii-art.html
 
 ## Web
+* http://slither.com/io
 * https://archive.org/details/softwarelibrary_msdos_games
 * https://archive.org/details/ispy_gba
 * https://humanbenchmark.com/dashboard/reactiontime
