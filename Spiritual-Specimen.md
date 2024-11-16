@@ -166,9 +166,17 @@
 
 >who is not partial to princes and does not favor rich over poor
 
+>He would certainly rebuke you if you secretly showed partiality!
+
 >No respecter of persons
 
+>you have not followed my ways but have shown partiality
+
+>They did not gain victory with their own strength
+
 >the two angels do not teach anyone unless they say, "We are a trial, so do not disbelieve
+
+>he may not prefer the son of the beloved first-born, before the son of the hated, which is indeed the first-born
 
 >I will certainly resist him all the days of his life
 
