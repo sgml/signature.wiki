@@ -6,7 +6,9 @@ Payments: https://developers.google.com/web/fundamentals/payments/merchant-guide
 
 Cards: https://www.example.com
 
-Forms: 
+Widgets: Bud Tribble and Andy Hertzfeld (https://ethw.org/Milestones:Apple_Macintosh_Computer)
+
+Forms: David Chappell: Active Template Library (https://github.com/MicrosoftDocs/cpp-docs/blob/main/docs/atl/active-template-library-atl-concepts.md)
 
 https://www.worldcat.org/advancedsearch
 
