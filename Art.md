@@ -181,6 +181,7 @@ Thought I was a donut, you tried to glaze me
 
 ## Dramatization
 * https://www.bet.com/episodes/ynd3fb/tales-renee-season-3-ep-2
+* https://childrenshealthdefense.org/defender/gates-gavi-invest-vaccinate-african-girls-hpv/
 * https://www.imdb.com/title/tt7851422/
 
 ## Diasporization
