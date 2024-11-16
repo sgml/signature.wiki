@@ -60,6 +60,12 @@
 
 >invite the poor, the crippled, the lame, the blind
 
+>How blessed are you who are destitute, because the kingdom of God is yours!
+
+>the fatherless and the widows who live in your towns may come and eat and be satisfied, and so that the LORD your God may bless you in all the work of your hands.
+
+>Blessed is he who considers the poor. Yahweh will deliver him in the day of evil. 
+
 >they desire chastity
 
 >distribute the books in your handwriting
