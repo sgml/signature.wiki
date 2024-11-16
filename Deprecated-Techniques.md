@@ -33,6 +33,7 @@ IE6_Technologies:
 * https://issues.chromium.org/issues/40190162
 
 ## UI
+* https://techcrunch.com/2013/09/19/yahoo-resurrects-the-personalized-homepage-with-my-yahoo-revamp/
 * https://qwipster.net/joeblack.htm
 * https://celebritytv.mobi/
 * https://blog.userland.tech/
