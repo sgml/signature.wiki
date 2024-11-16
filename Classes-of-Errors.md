@@ -1,3 +1,5 @@
+>OCaml's normal data structures are immutable. They are preferred for the clarity and safety of programming they allow.
+
 Here are a few off the top of my head:
 
 <pre>
