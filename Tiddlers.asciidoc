@@ -1,5 +1,13 @@
 >The copyright of TiddlyWiki is held in trust
 
+## Defaults
+* https://tiddlywiki.com/static/DefaultTiddlers.html
+* https://talk.tiddlywiki.org/t/how-to-make-each-day-s-journal-tiddler-as-the-default-tiddler-for-that-particular-day/2437
+* https://tiddlywiki.com/static/Configuring%2520startup%2520tiddlers.html
+* https://talk.tiddlywiki.org/t/fields-added-automatically-to-tiddlers-created-by-default-new-button/697
+* https://hirtius.sourceforge.io/docs/help/wiki.html
+* https://tiddlywiki.com/static/Modals.html
+
 ## References
 
 * https://github.com/Jermolene
