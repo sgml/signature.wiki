@@ -60,6 +60,10 @@
 
 >invite the poor, the crippled, the lame, the blind
 
+>her poor I will satisfy with food.
+
+>Blessed are those whose strength is in you, who have set their hearts on a pilgrimage. 
+
 >How blessed are you who are destitute, because the kingdom of God is yours!
 
 >the fatherless and the widows who live in your towns may come and eat and be satisfied, and so that the LORD your God may bless you in all the work of your hands.
