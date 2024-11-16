@@ -67,6 +67,7 @@ publishing the same orally, by radio, or in written or printed form.
 ## Examples
 * "is an informal unincorporated" "18"
 * "as a public good"
+* https://www.sitesofconscience.org/members/benefits/
 * https://www.heart.org/-/media/data-import/downloadables/5/8/6/how-to-start-a-walking-club-ucm_463349.pdf
 * https://www.calbike.org/wp-content/uploads/2022/05/BicycleTourismReport_2021_Final.pdf
 * https://github.com/ADAOcommunity/ADAO-Constitution/blob/master/ADAO-Constitution-v01.md
