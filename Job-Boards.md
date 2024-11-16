@@ -50,6 +50,8 @@ Automate announcements related to changes in the dependencies of each project, e
 
 * https://www.v01.io/posts/2024-hiring-remote-team-process/
 
+https://forum.civicrm.org/index.php?board=22.0
+
 ## EXAMPLES OF DUTIES
 
 ### PROGRAMMER ANALYST I/II COMPREHENSIVE DUTIES:
