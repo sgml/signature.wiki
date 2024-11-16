@@ -17,3 +17,5 @@ https://southsideweekly.com/
 https://forthe.org/
 
 https://lbpost.com
+
+https://www.npr.org/sections/goatsandsoda/2017/06/28/534403083/mutant-strains-of-polio-vaccine-now-cause-more-paralysis-than-wild-polio
