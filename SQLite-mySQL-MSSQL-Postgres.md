@@ -208,6 +208,7 @@ CREATE TRIGGER emp_stamp BEFORE INSERT OR UPDATE ON emp
 
 ### PGBouncer
 * https://docs.vmware.com/en/VMware-Greenplum/5/greenplum-database/utility_guide-admin_utilities-pgbouncer-admin.html
+* https://pypi.org/project/pgbouncer/
 * http://www.pgbouncer.org/changelog.html
 * https://nvd.nist.gov/vuln/detail/CVE-2021-3935
 
