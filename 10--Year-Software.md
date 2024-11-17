@@ -10,7 +10,7 @@
 * Haskell: Elm Compiler ( https://github.com/elm/compiler )
 * Haskell: PureScript Compiler ( https://github.com/purescript/purescript )
 * Ocaml: HHVM (https://docs.hhvm.com/hack/reference/function/HH.Client.typecheck/)
-* Ocaml: dune-glob (https://ocaml.org/p/dune-glob/latest/doc/index.html)
+* Ocaml: MirageOS (https://mirage.io/)
 * Ocaml: emoji ( https://ocaml.org/p/emoji/latest/doc/Emoji/index.html )
 * Ocaml: refl ( https://github.com/thierry-martinez/refl )
 * Ocaml: ppx_deriving ( https://opam.ocaml.org/packages/ppx_deriving/ )
@@ -57,6 +57,7 @@
 * TypeScript: ESLintConfig (https://github.com/ArkadiumInc/eslint-config)
 * C++: Scintilla (https://www.scintilla.org/)
 * C++: GameMaker
+* Ruby: Rack (https://github.com/rack/rack)
 * Ruby: kramdown (https://github.com/gettalong/kramdown)
 * Ruby: TaskJuggler (https://taskjuggler.org/)
 * Python: turtle graphics (https://files.eric.ed.gov/fulltext/ED260800.pdf)
