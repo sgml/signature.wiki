@@ -258,6 +258,10 @@ https://www.calstate.edu/SummerArts/Courses/Pages/scoring-for-video-games.aspx
 
 https://www.cde.ca.gov/be/st/ss/documents/caartsstandards.pdf
 
+https://www.stanislausarts.org/directory
+
+https://stanfordjazz.org/programs/summer-programs/
+
 https://www.youtube.com/@EastBayCenterArts
 
 ## Winter
