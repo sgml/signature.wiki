@@ -1236,6 +1236,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >who withholds his sword from bloodshed
 
+>who will not use reason
+
 >we will not withhold the testimony
 
 >the pleasure &mdash; taking and indolent shall be in want
