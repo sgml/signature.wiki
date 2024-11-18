@@ -46,11 +46,13 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 
 Automate announcements related to changes in the dependencies of each project, especially when changes take place during times of the year when many people go on holiday or vacation. This will also let the rest of the organization plan accordingly to minimize risk in case there are unforseen consequences.
 
-## Interview
+## CRM Based w/ Remote Interview
 
 * https://www.v01.io/posts/2024-hiring-remote-team-process/
 
-https://forum.civicrm.org/index.php?board=22.0
+* https://forum.civicrm.org/index.php?board=22.0
+
+* https://app.usebraintrust.com/search-jobs?work_from_anywhere=true&search=crm
 
 ## EXAMPLES OF DUTIES
 
