@@ -1387,6 +1387,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >A righteous man hateth lying: but a wicked man is loathsome, and cometh to shame.
 
+>They are neither of you nor of them, and they swear to untruth while they know [they are lying].
+
 >hateful to you disbelief, defiance and disobedience
 
 >divining arrows. That is grave disobedience.
