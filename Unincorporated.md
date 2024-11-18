@@ -64,6 +64,8 @@ publishing the same orally, by radio, or in written or printed form.
 
 >Generally, donations of gift cards, gift certificates, checks, cash, or services are not subject to tax
 
+>it shall not speak from itself, but whatever it shall hear, it shall speak
+
 ## Examples
 * "is an informal unincorporated" "18"
 * "as a public good"
