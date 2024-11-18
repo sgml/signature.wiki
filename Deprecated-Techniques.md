@@ -37,6 +37,7 @@ IE6_Technologies:
 * https://qwipster.net/joeblack.htm
 * https://celebritytv.mobi/
 * https://blog.userland.tech/
+* https://freepages.rootsweb.com/~joejkennedy/genealogy/kennedy/kennedy.html
 * https://members.tripod.com/~borf_books/TabHeads/TH2202.html
 * https://regimentalrogue.tripod.com/quotes/quotes_ncos6.htm
 * https://www.w3.org/Talks/Tools/
