@@ -28,6 +28,8 @@
 
 >Who finds much booty?
 
+>who brings upon himself the anger
+
 >But the narrow gate and the road that lead to life are full of trouble. Only a few people find the narrow gate.
 
 >But Yeshua said to them, "Strive hard to enter the narrow gate, for I say to you, many shall seek to enter and they shall not be able."
@@ -1562,6 +1564,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >You will sweat all your life to earn a living; you were made out of soil, and you will once again turn into soil.
 
 >There is hope, however, for anyone who is among the living; for even a live dog is better than a dead lion.
+
+>Would you exchange what is better for what is less? 
 
 >So his example is like that of the dog: if you chase him, he pants, or if you leave him, he [still] pants. That is the example of the people who denied Our signs. So relate the stories that perhaps they will give thought.
 
