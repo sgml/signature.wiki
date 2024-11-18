@@ -249,6 +249,17 @@ https://www.amazon.com/hz/wishlist/ls/20LIL81AI8SW2?ref_=wl_share
 
 https://tinyurl.com/yxv67k23
 
+## Music Programs
+
+
+https://www.cys.org/musicians/auditions/audition_information.html
+
+https://www.calstate.edu/SummerArts/Courses/Pages/scoring-for-video-games.aspx
+
+https://www.cde.ca.gov/be/st/ss/documents/caartsstandards.pdf
+
+https://www.youtube.com/@EastBayCenterArts
+
 ## Winter
 
 https://stockton.gleague.nba.com/schedule?month=1
