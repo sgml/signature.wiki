@@ -406,6 +406,7 @@ postal_mail_difficult_to_digitize:
 * https://www.codementor.io/android-ndk-experts
 * https://www.upwork.com/freelance-jobs/android-ndk/
 * https://www.linkedin.com/mwlite/search/jobs?keyword=Newsroom+AND+data+AND+visualization&geoId=&locationName=Remote
+* https://www.linkedin.com/mwlite/search/jobs?keyword=Civicrm&geoId=&locationName=Worldwide
 * https://www.codementor.io/graphene-experts
 * https://remoteok.io/remote-cypress+qa-jobs
 * https://www.codementor.io/etl-experts
