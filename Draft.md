@@ -117,21 +117,21 @@
 * r.j. barrett 
 
 ### SF
-* Mikal Bridges
 * **OG Anunoby**
 * **Kawhi Leonard**
 * **Paul George**
 * **Anthony Edwards**
 * **Jayson Tatum**
 * **DeMar DeRozan**
-* **Andrew Wiggins**
 * **Brandon Ingram**
 * **Jimmy Butler**
-* **kris middleton**
 * **Bojan Bogdanovic**
 * **Scottie Barnes**
 * **Josh Giddey**
 
+* Mikal Bridges
+* Andrew Wiggins
+* Brandon Boston Jr.
 * Gradey Dick
 * Caleb Martin
 * Cody Martin
