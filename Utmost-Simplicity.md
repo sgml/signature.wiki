@@ -804,6 +804,9 @@ https://sourceforge.net/projects/duplexpr/
 ## Simplest Accessibility Example
 1. https://www.csb-cde.ca.gov/about/history/
 
+Simplest Tokenizer
+* https://stackoverflow.com/questions/16593485/how-do-i-replace-global-regexp-matches-with-object-literal-values-in-javascript
+
 ## Simplest Parser with Example Data
 RSS + RFC822
 <pre>
