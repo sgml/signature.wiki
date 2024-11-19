@@ -96,6 +96,18 @@ IE6_Technologies:
 * https://www.balisage.net/Proceedings/vol10/html/Graham01/BalisageVol10-Graham01.html
 
 ## XSLT
+###
+```
+best_practices:
+  - Avoid Unnecessary Functions: Minimize the use of functions, especially if they are called repeatedly. Instead, try to inline code directly into templates where possible.
+  - Minimize Loops: Avoid nested loops and use XPath expressions or template matching to filter and select nodes directly. Use built-in functions like `xsl:for-each` or `xsl:apply-templates` for better performance.
+  - Use Keys: Leverage `xsl:key` to improve lookup performance for repeated elements.
+  - Optimize XPath Expressions: Write efficient XPath expressions to reduce the time taken to navigate the XML tree.
+  - Test and Benchmark: Regularly test and benchmark your XSLT stylesheets to identify bottlenecks and areas for improvement.
+  - Modularize Code: Use templates to modularize your code, making it easier to maintain and reuse.
+  - Cache Results: Use caching strategies to store frequently accessed data and avoid redundant computations.
+  - Profile Your Code: Use profiling tools to measure execution time and memory usage, helping you identify performance issues.
+```
 ### ISO 8601
 ```
 <?xml version="1.0" encoding="UTF-8"?>
