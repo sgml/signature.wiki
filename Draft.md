@@ -131,6 +131,7 @@
 
 * Mikal Bridges
 * Andrew Wiggins
+* Jonathan Kuminga
 * Brandon Boston Jr.
 * Gradey Dick
 * Caleb Martin
