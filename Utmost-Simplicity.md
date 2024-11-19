@@ -2761,6 +2761,7 @@ http://www.donhopkins.com/drupal/node/69
 * [Real World Flash Game Development](https://doc.lagout.org/programmation/Actionscript%20-%20Flash%20-%20Flex%20-%20Air/Real-World%20Flash%20Game%20Development%202e%20-%20Griffith%20-%20Focal%20%282012%29.pdf)
 * [Facilitating the Education of Game Development](https://www.gamasutra.com/features/20060510/20051104-final-thesis-nacke.pdf)
 * [https://store.steampowered.com/search/?developer=NASA%20%28Some%20Models%29](NASA)
+* [HL2 20th](https://www.half-life.com/en/halflife2/20th/)
 
 # Tower of Hanoi
 <pre>
