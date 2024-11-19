@@ -1,3 +1,8 @@
+>A type system is a mathematical description of how to determine the category of a noun, such as:
+* proper noun
+* pronoun
+* common noun
+
 ## Games
 * https://www.ebay.com/b/LeapFrog-X-Men-Electronic-Learning-Game-Cartridges-Books/177916/bn_77174975
 * https://www.weareteachers.com/math-card-games/
