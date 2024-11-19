@@ -1029,6 +1029,7 @@ https://www.dissentmagazine.org/article/family-capitalism-and-the-small-business
 ## Simplest Local News
 1. https://celebritytv.mobi/tag?tag=New%20York
 1. https://localnewsmatters.org/tag/oscar-grant/
+1. https://www.blackenterprise.com/tag/oakland/
 
 ## Simplest Online Fundraiser
 1. https://meta.miraheze.org/wiki/Finance
