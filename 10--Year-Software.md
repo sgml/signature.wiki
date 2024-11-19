@@ -12,6 +12,7 @@
 * Haskell: PureScript Compiler ( https://github.com/purescript/purescript )
 * Ocaml: HHVM (https://docs.hhvm.com/hack/reference/function/HH.Client.typecheck/)
 * Ocaml: MirageOS (https://mirage.io/)
+* Ocaml: logoturtle (https://github.com/cmaes/logoturtle)
 * Ocaml: emoji ( https://ocaml.org/p/emoji/latest/doc/Emoji/index.html )
 * Ocaml: refl ( https://github.com/thierry-martinez/refl )
 * Ocaml: ppx_deriving ( https://opam.ocaml.org/packages/ppx_deriving/ )
