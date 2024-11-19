@@ -251,3 +251,5 @@ publishing the same orally, by radio, or in written or printed form.
 * https://youtu.be/GrKlvsTBR14?feature=shared
 
 * https://static1.squarespace.com/static/5a21e09ef14aa1da2b4a0285/t/61f863582c1b0a1336575e6a/1643668312630/2022+Grant+Application.pdf
+
+* https://blog.ap.org/behind-the-news/what-is-ap-ceo-explains-in-op-ed
