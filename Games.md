@@ -904,6 +904,7 @@ Virtual Console
 * Mazes of Fate
 * Kirby: Canvas Curse
 * Secret Files: Tunguska
+* Syberia
 * Phoenix Wright
 * Ace Attorney Investigations
 * Apollo Justice: Ace Attorney
@@ -1000,7 +1001,6 @@ Virtual Console
 
 ### Adventure
 * Spiderman: Shattered Dimensions
-* Syberia
 * Spectrobes: Beyond the Portals
 * Kingdom Hearts 358/2 Days
 * Mario &amp; Luigi: Partners in Time
