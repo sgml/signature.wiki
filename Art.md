@@ -90,6 +90,7 @@ https://en.m.wikipedia.org/wiki/Elliott_Wilson_(journalist)
 * https://bcc.blackplanet.com/
 * https://www.techadv.com/blog/black-leaders-tech
 * https://wia.org/black-history-month-2023/10/
+* https://trustedfuture.org/builders/roy-l-clay-sr/
 * https://cmd-it.org/2022-news/8-black-pioneers-in-computing-in-tech/
 * https://www.redhat.com/en/command-line-heroes/season-6/roy-clay
 * https://thoughtandmortar.com/articles/5-black-tech-pioneers-you-ve-probably-not-heard-of-but-should-have
