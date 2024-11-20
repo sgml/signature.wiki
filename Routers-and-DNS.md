@@ -15,6 +15,18 @@
 * Reset TCP/IP
 * Ideal: 950
 
+## Router Config
+* Export all settings
+* Do a factory reset periodically, then import the old settings
+* Use traceroute and ping regularly, and never expect one setting to rule them all
+
+### Range Extender Config
+* Use 5Ghz to extend 2.4Ghz since 5Ghz has more range
+* Use an older router as an access point hub for all wired connections
+* DO NOT override DHCP servers on a device by device basis
+* Fix DHCP issues by doing a factory reset, rather than turning DHCP off
+
+ 
 ## WebRTC
 * Find the endpoint URL
   * Google: lens.meet.l.google.com
