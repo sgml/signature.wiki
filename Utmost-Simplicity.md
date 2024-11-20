@@ -579,6 +579,9 @@ https://sourceforge.net/projects/duplexpr/
 1. https://teddit.net/r/100yearsago
 1. https://www.propublica.org/datastore/apis
 
+## Simplest Prophecy
+1. https://apnews.com/article/onion-buys-infowars-alex-jones-6496f198d141c991087dcd937b3588e9
+
 ## Simplest Freelance Income
 1. https://trends.builtwith.com/websitelist/Bug-Bounty
 1. https://www.gregpalast.com/vigilantes-inc-free-download/
