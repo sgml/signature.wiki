@@ -80,6 +80,8 @@ https://go.frontier.com/media-streaming-devices
 
 http://ourcalifornia.tv/blog/
 
+https://oaklandlibrary.bibliocommons.com/v2/events?q=video
+
 https://www.modbee.com/living/article163832113.html
 
 https://www.kidzlovesoccer.com/selection.php?pid=70884&t=Class
