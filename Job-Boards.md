@@ -173,10 +173,10 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 #### Skills
 * strategy
 * communication
-* tools
-* systems
+* tools - code customization
+* systems - code buy/build
 * goals
-* processes
+* processes - code usage
 * structure
 * leadership
 
