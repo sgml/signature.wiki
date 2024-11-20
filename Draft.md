@@ -130,6 +130,7 @@
 * **Josh Giddey**
 
 * Mikal Bridges
+* Peyton Watson
 * Andrew Wiggins
 * Jonathan Kuminga
 * Brandon Boston Jr.
