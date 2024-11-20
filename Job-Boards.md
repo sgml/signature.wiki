@@ -170,6 +170,15 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 * influence key decisions on architecture
 * identifying and resolving performance bottlenecks for production systems
 * Ability to identify problems with requirements, identify alternatives, and help your team navigate through these issues
+#### Skills
+* strategy
+* communication
+* tools
+* systems
+* goals
+* processes
+* structure
+* leadership
 
 ## Information Architect
 * Design data architecture for the data warehouse in consultation with business users and data engineers
