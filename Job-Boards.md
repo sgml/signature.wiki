@@ -171,14 +171,14 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 * identifying and resolving performance bottlenecks for production systems
 * Ability to identify problems with requirements, identify alternatives, and help your team navigate through these issues
 #### Skills
-* strategy
-* communication
+* strategy - research
+* communication - writing
 * tools - code customization
 * systems - code buy/build
-* goals
+* goals - math
 * processes - code usage
-* structure
-* leadership
+* structure - research
+* leadership - research
 
 ## Information Architect
 * Design data architecture for the data warehouse in consultation with business users and data engineers
