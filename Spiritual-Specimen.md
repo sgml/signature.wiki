@@ -1688,9 +1688,15 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Everyone has a spirit that can be refined, a body that can be trained in some manner, a suitable path to follow. You are here for no other purpose than to realize your inner divinity and manifest your innate enlightenment.
 
+>what you have trained
+
+>I taught you writing and wisdom and the Torah and the Gospel;
+
 >Yall aint never heard my cries now you wonder why I want you to die
 
 >But if I tear down something and then build it again, I prove that I was wrong at first.
+
+>And among you is he who is taken in [early] death, and among you is he who is returned to the most decrepit [old] age so that he knows, after [once having] knowledge, nothing.
 
 >Exercise to feel confident and prevent disease. Your desk job is destroying your body and ruining your health.
 
