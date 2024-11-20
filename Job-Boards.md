@@ -1149,6 +1149,7 @@ https://jsonresume.org
 * https://www.dice.com/jobs?q=ziprecruiter
 
 ## Cobol
+* https://www.indeed.com/jobs?q=legacy+cobol&l=remote
 * https://www.dice.com/jobs?q=COBOL&countryCode=US&radius=30&radiusUnit=mi&page=1&pageSize=20&filters.workplaceTypes=Remote&language=en
 
 ## Fortran
