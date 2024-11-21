@@ -23,6 +23,8 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 
 ### Old School
 * [Marklogic](https://www.linkedin.com/jobs/search/?f_WT=2keywords=marklogic)
+* [VMWare](https://www.linkedin.com/jobs/search/?f_WT=2&keywords=vmware)
+* [Verilog/VHDL](https://www.indeed.com/jobs?q=verilog)
 * Freemarker
 * Alfresco Liferay
 * SCORM
