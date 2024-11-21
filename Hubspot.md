@@ -2,6 +2,10 @@
 * http://api.hubspot.com/public/api/spec/v1/specs
 * https://developers.hubspot.com/beta-docs/reference/api/deprecated/overview
 
+## Webhooks
+* https://knowledge.hubspot.com/workflows/how-do-i-use-webhooks-with-hubspot-workflows
+* https://community.hubspot.com/t5/APIs-Integrations/How-to-implement-Webhooks-in-HubSpot-and-how-do-they-differ-from/m-p/356711
+
 ## Error Codes
 * urllib3.exceptions.MaxRetryError
 * urllib3.exceptions.NewConnectionError
