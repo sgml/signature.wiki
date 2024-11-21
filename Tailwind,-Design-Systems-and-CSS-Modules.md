@@ -1,6 +1,7 @@
 ## TailWind
 * https://strapi.io/blog/replace-complex-media-queries-with-tailwind-container-queries
 * https://www.shortcutfoo.com/app/dojos/tailwind-grid/cheatsheet
+* https://daisyui.com/components/toast/
 * https://www.techstackk.com/programming/tailwindcss/uninstall-tailwind-css?pid=15
 * https://www.youtube.com/watch?v=ghTye3xozOE
 
