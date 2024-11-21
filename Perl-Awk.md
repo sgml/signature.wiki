@@ -126,6 +126,10 @@ CGI/PSGI
 
 **References**
 * https://www.gnu.org/software/gawk/manual/gawk.pdf
+* https://builtin.com/companies/tech/perl-companies
+* https://github.com/cpanel/p5-cPanel-APIClient
+* https://github.com/CpanelInc/cPanel-PublicAPI
+* https://github.com/elastic/elasticsearch-perl
 * http://www.chicagobusiness.com/apps/pbcs.dll/article?AID=99992388
 * http://www.barrons.com/quote/stock/us/xnys/bac.pl
 * https://www.interactivebrokers.com/cgi-pub/stock_search.pl?symbol=?&NYSE.html=Submit
