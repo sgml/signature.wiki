@@ -7,3 +7,7 @@ https://stackoverflow.com/questions/19334604/creating-seed-data-in-a-flask-migra
 https://news.ycombinator.com/item?id=19098246
 
 https://hakibenita.com/fast-load-data-python-postgresql
+
+https://docs.konghq.com/hub/kong-inc/openid-connect/support/
+
+https://www.ibm.com/docs/en/datapower-gateway/10.5.x?topic=gateway-programming-model-gatewayscript
