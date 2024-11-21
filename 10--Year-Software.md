@@ -1,6 +1,7 @@
 * Perl: Bugzilla (https://www.bugzilla.org/docs/developer.html)
 * Perl: Delta (https://www.cloudbees.com/blog/delta-coolest-tool-youve-never-heard)
 * Tcl: lodash-tcl (https://github.com/jfrazx/lodash-tcl)
+* Tcl: tcl-vfs (https://github.com/greyltc/tcl-vfs)
 * C: SQLite (https://www.sqlite.org)
 * C: Korn Shell (http://situ.im/posts/kornshell-2020-impossible-happens)
 * C: FFMPEG (https://ffmpeg.org/doxygen/trunk/)
