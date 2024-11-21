@@ -14,6 +14,21 @@
 * https://cwiki.apache.org/confluence/display/Flink/FLIP-188%3A+Introduce+Built-in+Dynamic+Table+Storage#FLIP188:IntroduceBuiltinDynamicTableStorage-Retention
 * https://www.alibabacloud.com/blog/introduction-to-unified-batch-and-stream-processing-of-apache-flink_601407
 
+## Migration
+### Kafka Protocol
+- [Kafka Protocol Guide on GitHub](https://github.com/apache/kafka/blob/trunk/docs/protocol.html)
+
+### Flink Protocol
+- [Apache Flink on GitHub](https://github.com/apache/flink)
+- [Apache Flink Learning Resources Repository](https://github.com/pmoskovi/flink-learning-resources)
+
+### Kinesis Protocol
+- [AWS Kinesis Documentation](https://docs.aws.amazon.com/kinesis/index.html)
+
+### Storm Protocol
+- [Apache Storm on GitHub](https://github.com/apache/storm)
+- [Apache Storm Documentation](https://storm.apache.org/)
+
 ## Integration
 * https://www.confluent.io/blog/how-to-share-kafka-connectors-on-confluent-hub/
 * https://docs.confluent.io/kafka-connectors/github/current/configuration_options.html
