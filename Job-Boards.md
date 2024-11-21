@@ -482,6 +482,7 @@ postal_mail_difficult_to_digitize:
 * https://www.dice.com/career-advice/microsoft-and-crowdstrike-outage-fail-lesson-for-tech-pros
 
 ## Roku / BrightScript
+* brightscript scenegraph site:com -site:roku.com -site:youtube.com
 * https://www.fiverr.com/search/gigs?query=brightscript
 * https://www.linkedin.com/search/results/all/?keywords=brightscript
 * https://www.ziprecruiter.com/jobs-search?search=roku&location=Remote+(USA)
