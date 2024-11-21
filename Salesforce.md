@@ -698,6 +698,7 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 
 ## SOAP/REST
 * soap exception error site:trailhead.salesforce.com
+* https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/soap-apex.htm
 * http://data.un.org/Host.aspx?Content=API
 * https://success.salesforce.com/issues_view?id=a1p3A000000EQLlQAO&title=documentation-fields-described-in-soap-api-developer-guide-and-actual-eventlogfile-does-not-match
 * https://success.salesforce.com/ideaView?id=08730000000kjcwAAA
