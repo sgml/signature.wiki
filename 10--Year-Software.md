@@ -35,6 +35,7 @@
 * Go: VFS (https://github.com/C2FO/vfs)
 * Go: Boomer (https://github.com/myzhan/boomer)
 * Go: Docker (https://www.docker.com/blog/getting-started-with-docker-for-arm-on-linux/)
+* Go: K3S (https://github.com/k3s-io/k3s)
 * Go: Mux (https://pkg.go.dev/github.com/oa/mux)
 * Go: Go-Rod (https://github.com/go-rod/rod)
 * Go: Chromedp (https://pkg.go.dev/github.com/chromedp/chromedp)
