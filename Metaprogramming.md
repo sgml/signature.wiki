@@ -8,9 +8,64 @@
 ## Custom RegExp Replacement via the Symbol API
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol/replace
 
-## Reflect API
+## JS Reflect API
 * https://dev.to/this-is-learning/the-reflect-api-the-swiss-army-knife-every-javascript-developer-needs-512k
 * https://github.com/yeungon/In-JavaScript-we-trust
+
+## Java Reflection Class
+```
+import javax.xml.transform.*;
+import javax.xml.transform.stream.*;
+import org.reflections.Reflections;
+import java.util.Set;
+
+public class XSLTProcessorExample {
+    public static void main(String[] args) {
+        TransformerFactory factory = null;
+        Transformer transformer = null;
+
+        try {
+            // Create a TransformerFactory instance
+            factory = TransformerFactory.newInstance();
+            
+            // Create a Transformer instance from an XSLT file
+            transformer = factory.newTransformer(new StreamSource("path/to/your/xsltfile.xsl"));
+            
+            // Transform the XML source
+            var xmlSource = new StreamSource("path/to/your/xmlfile.xml");
+            var result = new StreamResult("path/to/your/outputfile.xml");
+            transformer.transform(xmlSource, result);
+            
+            System.out.println("Transformation successful!");
+        } catch (TransformerException e) {
+            e.printStackTrace();
+        } finally {
+            // List all classes within each import
+            System.out.println("\nClasses within javax.xml.transform:");
+            listClasses("javax.xml.transform");
+            
+            System.out.println("\nClasses within javax.xml.transform.stream:");
+            listClasses("javax.xml.transform.stream");
+        }
+    }
+
+    private static void listClasses(String packageName) {
+        Reflections reflections = new Reflections(packageName);
+        Set<Class<?>> classes = reflections.getSubTypesOf(Object.class);
+        for (Class<?> clazz : classes) {
+            System.out.println(clazz.getName());
+        }
+    }
+}
+```
+
+```
+<dependency>
+    <groupId>org.reflections</groupId>
+    <artifactId>reflections</artifactId>
+    <version>0.10.2</version>
+</dependency>
+```
 
 ## Imperative vs Declarative
 
