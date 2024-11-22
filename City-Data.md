@@ -82,6 +82,8 @@ http://ourcalifornia.tv/blog/
 
 https://oaklandlibrary.bibliocommons.com/v2/events?q=video
 
+https://www.eventbrite.com/o/the-museum-of-art-and-digital-entertainment-50631666963
+
 https://www.ci.richmond.ca.us/calendar.aspx?Keywords=saturday&startDate=&enddate=&CID=17&showPastEvents=false
 
 https://www.modbee.com/living/article163832113.html
