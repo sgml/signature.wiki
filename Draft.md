@@ -130,6 +130,7 @@
 * **Josh Giddey**
 
 * Mikal Bridges
+* Trey Murphy III
 * Peyton Watson
 * Andrew Wiggins
 * Jonathan Kuminga
