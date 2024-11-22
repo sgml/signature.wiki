@@ -135,6 +135,27 @@
 * https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html
 * https://serverless.com/blog/keep-your-lambdas-warm/
 
+## Emulation
+```
+testing_serverless_code:
+  options:
+    - name: OpenFaaS
+      url: https://www.openfaas.com
+      description: This open-source platform allows you to build, deploy, and test serverless functions using Docker containers. It works seamlessly on Windows.
+    - name: VirtualBox
+      url: https://www.virtualbox.org
+      description: Create a Linux virtual machine to emulate your production environment and test your serverless code.
+    - name: VMware
+      url: https://www.vmware.com
+      description: Create a Linux virtual machine to emulate your production environment and test your serverless code.
+    - name: LocalStack
+      url: https://localstack.cloud
+      description: Emulates a complete cloud stack locally, allowing you to run and test various cloud services on your Windows machine.
+    - name: Fn Project
+      url: https://fnproject.io
+      description: An open-source container-native serverless platform that can be run locally using Docker. It supports multiple languages and offers a flexible runtime.
+```
+
 ## Testing
 * https://wiki.owasp.org/index.php/OWASP_Cloud_Testing_Guide
 * https://medium.com/@reginald.johnson/testing-aws-lambda-functions-the-easy-way-41cf1ed8c090
