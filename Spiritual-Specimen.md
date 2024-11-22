@@ -256,6 +256,8 @@
 
 >supplicate earnestly [together] and invoke
 
+>We are witness over you when you are involved
+
 >My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy
 
 >those who purify themselves
