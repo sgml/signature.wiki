@@ -304,6 +304,17 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://www.youtube.com/watch?v=10ENWUrzj-o
 * https://www.darpa.mil/news-events/2023-06-16
 
+## Bad Fit
+### What types of data is most poorly labeled among publicly traded companies?
+
+Publicly traded companies often struggle with labeling certain types of data accurately. Some of the most poorly labeled data include:
+
+1. **Soft Information**: This includes intangible assets like the value of research and development, employee training, and morale. These are difficult to quantify and often lead to inconsistencies in reporting.
+2. **Financial Data**: Despite efforts to standardize financial reporting with formats like XBRL (Extensible Business Reporting Language), there are still issues with comparability and accuracy.
+3. **Non-Financial Metrics**: Data related to environmental, social, and governance (ESG) factors can be inconsistently labeled and reported, leading to difficulties in comparison and analysis.
+
+Would you like to know more about how companies can improve their data labeling practices?
+
 ## Bad Data
 ```
 create_llm_with_bad_quality_data:
