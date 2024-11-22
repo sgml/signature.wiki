@@ -483,6 +483,39 @@ https://github.com/foo/bar/compare/master...develop
 
 ## Github Actions
 
+### Run once a day
+```
+name: Run Script Daily
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # This cron expression schedules the job to run once a day at midnight UTC
+  workflow_dispatch: # Allows you to manually trigger the workflow
+
+jobs:
+  run-script:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v2
+
+    - name: Set up Python
+      uses: actions/setup-python@v2
+      with:
+        python-version: '3.x'
+
+    - name: Install dependencies
+      run: |
+        if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+
+    - name: Run specified file
+      run: python ${{ secrets.SCRIPT_FILE }}
+      env:
+        SCRIPT_FILE: ${{ secrets.SCRIPT_FILE }}
+```
+### Use Cases
+
 https://briangrinstead.com/blog/publishing-vite-project-to-github-pages/
 
 
