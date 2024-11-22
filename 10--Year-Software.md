@@ -21,6 +21,7 @@
 * Ocaml: ocaml-front ( https://diskuv.com/ocamlfront/overview-1/ )
 * Ocaml: ocaml-emlt ( https://github.com/j0sh/ocaml-emlt )
 * Ocaml: labltk ( https://github.com/garrigue/labltk )
+* Ocaml: ocaml-ssl ( https://github.com/savonet/ocaml-ssl )
 * Mainframe: Hercules Simulator (http://www.hercules-390.org/)
 * Rust: Android Rust Modules (https://source.android.com/docs/setup/build/rust/building-rust-modules/android-rust-modules)
 * Rust: Ruffle Flash Emulator (https://ruffle.rs/)
