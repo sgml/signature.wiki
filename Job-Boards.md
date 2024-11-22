@@ -25,19 +25,28 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 * [Marklogic](https://www.linkedin.com/jobs/search/?f_WT=2keywords=marklogic)
 * [VMWare](https://www.linkedin.com/jobs/search/?f_WT=2&keywords=vmware)
 * [Verilog/VHDL](https://www.indeed.com/jobs?q=verilog)
+* Hadoop
+* JMeter
+* Cucumber
+* Ansible
 * Freemarker
 * Alfresco Liferay
 * SCORM
-* Tomcat Nginx Websphere
-* SPARQL neo4j
+* Tomcat 
+* Nginx
+* Websphere
+* SPARQL
+* Neo4j
 * cPanel
 * Filemaker
 * Clojure
 * JSONP
 * GWT Swing
 * QT
-* ActiveX PowerBuilder
-* RabbitMQ ActiveMQ
+* ActiveX
+* PowerBuilder
+* RabbitMQ 
+* ActiveMQ
 * PeopleSoft
 
 ## Achievements
