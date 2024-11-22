@@ -87,6 +87,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 ## PC
 * Ion Fury
 * Dying Light 2 Stay Human
+* Marvel vs Capcom Fighting Collection: Arcade Classics
 * Jackbox Survey Scramble
 * WWE 2K18
 * Armored Core VI: Fires of Rubicon
