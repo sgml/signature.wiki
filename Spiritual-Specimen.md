@@ -807,8 +807,6 @@
 
 >the harvest of a people who have wronged themselves
 
->Do not invalidate your charities with reminders or injury as does one who spends his wealth only to be seen by the people
-
 >Pollution has appeared on land and at sea because of what man's hands have accomplished, so he may let them taste something of what they have earned, in order that they will turn back [in repentance].
 
 >Or those eighteen on whom the tower in Siloam fell and killed them: do you think that they were worse offenders than all the others who lived in Jerusalem? No, I tell you; but unless you repent, you will all likewise perish.
@@ -995,6 +993,8 @@
 >It is said that one's left thigh will be the first to bear the witness
 
 >their hands will speak to Us, and their legs will bear witness
+
+>be the weight
 
 >Your thighs shelter a paradise of pomegranates with rare spices — henna with nard
 
