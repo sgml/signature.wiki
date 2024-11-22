@@ -13,3 +13,4 @@
 * He brings the living out of the dead and brings the dead out of the living
 * Who created you, then provided for you, then will cause you to die, and then will give you life
 * with Him are the keys of the unseen; none knows them except Him
+* Do they not think that they will be resurrected
