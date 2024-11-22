@@ -10,6 +10,9 @@ systemctl stop docker
 # Start
 systemctl start docker
 
+# The Bad Parts
+* https://dagster.io/blog/fast-deploys-with-pex-and-docker
+
 # Verify Certificate Chain
 openssl verify -CAfile RootCert.pem -untrusted Intermediate.pem UserCert.pem
 
