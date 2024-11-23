@@ -4,6 +4,16 @@
 * if it does, try to grab data from that scope in the devtools
 * if that works, try the equivalent in the form field
 
+## Side Channel
+
+Another type of non-intrusive but challenging-to-prevent attack is a **"Side-Channel Attack"**. This attack gathers information from the physical implementation of a system rather than exploiting software vulnerabilities. Examples include:
+
+- **Power Analysis Attacks:** Observing the power consumption of a device to extract cryptographic keys.
+- **Electromagnetic Attacks:** Monitoring electromagnetic emissions from electronic devices to gather sensitive data.
+- **Timing Attacks:** Analyzing the time taken to execute cryptographic algorithms to uncover private information.
+
+Side-channel attacks can be particularly difficult to guard against because they exploit indirect information leaks rather than breaking through conventional security measures.
+
 ## RCE
 * https://medium.com/@akshukatkar/rce-with-flask-jinja-template-injection-ea5d0201b870
 * https://royaljay.com/security/angular-expression-injections/
