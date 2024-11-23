@@ -790,6 +790,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://www.oreilly.com/library/view/you-dont-know/9781449335571/ch01.html
 
 ## Build Automation
+* https://aosabook.org/en/v1/eclipse.html
 * https://www.mkyong.com/ant/ant-spring-mvc-and-war-file-example/
 * https://stackoverflow.com/questions/52472606/unable-to-clone-a-git-repository-using-ant-target
 * https://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html
