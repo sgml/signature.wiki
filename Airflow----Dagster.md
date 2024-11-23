@@ -8,6 +8,8 @@
 
 ## Dagster
 * https://github.com/runodp/dagster-odp/blob/main/docs/concepts/concepts.md
+* https://docs.dagster.io/deployment/guides/service
+* https://www.youtube.com/watch?v=pyRwQByuFfc
 
 ## Bash script
 * https://github.com/evonnec/intel-data-mgmt-for-rt-models/blob/master/bash_scripts/airflow_run.sh
