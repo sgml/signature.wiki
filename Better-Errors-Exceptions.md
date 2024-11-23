@@ -533,6 +533,11 @@ Remove the lockfile and set node_modules to [hoist](https://www.pnpm.cn/blog/202
 
 
 ## Yarn
+
+>error cssnano@7.0.6: The engine "node" is incompatible with this module. Expected version "^18.12.0 || ^20.9.0 || >=22.0". Got "16.20.0"
+
+Add the flag to ignore this error: `yarn add <package-name> --ignore-engines`
+
 >FATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory
 
 Run without tailwind; remove it from package.json, *.js, and *.css files: 
