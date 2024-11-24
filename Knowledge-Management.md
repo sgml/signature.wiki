@@ -2,6 +2,10 @@
 * https://files.eric.ed.gov/fulltext/ED386816.pdf
 * https://files.eric.ed.gov/fulltext/EJ1058487.pdf
 
+## ETLs
+* https://www.acq.osd.mil/asda/dpc/ce/p2p/docs/training-presentations/2024/p2p%202024%20-%20data%20migration%20lessons%20learned.pdf
+* https://apps.dtic.mil/sti/pdfs/AD1108082.pdf
+
 ## Ontologies
 * https://www.kaleosoftware.com
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4819276/
