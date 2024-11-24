@@ -5,6 +5,9 @@
 ## ETLs
 * https://www.acq.osd.mil/asda/dpc/ce/p2p/docs/training-presentations/2024/p2p%202024%20-%20data%20migration%20lessons%20learned.pdf
 * https://apps.dtic.mil/sti/pdfs/AD1108082.pdf
+* https://stackoverflow.com/questions/36643748/mediawiki-to-confluence-migration/40364101#40364101
+* https://www.w3.org/wiki/RdfSyntax
+* https://maven.apache.org/doxia/doxia-tools/doxia-converter/index.html
 
 ## Ontologies
 * https://www.kaleosoftware.com
