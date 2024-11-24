@@ -385,6 +385,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Music Production
 1. https://open.spotify.com/artist/2l2rbFL1UgLKUaZx3hz52d/discography/album
+1. https://afrotech.com/vince-staples-received-a-big-bag-by-creating-music-for-call-of-duty
 
 ## Simplest Topic Map
 1. https://www.linkedin.com/pulse/topics/engineering-s166/
