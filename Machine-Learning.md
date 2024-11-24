@@ -216,6 +216,10 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://www.quora.com/Which-machine-learning-algorithms-do-Super-Smash-Bros-Wii-U-Amiibos-utilize
 * https://towardsdatascience.com/how-to-win-over-70-matches-in-rock-paper-scissors-3e17e67e0dab
 
+## Deepfake Detection
+* https://regtechafrica.com/thaless-friendly-hackers-unit-invents-metamodel-to-detect-ai-generated-deepfake-images/
+* https://www.ycombinator.com/companies/reality-defender
+
 ## Fantasy Basketball
 * https://basketball.fantasysports.yahoo.com/nba/167497/
 * https://developer.yahoo.com/fantasysports/guide/
