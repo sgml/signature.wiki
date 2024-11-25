@@ -3015,10 +3015,11 @@ Simplest Knotting
 # Simplest Architecture Diagram
 * https://www.w3.org/TR/websub/#high-level-protocol-flow
 
-# Simplest Long Tail Niche Dataset Import/Export:
+# Simplest Long Tail Niche Dataset
 * https://qwipster.net/
 * https://data.world/datasets/hbcu
 * https://en.wikipedia.org/wiki/Category:South_Carolina_State_University_alumni
+* https://blavity.com/categories/news/technology
 
 # Simplest Data Outsourcing:
 * https://www.datarep.com
