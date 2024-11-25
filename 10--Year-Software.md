@@ -73,6 +73,7 @@
 * Ruby: TaskJuggler (https://taskjuggler.org/)
 * Python: turtle graphics (https://files.eric.ed.gov/fulltext/ED260800.pdf)
 * Python: pyGame (https://pygame.org)
+* Python: jobscraper (https://github.com/ajikan/JobScraper)
 * PHP: DokuWiki (https://github.com/dokuwiki/dokuwiki/graphs/contributors)
 * PHP: php-lodash (https://github.com/me-io/php-lodash)
 * Lua: VLC (https://code.videolan.org/videolan/vlc/-/tree/master/share/lua)
