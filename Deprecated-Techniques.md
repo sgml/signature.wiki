@@ -90,6 +90,10 @@ IE6_Technologies:
 * http://xml.coverpages.org/legalXML-CourtFiling.html
 * http://xml.coverpages.org/legalXMLWG.html
 
+## News
+* https://www.pinsentmasons.com/out-law/news/is-iraq-really-playing-war-games-with-the-playstation-2
+* https://www.copetti.org/writings/consoles/playstation-2/
+
 ## AI / Machine Learning
 * https://www.researchgate.net/publication/269231236_An_XML-based_Approach_for_Data_Preprocessing_of_Multi-Label_Classification_Problems
 * https://moam.info/introduction-to-schematron-mulberry-technologies-inc_5a0ae2af1723dd4ab2069757.html
