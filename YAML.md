@@ -65,6 +65,33 @@ Basic YAML types
     boolean: true
     null type: null
 
+## Aliases(*) and Anchors(&)
+
+* Aliases are like XML DTD IDs
+* Anchors are like XML DTD IDRefs
+
+```
+svg:
+  width: 200
+  height: 200
+  xmlns: "http://www.w3.org/2000/svg"
+  elements:
+    - &circle
+      circle:
+        id: myCircle
+        cx: 50
+        cy: 50
+        r: 40
+        stroke: black
+        fill: blue
+    - use:
+        href: *circle
+        x: 100
+        fill: red
+```
+
+## Escaping
+
 YAML supports three styles of escape notation:
 
 1. Entity Escapes 
