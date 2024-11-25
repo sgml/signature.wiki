@@ -7,6 +7,9 @@
 * https://www.confluent.io/blog/using-apache-kafka-command-line-tools-confluent-cloud/
 * https://greenplum.docs.pivotal.io/streaming-server/1-3-6/kafka/load-from-kafka-example.html
 
+* Bindings
+* https://github.com/didier-wenzek/ocaml-kafka
+
 ## Glossary
 * https://docs.confluent.io/kafka-connectors/aws-lambda/current/_glossary.html
 
