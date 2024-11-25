@@ -1952,9 +1952,9 @@ https://press.stripe.com/working-in-public
 * Old Array => Map/Reduce/Filter => New Array
 * Old DataFrame => Pandas => New DataFrame 
 * HTML Static List=>JSON Array=>try/catch + map/reduce/filter + memoization
-* SQLite=>JSP=>Scriptlet
-* https://lcdev.dk/2011/09/26/using-sqlite-with-jsp/
-* https://www.xml.com/articles/2018/11/27/introduction-xforms/
+* [SQLite=>JSP=>Scriptlet](https://lcdev.dk/2011/09/26/using-sqlite-with-jsp/)
+* [XML/XForms](https://www.xml.com/articles/2018/11/27/introduction-xforms/)
+* dotenv / SSI + cron
 
 ## Simplest CRUD
 * Every doc is a delta
