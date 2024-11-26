@@ -178,6 +178,8 @@ check_keys(data, keywords)
 
 https://www.rfc-editor.org/rfc/rfc9512.html
 
+https://www.yaml.info/learn/document.html#directive
+
 https://metacpan.org/pod/Text::FrontMatter::YAML
 
 https://pypi.org/project/python-frontmatter/
