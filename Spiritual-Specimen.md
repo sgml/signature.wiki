@@ -1082,6 +1082,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Does an axe raise itself above the one who swings it? Does a saw boast over him who saws with it? It would be like a rod waving the one who lifts it, or a staff lifting him who is not wood!
 
+>who will recite to them Your verses and teach them the Book and wisdom and purify them.
+
 >But -- in this let the boaster boast himself, In understanding and knowing Me, For I am
 
 >For he was looking for The City which has foundations, whose builder and maker is God
@@ -1183,6 +1185,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >do not promise them secretly
 
 >Do not pick out worthless things for donation, which you yourselves would only accept with closed eyes.
+
+>your deeds become worthless while you perceive not.
 
 >pick up your mat
 
