@@ -16,6 +16,19 @@ Erlang/OTP 23 [erts-11.1.3] [source] [64-bit] [smp:4:4] [ds:4:4:10] [async-threa
 {ok,my_module}
 ```
 
+### Command Line Interface
+```
+2> my_module:my_function("world").
+Hello, "world"!
+ok
+```
+
+## Process Registration
+```
+Pid = spawn(fun() -> receive stop -> ok end end),
+register(my_process, Pid).
+```
+
 ## Regex Example
 ```
 -module(phone_validator).
