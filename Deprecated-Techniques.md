@@ -749,6 +749,11 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://www.gamedev.net/articles/programming/general-and-gameplay-programming/the-faster-you-unlearn-oop-the-better-for-you-and-your-software-r5026/
 * http://loup-vaillant.fr/articles/deaths-of-oop
 
+## JCL
+
+* https://workloadautomation.hcldoc.com/help/index.jsp?topic=%2Fcom.hcl.wa.doc_9.4%2Fdistr%2Fsrc_sazos%2Fawsszjcldirectives.html
+* 
+
 ## IDE
 * https://www.activestate.com/blog/activestate-komodo-ide-now-open-source/
 * https://downloads.activestate.com/Komodo/releases/12.0.1/index.html
