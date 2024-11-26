@@ -1,5 +1,53 @@
-## Fortran
+## COBOL
+### Loops
+#### GOTO Statement
+```
+IDENTIFICATION DIVISION.
+PROGRAM-ID. SpacebarLoop.
 
+DATA DIVISION.
+WORKING-STORAGE SECTION.
+01 KEY-CHAR PIC X.
+01 CONTINUE-LOOP PIC X VALUE 'Y'.
+
+PROCEDURE DIVISION.
+    Main-Loop.
+        DISPLAY "Press any key (press SPACE to stop): "
+        ACCEPT KEY-CHAR
+        IF KEY-CHAR = SPACE
+            MOVE 'N' TO CONTINUE-LOOP
+        ELSE
+            MOVE 'Y' TO CONTINUE-LOOP
+        END-IF
+        IF CONTINUE-LOOP = 'Y'
+            GO TO Main-Loop
+        END-IF.
+    STOP RUN.
+```
+#### PERFORM Statement
+IDENTIFICATION DIVISION.
+PROGRAM-ID. SpacebarLoop.
+
+DATA DIVISION.
+WORKING-STORAGE SECTION.
+01 KEY-CHAR PIC X.
+01 CONTINUE-LOOP PIC X VALUE 'Y'.
+
+PROCEDURE DIVISION.
+    PERFORM UNTIL CONTINUE-LOOP = 'N'
+        DISPLAY "Press any key (press SPACE to stop): "
+        ACCEPT KEY-CHAR
+        IF KEY-CHAR = SPACE
+            MOVE 'N' TO CONTINUE-LOOP
+        ELSE
+            MOVE 'Y' TO CONTINUE-LOOP
+        END-IF
+    END-PERFORM.
+    STOP RUN.
+
+
+## Fortran
+### ISO Date
 <pre>
 program validate_iso_date
     implicit none
