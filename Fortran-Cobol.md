@@ -1,4 +1,39 @@
 ## COBOL
+### Switch/Case
+```
+PROCEDURE DIVISION.
+    DECLARE-VARIABLES SECTION.
+        01 OPTION PIC X VALUE '1'.
+
+    Main-Process.
+        DISPLAY "Choose an option (1, 2, 3): ".
+        ACCEPT OPTION.
+        EVALUATE OPTION
+            WHEN '1' GO TO Option-One
+            WHEN '2' GO TO Option-Two
+            WHEN '3' GO TO Option-Three
+            WHEN OTHER GO TO Invalid-Option
+        END-EVALUATE.
+
+    Option-One.
+        DISPLAY "Option 1 Selected".
+        GO TO Main-Process.
+
+    Option-Two.
+        DISPLAY "Option 2 Selected".
+        GO TO Main-Process.
+
+    Option-Three.
+        DISPLAY "Option 3 Selected".
+        GO TO Main-Process.
+
+    Invalid-Option.
+        DISPLAY "Invalid Option".
+        GO TO Main-Process.
+
+    STOP RUN.
+```
+
 ### Loops
 #### GOTO Statement
 ```
