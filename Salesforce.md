@@ -932,6 +932,7 @@ https://trailhead.salesforce.com/en/credentials/administrator
 * https://www.npmjs.com/package/muenzpraeger-sfdx-plugin
 
 ## MuleSoft/AWS Proxy Setup
+* https://github.com/karanmalhi/mulesoft-docs/blob/master/mule-fundamentals/v/3.7/mule-connectors.adoc
 * https://blogs.mulesoft.com/dev/api-dev/salesforce-integration-inbound-outbound/
 * https://developer.mulesoft.com/download-mule-esb-runtime
 * https://github.com/mulesoft/mule
@@ -941,6 +942,19 @@ https://trailhead.salesforce.com/en/credentials/administrator
 * https://www.youtube.com/watch?v=U_Oy_rD6aPs
 * https://www.youtube.com/watch?v=7C3-Nf-2dS8
 * https://www.youtube.com/watch?v=yuYDqFwSRIo
+
+## Mulesoft Open Source Model
+```
+mulesoft_components:
+  open_source:
+    - Mule_ESB: "The core integration platform is open source, allowing developers to access, modify, and extend its functionality."
+    - Core_Components: "These include basic building blocks like message processors, transformers, and routers."
+    - Connectors: "Some connectors, like the HTTP and FTP connectors, are open source and can be used to integrate with various systems."
+  proprietary:
+    - Anypoint_Platform: "The broader suite of tools, including Anypoint Studio, API Manager, and CloudHub, are proprietary and require a subscription."
+    - Advanced_Connectors: "While some connectors are open source, others, especially those for specific enterprise applications (e.g., SAP, Salesforce), are proprietary."
+    - Modules: "Certain modules that provide advanced functionality, such as data transformation and aggregation, are proprietary."
+```
 
 ## Kafka Integration
 * https://engineeringblog.yelp.com/2016/09/data-pipeline-salesforce-connector.html
