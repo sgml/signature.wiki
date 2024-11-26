@@ -1084,6 +1084,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >who will recite to them Your verses and teach them the Book and wisdom and purify them.
 
+>who have apportioned among them their livelihood in the life of this world and have raised some of them above others in degrees
+
 >But -- in this let the boaster boast himself, In understanding and knowing Me, For I am
 
 >For he was looking for The City which has foundations, whose builder and maker is God
