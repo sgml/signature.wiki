@@ -1,3 +1,31 @@
+## Hello World
+```
+-module(my_module).
+-export([my_function/1]).
+
+my_function(X) ->
+    io:format("Hello, ~p!~n", [X]).
+```
+
+### Compilation
+```
+$ erl
+Erlang/OTP 23 [erts-11.1.3] [source] [64-bit] [smp:4:4] [ds:4:4:10] [async-threads:1] [hipe] [dtrace]
+
+1> c(my_module).
+{ok,my_module}
+```
+
+## Regex Example
+```
+-module(phone_validator).
+-export([validate_phone_number/1]).
+
+validate_phone_number(Number) ->
+    Regex = "\\(?\\d{3}\\)?[ .-]?\\d{3}[ .-]?\\d{4}",
+    re:run(Number, Regex, [{capture, first, list}]).
+```
+
 ## Tutorials
 * https://www.erlang.org/doc/getting_started/conc_prog.html
 * https://www.npmjs.com/package/@otpjs/core
