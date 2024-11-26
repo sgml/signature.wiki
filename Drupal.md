@@ -107,7 +107,11 @@
 * https://www.specbee.com/blogs/write-your-first-test-case-using-phpunit-kernel-in-drupal
 * https://www.youtube.com/watch?v=BapNmChEoeY
 
-### JSONAPI
+### RDF
+* https://www.drupal.org/project/rdf
+* https://youtu.be/pSHhvO-CdB0?feature=shared
+
+### JSON-API
 * https://www.drupal.org/docs/core-modules-and-themes/core-modules/jsonapi-module/jsonapi-vs-cores-rest-module
 * https://www.drupal.org/project/jsonapi_extras
 * https://dri.es/jsonapi-lands-in-drupal-core
@@ -1057,6 +1061,7 @@ function mymodule_preprocess_node(&$variables) {
 * http://www.drupalonwindows.com/en/content/remote-debugging-production-php-applications-xdebug
 
 ### Installation
+* https://youtu.be/C0e-t0bzWpE?feature=shared
 * https://support.cpanel.net/hc/en-us/articles/360048083394-How-to-address-common-403-errors-on-your-website
 * https://httpd.apache.org/docs/2.4/howto/htaccess.html
 * https://www.nginx.com/resources/wiki/start/topics/recipes/drupal/
