@@ -1134,6 +1134,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >He who sets me at naught and does not receive my teachings is not left without a judge: the Message which I have spoken will judge him on the last day.
 
+>give life thereby to the earth after its lifelessness. Thus is the resurrection.
+
 >Do not think that I will accuse you before the Father. There is one who accuses you: Moses, in whom you have placed your hope.
 
 >Moses said to his people, "O my people, why do you harm me while you certainly know that I am the messenger
