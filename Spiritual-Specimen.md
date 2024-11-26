@@ -6,6 +6,10 @@
 
 >I am not of the pretentious
 
+>do not trust upon the wisdom of your soul
+
+>guard the door of your mind with diligence
+
 >Take your stand daily
 
 >good deeds do away with misdeeds
