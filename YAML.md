@@ -174,6 +174,47 @@ check_keys(data, keywords)
 </pre>
 
 
+## Custom Directives
+To call Python code from custom directives in YAML, you can use a combination of YAML for configuration and Python for processing. Here's a high-level approach:
+
+1. **Define the Custom Directive in YAML**: Specify the directive and its parameters in YAML.
+2. **Process the YAML with Python**: Use a Python script to read the YAML file, interpret the custom directives, and execute the corresponding Python code.
+
+### Example
+
+#### Step 1: Define the Custom Directive in YAML
+```yaml
+%YAML 1.2
+%TAG !mytag! http://example.com/tags/
+---
+!mytag!execute:
+  script: "my_script.py"
+  args:
+    - "arg1"
+    - "arg2"
+
+### Step 2: Process the Directive in Python
+
+```
+###
+Read the YAML file, check for the custom directive, and execute the specified script with the provided arguments.
+###
+
+import yaml
+
+def execute_script(script, args):
+    # Execute the Python script with the provided arguments
+    exec(f"import {script}\n{script}.main(*{args})")
+
+# Load the YAML file
+with open('config.yaml', 'r') as file:
+    data = yaml.safe_load(file)
+
+# Check if the custom directive is present
+if 'execute' in data:
+    execute_script(data['execute']['script'], data['execute']['args'])
+```
+
 ## References
 
 https://www.rfc-editor.org/rfc/rfc9512.html
