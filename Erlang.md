@@ -39,6 +39,54 @@ validate_phone_number(Number) ->
     re:run(Number, Regex, [{capture, first, list}]).
 ```
 
+## Signal Handler from Python
+### Python
+```
+import os
+import signal
+import subprocess
+
+def handle_sighup(signum, frame):
+    # Send a message to the Erlang process
+    subprocess.run(["erl", "-noshell", "-sname", "signal_handler", "-s", "my_module", "handle_sighup", str(erlang_pid)])
+
+# Start the Erlang process
+erlang_process = subprocess.Popen(["erl", "-noshell", "-s", "my_module", "start"])
+erlang_pid = erlang_process.pid
+
+# Set up the signal handler for SIGHUP
+signal.signal(signal.SIGHUP, handle_sighup)
+
+# Keep the Python script running
+try:
+    erlang_process.wait()
+except KeyboardInterrupt:
+    pass
+```
+
+### Erlang
+```
+-module(my_module).
+-export([start/0, handle_sighup/1]).
+
+start() ->
+    register(sighup_handler, self()),
+    loop().
+
+loop() ->
+    receive
+        {sighup} ->
+            io:format("Received SIGHUP signal~n"),
+            loop();
+        _ ->
+            loop()
+    end.
+
+handle_sighup(Pid) ->
+    {ok, Pid} = string:to_integer(Pid),
+    erlang:send(Pid, {sighup}),
+    halt().
+```
 ## Tutorials
 * https://www.erlang.org/doc/getting_started/conc_prog.html
 * https://www.npmjs.com/package/@otpjs/core
