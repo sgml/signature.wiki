@@ -176,6 +176,8 @@ check_keys(data, keywords)
 
 ## References
 
+https://www.rfc-editor.org/rfc/rfc9512.html
+
 https://metacpan.org/pod/Text::FrontMatter::YAML
 
 https://pypi.org/project/python-frontmatter/
