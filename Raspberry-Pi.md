@@ -75,6 +75,7 @@ ghdl --version
 * https://www.freva.com/2019/08/26/placing-heatsinks-on-the-raspberry-pi-4/
 
 ## Security
+* https://wiki.networksecuritytoolkit.org/nstwiki/index.php?title=NST_Getting_Started
 * https://www.raspberrypi.org/documentation/configuration/security.md
 * https://github.com/raspberrypi/noobs
 
