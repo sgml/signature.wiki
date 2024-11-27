@@ -937,6 +937,7 @@ https://trailhead.salesforce.com/en/credentials/administrator
 * https://developer.mulesoft.com/download-mule-esb-runtime
 * https://github.com/mulesoft/mule
 * https://blogs.mulesoft.com/tag/odata/
+* https://blogs.mulesoft.com/dev-guides/how-to-tutorials/mule-3-6-xml-xpath-xslt-xquery3/
 * http://www.h-online.com/developer/features/Free-integration-frameworks-on-the-Java-platform-1672712.html%3Fpage=2
 * https://docs.mulesoft.com/mule-runtime/3.6/cmis-connector
 * https://www.youtube.com/watch?v=U_Oy_rD6aPs
