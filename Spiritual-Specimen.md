@@ -1240,6 +1240,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >they come not to prayer except while they are lazy
 
+>Cursed is the one who is remiss in doing the work
+
 >The lazy hunter doesn't roast his game, but to a diligent person, his wealth is precious
 
 >they do not spend except while they are unwilling
