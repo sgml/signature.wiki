@@ -54,6 +54,8 @@
 
 >And every small and great [thing] is inscribed
 
+>when you contract a debt for a specified term, write it down. And let a scribe write [it] between you in justice.
+
 >Charm is deceptive, and beauty is fleeting
 
 >she laughs at the time to come
