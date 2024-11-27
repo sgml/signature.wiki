@@ -24,6 +24,10 @@ IE6_Technologies:
     Modern_Equivalent: WebAssembly
 ```
 
+## PDF Conversion
+* https://www.baeldung.com/pdf-conversions-java
+* https://arxiv.org/pdf/2105.00076
+
 ## Accessibility
 * https://catdir.loc.gov/catdir/samples/cam051/2004045705.pdf
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5540228/
