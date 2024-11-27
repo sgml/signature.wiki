@@ -215,12 +215,42 @@ if 'execute' in data:
     execute_script(data['execute']['script'], data['execute']['args'])
 ```
 
+### !include directive
+Use a YAML parser which supports the `!include` directive to use it for transclusion
+
+#### Example
+
+```
+%YAML 1.2
+---
+# main.yaml
+included_foo: !include foo.yaml
+included_bar: !include bar.yaml
+```
+
+```
+%YAML 1.2
+---
+# foo.yaml
+key1: value1
+key2: value2
+```
+
+```
+%YAML 1.2
+---
+# bar.yaml
+key3: value3
+key4: value4
+```
+
 ## References
 
 https://www.rfc-editor.org/rfc/rfc9512.html
 
 https://www.yaml.info/learn/document.html#directive
 
+https://ref.coddy.tech/yaml/yaml-directives
 https://docs.stacktape.com/configuration/directives/
 
 https://metacpan.org/pod/Text::FrontMatter::YAML
