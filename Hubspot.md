@@ -6,6 +6,9 @@
 * https://developers.hubspot.com/beta-docs/guides/api/app-management/oauth-tokens
 * https://knowledge.hubspot.com/account-security/set-up-single-sign-on-sso
 
+## Certifications
+* https://app-eu1.hubspot.com/academy/26203119/results?search=api
+
 ## Webhooks
 * https://knowledge.hubspot.com/workflows/how-do-i-use-webhooks-with-hubspot-workflows
 * https://community.hubspot.com/t5/APIs-Integrations/How-to-implement-Webhooks-in-HubSpot-and-how-do-they-differ-from/m-p/356711
