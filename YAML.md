@@ -216,7 +216,7 @@ if 'execute' in data:
 ```
 
 ### !include directive
-Use a YAML parser which supports the `!include` directive to use it for transclusion
+Use a YAML parser which supports the [`!include` directive](https://pypi.org/project/pyyaml-include/) to use it for transclusion
 
 #### Example
 
