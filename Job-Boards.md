@@ -284,6 +284,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 
 ## Demand
 * "data pipelines" site:greenhouse.io +dagster
+* https://www.indeed.com/jobs?q=title%3Asenior+title%3Adata+dagster&l=San+Carlos%2C+CA&radius=100
 * https://blavity.applytojob.com/
 * https://www.indeed.com/jobs?q=html%20css%20culture%20%22pacific%20time%20zone%22&l=remote
 * https://news.ycombinator.com/submitted?id=whoishiring
