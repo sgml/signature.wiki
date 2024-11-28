@@ -171,6 +171,19 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 * audobonsociety: https://audobon.org/about/careers
 * codeforamerica: https://en.wikipedia.org/wiki/Code_for_America
 
+## Upstart
+
+* Snowflake
+* Veeva Systems
+* Dagster Labs
+* Algolia
+* Posit PBC
+* PeopleShores
+* EA Engineering, Science, and Technology, Inc., PBC
+* dbt
+* fivetran
+* confluent
+ 
 ## Eng
 * building payout infrastructure
 * building financial content platform
