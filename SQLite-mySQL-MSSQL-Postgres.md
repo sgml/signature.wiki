@@ -71,6 +71,66 @@
 (REGEXP_MATCH(foo, '[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}'))[1] 
 </pre>
 
+### Splitting DataBase Tables
+```
+steps:
+  - step: Create a Partitioned Table
+    details: >
+      First, create a partitioned table that will be split by month. 
+      You can use **range partitioning** based on a date column.
+    code: |
+      CREATE TABLE sales (
+          id SERIAL PRIMARY KEY,
+          sale_date DATE NOT NULL,
+          amount NUMERIC(10, 2) NOT NULL
+      ) PARTITION BY RANGE (sale_date);
+  - step: Create Partitions for Each Month
+    details: >
+      Next, create partitions for each month. You can automate this process using a function.
+    code: |
+      CREATE OR REPLACE FUNCTION create_monthly_partitions() RETURNS VOID AS $$
+      DECLARE
+          month_start DATE;
+          month_end DATE;
+      BEGIN
+          month_start := DATE_TRUNC('month', CURRENT_DATE);
+          month_end := month_start + INTERVAL '1 MONTH' - INTERVAL '1 DAY';
+
+          EXECUTE 'CREATE TABLE sales_' || TO_CHAR(month_start, 'YYYY_MM') || ' PARTITION OF sales FOR VALUES FROM (''' || month_start || ''') TO (''' || month_end || ''')';
+      END;
+      $$ LANGUAGE plpgsql;
+  - step: Schedule the Function to Run Monthly
+    details: >
+      You can use a **cron job** or a **scheduler** like pg_cron to run this function at the start of each month.
+  - step: Create a New Database at the Start of Each Month
+    details: >
+      To create a new database at the start of each month, you can use a similar approach with a function and a trigger.
+    code: |
+      CREATE OR REPLACE FUNCTION create_new_database() RETURNS VOID AS $$
+      BEGIN
+          EXECUTE 'CREATE DATABASE db_' || TO_CHAR(CURRENT_DATE, 'YYYY_MM');
+      END;
+      $$ LANGUAGE plpgsql;
+
+      CREATE OR REPLACE FUNCTION create_database_trigger() RETURNS TRIGGER AS $$
+      BEGIN
+          IF (NEW.sale_date IS NOT NULL) THEN
+              PERFORM create_new_database();
+          END IF;
+          RETURN NEW;
+      END;
+      $$ LANGUAGE plpgsql;
+
+      CREATE TRIGGER create_database_trigger
+      AFTER INSERT ON sales
+      FOR EACH ROW EXECUTE FUNCTION create_database_trigger();
+  - step: Schedule the Trigger Function
+    details: >
+      You can also schedule the trigger function to run at the start of each month using a scheduler.
+  - summary: >
+      By following these steps, you can automate the process of splitting your table into monthly partitions and creating a new database at the start of each month. This approach ensures that your data is organized efficiently and that new databases are created regularly.
+```
+
 ## ANSI SQL
 * https://www.oreilly.com/library/view/sql-in-a/9780596155322/ch04s01s01.html
 * https://modern-sql.com/blog/2017-06/whats-new-in-sql-2016
