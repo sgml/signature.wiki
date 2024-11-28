@@ -135,6 +135,8 @@ c# regex using writeline class -se domain:com pattern
 
 "defined benefit" +district +county +state +city -liabilities -affected 
 
+"domain" "name" $4.99  sale cyber black -promo name.com -namecheap -godaddy
+
 linkedin.com apex lightning visualforce html
 
 title:profile +github +analytics site:builtwith.com
