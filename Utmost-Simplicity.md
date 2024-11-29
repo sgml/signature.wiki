@@ -1682,6 +1682,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 https://discover.dtic.mil/results/?q=chatgpt
 >what is mozilla bugzilla ticket with the most comments ever?
 >what keywords are there in dsssl
+>what wiki or crm depends on quining
 
 ## Simplest Algorithm
 ### YAML to CSS:
