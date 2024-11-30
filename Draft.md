@@ -94,6 +94,7 @@
 * Christian Braun
 * Andrew Nembhard
 * Ben Mathurin
+* Naji Marshall
 * Isaiah Joe
 * Luke Kennard
 * Tre Mann
