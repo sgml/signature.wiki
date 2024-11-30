@@ -107,6 +107,44 @@ preview_adjust:
 
 * File: `/core/ui/PageTemplate`
 
+## Navigation
+```
+open_tiddlers:
+  methods:
+    - name: Search Box
+      description: >
+        Use the search box in the TiddlyWiki interface to search for the name of the tiddler you want to open.
+        As you type, TiddlyWiki will suggest matching tiddlers. Click on the desired tiddler from the suggestions to open it.
+
+    - name: Links
+      description: >
+        Create links to specific tiddlers within other tiddlers using the double square brackets syntax.
+        Example:
+        ```[[TiddlerName]]```
+        Clicking on the link will open the referenced tiddler.
+
+    - name: URL Parameters
+      description: >
+        Directly access specific tiddlers by adding the tiddler name to the URL.
+        Example: If your TiddlyWiki is hosted at `example.com/tiddlywiki.html`, you can open the tiddler named "MyTiddler" by navigating to:
+        ```example.com/tiddlywiki.html#MyTiddler```
+
+    - name: Tiddler Fields
+      description: >
+        Some tiddlers can be opened automatically based on their fields. For example, you can set a field to trigger certain actions when the tiddler is accessed.
+
+    - name: Macros and Custom Buttons
+      description: >
+        Create macros or custom buttons that open specific tiddlers. For example, define a macro in your TiddlyWiki to open a tiddler when a button is clicked:
+        ```javascript
+        \define openTiddlerMacro(tiddlerName)
+        <$button set="$:/temp/tiddler" setTo=<<tiddlerName>>>
+          Open <<tiddlerName>>
+        </$button>
+        \end
+        ```
+```
+
 ## References
 
 * https://github.com/Jermolene
