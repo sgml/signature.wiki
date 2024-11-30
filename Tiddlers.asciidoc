@@ -8,6 +8,105 @@
 * https://hirtius.sourceforge.io/docs/help/wiki.html
 * https://tiddlywiki.com/static/Modals.html
 
+### Core Files
+```
+core_ui_files:
+  PageTemplate:
+    description: >
+      Defines the overall HTML structure of the wiki, including elements like the sidebar, toolbar, and content area.
+    purpose: >
+      Change the layout and structure of the TiddlyWiki interface.
+  
+  ViewTemplate:
+    description: >
+      Determines how individual tiddlers are displayed when viewed.
+    purpose: >
+      Alter the presentation of tiddler content, such as adding custom styling or additional metadata.
+  
+  EditTemplate:
+    description: >
+      Dictates the appearance and structure of tiddlers when they are in edit mode.
+    purpose: >
+      Change the edit interface, such as adding new input fields or buttons.
+  
+  ControlPanel:
+    description: >
+      Includes the settings and configuration options available to users.
+    purpose: >
+      Add or remove configuration options in the Control Panel.
+  
+  Styles:
+    description: >
+      Contains CSS files that define the visual styling of the TiddlyWiki interface.
+    purpose: >
+      Change the appearance of various UI elements, such as fonts, colors, and layouts.
+  
+  Toolbar:
+    description: >
+      Defines the toolbar that appears at the top of each tiddler.
+    purpose: >
+      Add, remove, or modify toolbar buttons and functionality.
+  
+  StoryTiddlerTemplate:
+    description: >
+      Determines the structure and presentation of story tiddlers within the main content area.
+    purpose: >
+      Change how these tiddlers are rendered.
+  
+  ImportTiddlers:
+    description: >
+      Manages the interface for importing tiddlers into the wiki.
+    purpose: >
+      Change the import process and presentation.
+```
+
+### Overriding CSS
+```
+setup:
+  - description: Create a new TiddlyWiki project or open your existing project.
+  - description: Create a new tiddler named `tailwind.css`.
+
+add_tailwindcss:
+  description: Add TailwindCSS to your project.
+  steps:
+    - name: Add TailwindCSS
+      code: |
+        @import url('https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css');
+
+customize_tailwindcss:
+  description: Customize TailwindCSS in `tailwind.css`.
+  example:
+    - name: Add Custom Styles
+      code: |
+        @import url('https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css');
+        .my-custom-style {
+          background-color: #f0f0f0;
+        }
+
+configure_tiddlywiki:
+  description: Configure TiddlyWiki to use the stylesheet.
+  steps:
+    - name: Open `$:/core/ui/PageTemplate` tiddler
+    - name: Add link in `<head>` section
+      code: |
+        <link rel="stylesheet" href="$:/path/to/tailwind.css">
+      note: Replace `$:/path/to/tailwind.css` with the actual path to your `tailwind.css` tiddler.
+
+apply_tailwindcss:
+  description: Apply TailwindCSS classes to tiddlers.
+  steps:
+    - name: Use TailwindCSS utility classes in TiddlyWiki content
+      example: Add classes like `bg-gray-100` to apply background colors.
+
+preview_adjust:
+  description: Save changes and preview your TiddlyWiki.
+  steps:
+    - name: Adjust styles as needed
+      result: Achieve the desired look and feel.
+```
+
+* File: `/core/ui/PageTemplate`
+
 ## References
 
 * https://github.com/Jermolene
