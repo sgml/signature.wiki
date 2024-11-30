@@ -68,6 +68,7 @@
 * **Walker Kessler**
 * **Steven Adams**
 
+* Moussa Diabate
 * Daniel Gafford
 * Zach Edey
 * Santi Aldama
@@ -88,12 +89,13 @@
 * **Jordan Poole**
 * **Anfernee Simons**
 * **Jordan Clarkson**
+* **Brandon Miller**
 
+* Christian Braun
 * Andrew Nembhard
 * Ben Mathurin
 * Isaiah Joe
-* Brandon Miller
-* Christian Braun
+* Luke Kennard
 * Tre Mann
 * Brandin Podziemski
 * De'Anthony Melton
