@@ -26,6 +26,8 @@
 
 >let him say 'No' to himself
 
+>no physical desire
+
 >be broken
 
 >Who finds a diligent woman?
