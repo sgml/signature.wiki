@@ -195,6 +195,7 @@ Thought I was a donut, you tried to glaze me
 * https://www.leftvoice.org/we-had-to-tear-this-mothafucka-up-the-legacy-of-the-l-a-uprising/
 * https://la.curbed.com/2017/4/27/15442350/1992-los-angeles-riots-rebuild-la
 * https://2paclegacy.net/tupac-gets-involved-in-the-la-riots/
+* https://blavity.com/search?q=shakur
 
 ## Youth
 * https://ynrichkids.com/album/a-bunch-of-kids-makin-noise-vol-1-hosted-by-dj-advance
