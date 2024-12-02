@@ -131,8 +131,9 @@
 * **Bojan Bogdanovic**
 * **Scottie Barnes**
 * **Josh Giddey**
+* **Mikal Bridges**
 
-* Mikal Bridges
+* Julian Champagnie ta
 * Trey Murphy III
 * Peyton Watson
 * Andrew Wiggins
