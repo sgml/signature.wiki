@@ -1536,6 +1536,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Indeed, it is We Who created humankind and fully know what their souls whisper to them, and We are closer to them than their jugular vein
 
+>their souls confined them
+
 >Indeed, man transgresses because he sees himself self-sufficient.
 
 >And do not follow the command of the transgressors, who spread corruption throughout the land, never setting things right
