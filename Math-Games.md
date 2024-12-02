@@ -13,6 +13,17 @@
 * https://docs.projectalice.io/setup/alice-cli.html
 * https://www.mathjax.org/
 
+## Reverse Engineering Mathmatical Notation
+* Phonetic Notation
+* Percussion Notation
+* Latex:
+```
+\[
+E = mc^2
+\]
+```
+
+
 ## Game Aggregators
 ```
 backlinks_to_arkadium:
