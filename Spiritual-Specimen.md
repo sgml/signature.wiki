@@ -434,7 +434,7 @@
 
 >set a seal upon their hearts and upon their hearing
 
->The spirit is indeed willing, but the body is weak
+>they give up willingly to you
 
 >And do not give the weak-minded your property
 
@@ -720,6 +720,13 @@
 >Do they not see that they are tried every year once or twice but then they do not repent nor do they remember?
 
 >you took them in mockery to the point that they made you forget My remembrance, and you used to laugh at them.
+
+>let not a people ridicule 
+
+>nor let women ridicule 
+
+>And do not insult one another and do not call each other by [offensive] nicknames.
+
 >Indeed, I have rewarded them this Day for their patient endurance - that they are the attainers [of success].
 
 >Your vision will return to you humbled while it is fatigued.
@@ -819,7 +826,7 @@
 
 >Or those eighteen on whom the tower in Siloam fell and killed them: do you think that they were worse offenders than all the others who lived in Jerusalem? No, I tell you; but unless you repent, you will all likewise perish.
 
->You have encompassed all things in mercy and knowledge, so forgive those who have repented and followed Your way and protect them from the punishment of Hellfire.
+>Our Lord, You have encompassed all things in mercy and knowledge, so forgive those who have repented and followed Your way and protect them from the punishment of Hellfire.
 
 >My own vineyard I had to neglect
 
