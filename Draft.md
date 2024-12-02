@@ -133,7 +133,7 @@
 * **Josh Giddey**
 * **Mikal Bridges**
 
-* Julian Champagnie ta
+* Julian Champagnie
 * Trey Murphy III
 * Peyton Watson
 * Andrew Wiggins
