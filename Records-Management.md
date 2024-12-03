@@ -1,0 +1,1 @@
+Digitization is the key to avoid paper overload. 
