@@ -1167,6 +1167,54 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://crypto.stackexchange.com/questions/3917/how-to-avoid-a-chicken-and-egg-scenario-with-encrypting-passwords
 * https://pypi.org/project/nba-api/
 
+## SQLite
+Use SQLite as a clipboard manager:
+
+```
+import clipboard
+import sqlite3
+import time
+
+# Function to create the SQLite database and table
+def create_db():
+    conn = sqlite3.connect('clipboard.db')
+    cursor = conn.cursor()
+    cursor.execute('''
+        CREATE TABLE IF NOT EXISTS clipboard (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            content TEXT NOT NULL,
+            timestamp DATETIME DEFAULT CURRENT_TIMESTAMP
+        )
+    ''')
+    conn.commit()
+    conn.close()
+
+# Function to store clipboard content in the database
+def store_clipboard_content(content):
+    conn = sqlite3.connect('clipboard.db')
+    cursor = conn.cursor()
+    cursor.execute('''
+        INSERT INTO clipboard (content)
+        VALUES (?)
+    ''', (content,))
+    conn.commit()
+    conn.close()
+
+# Monitor clipboard changes and store new content
+def monitor_clipboard():
+    create_db()
+    previous_content = clipboard.paste()
+    while True:
+        current_content = clipboard.paste()
+        if current_content != previous_content:
+            store_clipboard_content(current_content)
+            previous_content = current_content
+        time.sleep(1)  # Check clipboard every second
+
+if __name__ == "__main__":
+    monitor_clipboard()
+```
+
 ### Example
 <pre>
 import os
