@@ -1,6 +1,7 @@
 ## Manual
 * https://support.ooma.com/home/configuring-quality-of-service/
 * https://support.ooma.com/home/learning-more-about-ooma-quality-of-service-qos/
+* https://support.ooma.com/home/ooma-app-faq/#what-is-the-ooma-home-phone-app
 
 ## App
 * https://play.google.com/store/apps/details?id=com.ooma.mobile2&pli=1
