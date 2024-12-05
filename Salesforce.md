@@ -1295,6 +1295,24 @@ mulesoft_components:
 * https://help.salesforce.com/articleView?id=000312803&type=1&mode=1
 * https://help.salesforce.com/articleView?id=000313396&type=1&mode=1
 
+## Scheduled Apex
+```
+anti_patterns:
+  - Spaghetti Sharing Model: "Occurs when the sharing model becomes overly complex and difficult to manage."
+  - Bulk Updates Without Limits: "Scheduling classes from triggers without ensuring they don't exceed the limit."
+  - Updating Classes with Active Jobs: "Attempting to update a class with active scheduled jobs through the Salesforce UI."
+
+quotas:
+  - Scheduled Apex Jobs: "Maximum of 100 scheduled Apex jobs at one time."
+  - Scheduled Apex Executions: "Maximum of 250,000 executions per 24-hour period or number of user licenses in your org multiplied by 200, whichever is greater."
+
+rate_limits:
+  - Synchronous Apex Limits: "Applies to scheduled Apex jobs."
+  - Bulk API Jobs: "Maximum number of Bulk Apex jobs added to the queue with System.enqueueJob is 50."
+  - Callouts: "Maximum of 100 callouts (HTTP requests or web services calls) in a transaction."
+  - CPU Time: "Maximum CPU time on Salesforce servers is 10,000 milliseconds for synchronous Apex and 60,000 milliseconds for asynchronous Apex."
+```
+
 ## Routing
 * https://developer.salesforce.com/blogs/2018/01/heres-need-know-new-url-format-lightning.html
 
