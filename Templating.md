@@ -351,6 +351,50 @@ Slots in web components vs XSLT transclusion
   </body>
 </html>
 ```
+
+### Comparison
+```
+templating_engines:
+  - name: "Jinja"
+    primary_use: "Templating engine for Python"
+    language: "Python"
+    syntax: "{% %} for control flow, {{ }} for variables"
+    customization: "Highly customizable with extensions"
+    performance: "Fast rendering"
+    learning_curve: "Moderate, especially for Python devs"
+    community_support: "Active community"
+    use_cases: "Web applications, data visualization"
+  
+  - name: "Django Template Language (DTL)"
+    primary_use: "Templating engine for Django"
+    language: "Python"
+    syntax: "{% %} for control flow, {{ }} for variables"
+    customization: "Built-in tags and filters"
+    performance: "Moderate rendering"
+    learning_curve: "Moderate, especially for Django devs"
+    community_support: "Large community"
+    use_cases: "Web applications"
+  
+  - name: "Server Side Includes (SSI)"
+    primary_use: "Adding dynamic content to HTML pages"
+    language: "HTML"
+    syntax: "<!--# --> for directives"
+    customization: "Limited to basic directives"
+    performance: "Fast for small dynamic content"
+    learning_curve: "Easy for HTML developers"
+    community_support: "Limited community"
+    use_cases: "Static websites with dynamic content"
+  
+  - name: "XSLT"
+    primary_use: "Transforming XML documents"
+    language: "XSL (a subset of XML)"
+    syntax: "<xsl: > for control flow"
+    customization: "Extensive transformation capabilities"
+    performance: "Can be slow for large documents"
+    learning_curve: "Steep, requires understanding of XML"
+    community_support: "Active community"
+    use_cases: "Data transformation, XML processing"
+```
 ## References
 
 * [JSP JSTL - OWASP](https://www.owasp.org/index.php/JSP_JSTL)
