@@ -973,6 +973,8 @@
 
 >He crouches down and stretches like a lion; like a lioness, who dares to provoke him?
 
+>when he covers her, she carries a light burden and continues therein
+
 >He will bend his back to the burden
 
 >they prostrated
