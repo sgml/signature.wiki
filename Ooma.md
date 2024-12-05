@@ -1,4 +1,9 @@
-## Manual
+## General
+* Speed test: https://support.ooma.com/office/speed-test/
+* Products: https://investors.ooma.com/static-files/d02ac530-e463-4201-834c-b17c4259766c
+* Manual: https://support.ooma.com/assets/pdfs/Ooma-Telo2-Air-QSG_EN%20700-0131-400.pdf
+
+## Support Articles
 * https://support.ooma.com/home/configuring-quality-of-service/
 * https://support.ooma.com/home/learning-more-about-ooma-quality-of-service-qos/
 * https://support.ooma.com/home/ooma-app-faq/#what-is-the-ooma-home-phone-app
