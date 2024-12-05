@@ -1153,6 +1153,34 @@ ASAT
 SAS Certified Base Programmer Credential
 https://learn.sas.com/totara/program/view.php?id=28
 
+### One and Done
+```
+certifications:
+  - name: "CompTIA A+"
+    description: "An entry-level certification for IT professionals."
+
+  - name: "CompTIA Cloud Essentials+"
+    description: "Focuses on the foundational concepts of cloud computing."
+
+  - name: "CompTIA Server+"
+    description: "Centers on server management."
+
+  - name: "CompTIA Project+"
+    description: "Covers project management skills."
+
+  - name: "CompTIA IT Fundamentals (ITF+)"
+    description: "An entry-level certification that covers fundamental IT knowledge."
+
+  - name: "Google IT Support Professional Certificate"
+    description: "Offered by Google, this certificate covers IT support fundamentals."
+
+  - name: "Certified Ethical Hacker (CEH) v11"
+    description: "Offered by EC-Council, focusing on ethical hacking techniques."
+
+  - name: "AWS Certified Cloud Practitioner"
+    description: "Provides foundational knowledge of AWS cloud services."
+```
+
 ## Resume
 
 Made some money.
