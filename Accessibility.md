@@ -304,7 +304,11 @@ https://vuejs.org/guide/best-practices/accessibility.html#semantic-forms
 
 ## Forms
 
+* https://webaim.org/techniques/forms/controls
+* https://www.quirksmode.org/dom/forms/cssvalidation.html
 * https://designsystem.digital.gov/components/form-controls/
+* https://www.quirksmode.org/book/examplescripts/forms/
+* https://www.quirksmode.org/dom/domform.html
 
 ## NVDA
 
