@@ -379,6 +379,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Artistic Residency
 1. https://www.youtube.com/results?search_query=talaam+acey
+1. https://www.blackhistorymonth.org.uk/article/section/inspirational-women/the-bibi-crew-a-beacon-of-sisterhood/
 
 ## Simplest Uncommissioned Art
 1. https://www.youtube.com/channel/UCR6Wh5V0ow1LgbHtoFUea-Q/about#stickfightthegame
