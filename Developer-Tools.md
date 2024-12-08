@@ -95,6 +95,10 @@ https://online2pdf.com/
 1. https://helpx.adobe.com/flash/kb/supported-codecs-flash-player.html
 1. https://support.apple.com/en-us/HT204310
 
+### Media Editing
+1. https://jliljebl.github.io/flowblade/
+1. https://www.audacityteam.org/
+
 ### Browser Development
 1. https://www.test-cors.org/
 1. https://developers.google.com/web/tools/chrome-devtools/javascript/step-code
