@@ -219,6 +219,7 @@ Thought I was a donut, you tried to glaze me
 * https://originalblackwoman.wordpress.com/
 * https://www.blackenterprise.com/tag/obituary/
 * https://www.blackenterprise.com/silicon-valley-black-chamber-commerce/
+* https://dbpedia.org/page/Josephine_Melville
 * https://www.youtube.com/watch?v=uRSv9HLitX0
 * https://www.blackenterprise.com/techconnext-summit-a-forefather-to-the-modern-day-personal-computer-reflects-on-his-impactful-career/
 * https://science.nasa.gov/people/webb-people-greg-robinson/
