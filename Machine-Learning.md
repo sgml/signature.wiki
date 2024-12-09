@@ -363,3 +363,19 @@ By giving undue weight to recent successes, such algorithms can encourage invest
 In HFT, algorithms may exploit micro-trends by making thousands of trades per second, based on minute price movements and past performance trends. This can distort market prices and create opportunities for profit by capitalizing on these artificial fluctuations.
 
 It's worth noting that such practices are often scrutinized and regulated to prevent market abuse and protect investors.
+
+## Case Studies on Garbage Data
+```
+studies:
+  - title: "Quantifying Outlierness of Funds from their Categories using Supervised Similarity"
+    description: "This study explores the impact of miscategorization in mutual funds using a machine learning approach. The researchers found a strong relationship between miscategorization and future returns, highlighting the significant implications for allocation decisions and investment fund managers."
+    url: "https://arxiv.org/abs/2003.02924"
+
+  - title: "Bias and Unfairness in Machine Learning Models: A Systematic Review"
+    description: "This systematic review examines the current knowledge on bias and unfairness in machine learning models. It discusses various datasets, tools, fairness metrics, and methods for identifying and mitigating bias. The review emphasizes the importance of addressing miscategorization to ensure fair and unbiased models."
+    url: "https://www.mdpi.com/2076-3417/10/18/6462"
+
+  - title: "Evolution and Impact of Bias in Human and Machine Learning Algorithm Interaction"
+    description: "This research investigates the iterative interaction between humans and machine learning algorithms. The study highlights how biased data and miscategorization can lead to algorithmic bias, which can further exacerbate the problem through iterative processes."
+    url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0226801"
+```
