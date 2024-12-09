@@ -74,7 +74,7 @@ https://en.m.wikipedia.org/wiki/Elliott_Wilson_(journalist)
 * https://projectfeel.org/in-the-news/
 * https://www.ted.com/talks/curtis_wall_street_carroll_how_i_learned_to_read_and_trade_stocks_in_prison?subtitle=en
 * https://medium.com/@politicswcoffee/lessons-from-san-quentin-s-wall-street-9c8ae54c468b
-
+* https://www.wnyc.org/story/206--curtis-wall-street-carroll--the-stock-market-wizard-of-san-quentin-is-released/
 
 ## Jazz
 * https://paulmullins.wordpress.com/2015/01/19/punk-archaeology-and-the-mainstream/
