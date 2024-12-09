@@ -26,6 +26,25 @@ AI is skilled at games Machine learning is skilled at statistics "Deep learning 
 * https://www.memoriesofpatrickwinston.com/
 * https://phys.org/news/2017-12-arrow-relative-concept-absolute.html
 
+## Obscurity
+```
+writers_editors:
+  - name: "Walter Bagehot (New Zealand)"
+    url: "https://www.economicshelp.org/blog/26107/economics/walter-bagehot/"
+
+  - name: "Benjamin Constant (France)"
+    url: "https://plato.stanford.edu/entries/constant/"
+
+  - name: "Giuseppe Mazzini (Italy)"
+    url: "https://spartacus-educational.com/ITmazzini.htm"
+
+  - name: "Juan Pablo II (Poland)"
+    url: "https://www.jstor.org/stable/10.5325/jjohnpajstud.4.2.0001"
+
+  - name: "José Martí (Cuba)"
+    url: "https://www.jstor.org/stable/30209112"
+```
+
 ## Scaffolding
 * https://www.forbes.com/sites/janakirammsv/2018/01/01/why-do-developers-find-it-hard-to-learn-machine-learning/#4237864f6bf6
 * https://marutitech.com/problems-solved-machine-learning/
