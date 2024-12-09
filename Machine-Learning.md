@@ -364,6 +364,10 @@ In HFT, algorithms may exploit micro-trends by making thousands of trades per se
 
 It's worth noting that such practices are often scrutinized and regulated to prevent market abuse and protect investors.
 
+## Data Cleaning
+
+https://www.kaggle.com/code/loganlauton/basic-data-clean-helper-nba-players-team-data
+
 ## Case Studies on Garbage Data
 ```
 studies:
