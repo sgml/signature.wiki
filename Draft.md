@@ -3,6 +3,12 @@
 * Best Passing Forwards
 * Best Scoring Centers
 
+## Start vs Bench
+* Sort by averages
+* When in doubt, bench the role player with the lower career highs
+* Don't change the defaults
+* Don't trade if you don't initiate the trade
+
 ## Basketball 2k22
 ### PG
 * **Jamal Murray**
