@@ -1,1 +1,22 @@
+* Glue
+* Coins
+* Jewelry
+* Pens
+* Night Lights
+* Keys
+* Screwdrivers
+* Flashlights
+* Remotes
+* Phones
+* Batteries
+* Screws
+* USB Drives
+* SD Cards
+* Watches
+* Markers
+* Pencils
+* Pens
+* Keychains
+* Prophaylatics
+* 
 * https://www.howtogeek.com/170080/the-how-to-geek-guide-to-cleaning-your-lcd-monitor-screen/
