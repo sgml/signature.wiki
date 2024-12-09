@@ -66,6 +66,10 @@
 * 
 https://en.m.wikipedia.org/wiki/Elliott_Wilson_(journalist)
 
+## Literacy
+* https://tedxinprisons.fandom.com/wiki/Curtis_Carroll
+* https://www.ted.com/speakers/curtis_wall_street_carroll
+* https://www.npr.org/2019/12/20/789744339/curtis-carroll-what-can-you-learn-about-life-when-you-have-a-life-sentence
 
 ## Jazz
 * https://paulmullins.wordpress.com/2015/01/19/punk-archaeology-and-the-mainstream/
