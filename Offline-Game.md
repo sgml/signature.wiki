@@ -71,3 +71,10 @@ questions.forEach(loop);
 
 end();
 </pre>
+
+## FF Tactics
+```
+question: "What type of environment makes it a disadvantage to have ranged weapons in a strategy RPG like Final Fantasy Tactics?"
+description: "In a strategy RPG like Final Fantasy Tactics, having ranged weapons can be a disadvantage in environments with dense terrain or obstacles. These environments can limit visibility and line of sight, making it difficult for ranged units to target enemies effectively. Additionally, close-quarters combat areas, such as narrow corridors or urban settings with lots of cover, can reduce the effectiveness of ranged attacks as enemies can quickly close the distance and engage in melee combat."
+url: "https://finalfantasy.fandom.com/wiki/Final_Fantasy_Tactics"
+```
