@@ -298,6 +298,41 @@ CREATE TRIGGER emp_stamp BEFORE INSERT OR UPDATE ON emp
 * http://www.pgbouncer.org/changelog.html
 * https://nvd.nist.gov/vuln/detail/CVE-2021-3935
 
+#### PGBouncer Copy/Paste
+```
+import psycopg2
+
+# Define the connection parameters
+pgbouncer_host = 'localhost'
+pgbouncer_port = 6432
+pgbouncer_user = 'pgbouncer'
+pgbouncer_password = 'your_password'
+
+# Connect to PgBouncer
+conn = psycopg2.connect(
+    host=pgbouncer_host,
+    port=pgbouncer_port,
+    user=pgbouncer_user,
+    password=pgbouncer_password,
+    dbname='pgbouncer'
+)
+
+# Create a cursor object
+cur = conn.cursor()
+
+# Query the runtime settings
+cur.execute("SHOW PGBouncerSettings;")
+settings = cur.fetchall()
+
+# Print the settings
+for setting in settings:
+    print(setting)
+
+# Close the cursor and connection
+cur.close()
+conn.close()
+```
+
 ### JSONB
 * https://www.postgresql.org/docs/11/release-11.html
 * https://www.postgresql.org/docs/11/functions-textsearch.html
