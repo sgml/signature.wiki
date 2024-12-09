@@ -71,6 +71,32 @@
 (REGEXP_MATCH(foo, '[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}'))[1] 
 </pre>
 
+### Copying tables from one database to another
+```
+import os
+
+# Define the table name to be copied and the source/target databases
+table_name = 'your_table_name'
+source_db = 'foo'
+target_db = 'bar'
+
+# Define the SQL commands
+sql_commands = f"""
+\\c {source_db}
+COPY {table_name} TO STDOUT WITH CSV HEADER;
+
+\\c {target_db}
+COPY {table_name} FROM STDIN WITH CSV HEADER;
+"""
+
+# Write the SQL commands to a file
+with open('pgplsql.sql', 'w') as file:
+    file.write(sql_commands)
+
+# Execute the SQL file as a separate process
+os.system('psql -f pgplsql.sql')
+```
+
 ### Splitting DataBase Tables
 ```
 steps:
