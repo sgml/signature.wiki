@@ -94,6 +94,7 @@
 * Debian List Files: https://repolib.readthedocs.io/en/latest/deb822-format.html
 * Certificate Status: https://www.ietf.org/rfc/rfc2560.txt
 * Data URIs: https://datatracker.ietf.org/doc/html/rfc2397
+* DNS Ext: https://www.rfc-editor.org/rfc/rfc6891.txt
 * URI Templates: https://datatracker.ietf.org/doc/html/rfc6570
 * Temporal URIs: https://www.w3.org/2007/08/video/positions/temporalURI.pdf
 * SMS: 
