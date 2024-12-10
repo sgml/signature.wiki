@@ -292,6 +292,45 @@ CREATE TRIGGER emp_stamp BEFORE INSERT OR UPDATE ON emp
 * https://docs.aws.amazon.com/AmazonRDS/latest/PostgreSQLReleaseNotes/postgresql-versions.html
 * https://www.postgresql.org/download/products/6-postgresql-extensions/
 
+### Profiling
+```
+import subprocess
+import sys
+
+def run_psql_profiler(pgbouncer_instance):
+    command = [
+        'psql',
+        '-h', pgbouncer_instance['host'],
+        '-p', str(pgbouncer_instance['port']),
+        '-U', pgbouncer_instance['user'],
+        '-d', 'pgbouncer',
+        '-c', 'SHOW POOLS;'
+    ]
+
+    result = subprocess.run(command, capture_output=True, text=True, env={"PGPASSWORD": pgbouncer_instance['password']})
+
+    if result.returncode == 0:
+        print("PSQL Profiler Output:")
+        print(result.stdout)
+    else:
+        print("Error running PSQL Profiler:")
+        print(result.stderr)
+
+if __name__ == "__main__":
+    if len(sys.argv) != 5:
+        print("Usage: python script.py <host> <port> <user> <password>")
+        sys.exit(1)
+
+    pgbouncer_instance = {
+        'host': sys.argv[1],
+        'port': int(sys.argv[2]),
+        'user': sys.argv[3],
+        'password': sys.argv[4]
+    }
+
+    run_psql_profiler(pgbouncer_instance)
+```
+
 ### PGBouncer
 * https://docs.vmware.com/en/VMware-Greenplum/5/greenplum-database/utility_guide-admin_utilities-pgbouncer-admin.html
 * https://pypi.org/project/pgbouncer/
