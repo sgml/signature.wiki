@@ -2202,6 +2202,7 @@ Based on the number of GitHub projects, here is the reordered list from least to
 
 ## Simplest Help Pages
 * https://www.amazon.com/gp/help/customer/display.html?help_keywords=chat
+* https://www.amazon.com/hz/contact-us/foresight/hubgateway
 * https://www.linkedin.com/help/lms/answer/a524335
 * https://www.linkedin.com/help/linkedin/answer/a524411?hcppcid=search
 * https://help.vivaldi.com/desktop/shortcuts/keyboard-shortcuts/
