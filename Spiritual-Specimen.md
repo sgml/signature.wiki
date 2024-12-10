@@ -1719,6 +1719,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Those who were oppressed will say to those who were arrogant
 
+>do you submit to the one who is subject to you and to him who embezzles you and to him who takes from you and to him who exalts himself over you and to him who strikes you on your face
+
 >Indeed, He does not like the arrogant.
 
 >I will put my law within them and write it on their hearts.
