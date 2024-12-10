@@ -1715,6 +1715,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Is it not to share your bread with the hungry and bring the homeless poor into your house; when you see the naked, to cover him, and not to hide yourself from your own flesh?
 
+>slapped her own face
+
 >Those who were oppressed will say to those who were arrogant
 
 >Indeed, He does not like the arrogant.
