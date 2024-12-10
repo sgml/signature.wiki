@@ -7,6 +7,7 @@
 * https://www.slideshare.net/AdityaGhan/typed-drupal-a-great-combination-of-drupal-8-and-php-7
 * https://docs.backdropcms.org/documentation/upgrading-from-drupal-7
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9304594/
+* https://trends.builtwith.com/websitelist/Drupal-7
 
 ## YAD7
 * https://yad7.org/
