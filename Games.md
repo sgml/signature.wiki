@@ -2196,6 +2196,7 @@ fudge bar
 ## Game Engine Docs
 * https://defold.github.io
 * https://github.com/id-Software/DOOM
+* https://blog.robertelder.org/building-video-games-for-linux-terminal/
 * https://docs.unrealengine.com/4.27/en-US/AnimatingObjects/Paper2D/Sprites/Collision/
 * https://tutorialedge.net/gamedev/aabb-collision-detection-tutorial/
 * https://github.com/zfoley/AABB-Collision-Detection/tree/master/src
