@@ -360,8 +360,7 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://developer.salesforce.com/forums/?id=906F0000000BWZ0IAO
 
 ## Certification
-* 
-https://trailhead.salesforce.com/en/credentials/administrator
+* [AI](https://trailhead.salesforce.com/credentials/aicertification)
 * http://certification.salesforce.com/sitemap
 * https://www.oreilly.com/library/view/salesforce-platform-app/9781785283697/
 * http://certification.salesforce.com/OnlineProctoringGuide-WindowsOperatingSystem.pdf
