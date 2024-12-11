@@ -331,6 +331,8 @@ Use `let` and simple if/else logic instead of `const` and inline ternary stateme
 
 Avoid ternary statements ?: as well as inline conditional expressions using `&&` and `||`. 
 
+Refactor the chain of boolean checks where there are more than two in the same statement, and update the API to return an aggregated response (sum, diff) instead of multiple values
+
 Use try/catch/finally logic for code consistency, clarity and simplicity.
 
 Use screenreader only classes to hide unconditional HTML for debugging purposes
