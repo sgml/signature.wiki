@@ -1752,6 +1752,12 @@ END {
 1. https://developer.apple.com/support/forums-tags/
 1. https://www.developerfusion.com/t/coldfusion/forum/
 
+## Simplest Code Review
+1. https://blog.mithrilsecurity.io/how-python-data-science-libraries-can-be-hijacked-and-what-you-can-do-about-it-2/
+1. https://hiddenlayer.com/innovation-hub/machine-learning-threat-roundup/
+1. https://medium.com/@pythonshield/common-python-security-vulnerabilities-and-how-to-avoid-them-e068feba30f0
+1. https://secml.readthedocs.io/en/v0.15/tutorials/11-ImageNet_advanced.html
+
 ## Simplest App Store Optimization
 1. 1878 antijoy
 
