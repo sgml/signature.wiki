@@ -466,6 +466,9 @@ postal_mail_difficult_to_digitize:
 * https://www.freelancer.com/jobs/?keyword=rss
 * https://www.freelancer.com/jobs/?keyword=sql
 * https://www.freelancer.com/jobs/?keyword=highcharts
+
+* https://www.indeed.com/jobs?q=WebGL%2C+ThreeJS%2C+D3&l=remote&
+
 * https://www.freelancer.com/freelancers/skills/epub
 * https://www.freelancer.com/freelancers/skills/hubspot
 * https://www.freelancer.com/freelancers/skills/circleci
