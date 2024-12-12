@@ -210,3 +210,42 @@ customMediaTypeStyles:
       max-width: 100%;
     }
 ```
+
+## References
+```
+mediawiki_successful_sites:
+  wikia:
+    description: "A platform for fan communities to create and share content about their favorite topics, including TV shows, movies, games, and more."
+    urls:
+      - "https://www.fandom.com/"
+
+  lyricwiki:
+    description: "A wiki-based lyrics database where users can contribute and edit song lyrics."
+    urls:
+      - "https://lyrics.fandom.com/"
+
+  openwetware:
+    description: "A wiki for the biological sciences community, used for sharing research, lab notebooks, and resources."
+    urls:
+      - "https://www.openwetware.org/"
+
+  memory_alpha:
+    description: "A wiki for fans of the Star Trek franchise, containing detailed information about the series, characters, and episodes."
+    urls:
+      - "https://memory-alpha.fandom.com/"
+
+  wookieepedia:
+    description: "A comprehensive wiki for Star Wars fans, featuring detailed information about the universe, characters, and events."
+    urls:
+      - "https://starwars.fandom.com/wiki/Main_Page"
+
+  citizendium:
+    description: "A wiki-based project aimed at creating a reliable, free, and open encyclopedia."
+    urls:
+      - "https://en.citizendium.org/"
+
+  tv_tropes:
+    description: "A wiki that catalogs and discusses various tropes found in media, including TV shows, movies, books, and more."
+    urls:
+      - "https://tvtropes.org/"
+```
