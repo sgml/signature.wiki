@@ -12,6 +12,7 @@
 ## Game Engines
 * https://docs.projectalice.io/setup/alice-cli.html
 * https://www.mathjax.org/
+* https://gamemath.com/book/cartesianspace.html
 
 ## Reverse Engineering Mathmatical Notation
 * Phonetic Notation
