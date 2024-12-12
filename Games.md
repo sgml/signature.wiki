@@ -16,6 +16,11 @@
 ## Art
 * https://www.textartcopy.com/index.html
 
+## Design
+* https://www.gamedeveloper.com/business/postmortem-torpex-games-schizoid
+* https://www.gamedeveloper.com/programming/gameboy-advance-resource-management
+* https://www.gamedeveloper.com/design/an-analysis-about-identified-patterns-in-classic-sidescrolling-games
+
 ## ASIC Specifications
 * https://www.copetti.org/writings/consoles/wiiu/
 * https://gbatemp.net/threads/components-used-on-the-switch-mostly-the-motherboard-and-main-console.525026/
