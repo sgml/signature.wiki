@@ -443,6 +443,7 @@ postal_mail_difficult_to_digitize:
 * https://www.linkedin.com/mwlite/search/jobs?keyword=Newsroom+AND+data+AND+visualization&geoId=&locationName=Remote
 * https://www.linkedin.com/mwlite/search/jobs?keyword=Civicrm&geoId=&locationName=Worldwide
 * https://www.codementor.io/graphene-experts
+* https://app.usebraintrust.com/search-jobs/?search=next.js
 * https://remoteok.io/remote-cypress+qa-jobs
 * https://www.codementor.io/etl-experts
 * https://www.ziprecruiter.com/jobs-search?search=keycloak&location=Remote+(USA)
