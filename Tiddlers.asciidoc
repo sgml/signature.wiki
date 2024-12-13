@@ -263,3 +263,22 @@ mediawiki_successful_sites:
     urls:
       - "https://tvtropes.org/"
 ```
+
+### Cookie Tiddler
+```
+\define readCookie(cookieName)
+<!-- For more information on <$macrocall>, visit: https://tiddlywiki.com/#Macro%20calls -->
+<$macrocall $name=readCookie cookieName="yourCookieName"/>
+
+<!-- For more information on <$button>, visit: https://tiddlywiki.com/#ButtonWidget -->
+<$button>
+  <$action-js>
+    console.log(document.cookie);
+    var cookieValue = "; " + document.cookie;
+    var parts = cookieValue.split("; " + cookieName + "=");
+    if (parts.length == 2) alert(parts.pop().split(";").shift());
+  </$action-js>
+  Read Cookie
+</$button>
+\end
+```
