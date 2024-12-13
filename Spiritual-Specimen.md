@@ -1009,6 +1009,8 @@
 
 >Come away quickly, my beloved. Run like a gazelle or a young stag on the mountains of spices.
 
+>he lay down his life for his beloved
+
 >They were experts with shields and spears, as fierce looking as lions and as quick as mountain deer
 
 >It is said that one's left thigh will be the first to bear the witness
