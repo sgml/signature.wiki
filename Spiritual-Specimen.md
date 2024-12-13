@@ -1334,6 +1334,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >The True men of old did not dream when they slept, had no anxiety when they awoke, and did not care that their food should be pleasant. Their breathing came deep and silently. The breathing of the true man comes (even) from his heels, while men generally breathe (only) from their throats. When men are defeated in argument, their words come from their gullets as if they were vomiting. Where lusts and desires are deep, the springs of the Heavenly are shallow
 
+>Beloved, I beg of you, as wayfarers and as foreigners, depart from all these desires of the body that make war against the soul,
+
 >It wants to rule you, but you must overcome it.
 
 >These are those who did not defile themselves with women, for they remained virgins. They follow the Lamb wherever he goes. They were purchased from among mankind and offered as firstfruits
