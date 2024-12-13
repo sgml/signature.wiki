@@ -636,6 +636,22 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://www.h3xed.com/programming/actionscript-3-array-vs-vector-performance
 * https://gametuts.org/shufflerandomize-arrayvector-in-as3/
 
+## Adobe Air
+```
+java_projects_targeted_adobe_air:
+  - name: "Air Native Extensions (ANE)"
+    description: "Bridges the gap between the Adobe AIR runtime and native code written in Java."
+    url: "https://github.com/adobe/air-native-extensions"
+
+  - name: "Tutorial ANE - Air Native Extension with Java as Native Language"
+    description: "Step-by-step guide on developing an Air Native Extension (ANE) using Java as the native language."
+    url: "https://github.com/devcodef1/tutorial-ane-air-native-extension-with-java"
+
+  - name: "Java Adobe AIR Projects"
+    description: "Collection of projects using Java for Adobe AIR development."
+    url: "https://github.com/topics/adobe-air-java"
+```
+
 ## Flex
 * https://apache.github.io/royale-docs/presentations/MovingaFlexAppToRoyale-ApacheCon2020.pdf
 
