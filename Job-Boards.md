@@ -535,6 +535,7 @@ postal_mail_difficult_to_digitize:
 * https://www.indeed.com/jobs?q=title%3Aevangelist&l=remote
 * https://www.dice.com/career-advice/sample-resume-tech-evangelist
 * https://jobs.blackenterprise.com/jobs/results/keyword/sodexo+google?page=2
+* https://www.linkedin.com/jobs/search/?f_WT=3&keywords=wikipedia
 
 ## Legacy Integration Specialist
 * https://stackoverflow.com/questions/16674494/how-to-convert-xslt-version-2-0-to-version-1-0
