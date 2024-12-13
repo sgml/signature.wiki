@@ -1352,6 +1352,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Tempted God in their heart by asking meat for their lust.
 
+>I will arouse in them
+
 >They are grown gross and fat
 
 >I will seek the lost, and I will bring back the strayed, and I will bind up the injured, and I will strengthen the weak, and the fat and the strong I will destroy
