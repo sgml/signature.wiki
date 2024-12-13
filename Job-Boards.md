@@ -240,6 +240,14 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 1. Hackerrank
 1. Mixpanel
 1. Datadog
+1. Intercom
+1. Mailgun
+1. Datadog
+1. Confluent
+1. Hubspot
+1. Plaid
+1. Qualtrics
+
 
 ## Manager of Data Engineering and Analytics
 * Airflow
