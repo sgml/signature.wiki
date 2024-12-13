@@ -1,4 +1,5 @@
 ## TailWind
+* https://chromewebstore.google.com/detail/windy/fjidjgneljagnakdcijilikbmgoajeln/related
 * https://strapi.io/blog/replace-complex-media-queries-with-tailwind-container-queries
 * https://www.shortcutfoo.com/app/dojos/tailwind-grid/cheatsheet
 * https://daisyui.com/components/toast/
