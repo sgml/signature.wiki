@@ -1179,6 +1179,9 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >godless men should not rule or lay snares for the people. 
 
+>lay down his neshamah for his chaverim
+
+
 >Whatever you give for interest to increase within the wealth of people will not increase
 
 >Whatever good you put forward for yourselves - you will find it
