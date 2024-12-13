@@ -1,3 +1,19 @@
+## Tools
+```
+mit_license_tools:
+  - name: "OpenRefine"
+    description: "A powerful tool for working with messy data and improving its quality. It allows users to clean, transform, and enrich data through a user-friendly interface."
+    url: "http://openrefine.org/"
+
+  - name: "Data Quality Tool Kit (DQTK)"
+    description: "A suite of tools for assessing and improving data quality, including data profiling, data cleansing, and data validation."
+    url: "https://github.com/open-dq/data-quality-toolkit"
+
+  - name: "Apache Griffin"
+    description: "An open-source Data Quality framework that provides a comprehensive set of tools for data quality management, including data lineage, data quality measurement, and data quality monitoring."
+    url: "https://griffin.apache.org/"
+```
+
 ## Videos
 1. [Apache Atlas Introduction: Need for Governance and Metadata Management](https://www.youtube.com/watch?v=6vNJOHDE15g)
 2. [Installation & Configuration of Apache ATLAS Part 2](https://www.youtube.com/watch?v=wb27XKmTDDk)
