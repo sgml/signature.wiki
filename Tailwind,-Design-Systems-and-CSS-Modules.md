@@ -1,5 +1,6 @@
 ## TailWind
 * https://chromewebstore.google.com/detail/windy/fjidjgneljagnakdcijilikbmgoajeln/related
+* https://lifedev-solutions.blogspot.com/2024/08/tailwind-and-flowbite-in-liferay.html
 * https://strapi.io/blog/replace-complex-media-queries-with-tailwind-container-queries
 * https://www.shortcutfoo.com/app/dojos/tailwind-grid/cheatsheet
 * https://daisyui.com/components/toast/
