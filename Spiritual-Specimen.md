@@ -286,6 +286,8 @@
 
 >And excellent is the reward of [righteous] workers.
 
+>But if you want to replace one wife with another and you have given one of them a great amount [in gifts], do not take [back] from it anything. Would you take it in injustice and manifest sin?
+
 >And those who harm believing men and believing women for [something] other than what they have earned have certainly born upon themselves a slander and manifest sin.
 
 >O you who have believed, if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful.
@@ -655,6 +657,8 @@
 >But you do not honor the orphan. And you do not encourage one another to feed the poor.
 
 >Indeed, those who do not expect the meeting with Us and are satisfied with the life of this world and feel secure therein and those who are heedless of Our signs. For those their refuge will be the Fire because of what they used to earn.
+
+>their breaking of the covenant and their disbelief in the signs 
 
 >weighed on the scales and found lacking
 
