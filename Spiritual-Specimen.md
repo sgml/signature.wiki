@@ -650,6 +650,8 @@
 
 >Have you seen the one who denies the Recompense? For that is the one who drives away the orphan
 
+>And indeed, they were about to tempt you away from that which We revealed to you in order to [make] you invent about Us something else; and then they would have taken you as a friend.
+
 >But you do not honor the orphan. And you do not encourage one another to feed the poor.
 
 >Indeed, those who do not expect the meeting with Us and are satisfied with the life of this world and feel secure therein and those who are heedless of Our signs. For those their refuge will be the Fire because of what they used to earn.
