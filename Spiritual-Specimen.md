@@ -638,6 +638,10 @@
 
 >Indeed, those who committed crimes used to laugh at those who believed. 
 
+>Oh, woe to me! I wish I had not taken that one as a friend.
+
+>And no one misguided us except the criminals.
+
 >So Today those who believed are laughing at the disbelievers
 
 >If you ridicule us, then we will ridicule you just as you ridicule.
