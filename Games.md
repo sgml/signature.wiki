@@ -489,6 +489,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### E-Shop
 * Tales of Kenzera: Zau
 * Mighty Morphin Power Rangers: Rita's Rewind
+* Animal Well
 * Picklock
 * Shadow of the Ninja – Reborn
 * Music Box
