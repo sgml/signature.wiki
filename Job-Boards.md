@@ -1168,6 +1168,8 @@ ASAT
 ### SAS
 SAS Certified Base Programmer Credential
 https://learn.sas.com/totara/program/view.php?id=28
+### GCP
+https://cloud.google.com/learn/certification/cloud-engineer
 
 ### One and Done
 ```
@@ -1195,6 +1197,10 @@ certifications:
 
   - name: "AWS Certified Cloud Practitioner"
     description: "Provides foundational knowledge of AWS cloud services."
+
+  - name: "Azure Fundamentals (AZ-900)"
+    description: "Powershell cmdlets"
+    url: https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification
 ```
 
 ## Resume
