@@ -225,6 +225,7 @@ Thought I was a donut, you tried to glaze me
 
 ## OGs
 * https://www.blkmktvintage.com/collections/frontpage
+* https://kpfa.org/episode/hard-knock-radio-december-3-2024/
 * https://originalblackwoman.wordpress.com/
 * https://www.blackenterprise.com/tag/obituary/
 * https://www.blackenterprise.com/silicon-valley-black-chamber-commerce/
