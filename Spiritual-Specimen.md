@@ -1191,6 +1191,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Among you are those who truly deserve benefaction; they have been restrained from earning their livelihood because they participated in the war of belief against unbelief
 
+>All warfare is based on deception.
+
 >godless men should not rule or lay snares for the people. 
 
 >lay down his neshamah for his chaverim
