@@ -1,3 +1,11 @@
+## Roku
+### UPC Codes for Roku Accessories
+1. Roku Enhanced Remote with Voice Search: UPC 829610001111
+2. Roku Simple Remote: UPC 829610000602
+3. Roku Streaming Stick Remote: UPC 829610001791
+4. Roku Ultra Remote: UPC 829610000244
+
+
 ## Blu-Ray
 
 1. https://docs.sony.com/release/Specs/BDPS3500_MKSP.pdf
