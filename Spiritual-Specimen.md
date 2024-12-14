@@ -1394,6 +1394,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Though the lips of the forbidden woman drip honey and her speech is smoother than oil, in the end she is bitter as wormwood, sharp as a double-edged sword.
 
+>I have this against you: You tolerate that woman Jezebel
+
 ## Discipline
 
 >He openeth also their ear to discipline
