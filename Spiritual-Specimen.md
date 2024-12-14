@@ -16,6 +16,8 @@
 
 >good deeds do away with misdeeds
 
+>do the deeds you did at first: or else I will come to you
+
 >prevent evil with good
 
 >fear privation
