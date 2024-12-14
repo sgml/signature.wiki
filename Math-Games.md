@@ -14,6 +14,14 @@
 * https://www.mathjax.org/
 * https://gamemath.com/book/cartesianspace.html
 
+### Blogs
+1. **Isometric Games - Art, Code and Maths - Wintermute Digital**: This blog explores the reasons for using isometric perspectives, the complexity of building art for it, and the problem of shifting a whole codebase that references standard rectangular coordinates to isometric coordinates. [Read more](https://wintermutedigital.com/post/isometric-art-games/)
+2. **How to Make an Isometric Game? - 300Mind Blog**: This detailed guide covers the isometric game development process, including perspective, graphics, and gameplay mechanics, offering insights into how developers can create compelling experiences for players. [Read more](https://300mind.studio/blog/how-to-create-an-isometric-game/)
+3. **A Step-by-Step Guide to Creating Isometric Game**: This blog post explores how to create an isometric game and offers a step-by-step guide to crafting engaging gameplay and stunning visuals. [Read more](https://www.bestremoteteam.com/blog/isometric-game-development-guide/)
+
+### Videos
+1. **Why Isometric? | Art, Code and Matrix Maths | A Devlog - YouTube**: This video discusses the rationale behind using isometric perspectives, the difference between real and simulated isometric projections, and the challenges of drawing in an isometric perspective. [Watch on YouTube](https://wintermutedigital.com/post/isometric-art-games/)
+
 ## Reverse Engineering Mathmatical Notation
 * Phonetic Notation
 * Percussion Notation
