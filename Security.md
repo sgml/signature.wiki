@@ -5,7 +5,41 @@
 * if that works, try the equivalent in the form field
 
 ## Tools
-* https://github.com/Netcentric/accesscontroltool
+### Framework-Specific Access Control Tools
+
+Here are some access control tools for various frameworks, along with their GitHub repositories:
+
+#### Flask
+- **[Flask-Security](https://github.com/mattupstate/flask-security)**: Provides authentication, authorization, and role-based access control (RBAC).
+- **[Flask-Principal](https://github.com/mattupstate/flask-principal)**: Allows for role-based access control and permission management.
+- **[Flask-User](https://github.com/lingthio/Flask-User)**: Manages user accounts, roles, and permissions.
+
+#### Django
+- **[Django Guardian](https://github.com/django-guardian/django-guardian)**: A flexible, policy-based authorization framework.
+- **[Django-Roles](https://github.com/dominno/django-roles)**: Simplifies role-based access control.
+- **[Django-Permissions](https://github.com/django/django-permissions)**: Provides a comprehensive permissions system.
+
+#### FastAPI
+- **[FastAPI-JWT](https://github.com/jpadilla/fastapi-jwt)**: Provides JSON Web Token (JWT) based authentication and authorization.
+- **[FastAPI-Auth](https://github.com/jld3103/fastapi-auth)**: Offers various authentication methods including JWT and OAuth2.
+
+#### Laravel
+- **[Laravel Sanctum](https://github.com/laravel/sanctum)**: Provides a lightweight authentication system for single-page applications, token-based APIs, and simple, token-based "Guard" implementations.
+- **[Laravel Passport](https://github.com/laravel/passport)**: An OAuth2 server implementation for Laravel.
+- **[Laravel Gates and Policies](https://github.com/laravel/framework)** (part of Laravel framework): Built-in features for authorization.
+
+#### Drupal
+- **[Drupal Access Control](https://github.com/drupal/drupal)**: Built-in access control system with roles and permissions.
+- **[Rules Module](https://www.drupal.org/project/rules)**: Allows for custom access control rules.
+- **[Group Module](https://www.drupal.org/project/group)**: Manages user groups for access control.
+
+#### Symfony
+- **[Symfony Security](https://github.com/symfony/symfony/tree/5.x/src/Symfony/Component/Security)**: A comprehensive security component for authentication and authorization.
+- **[Lexik JWT Authentication Bundle](https://github.com/lexik/LexikJWTAuthenticationBundle)**: Provides JWT-based authentication.
+- **[HWIOAuthBundle](https://github.com/hwi/HWIOAuthBundle)**: Supports OAuth2 authentication.
+
+#### AEM
+- **[Access Control Tool[](https://github.com/Netcentric/accesscontroltool)**: AEM RBAC
 
 ## Side Channel
 
