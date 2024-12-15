@@ -81,3 +81,35 @@ https://www.oreilly.com/ideas/how-a-restful-api-server-reacts-to-requests
 https://developer.yahoo.com/mail/code/
 
 https://sites.google.com/site/technocairn/home/links/rest
+
+## ESB
+
+```
+Boomi:
+  Setup: "Boomi supports running Atoms on EC2 instances. You can install Boomi Atoms on a Linux EC2 instance."
+  Configuration: "Requires setting up the instance, installing Boomi Atom runtime, and configuring network settings."
+  Use_Cases: "Ideal for integration workflows and connecting applications, systems, and data sources."
+  Cost: "Starts at $99/month with a flat rate of $0.05/message."
+  Hardware_Requirements: "Minimum of 2 GB RAM per node."
+
+Mulesoft:
+  Setup: "Mulesoft can be deployed on EC2 instances. You need to deploy the Mule ESB Runtime and upload your packaged application."
+  Configuration: "Requires setting up the runtime environment and configuring network settings."
+  Use_Cases: "Suitable for building and deploying APIs, integration solutions, and microservices."
+  Cost: "Pricing varies based on subscription tiers."
+  Hardware_Requirements: "Minimum of 2 GB RAM per node."
+
+TIBCO:
+  Setup: "TIBCO Enterprise Message Service (EMS) can be configured on EC2 instances. It supports fault-tolerant configurations using Amazon EFS for shared storage."
+  Configuration: "Involves setting up Linux EC2 instances, configuring EFS, and installing TIBCO EMS."
+  Use_Cases: "Ideal for messaging and integration solutions with fault tolerance and scalability."
+  Cost: "Pricing varies based on the specific TIBCO product and deployment model."
+  Hardware_Requirements: "Minimum of 2 GB RAM per node."
+
+WebMethods:
+  Setup: "WebMethods can be deployed on EC2 instances, similar to other integration platforms."
+  Configuration: "Requires setting up the runtime environment and configuring network settings."
+  Use_Cases: "Suitable for enterprise application integration and business process management."
+  Cost: "Pricing varies based on the specific WebMethods product and deployment model."
+  Hardware_Requirements: "Minimum of 2 GB RAM per node."
+```
