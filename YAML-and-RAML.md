@@ -294,3 +294,12 @@ https://news.ycombinator.com/item?id=17358103
 https://www.infoq.com/articles/tosca-docker-orchestration/
 
 https://garywoodfine.com/serverless-aws-lambda-dependency-injection/
+
+
+## RAML
+
+* https://www.sitepoint.com/raml-restful-api-modeling-language/
+
+* https://raml.org
+
+* https://www.github.com/topics/raml
