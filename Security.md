@@ -39,7 +39,7 @@ Here are some access control tools for various frameworks, along with their GitH
 - **[HWIOAuthBundle](https://github.com/hwi/HWIOAuthBundle)**: Supports OAuth2 authentication.
 
 #### AEM
-- **[Access Control Tool[](https://github.com/Netcentric/accesscontroltool)**: AEM RBAC
+- **[Access Control Tool](https://github.com/Netcentric/accesscontroltool)**: AEM RBAC
 
 ## Side Channel
 
