@@ -55,6 +55,24 @@ func main() {
 * https://grpc.io/docs/guides/auth/
 * https://github.com/jcmturner/grpckrb
 
+## Use Cases
+```
+  - company: Google
+    url: https://blog.google/products/development-suite/go-20-released/
+
+  - company: Microsoft
+    url: https://blogs.microsoft.com/developer/2020/08/25/using-go-to-build-high-performance-applications/
+
+  - company: Shopify
+    url: https://www.shopify.com/engineering/using-go-to-improve-performance
+
+  - company: Netflix
+    url: https://netflixtechblog.com/going-go-with-go-2/
+
+  - company: Zerodha
+    url: https://zerodha.com/tech-blog/leveraging-go-for-high-performance-trading-platform/
+```
+
 ## References
 * https://go.dev/ref/mod
 * https://go.dev/play/
