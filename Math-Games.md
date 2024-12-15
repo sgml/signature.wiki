@@ -9,11 +9,13 @@
 * https://nrich.maths.org/1200
 * https://www.mathplayground.com/
 * https://wintermutedigital.com/post/isometric-art-games/
+* [Trajectory Predict](https://trajectory-predict.en.softonic.com/android)
 
 ## Game Engines
 * https://docs.projectalice.io/setup/alice-cli.html
 * https://www.mathjax.org/
 * https://gamemath.com/book/cartesianspace.html
+* https://www.gamedeveloper.com/programming/mathematics-in-videogames
 
 ### Blogs
 1. **Isometric Games - Art, Code and Maths - Wintermute Digital**: This blog explores the reasons for using isometric perspectives, the complexity of building art for it, and the problem of shifting a whole codebase that references standard rectangular coordinates to isometric coordinates. [Read more](https://wintermutedigital.com/post/isometric-art-games/)
