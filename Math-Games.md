@@ -108,3 +108,88 @@ backlinks_to_arkadium:
 * https://www.storyofmathematics.com/glossary.html
 * https://www.overleaf.com/learn/latex/List_of_Greek_letters_and_math_symbols
 * https://www.chemtube3d.com/spectromathunits/
+
+## Mathematical Rules in Real Life
+
+```
+Absolutely! Let's reframe these mathematical concepts into word problems:
+
+### Commutative Property Extensions
+
+1. **Associative Property**:
+   - **Addition**: Imagine you are arranging books on a shelf. Whether you put the first two books together before adding the third or add the third book to the first one first, you'll end up with the same number of books. For instance, if you have 2 fiction, 3 non-fiction, and 1 science book, combining the fiction and non-fiction books before adding the science book, or adding the science book first, will give you the same total.
+   - **Multiplication**: Think about stacking boxes. If you have two groups of boxes and then stack a third group, the order in which you stack them doesn't matter. You'll end up with the same height.
+
+2. **Distributive Property**: 
+   - Imagine you are distributing candies into party bags. If you have 5 bags and each bag gets 2 chocolates and 3 candies, you can either distribute the chocolates first and then the candies or add up the chocolates and candies in each bag. The total number of sweets remains the same.
+
+### Generalizations of PEMDAS
+
+1. **Exponent Laws**:
+   - **Product of Powers**: Think of repeatedly doubling a recipe. If you double it once and then double the result again, it's the same as if you had quadrupled the original recipe.
+   - **Power of a Power**: If you have a plant that doubles its height every week and you wait three weeks, its height will be the same as if you had quadrupled it in the first week and then doubled the result.
+   - **Power of a Product**: If you are painting walls and you have a certain number of walls and each wall is doubled in size, painting the larger walls is the same as painting the smaller ones twice.
+
+2. **Logarithm Properties**:
+   - **Product Rule**: If you are measuring the space needed for two types of furniture, the combined space can be found by adding the space each type takes individually.
+   - **Quotient Rule**: If you divide one type of space by another, the resulting space can be found by subtracting the space taken by the second type from the space taken by the first.
+   - **Power Rule**: If you have several identical sections of space, the total space they take up can be found by multiplying one section's space by the number of sections.
+
+3. **Absolute Value Properties**:
+   - If you are calculating the total distance you walked, no matter the direction, you add up the distances as positive values.
+   - When adding the distances between stops on a bus route, even if some distances are negative (representing backward travel), the total distance is the sum of all positive distances.
+
+4. **Complex Numbers**:
+   - If you have a combination of real money and imaginary vouchers, adding or multiplying them follows specific rules. Adding two such combinations follows the same rules as adding real numbers, while multiplying them involves both real and imaginary parts.
+
+### Advanced Algebraic Concepts
+
+1. **Vector Spaces**:
+   - If you have directions to multiple destinations, combining directions (vectors) follows the same rules as adding numbers.
+   - Scaling a direction (multiplying a vector by a scalar) applies the same rule as multiplying a number.
+
+2. **Matrix Operations**:
+   - Adding matrices is like adding sets of numbers, following the same rules as addition.
+   - Multiplying matrices involves combining rows and columns following specific rules.
+
+3. **Groups and Rings**:
+   - In a group, every action has an undo action. For example, in addition, each number has an additive inverse that brings the sum back to zero.
+   - In a ring, you can add and multiply numbers following specific rules, where addition is always commutative, and multiplication is associative.
+
+These concepts and their word problem equivalents provide a better understanding of how algebraic properties and principles apply to real-world situations. If you'd like to explore more, let me know!
+```
+
+## Polygons and Cartesian Coordinates
+```
+Using a pizza cutter to divide a pizza into triangles or squares is a perfect example of applying Cartesian math in the kitchen. Here's how you can think about it:
+
+### Dividing Pizza into Triangles
+
+1. **Center as the Origin**: Imagine the center of the pizza as the origin (0,0) on a Cartesian plane. This is your starting point for slicing the pizza.
+
+2. **Equal Angles**: To divide the pizza into equal triangular slices, you can visualize dividing the 360° circle into equal angles. For example, if you want 8 slices, each angle will be 45°.
+
+3. **Straight Lines**: Using the pizza cutter, draw straight lines from the center (origin) to the edge of the pizza at the calculated angles. Each line represents a radius of the circle, and the segments formed will be the triangular slices.
+
+### Dividing Pizza into Squares
+
+1. **Grid Layout**: Visualize the pizza as a grid on a Cartesian plane. You can set up a grid where the pizza is divided into equal square sections.
+
+2. **Horizontal and Vertical Cuts**: Determine how many squares you want. For instance, if you want a 3x3 grid, you'll need to make two horizontal and two vertical cuts. Each cut will be parallel to either the x-axis or the y-axis.
+
+3. **Equal Spacing**: Ensure that each cut is evenly spaced. If the pizza's diameter is 12 inches, and you want 3 squares per side, each section will be 4 inches wide.
+
+### Practical Steps
+
+1. **Triangles**:
+   - Place the pizza cutter at the center of the pizza.
+   - Cut from the center to the edge at one angle.
+   - Rotate the pizza cutter to the next angle (e.g., 45°) and cut again.
+   - Repeat until the pizza is divided into the desired number of triangular slices.
+
+2. **Squares**:
+   - Measure and mark the spacing for your cuts along the x and y directions.
+   - Make horizontal cuts first, then vertical cuts, ensuring each slice is a perfect square.
+
+These techniques apply Cartesian coordinates and basic geometry principles to ensure your pizza is divided evenly, whether into triangles or squares. Happy slicing!
+```
