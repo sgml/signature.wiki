@@ -495,3 +495,26 @@ templating_engines:
 
 ## CSS
 * https://www.linkedin.com/pulse/drawing-architecture-streetscapes-print-web-michael-weldon
+
+## Static Site Generators
+
+### PHP
+* [Sculpin](https://sculpin.io/)
+
+### Python
+* [Pelican](https://getpelican.com/)
+
+### Ruby
+* [Middleman](https://middlemanapp.com/)
+
+### Perl
+* [Dancer](http://perldancer.org/)
+
+### Golang
+* [Hugo](https://gohugo.io/)
+
+### Node.js
+* [Hexo](https://hexo.io/)
+
+### OCaml
+* [Soupault](https://github.com/PataphysicalSociety/soupault)
