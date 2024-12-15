@@ -108,6 +108,7 @@
 * De'Anthony Melton
 * Matisse Thybulle
 * Shaedon Sharpe
+* Cason Wallace
 * Jalen Williams
 * Josh Hart
 * Gary Payton II
