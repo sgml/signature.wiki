@@ -25,8 +25,30 @@ Side-channel attacks can be particularly difficult to guard against because they
 * https://github.com/vuejs/vue/issues/7860
 * https://vuejs.org/v2/guide/syntax.html#Using-JavaScript-Expressions
 
+## Specifications
+### Security Robustness Specifications
+
+Here are some security robustness specifications from various standard organizations:
+
+1. **IETF**
+   - **Specification**: [RFC 3365: Strong Security Requirements for Internet Engineering Task Force Standard Protocols](https://datatracker.ietf.org/doc/html/rfc3365)
+2. **OASIS**
+   - **Specification**: [Security Assertion Markup Language (SAML) v2.0](https://docs.oasis-open.org/security/saml/v2.0/saml-core-2.0-os.pdf)
+3. **Open Group**
+   - **Specification**: [O-RA 2.0.1: Risk Analysis Standard](https://pubs.opengroup.org/security/o-ra/)
+4. **W3C**
+   - **Specification**: [Content Security Policy (CSP)](https://www.w3.org/TR/CSP3/)
+5. **NIST**
+   - **Specification**: [NIST Special Publication 800-37: Risk Management Framework (RMF)](https://csrc.nist.gov/publications/detail/sp/800-37/rev-2/final)
+6. **ANSI**
+   - **Specification**: [ANSI X9.119: Standard for Financial Services Security](https://www.x9.org/)
+7. **ISO**
+   - **Specification**: [ISO/IEC 27001: Information Security Management Systems](https://www.iso.org/standard/54534.html)
+
 ## Obscurity
-parse with awk, no worries:
+### 56k
+* Use FOUC as a security measure by leveraging document.write if JavaScript permission checks fail
+### parse with awk, no worries:
 * https://www.gnu.org/software/gawk/manual/html_node/Splitting-By-Content.html
 * http://www.theunixschool.com/2012/06/awk-10-examples-to-group-data-in-csv-or.html
 ### Process offline in batches; only use SMTP
