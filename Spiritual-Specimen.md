@@ -1376,6 +1376,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >I will seek the lost, and I will bring back the strayed, and I will bind up the injured, and I will strengthen the weak, and the fat and the strong I will destroy
 
+>Keep alert at all times. And pray that you might be strong enough to escape these coming horrors and stand before the Son of Man.
+
 >And their prayer at the House was not except whistling and handclapping. So taste the punishment for what you disbelieved.
 
 >Every time their skins are roasted through We will replace them with other skins so they may taste the punishment
