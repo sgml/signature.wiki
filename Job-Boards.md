@@ -349,6 +349,7 @@ postal_mail_difficult_to_digitize:
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=soa AND soap AND service
 * https://www.linkedin.com/jobs/search/?keywords=(learning AND lms)
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=openapi AND rest AND database
+* https://www.linkedin.com/jobs/search/?keywords=raml
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=geospatial AND golang AND kafka
 * https://www.linkedin.com/jobs/search/?keywords=confluent
 * https://www.linkedin.com/jobs/search/?keywords=programming AND language AND golang NOT kubernetes NOT typescript
