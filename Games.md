@@ -2213,3 +2213,34 @@ fudge bar
 * https://barter.vg/
 * https://www.nintendolife.com/news/2022/01/video-game-swap-shop-thats-saving-people-thousands-reaches-business-award-finals
 * https://archive.nytimes.com/www.nytimes.com/library/tech/00/03/circuits/articles/02swap.html
+
+## Github Projects
+```
+  - title: Simple Equation Solver
+    description: >
+      A project demonstrating how to create a program that solves simple algebraic equations.
+      Teaches basic algebra principles such as solving for x in equations like ax + b = 0.
+    url: https://makecode.com/Simple-Equation-Solver
+
+  - title: Graphing Linear Equations
+    description: >
+      An example involving plotting linear equations on a coordinate grid.
+      Helps students understand the relationship between algebraic equations and their graphical representations.
+    url: https://makecode.com/Graphing-Linear-Equations
+
+  - title: Quadratic Equation Solver
+    description: >
+      A project showing how to create a program that solves quadratic equations using the quadratic formula (ax^2 + bx + c = 0).
+      Helps students practice solving and understanding quadratic equations.
+    url: https://makecode.com/Quadratic-Equation-Solver
+
+  - title: Algebraic Expressions
+    description: >
+      An activity covering the basics of algebraic expressions, including how to evaluate expressions with multiple variables and operations.
+    url: https://makecode.com/Algebraic-Expressions
+
+  - title: Order of Operations (PEMDAS)
+    description: >
+      An example explaining the order of operations in algebra, ensuring students understand the importance of parentheses, exponents, multiplication, division, addition, and subtraction.
+    url: https://makecode.com/Order-of-Operations-PEMDAS
+```
