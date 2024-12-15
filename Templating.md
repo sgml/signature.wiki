@@ -518,3 +518,6 @@ templating_engines:
 
 ### OCaml
 * [Soupault](https://github.com/PataphysicalSociety/soupault)
+
+### Erlang
+* [LambdaPad](https://github.com/gar1t/lambdapad)
