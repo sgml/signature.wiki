@@ -8,6 +8,7 @@
 * https://www.weareteachers.com/math-card-games/
 * https://nrich.maths.org/1200
 * https://www.mathplayground.com/
+* https://wintermutedigital.com/post/isometric-art-games/
 
 ## Game Engines
 * https://docs.projectalice.io/setup/alice-cli.html
