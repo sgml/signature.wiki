@@ -1333,6 +1333,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Layout
 1. https://2.bp.blogspot.com/-WK2GzDJTa1Q/WNksUGjclYI/AAAAAAAAEbg/UGV57MqarB4OzTIZX-m-jO5sxl2WaMw6ACLcB/s1600/2Pac%2BUntil%2BThe%2BEnd%2Bof%2BTime%2BPostcard-2.jpg
+1. https://www.openbible.info/topics/monogamy
 
 ## Simplest Pinboard
 1. 2pac bob marley janet jackson bruce lee
