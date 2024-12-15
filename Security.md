@@ -4,6 +4,9 @@
 * if it does, try to grab data from that scope in the devtools
 * if that works, try the equivalent in the form field
 
+## Tools
+* https://github.com/Netcentric/accesscontroltool
+
 ## Side Channel
 
 Another type of non-intrusive but challenging-to-prevent attack is a **"Side-Channel Attack"**. This attack gathers information from the physical implementation of a system rather than exploiting software vulnerabilities. Examples include:
