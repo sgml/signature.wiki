@@ -2956,10 +2956,13 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Hair Care
 1. shea butter/honey + olive oil
 
-Simplest Trimming
+# Simplest UPC SEO
+1. https://github.com/papyrussolution/UhttBarcodeReference/blob/master/DATA/uhtt_barcode_ref_0112.csv
+
+# Simplest Trimming
 * Separate the wheat from the chaff
 
-Simplest Knotting
+# Simplest Knotting
 * Take three cords, wrap the left around the middle, then the right around the middle; repeat until done
 
 # Simplest Data Modeling Standard
