@@ -52,3 +52,9 @@ tendon_rehab_exercises:
       - Deadlifts 
     url: https://www.healthline.com/health/hamstring-exercises
 ```
+
+## Strength Indicators
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC10777545/
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC1570844/
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC10254588/
+* https://www.urban.org/sites/default/files/publication/49116/2000178-How-are-Income-and-Wealth-Linked-to-Health-and-Longevity.pdf
