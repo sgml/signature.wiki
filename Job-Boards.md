@@ -1026,6 +1026,10 @@ solano: community-college bio-rad thatsmybank statefundca
 * radiology technician
 * train engineer
 
+## IT Manager
+* https://www.indeed.com/q-it-manager-l-stanislaus-county,-ca-jobs.html?vjk=8a94f820d46fd9e3
+* https://www.indeed.com/q-it-manager-l-san-joaquin-county,-ca-jobs.html?vjk=8a94f820d46fd9e3
+
 ## Adjunct Pools
 * https://yosemite.peopleadmin.com/postings/search?utf8=%E2%9C%93&query=computer+adjunct&query_v0_posted_at_date=&1055=&938=&commit=Search
 
