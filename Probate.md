@@ -428,3 +428,19 @@ The next day, he was dead.
 "People say, 'How could you possibly stay with this person?'" she says. "But to me, in a way, when I connected with Alex part of it was realizing simply that we were supposed to be. Part of my specialness was to thelp this man who had such a wonderful calling to be able to bring understanding, to expand the imagination, to show that it was possible for different races of people to not just get along, but be along together.
 
 "So those really hard times working with him didn't matter because I was fulfilling part of what I was supposed to be.
+
+## Sandbagging
+
+### Court Cases Involving Sandbagging in M&A Transactions
+
+1. **Arwood et al. v. AW Site Services, LLC**: 
+   - In this case, the Delaware Court of Chancery upheld a buyer's claim for breach of representations, despite the seller's sandbagging defense based on the buyer's extensive due diligence. The court ruled that Delaware is a pro-sandbagging jurisdiction.
+   - [Read more about the case](https://www.courts.delaware.gov/Opinions/Download.aspx?id=297440)
+
+2. **Cobalt Operating, LLC v. James Crystal Enterprises, LLC**:
+   - This Delaware Chancery Court decision in 2007 clarified that Delaware law allows buyers to prevail on a breach of contract claim even without showing justifiable reliance, as long as the seller made contractual promises.
+   - [Read more about the case](https://www.courts.delaware.gov/Opinions/Download.aspx?id=103790)
+
+3. **Eagle Force v. Campbell**: 
+   - The Delaware Supreme Court cast doubt on Delaware's stance on sandbagging in this 2018 decision, but the Court of Chancery later reaffirmed Delaware's pro-sandbagging position in the Arwood case.
+   - [Read more about the case](https://www.courts.delaware.gov/Opinions/Download.aspx?id=268230)
