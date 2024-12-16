@@ -291,6 +291,12 @@ class MultistepForm extends HTMLElement {
 customElements.define('multistep-form', MultistepForm);
 </pre>
 
+## MS Behaviors
+* https://learn.microsoft.com/en-us/archive/msdn-magazine/2000/may/cutting-edge-extending-html-with-custom-tags
+
+## XSLTForms
+* https://en.wikibooks.org/wiki/XSLTForms
+
 ## REFERENCES
 * http://jeffcarp.github.io/frontend-hyperpolyglot/
 * https://apache.github.io/royale-docs/create-an-application/migrate-an-existing-app/migrate-from-flex.html
