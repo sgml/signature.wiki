@@ -62,6 +62,11 @@ xtag.create('x-clock', class extends XTagElement {
 });
 </pre>
 
+### Docs
+* http://x-tag.github.io/docs
+* https://stackoverflow.com/questions/33929771/microsofts-x-tag-vs-mozillas-x-tags
+* https://news.ycombinator.com/item?id=4117501
+
 ## Common Data
 vCard
 
