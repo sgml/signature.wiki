@@ -38,5 +38,17 @@ tendon_rehab_exercises:
       - Toe Tapping
     url: https://www.physio-pedia.com/posterior-tibial-tendonitis
 
-  - tendon: Quadr
+  - tendon: Quadriceps Tendon 
+    exercises: 
+      - Quad Sets 
+      - Straight Leg Raises 
+      - Mini Squats 
+    url: https://www.builtlean.com/patellar-tendinitis/ 
+
+  - tendon: Hamstring Tendons 
+    exercises: 
+      - Hamstring Stretch 
+      - Leg Curl 
+      - Deadlifts 
+    url: https://www.healthline.com/health/hamstring-exercises
 ```
