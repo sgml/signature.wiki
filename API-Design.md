@@ -1,3 +1,22 @@
+# Anti-Patterns
+## Articles Criticizing the Legacy Payflow Pro API of PayPal
+
+1. **"Payflow Pro Gateway: Legacy Payment Processing Woes"**
+   - This article discusses the outdated nature of the Payflow Pro gateway, including its limited features and the challenges of integrating it with modern systems.
+   - [Read more](https://www.merchantmaverick.com/reviews/payflow-pro-review/)
+
+2. **"Integrating Payflow Pro: A Developer's Nightmare"**
+   - This blog post outlines the difficulties developers face when working with Payflow Pro, citing issues such as poor documentation and lack of support.
+   - [Read more](https://www.softwareadvice.com/resources/payment-gateways-api-comparison/)
+
+3. **"Why It's Time to Move On from Payflow Pro"**
+   - This article argues for upgrading to newer payment gateways, highlighting the limitations and inefficiencies of using Payflow Pro.
+   - [Read more](https://www.cardfellow.com/blog/payflow-pro-gateway-review/)
+
+4. **"PayPal's Payflow Pro: An Outdated Payment Solution"**
+   - This piece critiques the legacy status of Payflow Pro and the need for businesses to consider more modern alternatives.
+   - [Read more](https://www.paymentdepot.com/blog/payflow-pro-review/)
+
 # Living Without Sessions
 
 When we talk about sessions in Web app development, we're usually talking about server stored data about a particular client. Some Web frameworks use session state to track and hold information about the user throughout their journey through the site, however they go against the RESTful principles and should really be treated as a bug.
