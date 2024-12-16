@@ -218,6 +218,10 @@
 
 >fight against the disbelievers collectively as they fight against you collectively
 
+>why should we not fight
+
+>you are not held responsible except for yourself
+
 >And those who have responded to their lord and established prayer and whose affair is [determined by] consultation among themselves, and from what We have provided them, they spend. And those who, when tyranny strikes them, they defend themselves, And the retribution for an evil act is an evil one like it, but whoever pardons and makes reconciliation - his reward is due
 
 >Whoever is faithful with little is faithful with much also, and whoever does evil with a little also does evil with much
@@ -1797,6 +1801,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >judge concerning that over which they dispute among themselves and then find within themselves no discomfort from what you have judged and submit in submission.
 
 >Indeed kings - when they enter a city, they ruin it and render the honored of its people humbled
+
+>take us out of this city
 
 >Satan has made their deeds pleasing to them and averted them from [His] way
 
