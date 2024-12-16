@@ -1,14 +1,11 @@
 ## Traditions
 ### YouTube Videos on How Cel Animation Works
 
-* [How It's Made | Traditional Cel Animation](https://www.youtube.com/watch?v=ElXRkfVBIp0)
-   - This video explains how traditional cell animation was made, using the example of the Pink Panther cartoon.
+* [How It's Made | Traditional Cel Animation](https://www.youtube.com/watch?v=ElXRkfVBIp0): This video explains how traditional cell animation was made, using the example of the Pink Panther cartoon.
 
-* [How to use Macromedia Flash 8 Tutorial (Animation Classroom)](https://www.youtube.com/watch?v=ZBxyJAQVoLc)
-   - A tutorial on how to use Macromedia Flash 8 for animation, covering project settings, timeline, layers, frames, keyframes, and more.
+* [How to use Macromedia Flash 8 Tutorial (Animation Classroom)](https://www.youtube.com/watch?v=ZBxyJAQVoLc): A tutorial on how to use Macromedia Flash 8 for animation, covering project settings, timeline, layers, frames, keyframes, and more.
 
-* [HOW TO ANIMATE FOR BEGINNERS (For Cheap!) | Macromedia Flash Tutorial](https://www.youtube.com/watch?v=OA7Q_xSEENs)
-   - A beginner's tutorial on how to animate using Macromedia Flash 8, including setting up the program, creating symbols, and animating objects.
+* [HOW TO ANIMATE FOR BEGINNERS (For Cheap!) | Macromedia Flash Tutorial](https://www.youtube.com/watch?v=OA7Q_xSEENs): A beginner's tutorial on how to animate using Macromedia Flash 8, including setting up the program, creating symbols, and animating objects.
 
 ## Tools
 * https://alternativeto.net/software/wick-editor/about/
