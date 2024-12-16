@@ -1864,6 +1864,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Grid Runner
 
 ## PSOne
+* Descent II
 * Star Trek Invasion
 * RollCage
 * RollCage Stage II
