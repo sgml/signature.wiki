@@ -1,3 +1,19 @@
+## Eiffel Design by Contract Testing
+### Testing in Eiffel
+
+Testing in Eiffel is primarily based on the **[Design by Contract (DbC)](https://se.inf.ethz.ch/~meyer/publications/old/dbc_chapter.pdf)** methodology, which integrates testing directly into the software development process. Here's how it works and what makes it unique:
+
+#### How Testing is Done in Eiffel:
+1. **[Preconditions](https://se.inf.ethz.ch/~meyer/publications/old/dbc_chapter.pdf)**: These define the conditions that must be true before a method is executed. If the precondition is violated, an exception is raised.
+2. **[Postconditions](https://se.inf.ethz.ch/~meyer/publications/old/dbc_chapter.pdf)**: These define the conditions that must be true after a method has executed. If the postcondition is violated, an exception is raised.
+3. **[Class Invariants](https://se.inf.ethz.ch/~meyer/publications/old/dbc_chapter.pdf)**: These define conditions that must always be true for all instances of a class. They are checked at the beginning and end of every method call to ensure consistency.
+
+#### Unique Aspects of Testing in Eiffel:
+- **[Automatic Testing](https://se.inf.ethz.ch/~meyer/publications/old/dbc_chapter.pdf)**: EiffelStudio, the integrated development environment for Eiffel, includes tools like AutoTest that automatically generate tests based on the contracts defined in the code.
+- **[Continuous Contract Checking](https://se.inf.ethz.ch/~meyer/publications/old/dbc_chapter.pdf)**: Eiffel's runtime system continuously checks contracts (preconditions, postconditions, and invariants) during execution, ensuring that the software adheres to its specifications at all times.
+- **[Regression Testing](https://se.inf.ethz.ch/~meyer/publications/old/dbc_chapter.pdf)**: The suite of tests can be run at any time to ensure that changes or additions to the code do not break existing functionality.
+
+
 ## Testing import statements
 
 <pre>
