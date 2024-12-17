@@ -1,17 +1,69 @@
-naomi achsah keturah kezia jael asherah alizia zulaikha serah Sheerah
+## Names
 
-eden myra tamar samaria Nineveh Phut
+* naomi achsah keturah kezia jael asherah alizia zulaikha serah Sheerah
 
-blanche k bruce 
-p.b.s. pinchback
-rufus herron
-major robert russa moton
-bishop george w clinton
-major john r lynch
-john m langston
-"bring education to their homes and their daily work and play"
+* eden myra tamar samaria Nineveh Phut
 
+## Inventions
+```
+cities:
+  - name: Rome
+    technologies:
+      - Roman Aqueducts: "Enabled the transport of water over long distances, supporting large urban populations."
+      - Roman Concrete: "Allowed for the construction of durable structures like the Colosseum and Pantheon."
+      - Roads and Bridges: "Facilitated trade and military movement across the vast Roman Empire."
+      
+  - name: Alexandria
+    technologies:
+      - Maritime Technology: "Advanced shipbuilding and navigation techniques supported extensive trade networks."
+      - The Great Library: "Attracted scholars and facilitated the exchange of knowledge."
+      - Strategic Location: "Positioned between Lake Mareotis and the Mediterranean Sea, enhancing its role as a trade hub."
+      
+  - name: Timbuktu
+    technologies:
+      - Trans-Saharan Trade: "Key trading post for gold, salt, and other goods."
+      - Islamic Scholarship: "Became a center for Islamic learning with institutions like the Sankoré Madrasah."
+      - Manuscripts and Libraries: "Preservation and production of scholarly texts contributed to its intellectual prominence."
+      
+  - name: Shanghai
+    technologies:
+      - Modern Port Infrastructure: "Development of deep-water ports and shipping facilities boosted trade."
+      - Railway Networks: "Enhanced connectivity with the rest of China and international markets."
+      - Economic Reforms: "Policies that encouraged foreign investment and economic growth."
+      
+  - name: London
+    technologies:
+      - The Thames River: "Provided a natural trade route and facilitated the growth of the city."
+      - Industrial Revolution: "Innovations in manufacturing, transportation, and communication."
+      - Financial Institutions: "Establishment of the Bank of England and the London Stock Exchange."
+      
+  - name: Ur
+    technologies:
+      - Irrigation Systems: "Enabled agriculture in the arid region, supporting a large population."
+      - Ziggurat Construction: "Advanced architectural techniques for building religious and administrative centers."
+      - Trade Networks: "Connections with other Mesopotamian cities and distant regions."
+      
+  - name: Medina
+    technologies:
+      - Islamic Architecture: "Development of mosques and other religious structures."
+      - Trade Routes: "Positioned on the incense trade route, facilitating commerce."
+      - Urban Planning: "Efficient layout and infrastructure supporting a growing population."
+```
 
+## Inventors
+* blanche k bruce 
+* p.b.s. pinchback
+* rufus herron
+* major robert russa moton
+* bishop george w clinton
+* major john r lynch
+* john m langston
+
+## Quotes
+
+>"bring education to their homes and their daily work and play"
+
+## References
 
 https://www.urbandictionary.com/define.php?term=Alizia
 
