@@ -1261,6 +1261,10 @@ https://jsonresume.org
 * https://www.indeed.com/jobs?q=%22adobe+coldfusion%22
 * java "coldfusion" site:greenhouse.io
 
+## Keycloak / OAuth / OpenID
+* https://www.linkedin.com/jobs/search/?geoId=92000000&keywords=oauth
+* 
+
 ## FoxPro
 
 ## PowerBuilder
