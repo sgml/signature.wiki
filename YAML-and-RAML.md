@@ -300,6 +300,10 @@ https://garywoodfine.com/serverless-aws-lambda-dependency-injection/
 
 * https://www.sitepoint.com/raml-restful-api-modeling-language/
 
+* https://www.genuitec.com/understanding-raml/
+
+* https://web.archive.org/web/20141126115053/http://blogs.mulesoft.org/designing-restful-api-longevity/
+
 * https://raml.org
 
 * https://www.github.com/topics/raml
