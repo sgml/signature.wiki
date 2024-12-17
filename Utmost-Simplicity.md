@@ -131,6 +131,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Promotional Material
 1. "Free xyz" from Store ABC + Archive relationship (https://archive.org/details/librivoxaudio)
+1. https://www.dontwasteyourmoney.com/
 
 ## Simplest Moat
 1. https://www.pwtorchvipinfo.com/
