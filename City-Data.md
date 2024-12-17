@@ -28,6 +28,12 @@ https://www.patterson.k12.ca.us/district/calendars
 
 https://www.patterson.k12.ca.us/students-families/parent-handbook
 
+https://www.stancounty.com/parks/facilities.shtm
+
+https://www.stancountyparks.com/volunteer
+
+https://www.change.org/p/patterson-city-council-ask-teacher-mayor-dennis-mccord-to-resign-due-to-an-inappropriate-relationship-w-a-minor
+
 https://www.mlb.com/giants/community/fund/junior-giants/scholars
 
 https://data.huffingtonpost.com/
