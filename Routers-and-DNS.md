@@ -1,4 +1,4 @@
-## MTU and DNS Optimization
+## MTU
 * ping the IP address of your current DNS with an explicit MTU
 * test with a packet size of 50 less than the MTU
 * repeat with a lower MTU if there is packet loss
@@ -14,6 +14,10 @@
 * Manually set the DNS server on the client to fail fast
 * Reset TCP/IP
 * Ideal: 950
+
+## DNS Optimization
+* Set the primary and secondary to the closest DNS server based on geolocation
+* Reverse the primary and secondary order on the DHCP server settings versus the main router settings
 
 ## Router Config
 * Export all settings
