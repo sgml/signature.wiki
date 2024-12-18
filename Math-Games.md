@@ -28,6 +28,14 @@
 | Dynamic Programming | Solves problems by combining solutions to subproblems and storing results to avoid redundancy.| Fibonacci Sequence                           | [Dynamic programming](https://en.wikipedia.org/wiki/Dynamic_programming)      |
 | Backtracking        | Tries different solutions, abandoning paths that don’t work and backtracking to try others.   | Solving Sudoku                               | [Backtracking](https://en.wikipedia.org/wiki/Backtracking)                    |
 
+## Bible Examples
+| Insect | Behavior | Algorithm | Description | Wikipedia URL |
+|--------|----------|-----------|-------------|---------------|
+| Ants   | Foraging | Ant Colony Optimization (ACO) | Uses pheromone trails to find the shortest path to food sources. | [Ant Colony Optimization](https://en.wikipedia.org/wiki/Ant_colony_optimization_algorithms) |
+| Ants   | Communication | Stigmergy | Indirect communication through pheromones to guide others. | [Stigmergy](https://en.wikipedia.org/wiki/Stigmergy) |
+| Bees   | Foraging | Bees Algorithm | Search pattern to find the best food sources. | [Bees Algorithm](https://en.wikipedia.org/wiki/Bees_algorithm) |
+| Bees   | Communication | Waggle Dance | Communicates the location of food sources through a dance. | [Waggle Dance](https://en.wikipedia.org/wiki/Waggle_dance) |
+
 ## Blogs
 1. **Isometric Games - Art, Code and Maths - Wintermute Digital**: This blog explores the reasons for using isometric perspectives, the complexity of building art for it, and the problem of shifting a whole codebase that references standard rectangular coordinates to isometric coordinates. [Read more](https://wintermutedigital.com/post/isometric-art-games/)
 2. **How to Make an Isometric Game? - 300Mind Blog**: This detailed guide covers the isometric game development process, including perspective, graphics, and gameplay mechanics, offering insights into how developers can create compelling experiences for players. [Read more](https://300mind.studio/blog/how-to-create-an-isometric-game/)
