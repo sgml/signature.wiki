@@ -68,6 +68,12 @@
 
 >she laughs at the time to come
 
+>it has not changed with time.
+
+>None can alter His words, and He is the Hearing, the Knowing.
+
+>until they change what is within
+
 >you see their eyes overflowing with tears because of what they have recognized of the truth
 
 >do not approach prayer while you are intoxicated until you know what you are saying or in a state of janabah
@@ -1712,6 +1718,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >you who call on Yahweh, take no rest
 
 >Trade till I come
+
+>And there is not for them besides Him any patron.
 
 >Because there is no righteousness in their mouths, but evil is within them, and their throats are like opened tombs and their tongues subvert
 
