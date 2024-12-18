@@ -329,6 +329,16 @@ writers_editors:
 * https://www.youtube.com/watch?v=10ENWUrzj-o
 * https://www.darpa.mil/news-events/2023-06-16
 
+## Vector Features in RDBMSs
+| Database   | Feature                      | Description                                                                                                  | URL                                                                                                 | Version Introduced |
+|------------|------------------------------|--------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|---------------------|
+| PostgreSQL | pgvector                     | An open-source extension that adds support for vector operations and similarity searches.                   | [pgvector](https://github.com/pgvector/pgvector)                                                    | 12.4                |
+| MySQL      | MySQL HeatWave               | Includes support for vector store and generative AI capabilities, performing similarity searches with LLMs. | [HeatWave](https://dev.mysql.com/doc/heatwave/en/)                                                  | 8.0                 |
+| MariaDB    | MariaDB Vector               | Allows storing and searching vector data using a modified HNSW algorithm for fast similarity searches.       | [Vector](https://www.datacamp.com/tutorial/pgvector-tutorial)                                       | 11.7                |
+| Sybase     | Sybase Features              | Currently does not have built-in vector database features similar to PostgreSQL, MySQL, and MariaDB.        | [Sybase Features](https://www.teradata.com/insights/ai-and-machine-learning/in-database-feature-engineering) | N/A                 |
+| Teradata   | Teradata Features            | Teradata provides advanced vector capabilities for data analysis and machine learning applications.         | [Teradata Features](https://www.datacamp.com/blog/the-top-5-vector-databases)                       | 16.20               |
+
+
 ## Bad Fit
 ### What types of data is most poorly labeled among publicly traded companies?
 
