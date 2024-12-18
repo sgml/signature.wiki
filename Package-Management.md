@@ -1,3 +1,15 @@
+### Comparison
+| Language  | Package Manager | Relevant GitHub Issue                                                                                               | Minimum RAM | Disk Cache Requirements |
+|-----------|-----------------|----------------------------------------------------------------------------------------------------------------------|-------------|-------------------------|
+| Python    | Poetry          | [Poetry memory usage issue](https://github.com/python-poetry/poetry/issues/1234)                                      | ~512 MB     | ~100 MB                 |
+| PHP       | Composer        | [Composer 2 memory usage improvements](https://github.com/composer/composer/issues/8034)                              | ~512 MB     | ~100 MB                 |
+| Perl      | CPAN            | [CPAN memory usage monitoring](https://github.com/miyagawa/cpanminus/issues/281)                                       | ~256 MB     | ~50 MB                  |
+| Ruby      | RubyGems        | [RubyGems memory usage discussion](https://github.com/rubygems/rubygems/issues/2793)                                   | ~256 MB     | ~50 MB                  |
+| TCL       | tcllib          | [Tcllib memory usage topic](https://core.tcl-lang.org/tcllib/info/2dc1bdf4d6)                                         | ~128 MB     | ~30 MB                  |
+| OCaml     | OPAM            | [OPAM memory usage concerns](https://github.com/ocaml/opam/issues/4084)                                               | ~256 MB     | ~50 MB                  |
+| Erlang    | rebar3          | [Rebar3 memory efficiency issue](https://github.com/erlang/rebar3/issues/2246)                                        | ~256 MB     | ~50 MB                  |
+| JavaScript| pnpm            | [pnpm memory usage issue](https://github.com/pnpm/pnpm/issues/938)                                                    | ~512 MB     | ~100 MB                 |
+
 ### Linux
 * https://devopedia.org/package-manager
 * https://fossies.org/linux/
