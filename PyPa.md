@@ -1215,7 +1215,19 @@ if __name__ == "__main__":
     monitor_clipboard()
 ```
 
-### Example
+### Simple Print of Dataframe
+```
+import pandas as pd
+
+# Sample DataFrame
+data = {'Column1': [1, 2, 3], 'Column2': [4, 5, 6]}
+df = pd.DataFrame(data)
+
+# Print the number of rows and the version of pandas
+print("The number of rows is: %s and the pandas version is: %s" % (len(df), pd.__version__))
+```
+
+### CSV Example
 <pre>
 import os
 import pandas as pd
