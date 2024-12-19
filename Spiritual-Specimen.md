@@ -336,6 +336,8 @@
 
 >And whatever good you put forward for yourselves - you will find it
 
+>Whatever you have will end
+
 >And seek forgiveness
 
 >He will be judged with an easy account
