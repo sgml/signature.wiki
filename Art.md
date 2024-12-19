@@ -658,6 +658,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2023. Gucci Mane - Breath of Fresh Air
 2023. Conway the Machine - Won't He Do It
 2023. Conway the Machine x 38 Spesh - Speshal Machinery
+2023. Nas - Magic 3
 2024. Tierra Whack - Whack World
 2024. Locksmith - No Atheists in Foxholes
 2024. Killer Mike - Songs for Sinners & Saints
@@ -665,7 +666,6 @@ Jay Electronica - Act II: The Patents of Nobility
 2024. NxWorries - Why Lawd
 2024. Ed O.G - We Do Good
 2024. Brother Ali - Love & Service
-2024. Nas - Magic 3
 </pre>
 
 <pre>
