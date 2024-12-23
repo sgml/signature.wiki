@@ -1400,6 +1400,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And the example of a bad word is like a bad tree, uprooted from the surface of the earth, not having any stability.
 
+>You do not support the root, but the root supports you.
+
 >We have bestowed upon you clothing to conceal your private parts and as adornment. But the clothing of righteousness &mdash; that is best.
 
 >O Adam, shall I direct you to the tree of eternity and possession that will not deteriorate?
