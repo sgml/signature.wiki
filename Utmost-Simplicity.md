@@ -2926,6 +2926,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * https://blavity.com/tags/hbcu-funding
 * https://satsuite.collegeboard.org/psat-nmsqt
 * https://www.loc.gov/internships-and-fellowships/?fa=subject_compensation:paid
+* https://prologue.blogs.archives.gov/2014/05/19/executive-orders-9980-and-9981-ending-segregation-in-the-armed-forces-and-the-federal-workforce/
 
 # Simplest Nutrition
 * tuna string-beans bananas pineapples honey oatmeal yogurt spinach tomatoes oranges red peppers tea pbj carrots sunflower-seeds kombuncha green tea edamame dark chocolate curry flax jello blueberries sardines artichokes ginger buttermilk pancakes garlic
