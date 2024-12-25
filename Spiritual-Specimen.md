@@ -18,6 +18,8 @@
 
 >do the deeds you did at first: or else I will come to you
 
+>Flee to a place I will designate
+
 >prevent evil with good
 
 >fear privation
