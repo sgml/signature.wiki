@@ -676,6 +676,8 @@
 
 >Indeed, those who do not expect the meeting with Us and are satisfied with the life of this world and feel secure therein and those who are heedless of Our signs. For those their refuge will be the Fire because of what they used to earn.
 
+>was it not likewise for her actions, that Rahab, formerly a loose liver, was accounted as just, for having entertain'd the messengers of Joshuah, and dismiss'd them the securest way?
+
 >their breaking of the covenant and their disbelief in the signs 
 
 >weighed on the scales and found lacking
