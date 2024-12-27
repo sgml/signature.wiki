@@ -1336,6 +1336,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Woe to him who builds his palace by unrighteousness, his upper rooms by injustice, making his own people work for nothing, not paying them for their labor.
 
+>the laborer is worthy of his wages
+
 >Woe to him who builds a city with bloodshed and establishes a town by injustice!
 
 >Woe to him who piles up stolen goods and makes himself wealthy by extortion!
