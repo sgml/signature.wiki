@@ -529,6 +529,7 @@
 
 >fighting was ordained for them
 
+>these hands have ministered to my necessities
 
 >his legs are alabaster pillars set on pedestals of pure gold. His presence is like Lebanon, as majestic as the cedars.
 
