@@ -1827,6 +1827,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >take us out of this city
 
+>You give sovereignty to whom You will and You take sovereignty away from whom You will. You honor whom You will and You humble whom You will. In Your hand is [all] good. Indeed, You are over all things competent.
+
 >Satan has made their deeds pleasing to them and averted them from [His] way
 
 >Your blood be on your own heads! I am innocent of it. From now on I will go to the Gentiles.
