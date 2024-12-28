@@ -802,6 +802,8 @@
 
 >It is useless for you to work so hard from early morning until late at night, anxiously working for food to eat;
 
+>Indeed, mankind was created anxious
+
 >And He has subjected to you whatever is in the heavens and whatever is in the earth, all together from Him. Surely in that are signs for a people who meditate.
 
 >Man should reflect on what he was created from. He is created of spouting water emerging from between the backbone and the ribs.
