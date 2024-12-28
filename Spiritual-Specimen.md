@@ -1461,6 +1461,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.
 
+>who believe and do righteous deeds among them forgiveness
+
 >And I do not ask you for it any payment. My payment is only from the Lord of the worlds.
 
 >Follow those who do not ask of you [any] payment, and they are [rightly] guided.
