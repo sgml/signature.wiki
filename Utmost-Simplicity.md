@@ -1460,6 +1460,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 * https://www.indeed.com/press/releases
 * https://hackajob.com/company/hackajob?hsLang=en
 
+## Simplest Good Deed
+* Freely Give
+
 ## Simplest Salesmanship Questions
 1. "what does it do for me"
 2. "how does it make me feel"
