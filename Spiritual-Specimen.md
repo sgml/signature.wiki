@@ -1889,6 +1889,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >judge men, that those who do not see may see, and that those who do see may become blind.
 
+>And what is the life of this world except the enjoyment of delusion.
+
 >Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us.
 
 >Whoever is guided is only guided for [the benefit of] his soul. And whoever errs only errs against it. And no bearer of burdens will bear the burden of another. And never would We punish until We sent a messenger.
