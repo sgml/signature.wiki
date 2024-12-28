@@ -1783,6 +1783,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend
 
+>for the poor who have been restricted for the cause 
+
 >guard your heart, glean from rich fields, and drink water from your own well
 
 >only accepts from the righteous
