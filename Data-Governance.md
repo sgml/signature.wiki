@@ -1,3 +1,16 @@
+## Examples
+```
+National Student Clearinghouse:
+  Description: The National Student Clearinghouse offers the NextGen API, allowing institutions to automate transcript ordering and delivery. This API provides a secure, real-time, automated approach to transcript ordering and electronic delivery between the Clearinghouse and your institution's student information system (SIS).
+  API Documentation: https://help.studentclearinghouse.org/pdp/knowledge-base/submitting-data-files-through-api/
+  GitHub Repository: https://github.com/NationalStudentClearinghouse
+
+Bureau of Labor Statistics:
+  Description: The Bureau of Labor Statistics (BLS) provides a Public Data API that allows developers to retrieve published historical time series data in JSON format or as an Excel spreadsheet. The API supports both GET and POST requests and is available in two versions: Version 2.0 (requires registration) and Version 1.0 (open for public use).
+  API Documentation: https://www.bls.gov/developers/home.htm
+  GitHub Repository: https://github.com/dsagher/Bureau-of-Labor-Statistics-API-Project
+```
+
 ## Tools
 ```
 mit_license_tools:
