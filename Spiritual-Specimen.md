@@ -537,6 +537,8 @@
 
 >punish them by your hands
 
+>you will know them
+
 >fighting was ordained for them
 
 >these hands have ministered to my necessities
@@ -1254,6 +1256,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >what he has forbidden you - refrain from
 
 >be persistently standing firm in justice
+
+>They do not ask people persistently
 
 >Indeed, the punishment of their Lord is not that from which one is safe, And those who guard their private parts, Except from their wives or those their right hands possess, for indeed, they are not to be blamed, But whoever seeks beyond that, then they are the transgressors
 
