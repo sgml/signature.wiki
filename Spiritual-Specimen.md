@@ -400,6 +400,8 @@
 
 >Who took their religion as distraction and amusement and whom the worldly life deluded
 
+>Loving a lie
+
 >And when you call to prayer, they take it in ridicule and amusement. That is because they are a people who do not use reason.
 
 >>when you are disengaged, then work hard
