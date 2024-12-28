@@ -76,6 +76,8 @@
 
 >it has not changed with time.
 
+>Do not blame me for what I forgot and do not cover me in my matter with difficulty.
+
 >None can alter His words, and He is the Hearing, the Knowing.
 
 >until they change what is within
