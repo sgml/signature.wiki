@@ -8,9 +8,13 @@
 
 >I am not of the pretentious
 
+>So watch; indeed, I am with you a watcher
+
 >do not trust upon the wisdom of your soul
 
 >guard the door of your mind with diligence
+
+>wretched is that for which they sold themselves
 
 >Take your stand daily
 
