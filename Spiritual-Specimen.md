@@ -464,6 +464,8 @@
 
 >All that your hand finds to do, with your power do
 
+>Honorable Owner of the Throne
+
 >Bend your ear and hear the words of the wise and apply your heart to knowledge. Because they are sweet, keep them in your gut, and they will form together upon your lips.
 
 >his belly the work of ivory on the blowing of sapphire
@@ -1520,6 +1522,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >a slave owned by quarreling partners and another belonging exclusively to one man - are they equal in comparison
 
+>And there will remain the Face of your Lord, Owner of Majesty and Honor.
+
 >the blind and deaf, and the seeing and hearing. Are they equal in comparison? Then, will you not remember?
 
 >And it is better for you that ye fast, if ye only knew
@@ -1756,6 +1760,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 # Summary:
 >the life of this world is but amusement and diversion and  adornment and boasting to one another and competition in increase of wealth and children
+
+>Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend
 
 >guard your heart, glean from rich fields, and drink water from your own well
 
