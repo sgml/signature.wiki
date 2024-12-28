@@ -1664,6 +1664,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous.
 
+>provide for him from where he does not expect
+
 >Is there a man here who is afraid and fainthearted? He should go back home; otherwise his fear may demoralize his comrades as well.
 
 >We seized them with poverty and hardship that perhaps they might humble themselves
