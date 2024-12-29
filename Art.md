@@ -667,6 +667,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2024. NxWorries - Why Lawd
 2024. Ed O.G - We Do Good
 2024. Brother Ali - Love & Service
+2024. Cordae - The Crossroads
 </pre>
 
 <pre>
