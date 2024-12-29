@@ -575,6 +575,32 @@ Use Case,"Large-scale data warehousing and analytics","Wide range of application
 Architecture,"Massively Parallel Processing (MPP)","Shared-nothing"
 </pre>
 
+## Equivalents
+```
+PostgreSQL_Tools_to_Oracle_Equivalents:
+  - PostgreSQL_Tool: pg_stat
+    Oracle_Equivalent: Oracle Enterprise Manager (OEM)
+    URL: https://www.oracle.com/enterprise-manager/
+  - PostgreSQL_Tool: pg_repack
+    Oracle_Equivalent: Oracle Real-Time Database (RTD)
+    URL: https://www.oracle.com/database/technologies/
+  - PostgreSQL_Tool: Write-ahead Log (WAL)
+    Oracle_Equivalent: Redo Logs
+    URL: https://docs.oracle.com/en/database/oracle/oracle-database/19/admin/managing-the-redo-log.html
+  - PostgreSQL_Tool: psql
+    Oracle_Equivalent: SQL*Plus
+    URL: https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/SQL-Plus-User-s-Guide-and-Reference.html
+  - PostgreSQL_Tool: pg_dump
+    Oracle_Equivalent: Data Pump Export (expdp)
+    URL: https://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-data-pump.html
+  - PostgreSQL_Tool: pg_restore
+    Oracle_Equivalent: Data Pump Import (impdp)
+    URL: https://docs.oracle.com/en/database/oracle/oracle-database/19/sutil/oracle-data-pump.html
+  - PostgreSQL_Tool: pgbouncer
+    Oracle_Equivalent: Oracle Connection Pooling
+    URL: https://docs.oracle.com/en/database/oracle/oracle-database/19/jjdbc/data-sources-and-URLs.html
+```
+
 ## change data capture
 <pre>
 Feature,PostgreSQL,Oracle,Teradata,MySQL
