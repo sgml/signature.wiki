@@ -242,6 +242,10 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://github.com/sweattep/DefinitelyTyped/blob/master/types/backbone/index.d.ts
 1. https://github.com/DefinitelyTyped/DefinitelyTyped/blob/master/types/angular/index.d.ts
 
+## Simplest Math Creativity
+1. https://medium.com/@101summaries/the-biography-of-a-dangerous-idea-45d7c82ee99c
+1.
+
 ## Simplest Manual Aggregation
 1. https://whosampled.com
 1. https://protopage.com
