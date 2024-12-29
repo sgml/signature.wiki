@@ -1365,6 +1365,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >neither people nor animals were rewarded for their work, and no one was safe anywhere, because I had turned them against each other
 
+>do not become divided
+
 >Woe to him who builds a city with bloodshed and establishes a town by injustice!
 
 >Woe to him who piles up stolen goods and makes himself wealthy by extortion!
