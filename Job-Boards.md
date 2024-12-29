@@ -873,6 +873,23 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 
 ### Locals
 ```
+non-tech companies:
+  - Company: Wind River
+    City: Alameda
+    URL: https://www.crunchbase.com/organization/wind-river
+  - Company: Penumbra, Inc.
+    City: Alameda
+    URL: https://www.crunchbase.com/organization/penumbra
+  - Company: Telecare Corporation
+    City: Alameda
+    URL: https://www.crunchbase.com/organization/telecare-corporation
+  - Company: Voxify
+    City: Alameda
+    URL: https://www.crunchbase.com/organization/voxify
+
+```
+
+```
 tech_companies:
   - name: Agency Revolution
     url: https://www.agencyrevolution.com
