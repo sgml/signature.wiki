@@ -26,6 +26,8 @@
 
 >prevent evil with good
 
+>who feared the position of his Lord and prevented the soul
+
 >fear privation
 
 >those who are to their trusts and promises attentive
