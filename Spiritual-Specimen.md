@@ -410,7 +410,11 @@
 
 >And when you call to prayer, they take it in ridicule and amusement. That is because they are a people who do not use reason.
 
->>when you are disengaged, then work hard
+>ridicule them, and they will have a painful punishment. 
+
+>He penalized them with hypocrisy in their hearts until the Day
+
+>when you are disengaged, then work hard
 
 >seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive
 
