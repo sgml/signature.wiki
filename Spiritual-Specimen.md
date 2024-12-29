@@ -1845,6 +1845,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >But if I tear down something and then build it again, I prove that I was wrong at first.
 
+>Indeed, you will never tear the earth
+
 >And among you is he who is taken in [early] death, and among you is he who is returned to the most decrepit [old] age so that he knows, after [once having] knowledge, nothing.
 
 >Exercise to feel confident and prevent disease. Your desk job is destroying your body and ruining your health.
