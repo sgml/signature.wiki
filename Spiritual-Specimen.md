@@ -106,9 +106,15 @@
 
 >they desire chastity
 
+>who has taken as his god his own desire
+
 >distribute the books in your handwriting
 
+>let competitors compete
+
 >it is intended that a man be tried in this world
+
+>over their vision is a veil. And for them is a great punishment
 
 >I only intend reform as much as I am able.
 
