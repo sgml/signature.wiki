@@ -945,6 +945,7 @@ description:
 * https://openrss.org/blog/how-google-helped-destroy-adoption-of-rss-feeds
 
 ## Simplest SEO
+1. https://hypestat.com/compare/twinfinite.net/thegamer.com
 1. https://www.netlingo.com/contact/linktonetlingo.php
 1. https://www.robloxcodes.io/free-items/
 1. https://developer.chrome.com/docs/crux/api/
@@ -2187,7 +2188,7 @@ h1,h2,h3,h4,h5,h6 {
 ## Simplest Drag and Drop
 * https://www.quirksmode.org/js/dragdrop.html
 
-## Simplest SEO
+## Simplest SEO Keywords
 * ... for dummies
 * you think you know ...
 * are you smarter ...
