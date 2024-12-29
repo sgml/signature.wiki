@@ -1317,6 +1317,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Don't be frightened by your thoughts or allow your facial expression to show it.
 
+>give thought to the creation of the heavens and the earth
+
 ## Laziness
 
 >they come not to prayer except while they are lazy
