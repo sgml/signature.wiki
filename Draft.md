@@ -140,6 +140,7 @@
 * **Josh Giddey**
 * **Mikal Bridges**
 
+* Jaime Jaquez Jr.
 * Julian Champagnie
 * Trey Murphy III
 * Peyton Watson
