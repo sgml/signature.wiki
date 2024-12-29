@@ -245,7 +245,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Math Creativity
 1. https://medium.com/@101summaries/the-biography-of-a-dangerous-idea-45d7c82ee99c
 1. http://mathengaged.org/resources/online-resources/artistic-math/
-1.
+1. https://www.coloring-book.co/info
 
 ## Simplest Manual Aggregation
 1. https://whosampled.com
