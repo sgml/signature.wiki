@@ -1172,6 +1172,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >It is God who creates you weak, then gives you strength, then weakness after strength, together with your grey hair
 
+>There is no blame upon you whether you eat together or separately. But when you enter houses, give greetings of peace upon each other 
+
 >Because of rebellion, the LORD's people and the daily sacrifice were given over to it.
 
 >offer sacrifices day after day
