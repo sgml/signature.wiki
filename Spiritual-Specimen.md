@@ -276,6 +276,8 @@
 
 >whoever He sends astray - you will never find for them protectors
 
+>Indeed, your Lord is most knowing of who has gone astray from His way
+
 >You will surely be tested in your possessions and in yourselves
 
 >When you pray, do not be like the hypocrites
