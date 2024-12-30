@@ -1612,6 +1612,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >The presenter is then to bring a gift from the peace offering as an offering made by fire to the LORD. He is to remove the fat &mdash; the entire fat tail near the spine, the fat that covers the internal organs, all of the fat that is inside the internal organs
 
+>taking precaution and carrying their arms
+
 >But there is no blame upon you, if you are troubled by rain or are ill, for putting down your arms, but take precaution.
 
 >Would you not fight a people who broke their oaths
