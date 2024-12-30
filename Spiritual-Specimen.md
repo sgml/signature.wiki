@@ -110,7 +110,7 @@
 
 >distribute the books in your handwriting
 
->let competitors compete
+>let the competitors compete
 
 >it is intended that a man be tried in this world
 
