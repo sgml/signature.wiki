@@ -1594,7 +1594,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 4. juggling
 5. bridge pushups
 6. Roman Chair Sit-up
-7. squat jumps
+7. squat frog jumps
 
 ## Simplest Stretches
 * https://exrx.net/Stretches/HipExternalRotators/LyingPiriformisMod
