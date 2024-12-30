@@ -1379,6 +1379,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Woe to the one who says to a father, ‘What have you begotten?’ or to a mother, ‘What have you brought to birth?’
 
+>Woe to them for what their hands have written and woe to them for what they earn.
+
 >Woe to him who builds his house by unjust gain
 
 >Woe to him who builds his palace by unrighteousness, his upper rooms by injustice, making his own people work for nothing, not paying them for their labor.
@@ -1511,6 +1513,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >do not exchange My
 
 >We wish to eat from it and let our hearts be reassured and know that you have been truthful to us and be among its witnesses.
+
+>Our Lord, we have believed, so register us among the witnesses.
 
 >He will comfort us in the labor and painful toil of our hands caused by the ground the LORD has cursed.
 
