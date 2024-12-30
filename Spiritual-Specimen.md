@@ -142,6 +142,8 @@
 
 >Will we escape if we reject him who warns from heaven
 
+>I only warn you
+
 >Do not look on his appearance or on the height of his stature, because I have rejected him. For the Lord sees not as man sees: man looks on the outward appearance, but the Lord looks on the heart.
 
 >it is sung by children and babies. You are safe and secure from all your enemies; you stop anyone who opposes you.
@@ -1187,6 +1189,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Truly I tell you, some who are standing here will not taste death before they see the Son of Man coming in his kingdom.
 
 >The only people who(truly) believe in Our signs are those who, when they are reminded of them, fall down prostrating and highly exalt their Lord with praise, and they are not arrogant.
+
+>And those who, when reminded of the verses of their Lord, do not fall upon them deaf and blind.
 
 >to the right and to the left, prostrating
 
