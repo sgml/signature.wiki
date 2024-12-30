@@ -375,3 +375,27 @@ https://www.cpsc.gov/s3fs-public/homesmokealarm.pdf
 ## Mower
 
 1. https://thewirecutter.com/reviews/best-reel-mower/
+
+
+## Conversion of Analog to Digital
+| **Platform**  | **Functionality**                                                | **Description**                                                                                         |
+|---------------|------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
+| **Steam Deck**| Desktop Mode Installation via Software Center                    | Install Discord in Desktop Mode via the Software Center.                                               |
+|               | Game Mode Integration (add Discord as a non-Steam game)          | Add Discord as a non-Steam game for access in Game Mode.                                               |
+|               | Voice and Text Chat                                              | Use Discord for voice and text chat while gaming.                                                      |
+|               | Customizable Controls                                            | Customize controller settings for Discord within Steam Deck.                                           |
+| **Physical Photos** | Flatbed Scanners                                          | Use flatbed scanners like the Canon CanoScan LiDE 400 and the Epson Perfection V600.                   |
+|               | Portable Scanners                                                | Consider portable options like the ClearClick QuickConvert 2.0.                                        |
+|               | Photo Scanning Apps                                              | Use smartphone apps for quick and easy digitization.                                                   |
+|               | Negative and Slide Holders                                       | Use adapters for scanning negatives and slides.                                                        |
+| **Analog Videos** | VCR with A/V-out Ports                                      | Use a VCR with yellow, red, and white plugs for video output.                                          |
+|               | Video Capture Device                                             | Devices like the Elgato Video Capture for connecting your VCR to your computer.                        |
+|               | Time Base Corrector (TBC)                                        | Stabilizes and synchronizes the timing of an analog video signal.                                      |
+|               | RCA to USB Adapter                                               | Connect the VCR to your computer via USB.                                                              |
+| **Analog Music** | Audio Interface                                              | Devices like the Focusrite Scarlett 2i2 for converting analog audio signals to digital.                 |
+|               | Vinyl Turntable with USB Output                                  | Simplifies digitizing vinyl records.                                                                   |
+|               | RCA to 1/4" TRS Adapter                                          | Connect older audio equipment to modern audio interfaces.                                              |
+| **Cassette-Based Video Games** | Cassette Deck with A/V-out Ports                | Similar to VCRs, you'll need a cassette deck that can output video and audio signals.                   |
+|               | Video Capture Device                                             | Devices like the Elgato Video Capture for connecting your cassette deck to your computer.               |
+|               | Software                                                          | Use video game emulation software to play and capture the content from the cassette tapes.              |
+|               | RCA to USB Adapter                                               | Connect the cassette deck to your computer via USB.                                                    |
