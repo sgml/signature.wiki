@@ -1086,6 +1086,8 @@
 
 >They were experts with shields and spears, as fierce looking as lions and as quick as mountain deer
 
+>be quick to listen, slow to speak, and slow to anger
+
 >It is said that one's left thigh will be the first to bear the witness
 
 >their hands will speak to Us, and their legs will bear witness
