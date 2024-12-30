@@ -390,7 +390,7 @@
 
 >And establish weight in justice and do not make deficient the balance
 
->Weigh with an even balance
+>weigh with an even balance. That is the best
 
 >He begins the [process of] creation and then repeats it that He may reward those who have believed and done righteous deeds, in justice
 
@@ -539,6 +539,8 @@
 >And indeed, every time I invited them that You may forgive them, they put their fingers in their ears, covered themselves with their garments, persisted, and were arrogant 
 
 >the hypocrites [think to] deceive
+
+>when they leave you, a group of them spend the night determining to do other than what you say.
 
 >watch at my doors day by day
 
@@ -1779,6 +1781,12 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >most of them do not use reason
 
 >That afterwards their children might learn to fight with their enemies, and to be trained up to war
+
+>prepare against them whatever you are able
+
+>resolve upon your plan and then come
+
+>he has succeeded today who overcomes
 
 >you who call on Yahweh, take no rest
 
