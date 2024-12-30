@@ -1546,9 +1546,13 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >We played wedding songs, and you didn't dance, so we played funeral songs, and you didn't mourn
 
+>In that day a parable shall be taken up upon you, and a song shall be sung with melody
+
 >play when the evil spirit from God comes on you
 
 >Yet they don’t ask, 'Where is God my Creator, the one who gives songs in the night?'
+
+>you will sing this song of contempt
 
 >Men! The excesses you commit will be of harm only to yourselves
 
