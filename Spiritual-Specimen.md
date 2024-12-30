@@ -330,6 +330,10 @@
 
 >And they ask you what they should spend. Say, "The excess"
 
+>feeding a poor person
+
+>And whoever volunteers excess - it is better for him. But to fast is best for you, if you only knew.
+
 >those who spend their wealth in the way
 
 >Then He keeps those for which He has decreed death and releases the others for a specified term.
