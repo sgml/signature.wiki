@@ -4,6 +4,8 @@
 
 >not like the exultant
 
+>a sound heart
+
 >We saved them and whom We willed and destroyed the transgressors
 
 >I am not of the pretentious
@@ -682,6 +684,8 @@
 >And you do not urge one another on (offering) food to the indigent. And you eat the heritage with indiscriminate eating, And you love wealth with an ardent love
 
 >Indeed, those who committed crimes used to laugh at those who believed. 
+
+>Their eyes humbled, humiliation will cover them. And they used to be invited to prostration while they were sound.
 
 >Oh, woe to me! I wish I had not taken that one as a friend.
 
