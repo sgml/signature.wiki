@@ -1520,7 +1520,13 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Blessed is the one whom God corrects; so do not despise the discipline of the Almighty
 
+>you say what you do not do
+
 >A righteous man hateth lying: but a wicked man is loathsome, and cometh to shame.
+
+>If He should ask you for them and press you, you would withhold, and He would expose your unwillingness.
+
+>Our Lord, upon You we have relied, and to You we have returned, and to You is the destination.
 
 >They are neither of you nor of them, and they swear to untruth while they know [they are lying].
 
@@ -1683,6 +1689,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Satan threatens you with poverty and orders you to immorality
 
 >Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance
+
+>there has appeared between us and you animosity
 
 >Indeed, you commit such immorality as no one has preceded you with from among the worlds
 
