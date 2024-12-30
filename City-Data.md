@@ -267,6 +267,14 @@ https://tinyurl.com/yxv67k23
 
 https://www.nammfoundation.org/articles
 
+https://www.mjc.edu/aph/music.html
+
+https://www.mjc.edu/aph/activities.html
+
+https://www.mjcbands.org/
+
+https://modestojc.augusoft.net/index.cfm?method=ClassListing.ClassListingDisplay&int_category_id=1&int_sub_category_id=6&int_catalog_id=
+
 California Community College Music Day
 
 https://www.noteflight.com/
