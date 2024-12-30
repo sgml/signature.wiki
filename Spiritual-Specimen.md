@@ -1108,6 +1108,12 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >For men is a share of what they have earned, and for women is a share of what they have earned.
 
+>do not forget your share
+
+>let him share my task
+
+>there are both brothers and sisters
+
 >He that spares his words knows knowledge, and a patient man is wise.
 
 >I have been silent: shall I also always be silent and forbear: I have endured like a travailing woman: I will now amaze
@@ -1919,7 +1925,9 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >an injustice and a lie
 
->selves were convinced thereof, out of injustice and haughtiness. So see how was the end of the corrupters.
+>out of injustice and haughtiness. So see how was the end of the corrupters.
+
+>desire not corruption in the land
 
 >Whichever of the two terms I complete - there is no injustice to me
 
