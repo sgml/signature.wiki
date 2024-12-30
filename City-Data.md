@@ -267,6 +267,10 @@ https://tinyurl.com/yxv67k23
 
 https://www.nammfoundation.org/articles
 
+California Community College Music Day
+
+https://www.noteflight.com/
+
 https://www.cys.org/musicians/auditions/audition_information.html
 
 https://www.calstate.edu/SummerArts/Courses/Pages/scoring-for-video-games.aspx
