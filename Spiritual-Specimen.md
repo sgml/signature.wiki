@@ -842,6 +842,8 @@
 
 >Sow in righteousness in your own interest, reap in gracious love, break up your own unprepared ground
 
+>ready to pardon, gracious and merciful, slow to anger, and of great kindness
+
 >the righteous children of men who know righteousness endure.
 
 >Lo this have I found, said Ecclesiastes, weighing one thing after another, that I might find out the account
