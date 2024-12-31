@@ -1503,6 +1503,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Do you play the prostitute after their abominations?
 
+>Do you provide me with wealth? 
+
 >He was of the jinn and departed from the command of his Lord
 
 >Though the lips of the forbidden woman drip honey and her speech is smoother than oil, in the end she is bitter as wormwood, sharp as a double-edged sword.
