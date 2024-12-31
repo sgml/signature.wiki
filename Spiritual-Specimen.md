@@ -6,6 +6,8 @@
 
 >a sound heart
 
+>the breasts of those who have been given knowledge
+
 >We saved them and whom We willed and destroyed the transgressors
 
 >I am not of the pretentious
