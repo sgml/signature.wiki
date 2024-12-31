@@ -16,6 +16,7 @@
 * Markers
 * Pencils
 * Pens
+* Earbuds
 * Keychains
 * Prophaylatics
 * Sticky Notes
