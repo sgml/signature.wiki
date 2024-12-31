@@ -723,6 +723,8 @@
 
 >their breaking of the covenant and their disbelief in the signs 
 
+>do not exchange the covenant 
+
 >weighed on the scales and found lacking
 
 >The weighing on that Day will be just. As for those whose scale will be heavy with good deeds, only they will be successful. But those whose scale is light, they have doomed themselves for wrongfully denying Our signs
