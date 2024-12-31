@@ -18,6 +18,8 @@
 
 >guard the door of your mind with diligence
 
+>let them end their untidiness
+
 >wretched is that for which they sold themselves
 
 >Take your stand daily
