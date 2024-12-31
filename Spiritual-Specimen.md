@@ -416,6 +416,8 @@
 
 >full measure and weight in justice and do not deprive the people of their due and do not commit abuse on the earth
 
+>cause not corruption upon the earth after its reformation. That is better for you, if you should be believers.
+
 >a community which guides by truth and by it establishes justice.
 
 >emigrate for the cause
