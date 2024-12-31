@@ -196,6 +196,8 @@
 
 >And we will surely be patient against whatever harm you should cause us.
 
+>to be patient is better for you
+
 >A man cannot serve two masters
 
 >And that to your Lord is the finality
