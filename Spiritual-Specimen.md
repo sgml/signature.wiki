@@ -1307,6 +1307,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >the believing men and believing women, the obedient men and obedient women, the truthful men and truthful women, the patient men and patient women, the humble men and humble women, the charitable men and charitable women, the fasting men and fasting women, the men who guard their private parts and the women who do so
 
+>who believes and does righteousness. And none are granted it except the patient.
+
 >Except the observers of prayer - Those who are constant in their prayer, And those within whose wealth is a known right For the one who asks, And those who believe in the Day of Recompense Indeed, the punishment of their Lord is not that from which one is safe
 
 >what he has forbidden you - refrain from
