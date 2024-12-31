@@ -1971,6 +1971,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And the reward of the Hereafter is better for those who believed and were fearing
 
+>For those who do good in this world is good; and the home of the Hereafter is better. 
+
 >My mercy encompasses all things
 
 >do not give the weak-minded your property, 
