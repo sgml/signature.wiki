@@ -11,7 +11,9 @@
 ## Universal
 * AC Adapters
 * Keyboard
+* Torx Screwdrivers
 * Mouse
+* Laptop Locks
 * External Drives
 * Cables
 * Headphones
