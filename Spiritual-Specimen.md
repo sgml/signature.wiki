@@ -428,6 +428,8 @@
 
 >Who took their religion as distraction and amusement and whom the worldly life deluded
 
+>the splendor of worldly life by which We test them
+
 >Loving a lie
 
 >And when you call to prayer, they take it in ridicule and amusement. That is because they are a people who do not use reason.
