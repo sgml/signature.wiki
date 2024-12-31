@@ -1929,6 +1929,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >be still, to thee shall be his submission, and thou shalt rule over him.
 
+>It is We who have apportioned among them their livelihood in the life of this world and have raised some of them above others in degrees [of rank] that they may make use of one another for service. But the mercy of your Lord is better than whatever they accumulate.
+
 >be in the creation
 
 >judge concerning that over which they dispute among themselves and then find within themselves no discomfort from what you have judged and submit in submission.
