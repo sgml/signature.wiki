@@ -1756,6 +1756,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >who disbelieved among the People of the Scripture and the polytheists
 
+>a believing slave is better than a polytheist
+
 >And whoever is protected from the stinginess of his soul - it is those who will be the successful.
 
 >And all the trees said to a bramble: "You reign over us!"
