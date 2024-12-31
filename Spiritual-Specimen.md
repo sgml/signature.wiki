@@ -1270,6 +1270,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 ## Charity
 
+>present before your consultation a charity
+
 >Among you are those who truly deserve benefaction; they have been restrained from earning their livelihood because they participated in the war of belief against unbelief
 
 >All warfare is based on deception.
@@ -1695,6 +1697,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >their souls confined them
 
 >Indeed, man transgresses because he sees himself self-sufficient.
+
+>And you had already known about those who transgressed among you concerning the sabbath, and We said to them, "Be apes, despised."
 
 >And do not follow the command of the transgressors, who spread corruption throughout the land, never setting things right
 
