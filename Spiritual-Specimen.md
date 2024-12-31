@@ -1467,6 +1467,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >So for their breaking of the covenant We cursed them and made their hearts hard.
 
+>saying, "It will be forgiven for us." And if an offer like it comes to them, they will [again] take it. Was not the covenant of the Scripture taken from them
+
 >Tempted God in their heart by asking meat for their lust.
 
 >I will arouse in them
