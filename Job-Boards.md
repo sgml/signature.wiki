@@ -1279,6 +1279,12 @@ https://jsonresume.org
 * https://www.indeed.com/jobs?q=%22adobe+coldfusion%22
 * java "coldfusion" site:greenhouse.io
 
+## Liferay
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=liferay
+* https://www.dice.com/jobs?q=liferay
+* https://www.indeed.com/jobs?q=liferay
+
+
 ## Keycloak / OAuth / OpenID
 * https://www.linkedin.com/jobs/search/?geoId=92000000&keywords=oauth
 * 
