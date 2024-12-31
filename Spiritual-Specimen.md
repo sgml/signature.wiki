@@ -1969,6 +1969,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >The enjoyment of this world is little, and the Hereafter is better
 
+>And the reward of the Hereafter is better for those who believed and were fearing
+
 >My mercy encompasses all things
 
 >do not give the weak-minded your property, 
