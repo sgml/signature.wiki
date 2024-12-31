@@ -1,4 +1,31 @@
-## Caching
+## API Anti-Patterns
+
+### REST APIs
+1. **Tunneling Everything Through GET**: Using GET requests for operations that should be POST, PUT, or DELETE.
+2. **Ignoring Caching**: Not leveraging HTTP caching mechanisms, leading to unnecessary server load.
+3. **Misusing Cookies**: Using cookies for purposes other than authentication and session management.
+4. **Ignoring Response Codes**: Not using HTTP status codes properly to indicate the result of an operation.
+5. **Breaking Self-Descriptiveness**: Using URIs that don't clearly describe the resource or action.
+
+### SOAP APIs
+1. **Overly Complex WSDLs**: Creating overly detailed and complex WSDL (Web Services Description Language) files that are hard to understand and maintain.
+2. **Ignoring Security**: Not implementing proper security measures, such as encryption and authentication.
+3. **Tight Coupling**: Creating tightly coupled services that are difficult to change or extend.
+4. **Poor Error Handling**: Not providing meaningful error messages or handling errors gracefully.
+
+### GraphQL APIs
+1. **Nullable Fields by Default**: Allowing fields to be nullable by default, which can lead to unexpected null values.
+2. **Miscommunication in Docs**: Poor documentation that leads to misunderstandings about the schema and its usage.
+3. **Lengthy Arguments to Mutations**: Overloading mutations with too many arguments, making them hard to use and maintain.
+4. **Overfetching Data**: Returning more data than the client needs, leading to inefficiency.
+
+### gRPC APIs
+1. **Ignoring Protobuf Best Practices**: Not following best practices for defining Protobuf messages, leading to inefficient data structures.
+2. **Tight Coupling Between Services**: Creating services that are too tightly coupled, making them hard to evolve independently.
+3. **Poor Error Handling**: Similar to SOAP, not providing meaningful error messages or handling errors properly.
+4. **Overuse of Streaming**: Using streaming unnecessarily, which can add complexity and overhead.
+
+### Caching
 
 * Event based cache invalidation that fails silently
 
