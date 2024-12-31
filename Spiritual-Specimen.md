@@ -1272,6 +1272,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >present before your consultation a charity
 
+>conceal them and give them to the poor, it is better for you, and He will remove from you some of your misdeeds
+
 >Among you are those who truly deserve benefaction; they have been restrained from earning their livelihood because they participated in the war of belief against unbelief
 
 >All warfare is based on deception.
