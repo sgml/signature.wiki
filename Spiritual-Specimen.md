@@ -10,6 +10,7 @@
 
 >We saved them and whom We willed and destroyed the transgressors
 
+
 >I am not of the pretentious
 
 >So watch; indeed, I am with you a watcher
@@ -438,6 +439,8 @@
 
 >And when you call to prayer, they take it in ridicule and amusement. That is because they are a people who do not use reason.
 
+>leave them to converse vainly and amuse themselves until they meet their Day which they are promised
+
 >ridicule them, and they will have a painful punishment. 
 
 >He penalized them with hypocrisy in their hearts until the Day
@@ -855,6 +858,8 @@
 >And He has subjected to you whatever is in the heavens and whatever is in the earth, all together from Him. Surely in that are signs for a people who meditate.
 
 >Man should reflect on what he was created from. He is created of spouting water emerging from between the backbone and the ribs.
+
+>We have created them from that which they know.
 
 >Another of His signs is this: you see the earth lying desolate, but when We send water down on to it, it stirs and grows. He who gives it life will certainly give life to the dead. He has power over everything.
 
