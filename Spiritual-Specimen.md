@@ -2016,6 +2016,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >O you who have believed, do not consume one another's wealth unjustly but only [in lawful] business by mutual consent. And do not kill yourselves [or one another]. 
 
+>And those who are patient, seeking the countenance of their Lord, and establish prayer and spend from what We have provided for them secretly and publicly and prevent evil with good - those will have the good
+
 >whoever does that in aggression and injustice - then We will drive him into a Fire.
 
 >And those whose scales are light - they are the ones who will lose themselves for what injustice they were doing
