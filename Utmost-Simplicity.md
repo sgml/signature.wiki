@@ -1328,6 +1328,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Syndication
 1. https://podnews.net/article/pubsubhubbub-for-podcasters
+1. https://www.amazon.com//dp/B08JJSG2H4/
 1. Dr. Ruth
 1. Doc Love
 
