@@ -265,6 +265,17 @@ https://tinyurl.com/yxv67k23
 
 ## Music Programs
 
+### Homeschooling
+
+1. [Freedom Homeschooling](https://freedomhomeschooling.com/music/) - Offers a free music curriculum for every grade, including resources for learning various instruments, music history, and theory.
+2. [Schoolhouse Teachers](https://schoolhouseteachers.com/) - Provides a comprehensive music program with lessons on great musicians, guitar, music theory, and more.
+3. [Music in Our Homeschool](https://learn.musicinourhomeschool.com/) - A curriculum by Gena Mayo that includes lessons on music theory, history, and appreciation, along with various activities.
+4. [Veritas Press](https://veritaspress.com/) - A classical Christian online homeschool curriculum that includes a music program focusing on musical appreciation and history.
+5. [Easy Peasy All-in-One Homeschool](https://allinonehomeschool.com/) - Offers music courses that correspond with their history and art courses, covering ancient, early American, modern, and geography & cultures music.
+6. [Mr. D Math Music Theory and Appreciation](https://www.mrdmath.com/music-theory-and-appreciation/) - A music appreciation program that includes music theory lessons.
+
+### References
+
 https://www.nammfoundation.org/articles
 
 https://www.mjc.edu/aph/music.html
