@@ -665,6 +665,9 @@ java_projects_targeted_adobe_air:
 ## MHTML
 * https://docs.microsoft.com/en-us/previous-versions//ms531423(v=vs.85)
 
+## IE 11
+* https://github.com/adriengibrat/asyncdb
+
 ## Content Tracking
 * https://docs.oracle.com/cloud/latest/marketingcs_gs/OMCAA/Help/EloquaAsynchronousTrackingScripts/Tasks/FlashContentTracking.htm
 * https://rometools.github.io/rome/
