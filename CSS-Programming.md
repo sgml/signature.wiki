@@ -1,3 +1,25 @@
+## Algebra of CSS
+### How Algebra Can Help with CSS
+
+Algebra can play a crucial role in CSS (Cascading Style Sheets) by helping you create more dynamic, flexible, and responsive designs. Here are some ways algebra can be applied to CSS:
+
+### Calculations for Layout
+```
+.container {
+  width: 80%; /* Calculate 80% of the parent element
+}
+
+.grid-item { width: calc(100% / 12 * 3); /* Spans 3 out of 12 columns */ }
+
+@media (max-width: 768px) { .responsive-element { font-size: calc(16px + 0.5vw); /* Adjusts size based on viewport width */ } } 
+
+.centered-element { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); /* Centers the element */ }
+
+.dynamic-spacing { margin-top: calc(10px + 2%); /* Combines fixed and relative units */ } 
+
+.animated-element { animation: move 2s ease-in-out; } @keyframes move { 0% { left: 0; } 50% { left: calc(100% - 50px); } 100% { left: 0; } } 
+```
+
 ## Dynamic CSS
 To add a background-image rule via the CSSOM, first get a reference to the rules of the first stylesheet:
 
