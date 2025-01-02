@@ -12,6 +12,10 @@
 * [Trajectory Predict](https://trajectory-predict.en.softonic.com/android)
 * [Coordinate Walker](https://github.com/Microsoft/pxt-arcade/blob/master/docs/courses/csintro1/sprites/coordinate-walker.md)
 
+## Video Tutorials
+* https://www.youtube.com/watch?v=ZAHe2kNP4ic
+* https://www.youtube.com/watch?v=XiG-ZfJ3gZc
+
 ## Game Engines
 * https://docs.projectalice.io/setup/alice-cli.html
 * https://www.mathjax.org/
