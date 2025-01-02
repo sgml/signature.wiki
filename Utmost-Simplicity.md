@@ -760,6 +760,8 @@ https://sourceforge.net/projects/duplexpr/
 1. https://en.wikipedia.org/wiki/Ten_Thousand_Villages
 1. https://comicsillustrated.com/letterers-the-unsung-heroes/
 1. https://oralhistory.org/
+1. 
+https://syndeoinstitute.org/the-hauser-oral-history-project/h-listings/cathy-hughes-and-alfred-liggins/
 
 ## Simplest Commodity Instruction Manual
 1. outdoor clockwise umbrella crank ext:pdf -cantilever
