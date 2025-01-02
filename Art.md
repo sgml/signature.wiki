@@ -94,7 +94,7 @@ https://en.m.wikipedia.org/wiki/Elliott_Wilson_(journalist)
 * tony barnes
 * mike pondsmith
 * roy clay sr.
-
+* kathy hughes
 * https://www.blavity.com/tags/technology
 * https://bcc.blackplanet.com/
 * https://www.techadv.com/blog/black-leaders-tech
