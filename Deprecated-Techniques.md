@@ -5,6 +5,54 @@
 * Authorization: CHMOD
 * Data: CSV
 
+## Wordpress
+```
+add_action:
+  initialization_actions:
+    - init: "Fires after WordPress has finished loading but before any headers are sent."
+    - wp_loaded: "Fires once WordPress, all plugins, and the theme are fully loaded and instantiated."
+    - template_redirect: "Runs just before determining which template to load, allowing for redirection to another URL."
+  admin_actions:
+    - admin_init: "Fires as an early action after the WordPress admin has been initialized."
+    - admin_menu: "Allows functions to be added to the admin menu."
+    - admin_enqueue_scripts: "Enqueues scripts and styles for the admin area."
+  theme_actions:
+    - after_setup_theme: "Fires after the theme's functions.php file is loaded and the theme is set up."
+    - wp_enqueue_scripts: "Enqueues scripts and styles for the front-end."
+    - wp_head: "Allows functions to output data to the HTML head tag on the front-end."
+    - wp_footer: "Allows functions to output data to the HTML footer tag on the front-end."
+  content_actions:
+    - the_content: "Filters the post content before displaying it."
+    - the_post: "Runs whenever a post is set up in the global $post variable."
+    - loop_start: "Fires before the start of the WordPress loop."
+    - loop_end: "Fires after the end of the WordPress loop."
+  user_actions:
+    - user_register: "Fires after a new user has been registered."
+    - profile_update: "Fires after a user's profile is updated."
+    - password_reset: "Fires after a user's password has been reset."
+  comment_actions:
+    - comment_post: "Runs when a new comment is posted."
+    - wp_set_comment_status: "Fires after the status of a comment is changed."
+  post_actions:
+    - save_post: "Runs when a post is saved."
+    - publish_post: "Runs when a post is published."
+    - delete_post: "Fires after a post is deleted from the database."
+  widget_actions:
+    - widgets_init: "Fires after all available widgets are registered."
+    - dynamic_sidebar_before: "Fires before the dynamic sidebar is rendered."
+    - dynamic_sidebar_after: "Fires after the dynamic sidebar is rendered."
+  media_actions:
+    - add_attachment: "Fires when an attachment is added to the database."
+    - edit_attachment: "Fires when an attachment is updated in the database."
+    - delete_attachment: "Fires after an attachment is deleted from the database."
+  rest_api_actions:
+    - rest_api_init: "Fires when the REST API is initialized."
+    - rest_prepare_post: "Filters the prepared response for a post in the REST API."
+    - rest_insert_post: "Fires after a post is inserted via the REST API."
+  custom_actions:
+    - your_custom_action: "A placeholder for user-defined actions, enabling custom functionality."
+```
+
 ## Web Apps
 ```
 IE6_Technologies:
