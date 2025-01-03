@@ -603,7 +603,7 @@ postal_mail_difficult_to_digitize:
 * https://philanthropynewsdigest.org/jobs/(search)/?D=other&search_text=engineer
 * https://www.idealist.org/en/careers/nonprofit-jobs-united-states-around-world
 * https://www.guidestar.org/search?q=afro
-* christian CEO Founded Company size Revenue industry headquarters (1990 OR 1991 OR 1992 OR 1993 OR 1994 OR 1995 OR 1996 OR 1997 OR 1998 OR 1999 OR 2000 OR 2001 OR 2002 OR 2003 OR 2004 OR 2005 OR 2006 OR 2007 OR 2008 OR 2009 OR 2010) "51" site:indeed.com
+* ngo CEO Founded Company size Revenue industry headquarters (1990 OR 1991 OR 1992 OR 1993 OR 1994 OR 1995 OR 1996 OR 1997 OR 1998 OR 1999 OR 2000 OR 2001 OR 2002 OR 2003 OR 2004 OR 2005 OR 2006 OR 2007 OR 2008 OR 2009 OR 2010) "51" site:indeed.com
 * NPR
 * Pluralsight
 * UCSF
