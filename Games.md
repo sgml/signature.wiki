@@ -491,6 +491,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Mighty Morphin Power Rangers: Rita's Rewind
 * Lovers in a Dangerous Spacetime
 * Don't Starve Together
+* Chinatown Detective Agency
 * Animal Well
 * Picklock
 * Shadow of the Ninja – Reborn
