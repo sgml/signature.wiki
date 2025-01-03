@@ -1079,6 +1079,8 @@
 
 >they prostrated themselves and did Him homage
 
+>the trace of prostration
+
 >Then he said, "Blessed be that man by God." And they bowed and prostrated themselves.
 
 >And seeing them, he rose up and went to meet them: and worshipped prostrate to the ground
