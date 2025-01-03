@@ -1283,7 +1283,7 @@ https://jsonresume.org
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=liferay
 * https://www.dice.com/jobs?q=liferay
 * https://www.indeed.com/jobs?q=liferay
-
+* "java 21" site:greenhouse.io
 
 ## Keycloak / OAuth / OpenID
 * https://www.linkedin.com/jobs/search/?geoId=92000000&keywords=oauth
