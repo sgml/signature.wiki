@@ -412,3 +412,14 @@ studies:
     description: "This research investigates the iterative interaction between humans and machine learning algorithms. The study highlights how biased data and miscategorization can lead to algorithmic bias, which can further exacerbate the problem through iterative processes."
     url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0226801"
 ```
+
+## Human Friendly, Machine Unfriendly
+```
+Legacy MIME types that are completely unusable for machine learning are typically those that don't contain any meaningful data or are not structured in a way that machine learning algorithms can process. Examples include:
+
+- **application/octet-stream**: This is a generic binary data format that doesn't provide any information about the content, making it unusable for machine learning without additional processing.
+- **application/x-unknown**: This MIME type indicates that the content type is unknown, which means there's no specific format or structure to work with.
+- **text/plain**: While plain text can be used for some machine learning tasks, it lacks the structure and richness of more complex data formats like JSON or XML, making it less useful for many applications.
+
+In general, for machine learning, you want data in structured formats like JSON, XML, CSV, or specific file formats like images (JPEG, PNG) or audio (MP3, WAV) that can be easily parsed and processed by algorithms.
+```
