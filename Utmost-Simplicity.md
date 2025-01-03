@@ -901,6 +901,7 @@ description:
 ## Simplest History Lesson
 1. https://www.nytimes.com/1886/10/28/archives/indian-and-negro.html
 1. https://corpslakes.erdc.dren.mil/employees/ekip/pdfs/EKiP-Native%20Peoples.pdf
+1. https://www.youtube.com/watch?v=Av9v8ISDSI4
 
 ## Simplest News Niche
 1. https://factcheck.afp.com/
