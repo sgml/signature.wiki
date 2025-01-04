@@ -521,3 +521,17 @@ templating_engines:
 
 ### Erlang
 * [LambdaPad](https://github.com/gar1t/lambdapad)
+
+## Wordpress Gutenberg
+### Editing the Block Editor via Source Code
+
+Editing the block editor via source code involves working with the **Gutenberg project** on GitHub. Here's a high-level overview of how you can do this:
+
+1. **Clone the Gutenberg Repository**: You can start by cloning the Gutenberg repository from GitHub. This will give you access to the entire codebase.
+2. **Set Up Your Development Environment**: Make sure you have Node.js, npm, and a code editor like Visual Studio Code installed.
+3. **Install Dependencies**: Navigate to the cloned repository and run `npm install` to install all the necessary dependencies.
+4. **Create Custom Blocks**: You can create custom blocks by adding new JavaScript files in the `packages/blocks` directory. Each block should have an `edit` function that defines how the block is rendered and a `save` function that defines how the block's content is saved.
+5. **Register Blocks**: Use the `registerBlockType` function to register your custom blocks with WordPress.
+6. **Test Your Blocks**: You can test your custom blocks by running a local WordPress instance and adding the blocks to posts and pages.
+
+For a more detailed guide, you can refer to the [Block Editor Handbook](https://developer.wordpress.org/block-editor/how-to-guides/platform/custom-block-editor/) on the WordPress Developer site.
