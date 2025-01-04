@@ -284,6 +284,10 @@ Thought I was a donut, you tried to glaze me
 * Benjamin Wright Jr. (https://online.berklee.edu/takenote/28-black-musicians-whose-names-you-should-know/)
 * Larry Levan
 
+## Educators
+* Mary Church Terrell
+* Charlotte Forten Grimke
+
 ## Hip Hop
 * https://www.datpiff.com/Ms-Dynamite-A-Little-Darker-mixtape.1089.html
 * https://akala.tmstor.es/cart/product.php?id=32563
