@@ -4,6 +4,10 @@
 * if it does, try to grab data from that scope in the devtools
 * if that works, try the equivalent in the form field
 
+## Offensive
+* https://cheatsheetseries.owasp.org/cheatsheets/Securing_Cascading_Style_Sheets_Cheat_Sheet.html
+* https://owasp.boireau.io/4-web_application_security_testing/11-client-side_testing/05-testing_for_css_injection
+
 ## Tools
 ### Framework-Specific Access Control Tools
 
