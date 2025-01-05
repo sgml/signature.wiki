@@ -240,6 +240,7 @@ Thought I was a donut, you tried to glaze me
 * http://www.claytonmuseum.org/about
 * https://medium.com/@93/chi-modu-fed003924f9
 * https://www.runnersworld.com/runners-stories/a20866241/102-year-old-track-star/
+* https://oldmangametips.com/amare-stoudemire-recommends-zion-start-shooting-more/
 * https://en.wikipedia.org/wiki/Joel_Augustus_Rogers
 * https://en.wikipedia.org/wiki/Gabriel_Okara
 * https://en.wikipedia.org/wiki/James_Forten
