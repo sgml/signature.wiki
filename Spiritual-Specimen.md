@@ -672,7 +672,7 @@
 
 >save the needy from the sword of their mouth, and the poor from the hand of the violent
 
->Indeed, those who unjustly consume orphans' wealth in fact consume nothing but fire into their bellies. And they will be burned in a blazing Hell!
+>pure and faultless is this: to look after orphans and widows in their distress and to keep oneself from being polluted by the world
 
 >those who abide eternally in the Fire and are given to drink scalding water that will sever their intestines
 
