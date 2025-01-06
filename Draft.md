@@ -142,7 +142,6 @@
 * **Mikal Bridges**
 
 * Jaime Jaquez Jr.
-* Nikola Jovic
 * Julian Champagnie
 * Trey Murphy III
 * Peyton Watson
@@ -187,6 +186,7 @@
 * **Zion Williamson**
 * **Chet Holmgren**
 
+* Nikola Jovic
 * Patrick Williams
 * Precious Achiuwa
 * Jabari Smith Jr
