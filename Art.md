@@ -666,6 +666,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2023. Conway the Machine x 38 Spesh - Speshal Machinery
 2023. Nas - Magic 3
 2024. Tierra Whack - Whack World
+2024. Big Sean - Better Me Than You 
 2024. Locksmith - No Atheists in Foxholes
 2024. Killer Mike - Songs for Sinners & Saints
 2024. 38 Spesh - Mother & Gun
