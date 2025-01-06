@@ -23,6 +23,7 @@
 * https://willowtreeapps.com/ideas/announcing-new-build-tools-for-roku-and-brightscript
 * https://blog.roku.com/developer
 * http://www.weareratio.com/blog/roku_sdk_2/
+* https://www.rokuguide.com/channels/games
 
 ## Tutorials
 * https://developers.video.ibm.com/player-sdk/roku/latest/
