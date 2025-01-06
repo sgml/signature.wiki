@@ -1321,6 +1321,7 @@ function mymodule_preprocess_node(&$variables) {
 * https://www.drupalpartners.com/
 * https://www.jimrome.com/
 * https://poets.org/
+* https://hymnary.org/
 * https://ir.avid.com/
 * https://section508.gov/
 * https://www.sba.gov/
