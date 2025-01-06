@@ -495,6 +495,9 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Animal Well
 * Picklock
 * Shadow of the Ninja – Reborn
+* Wonder Boy: The Dragon's Trap
+* Ys Origin
+* Might & Magic - Clash of Heroes : Definitive Edition
 * Music Box
 * Retro Revengers
 * 890b
