@@ -49,6 +49,7 @@
 * jrue holiday
 * marcus smart 
 * lonzo ball  
+* max strus
 * dennis schroder
 * reggie jackson
 * cade cunningham 
@@ -141,6 +142,7 @@
 * **Mikal Bridges**
 
 * Jaime Jaquez Jr.
+* Nikola Jovic
 * Julian Champagnie
 * Trey Murphy III
 * Peyton Watson
