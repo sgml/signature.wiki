@@ -101,6 +101,7 @@
 https://www.rfc-editor.org/rfc/rfc5724
 * Fragments: https://issues.chromium.org/issues/40542495
 * Multipart Forms: https://www.ietf.org/rfc/rfc7578.txt
+* Pervasive Monitoring: https://www.rfc-editor.org/rfc/rfc7258
 * CSS: https://www.w3.org/Style/CSS/Disclosures.en.html
 * text/css: https://www.rfc-editor.org/rfc/rfc2318.html
 * HTTP 1.1 Status Codes: http://webconcepts.info/concepts/http-status-code/
