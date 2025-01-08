@@ -423,3 +423,24 @@ Legacy MIME types that are completely unusable for machine learning are typicall
 
 In general, for machine learning, you want data in structured formats like JSON, XML, CSV, or specific file formats like images (JPEG, PNG) or audio (MP3, WAV) that can be easily parsed and processed by algorithms.
 ```
+
+## Unusable Data
+```
+MetaDatasets:
+  - IncompleteData:
+      Description: "Datasets heavily fragmented with significant amounts of missing data."
+  - NonQuantifiableData:
+      Description: "Data that cannot be quantified or is purely qualitative without any structured format."
+      Example: "Vague descriptions without standardized terms."
+  - InconsistentData:
+      Description: "Data that lacks consistency in formats, units, or types."
+      Example: "Mixing numerical values with text in the same column."
+  - PoorQualityScansForOCR:
+      Description: "Handwritten notes or documents that are poorly scanned, blurry, or too faint."
+  - RandomOrNoisyData:
+      Description: "Data that appears random or contains a high level of noise with no discernible patterns."
+  - OutdatedOrIrrelevantData:
+      Description: "Data that is too old or not relevant to the current context or domain."
+  - UnstructuredTextData:
+      Description: "Free-form text data without categorization, tagging, or structuring."
+```
