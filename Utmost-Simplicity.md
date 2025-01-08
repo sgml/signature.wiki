@@ -1669,6 +1669,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 
 ## Simplest Anti-AI/ML:
+>neither quick-witted nor slow-witted
 >who were the last 50 players to play fullback in the NFL since 2010?
 >what is the cv history of t.v. raman as of 2024?
 >who is a famous female ghostwriter who wrote for men but never released her own book
