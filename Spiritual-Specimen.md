@@ -77,6 +77,8 @@
 
 >And every small and great [thing] is inscribed
 
+>How many a small company has overcome a large company by permission
+
 >when you contract a debt for a specified term, write it down. And let a scribe write [it] between you in justice.
 
 >Charm is deceptive, and beauty is fleeting
@@ -239,6 +241,8 @@
 
 >And do not weaken in pursuit of the enemy. If you should be suffering - so are they suffering as you are suffering
 
+>patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous.
+
 >if the fly should steal away from them a [tiny] thing, they could not recover it from him. Weak are the pursuer and pursued.
 
 >we do not understand much of what you say, and indeed, we consider you among us as weak. And if not for your family, we would have stoned you 
@@ -386,6 +390,8 @@
 >whatever purifies you is the right path
 
 >enjoin what is right and forbid what is wrong
+
+>No good is there in much of their private conversation, except for those who enjoin charity or that which is right or conciliation between people
 
 >excellent is the protector, and excellent is the helper
 
@@ -664,7 +670,9 @@
 
 >gentleness and self-control. Against such things there is no law.
 
->And if you [must] turn away from the needy awaiting mercy from your Lord which you expect, then speak to them a gentle word.
+>speak to them a gentle word
+
+>speak to him with gentle speech that perhaps he may be reminded or fear
 
 >O you who have believed, do not consume one another's wealth unjustly but only [in lawful] business by mutual consent. 
 
@@ -707,6 +715,8 @@
 >Indeed, those who committed crimes used to laugh at those who believed. 
 
 >Their eyes humbled, humiliation will cover them. And they used to be invited to prostration while they were sound.
+
+>they were covered with humiliation and poverty and returned 
 
 >Oh, woe to me! I wish I had not taken that one as a friend.
 
@@ -1138,6 +1148,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >He who has done an atom's weight of good will receive his rewards, and he who has done an atom's weight of evil will receive his punishments.
 
 >We touch with Our mercy whom We will, and We do not allow to be lost the reward of those who do good.
+
+>the needy awaiting mercy
 
 >But let your ‘Yes’ be ‘Yes,’ and your ‘No,’ ‘No.’ For whatever is more than these is from the evil one.
 
@@ -1801,6 +1813,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Would you exchange what is better for what is less? 
 
+>And believe in what I have sent down confirming that which is [already] with you, and be not the first to disbelieve in it. And do not exchange My signs for a small price, and fear [only] Me
+
 >So his example is like that of the dog: if you chase him, he pants, or if you leave him, he [still] pants. That is the example of the people who denied Our signs. So relate the stories that perhaps they will give thought.
 
 >I am worn out and weak, moaning and in distress
@@ -2047,5 +2061,9 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us.
 
 >Whoever is guided is only guided for [the benefit of] his soul. And whoever errs only errs against it. And no bearer of burdens will bear the burden of another. And never would We punish until We sent a messenger.
+
+>My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to work righteousness of which You will approve and make righteous for me my offspring. Indeed, I have repented to You
+
+>Those who avoid the major sins and immoralities, only [committing] slight ones. Indeed, your Lord is vast in forgiveness. He was most knowing of you when He produced you from the earth and when you were fetuses in the wombs of your mothers. So do not claim yourselves to be pure; He is most knowing of who fears Him.
 
 https://biblescan.com/search.php?q=%22do+not+trust%22
