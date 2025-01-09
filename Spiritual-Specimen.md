@@ -399,6 +399,8 @@
 
 >better than diversion and than a transaction
 
+>It may be that my Lord will give me [something] better than your garden and will send upon it a calamity from the sky, and it will become a smooth, dusty ground
+
 >the best of providers
 
 >who is idle and disruptive
