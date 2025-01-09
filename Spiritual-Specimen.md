@@ -1408,6 +1408,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Some people are too lazy to fix a leaky roof &mdash; then the house collapses.
 
+>sign and sheltered them within a high ground having level [areas] and flowing water
+
 >And fight against the disbelievers collectively as they fight against you collectively.
 
 >Why are ye indolent
