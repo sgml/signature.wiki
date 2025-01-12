@@ -73,6 +73,8 @@
 
 >Except those [poets] who believe and do righteous deeds and remember
 
+>the poets among you
+
 >it is not for a soul to believe except by permission
 
 >And every small and great [thing] is inscribed
