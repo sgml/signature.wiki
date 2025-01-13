@@ -485,6 +485,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * AVICII Invector
 * Arms
 * God Eater 3
+* Game Builder Garage
 
 ### E-Shop
 * Tales of Kenzera: Zau
@@ -1092,6 +1093,8 @@ Virtual Console
 * Korg DS-10 Plus
 * Lego Rock Band
 * Rhapsody: A Musical Adventure
+* Electroplankton
+* Flipnote Studio
 
 ### KIDS
 * Brain Age: Train Your Brain
