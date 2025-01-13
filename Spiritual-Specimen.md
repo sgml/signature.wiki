@@ -10,6 +10,7 @@
 
 >We saved them and whom We willed and destroyed the transgressors
 
+>substitute a verse in place of a verse
 
 >I am not of the pretentious
 
