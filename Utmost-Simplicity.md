@@ -1595,6 +1595,8 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://www.basictraining.af.mil/Portals/75/documents/Preparing%20for%20the%20Air%20Force/Get%20in%20Shape%20for%20Basic%20Training.pdf?ver=2016-09-09-142642-827
 1. https://www.basictraining.af.mil/Portals/75/documents/Preparing%20for%20the%20Air%20Force/Are%20You%20Ready%20for%20Basic%20Training-7%20May%2015.pdf?ver=2016-09-09-142628-220
 1. https://www.physio-pedia.com/Tensor_Fascia_Lata
+1. 
+https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires-and-whims/
 
 ## Simplest Solo Workout
 1. run up the stairs
