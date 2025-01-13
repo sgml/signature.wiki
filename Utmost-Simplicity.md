@@ -460,6 +460,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 ## Simplest Association
 1. https://groups.google.com/g/hbrobotics
+1. https://www.spectrumlife.org/blog/boffer-workshops-weaponry-that-teaches-role-playing-105
 
 ## Simplest Topic Map
 1. https://github.com/topics/pdf-encryption
