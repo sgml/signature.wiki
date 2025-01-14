@@ -444,3 +444,20 @@ MetaDatasets:
   - UnstructuredTextData:
       Description: "Free-form text data without categorization, tagging, or structuring."
 ```
+
+## Java
+```
+machine_learning_libraries:
+  - name: "Weka"
+    description: "Popular machine learning library written in Java. Provides tools for data pre-processing, classification, regression, clustering, and visualization. Suitable for smaller-scale ML tasks on a Raspberry Pi."
+    github_url: "https://github.com/weka/weka"
+  - name: "Deeplearning4j"
+    description: "Deep learning library for Java and Scala. Designed to be scalable and run on various hardware, including Raspberry Pi. Optimizations and lightweight neural networks are recommended for efficient performance."
+    github_url: "https://github.com/deeplearning4j/deeplearning4j"
+  - name: "Java-ML"
+    description: "Machine learning library for Java offering algorithms for classification, clustering, regression, and more. Relatively lightweight and suitable for running on a Raspberry Pi."
+    github_url: "https://github.com/AbeelLab/javaml"
+  - name: "MOA (Massive Online Analysis)"
+    description: "Framework for data stream mining and machine learning, written in Java. Used for real-time analytics on the Raspberry Pi. Designed to handle large-scale data streams efficiently."
+    github_url: "https://github.com/Waikato/moa-2014"
+```
