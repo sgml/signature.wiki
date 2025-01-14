@@ -1261,7 +1261,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Adventure Time: Finn & Jake Investigations
 * The Adventures of Tintin: The Game
 * LEGO The Hobbit
-* The Adventures of Tintin: The Game
+* Bit Trip Saga
 * Kung Fu Panda: Showdown of Legendary Legends
 * Dead or Alive Dimensions
 * Zero Escape
