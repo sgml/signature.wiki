@@ -727,7 +727,7 @@
 
 >they were covered with humiliation and poverty and returned 
 
->Oh, woe to me! I wish I had not taken that one as a friend.
+>What sort of Book is this that leaves neither a small thing nor a big thing, but has recorded it with numbers!" And they will find all that they did, placed before them, and your Lord treats no one with injustice.
 
 >And no one misguided us except the criminals.
 
