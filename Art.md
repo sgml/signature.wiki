@@ -357,6 +357,7 @@ Thought I was a donut, you tried to glaze me
 ## Regions
 * https://shop.rapbay.com/
 * https://www.amazon.com/music/player/albums/B000QZQYVI
+* https://www.soundclick.com/halftoothrecords/?content=songs
 
 ## Poe
 * https://www.deezer.com/us/artist/390990
