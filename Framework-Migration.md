@@ -13,7 +13,7 @@
 * https://jsfiddle.net/thebigsurf/sewvqspq/
 * https://jsfiddle.net/9fpuctnL/
 
-## Nuxt2
+## Vue3
 ### JSFiddle
 ```
 <!DOCTYPE html>
@@ -21,26 +21,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nuxt 3 Simulation in JSFiddle</title>
+    <title>Vue 3, Pinia, Axios, and Vue Router</title>
     <!-- Load Vue 3 via CDN -->
-    <script src="https://cdn.jsdelivr.net/npm/vue@next"></script>
+    <script src="https://unpkg.com/vue@next"></script>
+    <!-- Load Vue Router via CDN -->
+    <script src="https://unpkg.com/vue-router@next"></script>
     <!-- Load Pinia via CDN -->
-    <script src="https://cdn.jsdelivr.net/npm/pinia@next"></script>
+    <script src="https://unpkg.com/pinia@next"></script>
+    <!-- Load Axios via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
 </head>
 <body>
     <div id="app"></div>
     <!-- Your custom JavaScript -->
     <script type="module">
-        // Set window.__NUXT__ with cdnURL and basePath
-        window.__NUXT__ = {
-            cdnURL: "https://cdn.jsdelivr.net",
-            basePath: "/npm/nuxt@3/"
-        };
-
-        import { createApp, ref } from 'vue';
-        import { createPinia, defineStore } from 'pinia';
-
         // Create a Pinia store with a variable foo
+        import { createPinia, defineStore } from 'https://unpkg.com/pinia@next';
+        import { createRouter, createWebHistory } from 'https://unpkg.com/vue-router@next';
+        import { createApp, ref } from 'https://unpkg.com/vue@next';
+
         const useStore = defineStore('main', {
             state: () => ({
                 foo: 'Hello from Pinia store!'
@@ -53,27 +52,144 @@
             return { bar };
         }
 
+        // Define Vue components
+        const HomeComponent = {
+            template: '<div>Home Component</div>'
+        };
+        
+        const AboutComponent = {
+            template: '<div>About Component</div>'
+        };
+
+        // Set up Vue Router
+        const routes = [
+            { path: '/', component: HomeComponent },
+            { path: '/about', component: AboutComponent }
+        ];
+        
+        const router = createRouter({
+            history: createWebHistory(),
+            routes
+        });
+
         // Create Vue app
         const app = createApp({
             setup() {
                 const store = useStore();
                 const { bar } = useBar();
-                
+
                 return { store, bar };
             },
             template: `
                 <div>
+                    <nav>
+                        <router-link to="/">Home</router-link>
+                        <router-link to="/about">About</router-link>
+                    </nav>
+                    <router-view></router-view>
                     <h1>{{ store.foo }}</h1>
                     <h1>{{ bar }}</h1>
                 </div>
             `
         });
 
-        // Use Pinia
+        // Use Pinia and Router
         app.use(createPinia());
+        app.use(router);
 
         // Mount app
         app.mount('#app');
+    </script>
+</body>
+</html>
+```
+
+## Vue2
+### JSFiddle
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vue 2, Vue Router, Vuex, and Axios</title>
+    <!-- Load Vue 2 via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2"></script>
+    <!-- Load Vue Router via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/vue-router@3"></script>
+    <!-- Load Vuex via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/vuex@3"></script>
+    <!-- Load Axios via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <div id="app"></div>
+    <!-- Your custom JavaScript -->
+    <script>
+        // Create a Vuex store
+        const store = new Vuex.Store({
+            state: {
+                foo: 'Hello from Vuex store!'
+            },
+            mutations: {
+                setFoo(state, newFoo) {
+                    state.foo = newFoo;
+                }
+            },
+            actions: {
+                fetchFoo({ commit }) {
+                    axios.get('https://jsonplaceholder.typicode.com/posts/1')
+                        .then(response => {
+                            commit('setFoo', response.data.title);
+                        });
+                }
+            }
+        });
+
+        // Define Vue components
+        const HomeComponent = {
+            template: '<div>Home Component</div>'
+        };
+        
+        const AboutComponent = {
+            template: '<div>About Component</div>'
+        };
+
+        // Set up Vue Router
+        const routes = [
+            { path: '/', component: HomeComponent },
+            { path: '/about', component: AboutComponent }
+        ];
+        
+        const router = new VueRouter({
+            routes
+        });
+
+        // Create Vue app
+        new Vue({
+            el: '#app',
+            store,
+            router,
+            data() {
+                return {
+                    bar: 'Hello from Composition API hook!'
+                };
+            },
+            template: `
+                <div>
+                    <nav>
+                        <router-link to="/">Home</router-link>
+                        <router-link to="/about">About</router-link>
+                    </nav>
+                    <router-view></router-view>
+                    <h1>{{ $store.state.foo }}</h1>
+                    <h1>{{ bar }}</h1>
+                </div>
+            `,
+            created() {
+                this.$store.dispatch('fetchFoo');
+            }
+        });
     </script>
 </body>
 </html>
