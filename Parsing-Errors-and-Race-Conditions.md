@@ -10,3 +10,35 @@ Shared nothing multitasking means that processes are isolated from one another, 
 * https://www.w3.org/XML/Processing/
 * http://www.devx.com/xml/Article/38037/0/page/2
 * http://tests.xproc.org
+
+## Parsers
+### URL Parser
+```
+URL ::= Scheme ":" [ "//" Authority ] [ "/" Path ] [ "?" Query ] [ "#" Fragment ]
+
+Scheme ::= "http" | "https" | "ftp" | "file" | ...
+
+Authority ::= [ Userinfo "@" ] Host [ ":" Port ]
+
+Userinfo ::= User [ ":" Password ]
+
+Host ::= hostname | IPv4address | IPv6address
+
+Path ::= path-segment [ "/" path-segment ]...
+
+Query ::= [ "?" query-part [ "&" query-part ]... ]
+
+Fragment ::= "#" fragment
+
+path-segment ::= *pchar
+
+query-part ::= key "=" value
+
+pchar ::= unreserved | pct-encoded | sub-delims | ":" | "@"
+
+unreserved ::= ALPHA | DIGIT | "-" | "." | "_" | "~"
+
+sub-delims ::= "!" | "$" | "&" | "'" | "(" | ")" | "*" | "+" | "," | ";" | "="
+
+fragment ::= *pchar
+```
