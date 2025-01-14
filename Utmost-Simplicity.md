@@ -2327,6 +2327,9 @@ https://logicmag.io/care/built-to-last/
 * https://cdn.instructables.com/ORIG/FW6/LIY5/3HGEQHOAVCW/FW6LIY53HGEQHOAVCW.pdf
 * https://www.oreilly.com/openbook/
 
+## Simplest Archivist Model
+* https://web.archive.org/web/20250114214544/https://media.licdn.com/dms/image/v2/D4E1FAQGunBj3kco-aQ/feedshare-document-images_800/B4EZRhsR3TG0Ac-/1/1736805786056?e=1737590400&v=beta&t=7JCNm-4Wrtkheqyyyxi4mBv56FO7mrBkJCpFxwNbU0k
+
 ## Simplest Music Sample
 * August 11th, 1873
 
