@@ -1817,6 +1817,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 
 ## PC
 * Arkham Origins: Blackgate Deluxe Edition
+* Disaster Report 4 Plus
 * Human Fall Flat
 * Ratchet and Clank: Rift Apart 
 * Virtua Tennis 3 ( UPC: 5060138430792 )
