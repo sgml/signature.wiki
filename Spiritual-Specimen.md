@@ -2053,6 +2053,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >an injustice and a lie
 
+>It lets nothing remain and leaves nothing
+
 >out of injustice and haughtiness. So see how was the end of the corrupters.
 
 >desire not corruption in the land
