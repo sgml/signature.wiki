@@ -493,6 +493,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2005. AZ - A.W.O.L.
 2005. Bone Brothers
 2005. Badaazzz Soundtrack
+2005. Quasimoto - The Further Adventures of Lord Quas
 2006. Rhymefest - Blue Collar
 2006. J Dilla - Donuts
 2006. The Coup - Pick a Bigger Weapon
