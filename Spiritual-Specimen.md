@@ -1138,6 +1138,8 @@
 
 >their hands will speak to Us, and their legs will bear witness
 
+>their legs will bear witness to what they used to earn
+
 >be the weight
 
 >Your thighs shelter a paradise of pomegranates with rare spices — henna with nard
