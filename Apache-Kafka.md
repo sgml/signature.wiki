@@ -3,6 +3,33 @@
 * https://www.stardog.com/labs/blog/stream-reasoning-with-stardog/
 * https://towardsdatascience.com/kafka-python-explained-in-10-lines-of-code-800e3e07dad1
 
+## Schema Registry
+* https://docs.confluent.io/platform/current/schema-registry/connect.html
+* https://developer.confluent.io/courses/schema-registry/evolve-schemas-hands-on/
+* https://developer.confluent.io/learn-more/kafka-on-the-go/schemas/
+* https://developer.confluent.io/courses/schema-registry/key-concepts/
+* https://developer.confluent.io/courses/schema-registry/schema-subjects/
+
+* https://docs.confluent.io/platform/current/schema-registry/index.html
+* https://docs.confluent.io/platform/current/schema-registry/fundamentals/index.html
+* https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html
+
+* https://docs.confluent.io/platform/current/schema-registry/develop/api.html
+* https://docs.confluent.io/platform/current/schema-registry/installation/migrate.html
+* https://docs.confluent.io/platform/current/schema-registry/fundamentals/serdes-develop/index.html
+
+* https://docs.confluent.io/operator/current/co-manage-schemas.html
+* https://docs.confluent.io/operator/2.2/co-manage-schemas.html
+
+* https://docs.confluent.io/confluent-cli/current/command-reference/schema-registry/schema/confluent_schema-registry_schema_list.html
+* https://www.confluent.io/blog/best-practices-for-confluent-schema-registry/
+* https://docs.confluent.io/platform/current/schema-registry/develop/using.html
+* https://www.confluent.io/blog/how-schema-registry-clients-work/
+* https://developer.confluent.io/patterns/event/schema-on-read/
+* https://www.confluent.io/blog/schema-registry-for-beginners/
+* https://docs.confluent.io/cloud/current/sr/faqs-cc.html
+* https://docs.confluent.io/platform/current/clients/confluent-kafka-dotnet/_site/api/Confluent.SchemaRegistry.Schema.html
+
 ## CLI
 * https://www.confluent.io/blog/using-apache-kafka-command-line-tools-confluent-cloud/
 * https://greenplum.docs.pivotal.io/streaming-server/1-3-6/kafka/load-from-kafka-example.html
