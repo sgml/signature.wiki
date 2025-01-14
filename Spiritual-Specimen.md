@@ -276,6 +276,10 @@
 
 >And when adversity touches man, he calls upon Us; then when We bestow on him a favor from Us, he says, "I have only been given it because of [my] knowledge." Rather, it is a trial, but most of them do not know.
 
+>with adversity, there is no remover of it except Him
+
+>And if He touches you with good - then He is over all things competent.
+
 >through this their knowledge they are perishing, and through this power it is consuming
 
 >We saved you from retaliation and tried you with a [severe] trial.
@@ -845,6 +849,10 @@
 >You made us lifeless twice and gave us life twice, and we have confessed our sins. So is there to an exit any way
 
 >Those will be given their reward twice for what they patiently endured and [because] they avert evil through good, and from what We have provided them they spend
+
+>And give to the orphans their properties and do not substitute the defective [of your own] for the good [of theirs]. And do not consume their properties into your own. Indeed, that is ever a great sin.
+
+>what We have provided them they spend.
 
 >When he laid its foundations, it cost him the life of his oldest son
 
