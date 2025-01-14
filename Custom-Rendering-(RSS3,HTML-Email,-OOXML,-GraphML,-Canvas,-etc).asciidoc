@@ -1,3 +1,8 @@
+## Programming Languages
+* Cairo
+* Processing
+* Turtle Graphics
+
 ## Charting
 * https://bl.ocks.org/nitaku/08ea8fb868ce5bd7661f90fca1881faf
 * https://medium.com/@PepsRyuu/why-i-no-longer-use-d3-js-b8288f306c9a
