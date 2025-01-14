@@ -1,3 +1,19 @@
+## Search Crawler
+* [index request cache](https://opensearch.org/docs/latest/search-plugins/caching/request-cache/)
+
+```
+Here's a brief overview of the caching policies for Nutch, Heritrix, and OpenSearchServer:
+
+1. **Nutch**: Nutch does not have a specific caching policy built into its core functionality. However, it can be integrated with other caching solutions or frameworks to manage caching based on the specific needs of the deployment.
+
+2. **Heritrix**: Heritrix does not have a built-in caching policy either. It focuses on web crawling and archiving, leaving caching policies to be managed by the systems that use Heritrix or by integrating with external caching solutions.
+
+3. **OpenSearchServer**: OpenSearchServer has a more defined caching policy. It includes an **index request cache** designed to enhance search performance by storing the results of frequently executed search queries at the shard level. This cache is enabled by default and is particularly useful for read-heavy workloads. The cache is automatically invalidated at the configured refresh interval, ensuring that stale results are never returned. Users can configure the cache size and other parameters to optimize performance based on their specific needs.
+
+Would you like more detailed information on configuring caching policies for any of these tools?
+```
+
+## Web
 CacheFactory would be the most portable and easiest to debug:
 
     function sharedCache($cacheFactory)
