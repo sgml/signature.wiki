@@ -870,6 +870,8 @@
 
 >Who comprehends the strength of your anger? Your wrath matches the fear it inspires.
 
+>We have revealed to you an inspiration of Our command.
+
 >They may cry out, but no one answers, because of evil men's pride
 
 >Don't desire the night, when people suddenly die
