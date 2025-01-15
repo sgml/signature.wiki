@@ -448,6 +448,8 @@
 
 >a community which guides by truth and by it establishes justice.
 
+>whom He wills and guides to Himself
+
 >emigrate for the cause
 
 >emigrate therein
@@ -1047,6 +1049,8 @@
 >Surely my bones have become brittle, and grey hair has spread across my head, but I have never been disappointed in my prayer to You, my Lord!
 
 >Also another phenomenon I saw in regard to the lightnings: how some of the stars arise and become lightnings and cannot part with their new form.
+
+>And the moon - We have determined for it phases
 
 >A crown of beauty are grey hairs, In the way of righteousness it is found.
 
@@ -1733,6 +1737,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >I am working. And you are going to know who will have succession in the home. 
 
 >Indeed, the wrongdoers will not succeed.
+
+>But if not for the decisive word, it would have been concluded between them. And indeed, the wrongdoers will have a painful punishment.
 
 >My dove, my undefiled, is but one
 
