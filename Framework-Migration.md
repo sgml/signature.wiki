@@ -22,16 +22,21 @@ Access:
     privateRuntimeConfig: These values are accessible in server-side code, such as server middleware, API routes, and server-side Vue components.
 */
 
-export default {
-  publicRuntimeConfig: {
-    apiBase: process.env.API_BASE || 'https://api.example.com',
-    googleAnalyticsId: process.env.GOOGLE_ANALYTICS_ID
-  },
-  privateRuntimeConfig: {
-    apiSecret: process.env.API_SECRET,
-    dbPassword: process.env.DB_PASSWORD
-  }
-}
+import axios from 'axios';
+
+export default async () => {
+  const { data } = await axios.get('https://api.example.com/config');
+
+  return {
+    publicRuntimeConfig: {
+      apiBase: process.env.API_BASE || data.apiBase,
+    },
+    privateRuntimeConfig: {
+      apiSecret: process.env.API_SECRET || data.apiSecret,
+    },
+  };
+};
+
 ```
 
 ## Vue.js
