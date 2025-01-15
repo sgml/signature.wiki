@@ -248,3 +248,19 @@ documentation:
     description: "Explains the context object, which includes `window.__NUXT__`."
     url: "https://v2.nuxt.com/docs/internals-glossary/context/"
 ```
+
+## Window Object Keys
+### Framework Specific Object Literals:
+
+| Framework       | Window Object Key(s)           |
+|-----------------|--------------------------------|
+| **Nuxt**        | `__nuxt__`                     |
+| **Vue 2**       | `Vue`, `Vuex`                  |
+| **Vue 3**       | `Vue`, `Vuex`                  |
+| **Angular.js**  | `$window`                      |
+| **Angular**     | `$window`, `ng`, `ngCore`      |
+| **Ember**       | `Em`, `Ember`                  |
+| **Svelte**      | `svelte`, `Svelte`             |
+| **Solid.js**    | `solid`                        |
+| **Mithril.js**  | `m`, `Mithril`                 |
+| **Backbone.js** | `Backbone`, `_`, `$`           |
