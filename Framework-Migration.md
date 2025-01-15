@@ -1,3 +1,6 @@
+## Resources
+* https://github.com/transpiler/awesome-transpiler
+
 ## Freelancing
 * https://madewithvuejs.com/blog/why-it-doesnt-matter-which-javascript-framework-you-choose
 
