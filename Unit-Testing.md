@@ -13,7 +13,107 @@ Testing in Eiffel is primarily based on the **[Design by Contract (DbC)](https:/
 - **[Continuous Contract Checking](https://se.inf.ethz.ch/~meyer/publications/old/dbc_chapter.pdf)**: Eiffel's runtime system continuously checks contracts (preconditions, postconditions, and invariants) during execution, ensuring that the software adheres to its specifications at all times.
 - **[Regression Testing](https://se.inf.ethz.ch/~meyer/publications/old/dbc_chapter.pdf)**: The suite of tests can be run at any time to ensure that changes or additions to the code do not break existing functionality.
 
+## Eiffel Leap Year Test
+### Design Contract
+```
+class
+    DATE
 
+create
+    make
+
+feature -- Initialization
+    make (a_day, a_month, a_year: INTEGER)
+        do
+            day := a_day
+            month := a_month
+            year := a_year
+        end
+
+feature -- Access
+    day: INTEGER
+    month: INTEGER
+    year: INTEGER
+
+feature -- Date Manipulation
+    to_string: STRING
+        do
+            Result := day.out + "/" + month.out + "/" + year.out
+        end
+
+feature -- Leap Year Check
+    is_leap_year (a_year: INTEGER): BOOLEAN
+            -- Check if the given year is a leap year
+        require
+            valid_year: a_year > 0
+        do
+            if a_year \\ 4 = 0 then
+                if a_year \\ 100 /= 0 or else a_year \\ 400 = 0 then
+                    Result := True
+                else
+                    Result := False
+                end
+            else
+                Result := False
+            end
+        ensure
+            correct_result: (Result = ((a_year \\ 4 = 0) and then ((a_year \\ 100 /= 0) or else (a_year \\ 400 = 0))))
+        end
+
+invariant
+    valid_day: day > 0 and day <= 31
+    valid_month: month > 0 and month <= 12
+    valid_year: year > 0
+
+end
+```
+
+### Test Class
+```
+class
+    DATE_LEAP_YEAR_CHECK
+
+create
+    make
+
+feature -- Initialization
+    make
+        local
+            a_date: DATE
+        do
+            create a_date.make (15, 1, 2025)
+            print (a_date.to_string + "%N")
+            if a_date.is_leap_year (2024) then
+                print ("2024 is a leap year.%N")
+            else
+                print ("2024 is not a leap year.%N")
+            end
+
+            -- Test invalid year (should fail precondition)
+            -- print (a_date.is_leap_year (-1))  -- Uncommenting this line will raise a precondition violation
+
+            -- Test the correct result postcondition
+            assert ("2024 should be a leap year", a_date.is_leap_year (2024) = True)
+            assert ("2023 should not be a leap year", a_date.is_leap_year (2023) = False)
+        end
+
+feature -- Assertion
+    assert (description: STRING; condition: BOOLEAN)
+        do
+            if not condition then
+                print (description + " failed.%N")
+            else
+                print (description + " passed.%N")
+            end
+        end
+
+end
+```
+
+### References
+* https://eiffel-guide.com/
+* https://github.com/nedervold/ebnf-grammar-parser/blob/main/EiffelGram.ebnf
+* https://en.wikibooks.org/wiki/Eiffel_Programming
 ## Testing import statements
 
 <pre>
