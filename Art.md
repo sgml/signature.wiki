@@ -159,6 +159,8 @@ Thought I was a donut, you tried to glaze me
 * https://www.kanopy.com/en/hayward/category/49044
 * https://www.kanopy.com/en/hayward/category/11447
 * https://www.kanopy.com/en/hayward/category/13308
+* https://www.kanopy.com/en/hayward/category/30
+* https://www.kanopy.com/en/hayward/category/63
 * https://www.themoviedb.org/documentation/api?language=en-US
 * https://apnews.com/a1bd7432780b420faf0389912ce0091a
 * https://letterboxd.com/breakyoselffool/list/classic-black-cinema/
