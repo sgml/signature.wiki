@@ -463,3 +463,32 @@ machine_learning_libraries:
     description: "Framework for data stream mining and machine learning, written in Java. Used for real-time analytics on the Raspberry Pi. Designed to handle large-scale data streams efficiently."
     github_url: "https://github.com/Waikato/moa-2014"
 ```
+
+## Sports and Stocks
+### 1. Associative Property
+- **Sports**: In team sports, the order in which players or strategies are combined can lead to the same outcome. For example, the outcome of a relay race is the same regardless of the order in which the team's legs are combined. [Learn more about Associative Property](https://en.wikipedia.org/wiki/Associative_property)
+- **Stocks**: In portfolio management, the order in which returns are compounded over time follows the associative property. For example, the overall return of a portfolio is the same regardless of the order in which individual stock returns are compounded. [Learn more about Associative Property](https://en.wikipedia.org/wiki/Associative_property)
+
+### 2. Commutative Property
+- **Sports**: In scoring systems, the order of scoring can be changed without affecting the total score. For example, a basketball team scoring 2 points and then 3 points results in the same total score as scoring 3 points and then 2 points. [Learn more about Commutative Property](https://en.wikipedia.org/wiki/Commutative_property)
+- **Stocks**: The commutative property applies to the addition of returns in a diversified portfolio. For example, the sum of returns from two stocks is the same regardless of the order in which they are added. [Learn more about Commutative Property](https://en.wikipedia.org/wiki/Commutative_property)
+
+### 3. Distributive Property
+- **Sports**: In resource allocation, distributing resources (e.g., energy, time, training) across different players or activities follows the distributive property. For example, the total training time can be distributed across different exercises for each player. [Learn more about Distributive Property](https://en.wikipedia.org/wiki/Distributive_property)
+- **Stocks**: In financial analysis, distributing investment across different asset classes follows the distributive property. For example, the overall risk of a portfolio can be distributed across stocks, bonds, and other assets. [Learn more about Distributive Property](https://en.wikipedia.org/wiki/Distributive_property)
+
+### 4. Linear Regression
+- **Sports**: Linear regression is used to predict player performance based on various factors such as training, past performance, and physical attributes. [Learn more about Linear Regression](https://en.wikipedia.org/wiki/Linear_regression)
+- **Stocks**: Linear regression is used to analyze the relationship between stock prices and various economic indicators, helping to predict future stock prices. [Learn more about Linear Regression](https://en.wikipedia.org/wiki/Linear_regression)
+
+### 5. Game Theory
+- **Sports**: Game theory is used to analyze strategic interactions between teams or players, helping to determine optimal strategies in competitive scenarios. [Learn more about Game Theory](https://en.wikipedia.org/wiki/Game_theory)
+- **Stocks**: Game theory is used to analyze the interactions between market participants, helping to determine optimal trading strategies in competitive markets. [Learn more about Game Theory](https://en.wikipedia.org/wiki/Game_theory)
+
+### 6. Optimization
+- **Sports**: Optimization techniques are used to improve team performance, player training schedules, and game strategies. [Learn more about Optimization](https://en.wikipedia.org/wiki/Mathematical_optimization)
+- **Stocks**: Optimization techniques are used in portfolio management to maximize returns and minimize risk. [Learn more about Optimization](https://en.wikipedia.org/wiki/Mathematical_optimization)
+
+### 7. Probability and Statistics
+- **Sports**: Probability and statistics are used to analyze player and team performance, predict game outcomes, and make strategic decisions. [Learn more about Probability and Statistics](https://en.wikipedia.org/wiki/Probability_and_statistics)
+- **Stocks**: Probability and statistics are used to analyze market trends, predict stock prices, and assess investment risks. [Learn more about Probability and Statistics](https://en.wikipedia.org/wiki/Probability_and_statistics)
