@@ -82,6 +82,8 @@
 
 >How many a small company has overcome a large company by permission
 
+>So resolve upon your plan and then come [forward] in line. And he has succeeded today who overcomes.
+
 >when you contract a debt for a specified term, write it down. And let a scribe write [it] between you in justice.
 
 >Charm is deceptive, and beauty is fleeting
@@ -125,6 +127,8 @@
 >let the competitors compete
 
 >it is intended that a man be tried in this world
+
+>And they intended for him harm, but We made them the greatest losers.
 
 >over their vision is a veil. And for them is a great punishment
 
@@ -1371,6 +1375,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >be persistently standing firm in justice
 
+>And I will give them time. Indeed, My plan is firm.
+
 >They do not ask people persistently
 
 >Indeed, the punishment of their Lord is not that from which one is safe, And those who guard their private parts, Except from their wives or those their right hands possess, for indeed, they are not to be blamed, But whoever seeks beyond that, then they are the transgressors
@@ -1890,6 +1896,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >But cowards, traitors, perverts, murderers, the immoral, those who practice magic, those who worship idols, and all liars&mdash;the place for them is the lake burning with fire and sulfur, which is the second death.
 
+>I will surely plan against your idols after you have turned and gone away.
+
 >So leave them and that which they invent.
 
 >nor will they steal, nor will they commit unlawful sexual intercourse, nor will they kill their children, nor will they bring forth a slander they have invented between their arms and legs, nor will they disobey you in what is right
@@ -1913,10 +1921,6 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >That afterwards their children might learn to fight with their enemies, and to be trained up to war
 
 >prepare against them whatever you are able
-
->resolve upon your plan and then come
-
->he has succeeded today who overcomes
 
 >you who call on Yahweh, take no rest
 
