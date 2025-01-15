@@ -267,3 +267,94 @@ documentation:
 | **Solid.js**    | `solid`                        |
 | **Mithril.js**  | `m`, `Mithril`                 |
 | **Backbone.js** | `Backbone`, `_`, `$`           |
+
+
+## URLSearchParams Method Definition and Test
+### jQuery
+#### Plain JS
+```
+function getQueryParam(key) {
+    const urlParams = new URLSearchParams(window.location.search);
+    return urlParams.get(key);
+}
+```
+#### jQuery Usage
+```
+$(document).ready(function() {
+    // Store the function object
+    $(document).data('getQueryParam', getQueryParam);
+
+    // Retrieve and use the function
+    const getQueryParam = $(document).data('getQueryParam');
+    const value = getQueryParam('foo');
+    
+    // Assert the query parameter
+    if (value === 'bar') {
+        console.log("The query parameter 'foo' has the value 'bar'");
+    } else {
+        console.log("The query parameter 'foo' does not have the value 'bar'");
+    }
+});
+```
+#### JQuery QUnit Test
+```
+QUnit.test("Query string contains key 'foo' with value 'bar'", function(assert) { 
+    const getQueryParam = $(document).data('getQueryParam'); 
+    const value = getQueryParam('foo'); 
+    assert.equal(value, 'bar', "The query parameter 'foo' should have the value 'bar'"); });
+```
+
+### Angular
+#### Angular Service
+```
+// query-params.service.ts
+import { Injectable } from '@angular/core';
+import { ActivatedRoute } from '@angular/router';
+
+@Injectable({
+  providedIn: 'root',
+})
+export class QueryParamsService {
+  constructor(private route: ActivatedRoute) {}
+
+  getQueryParam(key: string): string | null {
+    return this.route.snapshot.queryParamMap.get(key);
+  }
+}
+```
+#### Jest Test
+```
+// query-params.service.spec.ts
+import { Injector } from '@angular/core';
+import { ActivatedRoute } from '@angular/router';
+import { QueryParamsService } from './query-params.service';
+
+describe('QueryParamsService', () => {
+  let injector: Injector;
+  let service: QueryParamsService;
+
+  beforeEach(() => {
+    injector = Injector.create({
+      providers: [
+        QueryParamsService,
+        {
+          provide: ActivatedRoute,
+          useValue: {
+            snapshot: {
+              queryParamMap: {
+                get: (key: string) => (key === 'foo' ? 'bar' : null),
+              },
+            },
+          },
+        },
+      ],
+    });
+    service = injector.get(QueryParamsService);
+  });
+
+  it("should have query parameter 'foo' with value 'bar'", () => {
+    const value = service.getQueryParam('foo');
+    expect(value).toBe('bar');
+  });
+});
+```
