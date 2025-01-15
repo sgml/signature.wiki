@@ -548,6 +548,7 @@ https://sourceforge.net/projects/duplexpr/
 3. a click-through menu means people who need to use custom devices to control their PCs can flick through it quickly
 
 ## Simplest Documentation
+1. https://httpd.apache.org/docs/trunk/en/glossary.html
 1. https://dodiac.dtic.mil/dod-cybersecurity-policy-chart/
 1. https://www.dma.mil/Portals/0/Documents/DMAPublicWeb-Orientation-20160803.pdf?ver=2017-03-28-083402-660
 1. https://weeklyworker.co.uk/worker/265/a-covert-coalition/
