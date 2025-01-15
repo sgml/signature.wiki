@@ -264,6 +264,8 @@
 
 >why should we not fight
 
+>purifies whom He wills, and injustice is not done to them
+
 >you are not held responsible except for yourself
 
 >And those who have responded to their lord and established prayer and whose affair is [determined by] consultation among themselves, and from what We have provided them, they spend. And those who, when tyranny strikes them, they defend themselves, And the retribution for an evil act is an evil one like it, but whoever pardons and makes reconciliation - his reward is due
