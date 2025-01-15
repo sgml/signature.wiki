@@ -1,5 +1,13 @@
 https://github.com/joomla/joomla-cms/issues
 
+https://wekapeckers.nz/
+
+https://www.stuff.co.nz/nz-news/350279423/family-diverts-1000-tonnes-waste-year
+
+https://revista.drclas.harvard.edu/recycling-livelihoods/
+
+https://www.ccsujournalism.com/grassroots-recycling-in-brazil-means-sorting-through-trash-by-hand/
+
 1. **Blogs**: Blogs tend to have the highest rate of link rot. Studies have shown that around **66.5% of links in blogs become non-functional over time** due to factors like URL changes, domain expirations, and server issues. [Learn more about link rot in blogs](https://www.slate.com/articles/technology/future_tense/2014/04/internet_link_rot_is_destroying_your_links.html).
 
 2. **Wikis**: Wikis generally experience moderate link rot. While they have mechanisms like automatic archiving and bots to fix broken links, the rate of link rot is still significant. The median lifespan of web pages linked in wikis is about **9.3 years**. [Read about link rot in wikis](https://www.theatlantic.com/technology/archive/2015/08/half-life-of-a-digital-link/393851/).
