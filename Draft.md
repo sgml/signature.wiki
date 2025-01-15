@@ -99,6 +99,7 @@
 * **Jordan Clarkson**
 * **Brandon Miller**
 
+* Donte DiVincenzo
 * Christian Braun
 * Andrew Nembhard
 * Ben Mathurin
