@@ -76,6 +76,7 @@
 * **Walker Kessler**
 * **Steven Adams**
 
+* Wendell Carter Jr.
 * Moussa Diabate
 * Daniel Gafford
 * Zach Edey
