@@ -101,3 +101,6 @@ religious_and_ethical_considerations_against_polygamy:
     description: "Prevailing social and moral values in many societies favor monogamous relationships, viewing polygamy as incompatible with contemporary norms."
     reference: "https://kamanlaw.com/why-is-polygamy-illegal-in-the-u-s/"
 ```
+
+## Communities
+>And there is no creature on [or within] the earth or bird that flies with its wings except [that they are] communities like you. We have not neglected in the Register a thing. Then unto their Lord they will be gathered.
