@@ -703,6 +703,8 @@
 
 >A father of the fatherless, and a defender of the widows, is God in His holy habitation
 
+>end their untidiness and fulfill their vows
+
 >They fulfill vows and fear a Day whose evil will be widespread. And they give food in spite of love for it to the needy, the orphan, and the captive
 
 >their tongues assert the lie that they will have the best [from Him]. Assuredly, they will have the Fire
@@ -956,6 +958,10 @@
 >the harvest of a people who have wronged themselves
 
 >Pollution has appeared on land and at sea because of what man's hands have accomplished, so he may let them taste something of what they have earned, in order that they will turn back [in repentance].
+
+>It was necessary, then, for the copies of the heavenly things to be purified
+
+>the foundation of repentance from acts that lead to death, [a](https://biblehub.com/niv/hebrews/6.htm#footnotes) and of faith in God, instruction about cleansing rites
 
 >Or those eighteen on whom the tower in Siloam fell and killed them: do you think that they were worse offenders than all the others who lived in Jerusalem? No, I tell you; but unless you repent, you will all likewise perish.
 
