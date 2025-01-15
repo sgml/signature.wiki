@@ -862,6 +862,8 @@
 
 >And give to the orphans their properties and do not substitute the defective [of your own] for the good [of theirs]. And do not consume their properties into your own. Indeed, that is ever a great sin.
 
+>concerning the oppressed among children and that you maintain for orphans
+
 >what We have provided them they spend.
 
 >When he laid its foundations, it cost him the life of his oldest son
@@ -1592,6 +1594,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >He sealeth up the hand of every man; that all men may know his work.
 
 >Love is the art of dissolving your ego
+
+>the dissolution of your oaths
 
 >By myself I can do nothing
 
