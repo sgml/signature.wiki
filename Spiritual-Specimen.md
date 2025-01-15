@@ -324,7 +324,9 @@
 
 >My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy
 
->those who purify themselves
+>loves those who purify themselves
+
+>men who love to purify themselves
 
 >And whoever purifies himself only purifies himself for [the benefit of] his soul
 
