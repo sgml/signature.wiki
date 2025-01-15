@@ -1,6 +1,18 @@
+## Definitions
 CQRS means that your read and write models become separate. Instead of interacting directly with the underlying datamodel, you will collect mutations on content using Event Sourcing (ES). This means that the events are collected very fast.
 
-## Symfony/Rails/Laravel/Django/Flask
+## Portable Data
+### JSON
+- **mod_cjson**: This module provides REST/JSON services in C using the cJSON framework. It allows for encoding and decoding JSON data. [Learn more about mod_cjson](https://github.com/DaveGamble/cJSON)
+- **Apache Johnzon**: This project provides an implementation of the JSON-P (JSR-353) and JSON-B (JSR-367) specifications. It includes modules for JSON processing, object mapping, and WebSocket integration. [Learn more about Apache Johnzon](https://johnzon.apache.org/)
+
+### Atom
+- **mod_atom**: This module implements the server side of the Atom Publishing Protocol as an Apache module. It allows for creating and consuming Atom documents and supports AtomPub servers. [Learn more about mod_atom](https://github.com/rswarthout/mod_atom)
+
+### WebDAV
+- **mod_dav**: This module provides WebDAV (Web-based Distributed Authoring and Versioning) functionality for Apache. It allows for creating, moving, copying, and deleting resources and collections on a remote web server. [Learn more about mod_dav](https://httpd.apache.org/docs/2.4/mod/mod_dav.html)
+
+## HTTPD/Symfony/Rails/Laravel/Django/Flask
 
 | **Apache HTTPD Module**¹ | **Ruby on Rails Equivalent**² | **Drupal Equivalent**³ | **Django Equivalent**⁴ | **Spring MVC Equivalent**⁵ |
 |--------------------------|------------------------------|------------------------|-----------------------|----------------------------|
