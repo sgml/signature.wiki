@@ -1979,6 +1979,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Isn't this the fast that I have chosen: to break the chains of wickedness, to untie the cords of the yoke, to set the oppressed free and tear off every yoke?
 
+>for the oppressed among men, women and children who cannot devise a plan nor are they directed to a way 
+
 >It is good for a man to bear the yoke while he is young
 
 >Is it not to share your bread with the hungry and bring the homeless poor into your house; when you see the naked, to cover him, and not to hide yourself from your own flesh?
