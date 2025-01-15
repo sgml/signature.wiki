@@ -1172,6 +1172,8 @@
 
 ## Moderation
 
+>learned modesty from the cat, which covers its excrement, and that stealing is objectionable from the ant, which does not take grain from another ant, and forbidden relations from the dove, which is faithful to its partner, and proper relations from the rooster, which first appeases the hen and then mates with it. What does the rooster do to appease the hen
+
 >For regulating the human (in our constitution) and rendering the (proper) service to the heavenly, there is nothing like moderation. It is only by this moderation that there is effected an early return (to man's normal state).
 
 And if only they upheld [the law of] the Torah, the Gospel, and what has been revealed to them from their Lord, they would have consumed [provision] from above them and from beneath their feet. Among them are a moderate community
