@@ -113,6 +113,21 @@ public class JsonPathFinder {
 ```
 
 ## Migration
+### Kafka/Flink for SpringMVC StreamFlux Developers
+#### Similar StreamFlux Methods in Apache Kafka
+- **Flux.fromIterable()** - Similar to Kafka's **KafkaConsumer.poll()** which retrieves records from a Kafka topic.
+- **Flux.subscribe()** - Similar to Kafka's **KafkaConsumer.subscribe()** which subscribes the consumer to one or more topics.
+- **Flux.map()** - Similar to Kafka's **KafkaStreams.map()** which transforms records in a stream.
+- **Flux.flatMap()** - Similar to Kafka's **KafkaStreams.flatMap()** which transforms records into multiple records.
+- **Flux.delayElements()** - Similar to Kafka's **KafkaProducer.send()** which can be used with a delay.
+
+#### Similar StreamFlux Methods in Apache Flink
+- **Flux.fromIterable()** - Similar to Flink's **DataStream.fromCollection()** which creates a DataStream from a collection.
+- **Flux.subscribe()** - Similar to Flink's **DataStream.addSource()** which adds a source to the DataStream.
+- **Flux.map()** - Similar to Flink's **DataStream.map()** which applies a function to each element in the stream.
+- **Flux.flatMap()** - Similar to Flink's **DataStream.flatMap()** which transforms each element into zero or more elements.
+- **Flux.delayElements()** - Similar to Flink's **DataStream.timeWindow()** which introduces a delay or windowing in the stream.
+
 ### Kafka Protocol
 - [Kafka Protocol Guide on GitHub](https://github.com/apache/kafka/blob/trunk/docs/protocol.html)
 
