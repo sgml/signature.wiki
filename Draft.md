@@ -53,7 +53,8 @@
 * dennis schroder
 * reggie jackson
 * cade cunningham 
-* malcolm brogdon 
+* malcolm brogdon
+* Carlton "Bub" Carrington III 
 * spencer dinwiddie 
 * victor oladipo 
 * alex caruso 
