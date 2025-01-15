@@ -12,6 +12,47 @@ Shared nothing multitasking means that processes are isolated from one another, 
 * http://tests.xproc.org
 * https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/04-Testing_for_HTTP_Parameter_Pollution
 
+## Methodology
+### Browser-Specific Parsing Race Conditions
+
+#### Scenarios
+
+1. **URL Parsing**: Different browsers may parse URLs differently, especially with special characters or unusual formats. This can lead to race conditions if an attacker crafts a URL that is interpreted differently by different browsers.
+
+2. **Request Timing**: Variations in how browsers handle concurrent requests can create race windows, where the timing of requests leads to unexpected interactions with the server. This can be exploited for actions like double-spending in online stores or manipulating session tokens.
+
+3. **Content-Type Handling**: Differences in how browsers handle various content types (e.g., JSON, XML) can lead to race conditions if the server expects a specific format and the browser sends something different.
+
+4. **Caching Mechanisms**: Inconsistent caching behaviors across browsers can cause race conditions when stale or outdated data is served to the user.
+
+5. **Form Handling**: Variations in how browsers handle form submissions, especially with asynchronous requests (AJAX), can lead to race conditions if the server processes requests out of order.
+
+#### Issue Trackers
+
+##### Chromium
+- **URL**: [Chromium Issue Tracker](https://bugs.chromium.org/)
+- **Issues**:
+  - **Issue 40265714**: Sending invalid JSON from a native messaging host to an extension crashes the extension process. This issue involves a race condition when parsing the message as JSON.
+  - **Issue 379656387**: Race conditions in building for the first time when setting app container ACLs. This issue occurs due to non-atomic operations in setting ACLs.
+
+##### WebKit Trac Project
+- **URL**: [WebKit Trac](https://trac.webkit.org/)
+- **Issues**:
+  - **Issue 248631**: Race condition in `Atomics.wait` and `Atomics.waitAsync`. This issue involves a race condition when reading from the array and obtaining a lock on the list of waiters.
+
+##### Mozilla Bugzilla Instance
+- **URL**: [Mozilla Bugzilla](https://bugzilla.mozilla.org/)
+- **Issues**:
+  - **Issue 1548962**: FOUC when loading stylesheets. This issue is related to delayed stylesheet application causing FOUC.
+  - **Issue 1603064**: Delayed CSS application causing FOUC in Firefox.
+
+##### IE Edge GitHub Project
+- **URL**: [IE Edge GitHub](https://github.com/MicrosoftEdge/Status)
+- **Issues**:
+  - **Issue 527**: FOUC with fixed positioning. This issue involves flickering and FOUC with fixed-position elements in IE and Edge.
+  - **Issue 620**: Button focus issues causing FOUC. This issue involves buttons flickering when focused in IE and Edge.
+
+
 ## Parsers
 ### URL Parser
 ```
