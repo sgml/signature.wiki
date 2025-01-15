@@ -1,6 +1,39 @@
 ## Freelancing
 * https://madewithvuejs.com/blog/why-it-doesnt-matter-which-javascript-framework-you-choose
 
+## Nuxt
+```
+/*
+Scope:
+    publicRuntimeConfig: These configuration values are accessible on both the server and the client. This means any value defined here can be accessed and used in your client-side code.
+
+    privateRuntimeConfig: These configuration values are only accessible on the server side. They are not exposed to the client, making them suitable for sensitive data that should not be exposed to the client.
+
+Security:
+
+    publicRuntimeConfig: Since values here are available on the client side, they should not contain sensitive information such as API keys or secrets.
+
+    privateRuntimeConfig: Safe to store sensitive information as these values are only accessible on the server.
+
+Access:
+
+    publicRuntimeConfig: You can access these values using this.$config in your Vue components and context.$config in the Nuxt context.
+
+    privateRuntimeConfig: These values are accessible in server-side code, such as server middleware, API routes, and server-side Vue components.
+*/
+
+export default {
+  publicRuntimeConfig: {
+    apiBase: process.env.API_BASE || 'https://api.example.com',
+    googleAnalyticsId: process.env.GOOGLE_ANALYTICS_ID
+  },
+  privateRuntimeConfig: {
+    apiSecret: process.env.API_SECRET,
+    dbPassword: process.env.DB_PASSWORD
+  }
+}
+```
+
 ## Vue.js
 * Migration from AngularJS to Vue: https://www.slideshare.net/michailkuznetsov/vuejs-for-angular-developers
 * Comparison of Redux and VueX:https://www.codementor.io/@petarvukasinovic/redux-vs-vuex-for-state-management-in-vue-js-n10yd7g2f
