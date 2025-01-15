@@ -727,6 +727,8 @@
 
 >Say, "O people of the Book, be not excessive in your faith unjustly, and do not follow the desires of a people who already went astray, misled many and lost the right path.
 
+>follow it and do not follow the inclinations of those who do not know.
+
 >own desires
 
 >Have you seen he who has taken as his god his desire
