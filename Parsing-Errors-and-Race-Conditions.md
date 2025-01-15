@@ -10,6 +10,7 @@ Shared nothing multitasking means that processes are isolated from one another, 
 * https://www.w3.org/XML/Processing/
 * http://www.devx.com/xml/Article/38037/0/page/2
 * http://tests.xproc.org
+* https://owasp.org/www-project-web-security-testing-guide/latest/4-Web_Application_Security_Testing/07-Input_Validation_Testing/04-Testing_for_HTTP_Parameter_Pollution
 
 ## Parsers
 ### URL Parser
