@@ -993,6 +993,44 @@ java_projects_targeted_adobe_air:
 * https://docs.spring.io/spring-python/1.2.x/sphinx/html/overview.html
 * https://github.com/spring-projects/spring-boot/commit/ee62633e33b44356f14060fd920130c66d8c9e14
 
+## WebFlux
+### Core Classes
+- **[Flux](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html)**: Represents a stream of 0 or more elements.
+- **[Mono](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Mono.html)**: Represents a stream of 0 or 1 element.
+- **[Publisher](https://www.reactive-streams.org/reactive-streams-1.0.2-javadoc/org/reactivestreams/Publisher.html)**: The root interface for all reactive streams.
+- **[Subscriber](https://www.reactive-streams.org/reactive-streams-1.0.2-javadoc/org/reactivestreams/Subscriber.html)**: Represents a consumer of a reactive stream.
+- **[Processor](https://www.reactive-streams.org/reactive-streams-1.0.2-javadoc/org/reactivestreams/Processor.html)**: Represents a component that can both receive and send elements.
+
+### Key Methods
+- **[Flux.fromIterable()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html#fromIterable-java.lang.Iterable-)**: Creates a Flux from an Iterable.
+- **[Flux.fromStream()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html#fromStream-java.util.stream.Stream-)**: Creates a Flux from a Stream.
+- **[Mono.fromCallable()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Mono.html#fromCallable-java.util.concurrent.Callable-)**: Creates a Mono from a Callable.
+- **[Mono.fromSupplier()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Mono.html#fromSupplier-java.util.function.Supplier-)**: Creates a Mono from a Supplier.
+- **[Flux.subscribe()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html#subscribe-org.reactivestreams.Subscriber-)**: Subscribes a Subscriber to the Flux.
+- **[Mono.subscribe()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Mono.html#subscribe-org.reactivestreams.Subscriber-)**: Subscribes a Subscriber to the Mono.
+- **[Flux.map()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html#map-java.util.function.Function-)**: Transforms each element using a function.
+- **[Flux.flatMap()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html#flatMap-java.util.function.Function-)**: Transforms each element into a Publisher and merges the results.
+- **[Mono.zip()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Mono.html#zip-reactor.core.publisher.Mono-java.util.function.BiFunction-)**: Combines the results of two Monos into a new Mono.
+- **[Flux.zip()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html#zip-org.reactivestreams.Publisher-)**: Combines the results of two Fluxes into a new Flux.
+- **[Flux.delayElements()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html#delayElements-java.time.Duration-)**: Delays the emission of each element by a given duration.
+- **[Flux.delay()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html#delay-java.time.Duration-)**: Delays the completion of the Flux by a given duration.
+- **[Flux.timeout()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html#timeout-java.time.Duration-)**: Completes the Flux with an error if it doesn't complete within a given duration.
+- **[Flux.onErrorResume()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html#onErrorResume-java.util.function.Function-)**: Handles errors by providing an alternative Flux.
+- **[Mono.onErrorResume()](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Mono.html#onErrorResume-java.util.function.Function-)**: Handles errors by providing an alternative Mono.
+
+### Functional Endpoints
+- **[RouterFunction](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/server/RouterFunction.html)**: Routes incoming requests to handler functions.
+- **[HandlerFunction](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/server/HandlerFunction.html)**: Handles incoming requests and returns a ServerResponse.
+- **[ServerRequest](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/server/ServerRequest.html)**: Represents an HTTP request.
+- **[ServerResponse](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/server/ServerResponse.html)**: Represents an HTTP response.
+
+### WebClient
+- **[WebClient.get()](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/client/WebClient.html#get--)**: Performs an HTTP GET request.
+- **[WebClient.post()](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/client/WebClient.html#post--)**: Performs an HTTP POST request.
+- **[WebClient.put()](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/client/WebClient.html#put--)**: Performs an HTTP PUT request.
+- **[WebClient.delete()](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/client/WebClient.html#delete--)**: Performs an HTTP DELETE request.
+- **[WebClient.exchange()](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/client/WebClient.html#exchange--)**: Performs an arbitrary HTTP request.
+
 ## Servlets
 * https://javaee.github.io/servlet-spec/downloads/servlet-3.1/Proposed%20Final%20Draft/servlet-3_1-PFD-draft.pdf
 * https://www.uml-diagrams.org/examples/java-servlet-30-api-package-diagram-example.html
