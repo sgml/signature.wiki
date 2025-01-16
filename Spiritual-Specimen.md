@@ -1515,13 +1515,19 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >woe to you who are rich
 
->
+>Woe to you who are well-fed
+
+>Woe to you who are now laughing
+
+>Woe to you when everyone speaks well of you
 
 >It would be to his advantage that he have a millstone hung around his neck and he be thrown into the sea, rather than that he ensnare one of these little ones. 
 
 >What is this book that leaves nothing small or great except that it has enumerated it?
 
 >you recognize in the faces of those who disbelieve disapproval
+
+>you are more faithful than the teachers of the Law
 
 >These men are filthy spots at your festive gatherings meant to foster love; they share your meals without qualm, while caring only for themselves.
 
