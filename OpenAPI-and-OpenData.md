@@ -21,6 +21,11 @@
 * https://devcenter.heroku.com/articles/json-schema-for-platform-api
 * https://www.perl.com/article/mock-apis-for-free-using-json-schemas/
 
+## HTTP API
+* https://documents.worldbank.org/en/publication/documents-reports/api
+* https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures
+* https://github.com/worldbank
+
 ## Open Data
 * https://data.census.gov/table?q=Income%20by%20Zip%20code%20tabulation%20area
 * https://hub.arcgis.com/maps/5720c574527645f1aeb96bdadd175bda/explore?location=41.763936%2C-72.678000%2C11.46
