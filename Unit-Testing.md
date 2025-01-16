@@ -729,8 +729,31 @@ expect() defines the number of assertions we should be triggered once start() is
 </pre>
 </div>
 
-<h2 style="clear:both;">REFERENCES</h2>
-<div style="float:left;">
+## Flask
+```
+# tests.py
+import pytest
+from flask import Flask
+from flask_injector import FlaskInjector
+from dependency_injector.wiring import inject
+from app import app, Container
+
+@pytest.fixture
+def client():
+    app.container = Container()
+    FlaskInjector(app=app, modules=[app.container])
+    with app.test_client() as client:
+        yield client
+
+@inject
+def test_my_utility_function(client, my_service: MyService):
+    response = client.get("/")
+    assert response.status_code == 200
+    assert my_service.some_method() == "result"
+```
+
+## References
+
 [http://ditwebdev1w204m7.etrade.com/psweatte/qunit/qunit_builder.html QUnit Builder (Internal)]
 
 [http://msdn.microsoft.com/en-us/magazine/gg490346.aspx BDD Primer]
