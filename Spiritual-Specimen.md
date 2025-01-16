@@ -753,6 +753,8 @@
 
 >They will be shown each other. The criminal will wish that he could be ransomed from the punishment of that Day by his children.
 
+>who wrong each other
+
 >So Today those who believed are laughing at the disbelievers
 
 >If you ridicule us, then we will ridicule you just as you ridicule.
