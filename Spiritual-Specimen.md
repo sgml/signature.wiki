@@ -965,6 +965,8 @@
 
 >Do not let all kinds of strange teachings lead you from the right way. It is good to receive inner strength from God's grace, and not by obeying rules about foods; those who obey these rules have not been helped by them.
 
+>If you have raced with men on foot and they have tired you out, Then how can you compete with horses? If you fall down in a land of peace [where you feel secure], Then how will you do [among the lions]
+
 >A wise man shall not boast in his wisdom, and the mighty man shall not boast in his might, neither shall the rich man boast in his wealth
 
 >Whoever desires the harvest of the Hereafter, We will increase their harvest. And whoever desires only the harvest of this world, We will give them some of it, but they will have no share in the Hereafter.
