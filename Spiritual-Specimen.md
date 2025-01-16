@@ -1513,6 +1513,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Woe to the world because of scandals. For it must needs be that scandals come: but nevertheless woe to that man by whom the scandal cometh
 
+>woe to you who are rich
+
+>
+
 >It would be to his advantage that he have a millstone hung around his neck and he be thrown into the sea, rather than that he ensnare one of these little ones. 
 
 >What is this book that leaves nothing small or great except that it has enumerated it?
