@@ -39,6 +39,20 @@ Run yarn why npm to find all of its dependents
 
 One of the best features of pnpm is that in one project, a specific version of a package will always have one set of dependencies. There is one exception from this rule, though - packages with [peer dependencies](https://docs.npmjs.com/files/package.json#peerdependencies).
 
+## Transpiled Output
+
+1. Create a npm script:
+
+```
+{
+  "scripts": {
+    "transpile": "nuxt generate && mv dist/index.html output.html && mv output.html ."
+  }
+}
+```
+
+2. Run it: `npm run transpile`
+
 ## Basic Webpack
 
     const path = require('path');
