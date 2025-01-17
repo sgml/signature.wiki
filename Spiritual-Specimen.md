@@ -619,6 +619,8 @@
 
 >And from the days of John the Immerser until now, the kingdom of the heavens suffers violence, and violent men seize it by force
 
+>Taught to him by one intense in strength One of soundness.
+
 >Stand up like a man, and brace yourself
 
 >By pressing on them, indeed, he is drawing you away from distress
