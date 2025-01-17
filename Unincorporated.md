@@ -283,3 +283,5 @@ publishing the same orally, by radio, or in written or printed form.
 * https://bahai.works/Lights_of_Guidance/Bah%C3%A1%E2%80%99%C3%AD_Local_Spiritual_Assemblies
 
 * https://failfest.substack.com/p/im-a-failure
+
+* https://toddonamsmith.ca/wp-content/uploads/2022/01/110-universal-house-of-justice-web-2021.01.05-2.pdf
