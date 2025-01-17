@@ -49,6 +49,13 @@
 * https://www.livescience.com/health/anatomy/whats-the-largest-muscle-in-the-body-and-the-smallest
 * https://www.taekwondo-training.com/taekwondo-training/compared-to-other-martial-arts/bruce-lee-jeet-kune-do/jeet-kune-do-terminology
 
+## Simplest FSA Purchases
+* First aid kits 
+* Condoms
+* Air Filter
+* Air Purifier
+* Acupuncture
+* Acupressure Mat
 ## Simplest Office Organization
 * Keyboard in your lap
 * Monitor on your desk
