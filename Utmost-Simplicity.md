@@ -616,6 +616,8 @@ https://sourceforge.net/projects/duplexpr/
 1. https://www.quirksmode.org/blog/
 1. https://front-end.social/@ppk/
 1. https://caniuse.com/feed/164
+1. 
+https://docs.pytest.org/en/stable/reference/plugin_list.html
 
 ## Simplest Media Analysis
 1. https://www.promotionalcommunications.org/index.php/pc/article/view/115
