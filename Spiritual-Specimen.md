@@ -1188,6 +1188,8 @@
 
 >Strike your foot to the ground
 
+>your hand or foot causes you to sin
+
 ## Moderation
 
 >learned modesty from the cat, which covers its excrement, and that stealing is objectionable from the ant, which does not take grain from another ant, and forbidden relations from the dove, which is faithful to its partner, and proper relations from the rooster, which first appeases the hen and then mates with it. What does the rooster do to appease the hen
