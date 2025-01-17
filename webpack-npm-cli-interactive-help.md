@@ -30,10 +30,81 @@ Run npm shrinkwrap (https://docs.npmjs.com/cli/shrinkwrap) to lock down all the 
 Check the shrinkwrap docs (http://npm.github.io/using-pkgs-docs/shrinkwrap/) for shrinkwrap troubleshooting
 
 Check the troubleshooting page (https://docs.npmjs.com/troubleshooting/common-errors) for any error messages
+## Yarn
 
-## Basic Yarn
+### Installation Script
+```
+import subprocess
+
+def install_yarn():
+    try:
+        # Add Yarn GPG key and repository
+        subprocess.run(['curl', '-sS', 'https://dl.yarnpkg.com/debian/pubkey.gpg', '|', 'sudo', 'apt-key', 'add', '-'], check=True)
+        subprocess.run(['echo', '"deb https://dl.yarnpkg.com/debian/ stable main"', '|', 'sudo', 'tee', '/etc/apt/sources.list.d/yarn.list'], check=True)
+
+        # Update package list
+        subprocess.run(['sudo', 'apt-get', 'update'], check=True)
+
+        # Install Yarn
+        subprocess.run(['sudo', 'apt-get', 'install', 'yarn', '-y'], check=True)
+        
+        print("Yarn has been installed successfully!")
+    except subprocess.CalledProcessError as e:
+        print("An error occurred during the installation process: ", e)
+
+if __name__ == "__main__":
+    install_yarn()
+```
+
+### Basic Yarn
 
 Run yarn why npm to find all of its dependents
+
+Write a script to convert from npm to yarn:
+
+```
+import json
+import re
+
+def convert_npm_to_yarn(package_json_path):
+    # Define dictionaries for npm to yarn command mapping
+    npm_to_yarn = {
+        'npm start': 'yarn start',
+        'npm run build': 'yarn build',
+        'npm test': 'yarn test',
+        # Add more mappings as needed
+    }
+
+    try:
+        # Read the package.json file
+        with open(package_json_path, 'r') as file:
+            data = json.load(file)
+
+        # Convert npm scripts to yarn scripts using regex
+        scripts = data.get('scripts', {})
+        new_scripts = {}
+
+        for key, value in scripts.items():
+            for npm_cmd, yarn_cmd in npm_to_yarn.items():
+                value = re.sub(npm_cmd, yarn_cmd, value)
+            new_scripts[key] = value
+
+        # Update the package.json data
+        data['scripts'] = new_scripts
+
+        # Write the updated data back to the package.json file
+        with open(package_json_path, 'w') as file:
+            json.dump(data, file, indent=2)
+
+        print(f"Successfully converted npm scripts to yarn scripts in {package_json_path}")
+    
+    except Exception as e:
+        print(f"An error occurred: {e}")
+
+if __name__ == "__main__":
+    package_json_path = 'path/to/your/package.json'  # Update with the actual path to your package.json file
+    convert_npm_to_yarn(package_json_path)
+```
 
 ## Basic PNPM
 
