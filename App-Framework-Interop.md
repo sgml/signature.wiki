@@ -146,3 +146,32 @@ end
 
 ## GraphQL
 * https://no-kill-switch.ghost.io/graphql-is-awesome-you-should-probably-not-use-it/
+
+## HTML DOM
+### DOM APIs Without Direct Equivalents in React, Vue, Angular, or AngularJS
+
+| DOM API | URL |
+|--------------------------|---------------------------------------------------------------------|
+| `document.createDocumentFragment()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Document/createDocumentFragment) |
+| `document.createEvent()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Document/createEvent) |
+| `window.requestAnimationFrame()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/window/requestAnimationFrame) |
+| `Element.classList.add()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList) |
+| `Element.insertAdjacentHTML()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Element/insertAdjacentHTML) |
+| `Element.matches()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Element/matches) |
+| `Element.closest()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Element/closest) |
+| `Element.contains()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Element/contains) |
+| `Element.getBoundingClientRect()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Element/getBoundingClientRect) |
+| `Element.scrollIntoView()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollIntoView) |
+| `navigator.sendBeacon()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/sendBeacon) |
+| `Touch.identifier` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Touch/identifier) |
+| `URL.createObjectURL()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/URL/createObjectURL) |
+| `URLSearchParams.append()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams/append) |
+| `URLSearchParams.delete()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams/delete) |
+| `URLSearchParams.get()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams/get) |
+| `URLSearchParams.getAll()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams/getAll) |
+| `URLSearchParams.has()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams/has) |
+| `URLSearchParams.set()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams/set) |
+| `URLSearchParams.sort()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams/sort) |
+| `document.styleSheets` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Document/styleSheets) |
+| `screen.width` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Screen/width) |
+| `Event.preventDefault()` | [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault) |
