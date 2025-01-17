@@ -1708,6 +1708,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >I will be with your mouth and will teach you what to say
 
+>will your Lord choose you and teach you the interpretation
+
 >Though his face is covered with fat and his waistline bulges with flesh, he will dwell in ruined cities, in abandoned houses destined to become rubble.
 
 >A carpenter takes measurements; he marks out an outline of its form; he scrapes it with chisels, and marks it with a compass. He patterns it after the human form, like a well-built human being, and puts it in a shrine.
