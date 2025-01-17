@@ -71,6 +71,13 @@ IE6_Technologies:
   OLE_Automation: 
     Modern_Equivalent: WebAssembly
 ```
+### DHTML
+* https://documentation.help/MS-Office-DHTML-HTML-CSS/documentation.pdf
+* https://www.quirksmode.org/js/dom0.html
+*https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/platform-apis/hh801967(v=vs.85)
+* https://burningbird.net/netscape-navigator-javascript/
+* https://www.quirksmode.org/dom/inputfile.html
+* https://www.quirksmode.org/js/intro.html
 
 ## PDF Conversion
 * https://www.baeldung.com/pdf-conversions-java
