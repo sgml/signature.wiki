@@ -13,6 +13,9 @@
 * https://mediatemple.net/blog/design-creative/randomizing-svg-shapes/
 * https://codepen.io/rfprod/pen/qZMVXj
 
+## Namespace Idioms
+* https://querifyquestion.com/question/namespace-prefix-ns1-for-href-on-tagelement-is-not-defined-setattributens/
+
 ## References
 * https://en.wikipedia.org/wiki/Nonzero-rule
 * https://davidwalsh.name/cmx-js
