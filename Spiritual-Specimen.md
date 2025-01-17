@@ -282,6 +282,8 @@
 
 >And when adversity touches man, he calls upon Us; then when We bestow on him a favor from Us, he says, "I have only been given it because of [my] knowledge." Rather, it is a trial, but most of them do not know.
 
+>And indeed, he was a possessor of knowledge because of what We had taught him, but most of the people do not know.
+
 >with adversity, there is no remover of it except Him
 
 >And if He touches you with good - then He is over all things competent.
