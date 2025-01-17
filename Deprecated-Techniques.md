@@ -159,7 +159,13 @@ IE6_Technologies:
 * https://www.balisage.net/Proceedings/vol10/html/Graham01/BalisageVol10-Graham01.html
 
 ## XSLT
-###
+### Namespaces
+* https://www.oxygenxml.com/doc/versions/27.0/ug-editor/topics/supported-XSLT-processors.html
+* view-source:https://exslt.github.io/math/functions/exp/math.exp.xml
+* https://exslt.github.io/math/functions/exp/math.exp.xml
+* https://learn.microsoft.com/en-us/dotnet/api/system.xml.xsl.xsltransform?view=net-9.0
+* https://learn.microsoft.com/en-us/answers/questions/341230/xslt-command-line-transform-processor
+### Idioms
 ```
 best_practices:
   - Avoid Unnecessary Functions: Minimize the use of functions, especially if they are called repeatedly. Instead, try to inline code directly into templates where possible.
