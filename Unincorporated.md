@@ -261,3 +261,25 @@ publishing the same orally, by radio, or in written or printed form.
 * https://www.reuters.com/world/europe/italys-white-collar-mafia-is-making-business-killing-2024-05-06/
 
 * "unincorporated association" site:guidestar.org
+
+* https://www.bahaibookstore.com/Assets/ClientImages/AuthorizationForm.pdf
+
+* http://www.teachingandprojects.com/files/A%20to%20Z%20of%20the%20Five%20Year%20Plan.pdf
+
+* https://bahai.org.au/wp-content/uploads/2016/04/Policy-for-the-Protection-of-Children-and-Young-People-September-2016.pdf
+
+* https://www.bahai.org/library/authoritative-texts/compilations/local-spiritual-assembly/local-spiritual-assembly.pdf?dc1cdeda
+
+* https://guidelines.bahai.org.nz/wp-content/uploads/2022/07/Study-module-on-the-LSA.pdf
+
+* https://guidelines.bahai.org.nz/wp-content/uploads/2022/07/GLSA-03-Organisation-of-the-Local-Assembly.pdf
+
+* https://hwpi.harvard.edu/files/pluralism/files/worldwide_expansion_0.pdf
+
+* http://core-curriculum.bahai.us/downloads/Assembly_Development/2004_0621_oad_app_prinFG.pdf
+
+* https://www.bahai-library.com/nsa_lsa_by-laws
+
+* https://bahai.works/Lights_of_Guidance/Bah%C3%A1%E2%80%99%C3%AD_Local_Spiritual_Assemblies
+
+* https://failfest.substack.com/p/im-a-failure
