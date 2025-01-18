@@ -607,6 +607,8 @@ https://www.smashingmagazine.com/2017/01/introduction-building-sending-html-emai
 
 ## Vite/Webpack
 * https://migrate-vue.com/guide/2-migrate-to-vite/
+* https://blog.boot.dev/javascript/migrating-vue-webpack-to-vitejs/
+* https://github.com/lseguin1337/vue-adopted-stylesheets/blob/main/lib/css.runtime.js
 
 ## Troubleshooting
 
