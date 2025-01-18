@@ -1238,6 +1238,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Let thy fountain of water be truly thine own; and rejoice with the wife of thy youth. Let thy loving hart and thy graceful colt company with thee, and let her be considered thine own, and be with thee at all times; for ravished with her love thou shalt be greatly increased.
 
+>My vineyard is mine; I tend it, myself. You can have the thousand, Shlomo, and the fruit-caretakers, two hundred.
+
 >He treated Abram well because of her, and Abram acquired flocks and herds, male and female donkeys, male and female slaves, and camels.
 
 >And the sons of the Elohim saw the daughters of the adam that they were good
