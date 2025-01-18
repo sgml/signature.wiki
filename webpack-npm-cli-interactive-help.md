@@ -30,6 +30,16 @@ Run npm shrinkwrap (https://docs.npmjs.com/cli/shrinkwrap) to lock down all the 
 Check the shrinkwrap docs (http://npm.github.io/using-pkgs-docs/shrinkwrap/) for shrinkwrap troubleshooting
 
 Check the troubleshooting page (https://docs.npmjs.com/troubleshooting/common-errors) for any error messages
+## Dependency Hell
+Research github issues for 'breaking changes':
+### css-loader
+| Feature                          | `css-loader` 5.x                          | `css-loader` 6.x                          | URLs                                                                                                      |
+|----------------------------------|-------------------------------------------|-------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| **Webpack Version Requirement**  | Compatible with Webpack 4 and 5           | Requires Webpack 5                        | [GitHub Issue - Webpack Compatibility](https://github.com/webpack-contrib/css-loader/issues/1295)        |
+| **URL Handling**                 | Basic URL handling                        | Updated URL handling, more control options| [GitHub Issue - URL Handling](https://github.com/webpack-contrib/css-loader/issues/1168)                 |
+| **CSS Modules**                  | Basic CSS Modules support                 | Enhanced CSS Modules support               | [GitHub Issue - CSS Modules](https://github.com/webpack-contrib/css-loader/issues/1172)                   |
+| **Breaking Changes**             | Fewer breaking changes                    | Some breaking changes, requires updates   | [GitHub Issue - Breaking Changes](https://github.com/webpack-contrib/css-loader/issues/1220)             |
+
 ## Yarn
 
 ### Installation Script
