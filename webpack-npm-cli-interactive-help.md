@@ -35,25 +35,39 @@ Check the troubleshooting page (https://docs.npmjs.com/troubleshooting/common-er
 ### Installation Script
 ```
 import subprocess
+import sys
+import requests
 
-def install_yarn():
+def get_latest_minor_version(major_version):
+    url = f"https://nodejs.org/dist/index.json"
+    response = requests.get(url)
+    versions = response.json()  # Convert response to a list
+    minor_versions = []
+
+    for version_info in versions:
+        version = version_info['version']
+        if version.startswith(f'v{major_version}.'):
+            minor_version = int(version.split('.')[1])
+            minor_versions.append(minor_version)
+
+    latest_minor_version = f"{major_version}.{max(minor_versions)}"
+    return latest_minor_version
+
+def install_node_version(major_version):
+    latest_minor_version = get_latest_minor_version(major_version)
     try:
-        # Add Yarn GPG key and repository
-        subprocess.run(['curl', '-sS', 'https://dl.yarnpkg.com/debian/pubkey.gpg', '|', 'sudo', 'apt-key', 'add', '-'], check=True)
-        subprocess.run(['echo', '"deb https://dl.yarnpkg.com/debian/ stable main"', '|', 'sudo', 'tee', '/etc/apt/sources.list.d/yarn.list'], check=True)
-
-        # Update package list
-        subprocess.run(['sudo', 'apt-get', 'update'], check=True)
-
-        # Install Yarn
-        subprocess.run(['sudo', 'apt-get', 'install', 'yarn', '-y'], check=True)
-        
-        print("Yarn has been installed successfully!")
+        # Use nvm to install the latest minor version of the given major version
+        subprocess.run(f'source ~/.nvm/nvm.sh && nvm install v{latest_minor_version}', shell=True, executable='/bin/bash')
     except subprocess.CalledProcessError as e:
-        print("An error occurred during the installation process: ", e)
+        print(f"An error occurred during the installation process: {e}")
 
 if __name__ == "__main__":
-    install_yarn()
+    if len(sys.argv) != 2:
+        print("Usage: python3 install_node_version.py <major_version>")
+        sys.exit(1)
+
+    major_version = sys.argv[1]
+    install_node_version(major_version)
 ```
 
 ### Basic Yarn
