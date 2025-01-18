@@ -605,6 +605,9 @@ https://www.smashingmagazine.com/2017/01/introduction-building-sending-html-emai
 * https://adrien.harnay.me/2017-09-12-you-might-(not)-need-a-server-side-rendering-framework/
 * https://codepen.io/reverland/post/exploring-webpack
 
+## Vite/Webpack
+* https://migrate-vue.com/guide/2-migrate-to-vite/
+
 ## Troubleshooting
 
 * https://gitlab.com/gitlab-org/gitlab/-/issues/344912
