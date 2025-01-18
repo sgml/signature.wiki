@@ -1,3 +1,26 @@
+## NPX
+### Python Installation Script
+```
+import subprocess
+import sys
+
+def install_node_version(major_version):
+    try:
+        # Use npx to install the latest minor version of the given major version
+        subprocess.run(['npx', 'install-node', f"{major_version}.x", '--no-cache'], check=True)
+        print(f"Successfully installed the latest minor version of Node.js {major_version}.x")
+    except subprocess.CalledProcessError as e:
+        print(f"An error occurred during the installation process: {e}")
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        print("Usage: python3 install_node_version.py <major_version>")
+        sys.exit(1)
+
+    major_version = sys.argv[1]
+    install_node_version(major_version)
+```
+
 ## ECMAScript
 * https://exploringjs.com/es6/ch_one-javascript.html
 * https://www.loc.gov/preservation/digital/formats/fdd/fdd000443.shtml
