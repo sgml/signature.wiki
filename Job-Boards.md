@@ -584,6 +584,7 @@ postal_mail_difficult_to_digitize:
 
 ## Non-Profit
 * https://free.law/hiring
+* https://procurement.opengov.com/portal/saccounty/projects/55561/followers
 * https://calmatters.org/about/jobs/
 * https://www.afpgoldengate.org/job-board
 * https://carpentries.org/community/
