@@ -987,10 +987,6 @@
 
 >Our Lord, You have encompassed all things in mercy and knowledge, so forgive those who have repented and followed Your way and protect them from the punishment of Hellfire.
 
->My own vineyard I had to neglect
-
->My vineyard is mine; I tend it myself
-
 >not to awaken or stir up love until it wants to arise!
 
 >there is no flaw in you.
