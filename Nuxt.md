@@ -1,6 +1,20 @@
 ## API
 * "nuxt" "context" "route" "name" site:v2.nuxt.com middleware
 
+## ENV
+### NUXT_TARGET:
+
+```
+{
+  "scripts": {
+    "generate": "cross-env NUXT_TARGET=static nuxt generate"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3"
+  }
+}
+```
+
 ## Markdown
 * https://content.nuxtjs.org/writing/
 * https://content.nuxtjs.org/v1/getting-started/writing/
