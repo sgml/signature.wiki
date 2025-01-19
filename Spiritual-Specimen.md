@@ -560,6 +560,8 @@
 
 >He will let you enjoy a good provision for a specified term and give every doer of favor his favor. But if you turn away, then indeed, I fear for you the punishment of a great Day.
 
+>It is He who made the earth tame for you - so walk among its slopes and eat of His provision - and to Him is the resurrection.
+
 >We have certainly created man into hardship. Does he think that never will anyone overcome him?
 
 >And [by] He who created the male and female, Indeed, your efforts are diverse.
