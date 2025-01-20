@@ -61,6 +61,8 @@ Automate announcements related to changes in the dependencies of each project, e
 
 * https://www.v01.io/posts/2024-hiring-remote-team-process/
 
+* https://bloomerang.co/blog/nonprofit-crm/
+
 * https://forum.civicrm.org/index.php?board=22.0
 
 * https://app.usebraintrust.com/search-jobs?work_from_anywhere=true&search=crm
