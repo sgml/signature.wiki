@@ -179,6 +179,33 @@ grunt.registerTask	                   apply-loader(https://github.com/mogelbrod/
 grunt.file.copy                            CopyWebpackPlugin; Use transform (https://github.com/webpack-contrib/copy-webpack-plugin/blob/master/README.md#transform)
 </pre>
 
+## Dependency Tools
+| Command            | Description                                                                 | Example Usage                              |
+|--------------------|-----------------------------------------------------------------------------|--------------------------------------------|
+| `ncu`              | Checks the latest versions of all project dependencies                      | `ncu`                                       |
+| `ncu -u`           | Upgrades package.json to the latest versions                                | `ncu -u`                                    |
+| `ncu -g`           | Checks global packages                                                      | `ncu -g`                                    |
+| `ncu --interactive`| Interactive mode to choose which packages to update                         | `ncu --interactive`                         |
+| `ncu --filter`     | Filters packages to include only specific packages                          | `ncu --filter mocha`                        |
+| `ncu --reject`     | Excludes specific packages from being updated                               | `ncu --reject nodemon`                      |
+| `ncu --format`     | Formats the output (e.g., group)                                            | `ncu --format group`                        |
+| `ncu --pre`        | Includes prerelease versions                                                | `ncu --pre`                                 |
+| `ncu --doctor`     | Iteratively installs upgrades and runs tests to identify breaking upgrades  | `ncu --doctor`                              |
+
+Similar tools:
+| Tool                | Description                                                                 | Example Usage                              |
+|---------------------|-----------------------------------------------------------------------------|--------------------------------------------|
+| **npm-check-updates** | Checks the latest versions of all project dependencies                    | `ncu`                                       |
+| **npm-check**       | Lists outdated, incorrect, and unused packages                              | `npm-check`                                 |
+| **npm-outdated**    | Lists packages that are out of date                                         | `npm outdated`                              |
+| **yarn upgrade**    | Upgrades packages to their latest versions                                  | `yarn upgrade`                              |
+| **pnpm update**     | Updates packages to the latest versions                                     | `pnpm update`                               |
+| **depcheck**        | Detects unused and missing dependencies                                     | `depcheck`                                  |
+| **greenkeeper**     | Automatically keeps your project dependencies up-to-date                    | `greenkeeper`                               |
+| **renovate**        | Automated dependency updates with customizable rules                        | `renovate`                                  |
+
+
+
 ## Architecture
 
 Broccoli works by managing a set of directories, connected together by plugins, which describe how files are moved or transformed at each step of the build process. Broccoli ensures plugins are called in the prescribed order, and writes the result to a target directory. Each plugin is responsible for processing files passed to it in input directories, and writing files to its output directory. This allows you to focus on the transformations and not how files are passed between each plugin.
