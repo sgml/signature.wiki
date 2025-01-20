@@ -1259,6 +1259,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 ## 3DS
 * Centipede Infestation
 * Adventure Time: Finn & Jake Investigations
+* Kingdom Hearts 3D: Dream Drop Distance
 * The Adventures of Tintin: The Game
 * LEGO The Hobbit
 * Bit Trip Saga
