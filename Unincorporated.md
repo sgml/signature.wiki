@@ -285,3 +285,7 @@ publishing the same orally, by radio, or in written or printed form.
 * https://failfest.substack.com/p/im-a-failure
 
 * https://toddonamsmith.ca/wp-content/uploads/2022/01/110-universal-house-of-justice-web-2021.01.05-2.pdf
+
+* https://www.prnewswire.com/news-releases/save-the-capitol-save-the-trees-files-environmental-lawsuit-against-california-department-of-general-services-challenging-pre-commitment-to-the-proposed-capitol-annex-project-301349390.html
+
+* https://www.prnewswire.com/news-releases/k2-insurance-services-sponsors-the-launch-of-american-mobile-insurance-exchange-a-new-reciprocal-exchange-that-will-provide-mobile-homeowners-insurance-coverage-in-florida-301219961.html
