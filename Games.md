@@ -1096,7 +1096,12 @@ Virtual Console
 * Electroplankton
 * Flipnote Studio
 
+### Puzzle
+* Word Puzzle DS
+
+
 ### KIDS
+* Ben 10 Omniverse
 * Brain Age: Train Your Brain
 * Big Brain Academy 
 * Mario Party DS
