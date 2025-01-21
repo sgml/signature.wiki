@@ -1036,7 +1036,7 @@ Virtual Console
 * Black Sigil: Blade of the Exiled
 * Nostalgia
 * How to Train Your Dragon
-* MySims Agents
+* Mr. Driller: Drill Spirits
 * Radiant Historia
 * Final Fantasy III
 * Chrono Trigger
@@ -1101,6 +1101,9 @@ Virtual Console
 * Word Puzzle DS
 * Puzzler
 * Crosswords DS
+* MySims Agents
+* Bust-A-Move DS
+* Where's Waldo? The Fantastic Journey
 
 ### KIDS
 * Ben 10 Omniverse
