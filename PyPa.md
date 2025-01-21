@@ -1467,3 +1467,13 @@ from my_utils import run_if_main
 
 # Call the utility function
 run_if_main()
+
+## Gotchas
+### Non-determinism
+- Most nondeterministic aspect of Django: Database operations when using Django ORM.
+- High level of abstraction in Django ORM can lead to unexpected behaviors.
+- Differences in database backends can cause nondeterminism.
+- Lazy evaluation can lead to unpredictable results.
+- Handling of transactions and concurrency in Django ORM is not always straightforward.
+- Order of query results can be nondeterministic if not explicitly ordered.
+- Operations like `save()` and `delete()` can have side effects that are not immediately obvious.
