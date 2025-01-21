@@ -1269,6 +1269,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * The Adventures of Tintin: The Game
 * LEGO The Hobbit
 * Bit Trip Saga
+* Puzller World 2012
 * Kung Fu Panda: Showdown of Legendary Legends
 * Dead or Alive Dimensions
 * Zero Escape
