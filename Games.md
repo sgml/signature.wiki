@@ -1098,7 +1098,8 @@ Virtual Console
 
 ### Puzzle
 * Word Puzzle DS
-
+* Puzzler
+* Crosswords DS
 
 ### KIDS
 * Ben 10 Omniverse
