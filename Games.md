@@ -965,6 +965,7 @@ Virtual Console
 
 ### Action
 * Aliens: Infestation
+* Monster House
 * Green Lantern - Rise of the Manhunters
 * Eragon
 * Sonic Colors
