@@ -21,6 +21,7 @@ Run npm prune (https://docs.npmjs.com/cli/prune) to remove any unused packages
 Run npm doctor to scan for vulnerabilities in installed packages
 
 Run npm outdated to scan for outdated packages
+
 Run npm dedupe (https://docs.npmjs.com/cli/dedupe) to remove any duplicate packages
 
 Run npm rebuild (https://docs.npmjs.com/cli/rebuild) to rebuild all the packages
@@ -43,6 +44,36 @@ Research github issues for 'breaking changes':
 ## Yarn
 
 ### Installation Script
+```
+import subprocess
+import os
+
+def install_yarn():
+    try:
+        # Update package list and install Yarn
+        subprocess.run(['sudo', 'apt-get', 'update'], check=True)
+        subprocess.run(['sudo', 'apt-get', 'install', '-y', 'yarn'], check=True)
+
+        # Add Yarn to the PATH environment variable
+        yarn_path = '/usr/local/share/.config/yarn/global/node_modules/.bin'
+        bash_profile = os.path.expanduser('~/.bash_profile')
+
+        with open(bash_profile, 'a') as file:
+            file.write(f'\nexport PATH="$PATH:{yarn_path}"\n')
+
+        # Source the bash profile to apply changes
+        subprocess.run(['source', bash_profile], shell=True, check=True)
+
+        print('Yarn installed and PATH updated successfully.')
+
+    except subprocess.CalledProcessError as e:
+        print(f'An error occurred: {e}')
+
+if __name__ == '__main__':
+    install_yarn()
+```
+
+## NVM Installation of Latest Minor version given a Major version
 ```
 import subprocess
 import sys
@@ -80,7 +111,7 @@ if __name__ == "__main__":
     install_node_version(major_version)
 ```
 
-### Basic Yarn
+## Basic Yarn
 
 Run yarn why npm to find all of its dependents
 
