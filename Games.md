@@ -1084,6 +1084,7 @@ Virtual Console
 
 ### Sports
 * Rafa Nadal Tennis
+* Mario Hoops 3 On 3
 * Sega Superstars Tennis
 * Peggle
 * Rhythm Heaven
