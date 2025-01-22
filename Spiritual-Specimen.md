@@ -430,6 +430,8 @@
 
 >I inspired to the disciples, "Believe in Me and in My messenger Jesus.
 
+> I did not tell anyone what God had inspired me to do
+
 >We restored you to your mother that she might be content and not grieve. And you killed someone, but We saved you from retaliation and tried you
 
 >the truth that Jesus revealed is what inspires the prophets.
