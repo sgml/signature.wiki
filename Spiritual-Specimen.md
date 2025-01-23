@@ -1762,6 +1762,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Would you not fight a people who broke their oaths
 
+>But he said to them, 'When you collect the tares, would you not uproot the wheat with them?'
+
 >they will abrogate and change everything
 
 >only attack places that are undefended.
