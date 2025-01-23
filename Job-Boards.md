@@ -880,6 +880,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * https://www.ziprecruiter.com/Jobs/Chess-Teacher/--in-California
 * https://www.codementor.io/tutors/game
 * https://www.codementor.io/roblox-experts
+* https://arc.dev/remote-jobs?countryCode=US&jobTypes=freelance&recommendCategoryQueryingNames=jupyter
 
 ### Locals
 ```
