@@ -876,6 +876,10 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 ## SubNiches
 * https://www.dice.com/career-advice/build-better-boolean-search-strings
 * https://www.dice.com/career-advice/ageism-exit-plan-retirement
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=chess
+* https://www.ziprecruiter.com/Jobs/Chess-Teacher/--in-California
+* https://www.codementor.io/tutors/game
+* https://www.codementor.io/roblox-experts
 
 ### Locals
 ```
