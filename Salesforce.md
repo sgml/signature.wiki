@@ -1294,6 +1294,23 @@ mulesoft_components:
 * https://help.salesforce.com/articleView?id=000312803&type=1&mode=1
 * https://help.salesforce.com/articleView?id=000313396&type=1&mode=1
 
+## DML and Triggers
+Here's a comprehensive, exhaustive table listing Trailhead courses specific to databases, in markdown source code:
+
+```markdown
+### Trailhead Courses Specific to Databases
+
+| Course Name                                     | Description                                                                                             | Link                                                                                          |
+|------------------------------------------------|---------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| Apex Basics & Database                          | Learn how to add business logic and manipulate data using Salesforce Apex programming language.         | [Apex Basics & Database](https://trailhead.salesforce.com/content/learn/modules/apex_database)|
+| Learn Apex Programming Basics                   | Get started with Apex and learn how to interact with the database using Apex.                           | [Learn Apex Programming Basics](https://trailhead.salesforce.com/content/learn/modules/apex_database/apex_database_intro)|
+| Data Cloud Trail                                | Dive into Data Cloud with technical learning on unifying enterprise data and driving AI results.        | [Data Cloud Trail](https://trailhead.salesforce.com/data-cloud-trail/)|
+| SOQL and SOSL Basics                            | Learn how to write SOQL queries to retrieve data and SOSL queries to search across multiple objects.    | [SOQL and SOSL Basics](https://trailhead.salesforce.com/content/learn/modules/apex_database/salesforce_object_query_language)|
+| DML Operations                                  | Understand how to perform DML operations such as insert, update, delete, and upsert in Apex.            | [DML Operations](https://trailhead.salesforce.com/content/learn/modules/apex_database/dml_operations)|
+| Apex Triggers                                   | Learn how to create and use Apex triggers to automate processes and enforce business rules.             | [Apex Triggers](https://trailhead.salesforce.com/content/learn/modules/apex_database/apex_triggers)|
+```
+
+Feel free to ask if you need more details on any of these courses or additional assistance!
 ## Scheduled Apex
 ```
 anti_patterns:
