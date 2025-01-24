@@ -4,6 +4,8 @@
 
 >Copy me sloppily
 
+>small goals that track progress vs big picture aspirations, both tied together by metrics
+
 >"If something can be derived, store it as a function instead of a variable"
 
 >Stores a copy of a page on the server and/or client computer, to improve page rendering performance.
