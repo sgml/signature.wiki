@@ -595,6 +595,8 @@ Jay Electronica - Act II: The Patents of Nobility
 2016. Kool Keith - Feature Magnetic
 2016. G. Perico - Shit Don't Stop
 2016. Kamaiyah - A Good Night in the Ghetto
+2016. E-40 - The D-Boy Diary: Book 1
+2016. E-40 - The D-Boy Diary: Book 2
 2017. Hopsin - No Shame
 2017. Cyhi - No Dope on Sundays
 2017. Project Pat - M.O.B.
@@ -624,6 +626,8 @@ Jay Electronica - Act II: The Patents of Nobility
 2019. Domani - Time Will Tell
 2019. Ras Kass - Soul on Ice 2
 2019. Kool Keith - Keith
+2019. E-40 and B-Legit - Connected and Respected
+2019. E-40 - Practice Makes Paper
 2020. Childish Gambino - 3.15.20
 2020. Young Dolph - Rich Slave
 2020. Sa-Roc - The Sharecropper's Daughter
