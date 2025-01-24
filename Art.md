@@ -592,6 +592,9 @@ Jay Electronica - Act II: The Patents of Nobility
 2016. Us or Else: Letter to the System
 2016. Masta Ace - The Falling Season
 2016. Skepta ‎- Konnichiwa
+2016. Kool Keith - Feature Magnetic
+2016. G. Perico - Shit Don't Stop
+2016. Kamaiyah - A Good Night in the Ghetto
 2017. Hopsin - No Shame
 2017. Cyhi - No Dope on Sundays
 2017. Project Pat - M.O.B.
