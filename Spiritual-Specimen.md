@@ -1559,6 +1559,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >you are more faithful than the teachers of the Law
 
+>Above all my teachers I have acted wisely. For Thy testimonies are my meditation.
+
 >These men are filthy spots at your festive gatherings meant to foster love; they share your meals without qualm, while caring only for themselves.
 
 >However, these people insult anything they don't understand; and what they do understand naturally, without thinking, like animals &mdash; by these things they are destroyed!
