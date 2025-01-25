@@ -12,6 +12,8 @@
 
 >substitute a verse in place of a verse
 
+>garments which protect you from the heat and garments which protect you from your [enemy in] battle. Thus does He complete His favor upon you that you might submit
+
 >I am not of the pretentious
 
 >So watch; indeed, I am with you a watcher
