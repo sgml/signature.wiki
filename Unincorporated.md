@@ -146,6 +146,11 @@ publishing the same orally, by radio, or in written or printed form.
 }
 ```
 
+## Inspiration
+
+- **José Valim**: [GitHub Profile](https://github.com/josevalim)
+- **Phil Freeman (paf31)**: [GitHub Profile](https://github.com/paf31)
+
 ## References
 
 * https://www.uniformlaws.org/search?executeSearch=true&SearchTerm=nonprofit&l=1
