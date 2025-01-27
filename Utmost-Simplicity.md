@@ -2323,6 +2323,18 @@ https://github.com/apache/maven/blob/master/CONTRIBUTING.md
 
 https://pypi.org/project/rinohtype/
 
+## Simplest Code Logic
+```
+shorthand(Number, Shorthand) :-
+    (   Number >= 1000, Number < 1000000 -> Shorthand = 'K'
+    ;   Number >= 1000000, Number < 1000000000 -> Shorthand = 'M'
+    ;   Number >= 1000000000, Number < 1000000000000 -> Shorthand = 'B'
+    ;   Number >= 1000000000000, Number < 1000000000000000 -> Shorthand = 'T'
+    ;   Number >= 1000000000000000 -> Shorthand = '???'
+    ;   Shorthand = 'Unknown'
+    ).
+```
+
 ## Simplest Syntax
 https://logicmag.io/care/built-to-last/
 
