@@ -14,6 +14,7 @@
 * Who created you, then provided for you, then will cause you to die, and then will give you life
 * with Him are the keys of the unseen; none knows them except Him
 * Do they not think that they will be resurrected
+* As We began the first creation, We will repeat it. 
 
 ## Ambi-Reincarnation
 * And there is no creature on [or within] the earth or bird that flies with its wings except [that they are] communities like you. We have not neglected in the Register a thing. Then unto their Lord they will be gathered.
