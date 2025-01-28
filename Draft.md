@@ -190,6 +190,7 @@
 * **Chet Holmgren**
 
 * Nikola Jovic
+* Noah Clowney
 * Patrick Williams
 * Precious Achiuwa
 * Jabari Smith Jr
