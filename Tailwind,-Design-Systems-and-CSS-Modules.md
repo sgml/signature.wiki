@@ -58,3 +58,79 @@
 </body>
 </html>
 ```
+
+## Plugin
+### Code
+```
+// tailwindcss-bulma-plugin.js
+
+const plugin = require('tailwindcss/plugin');
+
+module.exports = plugin(function({ addUtilities }) {
+  addUtilities({
+    '.is-primary': {
+      '@apply bg-blue-500 text-white': {}
+    },
+    '.is-link': {
+      '@apply bg-blue-300 text-white': {}
+    },
+    '.is-info': {
+      '@apply bg-teal-300 text-white': {}
+    },
+    '.is-success': {
+      '@apply bg-green-500 text-white': {}
+    },
+    '.is-warning': {
+      '@apply bg-yellow-500 text-white': {}
+    },
+    '.is-danger': {
+      '@apply bg-red-500 text-white': {}
+    },
+    '.is-small': {
+      '@apply text-sm': {}
+    },
+    '.is-medium': {
+      '@apply text-base': {}
+    },
+    '.is-large': {
+      '@apply text-lg': {}
+    },
+    '.button': {
+      '@apply py-2 px-4 font-semibold rounded-lg shadow-md': {}
+    },
+    '.container': {
+      '@apply mx-auto max-w-screen-lg': {}
+    },
+    '.columns': {
+      '@apply flex flex-wrap -mx-4': {}
+    },
+    '.column': {
+      '@apply flex-1 px-4': {}
+    },
+    '.navbar': {
+      '@apply flex items-center justify-between p-4 bg-gray-800 text-white': {}
+    },
+    '.navbar-item': {
+      '@apply px-4 py-2 hover:bg-gray-700': {}
+    },
+    '.navbar-burger': {
+      '@apply block lg:hidden p-4': {}
+    },
+    '.navbar-menu': {
+      '@apply hidden lg:flex lg:items-center lg:w-auto': {}
+    }
+  }, ['responsive']);
+});
+```
+
+### Config
+```
+// tailwind.config.js
+
+module.exports = {
+  // other config options...
+  plugins: [
+    require('./tailwindcss-bulma-plugin')
+  ]
+};
+```
