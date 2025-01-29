@@ -539,6 +539,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2010. Bun B – Trill O.G
 2010. Nas + Damian Marley - Distant Relatives
 2010. Akala - Doublethink
+2010. Boosie - Incarcerated
 2011. J. Cole - Cole World: The Sideline Story
 2011. Kendrick Lamar - Section.80
 2011. Immortal Technique - The Martyr
