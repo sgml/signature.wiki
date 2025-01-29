@@ -3181,3 +3181,16 @@ function getUDFs()
 getUDFs(document.body,"document.body");
 console.log(getUDFs.data);
 </pre>
+
+## Simplest Turing Test
+| **Turing Criteria**          | **XSLT 1.0 Fulfillment** | **XSLT 1.0 Non-Fulfillment**               |
+|------------------------------|--------------------------|--------------------------------------------|
+| **Recursion**                | Yes                      |                                            |
+| **Conditional Execution**    | Yes                      |                                            |
+| **Variable Binding**         | Yes                      |                                            |
+| **Pattern Matching**         | Yes                      |                                            |
+| **Function Definition**      | Yes                      |                                            |
+| **Unbounded Loops**          |                          | No                                         |
+| **Infinite Memory**          |                          | No                                         |
+| **State Maintenance**        |                          | No (over unbounded iterations)             |
+| **Turing Completeness**      |                          | No (due to limitations in looping and memory) |
