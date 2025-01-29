@@ -9,6 +9,9 @@
 * Don't change the defaults
 * Don't trade if you don't initiate the trade
 
+## Improvements
+Being able to double check the calculations by clicking the scores and seeing them as tooltips would inspire confidence and reduce confusion.
+
 ## Basketball 2k22
 ### PG
 * **Jamal Murray**
