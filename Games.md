@@ -409,11 +409,14 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### Physical
 * Princess Peach: Showtime! 
 * The Legend of Zelda: Echoes of Wisdom
+* Neo: The World Ends with You
 * Xenoblade Chronicles X: Definitive Edition
 * Lego Horizons
 * Super Mario RPG
+* Mario and Luigi Brothership
 * DKC: Tropical Freeze
 * Funko Fusion
+* Persona 5 Tactica
 * Disgaea 1 Complete
 * Sonic X Shadow Generations
 * Shiren the Wanderer
@@ -489,6 +492,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ### E-Shop
 * Tales of Kenzera: Zau
+* Bomb Rush Cyberfunk
 * Mighty Morphin Power Rangers: Rita's Rewind
 * Lovers in a Dangerous Spacetime
 * Don't Starve Together
