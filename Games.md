@@ -494,6 +494,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Tales of Kenzera: Zau
 * Bomb Rush Cyberfunk
 * Mighty Morphin Power Rangers: Rita's Rewind
+* Archery Legend
+* Digitris
 * Lovers in a Dangerous Spacetime
 * Don't Starve Together
 * Chinatown Detective Agency
