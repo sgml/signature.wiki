@@ -828,6 +828,11 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * https://www.skipthedrive.com/remote-web-developer-jobs/
 * https://www.forbes.com/sites/laurencebradford/2017/06/25/11-websites-where-you-can-find-a-remote-tech-job/#c1a1d0ae9f6b
 
+## Commercial ETL Tools
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=talend
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=datafactory
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=etlelt
+
 ## Gov
 * https://www.urban.org/
 * https://www.indeed.com/cmp/Lawrence-Livermore-National-Laboratory/jobs?q=Javascript
