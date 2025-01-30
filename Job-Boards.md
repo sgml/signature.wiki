@@ -832,6 +832,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=talend
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=datafactory
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=etlelt
+* https://www.linkedin.com/jobs/search/?f_I=68&f_WT=2&keywords=metadata
 
 ## Gov
 * https://www.urban.org/
