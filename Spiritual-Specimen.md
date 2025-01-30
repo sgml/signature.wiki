@@ -2035,6 +2035,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >On the Day you see it every nursing mother will be distracted from that [child] she was nursing, and every pregnant woman will abort her pregnancy, and you will see the people [appearing] intoxicated while they are not intoxicated; 
 
+>we must get rid of everything that slows us down, especially sin that distracts us
+
+>When I was at peace he distracted me: he took me by the hair of the head, and plucked it out: he set me up as a mark.
+
 >And if they should be pregnant, then spend on them until they give birth
 
 >I speak to them in parables
