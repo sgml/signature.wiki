@@ -2280,6 +2280,8 @@ Based on the number of GitHub projects, here is the reordered list from least to
 ## Simplest Release Notes
 * https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/127
 
+* https://workspaceupdates.googleblog.com/2024/12/locked-groups-open-beta.html
+
 ## Simplest Domain Branding
 * https://brand.linkedin.com/en-us
 
