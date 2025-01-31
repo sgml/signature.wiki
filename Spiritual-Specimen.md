@@ -2191,4 +2191,6 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >love your enemies, do good to them, and lend to them, expecting nothing in return. Then your reward will be great, and you will be sons of the Most High; for He is kind to the ungrateful and wicked
 
+>If your enemy is hungry, give him food to eat, and if he is thirsty, give him water to drink. For in so doing, you will heap burning coals
+
 https://biblescan.com/search.php?q=%22do+not+trust%22
