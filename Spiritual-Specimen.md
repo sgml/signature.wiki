@@ -673,6 +673,8 @@
 
 >Be sharp! Attack on the right, or parry to your left, wherever you point your sword
 
+>Even sinners will be rescued; they will be rescued because your hands are pure.
+
 >They were equipped with bows, using both the right hand and the left to sling stones and to shoot arrows from the bow
 
 >You should have struck the ground five or six times
