@@ -834,6 +834,11 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=etlelt
 * https://www.linkedin.com/jobs/search/?f_I=68&f_WT=2&keywords=metadata
 
+## HBCU
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=hbcu
+* https://www.indeed.com/jobs?q=hbcu&l=Remote
+* https://www.hbcujobs.org/search.php?s=database
+
 ## Gov
 * https://www.urban.org/
 * https://www.indeed.com/cmp/Lawrence-Livermore-National-Laboratory/jobs?q=Javascript
