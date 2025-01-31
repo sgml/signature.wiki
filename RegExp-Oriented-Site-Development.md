@@ -7,6 +7,17 @@
 6. Use wikimedia commons for SVG letters to splice into logos. For example: svg "letter w" site:commons.wikimedia.org
 7. Use bootstrap components for rapid prototyping
 
+## Deduplication
+```
+#!/bin/sh
+
+# The input string
+echo "aaa bbb ccc aaa bbb aaa" | 
+
+# Replace multiple occurrences of 'aaa' with a single 'aaa'
+sed ':start; s/\(aaa \)\1/\1/; t start'
+```
+
 ## Pattern Matching
 ```
 downsides:
