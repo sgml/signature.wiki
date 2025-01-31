@@ -2187,4 +2187,6 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Those who avoid the major sins and immoralities, only [committing] slight ones. Indeed, your Lord is vast in forgiveness. He was most knowing of you when He produced you from the earth and when you were fetuses in the wombs of your mothers. So do not claim yourselves to be pure; He is most knowing of who fears Him.
 
+>love your enemies, do good to them, and lend to them, expecting nothing in return. Then your reward will be great, and you will be sons of the Most High; for He is kind to the ungrateful and wicked
+
 https://biblescan.com/search.php?q=%22do+not+trust%22
