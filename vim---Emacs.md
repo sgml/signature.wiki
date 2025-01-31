@@ -26,6 +26,9 @@ imap <Up> <Up>
 
 ### Vim Script
 
+#### Refactoring
+* https://github.com/Vaelatern/vim-script-refactor
+
 #### Registration
 
 To register the Vim script with Vim, follow these steps:
