@@ -304,6 +304,10 @@ best_practices:
 ## RDF
 * http://dbtune.org/magnatune/
 * https://www.w3.org/RDF/Validator/
+* https://www.opensemanticsearch.org/etl/
+* https://sciendo.com/article/10.2478/jdis-2021-0020
+* https://sourcetable.com/integrations
+* https://www.semantic-web-journal.net/content/unifiedviews-etl-tool-rdf-data-management
 
 ## ECMAScript 4
 * http://archives.ecma-international.org/2006/misc/es4lang-Jan06.pdf
