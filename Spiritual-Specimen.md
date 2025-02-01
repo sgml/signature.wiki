@@ -2179,6 +2179,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Whoever is guided is only guided for [the benefit of] his soul. And whoever errs only errs against it. And no bearer of burdens will bear the burden of another. And never would We punish until We sent a messenger.
 
+>For nothing will be impossible with God
+
 >only hold fast to what you have until I come
 
 >I have this against you; you continue to tolerate
