@@ -4,6 +4,38 @@ Use the following process:
 * Use a [hosts module](https://www.npmjs.com/package/hostile) for programmatic access to the hosts file
 * Use a [proxy module](https://www.npmjs.com/package/local-ssl-proxy) to emulate SSL
 
+## Siteground
+### Setting Up a Staging Site on SiteGround
+
+#### Step-by-Step Guide to Setting Up a Staging Site on SiteGround
+
+1. **Log in to Your SiteGround Dashboard**:
+   - Go to your SiteGround hosting dashboard.
+   - Click on "My Account" and then "Go to CPanel".
+
+2. **Access the Staging Tool**:
+   - In the CPanel, scroll down and look for "WordPress Tools" or "Joomla Tools" (depending on the platform you're using).
+   - Click on the "Staging" button.
+
+3. **Create a Staging Copy**:
+   - You will see a list of domain names hosted on your SiteGround account.
+   - Click on the "Create Staging Copy" button.
+   - Select the files and directories that are essential for your staging site.
+   - Click "Continue" and set up password protection for the staging site.
+
+4. **Manage Your Staging Site**:
+   - You can now make changes to your staging site without affecting your live site.
+   - Test all new features and updates thoroughly.
+   - Once you're satisfied with the changes, you can deploy the staging site to your live site.
+
+5. **Deploy the Staging Site**:
+   - Use the "Deploy" option in the Staging Tool to push changes from the staging site to your live site.
+   - Ensure you have backups in case you need to revert any changes.
+
+Using the SiteGround Staging Tool, you can safely test and refine your updates before making them live, minimizing the risk of errors on your production site.
+
+Would you like more detailed instructions or have any specific questions about the process?
+
 ## Multi-tenant FAAS+BASS+PASS
 * https://global-uploads.webflow.com/5f683649f57c927210b6707e/5f8c2cbe4e5fce6e69b4b15f_TriggerMesh_CIO_Guide_to_Serverless.pdf
 * https://ceur-ws.org/Vol-2978/saerocon-paper3.pdf
