@@ -31,6 +31,13 @@
 * https://www.w3.org/2011/webappsec/track/actions/46
 * https://wiki.mozilla.org/Security/Origin
 
+### Github Issues
+1. **Same-origin policy and Cross-origin resource sharing (CORS) #80** - [ajhsu/blog](https://github.com/ajhsu/blog/issues/80)
+
+2. **Disable same origin policy #566** - [responsively-org/responsively-app](https://github.com/responsively-org/responsively-app/issues/566)
+
+3. **[css-images] image-orientation:none violates same-origin policy #5165** - [w3c/csswg-drafts](https://github.com/w3c/csswg-drafts/issues/5165)
+
 ## CSRF
 * https://security.stackexchange.com/questions/9096/how-an-iframe-can-cause-xsrf
 * https://security.stackexchange.com/questions/8099/is-it-possible-to-forge-a-post-request
