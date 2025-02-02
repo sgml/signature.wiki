@@ -8,6 +8,15 @@ https://biblehub.net/search.php?q=guard+heart
 
 wiki:yes deleted:1
 
+## Security
+
+
+
+
+## Security
+
+okta sailpoint cyberark cve cves
+
 ## Amazon
 
 ### RDS
