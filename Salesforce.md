@@ -1227,7 +1227,32 @@ mulesoft_components:
 * https://help.salesforce.com/articleView?id=000269448&type=1&language=en_US
 
 ## SOQL
-
+### Code
+```
+public class SalesforceData {
+    public Boolean is_active;
+    public Object metadata;
+    public String customer_name;
+}
+```
+### Query
+```
+List<salesforce_data__c> records = [
+    SELECT Id, IsActive__c, Metadata__c, CustomerName__c
+    FROM salesforce_data__c
+    WHERE IsActive__c = true
+];
+```
+### Apex
+```
+for (salesforce_data__c record : records) {
+    insert new salesforce_data (
+        is_active = record.IsActive__c,
+        metadata = record.Metadata__c,
+        customer_name = record.CustomerName__c
+    );
+}
+```
 ### Tables
 * Schema
 * account
