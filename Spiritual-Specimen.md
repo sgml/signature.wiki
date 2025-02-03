@@ -1659,6 +1659,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Do not stir up nor wake the love until she pleases
 
+>Though the Mighty One should lay hand upon me, forasmuch as he has begun, verily I will speak, and plead before him.
+
 >Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.
 
 >who believe and do righteous deeds among them forgiveness
