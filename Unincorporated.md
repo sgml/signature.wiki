@@ -296,3 +296,9 @@ publishing the same orally, by radio, or in written or printed form.
 * https://www.prnewswire.com/news-releases/save-the-capitol-save-the-trees-files-environmental-lawsuit-against-california-department-of-general-services-challenging-pre-commitment-to-the-proposed-capitol-annex-project-301349390.html
 
 * https://www.prnewswire.com/news-releases/k2-insurance-services-sponsors-the-launch-of-american-mobile-insurance-exchange-a-new-reciprocal-exchange-that-will-provide-mobile-homeowners-insurance-coverage-in-florida-301219961.html
+
+* https://www.asherhonickman.com/blog/courts-can-review-decisions-of-unincorporated-associations-on-narrow-grounds/
+
+* https://www.nber.org/system/files/working_papers/w21153/revisions/w21153.rev2.pdf
+
+* https://elearning.ndu.edu.ng/content/Resources/Documents/unincorporated_associations_law_and_practice.pdf
