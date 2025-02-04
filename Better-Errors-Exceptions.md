@@ -637,7 +637,9 @@ yarn config set python /usr/bin/python2.7
 >gyp ERR! not ok 
 
 Version mismatch between node and node-gyp; use nvm to switch to an older node version: `nvm use v12.23`
+Use nvm and npx together to explicitly set the version of node and run the npm script in question, for example:
 
+    source ~/.nvm/nvm.sh && nvm use 14.17.0 && npx nuxt generate
 
 > 404 for scoped private package
 
