@@ -1702,6 +1702,16 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >If He should ask you for them and press you, you would withhold, and He would expose your unwillingness.
 
+>expose that which you fear
+
+>those who mocked them were enveloped by that which they used to ridicule
+
+>For they had denied the truth when it came to them, but there is going to reach them the news of what they used to ridicule.
+
+>And no messenger would come to them except that they ridiculed him.
+
+>So they were struck by the evil consequences of what they did 
+
 >Our Lord, upon You we have relied, and to You we have returned, and to You is the destination.
 
 >They are neither of you nor of them, and they swear to untruth while they know [they are lying].
