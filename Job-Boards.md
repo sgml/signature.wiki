@@ -617,6 +617,26 @@ https://trends.builtwith.com/websitelist/USA-Charities-and-Non-Profits
 * The Scratch Foundation
 * site:org github "first issues" ext:pdf +apache -arxiv -oadoi  -acm
 
+### Tech Oriented:
+  - name: NeedsList
+    focus: SaaS
+    url: https://needslist.co/
+  - name: Riipen
+    focus: SaaS
+    url: https://www.riipen.com/
+  - name: First Place for Youth
+    focus: IaaS
+    url: https://firstplaceforyouth.org/
+  - name: College Possible
+    focus: IaaS
+    url: https://www.collegepossible.org/
+  - name: NTEN
+    focus: PaaS
+    url: https://nten.org/
+  - name: Comidor
+    focus: PaaS
+    url: https://comidor.com/
+
 ## Part-Time
 * https://www.roberthalf.com/us/en/jobs/all/it?&remote=Yes&emptype=Temp
 * http://rss.indeed.com/rss?q=it&l=remote&sc=0kf%3Ajt%28parttime%29%3B
