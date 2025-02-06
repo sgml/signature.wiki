@@ -1328,6 +1328,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >When she realized that she waited in vain, her hope was lost. She took another of her cubs and made him a young lion.
 
+>And it is He who has created from water a human being and made him
+
 >Consider the works of God, that no man can correct whom he hath despised
 
 >Whatever things you have been given for the life of this world are merely temporary gratification and vanity: that which is with God is better and more lasting - will you not use your reason?
@@ -1436,6 +1438,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >seek between
 
 >do not promise them secretly
+
+>make a contract with them if you know there is within them goodness
 
 >Do not pick out worthless things for donation, which you yourselves would only accept with closed eyes.
 
@@ -1957,6 +1961,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Bring to mind Our servant Job who cried to his Lord, "Satan has afflicted me with weariness and suffering." 'Stamp your foot! Here is cool water for you to wash in and drink'
 
 >But as for those with sickness in their hearts, it has increased them only in wickedness upon their wickedness, and they die as disbelievers.
+
+>And if you know them to be believers, then do not return them
 
 >[And We favored you] when your sister went and said, 'Shall I direct you to someone who will be responsible for him?' So We restored you to your mother that she might be content and not grieve. And you killed someone, but We saved you from retaliation and tried you with a [severe] trial.
 
