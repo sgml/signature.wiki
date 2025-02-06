@@ -918,6 +918,7 @@ Virtual Console
 * Where in the World is Carmen Sandiego? Mystery at the End of the World ( UPC: 5390102496692 ) 
 * 9 Hours, 9 Persons, 9 Doors
 * Simcity
+* syberia
 * Bust-a-Move DS 
 * Disgaea DS
 * Ghost Trick: Phantom Detective
