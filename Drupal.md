@@ -1185,6 +1185,7 @@ function mymodule_preprocess_node(&$variables) {
 ### Server-Sent Events
 * https://symfony.com/blog/symfony-gets-real-time-push-capabilities
 * https://kevinchoppin.dev/blog/server-sent-events-in-php
+* https://github.com/machinateur/php-sse
 
 ### Testing
 * https://www.oomphinc.com/inside-oomph/javascript-unit-testing-drupal-8-jest/
