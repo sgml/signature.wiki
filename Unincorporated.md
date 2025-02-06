@@ -66,6 +66,11 @@ publishing the same orally, by radio, or in written or printed form.
 
 >it shall not speak from itself, but whatever it shall hear, it shall speak
 
+## Types
+1. **Homeowners Association (HOA)**
+2. **Trade Association**
+3. **Neighborhood Association**
+
 ## Examples
 * "is an informal unincorporated" "18"
 * "as a public good"
