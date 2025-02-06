@@ -221,6 +221,29 @@ CREATE TRIGGER emp_stamp BEFORE INSERT OR UPDATE ON emp
 
 >The execution of an AFTER trigger can be deferred to the end of the transaction, rather than the end of the statement, if it was defined as a constraint trigger. In all cases, a trigger is executed as part of the same transaction as the statement that triggered it, so if either the statement or the trigger causes an error, the effects of both will be rolled back.
 
+## Permission Checking Table
+### Trigger
+```
+CREATE TRIGGER authorize_access
+BEFORE INSERT OR UPDATE ON sensitive_table
+FOR EACH ROW
+BEGIN
+    IF NOT (SELECT user_id FROM user_permissions WHERE user_id = NEW.user_id AND object_id = NEW.object_id) THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Unauthorized access';
+    END IF;
+END;
+```
+
+### Procedure
+```
+CREATE PROCEDURE authorize_access(IN user_id INT, IN object_id INT)
+BEGIN
+    IF NOT (SELECT user_id FROM user_permissions WHERE user_id = user_id AND object_id = object_id) THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Unauthorized access';
+    END IF;
+END;
+```
+
 ## SQLAlchemy
 * sqlalchemy limit import offset site:gist.github.com
 * https://github.com/sqlalchemy/sqlalchemy/wiki/UsageRecipes
