@@ -74,6 +74,7 @@ publishing the same orally, by radio, or in written or printed form.
 ## Examples
 * "is an informal unincorporated" "18"
 * "as a public good"
+* https://hamaassociation.wordpress.com/our-charter/
 * https://en.wikipedia.org/wiki/The_Sith_Lords_Restored_Content_Modification
 * https://www.sitesofconscience.org/members/benefits/
 * https://www.new.uccfiles.com/pdf/UCC_Constitution.pdf
