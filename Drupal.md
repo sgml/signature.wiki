@@ -195,6 +195,7 @@ Script
 ### Roadmap
 * https://dri.es/a-plan-for-drupal-11
 * https://www.drupal.org/project/drupal/issues/3238507
+* https://www.drupal.org/project/ideas/issues/2914759
 * https://dev.acquia.com/drupal10
 * https://www.drupal.org/files/issues/2021-05-11/Drupal10MindMap-May11-2021.pdf
 
@@ -1180,6 +1181,10 @@ function mymodule_preprocess_node(&$variables) {
 * https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Queue%21Batch.php/class/Batch/10.x
 * https://www.drupal.org/docs/drupal-apis/batch-api
 * https://understanddrupal.com/lessons/drupal-migrations-understanding-the-etl-process/
+
+### Server-Sent Events
+* https://symfony.com/blog/symfony-gets-real-time-push-capabilities
+* https://kevinchoppin.dev/blog/server-sent-events-in-php
 
 ### Testing
 * https://www.oomphinc.com/inside-oomph/javascript-unit-testing-drupal-8-jest/
