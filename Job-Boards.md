@@ -637,6 +637,14 @@ https://trends.builtwith.com/websitelist/USA-Charities-and-Non-Profits
     focus: PaaS
     url: https://comidor.com/
 
+### Finance Oriented
+- [Financial Health Network](https://finhealthnetwork.org/)
+- [Code for America](https://codeforamerica.org/)
+- [Kiva](https://www.kiva.org/)
+- [FINCA International](https://finca.org/)
+- [Microfinance Opportunities](https://www.microfinanceopportunities.org/)
+
+
 ## Part-Time
 * https://www.roberthalf.com/us/en/jobs/all/it?&remote=Yes&emptype=Temp
 * http://rss.indeed.com/rss?q=it&l=remote&sc=0kf%3Ajt%28parttime%29%3B
