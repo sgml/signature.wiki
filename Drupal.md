@@ -1187,6 +1187,10 @@ function mymodule_preprocess_node(&$variables) {
 * https://kevinchoppin.dev/blog/server-sent-events-in-php
 * https://github.com/machinateur/php-sse
 
+### Long Polling
+* https://github.com/machinateur/php-sse
+* https://packagist.org/packages/madbyad/mpl-long-poll
+
 ### Testing
 * https://www.oomphinc.com/inside-oomph/javascript-unit-testing-drupal-8-jest/
 * https://api.drupal.org/api/drupal/modules!simpletest!drupal_web_test_case.php/7.x
