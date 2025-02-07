@@ -1,3 +1,17 @@
+## Notable Mathematicians Born South of the Equator Before 1500
+
+### Abu'l-Wafa al-Buzjani
+
+  - **Birth Year**: 940
+  - **Birthplace**: Buzhgan, Iran (modern-day Iran)
+  - **Contributions**: Algebra, geometry, trigonometry
+  - **Notable Work**: Extraction of roots, spherical trigonometry
+  - **Bio**: https://mathshistory.st-andrews.ac.uk/Strick/abul-wafa.pdf
+
+## Euclidean Distance
+* https://osdl.sourceforge.net/main/documentation/misc/nintendo-DS/graphical-chain/OSDL-graphical-chain.html
+* https://groups.csail.mit.edu/graphics/classes/6.837/F03/lectures/13_pipeline_projection.pdf
+
 ## Geometric Mean
 <pre>
 Imagine you're analyzing the annual returns of an investment portfolio. The geometric mean would provide a more accurate representation of the overall growth rate over multiple years, factoring in compounding effects.
