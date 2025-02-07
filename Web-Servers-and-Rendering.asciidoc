@@ -30,6 +30,8 @@ Use the following process:
 
 **References**
 
+* [LongPolling](https://github.com/mojolicious/mojo/blob/main/t/mojolicious/longpolling_lite_app.t)
+
 * [mod_session](https://httpd.apache.org/docs/2.4/mod/mod_session.html)
 
 * [mod_env](https://httpd.apache.org/docs/2.4/mod/mod_env.html)
