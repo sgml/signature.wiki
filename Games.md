@@ -114,6 +114,27 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * Fallout 4
 * The Witness
 * No Man's Sky
+### PC Exclusive
+```
+AAA_non_console_PC_games_south_of_equator:
+  - name: "Tropico 6"
+    developer: "Limbic Entertainment"
+    country: "Chile"
+    description: "City-building game that allows players to create and manage their own tropical island paradise."
+    url: https://www.limbic-entertainment.de/tropico-6
+
+  - name: "The Universim"
+    developer: "Future Games"
+    country: "Argentina"
+    description: "Sci-fi simulation game that lets players build and manage a space colony."
+    url: https://crytivo.com/en/the-universim-news/the-universim-progress-update
+
+  - name: "Shadow Warrior 2"
+    developer: "Flying Wild Hog"
+    country: "Argentina"
+    description: "First-person shooter game featuring fast-paced action and a humorous storyline."
+    url: https://flyingwildhog.com/shadow-warrior2/
+```
 
 ## Parts
 * https://www.ebay.com/sch/i.html?_nkw=ds+lite+broken&_sacat=0
