@@ -152,6 +152,15 @@ women_who_started_unincorporated_associations:
     description: "The first national women's political organization in the United States."
 ```
 
+### Ethiopian Semitic Tribes
+1. **Worker Cooperatives**: [Worker Cooperatives: Pathways to Scale](https://project-equity.org/wp-content/uploads/2023/06/Worker-Cooperatives-Pathways-to-Scale.pdf)
+
+2. **Social Enterprises**: [The Governance of Social Enterprises](https://www3.weforum.org/docs/WEF_Governance_Social_Enterprises_2106_light.pdf)
+
+3. **Community-Owned Businesses**: [Community-Owned Businesses: How Communities Become Entrepreneurs](https://mainstreet.org/downloads/WxAUhKEJDhxq14X08hT5DJVBJGf_La3A.pdf)
+
+4. **Benefit Corporations (B Corps)**: [The Rise of the Social Enterprise](https://www2.deloitte.com/content/dam/insights/us/articles/HCTrends2018/2018-HCtrends_Rise-of-the-social-enterprise.pdf)
+
 ## Data
 ```
 {
