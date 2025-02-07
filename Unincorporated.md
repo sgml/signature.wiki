@@ -128,6 +128,30 @@ publishing the same orally, by radio, or in written or printed form.
 * https://en.wikipedia.org/wiki/Friends_of_the_British_Library
 * https://en.wikipedia.org/wiki/Council_for_Higher_Education_in_Newark
 
+### Founders
+```
+women_who_started_unincorporated_associations:
+  - name: "Jane Addams"
+    association: "Hull House"
+    description: "One of the first settlement houses in the United States, founded in Chicago."
+
+  - name: "Ida B. Wells"
+    association: "National Association of Colored Women's Clubs (NACWC)"
+    description: "Founded to address issues affecting African American women."
+
+  - name: "Susan B. Anthony"
+    association: "National Woman Suffrage Association (NWSA)"
+    description: "Founded to advocate for women's right to vote."
+
+  - name: "Mary Church Terrell"
+    association: "National Association of Colored Women (NACW)"
+    description: "Founded to promote civil rights and improve the lives of African American women."
+
+  - name: "Elizabeth Cady Stanton"
+    association: "Women's Loyal National League"
+    description: "The first national women's political organization in the United States."
+```
+
 ## Data
 ```
 {
