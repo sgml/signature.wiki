@@ -1,5 +1,6 @@
 * Perl: Bugzilla (https://www.bugzilla.org/docs/developer.html)
 * Perl: Delta (https://www.cloudbees.com/blog/delta-coolest-tool-youve-never-heard)
+* Perl: Mojolicious (https://github.com/mojolicious/)
 * Tcl: lodash-tcl (https://github.com/jfrazx/lodash-tcl)
 * Tcl: tcl-vfs (https://github.com/greyltc/tcl-vfs)
 * C: SQLite (https://www.sqlite.org)
