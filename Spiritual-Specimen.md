@@ -170,6 +170,8 @@
 
 >be the ones who abstain
 
+>But let them who find not [the means for] marriage abstain
+
 >let his flesh become fresh with youth; let him return to the days of his youthful vigor
 
 >giving wisdom to little ones
