@@ -829,6 +829,16 @@
 
 >Why do you spend money on what is not food, and your wages on what does not satisfy? Listen carefully to Me, and eat what is good, and you will enjoy the choicest of foods.
 
+>Do not wear yourself out to get rich; be wise enough to restrain yourself
+
+>He who loves money is never satisfied by money, and he who loves wealth is never satisfied by income.
+
+>The world is passing away, along with its desires; but whoever does the will of God remains forever.
+
+>They trust in their wealth and boast in their great riches. 
+
+>No man can possibly redeem his brother or pay his ransom to God.
+
 >Do not treat him harshly, but fear your God.
 
 >O mankind, fear your Lord. 
