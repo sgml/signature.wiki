@@ -2,6 +2,8 @@
 * https://github.com/scholzj/kafka-test-apps/blob/main/kafka-producer.yaml
 * https://www.stardog.com/labs/blog/stream-reasoning-with-stardog/
 * https://towardsdatascience.com/kafka-python-explained-in-10-lines-of-code-800e3e07dad1
+* https://github.com/confluentinc/librdkafka/tree/master/examples
+* https://medium.com/@ali.mrd318/simplifying-kafka-testing-in-python-a-mockafka-py-tutorial-3a0dbbfe9866
 
 ## Schema Registry
 * https://docs.confluent.io/platform/current/schema-registry/connect.html
