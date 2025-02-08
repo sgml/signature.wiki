@@ -1734,6 +1734,25 @@ https://discover.dtic.mil/results/?q=chatgpt
 >what javascript framework includes an abstraction of either document.createDocumentFragment or document.styleSheets as well as template literal support?
 >list all w3c specs which reached recommendation status but were not implemented by microsoft
 >what module or config setting is needed to fix the following error:
+>List AAA non-console PC games developed south of the equator
+>List female lead developers in the video games industry
+
+### Mixed Content
+
+    <letter>
+        Dear <name>John Doe</name>, your order <orderid>12345</orderid> will be shipped on <shipdate>2025-02-07</shipdate>. Thank you for your purchase!
+    </letter>
+
+### Schema
+    <xs:element name="letter">
+      <xs:complexType mixed="true">
+        <xs:sequence>
+          <xs:element name="name" type="xs:string"/>
+          <xs:element name="orderid" type="xs:positiveInteger"/>
+          <xs:element name="shipdate" type="xs:date"/>
+        </xs:sequence>
+      </xs:complexType>
+    </xs:element>
 
 ## Simplest Algorithm
 ### YAML to CSS:
