@@ -9,6 +9,13 @@
 * Don't change the defaults
 * Don't trade if you don't initiate the trade
 
+## Obscire Stats
+* https://archive.ph/XRMns
+* 2nd bests
+* 3rd bests
+* 4th bests
+* 5th bests
+
 ## Improvements
 Being able to double check the calculations by clicking the scores and seeing them as tooltips would inspire confidence and reduce confusion.
 
