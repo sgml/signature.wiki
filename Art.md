@@ -26,6 +26,9 @@
 * https://grolierclub.wordpress.com/2020/10/20/research-resources-for-black-book-collectors-and-book-collecting/
 * https://www.amazon.com/s?k=american+negro+reference&s=date-desc-rank
 * https://searchworks.stanford.edu/catalog?q=clay+sr%2C+roy
+* https://www.hoopladigital.com/artist/justin-a-reynolds/3893351508
+* https://www.hoopladigital.com/audiobook/i-done-clicked-my-heels-three-times-taylor-byas/16484935
+* https://www.hoopladigital.com/collection/black-history-month/14837?page=2
 
 ## Inventions
 * https://kb.osu.edu/server/api/core/bitstreams/365cd02a-fb6f-58fe-b44c-bd16f4b3ff85/content
