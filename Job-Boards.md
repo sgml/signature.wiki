@@ -167,6 +167,7 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 * khan academy: https://www.khanacademy.org/careers 
 * oreilly: https://www.oreilly.com/work-with-us/build-interactive-learning.html
 * varsitytutors: https://careers.varsitytutors.com/engineering
+* genassem: https://generalassemb.ly/careers
 * commonsense: https://www.commonsensemedia.org/research
 * amnesty: https://careers.amnesty.org/vacancy/find/results/
 * juniorachievement: https://www.linkedin.com/company/junior-achievement-usa/jobs/
