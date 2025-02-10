@@ -52,6 +52,7 @@
 * https://play.google.com/store/apps/details?id=com.nintendo.zaca&hl=en_US&gl=US
 * https://play.google.com/store/apps/dev?id=7762845321682112954
 * https://play.google.com/store/apps/developer?id=DDP+YOGA+INC
+* [Sound Wave](https://play.google.com/store/apps/details?id=com.synaptik.soundwave)
 * https://appmirror.net
 
 ## Free
