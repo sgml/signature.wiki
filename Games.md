@@ -1131,6 +1131,7 @@ Virtual Console
 * Flipnote Studio
 
 ### Puzzle
+* Pokémon Trozei!
 * Word Puzzle DS
 * Puzzler
 * Crosswords DS
