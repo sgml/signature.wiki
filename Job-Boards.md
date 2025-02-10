@@ -922,6 +922,9 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * https://www.codementor.io/roblox-experts
 * https://arc.dev/remote-jobs?countryCode=US&jobTypes=freelance&recommendCategoryQueryingNames=jupyter
 
+### C++
+* https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/requisitions?keyword=C%2B%2B&location=United+States&locationId=300000000445033&locationLevel=country&mode=location
+
 ### Locals
 ```
 non-tech companies:
