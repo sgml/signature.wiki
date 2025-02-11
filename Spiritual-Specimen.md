@@ -825,6 +825,10 @@
 
 >I will put my law in their minds and write it on their hearts
 
+>but whenever they do by instinct what the Law commands, they are their own law
+
+>seizing the opportunity by the law
+
 >I myself will teach your people and give them prosperity and peace
 
 >The mandrakes have given a fragrance, and all our fruits, new ones and old ones, my beloved, I have kept for you upon our gates
