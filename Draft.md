@@ -502,6 +502,33 @@ Bruce Brown - Morris
 ]
 </pre>
 
+### All-Star
+```
+<xsl:template name="AllStarFormula">
+  <xsl:text disable-output-escaping="yes">
+    <![CDATA[
+      <math xmlns="http://www.w3.org/1998/Math/MathML">
+        <mrow>
+          <mi>Total Score</mi>
+          <mo>=</mo>
+          <mn>0.50</mn>
+          <mo>&#x000D7;</mo>
+          <mi>Fan Vote</mi>
+          <mo>+</mo>
+          <mn>0.25</mn>
+          <mo>&#x000D7;</mo>
+          <mi>Media Vote</mi>
+          <mo>+</mo>
+          <mn>0.25</mn>
+          <mo>&#x000D7;</mo>
+          <mi>Player Vote</mi>
+        </mrow>
+      </math>
+    ]]>
+  </xsl:text>
+</xsl:template>
+```
+
 ### Prompt
 Convert the following text after the line containing equal signs to JSON by doing the following:
 1. Take each line that has the a colon, and use the text before the colon except the word 'receive' as a key. Use the text after the colon as the value. 
