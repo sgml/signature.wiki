@@ -2148,6 +2148,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * Earthbound
 * Snake Rattle and Roll
 * Romance of the Three Kingdoms
+* Spiritual Warfare
 * Star Trek: 25th Anniversary
 * Krusty's Fun House
 * Bomberman II
