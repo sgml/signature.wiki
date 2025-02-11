@@ -517,6 +517,10 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Tales of Kenzera: Zau
 * Bomb Rush Cyberfunk
 * Mighty Morphin Power Rangers: Rita's Rewind
+* KORG Gadget
+* while True: learn()
+* MathLand
+* S.U.M. - Slay Uncool Monsters
 * Archery Legend
 * Digitris
 * Lovers in a Dangerous Spacetime
