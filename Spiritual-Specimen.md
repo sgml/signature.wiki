@@ -1204,6 +1204,10 @@
 
 >The more healthful his body the greater will be the power of the spirit of man; the power of the intellect, the power of the memory, the power of reflection will be greater.
 
+>do not follow their inclinations away from what has come to you of the truth.
+
+>Those who disbelieve wish that you would neglect your weapons and your baggage 
+
 >You should not neglect your health, but consider it the means which enables you to serve. It -- the body -- is like a horse which carries the personality and spirit, and as such should be well cared for so it can do its work! You should certainly safeguard your nerves, and force yourself to take time, and not only for prayer meditation, but for real rest and relaxation.
 
 >Enactments (Reward for good or punishment for evil) have already passed away before you; so travel in the earth, then look into how was the end of the beliers. This is an evidence for mankind and a guidance and an admonition for the pious. And do not feel feeble nor grieve; and you are the most exalted in case you are believers.
