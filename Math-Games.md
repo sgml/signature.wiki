@@ -14,6 +14,10 @@
 
 ## Physical Math
 * https://www.instructables.com/Easy-Chladni-Plate/
+* https://publicdomainreview.org/collection/chladni-figures-1787/
+* https://pvsdfoundation.org/2024/05/15/chladni-plate/
+* https://kids.kiddle.co/Ernst_Chladni
+* https://thinkzone.wlonk.com/StandingWaves/StandingWavesInChladniPlates.htm
 
 ## Video Tutorials
 * https://www.youtube.com/watch?v=ZAHe2kNP4ic
