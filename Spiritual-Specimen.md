@@ -158,6 +158,8 @@
 
 >Will we escape if we reject him who warns from heaven
 
+>And we have sought [to reach] the heaven but found it filled with powerful guards and burning flames.
+
 >I only warn you
 
 >Do not look on his appearance or on the height of his stature, because I have rejected him. For the Lord sees not as man sees: man looks on the outward appearance, but the Lord looks on the heart.
@@ -2088,6 +2090,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Would one of you like to have a garden of palm trees and grapevines underneath which rivers flow in which he has from every fruit? But he is afflicted with old age and has weak offspring, and it is hit by a whirlwind containing fire and is burned.
 
 >Let marriage be held in honor among all, and let the marriage bed be undefiled, for God will judge the sexually immoral and adulterous.
+
+>freeing of a slave
 
 >And he shall not acquire many wives for himself, lest his heart turn away, nor shall he acquire for himself excessive silver and gold.
 
