@@ -248,10 +248,19 @@ SMTP Server
 1. https://support.ooma.com/home/ooma-accessory-compatibility-with-ooma-telo/
 1. https://support.ooma.com/home/compatibility-with-other-devices/
 
-Antennae
+## Antennae
 
 1. https://www.fcc.gov/media/engineering/dtvmaps
 1. https://nocable.org/compare-long-range-outdoor-antenna-reviews
+
+### HAM
+radio_frequencies:
+  - FCC_Adopts_New_Rules:
+      url: "https://www.fcc.gov/document/modernization-amateur-radio-rules"
+  - Amateur_Radio_Emergency_Preparedness_Act:
+      url: "https://www.congress.gov/bill/117th-congress/house-bill/3241"
+  - Congressional_Bills_to_Enhance_Ham_Radio_Experience:
+      url: "https://www.arrl.org/news/house-bill-introduced-to-eliminate-symbol-rate-limit-for-hf-digital-operations"
 
 Glue
 1. https://www.imore.com/sos-my-macbook-charging-cable-fraying-how-do-i-save-it
