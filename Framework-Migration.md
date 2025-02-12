@@ -400,3 +400,62 @@ def migrate_vue2_to_vue3(file_path):
 file_path = os.path.join(os.getcwd(), 'Counter.vue')
 migrate_vue2_to_vue3(file_path)
 ```
+
+## Test Util and <select> elements
+### Component
+```
+// components/SelectComponent.vue
+<template>
+  <div>
+    <label for="country">Choose a country:</label>
+    <select id="country" v-model="selectedCountry">
+      <option value="US">United States</option>
+      <option value="CA">Canada</option>
+      <option value="MX">Mexico</option>
+    </select>
+    <p>Selected country: {{ selectedCountry }}</p>
+  </div>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      selectedCountry: 'US',
+    };
+  },
+};
+</script>
+
+<style scoped>
+select {
+  margin-top: 10px;
+}
+</style>
+```
+
+### Test File
+```
+// tests/unit/SelectComponent.spec.js
+import { mount } from '@vue/test-utils';
+import SelectComponent from '@/components/SelectComponent.vue';
+
+describe('SelectComponent', () => {
+  test('selects a country', async () => {
+    const wrapper = mount(SelectComponent);
+
+    // Find the select element
+    const select = wrapper.find('select');
+
+    // Simulate changing the select value
+    await select.setValue('CA');
+
+    // Assert the selected country is updated
+    expect(wrapper.vm.selectedCountry).toBe('CA');
+    expect(wrapper.find('p').text()).toBe('Selected country: CA');
+  });
+});
+```
+
+
+
