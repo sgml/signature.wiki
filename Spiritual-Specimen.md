@@ -2091,6 +2091,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Let marriage be held in honor among all, and let the marriage bed be undefiled, for God will judge the sexually immoral and adulterous.
 
+>Do not defile yourselves by any of these practices, for by all these things the nations I am driving out before you have defiled themselves
+
 >freeing of a slave
 
 >And he shall not acquire many wives for himself, lest his heart turn away, nor shall he acquire for himself excessive silver and gold.
