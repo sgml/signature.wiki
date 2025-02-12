@@ -8,9 +8,9 @@ https://biblehub.net/search.php?q=guard+heart
 
 wiki:yes deleted:1
 
-## Security
+## It's Your BirthDate
 
-
+* "born April 12" -obit -obituary -away -funeral -newspaper -famous -celebrities
 
 
 ## Security
