@@ -2574,7 +2574,7 @@ Hypertext Application Language (HAL)
 ## Simplest Templating Project Marketing
 1. http://xml.coverpages.org/xul.html
 1. https://help.slickdeals.net/hc/en-us/articles/115004725094-How-to-Format-Your-Posts
-1. https://www.wikihow.com/Use-BBCode
+1. https://www.wikihow.com/Compare-Two-Sheets-in-Google-Sheets
  
 ## Simplest Testing Spec
 1. https://greenbytes.de/tech/webdav/rfc2629xslt/rfc2629xslt.html
