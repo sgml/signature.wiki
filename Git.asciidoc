@@ -803,6 +803,8 @@ http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
 * https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints
 * https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints
 
+## OAuth
+* https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation
 ## Git Workflows (GitFlow, GithubFlow, GitlabFlow) 
 
 * https://www.alexhyett.com/git-flow-github-flow/
