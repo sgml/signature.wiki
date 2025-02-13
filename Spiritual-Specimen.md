@@ -8,6 +8,8 @@
 
 >the breasts of those who have been given knowledge
 
+>Do not shed each other's blood or evict one another from your homes
+
 >We saved them and whom We willed and destroyed the transgressors
 
 >substitute a verse in place of a verse
