@@ -805,6 +805,11 @@ http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
 
 ## OAuth
 * https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/authenticating-as-a-github-app-installation
+### URLs
+* /settings/personal-access-tokens
+* /settings/apps
+* /settings/installations
+
 ## Git Workflows (GitFlow, GithubFlow, GitlabFlow) 
 
 * https://www.alexhyett.com/git-flow-github-flow/
