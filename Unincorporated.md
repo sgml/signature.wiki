@@ -129,6 +129,18 @@ publishing the same orally, by radio, or in written or printed form.
 * https://en.wikipedia.org/wiki/Council_for_Higher_Education_in_Newark
 
 ### Founders
+
+#### Men
+```
+references:
+  - organization: District 41 Toastmasters
+    reference: Martin Luther King Jr.
+    context: Impact of King's "I Have a Dream" speech
+    details: Analysis of rhetorical techniques like ethos, pathos, and logos
+    link: https://d41tm.org/2023/12/09/i-still-have-a-dream/
+```
+
+#### Women
 ```
 women_who_started_unincorporated_associations:
   - name: "Jane Addams"
