@@ -148,6 +148,19 @@ associations:
 ```
 
 ```
+associations:
+  - name: African Lodge No. 1
+    founded: March 6, 1775
+    purpose: To provide a Masonic lodge for African Americans who were not allowed to join existing white Masonic lodges
+    role: Member and founder
+
+  - name: Prince Hall Grand Lodge
+    founded: September 29, 1784
+    purpose: To establish a formal Masonic organization for African Americans
+    role: Instrumental in founding and leadership
+```
+
+```
 references:
   - organization: District 41 Toastmasters
     reference: Martin Luther King Jr.
