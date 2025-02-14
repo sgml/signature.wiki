@@ -331,6 +331,12 @@ writers_editors:
 * https://www.youtube.com/watch?v=10ENWUrzj-o
 * https://www.darpa.mil/news-events/2023-06-16
 
+## Missing Data
+| Invention              | Inventor          | Location      | Family                     | Heirs                           | Legacy                                                                                  | Reason for Unknowns                                                                       |
+|------------------------|-------------------|---------------|----------------------------|--------------------------------|-----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| Wheel-lock Musket      | Unknown           | Europe        | Not specifically documented| Not specifically documented    | The invention paved the way for future advancements in firearm design, influencing the development of more sophisticated ignition mechanisms such as the flintlock. | The specific inventor is not documented due to the collaborative and evolving nature of firearm technology during this period. |
+| Horizontal Water Wheel | Unknown           | Europe        | Not specifically documented| Not specifically documented    | Its broader application and inventor of this specific design are not clearly documented. | The broader application and specific inventor are not documented, as many designs were often conceptualized and adapted by various individuals over time. |
+
 ## Vector Features in RDBMSs
 | Database   | Feature                      | Description                                                                                                  | URL                                                                                                 | Version Introduced |
 |------------|------------------------------|--------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|---------------------|
