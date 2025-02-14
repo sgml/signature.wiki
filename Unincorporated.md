@@ -132,6 +132,22 @@ publishing the same orally, by radio, or in written or printed form.
 
 #### Men
 ```
+associations:
+  - name: Montgomery Improvement Association (MIA)
+    founded: December 5, 1955
+    purpose: To oversee the Montgomery bus boycott and improve race relations in Montgomery, Alabama
+    role: President
+  - name: Southern Christian Leadership Conference (SCLC)
+    founded: January 10, 1957
+    purpose: To coordinate and support nonviolent direct action as a method of desegregating bus systems across the South
+    role: Co-founder and first president
+  - name: Dexter Avenue Baptist Church
+    founded: 1877
+    purpose: Historic African American church in Montgomery, Alabama, known for its role in the Civil Rights Movement
+    role: Pastor from 1954 to 1960
+```
+
+```
 references:
   - organization: District 41 Toastmasters
     reference: Martin Luther King Jr.
