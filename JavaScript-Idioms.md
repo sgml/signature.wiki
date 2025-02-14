@@ -186,6 +186,29 @@ function testRegex(regex, input) {
 
 Use `this` to store references to any framework specific instances such as modals or `window` specific instances such as `setTimeout` or `setInterval` to clear them independent of any exceptions in a `finally` block
 
+## Data Binding
+Learn the underlying mechanism used for databinding in order to intercept and customize it. For example:
+
+```
+summary:
+  - version: Vue 2
+    mechanism: Object.defineProperty
+    api_methods:
+      - get
+      - set
+    watcher_effect_details: Watcher: Observes data changes and queues re-renders
+    next_tick_details: Uses `nextTick` to batch and schedule DOM updates in the next event loop tick
+
+  - version: Vue 3
+    mechanism: Proxies
+    api_methods:
+      - Proxy
+      - Reflect.get
+      - Reflect.set
+    watcher_effect_details: Effect: Tracks dependencies and schedules re-renders efficiently
+    next_tick_details: Uses `nextTick` to batch and schedule DOM updates in the next event loop tick
+```
+
 ## Defensive Coding
 
 Use a dictionary to store a primary and secondary value for every constant since the value itself cannot change, but its children can:
