@@ -182,6 +182,10 @@ function testRegex(regex, input) {
 }
 ```
 
+## `This` Instance Context
+
+Use `this` to store references to any framework specific instances such as modals or `window` specific instances such as `setTimeout` or `setInterval` to clear them independent of any exceptions in a `finally` block
+
 ## Defensive Coding
 
 Use a dictionary to store a primary and secondary value for every constant since the value itself cannot change, but its children can:
