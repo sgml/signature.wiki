@@ -1,3 +1,9 @@
+## Nanny and the Maroons
+| Name                  | Life and Times                                                                                       |
+|-----------------------|------------------------------------------------------------------------------------------------------|
+| Nanny of the Maroons  | Born c. 1686 in Ghana, Nanny was an Asante who was taken into slavery by the British. She led the Windward Maroons in Jamaica, fighting a guerrilla war against the British in the early 18th century. Nanny was known for her exceptional leadership and supernatural powers. She played a crucial role in the First Maroon War, which ended with a peace treaty in 1740. Nanny is celebrated as a national hero in Jamaica. |
+| Windward Maroons      | The Windward Maroons were a group of formerly enslaved Africans who established free communities in the mountainous regions of eastern Jamaica. They fought against British colonial forces in the First Maroon War (c. 1728-1740). The Maroons were known for their mastery of guerrilla warfare and deep knowledge of the terrain. After the war, they were granted autonomy and land by the British. |
+
 ## Frumentius
 
 Frumentius, also known as **Abba Selama, Kesaté Birhan** ("Father of Peace, Revealer of Light"), played a pivotal role in the establishment of Christianity in Ethiopia. Here's a bit more about him:
