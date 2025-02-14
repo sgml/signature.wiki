@@ -6,6 +6,15 @@
 ### Personification
 >Before I was aware, my soul set me Upon the chariots of my princely people.
 
+### Poets
+| Poet                     | Country          | Wikipedia Page |
+|--------------------------|------------------|----------------|
+| Delmira Agustini         | Uruguay          | Yes            |
+| Sor Juana Inés de la Cruz| Mexico           | Yes            |
+| Pablo Neruda             | Chile            | Yes            |
+| Gabriela Mistral         | Chile            | Yes            |
+| Cyril Dabydeen           | Guyana           | Yes            |
+
 ### References
 
 * https://screenrant.com/best-films-adapted-from-poems/
