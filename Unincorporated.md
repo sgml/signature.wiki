@@ -148,6 +148,13 @@ associations:
 ```
 
 ```
+| Association/Group                  | Century | Founder                            | Location           | Successor                | Legacy                                                                                  | Reason for Unknowns                                                                       |
+|------------------------------------|---------|------------------------------------|--------------------|--------------------------|-----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| Kingdom of Mali                    | 14th    | Not specifically documented        | West Africa        | Mansa Musa               | The Kingdom of Mali was a powerful and wealthy empire known for its trade, culture, and influence. Mansa Musa, one of its most famous rulers, expanded the empire and promoted education and Islam. | The specific founder of the Kingdom of Mali is not well-documented due to the historical nature and oral traditions. |
+| Inca Empire                        | 15th    | Not specifically documented        | South America      | Pachacuti                | The Inca Empire was one of the largest and most sophisticated civilizations in pre-Columbian America. Pachacuti is credited with transforming the Inca state into an empire through military conquests and administrative reforms. | The specific founder of the Inca Empire is not well-documented due to the historical nature and oral traditions. |
+```
+
+```
 associations:
   - name: African Lodge No. 1
     founded: March 6, 1775
@@ -170,6 +177,11 @@ references:
 ```
 
 #### Women
+| Invention/Association  | Century | Inventor/Founder | Location     | Family                     | Heirs/Successors                 | Legacy                                                                                  | Reason for Unknowns                                                                       |
+|------------------------|---------|------------------|--------------|----------------------------|----------------------------------|-----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| Honourable Society of the Inner Temple | 14th   | Unknown          | London        | Not specifically documented| Not specifically documented      | One of the four Inns of Court in London. Plays a central role in the recruitment, training, and professional development of barristers in England and Wales. | The specific founder is not documented due to the historical nature and long-standing traditions of the Inns of Court. |
+| Windward Maroons       | 18th    | Not specifically documented | Jamaica | Not specifically documented | Not specifically documented | The Windward Maroons were a group of formerly enslaved Africans who established free communities and fought against British colonial forces. Granted autonomy and land after the First Maroon War. | The group was formed collectively by formerly enslaved Africans, making it difficult to attribute the founding to a specific individual. |
+
 ```
 women_who_started_unincorporated_associations:
   - name: "Jane Addams"
