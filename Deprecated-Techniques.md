@@ -701,6 +701,19 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://www.h3xed.com/programming/actionscript-3-array-vs-vector-performance
 * https://gametuts.org/shufflerandomize-arrayvector-in-as3/
 
+### Developers
+Apart from Adobe, several independent developers and contributors have created extensive documentation and resources for Adobe Flash. Some of these notable contributors include:
+
+1. **Mochi Media**: Known for providing a variety of resources, tutorials, and articles related to Flash game development. Mochi Media also hosted a large number of Flash games and offered monetization solutions for developers.
+
+2. **Kirupa Chinnathambi**: The author of several books on Flash and ActionScript, Kirupa has created numerous tutorials, articles, and resources available on his website, [Kirupa.com](https://www.kirupa.com/). His work has helped many developers learn Flash and ActionScript.
+
+3. **Chris Georgenes**: A well-known Flash animator and author, Chris has published books and tutorials on Flash animation and design. His website, [Mudbubble.com](http://www.mudbubble.com/), offers various resources for Flash developers and animators.
+
+4. **Grant Skinner**: A renowned developer and creator of gskinner.com, Grant Skinner has contributed extensively to the Flash community through his tutorials, open-source projects, and libraries, such as CreateJS, which helps developers build rich interactive experiences.
+
+5. **Lee Brimelow**: A prominent Flash evangelist and developer, Lee has created many tutorials and resources for learning Flash and ActionScript. His website, [gotoAndLearn.com](http://www.gotoandlearn.com/), has been a valuable resource for developers looking to expand their skills.
+
 ## Adobe Air
 ```
 java_projects_targeted_adobe_air:
