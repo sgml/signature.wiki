@@ -134,6 +134,10 @@ Begin each separate word in a name with a capital letter, as in FindLastRecord a
 
 Use the async await pattern if calls are non-blocking; make sure you do not await a non-async function, it will fail silently
 
+Use a global loading state array rather than individual component based state tracking
+
+Use promise error handling to setup and track retries
+
 ## Linting
 
 Run linting on each file before you commit it
