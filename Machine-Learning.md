@@ -374,6 +374,42 @@ create_llm_with_bad_quality_data:
     increased_risks: "Deploying such a model can lead to misinformation and ethical concerns."
 ```
 
+## Data Quality Limitations
+Physical world games of chance have triggered absurd responses from machine learning algorithms, such as this:
+```
+import random
+from collections import defaultdict
+
+# Initialize move history
+move_history = []
+
+# Function to predict the next move
+def predict_next_move(history):
+    if len(history) < 2:
+        return random.choice(['rock', 'paper', 'scissors'])
+    
+    # Analyze the last two moves
+    last_move = history[-1]
+    second_last_move = history[-2]
+    
+    # Predict based on pattern
+    if second_last_move == 'rock' and last_move == 'paper':
+        return 'scissors'
+    elif second_last_move == 'paper' and last_move == 'scissors':
+        return 'rock'
+    elif second_last_move == 'scissors' and last_move == 'rock':
+        return 'paper'
+    
+    return random.choice(['rock', 'paper', 'scissors'])
+
+# Simulate a game
+for _ in range(10):
+    opponent_move = random.choice(['rock', 'paper', 'scissors'])
+    move_history.append(opponent_move)
+    predicted_move = predict_next_move(move_history)
+    print(f"Opponent Move: {opponent_move}, Predicted Move: {predicted_move}")
+```
+
 ## Purposeful Exacerbation of Logical Fallacies in Algorithms
 
 When algorithms are purposefully designed to exacerbate logical fallacies like the Gambler's Fallacy and the Hot-Hand Fallacy, it is often to exploit certain behaviors or patterns for specific outcomes, typically in trading or investment contexts. Here are some ways it might happen:
