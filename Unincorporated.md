@@ -205,6 +205,26 @@ women_who_started_unincorporated_associations:
     description: "The first national women's political organization in the United States."
 ```
 
+### Communities
+```
+associations:
+  - name: Favela Associations
+    location: Brazil
+    founder: Carlos Raimundo Duque
+    url: https://rioonwatch.org/?p=78491
+  - name: Community Development Councils
+    location: South Africa
+    founder: Not specifically documented
+    url: https://cdpsc.co.za/downloads/Brief%20History%20of%20CommDev%20in%20SA%20Prof%20de%20Beer%20and%20Dr%20Maistry.pdf
+  - name: Barangay Associations
+    location: Philippines
+    founder: Alex David
+    url: https://en.wikipedia.org/wiki/Liga_ng_mga_Barangay
+  - name: Kampung Improvement Program
+    location: Indonesia
+    founder: Johan Silas
+    url: https://id.wikipedia.org/wiki/Johan_Silas
+```
 ### Ethiopian Semitic Tribes
 1. **Worker Cooperatives**: [Worker Cooperatives: Pathways to Scale](https://project-equity.org/wp-content/uploads/2023/06/Worker-Cooperatives-Pathways-to-Scale.pdf)
 
