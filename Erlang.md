@@ -144,3 +144,5 @@ OTP: Open Telecom Platform
 * https://github.com/elixir-cldr/cldr_collation
 
 * https://www.erlang.org/doc/tutorial/nif.html
+
+* https://www.oreilly.com/library/view/erlang-programming/9780596803940/ch04.html
