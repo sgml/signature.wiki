@@ -293,3 +293,70 @@ describe('handleNestedPromises', () => {
   });
 });
 </pre>
+
+### Utility to handle nested Promises
+```
+// handleNestedPromises.js
+
+// Utility function to handle promises with different workarounds
+function handleNestedPromises() {
+  return new Promise((resolve, reject) => {
+    // Workaround 1: Use setImmediate
+    new Promise(resolve => setImmediate(resolve))
+      .then(() => {
+        console.log('Workaround 1: setImmediate');
+        return resolve();
+      })
+      .catch(() => {
+        console.log('Workaround 1 failed, trying Workaround 2');
+        // Workaround 2: Use setTimeout with zero delay
+        new Promise(resolve => setTimeout(resolve, 0))
+          .then(() => {
+            console.log('Workaround 2: setTimeout');
+            return resolve();
+          })
+          .catch(() => {
+            console.log('Workaround 2 failed, trying Workaround 3');
+            // Workaround 3: Use nextTick (Node.js specific)
+            new Promise(resolve => process.nextTick(resolve))
+              .then(() => {
+                console.log('Workaround 3: process.nextTick');
+                return resolve();
+              })
+              .catch(() => {
+                console.log('All workarounds failed');
+                return reject(new Error('All workarounds failed'));
+              });
+          });
+      });
+  });
+}
+
+module.exports = handleNestedPromises;
+```
+
+### Troubleshooting
+- **Timing Issues**:
+  - **Description**: Promises rely on the event loop to resolve, which can lead to timing issues and race conditions in tests.
+  - **Example**: Using `setTimeout` or `setImmediate` to simulate asynchronous behavior can cause tests to pass or fail unpredictably.
+  - **Solution**: Using utilities like `flushPromises` or `nextTick` can help, but they may not always fully resolve the timing issues.
+
+- **Error Handling**:
+  - **Description**: Promises can fail silently if errors are not properly caught and handled.
+  - **Example**: A promise rejection that is not caught can cause tests to hang or fail without clear error messages.
+  - **Solution**: Ensuring all promises have proper error handling and using tools like `jest.fn()` to mock and assert error handling behavior.
+
+- **State Management**:
+  - **Description**: Promises can change the state of the application in ways that are not immediately visible.
+  - **Example**: A promise that updates a global state or a component's state can lead to unexpected side effects in tests.
+  - **Solution**: Using state management libraries and ensuring tests are isolated and do not rely on shared state.
+
+- **Mocking and Stubbing**:
+  - **Description**: Mocking and stubbing asynchronous behavior can be complex and may not fully replicate the real-world behavior of promises.
+  - **Example**: Mocking an API call with `axios` may not capture all edge cases and behaviors of the actual network request.
+  - **Solution**: Using libraries like `axios-mock-adapter` to create more realistic mocks and stubs.
+
+- **Nested Promises**:
+  - **Description**: Handling nested promises can lead to deeply nested code and increased complexity in tests.
+  - **Example**: A chain of promises that depend on each other can be difficult to test and debug.
+  - **Solution**: Using async/await syntax to flatten promise chains and improve readability.
