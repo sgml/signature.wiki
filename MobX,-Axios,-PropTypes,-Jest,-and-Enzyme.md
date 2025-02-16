@@ -250,3 +250,46 @@ test:
     - find: "div span"
       exists: true
 </pre>
+
+## Axios Jest Mock Decoupling
+<pre>
+const axios = require('axios');
+const MockAdapter = require('axios-mock-adapter');
+const handleNestedPromises = require('./handleNestedPromises'); // Ensure this path is correct based on your project structure
+
+// Create a new instance of axios-mock-adapter
+const mock = new MockAdapter(axios);
+
+// Mock the axios GET request
+mock.onGet('/api/data').reply(200, {
+  data: 'sample data'
+});
+
+// Function to make an Axios request
+async function fetchData() {
+  try {
+    const response = await axios.get('/api/data');
+    return response.data;
+  } catch (error) {
+    console.error('Error fetching data:', error);
+  }
+}
+
+// Jest test
+describe('handleNestedPromises', () => {
+  it('should resolve the promise using nested workarounds', async () => {
+    const data = await fetchData();
+    expect(data).toEqual('sample data');
+    
+    await handleNestedPromises()
+      .then(() => {
+        console.log('handleNestedPromises resolved successfully');
+      })
+      .catch(error => {
+        console.error('handleNestedPromises failed:', error);
+      });
+    
+    expect.assertions(2);
+  });
+});
+</pre>
