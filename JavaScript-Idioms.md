@@ -215,6 +215,18 @@ summary:
     next_tick_details: Uses `nextTick` to batch and schedule DOM updates in the next event loop tick
 ```
 
+Use computed properties instead of watchers:
+
+```
+    currentValue: {
+      get() {
+        return this.value
+      },
+      set(value) {
+        this.$emit('input', value)
+      },
+```
+
 ## Defensive Coding
 
 Use a dictionary to store a primary and secondary value for every constant since the value itself cannot change, but its children can:
