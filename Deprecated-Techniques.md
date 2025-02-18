@@ -445,7 +445,7 @@ duplicate bean annotation classpath circular exception definition collision inje
 https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-or-web-application
 
 ## Coding
-
+* https://news.ycombinator.com/item?id=34304655
 * https://hacks.mozilla.org/2017/10/saying-goodbye-to-firebug/
 * https://docs.microsoft.com/en-us/troubleshoot/browsers/gpu-hardware-acceleration
 * https://developer.mozilla.org/en-US/docs/Tools/Deprecated_tools
