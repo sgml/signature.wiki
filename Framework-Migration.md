@@ -1,5 +1,6 @@
 ## Resources
 * https://github.com/transpiler/awesome-transpiler
+* https://pinia.vuejs.org/cookbook/
 
 ## Freelancing
 * https://madewithvuejs.com/blog/why-it-doesnt-matter-which-javascript-framework-you-choose
