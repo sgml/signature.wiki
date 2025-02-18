@@ -13,7 +13,7 @@
 * Set the DNS servers to the ones with the lowest number of hops
 * Manually set the DNS server on the client to fail fast
 * Reset TCP/IP
-* Ideal: 950
+* Use Multiples of 576: 576, 864, 1152, 1326, 1500
 
 ## DNS Optimization
 * Set the primary and secondary to the closest DNS server based on geolocation
