@@ -2,6 +2,8 @@
 
 Use [Backbone](http://backbonejs.org/) as a model for a generic caching layer instead of library specific persistence methods (component props, slots, store APIs, etc.)
 
+Use key/value pairs, not arrays with a fixed number of boolean (two) or ternary(three) indices
+
 Use CSS for creating UI; do not depend on it (zindex esp)
 
 Use URLs for tracking history
