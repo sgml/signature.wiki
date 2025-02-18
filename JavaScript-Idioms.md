@@ -6,6 +6,8 @@ Use key/value pairs, not arrays with a fixed number of boolean (two) or ternary(
 
 Use CSS for creating UI; do not depend on it (zindex esp)
 
+Use HTTP statuses instead of traversing response XML/JSON
+
 Use URLs for tracking history
 
 Use HTML for storing metadata
