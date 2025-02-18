@@ -121,6 +121,7 @@ backlinks_to_arkadium:
 * https://numberdyslexia.com/geometry-vs-trigonometry/
 * https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/glidprob.html
 * https://learnopengl.com/Getting-started/Camera
+* https://www.kirupa.com/html5/using_the_pythagorean_theorem_to_measure_distance.htm
 
 ## Origami
 * http://www.origametry.net/projectorigami/toc.html
