@@ -75,6 +75,7 @@ export function createStore(version) {
 1. [Top Utility First CSS List](https://blog.logrocket.com/top-utility-first-css-frameworks/)
 
 ## Persistence
+* https://stackoverflow.com/questions/73789777/passing-reactive-state-from-vuex-to-composable
 * https://pinia.vuejs.org/core-concepts/state.html#Subscribing-to-the-state
 * https://v2.vuejs.org/v2/cookbook/client-side-storage.html
 * https://vueuse.org/core/useStorage/
