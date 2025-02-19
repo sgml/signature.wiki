@@ -24,6 +24,7 @@ The [W3 Word Processor Filters page](http://www.w3.org/Tools/Word_proc_filters.h
 * https://www.w3.org/TR/edge-arch/
 * https://www.npmjs.com/package/xmlpug
 * https://www.npmjs.com/package/json-transforms
+* https://jsonlogic.com/
 * https://www.balisage.net/Proceedings/vol19/html/Lumley01/BalisageVol19-Lumley01.html
 * http://www.saxonica.com/papers/xmlprague-2018mhk.pdf
 * https://doc-snapshots.qt.io/qtivi/template-syntax.html
