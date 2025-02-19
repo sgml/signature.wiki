@@ -3,6 +3,16 @@
 * pronoun
 * common noun
 
+>The Egyptians, besides being peculiarly devoted to geometry, are the only people who employ it in their public records and land measures.
+
+## 3-4-5 Triangle Game
+| Step             | Description                                                                                                                                                     |
+|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Measure and Mark | Lay the rope flat on the ground. Mark the points where the knots are located to form the sides of the triangle.                                                  |
+| Form the Triangle| Arrange the rope so that one side measures 3 finger spacing, another side measures 4 finger spacing, and the "mrt" (longest side) measures 5 finger spacing.    |
+| Verify the Angle | Adjust the rope to ensure the sides are taut and the knots are at the correct positions. The angle formed between the sides measuring 3 and 4 finger spacing will be a right angle. This method ensures that the cornerstone of the pyramid or any other structure has a precise right angle. |
+
+
 ## Games
 * https://www.ebay.com/b/LeapFrog-X-Men-Electronic-Learning-Game-Cartridges-Books/177916/bn_77174975
 * https://www.weareteachers.com/math-card-games/
