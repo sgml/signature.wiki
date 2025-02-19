@@ -80,6 +80,8 @@
 
 >the poets among you
 
+>knowledge of poetry
+
 >it is not for a soul to believe except by permission
 
 >And every small and great [thing] is inscribed
