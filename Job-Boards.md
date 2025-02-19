@@ -638,6 +638,17 @@ https://trends.builtwith.com/websitelist/USA-Charities-and-Non-Profits
     focus: PaaS
     url: https://comidor.com/
 
+### Front-end Oriented
+```
+organizations_using_vue_js:
+  - organization: FreeCodeCamp
+    description: FreeCodeCamp is a nonprofit organization that helps people learn to code for free. They use Vue.js for their front-end development to create an interactive and user-friendly learning platform.
+  - organization: Operation Code
+    description: Operation Code is a nonprofit organization that aims to help military veterans transition into the tech industry. They use Vue.js to build their website and provide resources for veterans learning to code.
+  - organization: Code for America
+    description: Code for America is a nonprofit organization that partners with governments to improve public services through technology. They use Vue.js in some of their projects to create efficient and responsive web applications.
+```
+
 ### Finance Oriented
 - [Financial Health Network](https://finhealthnetwork.org/)
 - [Code for America](https://codeforamerica.org/)
@@ -822,24 +833,6 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 | Ember.js     | Moderate               | [The Daily Swig](https://portswigger.net/daily-swig/prototype-pollution-bug-exposed-ember-js-applications-to-xss)                                                |
 | Svelte.js    | Low                    | [Reddit Bug Bounty Discussion](https://www.reddit.com/r/bugbounty/comments/tvm0x6/how_long_until_you_found_your_first_paid_bug/)                                  |
 
-```
-paid_bug_bounties:
-  - framework: Angular
-    paid_bug_bounties: High
-    source: "https://engineering.fb.com/2025/02/13/security/looking-back-at-our-bug-bounty-program-in-2024/"
-  - framework: Angular.js
-    paid_bug_bounties: High
-    source: "https://www.openbugbounty.org/blog/how-to-find-angularjs-xss/"
-  - framework: Vue.js
-    paid_bug_bounties: Moderate
-    source: "https://www.csoonline.com/article/657751/top-bug-bounty-programs.html"
-  - framework: Ember.js
-    paid_bug_bounties: Moderate
-    source: "https://portswigger.net/daily-swig/prototype-pollution-bug-exposed-ember-js-applications-to-xss"
-  - framework: Svelte.js
-    paid_bug_bounties: Low
-    source: "https://www.reddit.com/r/bugbounty/comments/tvm0x6/how_long_until_you_found_your_first_paid_bug/"
-```
 ## Filters
 * alembic site:upwork.com
 * pdf/ua wcag site:upwork.com
