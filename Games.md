@@ -2269,6 +2269,11 @@ fudge bar
 * https://toptierlist.net
 * https://thegamesdb.net/
 
+## Lists
+* https://www.androidpolice.com/best-beat-em-up-games-android/
+* https://en.softonic.com/top/beatem-up-games-for-android
+* https://www.gaming.net/best-platforming-games-on-ios-android/
+
 ## Game Engine Docs
 * https://defold.github.io
 * https://github.com/id-Software/DOOM
