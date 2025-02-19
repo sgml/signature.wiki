@@ -112,6 +112,12 @@ If you do find you need to store transitory client data on the server, think abo
 
 <li> - array <a> - linked list <html> - tree <table> - graph <object> - stack
 
+## Security Issues involving Cloud Spreadsheet Apps
+| Issue                           | Description                                                                                               |
+|---------------------------------|-----------------------------------------------------------------------------------------------------------|
+| Cloud Storage Vulnerabilities   | Cloud-native spreadsheet apps often face security risks due to improper permissions and publicly accessible cloud storage. These vulnerabilities can lead to unauthorized access and data breaches.         |
+| API Sprawl                      | The increasing number of APIs in cloud-native spreadsheet apps can create security challenges. The complexity and distribution of these APIs make them harder to secure, leading to potential exploitation.  |
+| Misconfiguration Issues         | Misconfigurations in cloud-native environments, such as insecure container or orchestration settings, can expose spreadsheet apps to attacks. Ensuring proper configuration is crucial to maintaining security. |
 
 ## References
 1. https://blog.bengalbraith.com/2013/06/19/dont-make-second-class-apis/
