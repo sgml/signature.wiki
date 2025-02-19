@@ -158,6 +158,9 @@ IE6_Technologies:
 * https://moam.info/introduction-to-schematron-mulberry-technologies-inc_5a0ae2af1723dd4ab2069757.html
 * https://www.balisage.net/Proceedings/vol10/html/Graham01/BalisageVol10-Graham01.html
 
+## MathML
+* https://www.hanselman.com/blog/exploring-crossbrowser-math-equations-using-mathml-or-latex-with-mathjax
+
 ## XSLT
 ### Namespaces
 * https://www.oxygenxml.com/doc/versions/27.0/ug-editor/topics/supported-XSLT-processors.html
