@@ -228,6 +228,9 @@ Thought I was a donut, you tried to glaze me
 * https://en.wikipedia.org/wiki/Storm_Reid
 * https://en.wikipedia.org/wiki/Myra_Maimoh
 
+# Super OGs
+* https://evolutionoftheprogress.com/ancient-acoustic-technologies/
+
 ## OGs
 * https://www.blkmktvintage.com/collections/frontpage
 * https://kpfa.org/episode/hard-knock-radio-december-3-2024/
