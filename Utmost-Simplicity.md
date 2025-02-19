@@ -2860,6 +2860,16 @@ https://www.coderetreat.org/pages/facilitating/activity-catalog/
 http://www.donhopkins.com/drupal/node/124
 http://www.donhopkins.com/drupal/node/69
 
+## Conditional Logic
+| Application           | Code                                                | Emoji Support                          | GitHub README URL                                      |
+|-----------------------|-----------------------------------------------------|----------------------------------------|--------------------------------------------------------|
+| Microsoft Excel       | `=IF(A1 > 10, CHAR(128578), CHAR(128577))`          | Uses `CHAR` function for Unicode       | [Excel GitHub](https://github.com/microsoft/office-js) |
+| OpenOffice.org Calc   | `=IF(A1 > 10; UNICHAR(128578); UNICHAR(128577))`    | Uses `UNICHAR` function for Unicode    | [Calc GitHub](https://github.com/LibreOffice/core)     |
+| Google Sheets         | `=IF(A1 > 10, "U+1F60A", "U+1F61F")`                | Uses Unicode text directly             | [Sheets GitHub](https://github.com/googleworkspace/apps-script-samples) |
+
+## AWK
+`A1=15; (A1 > 10) ? print "\U1F60A" : print "\U1F61F"`
+
 # State
 * https://developer.mozilla.org/en-US/docs/Web/API/Window/prompt
 * http://etutorials.org/Macromedia/Fash+remoting.+the+definitive+guide/Part+III+Advanced+Flash+Remoting/Chapter+15.+Flash+Remoting+API/DataGlue+Object/
