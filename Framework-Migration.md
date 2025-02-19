@@ -5,6 +5,128 @@
 ## Freelancing
 * https://madewithvuejs.com/blog/why-it-doesnt-matter-which-javascript-framework-you-choose
 
+## Decoupling a component from Nuxt to Vue for JSFiddle
+```
+# Step 1: Extract the Vue Component
+component:
+  file: MyComponent.vue
+  content: |
+    <template>
+      <div>
+        <label for="wiki-select">Choose an article:</label>
+        <select id="wiki-select" v-model="selectedOption">
+          <option v-for="option in options" :key="option" :value="option">{{ option }}</option>
+        </select>
+        <p>Selected option: {{ selectedOption }}</p>
+      </div>
+    </template>
+
+    <script>
+    export default {
+      props: {
+        options: {
+          type: Array,
+          required: true
+        },
+        selectedOption: {
+          type: String,
+          default: null
+        }
+      },
+      methods: {
+        foo(selectedOption) {
+          console.log('Selected option changed:', selectedOption);
+        }
+      }
+    };
+    </script>
+
+# Step 2: Extract the Vuex Store
+store:
+  file: store.js
+  content: |
+    import Vue from 'vue';
+    import Vuex from 'vuex';
+    import axios from 'axios';
+
+    Vue.use(Vuex);
+
+    export default new Vuex.Store({
+      state: {
+        options: [],
+        selectedOption: null
+      },
+      mutations: {
+        setOptions(state, options) {
+          state.options = options;
+        },
+        setSelectedOption(state, option) {
+          state.selectedOption = option;
+        }
+      },
+      actions: {
+        fetchOptions({ commit }) {
+          const script = document.createElement('script');
+          const callbackName = 'foo';
+          
+          window[callbackName] = (response) => {
+            commit('setOptions', response.query.search.map(item => item.title));
+          };
+
+          const url = `https://en.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=vue&origin=*&callback=${callbackName}`;
+          script.src = url;
+          document.body.appendChild(script);
+          script.onload = () => {
+            document.body.removeChild(script);
+            delete window[callbackName];
+          };
+          script.onerror = (error) => {
+            console.error('Error fetching options:', error);
+            document.body.removeChild(script);
+            delete window[callbackName];
+          };
+        }
+      }
+    });
+
+# Step 3: Create the Main Entry File
+main:
+  file: main.js
+  content: |
+    import Vue from 'vue';
+    import App from './MyComponent.vue';
+    import store from './store';
+
+    new Vue({
+      store,
+      render: h => h(App)
+    }).$mount('#app');
+
+# Step 4: Create an HTML File
+html:
+  file: index.html
+  content: |
+    <!DOCTYPE html>
+    <html>
+    <head>
+      <meta charset="UTF-8">
+      <title>Standalone Vue Component with Vuex</title>
+      <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/vuex@3.6.2/dist/vuex.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+      <script src="./main.js" defer></script>
+    </head>
+    <body>
+      <div id="app"></div>
+    </body>
+    </html>
+
+# Summary
+summary: |
+  By following these steps, you can decouple a Vue component with a Vuex store from a Nuxt.js project and package it for use in a GitHub Gist. This process involves extracting the component and store, creating a main entry file, and setting up an HTML file to load the application.
+```
+
+
 ## Vue2 to Vue3
 ```
 lifecycle_methods:
