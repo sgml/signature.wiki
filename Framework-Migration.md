@@ -5,6 +5,70 @@
 ## Freelancing
 * https://madewithvuejs.com/blog/why-it-doesnt-matter-which-javascript-framework-you-choose
 
+## Vue2 to Vue3
+```
+lifecycle_methods:
+  mounting:
+    vue2: 'mounted'
+    vue3: 'onMounted'
+  updating:
+    vue2: 'updated'
+    vue3: 'onUpdated'
+  unmounting:
+    vue2: 'beforeDestroy'
+    vue3: 'onBeforeUnmount'
+  before_mount:
+    vue2: 'beforeMount'
+    vue3: 'onBeforeMount'
+  before_update:
+    vue2: 'beforeUpdate'
+    vue3: 'onBeforeUpdate'
+  destroy:
+    vue2: 'destroyed'
+    vue3: 'onUnmounted'
+```
+
+## Vuex to Pinia
+```
+lifecycle_methods:
+  store_initialization:
+    vuex: 'store'
+    pinia: 'createPinia'
+  state_definition:
+    vuex: 'state'
+    pinia: 'state'
+  getters:
+    vuex: 'getters'
+    pinia: 'getters'
+  actions:
+    vuex: 'actions'
+    pinia: 'actions'
+  mutations:
+    vuex: 'mutations'
+    pinia: 'no direct equivalent (use actions or composition API)'
+  modules:
+    vuex: 'modules'
+    pinia: 'no direct equivalent (use multiple stores)'
+  plugins:
+    vuex: 'plugins'
+    pinia: 'plugins'
+  state_access:
+    vuex: 'this.$store.state'
+    pinia: 'useStore().$state'
+  commit:
+    vuex: 'this.$store.commit'
+    pinia: 'useStore().$patch'
+  dispatch:
+    vuex: 'this.$store.dispatch'
+    pinia: 'useStore().$patch or direct action call'
+  strict_mode:
+    vuex: 'strict'
+    pinia: 'no direct equivalent (use devtools or custom logic)'
+  hot_module_replacement:
+    vuex: 'store.hotUpdate'
+    pinia: 'not needed (store is reactive by default)'
+```
+
 ## Vue2
 ```
 <!DOCTYPE html>
