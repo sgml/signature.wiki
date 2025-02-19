@@ -5,6 +5,221 @@
 ## Freelancing
 * https://madewithvuejs.com/blog/why-it-doesnt-matter-which-javascript-framework-you-choose
 
+## Vue2
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Vue with Vuex and Axios</title>
+  <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vuex@3.6.2/dist/vuex.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  <div id="app">
+    <dropdown-component></dropdown-component>
+  </div>
+
+  <script>
+    // Vuex Store
+    const store = new Vuex.Store({
+      state: {
+        options: [],
+        selectedOption: null
+      },
+      mutations: {
+        setOptions(state, options) {
+          state.options = options;
+        },
+        setSelectedOption(state, option) {
+          state.selectedOption = option;
+        }
+      },
+      actions: {
+        fetchOptions({ commit }) {
+          const script = document.createElement('script');
+          const callbackName = 'foo';
+          
+          // Define the callback function
+          window[callbackName] = function(response) {
+            const options = response.query.search.map(item => item.title);
+            commit('setOptions', options);
+          };
+
+          // Set the JSONP URL
+          const url = `https://en.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=vue&origin=*&callback=${callbackName}`;
+          
+          // Set the script element's src to the JSONP URL
+          script.src = url;
+          
+          // Append the script to the document
+          document.body.appendChild(script);
+
+          // Clean up the script and callback after execution
+          script.onload = () => {
+            document.body.removeChild(script);
+            delete window[callbackName];
+          };
+          script.onerror = (error) => {
+            console.error('Error fetching options:', error);
+            document.body.removeChild(script);
+            delete window[callbackName];
+          };
+        }
+      }
+    });
+
+    // Vue Component
+    Vue.component('dropdown-component', {
+      template: `
+        <div>
+          <label for="wiki-select">Choose an article:</label>
+          <select id="wiki-select" v-model="selectedOption" ref="selectDropdown">
+            <option v-for="option in options" :key="option" :value="option">{{ option }}</option>
+          </select>
+          <p>Selected option: {{ selectedOption }}</p>
+        </div>
+      `,
+      computed: {
+        ...Vuex.mapState(['options', 'selectedOption']),
+      },
+      methods: {
+        ...Vuex.mapMutations(['setSelectedOption']),
+        foo(selectedOption) {
+          console.log('Selected option changed:', selectedOption);
+        }
+      },
+      mounted() {
+        this.$store.dispatch('fetchOptions');
+        this.$refs.selectDropdown.addEventListener('change', (event) => {
+          this.foo(event.target.value);
+        });
+      },
+      beforeDestroy() {
+        this.$refs.selectDropdown.removeEventListener('change', this.foo);
+      }
+    });
+
+    // Vue Instance
+    new Vue({
+      el: '#app',
+      store
+    });
+  </script>
+</body>
+</html>
+```
+
+## Vue3
+```
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Vue 3 with Pinia and Axios</title>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script src="https://unpkg.com/pinia@2/dist/pinia.iife.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  <div id="app">
+    <dropdown-component></dropdown-component>
+  </div>
+
+  <script>
+    const { createApp, ref, onMounted, defineComponent } = Vue;
+    const { createPinia, defineStore } = Pinia;
+
+    // Define the Pinia store
+    const useStore = defineStore('main', {
+      state: () => ({
+        options: [],
+        selectedOption: null
+      }),
+      actions: {
+        fetchOptions() {
+          const script = document.createElement('script');
+          const callbackName = 'foo';
+          
+          // Define the callback function
+          window[callbackName] = (response) => {
+            this.options = response.query.search.map(item => item.title);
+          };
+
+          // Set the JSONP URL
+          const url = `https://en.wikipedia.org/w/api.php?action=query&format=json&list=search&srsearch=vue&origin=*&callback=${callbackName}`;
+          
+          // Set the script element's src to the JSONP URL
+          script.src = url;
+          
+          // Append the script to the document
+          document.body.appendChild(script);
+
+          // Clean up the script and callback after execution
+          script.onload = () => {
+            document.body.removeChild(script);
+            delete window[callbackName];
+          };
+          script.onerror = (error) => {
+            console.error('Error fetching options:', error);
+            document.body.removeChild(script);
+            delete window[callbackName];
+          };
+        }
+      }
+    });
+
+    // Define the Vue component
+    const DropdownComponent = defineComponent({
+      template: `
+        <div>
+          <label for="wiki-select">Choose an article:</label>
+          <select id="wiki-select" v-model="selectedOption" ref="selectDropdown">
+            <option v-for="option in options" :key="option" :value="option">{{ option }}</option>
+          </select>
+          <p>Selected option: {{ selectedOption }}</p>
+        </div>
+      `,
+      setup() {
+        const store = useStore();
+        const selectDropdown = ref(null);
+
+        // Define the foo method
+        const foo = (selectedOption) => {
+          console.log('Selected option changed:', selectedOption);
+        };
+
+        onMounted(() => {
+          store.fetchOptions();
+          selectDropdown.value.addEventListener('change', (event) => {
+            foo(event.target.value);
+          });
+        });
+
+        return {
+          options: store.options,
+          selectedOption: store.$state.selectedOption,
+          selectDropdown
+        };
+      }
+    });
+
+    // Create the Vue app and Pinia store
+    const app = createApp({
+      components: {
+        DropdownComponent
+      }
+    });
+
+    const pinia = createPinia();
+    app.use(pinia);
+    app.mount('#app');
+  </script>
+</body>
+</html>
+```
+
 ## Nuxt
 ```
 /*
