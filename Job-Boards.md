@@ -813,6 +813,33 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * https://www.ibm.com/support/pages/node/6525274
 * https://www.npmjs.com/package/angular
 
+### Bounties
+| Framework    | Paid Bug Bounties      | Source                                                                 |
+|--------------|------------------------|-----------------------------------------------------------------------|
+| Angular      | High                   | [Meta Bug Bounty Program](https://engineering.fb.com/2025/02/13/security/looking-back-at-our-bug-bounty-program-in-2024/)                                        |
+| Angular.js   | High                   | [Open Bug Bounty Blog](https://www.openbugbounty.org/blog/how-to-find-angularjs-xss/)                                           |
+| Vue.js       | Moderate               | [CSO Online](https://www.csoonline.com/article/657751/top-bug-bounty-programs.html)                                                    |
+| Ember.js     | Moderate               | [The Daily Swig](https://portswigger.net/daily-swig/prototype-pollution-bug-exposed-ember-js-applications-to-xss)                                                |
+| Svelte.js    | Low                    | [Reddit Bug Bounty Discussion](https://www.reddit.com/r/bugbounty/comments/tvm0x6/how_long_until_you_found_your_first_paid_bug/)                                  |
+
+```
+paid_bug_bounties:
+  - framework: Angular
+    paid_bug_bounties: High
+    source: "https://engineering.fb.com/2025/02/13/security/looking-back-at-our-bug-bounty-program-in-2024/"
+  - framework: Angular.js
+    paid_bug_bounties: High
+    source: "https://www.openbugbounty.org/blog/how-to-find-angularjs-xss/"
+  - framework: Vue.js
+    paid_bug_bounties: Moderate
+    source: "https://www.csoonline.com/article/657751/top-bug-bounty-programs.html"
+  - framework: Ember.js
+    paid_bug_bounties: Moderate
+    source: "https://portswigger.net/daily-swig/prototype-pollution-bug-exposed-ember-js-applications-to-xss"
+  - framework: Svelte.js
+    paid_bug_bounties: Low
+    source: "https://www.reddit.com/r/bugbounty/comments/tvm0x6/how_long_until_you_found_your_first_paid_bug/"
+```
 ## Filters
 * alembic site:upwork.com
 * pdf/ua wcag site:upwork.com
