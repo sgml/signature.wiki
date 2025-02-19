@@ -5,13 +5,17 @@
 * https://github.com/confluentinc/librdkafka/tree/master/examples
 * https://medium.com/@ali.mrd318/simplifying-kafka-testing-in-python-a-mockafka-py-tutorial-3a0dbbfe9866
 
+## Data Contracts
+* https://docs.confluent.io/platform/current/schema-registry/fundamentals/data-contracts.html
+* https://www.confluent.io/blog/error-handling-patterns-in-kafka/
+
 ## Schema Registry
 * https://docs.confluent.io/platform/current/schema-registry/connect.html
 * https://developer.confluent.io/courses/schema-registry/evolve-schemas-hands-on/
 * https://developer.confluent.io/learn-more/kafka-on-the-go/schemas/
 * https://developer.confluent.io/courses/schema-registry/key-concepts/
 * https://developer.confluent.io/courses/schema-registry/schema-subjects/
-
+* https://docs.confluent.io/platform/current/schema-registry/fundamentals/data-contracts.html
 * https://docs.confluent.io/platform/current/schema-registry/index.html
 * https://docs.confluent.io/platform/current/schema-registry/fundamentals/index.html
 * https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html
@@ -44,6 +48,8 @@
 
 ## Flink
 ### References
+* https://docs.confluent.io/cloud/current/flink/reference/functions/datetime-functions.html
+* https://docs.confluent.io/cloud/current/flink/reference/timezone.html
 * https://cwiki.apache.org/confluence/display/Flink/FLIP-188%3A+Introduce+Built-in+Dynamic+Table+Storage#FLIP188:IntroduceBuiltinDynamicTableStorage-Retention
 * https://www.alibabacloud.com/blog/introduction-to-unified-batch-and-stream-processing-of-apache-flink_601407
 ### JSONPointer Integration
