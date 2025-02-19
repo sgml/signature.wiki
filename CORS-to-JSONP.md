@@ -1,3 +1,20 @@
+## Mediawiki
+```
+var apiEndpoint = "https://commons.wikimedia.org/w/api.php";
+var params = "action=query&list=allimages&ailimit=3&format=json&callback=foo";
+var script = document.createElement('script');
+script.src = apiEndpoint + "?" + params;
+document.body.appendChild(script);
+script.onload = function() {
+  document.body.removeChild(script);
+};
+script.onerror = function(error) {
+  console.error('Error fetching data:', error);
+  document.body.removeChild(script);
+};
+```
+
+## Troubleshooting
 * Add comments
 * Understand the tests
 * Experiment on both sides of the equation
