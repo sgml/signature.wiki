@@ -14,6 +14,10 @@ script.onerror = function(error) {
 };
 ```
 
+## References
+* https://www.mediawiki.org/wiki/API:Cross-site_requests
+* https://www.mediawiki.org/wiki/JSON
+
 ## Troubleshooting
 * Add comments
 * Understand the tests
