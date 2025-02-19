@@ -286,6 +286,10 @@ Thought I was a donut, you tried to glaze me
 * https://aalbc.com/authors/author.php?author_name=Faye+Childs
 * https://commons.m.wikimedia.org/wiki/Category:Female_African_American_models
 
+## Unsung
+* https://theafricanhistory.com/2008
+* https://www.blackheroesfoundation.org/people/nanny-of-the-maroons/
+
 ## Composers
 * Benjamin Wright Jr. (https://online.berklee.edu/takenote/28-black-musicians-whose-names-you-should-know/)
 * Larry Levan
