@@ -158,6 +158,7 @@ testing_serverless_code:
 
 ## Testing
 * https://wiki.owasp.org/index.php/OWASP_Cloud_Testing_Guide
+* https://owasp.org/www-project-cloud-native-application-security-top-10/
 * https://medium.com/@reginald.johnson/testing-aws-lambda-functions-the-easy-way-41cf1ed8c090
 * https://serverless.com/blog/serverless-local-development/
 * https://serverless.com/framework/docs/providers/aws/cli-reference/invoke-local/
