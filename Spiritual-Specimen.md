@@ -224,8 +224,8 @@
 
 >A man cannot serve two masters
 
->And that to your Lord is the finality
-
+>And that to your Lord is the finality And that it is He who makes [one] laugh and weep And that it is He who causes death and gives life And that He creates the two mates - the male and female - From a sperm-drop when it is emitted And that [incumbent] upon Him is the next creation And that it is He who enriches and suffices And that it is He who is the Lord of Sirius And that He destroyed the first [people of] 'Aad And Thamud - and He did not spare [them] - And the people of Noah before. Indeed, it was they who were [even] more unjust and oppressing.
+ 
 >mankind, fear your Lord. Indeed, the convulsion of the [final] Hour is a terrible thing.
 
 >A time for war, and a time for peace
