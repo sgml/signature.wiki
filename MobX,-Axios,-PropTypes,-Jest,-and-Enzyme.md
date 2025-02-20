@@ -13,6 +13,7 @@ Update the key on a component method to force a re-render.
 1. https://github.com/moroshko/react-autosuggest/issues/362
 
 ## Spy Customization and Limitations
+1. https://test-utils.vuejs.org/api/#data
 1. https://test-utils.vuejs.org/guide/advanced/vuex
 1. https://github.com/posva/vuex-mock-store?tab=readme-ov-file#providing-custom-spies
 1. https://stackoverflow.com/questions/41150475/how-to-fake-being-offline-in-jasmine
