@@ -744,6 +744,188 @@ documentation:
 | **Backbone.js** | `Backbone`, `_`, `$`           |
 
 
+## DOM Events
+```
+<!-- Vue 1-->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Vue 1 Select Binding with v-bind</title>
+  <script src="https://cdn.jsdelivr.net/vue/1.0.28/vue.min.js"></script>
+</head>
+<body>
+  <div id="app">
+    <select :value="selectedOption" @change="updateSelectedOption($event)">
+      <option v-for="option in options" :value="option">{{ option }}</option>
+    </select>
+    <p>Selected option: {{ selectedOption }}</p>
+  </div>
+
+  <script>
+    new Vue({
+      el: '#app',
+      data: {
+        options: ['Option 1', 'Option 2', 'Option 3'],
+        selectedOption: ''
+      },
+      methods: {
+        updateSelectedOption(event) {
+          this.selectedOption = event.target.value;
+        }
+      }
+    });
+  </script>
+</body>
+</html>
+```
+
+```
+<!-- Vue2 -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Vue 2 Select Binding</title>
+  <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+</head>
+<body>
+  <div id="app">
+    <select v-model="selectedOption" ref="selectElement">
+      <option v-for="option in options" :key="option" :value="option">{{ option }}</option>
+    </select>
+    <p>Selected option: {{ selectedOption }}</p>
+  </div>
+
+  <script>
+    new Vue({
+      el: '#app',
+      data: {
+        options: ['Option 1', 'Option 2', 'Option 3'],
+        selectedOption: ''
+      },
+      mounted() {
+        this.$refs.selectElement.addEventListener('input', this.onInputChange);
+      },
+      methods: {
+        onInputChange(event) {
+          this.selectedOption = event.target.value;
+        }
+      }
+    });
+  </script>
+</body>
+</html>
+```
+
+```
+<!--Options API-->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Vue 3 Select Binding</title>
+  <script src="https://unpkg.com/vue@next"></script>
+</head>
+<body>
+  <div id="app">
+    <select v-model="selectedOption" ref="selectElement">
+      <option v-for="option in options" :key="option" :value="option">{{ option }}</option>
+    </select>
+    <p>Selected option: {{ selectedOption }}</p>
+  </div>
+
+  <script>
+    const app = Vue.createApp({
+      data() {
+        return {
+          options: ['Option 1', 'Option 2', 'Option 3'],
+          selectedOption: ''
+        };
+      },
+      mounted() {
+        this.$refs.selectElement.addEventListener('input', this.onInputChange);
+      },
+      methods: {
+        onInputChange(event) {
+          this.selectedOption = event.target.value;
+        }
+      }
+    }).mount('#app');
+  </script>
+</body>
+</html>
+```
+
+```
+<!-- jQuery -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery Select Binding</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <select id="selectElement">
+    <option value="Option 1">Option 1</option>
+    <option value="Option 2">Option 2</option>
+    <option value="Option 3">Option 3</option>
+  </select>
+  <p id="selectedOption">Selected option: </p>
+
+  <script>
+    $(document).ready(function() {
+      $('#selectElement').on('input', function() {
+        $('#selectedOption').text('Selected option: ' + $(this).val());
+      });
+    });
+  </script>
+</body>
+</html>
+```
+
+```
+<!--Composition API-->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Vue 3 Select Binding (Composition API)</title>
+  <script src="https://unpkg.com/vue@next"></script>
+</head>
+<body>
+  <div id="app">
+    <select ref="selectElement">
+      <option v-for="option in options" :key="option" :value="option">{{ option }}</option>
+    </select>
+    <p>Selected option: {{ selectedOption }}</p>
+  </div>
+
+  <script>
+    const { ref, onMounted } = Vue;
+
+    const app = Vue.createApp({
+      setup() {
+        const options = ref(['Option 1', 'Option 2', 'Option 3']);
+        const selectedOption = ref('');
+        const selectElement = ref(null);
+
+        onMounted(() => {
+          selectElement.value.addEventListener('input', onInputChange);
+        });
+
+        const onInputChange = (event) => {
+          selectedOption.value = event.target.value;
+        };
+
+        return { options, selectedOption, selectElement };
+      }
+    }).mount('#app');
+  </script>
+</body>
+</html>
+```
 ## URLSearchParams Method Definition and Test
 ### jQuery
 #### Plain JS
