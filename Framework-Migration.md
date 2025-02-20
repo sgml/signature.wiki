@@ -150,6 +150,54 @@ lifecycle_methods:
     vue3: 'onUnmounted'
 ```
 
+```
+vue_lifecycle_methods:
+  vue2:
+    beforeCreate: 
+      description: "Called synchronously after the instance has been initialized, before data observation and event/watcher setup."
+    created:
+      description: "Called synchronously after the instance is created. At this point, the instance has finished processing options, which means the following have been set up: data observation, computed properties, methods, and watchers, though it has not yet been mounted to the DOM."
+    beforeMount:
+      description: "Called right before the mounting begins: the render function is about to be called for the first time."
+    mounted:
+      description: "Called after the instance has been mounted, where el is replaced by the newly created vm.$el. If the root instance is mounted to an in-document element, vm.$el will also be in-document when mounted is called."
+    beforeUpdate:
+      description: "Called when data changes, before the DOM is patched."
+    updated:
+      description: "Called after a data change causes the DOM to be re-rendered and patched."
+    activated:
+      description: "Called when a kept-alive component is activated."
+    deactivated:
+      description: "Called when a kept-alive component is deactivated."
+    beforeDestroy:
+      description: "Called right before a Vue instance is destroyed."
+    destroyed:
+      description: "Called after a Vue instance has been destroyed."
+  vue3:
+    beforeCreate:
+      description: "Called right after the instance has been initialized, before data observation and event/watcher setup."
+    created:
+      description: "Called after the instance is created. At this point, the instance has finished processing options, which means the following have been set up: reactive data, computed properties, methods, and watchers, though it has not yet been mounted."
+    beforeMount:
+      description: "Called right before the mounting begins: the render function is about to be called for the first time."
+    mounted:
+      description: "Called after the instance has been mounted. At this point, the el property is replaced by the newly created vm.$el. If the root instance is mounted on an in-document element, vm.$el will also be in-document."
+    beforeUpdate:
+      description: "Called when data changes, before the virtual DOM is patched."
+    updated:
+      description: "Called after a data change causes the virtual DOM to be re-rendered and patched."
+    beforeUnmount:
+      description: "Called right before a component instance is unmounted."
+    unmounted:
+      description: "Called after a component instance is unmounted."
+    activated:
+      description: "Called when a kept-alive component is activated."
+    deactivated:
+      description: "Called when a kept-alive component is deactivated."
+    errorCaptured:
+      description: "Called when an error from a descendant component is captured."
+```
+
 ## Vuex to Pinia
 ```
 lifecycle_methods:
