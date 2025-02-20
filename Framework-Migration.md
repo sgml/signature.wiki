@@ -211,8 +211,20 @@ lifecycle_methods:
     // Vuex Store
     const store = new Vuex.Store({
       state: {
-        options: [],
-        selectedOption: null
+        options:  [
+    { question: 'onboarding_sec_ques_born_city' },
+    { question: 'onboarding_sec_ques_first_street' },
+    { question: 'onboarding_sec_ques_oldest_cousin' },
+    { question: 'onboarding_sec_ques_partner_meet' },
+    { question: 'onboarding_sec_ques_first_pet' },
+    { question: 'onboarding_sec_ques_childhood_hero' },
+    { question: 'onboarding_sec_ques_fav_movie' },
+    { question: 'onboarding_sec_ques_city_mom' },
+    { question: 'onboarding_sec_ques_heirloom' },
+    { question: 'onboarding_sec_ques_city_dad' },
+  ],
+        selectedOption: null,
+        selectedOption2: null,
       },
       mutations: {
         setOptions(state, options) {
@@ -220,6 +232,9 @@ lifecycle_methods:
         },
         setSelectedOption(state, option) {
           state.selectedOption = option;
+        },
+        setSelectedOption2(state, option) {
+          state.selectedOption2 = option;
         }
       },
       actions: {
@@ -261,29 +276,39 @@ lifecycle_methods:
       template: `
         <div>
           <label for="wiki-select">Choose an article:</label>
-          <select id="wiki-select" v-model="selectedOption" ref="selectDropdown">
-            <option v-for="option in options" :key="option" :value="option">{{ option }}</option>
+          <select id="wiki-select" :value="selectedOption" @input="setSelectedOption($event.target.value)" ref="selectDropdown">
+            <option v-for="option in options" :key="option.question" :value="option.question">{{ option.question }}</option>
           </select>
           <p>Selected option: {{ selectedOption }}</p>
+          <label for="wiki-select2">Choose an article2:</label>
+          <select id="wiki-select2" :value="selectedOption2" @input="setSelectedOption2($event.target.value)" ref="selectDropdown2">
+            <option v-for="option in options" :key="option.question" :value="option.question">{{ option.question }}</option>
+          </select>
+          <p>Selected option2: {{ selectedOption2 }}</p>
+
         </div>
       `,
       computed: {
-        ...Vuex.mapState(['options', 'selectedOption']),
+        ...Vuex.mapState(['options', 'selectedOption', 'selectedOption2']),
       },
       methods: {
-        ...Vuex.mapMutations(['setSelectedOption']),
+        ...Vuex.mapMutations(['setSelectedOption','setSelectedOption2']),
         foo(selectedOption) {
           console.log('Selected option changed:', selectedOption);
         }
       },
       mounted() {
-        this.$store.dispatch('fetchOptions');
+        //this.$store.dispatch('fetchOptions');
         this.$refs.selectDropdown.addEventListener('change', (event) => {
+          this.foo(event.target.value);
+        });
+        this.$refs.selectDropdown2.addEventListener('change', (event) => {
           this.foo(event.target.value);
         });
       },
       beforeDestroy() {
         this.$refs.selectDropdown.removeEventListener('change', this.foo);
+        this.$refs.selectDropdown2.removeEventListener('change', this.foo);
       }
     });
 
