@@ -649,6 +649,14 @@ organizations_using_vue_js:
     description: Code for America is a nonprofit organization that partners with governments to improve public services through technology. They use Vue.js in some of their projects to create efficient and responsive web applications.
 ```
 
+### Back-end Oriented
+```
+organizations_using_laravel_or_symfony:
+  - organization: Charity Navigator 
+  - organization: The Explorers Network 
+  - organization: Amnesty International
+```
+
 ### Finance Oriented
 - [Financial Health Network](https://finhealthnetwork.org/)
 - [Code for America](https://codeforamerica.org/)
