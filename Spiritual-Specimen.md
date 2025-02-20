@@ -2065,6 +2065,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Because we have prepared our heart to pray to LORD JEHOVAH, God of our fathers, and the holy place is no purer than we are!
 
 # Summary:
+>And that there is not for man except that [good] for which he strives And that his effort is going to be seen Then he will be recompensed for it with the fullest recompense And that to your Lord is the finality
+
 >the life of this world is but amusement and diversion and  adornment and boasting to one another and competition in increase of wealth and children
 
 >Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend
