@@ -1,5 +1,7 @@
 https://dba.stackexchange.com/questions/209291/how-to-optimize-a-keyset-pagination-query-with-ctes-on-a-big-table
 
+https://youtu.be/RtlV1lowdzE?feature=shared
+
 http://www.codedependant.net/2017/04/30/build-json-api-responses-postregres-with-cte/
 
 https://dba.stackexchange.com/questions/97393/query-for-a-table-with-paging-and-filtering-vs-cte-common-table-expression
