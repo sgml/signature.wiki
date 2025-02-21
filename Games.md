@@ -2052,6 +2052,16 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 
 ## C64/128/Amiga
 * [0verkill](https://www.linuxlinks.com/0verkill/)
+* [The Simpsons: Bart vs. the Space Mutants](https://en.wikipedia.org/wiki/The_Simpsons:_Bart_vs._the_Space_Mutants)
+* [Top Gun](https://en.wikipedia.org/wiki/Top_Gun_%281986_video_game%29)
+* [Platoon](https://en.wikipedia.org/wiki/Platoon_%281987_video_game%29)
+* [Rambo: First Blood Part II](https://en.wikipedia.org/wiki/Rambo_%281987_video_game%29)
+* [Indiana Jones and the Temple of Doom](https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Temple_of_Doom_%281988_video_game%29)
+* [Ghostbusters](https://en.wikipedia.org/wiki/Ghostbusters_%281984_video_game%29)
+* [Back to the Future](https://en.wikipedia.org/wiki/Back_to_the_Future_%281985_video_game%29)
+* [Star Wars: The Empire Strikes Back](https://en.wikipedia.org/wiki/Star_Wars:_The_Empire_Strikes_Back_%281982_video_game%29)
+* [Beverly Hills Cop](https://en.wikipedia.org/wiki/Beverly_Hills_Cop_%281990_video_game%29)
+* [RoboCop](https://en.wikipedia.org/wiki/RoboCop_%281988_video_game%29)
 * Zool
 * Dan Dare: Pilot of the Future
 * Ant Attack
