@@ -2050,8 +2050,10 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 * The Adventures of Batman & Robin
 * Red Zone
 
-## C64/128
+## C64/128/Amiga
 * [0verkill](https://www.linuxlinks.com/0verkill/)
+* Zool
+* Dan Dare: Pilot of the Future
 * Ant Attack
 * Platoon
 * Tetris
