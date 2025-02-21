@@ -444,3 +444,12 @@ The next day, he was dead.
 3. **Eagle Force v. Campbell**: 
    - The Delaware Supreme Court cast doubt on Delaware's stance on sandbagging in this 2018 decision, but the Court of Chancery later reaffirmed Delaware's pro-sandbagging position in the Arwood case.
    - [Read more about the case](https://www.courts.delaware.gov/Opinions/Download.aspx?id=268230)
+
+## Pre-Segregation Integration
+| Event | Description | URL |
+|-------|-------------|-----|
+| **Formation of the Numerus Maurorum Aurelianorum** | A unit of soldiers drawn from North Africa to defend Hadrian's Wall in Roman Britain (AD 128) | [History.co.uk](https://www.history.co.uk/articles/black-british-history-a-timeline) |
+| **Governance by Quietus Lollius Urbicus** | A Berber from modern-day Algeria becomes governor of Roman Britain (AD 139) | [History.co.uk](https://www.history.co.uk/articles/black-british-history-a-timeline) |
+| **Presence in Roman Britain** | African-born Romans hold positions within the army under the reigns of Septimus Severus and Caracalla (AD 193-217) | [History.co.uk](https://www.history.co.uk/articles/black-british-history-a-timeline) |
+| **Discovery of the Beachy Head Lady** | The first black Briton known to us, living in southeast England (AD 200-250) | [History.co.uk](https://www.history.co.uk/articles/black-british-history-a-timeline) |
+| **Discovery of the Ivory Bangle Lady** | A high-ranking individual with North African ancestry buried in Roman York (AD 350) | [History.co.uk](https://www.history.co.uk/articles/black-british-history-a-timeline) |
