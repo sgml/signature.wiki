@@ -20,6 +20,8 @@
 * https://www.gamedeveloper.com/business/postmortem-torpex-games-schizoid
 * https://www.gamedeveloper.com/programming/gameboy-advance-resource-management
 * https://www.gamedeveloper.com/design/an-analysis-about-identified-patterns-in-classic-sidescrolling-games
+* https://www.youtube.com/watch?v=QT7x6w90pJY
+* https://www.youtube.com/watch?v=lfNTSEIT01k
 
 ## ASIC Specifications
 * https://www.copetti.org/writings/consoles/wiiu/
