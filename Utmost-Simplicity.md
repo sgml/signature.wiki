@@ -2237,6 +2237,7 @@ h1,h2,h3,h4,h5,h6 {
 
 ## Simplest ISBN Niche
 * https://www.goodreads.com/author/show/583568
+* https://archive.org/search?query=0743470206
 
 ## Simplest Dynamic Theme Switcher
 * https://www.youtube.com/watch?v=lpDQF2lFnBU
