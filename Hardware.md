@@ -57,12 +57,19 @@
 
 ## Tablet
 
+1. https://www.ifixit.com/Guide/Samsung+Galaxy+Tab+A+10.1+Battery+Replacement/98594
+
 1. https://www.tablets-world.com/android-tablets/
 
 1. https://www.ifixit.com/Device/Sony_Android_Tablet
 
 1. https://www.upcitemdb.com/upc/62118687337
 
+## Phone
+
+1. https://www.ifixit.com/Guide/Samsung+Galaxy+A72+Battery+Replacement/151408
+
+1. 
 ## Best ofs
 
 1. https://www.androidcentral.com/best-rugged-android-phones
