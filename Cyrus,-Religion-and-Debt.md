@@ -110,3 +110,12 @@ religious_and_ethical_considerations_against_polygamy:
 
 ## Communities
 >And there is no creature on [or within] the earth or bird that flies with its wings except [that they are] communities like you. We have not neglected in the Register a thing. Then unto their Lord they will be gathered.
+
+## Speculation
+* https://ib205.tripod.com/prophecy_neferti.html
+* https://www.worldhistory.org/article/886/the-tale-of-sinuhe/
+* https://www.worldhistory.org/article/981/the-admonitions-of-ipuwer/
+* https://thatankhlife.com/the-proverbs-of-amenemope/
+* https://literatureandhistory.com/episode-006-the-pros-and-cons-of-wisdom/
+* https://ancientegyptianhistory.wordpress.com/2023/02/19/timeless-wisdom-from-ancient-egypt-applying-the-instructions-of-kagemni-to-your-modern-day-to-day/
+* https://ia800507.us.archive.org/30/items/TeachingsOfPtahhotep/Teachings%20of%20Ptahhotep.pdf
