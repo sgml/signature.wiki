@@ -427,3 +427,67 @@ git push origin main
 |                     |
 +---------------------+
 </pre>
+
+## MTLS
+```
+package main
+
+import (
+    "crypto/rand"
+    "crypto/rsa"
+    "crypto/x509"
+    "crypto/x509/pkix"
+    "encoding/pem"
+    "math/big"
+    "os"
+    "time"
+)
+
+func generateCert() {
+    // Generate a private key
+    priv, _ := rsa.GenerateKey(rand.Reader, 2048)
+
+    // Create a certificate template
+    template := x509.Certificate{
+        SerialNumber: big.NewInt(1),
+        Subject: pkix.Name{
+            Organization: []string{"My Organization"},
+        },
+        NotBefore: time.Now(),
+        NotAfter:  time.Now().Add(365 * 24 * time.Hour),
+        KeyUsage:  x509.KeyUsageKeyEncipherment | x509.KeyUsageDigitalSignature,
+        ExtKeyUsage: []x509.ExtKeyUsage{
+            x509.ExtKeyUsageServerAuth,
+            x509.ExtKeyUsageClientAuth,
+        },
+        BasicConstraintsValid: true,
+    }
+
+    // Create a self-signed certificate
+    certDER, _ := x509.CreateCertificate(rand.Reader, &template, &template, &priv.PublicKey, priv)
+
+    // Save the certificate and key to files
+    certOut, _ := os.Create("cert.pem")
+    pem.Encode(certOut, &pem.Block{Type: "CERTIFICATE", Bytes: certDER})
+    certOut.Close()
+
+    keyOut, _ := os.Create("key.pem")
+    pem.Encode(keyOut, &pem.Block{Type: "RSA PRIVATE KEY", Bytes: x509.MarshalPKCS1PrivateKey(priv)})
+    keyOut.Close()
+}
+
+func main() {
+    generateCert()
+}
+```
+
+### Postgresql.conf
+```
+ssl = on
+ssl_cert_file = 'cert.pem'
+ssl_key_file = 'key.pem'
+```
+
+## References
+
+https://github.com/golang/go/blob/master/src/crypto/tls/example_test.go"
