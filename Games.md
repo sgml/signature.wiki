@@ -2296,8 +2296,7 @@ fudge bar
 * https://tutorialedge.net/gamedev/aabb-collision-detection-tutorial/
 * https://github.com/zfoley/AABB-Collision-Detection/tree/master/src
 * https://github.com/snowkit/differ
-* [OpenGL Programming Guide: The Official Guide to Learning OpenGL, Version 4.5 with SPIR-V: 978-0134495491]
-  (https://archive.org/details/openglprogrammin0000kess)
+* [OpenGL Programming Guide: The Official Guide to Learning OpenGL, Version 4.5 with SPIR-V: 978-0134495491](https://archive.org/details/openglprogrammin0000kess)
 
 ## Barter
 * https://barter.vg/
