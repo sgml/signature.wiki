@@ -21,6 +21,7 @@
 * https://wintermutedigital.com/post/isometric-art-games/
 * [Trajectory Predict](https://trajectory-predict.en.softonic.com/android)
 * [Coordinate Walker](https://github.com/Microsoft/pxt-arcade/blob/master/docs/courses/csintro1/sprites/coordinate-walker.md)
+* https://www.storyofmathematics.com/egyptian.html/
 
 ## Physical Math
 * https://www.instructables.com/Easy-Chladni-Plate/
