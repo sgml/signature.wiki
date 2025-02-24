@@ -236,7 +236,7 @@ SMTP Server
 1. https://www.monoprice.com/product?p_id=36211
 
 ## IP Camera
-
+1. https://itsmanual.com/adorcam/a4-smart-ip-camera/
 1. https://www.hometips.com/diy-how-to/hardwire-home-surveillance-cameras.html
 1. https://reolink.com/how-to-run-security-camera-wires/
 1. https://www.ezwatch.com/security-cameras/wiring-power-security-cameras
