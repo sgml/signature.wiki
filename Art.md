@@ -276,7 +276,12 @@ Thought I was a donut, you tried to glaze me
 * https://www.apnews.com/6ab312c39c6a45f19099e83ba7e008fc
 * https://www.theguardian.com/artanddesign/2019/sep/19/marjorie-blamey-obituary
 * https://www.findagrave.com/memorial/275168313/roy-lee-clay
-
+* Charles Lewis Reason
+* Fanny Jackson Coppin
+* William Jefferson White
+* Samuel Howard Archer
+* Charles DuBois Hubert
+* Edmund Wyatt Gordon
 
 ## Icons
 * https://en.wikipedia.org/wiki/Elly_Mayday
