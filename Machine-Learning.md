@@ -237,6 +237,58 @@ writers_editors:
 * https://www.quora.com/Which-machine-learning-algorithms-do-Super-Smash-Bros-Wii-U-Amiibos-utilize
 * https://towardsdatascience.com/how-to-win-over-70-matches-in-rock-paper-scissors-3e17e67e0dab
 
+## Overkill / Over Engineering
+```
+options:
+  - name: "GenAI"
+    suited_for: "Large-scale creative generation tasks"
+    cpu_cost: "High"
+    gpu_cost: "High"
+    cloud_IDE_time: "High"
+    money_efficiency: "Low"
+    comment: "Overkill for a CSV dataset of 500 rows."
+
+  - name: "Discriminative AI"
+    suited_for: "Large-scale classification or predictive tasks"
+    cpu_cost: "Medium to High"
+    gpu_cost: "High"
+    cloud_IDE_time: "High"
+    money_efficiency: "Low"
+    comment: "Not cost-effective for only 500 rows."
+
+  - name: "Machine Learning"
+    suited_for: "Statistical modeling and predictions on moderate to large datasets"
+    cpu_cost: "Moderate to High"
+    gpu_cost: "Potentially high if complex models are used"
+    cloud_IDE_time: "High (due to setup and iterative tuning)"
+    money_efficiency: "Low to Moderate"
+    comment: "The added overhead does not justify its use for such a small dataset."
+
+  - name: "MechanicalTurk"
+    suited_for: "Human-powered tasks (e.g., annotation) rather than computation"
+    cpu_cost: "N/A"
+    gpu_cost: "N/A"
+    cloud_IDE_time: "Not applicable"
+    money_efficiency: "Low (costs for human labor are high)"
+    comment: "Not applicable for computational analysis of the dataset."
+
+  - name: "Pandas"
+    suited_for: "Data manipulation and analysis on small to moderate datasets"
+    cpu_cost: "Very low"
+    gpu_cost: "None required"
+    cloud_IDE_time: "Minimal (runs locally on a standard CPU)"
+    money_efficiency: "High (free and open source)"
+    comment: "Ideal choice for a 500-row CSV dataset."
+
+  - name: "Spreadsheet Macro"
+    suited_for: "Simple data tasks in tools like Excel or Google Sheets"
+    cpu_cost: "Very low"
+    gpu_cost: "Not applicable"
+    cloud_IDE_time: "Minimal (often built into desktop or web apps)"
+    money_efficiency: "High (if software/subscriptions are already in use)"
+    comment: "Works well for basic tasks but lacks the flexibility of Pandas for more in-depth analysis."
+```
+
 ## Deepfake Detection
 * https://regtechafrica.com/thaless-friendly-hackers-unit-invents-metamodel-to-detect-ai-generated-deepfake-images/
 * https://www.ycombinator.com/companies/reality-defender
