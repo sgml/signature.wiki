@@ -162,6 +162,17 @@ https://www.rfc-editor.org/rfc/rfc5724
 * https://developer.mozilla.org/en-US/docs/WebAPI
 * https://node.green/nightly.html
 
+## Metadata Specifications
+| Standard                          | Most Recent Specification Update | Total Sections in Table of Contents | GitHub Stars | Wikidata URL |
+|-----------------------------------|----------------------------------|--------------------------------------|--------------|--------------|
+| Schema.org                        | November 22, 2024                | 12 sections                          | 5.5k stars   | [Schema.org](https://www.wikidata.org/wiki/Wikidata:Schema.org) |
+| Microformats                      | May 2010                         | 8 sections                           | 191 stars    | [Microformats](https://www.wikidata.org/wiki/Q848031) |
+| XBRL                              | January 14, 2025                 | 14 sections                          | 85 stars     | [XBRL](https://www.wikidata.org/wiki/Q959950) |
+| OPML                              | December 7, 2022                 | 10 sections                          | 3 stars      | [OPML](https://www.wikidata.org/wiki/Q836370) |
+| application/opensearchdescription+xml | January 7, 2021                 | 6 sections                           | 2 stars      | [OpenSearch](https://www.wikidata.org/wiki/Q836370) |
+| XMPP                              | January 2025                     | 14 sections                          | 687 stars    | [XMPP](https://www.wikidata.org/wiki/Q188951) |
+| XForms                            | January 2025                     | 25 sections                          | 87 stars     | [XForms](https://www.wikidata.org/wiki/Q757829) |
+
 **References**
 * https://www.w3.org/TR/fetch-metadata/
 * https://www.w3.org/TR/runtime/
