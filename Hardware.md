@@ -418,3 +418,17 @@ https://www.cpsc.gov/s3fs-public/homesmokealarm.pdf
 |               | Video Capture Device                                             | Devices like the Elgato Video Capture for connecting your cassette deck to your computer.               |
 |               | Software                                                          | Use video game emulation software to play and capture the content from the cassette tapes.              |
 |               | RCA to USB Adapter                                               | Connect the cassette deck to your computer via USB.                                                    |
+
+
+## Console Architecture
+```
+| Feature          | Atari Jaguar                                             | Sega Saturn                                               |
+|------------------|----------------------------------------------------------|-----------------------------------------------------------|
+| **Release Year** | 1993                                                     | 1994                                                      |
+| **Main CPU**     | Multi-processor: Tom (32-bit RISC), Jerry (32-bit RISC), Motorola 68000 | Dual Hitachi SH-2 (32-bit) processors                     |
+| **Graphics**     | Multiple co-processors for different rendering tasks     | Two custom VDPs (VDP1 for sprites and polygons, VDP2 for backgrounds and 2D elements) |
+| **Sound**        | Jerry processor for audio                                | Yamaha FH1 DSP and Motorola 68EC000 CPU                   |
+| **Complexity**   | High - Multi-processor design and parallel processing    | Very High - Dual CPUs and multiple custom processors      |
+| **Challenges**   | Difficult to program due to parallel processing          | Challenging development and emulation due to architecture | 
+| **Reference**    | [Atari Jaguar Architecture](https://www.mattgreer.org/articles/inside-the-atari-jaguar/) | [Sega Saturn Architecture](https://www.copetti.org/writings/consoles/sega-saturn/) |
+```
