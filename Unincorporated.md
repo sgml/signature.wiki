@@ -258,6 +258,33 @@ associations:
 }
 ```
 
+## Tech
+```
+CommunityTechnologyCooperative:
+  Responsibilities:
+    - Name: "Digital Inclusion"
+      Description: "Promote digital literacy and access to technology for underserved communities."
+      Reference: "[Digital Inclusion](https://communitytechnologycooperative.org/digital-inclusion)"
+    - Name: "Data Management"
+      Description: "Provide data management and ETL services to local non-profits and community organizations."
+      Reference: "[Data Management](https://communitytechnologycooperative.org/data-management)"
+    - Name: "Technical Support"
+      Description: "Offer technical support and maintenance services for community technology projects."
+      Reference: "[Technical Support](https://communitytechnologycooperative.org/technical-support)"
+    - Name: "Training and Education"
+      Description: "Conduct training programs and workshops to enhance technical skills within the community."
+      Reference: "[Training and Education](https://communitytechnologycooperative.org/training-education)"
+    - Name: "Sustainability Initiatives"
+      Description: "Implement and support digital recycling and other sustainability initiatives."
+      Reference: "[Sustainability Initiatives](https://communitytechnologycooperative.org/sustainability-initiatives)"
+    - Name: "Collaborative Projects"
+      Description: "Facilitate collaborative technology projects that benefit the community."
+      Reference: "[Collaborative Projects](https://communitytechnologycooperative.org/collaborative-projects)"
+    - Name: "Advocacy"
+      Description: "Advocate for policies and practices that promote equitable access to technology."
+      Reference: "[Advocacy](https://communitytechnologycooperative.org/advocacy)"
+```
+
 ## Inspiration
 
 - **José Valim**: [GitHub Profile](https://github.com/josevalim)
