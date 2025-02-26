@@ -5,6 +5,17 @@
 ## Freelancing
 * https://madewithvuejs.com/blog/why-it-doesnt-matter-which-javascript-framework-you-choose
 
+## User Stories
+| Step | Description | Reference |
+|------|-------------|-----------|
+| **Nuxt 2 to Nuxt Bridge** | Upgrade Nuxt 2 to the latest version, install Nuxt Bridge, update `nuxt.config.js`, and change commands to use `nuxt2`. | [Nuxt Bridge Overview](https://nuxt.com/docs/bridge/overview) |
+| **Nuxt Bridge to Nuxt 3** | Install Nuxt 3, update `nuxt.config.js` to use Nuxt 3 features, and migrate plugins and middleware to the new format. | [Nuxt 3 Migration Overview](https://nuxt.com/docs/migration/overview) |
+| **Webpack-Dev-Server to Nitro** | Replace `webpack-dev-server` with Nitro by updating the build and server configuration in `nuxt.config.js`. | [What's New With Nuxt 3](https://dev.to/muhammederdinc/whats-new-with-nuxt-3-1fo8) |
+| **Vuex to Pinia** | Install Pinia, restructure Vuex modules into Pinia stores, and update state management logic. | [Migrating from Vuex to Pinia](https://pinia.vuejs.org/cookbook/migration-vuex.html) |
+| **Webpack to Vite** | Install Vite, update `package.json` scripts, replace `webpack.config.js` with `vite.config.js`, and configure Vite plugins. | [Migrating from Webpack to Vite](https://www.sitepoint.com/webpack-vite-migration/) |
+| **Babel to Esbuild** | Install Esbuild, update build scripts to use Esbuild, and configure Esbuild options in `vite.config.js`. | [Replacing Babel with Esbuild](https://jackburgess.dev/blog/babel-no-more) |
+| **Jest to Vitest** | Install Vitest, update test configuration files, and modify `package.json` scripts to use Vitest. | [Convert Jest to Vitest](https://dev.to/keploy/convert-jest-to-vitest-a-complete-migration-guide-6oc) |
+
 ## Decoupling a component from Nuxt to Vue for JSFiddle
 ```
 # Step 1: Extract the Vue Component
