@@ -93,8 +93,9 @@
 * https://davidwalsh.name/?s=nuxt
 * https://github.com/nuxt-community/storybook
 
-## Release Notes / Changelogs
+## Release Notes / Changelogs / Roadmaps
 * https://nuxtjs.org/guide/release-notes/
+* https://nuxt.com/docs/community/roadmap
 * https://github.com/nuxt-community/auth-module/blob/dev/CHANGELOG.md
 * https://github.com/nuxt-community/nuxt-i18n/blob/master/CHANGELOG.md
 * https://github.com/vuejs/vue/releases
