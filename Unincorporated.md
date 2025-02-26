@@ -441,3 +441,11 @@ CommunityTechnologyCooperative:
 * https://www.nber.org/system/files/working_papers/w21153/revisions/w21153.rev2.pdf
 
 * https://elearning.ndu.edu.ng/content/Resources/Documents/unincorporated_associations_law_and_practice.pdf
+
+* https://tonemadison.com/articles/and-for-those-hours-we-werent-in-prison-we-were-transformed-to-a-different-world/
+
+* https://mirage.unm.edu/from-prison-to-poet/
+
+* https://www.recordnet.com/story/entertainment/2016/04/17/stockton-all-city-poetry-slam/31396434007/
+
+* https://www.salvationsouth.com/christian-j-collier-ferry-among-stars-poem/
