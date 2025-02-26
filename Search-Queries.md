@@ -66,6 +66,9 @@ forwarding tmomail.net site:t-mobile.com
 
 ## Web
 
+
+"chatgpt api" "idempotency" 
+
 pyyaml dumps ext:pdf
 
 object element datauri rfc2397 bugzilla
