@@ -1,3 +1,12 @@
+## Test URLs
+```
+| REST API          | Description                                                                                  | Documentation Link                                                                                                   |
+|-------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| Wikipedia API     | Supports JSONP callbacks, allowing you to fetch data from Wikipedia and wrap it in a callback function. | [Wikipedia API Documentation](https://www.mediawiki.org/wiki/API:Main_page)                                          |
+| GitHub API        | Supports JSONP for cross-origin requests by sending a `callback` parameter with GET calls.     | [GitHub API Documentation](https://docs.github.com/en/enterprise-server@3.16/rest/using-the-rest-api/using-cors-and-jsonp-to-make-cross-origin-requests)   |
+| dotCMS API        | Supports JSONP for cross-domain calls by adding a `callback` parameter to the RESTful URL request. | [dotCMS API Documentation](https://docs.dotcms.com/docs/latest/docs/latest/content-api-jsonp)                        |
+```
+
 ## Mediawiki
 ```
 var apiEndpoint = "https://commons.wikimedia.org/w/api.php";
