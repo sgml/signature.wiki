@@ -172,6 +172,8 @@ https://www.rfc-editor.org/rfc/rfc5724
 | application/opensearchdescription+xml | January 7, 2021                 | 6 sections                           | 2 stars      | [OpenSearch](https://www.wikidata.org/wiki/Q836370) |
 | XMPP                              | January 2025                     | 14 sections                          | 687 stars    | [XMPP](https://www.wikidata.org/wiki/Q188951) |
 | XForms                            | January 2025                     | 25 sections                          | 87 stars     | [XForms](https://www.wikidata.org/wiki/Q757829) |
+| GRDDL                             | September 11, 2007               | 10 sections                          | Not available| [GRDDL](https://www.wikidata.org/wiki/Q1227598) |
+
 
 **References**
 * https://www.w3.org/TR/fetch-metadata/
