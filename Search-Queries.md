@@ -21,6 +21,8 @@ okta sailpoint cyberark cve cves
 
 ### RDS
 
+* naive deduplication quadratic cluster
+
 "mit license" "master data management" site:github.com
 
 site:amazon.com "create database" "create extension" aws-cli psql
