@@ -3,3 +3,10 @@
 * http://becomingemployeeowned.org/companies/new-era-windows/
 * https://www.shareable.net/a-decade-after-the-take-inside-argentinas-worker-owned-factories/
 * https://quillette.com/2018/10/06/a-new-kind-of-economy-an-interview-with-andrew-yang/
+* https://www.mandelagrocery.coop/
+* https://democracy.institute.coop/2021-worker-cooperative-state-sector-report
+* https://smlr.rutgers.edu/for-retiring-business-owners-of-color-exit-strategy-saves-jobs-and-builds-wealth
+* https://inthesetimes.com/article/a-co-op-state-of-mind
+* https://www.independent.com/2019/05/09/worker-owned-cooperatives-can-succeed-2/
+* https://www.hcn.org/issues/54-2/north-labor-a-just-transition-for-farmworkers/
+* https://geo.coop/articles/brief-history-black-cooperatives-us
