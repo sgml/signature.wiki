@@ -49,6 +49,64 @@ export default defineConfig({
   },
 })
 ```
+## Renderer Decoupling
+```
+steps:
+  - step: Install necessary packages
+    command: npm install vue vue-template-compiler vue-server-renderer
+
+  - step: Create a Vue component
+    filename: MyComponent.vue
+    content: |
+      <template>
+        <div>Hello, World!</div>
+      </template>
+
+      <script>
+      export default {
+        name: 'MyComponent'
+      };
+      </script>
+
+  - step: Create a script to render the component
+    filename: render-component.js
+    content: |
+      const Vue = require('vue');
+      const renderer = require('vue-server-renderer').createRenderer();
+      const fs = require('fs');
+      const path = require('path');
+      const { compileTemplate } = require('@vue/component-compiler-utils');
+      const compiler = require('vue-template-compiler');
+
+      // Read the Vue component file
+      const componentPath = path.resolve(__dirname, 'MyComponent.vue');
+      const componentContent = fs.readFileSync(componentPath, 'utf-8');
+
+      // Parse and compile the template
+      const output = compileTemplate({
+        source: componentContent,
+        compiler,
+        filename: 'MyComponent.vue',
+        isProduction: false,
+      });
+
+      // Create a new Vue instance with the compiled render function
+      const app = new Vue({
+        render: new Function(output.code)(),
+      });
+
+      // Render the Vue instance to HTML
+      renderer.renderToString(app, (err, html) => {
+        if (err) {
+          console.error(err);
+          return;
+        }
+        console.log(html);
+      });
+
+  - step: Run the script
+    command: node render-component.js
+```
 
 ## Boilerplate Sanity Test
 Use the following tests to check parsers:
