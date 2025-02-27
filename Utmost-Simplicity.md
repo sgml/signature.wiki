@@ -2343,6 +2343,8 @@ point of contact
 * 
 https://www.sportico.com/law/analysis/2022/nfl-team-succession-1234687557/
 
+* https://en.wikipedia.org/wiki/Jones%E2%80%93Shafroth_Act
+
 * https://www.law.cornell.edu/wex/sua_sponte
 
 ## Simplest Source Code Contributor's Guide
@@ -2493,6 +2495,7 @@ Hypertext Application Language (HAL)
 
 ## Simplest Transport Specification
 * DNS: https://tools.ietf.org/html/rfc1034
+* GRDDL: https://www.w3.org/TR/grddl-scenarios/
 
 ## Simplest Organized Confusion
 * https://aws.amazon.com/sns/sms-pricing/
