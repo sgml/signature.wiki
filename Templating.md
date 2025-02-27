@@ -96,6 +96,53 @@ and unescaped strings can be dangerous as well:
   
 ## XSLT 
 
+### Canonical Example
+* Repeat args, do not redefine vars
+* Comment judiciously to avoid write-only code
+* Use unconditional output to map input to output
+
+```
+<xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" version="1.0">
+    <xsl:output method="xml" indent="yes"/>
+
+    <!-- Template to handle the default case when there's no 'data' element -->
+    <xsl:template match="/">
+        <results>
+            <xsl:call-template name="myfunc">
+                <xsl:with-param name="results" select="/results"/>
+            </xsl:call-template>
+        </results>
+    </xsl:template>
+
+    <!-- Template to simulate the 'myfunc' function -->
+    <xsl:template name="myfunc">
+        <xsl:param name="results"/>
+        <xsl:variable name="foo">
+            <xsl:choose>
+                <xsl:when test="$results/data">
+                    <xsl:copy-of select="$results/data"/>
+                </xsl:when>
+                <xsl:otherwise>
+                    <?echo 'Failed to get results for: '; ?>
+                    <?echo $results; ?>
+                </xsl:otherwise>
+            </xsl:choose>
+        </xsl:variable>
+        <foo>
+            <xsl:choose>
+                <xsl:when test="$foo">
+                    <xsl:copy-of select="$foo"/>
+                </xsl:when>
+                <xsl:otherwise>
+                    <?echo 'false' ?>
+                </xsl:otherwise>
+            </xsl:choose>
+        </foo>
+    </xsl:template>
+</xsl:stylesheet>
+```
+
+## Processing Model
 XSLT uses a hierarchy to allow parameters to be redefined:
 * the `with-param` value has the highest precedence
 * the `param` value has the second highest precedence
