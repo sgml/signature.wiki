@@ -1315,6 +1315,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * The Adventures of Tintin: The Game
 * Legend of Legacy
 * LEGO The Hobbit
+* Lego City Undercover: The Chase Begins
 * Bit Trip Saga
 * Puzzler World 2012
 * Puzzle & Dragons Super Mario Bros. Edition
