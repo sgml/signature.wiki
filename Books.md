@@ -7,6 +7,10 @@ https://www.thriftbooks.com/tell-a-friend/
 
 https://hymnary.org/hymnal/FSAN107
 
+https://www.gutenberg.org/cache/epub/71324/pg71324-images.html
+
+https://abitofhistory.net/html/rhw/body_files/g_body.htm
+
 https://www.thriftbooks.com/a/faye-childs/742036/
 
 https://www.oreilly.com/library/view/leadership-leaders-followers/9780470907207/h2-74.html
