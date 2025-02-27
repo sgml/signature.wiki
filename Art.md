@@ -268,6 +268,7 @@ Thought I was a donut, you tried to glaze me
 * https://en.wikipedia.org/wiki/Eiji_Yoshikawa
 * https://en.wikipedia.org/wiki/Joseph_Hirshhorn
 * https://en.wikipedia.org/wiki/Gamble_and_Huff
+* https://en.wikipedia.org/wiki/Shirley_Sherrod
 * http://sdonline.org/36/sublimating-hiphop-rap-music-in-white-america/
 * https://www.nofi.media/2017/02/history-of-black-music-from-plantation-to-the-white-house/35687
 * https://www.thehistorymakers.org/biography/carl-ray-39
