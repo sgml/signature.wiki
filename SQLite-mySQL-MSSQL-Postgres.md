@@ -356,6 +356,7 @@ if __name__ == "__main__":
 
 ### PGBouncer
 * https://docs.vmware.com/en/VMware-Greenplum/5/greenplum-database/utility_guide-admin_utilities-pgbouncer-admin.html
+* https://tembo.io/blog/postgres-connection-poolers
 * https://pypi.org/project/pgbouncer/
 * http://www.pgbouncer.org/changelog.html
 * https://nvd.nist.gov/vuln/detail/CVE-2021-3935
