@@ -2198,15 +2198,25 @@ DS Lite Crimson: ( UPC: 045496718077 )
 GBA Micro Silver: ( UPC: 045496716820 )
 GBA Micro Onyx: ( UPC: 045496716790 )
 
-UK GAMES (check gamestation.co.uk)
+## UK GAMES (check gamestation.co.uk)
 http://www.datablitz.com.ph/catalog1/product_info.php?products_id=103205
 http://www.gamerwiki.com/index.php/Virtua_Tennis_3_(PC)
 http://www.mobygames.com/game/windows/virtua-tennis-3
 http://www.amazon.co.uk/Virtua-Tennis-3-PC-DVD/dp/B0014FUJPQ/
 
-MOVIES
+## Emulators
+| Game Emulator Community Group     | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| RetroArch Community (Australia)   | A community-driven initiative supporting the RetroArch multi-system emulator.                | Providing support, sharing resources, and developing emulator cores for RetroArch. |
+| Emulation Development Group (Japan) | A grassroots group focused on developing and preserving game emulators for various systems.  | Developing emulators, sharing knowledge, and collaborating on emulation projects. |
+| PCSX2 Enthusiasts (India)         | A community-based organization dedicated to supporting the PCSX2 PlayStation 2 emulator.     | Providing support, sharing resources, and collaborating on PCSX2 development. |
+| Dolphin Emulator Community (Singapore) | A volunteer group that supports the Dolphin emulator for GameCube and Wii games.            | Providing support, sharing resources, and collaborating on Dolphin emulator development. |
+| MAME Dev Community (South Africa) | A grassroots group focused on developing and preserving the MAME arcade emulator.            | Developing emulator cores, sharing knowledge, and collaborating on MAME projects. |
+| Cemu Emulator Network (Malaysia)  | A community-driven project supporting the Cemu Wii U emulator.                              | Providing support, sharing resources, and collaborating on Cemu development. |
+| DeSmuME Fans (New Zealand)        | A community-based group dedicated to supporting the DeSmuME Nintendo DS emulator.            | Providing support, sharing resources, and collaborating on DeSmuME development. |
+| EmuDev Community (Indonesia)      | A grassroots initiative aimed at supporting and developing various game emulators.          | Providing support, sharing resources, and collaborating on emulator development projects. |
 
-MANUALS
+## MANUALS
 * https://en-americas-support.nintendo.com/app/answers/detail/a_id/16881/~/downloadable-manuals
 * https://www.playstation.com/en-us/support/hardware/play-video-music-discs-usb-drives/
 * https://www.playstation.com/en-us/support/error-codes/ps4/
@@ -2215,7 +2225,7 @@ MANUALS
 * http://www.replacementdocs.com
 * http://gamescanner.org/
 
-KINDLE
+## KINDLE
 Go to Wireless network page (where you tell it to connect and give a password). 
 Scroll all the way down to the bottom of your surrounding wireless networks. 
 At the bottom of the list option for "Advanced Settings". 
@@ -2223,17 +2233,18 @@ After entering the name of the network you want to join you can scroll down to m
 by touching the box and sliding your finger up the screen. To enter a static IP address tap the 
 "Static" button instead of the pre-selected "DHCP".
 
-FOOTBALL
+## FOOTBALL
 http://www.footballdb.com/stats/index.html
 http://www.pro32.ap.org
 
-MAME
+## MAME
 https://wiki.gnome.org/Apps/GnomeVideoArcade
 
-RASPBERRY PI
+
+## RASPBERRY PI
 http://www.raspberrypi.org/phpBB3/viewtopic.php?f=78&t=54357
 
-STORES
+## STORES
 http://www.ebgames.com/Browse/search.aspx?Ns=p_Price%7c0&amp;N=138+211&amp;No=1116
 http://www.dealdealdeal.com
 http://www.gamerscartel.com/forums/index.php?t=i&amp;cat=3
