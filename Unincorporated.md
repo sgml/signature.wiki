@@ -221,6 +221,17 @@ women_who_started_unincorporated_associations:
 
 #####
 
+| Game Development Group            | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| GameDev Meetup (India)            | A community-driven initiative that organizes meetups and events for game developers in India. | Networking, sharing knowledge, workshops, and collaborative projects. |
+| Global Game Jam (Australia)       | An annual event that brings together game developers to create games over a weekend.         | Game development workshops, collaborative game creation, and showcasing games. |
+| Indie Game Developers' Network (South Africa) | A grassroots group focused on supporting independent game developers in South Africa.        | Networking events, collaborative projects, and promoting indie game development. |
+| Game Development Society (Singapore) | A volunteer group that provides support and resources to aspiring game developers in Singapore. | Hosting workshops, game jams, and networking events for game development enthusiasts. |
+| Women in Games (Australia)        | An organization dedicated to supporting and promoting women in the game development industry. | Providing resources, networking opportunities, mentorship programs, and advocacy for diversity in gaming. |
+| Game Development Community (New Zealand) | A community-led project focused on fostering a collaborative environment for game developers. | Organizing game jams, workshops, networking events, and sharing resources. |
+
+####
+
 | Historical Group                   | Description                                                                                  | Activities                                               |
 |------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
 | The Scavengers of Ancient Rome     | In ancient Rome, scavengers, known as "copones," were responsible for collecting and disposing of waste. | Collecting household waste, transporting it to dumpsites, and maintaining public cleanliness. |
