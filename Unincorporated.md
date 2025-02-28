@@ -208,6 +208,19 @@ women_who_started_unincorporated_associations:
 
 ### Communities
 
+| Video Game Preservation Group     | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| Hit Save! (Australia)             | A community-driven organization dedicated to preserving video games and related materials.   | Scanning and preserving physical media, recording interviews with game developers. |
+| Video Game Preservation Collective (VGPC) (Japan) | A group coordinating video game preservation projects and teaching people how to get started. | Connecting preservation projects, avoiding duplication of work, and providing resources. |
+| Video Game History Foundation (VGHF) (Singapore) | An organization focused on preserving, celebrating, and teaching the history of video games. | Building a video game history research library, collecting rare materials, and creating museum exhibits. |
+| Retro Game Rescue (South Africa)  | A grassroots group dedicated to rescuing and preserving retro video games and consoles.      | Collecting and restoring retro games, organizing community events, and raising awareness about game preservation. |
+| Game Preservation Society (Japan) | A nonprofit organization focused on preserving Japanese video games and related materials.   | Archiving game software, hardware, and documentation, and conducting research on game history. |
+| The Video Game Museum (India)     | A community-based initiative to preserve and showcase the history of video games in India.   | Collecting and displaying video game artifacts, organizing exhibitions, and promoting game preservation. |
+| Save Point (New Zealand)          | A volunteer group dedicated to preserving video game history and culture in New Zealand.     | Archiving game-related materials, hosting events, and educating the public about game preservation. |
+| Pixel Preservation Project (Malaysia) | A community-led project focused on preserving digital and physical video game media.        | Digitizing game media, preserving physical artifacts, and conducting educational workshops. |
+
+#####
+
 | Historical Group                   | Description                                                                                  | Activities                                               |
 |------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
 | The Scavengers of Ancient Rome     | In ancient Rome, scavengers, known as "copones," were responsible for collecting and disposing of waste. | Collecting household waste, transporting it to dumpsites, and maintaining public cleanliness. |
@@ -215,12 +228,16 @@ women_who_started_unincorporated_associations:
 | The Night Soil Men of 19th Century Cities | In the 19th century, night soil men were responsible for collecting human waste from cesspools and privies in urban areas. | Collecting human waste, transporting it to disposal sites, and maintaining sanitation. |
 | The Waste Pickers of Early 20th Century America | In the early 20th century, waste pickers, also known as "ragpickers," salvaged reusable materials from trash heaps in American cities. | Sorting through waste, recovering reusable materials, and selling salvaged items. |
 
+#####
+
 | Historical Group                   | Description                                                                                  | Activities                                               |
 |------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
 | The Night Soil Collectors of Sydney | In the 19th century, night soil collectors in Sydney were responsible for collecting human waste from homes and transporting it to disposal sites. | Collecting human waste, transporting it to disposal sites, and maintaining sanitation. |
 | The Waste Pickers of São Paulo     | Waste pickers, known as "catadores," have historically collected recyclable materials from trash heaps in São Paulo, Brazil. | Sorting through waste, recovering reusable materials, and selling salvaged items. |
 | The Rubbish Collectors of Cape Town | In the early 20th century, rubbish collectors in Cape Town, South Africa, played a crucial role in maintaining public hygiene by removing waste from the streets. | Collecting household waste, transporting it to dumpsites, and maintaining public cleanliness. |
 | The Scavengers of Buenos Aires     | In Buenos Aires, Argentina, scavengers have historically collected and recycled waste materials, contributing to the city's waste management efforts. | Collecting recyclable materials, sorting waste, and selling salvaged items. |
+
+#####
 
 | Modern Group               | Description                                                                                  | Activities                                               |
 |-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
@@ -232,6 +249,32 @@ women_who_started_unincorporated_associations:
 | Clean Up Nepal                    | A community-based organization focused on waste management and environmental conservation.   | Organizing cleanups, waste management education, and community outreach. |
 | Tangaroa Blue Foundation (Australia) | An environmental organization focused on reducing marine debris and promoting ocean health. | Beach cleanups, data collection on marine debris, and community education. |
 | The Green Team (New Zealand)      | A volunteer group that engages in environmental conservation and restoration projects.       | Organizing cleanups, tree planting, and habitat restoration. |
+
+#####
+
+| Environmental Group               | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| E-Waste Recycling Association (India) | A community-based group focused on promoting e-waste recycling and proper disposal methods. | Organizing e-waste collection drives, awareness campaigns, and recycling programs. |
+| TechCollect (Australia)           | A not-for-profit organization that provides free e-waste recycling services to the public.   | Collecting and recycling electronic waste, raising awareness about e-waste issues. |
+| E-Waste Association of South Africa (EWASA) | A community-driven initiative aimed at managing e-waste and promoting sustainable practices. | E-waste collection, recycling, and educational programs on e-waste management. |
+| Green E-Waste Recyclers (Malaysia) | A grassroots group dedicated to reducing e-waste through recycling and public education.     | Organizing e-waste recycling events, community outreach, and educational workshops. |
+| E-Waste Relief Foundation (Nigeria) | A community-based organization focused on addressing e-waste challenges and promoting recycling. | E-waste collection, recycling initiatives, and advocacy for proper e-waste disposal. |
+| E-Waste Social Enterprise (Philippines) | A social enterprise that works with communities to manage e-waste and promote recycling.    | E-waste collection drives, recycling programs, and community education on e-waste. |
+| E-Waste Management Society (Kenya) | A community-led organization focused on sustainable e-waste management practices.            | E-waste collection, recycling, and awareness campaigns on the impact of e-waste. |
+| E-Waste Recycling Network (Indonesia) | A network of community groups working together to promote e-waste recycling and proper disposal. | Organizing e-waste collection events, recycling programs, and educational initiatives. |
+
+#####
+| Digital Preservation Group        | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| Digital Preservation Coalition (DPC) | A community-based organization that provides resources and support for digital preservation efforts. | Offering toolkits, training, and guidance for preserving digital collections. |
+| National Archives of Australia (NAA) | A government agency that works with community groups to preserve digital records and archives. | Providing digital preservation services, training, and resources. |
+| Digital Preservation Network (DPN) (India) | A collaborative network focused on preserving digital content and ensuring long-term access. | Coordinating preservation efforts, sharing best practices, and providing support. |
+| Digital Preservation Society (South Africa) | A community-led initiative aimed at preserving digital heritage and cultural records. | Organizing workshops, providing resources, and raising awareness about digital preservation. |
+| Digital Heritage Association (Japan) | A grassroots organization dedicated to preserving digital cultural heritage and historical records. | Conducting digital preservation projects, offering training, and collaborating with other groups. |
+| Digital Preservation Forum (Singapore) | A community group that promotes digital preservation practices and provides support to local organizations. | Hosting events, sharing resources, and offering guidance on digital preservation. |
+| Digital Archives Network (Indonesia) | A network of community groups working together to preserve digital archives and ensure long-term access. | Coordinating preservation efforts, providing training, and sharing best practices. |
+| Digital Preservation Initiative (Malaysia) | A community-based organization focused on preserving digital content and promoting sustainable practices. | Offering workshops, resources, and support for digital preservation projects. |
+
 
 ```
 associations:
