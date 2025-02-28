@@ -233,6 +233,7 @@ Thought I was a donut, you tried to glaze me
 
 ## OGs
 * https://www.blkmktvintage.com/collections/frontpage
+* https://www.planning.org/planning/2021/winter/11-black-urbanists-every-planner-should-know/
 * https://kpfa.org/episode/hard-knock-radio-december-3-2024/
 * https://originalblackwoman.wordpress.com/
 * https://www.blackenterprise.com/tag/obituary/
