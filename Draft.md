@@ -86,6 +86,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Walker Kessler**
 * **Steven Adams**
 
+* Bismack Biyombo
 * Wendell Carter Jr.
 * Moussa Diabate
 * Daniel Gafford
@@ -211,7 +212,6 @@ Being able to double check the calculations by clicking the scores and seeing th
 * Harrison Barnes
 * Rui Hachimura
 * Kevin Love
-* Bismack Biyombo
 * Mason Plumlee
 * Kelly Olynyk
 * Kevon Looney
