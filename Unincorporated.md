@@ -240,6 +240,17 @@ women_who_started_unincorporated_associations:
 
 ####
 
+| Homebrew Game Development Group   | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| OZ RetroComp (Australia)          | A community-driven initiative that organizes competitions and events for homebrew game developers. | Hosting homebrew game competitions, sharing resources, and showcasing homebrew games. |
+| Retro Game Devs (Japan)           | A grassroots group focused on developing and preserving homebrew games for retro consoles.   | Organizing game development workshops, sharing homebrew projects, and community events. |
+| Homebrew Game Society (India)     | A community-based organization dedicated to supporting homebrew game developers in India.    | Providing resources, hosting meetups, and showcasing homebrew games. |
+| Homebrew Dev Meetup (Singapore)   | A volunteer group that organizes meetups and events for homebrew game developers in Singapore. | Networking, sharing knowledge, and collaborating on homebrew game projects. |
+| Homebrew Game Network (South Africa) | A grassroots group focused on promoting homebrew game development and preservation.          | Organizing game jams, sharing resources, and hosting community events. |
+| Indie Retro Devs (Malaysia)       | A community-led project aimed at supporting indie and homebrew game developers in Malaysia.   | Hosting workshops, sharing homebrew projects, and providing networking opportunities. |
+| Homebrew Game Collectors (New Zealand) | A community group dedicated to collecting and preserving homebrew games for retro consoles. | Collecting and archiving homebrew games, organizing community events, and showcasing homebrew projects. |
+| Homebrew Game Initiative (Indonesia) | A grassroots project focused on supporting and promoting homebrew game development.          | Providing resources, organizing game jams, and sharing homebrew game projects. |
+
 ####
 
 | Historical Group                   | Description                                                                                  | Activities                                               |
