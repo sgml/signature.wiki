@@ -215,6 +215,24 @@ women_who_started_unincorporated_associations:
 | The Night Soil Men of 19th Century Cities | In the 19th century, night soil men were responsible for collecting human waste from cesspools and privies in urban areas. | Collecting human waste, transporting it to disposal sites, and maintaining sanitation. |
 | The Waste Pickers of Early 20th Century America | In the early 20th century, waste pickers, also known as "ragpickers," salvaged reusable materials from trash heaps in American cities. | Sorting through waste, recovering reusable materials, and selling salvaged items. |
 
+| Historical Group                   | Description                                                                                  | Activities                                               |
+|------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| The Night Soil Collectors of Sydney | In the 19th century, night soil collectors in Sydney were responsible for collecting human waste from homes and transporting it to disposal sites. | Collecting human waste, transporting it to disposal sites, and maintaining sanitation. |
+| The Waste Pickers of São Paulo     | Waste pickers, known as "catadores," have historically collected recyclable materials from trash heaps in São Paulo, Brazil. | Sorting through waste, recovering reusable materials, and selling salvaged items. |
+| The Rubbish Collectors of Cape Town | In the early 20th century, rubbish collectors in Cape Town, South Africa, played a crucial role in maintaining public hygiene by removing waste from the streets. | Collecting household waste, transporting it to dumpsites, and maintaining public cleanliness. |
+| The Scavengers of Buenos Aires     | In Buenos Aires, Argentina, scavengers have historically collected and recycled waste materials, contributing to the city's waste management efforts. | Collecting recyclable materials, sorting waste, and selling salvaged items. |
+
+| Modern Group               | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| Trash Hero (Thailand)             | A volunteer-based group that organizes community cleanups and promotes waste reduction.      | Organizing cleanups, promoting recycling, and environmental education. |
+| EcoKnights (Malaysia)             | A grassroots organization focused on environmental education and sustainable living.         | Community projects, education, and advocacy for sustainable practices. |
+| Bye Bye Plastic Bags (Bali, Indonesia) | A youth-led movement aimed at reducing plastic waste and promoting sustainable alternatives. | Organizing cleanups, awareness campaigns, and promoting plastic alternatives. |
+| Greenpop (South Africa)           | A social enterprise that plants trees and promotes environmental sustainability.             | Tree planting, community education, and sustainability projects. |
+| The Green Volunteers (Singapore)  | A volunteer group dedicated to environmental conservation and cleanups.                      | Organizing cleanups, conservation projects, and environmental education. |
+| Clean Up Nepal                    | A community-based organization focused on waste management and environmental conservation.   | Organizing cleanups, waste management education, and community outreach. |
+| Tangaroa Blue Foundation (Australia) | An environmental organization focused on reducing marine debris and promoting ocean health. | Beach cleanups, data collection on marine debris, and community education. |
+| The Green Team (New Zealand)      | A volunteer group that engages in environmental conservation and restoration projects.       | Organizing cleanups, tree planting, and habitat restoration. |
+
 ```
 associations:
   - name: Favela Associations
