@@ -230,6 +230,16 @@ women_who_started_unincorporated_associations:
 | Women in Games (Australia)        | An organization dedicated to supporting and promoting women in the game development industry. | Providing resources, networking opportunities, mentorship programs, and advocacy for diversity in gaming. |
 | Game Development Community (New Zealand) | A community-led project focused on fostering a collaborative environment for game developers. | Organizing game jams, workshops, networking events, and sharing resources. |
 
+| Adobe Flash Preservation Group    | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| Flashpoint Archive (formerly BlueMaxima's Flashpoint) (Australia) | An archival and preservation project that allows browser games, web animations, and other rich web applications to be played in a secure format. | Archiving Flash content, providing a secure platform for playing Flash games and animations. |
+| Rhizome (Japan)                   | A nonprofit organization dedicated to born-digital art, including Flash-based art and animations. | Providing Flash emulation tools, archiving Flash content, and supporting digital artists. |
+| Internet Archive (Global)         | A digital library offering free access to a vast collection of digital content, including Flash animations and games. | Archiving Flash content, providing emulation tools, and ensuring long-term access to digital media. |
+| Oldweb.Today (Singapore)          | A web-based emulator that allows users to view and interact with older websites, including those with Flash content. | Providing Flash emulation, archiving older websites, and promoting digital preservation. |
+| Conifer (formerly Webrecorder) (Indonesia) | A web archiving service that captures and replays interactive websites, including those with Flash components. | Archiving interactive websites, providing emulation tools, and supporting digital preservation efforts. |
+
+####
+
 ####
 
 | Historical Group                   | Description                                                                                  | Activities                                               |
