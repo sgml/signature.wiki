@@ -408,6 +408,19 @@ women_who_started_unincorporated_associations:
 | New Zealand Perl Mongers           | A community-based group focused on bringing together Perl developers in New Zealand.         | Organizing meetups, workshops, and collaborating on Perl projects. |
 | Indonesian Perl Developers Network | A grassroots initiative aimed at supporting and connecting Perl developers in Indonesia.     | Hosting events, sharing knowledge, and working on Perl and CPAN projects. |
 
+####
+
+| TCP/IP Community Group            | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| TCP/IP Enthusiasts (Australia)    | A community-driven initiative that organizes meetups and events for TCP/IP enthusiasts in Australia. | Hosting meetups, sharing knowledge, and collaborating on networking projects. |
+| Tokyo Network Engineers (Japan)   | A grassroots group focused on supporting network engineers and developers in Tokyo.          | Organizing workshops, providing resources, and discussing TCP/IP best practices. |
+| Bangalore TCP/IP Group (India)    | A community-based organization dedicated to supporting networking professionals in Bangalore. | Hosting meetups, sharing best practices, and collaborating on TCP/IP projects. |
+| Singapore Network Community       | A volunteer group that holds regular meetups and events for networking enthusiasts in Singapore. | Networking, sharing knowledge, and discussing TCP/IP projects. |
+| Cape Town Network Engineers (South Africa) | A grassroots group focused on promoting TCP/IP and networking technologies in Cape Town.    | Hosting workshops, providing resources, and collaborating on networking projects. |
+| Malaysia TCP/IP Enthusiasts       | A community-led group dedicated to supporting network engineers and developers in Malaysia.  | Organizing meetups, workshops, and sharing TCP/IP knowledge. |
+| Wellington Network Community (New Zealand) | A community-based group focused on bringing together networking professionals in Wellington. | Hosting meetups, workshops, and collaborating on TCP/IP projects. |
+| Jakarta Network Engineers (Indonesia) | A grassroots initiative aimed at supporting network engineers and developers in Jakarta.     | Organizing meetups, sharing knowledge, and working on TCP/IP projects. |
+
 
 #### Founders
 ```
