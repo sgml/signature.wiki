@@ -5,6 +5,106 @@
 * Authorization: CHMOD
 * Data: CSV
 
+## libxslt
+```
+#include <libxml/parser.h>
+#include <libxslt/xslt.h>
+#include <libxslt/transform.h>
+#include <regex.h>
+
+// Custom entity loader that restricts external entity resolution to [0-9a-zA-Z] set
+xmlParserInputPtr myExternalEntityLoader(const char *URL, const char *ID, xmlParserCtxtPtr ctxt) {
+    // Regex pattern for allowed entities: [0-9a-zA-Z]
+    const char *pattern = "^[0-9a-zA-Z]+$";
+    regex_t regex;
+    int reti;
+
+    // Compile regex
+    reti = regcomp(&regex, pattern, 0);
+    if (reti) {
+        fprintf(stderr, "Could not compile regex\n");
+        return NULL;
+    }
+
+    // Match URL against regex
+    reti = regexec(&regex, URL, 0, NULL, 0);
+    if (!reti) {
+        // URL matches pattern, allow resolution
+        fprintf(stderr, "Allowed external entity resolution: %s\n", URL);
+        regfree(&regex);
+        return xmlLoadExternalEntity(URL, ID, ctxt);
+    } else {
+        // URL does not match pattern, block resolution
+        fprintf(stderr, "Blocked external entity resolution: %s\n", URL);
+        regfree(&regex);
+        return NULL;
+    }
+}
+
+// Function to set the custom entity loader
+void setCustomEntityLoader() {
+    // Save the original loader
+    xmlExternalEntityLoader originalLoader = xmlGetExternalEntityLoader();
+
+    // Set the custom loader
+    xmlSetExternalEntityLoader(myExternalEntityLoader);
+}
+
+int main(int argc, char **argv) {
+    if (argc != 3) {
+        fprintf(stderr, "Usage: %s stylesheet.xml document.xml\n", argv[0]);
+        return 1;
+    }
+
+    // Initialize libxml and libxslt libraries
+    xmlInitParser();
+    xsltInit();
+
+    // Set the custom entity loader to restrict external entity resolution
+    setCustomEntityLoader();
+
+    // Parse the XSLT stylesheet
+    const char *stylesheetFilename = argv[1];
+    xsltStylesheetPtr stylesheet = xsltParseStylesheetFile((const xmlChar *)stylesheetFilename);
+    if (stylesheet == NULL) {
+        fprintf(stderr, "Failed to parse stylesheet: %s\n", stylesheetFilename);
+        return 1;
+    }
+
+    // Parse the XML document
+    const char *documentFilename = argv[2];
+    xmlDocPtr document = xmlParseFile(documentFilename);
+    if (document == NULL) {
+        fprintf(stderr, "Failed to parse document: %s\n", documentFilename);
+        xsltFreeStylesheet(stylesheet);
+        return 1;
+    }
+
+    // Apply the stylesheet to the document
+    xmlDocPtr result = xsltApplyStylesheet(stylesheet, document, NULL);
+    if (result == NULL) {
+        fprintf(stderr, "Failed to apply stylesheet\n");
+        xmlFreeDoc(document);
+        xsltFreeStylesheet(stylesheet);
+        return 1;
+    }
+
+    // Output the result
+    xsltSaveResultToFile(stdout, result, stylesheet);
+
+    // Clean up
+    xmlFreeDoc(result);
+    xmlFreeDoc(document);
+    xsltFreeStylesheet(stylesheet);
+
+    // Cleanup libxml and libxslt libraries
+    xsltCleanupGlobals();
+    xmlCleanupParser();
+
+    return 0;
+}
+```
+
 ## Wordpress
 ```
 add_action:
