@@ -1742,6 +1742,7 @@ https://discover.dtic.mil/results/?q=chatgpt
 >List female lead developers in the video games industry
 >what is the intersection of machine learning and thunkable
 >what is the intersection of machine learning and unrecyclable alkaline batteries
+>what are the browsers which do not support bookmarklets
 
 ### Mixed Content
 
@@ -2470,6 +2471,13 @@ Hypertext Application Language (HAL)
 * Containers are not the answer: https://www.infoworld.com/article/2337720/when-containers-are-not-the-answer.html
 * Turtles all the way down: https://arstechnica.com/information-technology/2023/04/developer-creates-self-healing-programs-that-fix-themselves-thanks-to-gpt-4/
 * Wikis all the way down: https://en.wikipedia.org/wiki/Category:Free_wiki_software
+
+## Simplest Automation
+```
+Given a school-issued Chromebook with no browser extensions, Google Apps Scripts, API access to cPanel, or access to Google Forms, how can tasks be automated?"
+
+"Create a document with step-by-step instructions for performing repetitive tasks. Automate tasks without requiring additional tools or installations using bookmarklets."
+```
 
 ## Simplest Authentication
 * SMS+OTP
