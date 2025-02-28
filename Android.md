@@ -36,6 +36,9 @@
 * https://www.javatpoint.com/android-rss-feed-reader
 * https://www.digitalocean.com/community/tutorials/android-webview-example-tutorial
 
+## Products
+* https://www.gamespot.com/gallery/the-14-best-games-developed-by-only-one-person/2900-2172/#15
+
 ## Core APIs
 * URL Shortener: Forms
 * RSS Reader: XML
