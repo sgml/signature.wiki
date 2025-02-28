@@ -1048,6 +1048,7 @@ Virtual Console
 * Disney Planes ( UPC: 712725023508 )
 
 ### Platform
+* Wario: Master of Disguise
 * Legend of Starfy
 * Henry Hatsworth
 * Wreck-it-Ralph
