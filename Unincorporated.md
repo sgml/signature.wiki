@@ -275,7 +275,96 @@ women_who_started_unincorporated_associations:
 | Digital Archives Network (Indonesia) | A network of community groups working together to preserve digital archives and ensure long-term access. | Coordinating preservation efforts, providing training, and sharing best practices. |
 | Digital Preservation Initiative (Malaysia) | A community-based organization focused on preserving digital content and promoting sustainable practices. | Offering workshops, resources, and support for digital preservation projects. |
 
+####
 
+| Comic Book Preservation Group     | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| Comic Book Preservation Society (India) | A community-driven organization dedicated to preserving and archiving comic books in India. | Collecting, cataloging, and preserving comic books, organizing exhibitions. |
+| Comic Book Rescue (Australia)     | A grassroots group focused on rescuing and preserving rare and vintage comic books.          | Collecting and restoring comic books, organizing community events, and raising awareness about comic book preservation. |
+| Manga Preservation Society (Japan) | A nonprofit organization focused on preserving Japanese manga and related materials.         | Archiving manga, conducting research on manga history, and organizing exhibitions. |
+| Comic Book Archive (South Africa) | A community-based initiative to preserve and showcase the history of comic books in South Africa. | Collecting and displaying comic book artifacts, organizing exhibitions, and promoting comic book preservation. |
+| The Comic Book Library (Singapore) | A volunteer group dedicated to preserving and providing access to comic books and graphic novels. | Building a comic book library, organizing community events, and promoting reading. |
+| Comic Book Heritage Group (Malaysia) | A grassroots organization focused on preserving the cultural heritage of comic books in Malaysia. | Collecting and archiving comic books, organizing exhibitions, and conducting educational workshops. |
+| Comic Book Preservation Network (Indonesia) | A network of community groups working together to preserve comic books and ensure long-term access. | Coordinating preservation efforts, providing training, and sharing best practices. |
+| Comic Book Conservation Society (New Zealand) | A community-led project focused on preserving and restoring comic books and graphic novels. | Digitizing comic books, preserving physical artifacts, and conducting educational workshops. |
+
+####
+
+| Battery Recycling Group           | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| Battery Recycling Alliance (India) | A community-driven organization dedicated to promoting battery recycling and proper disposal methods. | Organizing battery collection drives, awareness campaigns, and recycling programs. |
+| Battery Recyclers Australia       | A grassroots group focused on collecting and recycling used batteries to prevent environmental harm. | Collecting used batteries, promoting recycling, and educating the public about battery disposal. |
+| Battery Recycling Initiative (South Africa) | A community-based initiative aimed at managing battery waste and promoting sustainable practices. | Battery collection, recycling, and educational programs on battery management. |
+| Battery Recycling Network (Malaysia) | A network of community groups working together to promote battery recycling and proper disposal. | Organizing battery collection events, recycling programs, and educational initiatives. |
+| Battery Recovery Project (Indonesia) | A grassroots organization focused on recovering and recycling used batteries to protect the environment. | Collecting and recycling batteries, raising awareness about battery waste, and community outreach. |
+| Battery Recycling Campaign (Kenya) | A community-led organization focused on sustainable battery recycling practices.            | Battery collection, recycling, and awareness campaigns on the impact of battery waste. |
+| Battery Recycling Volunteers (Philippines) | A volunteer group dedicated to reducing battery waste through recycling and public education. | Organizing battery recycling events, community outreach, and educational workshops. |
+| Battery Recycling Society (Nigeria) | A community-based organization focused on addressing battery waste challenges and promoting recycling. | Battery collection, recycling initiatives, and advocacy for proper battery disposal. |
+
+####
+
+| Audio Equipment Preservation Group | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| ARSC Audio Preservation & Restoration Directory (Australia) | A directory of members offering services for audio preservation and restoration.             | Preservation transfer, restoration, disaster recovery, consulting, and training. |
+| National Recording Preservation Foundation (NRPF) (India) | An organization promoting the preservation of recorded audio history and public awareness.   | Grants for digitization, preservation resources, and policy advocacy. |
+| Audio Preservation Society (Japan) | A community-based group focused on preserving and restoring audio equipment and recordings.   | Collecting and restoring audio equipment, archiving recordings, and educational workshops. |
+| Sound Archives Preservation Group (South Africa) | A grassroots organization dedicated to preserving sound archives and audio equipment.        | Archiving sound recordings, restoring audio equipment, and community outreach. |
+| Vintage Audio Preservation Network (Malaysia) | A network of enthusiasts working together to preserve vintage audio equipment and recordings. | Collecting vintage audio equipment, restoration projects, and educational initiatives. |
+| Audio Heritage Preservation Society (Singapore) | A volunteer group focused on preserving audio heritage and equipment.                        | Archiving audio recordings, restoring equipment, and organizing exhibitions. |
+| Classic Audio Equipment Collectors (New Zealand) | A community-led group dedicated to collecting and preserving classic audio equipment.        | Collecting and restoring classic audio equipment, organizing community events, and raising awareness. |
+| Audio Preservation Initiative (Indonesia) | A grassroots project aimed at preserving audio equipment and recordings for future generations. | Collecting and archiving audio equipment, restoration projects, and educational workshops. |
+
+####
+
+| Video Equipment Preservation Group | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| BAVC Media (Bay Area Video Coalition) (Australia) | A community-based organization dedicated to preserving and digitizing video and audio media. | Providing preservation services, training, and resources for video equipment and media. |
+| Video Preservation Society (Japan) | A grassroots group focused on preserving and restoring video equipment and recordings.       | Collecting and restoring video equipment, archiving recordings, and conducting educational workshops. |
+| Video Heritage Preservation Group (India) | A community-driven initiative aimed at preserving video heritage and equipment.             | Archiving video recordings, restoring equipment, and organizing community events. |
+| Video Equipment Rescue (South Africa) | A volunteer group dedicated to rescuing and preserving vintage video equipment.             | Collecting and restoring vintage video equipment, organizing community events, and raising awareness. |
+| Video Preservation Network (Malaysia) | A network of community groups working together to preserve video equipment and ensure long-term access. | Coordinating preservation efforts, providing training, and sharing best practices. |
+| Video Archives Preservation Society (Singapore) | A community-led project focused on preserving video archives and equipment for future generations. | Collecting and archiving video equipment, restoration projects, and educational workshops. |
+| Classic Video Equipment Collectors (New Zealand) | A community-based group dedicated to collecting and preserving classic video equipment.     | Collecting and restoring classic video equipment, organizing community events, and raising awareness. |
+| Video Preservation Initiative (Indonesia) | A grassroots project aimed at preserving video equipment and recordings for future generations. | Collecting and archiving video equipment, restoration projects, and educational workshops. |
+
+####
+
+| Magazine Preservation Group       | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| The Magazine Preservation Society (Australia) | A community-driven organization dedicated to preserving and archiving magazines in Australia. | Collecting, cataloging, and preserving magazines, organizing exhibitions. |
+| The Manga Preservation Society (Japan) | A nonprofit organization focused on preserving Japanese manga and related materials.         | Archiving manga, conducting research on manga history, and organizing exhibitions. |
+| The Magazine Archive (India)      | A community-based initiative to preserve and showcase the history of magazines in India.     | Collecting and displaying magazine artifacts, organizing exhibitions, and promoting magazine preservation. |
+| The Magazine Library (Singapore)  | A volunteer group dedicated to preserving and providing access to magazines and periodicals. | Building a magazine library, organizing community events, and promoting reading. |
+| The Magazine Heritage Group (Malaysia) | A grassroots organization focused on preserving the cultural heritage of magazines in Malaysia. | Collecting and archiving magazines, organizing exhibitions, and conducting educational workshops. |
+| The Magazine Preservation Network (Indonesia) | A network of community groups working together to preserve magazines and ensure long-term access. | Coordinating preservation efforts, providing training, and sharing best practices. |
+| The Magazine Conservation Society (South Africa) | A community-led project focused on preserving and restoring magazines and periodicals.       | Digitizing magazines, preserving physical artifacts, and conducting educational workshops. |
+| The Magazine Preservation Initiative (New Zealand) | A grassroots project aimed at preserving magazines and periodicals for future generations.   | Collecting and archiving magazines, restoration projects, and educational workshops. |
+
+####
+
+| Poetry Preservation Group         | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| The Performance Poetry Preservation Project (P4) (Australia) | A grassroots organization dedicated to preserving the recorded history of the poetry slam movement. | Collecting and cataloging performance poetry, archiving recordings, and promoting poetry slams. |
+| The Poetry Archive (UK)           | A community-driven initiative aimed at preserving and providing access to recordings of poets reading their work. | Archiving poetry recordings, providing online access, and promoting poetry appreciation. |
+| The Poetry Society of India       | A community-based organization focused on preserving and promoting Indian poetry.            | Organizing poetry readings, archiving poetry works, and conducting educational workshops. |
+| The Singapore Poetry Festival     | A volunteer group dedicated to celebrating and preserving Singaporean poetry.                | Organizing poetry festivals, archiving poetry performances, and promoting local poets. |
+| The Poetry Preservation Network (South Africa) | A network of community groups working together to preserve and promote poetry in South Africa. | Coordinating preservation efforts, providing training, and sharing best practices. |
+| The Poetry Heritage Society (Malaysia) | A grassroots organization focused on preserving the cultural heritage of poetry in Malaysia. | Collecting and archiving poetry works, organizing exhibitions, and conducting educational workshops. |
+| The Poetry Conservation Society (New Zealand) | A community-led project focused on preserving and promoting poetry for future generations.  | Archiving poetry works, organizing poetry readings, and conducting educational workshops. |
+| The Poetry Preservation Initiative (Indonesia) | A grassroots project aimed at preserving and promoting Indonesian poetry.                   | Collecting and archiving poetry works, organizing poetry readings, and conducting educational workshops. |
+
+####
+
+| Native American Preservation Group | Description                                                                                  | Activities                                               |
+|-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| Center for Native Futures (Chicago, USA) | An all-Native artist-led arts nonprofit organization promoting the advancement of Native fine arts. | Hosting gallery exhibitions, artist-in-residencies, and community events. |
+| Native Governance Center (Minneapolis, USA) | A nonprofit dedicated to strengthening tribal sovereignty and governance.                   | Providing training, resources, and support to Tribal nations. |
+| National Congress of American Indians (USA) | The oldest and largest organization representing Tribal Nations in the United States.       | Advocating for tribal sovereignty, federal policy, and cultural preservation. |
+| Native American Boarding School Healing Coalition (USA) | An organization working to address the generational trauma caused by U.S. Indian Boarding School policy. | Providing education, advocacy, and healing resources to Native boarding school survivors. |
+| Native American Rights Fund (USA) | An organization holding governments accountable for Native American rights, resources, and lifeways. | Providing legal assistance and representation in cases involving tribal sovereignty and treaty rights. |
+
+
+#### Founders
 ```
 associations:
   - name: Favela Associations
