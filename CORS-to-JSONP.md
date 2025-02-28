@@ -7,6 +7,9 @@
 | dotCMS API        | Supports JSONP for cross-domain calls by adding a `callback` parameter to the RESTful URL request. | [dotCMS API Documentation](https://docs.dotcms.com/docs/latest/docs/latest/content-api-jsonp)                        |
 ```
 
+## Security Testing Projects
+* https://0x1.gitlab.io/web-security/JSONBee/
+
 ## Mediawiki
 ```
 var apiEndpoint = "https://commons.wikimedia.org/w/api.php";
