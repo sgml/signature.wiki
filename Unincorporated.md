@@ -395,6 +395,19 @@ women_who_started_unincorporated_associations:
 | Native American Boarding School Healing Coalition (USA) | An organization working to address the generational trauma caused by U.S. Indian Boarding School policy. | Providing education, advocacy, and healing resources to Native boarding school survivors. |
 | Native American Rights Fund (USA) | An organization holding governments accountable for Native American rights, resources, and lifeways. | Providing legal assistance and representation in cases involving tribal sovereignty and treaty rights. |
 
+####
+
+| Perl/CPAN Community Group          | Description                                                                                  | Activities                                               |
+|------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| Perl Mongers (Australia)           | A community group that organizes meetings and events for Perl developers in Australia.        | Hosting meetups, sharing knowledge, and collaborating on Perl projects. |
+| Japan Perl Association             | A nonprofit organization dedicated to promoting and supporting the use of Perl in Japan.     | Organizing conferences, workshops, and providing resources for Perl developers. |
+| Singapore Perl Mongers             | A community-driven initiative that holds regular meetups for Perl enthusiasts in Singapore.  | Networking, sharing knowledge, and discussing Perl and CPAN projects. |
+| India Perl Mongers                 | A grassroots group focused on supporting Perl developers in India through meetups and events. | Hosting workshops, sharing best practices, and collaborating on Perl projects. |
+| South Africa Perl Mongers          | A volunteer group that promotes the use of Perl and CPAN in South Africa.                    | Organizing meetups, sharing knowledge, and working on collaborative Perl projects. |
+| Malaysian Perl Enthusiasts         | A community-led group dedicated to supporting and promoting Perl development in Malaysia.     | Hosting events, sharing resources, and discussing Perl and CPAN developments. |
+| New Zealand Perl Mongers           | A community-based group focused on bringing together Perl developers in New Zealand.         | Organizing meetups, workshops, and collaborating on Perl projects. |
+| Indonesian Perl Developers Network | A grassroots initiative aimed at supporting and connecting Perl developers in Indonesia.     | Hosting events, sharing knowledge, and working on Perl and CPAN projects. |
+
 
 #### Founders
 ```
