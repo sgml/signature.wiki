@@ -525,6 +525,9 @@ postal_mail_difficult_to_digitize:
 
 ## Roku / BrightScript
 * brightscript scenegraph site:com -site:roku.com -site:youtube.com
+* site:reddit.com "brightscript" scenegraph hiring engineer
+* https://www.reddit.com/r/RokuDev/comments/1bslptl/where_can_i_find_a_brightscript_course/?rdt=62650
+* https://www.reddit.com/r/RokuDev/comments/1fvctxf/sr_roku_engineer_remote_worldwide_a_new_challenge/
 * https://www.fiverr.com/search/gigs?query=brightscript
 * https://www.usebraintrust.com/hire/roku-developers
 * https://www.linkedin.com/search/results/all/?keywords=brightscript
