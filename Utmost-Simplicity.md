@@ -1449,6 +1449,10 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://en.wikipedia.org/wiki/List_of_children%27s_podcasts
 1. https://bulbapedia.bulbagarden.net/wiki/Software_region
 
+## Simplest Gaming News Niche
+* https://mynintendonews.com/2015/07/21/nintendo-wins-patent-case-filed-against-3ds-and-other-hand-held-systems/
+* https://playeressence.com/shigeru-miyamoto-unlikely-to-take-over-as-nintendo-president-says-analysts/
+
 ## Simplest Spec Review
 1. https://www6.ietf.org/iesg/appeal/otis-2013-05-30.txt
 
