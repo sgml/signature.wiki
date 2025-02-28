@@ -176,6 +176,7 @@ references:
     link: https://d41tm.org/2023/12/09/i-still-have-a-dream/
 ```
 
+
 #### Women
 | Invention/Association  | Century | Inventor/Founder | Location     | Family                     | Heirs/Successors                 | Legacy                                                                                  | Reason for Unknowns                                                                       |
 |------------------------|---------|------------------|--------------|----------------------------|----------------------------------|-----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
@@ -206,6 +207,14 @@ women_who_started_unincorporated_associations:
 ```
 
 ### Communities
+
+| Historical Group                   | Description                                                                                  | Activities                                               |
+|------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| The Scavengers of Ancient Rome     | In ancient Rome, scavengers, known as "copones," were responsible for collecting and disposing of waste. | Collecting household waste, transporting it to dumpsites, and maintaining public cleanliness. |
+| The Rakers of Medieval London      | During the medieval period in London, rakers were employed to clean the streets of waste and debris. | Street cleaning, waste collection, and disposal. |
+| The Night Soil Men of 19th Century Cities | In the 19th century, night soil men were responsible for collecting human waste from cesspools and privies in urban areas. | Collecting human waste, transporting it to disposal sites, and maintaining sanitation. |
+| The Waste Pickers of Early 20th Century America | In the early 20th century, waste pickers, also known as "ragpickers," salvaged reusable materials from trash heaps in American cities. | Sorting through waste, recovering reusable materials, and selling salvaged items. |
+
 ```
 associations:
   - name: Favela Associations
