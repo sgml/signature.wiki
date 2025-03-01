@@ -2165,6 +2165,7 @@ https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles
 
 ## NES
 * The Lion King
+* Friday the 13th
 * Golgo 13: top secret episode
 * The Mafat Conspiracy 
 * Metal Gear
