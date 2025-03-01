@@ -13,6 +13,10 @@ organization itself, which he must exhaust before
 
 >ex mero muto
 
+>equitable estoppel
+
+>stare decisis
+
 >The problem of the property rights of unincorporated a~ciations is frequently avoided by the designation of a trustee to hold the association's property in trust for the purposes of the assoeiation. This avoids the uncertainty of legal ownership that has sometimes resulted in decisions holding that deeds to unincorporated associations are void
 
 >incorporation is likely more trouble than it is worth
