@@ -575,6 +575,11 @@ templating_engines:
 
 Editing the block editor via source code involves working with the **Gutenberg project** on GitHub. Here's a high-level overview of how you can do this:
 
+## Portable Templating
+
+* Data URIs - URI Templates allow for parameterization. This can be used to generate Data URIs with different embedded data based on the provided parameters
+* XSLT - normalized processing instructions can be parameterized to create dynamic strings in XSLT
+ 
 1. **Clone the Gutenberg Repository**: You can start by cloning the Gutenberg repository from GitHub. This will give you access to the entire codebase.
 2. **Set Up Your Development Environment**: Make sure you have Node.js, npm, and a code editor like Visual Studio Code installed.
 3. **Install Dependencies**: Navigate to the cloned repository and run `npm install` to install all the necessary dependencies.
