@@ -43,6 +43,8 @@ organization itself, which he must exhaust before
 
 >the lobby legally unincorporated itself
 
+>form an unincorporated association to coordinate, establish a governance structure, establish bylaws or written agreements that outline the terms and conditions for resource pooling, establish mediation or arbitration processes to resolve conflicts. In addition, using tort claims, trespass claims, nuisance claims, equitable estoppel, and the knowledge of established precedents to enforce bylaws.
+ 
 >The CFTC claims that it ‘is not a novel proposition’ that individuals who use the same software can be deemed members of an unincorporated association by virtue of that software use. Not only is this a novel proposition, it is unprecedented. It would likely surprise Microsoft Word users to learn that editing the same document as another person is enough to form an unincorporated association”
 
 >The word "poll" means any request for information, verbal or
