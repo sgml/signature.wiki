@@ -2316,6 +2316,19 @@ fudge bar
 * https://stackoverflow.com/questions/5550620/the-purpose-of-model-view-projection-matrix
 * [OpenGL Programming Guide: The Official Guide to Learning OpenGL, Version 4.5 with SPIR-V: 978-0134495491](https://archive.org/details/openglprogrammin0000kess)
 
+## Open Source Desktop Games
+| Platform          | Game                               | Description                                                                 | GitHub URL                                            |
+|-------------------|------------------------------------|-----------------------------------------------------------------------------|-------------------------------------------------------|
+| **ActionScript**  | Tetris                             | A classic Tetris clone made using ActionScript.                             | [Tetris](https://github.com/kimvogee/actionscript-tetris) |
+| **ActionScript**  | Sudoku                             | A Sudoku puzzle game developed using ActionScript.                          | [Sudoku](https://github.com/seanedery/sudoku)       |
+| **MIT Scratch**   | Pinball                            | Various pinball games created and remixed by the Scratch community.         | [Pinball](https://scratch.mit.edu/projects/269021239/)         |
+| **MIT Scratch**   | Chess                              | A simple chess game created using Scratch.                                  | [Chess](https://scratch.mit.edu/projects/276466487/)             |
+| **Roku Scene Graph** | Bingo                       | A Bingo game with some animation, developed using Roku Scene Graph.         | [Bingo](https://github.com/JMishou/bingo-roku) |
+| **Roku BrightScript** | Tic-Tac-Toe                    | A classic Tic-Tac-Toe game developed using BrightScript.                    | [Tic-Tac-Toe](https://github.com/llamasoft/brs-tic-tac-toe) |
+| **Roku BrightScript** | Checkers                      | A simple Checkers game created using BrightScript.                          | [Checkers](https://github.com/breezekeith/checkers-roku)       |
+| **Roblox**        | Roblox Uno                         | A Roblox version of the classic card game Uno.                              | [Roblox Uno](https://www.roblox.com/games/6499653080/Uno)      |
+| **Roblox**        | Board Game Simulator               | A Roblox game that simulates various popular board games.                   | [Board Game Simulator](https://www.roblox.com/games/2958714935/Board-Game-Simulator)   |
+
 ## Barter
 * https://barter.vg/
 * https://www.nintendolife.com/news/2022/01/video-game-swap-shop-thats-saving-people-thousands-reaches-business-award-finals
