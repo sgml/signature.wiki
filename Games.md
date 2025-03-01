@@ -714,6 +714,8 @@ https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_
 * Ferrari Challenge - 0 ( UPC: 047875756694 )
 * Spectrobes: Origins - 0 ( UPC: 712725005016 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=74629
 * Klonoa - 0 ( UPC: 722674800181 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=74047
+* Rockstar Table Tennis
+* New Play Control! Mario Power Tennis
 * Ghostbusters - 0 ( UPC: 742725277687 )
 * Punch Out! - 0 ( UPC: 045496901493 )
 * Ice Age: Dawn of the Dinosaurs - 0 ( UPC: 047875836235 )
