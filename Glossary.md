@@ -126,10 +126,10 @@ underlying business proposition.
 
 * Amazon: Included
 
-* Netflix: 1999
+* Netflix: Sweatshop
 
 * Max: Classic
 
-* Kanopy: Rhyme
+* Kanopy: Afro
 
-* Hoopla: Zero 
+* Hoopla: Zero
