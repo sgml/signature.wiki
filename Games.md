@@ -519,6 +519,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### E-Shop
 * Tales of Kenzera: Zau
 * Bomb Rush Cyberfunk
+* Carmen Sandiego
 * Mighty Morphin Power Rangers: Rita's Rewind
 * KORG Gadget
 * while True: learn()
