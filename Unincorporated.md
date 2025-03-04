@@ -160,6 +160,7 @@ associations:
 | Inca Empire                        | 15th    | Not specifically documented        | South America      | Pachacuti                | The Inca Empire was one of the largest and most sophisticated civilizations in pre-Columbian America. Pachacuti is credited with transforming the Inca state into an empire through military conquests and administrative reforms. | The specific founder of the Inca Empire is not well-documented due to the historical nature and oral traditions. |
 ```
 
+
 ```
 associations:
   - name: African Lodge No. 1
@@ -300,6 +301,14 @@ women_who_started_unincorporated_associations:
 | E-Waste Social Enterprise (Philippines) | A social enterprise that works with communities to manage e-waste and promote recycling.    | E-waste collection drives, recycling programs, and community education on e-waste. |
 | E-Waste Management Society (Kenya) | A community-led organization focused on sustainable e-waste management practices.            | E-waste collection, recycling, and awareness campaigns on the impact of e-waste. |
 | E-Waste Recycling Network (Indonesia) | A network of community groups working together to promote e-waste recycling and proper disposal. | Organizing e-waste collection events, recycling programs, and educational initiatives. |
+
+#####
+
+| Name                        | Description                                                                 | Country of Origin |
+|-----------------------------|-----------------------------------------------------------------------------|-------------------|
+| **The Maori Land Leagues**  | Informal groups formed to resist land sales and promote Maori land rights in the late 18th century. | New Zealand       |
+| **The Khoikhoi Resistance Groups** | Unorganized associations of Khoikhoi people resisting colonial encroachment in the Cape Colony during the 18th century. | South Africa      |
+| **The Society of Free Blacks** | A group of freed slaves in Sierra Leone advocating for rights and community organization in the late 18th century. | Sierra Leone      |
 
 #####
 | Digital Preservation Group        | Description                                                                                  | Activities                                               |
