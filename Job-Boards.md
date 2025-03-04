@@ -30,7 +30,8 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 * Cucumber
 * Ansible
 * Freemarker
-* Alfresco Liferay
+* Alfresco 
+* Liferay
 * SCORM
 * Tomcat 
 * Nginx
@@ -1373,6 +1374,7 @@ https://jsonresume.org
 
 ## Liferay
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=liferay
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=dxp
 * https://www.dice.com/jobs?q=liferay
 * https://www.indeed.com/jobs?q=liferay
 * "java 21" site:greenhouse.io
