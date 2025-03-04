@@ -817,6 +817,18 @@ Apart from Adobe, several independent developers and contributors have created e
 
 5. **Lee Brimelow**: A prominent Flash evangelist and developer, Lee has created many tutorials and resources for learning Flash and ActionScript. His website, [gotoAndLearn.com](http://www.gotoandlearn.com/), has been a valuable resource for developers looking to expand their skills.
 
+### Languages
+
+| Feature                | HyperCard EBNF                                                                 | Lingo EBNF                                                                 | ColdFusion EBNF                                                                 |
+|------------------------|-------------------------------------------------------------------------------|---------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| **Syntax**             | HyperCard uses a simple, English-like syntax for scripting.                   | Lingo uses a more complex syntax with a focus on multimedia scripting.    | ColdFusion uses a tag-based syntax similar to HTML, with embedded scripting.   |
+| **Control Structures** | Supports basic control structures like `if`, `repeat`, and `while`.           | Supports advanced control structures including `if`, `repeat`, and `case`. | Supports control structures like `if`, `cfloop`, and `cfcase`.                 |
+| **Data Types**         | Limited data types, primarily strings and numbers.                            | Supports a variety of data types including strings, numbers, and lists.   | Supports a wide range of data types including strings, numbers, arrays, and structs. |
+| **Functions**          | Basic function support with limited built-in functions.                      | Extensive function support with many built-in functions for multimedia.   | Rich set of built-in functions for web development and data manipulation.      |
+| **Error Handling**     | Basic error handling using `try` and `catch`.                                 | Advanced error handling with detailed error messages.                     | Comprehensive error handling with `cftry`, `cfcatch`, and `cfthrow` tags.      |
+| **Event Handling**     | Simple event handling for user interactions.                                  | Advanced event handling for multimedia events.                            | Event handling primarily through server-side events and triggers.              |
+| **Integration**        | Limited integration capabilities.                                             | Strong integration with multimedia elements.                              | Extensive integration with databases, web services, and other technologies.    |
+
 ## Adobe Air
 ```
 java_projects_targeted_adobe_air:
