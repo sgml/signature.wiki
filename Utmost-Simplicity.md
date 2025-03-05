@@ -2480,6 +2480,9 @@ Given a school-issued Chromebook with no browser extensions, Google Apps Scripts
 "Create a document with step-by-step instructions for performing repetitive tasks. Automate tasks without requiring additional tools or installations using bookmarklets."
 ```
 
+## Simplest Reverse Engineered Automation
+* https://www.linkedin.com/help/linkedin/answer/a6245087
+
 ## Simplest Authentication
 * SMS+OTP
 * htpasswd+bcrypt: https://httpd.apache.org/docs/2.4/misc/password_encryptions.html
