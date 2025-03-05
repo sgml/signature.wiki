@@ -2251,4 +2251,6 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Some people are like seed along the path, where the word is sown
 
+>The cause is only against the ones who wrong the people and tyrannize upon the earth without right.
+
 https://biblescan.com/search.php?q=%22do+not+trust%22
