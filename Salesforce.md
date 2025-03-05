@@ -390,6 +390,9 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://help.salesforce.com/articleView?id=000230809&language=en_US&type=1
 * https://help.salesforce.com/articleView?id=siteforce_domains_map.htm&type=5
 
+## Newsletter
+* https://www.salesforce.com/news/wp-content/uploads/sites/3/2023/07/Newsletter-Example.png?bc=OTH
+
 ## Email / SMS
 * https://help.salesforce.com/articleView?id=faq_campaigns.htm&type=5
 * https://developer.salesforce.com/page/An_Introduction_To_Email_Services_on_Force.com
