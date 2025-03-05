@@ -77,8 +77,6 @@ Gathers and analyzes information regarding customer systems and requirements and
 
 The Technology Refresh Project Manager will ensure that no hardware or software shall reach technological end-of-life (EOL) and all IT hardware and software technical refreshment (tech refresh) projects must be complete and reach full operational capability (FOC) six (6) months before any hardware or /software reaches its technological EOL. This includes all network infrastructures, blade servers, routers, switches, operating systems, data base software, web software, and application software. 
 
-REST API
-LinkedInAPI, FastAPI and PostgresML 
 
 https://www.indeed.com/career-advice/resumes-cover-letters/rest-api-resume
 https://www.linkedin.com/jobs/search/?f_WT=2&keywords=full AND stack AND software AND engineer AND flask&location=United States
@@ -673,6 +671,9 @@ organizations_using_laravel_or_symfony:
 * https://www.roberthalf.com/us/en/jobs/all/it?&remote=Yes&emptype=Temp
 * http://rss.indeed.com/rss?q=it&l=remote&sc=0kf%3Ajt%28parttime%29%3B
 * https://www.ivyscholars.com/our-team/
+
+## Newsletter
+* https://www.newsletteroperator.com/p/10-newsletters-1m-annual-revenue
 
 ## Bug Bounty
 * https://hackerone.com/django?type=team
