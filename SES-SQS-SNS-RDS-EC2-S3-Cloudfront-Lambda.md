@@ -286,6 +286,7 @@ testing_serverless_code:
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PostgreSQL.S3Import.html
 
 ## EC2
+* https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/managing-users.html
 * https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
 
 ## Kubernetes / Fargate / ECS
