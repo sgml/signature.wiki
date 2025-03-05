@@ -1,4 +1,4 @@
-##Startups
+## Startups
 * https://www.meetup.com/topics/hbcu-alumni/
 * https://www.morehouse.edu/newscenter/morehouse-to-partner-with-top-tech-talent-firms-in-coding-bootcamp.html
 * https://blackfounders.com/
@@ -13,6 +13,9 @@
 ## Scholarships
 * https://scholarships360.org/scholarships/scholarships-for-middle-school-students/
 * https://tomjoynerfoundation.org/scholarships-list/
+
+## Equivalency Tests
+* https://hbcumoneyguide.com/what-are-clep-exams/
 
 ### MLIS
 # Grants and Scholarships for MLIS from ALA-Accredited Programs
