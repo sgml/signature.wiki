@@ -402,6 +402,15 @@ women_who_started_unincorporated_associations:
 
 ####
 
+| Association                     | Description                                                                 |
+|---------------------------------|-----------------------------------------------------------------------------|
+| [The Poetry Society](https://en.wikipedia.org/wiki/The_Poetry_Society)       | A membership organization promoting the study, use, and enjoyment of poetry.|
+| [Poetry Book Society](https://en.wikipedia.org/wiki/Poetry_Book_Society)     | Founded in 1953 by T. S. Eliot to propagate the art of poetry.              |
+| [The Poetry Project](https://en.wikipedia.org/wiki/Poetry_Project)      | Founded in 1966 at St. Mark's Church, promoting new and experimental poetry.|
+| [Poetry Ireland](https://en.wikipedia.org/wiki/Poetry_Ireland)          | An organization for poets and poetry in Ireland, founded in 1978.           |
+
+####
+
 | Native American Preservation Group | Description                                                                                  | Activities                                               |
 |-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
 | Center for Native Futures (Chicago, USA) | An all-Native artist-led arts nonprofit organization promoting the advancement of Native fine arts. | Hosting gallery exhibitions, artist-in-residencies, and community events. |
