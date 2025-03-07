@@ -32,6 +32,7 @@
 
 ## Polymer.js to Lit.js
 * https://lit.dev/articles/lit-for-polymer-users/
+* https://www.npmjs.com/package/@lit-labs/observers
 
 ## Server-Side Rendering
 * https://strongloop.com/strongblog/template-systems-in-node/
