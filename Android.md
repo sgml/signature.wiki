@@ -171,6 +171,26 @@ https://play.google.com/store/apps/developer?id=Avni&hl=en_US
 * https://paranoidmonoid.github.io/articles/Kotlin%20and%20friends/Migrating%20your%20tests%20to%20Kotlin
 * https://resources.jetbrains.com/storage/products/kotlinconf2018/slides/4_Best%20Practices%20for%20Unit%20Testing%20in%20Kotlin.pdf
 
+## Machinery Integration
+```
+john_deere_hardware:
+  - name: "John Deere G5 Display"
+    description: "Advanced displays using an Android-based operating system to provide a user-friendly interface for managing various farming operations, including precision guidance, data collection, and machine control."
+    url: "https://www.deere.com/en/technology-products/precision-ag-technology/g5-displays/"
+  
+  - name: "John Deere StarFire™ 7000/7500 Receivers"
+    description: "Receivers using Android-based systems to provide high-accuracy GPS guidance and positioning for agricultural equipment."
+    url: "https://www.deere.com/en/technology-products/precision-ag-technology/guidance/starfire-7000-7500-receivers/"
+  
+  - name: "John Deere CommandCenter™"
+    description: "System integrated into John Deere tractors and combines, using an Android-based interface to manage machine settings, monitor performance, and control various functions."
+    url: "https://www.deere.com/en/technology-products/precision-ag-technology/displays/commandcenter/"
+  
+  - name: "John Deere Gen 4 CommandCenter™"
+    description: "Display system using an Android-based OS to provide a seamless user experience for managing machine operations, precision agriculture tasks, and data collection."
+    url: "https://www.deere.com/en/technology-products/precision-ag-technology/displays/gen-4-commandcenter/"
+```
+
 ## Reverse Engineering
 
 https://reverseengineering.stackexchange.com/questions/12393/reverse-engineering-android-vendor-system-apps
