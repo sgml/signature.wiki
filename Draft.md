@@ -9,7 +9,12 @@
 * Don't change the defaults
 * Don't trade if you don't initiate the trade
 
-## Obscire Stats
+## Intangibles
+* Domino effect
+* Locker room
+* Coach
+
+## Obscure Stats
 * https://archive.ph/XRMns
 * 2nd bests
 * 3rd bests
