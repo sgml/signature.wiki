@@ -578,6 +578,8 @@
 
 >Never will fleeing benefit you if you should flee from death or killing; and then [if you did], you would not be given enjoyment [of life] except for a little.
 
+>separate from every division of them a group [remaining] to obtain understanding
+
 >He will let you enjoy a good provision for a specified term and give every doer of favor his favor. But if you turn away, then indeed, I fear for you the punishment of a great Day.
 
 >It is He who made the earth tame for you - so walk among its slopes and eat of His provision - and to Him is the resurrection.
