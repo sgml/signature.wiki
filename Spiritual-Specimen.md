@@ -266,6 +266,8 @@
 
 >nine family heads causing corruption
 
+>And when it is said to them, "Do not cause corruption on the earth," they say, "We are but reformers."
+
 >a man's enemies are they of his own household.
 
 >weaken the plot of the disbelievers
