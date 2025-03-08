@@ -135,6 +135,7 @@
 ## Performance
 * https://docs.aws.amazon.com/lambda/latest/dg/python-tracing.html
 * https://docs.aws.amazon.com/lambda/latest/operatorguide/execution-environments.html
+* https://dzone.com/articles/java-apps-aws-lambda
 * https://conermurphy.com/blog/pre-warming-lambda-functions-eventbridge-rules
 * https://docs.aws.amazon.com/lambda/latest/dg/provisioned-concurrency.html
 * https://devops.stackexchange.com/questions/255/how-to-performance-test-aws-lambda-functions
