@@ -9,6 +9,11 @@
 * https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/resilience-lifecycle-framework/resilience-lifecycle-framework.pdf
 * https://aws.amazon.com/prescriptive-guidance/?apg-all-cards.sort-by=item.additionalFields.sortDate&apg-all-cards.sort-order=desc&awsf.apg-new-filter=*all&awsf.apg-content-type-filter=*all&awsf.apg-code-filter=code-repo%23true&awsf.apg-category-filter=categories%23migration&awsf.apg-rtype-filter=*all&awsf.apg-isv-filter=*all&awsf.apg-product-filter=*all&awsf.apg-env-filter=*all&awsm.page-apg-all-cards=1
 
+### Status Pages
+* https://status.cloud.google.com/
+* https://status.cloud.microsoft/
+* https://health.aws.amazon.com/health/status
+
 ### Feature Parity
 * Both OLAP and OLTP systems typically use structured data, organized in tables with rows and columns. Data warehouses also rely heavily on structured data to facilitate complex queries and reporting.
 
