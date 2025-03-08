@@ -438,6 +438,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Privacy Policy
 1. https://www.distractify.com/s/privacy-policy
 
+## Simplest Partner Program
+1. https://wordpress.org/news/2024/10/secure-custom-fields/
+
 ## Simplest Politic
 1. https://en.wikipedia.org/wiki/Legal_Marijuana_Now_Party
 1. https://law.stackexchange.com/questions/71034/
