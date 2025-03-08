@@ -5,6 +5,19 @@
 ## Freelancing
 * https://madewithvuejs.com/blog/why-it-doesnt-matter-which-javascript-framework-you-choose
 
+## Product Roadmapping
+| **Concrete Abstractions (Commoditized Features)**    | **Leaky Abstractions (Custom Code Requirements)**                |
+|------------------------------------------------------|------------------------------------------------------------------|
+| Basic components like buttons, modals, and forms in no-code tools (React, Vue, Svelte, Solid.js). | Advanced custom components with specific business logic or unique interactivity. |
+| General UI templates or themes provided by no-code tools.       | Highly customized designs requiring precise styling or animations. |
+| Simple state management for basic applications.                  | Complex state management involving multiple data sources or asynchronous actions. |
+| Standard API integrations (e.g., connecting to common services like Stripe or Twilio). | Custom API integrations with non-standard protocols or authentication mechanisms. |
+| Standardized data visualization widgets (abstracting D3.js-like capabilities). | Creating bespoke, domain-specific data visualizations.             |
+| Drag-and-drop functionality for building dashboards or reports.  | Performance optimizations for large-scale dynamic applications.   |
+| Responsive layouts generated automatically by frameworks/tools.  | Tailored responsiveness for niche devices or screen configurations. |
+| Built-in routing for simple SPAs.                                 | Advanced routing mechanisms (e.g., conditional or nested routing). |
+| One-size-fits-all performance tuning tools.                      | Low-level performance tuning, like optimizing rendering or memory usage. |
+
 ## User Stories
 | Step | Description | Reference |
 |------|-------------|-----------|
