@@ -1125,5 +1125,16 @@ describe('SelectComponent', () => {
 });
 ```
 
+## Cookie Wrapper APIs
+| **Framework**     | **Cookie API**                | **Last Release Date** | **Author**                     | **Documentation**                                                                                                         | **Notable Forks**                                                                 |
+|--------------------|-------------------------------|------------------------|---------------------------------|---------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| AngularJS         | `$cookies` service            | April 7, 2022         | Miško Hevery (Google)          | [AngularJS Cookie API](https://docs.angularjs.org/api/ngCookies/service/$cookies)                                        | -                                                                                 |
+| Dojo Toolkit      | `dojo/cookie` module          | January 20, 2021      | Alex Russell, Dylan Schiemann  | [Dojo Cookie API](https://dojotoolkit.org/api/?qs=1.10/dojo/cookie)                                                      | -                                                                                 |
+| Ext JS (Sencha)   | `Ext.util.Cookies` class      | May 21, 2024          | Jack Slocum                    | [Ext JS Cookie API](https://docs.sencha.com/extjs/7.3.0/modern/Ext.util.Cookies.html)                                     | [bjornharrtell/extjs](https://github.com/bjornharrtell/extjs)                                                         |
+| YUI               | `YAHOO.util.Cookie` utility   | September 2014        | Yahoo!                         | [YUI Cookie API](https://www.cse.iitb.ac.in/~cs387/yui/docs/module_cookie.html)                                           | [yui/yui3](https://github.com/yui/yui3), [yuiphp/yui](https://github.com/yuiphp/yui)                                   |
+| SproutCore        | `SC.Cookie` class             | February 2, 2015      | Charles Jolley (Sproutit, Apple Inc.) | [SproutCore Cookie API](https://docs.sproutcore.com/symbols/SC.Cookie.html)                                              | -                                                                                 |
+| MooTools          | `Cookie` utility             | July 18, 2008         | Valerio Proietti               | [MooTools Cookie API](https://mootools.net/core/docs/1.6.0/Utilities/Cookie)                                             | -                                                                                 |
+| AlloyUI           | `A.Cookie` utility           | October 2015          | Liferay                        | [AlloyUI Cookie API](https://alloyui.com/api/)                                                                           | -                                                                                 |
+| Apache Royale     | LSO (Local Shared Objects)    | Ongoing               | Apache Software Foundation     | [Apache Royale LSO Documentation](https://apache.github.io/royale-docs/working-with-data/loading-external-data/localsharedobject) | -                                                                                 |
 
 
