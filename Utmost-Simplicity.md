@@ -71,6 +71,7 @@
 ## Simplest User Centered Design
 * https://en.m.wikipedia.org/wiki/Windows_File_Manager
 * https://en.wikipedia.org/wiki/Perpetual_beta
+* https://www.forbes.com/councils/forbescoachescouncil/2021/08/06/effective-leadership-development-in-perpetual-beta/
 * https://github.com/cubiclesoft/js-fileexplorer
 * https://www.allabtjava.com/2017/10/file-managerfile-explorer-with-swing.html
 * https://modalzmodalzmodalz.com/
