@@ -291,7 +291,7 @@ Console
 - ds lite ( UPC: 045496718350 )
 
 XBox One Controller 
-- PowerA Wired Controller ( UPC: 617885017926 )
+- PowerA Wired Controller ( UPC: 617885017926 )[tiny tina](https://www.gamestop.com/gaming-accessories/controllers/xbox-series-x%7Cs/products/powera-tiny-tinas-wonderlands-enhanced-wired-controller-for-xbox-series-x-and-s/341813.html)
 
 Playstation 4 Controller
 - Hori Mini Wired Gamepad ( UPC: 0711719516743 )
