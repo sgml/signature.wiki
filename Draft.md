@@ -539,4 +539,6 @@ Convert the following text after the line containing equal signs to JSON by doin
 1. Take each line that has the a colon, and use the text before the colon except the word 'receive' as a key. Use the text after the colon as the value. 
 2. Use the lines that contain 'More' or 'more' as a delimiter, and replace them with a comma 
 
-### URL: sportsnet
+### Tools
+* URL: sportsnet
+* Sheet: https://hashtagbasketball.com/advanced-nba-schedule-grid
