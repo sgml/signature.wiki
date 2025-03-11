@@ -36,6 +36,8 @@
 
 >Flee to a place I will designate
 
+>you designed from clay
+
 >prevent evil with good
 
 >who feared the position of his Lord and prevented the soul
