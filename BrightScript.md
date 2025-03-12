@@ -10,6 +10,7 @@
 
 ## Roku Devtools
 * https://devtools.web.roku.com/
+* https://developer.roku.com/docs/developer-program/dev-tools/ide-support.md
 * https://developer.roku.com/docs/developer-program/publishing/packaging-channels.md
 * https://blog.roku.com/developer/debug-protocol
 
