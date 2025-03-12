@@ -10,11 +10,13 @@ Lua for Turing Complete Configuration Files:
 
 https://www.lua.org/history.html
 
-Lua Interop:
+Lua Interop for Roblox:
 
 https://blog.roblox.com/2012/02/an-optimization-for-lua-scripts/
 
 https://blog.roblox.com/2017/05/optimizing-lua-c-interoperability/
+
+https://devforum.roblox.com/t/setting-up-roblox-development-with-rojo-git-sublime-text-3-and-luacheck/
 
 Lua for Mediawiki:
 
