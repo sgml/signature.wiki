@@ -7,6 +7,20 @@
 
 * https://www.shuttle.rs/blog/2022/12/23/procedural-macros
 
+## Complexity
+
+Closures & Lambdas: The Rust idiom `let add = |x, y| x + y;` uses an anonymous function with environment capture, which cannot be mapped to another language that does not implement this natively.
+
+Pattern Matching: Rust's match statement supports deep pattern matching (with nested or complex patterns) that has no direct counterpart with `IF...ELSE` or `SELECT CASE...WHEN`. A regex approach would fail to capture nested patterns reliably.
+
+Generics and Trait Bounds: complex type inference and compile‑time checking cannot be simply mapped from Rust to another language.
+
+Async/Await Patterns: asynchronous primitives cannot be mapped to a synchronous execution model.
+
+Macros: Compile‑time code generation cannot be mapped to another language.
+
+Unsafe Blocks & Pointer Arithmetic: Pointer memory operations cannot be mapped to another language.
+
 ## Assertion
 
 Rust assertions can be disabled by the `debug_assert!` macro.
