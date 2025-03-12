@@ -524,6 +524,8 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * KORG Gadget
 * while True: learn()
 * MathLand
+* Kirby's Dream Buffet
+* Lost in Play
 * S.U.M. - Slay Uncool Monsters
 * Archery Legend
 * Digitris
