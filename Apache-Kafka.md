@@ -40,7 +40,12 @@
 * https://www.confluent.io/blog/using-apache-kafka-command-line-tools-confluent-cloud/
 * https://greenplum.docs.pivotal.io/streaming-server/1-3-6/kafka/load-from-kafka-example.html
 
-* Bindings
+## Deduplication
+* https://play.vidyard.com/e869cfd0-76d8-4859-a90f-2471c52a7e22
+* https://www.slideshare.net/slideshow/stream-data-deduplication-powered-by-kafka-streams-philipp-schirmer-bakdata/249203406
+* https://www.slideshare.net/slideshow/embed_code/key/ayg8N2YEG0jw4A
+
+## Bindings
 * https://github.com/didier-wenzek/ocaml-kafka
 
 ## Glossary
