@@ -354,6 +354,7 @@ postal_mail_difficult_to_digitize:
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=openapi AND rest AND database
 * https://www.linkedin.com/jobs/search/?keywords=raml
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=geospatial AND golang AND kafka
+* https://www.linkedin.com/jobs/search/?f_I=33%2C2142%2C39%2C38%2C28%2C10%2C132%2C2040%2C47%2C126%2C67%2C69%2C68%2C43&f_SB2=7&f_TPR=r604800&f_WT=2&keywords=rust
 * https://www.linkedin.com/jobs/search/?keywords=confluent
 * https://www.linkedin.com/jobs/search/?keywords=programming AND language AND golang NOT kubernetes NOT typescript
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=gke AND GKE
