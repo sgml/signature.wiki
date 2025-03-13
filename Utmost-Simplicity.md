@@ -1481,6 +1481,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest RFC
 1. https://www.rfc-editor.org/rfc/rfc8890.html
+1. https://wiki.php.net/rfc/pattern-matching
 
 ## Simplest Marketing Site
 1. https://www.thephilippines.com/
