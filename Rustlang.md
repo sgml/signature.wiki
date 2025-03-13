@@ -6,6 +6,7 @@
 ## Compiletime
 
 * https://www.shuttle.rs/blog/2022/12/23/procedural-macros
+* https://tembo.io/blog/postgres-extension-in-rust-pgmq
 
 ## Complexity
 
