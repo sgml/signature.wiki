@@ -1446,6 +1446,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Meta Review
 1. https://ecommerce-platforms.com/articles/the-best-podcast-hosting-platforms
+1. https://blog.ifma.org/15-tips-for-first-time-facility-managers
 
 ## Simplest Meta Wiki
 1. https://www.clemesha.org/work/the-wiki-game/
