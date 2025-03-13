@@ -24,6 +24,7 @@
 * Ocaml: labltk ( https://github.com/garrigue/labltk )
 * Ocaml: ocaml-ssl ( https://github.com/savonet/ocaml-ssl )
 * Mainframe: Hercules Simulator (http://www.hercules-390.org/)
+* Rust: Tonic (https://github.com/hyperium/tonic)
 * Rust: Android Rust Modules (https://source.android.com/docs/setup/build/rust/building-rust-modules/android-rust-modules)
 * Rust: Ruffle Flash Emulator (https://ruffle.rs/)
 * Rust: Grass SASS Compiler (https://github.com/connorskees/grass)
