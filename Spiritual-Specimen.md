@@ -170,7 +170,7 @@
 
 >Indeed, those who disbelieve - it is all the same for them whether you warn them or do not warn them - they will not believe
 
->
+>But whenever the Watchman sees the sword coming and he does not sound on the trumpet, and he does not warn the people, and the sword has come and it took a life from them, this life was taken by his sins, and I shall require its blood from the hands of the Watchman
 
 >Do not look on his appearance or on the height of his stature, because I have rejected him. For the Lord sees not as man sees: man looks on the outward appearance, but the Lord looks on the heart.
 
