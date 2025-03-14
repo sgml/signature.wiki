@@ -272,6 +272,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >we do not understand much of what you say, and indeed, we consider you among us as weak. And if not for your family, we would have stoned you 
 
+>But it is a spirit that is in mankind, And the breath of the Almighty gives them understanding.
+
 >nine family heads causing corruption
 
 >And when it is said to them, "Do not cause corruption on the earth," they say, "We are but reformers."
