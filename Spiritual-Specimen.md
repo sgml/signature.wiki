@@ -186,6 +186,8 @@
 
 >And none rejects Our signs except everyone treacherous and ungrateful.
 
+Our signs: he detached himself from them; so Satan pursued him
+
 >work in gold and in silver in brass, in iron, in stone, and in timber
 
 >cast away stones
