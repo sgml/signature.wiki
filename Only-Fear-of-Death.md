@@ -17,4 +17,6 @@
 * As We began the first creation, We will repeat it. 
 
 ## Ambi-Reincarnation
+* Then He keeps those for which He has decreed death and releases the others for a specified term.
+
 * And there is no creature on [or within] the earth or bird that flies with its wings except [that they are] communities like you. We have not neglected in the Register a thing. Then unto their Lord they will be gathered.
