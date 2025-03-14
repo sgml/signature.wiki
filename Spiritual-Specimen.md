@@ -384,6 +384,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Then He keeps those for which He has decreed death and releases the others for a specified term.
 
+>it was accepted from one of them but was not accepted from the other
+
 >ordered armed struggle to test some of you
 
 >fear them not, but fear Me
