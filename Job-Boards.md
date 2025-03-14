@@ -564,6 +564,7 @@ postal_mail_difficult_to_digitize:
 ## Data Engineer
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=jupyter%20airflow
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=etl AND dice AND airflow
+* https://www.linkedin.com/jobs/search/?f_I=100&f_WT=2&keywords=jupyter
 * https://www.upwork.com/freelance-jobs/jupyter/
 * https://www.fiverr.com/search/gigs?query=airflow%20dag
 * https://www.codementor.io/dbt-experts
