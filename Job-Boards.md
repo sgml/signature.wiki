@@ -590,8 +590,9 @@ postal_mail_difficult_to_digitize:
 
 
 ## Non-Profit
-* 
-https://trends.builtwith.com/websitelist/USA-Charities-and-Non-Profits
+* https://www.mercycorps.org/
+* 350.org
+* https://trends.builtwith.com/websitelist/USA-Charities-and-Non-Profits
 * https://free.law/hiring
 * https://procurement.opengov.com/portal/saccounty/projects/55561/followers
 * https://calmatters.org/about/jobs/
