@@ -66,6 +66,7 @@
 * ActionScript: AIR SDK (https://airsdk.dev/docs)
 * ActionScript: Apache Royale (https://royale.apache.org/royale-commercial-support/)
 * JavaScript: TiddlyWiki (https://tiddlywiki.com/)
+* JavaScripy: Jest Lite (https://github.com/kvendrik/jest-lite)
 * TypeScript: VSCodium (https://vscodium.com/)
 * TypeScript: ESLintConfig (https://github.com/ArkadiumInc/eslint-config)
 * C++: Scintilla (https://www.scintilla.org/)
