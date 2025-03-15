@@ -1302,6 +1302,10 @@ function mymodule_preprocess_node(&$variables) {
 * https://www.linkedin.com/company/drupal-partners/
 * https://www.drupal.org/studio-present
 
+## Open Source Contributors
+* https://adrupalcouple.us/makers-takers-and-what-i-call-fakers-nuanced-look-drupal-contribution
+* https://www.drupal.org/community/events/
+
 ### Standards Compliance
 * https://www.drupal.org/docs/develop/standards/api-documentation-and-comment-standards
 * https://www.drupal.org/docs/develop/standards/coding-standards
