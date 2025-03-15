@@ -1154,3 +1154,63 @@ describe('SelectComponent', () => {
 | Apache Royale     | LSO (Local Shared Objects)    | Ongoing               | Apache Software Foundation     | [Apache Royale LSO Documentation](https://apache.github.io/royale-docs/working-with-data/loading-external-data/localsharedobject) | -                                                                                 |
 
 
+## Window and Navigator Events
+### SolidJS
+```
+import { createSignal, createEffect, onCleanup } from "solid-js";
+
+function App() {
+  // Reactive signals for window width and online status
+  const [windowWidth, setWindowWidth] = createSignal(window.innerWidth);
+  const [isOnline, setIsOnline] = createSignal(navigator.onLine);
+
+  // Named functions for handling events
+  function handleResizeEvent(event) {
+    setWindowWidth(window.innerWidth); // Using the window directly as it updates dynamically
+  }
+
+  function handleOnlineEvent(event) {
+    setIsOnline(true);
+  }
+
+  function handleOfflineEvent(event) {
+    setIsOnline(false);
+  }
+
+  // Effect for tracking window resize
+  function trackWindowResize() {
+    window.addEventListener("resize", handleResizeEvent);
+    onCleanup(removeWindowResizeTracker);
+  }
+
+  function removeWindowResizeTracker() {
+    window.removeEventListener("resize", handleResizeEvent);
+  }
+
+  createEffect(trackWindowResize);
+
+  // Effect for tracking online status
+  function trackOnlineStatus() {
+    window.addEventListener("online", handleOnlineEvent);
+    window.addEventListener("offline", handleOfflineEvent);
+    onCleanup(removeOnlineStatusTracker);
+  }
+
+  function removeOnlineStatusTracker() {
+    window.removeEventListener("online", handleOnlineEvent);
+    window.removeEventListener("offline", handleOfflineEvent);
+  }
+
+  createEffect(trackOnlineStatus);
+
+  return (
+    <div>
+      <h1>Fine-Grained Reactivity Example</h1>
+      <p>Window width: {windowWidth()}px</p>
+      <p>Status: {isOnline() ? "Online" : "Offline"}</p>
+    </div>
+  );
+}
+
+export default App;
+```
