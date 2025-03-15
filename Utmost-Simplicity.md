@@ -2136,6 +2136,10 @@ Examples:
 
 ## Simplest Information Architecture
 * afrinic.net
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC5531950/
+* https://www.cftc.gov/sites/default/files/2019-03/federalregister032519.pdf
+* https://www.federalregister.gov/documents/2019/04/01/2019-06109/de-minimis-exception-to-the-swap-dealer-definition-swaps-entered-into-by-insured-depository
+* https://www.cftc.gov/PressRoom/SpeechesTestimony/behnamstatement032519b
 
 ## Simplest Marketing
 > Webpack relies on 101 of my packages and Babel relies on 144 of my packages.
