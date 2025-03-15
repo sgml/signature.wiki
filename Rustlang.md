@@ -3,6 +3,39 @@
 * https://doc.rust-lang.org/reference/runtime.html
 * https://www.osohq.com/post/rust-reflection-pt-1
 
+## Projects
+```
+tools:
+  text_editors:
+    - name: "Zed"
+      url: "https://zed.dev"
+    - name: "Helix"
+      url: "https://helix-editor.com"
+    - name: "Lapce"
+      url: "https://lapce.dev"
+    - name: "Kibi"
+      url: "https://github.com/ilai-deutel/kibi"
+  ides:
+    - name: "Lapce"
+      url: "https://lapce.dev"
+    - name: "Zed"
+      url: "https://zed.dev"
+  email_clients:
+    - name: "Himalaya"
+      url: "https://github.com/pimalaya/himalaya"
+    - name: "Lettre"
+      url: "https://docs.rs/lettre/latest/lettre/"
+    - name: "Email-lib"
+      url: "https://docs.rs/email-lib"
+  rest_clients:
+    - name: "Reqwest"
+      url: "https://github.com/seanmonstar/reqwest"
+    - name: "Hyper"
+      url: "https://hyper.rs"
+    - name: "Surf"
+      url: "https://github.com/http-rs/surf"
+```
+
 ## Compiletime
 
 * https://www.shuttle.rs/blog/2022/12/23/procedural-macros
