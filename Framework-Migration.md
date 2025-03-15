@@ -2,6 +2,31 @@
 * https://github.com/transpiler/awesome-transpiler
 * https://pinia.vuejs.org/cookbook/
 
+## Safe Subsetting
+```
+frameworks:
+  - name: "Hyperapp"
+    year: 2017
+    url: "https://hyperapp.dev"
+    description: "A minimalist framework focused on simplicity and functional programming, usable directly in the browser."
+  - name: "HTM"
+    year: 2018
+    url: "https://github.com/developit/htm"
+    description: "A lightweight library for JSX-like syntax without compilation, compatible with frameworks like Preact."
+  - name: "Lit"
+    year: 2018
+    url: "https://lit.dev"
+    description: "A library for building web components using native browser APIs, without requiring a build process."
+  - name: "Alpine.js"
+    year: 2019
+    url: "https://alpinejs.dev"
+    description: "A lightweight framework for declarative, reactive UI, easily usable without Node.js or compilation."
+  - name: "Petite-Vue"
+    year: 2021
+    url: "https://github.com/vuejs/petite-vue"
+    description: "A minimalist subset of Vue.js, focused on progressive enhancement and browser-native use."
+```
+
 ## Freelancing
 * https://madewithvuejs.com/blog/why-it-doesnt-matter-which-javascript-framework-you-choose
 
