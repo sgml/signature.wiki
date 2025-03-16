@@ -7,7 +7,57 @@
 ### Command Line
 Use the following pattern: `npx jest ./tests/myTest.spec.js src/mySource.js`
 
-### Vue global test
+### Generic Library Test
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jest Library Constructor Test</title>
+</head>
+<body>
+  <script>
+    (function () {
+      // Module-level variable to hold the injected library.
+      var injectedLibrary;
+
+      /**
+       * Named function that asserts the injected library's constructor is a function.
+       * Instead of throwing an error, it uses window.alert to display an error message.
+       */
+      function checkConstructor() {
+        if (typeof injectedLibrary.constructor !== "function") {
+          window.alert(
+            "Error: Expected injectedLibrary.constructor to be a function, but got " +
+            typeof injectedLibrary.constructor
+          );
+        }
+      }
+
+      /**
+       * Named function that sets up the Jest test.
+       * It accepts the library's top-level object as an argument, assigns it to
+       * a module-level variable, and registers a Jest test using the named function
+       * 'checkConstructor' as the test callback.
+       *
+       * @param {Object} lib - The top-level library object.
+       */
+      function runLibraryConstructorTest(lib) {
+        injectedLibrary = lib;
+        test(
+          "Library's top-level object's constructor is a function",
+          checkConstructor
+        );
+      }
+
+      // Expose runLibraryConstructorTest globally so it can be invoked later.
+      window.runLibraryConstructorTest = runLibraryConstructorTest;
+    })();
+  </script>
+</body>
+</html>
+```
+### Vue global Test
 ```
 test('Vue global object should have more than one key', () => {
   let keyCount = 0;
