@@ -196,6 +196,41 @@ Update the key on a component method to force a re-render.
 * https://blog.scalac.io/2015/04/02/clojurescript-reactjs-reagent.html
 * https://www.slideshare.net/ronalfy/introduction-to-react-for-jquery-developers-75536302
 
+## X-State
+```
+<template>
+  <button @click="send('TOGGLE')">
+    {{ state.matches('active') ? 'Active' : 'Inactive' }}
+  </button>
+</template>
+
+<script>
+import { defineComponent, reactive, onMounted } from "vue";
+import { createMachine, interpret } from "xstate";
+
+const toggleMachine = createMachine({
+  id: "toggle",
+  initial: "inactive",
+  states: {
+    inactive: { on: { TOGGLE: "active" } },
+    active: { on: { TOGGLE: "inactive" } }
+  }
+});
+
+export default defineComponent({
+  setup() {
+    const service = interpret(toggleMachine);
+    const state = reactive(service.state);
+    onMounted(() => service.start());
+    service.onTransition((newState) => Object.assign(state, newState));
+    const send = service.send;
+
+    return { state, send };
+  }
+});
+</script>
+```
+
 ## Example Jest Test
     // Foo.vue
     <template>
