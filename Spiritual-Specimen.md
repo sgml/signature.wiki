@@ -757,7 +757,11 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >end their untidiness and fulfill their vows
 
+>Indeed, the commitment is ever [that about which one will be] questioned.
+
 >They fulfill vows and fear a Day whose evil will be widespread. And they give food in spite of love for it to the needy, the orphan, and the captive
+
+>weigh with an even balance. That is the best
 
 >their tongues assert the lie that they will have the best [from Him]. Assuredly, they will have the Fire
 
