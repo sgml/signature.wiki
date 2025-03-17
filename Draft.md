@@ -96,6 +96,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Walker Kessler**
 * **Steven Adams**
 
+* Kel'el Ware
 * Bismack Biyombo
 * Wendell Carter Jr.
 * Moussa Diabate
