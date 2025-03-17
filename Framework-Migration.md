@@ -1,3 +1,5 @@
+>The fact is that when node.js came along, JavaScript replaced Java and C#, but this led to things like classes in ES6, dependency injection in Angular.js, decorators in Ember, CSS-in-JS, ecosystem lock-in, engine-lock-in, etc, etc.
+
 ## Resources
 * https://github.com/transpiler/awesome-transpiler
 * https://pinia.vuejs.org/cookbook/
