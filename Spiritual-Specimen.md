@@ -1563,6 +1563,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >So woe to those who pray [But] who are heedless of their prayer Those who make show [of their deeds] And withhold [simple] assistance.
 
+>Woe to those who give less [than due]
+
 >That in which my Lord has established me is better [than what you offer], but assist me with strength
 
 >Oh, woe to me! I wish I had not taken that one as a friend.
