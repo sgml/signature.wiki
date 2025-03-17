@@ -1239,3 +1239,92 @@ function App() {
 
 export default App;
 ```
+
+## Template XSS
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Risks in Multiple Frameworks</title>
+  <!-- CDN Links for Frameworks -->
+  <script src="https://cdn.jsdelivr.net/npm/react/umd/react.development.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/react-dom/umd/react-dom.development.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.8.2/angular.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@angular/core@16.0.0/bundles/core.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/svelte/compiler.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/solid-js/dist/solid.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vue/3.2.37/vue.global.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/ember-source/dist/ember.prod.js"></script>
+</head>
+<body>
+  <h1>Security Risks Demonstration</h1>
+
+  <!-- React -->
+  <div id="react"></div>
+  <script>
+    const ReactRoot = document.getElementById("react");
+    const userInput = "<script>alert('React XSS')</script>";
+    ReactDOM.render(
+      React.createElement("div", null, userInput), // Vulnerable to XSS
+      ReactRoot
+    );
+    // Related Issue: https://github.com/facebook/react/issues/3473
+  </script>
+
+  <!-- AngularJS -->
+  <div ng-app>
+    <div ng-bind-html="'<script>alert(`AngularJS XSS`)</script>'"></div>
+    <!-- Related Issue: https://github.com/angular/angular.js/issues/1740 -->
+  </div>
+
+  <!-- Angular -->
+  <script>
+    // Angular setup and XSS example would require a full application bootstrap
+    console.warn("Angular requires a full app bootstrap. Simulating here.");
+    // Related Issue: https://angular.io/guide/security#security-contexts
+  </script>
+
+  <!-- Svelte -->
+  <script>
+    const svelteApp = document.createElement("div");
+    document.body.appendChild(svelteApp);
+    svelteApp.innerHTML = "<script>alert('Svelte XSS')</script>"; // Vulnerable
+    // Related Issue: https://github.com/sveltejs/svelte/issues/3012
+  </script>
+
+  <!-- Solid.js -->
+  <div id="solid"></div>
+  <script>
+    Solid.render(
+      () => "<script>alert('Solid.js XSS')</script>", // Vulnerable
+      document.getElementById("solid")
+    );
+    // Related Issue: https://github.com/solidjs/solid/issues/612
+  </script>
+
+  <!-- Vue 3 -->
+  <div id="vue"></div>
+  <script>
+    const app = Vue.createApp({
+      data() {
+        return { content: "<script>alert('Vue 3 XSS')</script>" }; // Vulnerable
+      },
+      template: '<div v-html="content"></div>',
+    });
+    app.mount("#vue");
+    // Related Issue: https://github.com/vuejs/core/issues/8985
+  </script>
+
+  <!-- Ember -->
+  <div id="ember"></div>
+  <script>
+    const emberApp = document.createElement("div");
+    emberApp.innerHTML = "<script>alert('Ember XSS')</script>"; // Vulnerable
+    document.body.appendChild(emberApp);
+    // Related Issue: https://github.com/emberjs/ember.js/issues/18755
+  </script>
+</body>
+</html>
+```
