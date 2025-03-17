@@ -2,6 +2,11 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 
 Update the key on a component method to force a re-render.
 
+## DOM Emulators
+* https://www.npmjs.com/package/linkedom
+* https://www.npmjs.com/package/happy-dom
+* https://www.npmjs.com/package/slimdom
+
 ## Errors and Warnings
 1. https://github.com/facebook/react/blob/master/scripts/error-codes/codes.json
 1. https://reactjs.org/docs/error-decoder.html/?invariant=####
