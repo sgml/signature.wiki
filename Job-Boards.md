@@ -1367,14 +1367,17 @@ https://jsonresume.org
 * https://www.freelancer.com/jobs/fortran/
 * https://www.ziprecruiter.com/Jobs/Fortran/--in-California
 
-## R
+## RStudio/Posit
 * https://www.upwork.com/freelance-jobs/r/
+* https://www.indeed.com/cmp/Rstudio/jobs
+* https://www.linkedin.com/company/posit-software/jobs/
 
 ## Coldfusion
 * https://www.ziprecruiter.com/Jobs/Lucee
 * https://www.dice.com/jobs?q=coldfusion
 * https://www.indeed.com/jobs?q=%22adobe+coldfusion%22
 * java "coldfusion" site:greenhouse.io
+
 
 ## Liferay
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=liferay
