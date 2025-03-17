@@ -283,6 +283,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://pypi.org/project/uri-template/
 1. https://developer.apple.com/library/archive/documentation/OpenSource/Conceptual/ShellScripting/BeforeYouBegin/BeforeYouBegin.html
 1. https://sarissa.sourceforge.io/
+1. https://chicago.suntimes.com/news/2012/2/23/18533476/how-girl-scouts-helped-her-a-become-person-i-am
 1. https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/Doc_Love
 1. http://deletionpedia.org/en/Doc_Love
 1. https://everipedia.org/wiki/lang_en/Doc_Love
