@@ -798,6 +798,60 @@ documentation:
 | **Backbone.js** | `Backbone`, `_`, `$`           |
 
 
+## DOM Wrappers
+```
+event_bubbling_issues:
+  Ember:
+    - description: "Event bubbling issues with components not propagating events as expected."
+      url: https://stackoverflow.com/questions/19776520/bubble-up-events-from-ember-component
+    - description: "Stopping bubbling/propagation in Ember 2.x causing unexpected behavior."
+      url: https://stackoverflow.com/questions/48713114/stopping-bubbling-propagation-in-ember-2-x
+    - description: "Inner actions bubbling to outer link-to helpers unexpectedly."
+      url: https://stackoverflow.com/questions/35157428/how-to-stop-the-inner-action-from-bubbling-to-the-outer-link-to-helper
+    - description: "View events bubbling to actions in Ember."
+      url: https://github.com/emberjs/ember.js/issues/10040
+
+  Vue2:
+    - description: "Custom events not bubbling naturally in Vue 2."
+      url: https://stackoverflow.com/questions/41993508/vuejs-bubbling-custom-events
+    - description: "Preventing event bubbling in Vue 2 using modifiers like `.stop`."
+      url: https://stackoverflow.com/questions/48798216/prevent-event-bubbling-in-vue
+    - description: "Challenges with bubbling events on component chains."
+      url: https://stackoverflow.com/questions/42029150/how-to-bubble-events-on-a-component-subcomponent-chain-with-vue-js-2
+
+  Vue3:
+    - description: "Custom events do not propagate up the component chain by default."
+      url: https://stackoverflow.com/questions/64613446/do-custom-events-propagate-up-the-component-chain-in-vue-3
+    - description: "Issues with event bubbling in SVG elements within Vue 3 components."
+      url: https://www.devgem.io/posts/handling-click-events-in-vue-3-solving-svg-click-event-bubbling
+    - description: "Opt-in event bubbling discussion for Vue 3."
+      url: https://github.com/vuejs/rfcs/discussions/581
+
+  Svelte:
+    - description: "Event bubbling issues with wrong order of event handling."
+      url: https://github.com/sveltejs/svelte/issues/14787
+    - description: "Event bubbling not working as expected in nested components."
+      url: https://github.com/sveltejs/svelte/issues/149
+    - description: "Event bubbling order issues in Svelte 5."
+      url: https://github.com/sveltejs/svelte/issues/14786
+
+  Solid.js:
+    - description: "stopPropagation on parent elements affecting child event handling."
+      url: https://github.com/solidjs/solid/issues/1278
+    - description: "Event delegation and bubbling behavior in Solid.js."
+      url: https://docs.solidjs.com/reference/jsx-attributes/on_
+    - description: "Event handlers and bubbling behavior in Solid.js."
+      url: https://docs.solidjs.com/concepts/components/event-handlers
+
+  Lit.js:
+    - description: "LitElement prevents event bubbling on polyfilled browsers."
+      url: https://github.com/lit/lit-element/issues/658
+    - description: "Change events not bubbling outside Shadow DOM in Lit."
+      url: https://github.com/lit/lit-element/issues/922
+    - description: "Declarative event listeners and bubbling in Lit."
+      url: https://lit.dev/docs/components/events/
+```
+
 ## DOM Events
 ```
 <!-- Vue 1-->
