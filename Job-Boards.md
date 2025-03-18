@@ -233,6 +233,17 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 3. Postgres/Oracle/MySQL/Teradata/Sybase -> OLAP/OLTP/SSIS
 4. Data Visualization -> PostGIS/GeoServer/Postgres/SPARQL
 
+## Database Companies
+* https://www.indeed.com/jobs?q=company%3Amariadb&l=remote
+* https://www.indeed.com/jobs?q=company%253Aoracle&l=remote
+* https://www.indeed.com/jobs?q=company%253Aneo4j&l=remote
+* https://www.indeed.com/cmp/Mariadb-PLC
+
+## Service Companies
+* https://www.indeed.com/jobs?q=company%253Arstudio
+* https://www.indeed.com/jobs?q=company%253Aapollo+graph
+* 
+
 ## OTJ Training
 1. Amplitude
 1. Stripe
@@ -489,6 +500,7 @@ postal_mail_difficult_to_digitize:
 * https://www.freelancer.com/freelancers/skills/circleci
 * https://www.freelancer.com/freelancers/skills/delphi
 * https://www.fiverr.com/search/gigs?query=filemaker
+* https://www.indeed.com/jobs?q=title%253Afilemaker
 * https://www.fiverr.com/search/gigs?query=foxpro
 * https://www.upwork.com/freelance-jobs/coldfusion/
 * https://www.upwork.com/freelance-jobs/delphi/
