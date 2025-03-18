@@ -15,6 +15,7 @@
 * with Him are the keys of the unseen; none knows them except Him
 * Do they not think that they will be resurrected
 * As We began the first creation, We will repeat it. 
+* falsehood can neither begin [anything] nor repeat [it].
 
 ## Ambi-Reincarnation
 * Then He keeps those for which He has decreed death and releases the others for a specified term.
