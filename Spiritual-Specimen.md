@@ -1023,6 +1023,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Read your record. Sufficient is yourself against you this Day as accountant.
 
+>they had all that is in the earth entirely and the like of it with it, they would [attempt to] ransom themselves thereby. Those will have the worst account
+
 >I'll fall on him unexpectedly when he's tired and powerless, I'll frighten him, all the people will flee, and I'll attack only the king. Then I will bring back to you all the people; and when they have returned, except the one you are seeking, all the people will be at peace
 
 >Do not let all kinds of strange teachings lead you from the right way. It is good to receive inner strength from God's grace, and not by obeying rules about foods; those who obey these rules have not been helped by them.
