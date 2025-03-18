@@ -427,6 +427,7 @@ best_practices:
 
 ## JSONPath
 * https://mvnrepository.com/artifact/com.jayway
+* https://github.com/json-path/JsonPath
 
 ## Technical Documentation
 * wikibooks
