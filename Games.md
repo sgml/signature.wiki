@@ -1738,6 +1738,8 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 ## PS3
 https://en.wikipedia.org/wiki/High-definition_remasters_for_PlayStation_consoles#endnote_a
 
+https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-html5-goodies-a-dyna.html
+
 ###  Co-Op
 * One Piece Pirate Warriors 3
 * Uncharted 3
