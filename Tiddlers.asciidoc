@@ -340,3 +340,15 @@ mediawiki_successful_sites:
 </$button>
 \end
 ```
+
+## Personalization
+| **Method**                       | **Description**                                                                                                                                  | **Reference**                                                                                                     |
+|----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
+| **Use the Tiddler Index**        | Browse all tiddlers from the "Open..." option in the "More" dropdown menu.                                                                        | [TiddlyWiki Documentation - More Menu](https://tiddlywiki.com/#MoreMenu)                                         |
+| **Leverage Tags**                | Organize tiddlers using tags and access them through the tag list in the sidebar.                                                                | [TiddlyWiki Documentation - Tags](https://tiddlywiki.com/#Tags)                                                  |
+| **Create a Table of Contents**   | Build a tiddler with a list of links to other tiddlers for quick access.                                                                         | [TiddlyWiki Documentation - Links](https://tiddlywiki.com/#Links)                                                |
+| **Add Custom Buttons or Links**  | Create buttons or links in the sidebar or main toolbar to access frequently used tiddlers.                                                      | [TiddlyWiki Documentation - Buttons](https://tiddlywiki.com/#CreatingCustomButtons)                              |
+| **Use the Command Palette**      | Use keyboard shortcuts (`Ctrl+Shift+P` or `Cmd+Shift+P`) to navigate and interact with the wiki.                                                 | [TiddlyWiki Documentation - Command Palette](https://tiddlywiki.com/#CommandPalette)                             |
+| **Enable Custom Queries**        | Add input fields or filters to query and display tiddlers based on tags or other criteria.                                                       | [TiddlyWiki Documentation - Filters](https://tiddlywiki.com/#Filters)                                            |
+| **Maintain a Bookmark System**   | Create a personal tiddler containing links to frequently accessed tiddlers for easy reference.                                                   | [TiddlyWiki Documentation - Hyperlinks](https://tiddlywiki.com/#Hyperlinks)                                      |
+
