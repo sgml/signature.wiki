@@ -466,6 +466,22 @@ associations:
     founder: Johan Silas
     url: https://id.wikipedia.org/wiki/Johan_Silas
 ```
+
+```
+wonder woman:
+- name: Amazons
+  description: Legendary female warriors from Greek mythology, known for their independence and martial skills.
+  reference: [The Amazons of Greek Mythology](https://archive.org/details/amazonsofgreekmy00sobo)
+
+- name: Durga's Divine Army
+  description: In Hindu mythology, Durga leads celestial warriors to combat evil forces, symbolizing divine power.
+  reference: [Durga Suktam](https://archive.org/details/DurgaSuktam)
+
+- name: Scythian Warrior Women
+  description: Historical female warriors from the Scythian tribes, inspiring myths like the Amazons.
+  reference: [The Scythians by Tamara Talbot Rice](https://archive.org/details/Scythians)
+```
+
 ### Ethiopian Semitic Tribes
 1. **Worker Cooperatives**: [Worker Cooperatives: Pathways to Scale](https://project-equity.org/wp-content/uploads/2023/06/Worker-Cooperatives-Pathways-to-Scale.pdf)
 
