@@ -159,6 +159,38 @@ open_tiddlers:
         ```
 ```
 
+## Search and Customize Settings
+```
+<!-- Step 1: Check if the tiddler "$:/core/ui/PageTemplate" exists -->
+<!-- Use a conditional SSI statement to mimic the tiddler existence check -->
+<!--#if expr="tiddler_exists('$:/core/ui/PageTemplate')" -->
+   
+   <!-- Step 2: Fetch the tiddler content -->
+   <!-- Simulate retrieving tiddler content -->
+   <!--#set var="tiddler_content" value="get_tiddler_content('$:/core/ui/PageTemplate')" -->
+   
+   <!-- Step 3: Search for the sidebar widget "$:/core/ui/SideBar" -->
+   <!--#if expr="strpos('$tiddler_content', '<<$:/core/ui/SideBar>>') > 0" -->
+       
+       <!-- Step 4: Remove or comment out the sidebar -->
+       <!--#set var="tiddler_content" value="replace('$tiddler_content', '<<$:/core/ui/SideBar>>', '--<<$:/core/ui/SideBar>>')" -->
+       <!--#echo var="Sidebar has been disabled." -->
+
+       <!-- Update the modified tiddler content -->
+       <!--#exec cmd="update_tiddler('$:/core/ui/PageTemplate', '$tiddler_content')" -->
+   
+   <!-- If the sidebar reference is not found -->
+   <!--#else -->
+       <!--#echo var="Sidebar reference not found. No changes made." -->
+   <!--#endif -->
+
+<!-- If the tiddler does not exist -->
+<!--#else -->
+   <!--#echo var="Tiddler '$:/core/ui/PageTemplate' does not exist." -->
+<!--#endif -->
+```
+
+
 ## References
 * https://tiddlywiki.com/static/Customising%2520TiddlyWiki%2527s%2520user%2520interface.html
 * https://github.com/Jermolene
