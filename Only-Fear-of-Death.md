@@ -16,6 +16,8 @@
 * Do they not think that they will be resurrected
 * As We began the first creation, We will repeat it. 
 * falsehood can neither begin [anything] nor repeat [it].
+* We have created them and strengthened their forms, and when We will, We can change their likenesses with [complete] alteration.
+* Indeed, this is a reminder, so he who wills may take to his Lord a way.
 
 ## Ambi-Reincarnation
 * Then He keeps those for which He has decreed death and releases the others for a specified term.
