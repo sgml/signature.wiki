@@ -1384,3 +1384,66 @@ export default App;
 </body>
 </html>
 ```
+
+## DOM ID to Store Mapping
+### Pinia
+#### Store
+```
+import { defineStore } from 'pinia';
+
+export const useDataStore = defineStore('dataStore', {
+  state: () => ({
+    elementData: {}, // Acts like the `.data()` storage
+  }),
+  actions: {
+    setData(id, key, value) {
+      if (!this.elementData[id]) {
+        this.elementData[id] = {};
+      }
+      this.elementData[id][key] = value;
+    },
+    getData(id, key) {
+      return this.elementData[id]?.[key];
+    },
+    removeData(id, key) {
+      if (this.elementData[id]) {
+        delete this.elementData[id][key];
+        // Cleanup if no more keys
+        if (Object.keys(this.elementData[id]).length === 0) {
+          delete this.elementData[id];
+        }
+      }
+    },
+  },
+});
+```
+
+#### Vue Component
+```
+<template>
+  <div id="myElement" @click="addData">Click me!</div>
+  <div id="anotherElement" @click="getData">Check Data!</div>
+</template>
+
+<script>
+import { useDataStore } from '@/stores/dataStore';
+
+export default {
+  setup() {
+    const store = useDataStore();
+
+    const addData = () => {
+      // Simulates storing data on the DOM element
+      store.setData('myElement', 'exampleKey', 'exampleValue');
+    };
+
+    const getData = () => {
+      const value = store.getData('myElement', 'exampleKey');
+      console.log(value); // Logs "exampleValue"
+    };
+
+    return { addData, getData };
+  },
+};
+</script>
+```
