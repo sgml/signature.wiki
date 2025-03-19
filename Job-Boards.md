@@ -1420,6 +1420,16 @@ AngularJS; Coldfusion; Drupal 7; Vue 2; jQuery; Bootstrap; XML/XSLT/XPath(DataPo
 * https://jobs.perl.org/search?q=postgresql&location=&offsite=only
 * https://github.com/ibm-datapower/datapower-tutorials/
 
+## DevRel
+| **Specification**          | **Evangelizing Company/Group**       | **Description**                                                                                           | **Archived Reference URL**                                                                                                |
+|----------------------------|--------------------------------------|-----------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
+| Tin Can API (xAPI)         | Rustici Software                     | A specification for tracking learning experiences that extended SCORM with more granular data support.     | [Archived Tin Can API](https://web.archive.org/web/0/http://www.tincanapi.com/)                                          |
+| Swagger / OpenAPI          | Wordnik / SmartBear                  | A specification for designing, building, and documenting RESTful APIs.                                    | [Archived Swagger](https://web.archive.org/web/0/https://swagger.io/)                                                    |
+| XMPP                       | Jabber Software Foundation           | A decentralized protocol for instant messaging and presence, originally developed for the Jabber project.   | [Archived XMPP](https://web.archive.org/web/0/http://xmpp.org/)                                                          |
+| OpenID Connect (OIDC)      | OpenID Foundation                    | An authentication layer built on top of OAuth 2.0 that enables federated identity across domains.         | [Archived OpenID Connect](https://web.archive.org/web/0/https://openid.net/connect/)                                     |
+| OpenID                     | OpenID Foundation                    | A decentralized authentication protocol that allows users to log in to multiple sites with one identity.    | [Archived OpenID](https://web.archive.org/web/0/https://openid.net/)                                                     |
+| SAML                       | OneLogin                             | An XML-based standard for exchanging authentication and authorization data between security domains.       | [Archived SAML](https://web.archive.org/web/0/http://saml.xml.org/)                                                        |
+
 
 ## SEO
 
