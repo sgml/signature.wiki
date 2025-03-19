@@ -787,6 +787,16 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Whoever should desire the immediate - We hasten for him from it what We will to whom We intend. Then We have made for him Hell
 
+>Indeed, these [disbelievers] love the immediate and leave behind them a grave Day.
+
+>And when We intend to destroy a city, We command its affluent but they defiantly disobey therein
+
+>So be patient for the decision of your Lord and do not obey from among them a sinner or ungrateful [disbeliever].
+
+>And mention the name of your Lord [in prayer] morning and evening
+
+>And during the night prostrate to Him and exalt Him a long [part of the] night.
+
 >eat and drink, but be not excessive. Indeed, He likes not those who commit excess.
 
 >We have made that which is on the earth adornment for it that We may test them [as to] which of them is best in deed.
