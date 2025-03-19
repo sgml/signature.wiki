@@ -122,6 +122,16 @@
 
 https://www.gamefly.com/product/kmd-universal-emergency-battery-bank/5022557
 
+## Book Scanner
+| **Step** | **Command / Action** | **Description** | **Reference / URL** |
+|----------|----------------------|-----------------|-----------------------|
+| 1        | `lsusb`              | Connect the CZUR scanner to your Linux machine via USB and run `lsusb` in the terminal to verify the device is recognized. Look for an entry that corresponds to the CZUR hardware. | [lsusb man page](https://linux.die.net/man/1/lsusb) |
+| 2        | `v4l2-ctl --list-devices` | List all video devices to see if the CZUR appears as a video capture device. | [v4l-utils Documentation](https://www.linuxtv.org/wiki/index.php/V4l-utils) |
+| 3        | `sudo apt-get install guvcview` | Install guvcview (or your distro’s equivalent) which is a generic video viewer/capture tool that can work with USB cameras. | [guvcview on GitHub](https://github.com/ccrisan/guvcview) |
+| 4        | `guvcview`           | Launch guvcview. If the CZUR scanner is recognized, it will appear as a video source. Adjust settings such as brightness or focus to optimize capture. | See community tutorials on YouTube (e.g., a YouTube search for "CZUR Linux guvcview") |
+| 5        | *(Capture an image)* | Use guvcview’s capture functionality to take a snapshot. This “proves” that the scanner, though unsupported officially on Linux, can at least capture images as a USB video device. | Refer to Reddit threads where users share their screenshot results (e.g., [Reddit Linux Scanner Threads](https://www.reddit.com/r/linux/comments)) |
+| 6        | *(Optional)* Check compatibility with Wine | If you need full CZUR software functionality, try running their Windows software in Wine. Though not the same as native support, many users have reported partial success. | [WineHQ AppDB](https://appdb.winehq.org/) (search for “CZUR”) |
+
 ## Printer
 * https://www.amazon.com/s?k=l3770cdw
 * https://www.amazon.com/Brother-Monochrome-HLL2390DW-Convenient-Replenishment/dp/B0764NWFP9/
