@@ -3,6 +3,47 @@
 * https://doc.rust-lang.org/reference/runtime.html
 * https://www.osohq.com/post/rust-reflection-pt-1
 
+## Porting C
+
+### HTTPD Integration
+```
+use apache2::server::{APRSuccess, HTTP_MOVED_PERMANENTLY};
+use apache2::{ApacheModule, Request, Status};
+
+pub struct RedirectModule;
+
+impl ApacheModule for RedirectModule {
+    fn handler(r: &mut Request) -> Status {
+        if r.uri().starts_with("/old-path") {
+            r.headers_out().add("Location", "http://example.com/new-path");
+            r.set_status(HTTP_MOVED_PERMANENTLY);
+            return Status::DONE; // Complete handling for the request
+        }
+        Status::DECLINED // Let other handlers process the request
+    }
+}
+```
+
+#### Installer
+```
+cargo add apache2
+```
+#### Build
+```
+cargo build --release
+```
+
+#### httpd.conf
+````
+LoadModule redirect_module /usr/lib/apache2/modules/mod_redirect.rs.so
+```
+
+#### mod_test
+````
+t/TEST -start
+t/TEST -run
+````
+
 ## Projects
 ```
 tools:
