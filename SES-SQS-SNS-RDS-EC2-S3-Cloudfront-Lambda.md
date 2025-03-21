@@ -356,7 +356,10 @@ testing_serverless_code:
 * https://github.com/aws-amplify/amplify-js/issues/3243
 * https://docs.aws.amazon.com/AmazonS3/latest/dev/UsingSOAPOperations.html
 * 
-https://docs.aws.amazon.com/athena/latest/ug/glue-recreate-db-and-tables-cli.html
+
+## Data Glue
+* https://docs.aws.amazon.com/athena/latest/ug/glue-recreate-db-and-tables-cli.html
+* https://aws.amazon.com/blogs/big-data/build-and-manage-your-modern-data-stack-using-dbt-and-aws-glue-through-dbt-glue-the-new-trusted-dbt-adapter/
 
 ## Secrets Manager
 * https://aws.amazon.com/blogs/security/how-to-rotate-your-twitter-api-key-and-bearer-token-automatically-with-aws-secrets-manager/
