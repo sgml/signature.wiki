@@ -586,6 +586,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >I have winnowed them
 
+>they run heedlessly
+
 >the wind carried him down into a remote place
 
 >the runners with ease
@@ -662,6 +664,12 @@ Our signs: he detached himself from them; so Satan pursued him
 >Stand up like a man, and brace yourself
 
 >By pressing on them, indeed, he is drawing you away from distress
+
+>the retreating stars 
+
+>the night as it closes in 
+
+>the dawn when it breathes
 
 ## Dancing
 
@@ -2302,5 +2310,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >do not invalidate your deeds
 
 >do not obey the disbelievers and the hypocrites.
+
+>Our Lord, perfect for us our light and forgive us. Indeed, You are over all things competent.
 
 https://biblescan.com/search.php?q=%22do+not+trust%22
