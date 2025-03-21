@@ -2020,6 +2020,12 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits
 
+>I will rebuke the devourer for you, so that it will not destroy the fruits of your labor
+
+>He cuts off every branch in me that bears no fruit, while every branch that does bear fruit he prunes so that it will be even more fruitful.
+
+>They will still bear fruit in old age, they will stay fresh and green
+
 >Go forth, whether light or heavy, and strive with your wealth and your lives in the cause
 
 >gives wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask [for help], and for freeing slaves; [and who] establishes prayer and gives zakah; [those who] fulfill their promise when they promise; and [those who] are patient in poverty and hardship and during battle
