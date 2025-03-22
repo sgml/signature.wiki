@@ -597,9 +597,9 @@ postal_mail_difficult_to_digitize:
 * https://www.linkedin.com/company/damco-solutions/jobs/
 * https://www.indeed.com/cmp/Ntt-Data/jobs
 
-## Enterprise Contractors
+## Enterprise Architects/Contractors
 * https://www.glassdoor.com/Career/erp-analyst-career_KO0,11.htm
-
+* https://www.redfishtech.com/jobs/frontend-architect/
 
 ## Non-Profit
 * https://www.mercycorps.org/
