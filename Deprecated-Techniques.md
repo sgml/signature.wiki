@@ -1188,6 +1188,7 @@ java_projects_targeted_adobe_air:
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/java-tomcat-platform-directorystructure.html
 * https://help.liferay.com/hc/en-us/articles/360028726992-Headless-REST-APIs
 * https://www.sitepoint.com/jetty-60-to-provide-new-architecture-for-ajax-apps/
+* https://letsencrypt.org/docs/client-options/
 * https://docs.microsoft.com/ja-jp/previous-versions/technical-document/dd297652(v=msdn.10)
 * https://cloud.google.com/appengine/docs/flexible/java/configuring-the-web-xml-deployment-descriptor
 * https://www.vojtechruzicka.com/spring-get-rid-of-web-xml/
