@@ -155,7 +155,7 @@ https://www.rfc-editor.org/rfc/rfc5724
 * Security Hardening: https://pages.nist.gov/800-63-3/sp800-63b.html
 
 ## Adoption Rates
-
+* [CMI5 vs xAPI](https://xapi.com/cmi5/cmi5-project-catapult/)
 * https://w3techs.com/technologies/details/ce-http2/all/all
 * http://6lab.cisco.com/stats/
 * https://developer.chrome.com/extensions/api_other
