@@ -225,6 +225,7 @@ testing_serverless_code:
 * https://aws.amazon.com/blogs/storage/querying-data-without-servers-or-databases-using-amazon-s3-select/
 
 ## DynamoDB
+* https://community.aws/content/2qULNt9xcZ9iFU5iemhRY7KVRSm/introduction-to-graphql-with-appsync-and-dynamodb
 * https://docs.aws.amazon.com/code-library/latest/ug/python_3_dynamodb_code_examples.html
 * https://aws.amazon.com/blogs/compute/maintaining-a-healthy-email-database-with-aws-lambda-amazon-sns-and-amazon-dynamodb/
 * https://docs.aws.amazon.com/whitepapers/latest/reactive-systems-on-aws/service-introduction.html
