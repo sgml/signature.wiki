@@ -549,6 +549,8 @@ CommunityTechnologyCooperative:
 
 ## References
 
+* https://www.nps.gov/articles/000/inde-preamble-and-articles-of-association-for-the-free-african-society.htm
+
 * https://www.uniformlaws.org/search?executeSearch=true&SearchTerm=nonprofit&l=1
 
 * https://unincorporatedassociations.com/
