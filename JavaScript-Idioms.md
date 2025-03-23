@@ -503,6 +503,50 @@ myapp.sum = function(a, b) {
         </body>
     </html>
 
+## Structured Clone Algorithm
+```
+START
+  |
+  v
+CHECK: Is input value primitive?
+  |
+  +--> [YES] RETURN value directly (primitive types are immutable)
+  |
+  +--> [NO]
+          |
+          v
+CHECK: Is the value a supported object type? 
+  (e.g., Array, Object, Map, Set, Date, etc.)
+          |
+          +--> [NO] THROW error (Unsupported type: e.g., Function, Symbol, DOM node)
+          |
+          +--> [YES]
+                  |
+                  v
+CREATE: Initialize a clone object/container of the same type
+                  |
+                  v
+CHECK: Is the value already being cloned? (circular reference)
+  |
+  +--> [YES] RETURN existing cloned reference
+  |
+  +--> [NO]
+          |
+          v
+MARK: Add the object to a "cloning map" to track circular references
+          |
+          v
+FOR EACH key-value pair or element in the object:
+  |
+  +--> RECURSIVELY APPLY structured clone to each value
+  |       |
+  |       v
+  |   STORE result in the cloned object
+          |
+          v
+FINISH: Return the fully cloned object or data structure
+```
+
 ## Debugging
 
 Use dev-mode to render reactive data in the UI for debugging purposes: https://github.com/fii-org/shared.web.vue.components/commit/6e0e5a51ca72235b81146ce4c86067e53a054cc9
