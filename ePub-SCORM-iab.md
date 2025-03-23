@@ -30,8 +30,9 @@ And here are a couple of tutorials:
 * https://community.articulate.com/discussions/building-better-courses/reverse-engineering-scorm-packages-for-editing
 * https://scorm.com/scorm-explained/technical-scorm/
 
-## TinCan / xAPI
+## TinCan / xAPI / Rustici
 * https://xapi.com/share-statements-between-courses/
+* https://developer.thoughtindustries.com/graphql/
 
 ## iab
 * https://iabtechlab.com/ads-txt/
