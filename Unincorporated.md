@@ -467,6 +467,14 @@ associations:
     url: https://id.wikipedia.org/wiki/Johan_Silas
 ```
 
+
+| **Artist / Group**              | **Active Era**       | **Notable For**                                                                                                         | **URL / Reference**                                                                                 |
+|---------------------------------|----------------------|-------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| **Early Anonymous ASCII Pioneers** | 1960s–1970s         | Pioneering the creation of computer-based text art on early mainframes and teletype systems.                             | [SCI Python – ASCII Art](https://scipython.com/blog/ascii-art/)                                 |
+| **Scott Fahlman**               | 1982                 | Coining the first emoticon (:-)) as a simple form of text-based expression—a precursor to broader ASCII art culture.       | [Wikipedia: Emoticon](https://en.wikipedia.org/wiki/Emoticon)                                   |
+| **Joan Stark (jgs)**            | 1990s                | Compiling and popularizing a vast collection of intricate ASCII art; her work remains one of the most recognized online.  | [ASCII Art Archive at asciiart.eu](https://www.asciiart.eu/)                                    |
+| **Modern ASCII Art Community**  | 2000s–Present        | A diverse group of online contributors using updated tools and techniques to keep the ASCII art tradition alive.          | [ASCII Everything](https://asciieverything.com/)                                               |
+
 ```
 wonder woman:
 - name: Amazons
