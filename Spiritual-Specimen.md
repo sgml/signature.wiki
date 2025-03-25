@@ -1077,6 +1077,20 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Eat and drink in satisfaction for what you used to do.
 
+>Just as Death and Destruction are never satisfied, so human desire is never satisfied.
+
+>you were insatiable; and even after that, you still were not satisfied
+
+>whoever loves wealth is never satisfied with their income
+
+>who hunger and thirst for justice, for they will be satisfied.
+
+>They were always greedy and never satisfied. Nothing remains of all the things they dreamed about.
+
+>An vnfaithfull personne shal be fylled with his owne wayes, but a good ma wyl bewarre of soch.
+
+>Surely he shall not feel quietness in his belly, he shall not save of that which he desired.
+
 >For love is as strong as death, Jealousy is cruel as Sheol; The flashes thereof are flashes of fire, A very flame of Jehovah
 
 >And we used to sit therein in positions for hearing, but whoever listens now will find a burning flame lying in wait for him
