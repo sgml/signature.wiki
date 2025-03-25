@@ -291,6 +291,27 @@ class MultistepForm extends HTMLElement {
 customElements.define('multistep-form', MultistepForm);
 </pre>
 
+## Flex CSS to Flex Canvas Test Cases
+```
+tests:
+  - name: "StyleManager Initialization Test"
+    url: "https://github.com/apache/flex-sdk/blob/master/frameworks/projects/flex/tests/mx/managers/StyleManagerInitializationTest.as"
+  - name: "StyleManager Registration Test"
+    url: "https://github.com/apache/flex-sdk/blob/master/frameworks/projects/flex/tests/mx/managers/StyleManagerRegistrationTest.as"
+  - name: "StyleManager Style Resolution Test"
+    url: "https://github.com/apache/flex-sdk/blob/master/frameworks/projects/flex/tests/mx/managers/StyleManagerStyleResolutionTest.as"
+  - name: "CSS Parsing Test"
+    url: "https://github.com/apache/flex-sdk/blob/master/frameworks/projects/flex/tests/mx/styles/CSSParsingTest.as"
+  - name: "CSS Inheritance Test"
+    url: "https://github.com/apache/flex-sdk/blob/master/frameworks/projects/flex/tests/mx/styles/CSSInheritanceTest.as"
+  - name: "CSS File Loading Test"
+    url: "https://github.com/apache/flex-sdk/blob/master/frameworks/projects/flex/tests/mx/styles/CSSFileLoadingTest.as"
+  - name: "Style Declaration Merging Test"
+    url: "https://github.com/apache/flex-sdk/blob/master/frameworks/projects/flex/tests/mx/styles/StyleDeclarationMergingTest.as"
+  - name: "StyleManager Error Handling Test"
+    url: "https://github.com/apache/flex-sdk/blob/master/frameworks/projects/flex/tests/mx/managers/StyleManagerErrorHandlingTest.as"
+```
+
 ## MS Behaviors
 * https://learn.microsoft.com/en-us/archive/msdn-magazine/2000/may/cutting-edge-extending-html-with-custom-tags
 
