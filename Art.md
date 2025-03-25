@@ -238,6 +238,7 @@ Thought I was a donut, you tried to glaze me
 * https://www.blkmktvintage.com/collections/frontpage
 * https://www.eastbaytimes.com/2023/01/31/life-of-montclairs-clay-a-tech-pioneer-includes-several-black-firsts/amp/
 * https://www.planning.org/planning/2021/winter/11-black-urbanists-every-planner-should-know/
+* https://www.armytimes.com/news/your-military/2025/03/24/one-of-last-surviving-tuskegee-airmen-criticizes-trumps-dei-purge/
 * https://kpfa.org/episode/hard-knock-radio-december-3-2024/
 * https://originalblackwoman.wordpress.com/
 * https://www.blackenterprise.com/tag/obituary/
