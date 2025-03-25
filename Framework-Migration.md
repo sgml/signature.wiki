@@ -1447,3 +1447,22 @@ export default {
 };
 </script>
 ```
+
+## CSS StyleManager OOP
+```
+tests:
+  - name: "StyleManager Initialization Test"
+    url: "https://github.com/apache/royale-asjs/blob/master/frameworks/projects/royale/test/unit/css/StyleManagerInitializationTests.as"
+  - name: "StyleManager Registration Test"
+    url: "https://github.com/apache/royale-asjs/blob/master/frameworks/projects/royale/test/unit/css/StyleManagerRegistrationTests.as"
+  - name: "StyleManager Style Resolution Test"
+    url: "https://github.com/apache/royale-asjs/blob/master/frameworks/projects/royale/test/unit/css/CSSStyleResolutionTests.as"
+  - name: "CSS File Loading Test"
+    url: "https://github.com/apache/royale-asjs/blob/master/frameworks/projects/royale/test/unit/css/CSSFileLoadingTests.as"
+  - name: "CSS Parsing Test"
+    url: "https://github.com/apache/royale-asjs/blob/master/frameworks/projects/royale/test/unit/css/CSSParserTests.as"
+  - name: "CSS Inheritance Test"
+    url: "https://github.com/apache/royale-asjs/blob/master/frameworks/projects/royale/test/unit/css/CSSInheritanceTests.as"
+  - name: "Style Declaration Merging Test"
+    url: "https://github.com/apache/royale-asjs/blob/master/frameworks/projects/royale/test/unit/css/StyleDeclarationMergingTests.as"
+```
