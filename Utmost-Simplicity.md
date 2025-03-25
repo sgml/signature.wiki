@@ -1671,6 +1671,8 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 ## Simplest Technical Writing
 1. https://www.mobygames.com/info/standards
 1. https://web.archive.org/web/*/https://daringfireball.net/
+1. 
+https://www.welivesecurity.com/2020/05/11/breaking-news-app-promises-news-brings-ddos-attacks/
 
 ## Simplest Entertainment Writing
 1. https://screenrant.com/page/about/
