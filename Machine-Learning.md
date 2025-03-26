@@ -376,6 +376,11 @@ options:
 * https://en.wikipedia.org/wiki/Trivia
 * https://en.wikipedia.org/wiki/Shahnameh
 
+## Biased Data
+* https://www.inc.com/kit-eaton/why-it-matters-that-googles-ai-gemini-chatbot-made-death-threats-to-a-grad-student/91019626
+* https://www.scienceabc.com/innovation/what-is-moravecs-paradox-definition.html
+* https://swangroup.net/podcast/diverse-ai-with-rajvir-madan/
+
 ## Deepfakes
 * https://apps.dtic.mil/sti/citations/trecms/AD1180860
 * https://apps.dtic.mil/sti/trecms/pdf/AD1180860.pdf
