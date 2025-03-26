@@ -58,6 +58,7 @@
 
 ## Disruptors
 * https://a16z.com/2019/11/15/the-end-of-cloud-computing-2/
+* https://www.jeffgeerling.com/blog/2025/i-wont-connect-my-dishwasher-your-stupid-cloud
 
 ## Blockchain
 * https://geoprise.com/content/gm-x-blockchain
