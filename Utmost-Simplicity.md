@@ -2635,6 +2635,12 @@ Given a school-issued Chromebook with no browser extensions, Google Apps Scripts
 ## Simplest Templating
 1. https://wordpress.com/support/post-by-email/
 
+## Simplest String Interpolation
+```
+(let ((foo "bar"))
+  (format t "Baz had a ~%" foo))
+```
+
 ## Simplest Publishing Platform
 1. https://commons.wikimedia.org/wiki/Category:Self-published_work
 1. https://ia804508.us.archive.org/10/items/AaronSwartzAProgrammableWeb/Aaron%20Swartz%20%20A%20Programmable%20Web.pdf
