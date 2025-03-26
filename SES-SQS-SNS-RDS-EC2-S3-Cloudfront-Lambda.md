@@ -272,6 +272,65 @@ testing_serverless_code:
 * https://serverless.com/plugins/serverless-pseudo-parameters/
 
 ## RDS
+### Blue/Green Deployments
+```
+stages:
+  - stage: "Upgrade from PostgreSQL 11 to PostgreSQL 12"
+    steps:
+      - step: "Preparation and Backup"
+        description: >
+          Identify the current production RDS instance (blue environment) running PostgreSQL 11 and take a snapshot for a reliable rollback option.
+        url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_CommonTasks.BackupRestore.html"
+      - step: "Compatibility Review"
+        description: >
+          Review AWS documentation and PostgreSQL 12 release notes to confirm that your application, extensions, and configurations are supported.
+        url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Upgrading.html"
+      - step: "Initiate Blue/Green Deployment"
+        description: >
+          Use the RDS Blue/Green Deployments feature to create a green environment that mirrors your current production (blue) instance.
+        url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments-overview.html"
+      - step: "Apply Upgrade in Green Environment"
+        description: >
+          In the green environment, trigger the major engine upgrade from PostgreSQL 11 to PostgreSQL 12 and adjust parameter groups if necessary.
+        url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Upgrading.html"
+      - step: "Testing and Validation"
+        description: >
+          Run functional, integration, and performance tests using AWS monitoring tools to validate that PostgreSQL 12 is operating as expected.
+        url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_Monitoring.html"
+      - step: "Switchover to Production"
+        description: >
+          Execute the blue/green switchover to route production traffic to the upgraded PostgreSQL 12 (green) environment with minimal downtime.
+        url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments-overview.html"
+
+  - stage: "Upgrade from PostgreSQL 12 to Latest Version"
+    steps:
+      - step: "Preparation and Snapshot"
+        description: >
+          With PostgreSQL 12 now in production, create a fresh snapshot to serve as a rollback baseline before initiating the next upgrade.
+        url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_CommonTasks.BackupRestore.html"
+      - step: "Review New Version Compatibility"
+        description: >
+          Verify that your application and extensions are compatible with the latest PostgreSQL version by reviewing release notes and AWS documents.
+        url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Upgrading.html"
+      - step: "Initiate Second Blue/Green Deployment"
+        description: >
+          Trigger a new blue/green deployment from the PostgreSQL 12 environment to create a fresh green environment for the upgrade.
+        url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments-overview.html"
+      - step: "Apply Upgrade in the Second Green Environment"
+        description: >
+          Upgrade the green environment from PostgreSQL 12 to the latest PostgreSQL version available, updating parameter groups as required.
+        url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Upgrading.html"
+      - step: "Comprehensive Testing"
+        description: >
+          Conduct comprehensive integration, functional, and performance tests to ensure the upgraded environment meets all operational requirements.
+        url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PerfInsights.html"
+      - step: "Final Switchover"
+        description: >
+          Complete the final switchover by routing production traffic to the green environment running the latest PostgreSQL version.
+        url: "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments-overview.html"
+```
+
+### References
 * https://docs.aws.amazon.com/dms/latest/sbs/chap-manageddatabases.postgresql-rds-postgresql-full-load-pd_dump.html
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/UsingWithRDS.IAMDBAuth.Connecting.Python.html
 * https://docs.aws.amazon.com/code-library/latest/ug/python_3_rds_code_examples.html
