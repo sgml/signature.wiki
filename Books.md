@@ -1,7 +1,14 @@
 The Praeger Handbook of Urban Education, Volumes 1 & 2
+
 All You Need to Know about the Music Business
 
 [60s, [logo, basic]], [70s, [forth, smalltalk, idl]], [80s, [objective-c, perl, python]], [90s, [powershell, coldfusion]], [2000s, groovy], [2010s, perl6]
+
+Flow: The Psychology of Optimal Experience ISBN-13: `9780061339202`  
+
+Drive: The Surprising Truth About What Motivates Us: ISBN-13: `9781594484803`  
+
+The Happiness Advantage: How a Positive Brain Fuels Success in Work and Life: ISBN-13: `9780307591541`  
 
 https://www.thriftbooks.com/tell-a-friend/
 
