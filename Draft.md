@@ -111,7 +111,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Devin Booker**
 * **Desmond Bane**
 * **Tyler Herro**
-* **Klay Thompson**
+**Toumani Camara**
 * **Cam Johnson**
 * **Jaylen Brown**
 * **Herbert Jones**
@@ -125,6 +125,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Brandon Miller**
 
 * Donte DiVincenzo
+* Klay Thompson
 * Christian Braun
 * Andrew Nembhard
 * Ben Mathurin
