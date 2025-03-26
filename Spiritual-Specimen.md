@@ -2315,6 +2315,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >who alone has immortality, dwelling in unapproachable light; whom no human has seen, nor can see: to whom be honor and eternal power. Amen.
 
+>whose oil would almost glow even if untouched by fire. Light upon light. 
+
 >which bears fruit twelve times a year, once each month; and its leaves are for the healing
 
 >Some people are like seed along the path, where the word is sown
