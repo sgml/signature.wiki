@@ -2,6 +2,8 @@
 * Best Rebounding Point Guards
 * Best Passing Forwards
 * Best Scoring Centers
+* Small Rotation
+* In case of emergency, pick the best sixth man candidate
 
 ## Start vs Bench
 * Sort by averages
