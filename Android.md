@@ -300,8 +300,24 @@ https://www.malavida.com/en/soft/cuphead-mobile/android/
 
 https://f-droid.org/en/packages/email.schaal.ocreader/
 
-No Code
+## Android for MXML Devs
 
-* https://docs.thunkable.com/control
-* https://docs.thunkable.com/screen
-* https://docs.thunkable.com/data-viewer-list
+### Adobe StyleManager to Android Theming
+
+| **Adobe StyleManager**                                                                              | **Android Theming**                                                                                                  |
+|-----------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
+| [Global style management](https://stackoverflow.com/questions/2398760/flex-4-stylemanager-getstylemanager) | [Global Themes](https://stackoverflow.com/questions/31513213/complete-list-of-material-color-theming-attributes) apply globally across the application |
+| [Component-level styling](https://stackoverflow.com/questions/26422390/font-loaded-using-stylemanager-loadstyledeclarations-is-not-applying-in-flex4-11) | [Local Styles](https://stackoverflow.com/questions/36573023/android-apply-a-style-to-a-single-view) can be applied to individual views |
+| [Inheritance of styles](https://stackoverflow.com/questions/37527142/flex-stylemanager-getstyledeclaration-returns-null)             | [Parent theme inheritance](https://stackoverflow.com/questions/11779679/setting-android-theme-background-color) enables themes to extend settings |
+| [Dynamic style application](https://stackoverflow.com/questions/204924/how-do-you-dynamically-load-a-css-file-into-a-flex-application)   | [Runtime theming](https://stackoverflow.com/questions/70679085/android-compose-modular-app-design-how-to-manage-theming) supports dynamic changes |
+
+### Adobe Flex MXML to Android XML
+
+| **Adobe Flex MXML**                                                                              | **Android XML**                                                                                                   |
+|--------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
+| [`<s:Group>` / `<s:Panel>`](https://stackoverflow.com/questions/22632984/spark-group-vs-spark-panel)   | [`<LinearLayout>` / `<RelativeLayout>`](https://stackoverflow.com/questions/15216397/why-to-use-relativelayout-over-linearlayout-in-android-which-has-performance) |
+| [`<s:Label>`](https://stackoverflow.com/questions/29745654/how-to-center-text-in-spark-label)          | [`<TextView>`](https://stackoverflow.com/questions/10252826/how-to-center-text-within-a-textview)                      |
+| [`<s:TextInput>`](https://stackoverflow.com/questions/22885162/restricting-input-in-flex-textinput)       | [`<EditText>`](https://stackoverflow.com/questions/14957212/android-how-to-restrict-edittext-input-type)               |
+| [`<s:Button>`](https://stackoverflow.com/questions/26599069/flex-button-click-event-not-firing)           | [`<Button>`](https://stackoverflow.com/questions/24689240/how-to-remove-default-button-background-in-android)             |
+| [`<s:Image>`](https://stackoverflow.com/questions/19797282/adobe-flex-spark-image-not-displaying)          | [`<ImageView>`](https://stackoverflow.com/questions/10793235/android-imageview-not-displaying-image)                    |
+| [`fx:Script` (event handling)](https://stackoverflow.com/questions/2042645/flex-mxml-click-event)        | [`onClick` attribute](https://stackoverflow.com/questions/4747543/android-onclick-not-being-called)                     |
