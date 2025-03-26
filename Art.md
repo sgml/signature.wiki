@@ -66,8 +66,6 @@
 * Benjamin Zephaniah: https://www.ukfuneralvideoservices.com/blog/the-funeral-of-benjamin-zephaniah
 * Dub poet: https://missransom.files.wordpress.com/2012/02/online-poetry-anthology-reduced.pdf
 * Rasta: https://news.google.com/search?q=benjamin+zephaniah&hl=en-GB&gl=GB&ceid=GB:en
-* 
-https://en.m.wikipedia.org/wiki/Elliott_Wilson_(journalist)
 
 ## Literacy
 * https://tedxinprisons.fandom.com/wiki/Curtis_Carroll
@@ -84,6 +82,8 @@ https://en.m.wikipedia.org/wiki/Elliott_Wilson_(journalist)
 
 ## Pages
 * https://www.reverbnation.com/lyricmichelle/songs
+* http://www.definitelyamazing.com/2020/12/definitely-amazing-person-of-year-cocoa.html
+* https://archive.org/details/mp3-d_202305
 
 ## Technology
 * emmitt j mchenry 
