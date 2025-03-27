@@ -13,6 +13,59 @@ https://docs.breezewiki.com/Developing_BreezeWiki.html
 To following the changelog of a wiki, use the following pattern:
 https://en.wikipedia.org/w/index.php?title=[WIKI_PAGE_TITLE]&action=history&feed=rss
 
+### npm integration
+
+```
+const { MediaWikiApi } = require('mediawiki');
+
+// Replace with your MediaWiki API endpoint and OAuth credentials
+const apiEndpoint = 'https://en.wikipedia.org/w/api.php';
+const oauthToken = 'YOUR_OAUTH_ACCESS_TOKEN'; // Replace with your valid OAuth access token
+
+const pageTitle = 'foo'; // Hardcoded page title
+const newContent = 'bar'; // Hardcoded new content
+const editSummary = 'baz'; // Hardcoded edit summary
+
+(async () => {
+    try {
+        const api = new MediaWikiApi(apiEndpoint, {
+            headers: {
+                'Authorization': `Bearer ${oauthToken}`
+            }
+        });
+
+        // Fetch an edit token
+        const tokenResponse = await api.post({
+            action: 'query',
+            meta: 'tokens',
+            type: 'csrf',
+            format: 'json'
+        });
+        const editToken = tokenResponse.query.tokens.csrftoken;
+
+        // Edit the page
+        const editResponse = await api.post({
+            action: 'edit',
+            title: pageTitle,
+            text: newContent,
+            summary: editSummary,
+            token: editToken,
+            format: 'json'
+        });
+
+        if (editResponse.edit && editResponse.edit.result === 'Success') {
+            console.log(`Page "${pageTitle}" updated successfully.`);
+        } else {
+            console.error('Failed to edit the page:', editResponse);
+        }
+    } catch (error) {
+        console.error('Error during the MediaWiki API interaction:', error);
+    }
+})();
+```
+
+### References
+
 https://techblog.wikimedia.org/2023/05/08/around-the-world-how-wikipedia-became-a-multi-datacenter-deployment/
 
 https://www.wikihow.com/Category:Wikipedia
