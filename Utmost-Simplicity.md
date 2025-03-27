@@ -2599,6 +2599,7 @@ Given a school-issued Chromebook with no browser extensions, Google Apps Scripts
 
 ## Simplest Macros
 1. http://www.xmlplease.com/xml/pi/
+1. https://kitchingroup.cheme.cmu.edu/blog/2018/05/14/f-strings-in-emacs-lisp/
 
 ## Simplest Responsive CSS
 1. https://alistapart.com
