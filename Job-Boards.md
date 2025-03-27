@@ -1431,6 +1431,14 @@ AngularJS; Coldfusion; Drupal 7; Vue 2; jQuery; Bootstrap; XML/XSLT/XPath(DataPo
 | SAML                       | OneLogin                             | An XML-based standard for exchanging authentication and authorization data between security domains.       | [Archived SAML](https://web.archive.org/web/0/http://saml.xml.org/)                                                        |
 
 
+## Conferences
+| **Specification**     | **Description**                                                                                                   | **Conference**                          | **URL**                                                            |
+|------------------------|-------------------------------------------------------------------------------------------------------------------|-----------------------------------------|--------------------------------------------------------------------|
+| **OASIS CMIS**         | Common Management Interface Specification, focused on interoperability for enterprise content systems.            | ECOC 2024 Interoperability Demo         | [OASIS CMIS Demo](https://www.oiforum.com/wp-content/uploads/OIF_CMIS_Interoperability_Demo_ECOC2024_final.pdf) |
+| **xAPI**               | Experience API (xAPI), a specification for tracking and sharing learning experiences and activities.              | xAPI Cohort Spring 2024 Program         | [xAPI Program](https://www.learningguild.com/content/7077/xapi-cohort-spring-2024--program/)              |
+| **cmi5**               | An extension of xAPI designed for interoperability in LMS systems with SCORM-like sequencing.                     | Rustici Software's "The Gathering" 2024 | [cmi5 Gathering](https://info.rusticisoftware.com/rustici-the-gathering/)                              |
+| **gRPC**               | Remote Procedure Call (RPC) system enabling high-performance communication between services.                      | gRPConf 2024                            | [gRPConf 2024](https://grpc.io/blog/grpconf-2024-schedule/)                                           |
+
 ## SEO
 
 cophealth certifiedvolunteer clutterjournal
