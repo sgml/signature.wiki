@@ -14,3 +14,4 @@
 * https://www.linkedin.com/pulse/cincom-smalltalk-helps-texas-instruments-meet-defense-jeremy-jordan
 * https://www.cincomsmalltalk.com/main/info/resources/videos/getting-started-in-smalltalk-a-simple-visualworks-app/
 * https://tomnies.cincom.com/
+* https://kitchingroup.cheme.cmu.edu/blog/2018/05/14/f-strings-in-emacs-lisp/
