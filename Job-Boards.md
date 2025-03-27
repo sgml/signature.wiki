@@ -1432,12 +1432,36 @@ AngularJS; Coldfusion; Drupal 7; Vue 2; jQuery; Bootstrap; XML/XSLT/XPath(DataPo
 
 
 ## Conferences
+### Specifications
+
 | **Specification**     | **Description**                                                                                                   | **Conference**                          | **URL**                                                            |
 |------------------------|-------------------------------------------------------------------------------------------------------------------|-----------------------------------------|--------------------------------------------------------------------|
 | **OASIS CMIS**         | Common Management Interface Specification, focused on interoperability for enterprise content systems.            | ECOC 2024 Interoperability Demo         | [OASIS CMIS Demo](https://www.oiforum.com/wp-content/uploads/OIF_CMIS_Interoperability_Demo_ECOC2024_final.pdf) |
 | **xAPI**               | Experience API (xAPI), a specification for tracking and sharing learning experiences and activities.              | xAPI Cohort Spring 2024 Program         | [xAPI Program](https://www.learningguild.com/content/7077/xapi-cohort-spring-2024--program/)              |
 | **cmi5**               | An extension of xAPI designed for interoperability in LMS systems with SCORM-like sequencing.                     | Rustici Software's "The Gathering" 2024 | [cmi5 Gathering](https://info.rusticisoftware.com/rustici-the-gathering/)                              |
 | **gRPC**               | Remote Procedure Call (RPC) system enabling high-performance communication between services.                      | gRPConf 2024                            | [gRPConf 2024](https://grpc.io/blog/grpconf-2024-schedule/)                                           |
+| GraphQLConf 2025          | September 8-10, 2025   | Amsterdam, Netherlands    | [GraphQLConf 2025](https://graphql.org/conf/2025/) |
+
+### Frameworks
+
+| **Conference Name**       | **Dates**               | **Location**              | **URL**                              |
+|----------------------------|-------------------------|---------------------------|--------------------------------------|
+| DrupalCon Atlanta 2025    | March 24-27, 2025      | Atlanta, Georgia, USA     | [DrupalCon Atlanta 2025](https://events.drupal.org/atlanta2025) |
+| Laracon 2025              | July 29-30, 2025       | Denver, Colorado, USA     | [Laracon 2025](https://laracon.us/) |
+| DjangoCon US 2025         | September 8-12, 2025   | Chicago, Illinois, USA    | [DjangoCon US 2025](https://djangocon.us/) |
+| PalletProjects (NWPCA ALC)| March 26-28, 2025      | Napa, California, USA     | [NWPCA ALC 2025](https://www.palletcentral.com/page/nwpcaannualconference) |
+| ElixirConf EU 2025        | May 15-16, 2025        | Kraków, Poland & Virtual  | [ElixirConf EU 2025](https://www.elixirconf.eu/) |
+
+### Languages
+
+| **Conference Name**       | **Dates**               | **Location**              | **URL**                              |
+|----------------------------|-------------------------|---------------------------|--------------------------------------|
+| JavaConf (JDConf 2025)    | April 9-10, 2025       | Virtual                   | [JDConf 2025](https://jdconf.com/)  |
+| RubyKaigi 2025            | April 16-18, 2025      | Matsuyama, Ehime, Japan   | [RubyKaigi 2025](https://rubykaigi.org/) |
+| Perl and Raku Conference  | June 27-29, 2025       | Greenville, South Carolina, USA | [Perl and Raku Conference 2025](https://tprc.us/) |
+| Lua Workshop 2025         | Dates TBD              | Location TBD              | [Lua Workshop 2025](https://www.youtube.com/@DIPUCRio/videos) |
+| Code BEAM America 2025    | March 6-7, 2025        | San Francisco, California, USA & Online | [Code BEAM America 2025](https://codebeamamerica.com/) |
+| JSNation 2025             | June 12 & 16, 2025     | Amsterdam, Netherlands (Hybrid) | [JSNation 2025](https://jsnation.com/) |
 
 ## SEO
 
