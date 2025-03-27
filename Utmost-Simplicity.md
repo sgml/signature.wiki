@@ -2638,8 +2638,14 @@ Given a school-issued Chromebook with no browser extensions, Google Apps Scripts
 
 ## Simplest String Interpolation
 ```
+(defmacro baz-had (var &optional (placeholder (symbol-name var)))
+  "Prints a message using VAR with a placeholder that defaults to its own symbol name.
+If a custom placeholder is provided, that value is used instead."
+  `(format t "Baz had a ~a: ~a~%" ,placeholder ,var))
+
+;; Usage:
 (let ((foo "bar"))
-  (format t "Baz had a ~%" foo))
+  (baz-had foo))
 ```
 
 ## Simplest Publishing Platform
