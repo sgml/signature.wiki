@@ -248,6 +248,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Programming Language Structure
 1. https://wiki.openoffice.org/wiki/Documentation/BASIC_Guide
 1. https://cs.stackexchange.com/questions/29317/why-multiple-return-values-is-not-a-common-thing
+1. https://dlang.org/blog/2023/10/02/crafting-self-evident-code-with-d/
 
 ## Simplest Type Hints
 1. https://github.com/sweattep/DefinitelyTyped/blob/master/types/backbone/index.d.ts
