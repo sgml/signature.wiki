@@ -3,6 +3,7 @@
 ## Resources
 * https://github.com/transpiler/awesome-transpiler
 * https://pinia.vuejs.org/cookbook/
+* https://alpinejs.dev/components
 
 ## Safe Subsetting
 ```
