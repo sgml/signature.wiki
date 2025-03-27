@@ -111,7 +111,6 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Devin Booker**
 * **Desmond Bane**
 * **Tyler Herro**
-**Toumani Camara**
 * **Cam Johnson**
 * **Jaylen Brown**
 * **Herbert Jones**
@@ -154,6 +153,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * evan fournier
 * jerami grant
 * r.j. barrett 
+* Toumani Camara
 
 ### SF
 * **OG Anunoby**
