@@ -1458,6 +1458,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Whoever works righteousness - whether male or female - while he (or she) is a true believer verily, to him We will give a good life (in this world with respect, contentment and lawful provision), and We shall pay them certainly a reward in proportion to the best of what they used to do.
 
+>You will only be recompensed for what you used to do.
+
 >And what will explain to thee the path that is steep? (It is:) freeing the bondman; Or the giving of food in a day of privation to the orphan with claims of relationship, or to the indigent (down) in the dust.
 
 >He who sets me at naught and does not receive my teachings is not left without a judge: the Message which I have spoken will judge him on the last day.
