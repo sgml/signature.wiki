@@ -33,7 +33,7 @@
 | System         | `/admin`<br>`/admin/config/system/site-information`<br>`/admin/config/system/performance`<br>`/admin/config/development/logging`  | —                                                                                                                                                                                                                                                                                                             |
 | Block          | `/admin/structure/block`                                                                                                   | —                                                                                                                                                                                                                                                                                                             |
 | User           | `/user`<br>`/user/login`<br>`/user/register`<br>`/admin/people`                                                              | —                                                                                                                                                                                                                                                                                                             |
-| Node           | `/node`<br>`/node/add`<br>`/node/{node}`<br>`/node/{node}/edit`                                                              | ```yaml
+| Node           | `/node`<br>`/node/add`<br>`/node/{node}`<br>`/node/{node}/edit`                                                              | 
 node_types:
   - machine_name: article
     label: "Article"
@@ -41,7 +41,7 @@ node_types:
   - machine_name: page
     label: "Basic page"
     description: "Use for static content like an About page."
-``` |
+|
 | Taxonomy       | `/admin/structure/taxonomy`<br>`/taxonomy/term/{taxonomy_term}`                                                            | —                                                                                                                                                                                                                                                                                                             |
 | File           | `/admin/content/files`                                                                                                     | —                                                                                                                                                                                                                                                                                                             |
 | Image          | `/admin/config/media/image-styles`                                                                                         | —                                                                                                                                                                                                                                                                                                             |
