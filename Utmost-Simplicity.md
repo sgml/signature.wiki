@@ -2658,6 +2658,41 @@ If a custom placeholder is provided, that value is used instead."
 1. https://bootstrapstudio.io/
 1. https://trends.builtwith.com/websitelist/GoDaddy-Website-Builder/Entire-Internet
 
+## Simplest Federation
+```
+content_ideas:
+  - Plain-text_poetry_or_stories:
+      description: Publish simple, text-only creative works using static websites or text-sharing platforms.
+      url: https://allpoetry.com/
+  - ASCII_art_galleries:
+      description: Host hand-crafted ASCII art, sharing visual creativity in a nostalgic and secure way.
+      url: https://www.asciiart.website/
+  - Non_interactive_static_webpages:
+      description: Websites with no interactive elements, relying solely on simple HTML for readability.
+      url: https://neocities.org/
+  - Open_access_archives:
+      description: Create repositories for public domain texts, historical documents, or other free-use materials.
+      url: https://archive.org/
+  - Email_based_newsletters_or_journals:
+      description: Distributed directly to subscribers without the need for centralized platforms.
+      url: https://substack.com/
+  - Curated_resource_lists:
+      description: Static lists of links or references on specific topics, purely informational.
+      url: https://github.com/sindresorhus/awesome
+  - Message_board_communities:
+      description: Moderated forums using older, simpler software like phpBB for discussions.
+      url: https://www.phpbb.com/
+  - Online_plaintext_manuals_or_guides:
+      description: Static, downloadable how-to documents or knowledge bases for niche topics.
+      url: https://www.manualslib.com/
+  - Self_contained_multimedia_collections:
+      description: Bundles of non-executable files (images, audio, or video) available for secure download.
+      url: http://textfiles.com/
+  - Static_timelines_or_genealogy_trees:
+      description: Visualizing historical or familial connections with static, non-interactive elements.
+      url: https://timeline.knightlab.com/
+```
+
 ## Simplest Compiler
 1. https://www.xml.com/news/2017-08-xmlmind-ebook-compiler/
 
