@@ -15,6 +15,18 @@
 * https://hkern0.com/drupal-7
 * https://github.com/geru/yad7
 
+## Paths
+### Drupal 7
+| Module      | Default Routes / Paths                                                     | Description                                                     |
+|-------------|----------------------------------------------------------------------------|-----------------------------------------------------------------|
+| **Forum**   | `/forum`                                                                   | Forum overview and discussions (if enabled).                     |
+| **Book**    | `/book`                                                                    | Navigation and management of book pages/documentation.           |
+| **Search**  | `/search`                                                                  | Site-wide search functionality.                                  |
+| **Aggregator** | `/aggregator`                                                          | Aggregates and displays RSS feeds.                               |
+| **Blog**    | `/blog`                                                                    | Blog posts overview and creation (if the blog module is enabled).  |
+| **Update**  | `/admin/reports/updates`                                                   | Displays available updates for Drupal core and modules.          |
+| **Help**    | `/help`                                                                    | Contextual help pages for system and module usage.               |
+
 ### Search Queries
 * project references resources field overview roadmap -issues domain:www.drupal.org
 * title:faq site:www.drupal.org
