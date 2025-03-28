@@ -2,7 +2,11 @@
 
 >Pray that you will not give in to temptation
 
+>Indeed, We were having transcribed whatever you used to do.
+
 >not like the exultant
+
+>That was because you used to exult upon the earth without right and you used to behave insolently.
 
 >a sound heart
 
