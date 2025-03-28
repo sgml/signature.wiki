@@ -23,6 +23,22 @@
 * https://www.youtube.com/watch?v=QT7x6w90pJY
 * https://www.youtube.com/watch?v=lfNTSEIT01k
 
+## Kingdom Specific Themes
+| Medium       | Title                                                       | Description                                                                                                                                                                                                                                                                                         |
+|--------------|-------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Video Game   | The Bible Game (2005)                                       | An interactive biblical narrative game which—in one of its dedicated scripture segments—displays passages verbatim. In its “Matthew” segment, the game renders Matthew 11:12 using the exact wording (including “John the Baptist,” “kingdom of heaven,” “violence,” and “raiding”) as found in the KJV.  |
+| Film         | The Visual Bible: Matthew (1993)                            | A film produced as a word‐for‐word dramatization of the Gospel of Matthew. It uses the King James Version verbatim, thereby including Matthew 11:12 exactly as “From the days of John the Baptist until now the kingdom of heaven suffereth violence, and the violent take it by force.”      |
+| Book         | The Action Bible (Graphic Novel Edition)                    | This popular graphic novel retells biblical narratives while displaying Scripture text directly on its panels. In its treatment of the transition from John the Baptist’s ministry to that of Jesus, it includes a panel featuring Matthew 11:12 with all the specific language intact.         |
+| Movie        | The Bible (History Channel miniseries, 2013)                | This TV movie series is noted for maintaining close adherence to scriptural text in its dramatizations. In key scenes that focus on the zeal and conflict of the early ministry, Matthew 11:12 is re-enacted verbatim—including every specific noun and verb—to emphasize its powerful message.  |
+
+
+| Medium      | Title                         | Description                                                                                                                                                                                  |
+|-------------|-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Film**  | The Prophecy (1995)           | A dark supernatural thriller series that portrays a celestial war among angels. Its depiction of ruthless, divine conflict echoes the idea of a violent, contested entry into God’s realm.  |
+| **Film**  | Legion (2010)                 | An apocalyptic action film where humanity is caught in the crossfire of a battle between rebellious angels and divine forces. The film’s narrative centers on a violent intervention from above.  |
+| **Book**  | Good Omens (1990)             | A satirical novel chronicling the impending apocalypse as forces of heaven and hell clash. Its irreverent yet incisive take on the cosmic struggle parallels the theme of heaven’s contested acquisition.  |
+| **Video Game**  | Dante’s Inferno (2010)    | An action-adventure game inspired by Dante Alighieri’s epic. Although focused on a descent through hell, its journey through layered realms and fierce combat serves as a metaphor for the violent push toward redemption and divine order.  |
+
 ## ASIC Specifications
 * https://www.copetti.org/writings/consoles/wiiu/
 * https://gbatemp.net/threads/components-used-on-the-switch-mostly-the-motherboard-and-main-console.525026/
