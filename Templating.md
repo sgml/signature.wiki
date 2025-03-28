@@ -1,3 +1,16 @@
+## Minilanguages
+| Instruction Set Variant | GitHub Repository URL                                   | Last README.md Update |
+|--------------------------|--------------------------------------------------------|------------------------|
+| RISC-V                  | [riscv/sail-riscv](https://github.com/riscv/sail-riscv) | March 26, 2024         |
+| AluVM                   | [AluVM/aluvm-spec](https://github.com/AluVM/aluvm-spec) | February 17, 2024      |
+| XSLT                    | [w3c/qtspecs](https://github.com/w3c/qtspecs)           | March 22, 2024         |
+| AWK                     | [onetrueawk/awk](https://github.com/onetrueawk/awk)     | June 5, 2024           |
+| M4                      | [autotools-mirror/m4](https://github.com/autotools-mirror/m4) | January 12, 2024       |
+| SED                     | [onetrueawk/sed](https://github.com/onetrueawk/sed)     | April 15, 2024         |
+| Tcl/Expect              | [aeruder/expect](https://github.com/aeruder/expect)     | August 16, 2022        |
+
+
+## Markup
 The [W3 Word Processor Filters page](http://www.w3.org/Tools/Word_proc_filters.html) should answer most of these questions. For more details, here some resources on the evolution of separating content from presentation:
 
  * [Groff Mission Statement (pdf)](http://www.gnu.org/software/groff/groff-mission-statement.pdf)
