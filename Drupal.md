@@ -8,6 +8,7 @@
 * https://docs.backdropcms.org/documentation/upgrading-from-drupal-7
 * https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9304594/
 * https://trends.builtwith.com/websitelist/Drupal-7
+* https://jamaica-gleaner.com/sitemap.xml
 
 ## YAD7
 * https://yad7.org/
