@@ -2203,6 +2203,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >what you have trained
 
+>O you who have believed, fulfill [all] contracts.
+
 >I taught you writing and wisdom and the Torah and the Gospel;
 
 >Yall aint never heard my cries now you wonder why I want you to die
