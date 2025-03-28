@@ -130,6 +130,8 @@
 
 >Blessed is he who considers the poor. Yahweh will deliver him in the day of evil. 
 
+>Then is he who will shield with his face the worst of the punishment on the Day of Resurrection [like one secure from it]? And it will be said to the wrongdoers, "Taste what you used to earn."
+
 >they desire chastity
 
 >who has taken as his god his own desire
