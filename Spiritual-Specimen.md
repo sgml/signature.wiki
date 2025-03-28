@@ -1282,6 +1282,10 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Enactments (Reward for good or punishment for evil) have already passed away before you; so travel in the earth, then look into how was the end of the beliers. This is an evidence for mankind and a guidance and an admonition for the pious. And do not feel feeble nor grieve; and you are the most exalted in case you are believers.
 
+>made evident those who are steadfast
+
+>making clear to you much of what you used to conceal of the Scripture and overlooking much.
+
 >Come away quickly, my beloved. Run like a gazelle or a young stag on the mountains of spices.
 
 >he lay down his life for his beloved
