@@ -2675,7 +2675,7 @@ content_ideas:
       url: https://archive.org/
   - Email_based_newsletters_or_journals:
       description: Distributed directly to subscribers without the need for centralized platforms.
-      url: https://substack.com/
+      url: https://feedly.com/
   - Curated_resource_lists:
       description: Static lists of links or references on specific topics, purely informational.
       url: https://github.com/sindresorhus/awesome
