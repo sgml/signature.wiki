@@ -1681,6 +1681,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Beloved, I beg of you, as wayfarers and as foreigners, depart from all these desires of the body that make war against the soul,
 
+>do not argue about them except with an obvious argument and do not inquire about them
+
 >It wants to rule you, but you must overcome it.
 
 >These are those who did not defile themselves with women, for they remained virgins. They follow the Lamb wherever he goes. They were purchased from among mankind and offered as firstfruits
