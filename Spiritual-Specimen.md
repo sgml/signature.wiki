@@ -665,6 +665,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >By pressing on them, indeed, he is drawing you away from distress
 
+>who saves you from it and from every distress;
+
 >the retreating stars 
 
 >the night as it closes in 
@@ -752,6 +754,8 @@ Our signs: he detached himself from them; so Satan pursued him
 >O you who have believed, do not consume one another's wealth unjustly but only [in lawful] business by mutual consent. 
 
 >Your rich commerce led you to violence, and you sinned
+
+>make you taste the violence
 
 >save the needy from the sword of their mouth, and the poor from the hand of the violent
 
