@@ -1,3 +1,32 @@
+## Flows
+| OAuth Type              | Spec Section / Grant Type                                              | Expected Redirect Count | Maximum Redirects (Poor Implementation)             |
+|-------------------------|------------------------------------------------------------------------|-------------------------|------------------------------------------------------|
+| Two-legged OAuth        | Client Credentials Grant (RFC 6749, Section 4.4)                       | 0                       | 0                                                    |
+| Three-legged OAuth      | Authorization Code Grant (RFC 6749, Section 4.1)                       | 2*                      | ∞ (if a redirect loop is not properly terminated)   |
+| Four-legged OAuth       | Extended delegation flow (non-standard, legacy term)                   | 3*                      | ∞ (if chained redirects are abused)                |
+| Token Exchange (RFC 8693) | OAuth 2.0 Token Exchange (RFC 8693)                                     | 0                       | ∞ (if misconfigured redirects lead to loops)       |
+
+## Oauth 1.0a/b
+
+| Provider      | OAuth Version Supported                                    | Reference URL                                                                                                                          |
+|---------------|------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| Etsy          | OAuth 1.0 (implemented as OAuth 1.0a/1.0b)                 | [Etsy Developer Documentation](https://www.etsy.com/developers/documentation)                                                          |
+| Flickr        | OAuth 1.0 (typically known as OAuth 1.0a, incorporating 1.0b fixes) | [Flickr API Documentation](https://www.flickr.com/services/api/)                                                                       |
+| Twitter       | OAuth 1.0a (which reflects the OAuth 1.0b revisions)       | [Twitter OAuth 1.0a Documentation](https://developer.twitter.com/en/docs/authentication/oauth-1-0a)                                       |
+| Tumblr        | OAuth 1.0 (commonly referred to as OAuth 1.0a/1.0b)        | [Tumblr API Documentation](https://www.tumblr.com/docs/en/api/v2)                                                                        |
+| MySpace       | OAuth 1.0 (historically supported via OAuth 1.0a/1.0b)     | [MySpace API Archive](https://developer.myspace.com/) *(historical reference)*                                                        |
+| Netflix       | OAuth 1.0 (historically implemented as OAuth 1.0a, reflecting 1.0b fixes) | [Netflix API Archives](https://developer.netflix.com/) *(historical reference)*                                                         |
+| OpenStreetMap | OAuth 1.0 (using OAuth 1.0a mechanisms, reflective of OAuth 1.0b improvements) | [OpenStreetMap API Wiki](https://wiki.openstreetmap.org/wiki/API)                                                                      |
+
+
+> **Notes:**
+> - **Two-legged OAuth** (Client Credentials Grant) involves direct client-to-server communication without user redirection.
+> - **Three-legged OAuth** (Authorization Code Grant) employs a redirection cycle to obtain user consent, typically resulting in two redirects.
+> - **Four-legged OAuth** is a legacy or extended term implying one extra redirection beyond the standard three-legged flow.
+> - **Token Exchange (RFC 8693)** is designed for direct, server-to-server token exchanges without redirection. However, if a poor implementation erroneously introduces redirection loops, it could theoretically allow an infinite number of redirects.
+> 
+> *The asterisks next to the expected redirect counts for three- and four-legged OAuth indicate that these values represent typical scenarios rather than strict limits set by the specification.*
+
 ## openssl
 * https://www.ibm.com/docs/en/hpvs/1.2.x?topic=reference-openssl-configuration-examples
 * https://www.feistyduck.com/library/openssl-cookbook/online/openssl-command-line/creating-certificate-signing-requests.html
