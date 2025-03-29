@@ -6,6 +6,31 @@
 | Four-legged OAuth       | Extended delegation flow (non-standard, legacy term)                   | 3*                      | ∞ (if chained redirects are abused)                |
 | Token Exchange (RFC 8693) | OAuth 2.0 Token Exchange (RFC 8693)                                     | 0                       | ∞ (if misconfigured redirects lead to loops)       |
 
+### Objections
+
+#### Authorization Code
+> "While the Authorization Code Grant Flow is designed to improve upon less secure methods by keeping tokens off the front channel, its reliance on multiple redirections and the client-supplied 'state' parameter introduces real implementation challenges. In practice, weak enforcement of redirect URI validation and the absence of PKCE in older implementations have allowed attackers to exploit this complexity."
+> 
+> — *OAuth 2.0 Security Best Current Practice (IETF OAuth Working Group)*  
+> [OAuth 2.0 Security Best Current Practice Draft](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-security-topics)
+
+> "The theoretical strengths of the Authorization Code Grant Flow come at the cost of increased complexity; if the redirection endpoints and state parameters are not rigorously validated, the flow becomes susceptible to redirect manipulation and CSRF attacks. This has led many in the security community to caution that proper implementation is not optional, but absolutely critical."
+> 
+> — *OAuth.com Editorial, discussing common pitfalls in OAuth implementations*  
+> [OAuth 2.0 Authorization Code Grant – OAuth.com](https://www.oauth.com/oauth2-servers/server-side-apps/authorization-code/)
+
+#### Client Credentials
+
+> "One of the primary challenges with the Client Credentials Grant flow is its singular reliance on the client's own credentials, making it highly vulnerable if these credentials are leaked. Without any end-user context, a leaked client secret can enable an attacker to impersonate the application indefinitely, leading to unauthorized access that may persist until the credentials are explicitly rotated."
+>
+> — Microsoft Identity Platform  
+> [OAuth 2.0 Client Credentials Grant Flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-client-creds-grant-flow)
+
+> "The Client Credentials Grant flow, while ideal for machine-to-machine communication, suffers from a lack of fine-grained access control because it never involves an end-user. This absence of user consent means that once an application is authorized, it gains broad access rights, which can be problematic if permissions are not tightly enforced."
+>
+> — OAuth.com Editorial  
+> [OAuth 2.0 Client Credentials Grant Overview](https://www.oauth.com/oauth2-servers/server-side-apps/client-credentials/)
+
 ## Oauth 1.0a/b
 
 | Provider      | OAuth Version Supported                                    | Reference URL                                                                                                                          |
