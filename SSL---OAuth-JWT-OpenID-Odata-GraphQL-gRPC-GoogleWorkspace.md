@@ -1,4 +1,13 @@
-## Flows
+## XML Security
+| Vendor         | Non-OAuth Specifications Supported                                     | Key Focus                                          | Documentation Reference                                                                                        |
+|----------------|-------------------------------------------------------------------------|----------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
+| **SiteMinder** | SAML 2.0, WS-Federation, Proprietary policy overlays                     | Legacy enterprise-grade SSO & policy enforcement   | [SiteMinder Implementation (Broadcom)](https://techdocs.broadcom.com/us/en/symantec-security-software/identity-security/siteminder/12-8/implementing/implementing-siteminder.html) |
+| **Ping Identity** | SAML 2.0, WS-Federation (via PingFederate)                          | Cloud-ready federated SSO                          | [PingFederate Documentation](https://docs.pingidentity.com/bundle/pingfederate-102/page/pingfederate-home.html)    |
+| **WSO2**       | SAML 2.0, WS-Federation, WS-Security, WS-Policy                          | Open source, comprehensive identity management     | [WSO2 Identity Server Documentation](https://is.docs.wso2.com/en/latest/)                                       |
+| **CyberSafe**  | Kerberos (MIT Kerberos-based, KDC integration, Active Directory support)   | Enterprise authentication solutions based on Kerberos | [CyberSafe Kerberos](https://cybersafe.com/content/kerberos)                                                    |
+| **Axiomatics** | XACML, Policy-based Access Control                                       | Fine-grained authorization and enterprise policy management using XACML | [Axiomatics XACML Reference](https://axiomatics.com/resources/reference-library/extensible-access-control-markup-language-xacml) |
+
+## Oauth Flows
 | OAuth Type              | Spec Section / Grant Type                                              | Expected Redirect Count | Maximum Redirects (Poor Implementation)             |
 |-------------------------|------------------------------------------------------------------------|-------------------------|------------------------------------------------------|
 | Two-legged OAuth        | Client Credentials Grant (RFC 6749, Section 4.4)                       | 0                       | 0                                                    |
