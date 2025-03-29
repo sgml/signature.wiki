@@ -108,6 +108,35 @@ https://register.communitypass.net/reg/facility_list.cfm?a=1468
 
 https://www.patterson.k12.ca.us/departments/child_welfare___attendance/intra_and_inter_district_transfers
 
+## Internet Service Providers
+```
+comparison_chart:
+  - Metric: Average Speed
+    5G_ISP: "~89 Mbps"
+    Coax_HFC: "~109 Mbps"
+  - Metric: Average Latency
+    5G_ISP: "~20-81 ms"
+    Coax_HFC: "~56 ms"
+  - Metric: Average Packet Loss
+    5G_ISP: "Typically <1%"
+    Coax_HFC: "Typically <0.4%"
+  - Metric: Cost (Non-Introductory Pricing)
+    5G_ISP: "$70–$90/month (e.g., Verizon 5G Home Internet)"
+    Coax_HFC: "$60–$80/month (e.g., Comcast Xfinity)"
+  - Metric: Bandwidth (Upstream/Downstream)
+    5G_ISP: "~50 Mbps / ~300 Mbps (5G Home Internet)"
+    Coax_HFC: "~20 Mbps / ~1,000 Mbps (DOCSIS 3.1 HFC)"
+  - Metric: Premium Tier (Max Bandwidth)
+    5G_ISP: "Up to 1,000 Mbps downstream / ~100 Mbps upstream"
+    Coax_HFC: "Up to 10,000 Mbps downstream / ~1,000 Mbps upstream"
+  - Metric: Premium Tier (Max Pricing)
+    5G_ISP: "$120/month (e.g., Verizon 5G Plus)"
+    Coax_HFC: "$150/month (e.g., Comcast Gigabit Pro)"
+  - Metric: Overage Charges (Price per GB)
+    5G_ISP: "Typically $10 per 50 GB block"
+    Coax_HFC: "Typically $10 per 50 GB block"
+```
+
 ## Facility Rentals
 
 https://www.facilitron.com/facilities/5b60b39c434c89001d69d48a/1683504000000/1688169599999
