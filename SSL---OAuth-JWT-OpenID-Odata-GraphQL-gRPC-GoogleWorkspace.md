@@ -8,6 +8,10 @@
 
 ### Objections
 
+### Lack of granularity
+* https://motorcycleguy.blogspot.com/2012/10/a-four-legged-oauth-for-abbi.html
+* https://motorcycleguy.blogspot.com/2012/10/thousand-of-providers-and-apps-for-abbi.html
+
 #### Authorization Code
 > "While the Authorization Code Grant Flow is designed to improve upon less secure methods by keeping tokens off the front channel, its reliance on multiple redirections and the client-supplied 'state' parameter introduces real implementation challenges. In practice, weak enforcement of redirect URI validation and the absence of PKCE in older implementations have allowed attackers to exploit this complexity."
 > 
