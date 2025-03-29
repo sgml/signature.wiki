@@ -2973,6 +2973,10 @@ https://www.imdb.com/title/tt10648356/ (Tidal Vimeo Dailymotion)
 # Simplest Technical Writing
 https://devtut.github.io/git/cherry-picking.html
 
+# Full Stack Architecture
+
+sqlite + ssh + post by mail
+
 # Front-End Architecture 
 
 https://anyonecanlearntocode.com/blog_posts/why-vue-not-react-is-the-new-jquery
