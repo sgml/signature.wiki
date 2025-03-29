@@ -666,4 +666,8 @@ xml_dialects:
     url: https://opensearch.org/
     creation_date: 2005
     last_update_date: 2021
+  - name: EPUB (Electronic Publication)
+    url: https://www.w3.org/publishing/epub3/
+    creation_date: 1999
+    last_update_date: 2023
 ```
