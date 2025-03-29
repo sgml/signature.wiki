@@ -26,6 +26,11 @@
 
 >Any system can be overwhelmed by swarm tactics
 
+> "XML Schema inherently supports extensibility through constructs like `<xs:any namespace="##any" processContents="lax" minOccurs="0" maxOccurs="unbounded"/>`. Such constructs empower schema designers to allow well-formed, valid XML documents to include elements from any namespace without breaking schema validation, thereby enabling a flexible and forward-compatible design."
+> 
+> — David Orchard, *Extensibility, XML Vocabularies, and XML Schema*  
+> [Read more](https://www.xml.com/pub/a/2004/10/27/extend.html)
+
 ## Simplest Reason to Say No
 1. You can't guarantee anything 100%
 
