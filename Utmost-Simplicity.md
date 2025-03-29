@@ -2109,6 +2109,9 @@ https://press.stripe.com/working-in-public
 * https://www.newline.co/ng-book/p/Caching/
 * https://httpd.apache.org/docs/current/caching.html
 
+## Simplest Client/Server
+* ssh only; git only; sqlite only
+
 ## Simplest LAMP Stack site
 https://www.aodeadpool.org/
 
