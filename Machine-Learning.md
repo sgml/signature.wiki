@@ -610,3 +610,60 @@ When it comes to mathematics and large language models (LLMs), there are some in
 | **Scott Fahlman**               | 1982                 | Coining the first emoticon (:-)) as a simple form of text-based expression—a precursor to broader ASCII art culture.       | [Wikipedia: Emoticon](https://en.wikipedia.org/wiki/Emoticon)                                   |
 | **Joan Stark (jgs)**            | 1990s                | Compiling and popularizing a vast collection of intricate ASCII art; her work remains one of the most recognized online.  | [ASCII Art Archive at asciiart.eu](https://www.asciiart.eu/)                                    |
 | **Modern ASCII Art Community**  | 2000s–Present        | A diverse group of online contributors using updated tools and techniques to keep the ASCII art tradition alive.          | [ASCII Everything](https://asciieverything.com/)                                               |
+
+## XML Dialects
+```
+xml_dialects:
+  - name: AIML (Artificial Intelligence Markup Language)
+    url: http://www.aiml.foundation/doc.html
+    creation_date: 2001
+    last_update_date: 2018
+  - name: Collada (Collaborative Design Activity)
+    url: https://www.khronos.org/collada/
+    creation_date: 2004
+    last_update_date: 2016
+  - name: CityGML
+    url: https://www.ogc.org/publications/standard/citygml/
+    creation_date: 2008
+    last_update_date: 2012
+  - name: BeerXML
+    url: http://beerxml.com/beerxml.htm
+    creation_date: 2003
+    last_update_date: Unknown
+  - name: CellML
+    url: https://www.cellml.org/specifications/cellml_2.0
+    creation_date: 1999
+    last_update_date: 2019
+  - name: XBRL (eXtensible Business Reporting Language)
+    url: https://specifications.xbrl.org/
+    creation_date: 1998
+    last_update_date: 2023
+  - name: IMS Content Packaging
+    url: https://www.imsglobal.org/specifications.html
+    creation_date: 2000
+    last_update_date: 2022
+  - name: Akoma Ntoso
+    url: https://docs.oasis-open.org/legaldocml/akn-core/v1.0/akn-core-v1.0-part2-specs.html
+    creation_date: 2004
+    last_update_date: 2018
+  - name: CMIS (Content Management Interoperability Services)
+    url: https://specifications.oasis-open.org/cmis/
+    creation_date: 2008
+    last_update_date: 2017
+  - name: DITA (Darwin Information Typing Architecture)
+    url: https://www.oasis-open.org/committees/dita/
+    creation_date: 2005
+    last_update_date: 2023
+  - name: OPML (Outline Processor Markup Language)
+    url: https://dev.opml.org/
+    creation_date: 2000
+    last_update_date: 2022
+  - name: MSBuild (Microsoft Build Engine)
+    url: https://learn.microsoft.com/en-us/visualstudio/msbuild/msbuild
+    creation_date: 2003
+    last_update_date: 2023
+  - name: OpenSearch
+    url: https://opensearch.org/
+    creation_date: 2005
+    last_update_date: 2021
+```
