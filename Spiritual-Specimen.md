@@ -402,6 +402,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >fear them not, but fear Me
 
+>lead and as mercy
+
 >And he said to a son of man: ‘the awe of God is wisdom, and to depart from evil is understanding’
 
 >neither desiring it or transgressing its limit
@@ -1620,6 +1622,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >They all are disappointed with a people that doesn't help them, who give no assistance and no advantage, only disappointment and disgrace.
 
 >So woe to those who pray [But] who are heedless of their prayer Those who make show [of their deeds] And withhold [simple] assistance.
+
+>woe to those who disbelieved - from the scene of a tremendous Day
 
 >Woe to those who give less [than due]
 
