@@ -9,8 +9,8 @@
 | SED                     | [onetrueawk/sed](https://github.com/onetrueawk/sed)     | April 15, 2024         |
 | Tcl/Expect              | [aeruder/expect](https://github.com/aeruder/expect)     | August 16, 2022        |
 
-## PI
-# MSBuild Processing Instructions Metadata Details
+## PItarget
+### MSBuild Processing Instructions Metadata Details
 
 The following tables outline metadata keys supported by the two custom processing instructions in MSBuild (`<?job ...?>` and `<?assembly ...?>`) along with descriptions and examples of their acceptable values.
 
