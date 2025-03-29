@@ -623,6 +623,7 @@ Geocoding: USPS
 ## Simplest Bug Bounty
 1. Change the system clock; change the date to the future in the form field; change the date to the past in the developer tools
 1. https://nvd.nist.gov/vuln/detail/CVE-2024-42005
+1. https://www.zdnet.com/article/some-email-clients-are-vulnerable-to-attacks-via-mailto-links/
 1. https://www.djangoproject.com/weblog/2024/aug/06/security-releases/
 1. https://nvd.nist.gov/vuln/detail/CVE-2024-24762
 1. https://learn.microsoft.com/en-us/previous-versions/office/developer/exchange-server-2003/ms988645(v=exchg.65)?redirectedfrom=MSDN
