@@ -9,6 +9,83 @@
 | SED                     | [onetrueawk/sed](https://github.com/onetrueawk/sed)     | April 15, 2024         |
 | Tcl/Expect              | [aeruder/expect](https://github.com/aeruder/expect)     | August 16, 2022        |
 
+## PI
+# MSBuild Processing Instructions Metadata Details
+
+The following tables outline metadata keys supported by the two custom processing instructions in MSBuild (`<?job ...?>` and `<?assembly ...?>`) along with descriptions and examples of their acceptable values.
+
+---
+
+## Processing Instruction: `<?job ...?>`
+
+| **Metadata Key** | **Description**                                          | **Possible Values**                                                  |
+|------------------|----------------------------------------------------------|----------------------------------------------------------------------|
+| `id`             | Unique identifier for the build job                      | Any non-empty string (e.g., "job-001", "build-123")                   |
+| `target`         | Specifies the build target to execute                    | e.g., "Build", "Clean", "Rebuild"                                     |
+| `configuration`  | Build configuration setting                              | e.g., "Debug", "Release", "CustomConfig"                              |
+| `platform`       | Target platform specification (CPU architecture)         | e.g., "AnyCPU", "x86", "x64"                                            |
+| `priority`       | Execution priority level of the job                      | e.g., "High", "Normal", "Low" or numeric values (e.g., "1", "2", "3")   |
+
+### Subtables for `<?job ...?>` Metadata Keys
+
+#### For Key `id`
+| **Key** | **Example Value**        |
+|---------|--------------------------|
+| id      | "job-001"                |
+
+#### For Key `target`
+| **Key**  | **Example Value** |
+|----------|-------------------|
+| target   | "Build"           |
+
+#### For Key `configuration`
+| **Key**       | **Example Value** |
+|---------------|-------------------|
+| configuration | "Release"         |
+
+#### For Key `platform`
+| **Key**   | **Example Value**  |
+|-----------|--------------------|
+| platform  | "x64"              |
+
+#### For Key `priority`
+| **Key**    | **Example Value** |
+|------------|-------------------|
+| priority   | "High"            |
+
+---
+
+## Processing Instruction: `<?assembly ...?>`
+
+| **Metadata Key**  | **Description**                                                    | **Possible Values**                                                       |
+|-------------------|--------------------------------------------------------------------|---------------------------------------------------------------------------|
+| `path`            | File path to the assembly being referenced                         | Valid file path strings (e.g., "libs/MyAssembly.dll", "./bin/Release/MyLib.dll") |
+| `version`         | Version of the referenced assembly                                 | Versions formatted as "major.minor.build.revision" (e.g., "1.0.0.0")         |
+| `culture`         | Culture information for the assembly                               | e.g., "neutral", "en-US", "fr-FR"                                           |
+| `publicKeyToken`  | Public key token used to strongly name the assembly                | Hexadecimal string (e.g., "b77a5c561934e089")                              |
+
+### Subtables for `<?assembly ...?>` Metadata Keys
+
+#### For Key `path`
+| **Key** | **Example Value**                |
+|---------|----------------------------------|
+| path    | "libs/MyAssembly.dll"            |
+
+#### For Key `version`
+| **Key**  | **Example Value** |
+|----------|-------------------|
+| version  | "1.0.0.0"         |
+
+#### For Key `culture`
+| **Key**   | **Example Value** |
+|-----------|-------------------|
+| culture   | "neutral"         |
+
+#### For Key `publicKeyToken`
+| **Key**         | **Example Value**          |
+|-----------------|----------------------------|
+| publicKeyToken  | "b77a5c561934e089"         |
+
 
 ## Markup
 The [W3 Word Processor Filters page](http://www.w3.org/Tools/Word_proc_filters.html) should answer most of these questions. For more details, here some resources on the evolution of separating content from presentation:
