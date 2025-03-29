@@ -1651,6 +1651,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >do not become divided
 
+>who have divided their religion and become sects 
+
 >Woe to him who builds a city with bloodshed and establishes a town by injustice!
 
 >Woe to him who piles up stolen goods and makes himself wealthy by extortion!
