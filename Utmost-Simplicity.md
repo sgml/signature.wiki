@@ -1030,6 +1030,10 @@ description:
 - "Steady as a tortoise, with the work ethic of a hare."
 - "Work smart, risk less."
 
+### Social Contract
+* https://scholarship.richmond.edu/cgi/viewcontent.cgi?article=1422&context=honors-theses
+* https://youtu.be/0pRT0RWridc?feature=shared
+
 ## Simplest Philosophy Wiki
 1. https://en.wikipedia.org/wiki/Category:Philosophy_stubs
 1. https://en.wikipedia.org/wiki/Category:Software_development_philosophies
