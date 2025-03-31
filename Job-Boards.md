@@ -1466,3 +1466,20 @@ AngularJS; Coldfusion; Drupal 7; Vue 2; jQuery; Bootstrap; XML/XSLT/XPath(DataPo
 ## SEO
 
 cophealth certifiedvolunteer clutterjournal
+
+## Press Releases
+```
+platforms:
+  - name: "Prowly"
+    focus: "PR software with media contact management and distribution features"
+    url: "https://prowly.com"
+  - name: "IssueWire"
+    focus: "Tools for video embedding, SEO audits, and mobile distribution"
+    url: "https://issuewire.com"
+  - name: "PRLog"
+    focus: "Distributes press releases to search engines and RSS feeds"
+    url: "https://prlog.org"
+  - name: "ContentGrow"
+    focus: "Content marketing and PR distribution services"
+    url: "https://contentgrow.com"
+```
