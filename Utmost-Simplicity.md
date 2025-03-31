@@ -1172,6 +1172,7 @@ https://www.dissentmagazine.org/article/family-capitalism-and-the-small-business
 
 ## Simplest Interest Based Advertising
 1. https://www.joincake.com/blog/how-to-write-an-obituary/
+1. https://www.worldradiohistory.com/Archive-Annual-of-Advertising/53rd-1974-Annual-of-Advertising-Art.pdf
 1. https://about.rte.ie/how-rte-is-funded-2/
 1. https://www.codeproject.com/Articles/80314/How-to-Connect-to-a-SiteMinder-Protected-Resource
 1. https://blackdoctor.org/category/lifestyle/celebrity-passing/
