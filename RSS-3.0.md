@@ -98,3 +98,5 @@ Created: 2002-09-06
 GUID: 0894CB2F-C1E0-11D6-9649-003065F376B6
 Description: Zooko says he likes the spec.
 </pre>
+
+https://rssgizmos.com/feedage.html
