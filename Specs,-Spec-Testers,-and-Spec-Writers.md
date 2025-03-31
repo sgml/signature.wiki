@@ -105,7 +105,7 @@ xml_equivalents:
       have been implemented via protocols such as Atom Publishing Protocol (AtomPub) and Collection+XML for managing collections
       and representing hypermedia controls.
     url: "https://www.ietf.org/rfc/rfc5023.txt"
-``
+```
 
 ```
 css_equivalents:
