@@ -14,7 +14,7 @@
 * https://www.ietf.org/blog/how-read-rfc/
 * https://dl.acm.org/doi/pdf/10.17487/RFC1796
 
-## API
+## APIs
 ```
 specifications:
   - name: "AsyncAPI Specification"
@@ -66,6 +66,46 @@ specifications:
     url: "https://www.hydra-cg.com/"
 ```
 
+```
+xml_equivalents:
+  - name: "AsyncAPI Specification"
+    xml_equivalent: "WSDL 2.0 (for asynchronous SOAP operations)"
+    notes: >
+      AsyncAPI is focused on asynchronous, event‑driven APIs. While there is no direct XML format
+      designed exclusively for asynchronous messaging in the XML world, WSDL 2.0 can describe asynchronous
+      operations in SOAP-based services, making it the nearest analog.
+    url: "https://www.w3.org/TR/wsdl20/"
+
+  - name: "OpenAPI Specification"
+    xml_equivalent: "WSDL"
+    notes: >
+      OpenAPI standardizes RESTful APIs (typically using JSON/YAML), whereas WSDL is the traditional XML‑based
+      standard for describing SOAP web services. WSDL provides a formal XML contract for synchronous operations.
+    url: "https://www.w3.org/TR/wsdl/"
+
+  - name: "JSON:API"
+    xml_equivalent: "OData (with AtomPub)"
+    notes: >
+      JSON:API formalizes a JSON-based approach for building APIs. In the XML realm, OData—with its support for
+      AtomPub (an XML-based syndication format)—serves a similar role by defining data access and operations in a standard way.
+      Although the approaches differ, they both aim to reduce boilerplate and standardize API interactions.
+    url: "https://www.odata.org/"
+
+  - name: "OpenRPC Specification"
+    xml_equivalent: "XML-RPC"
+    notes: >
+      OpenRPC defines a standard for JSON‑RPC APIs, while XML‑RPC is its XML counterpart, specifying how remote procedure
+      calls should be encoded in XML and transmitted over HTTP.
+    url: "http://xmlrpc.scripting.com/spec.html"
+
+  - name: "Hydra Core Vocabulary"
+    xml_equivalent: "AtomPub / Collection+XML"
+    notes: >
+      Hydra provides a vocabulary for hypermedia‑driven REST APIs using JSON‑LD. In the XML ecosystem, similar hypermedia concepts
+      have been implemented via protocols such as Atom Publishing Protocol (AtomPub) and Collection+XML for managing collections
+      and representing hypermedia controls.
+    url: "https://www.ietf.org/rfc/rfc5023.txt"
+``
 
 ## Taxonomy / SDLC Modeling
 * https://www.w3.org/TR/wai-aria/img/rdf_model
