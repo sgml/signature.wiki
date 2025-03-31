@@ -11,6 +11,12 @@
 * Don't change the defaults
 * Don't trade if you don't initiate the trade
 
+## Drop
+* Slumping star over C or PF on a tanking team
+
+## Keep
+* Superstar
+
 ## Intangibles
 * Domino effect
 * Locker room
@@ -22,7 +28,7 @@
 * Conley
 
 ## Obscure Stats
-* https://archive.ph/XRMns
+* https://archive.ph/X 
 * 2nd bests
 * 3rd bests
 * 4th bests
