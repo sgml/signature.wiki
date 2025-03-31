@@ -14,6 +14,58 @@
 * https://www.ietf.org/blog/how-read-rfc/
 * https://dl.acm.org/doi/pdf/10.17487/RFC1796
 
+## API
+```
+specifications:
+  - name: "AsyncAPI Specification"
+    overview: >
+      Begun as community‑driven npm implementations for asynchronous,
+      event‑driven APIs, the AsyncAPI Specification formalizes a standardized
+      way to document and build such APIs.
+    governance: >
+      Managed by the AsyncAPI Initiative, it emphasizes an open,
+      community‑driven process without originating from one single organization.
+    url: "https://www.asyncapi.com/"
+
+  - name: "OpenAPI Specification (formerly Swagger)"
+    overview: >
+      Initially implemented via npm‑based tools as the Swagger specification,
+      it evolved into the OpenAPI Specification—a formal definition for RESTful APIs
+      that streamlines development and integration.
+    governance: >
+      Now maintained under the OpenAPI Initiative (sponsored by the Linux Foundation),
+      it remains a community‑driven standard rather than a proprietary solution by a single organization.
+    url: "https://www.openapis.org/"
+
+  - name: "JSON:API"
+    overview: >
+      Emerging from practical npm‑based implementations, JSON:API provides a formal specification
+      for building APIs in JSON, standardizing the way clients and servers communicate,
+      and reducing boilerplate.
+    governance: >
+      It is maintained by a collaborative community committed to open standards.
+    url: "https://jsonapi.org/"
+
+  - name: "OpenRPC Specification"
+    overview: >
+      Arising from npm module implementations showcasing consistent approaches to JSON‑RPC,
+      the OpenRPC Specification formalizes a standard for describing JSON‑RPC APIs,
+      enabling better tooling like automatic documentation and code generation.
+    governance: >
+      Governed by the OpenRPC Initiative, it is a vendor‑neutral, community‑driven specification.
+    url: "https://open-rpc.org/"
+
+  - name: "Hydra Core Vocabulary"
+    overview: >
+      Originating through community experiments and npm‑based implementations focused on
+      hypermedia‑driven API design in JSON‑LD, the Hydra Core Vocabulary offers formalized
+      conventions for building interoperable hypermedia APIs.
+    governance: >
+      It is maintained through community consensus in a vendor‑neutral context,
+      facilitating standardized hypermedia practices.
+    url: "https://www.hydra-cg.com/"
+```
+
 
 ## Taxonomy / SDLC Modeling
 * https://www.w3.org/TR/wai-aria/img/rdf_model
