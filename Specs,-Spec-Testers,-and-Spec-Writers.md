@@ -107,6 +107,50 @@ xml_equivalents:
     url: "https://www.ietf.org/rfc/rfc5023.txt"
 ``
 
+```
+css_equivalents:
+  - name: "CSS Houdini"
+    overview: >
+      A set of low-level APIs that allow developers to extend the CSS engine,
+      enabling custom styling and layout capabilities that were once only possible
+      through experimental code.
+    notes: >
+      Like community-driven API specs, Houdini emerged from developer needs to
+      break free from the limitations of the core CSS language and is now being
+      standardized with contributions from multiple vendors.
+    url: "https://houdini.spec.whatwg.org/"
+
+  - name: "CSS Grid Layout"
+    overview: >
+      A powerful layout system that lets developers create complex, responsive
+      grid-based designs that adapt to different screen sizes.
+    notes: >
+      Originally developed via community experimentation and browser vendor
+      prototypes, CSS Grid Layout is now a formal specification maintained
+      by the W3C, paralleling the evolution from practical innovation to standardized spec.
+    url: "https://www.w3.org/TR/css-grid-1/"
+
+  - name: "CSS Flexbox"
+    overview: >
+      A one-dimensional layout method that provides an efficient way to align and
+      distribute space among items in a container.
+    notes: >
+      Tested extensively by developers and incorporated into browser engines,
+      Flexbox evolved from practice into a formal standard through community
+      feedback and collaborative standardization.
+    url: "https://www.w3.org/TR/css-flexbox-1/"
+
+  - name: "CSS Custom Properties"
+    overview: >
+      Also known as CSS variables, these enable the reuse of values throughout
+      stylesheet(s), supporting dynamic theming and more maintainable code.
+    notes: >
+      What began as an experimental feature widely adopted by developers
+      was eventually standardized, reflecting the broader process of community-driven
+      innovation leading to formal specification.
+    url: "https://www.w3.org/TR/css-variables-1/"
+```
+
 ## Taxonomy / SDLC Modeling
 * https://www.w3.org/TR/wai-aria/img/rdf_model
 * https://www.w3.org/TR/xhtml-rdfa/
