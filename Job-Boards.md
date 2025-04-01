@@ -844,7 +844,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 
 #### Comparison of Rustici Software, CiviCRM, and Moodle
 
-## Headcount
+##### Headcount
 | Organization       | Approximate Team Size |
 |--------------------|-----------------------|
 | Rustici Software   | 51–200 employees     |
