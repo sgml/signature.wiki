@@ -840,6 +840,56 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 >A VPAT lists potential attributes of the product that affect the degree to which it is accessible. One issue is whether a software's functions can be executed from the keyboard, or whether they require the use of a mouse, because keyboards are usable by a wider spectrum of people. Because colorblindness is common, another issue is whether the device or software communicates necessary information only by differences in displayed color. Because not all users can hear, another issue is whether the device or software communicates necessary information in an auditory way. If the product can be configured to the user's preferences on these dimensions, that is usually considered a satisfactory adaptation to the Section 508 requirements. One challenge to the adoption of open-source software in the U.S. government has been that there is no vendor to provide support or write a VPAT, but a VPAT can be written by volunteers if they can find the necessary information.
 
 ## Open Source Support for Legacy Technology (Angular.js, jQuery, jQueryUI)
+### Specifications
+
+#### Comparison of Rustici Software, CiviCRM, and Moodle
+
+## Headcount
+| Organization       | Approximate Team Size |
+|--------------------|-----------------------|
+| Rustici Software   | 51–200 employees     |
+| CiviCRM            | 2–10 employees       |
+| Moodle             | 100+ employees       |
+
+---
+
+##### Age
+| Organization       | Founded    | Years of Operation |
+|--------------------|------------|--------------------|
+| Rustici Software   | 2002       | Over 20 years      |
+| CiviCRM            | 2005       | Nearly 20 years    |
+| Moodle             | 2002       | Over 20 years      |
+
+---
+
+##### Global Reach
+| Organization       | Highlights of Global Presence |
+|--------------------|--------------------------------|
+| Rustici Software   | Used by hundreds of organizations worldwide, expanded reach through acquisition by LTG |
+| CiviCRM            | Implemented in 47+ countries, supports 30+ languages |
+| Moodle             | Tens of thousands of registered sites globally, adopted across education, government, and healthcare sectors |
+
+---
+
+##### Developer Relations
+| Organization       | Developer Engagement and Resources |
+|--------------------|------------------------------------|
+| Rustici Software   | Provides technical documentation, API support, and collaborates with eLearning standards bodies like ADL and IEEE |
+| CiviCRM            | Emphasizes community-driven development, offers extensive API guides and tools for customization |
+| Moodle             | Maintains a robust developer ecosystem with coding standards, API guides, active forums, and opportunities for contributions worldwide |
+
+---
+
+##### Summary Table
+
+| Category          | Rustici Software                              | CiviCRM                                  | Moodle                                 |
+|-------------------|----------------------------------------------|-----------------------------------------|---------------------------------------|
+| **Headcount**      | 51–200 employees                             | 2–10 employees                          | 100+ employees                        |
+| **Age**            | Founded in 2002 (20+ years of experience)    | Founded in 2005 (Nearly 20 years)       | Founded in 2002 (20+ years of experience) |
+| **Global Reach**   | Hundreds of organizations globally           | Implemented in 47+ countries            | Tens of thousands of registered sites globally |
+| **Developer Relations** | Strong API support and standards collaboration | Community-driven development            | Robust developer ecosystem with active forums |
+
+### Frameworks
 * https://www.openlogic.com/sites/default/files/pdfs/datasheet-ol-lts-angular-js_1.pdf
 * https://www.openlogic.com/blog/angularjs-vs-vuejs
 * https://www.openlogic.com/blog/spring-rce-0-day-vulnerability
