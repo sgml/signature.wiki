@@ -175,6 +175,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Josh Giddey**
 * **Mikal Bridges**
 
+* Caris LeVert
 * Jaime Jaquez Jr.
 * Julian Champagnie
 * Trey Murphy III
