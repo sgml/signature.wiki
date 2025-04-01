@@ -357,6 +357,11 @@ int(min("0", "hi")) # if you expect a numeric string, but get a alphanum string,
 str(max("9999", "A")) # if you expect a alphanum string, but get a numeric string, this returns 9999
 </pre>
 
+### If you have a list of dictionaries, use max to count the largest:
+<pre>
+list(str(int((max(bool(dict([("foo","")])),bool(dict([("bar","")])))))))
+</pre>
+
 ### If a sequence is length zero, it is falsy, so no need to check  > 0
 
 <pre>
