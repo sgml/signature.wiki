@@ -1281,8 +1281,8 @@ ARTIST,TITLE,ORIGINAL ARTIST,ORIGINAL TITLE
 </pre>
 
 ## Simplest CSS Only Components
-1. breadcrumb
-3. slider
+1. modal
+3. z-indexer
 4. dropdown
 5. spinner
 6. tooltip 
