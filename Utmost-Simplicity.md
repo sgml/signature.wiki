@@ -807,8 +807,8 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 1. https://en.wikipedia.org/wiki/Ten_Thousand_Villages
 1. https://comicsillustrated.com/letterers-the-unsung-heroes/
 1. https://oralhistory.org/
-1. 
-https://syndeoinstitute.org/the-hauser-oral-history-project/h-listings/cathy-hughes-and-alfred-liggins/
+1. https://syndeoinstitute.org/the-hauser-oral-history-project/h-listings/cathy-hughes-and-alfred-liggins/
+1. https://digitalcommons.lib.uconn.edu/cgi/viewcontent.cgi?article=1551&context=law_review
 
 ## Simplest Commodity Instruction Manual
 1. outdoor clockwise umbrella crank ext:pdf -cantilever
@@ -963,6 +963,7 @@ description:
 1. https://kidscreen.com/
 1. https://www.indybay.org/
 1. https://m.imdb.com/news/top/
+1. https://www.comicsbeat.com/whatever-happened-to-zestworld-or-how-to-fritter-away-9-million/
 
 ## Simplest Fluid Design
 1. https://news.ycombinator.com/
