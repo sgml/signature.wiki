@@ -1242,6 +1242,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >when he covers her, she carries a light burden and continues therein
 
+>their dog stretched his forelegs
+
 >He will bend his back to the burden
 
 >they prostrated
