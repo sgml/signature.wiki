@@ -11,3 +11,5 @@
 * https://www.bennett.edu/what-shall-i-tell-my-students-who-are-black-women/
 * https://www.gram.edu/news/index.php/2020/06/01/president-gallots-message-black-lives-have-always-mattered-at-grambling-state/
 * https://news.morehouse.edu/morehouse-faculty/maroon-tiger-reports-on-george-floyd-protests-covid-19-consequences
+* https://www.msm.edu/RSSFeedArticles/2023/October/Louis_Sullivan.php
+* https://maroontigermedia.com/tigertv/
