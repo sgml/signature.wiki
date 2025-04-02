@@ -15,7 +15,8 @@
 * https://create.roblox.com/docs/reference/engine/classes/GuiBase2d
 
 ### Roblox SDK Toolchain
-# Roblox SDK Toolchain: Comprehensive Libraries and Licenses
+
+#### Comprehensive Libraries and Licenses
 
 The Roblox SDK toolchain comprises two primary categories:
 1. **Scripting Libraries** – used for in-game logic, UI construction, state management, and more.
