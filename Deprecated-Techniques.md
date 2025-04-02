@@ -5,6 +5,24 @@
 * Authorization: CHMOD
 * Data: CSV
 
+## Backend
+# Estimated Ranking of Languages by GitHub Code Presence
+
+| Rank | Language         | Description                                                                                      | Popular Community URL                                   | Compiler/Interpreter Language | Stack Overflow Questions |
+|------|------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------|--------------------------------|---------------------------|
+| 1    | BrightScript     | Primarily used for Roku development, with limited adoption outside this niche.                  | [BrightScript GitHub Community](https://github.com/rokucommunity/brighterscript) | C++                            | 433                       |
+| 2    | ActionScript 2   | An older version of ActionScript, largely obsolete after Flash's decline.                       | [ActionScript on Reddit](https://www.reddit.com/r/gamedev/comments/p738sd/i_learned_coding_through_actionscript_but_is_it/) | C++                            | 1,964                     |
+| 3    | ActionScript 3   | More widely used than ActionScript 2 but still limited due to Flash's obsolescence.             | [Awesome ActionScript 3 on GitHub](https://github.com/robinrodricks/awesome-actionscript3) | C++                            | 41,095                    |
+| 4    | M4               | A macro processor with niche usage, mostly in build systems.                                    | [M4 Steam Community](https://steamcommunity.com/groups/M4-Community) | C                              | 219                       |
+| 5    | SAS              | A statistical software suite widely used for data analysis, reporting, and predictive modeling. | [SAS Support Communities](https://communities.sas.com/) | C                              | 27,000+                   |
+| 6    | R                | A programming language popular for statistical computing and data visualization, widely used in academia and industry. | [RStudio Community](https://community.rstudio.com/)    | C, Fortran                     | 275,000+                  |
+| 7    | Haxe             | A cross-platform toolkit with moderate adoption, especially in game development.               | [Haxe Community Forum](https://community.haxe.org/)    | OCaml                          | 1,637                     |
+| 8    | AWK              | A scripting language for text processing, still used but not as widely as modern alternatives.  | [Awesome AWK on GitHub](https://github.com/freznicek/awesome-awk) | C                              | 33,246                    |
+| 9    | Tcl              | Used in scripting and embedded systems, with a steady but niche user base.                     | [Tcler's Wiki](http://wiki.tcl-lang.org/)              | C                              | 8,138                     |
+| 10   | JCL              | A scripting language used to control batch jobs on IBM mainframes, often deployed in legacy enterprise systems. | [IBM JCL Reference](https://www.ibm.com/docs/en/zos/2.4.0?topic=jobs-jcl-reference) | Assembly, System Utilities      | 3,345                     |
+| 11   | Erlang           | Known for its use in telecom and distributed systems, with a strong presence in specialized industries. | [Erlang Forums](https://www.erlang.org/community)      | C                              | 9,695                     |
+| 12   | FoxPro           | A discontinued database development tool with niche adoption, primarily used for legacy systems. | [Foxite](https://www.foxite.com/)                     | C++                            | 1,215                     |
+
 ## libxslt
 ```
 #include <libxml/parser.h>
