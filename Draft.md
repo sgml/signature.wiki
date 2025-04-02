@@ -11,6 +11,9 @@
 * Don't change the defaults
 * Don't trade if you don't initiate the trade
 
+## Championship Round
+* Go for tanking teams with three games in four days
+
 ## Drop
 * Slumping star over C or PF on a tanking team
 
