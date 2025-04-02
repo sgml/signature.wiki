@@ -1,0 +1,13 @@
+* https://law.stanford.edu/2022/09/08/do-use-of-force-policies-matter-in-excessive-force-cases-in-federal-court/
+* https://www.stanfordlawreview.org/symposium/policing-race-and-power/
+* http://law.stanford.edu/wp-content/uploads/2022/03/Bedi_Limiting-Police-Presence-Power_Revised-3.21.22-1.pdf
+* https://staging-development-apps.gse.stanford.edu/nycdemo1/assets/nyc_related/The%20Legacy%20Coming%20to%20Terms%20With%20the%20Origins%20and%20Development%20of%20the%20Gifted%20Child%20Movement.pdf
+* https://petrieflom.law.harvard.edu/2020/09/21/racism-bias-emergency-medical-services/
+* https://direct.mit.edu/afar/article-abstract/57/1/93/119475/Black-Bodies-White-Gold-Art-Cotton-and-Commerce-in?redirectedFrom=fulltext
+* https://tinyurl.com/4urmdtt4
+* https://journalism.berkeley.edu/serginho-roosblad-frontline/
+* https://belonging.berkeley.edu/blog-how-protect-yourself-against-threats-protesting
+* https://www.ncat.edu/about/leadership/chancellor/minneapolis-memo.php
+* https://www.bennett.edu/what-shall-i-tell-my-students-who-are-black-women/
+* https://www.gram.edu/news/index.php/2020/06/01/president-gallots-message-black-lives-have-always-mattered-at-grambling-state/
+* https://news.morehouse.edu/morehouse-faculty/maroon-tiger-reports-on-george-floyd-protests-covid-19-consequences
