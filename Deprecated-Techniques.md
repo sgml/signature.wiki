@@ -6,8 +6,6 @@
 * Data: CSV
 
 ## Backend
-# Estimated Ranking of Languages by GitHub Code Presence
-
 | Rank | Language         | Description                                                                                      | Popular Community URL                                   | Compiler/Interpreter Language | Stack Overflow Questions |
 |------|------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------|--------------------------------|---------------------------|
 | 1    | BrightScript     | Primarily used for Roku development, with limited adoption outside this niche.                  | [BrightScript GitHub Community](https://github.com/rokucommunity/brighterscript) | C++                            | 433                       |
