@@ -570,6 +570,10 @@ postal_mail_difficult_to_digitize:
 * https://www.indeed.com/jobs?q=title%3Aintegration+legacy&l=Remote&
 * https://www.linkedin.com/jobs/search/?f_TPR=r604800&f_WT=2&keywords=mainframe
 
+## Network Engineer
+* https://www.linkedin.com/jobs/search/?keywords=snmp
+* https://www.linkedin.com/jobs/search/?keywords=pardot
+
 ## Legacy XSS Specialist
 * https://www.indeed.com/jobs?q=xss
 
