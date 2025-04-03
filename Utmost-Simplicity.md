@@ -2016,6 +2016,7 @@ https://lincolncemetery.org/index.php/gaming-engine-preserves-black-cemetery/
 
 ## Simplest Brand History
 1. https://about.usps.com/publications/pub100.pdf
+1. https://www.sutori.com/en/story/gun-powder-time-line-and-information--mdUxWMQARXBXBDS29LpMaLZ5
 
 ## Simplest Reinvention
 * https://pdsh.fandom.com/wiki/Robin_Hood_(Legend) (Geronimo, Hercules, Robin Hood, Samson, Zorro)
