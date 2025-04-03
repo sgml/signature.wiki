@@ -1129,6 +1129,10 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://wiki.python.org/moin/Why%20is%20Python%20a%20dynamic%20language%20and%20also%20a%20strongly%20typed%20language
 * https://upload.wikimedia.org/wikipedia/commons/9/91/Python_Programming.pdf
 
+## cPython and Stdlib Tests
+* https://github.com/python/cpython/blob/main/Lib/test/test_dict.py#L1325
+* https://github.com/python/cpython/blob/main/Objects/dictobject.c
+
 ## pytest
 * https://docs.pytest.org/en/7.1.x/example/simple.html
 * https://docs.pytest.org/en/7.1.x/how-to/assert.html
