@@ -12,4 +12,5 @@
 * https://www.gram.edu/news/index.php/2020/06/01/president-gallots-message-black-lives-have-always-mattered-at-grambling-state/
 * https://news.morehouse.edu/morehouse-faculty/maroon-tiger-reports-on-george-floyd-protests-covid-19-consequences
 * https://www.msm.edu/RSSFeedArticles/2023/October/Louis_Sullivan.php
+* https://missionlocal.org/2020/09/officers-who-killed-mario-woods-used-unnecessary-force-but-will-face-no-discipline/
 * https://maroontigermedia.com/tigertv/
