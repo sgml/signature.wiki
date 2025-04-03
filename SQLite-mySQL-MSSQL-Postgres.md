@@ -359,6 +359,9 @@ if __name__ == "__main__":
 ```
 
 ### PGBouncer
+* https://www.pgbouncer.org/config.html
+* https://www.pgbouncer.org/config.html
+* https://github.com/pgbouncer/pgbouncer/wiki
 * https://docs.vmware.com/en/VMware-Greenplum/5/greenplum-database/utility_guide-admin_utilities-pgbouncer-admin.html
 * https://tembo.io/blog/postgres-connection-poolers
 * https://pypi.org/project/pgbouncer/
