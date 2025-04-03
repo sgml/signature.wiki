@@ -679,6 +679,8 @@ CommunityTechnologyCooperative:
 
 * http://www.teachingandprojects.com/files/A%20to%20Z%20of%20the%20Five%20Year%20Plan.pdf
 
+* https://www.internetsociety.org/wp-content/uploads/2025/02/Impact-Report-2019-2024.pdf
+
 * https://bahai.org.au/wp-content/uploads/2016/04/Policy-for-the-Protection-of-Children-and-Young-People-September-2016.pdf
 
 * https://www.bahai.org/library/authoritative-texts/compilations/local-spiritual-assembly/local-spiritual-assembly.pdf?dc1cdeda
