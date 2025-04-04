@@ -625,6 +625,7 @@ Geocoding: USPS
 1. https://nvd.nist.gov/vuln/detail/CVE-2024-42005
 1. https://www.zdnet.com/article/some-email-clients-are-vulnerable-to-attacks-via-mailto-links/
 1. https://www.djangoproject.com/weblog/2024/aug/06/security-releases/
+1. https://www.ledger.news/
 1. https://nvd.nist.gov/vuln/detail/CVE-2024-24762
 1. https://learn.microsoft.com/en-us/previous-versions/office/developer/exchange-server-2003/ms988645(v=exchg.65)?redirectedfrom=MSDN
 
@@ -2416,7 +2417,7 @@ Based on the number of GitHub projects, here is the reordered list from least to
 
 ## Simplest Release Notes
 * https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/127
-
+* https://www.bloxdigital.com/releases/software_releases/
 * https://workspaceupdates.googleblog.com/2024/12/locked-groups-open-beta.html
 
 ## Simplest Domain Branding
