@@ -1351,6 +1351,7 @@ function mymodule_preprocess_node(&$variables) {
 * https://www.drupal.org/systemseed
 * https://www.linkedin.com/company/drupal-partners/
 * https://www.drupal.org/studio-present
+* https://www.drupal.org/ixp
 
 ## Open Source Contributors
 * https://adrupalcouple.us/makers-takers-and-what-i-call-fakers-nuanced-look-drupal-contribution
