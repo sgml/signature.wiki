@@ -102,6 +102,7 @@
 * mike pondsmith
 * roy clay sr.
 * kathy hughes
+* [caiphus moore](https://www.mobygames.com/person/32155/caiphus-moore/credits/)
 * https://www.blavity.com/tags/technology
 * https://bcc.blackplanet.com/
 * https://www.techadv.com/blog/black-leaders-tech
