@@ -262,10 +262,38 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 1. Mailgun
 1. Datadog
 1. Confluent
-1. Hubspot
+1. Salesforce
 1. Plaid
 1. Qualtrics
 
+### Hubspot vs Salesforce
+```
+### HubSpot Equivalent for Hosting a Public Site with User Registration
+
+- **Product:** HubSpot CMS Hub (Starter)
+  - **Overview:**  
+    HubSpot’s CMS Hub is designed for hosting public websites with all the core content management features you need. While it isn’t built specifically as a community portal (like Salesforce Experience Cloud), it supports custom forms and integrates with HubSpot’s free CRM to capture user registrations.
+    
+- **Pricing Model:**  
+  HubSpot charges via a flat site license rather than per individual login. This means that regardless of the number of registered users (provided you stay within usage limits), you pay one flat fee.
+
+- **Cost:**  
+  - **CMS Hub Starter:** Approximately **$25 per month** (or around **$300 per year**)
+  - *Note:* This price is for the entry-level CMS Hub tier. More advanced features (which might be necessary if you want enhanced personalization or dynamic membership workflows) would require upgrading to the Professional or Enterprise editions, which cost significantly more.
+
+- **Cost per Registered User:**  
+  Because the cost is license-based, if you have a small base (e.g. 100 users), the “cost per user” is roughly $3 per year. However, the cost efficiency increases as the registered user base grows—contrasting with Salesforce’s per-login model (approximately $60 per user per year under minimal usage).
+
+- **Comparison Summary:**  
+  - **Salesforce Experience Cloud:**  
+    - User-based pricing (e.g. ~$60 per user per year under a minimal login scenario)
+    - Built for external community portals with robust login and member management.
+  - **HubSpot CMS Hub Starter:**  
+    - Flat-fee, license-based pricing (e.g. ~$300 per year for the site)
+    - Provides hosting and basic user registration via integrated forms and free CRM—all at a cost model that favors larger audiences.
+
+Overall, if you’re looking for a lower-cost, license-based alternative for hosting a public site with user registration (and you don’t require the extensive community features offered by Salesforce Experience Cloud), HubSpot CMS Hub Starter is a strong candidate.
+```
 
 ## Manager of Data Engineering and Analytics
 * Airflow
