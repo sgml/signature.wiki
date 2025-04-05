@@ -21,6 +21,10 @@
 * https://sundayschoolzone.com/activities-search/
 * https://hyperallergic.com/912600/the-anti-spectacle-of-the-black-avante-garde-aliyyah-abdur-rahman-millennial-style/
 
+## Youth
+* https://brooklyn.org/albert-vann-legacy-scholarship-fund/
+* https://nymag.com/intelligencer/2022/07/al-vann-the-brooklyn-progressive-who-reshaped-new-york.html
+
 ## Books
 * We Killed Mangy Dog and Other Mozambican Stories 
 * https://grolierclub.wordpress.com/2020/10/20/research-resources-for-black-book-collectors-and-book-collecting/
