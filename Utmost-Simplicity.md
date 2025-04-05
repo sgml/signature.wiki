@@ -867,6 +867,7 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 ## Simplest Non-Profit Software
 1. Gollum: https://github.com/gollum/gollum
 1. HubDB: https://developers.hubspot.com/docs/cms/data/hubdb
+1. CivicPlus: https://content.civicplus.com/api/docs
 
 ## Simplest Embrace and Extend Software
 1. Ghost: https://news.ycombinator.com/item?id=17082228
@@ -1824,6 +1825,7 @@ https://discover.dtic.mil/results/?q=chatgpt
 >what is mozilla bugzilla ticket with the most comments ever?
 >what keywords are there in dsssl
 >what wiki or crm depends on quining
+>use internet archive urls for each reference
 >list nba small forwards with a height of 75 inches and under
 >what is dennis smith jr.'s agent's name?
 >>yes, who are his other clients
