@@ -244,6 +244,11 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 * https://www.indeed.com/jobs?q=company%253Aapollo+graph
 * https://www.indeed.com/cmp/Rustici-Software,-LLC
 
+## Consultants (Ontology/SAML/Teradata/SFTP)
+* https://www.linkedin.com/company/kforce/jobs/
+* https://www.linkedin.com/company/jobs-via-dice/jobs/
+* https://www.linkedin.com/company/robert-half-international/jobs/
+
 ## OTJ Training
 1. Amplitude
 1. Stripe
