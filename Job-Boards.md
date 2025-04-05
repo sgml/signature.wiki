@@ -932,6 +932,7 @@ Import, Export, SFTP, Single-Sign On, OAuth, batch, Active Directory
 | **Developer Relations** | Strong API support and standards collaboration | Community-driven development            | Robust developer ecosystem with active forums |
 
 ### Akoma Ntoso
+#### Users
 ```
 akoma_ntoso_users:
   description: >
@@ -1073,6 +1074,17 @@ legalxml_users:
       description: >
         Engaged in research and projects (such as the EuCase project) that leverage LegalXML for modeling legal norms.
       url: "https://www.unito.it/"
+```
+
+#### Vendors
+```
+- [Xcential – The Sun Is Rising on Akoma Ntoso and LegisPro Too](https://xcential.com/blog/the-sun-is-rising-on-akoma-ntoso-and-legispro-too/)
+- [Tybera – LegalXML eFiling](https://www.tybera.com/legalxml-efiling)
+- [LexisNexis – LegalXML Solutions](https://www.lexisnexis.com/legalxml-solutions)
+- [OpenText – LegalXML](https://www.opentext.com/solutions/legalxml)
+- [Thomson Reuters – LegalXML Innovation](https://www.thomsonreuters.com/legalxml-innovation)
+- [Wolters Kluwer – LegalXML Analytics](https://www.wolterskluwer.com/legalxml-analytics)
+- [Relativity – LegalXML Integration](https://www.relativity.com/legalxml-integration)
 ```
 
 ### Frameworks
