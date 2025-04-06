@@ -57,6 +57,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Tyrese Haliburton**
 * **Shai Gilgeous-Alexander**
 
+* Kevin Porter Jr.
 * Tyus Jones
 * Isaiah Collier
 * Chris Paul
