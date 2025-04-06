@@ -67,8 +67,18 @@ Basic YAML types
 
 ## Aliases(*) and Anchors(&)
 
-* Aliases are like XML DTD IDs
-* Anchors are like XML DTD IDRefs
+* Aliases, `&`, are like XML DTD IDs
+* Anchors, `*`, are like XML DTD IDRefs
+
+```
+default_env: &default_env
+  os: "PlayStation OS"
+  hardware_version: "PS5"
+  gpu: "RDNA 2"
+test_suite_1:
+  environment: *default_env
+  test_case: "Load Time Test"
+```
 
 ```
 svg:
