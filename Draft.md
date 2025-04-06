@@ -58,6 +58,8 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Shai Gilgeous-Alexander**
 
 * Tyus Jones
+* Isaiah Collier
+* Chris Paul
 * Koby White
 * Jaden Ivey
 * Scotty Pippen Jr.
@@ -107,6 +109,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Walker Kessler**
 * **Steven Adams**
 
+* Kyle Filipowski
 * Kel'el Ware
 * Bismack Biyombo
 * Wendell Carter Jr.
@@ -132,6 +135,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Jordan Clarkson**
 * **Brandon Miller**
 
+* Collin Sexton
 * Donte DiVincenzo
 * Klay Thompson
 * Christian Braun
@@ -223,6 +227,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Julius Randle**
 * **Zion Williamson**
 * **Chet Holmgren**
+* **Lauri Markennen**
 
 * Nikola Jovic
 * Noah Clowney
