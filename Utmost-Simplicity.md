@@ -2049,6 +2049,7 @@ https://lincolncemetery.org/index.php/gaming-engine-preserves-black-cemetery/
 * JSONPath
 
 ## Simplest Course
+* https://learncodethehardway.org/
 * Webhooks for Beginners
 * JSONiQ
 * EXSLT
