@@ -4,6 +4,8 @@
 * Best Scoring Centers
 * Small Rotation
 * In case of emergency, pick the best sixth man candidate
+* Throw it down, big man, throw it DOWN
+* Dimetrios Georgios Synodinos
 
 ## Start vs Bench
 * Sort by averages
