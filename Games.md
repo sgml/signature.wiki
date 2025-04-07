@@ -457,6 +457,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ### Physical
 * Princess Peach: Showtime! 
 * The Legend of Zelda: Echoes of Wisdom
+* MLB The Show 23
 * Neo: The World Ends with You
 * Xenoblade Chronicles X: Definitive Edition
 * Lego Horizons
