@@ -795,6 +795,19 @@ try:
             foo = foo or {"ok": False}
 </pre>
 
+## Formatting
+
+Split the formatting into steps, instead of doing it as a one-liner. For example:
+
+```
+import math
+
+amount = math.pi  # Pi, approximately 3.14159...
+absolute_amount = abs(amount)  # Still 3.14159...
+formatted_amount = "$" + ("%0.2f" % absolute_amount)
+print(formatted_amount)  # Output: "$3.14"
+```
+
 ## Open Source Ownership and Auditing
 * https://github.com/di
 * https://github.com/pypa/pip-audit
