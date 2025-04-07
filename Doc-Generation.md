@@ -6,3 +6,4 @@
 * https://www.erlang.org/doc/apps/edoc/chapter.html
 * https://github.com/elixir-lang/ex_doc
 * https://lib.haxe.org/p/dox
+* https://crates.io/crates/asmdoc
