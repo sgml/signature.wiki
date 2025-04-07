@@ -11,6 +11,25 @@
 | JavaScript| pnpm            | [pnpm memory usage issue](https://github.com/pnpm/pnpm/issues/938)                                                    | ~512 MB     | ~100 MB                 |
 
 ### Linux
+#### Nix
+```
+nix_package_manager:
+  unique_features:
+    reproducible_builds: "Ensures identical outputs across machines, crucial for consistent environments."
+    atomic_upgrades_and_rollbacks: "Facilitates seamless updates and reversions without disrupting the system."
+    multiple_versions_coexisting: "Allows simultaneous usage of different package versions without conflict."
+    declarative_configuration: "Enables users to define their system state declaratively, simplifying maintenance."
+    isolation_and_sandboxing: "Builds packages in clean, isolated environments for reliable results."
+
+devops_tools_using_s_expressions:
+  tools:
+    - name: Nix
+      description: "Utilizes a declarative language inspired by S-expressions for package definitions and builds."
+    - name: Emacs
+      description: "Leverages S-expressions extensively for configuration and scripting in workflows, including DevOps."
+```
+
+#### References
 * https://devopedia.org/package-manager
 * https://fossies.org/linux/
 * https://jfearn.fedorapeople.org/en-US/RPM/4/html/RPM_Guide/ch-advanced-packaging.html
