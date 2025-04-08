@@ -1446,7 +1446,9 @@ https://www.edjoin.org/Home/JobDescriptions?id=929&jobType=certificated
 
 https://www.husd.us/certificatedvacancies
 
-http://www.slzusd.org/cms/page_view?d=x&piid=&vpid=1241915537618
+http://www.slzusd.org/
+
+https://www.linkedin.com/jobs/search/?currentJobId=4132810144&f_JT=P%2CC&f_WT=28&keywords=djangoorm
 
 https://stackoverflow.com/jobs/feed?dr=FrontendDeveloper&tl=javascript+sql+angularjs+node.js+reactjs
 
