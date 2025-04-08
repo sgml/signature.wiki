@@ -1703,6 +1703,15 @@ AngularJS; Coldfusion; Drupal 7; Vue 2; jQuery; Bootstrap; XML/XSLT/XPath(DataPo
 | PalletProjects (NWPCA ALC)| March 26-28, 2025      | Napa, California, USA     | [NWPCA ALC 2025](https://www.palletcentral.com/page/nwpcaannualconference) |
 | ElixirConf EU 2025        | May 15-16, 2025        | Kraków, Poland & Virtual  | [ElixirConf EU 2025](https://www.elixirconf.eu/) |
 
+### Protocol Specifications
+| **Standard**       | **Product**            | **Pricing Tiers**                                                                 | **Founder GitHub URL**                                                                 | **Last Update**       | **Open Source License**       |
+|---------------------|------------------------|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|-----------------------|-------------------------------|
+| **TOSCA**          | OpenTOSCA             | Free (Open Source)                                                               | [OpenTOSCA GitHub](https://github.com/OpenTOSCA)                                      | April 4, 2025         | Apache License 2.0            |
+| **WEBDAV**         | Nextcloud             | Basic: €37.49/user/year, Standard: €67.89/user/year, Premium: €99.99/user/year   | [Nextcloud GitHub](https://github.com/nextcloud)                                      | March 19, 2025        | AGPLv3                        |
+|                     | ownCloud             | Standard: €5/user/month, Enterprise: €12/user/month                              | [ownCloud GitHub](https://github.com/owncloud)                                        | August 5, 2024        | AGPLv3                        |
+| **CMIS**           | Apache Chemistry      | Free (Open Source)                                                               | [Apache Chemistry GitHub](https://github.com/apache/chemistry-opencmis)               | Retired (No updates)  | Apache License 2.0            |
+| **RDFA**           | RDFLib               | Free (Open Source)                                                               | [RDFLib GitHub](https://github.com/RDFLib/rdflib)                                     | March 29, 2025        | BSD 3-Clause License          |
+
 ### Languages
 
 | **Conference Name**       | **Dates**               | **Location**              | **URL**                              |
