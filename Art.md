@@ -651,6 +651,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2018. Nipsey - Victory Lap
 2019. Sticky Fingaz - It's About T.I.M.E.
 2019. Little Simz - Grey Area
+2019. Murs - The Iliad Is Dead and the Odyssey Is Over
 2019. Flash Marley - La Madre
 2019. Gang Starr - One of the Best Yet
 2019. Bun B + Statik Selektah- TrillStatik
