@@ -1,3 +1,5 @@
+>Any reference to an array of tables points to the most recently defined table element
+
 ## Minilanguages
 | Instruction Set Variant | GitHub Repository URL                                   | Last README.md Update |
 |--------------------------|--------------------------------------------------------|------------------------|
