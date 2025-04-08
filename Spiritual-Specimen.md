@@ -1107,6 +1107,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Surely he shall not feel quietness in his belly, he shall not save of that which he desired.
 
+>refer all your disquietudes to him, for you are the objects of his care.
+
 >For love is as strong as death, Jealousy is cruel as Sheol; The flashes thereof are flashes of fire, A very flame of Jehovah
 
 >And we used to sit therein in positions for hearing, but whoever listens now will find a burning flame lying in wait for him
