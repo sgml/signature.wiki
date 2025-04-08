@@ -138,6 +138,10 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Jordan Clarkson**
 * **Brandon Miller**
 
+* Norman Powell
+* Jerami Grant
+* R.J. Barrett 
+* Toumani Camara
 * Collin Sexton
 * Donte DiVincenzo
 * Klay Thompson
@@ -165,11 +169,6 @@ Being able to double check the calculations by clicking the scores and seeing th
 * Hamidou Diallo
 * Josh Okogie
 * Tyrese Maxey
-* norman powell
-* evan fournier
-* jerami grant
-* r.j. barrett 
-* Toumani Camara
 
 ### SF
 * **OG Anunoby**
