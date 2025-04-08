@@ -273,6 +273,66 @@ testing_serverless_code:
 
 ## RDS
 ### Blue/Green Deployments
+#### Schema Migration
+```
+<!-- Step 1: Clone Blue Database to Create Green Database -->
+<xsl:template name="clone-database">
+    <xsl:param name="blueDatabase" />
+    <xsl:variable name="greenDatabase">
+        <xsl:copy-of select="$blueDatabase" />
+    </xsl:variable>
+</xsl:template>
+
+<!-- Step 2: Apply Schema Changes to Green Database -->
+<xsl:template name="apply-schema-changes">
+    <xsl:param name="greenDatabase" />
+    <xsl:variable name="updatedGreenDatabase">
+        <!-- Define schema changes -->
+        <xsl:copy>
+            <!-- Add or modify tables, fields, etc. -->
+            <table name="NewTable">
+                <field name="NewField" type="varchar" />
+            </table>
+        </xsl:copy>
+    </xsl:variable>
+</xsl:template>
+
+<!-- Step 3: Validate and Test Green Database -->
+<xsl:template name="validate-database">
+    <xsl:param name="greenDatabase" />
+    <xsl:choose>
+        <xsl:when test="validation($greenDatabase)">
+            <xsl:text>Validation Successful</xsl:text>
+        </xsl:when>
+        <xsl:otherwise>
+            <xsl:text>Validation Failed</xsl:text>
+        </xsl:otherwise>
+    </xsl:choose>
+</xsl:template>
+
+<!-- Step 4: Promote Green Database to Production -->
+<xsl:template name="promote-to-production">
+    <xsl:param name="greenDatabase" />
+    <xsl:variable name="productionDatabase" select="$greenDatabase" />
+</xsl:template>
+
+<!-- Step 5: Monitor Green Database and Roll Back if Needed -->
+<xsl:template name="monitor-and-rollback">
+    <xsl:param name="greenDatabase" />
+    <xsl:param name="blueDatabase" />
+    <xsl:choose>
+        <xsl:when test="monitor($greenDatabase) = 'issues_detected'">
+            <xsl:variable name="activeDatabase" select="$blueDatabase" />
+            <xsl:text>Rollback Completed</xsl:text>
+        </xsl:when>
+        <xsl:otherwise>
+            <xsl:text>Migration Successful</xsl:text>
+        </xsl:otherwise>
+    </xsl:choose>
+</xsl:template>
+```
+
+#### Upgrade
 ```
 stages:
   - stage: "Upgrade from PostgreSQL 11 to PostgreSQL 12"
