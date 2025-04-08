@@ -6,6 +6,10 @@
 
 >not like the exultant
 
+>love is as strong
+
+>Should a man like me run away? How can I enter the temple and live? I will not go.
+
 >That was because you used to exult upon the earth without right and you used to behave insolently.
 
 >a sound heart
