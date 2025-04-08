@@ -2790,6 +2790,8 @@ content_ideas:
 ## Simplest Publishing Content
 >These words I am commanding you today are to be upon your hearts. And you shall teach them diligently to your children and speak of them when you sit at home and when you walk along the road, when you lie down and when you get up. Tie them as reminders on your hands and bind them on your foreheads. Write them on the doorposts of your houses and on your gates.
 
+1. https://www.survivalinternational.org/tribes/sentinelese
+
 ## Simplest ROI Presentation
 1. https://about.usps.com/what-we-are-doing/pcc-week/pdf/informed-delivery-advanced-presentation-2018.pdf
 
