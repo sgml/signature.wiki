@@ -1419,9 +1419,10 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Document Structure
 1. https://www.sec.gov/Archives/edgar/data/714154/000095012902000383/0000950129-02-000383.txt
 
-## Simplest HTMML/XML Sitemap Content
+## Simplest HTML/XML Sitemap Content
 1. https://apnews.com/sitemap/sitemap_index.xml
 1. https://help.imdb.com/article/imdb/general-information/imdb-site-index/GNCX7BHNSPBTFALQ#so
+1. https://www.ssa.gov/sitemap.xml
 
 ## Simplest Podcast
 1. https://www.levarburtonpodcast.com/
@@ -1673,6 +1674,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Naming Scheme
 1. https://en.wikipedia.org/wiki/Foobar
 1. Profile URL Slug: ada-lovelace-19001225-19500704
+1. https://www.sec.gov/files/edgartaxonomies.xml
 
 ## Simplest Naming Convention
 1. Biblical Ontology (https://www.creationwiki.org/Ontology)
