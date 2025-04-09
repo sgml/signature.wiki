@@ -390,6 +390,7 @@ postal_mail_difficult_to_digitize:
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=(selenium OR cypress) AND dice
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=selenium AND dice NOT hybrid NOT nj NOT ny
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=selenium AND part AND quality
+* https://www.linkedin.com/jobs/search/?f_JT=P&f_WT=2&keywords=selenium
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=security AND cyber NOT analyst NOT engineer NOT specialist NOT pentester NOT hunter NOT administrator NOT lead NOT manager NOT director NOT penetration NOT healthcare NOT architect NOT hybrid NOT travel AND jquery AND senior AND junior AND testing NOT teksystems NOT summithr NOT nj NOT atika NOT marlee NOT lane NOT syntricate NOT hatch NOT perimattic
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=java AND geocoding
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=java AND spring
