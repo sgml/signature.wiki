@@ -516,6 +516,7 @@ https://www.xml.com/articles/2023/03/06/visualising-xml-schemas/
 ## Simplest Analysis
 1. https://www.w3.org/2001/tag/doc/leastPower.html
 1. https://ell.stackexchange.com/search?q=shakur
+1. https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00435/full
 
 ## Simplest Tech Blog
 1. https://www.haskellforall.com/
