@@ -1,3 +1,14 @@
+##Assumptions
+
+Add comments outlining expected DOM behavior based on state
+
+Add specific DOM IDs to track specific state changes
+
+Add two booleans to make sure conditional logic always tests for something true, rather than coupling a falsy state with fallback behavior
+
+Use read-only attributes to cover paradoxical or ambiguous state combinations, rather than leaving editable fields in states where they shouldn't be editable
+
+
 ## Overuse
 
 Use [Backbone](http://backbonejs.org/) as a model for a generic caching layer instead of library specific persistence methods (component props, slots, store APIs, etc.)
