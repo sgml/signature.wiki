@@ -671,3 +671,6 @@ xml_dialects:
     creation_date: 1999
     last_update_date: 2023
 ```
+
+## Benchmarking
+* https://arxiv.org/abs/2310.03128
