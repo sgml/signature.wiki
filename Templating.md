@@ -1,5 +1,50 @@
 >Any reference to an array of tables points to the most recently defined table element
 
+## Don't Repeat Yourself (DRY)
+### TOML
+```
+[shared]
+db = { host = "localhost", port = 5432 }
+
+[database]
+host = shared.db.host
+port = shared.db.port
+```
+### XML
+```
+<!DOCTYPE config [
+  <!ENTITY db_host "localhost">
+  <!ENTITY db_port "5432">
+]>
+<config>
+  <database>
+    <host>&db_host;</host>
+    <port>&db_port;</port>
+  </database>
+</config>
+```
+
+### YAML
+```
+shared:
+  db: &db_shared
+    host: "localhost"
+    port: 5432
+
+database:
+  <<: *db_shared
+```
+
+### INI
+```
+[DEFAULT]
+host = localhost
+port = 5432
+
+[database]
+host = %(host)s
+port = %(port)s
+```
 ## Minilanguages
 | Instruction Set Variant | GitHub Repository URL                                   | Last README.md Update |
 |--------------------------|--------------------------------------------------------|------------------------|
