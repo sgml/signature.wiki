@@ -89,6 +89,10 @@ if foo + bar == 1
 
 ### Type Checking
 
+Use [pydantic + jsonschema](https://github.com/pydantic/pydantic/discussions/5135)
+
+### Boolean Algebra
+
 Use multiple dispatch(https://pypi.org/project/multipledispatch/) instead of if/else/elif or case logic to handle method calls which need to handle both structured and unstructured data
 
 ### Safe Subset
