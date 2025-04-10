@@ -3285,6 +3285,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 
 # Simplest Financial Plan
 * https://www.ngpf.org/blog/middle-school-tips/curriculum-insider-deep-dive-middle-school-investing/
+* https://www.yardbarker.com/nba/articles/carmelo_anthony_proposes_solution_to_stop_all_the_nba_coach_firings/s1_127_42028362
 
 # Simplest Meta Web Framework
 * https://jakelazaroff.com/words/web-components-eliminate-javascript-framework-lock-in/
