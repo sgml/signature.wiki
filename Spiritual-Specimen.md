@@ -534,6 +534,9 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >judge between them or turn away from them. And if you turn away from them – never will they harm you at all. And if you judge, judge between them with justice
 
+>He took me out of prison and brought you [here] from bedouin life after Satan had induced [estrangement] between me and my brothers. Indeed, my Lord is Subtle in what He wills. Indeed, it is He who is the Knowing, the Wise.
+
+[Quran Recitation by Saad Al-Ghamadi](https://corpus.quran.com/options.jsp?t=3&chapter=48&verse=16&token=9)
 >do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness
 
 >his power in the muscles of his belly
