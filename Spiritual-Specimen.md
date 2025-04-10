@@ -1560,6 +1560,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >your deeds become worthless while you perceive not.
 
+>Vision perceives Him not, but He perceives [all] vision; and He is the Subtle, the Acquainted.
+
 >pick up your mat
 
 >Those who want to come with me must say no to the things they want, pick up
