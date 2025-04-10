@@ -474,6 +474,12 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >the truth that Jesus revealed is what inspires the prophets.
 
+>killed the prophets without right
+
+>Do not transgress
+
+>do not prohibit the good things
+
 >who has sent His Messenger with guidance and the religion of truth to manifest it
 
 >[Every] matter [proceeding] from Us. Indeed, We were to send [a messenger]
@@ -655,6 +661,7 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >On the seventh day, they got up at daybreak and marched around the city seven times in the same manner, except that on that day they circled the city seven times.
 
+>Eat from the good things with which We have provided you and do not transgress [or oppress others] therein, lest My anger should descend upon you. And he upon whom My anger descends has certainly fallen
 
 ## Boxing
 
@@ -663,6 +670,8 @@ Our signs: he detached himself from them; so Satan pursued him
 >you will know them
 
 >fighting was ordained for them
+
+>So remain on a right course as you have been commanded
 
 >these hands have ministered to my necessities
 
@@ -788,7 +797,7 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >They fulfill vows and fear a Day whose evil will be widespread. And they give food in spite of love for it to the needy, the orphan, and the captive
 
->weigh with an even balance. That is the best
+>That you not transgress within the balance
 
 >their tongues assert the lie that they will have the best [from Him]. Assuredly, they will have the Fire
 
