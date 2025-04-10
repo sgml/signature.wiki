@@ -115,6 +115,9 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Steven Adams**
 
 * Kyle Filipowski
+* Guerschon Yabusele
+* Johnathan Mogbo
+* Orlando Robinson
 * Kel'el Ware
 * Bismack Biyombo
 * Wendell Carter Jr.
