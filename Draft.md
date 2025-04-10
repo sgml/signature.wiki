@@ -63,6 +63,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * Kevin Porter Jr.
 * Tyus Jones
 * Isaiah Collier
+* T.J. McConnell
 * Chris Paul
 * Koby White
 * Jaden Ivey
