@@ -68,6 +68,7 @@
 * ActionScript: Apache Royale (https://royale.apache.org/royale-commercial-support/)
 * JavaScript: TiddlyWiki (https://tiddlywiki.com/)
 * JavaScript: Jest Lite (https://github.com/kvendrik/jest-lite)
+* JavaScript: Better SQLite3 (https://www.npmjs.com/package/better-sqlite3)
 * TypeScript: VSCodium (https://vscodium.com/)
 * TypeScript: ESLintConfig (https://github.com/ArkadiumInc/eslint-config)
 * C++: Scintilla (https://www.scintilla.org/)
