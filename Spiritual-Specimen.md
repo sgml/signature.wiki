@@ -24,6 +24,8 @@
 
 >garments which protect you from the heat and garments which protect you from your [enemy in] battle. Thus does He complete His favor upon you that you might submit
 
+>And if you fear [an enemy, then pray] on foot or riding.
+
 >I am not of the pretentious
 
 >So watch; indeed, I am with you a watcher
