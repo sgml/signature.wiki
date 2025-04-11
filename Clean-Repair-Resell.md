@@ -1,3 +1,25 @@
+## Certification Programs for Device Repair
+
+### Chromebook Repair
+The [WISE™ Chromebook Repair Training and Certification](https://www.iresq.com/chromebook-repair-training-and-certification/) program offers:
+- **Level 1 Certification**: Basics of Chromebook diagnosis and repair.
+- **Level 2 Certification**: Advanced techniques for Chromebook repair.
+This certification is an industry-recognized standard for technicians.
+
+### Samsung Galaxy Repair
+The [Samsung Mobile Repair Essentials](https://www.coursera.org/learn/samsung-mobile-repair-essentials) course covers:
+- Tools required for Samsung Galaxy repairs.
+- Safety protocols to ensure proper handling.
+- Repair techniques for various Samsung devices.
+Completion of this course enhances proficiency in repairing Samsung Galaxy devices.
+
+### Google Pixel Repair
+Google provides authorized repair training through its [Pixel Repair Program](https://support.google.com/pixelphone/answer/10227672?hl=en). 
+This program covers:
+- Repair processes for both in-warranty and out-of-warranty Pixel devices.
+- The use of certified Google parts to ensure high-quality repairs.
+
+## Random Repair
 * Glue
 * Coins
 * Jewelry
