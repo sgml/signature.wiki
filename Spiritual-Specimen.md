@@ -2231,7 +2231,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >slapped her own face
 
->Those who were oppressed will say to those who were arrogant
+>Those who were oppressed will say to those who were arrogant, "If not for you, we would have been believers."
 
 >do you submit to the one who is subject to you and to him who embezzles you and to him who takes from you and to him who exalts himself over you and to him who strikes you on your face
 
