@@ -640,6 +640,21 @@ postal_mail_difficult_to_digitize:
 * https://www.redfishtech.com/jobs/frontend-architect/
 
 ## Non-Profit
+
+### Categories
+#### Toastmasters-like Organizations
+- [Rotary International](https://www.rotary.org/en)
+- [Dale Carnegie Training](https://www.dalecarnegie.com/en)
+
+#### March of Dimes-like Organizations
+- [American Heart Association](https://www.heart.org/)
+- [Michael J Fox Foundation](https://www.michaeljfox.org/)
+
+#### St. Jude's-like Organizations
+- [Ronald McDonald House Charities](https://rmhc.org/)
+- [Make-A-Wish Foundation](https://wish.org/)
+
+### References
 * https://www.mercycorps.org/
 * 350.org
 * https://trends.builtwith.com/websitelist/USA-Charities-and-Non-Profits
