@@ -1277,6 +1277,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Alien Hominid
 * WWE Wrestlemania XIX
 * Naruto: Clash of Ninja
+* One Piece: Grand Battle
 * Disney's The Haunted Mansion ( UPC: 0739069630155 )
 * Carmen Sandiego: The Secret of the Stolen Drums ( UPC: 5060031061925 )
 * Fight Night Round 2
