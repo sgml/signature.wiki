@@ -1836,6 +1836,20 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Blessed is the one whom God corrects; so do not despise the discipline of the Almighty
 
+>do not desire their company
+
+>Do not desire his delicacies
+
+>Do not desire the night
+
+>Do not desire her beauty 
+
+>And do not desire his death
+
+>Do not desire the silver or gold
+
+>Do not desire to possess anything that belongs to another person
+
 >you say what you do not do
 
 >A righteous man hateth lying: but a wicked man is loathsome, and cometh to shame.
