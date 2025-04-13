@@ -3008,6 +3008,8 @@ sqlite + ssh + post by mail
 
 # Front-End Architecture 
 
+XSLT Security + Redirects
+
 https://anyonecanlearntocode.com/blog_posts/why-vue-not-react-is-the-new-jquery
 
 https://lit.dev/docs/tools/adding-lit/
