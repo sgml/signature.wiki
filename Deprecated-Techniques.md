@@ -187,6 +187,10 @@ IE6_Technologies:
   OLE_Automation: 
     Modern_Equivalent: WebAssembly
 ```
+
+### WDDX
+* https://www.xml.com/pub/a/98/10/wddx21.html
+
 ### DHTML
 * https://documentation.help/MS-Office-DHTML-HTML-CSS/documentation.pdf
 * https://www.quirksmode.org/js/dom0.html
