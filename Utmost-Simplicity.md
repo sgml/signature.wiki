@@ -1972,6 +1972,9 @@ END {
 1. https://www.openstreetmap.org/user/GrumpyGorilla/diary/404118
 1. https://citizendium.org/wiki/CZ:Personnel
 
+## Simplest Hypocrisy
+1. https://www.sportingnews.com/us/nba/minnesota-timberwolves/news/nba-veteran-furious-nba-latest-anthony-edwards-decision-after-timberwolves-star-leads-minnesota-playoffs/d4d3c39a75833534c5fefb22
+
 ## Simplest Dollar out of 15 cents
 1. https://rewards.bing.com/redeem/000800000064
 1. https://apps.apple.com/us/app/id1227019728
