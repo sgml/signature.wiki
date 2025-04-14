@@ -10,6 +10,14 @@
 * https://hbcutimes.com/
 * https://peopleofcolorintech.com/
 
+## Specific Colleges
+* Barclay College
+* Deep Springs College
+* Berea College
+* College of the Ozarks
+* Curtis Institute of Music
+* Williamson College of the Trades
+* University of the People
 ## Scholarships
 * https://scholarships360.org/scholarships/scholarships-for-middle-school-students/
 * https://tomjoynerfoundation.org/scholarships-list/
