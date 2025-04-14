@@ -341,6 +341,7 @@ mediawiki_successful_sites:
 ```
 
 ## Personalization
+
 | **Method**                       | **Description**                                                                                                                                  | **Reference**                                                                                                     |
 |----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
 | **Use the Tiddler Index**        | Browse all tiddlers from the "Open..." option in the "More" dropdown menu.                                                                        | [TiddlyWiki Documentation - More Menu](https://tiddlywiki.com/#MoreMenu)                                         |
