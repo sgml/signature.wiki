@@ -9,6 +9,9 @@
 * https://hirtius.sourceforge.io/docs/help/wiki.html
 * https://tiddlywiki.com/static/Modals.html
 
+## JSON Tiddler
+* https://tiddlywiki.com/static/Reading%2520data%2520from%2520JSON%2520tiddlers.html
+
 ## Themes
 * https://tiddlywiki.com/static/Community%2520Themes.html
 * https://tiddlywiki.com/static/Using%2520Stylesheets.html
