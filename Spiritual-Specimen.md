@@ -1312,6 +1312,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >You should not neglect your health, but consider it the means which enables you to serve. It -- the body -- is like a horse which carries the personality and spirit, and as such should be well cared for so it can do its work! You should certainly safeguard your nerves, and force yourself to take time, and not only for prayer meditation, but for real rest and relaxation.
 
+>Let us not neglect 
+
 >Enactments (Reward for good or punishment for evil) have already passed away before you; so travel in the earth, then look into how was the end of the beliers. This is an evidence for mankind and a guidance and an admonition for the pious. And do not feel feeble nor grieve; and you are the most exalted in case you are believers.
 
 >made evident those who are steadfast
