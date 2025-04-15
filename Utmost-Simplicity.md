@@ -63,6 +63,7 @@
 * Air Purifier
 * Acupuncture
 * Acupressure Mat
+
 ## Simplest Office Organization
 * Keyboard in your lap
 * Monitor on your desk
@@ -1921,6 +1922,7 @@ END {
 1. https://nyt-library-demo.herokuapp.com/
 
 ## Simplest Organizational Query String/URL Pattern
+1. http://www.ancienttexts.org/library/
 1. https://commons.wikimedia.org/wiki/Category:Button_cells
 1. https://www.wikidata.org/w/index.php?search=button+cell
 1. https://www.linkedin.com/mynetwork/network-manager/hashtags/
