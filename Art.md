@@ -243,6 +243,8 @@ Thought I was a donut, you tried to glaze me
 * https://www.blkmktvintage.com/collections/frontpage
 * https://www.eastbaytimes.com/2023/01/31/life-of-montclairs-clay-a-tech-pioneer-includes-several-black-firsts/amp/
 * https://www.youtube.com/watch?v=K3xuz9ogh7M
+* https://theblackwallsttimes.com/2023/05/31/mark-deans-pc-inventions-and-improvements-were-patently-genius/
+* https://www.pcgamer.com/dr-mark-dean-interview-ibm-engineer/
 * https://www.planning.org/planning/2021/winter/11-black-urbanists-every-planner-should-know/
 * https://www.armytimes.com/news/your-military/2025/03/24/one-of-last-surviving-tuskegee-airmen-criticizes-trumps-dei-purge/
 * https://blavity.com/black-librarians-civil-rights-history
