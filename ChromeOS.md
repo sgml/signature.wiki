@@ -132,6 +132,11 @@ Use CONCAT, INDIRECT and ROW to get the value of a column in the current row and
 =CONCAT(INDIRECT(CONCAT("A", ROW())),"@example.org")
 ```
 
+### Google Apps Scripts
+| Module Name      | Description                                                                      | Key Dependencies                    | GitHub URL                                                  |
+|------------------|----------------------------------------------------------------------------------|-------------------------------------|-------------------------------------------------------------|
+| md2googledocs    | A tool for converting Markdown files into Google Docs documents via the Google Docs API. Its README explains how it leverages Google Docs, and its package.json includes both `googleapis` and `google-auth-library`. | googleapis, google-auth-library     | [github.com/rupambhatt/md2googledocs](https://github.com/rupambhatt/md2googledocs) |
+| gdocs2md         | A module that retrieves Google Docs documents using the Google Docs API and converts them to Markdown. The README describes its Google Docs integration, and its package.json cites `googleapis` as a dependency along with `google-auth-library` for authentication. | googleapis, google-auth-library     | [github.com/burke-software/gdocs2md](https://github.com/burke-software/gdocs2md) |
 
 ### Docs
 
