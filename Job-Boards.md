@@ -642,6 +642,19 @@ postal_mail_difficult_to_digitize:
 ## Non-Profit
 
 ### Categories
+#### EdTech
+| Organization       | Focus Area                                          | Year Founded | Website                                      |
+|--------------------|-----------------------------------------------------|--------------|----------------------------------------------|
+| TalkingPoints      | School communication & parent engagement            | 2016         | [talkingpointsapp.org](https://talkingpointsapp.org) |
+| NeighborSchools    | Improving childcare & early education access via tech | 2018         | [neighborschools.com](https://www.neighborschools.com) |
+| Schoolhouse.world  | Free tutoring & academic support (initiative by Khan Academy) | 2020         | [schoolhouse.world](https://schoolhouse.world)          |
+
+| Organization       | Focus Area                                          | Year Founded | Website                                |
+|--------------------|-----------------------------------------------------|--------------|----------------------------------------|
+| Code.org           | Expanding K–12 computer science education           | 2013         | [code.org](https://code.org)           |
+| CommonLit          | Free, standards‐aligned reading resources for K–12  | 2014         | [commonlit.org](https://commonlit.org) |
+| OpenUp Resources   | Open educational resources (notably in math)        | 2012         | [openupresources.org](https://openupresources.org) 
+
 #### Toastmasters-like Organizations
 - [Rotary International](https://www.rotary.org/en)
 - [Dale Carnegie Training](https://www.dalecarnegie.com/en)
