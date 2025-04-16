@@ -141,6 +141,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Oxymoron
 1. Backless turtleneck
 1. https://en.m.wikipedia.org/wiki/Parody_religion
+1. https://theonion.com/youre-not-the-man-i-married-youre-significantly-more-attractive-and-loving/
 
 ### Simplest CRUD Freemium App
 1. Logging (https://en.wikipedia.org/wiki/NXLog)
