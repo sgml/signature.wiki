@@ -1,6 +1,7 @@
 >The fact is that when node.js came along, JavaScript replaced Java and C#, but this led to things like classes in ES6, dependency injection in Angular.js, decorators in Ember, CSS-in-JS, ecosystem lock-in, engine-lock-in, etc, etc.
 
 ## Frameworks
+### Full Stack
 | Rank | Project             | Main Repository / Reference URL                                                                       | Estimated Contributors | Estimated Contributors URL                                                                                          | Programming Language | Years of History | Latest PR Merge Date | Latest PR Merge Date URL                                                                                  | Reference URL                                                                              |
 |------|---------------------|--------------------------------------------------------------------------------------------------------|------------------------|---------------------------------------------------------------------------------------------------------------------|----------------------|------------------|----------------------|-----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
 | 1    | AEM                 | [ACS AEM Samples](https://github.com/Adobe-Consulting-Services/acs-aem-samples)                         | ~16                    | [Contributors](https://github.com/Adobe-Consulting-Services/acs-aem-samples/graphs/contributors)                     | Java                 | 23               | 2025-03-15           | [Commits](https://github.com/Adobe-Consulting-Services/acs-aem-samples/commits/main)                        | https://github.com/Adobe-Consulting-Services/acs-aem-samples                                 |
@@ -33,6 +34,23 @@
 | 28   | Django              | [django/django](https://github.com/django/django)                                                  | ~2,000                 | [Contributors](https://github.com/django/django/graphs/contributors)                                               | Python               | 20               | 2025-03-31           | [Commits](https://github.com/django/django/commits/main)                                                     | https://github.com/django/django                                                              |
 | 29   | Symfony             | [symfony/symfony](https://github.com/symfony/symfony)                                              | ~3,920                 | [Contributors](https://github.com/symfony/symfony/graphs/contributors)                                             | PHP                  | 20               | 2025-03-30           | [Commits](https://github.com/symfony/symfony/commits/main)                                                   | https://github.com/symfony/symfony                                                            |
 | 30   | Ruby on Rails       | [Rails Contributors](https://contributors.rubyonrails.org/) (or [rails/rails](https://github.com/rails/rails)) | ~6,900                 | [Contributors](https://github.com/rails/rails/graphs/contributors)                                                 | Ruby                 | 21               | 2025-04-02           | [Commits](https://github.com/rails/rails/commits/main)                                                       | https://contributors.rubyonrails.org/                                                         |
+
+### Frontend
+| Library         | Language   | Deprecated Library                | Modern Drop‑In Replacement | API Compatibility | GitHub URL                                                         |
+|-----------------|------------|-----------------------------------|----------------------------|-------------------|--------------------------------------------------------------------|
+| jQuery          | JavaScript | jQuery                            | Cash                       | True              | [github.com/fabiospampinato/cash](https://github.com/fabiospampinato/cash) |
+| Moment.js       | JavaScript | Moment.js                         | Day.js                     | True              | [github.com/iamkun/dayjs](https://github.com/iamkun/dayjs)          |
+| Lodash          | JavaScript | Lodash (CommonJS version)         | lodash‑es                  | True              | [github.com/lodash/lodash](https://github.com/lodash/lodash)         |
+| RequireJS       | JavaScript | RequireJS                         | curl.js                    | True              | [github.com/cujojs/curl](https://github.com/cujojs/curl)             |
+
+| Library         | Language   | Deprecated Library | Modern Drop‑In Replacement | API Compatibility | GitHub URL                                                         |
+|-----------------|------------|--------------------|----------------------------|-------------------|--------------------------------------------------------------------|
+| jQuery          | JavaScript | jQuery             | Cash                       | True              | [github.com/fabiospampinato/cash](https://github.com/fabiospampinato/cash) |
+| Moment.js       | JavaScript | Moment.js          | Luxon                      | False             | [github.com/moment/luxon](https://github.com/moment/luxon)           |
+| Lodash          | JavaScript | Lodash             | Ramda                      | False             | [github.com/ramda/ramda](https://github.com/ramda/ramda)             |
+| Axios           | JavaScript | Axios              | Ky                         | False             | [github.com/sindresorhus/ky](https://github.com/sindresorhus/ky)       |
+| RequireJS       | JavaScript | RequireJS          | SystemJS                   | False             | [github.com/systemjs/systemjs](https://github.com/systemjs/systemjs) |
+| Blueprint CSS   | CSS        | Blueprint CSS      | Bulma                      | False             | [github.com/jgthms/bulma](https://github.com/jgthms/bulma)             |
 
 ## Resources
 * https://github.com/transpiler/awesome-transpiler
