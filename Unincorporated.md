@@ -136,6 +136,20 @@ publishing the same orally, by radio, or in written or printed form.
 
 ### Founders
 
+#### Groups
+| Decade   | Event                                                                                                                                                                      |
+|----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1930s**  | Founded in 1935 when Bill Wilson met Dr. Bob Smith, marking the beginning of the A.A. movement.                                                                           |
+| **1940s**  | Expansion accelerated by the influential publication of the "Big Book" (published in 1939), which helped spur group formation across the U.S. and Canada.            |
+| **1950s**  | Formal adoption of the Twelve Traditions in 1950, establishing guiding principles for A.A. groups worldwide.                                                               |
+| **1960s**  | International expansion as A.A. groups began forming in countries such as Japan and New Zealand.                                                                          |
+| **1970s**  | Establishment of the General Service Office Archives in 1975 to preserve the historical records of A.A.                                                                     |
+| **1980s**  | Celebration of the 50th anniversary in 1985, marking half a century of helping alcoholics achieve sobriety.                                                                |
+| **1990s**  | Embrace of technology with the launch of the official A.A. website, broadening outreach and accessibility.                                                                 |
+| **2000s**  | Continued growth, with literature and resources evolving to be more inclusive and accessible to a wider audience.                                                         |
+| **2010s**  | A strengthened focus on outreach and inclusivity, addressing the needs of diverse communities and ensuring broader support within the A.A. framework.                      |
+| **2020s**  | Adaptation to the COVID-19 pandemic with the introduction of virtual meetings, enabling members to stay connected despite physical distancing.                           |
+
 #### Men
 ```
 associations:
