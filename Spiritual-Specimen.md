@@ -2347,6 +2347,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >But he who does of righteous deeds while he is a believer - he will neither fear injustice nor deprivation.
 
+>We will not deprive them of anything of their deeds. Every person, for what he earned, is retained
+
 >an injustice and a lie
 
 >It lets nothing remain and leaves nothing
