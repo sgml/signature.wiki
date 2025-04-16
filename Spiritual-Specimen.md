@@ -78,6 +78,8 @@
 
 >But Yeshua said to them, "Strive hard to enter the narrow gate, for I say to you, many shall seek to enter and they shall not be able."
 
+>strive against them
+
 >who hates his life in this world
 
 >I do not judge as people judge
