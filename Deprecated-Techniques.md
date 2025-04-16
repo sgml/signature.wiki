@@ -1202,6 +1202,7 @@ java_projects_targeted_adobe_air:
 * https://www.uml-diagrams.org/examples/java-servlet-30-api-package-diagram-example.html
 * https://static.javadoc.io/javax.servlet/javax.servlet-api/3.1.0/index-all.html
 * https://wiki.eclipse.org/Jetty/Tutorial/Jetty_and_Maven_HelloWorld
+* https://jetty.org/docs/jetty/12/programming-guide/arch/threads.html
 * https://www.eclipse.org/jetty/documentation/9.4.x/security-reports.html
 * https://www.eclipse.org/jetty/documentation/current/override-web-xml.html
 * https://blogs.msdn.microsoft.com/allthingscontainer/2016/08/25/building-a-java-based-restful-service-to-run-in-dcos/
