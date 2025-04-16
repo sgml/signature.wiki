@@ -48,6 +48,54 @@
 * https://cloud.ibm.com/docs/databases-for-postgresql?topic=databases-for-postgresql-connecting-psql
 * https://severalnines.com/blog/backup-postgresql-using-pgdump-and-pgdumpall/
 ### pg_dump / pg_restore
+#### Process
+```
+migration_workflow:
+  - step: "Perform Initial Migration"
+    actions:
+      - name: "Export Schema and Data"
+        tool: "pg_dump"
+        command: "pg_dump -h source-db.example.com -U source_user -d source_db > dump.sql"
+        description: "Use pg_dump to export schema and data from the source database."
+      - name: "Import Schema and Data"
+        tool: "pg_restore"
+        command: "pg_restore -h target-db.example.com -U target_user -d target_db < dump.sql"
+        description: "Use pg_restore to import the dump into the target database."
+
+  - step: "Set Up AWS DMS for Continuous Replication"
+    actions:
+      - name: "Create Replication Instance"
+        tool: "AWS DMS"
+        api_call: "create_replication_instance"
+        description: "Set up a replication instance using AWS DMS."
+      - name: "Create Source Endpoint"
+        tool: "AWS DMS"
+        api_call: "create_endpoint"
+        description: "Define the source database endpoint in AWS DMS."
+      - name: "Create Target Endpoint"
+        tool: "AWS DMS"
+        api_call: "create_endpoint"
+        description: "Define the target database endpoint in AWS DMS."
+      - name: "Configure Replication Task"
+        tool: "AWS DMS"
+        api_call: "create_replication_task"
+        description: "Set up a replication task in AWS DMS for Change Data Capture (CDC)."
+      - name: "Start Replication Task"
+        tool: "AWS DMS"
+        api_call: "start_replication_task"
+        description: "Start the DMS task to replicate changes continuously."
+
+  - step: "Monitor and Validate Migration"
+    actions:
+      - name: "Monitor Task Progress"
+        tool: "AWS DMS"
+        api_call: "describe_replication_tasks"
+        description: "Use AWS DMS to monitor the status of the migration task."
+      - name: "Validate Target Database"
+        tool: "Manual Testing"
+        description: "Ensure data and schema consistency in the target database."
+```
+
 * https://gist.github.com/valferon/4d6ebfa8a7f3d4e84085183609d10f14?permalink_comment_id=3939020
 * https://www.postgresqltutorial.com/postgresql-administration/postgresql-backup-database/
 * https://severalnines.com/blog/backup-postgresql-using-pgdump-and-pgdumpall/
