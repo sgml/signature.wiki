@@ -224,7 +224,7 @@ The token decode method has either never been called to create the JWT string, o
 
 >object of type 'NoneType' has no len()
 
-The argument is missing; add it based on the method signature
+The argument is missing, specifically the graphql query string; add it inline or in a `.graphql`
 
 >python3 is already the newest version
 
