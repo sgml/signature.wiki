@@ -217,7 +217,10 @@ The value of the Bearer token is missing the inital character, `ey` for example
 
 > Unauthorized: could not verify token, AUTH: could not extract headers from token: null
 
-The token has not been created or the decode method has been called on the JWT string; use hasattr to avoid this
+The token decode method has either never been called to create the JWT string, or it has been called twice; use hasattr to avoid this:
+
+    if hasattr(self.token,'decode'):
+        self.token = self.token.decode()
 
 >object of type 'NoneType' has no len()
 
