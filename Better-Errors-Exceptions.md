@@ -219,6 +219,10 @@ The value of the Bearer token is missing the inital character, `ey` for example
 
 The token has not been created or the decode method has been called on the JWT string; use hasattr to avoid this
 
+>object of type 'NoneType' has no len()
+
+The argument is missing; add it based on the method signature
+
 >python3 is already the newest version
 
 Python3 is not available on the package manager for this OS; install python manually;
