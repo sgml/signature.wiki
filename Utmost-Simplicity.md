@@ -3333,6 +3333,15 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Culinary Backporting
 * Vegan Sloppy Joes: https://www.edenfoods.com/recipes/view.php?recipes_id=1333
 
+# Simplest KPIs
+* Personal development
+* Community service
+* Wellness Presentations
+* Authorship
+* Show and Tell
+* Survey Responsiveness
+* One-on-One Frequency
+
 # Simplest Port from Perl
 * https://docstore.mik.ua/orelly/linux/cgi/ch06_02.htm
 * https://metacpan.org/pod/Apache::SSI
