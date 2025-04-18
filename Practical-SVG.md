@@ -3,6 +3,41 @@
 * https://svg-edit.github.io/svgedit/releases/svg-edit-2.8.1/svg-editor.html
 
 ## Animation
+### Example
+```
+<svg width="200" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Head -->
+  <circle cx="100" cy="50" r="30" stroke="black" stroke-width="2" fill="none" />
+
+  <!-- Body -->
+  <line x1="100" y1="80" x2="100" y2="200" stroke="black" stroke-width="2" />
+
+  <!-- Left Arm -->
+  <line x1="100" y1="120" x2="60" y2="150" stroke="black" stroke-width="2" />
+
+  <!-- Right Arm (Animated) -->
+  <line x1="100" y1="120" x2="140" y2="150" stroke="black" stroke-width="2">
+    <animateTransform
+      attributeName="transform"
+      attributeType="XML"
+      type="rotate"
+      from="270 100 120"
+      to="-30 100 120"
+      dur="1s"
+      repeatCount="indefinite"
+      begin="0s"
+      fill="freeze"
+    />
+  </line>
+
+  <!-- Left Leg -->
+  <line x1="100" y1="200" x2="70" y2="300" stroke="black" stroke-width="2" />
+
+  <!-- Right Leg -->
+  <line x1="100" y1="200" x2="130" y2="300" stroke="black" stroke-width="2" />
+</svg>
+```
+### References
 * https://developer.mozilla.org/en-US/docs/Web/SVG/SVG_animation_with_SMIL
 * https://blog.tomayac.com/2019/12/01/animated-svg-favicons/
 * https://thenounproject.com/term/cartoon/
