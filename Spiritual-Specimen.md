@@ -966,6 +966,16 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >He said, "Our Lord is He who gave each thing its form and then guided [it]."
 
+>They distort words beyond their [proper] usages, saying "If you are given this, take it; but if you are not given it, then beware." 
+
+>do not follow their inclinations and beware of them, lest they tempt you away 
+
+>among your wives and your children are enemies to you, so beware of them.
+
+>And when it is said to them, "Do not cause corruption on the earth," they say, "We are but reformers." Unquestionably, it is they who are the corrupters, but they perceive [it] not.
+
+>And when it is said to them, "Believe as the people have believed," they say, "Should we believe as the foolish have believed?" Unquestionably, it is they who are the foolish, but they know [it] not.
+
 >an image formed by the art and imagination of man
 
 >I praise you seven times a day for your righteous judgments
@@ -1542,6 +1552,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >lay down his neshamah for his chaverim
 
+>That is because they believed, and then they disbelieved; so their hearts were sealed over, and they do not understand.
 
 >Whatever you give for interest to increase within the wealth of people will not increase
 
