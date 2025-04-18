@@ -604,6 +604,25 @@ postal_mail_difficult_to_digitize:
 * https://www.indeed.com/jobs?q=title%3Aintegration+legacy&l=Remote&
 * https://www.linkedin.com/jobs/search/?f_TPR=r604800&f_WT=2&keywords=mainframe
 
+### Legacy Languages
+
+1. **R**: CRAN (Comprehensive R Archive Network) (~19,000 packages)  
+1. **ColdFusion**: ForgeBox (~1,500 packages)  
+1. **C++**: Conan (~10,000 packages)  
+1. **Emacs Lisp**: MELPA (~4,000 packages)  
+1. **Haxe**: Haxelib (~1,000 libraries)  
+1. **Smalltalk**: Squeaksource or Pharo’s Catalog (~Hundreds of packages)  
+1. **Tcl**: Tcllib (~100 modules)  
+1. **XSLT**: No centralized package manager; libraries are distributed manually  
+1. **ActionScript 2/3**: No centralized package manager; libraries distributed manually  
+1. **SAS**: No centralized package manager; libraries/macros distributed manually  
+1. **Fortran**: No centralized package manager; libraries distributed manually or through repositories like GitHub  
+1. **Ada**: No centralized package manager; libraries managed manually or through repositories like Alire (~Hundreds of libraries)  
+1. **COBOL**: No centralized package manager; libraries are distributed manually  
+1. **Assembly Language**: No centralized package manager; libraries distributed manually  
+
+
+
 ## Network Engineer
 * https://www.linkedin.com/jobs/search/?keywords=snmp
 * https://www.linkedin.com/jobs/search/?keywords=pardot
