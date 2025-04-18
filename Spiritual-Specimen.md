@@ -1206,6 +1206,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Teach us to number our days, that we may gain a heart of wisdom.
 
+>Go and measure the Temple of God and the altar, and count the number of worshipers.
+
 >You provide a broad path for my feet
 
 >You are to differentiate between what's sacred and common
@@ -2328,6 +2330,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >justice, mercy, trust
 
 >First clean the inside of the cup, so that the outside may be clean too
+
+>for whoever promotes himself will be humbled, and whoever humbles himself will be promoted
 
 >will not return it to you unless you are constantly standing over him [demanding it]. That is because they say, "There is no blame upon us concerning the unlearned."
 
