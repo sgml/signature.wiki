@@ -835,6 +835,10 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >So be patient for the decision of your Lord and do not obey from among them a sinner or ungrateful [disbeliever].
 
+>Indeed, mankind is [generally] most unjust and ungrateful.
+
+>He details the signs for a people who know
+
 >And mention the name of your Lord [in prayer] morning and evening
 
 >And during the night prostrate to Him and exalt Him a long [part of the] night.
@@ -1764,8 +1768,6 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Every time their skins are roasted through We will replace them with other skins so they may taste the punishment
 
 >I will come to them from before them and from behind them and on their right and on their left, and You will not find most of them grateful
-
->And none rejects Our signs except everyone treacherous and ungrateful.
 
 >And the example of a bad word is like a bad tree, uprooted from the surface of the earth, not having any stability.
 
