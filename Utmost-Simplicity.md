@@ -1982,6 +1982,8 @@ END {
 ## Simplest Hypocrisy
 1. https://www.sportingnews.com/us/nba/minnesota-timberwolves/news/nba-veteran-furious-nba-latest-anthony-edwards-decision-after-timberwolves-star-leads-minnesota-playoffs/d4d3c39a75833534c5fefb22
 
+1. https://www.eastbaytimes.com/2006/03/10/bland-booed-after-state-title-celebration-prep-notebook/
+
 ## Simplest Dollar out of 15 cents
 1. https://rewards.bing.com/redeem/000800000064
 1. https://apps.apple.com/us/app/id1227019728
