@@ -6,6 +6,10 @@
 * https://www.postgresql.org/docs/current/fuzzystrmatch.html
 * https://www.sqlite.org/afl/doc/trunk/README.md
 
+## Date Diffing
+* https://www.geeksforgeeks.org/postgresql-datediff-function/
+* https://docs.getdbt.com/blog/datediff-sql-love-letter
+
 ## Postgres
 ### MTLS
 * https://smallstep.com/hello-mtls/doc/server/postgresql
