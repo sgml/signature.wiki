@@ -163,6 +163,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. Licensed Game
 1. emoji poem
 1. Movie Review
+1. https://www.nba.com/learn-the-game
+1. https://giphy.com/search/selena
 
 ## Simplest Hedge
 1. CXW
