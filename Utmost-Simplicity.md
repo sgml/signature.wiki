@@ -168,6 +168,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://giphy.com/search/ebonee-davis
 1. https://giphy.com/search/Hadoken!!!
 1. https://giphy.com/search/ashanti
+1. https://giphy.com/search/vanity-6
 
 ## Simplest Hedge
 1. CXW
