@@ -166,6 +166,8 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://www.nba.com/learn-the-game
 1. https://giphy.com/search/selena
 1. https://giphy.com/search/ebonee-davis
+1. https://giphy.com/search/Hadoken!!!
+1. https://giphy.com/search/ashanti
 
 ## Simplest Hedge
 1. CXW
