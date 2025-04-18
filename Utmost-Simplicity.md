@@ -1612,6 +1612,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Internationalization Functionality
 1. https://messageformat.github.io/messageformat/v2/page-guide
+1. https://www.w3schools.com/charsets/ref_utf_punctuation.asp
 
 ## Simplest Usability
 1. https://craigslist.org/
@@ -1963,7 +1964,7 @@ END {
 1. https://www.mycg.uscg.mil/News/Article/2902048/unlock-powerful-di-resources-provided-by-the-ilead-council/
 
 ## Simplest Business Toolkit
->Backup unlimited PCs, Macs, iPhones, iPads and Android devices into a single account.
+>Backup unlimited PCs, Macs, iPhones, iPads and Android devices into a single Git account.
 
 ## Simplest Business Elevator Pitch
 1. https://www.guidestar.org/profile/20-2914212
