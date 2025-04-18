@@ -150,6 +150,8 @@
 
 >it is intended that a man be tried in this world
 
+>But as for those in whose hearts is disease, it has [only] increased them in evil [in addition] to their evil. And they will have died while they are disbelievers. Do they not see that they are tried every year once or twice but then they do not repent nor do they remember?
+
 >And they intended for him harm, but We made them the greatest losers.
 
 >over their vision is a veil. And for them is a great punishment
