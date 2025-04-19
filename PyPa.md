@@ -119,6 +119,54 @@ my_table = Truths(['a', 'b', 'x', 'd'], expressions)
 print(my_table)
 ```
 
+## Pip vs Poetry
+```
+differences:
+  - dependency_resolution:
+      poetry:
+        description: Uses a sophisticated dependency resolver and lockfile (poetry.lock), which can lead to failures (e.g., timeouts, conflicts) in workflows.
+        issues:
+          - Resolving dependencies may hang indefinitely.
+          - Lockfile conflicts across environments.
+      pip:
+        description: Relies on requirements.txt, which simplifies installation and reduces dependency resolution complexity.
+  - keyring_support:
+      poetry:
+        description: Integrates with keyring for credential management, which can fail if no valid keyring backend is found.
+      pip:
+        description: Does not rely on keyring, avoiding such issues.
+  - virtual_environment_management:
+      poetry:
+        description: Automatically creates and manages virtual environments, which can cause conflicts in GitHub Actions.
+        issues:
+          - Virtualenv creation failure due to restricted access.
+          - Path mismatches between runners.
+      pip:
+        description: Does not inherently manage virtual environments and works directly in the provided environment.
+  - configuration_complexity:
+      poetry:
+        description: Requires additional configurations, such as experimental features or disabling keyring in workflows.
+      pip:
+        description: Simpler setup with fewer configurations needed.
+  - caching_dependencies:
+      poetry:
+        description: More challenging due to reliance on poetry.lock and virtualenvs cache (~/.cache/pypoetry/virtualenvs).
+        issues:
+          - Improper caching may lead to redundant installations or failures.
+      pip:
+        description: Simpler caching using ~/.cache/pip, which is more reliable.
+  - dependency_sources:
+      poetry:
+        description: Supports Git-based dependencies and additional repositories, but may cause issues such as Git protocol errors.
+      pip:
+        description: Handles Git-based dependencies with fewer issues.
+
+summary:
+  poetry:
+    description: Advanced package management with sophisticated features like dependency resolution and keyring integration, but can complicate GitHub Actions workflows.
+  pip:
+    description: Simpler and more minimalistic package management, avoiding many of the issues Poetry encounters in workflows.
+```
 ### Install pip-audit
 
 Add `pip-audit` to your requirements.txt and run it as part of the CI build to find vulnerabilities in installed modules
