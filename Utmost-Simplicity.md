@@ -169,6 +169,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://giphy.com/search/Hadoken!!!
 1. https://giphy.com/search/ashanti
 1. https://giphy.com/search/vanity-6
+1. https://giphy.com/Capcom/
 
 ## Simplest Hedge
 1. CXW
