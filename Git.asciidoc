@@ -483,6 +483,39 @@ https://github.com/foo/bar/compare/master...develop
 
 ## Github Actions
 
+### Github Actions Environment Variables
+
+# GitHub Actions Environment Variables
+
+## Workflow and Run Information
+- `GITHUB_WORKFLOW`
+- `GITHUB_RUN_ID`
+- `GITHUB_RUN_NUMBER`
+- `GITHUB_ACTION`
+- `GITHUB_ACTIONS`
+
+## Repository Information
+- `GITHUB_REPOSITORY`
+- `GITHUB_REPOSITORY_OWNER`
+- `GITHUB_REF`
+- `GITHUB_REF_NAME`
+- `GITHUB_REF_TYPE`
+- `GITHUB_SHA`
+
+## Runner Information
+- `GITHUB_WORKSPACE`
+- `RUNNER_OS`
+- `RUNNER_ARCH`
+- `RUNNER_TEMP`
+- `RUNNER_TOOL_CACHE`
+
+## Event Information
+- `GITHUB_EVENT_NAME`
+- `GITHUB_EVENT_PATH`
+
+## Secret Information
+- Secrets added in the repository settings, e.g., `MY_SECRET`
+
 ### Run once a day
 ```
 name: Run Script Daily
