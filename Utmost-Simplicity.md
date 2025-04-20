@@ -1067,6 +1067,7 @@ description:
 ## Simplest Security Model
 * https://ikiwiki.info/security/
 * https://openrss.org/blog/how-google-helped-destroy-adoption-of-rss-feeds
+* https://dwheeler.com/trusting-trust/
 
 ## Simplest SEO
 1. https://hypestat.com/compare/twinfinite.net/thegamer.com
