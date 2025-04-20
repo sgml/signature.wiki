@@ -1,5 +1,14 @@
 ## Idioms
 
+### CI/CD
+
+Use verbose arguments everywhere
+
+Delete files at runtime in CI/CD scripts, such as lockfiles
+
+Add files at runtime in CI/CD scripts, such as templated HTML
+
+
 ### Function Simplicity
 <pre>
 import logging
