@@ -262,6 +262,10 @@ Update the underlying requirements.txt or poetry.lock files to make sure any cac
 
 The name is not one of the keys within the dictionary; look at the dictionary to see which key names are defined, and change your variable name to match
 
+>KeyError: None
+
+The dictionary does not have a key with that name; set the variable another way
+
 >TypeError: string indices must be integers
 
 If you know the method signature, then the type returned by a nested function is wrong
