@@ -505,6 +505,10 @@ Version of urllib3 is no longer available on pypi. Goto pypi.org, find the lates
     pip install --upgrade urllib3
 
 ### botocore exceptions
+>botocore.exceptions.NoCredentialsError: Unable to locate credentials
+
+AWS credentials do not exist in the env vars; `AWS_ACCESS_KEY` and `AWS_SECRET_ACCESS_KEY`;
+
 >Invalid type for parameter SecretId
 
 1. Run the framework server `sls wsgi serve --stage develop` rather than the flask server
