@@ -11,6 +11,7 @@
 
 ## Mother of the Book
 * He brings the living out of the dead and brings the dead out of the living
+* Did We fail in the first creation? But they are in confusion over a new creation.
 * Lord of the two sunrises and Lord of the two sunsets.
 * Who created you, then provided for you, then will cause you to die, and then will give you life
 * with Him are the keys of the unseen; none knows them except Him
