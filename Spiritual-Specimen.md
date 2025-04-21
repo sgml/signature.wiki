@@ -1678,6 +1678,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >That in which my Lord has established me is better [than what you offer], but assist me with strength
 
+>in the land that We might teach him the interpretation of events
+
 >Oh, woe to me! I wish I had not taken that one as a friend.
 
 >Woe to him who says to wood, Come to life! ' Or to lifeless stone, Wake up! 
