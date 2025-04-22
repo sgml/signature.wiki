@@ -460,6 +460,12 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >men whom neither commerce nor sale distracts
 
+>when there came to them that which they recognized, they disbelieved in it
+
+>it may remain there as a witness against you.
+
+>sell the life of this world 
+
 >better than diversion and than a transaction
 
 >It may be that my Lord will give me [something] better than your garden and will send upon it a calamity from the sky, and it will become a smooth, dusty ground
