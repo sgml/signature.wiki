@@ -404,6 +404,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And whoever volunteers excess - it is better for him. But to fast is best for you, if you only knew.
 
+>intends for you ease and does not intend for you hardship and [wants] for you to complete the period
+
 >those who spend their wealth in the way
 
 >Then He keeps those for which He has decreed death and releases the others for a specified term.
@@ -2174,6 +2176,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >But cowards, traitors, perverts, murderers, the immoral, those who practice magic, those who worship idols, and all liars&mdash;the place for them is the lake burning with fire and sulfur, which is the second death.
 
 >I will surely plan against your idols after you have turned and gone away.
+
+>He turned to their gods and said, "Do you not eat?
 
 >So leave them and that which they invent.
 
