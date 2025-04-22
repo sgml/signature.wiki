@@ -597,13 +597,13 @@ except Exception as e:
    return jsonify({"exception": str(e)})
 </pre>
 
-Use the build environment variable to return try/except data in responses when for QA/Test environments:
+Use the build environment variable and `try/except` blocks to create fallback responses for QA/Test environments:
 
 <pre>
 try:
-    foo()
+    foo(os.getenv('BENV'))
 except Exception as e:
-    if BUILD_ENV == 'develop':
+    if bool(os.getenv('WORKER')):
         return {"error": e, status: 500}
     else:
         return {"data": [], status: 500}
