@@ -1428,6 +1428,8 @@ function mymodule_preprocess_node(&$variables) {
 * https://dcpcsb.org
 * https://redhat.com
 * https://wwe.com/
+* https://sifma.org
+* https://education.siggraph.hosting.acm.org/
 * https://www.soundonsound.com
 * http://2pac.ru
 * https://www.tomkentradio.com/
