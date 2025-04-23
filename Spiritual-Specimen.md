@@ -953,6 +953,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Through that water I then created gardens for you, the like of palms and grapevines. You have fruits of varying colours and appearance that grow within them, like figs, pomegranates and apples, of which you eat
 
+>Then eat from all the fruits and follow the ways of your Lord laid down [for you]." There emerges from their bellies a drink, varying in colors, in which there is healing for people. Indeed in that is a sign for a people who give thought.
+
 >The waters nourished it, deep springs made it grow tall; their streams flowed all around its base and sent their channels to all the trees of the field.
 
 >So We have brought into being for you therewith gardens of palms and vineyards; in them you have many fruits for you, and of them you eat. And a tree that comes out (Literally: goes out) from At-Tûr of Sayna (Mount Sinai) that grows fats (i.e., oil) and seasoning for (the) eaters.
