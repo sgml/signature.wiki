@@ -361,6 +361,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 ## Simplest Affiliate Link Curator
 1. https://www.racketboy.com/retro/the-rarest-most-valuable-xbox-360-games
 1. https://www.mediawiki.org/wiki/DeadlinkChecker
+1. https://www.amazon.com/b?node=7586174011
 1. Footer link:
 
    <a href="https://www.amazon.com/?_encoding=UTF8&tag=gtz-20"><img height="18" src="https://www.amazon.com/favicon.ico" width="18" alt="Click this then buy stuff at Amazon to support GameTZ"></a>
