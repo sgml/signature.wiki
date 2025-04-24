@@ -1777,6 +1777,9 @@ https://www.welivesecurity.com/2020/05/11/breaking-news-app-promises-news-brings
 1. https://en.wikipedia.org/wiki/Category:American_film_actor_stubs
 1. https://blavity.com/categories/news/film
 
+# Simplest Void
+1. https://www.blackfilm.com/read/?s=2pac
+
 ## Simplest Penny Arcade
 1. https://en.wikipedia.org/wiki/List_of_Dreamcast_homebrew_games
 
