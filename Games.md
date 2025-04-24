@@ -1007,6 +1007,7 @@ Virtual Console
 * Theatrhythm Final Fantasy
 
 ### Strategy
+* Age of Empires: Mythologies
 * Sid Meier's Civilization Revolution
 * Bleach: The 3rd Phantom
 * Stark Trek: Tactical Assault
@@ -1014,7 +1015,6 @@ Virtual Console
 * Valkyrie Profile: Covenant of the Plume
 * Super Robot Taisen OG Saga: Endless Frontier
 * Big Brain Academy
-* Age of Empires
 * Endwar
 * Feel the Magic: XX/XY
 * Super Robot Taisen: OG Saga
@@ -1179,6 +1179,8 @@ Virtual Console
 * Where's Waldo? The Fantastic Journey
 
 ### KIDS
+* Disney The Princess and the Frog
+* Where the Wild Things Are
 * Ben 10 Omniverse
 * Brain Age: Train Your Brain
 * Big Brain Academy 
@@ -1596,6 +1598,7 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * The Artful Escape
 * Sable
 * Nier Automata Become as Gods Edition
+* Age of Empires IV: Anniversary Edition
 * Disneyland Adventures
 * Ori and the Blind Forest
 * Rush: A Pixar Adventure
