@@ -573,6 +573,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Encourage the exhausted, and strengthen the feeble.
 
+>the sea would be exhausted before the words of my Lord were exhausted, even if We brought the like of it as a supplement
+
 >do not dispute and [thus] lose courage and [then] your strength would depart; and be patient.
 
 >Set Me as a seal on your arm
@@ -800,6 +802,8 @@ Our signs: he detached himself from them; so Satan pursued him
 >save the needy from the sword of their mouth, and the poor from the hand of the violent
 
 >pure and faultless is this: to look after orphans and widows in their distress and to keep oneself from being polluted by the world
+
+>O you who have believed, do not ask about things which, if they are shown to you, will distress you.
 
 >those who abide eternally in the Fire and are given to drink scalding water that will sever their intestines
 
