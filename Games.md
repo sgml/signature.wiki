@@ -2188,13 +2188,15 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Juka and the Monophonic Menace
 
 ## GBC
+* Wario Land 3
 * The Final Fantasy Legend
+* Harry Potter and the Chamber of Secrets
 * Star Trek: 25th Anniversary
 * Cannon Fodder
 * Woody Woodpecker
 * Mega Man
 * Lufia
-* Donkey Kong County
+* Donkey Kong Country
 * Wolverine's Rage
 * The Legend of Zelda: Link's Awakening DX
 * Shantae
