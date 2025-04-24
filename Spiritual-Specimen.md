@@ -318,6 +318,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And know that your properties and your children are but a trial 
 
+>Of his father and mother he said, `I don't know them`; he didn't acknowledge his brothers or children. For he observed your word, and he kept your covenant.
+
 >And We gave them of signs that in which there was a clear trial.
 
 >And when adversity touches man, he calls upon Us; then when We bestow on him a favor from Us, he says, "I have only been given it because of [my] knowledge." Rather, it is a trial, but most of them do not know.
