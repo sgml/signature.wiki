@@ -1042,6 +1042,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >They may cry out, but no one answers, because of evil men's pride
 
+>poverty; We will provide for you and them in order that you not despair over what has eluded you and not exult [in pride] over what He has given you.
+
 >Don't desire the night, when people suddenly die
 
 >no physical desire
