@@ -2174,6 +2174,10 @@ https://ewn.erdc.dren.mil/wp-content/uploads/2021/04/1010_1030_Telling_the_Story
 
 https://press.stripe.com/working-in-public
 
+## Simplest DevSec Demo
+
+https://github.com/AlexLynd/ESP8266-Wardriving/blob/master/JN-Scripts/Basic_Wardriving_Plot.ipynb
+
 ## Simplest MVC
 * Code=>Github Actions=>Post by Mail
 * Old String => RegExp/glob/tr => New String
