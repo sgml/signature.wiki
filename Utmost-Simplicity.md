@@ -1735,7 +1735,7 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 4. juggling
 5. bridge pushups
 6. Roman Chair Sit-up
-7. squat frog jumps
+7. Resistance Band Lateral Raise
 
 ## Simplest Stretches
 * https://exrx.net/Stretches/HipExternalRotators/LyingPiriformisMod
