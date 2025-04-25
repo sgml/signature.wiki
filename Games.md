@@ -2206,8 +2206,9 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 
 ## NES
 * The Lion King
-* Friday the 13th
 * Golgo 13: top secret episode
+* Wario's Woods
+* Shadowgate
 * The Mafat Conspiracy 
 * Metal Gear
 * Earthbound
