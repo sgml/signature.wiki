@@ -83,6 +83,10 @@ netsh int ip reset
 netsh winsock reset c:\winsocklog.txt
 </pre>
 
+## Security Hardening
+* https://www.fortinet.com/resources/cyberglossary/wardriving
+* https://github.blog/security/application-security/localhost-dangers-cors-and-dns-rebinding/
+
 ## Testing
 * [Network Time Protocol](https://tf.nist.gov/tf-cgi/servers.cgi)
 * https://www.speedguide.net/speedtest/results.php?test=1724247115
