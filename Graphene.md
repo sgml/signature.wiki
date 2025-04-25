@@ -53,6 +53,15 @@ Translates to
 
 ```baz:String```
 
+## Tools
+
+| Tool | Description | Link |
+|------|-------------|------|
+| **GraphQL Inspector** | A dedicated GraphQL validation tool for schema changes, breaking changes detection, and security analysis. | [GraphQL Inspector](https://www.scrumlaunch.com/blog/best-graphql-tools-for-2025/) |
+| **GraphQL Editor** | A visual GraphQL schema builder and testing tool, designed for API visualization and debugging. | [GraphQL Editor](https://dev.to/requestly/best-tools-for-graphql-development-in-2025-dba) |
+| **GraphQL Faker** | A tool for generating mock GraphQL data, useful for testing and prototyping GraphQL APIs. | [GraphQL Faker](https://apidog.com/blog/best-graphql-tools/) |
+
+
 ## References
 
 https://github.com/graphql/graphql-spec
