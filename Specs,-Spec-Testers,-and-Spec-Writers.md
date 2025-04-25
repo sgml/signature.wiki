@@ -158,6 +158,7 @@ css_equivalents:
 * https://www.ietf.org/slides/slides-edu-document-lifecycle-02.pdf
 
 ## Requirements / User Stories
+* https://www.w3.org/Protocols/rfc1341/1_Introduction.html
 * https://datatracker.ietf.org/doc/rfc1812/?include_text=1
 * https://datatracker.ietf.org/doc/rfc7084/?include_text=1
 * https://datatracker.ietf.org/doc/html/rfc7628
