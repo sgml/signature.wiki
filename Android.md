@@ -1,5 +1,12 @@
 +metacritic +android site:en.wikipedia.org +ios -film -office -playstation -ds -psp -vita -3ds -xbox -windows -dreamcast
 
+## Backup
+| Service               | Platform     | Features                                              | Company ID |
+|-----------------------|-------------|------------------------------------------------------|------------|
+| **Google Backup**     | Android      | Automatically backs up SMS to Google Drive          | com.google.android.gms.backup |
+| **SMS Backup & Restore** | Android  | Saves SMS to Google Drive, Dropbox, or OneDrive     | com.riteshsahu.SMSBackupRestore |
+| **SMS Drive | Cloud Sync** | Android | Syncs SMS across multiple devices with cloud storage | com.smsdrive.cloudsync |
+
 ## Code
 ```
 // MainActivity.kt
