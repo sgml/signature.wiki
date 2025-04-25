@@ -3,6 +3,24 @@
 * https://www.reddit.com/r/projectsparkgame/
 * https://projectspark.fandom.com/wiki/Tutorial_Videos
 
+## Chiptune Coding
+Note    | Frequency (Hz) | Assembly Code
+----------------------------------------
+C4      | 261.63        | 0x1A3F
+D4      | 293.66        | 0x1C2B
+E4      | 329.63        | 0x1E1A
+F4      | 349.23        | 0x1F4C
+G4      | 392.00        | 0x2200
+A4      | 440.00        | 0x2500
+B4      | 493.88        | 0x2800
+C5      | 523.25        | 0x2A3F
+
+----------------------------------------
+Helpful Game Boy Development Resources:
+- [Choosing Tools for Game Boy Development](https://gbdev.io/guides/tools)
+- [Game Boy Development Community Projects](https://gbdev.io/)
+- [Comprehensive Game Boy Development Resources](https://gbdev.io/resources.html)
+
 ## Scratch 3.0
 * https://en.scratch-wiki.info/wiki/Scratch_3.0
 * https://scratch.mit.edu/projects/editor/?tutorial=getStarted
