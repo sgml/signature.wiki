@@ -7,6 +7,15 @@
 | **SMS Backup & Restore** | Android  | Saves SMS to Google Drive, Dropbox, or OneDrive     | com.riteshsahu.SMSBackupRestore |
 | **SMS Drive | Cloud Sync** | Android | Syncs SMS across multiple devices with cloud storage | com.smsdrive.cloudsync |
 
+## Proxy Browser Apps
+
+| Browser                                    | Platforms               | Key Features                                                                                                                      |
+|--------------------------------------------|-------------------------|------------------------------------------------------------------------------------------------------------------------------------|
+| **Opera Mini**                             | iOS, Android            | Uses proxy servers for data compression, offers ad blocking, and supports offline reading, ensuring efficient mobile browsing.     |
+| **Puffin Browser**                         | iOS, Android            | Offloads intensive processing to cloud-based proxy servers, enabling fast page rendering and data saving even on slower networks.   |
+| **UC Browser**                             | Primarily Android*      | Employs integrated data compression proxy technology for faster load times, though its iOS availability and update frequency may vary.|
+| **Private Browser / Phoenix Browser + Proxy VPN** | iOS, Android (varies)   | Combines built-in proxy/VPN features for enhanced privacy and secure anonymous browsing, ideal for users requiring IP masking.      |
+
 ## Code
 ```
 // MainActivity.kt
