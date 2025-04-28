@@ -86,6 +86,9 @@ netsh winsock reset c:\winsocklog.txt
 ## Security Hardening
 * https://www.fortinet.com/resources/cyberglossary/wardriving
 * https://github.blog/security/application-security/localhost-dangers-cors-and-dns-rebinding/
+* https://www.darkreading.com/cyberattacks-data-breaches/wardrivers-can-still-crack-70-of-wifi-passwords
+
+
 
 ## Testing
 * [Network Time Protocol](https://tf.nist.gov/tf-cgi/servers.cgi)
