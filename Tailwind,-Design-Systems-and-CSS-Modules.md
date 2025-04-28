@@ -134,3 +134,27 @@ module.exports = {
   ]
 };
 ```
+
+## Tailwind to Buefy Mapping
+```
+/* Button */
+.button.is-primary {
+  @apply bg-blue-500 text-white rounded px-4 py-2;
+}
+.button.is-secondary {
+  @apply bg-gray-500 text-white rounded px-4 py-2;
+}
+
+/* Table */
+.table.is-bordered {
+  @apply border border-gray-300;
+}
+.table.is-striped tr:nth-child(even) {
+  @apply bg-gray-100;
+}
+
+/* Modal */
+.modal.is-active {
+  @apply fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center;
+}
+```
