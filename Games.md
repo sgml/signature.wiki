@@ -117,6 +117,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * Deathloop Standard Edition - PC
 * While Waiting
 * Super Robot Wars Y
+* Bionic Bay
 * Life after Gods
 * Ion Fury
 * Indiana Jones and the Great Circle
