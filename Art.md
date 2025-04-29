@@ -228,6 +228,8 @@ Thought I was a donut, you tried to glaze me
 * http://worldofblackheroes.com/2011/01/25/mr-terrific-michael-holt/
 * https://www.youtube.com/c/TheSupaStrikas
 * https://urbanintellectuals.com/creator-first-pro-black-egyptian-cartoon-gives-us-scoop-successful-launch/
+* https://eastbayexpress.com/best-coffeehouse-1/
+* https://eastbayexpress.com/livin-the-poplyfe-1/
 * https://en.wikipedia.org/wiki/Lil_Mosey
 * https://en.wikipedia.org/wiki/Kida_Burns
 * https://en.wikipedia.org/wiki/MC_Loma
