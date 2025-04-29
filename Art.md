@@ -36,6 +36,7 @@
 
 ## Inventions
 * https://kb.osu.edu/server/api/core/bitstreams/365cd02a-fb6f-58fe-b44c-bd16f4b3ff85/content
+* http://www.blindnessprevention.org/news.php
 * https://web.archive.org/web/20240000000000*/www.thehistorymakers.org
 
 ## Vinyl
