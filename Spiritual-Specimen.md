@@ -1157,6 +1157,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >who hunger and thirst for justice, for they will be satisfied.
 
+>Knowledge does not feed the starving man, nor warm the poor in winter; practical help is needed
+
 >They were always greedy and never satisfied. Nothing remains of all the things they dreamed about.
 
 >An vnfaithfull personne shal be fylled with his owne wayes, but a good ma wyl bewarre of soch.
