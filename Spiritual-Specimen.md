@@ -288,6 +288,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >if the fly should steal away from them a [tiny] thing, they could not recover it from him. Weak are the pursuer and pursued.
 
+>No one wonders at a thief when he is caught stealing, for he steals to satisfy himself when he is hungry
+
 >we do not understand much of what you say, and indeed, we consider you among us as weak. And if not for your family, we would have stoned you 
 
 >If, however, the bull has had the habit of goring and the owner has been warned but has not kept it penned up and it kills a man or woman, the bull is to be stoned and its owner also is to be put to death.
@@ -903,6 +905,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >weighed on the scales and found lacking
 
+>How can I forgive those who use false scales and weights?
+
 >The weighing on that Day will be just. As for those whose scale will be heavy with good deeds, only they will be successful. But those whose scale is light, they have doomed themselves for wrongfully denying Our signs
 
 >He will say, "Oh, I wish I had sent ahead [some good] for my life."
@@ -1202,6 +1206,8 @@ Our signs: he detached himself from them; so Satan pursued him
 >Oh, how I wish you would kiss me passionately
 
 >Who brings forth what is hidden within the heavens and the earth and knows what you conceal and what you declare
+
+>Don't say, "I didn't know it!" God can read your mind. He watches each of us and knows our thoughts. And God will pay us back for what we do.
 
 >And none differed over the Scripture except those who were given it - after the clear proofs came to them - out of jealous animosity among themselves.
 
@@ -1673,6 +1679,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >they do not spend except while they are unwilling
 
 >Some people are too lazy to fix a leaky roof &mdash; then the house collapses.
+
+>The sluggard makes excuses, and says, There is a lion in the ways, and murderers in the streets.
 
 >sign and sheltered them within a high ground having level [areas] and flowing water
 
