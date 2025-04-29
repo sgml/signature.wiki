@@ -47,6 +47,8 @@ https://www.mediawiki.org/wiki/Manual:Coding_conventions/Lua
 
 ## Lua for JS Developers:
 
+https://solar2d.com/
+
 https://benchmarksgame-team.pages.debian.net/benchmarksgame/fastest/lua.html
 
 http://phrogz.net/Lua/LearningLua_FromJS.html
