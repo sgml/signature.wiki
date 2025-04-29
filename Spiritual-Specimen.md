@@ -2,6 +2,8 @@
 
 >Pray that you will not give in to temptation
 
+>Didn’t the One who made the outside make the inside too? Rather, give as alms what is inside, and then everything will be clean for you!
+
 >Indeed, We were having transcribed whatever you used to do.
 
 >not like the exultant
