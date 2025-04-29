@@ -327,6 +327,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. https://copyrightalliance.org/faqs/what-can-you-copyright/
 1. https://www.law.cornell.edu/treaties/berne/10.html
 1. https://fairuse.stanford.edu/overview/faqs/copyright-basics/
+1. https://trademarks.justia.com/owners/michelle-lochin-wiggins-2598663/
 
 ## Simplest Comments API
 1. https://github.com/smashingmagazine/redesign/issues
