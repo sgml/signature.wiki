@@ -2135,6 +2135,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Restrain anger
 
+>Should a spiritually minded man answer with knowledge and then become enraged
+
 >Indeed, those who disbelieve - never will their wealth or their children avail them
 
 >And when you travel throughout the land, there is no blame upon you for shortening the prayer, [especially] if you fear that those who disbelieve may disrupt [or attack] you. Indeed, the disbelievers are ever to you a clear enemy.
