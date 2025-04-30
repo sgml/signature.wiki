@@ -687,6 +687,7 @@ postal_mail_difficult_to_digitize:
 - [Make-A-Wish Foundation](https://wish.org/)
 
 ### References
+* site:linkedin.com nonprofit jobs apply django 501(c)3
 * https://www.mercycorps.org/
 * 350.org
 * https://trends.builtwith.com/websitelist/USA-Charities-and-Non-Profits
