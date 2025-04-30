@@ -1941,6 +1941,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >is there any who will remember?
 
+>aside therefore all filthiness, and excess of malice, receive with meekness
+
+>he who subdues his body ceases from all sin
+
 >Success is really attained by him who purifies it, and failure is really suffered by him who pollutes it
 
 >Surely what you are promised is indeed sincere
