@@ -787,6 +787,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And be moderate in your walk, and tone down your voice; surely the most repugnant of voices is indeed that of the asses.
 
+>Yea, you also are discarding reverence, and talk too much in the presence of God.
+
 >It is a cow which is neither old nor virgin, but median between that
 
 ## Appetite Control
