@@ -2402,6 +2402,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And those who are patient, seeking the countenance of their Lord, and establish prayer and spend from what We have provided for them secretly and publicly and prevent evil with good - those will have the good
 
+>And let not your eyes pass beyond them, desiring adornments of the worldly life, and do not obey one whose heart We have made heedless of Our remembrance and who follows his desire and whose affair is ever [in] neglect
+
 >whoever does that in aggression and injustice - then We will drive him into a Fire.
 
 >And those whose scales are light - they are the ones who will lose themselves for what injustice they were doing
