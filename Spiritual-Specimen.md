@@ -1129,6 +1129,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Man is not weary of supplication for good
 
+>You have been the mighty defender
+
 >A wise man shall not boast in his wisdom, and the mighty man shall not boast in his might, neither shall the rich man boast in his wealth
 
 >Whoever desires the harvest of the Hereafter, We will increase their harvest. And whoever desires only the harvest of this world, We will give them some of it, but they will have no share in the Hereafter.
