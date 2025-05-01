@@ -1270,6 +1270,7 @@ legalxml_users:
 * https://www.codementor.io/tutors/game
 * https://www.codementor.io/roblox-experts
 * https://arc.dev/remote-jobs?countryCode=US&jobTypes=freelance&recommendCategoryQueryingNames=jupyter
+* https://archive.nerdist.com/why-was-battletoads-so-damn-hard/
 
 ### C++
 * https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/requisitions?keyword=C%2B%2B&location=United+States&locationId=300000000445033&locationLevel=country&mode=location
