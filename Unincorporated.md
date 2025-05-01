@@ -699,6 +699,8 @@ CommunityTechnologyCooperative:
 
 * https://www.bahai.org/library/authoritative-texts/compilations/local-spiritual-assembly/local-spiritual-assembly.pdf?dc1cdeda
 
+* https://boingboing.net/2025/04/16/bookstore-owners-ingenious-method-for-moving-10000-books-into-a-new-storefront-video.html
+
 * https://guidelines.bahai.org.nz/wp-content/uploads/2022/07/Study-module-on-the-LSA.pdf
 
 * https://guidelines.bahai.org.nz/wp-content/uploads/2022/07/GLSA-03-Organisation-of-the-Local-Assembly.pdf
