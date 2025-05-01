@@ -8,4 +8,5 @@
 * https://www.fiverr.com/gigs/chrome-extension
 * https://www.nichepursuits.com/sell-google-chrome-extension/
 * https://www.labnol.org/internet/sold-chrome-extension/28377/
+* https://www.sitepoint.com/quick-tip-create-manipulate-arrays-in-javascript/
 * "chrome extension" +marketplace +purchases +bookmarklet title:extension
