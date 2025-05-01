@@ -1735,9 +1735,9 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 2. cat naps
 3. jumping jacks
 4. juggling
-5. bridge pushups
+5. cat stretch
 6. Roman Chair Sit-up
-7. Resistance Band Lateral Raise
+7. army crawl
 
 ## Simplest Stretches
 * https://exrx.net/Stretches/HipExternalRotators/LyingPiriformisMod
