@@ -19,6 +19,8 @@ organization itself, which he must exhaust before
 
 >The problem of the property rights of unincorporated a~ciations is frequently avoided by the designation of a trustee to hold the association's property in trust for the purposes of the assoeiation. This avoids the uncertainty of legal ownership that has sometimes resulted in decisions holding that deeds to unincorporated associations are void
 
+>the idea of "structurelessness" does not prevent the formation of informal structures, only formal ones. Similarly "laissez faire" philosophy did not prevent the economically powerful from establishing control over wages, prices, and distribution of goods; it only prevented the government from doing so. Thus structurelessness becomes a way of masking power...
+
 >incorporation is likely more trouble than it is worth
 
 >When they have a sponsor, they come up with a topic that relates to the advertiser or use product placement strategies. 
