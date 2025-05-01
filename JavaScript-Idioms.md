@@ -1,4 +1,4 @@
-##Assumptions
+## Assumptions
 
 Add comments outlining expected DOM behavior based on state
 
@@ -30,6 +30,8 @@ Use callbacks `<input onclick=foo()>` even if templates can include inline logic
 ## Underuse
 
 Use named functions
+
+Use [].length = 2 to truncate an array
 
 Use refactoring tools such as the [JS Refactoring Assistant](https://marketplace.visualstudio.com/items?itemName=p42ai.refactor) to move anonymous functions, inline functions, and ternary logic out of templates BEFORE doing any refactoring or wholesale framework migration
 
@@ -584,7 +586,8 @@ Use CLI commands to decouple HTML, JS, CSS, transpilers, and preprocessors
 ### Tailwind CLI
 `npx tailwindcss -i ./styles.css -o ./output.css --minify`
  
-References
+#### References
+
 [Vue Template Refs](https://vuejs.org/guide/essentials/template-refs.html#function-refs)
 
 [Vue Dynamic Async Components](https://v2.vuejs.org/v2/guide/components-dynamic-async.html)
