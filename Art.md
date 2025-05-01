@@ -124,7 +124,6 @@ Aug 11 Remix: https://en.wikipedia.org/wiki/August_11
 Thought I was a donut, you tried to glaze me
 
 ## Fractal
-
 * http://www.fractal.org/Fractalary/Fractalary.htm
 * http://thevscn.blogspot.com/2013/02/the-heart-plan-mandelbrot-set-and-torus.html
 * https://www.nature.com/news/2009/090904/full/news.2009.880.html
@@ -322,6 +321,7 @@ Thought I was a donut, you tried to glaze me
 * https://theafricanhistory.com/2008
 * https://www.blackheroesfoundation.org/people/nanny-of-the-maroons/
 * https://theindustrycosign.com/morehouse-first-hbcu-boxing-championship/
+* https://sanfernandosun.com/2024/02/21/cardenas-honors-black-history-of-the-san-fernando-valley/
 
 ## Composers
 * Benjamin Wright Jr. (https://online.berklee.edu/takenote/28-black-musicians-whose-names-you-should-know/)
