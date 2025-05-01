@@ -2477,3 +2477,15 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Our Lord, perfect for us our light and forgive us. Indeed, You are over all things competent.
 
 https://biblescan.com/search.php?q=%22do+not+trust%22
+
+### Proverbs 30:30 
+
+| Feline Species   | Max Running Speed (mph) | Jumping Height (ft) | Pouncing Distance (ft) |
+|-----------------|------------------------|---------------------|----------------------|
+| **Domestic Cat** | 30                      | 5                   | 6                    |
+| **Lion**        | 50                      | 12                  | 20                   |
+| **Tiger**       | 40                      | 10                  | 25                   |
+| **Leopard**     | 36                      | 10                  | 20                   |
+| **Cheetah**     | 75                      | 10                  | 30                   |
+| **Wildcat**     | 30                      | 6                   | 8                    |
+| **Lynx**        | 40                      | 8                   | 15                   |
