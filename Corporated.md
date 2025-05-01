@@ -11,6 +11,14 @@
 |                              | 2. Yale University Endowment (1718)                     |
 |                              | 3. Princeton University Endowment (1746)                |
 
+### Meta-Entities
+| Organization Name                                   | Domain                                                              | Focus/Purpose                                           | Notes                                                                                                                                      |
+|-----------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
+| California Center for Cooperative Development (CCCD)| [calcoho.org/cccd](https://www.calcoho.org/cccd)                      | Cooperative development and advocacy in California      | A dedicated nonprofit supporting cooperative models across diverse sectors in California.                                                 |
+| Project Equity                                      | [project-equity.org](https://project-equity.org)                    | Research and analysis on cooperative models             | Publishes comprehensive reports on California’s cooperative landscape, collaborating with partners (including CCCD) to inform policy.       |
+| Sustainable Economies Law Center (SELC)             | [theselc.org](https://www.theselc.org)                                | Legal advocacy for sustainable and cooperative economies | While its scope is broad, SELC actively supports legal reforms and initiatives that benefit cooperatives and community-based enterprises.  |
+
+
 ### Sub-Entities
 
 | Organization Name                                  | Domain                | Industry/Focus                                                   | Notes                                                                   |
