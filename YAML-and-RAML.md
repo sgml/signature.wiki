@@ -141,6 +141,9 @@ http://yaml-online-parser.appspot.com/
 
 https://yamllint.com
 
+
+https://www.npmjs.com/package/yaml-template
+
 https://github.com/mikestead/hx-yaml/blob/master/src/yaml/Parser.hx
 
 ## Queries
