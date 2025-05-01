@@ -11,6 +11,16 @@
 |                              | 2. Yale University Endowment (1718)                     |
 |                              | 3. Princeton University Endowment (1746)                |
 
+### Sub-Entities
+
+| Organization Name                                  | Domain                | Industry/Focus                                                   | Notes                                                                   |
+|----------------------------------------------------|-----------------------|------------------------------------------------------------------|-------------------------------------------------------------------------|
+| California Restaurant Mutual Benefit Corporation   | [crmbc.com](https://www.crmbc.com)  | Workers’ comp self‐insurance for restaurants                         | Serves California’s restaurant industry with a member-focused model.     |
+| Cornerstone Comp, Inc.                               | [cornerstonecomp.com](https://www.cornerstonecomp.com)  | Workers’ comp coverage for churches and private schools              | Established in 2004, it bands together religious and educational entities.|
+| Better Living Comp, Inc.                             | [betterlivingcomp.com](https://www.betterlivingcomp.com)  | Workers’ comp self‐insurance for construction and specialty trades     | Tailors self-insurance solutions to the construction industry.           |
+| Tahoe Restaurant Group (TRG)                         | [trg.com](https://www.trg.com)   | Workers’ comp solutions for restaurant businesses in the Tahoe region  | Focuses on mutual benefit operations for restaurant owners around Tahoe. |
+
+
 ## Deadlines
 ```
 date_driven_kpis:
