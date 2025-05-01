@@ -459,22 +459,18 @@ women_who_started_unincorporated_associations:
 | Wellington Network Community (New Zealand) | A community-based group focused on bringing together networking professionals in Wellington. | Hosting meetups, workshops, and collaborating on TCP/IP projects. |
 | Jakarta Network Engineers (Indonesia) | A grassroots initiative aimed at supporting network engineers and developers in Jakarta.     | Organizing meetups, sharing knowledge, and working on TCP/IP projects. |
 
-####
-
-| Category                     | Oldest Active Organizations                                      |
-|------------------------------|----------------------------------------------------------|
-| Cooperative Associations     | 1. The Philadelphia Contributionship (1752)            |
-|                              | 2. Fenwick Weavers' Society (1761)                      |
-|                              | 3. Mondragon Corporation (1956)                         |
-| Mutual Benefit Organizations | 1. Independent Order of Odd Fellows (1819)              |
-|                              | 2. Ancient Order of United Workmen (1868)               |
-|                              | 3. Foresters Friendly Society (1834)                    |
-| Endowments                   | 1. Harvard University Endowment (1638)                  |
-|                              | 2. Yale University Endowment (1718)                     |
-|                              | 3. Princeton University Endowment (1746)                |
 
 
 #### Founders
+
+##### Schools
+| Category       | Name                                      | Year Established | Founder(s) |
+|---------------|------------------------------------------|-----------------|------------|
+| Educational   | University of al-Qarawiyyin (Morocco)     | 859             | Fatima al-Fihri |
+| Educational   | University of Paris (France)             | 1150            | Peter Abelard and others |
+| Military      | Royal Military Academy Sandhurst (UK)    | 1741            | King George II |
+
+##### Associations
 ```
 associations:
   - name: Favela Associations
