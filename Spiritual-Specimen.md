@@ -1784,6 +1784,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 ## Lust
 
+>Many have died of gluttony, but one who guards against it prolongs his life
+
 >The True men of old did not dream when they slept, had no anxiety when they awoke, and did not care that their food should be pleasant. Their breathing came deep and silently. The breathing of the true man comes (even) from his heels, while men generally breathe (only) from their throats. When men are defeated in argument, their words come from their gullets as if they were vomiting. Where lusts and desires are deep, the springs of the Heavenly are shallow
 
 >Beloved, I beg of you, as wayfarers and as foreigners, depart from all these desires of the body that make war against the soul,
