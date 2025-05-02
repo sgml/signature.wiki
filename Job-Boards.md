@@ -690,6 +690,7 @@ postal_mail_difficult_to_digitize:
 
 ### References
 * site:linkedin.com nonprofit jobs apply django 501(c)3
+* postgres site:linkedin.com "fully remote" "united states" pst
 * https://sloanreview.mit.edu/article/from-chatgpt-to-hackgpt-meeting-the-cybersecurity-threat-of-generative-ai/
 * https://www.mercycorps.org/
 * 350.org
