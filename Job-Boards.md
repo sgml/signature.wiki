@@ -21,6 +21,15 @@ Accessibility ( AxE, NVDA, VoiceOver, TalkBack )
 API Load Testing ( cURL, pyTest )
 Change Management (BMC Remedy, Flow Diagrams, Code Review)
 
+### SDLC
+| Step                        | Description |
+|-----------------------------|-------------|
+| **Release Planning & Scheduling** | Define objectives, scope, and timelines for the release to align business and technical goals. |
+| **Development & Testing**    | Ensure code quality with rigorous testing, validation, and bug tracking before deployment. |
+| **Deployment & Rollout**     | Coordinate deployment strategies across environments, ensuring minimal disruption. |
+| **Post-Release Monitoring**  | Track performance, collect feedback, and address any emerging issues after deployment. |
+| **Continuous Improvement**   | Implement lessons learned to refine future release processes and enhance efficiency. |
+
 ### Old School
 * [Marklogic](https://www.linkedin.com/jobs/search/?f_WT=2keywords=marklogic)
 * [VMWare](https://www.linkedin.com/jobs/search/?f_WT=2&keywords=vmware)
