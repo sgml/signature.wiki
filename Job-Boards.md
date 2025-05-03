@@ -75,6 +75,8 @@ Automate announcements related to changes in the dependencies of each project, e
 
 * https://forum.civicrm.org/index.php?board=22.0
 
+* https://wikitech.wikimedia.org/wiki/Civicrm.wikimedia.org
+
 * https://app.usebraintrust.com/search-jobs?work_from_anywhere=true&search=crm
 
 ## EXAMPLES OF DUTIES
