@@ -1650,6 +1650,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >what is the difficult pass? It is the freeing of a slave
 
+>Are you a more difficult creation or is the heaven
+
 ## Rest
 
 >Keep awake and pray that you may not come into the time of trial; the spirit indeed is willing, but the flesh is weak.
