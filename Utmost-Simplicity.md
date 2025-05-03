@@ -776,6 +776,7 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 1. https://github.com/nuxt/eslint-config
 
 ## Simplest Open Source Contributor Guide
+1. https://civicrm.org/how-things-get-done
 1. https://enable-javascript.com/
 1. https://www.markdownguide.org/getting-started/
 
