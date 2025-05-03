@@ -701,6 +701,7 @@ postal_mail_difficult_to_digitize:
 * site:linkedin.com nonprofit jobs apply django 501(c)3
 * postgres site:linkedin.com "fully remote" "united states" 501(c)(3)
 * dbt fivetrans "non-profit organizations" site:linkedin.com
+* crm ranking hubspot salesforce civicrm blackbaud free license open-source
 * https://sloanreview.mit.edu/article/from-chatgpt-to-hackgpt-meeting-the-cybersecurity-threat-of-generative-ai/
 * https://www.mercycorps.org/
 * 350.org
