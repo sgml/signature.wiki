@@ -2040,8 +2040,8 @@ https://lincolncemetery.org/index.php/gaming-engine-preserves-black-cemetery/
 1. ui engineer, databse engineer, api engineer, financials engineer, compliance engineer, ontologist, neo4j developer
 
 ### Simplest Open Source Project
-1. Finance Director
-1. Partnership Director
+1. https://www.altexsoft.com/blog/how-to-use-open-source-software-features-main-software-types-and-selection-advice/
+1. Technical Director
 1. Operations Manager
 
 ## Simplest Distribution
