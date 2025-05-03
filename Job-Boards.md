@@ -30,6 +30,22 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 | **Post-Release Monitoring**  | Track performance, collect feedback, and address any emerging issues after deployment. |
 | **Continuous Improvement**   | Implement lessons learned to refine future release processes and enhance efficiency. |
 
+
+### KPIs
+
+```
+Chief Communications Officer
+UpTogether (Previously Family Independence Initiative)
+Feb 2020 - Sep 2024  4 yrs 8 mos
+• Led the development of a JSON based Hubspot to CiviCRM migration tool 
+• Led a successful move from legacy Postgresql databases to modernize the data infrastructure  
+• Designed and implemented Stripe and Hubspot API integrations
+• Partnered with product managers and support teams to define data governance standards, set SLAs, and cross-train 
+• Reduced IAAS budget by more than 50%
+• Created the first data pipeline and workflow automation infrastructure to include both real-time and asynchronous event handling
+• Created the first engineering budget
+• Organized the first hackathon
+```
 ### Old School
 * [Marklogic](https://www.linkedin.com/jobs/search/?f_WT=2keywords=marklogic)
 * [VMWare](https://www.linkedin.com/jobs/search/?f_WT=2&keywords=vmware)
