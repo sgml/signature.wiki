@@ -739,7 +739,9 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://www.bluewolf.com/bluewolf-now/what-know-about-storefront-reference-architecture
 
 ## Marketing Cloud
+* https://www.karolcholewa.pl/dynamic-email/
 * https://github.com/sfmcdg/Salesforce-Marketing-Cloud-Developer-Edition-Recipes/blob/e046cf96acb7ef74fa818e6d5b2696bbeef0cb2c/getting-started-with-ampscript-developer-notes.md
+* https://engineering.salesforce.com/how-a-new-ai-architecture-unifies-1000-sources-and-100-million-rows-in-5-minutes/
 * https://ampscript.guide/transformxml/
 * https://salesforce.stackexchange.com/questions/121360/xml-and-xsl-using-transformxmlxml-xsl
 * https://salesforce.stackexchange.com/questions/190430/xslt-error-using-transformxml-function
@@ -1186,6 +1188,7 @@ mulesoft_components:
 * https://help.salesforce.com/s/articleView?id=sf.standard_profiles.htm&type=5
 
 ## Custom Objects and Custom Settings
+* https://engineering.salesforce.com/how-we-built-personalization-and-natural-language-into-crm-search-9f4204395bc1/
 * https://help.salesforce.com/articleView?id=cs_limits.htm&type=0
 * https://help.salesforce.com/articleView?id=sf.extend_click_find_objectmgmt_parent.htm&type=5
 * https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_relationships_and_custom_objects.htm
