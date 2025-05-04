@@ -721,6 +721,7 @@ postal_mail_difficult_to_digitize:
 * site:linkedin.com 501(c)(3) civicrm
 * dbt fivetrans "non-profit organizations" site:linkedin.com
 * crm ranking hubspot salesforce civicrm blackbaud free license open-source
+* flask fastapi postgresql site:www.linkedin.com "data engineer" hiring united develop
 * https://www.altexsoft.com/blog/how-to-use-open-source-software-features-main-software-types-and-selection-advice/
 * https://sloanreview.mit.edu/article/from-chatgpt-to-hackgpt-meeting-the-cybersecurity-threat-of-generative-ai/
 * https://www.mercycorps.org/
