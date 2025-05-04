@@ -119,6 +119,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * Super Robot Wars Y
 * Bionic Bay
 * Life after Gods
+* The Forest
 * Ion Fury
 * Indiana Jones and the Great Circle
 * It's Only Money
