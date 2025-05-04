@@ -764,6 +764,11 @@ SymbolTable is a subclass of dict and a subtype of Dict[str, List[Node]].
 
 Use Slack webhooks as a poor man's Persistent Logger
 
+## Pydantic
+* https://thedataquarry.com/blog/neo4j-python-1/
+* https://stackoverflow.com/questions/73075949/using-pydantic-with-xml
+* https://www.couchbase.com/blog/validate-json-python-couchbase-capella/
+
 ## Marshmallow
 <pre>
 from marshmallow import Schema, fields
