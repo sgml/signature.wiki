@@ -53,8 +53,16 @@
 * https://wikihoops.com/
 
 ## Simplest Exercise
+
 * https://www.livescience.com/health/anatomy/whats-the-largest-muscle-in-the-body-and-the-smallest
 * https://www.taekwondo-training.com/taekwondo-training/compared-to-other-martial-arts/bruce-lee-jeet-kune-do/jeet-kune-do-terminology
+
+## Simplest Health
+>In other studies, a curcumin mouthwash was found to delay the onset of radiation induced oral mucositis
+>Turmeric may help reduce arterial stiffness in patients with type 2 diabetes mellitus and benefit children and adolescents with asthma. It was also found to be safe and as effective as paracetamo
+
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC6347796/
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC6755239/
 
 ## Simplest FSA Purchases
 * First aid kits 
