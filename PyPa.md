@@ -1600,3 +1600,150 @@ run_if_main()
 | **Hybrid Properties (`@hybrid_property`)** | Intercepts attribute access in ORM models. | `@hybrid_property def modified_attr(self): return self.value * 2` |
 | **Custom Query Classes (`Query.override`)** | Overrides query methods for controlled execution. | `class CustomQuery(Query): def filter(self, *args): return super().filter(*modified_args)` |
 | **Reflection (`inspect` module)** | Enables deep introspection of ORM models. | `inspect(User).columns` |
+
+## Design Patterns
+# Abstract Factory  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **abc** | 2008 |
+
+# Builder  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **dataclasses** | 2017 |
+
+# Factory Method  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **abc** | 2008 |
+| **multiprocessing** | 2008 |
+
+# Prototype  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **copy** | 2001 |
+| **pickle** | 1994 |
+
+# Singleton  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **threading.local** | 2003 |
+| **logging.getLogger** | 1996 |
+
+# Adapter  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **functools.wraps** | 2007 |
+
+# Bridge  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **abc** | 2008 |
+
+# Composite  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **xml.etree.ElementTree** | 2001 |
+
+# Decorator  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **functools.wraps** | 2007 |
+
+# Facade  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **os** | 1991 |
+| **shutil** | 1999 |
+
+# Flyweight  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **sys.intern** | 1991 |
+| **functools.lru_cache** | 2007 |
+
+# Proxy  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **urllib.request.ProxyHandler** | 1995 |
+
+# Chain of Responsibility  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **logging** | 1996 |
+
+# Command  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **cmd** | 2000 |
+| **argparse** | 2007 |
+
+# Interpreter  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **ast** | 2006 |
+
+# Iterator  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **collections.abc.Iterator** | 2008 |
+| **itertools** | 2001 |
+
+# Mediator  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **socketserver** | 1996 |
+
+# Memento  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **pickle** | 1994 |
+| **json** | 2002 |
+
+# Observer  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **logging** | 1996 |
+
+# State  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **enum** | 2014 |
+
+# Strategy  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **operator** | 1994 |
+
+# Template Method  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **abc** | 2008 |
+
+# Visitor  
+
+| Python Module | Date Created |
+|--------------|-------------|
+| **ast.NodeVisitor** | 2006 |
