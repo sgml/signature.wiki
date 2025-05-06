@@ -3265,8 +3265,20 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * tuna string-beans bananas pineapples honey oatmeal yogurt spinach tomatoes oranges red peppers tea pbj carrots sunflower-seeds kombuncha green tea edamame dark chocolate curry flax jello blueberries sardines artichokes ginger buttermilk pancakes garlic
 * Make fruits and vegetables at least 1/2 of any meal
 * portobella
-* take mini breaks every hour
+* take mini breaks quarter of an hour
 * https://www.creators.com/read/c-force/05/24/the-things-well-try-to-reinforce-healthy-eating
+
+## Opposites of Lipids Based on Structure  
+
+| Substance                | Why It's Opposite                     | Example Food Item      |
+|-------------------------|-------------------------------------|-----------------------|
+| **Cellulose (Dietary Fiber)** | Insoluble in fats, passes through digestion | Raw celery (fibrous structure) |
+| **Pectin (Fruit Fiber)** | Binds to fats, promotes excretion  | Apples (high in pectin) |
+| **Starches (Amylose, Amylopectin)** | Carbohydrate-based, does not dissolve in fats | Boiled potatoes (amylose-heavy) |
+| **Lecithin (Phospholipids)** | Emulsifies fats, preventing cholesterol buildup | Soybeans (rich in lecithin) |
+| **Chitin (Exoskeleton Fiber)** | Rigid, non-lipid structure | Crab shells (chitin-based fiber) |
+| **Plant-Based Sterols & Stanols** | Mimic cholesterol but block absorption | Fortified orange juice (with sterols) |
+| **Caffeine** | Hydrophilic structure, unrelated to cholesterol’s lipid rings | Black coffee (pure caffeine content) |
 
 # Simplest Carcinogens
 * Full-fat dairy products (e.g., cream, whole milk, full-fat cheeses)
