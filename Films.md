@@ -2,6 +2,8 @@
 * Nerve Wreck
 * First Call
 * The Art of Grieving
+* My Blueberry Nights
+* Last Man Standing
 * Empire Records
 * Earth Mama
 * Kingdom of the Planet of the Apes
