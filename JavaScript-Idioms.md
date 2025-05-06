@@ -620,3 +620,38 @@ Intercepting and modifying built-in JavaScript behaviors using **Reflect API** a
 | **Object.defineProperty** | Overrides properties or methods to control access dynamically. | `Object.defineProperty(window, 'localStorage', { get: () => null });` |
 | **CSS Injectors** | Modifies styles dynamically to override default rendering. | `document.styleSheets[0].insertRule('.hidden { display: none; }', 0);` |
 | **Shadow DOM Manipulation** | Isolates element styling and behavior while enabling controlled overrides. | `const shadowRoot = element.attachShadow({ mode: 'open' });` |
+
+## Proxy+Reflection
+```
+const targetObject = {
+    name: "Intercepted Object",
+    value: 42,
+    getData() {
+        return `Data: ${this.value}`;
+    }
+};
+
+// Create a Proxy handler using Reflect
+const handler = {
+    get(target, prop) {
+        console.log(`Intercepting GET: ${prop}`);
+        return Reflect.get(target, prop);
+    },
+    set(target, prop, value) {
+        console.log(`Intercepting SET: ${prop} = ${value}`);
+        return Reflect.set(target, prop, value);
+    },
+    apply(target, thisArg, args) {
+        console.log(`Intercepting CALL: ${target.name} with args ${args}`);
+        return Reflect.apply(target, thisArg, args);
+    }
+};
+
+// Apply the Proxy to intercept the object
+const proxyObject = new Proxy(targetObject, handler);
+
+// Example Usage:
+console.log(proxyObject.name); // Intercepting GET: name
+proxyObject.value = 100;       // Intercepting SET: value = 100
+console.log(proxyObject.getData()); // Intercepting CALL: getData()
+```
