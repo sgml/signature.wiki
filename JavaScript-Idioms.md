@@ -207,6 +207,13 @@ function testRegex(regex, input) {
 
 Use `this` to store references to any framework specific instances such as modals or `window` specific instances such as `setTimeout` or `setInterval` to clear them independent of any exceptions in a `finally` block
 
+## Overriding DOM API Defaults
+
+* Define why the API methods that need to be overriden
+* If it is a framework specific limitation, change the framework
+* If not, document the override in the code
+* Implement the override using standard getter/setter logic which implements the interceptor pattern
+
 ## Data Binding
 Learn the underlying mechanism used for databinding in order to intercept and customize it. For example:
 
