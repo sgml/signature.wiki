@@ -921,6 +921,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Yeshua said to them, My personal food is that I do the will of Him who has sent Me and finish His work
 
+>I have brought you glory on earth by finishing the work you gave me to do
+
 >If thou abandon thyself to mirth, and stretch forth thine hand in a quarrel, thou shalt be disgraced.
 
 >Yet if there is an angel at their side, a messenger, one out of a thousand, sent to tell them how to be upright, and he is gracious to that person and says to God, "Spare them from going down to the pit; I have found a ransom for them—let their flesh be renewed like a child's; let them be restored as in the days of their youth"—then that person can pray to God and find favor with Him
@@ -2466,7 +2468,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >If your enemy is hungry, give him food to eat, and if he is thirsty, give him water to drink. For in so doing, you will heap burning coals
 
->who alone has immortality, dwelling in unapproachable light; whom no human has seen, nor can see: to whom be honor and eternal power. Amen.
+>who alone has immortality, dwelling in unapproachable light; whom no human has seen, nor can see: to whom be honor and ## eternal power. Amen.
 
 >whose oil would almost glow even if untouched by fire. Light upon light. 
 
