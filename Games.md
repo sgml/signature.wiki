@@ -1103,6 +1103,7 @@ Virtual Console
 * Kirby: Mass Attack
 * Solatorobo: Red the Hunter
 * Bee Movie Game
+* Spectrobes: Beyond The Portals
 
 ### RPG
 * Lufia: Curse of the Sinistrals
@@ -1182,6 +1183,7 @@ Virtual Console
 * Where's Waldo? The Fantastic Journey
 
 ### KIDS
+* Disney's Party
 * Disney The Princess and the Frog
 * Where the Wild Things Are
 * Ben 10 Omniverse
