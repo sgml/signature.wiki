@@ -1569,3 +1569,34 @@ run_if_main()
 - Handling of transactions and concurrency in Django ORM is not always straightforward.
 - Order of query results can be nondeterministic if not explicitly ordered.
 - Operations like `save()` and `delete()` can have side effects that are not immediately obvious.
+
+## Interceptors
+
+### Modules  
+
+| API | Description | Example Usage |
+|-----|-------------|--------------|
+| **Proxy API (`Proxy` class)** | Intercepts object property access and function calls. | `proxy = Proxy(target, handler)` |
+| **Decorator Pattern (`@decorator`)** | Wraps functions to modify behavior before execution. | `@interceptor def function(): pass` |
+| **Monkey Patching (`module.function = custom_function`)** | Overrides built-in functions dynamically. | `sys.stdout.write = interceptor_function` |
+| **Event System (`observer pattern`)** | Captures and modifies events dynamically. | `event.listen(object, event, callback)` |
+| **Reflect API (`inspect` module)** | Provides fine-grained control over object attributes. | `inspect.getmembers(target)` |
+
+### psycopg2  
+
+| API | Description | Example Usage |
+|-----|-------------|--------------|
+| **Connection Hooks (`register_type`)** | Alters database connection behavior before queries. | `psycopg2.extensions.register_type(custom_hook)` |
+| **Logging Interceptors (`logging.enable`)** | Intercepts SQL execution to modify logs. | `conn.set_trace_callback(trace_callback)` |
+| **Custom Cursors (`cursor_factory`)** | Wraps cursor executions for interception. | `conn.cursor(cursor_factory=CustomCursor)` |
+| **Execute Interceptors (`execute_wrapper`)** | Modifies queries before sending them to the database. | `cursor.execute = interceptor_function` |
+
+### SQLAlchemy
+
+| API | Description | Example Usage |
+|-----|-------------|--------------|
+| **Event Listeners (`event.listen`)** | Hooks into query execution to modify SQL behavior. | `event.listen(engine, "before_execute", callback)` |
+| **Session Events (`before_flush`)** | Modifies transactions before committing. | `event.listen(Session, "before_flush", callback)` |
+| **Hybrid Properties (`@hybrid_property`)** | Intercepts attribute access in ORM models. | `@hybrid_property def modified_attr(self): return self.value * 2` |
+| **Custom Query Classes (`Query.override`)** | Overrides query methods for controlled execution. | `class CustomQuery(Query): def filter(self, *args): return super().filter(*modified_args)` |
+| **Reflection (`inspect` module)** | Enables deep introspection of ORM models. | `inspect(User).columns` |
