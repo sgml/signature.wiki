@@ -798,3 +798,12 @@ sounder:
 1. **[CultClassicMovies.com](http://cultclassicmovies.com)**: A blog dedicated to reviewing and discussing cult classic films.
 2. **[ClassicCultFilms.net](http://classiccultfilms.net)**: A website that features articles, reviews, and lists of cult classic movies.
 3. **[CultClassicsArchive.org](http://cultclassicsarchive.org)**: An archive of information and resources related to cult classic films.
+
+## ...
+* https://www.gunviolencearchive.org/incident/3192542
+* https://www.gunviolencearchive.org/incident/3195125
+* https://www.gunviolencearchive.org/incident/3197308
+* https://www.gunviolencearchive.org/incident/3196461
+* https://www.gunviolencearchive.org/incident/3197457
+* https://www.gunviolencearchive.org/incident/3201716
+* https://www.gunviolencearchive.org/incident/3199019
