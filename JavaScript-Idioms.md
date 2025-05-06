@@ -602,3 +602,21 @@ Use CLI commands to decouple HTML, JS, CSS, transpilers, and preprocessors
 [How to Use Typescript to Point to a Function](https://www.pluralsight.com/resources/blog/guides/how-to-use-typescript-to-point-to-a-function-with-and-without-interface)
 
 [Is there a way to apply CSS style on a datalist ](https://stackoverflow.com/questions/13693482/is-there-a-way-to-apply-a-css-style-on-html5-datalist-options)
+
+## Interceptors
+# JavaScript Interceptor Mechanisms  
+
+Intercepting and modifying built-in JavaScript behaviors using **Reflect API** and **Proxy API**.
+
+## Available Mechanisms  
+
+| Mechanism | Description | Example |
+|-----------|-------------|---------|
+| **Monkey Patching** | Modifies built-in functions at runtime to override behavior. | `console.log = function(...args) { alert('Intercepted: ' + args); }` |
+| **Proxy API** | Creates a wrapper that intercepts object property access and function calls. | `const proxy = new Proxy(target, handler);` |
+| **Reflect API** | Provides fine-grained control over object interactions. | `Reflect.get(target, key) can be intercepted via Proxy.` |
+| **Mutation Observers** | Watches for DOM structure changes and modifies elements dynamically. | `new MutationObserver(callback).observe(targetNode, { childList: true, subtree: true });` |
+| **Event Delegation** | Captures events at a higher level to modify behavior before reaching the target. | `document.addEventListener('click', (event) => { event.stopPropagation(); console.log('Event intercepted'); });` |
+| **Object.defineProperty** | Overrides properties or methods to control access dynamically. | `Object.defineProperty(window, 'localStorage', { get: () => null });` |
+| **CSS Injectors** | Modifies styles dynamically to override default rendering. | `document.styleSheets[0].insertRule('.hidden { display: none; }', 0);` |
+| **Shadow DOM Manipulation** | Isolates element styling and behavior while enabling controlled overrides. | `const shadowRoot = element.attachShadow({ mode: 'open' });` |
