@@ -432,6 +432,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >We give the people a taste of mercy after adversity has touched them, at once they conspire against Our verses
 
+>find for yourself concerning it an advocate
+
 >who is more unjust than one who denies the verses
 
 >We have heard. If we willed, we could say [something] like this. This is not but legends of the former peoples.
