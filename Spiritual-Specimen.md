@@ -394,6 +394,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And excellent is the reward of [righteous] workers.
 
+>worketh without intermission
+
 >But if you want to replace one wife with another and you have given one of them a great amount [in gifts], do not take [back] from it anything. Would you take it in injustice and manifest sin?
 
 >And those who harm believing men and believing women for [something] other than what they have earned have certainly born upon themselves a slander and manifest sin.
