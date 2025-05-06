@@ -486,6 +486,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And for every nation is a messenger
 
+>Indeed, in My presence the messengers do not fear.
+
 >I inspired to the disciples, "Believe in Me and in My messenger Jesus.
 
 > I did not tell anyone what God had inspired me to do
