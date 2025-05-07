@@ -462,6 +462,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * The Legend of Zelda: Echoes of Wisdom
 * MLB The Show 23
 * Neo: The World Ends with You
+* Bakugan: Champions of Vestroia
 * Xenoblade Chronicles X: Definitive Edition
 * Lego Horizons
 * Super Mario RPG
