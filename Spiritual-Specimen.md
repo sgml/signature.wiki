@@ -1812,6 +1812,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >I have made a covenant with my eyes not to let them lust
 
+>You have wounded my heart with one look of your eyes, and with one lock of hair on your neck.
+
 >So I gave them up unto their own hearts' lust: and they walked in their own counsels.
 
 >So for their breaking of the covenant We cursed them and made their hearts hard.
