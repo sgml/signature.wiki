@@ -1,3 +1,16 @@
+# Platforms as a Service SEO/Syndication Services
+
+| Platform        | Email-Based Distribution | Social Sharing | XML Support |
+|---------------|------------------------|---------------|------------|
+| **WordPress.com** | Limited (newsletter plugins) | High (integrated sharing features) | Strong (RSS, XML sitemaps) |
+| **Blogspot.com**  | Minimal (no direct email service) | Moderate (basic sharing tools) | Moderate (RSS, XML sitemaps) |
+| **Medium.com**    | Some (email subscriptions) | High (widely shared content) | Limited (RSS feeds available) |
+| **Substack.com**  | High (email-driven newsletters) | Moderate (creator-driven sharing) | Minimal (mostly proprietary distribution) |
+| **Patreon.com**   | Some (email notifications) | High (viral creator promotions) | Minimal (content behind paywalls) |
+| **GoFundMe.com**  | Some (campaign updates via email) | High (social-driven fundraising) | Minimal (campaign pages, no structured XML) |
+| **GitHub.com**    | Limited (notifications for repositories) | Moderate (developer network sharing) | Strong (public repo feeds, API-based XML) |
+| **Reddit.com**    | Minimal (email notifications for threads) | Very High (community-driven sharing) | Limited (RSS feeds for subreddits) |
+
 # minimalist
 ```
 seo_strategies:
