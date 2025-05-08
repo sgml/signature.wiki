@@ -722,6 +722,8 @@ postal_mail_difficult_to_digitize:
 * dbt fivetrans "non-profit organizations" site:linkedin.com
 * crm ranking hubspot salesforce civicrm blackbaud free license open-source
 * flask fastapi postgresql site:www.linkedin.com "data engineer" hiring united develop
+* grief orphan propublica revenue
+* grief widow propublica revenue
 * https://www.altexsoft.com/blog/how-to-use-open-source-software-features-main-software-types-and-selection-advice/
 * https://sloanreview.mit.edu/article/from-chatgpt-to-hackgpt-meeting-the-cybersecurity-threat-of-generative-ai/
 * https://www.mercycorps.org/
