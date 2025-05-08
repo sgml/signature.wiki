@@ -349,6 +349,7 @@ Thought I was a donut, you tried to glaze me
 
 ## Philosophies
 * https://www.scribd.com/article/405735842/Falling-In-Love-With-Malcolm-X-And-His-Mastery-Of-Metaphor
+* https://texashistory.unt.edu/ark:/67531/metadc1998550/m1/?q=%22~1~1%22~1
 * https://en.wikipedia.org/wiki/Stalking_horse
 * https://en.wikipedia.org/wiki/Psychological_manipulation
 * https://qblog.aaronsw.com/post/30628091215/the-simple-function-call
