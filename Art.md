@@ -141,6 +141,7 @@ Thought I was a donut, you tried to glaze me
 * [Xalavier Nelson Jr](https://www.strangescaffold.com/about/)
 * [Abubakar Salim](https://en.wikipedia.org/wiki/Abubakar_Salim)
 * [Gregory Gaines](https://www.gregorygaines.com/blog/emulator-polling-vs-scheduler-game-loop/)
+* [Brian Jackson](https://www.mobygames.com/person/7076/brian-jackson/)
 * https://www.indeed.com/cmp/Nerjyzed-Entertainment/reviews
 * https://www.herinteractive.com/2021/02/history-of-video-games/
 * https://www.quikthinking.com/about.html
