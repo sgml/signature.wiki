@@ -232,6 +232,22 @@ testing_serverless_code:
 * https://github.com/awslabs/amazon-dynamodb-lock-client
 * https://aws.amazon.com/blogs/database/building-distributed-locks-with-the-dynamodb-lock-client/
 
+### Use Cases
+
+| Use Case                 | Description |
+|--------------------------|-------------|
+| **Session Management**   | Storing temporary user sessions with TTL for automatic expiration. |
+| **Caching Layer**        | Using DynamoDB Accelerator (DAX) for low-latency caching. |
+| **Event-Driven Data**    | Holding transient event logs or messages before processing in AWS Lambda or Kinesis. |
+| **Temporary Analytics**  | Storing short-lived analytical data for real-time dashboards or streaming insights. |
+| **Job Queues**           | Managing ephemeral task queues for distributed processing or serverless workflows. |
+| **User Profiles**        | Storing persistent user data for authentication and personalization. |
+| **Product Catalogs**     | Managing structured product information for e-commerce platforms. |
+| **Financial Transactions** | Keeping records of purchases, payments, and account balances. |
+| **IoT Data Storage**     | Retaining sensor data for analytics and historical tracking. |
+| **Gaming State Management** | Storing player progress, inventory, and leaderboard data. |
+| **Audit Logs**           | Maintaining compliance-related logs for security and tracking. |
+
 ## SES
 * https://aws.amazon.com/blogs/messaging-and-targeting/email-authenctication-dmarc-policy/
 * https://coderwall.com/p/3vqf2g/send-emails-via-amazon-ses-with-bash-and-curl
