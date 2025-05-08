@@ -507,6 +507,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2001. Sticky Fingaz - Black Trash: The Autobiography of Kirk Jones
 2001. Dungeon Family - Even in Darkness
 2001. Left Eye - Supernova
+2001. Mystic - Cuts for Luck and Scars for Freedom
 2001. What's the Worst that Could Happen Soundtrack
 2002. J Live - All of the Above
 2002. Ms. Dynamite - A Little Deeper
