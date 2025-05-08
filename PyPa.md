@@ -1601,148 +1601,159 @@ run_if_main()
 | **Custom Query Classes (`Query.override`)** | Overrides query methods for controlled execution. | `class CustomQuery(Query): def filter(self, *args): return super().filter(*modified_args)` |
 | **Reflection (`inspect` module)** | Enables deep introspection of ORM models. | `inspect(User).columns` |
 
+| Tool            | Use Case                                         |
+|----------------|--------------------------------------------------|
+| **TypeScript**  | Static type checking in JavaScript applications |
+| **mypy**        | Static type checking for Python                 |
+| **zod**        | Runtime validation for TypeScript               |
+| **pydantic**    | Runtime validation for Python                   |
+| **Hypothesis**  | Property-based testing in Python                |
+| **fast-check**  | Property-based testing in JavaScript            |
+| **Rust**        | Strict type enforcement at compile time         |
+| **Haskell**     | Strong type safety through functional programming |
+
 ## Design Patterns
-# Abstract Factory  
+### Abstract Factory  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **abc** | 2008 |
 
-# Builder  
+### Builder  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **dataclasses** | 2017 |
 
-# Factory Method  
+### Factory Method  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **abc** | 2008 |
 | **multiprocessing** | 2008 |
 
-# Prototype  
+### Prototype  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **copy** | 2001 |
 | **pickle** | 1994 |
 
-# Singleton  
+### Singleton  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **threading.local** | 2003 |
 | **logging.getLogger** | 1996 |
 
-# Adapter  
+### Adapter  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **functools.wraps** | 2007 |
 
-# Bridge  
+### Bridge  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **abc** | 2008 |
 
-# Composite  
+### Composite  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **xml.etree.ElementTree** | 2001 |
 
-# Decorator  
+### Decorator  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **functools.wraps** | 2007 |
 
-# Facade  
+### Facade  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **os** | 1991 |
 | **shutil** | 1999 |
 
-# Flyweight  
+### Flyweight  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **sys.intern** | 1991 |
 | **functools.lru_cache** | 2007 |
 
-# Proxy  
+### Proxy  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **urllib.request.ProxyHandler** | 1995 |
 
-# Chain of Responsibility  
+### Chain of Responsibility  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **logging** | 1996 |
 
-# Command  
+### Command  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **cmd** | 2000 |
 | **argparse** | 2007 |
 
-# Interpreter  
+### Interpreter  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **ast** | 2006 |
 
-# Iterator  
+### Iterator  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **collections.abc.Iterator** | 2008 |
 | **itertools** | 2001 |
 
-# Mediator  
+### Mediator  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **socketserver** | 1996 |
 
-# Memento  
+### Memento  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **pickle** | 1994 |
 | **json** | 2002 |
 
-# Observer  
+### Observer  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **logging** | 1996 |
 
-# State  
+### State  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **enum** | 2014 |
 
-# Strategy  
+### Strategy  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **operator** | 1994 |
 
-# Template Method  
+### Template Method  
 
 | Python Module | Date Created |
 |--------------|-------------|
 | **abc** | 2008 |
 
-# Visitor  
+### Visitor  
 
 | Python Module | Date Created |
 |--------------|-------------|
