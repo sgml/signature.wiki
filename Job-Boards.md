@@ -851,6 +851,7 @@ Review design frameworks and methodologies
 * Urban Planning - tinyhomes.com
 * Industrial Design - benheck.com (miscellaneous repair services)
 * Screenwriting - reality tv
+* Graph Design - "graphic designer" photoshop site:linkedin.com salary illustrator adjunct
 * Occupational therapy - defensive-driving.com
 * Radiologic technology
 * Public relations - trapital.co
