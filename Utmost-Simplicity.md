@@ -2344,6 +2344,7 @@ Examples:
 * dd/dt
 
 ## Simplest HTML Markup
+* https://berkshirehathaway.com/letters/1978.html
 * https://www.govinfo.gov/content/pkg/CRECB-2007-pt2/html/CRECB-2007-pt2-Pg2639.htm
 * https://microformats.org/wiki/xoxo
 * http://planet4589.org/space/jsr/jsr.html
