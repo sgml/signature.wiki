@@ -230,9 +230,59 @@ steps:
 
 
 ## Triggers
+
+### Pros and Cons
+```
+validation_methods:
+  postgres_trigger:
+    description: "Enforces JSON schema validation via a PostgreSQL trigger function before INSERT/UPDATE operations at the database level."
+    pros:
+      - "Centralized Data Integrity: All data, regardless of the source, is uniformly validated."
+      - "Last Line of Defense: Prevents invalid data from ever being stored in the database."
+      - "Uniform Enforcement: Every application or interface writing to the database is subject to the same validation rules."
+    cons:
+      - "Maintenance Overhead: Changing validation rules requires modifying database trigger code, which can be less accessible."
+      - "Limited Flexibility: Hard to implement complex, context-dependent business logic directly in SQL/PLpgSQL."
+      - "User Experience: Errors raised by triggers often result in technical error messages that are not user-friendly."
+      - "Debugging Complexity: Triggers can obscure the source of errors, making troubleshooting more challenging."
+
+  middleware_pydantic:
+    description: "Uses middleware (e.g., with Pydantic) to validate data before it reaches the database."
+    pros:
+      - "Developer-Friendly: Provides clear, human-readable error messages and leverages type annotations."
+      - "Early Error Catching: Data is validated before any database transaction, reducing unnecessary database operations."
+      - "Flexibility and Context: Allows for dynamic, complex validation logic based on context and business rules."
+      - "Integration with Business Logic: Validation is integrated with other application processes in one place."
+    cons:
+      - "Not Foolproof: If data bypasses the middleware (e.g., via direct database access), invalid data might get stored."
+      - "Duplication Risk: Maintaining synchronization between middleware and database validations can be challenging."
+      - "Single Point of Entry: Only effective if every write operation is funneled through the middleware."
+
+  client_side_vue:
+    description: "Performs validation on the client side using a Vue mixin to provide real-time feedback and improve the user experience."
+    pros:
+      - "Immediate Feedback: Users receive direct, on-the-fly notifications for errors, which enhances usability."
+      - "Reduced Server Load: Filters out obvious invalid data before sending requests to the server."
+      - "Seamless Integration: Easily tied into UI components to enforce aesthetic and interaction standards."
+    cons:
+      - "Security Limitations: Client-side code can be bypassed or manipulated; it should never be the sole layer of validation."
+      - "Duplication of Logic: Maintaining consistent validation rules across client, server, and database can be complex."
+      - "Inconsistency Risks: It is challenging to ensure that client-side validations perfectly mirror backend logic."
+      - "Limited Scope: Focuses on user experience rather than acting as a robust safeguard for data integrity."
+```
+
+#### Summary:
+* A hybrid approach is often recommended where client-side
+* validation improves usability, middleware like Pydantic ensures clarity
+* in business logic and early error detection, and database triggers
+* act as the ultimate fail-safe for data integrity.
+
+### Comparison
+
 * https://www.codeproject.com/articles/621532/comparison-of-triggers-in-ms-sql-and-oracle
 * https://stackoverflow.com/questions/10167346/row-level-trigger-vs-statement-level-trigger
 
+### Caveats
 The return value of a row-level trigger fired AFTER or a statement-level trigger fired BEFORE or AFTER is always ignored; it might as well be null. However, any of these types of triggers might still abort the entire operation by raising an error.
 
 <pre>
