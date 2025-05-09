@@ -7,6 +7,31 @@
 | **SMS Backup & Restore** | Android  | Saves SMS to Google Drive, Dropbox, or OneDrive     | com.riteshsahu.SMSBackupRestore |
 | **SMS Drive | Cloud Sync** | Android | Syncs SMS across multiple devices with cloud storage | com.smsdrive.cloudsync |
 
+## Automation
+| Feature | Steps | Notes |
+|---------|-------|-------|
+| **Google Assistant for Power Control** | 1. Install or update Google Assistant from the Play Store.<br>2. Open *Settings > Google > Assistant*.<br>3. Enable "Hey Google" voice activation.<br>4. Say **"Hey Google, restart my phone"** or **"Turn off my phone"**.<br>5. If unsupported, use automation tools like Tasker. | Some devices may block direct power control via Assistant due to security restrictions. |
+| **Good Lock (Routines+) for Power Menu Shortcut** | 1. Install Good Lock from the Galaxy Store.<br>2. Open Good Lock and install the **Routines+** module.<br>3. Launch Routines+ and select "Button Action.".<br>4. Choose **"Side Key Long Press"** and map it to open the power menu.<br>5. Save settings and test by long-pressing the Side Key. | Requires Good Lock, which may not be available in all regions. Alternative: Use Bixby Routines for automation. |
+
+
+### Routines
+```
+bixby_routine:
+  name: "Daily Phone Restart"
+  trigger:
+    type: "time"
+    schedule:
+      days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      time: "03:00 AM"
+  action:
+    - type: "bixby_voice"
+      command: "Restart the phone"
+  alternatives:
+    auto_optimization:
+      location: "Settings > Battery & Device Care > Auto Optimization"
+      enable_scheduled_restart: true
+```
+
 ## Proxy Browser Apps
 
 | Browser                                    | Platforms               | Key Features                                                                                                                      |
