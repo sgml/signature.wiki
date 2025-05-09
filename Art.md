@@ -251,6 +251,7 @@ Thought I was a donut, you tried to glaze me
 * https://www.artnews.com/art-news/artists/mike-gibson-artist-in-residence-pearl-fryar-topiary-garden-1234627129/
 * https://www.npr.org/2009/10/31/114058780/gardener-prunes-a-topiary-paradise
 * https://travelinggardener.com/pearl-fryar-topiary-garden-bishopville-south-carolina/
+* https://www.soulsgrowndeep.org/artist/pearl-fryar
 * https://tulgeywood.typepad.com/blog/2007/10/i-wanna-hear-a-poem.html
 * https://blog.bestamericanpoetry.com/the_best_american_poetry/2009/01/happy-inaugural-day-by-laura-orem.html
 * https://btrott.typepad.com/typepad/
