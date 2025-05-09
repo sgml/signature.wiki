@@ -243,6 +243,7 @@ Thought I was a donut, you tried to glaze me
 * https://evolutionoftheprogress.com/ancient-acoustic-technologies/
 
 ## OGs
+* https://talesfromthelaboratory.typepad.com/tales_from_the_microbial_/2007/05/pearl_fryars_to.html
 * https://www.blkmktvintage.com/collections/frontpage
 * https://www.eastbaytimes.com/2023/01/31/life-of-montclairs-clay-a-tech-pioneer-includes-several-black-firsts/amp/
 * https://www.sportsnet.ca/mlb/article/these-stories-should-never-be-lost-to-time-on-the-enduring-impact-of-jackie-robinson/
