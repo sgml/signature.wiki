@@ -214,6 +214,32 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 
 1. https://en.wikipedia.org/wiki/Hypertext_Application_Language
 
+## Simplest HTML Tutorials
+```
+w3c_table_related_paths:
+  - path: "/WAI/tutorials/tables/"
+    description: "An accessibility tutorial on structuring tables for screen readers."
+    full_url: "https://www.w3.org/WAI/tutorials/tables/"
+  - path: "/WAI/ARIA/apg/patterns/table/"
+    description: "ARIA design pattern documentation for creating accessible table layouts."
+    full_url: "https://www.w3.org/WAI/ARIA/apg/patterns/table/"
+  - path: "/WAI/ARIA/apg/patterns/table/examples/sortable-table/"
+    description: "Example of a sortable table implemented with ARIA attributes for improved accessibility."
+    full_url: "https://www.w3.org/WAI/ARIA/apg/patterns/table/examples/sortable-table/"
+  - path: "/WAI/ARIA/apg/patterns/table/examples/table/"
+    description: "A basic example of an ARIA-enhanced table implementation focused on accessible design."
+    full_url: "https://www.w3.org/WAI/ARIA/apg/patterns/table/examples/table/"
+  - path: "/WAI/WCAG21/Understanding/tables.html"
+    description: "WCAG 2.1 Understanding document explaining how to effectively use tables in web design for accessibility."
+    full_url: "https://www.w3.org/WAI/WCAG21/Understanding/tables.html"
+  - path: "/TR/html401/struct/tables.html"
+    description: "HTML 4.01 specification section detailing the structure and usage of tables."
+    full_url: "https://www.w3.org/TR/html401/struct/tables.html"
+  - path: "/TR/html5/tabular-data.html"
+    description: "HTML5 specification documentation discussing table elements and the handling of tabular data."
+    full_url: "https://www.w3.org/TR/html5/tabular-data.html"
+```
+
 ## Simplest HTML embed metadata
 ```
 [archiveorg lost-people-magic-and-the-legacy-of-slavery-in-madagascar-david-graeber-z-library width=560 height=384 frameborder=0 webkitallowfullscreen=true mozallowfullscreen=true]
