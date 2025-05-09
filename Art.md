@@ -244,6 +244,16 @@ Thought I was a donut, you tried to glaze me
 
 ## OGs
 * https://talesfromthelaboratory.typepad.com/tales_from_the_microbial_/2007/05/pearl_fryars_to.html
+* https://carolinanewsandreporter.cic.sc.edu/fate-and-fortune-align-for-pearl-fryar-topiary-garden-restoration/
+* https://gogardennow.blogspot.com/2015/01/the-pearl-fryar-topiary-garden.html
+* https://www.postandcourier.com/free-times/arts/bishopville-s-elaborate-idiosyncratic-topiary-garden-is-the-vision-of-pearl-fryar/article_0142a559-cd64-51d7-8a26-cfbff945acff.html
+* https://www.clarionledger.com/story/news/2014/12/26/south-carolina-man-legendary-topiary-artist/20931919/
+* https://www.artnews.com/art-news/artists/mike-gibson-artist-in-residence-pearl-fryar-topiary-garden-1234627129/
+* https://www.npr.org/2009/10/31/114058780/gardener-prunes-a-topiary-paradise
+* https://travelinggardener.com/pearl-fryar-topiary-garden-bishopville-south-carolina/
+* https://tulgeywood.typepad.com/blog/2007/10/i-wanna-hear-a-poem.html
+* https://blog.bestamericanpoetry.com/the_best_american_poetry/2009/01/happy-inaugural-day-by-laura-orem.html
+* https://btrott.typepad.com/typepad/
 * https://www.blkmktvintage.com/collections/frontpage
 * https://www.eastbaytimes.com/2023/01/31/life-of-montclairs-clay-a-tech-pioneer-includes-several-black-firsts/amp/
 * https://www.sportsnet.ca/mlb/article/these-stories-should-never-be-lost-to-time-on-the-enduring-impact-of-jackie-robinson/
