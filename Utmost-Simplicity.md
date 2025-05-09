@@ -1222,7 +1222,7 @@ https://www.dissentmagazine.org/article/family-capitalism-and-the-small-business
 1. https://patents.google.com/patent/US5860073/en
 1. https://patents.google.com/?inventor=Erik+S.+Cassel
 
-## Simplest Navigation
+## Simplest Pure HTML (List or Table) Navigation
 1. https://www.albumoftheyear.org/artist/3484-prince/
 1. https://www.fda.gov/about-fda/contact-fda/subscribe-podcasts-and-news-feeds
 1. https://static.dma.mil/usaf/csafreadinglist/blog.html
