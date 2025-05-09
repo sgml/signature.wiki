@@ -5,6 +5,17 @@
 * Authorization: CHMOD
 * Data: CSV
 
+## Backporting
+
+| Source | Description | Link |
+|--------|------------|------|
+| **CrowdStrike Blog** | Covers cybersecurity-related backporting, explaining how patches from newer versions are applied to older software to maintain security. | [CrowdStrike](https://www.crowdstrike.com/blog/) |
+| **Edgescan Blog** | Discusses challenges in backporting security patches for legacy systems, including examples of maintaining older versions of OpenSSL and Java. | [Edgescan](https://www.edgescan.com/blog/) |
+| **Adaptigent Blog** | Focuses on EOL planning, including strategies for maintaining outdated software while mitigating security risks. | [Adaptigent](https://www.adaptigent.com/blog/) |
+| **GitHub Issue: SBOM Ecosystem Integration** | Discussion on integrating software bill of materials (SBOM) tracking with EOL software maintenance. | [GitHub](https://github.com/endoflife-date/endoflife.date/issues/763) |
+| **GitHub Issue: OpenSearch 1.x EOL Acceleration** | Proposal to accelerate the end-of-life of OpenSearch 1.x due to security maintenance challenges. | [GitHub](https://github.com/opensearch-project/OpenSearch-Dashboards/issues/4335) |
+| **GitHub Issue: DependencyTrack EOL Information** | Proposal to add EOL/EOS tracking for components to improve security awareness. | [GitHub](https://github.com/DependencyTrack/dependency-track/issues/3108) |
+
 ## Backend
 | Rank | Language         | Description                                                                                      | Popular Community URL                                   | Compiler/Interpreter Language | Stack Overflow Questions |
 |------|------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------|--------------------------------|---------------------------|
