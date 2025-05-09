@@ -483,6 +483,14 @@ https://github.com/foo/bar/compare/master...develop
 
 ## Github Actions
 
+### Cookies
+
+* ghcc
+
+* dotcom_user"
+
+* Reference: https://github.com/privacy/cookies
+
 ### Github Actions Environment Variables
 
 # GitHub Actions Environment Variables
