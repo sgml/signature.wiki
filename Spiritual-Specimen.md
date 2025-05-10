@@ -2342,6 +2342,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Everyone has a spirit that can be refined, a body that can be trained in some manner, a suitable path to follow. You are here for no other purpose than to realize your inner divinity and manifest your innate enlightenment.
 
+>what is man
+
 >fear Him. That is best for you, if you should know.
 
 >what you have trained
