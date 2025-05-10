@@ -344,6 +344,7 @@ w3c_table_related_paths:
 1. https://en.wikipedia.org/wiki/Professional_wrestling_holds
 
 ## Simplest Commercialization
+1. https://www.valentina-db.net/
 1. https://www.mankier.com/1/npm
 1. https://wiki.debian.org/LTS/Extended
 1. https://xlts.dev/angularjs
