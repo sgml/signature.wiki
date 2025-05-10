@@ -2328,6 +2328,7 @@ Examples:
 
 ## Simplest User Generated Terminology
 1. https://www.urbandictionary.com/define.php?term=Aaron%20Peckham
+1. https://allincolorforaquarter.blogspot.com/2015/04/the-etymology-of-term-video-game.html?m=1
 
 ## Simplest Digitized Content
 1. https://snapiphany.tumblr.com/
