@@ -1112,6 +1112,9 @@ description:
 * https://openrss.org/blog/how-google-helped-destroy-adoption-of-rss-feeds
 * https://dwheeler.com/trusting-trust/
 
+## Simplest Security Hole
+1. https://brittanihunter-2.ghost.io/ghost/api/content/settings/?key=a3b4d50e934c660f67ed300283&
+
 ## Simplest SEO
 1. https://hypestat.com/compare/twinfinite.net/thegamer.com
 1. https://www.netlingo.com/contact/linktonetlingo.php
