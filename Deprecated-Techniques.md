@@ -34,6 +34,7 @@
 
 ## Blox CMS
 * https://www.digitalpreservation.gov/documents/CRL_digiNews_report_110502.pdf
+* https://github.com/NUKnightLab/weatherbot
 * https://www.newsbug.info/
 
 ## libxslt
