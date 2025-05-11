@@ -726,6 +726,7 @@ postal_mail_difficult_to_digitize:
 * grief widow propublica revenue
 * https://www.altexsoft.com/blog/how-to-use-open-source-software-features-main-software-types-and-selection-advice/
 * https://sloanreview.mit.edu/article/from-chatgpt-to-hackgpt-meeting-the-cybersecurity-threat-of-generative-ai/
+* https://hollywoodpartnership.com/about/faqs-about-the-hp
 * https://www.mercycorps.org/
 * 350.org
 * https://trends.builtwith.com/websitelist/USA-Charities-and-Non-Profits
