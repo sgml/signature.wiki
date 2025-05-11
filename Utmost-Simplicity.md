@@ -315,6 +315,7 @@ w3c_table_related_paths:
 1. https://whosampled.com
 1. https://protopage.com
 1. https://www.govloop.com/
+1. https://shop.aclu.org/
 
 ## Simplest Archive
 1. https://www.versionmuseum.com/history-of/netscape-browser
