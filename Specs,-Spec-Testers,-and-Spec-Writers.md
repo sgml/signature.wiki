@@ -312,7 +312,31 @@ https://www.rfc-editor.org/rfc/rfc5724
 | GRDDL                             | September 11, 2007               | 10 sections                          | Not available| [GRDDL](https://www.wikidata.org/wiki/Q1227598) |
 
 
-**References**
+## Redundancy in Query Strings and the POST body
+| **Advantage**                        | **Explanation** |
+|--------------------------------------|----------------|
+| **Increased Visibility in Logs & Monitoring** | Query parameters are logged by web servers, making request patterns easily traceable without inspecting the request body. |
+| **Easier Manual Testing with Browsers & Tools** | Allows modifying URL parameters manually for quick debugging with a browser or Postman, without altering the request payload structure. |
+| **Redundancy for Fallback Handling** | Some frameworks prioritize query parameters if body parsing fails, ensuring data is accessible even in broken request flows. |
+| **Simplifies Mocking & Debugging with Logs** | Debugging proxy tools (e.g., Fiddler, Charles) can inspect query parameters even if the body is encrypted or compressed. |
+| **API Flexibility Across Systems** | Some APIs accept parameters both in the query string and body for easier client-side troubleshooting. |
+| **Potential Downsides** | Can cause confusion if query and body values conflict, expose sensitive data via query strings, and introduce unnecessary redundancy. |
+
+---
+
+### **Strategy & Relevant RFCs**
+This approach leverages both URL query parameters and POST request bodies to improve debugging and flexibility. While query parameters provide visibility in server logs and quick troubleshooting options, the request body allows structured data handling. 
+
+Key specifications influencing this strategy:
+- **RFC 7231 (HTTP/1.1 Semantics and Content)** – Defines the behavior of HTTP POST and GET requests.
+- **RFC 3986 (URI Generic Syntax)** – Governs query strings in URLs.
+- **RFC 7578 (Multipart Form Data Handling)** – Important when mixing query parameters with form data in POST requests.
+- **RFC 9110 (HTTP Semantics Updates)** – Addresses modern HTTP usage, refining older RFCs.
+
+By considering these standards, APIs and applications can ensure consistent behavior while maintaining flexibility for debugging purposes.
+
+
+## References
 * https://www.w3.org/TR/fetch-metadata/
 * https://www.w3.org/TR/runtime/
 * https://www.w3.org/2019/Process-20190301/
