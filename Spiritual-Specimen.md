@@ -1155,6 +1155,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >the foundation of repentance from acts that lead to death, [a](https://biblehub.com/niv/hebrews/6.htm#footnotes) and of faith in God, instruction about cleansing rites
 
+Preserve the teaching of God; entrust his instructions to those who follow (his own)
+
 >Or those eighteen on whom the tower in Siloam fell and killed them: do you think that they were worse offenders than all the others who lived in Jerusalem? No, I tell you; but unless you repent, you will all likewise perish.
 
 >Our Lord, You have encompassed all things in mercy and knowledge, so forgive those who have repented and followed Your way and protect them from the punishment of Hellfire.
