@@ -1082,6 +1082,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Sow in righteousness in your own interest, reap in gracious love, break up your own unprepared ground
 
+>Look at the birds of the air; they do not sow or reap or store away in barns
+
 >ready to pardon, gracious and merciful, slow to anger, and of great kindness
 
 >the righteous children of men who know righteousness endure.
