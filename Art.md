@@ -550,6 +550,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2004. Estelle - The 18th Day
 2005. The Game - The Documentary
 2005. Ms. Dynamite - Judgement Days
+2005. Ladybug Mecca - Trip The Light Fantastic
 2005. J-Live - The Hear After
 2005. AZ - A.W.O.L.
 2005. Bone Brothers
