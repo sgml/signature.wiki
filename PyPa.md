@@ -1,3 +1,8 @@
+## Code Review
+* Review tests for holes in logic, not just lines of code
+* Review negative tests closer than positive tests for oversimplification
+* Review logging to CVEs
+ 
 ## Idioms
 
 ### CI/CD
