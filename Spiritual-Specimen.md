@@ -2021,6 +2021,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >taking precaution and carrying their arms
 
+>Whoever does not carry his own
+
 >But there is no blame upon you, if you are troubled by rain or are ill, for putting down your arms, but take precaution.
 
 >Would you not fight a people who broke their oaths
