@@ -549,6 +549,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Bomb Rush Cyberfunk
 * Carmen Sandiego
 * Mighty Morphin Power Rangers: Rita's Rewind
+* Tactics Ogre: Reborn
 * KORG Gadget
 * while True: learn()
 * MathLand
