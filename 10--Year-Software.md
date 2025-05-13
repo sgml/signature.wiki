@@ -69,8 +69,10 @@
 * JavaScript: TiddlyWiki (https://tiddlywiki.com/)
 * JavaScript: Jest Lite (https://github.com/kvendrik/jest-lite)
 * JavaScript: Better SQLite3 (https://www.npmjs.com/package/better-sqlite3)
+* JavaScript: TinaCMS (https://www.npmjs.com/package/tinacms)
 * TypeScript: VSCodium (https://vscodium.com/)
 * TypeScript: ESLintConfig (https://github.com/ArkadiumInc/eslint-config)
+* TypeScript: BCMS (https://github.com/bcms/cms)
 * C++: Scintilla (https://www.scintilla.org/)
 * C++: GameMaker
 * Ruby: Rack (https://github.com/rack/rack)
@@ -79,6 +81,7 @@
 * Python: turtle graphics (https://files.eric.ed.gov/fulltext/ED260800.pdf)
 * Python: pyGame (https://pygame.org)
 * Python: jobscraper (https://github.com/ajikan/JobScraper)
+* Python: Indico (https://talk.getindico.io)
 * PHP: DokuWiki (https://github.com/dokuwiki/dokuwiki/graphs/contributors)
 * PHP: php-lodash (https://github.com/me-io/php-lodash)
 * Lua: VLC (https://code.videolan.org/videolan/vlc/-/tree/master/share/lua)
