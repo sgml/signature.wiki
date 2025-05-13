@@ -1,4 +1,4 @@
-# ## Core Work
+## Core Work
 
 >Pray that you will not give in to temptation
 
@@ -268,9 +268,13 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >No respecter of persons
 
+>Cultivate and keep
+
 >you have not followed my ways but have shown partiality
 
 >They did not gain victory with their own strength
+
+>destroyed trusting their own strength
 
 >the two angels do not teach anyone unless they say, "We are a trial, so do not disbelieve
 
