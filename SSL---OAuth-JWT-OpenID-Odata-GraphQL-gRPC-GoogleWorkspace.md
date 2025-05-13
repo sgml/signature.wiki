@@ -1,3 +1,7 @@
+## JWT Hardening
+* https://owasp.org/www-chapter-vancouver/assets/presentations/2020-01_Attacking_and_Securing_JWT.pdf
+* 
+
 ## XML Security
 | Vendor         | Non-OAuth Specifications Supported                                     | Key Focus                                          | Documentation Reference                                                                                        |
 |----------------|-------------------------------------------------------------------------|----------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
