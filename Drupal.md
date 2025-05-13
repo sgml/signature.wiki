@@ -906,6 +906,7 @@ function mymodule_preprocess_node(&$variables) {
 * https://github.com/CiviMRF/integration-civicrm-leaflet
 
 #### Data sources
+* https://www.drupal.org/features/content-as-a-service
 * https://www.drupal.org/project/project_module?f%5B0%5D=im_vid_44%3A13028&f%5B1%5D=im_vid_46%3A9988&f%5B2%5D=im_vid_3%3A186018&f%5B3%5D=drupal_core%3A7234&f%5B4%5D=sm_field_project_type%3Afull&f%5B5%5D=bs_project_release_has_full%3Atrue&f%5B6%5D=sm_field_security_advisory_cover%3Acovered&text=&solrsort=ds_created+desc&op=Search
 * https://www.drupal.org/project/jsonrpc
 * https://www.drupal.org/project/websocket
