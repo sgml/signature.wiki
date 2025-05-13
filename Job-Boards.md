@@ -782,6 +782,8 @@ postal_mail_difficult_to_digitize:
 
 ### Front-end Oriented
 * https://trends.builtwith.com/websitelist/Nuxt.js
+* https://trends.builtwith.com/websitelist/vuex
+* https://trends.builtwith.com/websitelist/Vue-v2
 
 ```
 organizations_using_vue_js:
