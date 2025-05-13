@@ -1,4 +1,4 @@
-## Core Work
+# ## Core Work
 
 >Pray that you will not give in to temptation
 
@@ -9,6 +9,8 @@
 >not like the exultant
 
 >love is as strong
+
+>Cleanse yourself before your own eyes, lest another cleanse you
 
 >Should a man like me run away? How can I enter the temple and live? I will not go.
 
