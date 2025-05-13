@@ -1,5 +1,24 @@
 >Any reference to an array of tables points to the most recently defined table element
 
+## Card Metaphors
+```
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Left half with primary color -->
+  <rect x="0" y="0" width="200" height="200" fill="#3498db"/>
+  
+  <!-- Right half with contrasting color -->
+  <rect x="200" y="0" width="200" height="200" fill="#e74c3c"/>
+  
+  <!-- Image placeholder on the left side -->
+  <circle cx="100" cy="100" r="60" fill="white" stroke="black" stroke-width="2"/>
+
+  <!-- Contact information on the right side -->
+  <text x="220" y="80" font-family="Arial" font-size="18" fill="white">John Doe</text>
+  <text x="220" y="110" font-family="Arial" font-size="14" fill="white">john.doe@email.com</text>
+  <text x="220" y="140" font-family="Arial" font-size="14" fill="white">+1 234 567 8901</text>
+</svg>
+```
+
 ## Don't Repeat Yourself (DRY)
 ### TOML
 ```
