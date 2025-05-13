@@ -2271,6 +2271,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And I have laid upon thee the years of their iniquity, according to the number of the days three hundred and ninety days: and thou shalt bear the iniquity of the house of Israel.
 
+>fled, and departed to Gedsur, and was there three years.
+
+>Set for everything a decreed extent
+
 >We give you drink from what is in their bellies - between excretion and blood - pure milk,
 
 >the cattle and the sheep We prohibited to them their fat, except what adheres to their backs or the entrails or what is joined with bone
