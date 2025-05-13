@@ -10,6 +10,17 @@
 * https://www.geeksforgeeks.org/postgresql-datediff-function/
 * https://docs.getdbt.com/blog/datediff-sql-love-letter
 
+## SQLite
+### Static Site Search
+- **Lunr.js**: "Simple & Fast Client-Side Search"
+- **Jekyll Search**: "Static Site Search for Jekyll"
+- **Hugo-Lunr**: "Prebuilt Search for Hugo Sites"
+
+### Embedded Search in Apps
+- **SQLite Full-Text Search (FTS5)**: "Local Search Engine for Mobile Apps"
+- **MeiliSearch**: "High-Speed Search API for Apps"
+- **Typesense**: "Lightning-Fast Search for Mobile & Web"
+
 ## Postgres
 ### MTLS
 * https://smallstep.com/hello-mtls/doc/server/postgresql
