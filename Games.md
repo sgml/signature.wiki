@@ -1098,6 +1098,7 @@ Virtual Console
 
 ### Adventure
 * Spiderman: Shattered Dimensions
+* Spectrobes
 * Spectrobes: Beyond the Portals
 * Kingdom Hearts 358/2 Days
 * Mario &amp; Luigi: Partners in Time
@@ -1107,7 +1108,7 @@ Virtual Console
 * Kirby: Mass Attack
 * Solatorobo: Red the Hunter
 * Bee Movie Game
-* Spectrobes: Beyond The Portals
+
 
 ### RPG
 * Lufia: Curse of the Sinistrals
