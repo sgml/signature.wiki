@@ -1025,7 +1025,8 @@ description:
 1. https://m.imdb.com/news/top/
 1. https://www.comicsbeat.com/whatever-happened-to-zestworld-or-how-to-fritter-away-9-million/
 
-## Simplest Fluid Design
+## Simplest Fluid HTML Table Design
+1. https://livescores.biz/basketball/game_info/boston-celtics-new-york-knicks-2025-05-14
 1. https://news.ycombinator.com/
 1. https://bulma.io/documentation/layout/tiles/
 
