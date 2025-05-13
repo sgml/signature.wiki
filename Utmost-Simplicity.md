@@ -1493,6 +1493,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Anti-Podcast
 1. 2pacalypse Now
+1. https://www.lyricsvault.mobi/php/artist.php?s=138880
 
 ## Simplest Syndication
 1. https://podnews.net/article/pubsubhubbub-for-podcasters
