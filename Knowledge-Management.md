@@ -1,10 +1,10 @@
 ## Leadership
 | Synonym for Socratic Project Management | Authorship        | Date | Wiki URL |
 |-----------------------------------------|------------------|------|---------|
-| **Deliberative Collaboration**         | John Gastil      | 2017 | [Wikipedia](https://en.wikipedia.org/wiki/John_Gastil) |
-| **Reflective Leadership**               | Otto Scharmer    | 2018 | [Wikipedia](https://en.wikipedia.org/wiki/Otto_Scharmer) |
-| **Dialogic Organizational Development** | Gervase Bushe    | 2019 | [Reference](https://gervasebushe.ca/DOD_NTL.pdf) |
-| **Strategic Inquiry**                   | Nancy Dixon      | 2021 | [Reference](https://conversational-leadership.net/person/nancy-dixon/) |
+| **Deliberative Collaboration**         | John Gastil      | 2017 | [Wikipedia: John Gastil](https://en.wikipedia.org/wiki/John_Gastil) |
+| **Reflective Leadership**               | Otto Scharmer    | 2018 | [Wikipedia: Otto Scharmer](https://en.wikipedia.org/wiki/Otto_Scharmer) |
+| **Dialogic Organizational Development** | Gervase Bushe    | 2019 | [NTL Handbook of Organization Developement and Change](https://gervasebushe.ca/DOD_NTL.pdf) |
+| **Conversational Leadership**                   | Nancy Dixon      | 2021 | [Reference](https://conversational-leadership.net/person/nancy-dixon/) |
 
 ## EdTech
 * https://files.eric.ed.gov/fulltext/ED386816.pdf
