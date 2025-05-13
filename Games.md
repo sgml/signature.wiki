@@ -980,7 +980,9 @@ Virtual Console
 
 ## NINTENDO DS
 ### Touch Screen Only
-* Where in the World is Carmen Sandiego? Mystery at the End of the World ( UPC: 5390102496692 ) 
+* Where in the World is Carmen Sandiego? Mystery at the End of the World ( UPC: 5390102496692 )
+* Goosebumps
+* Hotel Dusk: Room 215 
 * 9 Hours, 9 Persons, 9 Doors
 * Simcity
 * Syberia
