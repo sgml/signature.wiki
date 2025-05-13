@@ -781,6 +781,8 @@ postal_mail_difficult_to_digitize:
     url: https://comidor.com/
 
 ### Front-end Oriented
+* https://trends.builtwith.com/websitelist/Nuxt.js
+
 ```
 organizations_using_vue_js:
   - organization: FreeCodeCamp
