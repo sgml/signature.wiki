@@ -2106,7 +2106,8 @@ https://lincolncemetery.org/index.php/gaming-engine-preserves-black-cemetery/
 
 ## Simplest Reinvention
 * https://pdsh.fandom.com/wiki/Robin_Hood_(Legend) (Geronimo, Hercules, Robin Hood, Samson, Zorro)
-
+* https://cordcuttersnews.com/a-new-locast-like-streaming-service-is-offering-free-abc-cbs-fox-nbc/
+ 
 ## Simplest Web App
 * https://www.docspal.com/
 * https://www.json2yaml.com/
