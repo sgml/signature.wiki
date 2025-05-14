@@ -1,6 +1,6 @@
 * 4-H
 * JuCo
-* Phone/Laptop Repair
+* [Phone/Laptop Repair](https://www.yelp.com/search?find_desc=Gadget+traders&find_loc=CA)
 
 https://www.timelines.ws/cities/SFBA_D.HTML
 
