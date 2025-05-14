@@ -748,6 +748,7 @@ postal_mail_difficult_to_digitize:
 * https://www.ted.com/participate/translate/get-started
 * https://www.codepath.org/
 * https://www.foundationlist.org/jobs/advanced-search/?query=wordpress
+* https://trends.builtwith.com/websitelist/GiveDirect
 * https://philanthropynewsdigest.org/jobs/(search)/?D=other&search_text=engineer
 * https://www.idealist.org/en/careers/nonprofit-jobs-united-states-around-world
 * https://www.guidestar.org/search?q=afro
