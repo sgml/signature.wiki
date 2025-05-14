@@ -2100,6 +2100,7 @@ https://lincolncemetery.org/index.php/gaming-engine-preserves-black-cemetery/
 1. Date based IDs for all DOM elements to avoid inline event handlers
 
 ## Simplest Brand History
+1. https://www.slowboring.com/p/american-poverty-is-too-high-for
 1. https://about.usps.com/publications/pub100.pdf
 1. https://www.sutori.com/en/story/gun-powder-time-line-and-information--mdUxWMQARXBXBDS29LpMaLZ5
 
