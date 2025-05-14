@@ -419,3 +419,7 @@ https://sf.funcheap.com/?s=livermore
 ### Recycling
 * https://www.ci.ceres.ca.us/DocumentCenter/View/3423/Stanislaus-County-Recycle-Guide
 * https://www.stancounty.com/er/pdf/recycling-guide.pdf
+
+### Vendors
+
+* Maldini Menswear
