@@ -89,6 +89,8 @@ Source: Conversation with Copilot, 9/12/2024
 ## References
 https://wiki.apache.org/solr/UnicodeCollation
 
+https://solr.apache.org/guide/solr/latest/configuration-guide/caches-warming.html
+
 https://opensourceconnections.com/blog/2017/02/20/solr-utf8/
 
 https://projects.apache.org/project.html?lucene-pylucene
