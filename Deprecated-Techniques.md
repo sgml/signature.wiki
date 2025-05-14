@@ -1107,6 +1107,9 @@ java_projects_targeted_adobe_air:
 ## Pattern Matching
 * http://www.tbray.org/ongoing/When/200x/2003/03/16/XML-Prog
 
+## Full Text Search via XML Indexing
+* https://www.xml.com/pub/a/2006/08/09/solr-indexing-xml-with-lucene-andrest.html
+
 ## Path Finding
 * https://docs.oracle.com/javase/8/docs/technotes/tools/findingclasses.html
 * https://docs.oracle.com/javase/tutorial/getStarted/problems/index.html
