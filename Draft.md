@@ -589,3 +589,6 @@ Convert the following text after the line containing equal signs to JSON by doin
 | Ted Turner          | TWX (Historical)       | Turner Broadcasting System*                    | Atlanta Braves                                     | MLB                | NYSE (Historical)       | Former     | Alive    | [Wikipedia](https://en.wikipedia.org/wiki/Ted_Turner)                                            |
 | Paul Allen          | MSFT                   | Microsoft                                      | Seattle Seahawks                                   | NFL                | NASDAQ                  | Former     | Deceased | [Wikipedia](https://en.wikipedia.org/wiki/Paul_Allen)                                            |
 | Jerry Jones | CRK          | Comstock Resources Inc. (Acquired as part of Jerry Jones’ energy investments; reflects his venture into natural gas assets.)  | Dallas Cowboys | NFL | NYSE American    | Current | Alive | [EssentiallySports](https://www.essentiallysports.com/nfl-legends-news-drill-baby-drill-the-jerry-jones-story-of-building-a-fifteen-and-two-billion-empire/) |
+
+## Trivia
+>an NBA record for the most consecutive games played without scoring a single point
