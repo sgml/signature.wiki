@@ -433,6 +433,7 @@ postal_mail_difficult_to_digitize:
 * https://www.linkedin.com/jobs/search/?keywords=programming AND language AND golang NOT kubernetes NOT typescript
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=gke AND GKE
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=saml AND golang
+* https://www.linkedin.com/jobs/search/?f_TPR=r86400&f_WT=2&keywords=iam aws
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=(keycloak AND javascript)
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=go AND microservices
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=golang ios
