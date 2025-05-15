@@ -96,6 +96,8 @@
 
 >The truth has come, and falsehood can neither begin [anything] nor repeat [it].
 
+>He can never divorce
+
 >Except those [poets] who believe and do righteous deeds and remember
 
 >the poets among you
