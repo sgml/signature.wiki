@@ -15,7 +15,7 @@ Isaiah Thomas
 
 Nate Robimson
 
-Muggsy Nouges
+Muggsy Bouges
 
 ## Criteria
 * Best Rebounding Point Guards
