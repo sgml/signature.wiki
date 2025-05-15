@@ -286,6 +286,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >For the mystery of lawlessness is already at work. Only he who now restrains it will do so until he is out of the way.
 
+>His burial shall be in peace: he has been removed out of the way.
+
 >Establish prayer and spend [in His cause] out of what We have provided them, secretly and publicly, [can] expect a profit that will never perish
 
 >And do not weaken in pursuit of the enemy. If you should be suffering - so are they suffering as you are suffering
