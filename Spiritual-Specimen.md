@@ -1260,11 +1260,14 @@ Preserve the teaching of God; entrust his instructions to those who follow (his 
 ## Grey
 
 >But Pharaoh disobeyed the Messenger, so we seized him with a ruinous seizure
+
 >Then how can you fear, if you disbelieve, a Day that will make the children white-haired?
 
 >Surely my bones have become brittle, and grey hair has spread across my head, but I have never been disappointed in my prayer to You, my Lord!
 
 >Also another phenomenon I saw in regard to the lightnings: how some of the stars arise and become lightnings and cannot part with their new form.
+
+>become like one who finds peace
 
 >And the moon - We have determined for it phases
 
@@ -1311,6 +1314,8 @@ Preserve the teaching of God; entrust his instructions to those who follow (his 
 >You shall not give me anything. If you will do this thing for me, I will again feed your flock and keep it.
 
 >God requireth that which is past.
+
+>ask for the ancient paths
 
 >Look at all who are proud, and bring them down
 
