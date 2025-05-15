@@ -1798,9 +1798,11 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 ## Simplest Rotations
 * https://exrx.net/Articulations/Spine
 * https://exrx.net/Kinesiology/Glossary
+
 ## Simplest Nutrition Analysis
 * https://exrx.net/Nutrition/BPA
 * https://exrx.net/Nutrition/ChronicInflammation
+* https://www.mayoclinic.org/diseases-conditions/diverticulitis/symptoms-causes/syc-20371758
 
 ## Simplest Wiki
 1. https://trac.webkit.org/wiki
