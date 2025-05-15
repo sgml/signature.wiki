@@ -78,6 +78,8 @@
 
 >But the narrow gate and the road that lead to life are full of trouble. Only a few people find the narrow gate.
 
+>who have caused trouble all over the world
+
 >their eyes overflowed with tears out of grief that they could not find something
 
 >But Yeshua said to them, "Strive hard to enter the narrow gate, for I say to you, many shall seek to enter and they shall not be able."
