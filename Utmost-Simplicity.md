@@ -2056,6 +2056,9 @@ END {
 ## Simplest Table of Contents
 1. https://w3c.github.io/
 
+## Simplest Table
+1. https://cache.dominos.com/olo/5_22_2/assets/build/market/US/_en/pdf/DominosNutritionGuide.pdf
+
 ## Simplest Business Model
 1. Private Email
 1. Anonymous Email
