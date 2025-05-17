@@ -851,6 +851,44 @@ documentation:
 | **Backbone.js** | `Backbone`, `_`, `$`           |
 
 
+## Modals
+### Bootstrap
+| Accessibility Requirement | Bootstrap Support | Compliance Gap | Solution for WCAG Compliance |
+|--------------------------|------------------|---------------|------------------------------|
+| **Keyboard Navigation** | ✅ Basic support | ⚠️ Needs manual trapping | Ensure focus remains inside modal, preventing tabbing to background elements. |
+| **ARIA Attributes** | ✅ Implemented | ✅ Fully compliant | No gaps—Bootstrap correctly uses `role="dialog"` and `aria-labelledby`. |
+| **Focus Management** | ⚠️ Partial | ⚠️ Missing restoration | Restore focus to the triggering element after modal closes. |
+| **Color Contrast** | ⚠️ May vary by theme | ⚠️ Not always WCAG 2.1-compliant | Ensure contrast ratio meets **4.5:1** for text and **3:1** for UI components. |
+| **Screen Reader Support** | ✅ Supported | ⚠️ Labeling improvement needed | Ensure descriptive labeling via `aria-describedby` for better context. |
+| **Esc Key Behavior** | ✅ Works by default | ✅ Fully compliant | No gaps—Bootstrap allows users to close the modal via Esc. |
+| **Resizable Text Support** | ⚠️ Depends on CSS | ⚠️ May cause layout issues | Use relative units (`em`, `rem`) instead of fixed pixel sizes to support text resizing. |
+
+### Nuxt UI
+| Accessibility Requirement | Nuxt UI Support | Compliance Gap | Solution for WCAG Compliance |
+|--------------------------|----------------|---------------|------------------------------|
+| **Keyboard Navigation** | ✅ Basic support | ⚠️ Needs manual trapping | Ensure focus remains inside modal, preventing tabbing to background elements. |
+| **ARIA Attributes** | ✅ Implemented | ✅ Fully compliant | No gaps—Nuxt UI correctly uses `role="dialog"` and `aria-labelledby`. |
+| **Focus Management** | ⚠️ Partial | ⚠️ Missing restoration | Restore focus to the triggering element after modal closes. |
+| **Color Contrast** | ⚠️ May vary by theme | ⚠️ Not always WCAG 2.1-compliant | Ensure contrast ratio meets **4.5:1** for text and **3:1** for UI components. |
+| **Screen Reader Support** | ✅ Supported | ⚠️ Labeling improvement needed | Ensure descriptive labeling via `aria-describedby` for better screen reader support. |
+| **Esc Key Behavior** | ✅ Works by default | ✅ Fully compliant | No gaps—Nuxt UI allows users to close the modal via Esc. |
+| **Resizable Text Support** | ⚠️ Depends on CSS | ⚠️ May cause layout issues | Use relative units (`em`, `rem`) instead of fixed pixel sizes to support text resizing. |
+| **Hash-Based Routing** | ⚠️ Limited | ⚠️ Requires manual integration | Implement Vue Router hooks to update the URL when modals open/close. |
+
+### Buefy
+
+| Accessibility Requirement | Buefy Support | Compliance Gap | Solution for WCAG Compliance |
+|--------------------------|--------------|---------------|------------------------------|
+| **Keyboard Navigation** | ✅ Basic support | ⚠️ Needs manual trapping | Ensure focus remains inside modal, preventing tabbing to background elements. |
+| **ARIA Attributes** | ✅ Implemented | ✅ Fully compliant | No gaps—Buefy correctly uses `role="dialog"` and `aria-labelledby`. |
+| **Focus Management** | ⚠️ Partial | ⚠️ Missing restoration | Restore focus to the triggering element after modal closes. |
+| **Color Contrast** | ⚠️ May vary by theme | ⚠️ Not always WCAG 2.1-compliant | Ensure contrast ratio meets **4.5:1** for text and **3:1** for UI components. |
+| **Screen Reader Support** | ✅ Supported | ⚠️ Labeling improvement needed | Ensure descriptive labeling via `aria-describedby` for better screen reader support. |
+| **Esc Key Behavior** | ✅ Works by default | ✅ Fully compliant | No gaps—Buefy allows users to close the modal via Esc. |
+| **Resizable Text Support** | ⚠️ Depends on CSS | ⚠️ May cause layout issues | Use relative units (`em`, `rem`) instead of fixed pixel sizes to support text resizing. |
+| **Hash-Based Routing** | ❌ Not built-in | ⚠️ Requires manual integration | Implement Vue Router hooks to update the URL when modals open/close. |
+
+
 ## DOM Wrappers
 ```
 event_bubbling_issues:
