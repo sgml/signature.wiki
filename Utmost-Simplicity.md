@@ -3320,8 +3320,8 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 
 ## Simplest Nutrition Ingredients
 * Omega-3
-* Caffeine
-* Berries
+* Caffeine 
+* Berries, Apples, Oranges, Bananas, Carob, Peppermint, Green tea
 
 ## Opposites of Lipids Based on Structure  
 
