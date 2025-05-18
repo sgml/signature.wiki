@@ -3318,6 +3318,11 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * take mini breaks quarter of an hour
 * https://www.creators.com/read/c-force/05/24/the-things-well-try-to-reinforce-healthy-eating
 
+## Simplest Nutrition Ingredients
+* Omega-3
+* Caffeine
+* Berries
+
 ## Opposites of Lipids Based on Structure  
 
 | Substance                | Why It's Opposite                     | Example Food Item      |
