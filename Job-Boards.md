@@ -737,6 +737,7 @@ postal_mail_difficult_to_digitize:
 * https://www.afpgoldengate.org/job-board
 * https://carpentries.org/community/
 * https://codidact.org
+* https://carle.org/conditions/digestive-health/acute-pancreatitis
 * https://unjobs.org/themes/aws/4
 * https://unjobs.org/themes/big-data
 * https://www.niskanencenter.org/careers/
