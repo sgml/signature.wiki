@@ -119,6 +119,23 @@
 +-------------------+        +-------------------+        +-------------------+
 </pre>
 
+## Data Quality Assurance
+* https://docs.aws.amazon.com/pdfs/wellarchitected/latest/analytics-lens/analytics-lens.pdf
+* https://www.txdot.gov/content/dam/docs/str/cat-data/what-are-the-challenges-of-cat-data.pdf
+* https://www.medicaid.pr.gov/pdf/2024-PRMP-HIE-001/SecureHIT/Attachment%20G%20-%20Response%20to%20SOW.pdf
+
+<pre>
+         [Job Postings] -----> [Data Extraction] -----> [Technology Mapping]
+             |                                             |
+             V                                             V
+  [Company Websites] -----> [Entity Resolution] -----> [Normalization]
+             |                                             |
+             V                                             V
+       [API Sources] -----> [Daily Quality Assurance] -----> [Dataset Updates]
+             |                                             |
+             V                                             V
+         [User Access] <----- [Historical Records] <----- [Verification]
+</pre>
 ## Cost
 * https://aws.amazon.com/rds/postgresql/pricing/
 * https://news.ycombinator.com/item?id=17601455
