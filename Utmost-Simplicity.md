@@ -63,6 +63,9 @@
 
 * https://pmc.ncbi.nlm.nih.gov/articles/PMC6347796/
 * https://pmc.ncbi.nlm.nih.gov/articles/PMC6755239/
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC6882220/
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC8232087/
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC5424551/
 
 ## Simplest FSA Purchases
 * First aid kits 
