@@ -125,6 +125,7 @@
 * https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/view-billing-dashboard.html
 * https://aws.amazon.com/blogs/mt/introducing-service-quotas-view-and-manage-your-quotas-for-aws-services-from-one-central-location/
 * https://aws.amazon.com/premiumsupport/knowledge-center/stop-future-free-tier-charges/
+* https://www.manufacturing.net/cybersecurity/blog/22860859/benefits-and-security-challenges-of-a-multitenant-cloud
 
 ## Permissions
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-api-permissions-reference.html
