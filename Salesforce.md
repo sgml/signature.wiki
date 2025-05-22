@@ -2208,6 +2208,28 @@ https://github.com/americanexpress/jest-image-snapshot/issues/36
 * http://academic-alliance.salesforce.com/
 * https://www.salesforce.org/salesforces-academic-alliance/
 
+## Nonprofit Cloud
+
+## Salesforce Nonprofit Cloud (Enterprise Edition) Limits
+
+### Limits
+| **Feature**                     | **Limit** |
+|---------------------------------|---------|
+| **API Calls**                   | 100,000 per 24-hour period |
+| **Storage**                     | 10GB per organization + 20MB per user |
+| **Workflow Rules**               | 500 active rules per organization |
+| **Validation Rules**             | 100 per object |
+| **Custom Fields**                | 500 per object |
+| **Custom Objects**               | 2,000 per organization |
+| **Reports**                      | 2,000 per organization |
+| **Dashboards**                   | 500 per organization |
+| **Scheduled Jobs**               | 100 active jobs per organization |
+| **Attachments**                  | 25MB per file, 2GB for feed attachments |
+| **Content Deliveries**           | 50GB bandwidth per rolling 24-hour window |
+| **Category Groups**              | 5 active groups at a time |
+| **Custom Apps**                  | 260 per organization |
+| **Big Objects**                  | 100 per organization |
+
 # Developer Relations
 * https://developer.salesforce.com/files/Trailhead-BASS-BecomeaSalesforceSpeakerChecklist.pdf
 * https://developer.salesforce.com/blogs/engineering/2015/06/imposter-syndrome-exist-software-engineering-roles.html
