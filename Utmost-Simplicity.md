@@ -3317,7 +3317,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 # Simplest Nutrition
 * tuna string-beans bananas pineapples honey oatmeal yogurt spinach tomatoes oranges red peppers tea pbj carrots sunflower-seeds kombuncha green tea edamame dark chocolate curry flax jello blueberries sardines artichokes ginger buttermilk pancakes garlic
 * Make fruits and vegetables at least 1/2 of any meal
-* portobella paprika garlic
+* portobella paprika garlic soup
 * take mini breaks quarter of an hour
 * https://www.creators.com/read/c-force/05/24/the-things-well-try-to-reinforce-healthy-eating
 
