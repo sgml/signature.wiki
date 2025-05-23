@@ -3315,9 +3315,13 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * https://prologue.blogs.archives.gov/2014/05/19/executive-orders-9980-and-9981-ending-segregation-in-the-armed-forces-and-the-federal-workforce/
 
 # Simplest Nutrition
-* tuna string-beans bananas pineapples honey oatmeal yogurt spinach tomatoes oranges red peppers tea pbj carrots sunflower-seeds kombuncha green tea edamame dark chocolate curry flax jello blueberries sardines artichokes ginger buttermilk pancakes garlic
+* bananas pineapples honey oatmeal yogurt spinach tomatoes oranges tea pbj carrots kombuncha green tea edamame jello blueberries artichokes ginger buttermilk-pancakes 90% cacao
 * Make fruits and vegetables at least 1/2 of any meal
-* portobella paprika garlic soup
+* tuna sardines
+* portobella shitake 
+* paprika garlic curry red peppers
+* flaxseed chiaseed hempseed
+* string-beans lentils chickpeas
 * take mini breaks quarter of an hour
 * https://www.creators.com/read/c-force/05/24/the-things-well-try-to-reinforce-healthy-eating
 
