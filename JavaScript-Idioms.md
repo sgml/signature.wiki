@@ -203,6 +203,12 @@ function testRegex(regex, input) {
 }
 ```
 
+## Security by Obscurity
+* Using modals or CSS transforms as a security mechanism is childsplay to reverse engineering. Easy to build, easy to break
+* Using cookies for security is an anti-pattern.
+* Fix security issues by fixing the HTML generation, so there is nothing to obscure.
+
+
 ## `This` Instance Context
 
 Use `this` to store references to any framework specific instances such as modals or `window` specific instances such as `setTimeout` or `setInterval` to clear them independent of any exceptions in a `finally` block
