@@ -3325,7 +3325,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * Make fruits and vegetables at least 1/2 of any meal
 * tuna sardines
 * trout, chicken breast, turkey breast
-* portobella, shitake, maltake
+* Maitake, Oyster, King Oyster
 * paprika garlic curry red peppers
 * flaxseed chiaseed hempseed
 * string-beans lentils chickpeas
