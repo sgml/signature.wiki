@@ -3088,7 +3088,12 @@ https://jsfiddle.net/twophayse/ay6rkLwt/
 https://developer.apple.com/library/archive/samplecode/TicTacToe/Introduction/Intro.html#//apple_ref/doc/uid/DTS40010309
 
 # Simplest Donation Model
-Give back something that was stolen: https://tvnewscheck.com/article/tag/locast/
+## Give back something that was stolen: 
+
+https://tvnewscheck.com/article/tag/locast/
+
+## Give credit where credit is due
+https://realhistoryww.com/world_history/ancient//Misc/Rock_n_Roll/Rock_n_roll.htm
 
 # Simplest BASF
 https://www.imdb.com/title/tt10648356/ (Tidal Vimeo Dailymotion)
