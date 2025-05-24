@@ -3324,7 +3324,8 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * bananas pineapples honey oatmeal yogurt spinach tomatoes oranges tea pbj carrots kombuncha green tea edamame jello blueberries artichokes ginger buttermilk-pancakes 90% cacao
 * Make fruits and vegetables at least 1/2 of any meal
 * tuna sardines
-* portobella shitake 
+* trout, chicken breast, turkey breast
+* portobella, shitake, maltake
 * paprika garlic curry red peppers
 * flaxseed chiaseed hempseed
 * string-beans lentils chickpeas
