@@ -3341,32 +3341,37 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 
 #### Nutrient Breakdown (per 100g)
 
-| Nutrient      | Cremini | Porcini | Puccini |
-|--------------|--------|--------|--------|
-| **Calories** | 23 kcal | 26 kcal | 28 kcal |
-| **Protein** | 2.85 g | 3.7 g | 3.2 g |
-| **Total Fat** | 0.16 g | 0.97 g | 0.42 g |
-| **Saturated Fat** | 0.02 g | 0.14 g | 0.08 g |
-| **Monounsaturated Fat** | 0.01 g | 0.32 g | 0.15 g |
-| **Polyunsaturated Fat** | 0.03 g | 0.51 g | 0.19 g |
-| **Carbohydrates** | 3.26 g | 3.26 g | 4.1 g |
-| **Dietary Fiber** | 1.0 g | 2.8 g | 2.5 g |
-| **Potassium** | 448 mg | 507 mg | 390 mg |
-| **Iron** | 0.5 mg | 1.5 mg | 1.2 mg |
-| **Vitamin B6** | 0.104 mg | 0.12 mg | 0.15 mg |
-| **Vitamin B2 (Riboflavin)** | 0.402 mg | 0.49 mg | 0.38 mg |
-| **Vitamin B3 (Niacin)** | 3.8 mg | 6.1 mg | 5.2 mg |
-| **Side Effects** | None | None | None |
+# Mushroom Nutritional Comparison
+
+## Nutrient Breakdown (per 100g)
+
+| Nutrient      | Cremini | Porcini | Puccini | Black Fungus |
+|--------------|--------|--------|--------|--------------|
+| **Calories** | 23 kcal | 26 kcal | 28 kcal | 20 kcal |
+| **Protein** | 2.85 g | 3.7 g | 3.2 g | <1 g |
+| **Total Fat** | 0.16 g | 0.97 g | 0.42 g | 0 g |
+| **Saturated Fat** | 0.02 g | 0.14 g | 0.08 g | 0 g |
+| **Monounsaturated Fat** | 0.01 g | 0.32 g | 0.15 g | 0 g |
+| **Polyunsaturated Fat** | 0.03 g | 0.51 g | 0.19 g | 0 g |
+| **Carbohydrates** | 3.26 g | 3.26 g | 4.1 g | 5 g |
+| **Dietary Fiber** | 1.0 g | 2.8 g | 2.5 g | **5 g** |
+| **Potassium** | 448 mg | 507 mg | 390 mg | Small amount |
+| **Iron** | 0.5 mg | 1.5 mg | 1.2 mg | Small amount |
+| **Vitamin B6** | 0.104 mg | 0.12 mg | 0.15 mg | Small amount |
+| **Vitamin B2 (Riboflavin)** | 0.402 mg | 0.49 mg | 0.38 mg | Small amount |
+| **Vitamin B3 (Niacin)** | 3.8 mg | 6.1 mg | 5.2 mg | Small amount |
+| **Side Effects** | None | None | None | None |
 
 ---
 
 ## Why These Mushrooms?
 
-Cremini, Porcini, and Puccini mushrooms are excellent nutritional choices because:
+Cremini, Porcini, Puccini, and Black Fungus mushrooms are excellent nutritional choices because:
 
 - **Cremini**: Offers a mild flavor and similar texture to Portabella, with high protein and potassium levels.
 - **Porcini**: Contains more fiber and iron, enhancing heart and blood health, with no reported allergic effects.
 - **Puccini**: Balances fiber, protein, and minerals while remaining well-tolerated.
+- **Black Fungus**: Exceptionally high in fiber, low in calories, and used in traditional medicine for its potential health benefits.
 
 Each of these mushrooms is **safe, nutrient-rich, and versatile for cooking**. Want preparation tips or recipe ideas?
 
@@ -3378,10 +3383,10 @@ Each of these mushrooms is **safe, nutrient-rich, and versatile for cooking**. W
 | **Cellulose (Dietary Fiber)** | Insoluble in fats, passes through digestion | Raw celery (fibrous structure) |
 | **Pectin (Fruit Fiber)** | Binds to fats, promotes excretion  | Apples (high in pectin) |
 | **Starches (Amylose, Amylopectin)** | Carbohydrate-based, does not dissolve in fats | Boiled potatoes (amylose-heavy) |
-| **Lecithin (Phospholipids)** | Emulsifies fats, preventing cholesterol buildup | Soybeans (rich in lecithin) |
+| **Lecithin (Phospholipids)** | Emulsifies fats, preventing cholesterol buildup | Pumpkin Seeds (rich in lecithin) |
 | **Chitin (Exoskeleton Fiber)** | Rigid, non-lipid structure | Crab shells (chitin-based fiber) |
 | **Plant-Based Sterols & Stanols** | Mimic cholesterol but block absorption | Fortified orange juice (with sterols) |
-| **Caffeine** | Hydrophilic structure, unrelated to cholesterol’s lipid rings | Black coffee (pure caffeine content) |
+| **Caffeine** | Hydrophilic structure, unrelated to cholesterol's lipid rings | Black coffee (pure caffeine content) |
 
 # Simplest Carcinogens
 * Full-fat dairy products (e.g., cream, whole milk, full-fat cheeses)
