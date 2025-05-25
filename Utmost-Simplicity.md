@@ -3325,7 +3325,6 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * Make fruits and vegetables at least 1/2 of any meal
 * tuna sardines
 * trout, chicken breast, turkey breast
-* Maitake, Oyster, King Oyster
 * paprika garlic curry red peppers
 * flaxseed chiaseed hempseed
 * string-beans lentils chickpeas
@@ -3338,9 +3337,9 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * Berries, Apples, Oranges, Bananas, Carob, Peppermint, Green tea, Black licorice
 
 ## Mushrooms
-# Mushroom Nutritional Comparison
+### Mushroom Nutritional Comparison
 
-## Nutrient Breakdown (per 100g)
+#### Nutrient Breakdown (per 100g)
 
 | Nutrient      | Cremini | Porcini | Puccini |
 |--------------|--------|--------|--------|
