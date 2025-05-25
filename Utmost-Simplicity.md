@@ -3388,6 +3388,27 @@ Each of these mushrooms is **safe, nutrient-rich, and versatile for cooking**. W
 | **Plant-Based Sterols & Stanols** | Mimic cholesterol but block absorption | Fortified orange juice (with sterols) |
 | **Caffeine** | Hydrophilic structure, unrelated to cholesterol's lipid rings | Black coffee (pure caffeine content) |
 
+## Mineral Sources
+
+| **Organ**          | **Minerals Supported**          | **Primary Functions**                              | **Non-Dairy Sources**                          |
+|-------------------|--------------------------------|--------------------------------------------------|-----------------------------------------------|
+| **Gall Bladder**  | Magnesium, Calcium             | Bile storage and release, fat digestion          | Spinach, almonds, sesame seeds               |
+| **Urinary Bladder** | Zinc, Potassium, Sodium       | Urine storage, bladder lining health             | Pumpkin seeds, bananas, sea salt             |
+| **Heart**         | Magnesium, Potassium, Calcium  | Heart rhythm, muscle contraction                 | Avocados, sweet potatoes, leafy greens       |
+| **Brain**         | Magnesium, Copper              | Nerve function, cognitive health                 | Dark chocolate, pigeon peas, mushrooms       |
+| **Muscles**       | Magnesium, Calcium, Potassium  | Muscle relaxation, contraction, energy metabolism | Quinoa, figs, white beans                    |
+| **Blood**        | Iron, Copper                    | Oxygen transport, hemoglobin production          | Pigeon peas, chickpeas, sunflower seeds      |
+| **Bones & Teeth** | Calcium, Phosphorus            | Bone strength, enamel protection                 | Tofu, sunflower seeds, fish                  |
+| **Liver**        | Iron, Copper                    | Blood detoxification, metabolism support         | Shellfish, walnuts, whole grains             |
+| **Spleen**       | Iron                            | Red blood cell management                        | Spinach, kidney beans, molasses              |
+| **Immune System** | Zinc, Selenium                 | Wound healing, antioxidant defense               | Pumpkin seeds, Brazil nuts, garlic           |
+| **Skin**         | Zinc                            | Skin repair, anti-inflammatory properties        | Cashews, chickpeas, mushrooms                |
+| **Pancreas**     | Zinc, Chromium                  | Insulin production, blood sugar regulation       | Broccoli, whole grains, eggs                 |
+| **Thyroid Gland** | Iodine, Selenium               | Hormone production, metabolism regulation        | Seaweed, Brazil nuts, onions                 |
+| **Kidneys**      | Potassium, Sodium, Phosphorus   | Fluid balance, waste filtration                  | Bananas, fish, beans                         |
+| **DNA**         | Phosphorus                       | Genetic material stability, energy production    | Pigeon peas, sunflower seeds, poultry        |
+
+
 # Simplest Carcinogens
 * Full-fat dairy products (e.g., cream, whole milk, full-fat cheeses)
 * Fried foods (e.g., French fries, hamburgers)
