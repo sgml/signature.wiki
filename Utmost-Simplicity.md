@@ -3335,7 +3335,42 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 ## Simplest Nutrition Ingredients
 * Omega-3
 * Caffeine 
-* Berries, Apples, Oranges, Bananas, Carob, Peppermint, Green tea
+* Berries, Apples, Oranges, Bananas, Carob, Peppermint, Green tea, Black licorice
+
+## Mushrooms
+# Mushroom Nutritional Comparison
+
+## Nutrient Breakdown (per 100g)
+
+| Nutrient      | Cremini | Porcini | Puccini |
+|--------------|--------|--------|--------|
+| **Calories** | 23 kcal | 26 kcal | 28 kcal |
+| **Protein** | 2.85 g | 3.7 g | 3.2 g |
+| **Total Fat** | 0.16 g | 0.97 g | 0.42 g |
+| **Saturated Fat** | 0.02 g | 0.14 g | 0.08 g |
+| **Monounsaturated Fat** | 0.01 g | 0.32 g | 0.15 g |
+| **Polyunsaturated Fat** | 0.03 g | 0.51 g | 0.19 g |
+| **Carbohydrates** | 3.26 g | 3.26 g | 4.1 g |
+| **Dietary Fiber** | 1.0 g | 2.8 g | 2.5 g |
+| **Potassium** | 448 mg | 507 mg | 390 mg |
+| **Iron** | 0.5 mg | 1.5 mg | 1.2 mg |
+| **Vitamin B6** | 0.104 mg | 0.12 mg | 0.15 mg |
+| **Vitamin B2 (Riboflavin)** | 0.402 mg | 0.49 mg | 0.38 mg |
+| **Vitamin B3 (Niacin)** | 3.8 mg | 6.1 mg | 5.2 mg |
+| **Side Effects** | None | None | None |
+
+---
+
+## Why These Mushrooms?
+
+Cremini, Porcini, and Puccini mushrooms are excellent nutritional choices because:
+
+- **Cremini**: Offers a mild flavor and similar texture to Portabella, with high protein and potassium levels.
+- **Porcini**: Contains more fiber and iron, enhancing heart and blood health, with no reported allergic effects.
+- **Puccini**: Balances fiber, protein, and minerals while remaining well-tolerated.
+
+Each of these mushrooms is **safe, nutrient-rich, and versatile for cooking**. Want preparation tips or recipe ideas?
+
 
 ## Opposites of Lipids Based on Structure  
 
