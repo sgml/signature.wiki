@@ -17,6 +17,8 @@ wiki:yes deleted:1
 
 okta sailpoint cyberark cve cves
 
+intel site:cloudfront.net -threads -notebookcheck -inet.temphost.net
+
 ## Amazon
 
 ### RDS
