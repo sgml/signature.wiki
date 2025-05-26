@@ -2082,6 +2082,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Flicky
 * Pac Attack
 * Pac Mania
+* Tecmo World Cup
 * Shadown Squadron
 * Skeleton Krew
 * Zaxxon's Motherbase 2000
