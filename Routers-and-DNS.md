@@ -30,7 +30,22 @@
 * DO NOT override DHCP servers on a device by device basis
 * Fix DHCP issues by doing a factory reset, rather than turning DHCP off
 
- 
+
+## Terminology
+
+| **Category**        | **Term**                     | **Definition**                                        |
+|-------------------|---------------------------|--------------------------------------------------|
+| **Latency**        | Mean Latency               | The average time taken for a system to respond.  |
+|                   | Optimal Response Time      | The best achievable latency under normal conditions. |
+|                   | Ideal Jitter               | The lowest possible variation in latency for consistent performance. |
+|                   | Steady-State Latency       | The latency level maintained under stable conditions. |
+|                   | Baseline Latency           | The expected latency in an unloaded system.      |
+| **Value**         | Nominal Value              | The standard or expected value in a system.     |
+|                   | Optimal Throughput        | The best achievable data transfer rate without degradation. |
+|                   | Ideal Processing Time      | The fastest time a system can process data efficiently. |
+|                   | Balanced Load              | The distribution of resources for optimal performance. |
+|                   | Stable Performance Metrics | Values that remain consistent under normal operation. |
+
 ## WebRTC
 * Find the endpoint URL
   * Google: lens.meet.l.google.com
