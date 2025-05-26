@@ -1006,6 +1006,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Then is one who walks fallen on his face better guided or one who walks erect on a straight path?
 
+>And they had been guided [in worldly life] to good speech, and they were guided to the path of the Praiseworthy
+
 >No change
 
 >invent for themselves
