@@ -2083,6 +2083,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Pac Attack
 * Pac Mania
 * Tecmo World Cup
+* The Lost World Jurassic Park
 * Shadown Squadron
 * Skeleton Krew
 * Zaxxon's Motherbase 2000
