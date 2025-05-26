@@ -2079,6 +2079,9 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Seaquest DSV
 * Animaniacs
 * Spot Goes to Hollywood
+* Flicky
+* Pac Attack
+* Pac Mania
 * Shadown Squadron
 * Skeleton Krew
 * Zaxxon's Motherbase 2000
