@@ -655,7 +655,15 @@ postal_mail_difficult_to_digitize:
 
 ## Network Engineer
 * https://www.linkedin.com/jobs/search/?keywords=snmp
-* https://www.linkedin.com/jobs/search/?keywords=pardot
+* https://www.linkedin.com/jobs/search/?keywords=ccna
+
+### Relevant Certifications for Network Testing
+
+- **Cisco Certified Network Associate (CCNA)** – Covers network fundamentals, IP connectivity, and security.
+- **CompTIA Network+** – Vendor-neutral certification focusing on troubleshooting, security, and network operations.
+- **Cisco Certified Network Professional (CCNP)** – Advanced certification for network engineers specializing in routing and switching.
+- **AWS Certified Advanced Networking – Specialty** – Focuses on cloud networking, hybrid connectivity, and performance optimization.
+- **Microsoft Certified: Azure Network Engineer Associate** – Covers Azure networking, security, and optimization.
 
 ## Legacy XSS Specialist
 * https://www.indeed.com/jobs?q=xss
