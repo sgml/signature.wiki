@@ -19,6 +19,11 @@
 * Set the primary and secondary to the closest DNS server based on geolocation
 * Reverse the primary and secondary order on the DHCP server settings versus the main router settings
 
+
+### DNS Troubleshooting
+* Check the client device itself; if it is using manual DNS IP address entries, delete them; switch to manual to avoid intermittent DNS hopping
+* Check the DNS IP addresses via ping; change them at least once every few years
+
 ## Router Config
 * Export all settings
 * Do a factory reset periodically, then import the old settings
