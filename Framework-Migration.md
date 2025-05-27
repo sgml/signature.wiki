@@ -1557,3 +1557,12 @@ tests:
   - name: "Style Declaration Merging Test"
     url: "https://github.com/apache/royale-asjs/blob/master/frameworks/projects/royale/test/unit/css/StyleDeclarationMergingTests.as"
 ```
+
+## CMS Pros and Cons
+
+| CRM       | Documentation Generator | Features | Software License | API Doc URL | Most Recent Release Date | Programming Language(s) | Webhook API Doc URL |
+|-----------|------------------------|----------|------------------|-------------|--------------------------|-------------------------|----------------------|
+| **CiviCRM** | **Custom API-based solutions** | Typically requires integration with third-party tools or custom scripts for document automation, as native solutions are limited. | Open-source (AGPL) | [CiviCRM API Docs](https://docs.civicrm.org/dev/en/latest/api/) | April 2025 | PHP | [CiviCRM Webhooks](https://docs.civicrm.org/dev/en/latest/hooks/) |
+| **Odoo** | **Odoo Studio & API-based solutions** | Provides built-in document generation via Odoo Studio, with additional customization possible through API integrations. | Open-source (LGPL) | [Odoo API Docs](https://www.odoo.com/documentation/16.0/developer.html) | April 2025 | Python | [Odoo Webhooks](https://www.odoo.com/documentation/16.0/developer/webhooks.html) |
+| **Umbraco** | **Pipeline CRM** | An open-source CRM module within Umbraco's back-office, tracking opportunities, tasks, and customer interactions. | Open-source (MIT) | [Umbraco API Docs](https://docs.umbraco.com/) | April 2025 | C# (.NET) | [Umbraco Webhooks](https://docs.umbraco.com/umbraco-cms/integrations/webhooks) |
+| **Liferay CMS** | **Liferay DXP CMS** | Provides content management, document storage, and workflow automation, with AI-powered content creation and analytics. | Proprietary (Enterprise) | [Liferay API Docs](https://learn.liferay.com/w/dxp/apis/) | April 2025 | Java | [Liferay Webhooks](https://learn.liferay.com/w/dxp/apis/webhooks.html) |
