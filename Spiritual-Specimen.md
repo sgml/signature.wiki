@@ -1024,6 +1024,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >among your wives and your children are enemies to you, so beware of them.
 
+>Blessed is the man that hath filled the desire with them; he shall not be confounded when he shall speak to his enemies in the gate.
+
 >And when it is said to them, "Do not cause corruption on the earth," they say, "We are but reformers." Unquestionably, it is they who are the corrupters, but they perceive [it] not.
 
 >And when it is said to them, "Believe as the people have believed," they say, "Should we believe as the foolish have believed?" Unquestionably, it is they who are the foolish, but they know [it] not.
