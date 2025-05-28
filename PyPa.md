@@ -101,6 +101,14 @@ if foo or bar:
 if foo + bar == 1
 </pre>
 
+### Typos
+
+List your assumptions to find typos in terms of:
+* Prefix spelling mistakes
+* Suffix spelling mistakes
+* Hyphenation
+* Pluralization
+
 ### Type Checking
 
 Use [pydantic + jsonschema](https://github.com/pydantic/pydantic/discussions/5135)
