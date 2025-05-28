@@ -1766,6 +1766,7 @@ https://jsonresume.org
 * https://www.linkedin.com/jobs/search/?geoId=92000000&keywords=oauth
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=WS-Federation
 * certified site:linkedin.com remote "west coast" saml -gcp -azure
+* "wso2" job site:linkedin.com
 
 ## FoxPro
 * 
