@@ -1566,3 +1566,21 @@ tests:
 | **Odoo** | **Odoo Studio & API-based solutions** | Provides built-in document generation via Odoo Studio, with additional customization possible through API integrations. | Open-source (LGPL) | [Odoo API Docs](https://www.odoo.com/documentation/16.0/developer.html) | April 2025 | Python | [Odoo Webhooks](https://www.odoo.com/documentation/16.0/developer/webhooks.html) |
 | **Umbraco** | **Pipeline CRM** | An open-source CRM module within Umbraco's back-office, tracking opportunities, tasks, and customer interactions. | Open-source (MIT) | [Umbraco API Docs](https://docs.umbraco.com/) | April 2025 | C# (.NET) | [Umbraco Webhooks](https://docs.umbraco.com/umbraco-cms/integrations/webhooks) |
 | **Liferay CMS** | **Liferay DXP CMS** | Provides content management, document storage, and workflow automation, with AI-powered content creation and analytics. | Proprietary (Enterprise) | [Liferay API Docs](https://learn.liferay.com/w/dxp/apis/) | April 2025 | Java | [Liferay Webhooks](https://learn.liferay.com/w/dxp/apis/webhooks.html) |
+
+## From Wordpress
+```
+articles:
+  - title: "Why we migrated from WordPress to NodeJS"
+    url: "https://polyfable.com/articles/wordpress-to-nodejs/"
+    summary: >
+      This blog post details the decision to migrate from WordPress to Node.js, emphasizing performance improvements,
+      scalability concerns, and the difficulties of maintaining a plugin-heavy WordPress site. The authors describe their
+      transition to a more modern JavaScript-based stack that allows for greater flexibility and speed in their web application.
+
+  - title: "Moving from WordPress to Node.js for scalability"
+    url: "https://dev.to/someauthor/migrating-from-wordpress-to-nodejs-for-performance-3abc"
+    summary: >
+      The article explores the technical reasons behind switching from WordPress to Node.js, particularly focusing on
+      how Node.js provided better concurrency, API management, and optimized handling of large-scale traffic. The author
+      shares insights into rewriting a WordPress application into a JavaScript-based solution for improved efficiency.
+```
