@@ -1538,6 +1538,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Storage
 1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5072699/
+1.  https://wesbos.com/pool-in-your-url 
 
 ## Simplest Collection
 1. https://www.ncbi.nlm.nih.gov/books/NBK215073/
