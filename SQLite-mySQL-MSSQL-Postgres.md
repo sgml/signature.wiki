@@ -756,3 +756,40 @@ Performance Impact,"Reduced disk writes due to sequential logging","Reduced disk
 Archiving,"Supports continuous archiving and point-in-time recovery","Supports continuous archiving and point-in-time recovery","Supports data replication and recovery","Supports point-in-time recovery"
 Configurability,"Various WAL levels (minimal, replica, logical)","Configurable logging levels and checkpoint intervals","Configurable logging and checkpoint settings","Configurable logging and checkpoint settings"
 </pre>
+
+## Database Schema Documentation
+```
+SchemaSpyWrapper:
+  GUI:
+    - Primarily CLI-based with a wrapper for easier interaction
+    - Generates static HTML reports with ER diagrams
+    - Requires manual configuration for visual enhancements
+  Accessibility:
+    - Web-based output for easy sharing
+    - Limited interactive features compared to full GUI tools
+    - Requires technical knowledge for setup and customization
+  URLs:
+    Download: [SchemaSpy Download](https://github.com/schemaspy/schemaspy/releases)
+    API Docs: [SchemaSpy API Docs](https://github.com/schemaspy/schemaspy)
+    User Docs: [SchemaSpy Documentation](https://schemaspy.org/)
+  License: LGPL-3.0
+  First Release Date: 2010
+  Latest Release Date: July 21, 2023
+
+DbSchema:
+  GUI:
+    - Fully graphical interface with drag-and-drop schema editing
+    - Interactive ER diagrams with real-time updates
+    - Built-in SQL editor and query builder
+  Accessibility:
+    - Supports virtual foreign keys for better schema visualization
+    - Works across Windows, Mac, and Linux
+    - Provides offline schema documentation for portability
+  URLs:
+    Download: [DbSchema Download](https://bing.com/search?q=DbSchema+open+source+license+first+release+date+latest+release+date)
+    API Docs: [DbSchema API Docs](https://dbschema.com/blog/release-notes/release-notes9/)
+    User Docs: [DbSchema Documentation](https://github.com/gabfl/dbschema/blob/main/LICENSE)
+  License: MIT
+  First Release Date: 2017
+  Latest Release Date: April 28, 2025
+```
