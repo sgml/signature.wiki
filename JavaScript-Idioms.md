@@ -695,3 +695,5 @@ Monad.prototype.pass = function(value, cb, scope)
  var foo = new Monad(RegExp);
  var bar = foo.pass(2, Function("count","return count++")
 ```
+
+Use dataURIs for everything it can be used for
