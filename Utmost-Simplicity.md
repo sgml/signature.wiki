@@ -691,6 +691,7 @@ Geocoding: USPS
 1. https://donate.wikimedia.org/wiki/Ways_to_Give
 1. https://www.themarshallproject.org/donate
 1. https://gunmemorial.org/donate
+1. https://crimesolverscentral.com/pricing.php
 
 ## Simplest Donation Income
 1. https://www.reddit.com/r/WorkOnline/comments/3nn9bc/anyone_living_off_bitcoin_or_gift_cards/
