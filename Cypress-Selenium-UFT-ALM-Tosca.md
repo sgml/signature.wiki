@@ -1,3 +1,4 @@
+## Comparison
 * https://hackernoon.com/the-world-needs-an-alternative-to-selenium-so-we-built-one-zrk3j3nyr
 * https://blog.logrocket.com/cypress-io-the-selenium-killer/
 * https://www.deque.com/blog/how-to-test-for-accessibility-with-cypress/
@@ -11,6 +12,29 @@
 * https://docs.cypress.io/guides/guides/network-requests.html#Stub-Responses
 * https://docs.cypress.io/faq/questions/using-cypress-faq.html
 * https://www.cypress.io/blog/2017/05/05/atom-test-utils/
+
+## LLM Integration
+```
+llm_impact_on_testing_tools:
+  Tosca:
+    ai_powered_test_optimization: "Tosca integrates AI-driven assistants to optimize test portfolios, summarize complex test cases, and troubleshoot failures."
+    enhanced_productivity: "LLMs streamline onboarding and reduce redundant testing tasks, leading to faster release cycles."
+
+  UFT:
+    improved_defect_detection: "LLM-assisted unit testing increases defect detection rates and overall testing efficiency."
+    multi_language_test_generation: "LLMs generate unit tests across multiple programming languages, improving test coverage."
+    automated_edge_case_handling: "LLMs enhance test automation by identifying nuanced edge cases that traditional methods might overlook."
+
+  ALM:
+    automated_test_case_generation: "LLMs streamline test scenario creation, reducing manual effort and accelerating development cycles."
+    security_enhancements: "AI-driven testing improves security audits and debugging capabilities."
+    ci_cd_integration: "LLMs automate test execution and reporting, improving efficiency across software development workflows."
+
+  Selenium:
+    intelligent_test_script_generation: "LLMs assist in generating Selenium test scripts dynamically, reducing manual coding effort."
+    adaptive_element_identification: "AI-powered models improve element recognition, reducing flakiness in automated tests."
+    predictive_test_maintenance: "LLMs analyze test failures and suggest fixes, minimizing maintenance overhead."
+```
 
 ## Issues
 * https://github.com/cypress-io/cypress/issues/5577
