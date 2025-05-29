@@ -1568,6 +1568,11 @@ tests:
 | **Liferay CMS** | **Liferay DXP CMS** | Provides content management, document storage, and workflow automation, with AI-powered content creation and analytics. | Proprietary (Enterprise) | [Liferay API Docs](https://learn.liferay.com/w/dxp/apis/) | April 2025 | Java | [Liferay Webhooks](https://learn.liferay.com/w/dxp/apis/webhooks.html) |
 
 ## From Wordpress
+## Static Site
+* https://blog.okturtles.org/2024/10/convert-wordpress-to-static-site/
+* https://kb.hosting.com/docs/converting-your-wordpress-site-to-a-static-site
+
+## Node.js
 ```
 articles:
   - title: "Why we migrated from WordPress to NodeJS"
