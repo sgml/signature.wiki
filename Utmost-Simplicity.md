@@ -1425,6 +1425,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest Wordpress Sitemap Generation
 1. https://medium.com/@deondazy/how-to-generate-xml-sitemap-in-wordpress-without-using-a-plugin-450014521c23
+1. https://studiotwofold.com.au/sitemap_index.xml
 
 ## Simplest Top Ten List Site
 1. https://www.oldest.org/
@@ -2100,6 +2101,7 @@ https://lincolncemetery.org/index.php/gaming-engine-preserves-black-cemetery/
 
 ### Simplest Open Source Project
 1. https://www.altexsoft.com/blog/how-to-use-open-source-software-features-main-software-types-and-selection-advice/
+1. https://github.com/cfinke/Typo.js/
 1. Technical Director
 1. Operations Manager
 
