@@ -9,6 +9,30 @@
 * https://en.wikipedia.org/wiki/Crypto-Judaism
 * https://en.wikipedia.org/wiki/History_of_the_Jews_in_England
 
+## Theft
+```
+historical_parallels_to_micah_story:
+  - theme: "Canaanite Household Idolatry"
+    description: "Micah’s shrine and use of teraphim align with Canaanite religious practices, where families kept small idols for protection and divination."
+    url: "https://www.jstor.org/stable/10.5325/bullbiblrese.25.3.0139"
+
+  - theme: "Hurrian & Hittite Priesthood Traditions"
+    description: "The wandering Levite resembles Hurrian and Hittite priestly figures who traveled between households offering ritual services."
+    url: "https://www.academia.edu/35710793/Hittite_Priestly_Traditions_and_Their_Influence_on_Later_Religious_Practices"
+
+  - theme: "Tribal Migrations & Conquests"
+    description: "The Danites’ conquest of Laish mirrors earlier tribal movements in Mesopotamian and Canaanite history, where migrating groups took over cities."
+    url: "https://www.cambridge.org/core/books/tribal-migration-and-the-ancient-near-east/"
+
+  - theme: "Egyptian & Mesopotamian Religious Theft Narratives"
+    description: "The theft of Micah’s idol has echoes in Egyptian and Mesopotamian myths, where divine images were stolen or relocated as part of political shifts."
+    url: "https://www.persee.fr/doc/rbph_0035-0818_2002_num_80_3_4645"
+
+  - theme: "Babylonian Temple Captures"
+    description: "Babylonian texts describe rival cities capturing sacred statues to assert dominance over a deity’s worship."
+    url: "https://www.journals.uchicago.edu/doi/10.1086/376120"
+```
+
 ## Frumentius
 
 Frumentius, also known as **Abba Selama, Kesaté Birhan** ("Father of Peace, Revealer of Light"), played a pivotal role in the establishment of Christianity in Ethiopia. Here's a bit more about him:
