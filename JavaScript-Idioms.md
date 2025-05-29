@@ -288,6 +288,12 @@ Use optional chaining to do existence checking when referencing nested data
 
 Use recursion to loop through objects instead of dot notation and nested `if/else`, optional chaining `foo?.bar`, or guard operator `foo && foo.bar` logic:
 
+## Object Literals
+
+* Use object literals to create hashed array trees
+
+* Use object literals to create dictionaries to avoid spelling errors
+
 ## Array Generics
 
 Use a generic method to loop through arrays of objects:
