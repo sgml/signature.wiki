@@ -12,6 +12,8 @@ https://glitch.com/~bookmarklet
 
 https://openuserjs.org/
 
+https://www.squarefree.com/bookmarklets/remotecontrol.html
+
 https://www.codeproject.com/Articles/9607/Prevent-Session-Timeout-in-ASP-NET
 
 http://www.webdevbros.net/2006/12/14/keep-session-alive-with-javascript/
