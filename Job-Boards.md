@@ -183,7 +183,14 @@ You will facilitate technical design discussions, remove blockers and align stak
 You will drive programs in engineering reliability, productivity, process, and quality.
 You will recruit and retain best-in-class engineering talent to build a diverse high performing team.
 
-martech:
+
+>routinely implementing features, fixing bugs, performing maintenance, consulting with product managers, and troubleshooting problems. 
+
+>Changes you make will be accompanied by tests to confirm desired behavior. 
+
+>Code reviews, in the form of pull requests reviewed by peers, are a regular and expected part of the job as well.
+
+## martech:
 * https://kyungmin.com/c-v
 * https://www.orionreed.com/
 
