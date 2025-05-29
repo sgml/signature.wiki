@@ -1547,6 +1547,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest User Story
 1. https://issues.apache.org/jira/si/jira.issueviews:issue-html/SOLR-572/SOLR-572.html
+1. https://issues.apache.org/jira/projects/METAMODEL/issues/METAMODEL-1223?filter=allopenissues
 1. https://openjdk.org/jeps/357
 1. https://openjdk.org/jeps/361
 1. https://openjdk.org/jeps/369
