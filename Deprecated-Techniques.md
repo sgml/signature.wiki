@@ -1103,6 +1103,7 @@ java_projects_targeted_adobe_air:
 ## Auth
 * https://www.keycloak.org/docs/latest/server_admin/
 * https://www.tumblr.com/oauth/apps
+* https://learn.microsoft.com/en-us/previous-versions/msdn10/ff800814(v=msdn.10)
 
 ## Pattern Matching
 * http://www.tbray.org/ongoing/When/200x/2003/03/16/XML-Prog
