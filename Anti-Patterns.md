@@ -172,3 +172,33 @@ https://www.reddit.com/r/userexperience/comments/8d1ajo/why_doesnt_google_implem
 ## ACID
 
 Decouple operations into separate mutations to mitigate timeout issues
+
+## Front-end and Server-Side Templating
+```
+hardcoded_hell_in_wordpress:
+  - pattern: "Embedding Static Text Instead of Using Translations"
+    bad_practice: "<h1>Welcome to My Website</h1>"
+    better_practice: "<?php echo esc_html__('Welcome', 'my-theme'); ?>"
+  
+  - pattern: "Hardcoded Links Instead of Dynamic Routing"
+    bad_practice: "<a href='/about-us'>About Us</a>"
+    better_practice: "<?php echo esc_url(get_permalink(get_page_by_path('about-us'))); ?>"
+  
+  - pattern: "Ignoring WordPress Widgets and Hardcoding Sections"
+    bad_practice: |
+      <div class="sidebar">
+        <p>This is my sidebar content.</p>
+      </div>
+    better_practice: "<?php if (is_active_sidebar('sidebar-1')) { dynamic_sidebar('sidebar-1'); } ?>"
+  
+  - pattern: "Using Raw HTML Instead of Template Variables"
+    bad_practice: |
+      <div class="user-profile">
+        <p>Name: John Doe</p>
+      </div>
+    better_practice: "<?php echo esc_html(get_the_author()); ?>"
+  
+  - pattern: "Hardcoded Styles Instead of Theme CSS"
+    bad_practice: "<div style='color: red; font-size: 18px;'>Warning!</div>"
+    better_practice: "Use theme stylesheets and enqueue styles via functions.php"
+```
