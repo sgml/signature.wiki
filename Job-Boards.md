@@ -190,6 +190,8 @@ You will recruit and retain best-in-class engineering talent to build a diverse 
 
 >Code reviews, in the form of pull requests reviewed by peers, are a regular and expected part of the job as well.
 
+>comfortable navigating ambiguity, proactively unblocking yourself, and managing multiple priorities
+
 ## martech:
 * https://kyungmin.com/c-v
 * https://www.orionreed.com/
