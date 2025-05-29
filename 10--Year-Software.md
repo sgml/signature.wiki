@@ -8,6 +8,8 @@
 * C: FFMPEG (https://ffmpeg.org/doxygen/trunk/)
 * C: libSDL ( http://www.libsdl.org/languages.php )
 * C: OpenSSL
+* Escher C Verifier: MISRA-C ( https://www.nist.gov/itl/ssd/software-quality-group/safer-languages )
+* SPARK: Ada subset ( https://www.nist.gov/itl/ssd/software-quality-group/safer-languages )
 * Erlang: ssl_verify_fun ( https://hex.pm/packages/ssl_verify_fun )
 * Erlang: lager ( https://hex.pm/packages/lager )
 * Haskell: Elm Compiler ( https://github.com/elm/compiler )
@@ -74,6 +76,8 @@
 * TypeScript: VSCodium (https://vscodium.com/)
 * TypeScript: ESLintConfig (https://github.com/ArkadiumInc/eslint-config)
 * TypeScript: BCMS (https://github.com/bcms/cms)
+* JSON:  JSONata (https://docs.jsonata.org/programming)
+* JSON: Kaashi (https://www.github.com/loreanvictor/kaashi)
 * C++: Scintilla (https://www.scintilla.org/)
 * C++: GameMaker
 * Ruby: Rack (https://github.com/rack/rack)
