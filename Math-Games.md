@@ -234,3 +234,18 @@ Using a pizza cutter to divide a pizza into triangles or squares is a perfect ex
 
 These techniques apply Cartesian coordinates and basic geometry principles to ensure your pizza is divided evenly, whether into triangles or squares. Happy slicing!
 ```
+
+## Blue Collar Maths
+### Linear Algebra
+| Profession                        | Modern Use of Linear Algebra                                     | Pre-Linear Algebra Methodology                              |
+|-----------------------------------|------------------------------------------------------------------|------------------------------------------------------------|
+| **Shipbuilders & Naval Architects** | Matrix calculations for hull stability and weight distribution  | Geometry, empirical measurements, trial-and-error balancing |
+| **Surveyors & Land Measurers**     | Triangulation for land plots and distance calculations         | Trigonometry, rope-and-chain measurement techniques        |
+| **Blacksmiths & Metalworkers**     | Matrix transformations for structural integrity                | Physical intuition, proportional scaling, geometric sketches |
+| **Millwrights & Mechanical Engineers** | Gear ratios, force distribution, machinery efficiency         | Mechanical diagrams, basic arithmetic, empirical knowledge  |
+| **Masons & Stonecutters**          | Geometric matrices for stone dimensions and angles             | Euclidean geometry, manual measurement, proportional scale models |
+| **Weavers & Textile Manufacturers** | Pattern design, thread tension optimization                   | Manual weaving calculations, ratio-based adjustments, loom experimentation |
+| **Clockmakers & Precision Instrument Makers** | Matrix-based gear alignment, tolerance analysis               | Trial-and-error adjustments, physical prototyping         |
+| **Cartographers & Mapmakers**      | Map scaling, projection adjustments, spatial accuracy         | Trigonometry, surveying instruments, geometric projection techniques |
+| **Farmers & Agricultural Planners** | Crop rotation modeling, yield estimation, resource allocation | Seasonal tracking, empirical observation, proportional planting strategies |
+| **Miners & Metallurgists**         | Matrix computations for ore extraction, tunnel stability      | Physical intuition, reinforcement techniques, experience-based excavation patterns |
