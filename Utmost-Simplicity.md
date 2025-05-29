@@ -3560,7 +3560,7 @@ Each of these mushrooms is **safe, nutrient-rich, and versatile for cooking**. W
 
 # Simplest Browser/Mobile Clipboard Sharing
 * Generate a QR Code from a URL: https://support.google.com/chrome/answer/9979877
-* Email
+* QR Code Risks: https://studiotwofold.com.au/unsafe-qr-codes-how-to-avoid-marketing-issues/
 
 # Simplest Native Code/JS Mobile Interop
 * https://support.google.com/faqs/answer/9095419?hl=en
