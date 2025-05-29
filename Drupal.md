@@ -744,6 +744,36 @@ function mymodule_preprocess_node(&$variables) {
 * https://api.drupal.org/api/drupal/core!modules!system!system.module/function/system_page_attachments/10.x
 * https://www.drupal.org/forum/support/module-development-and-code-questions/2016-07-19/layout-change-in-userhtmltwig
 
+#### Twig Anti-Patterns
+```
+hardcoded_hell_in_drupal_twig:
+  - pattern: "Embedding Static Text Instead of Using Translations"
+    bad_practice: "<h1>Welcome to My Website</h1>"
+    better_practice: "{{ 'Welcome'|t }}"
+  
+  - pattern: "Hardcoded Links Instead of Dynamic Routing"
+    bad_practice: "<a href='/about-us'>About Us</a>"
+    better_practice: "{{ path('view.about_us') }}"
+  
+  - pattern: "Ignoring Drupal Blocks and Hardcoding Sections"
+    bad_practice: |
+      <div class="sidebar">
+        <p>This is my sidebar content.</p>
+      </div>
+    better_practice: "{% block sidebar %} ... {% endblock %}"
+  
+  - pattern: "Using Raw HTML Instead of Template Variables"
+    bad_practice: |
+      <div class="user-profile">
+        <p>Name: John Doe</p>
+      </div>
+    better_practice: "{{ user.name }}"
+  
+  - pattern: "Hardcoded Styles Instead of Theme CSS"
+    bad_practice: "<div style='color: red; font-size: 18px;'>Warning!</div>"
+    better_practice: "Use theme stylesheets for maintainability"
+```
+
 ### Plugins and Decorators
 * https://www.drupal.org/docs/drupal-apis/plugin-api/drupal-plugin-discovery
 * https://www.drupal.org/docs/drupal-apis/plugin-api/discovery-decorators
