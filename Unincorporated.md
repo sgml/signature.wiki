@@ -585,6 +585,10 @@ CommunityTechnologyCooperative:
 
 * https://www.nps.gov/articles/000/inde-preamble-and-articles-of-association-for-the-free-african-society.htm
 
+* https://www.carters.ca/index.php?page_id=203
+
+* https://www.lawtimesnews.com/case-law/ontario-civil-decisions/transfer-sufficient-to-establish-valid-charitable-purpose-trust/327820
+
 * https://www.uniformlaws.org/search?executeSearch=true&SearchTerm=nonprofit&l=1
 
 * https://unincorporatedassociations.com/
