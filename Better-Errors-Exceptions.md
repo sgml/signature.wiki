@@ -116,6 +116,10 @@ The object has duplicate key names on two levels, such as `data.data`. When pass
 
 The query needs a nested block of fields to call the resolver. Update the query in GraphiQL by opening a curly brace after the innermost word or parentheses 
   
+>"Received incompatible instance \"(Decimal('0.01')
+
+The return value does not match the expected signature; try different combinations based on examples in the graphene issue](https://github.com/graphql-python/graphene-sqlalchemy/issues/305)
+
 >"Expecting ':' delimiter: line 1 column 4 (char 3)"
 
 The JSON value in the GraphiQL GUI has a key with no value; remove the empty string `\"\"` and leave the JSON value as `{}`
