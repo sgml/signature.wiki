@@ -306,6 +306,11 @@ testing_serverless_code:
 * https://serverless.com/plugins/serverless-pseudo-parameters/
 
 ## RDS
+### Deprecation
+* https://aws.amazon.com/blogs/database/migrate-an-amazon-qldb-ledger-to-amazon-aurora-postgresql/
+* https://aws.amazon.com/blogs/database/modernize-your-legacy-databases-with-aws-data-lakes-part-1-migrate-sql-server-using-aws-dms/
+* https://aws.amazon.com/blogs/database/migrate-or-upgrade-your-like-to-like-databases-using-aws-dms-homogeneous-migration/
+
 ### Blue/Green Deployments
 #### Schema Migration
 ```
