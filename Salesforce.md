@@ -1434,6 +1434,7 @@ rate_limits:
 * http://www.dannicholson.co.uk/2018/06/working-with-conditional-attribute.html
 
 ## Lightning Web Components
+* https://salesforce.stackexchange.com/questions/325067/maximum-file-size-with-lightninginput-lightning-input-type-file
 * https://gitter.im/sfdc-lwcc/community?source=orgpage
 * https://developer.salesforce.com/docs/component-library/bundle/lightning-spinner/example
 * https://developer.salesforce.com/blogs/tag/lightning-web-components
