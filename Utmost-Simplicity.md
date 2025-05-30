@@ -2210,6 +2210,7 @@ https://stackoverflow.com/questions/1198755/xml-schemas-with-multiple-inheritanc
 5. Dependency Inversion Principle: `http://www/example.com/404` === `http://www.example.com/foobarbaz`
 
 # Simplest Middleware Modeling
+* RSS: https://about.radiopublic.com/2016/10/04/why-podcasting-still-needs-rss/ 
 * Services APIs: https://www.3dbrew.org/wiki/Services_API
 * XML Events: https://www.w3.org/TR/xml-events/
 * DOM Level 2 Events: https://www.w3.org/TR/DOM-Level-2-Events/
