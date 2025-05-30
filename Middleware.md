@@ -8,6 +8,47 @@
 * https://docs.djangoproject.com/en/5.1/topics/http/middleware/
 * https://flask.palletsprojects.com/en/stable/lifecycle/#middleware
 
+## Documentation Automation
+
+```
+rule_based_ai_enhancements:
+  - rule_type: "Conditional Status Changes"
+    jira_api_method: "POST /rest/api/3/issue/{issueIdOrKey}/transitions"
+    asana_api_method: "PUT /tasks/{task_gid}"
+    google_calendar_api_method: "PATCH /calendars/{calendarId}/events/{eventId}"
+    slack_api_method: "POST /chat.update"
+
+  - rule_type: "Priority-Based Routing"
+    jira_api_method: "PUT /rest/api/3/issue/{issueIdOrKey}"
+    asana_api_method: "PUT /tasks/{task_gid}"
+    google_calendar_api_method: "PATCH /calendars/{calendarId}/events/{eventId}"
+    slack_api_method: "POST /reactions.add"
+
+  - rule_type: "Time-Based Updates"
+    jira_api_method: "GET /rest/api/3/search?jql=updated < timeFrame"
+    asana_api_method: "GET /tasks?completed_since=<timestamp>"
+    google_calendar_api_method: "GET /calendars/{calendarId}/events?timeMax=<timestamp>"
+    slack_api_method: "POST /reminders.add"
+
+  - rule_type: "Dependency Checks"
+    jira_api_method: "GET /rest/api/3/issue/{issueIdOrKey}/links"
+    asana_api_method: "GET /tasks/{task_gid}/dependents"
+    google_calendar_api_method: "N/A (Requires event metadata tracking)"
+    slack_api_method: "POST /files.upload"
+
+  - rule_type: "Custom Field Evaluations"
+    jira_api_method: "GET /rest/api/3/issue/{issueIdOrKey}"
+    asana_api_method: "GET /tasks/{task_gid}"
+    google_calendar_api_method: "GET /calendars/{calendarId}/events"
+    slack_api_method: "POST /views.open"
+
+  - rule_type: "Rule-Based Escalations"
+    jira_api_method: "POST /rest/api/3/issue/{issueIdOrKey}/comment"
+    asana_api_method: "POST /tasks/{task_gid}/stories"
+    google_calendar_api_method: "POST /calendars/{calendarId}/events"
+    slack_api_method: "POST /chat.postMessage"
+```
+
 ## Documentation Tooling
 ```
 WSO2 API Manager:
