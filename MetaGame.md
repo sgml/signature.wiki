@@ -59,6 +59,36 @@ Helpful Game Boy Development Resources:
 * https://www.prweb.com/printer/11185943.htm
 * https://www.cranksoftware.com/press-release/crank-software-webkit-chosen-to-power-nintendo-web-framework-october-02-2013
 
+## Game SDKs
+```
+game_engines:
+  - name: Sega Super Scaler Engine
+    licensed_games: 22
+    git_url: 
+      - "https://retrocomputing.stackexchange.com/questions/27142/did-any-games-use-the-super-scaler-technique-past-slip-stream"
+      - "https://github.com/viciious/yatssd"
+
+  - name: id Tech 1 (Doom Engine)
+    licensed_games: 35
+    git_url: "https://gist.github.com/zach-morris/75d93455a19f9c5dad32da9929ce6e76"
+
+  - name: RenderWare
+    licensed_games: 46
+    git_url: "https://github.com/electronicarts/RenderWare3Docs"
+
+  - name: MonoGame
+    licensed_games: 50
+    git_url: "https://monogame.net/" 
+
+  - name: Unreal Engine 1
+    licensed_games: 23
+    git_url: "https://www.gamedeveloper.com/design/classic-tools-retrospective-tim-sweeney-on-the-first-version-of-the-unreal-editor"
+
+  - name: SNES
+    licensed_games: 28
+    git_url: "https://github.com/RetroReversing/retroReversing/blob/master/pages/consoles/snes/SNESSDK.md?plain=1#L50"
+```
+
 ## Delphi
 * http://pascal-central.com
 * http://www.delphiforfun.org/programs/
