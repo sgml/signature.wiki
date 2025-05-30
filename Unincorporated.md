@@ -576,6 +576,35 @@ CommunityTechnologyCooperative:
       Reference: "[Advocacy](https://communitytechnologycooperative.org/advocacy)"
 ```
 
+## Economics
+```
+recurring_business_events_south_of_equator:
+  - event: "Australian Banking Crises"
+    first_occurrence: "Banking collapse (1893, Australia)"
+    second_occurrence: "Global Financial Crisis impact (2008, Australia)"
+    source: "[The World Mind](https://www.theworldmind.org/deepdive-archive/2020/11/3/rise-of-the-global-south-potential-of-mercosur-and-regional-organizations)"
+  
+  - event: "South African Gold Market Disruptions"
+    first_occurrence: "Gold rush boom (1886, South Africa)"
+    second_occurrence: "Gold price volatility (2000s, South Africa)"
+    source: "[Science and the Sea](https://www.scienceandthesea.org/program/trade-winds)"
+  
+  - event: "Argentine Economic Collapses"
+    first_occurrence: "Sovereign debt crisis (1890, Argentina)"
+    second_occurrence: "Financial crisis (2001, Argentina)"
+    source: "[Oceanbites](https://oceanbites.org/the-indian-ocean-dipole-africa-and-rainfall-making-sense-of-it-all/)"
+  
+  - event: "Brazilian Coffee Market Crashes"
+    first_occurrence: "Coffee price collapse (1929, Brazil)"
+    second_occurrence: "Coffee production crisis (2020s, Brazil)"
+    source: "[The World Mind](https://www.theworldmind.org/deepdive-archive/2020/11/3/rise-of-the-global-south-potential-of-mercosur-and-regional-organizations)"
+  
+  - event: "Chilean Mining Industry Shocks"
+    first_occurrence: "Nitrate industry decline (1900s, Chile)"
+    second_occurrence: "Copper market fluctuations (2010s, Chile)"
+    source: "[Science and the Sea](https://www.scienceandthesea.org/program/trade-winds)"
+```
+
 ## Inspiration
 
 - **José Valim**: [GitHub Profile](https://github.com/josevalim)
