@@ -78,7 +78,7 @@ game_engines:
 
   - name: MonoGame
     licensed_games: 50
-    git_url: "https://monogame.net/" 
+    git_url: "https://itch.io/games/new-and-popular/made-with-monogame" 
 
   - name: Unreal Engine 1
     licensed_games: 23
