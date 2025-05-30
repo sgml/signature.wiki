@@ -1,5 +1,11 @@
 ## API Anti-Patterns
 
+### False Negatives and False Positives
+
+* Apples to Apple Pie (piecemeal products)
+* Apples to Rotten Apples (legacy products)
+* Apples to Grapes (unscalable products)
+
 ### REST APIs
 1. **Tunneling Everything Through GET**: Using GET requests for operations that should be POST, PUT, or DELETE.
 2. **Ignoring Caching**: Not leveraging HTTP caching mechanisms, leading to unnecessary server load.
