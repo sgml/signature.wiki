@@ -400,6 +400,11 @@ https://sf.funcheap.com/?s=livermore
 * https://secure.rec1.com/CA/patterson-ca-parks-recreation/catalog/index/780149e19e9bcbd5e8c437cdee7fe4fb
 * https://pgagolfday.net/sections/northern-california/
 
+## Festivals
+* https://sf.funcheap.com/san-joaquin-valley-portuguese-festival-august-2829/
+* https://sf.funcheap.com/11th-annual-taste-africa-festival-livermore/
+* https://sf.funcheap.com/livermores-free-block-party-mashup-market-2025/
+
 ## FYE
 
 ### Condos 
