@@ -59,6 +59,9 @@ Helpful Game Boy Development Resources:
 * https://www.prweb.com/printer/11185943.htm
 * https://www.cranksoftware.com/press-release/crank-software-webkit-chosen-to-power-nintendo-web-framework-october-02-2013
 
+* Macros and Opcodes: 
+https://www.gamedeveloper.com/programming/adding-languages-to-game-engines
+
 ## Game SDKs
 ```
 game_engines:
