@@ -911,6 +911,8 @@ java_projects_targeted_adobe_air:
 
 ## Unit Testing
 
+* https://stackoverflow.com/questions/5623827/how-to-write-unit-tests-for-xslt/22669778#22669778
+
 * https://dbaron.org/dom/test/
 
 * https://www-archive.mozilla.org/projects/xslt/test
