@@ -274,6 +274,7 @@ IE6_Technologies:
 
 ## XML
 * http://exslt.org/
+* https://xml.apache.org/xindice/
 * http://xulfr.org/wiki/E4X
 * http://web.mit.edu/ghudson/dev/nokrb/third/firefox/extensions/transformiix/docs/readme.html
 * https://developers.google.com/search/blog/2014/10/best-practices-for-xml-sitemaps-rssatom
