@@ -1,5 +1,7 @@
 >Any reference to an array of tables points to the most recently defined table element
 
+>URLs for the Model, URITemplates for the View, URITemplate Parser for the Controller
+
 ## Card Metaphors
 ```
 <svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
