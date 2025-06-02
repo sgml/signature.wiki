@@ -878,6 +878,7 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 
 ## Simplest Commodity Instruction Manual
 1. outdoor clockwise umbrella crank ext:pdf -cantilever
+1. Colon Cancer Home Screening Kit: https://mydoctor.kaiserpermanente.org/ncal/Images/FIT%20Kit%20In%20Reach_tcm75-840400.pdf
 
 ## Simplest Specialized Instruction Manual
 1. https://nscainc.com/wp-content/uploads/pdf/ROD_M500BVS5.pdf
