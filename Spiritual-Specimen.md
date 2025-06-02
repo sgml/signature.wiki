@@ -2274,6 +2274,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Each one betrays his friend; no one tells the truth. They have taught their tongues to lie; they wear themselves out committing iniquity.
 
+>Iniquities ensnare a man, and every one is bound in the chains of his own sins. Such a man dies with the uninstructed; and he is cast forth from the abundance of his own substance, and has perished through folly.
+
 >They were under two of Our righteous servants but betrayed them
 
 >And We have not made the keepers of the Fire except angels. And We have not made their number except as a trial for those who disbelieve 
