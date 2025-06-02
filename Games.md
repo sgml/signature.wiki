@@ -551,6 +551,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Carmen Sandiego
 * Mighty Morphin Power Rangers: Rita's Rewind
 * Tactics Ogre: Reborn
+* [Tetris](https://www.nintendo.com/us/store/products/arcade-archives-tetris-the-absolute-the-grand-master-2-plus-switch/)
 * KORG Gadget
 * while True: learn()
 * MathLand
