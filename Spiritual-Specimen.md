@@ -815,6 +815,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 ## Appetite Control
 
+>A man that refraineth not his appetite, is like a citie which is broken downe and without walles.
+
 >their god is their stomach
 
 >gentleness and self-control. Against such things there is no law.
