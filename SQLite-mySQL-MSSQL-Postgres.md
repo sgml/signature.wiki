@@ -822,3 +822,61 @@ DbSchema:
   First Release Date: 2017
   Latest Release Date: April 28, 2025
 ```
+
+### Postgres Administration
+```
+                 +------------------------------+
+                 | PostgreSQL Administrator (Superuser) |
+                 +------------------------------+
+                           |
+                 +-----------------+
+                 | PostgreSQL Server Instance |
+                 +-----------------+
+                           |
+      +------------+------------+------------+
+      |            |            |            |
++------------+ +------------+ +------------+
+| Database A | | Database B | | Database C |
++------------+ +------------+ +------------+
+      |            |            |
++------------+ +------------+ +------------+
+|   Schemas  | |   Schemas  | |   Schemas  |
++------------+ +------------+ +------------+
+      |            |            |
++------------+ +------------+ +------------+
+|   Tables   | |   Tables   | |   Tables   |
++------------+ +------------+ +------------+
+      |            |            |
++------------+ +------------+ +------------+
+|   Columns  | |   Columns  | |   Columns  |
++------------+ +------------+ +------------+
+      |            |            |
++------------+ +------------+ +------------+
+|   Tuples   | |   Tuples   | |   Tuples   |
++------------+ +------------+ +------------+
+
+Additional Elements:
+  - Roles: Manage user permissions across databases.
+  - System Catalogs: Store metadata for each database.
+  - Extensions: Enhance database functionality.
+  - Functions: Define computations and triggers.
+  - Indexes: Optimize query performance.
+
+  - **Role Definitions**:
+    - Default Roles:
+      - `pg_read_all_data`: Can read all database contents.
+      - `pg_write_all_data`: Can write to all tables and schemas.
+      - `pg_monitor`: Grants monitoring capabilities.
+      - `pg_backup`: Provides backup-related privileges.
+      - `pg_admin`: Allows administrative actions without being superuser.
+  
+  - **System Catalog Definitions**:
+    - `pg_database`: Stores information about databases.
+    - `pg_namespace`: Manages schemas.
+    - `pg_tables`: Lists tables within a database.
+    - `pg_roles`: Defines user roles and permissions.
+    - `pg_indexes`: Stores index metadata.
+    - `pg_proc`: Keeps function definitions.
+    - `pg_attribute`: Holds column metadata.
+    - `pg_stat_activity`: Monitors active connections.
+```
