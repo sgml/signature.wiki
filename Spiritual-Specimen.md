@@ -1423,6 +1423,8 @@ Preserve the teaching of God; entrust his instructions to those who follow (his 
 
 >be quick to listen, slow to speak, and slow to anger
 
+>He who is slow to anger is better than the mighty; and he who conquers himself than he who takes a city.
+
 >It is said that one's left thigh will be the first to bear the witness
 
 >their hands will speak to Us, and their legs will bear witness
