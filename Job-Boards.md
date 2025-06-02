@@ -355,6 +355,7 @@ Overall, if you’re looking for a lower-cost, license-based alternative for hos
 * WAS / CPACC
 * https://www.w3.org/careers/2024-web-technical-specialist/
 * https://www.w3.org/WAI/courses/foundations-course/
+* https://deque.applytojob.com/apply/
 
 ### Technical Writer
 What we care about:
