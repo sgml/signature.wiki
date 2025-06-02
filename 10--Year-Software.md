@@ -12,6 +12,7 @@
 * SPARK: Ada subset ( https://www.nist.gov/itl/ssd/software-quality-group/safer-languages )
 * Erlang: ssl_verify_fun ( https://hex.pm/packages/ssl_verify_fun )
 * Erlang: lager ( https://hex.pm/packages/lager )
+* Erlang: URI Template ( https://github.com/ninenines/cowlib/blob/master/src/cow_uri_template.erl)
 * Haskell: Elm Compiler ( https://github.com/elm/compiler )
 * Haskell: PureScript Compiler ( https://github.com/purescript/purescript )
 * Ocaml: HHVM (https://docs.hhvm.com/hack/reference/function/HH.Client.typecheck/)
