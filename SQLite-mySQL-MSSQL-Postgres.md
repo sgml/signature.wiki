@@ -63,6 +63,35 @@
 * https://cloud.ibm.com/docs/databases-for-postgresql?topic=databases-for-postgresql-connecting-psql
 * https://severalnines.com/blog/backup-postgresql-using-pgdump-and-pgdumpall/
 ### pg_dump / pg_restore
+#### Best Practices
+```
+Safe Subsetting Strategies:
+  1. Use `pg_dump` with selective table exports:
+     - `pg_dump -d originaldb -t table1 -t table2 -f subset.dump`
+     - Dumps only specified tables instead of the full database.
+
+  2. Restore only selected tables:
+     - `pg_restore -d newdb --data-only subset.dump`
+     - Ensures only data is restored without modifying schema.
+
+  3. Use `pgsubset` for controlled subsetting:
+     - A tool designed for making a consistent copy of a subset of a database.
+     - Supports row filtering and data transformation to redact sensitive data.
+     - More details [here](https://github.com/jackc/pgsubset).
+
+  4. Create a new database using a template:
+     - `createdb newdb -T originaldb`
+     - Copies the structure but requires ensuring the original database is idle.
+
+  5. Use `COPY` for manual extraction:
+     - `COPY table1 TO 'table1.csv' WITH CSV HEADER;`
+     - Allows exporting specific tables and re-importing them selectively.
+
+  6. Apply row-level filtering:
+     - `pg_dump -d originaldb --where="created_at > '2024-01-01'" -f filtered.dump`
+     - Ensures only relevant rows are included in the subset.
+```
+
 #### Process
 ```
 migration_workflow:
