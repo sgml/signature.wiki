@@ -1638,6 +1638,7 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * Volume
 * Dreams
 * Knack II
+* Arcade Archives
 * Tales of Graces f Remastered
 * Project Sakura Wars https://www.bestbuy.com/site/sakura-wars-launch-edition-playstation-4/6403610.p?skuId=6403610
 * Valkyria Chronicles Remastered
