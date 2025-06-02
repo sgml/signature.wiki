@@ -81,6 +81,8 @@
 * JSON: Kaashi (https://www.github.com/loreanvictor/kaashi)
 * C++: Scintilla (https://www.scintilla.org/)
 * C++: GameMaker
+* QT: QJS Engine (https://doc.qt.io/archives/qt-5.15/qjsengine.html)
+* QT: QTScript (https://doc.qt.io/archives/qt-5.15/qtscript-index.html)
 * Ruby: Rack (https://github.com/rack/rack)
 * Ruby: kramdown (https://github.com/gettalong/kramdown)
 * Ruby: TaskJuggler (https://taskjuggler.org/)
