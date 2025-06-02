@@ -404,6 +404,9 @@ https://sf.funcheap.com/?s=livermore
 * https://sf.funcheap.com/san-joaquin-valley-portuguese-festival-august-2829/
 * https://sf.funcheap.com/11th-annual-taste-africa-festival-livermore/
 * https://sf.funcheap.com/livermores-free-block-party-mashup-market-2025/
+* https://sanjoaquinmagazine.com/2018/06/free-and-cheap-family-fun-in-san-joaquin-county/
+* https://www.groupon.com/deals/operation-city-quest-us-master-2?redemptionLocationId=c7831afe-2776-bfd9-37c8-017863c19906
+
 
 ## FYE
 
