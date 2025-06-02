@@ -30,13 +30,44 @@
 * https://www.postgresql.org/docs/release/14.0/
 * https://www.postgresql.org/docs/release/15.0/
 * https://www.postgresql.org/docs/release/16.0/
+
 ### Extensions
 * https://wiki.postgresql.org/wiki/Extensions
 * https://wiki.postgresql.org/wiki/Building_and_Installing_PostgreSQL_Extension_Modules
 * https://www.postgresql.org/docs/current/extend-pgxs.html
+
+#### PostgREST
+```
+Approach:
+  1. Using PostgREST:
+     - Converts PostgreSQL into a RESTful API.
+     - Automatically generates endpoints based on database schema.
+     - Supports authentication, role-based access, and query filtering.
+     - Example: `postgrest postgres://user:password@host:port/dbname`
+
+  2. Direct SQL Execution via HTTP:
+     - Use PostgreSQL’s built-in `pg_http` extension to handle HTTP requests.
+     - Allows executing SQL queries directly via HTTP.
+     - Example: `SELECT * FROM pg_http_get('https://api.example.com/data');`
+
+  3. JSONB-Based API:
+     - Store structured JSON data in PostgreSQL using `JSONB`.
+     - Query JSON data efficiently with `jsonb_path_query()`.
+     - Example: `SELECT jsonb_path_query(data, '$.users[*].name') FROM api_store;`
+
+  4. PL/pgSQL Functions as API Handlers:
+     - Define stored procedures that act as API endpoints.
+     - Example: `CREATE FUNCTION get_user(id INT) RETURNS JSON AS $$ SELECT row_to_json(u) FROM users u WHERE u.id = id $$ LANGUAGE SQL;`
+
+  5. WebSockets via PostgreSQL LISTEN/NOTIFY:
+     - Use PostgreSQL events pub/sub system for real-time updates.
+     - Example: `LISTEN new_event; NOTIFY new_event, 'New data available';`
+```
+
 ### Functions
 * https://www.slingacademy.com/article/ways-to-fix-postgresql-invalid-datetime-format-error/
 * https://www.2ndquadrant.com/en/blog/postgresql-anti-patterns-unnecessary-jsonhstore-dynamic-columns/
+
 ### JSON/JSONB/HBase/XML
 * https://stackoverflow.com/questions/38142623/how-to-convert-a-xml-into-jsonb-within-postgres
 * https://news.ycombinator.com/item?id=12408634
