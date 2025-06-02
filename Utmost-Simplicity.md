@@ -758,6 +758,7 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 
 ## Simplest Data Sync
 1. https://www.rfc-editor.org/rfc/rfc8620
+1. https://learn.microsoft.com/en-us/previous-versions/windows/desktop/ms686420(v=vs.85)?redirectedfrom=MSDN
 
 ## Simplest Data Governance
 1. https://dbmstools.com/categories/data-governance-tools/postgresql
