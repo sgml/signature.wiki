@@ -833,7 +833,7 @@ organizations_using_laravel_or_symfony:
 - [Kiva](https://www.kiva.org/)
 - [FINCA International](https://finca.org/)
 - [Microfinance Opportunities](https://www.microfinanceopportunities.org/)
-
+- [Catalyst California](https://www.catalystcalifornia.org/blog/examining-californias-approach-through-the-equity)
 
 ## Part-Time
 * https://www.roberthalf.com/us/en/jobs/all/it?&remote=Yes&emptype=Temp
