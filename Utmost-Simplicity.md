@@ -131,6 +131,16 @@ https://www.realtor.com/realestateandhomes-search/Beckley_WV/beds-3/baths-2/pric
 1. https://www.plainsite.org/dockets/2ywtpv4mt/new-york-southern-district-court/shakur-et-al-v-zno-records-et-al/
 1. https://www.plainsite.org/dockets/22asf9kj5/new-york-southern-district-court/shakur-v-united-states/
 
+## Simplest Revival
+1. https://www.eastbaytimes.com/2015/03/18/renewed-interest-in-historically-black-colleges-and-universities/
+1. https://www.studentfilmmakers.com/news/article_457.shtml
+
+## Simplest Roadmap
+1. https://www.legacy.com/us/obituaries/mercurynews/name/carl-ray-obituary?id=17361273
+1. https://www.legacy.com/obituaries/name/carl-ray-obituary?pid=172585921
+1. https://resources.finalsite.net/images/v1682349332/santaclarausdorg/xwslmvty9lqexrl4eshh/8097016649471962178.pdf
+1. https://blacknews.com/archives/mo-harvest.html
+
 ## Simplest Rules
 1. https://official.nba.com/rule-no-4-definitions/#Dribble
 
