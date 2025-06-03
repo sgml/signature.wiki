@@ -1524,6 +1524,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Anti-Podcast
 1. 2pacalypse Now
 1. https://www.lyricsvault.mobi/php/artist.php?s=138880
+1. https://existentialcafe.blog/2019/12/24/needing-to-be-loved-why-its-okay-to-accept-your-basic-human-need/
 
 ## Simplest Syndication
 1. https://podnews.net/article/pubsubhubbub-for-podcasters
