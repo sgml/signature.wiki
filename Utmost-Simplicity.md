@@ -476,6 +476,11 @@ w3c_table_related_paths:
 ## Simplest Uncommissioned Art
 1. https://www.youtube.com/channel/UCR6Wh5V0ow1LgbHtoFUea-Q/about#stickfightthegame
 
+## Simplest Court Case
+1. https://www.washlaw.org/who-we-serve/client-stories/ending-discrimination-at-americas-diner/
+1. https://www.mashed.com/1679951/rise-fall-dennys/
+1. https://www.eeoc.gov/initiatives/e-race/significant-eeoc-racecolor-casescovering-private-and-federal-sectors
+
 ## Simplest Music Production
 1. https://open.spotify.com/artist/2l2rbFL1UgLKUaZx3hz52d/discography/album
 1. https://afrotech.com/vince-staples-received-a-big-bag-by-creating-music-for-call-of-duty
