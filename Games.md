@@ -1183,6 +1183,7 @@ Virtual Console
 
 ### Puzzle
 * Bomberman Blitz
+* Rooms: The Main Building
 * Pokémon Trozei!
 * Word Puzzle DS
 * Puzzler
