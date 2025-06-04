@@ -705,6 +705,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_nunchuk/
 * Yoga Wii
 * Sega Bass Fishing
+* Bomberman Land
 * Kirby's Return to Dream Land
 * New Super Mario Bros - 0 ( UPC: 045496901738 )
 * X-Men Destiny
@@ -1181,6 +1182,7 @@ Virtual Console
 * Flipnote Studio
 
 ### Puzzle
+* Bomberman Blitz
 * Pokémon Trozei!
 * Word Puzzle DS
 * Puzzler
