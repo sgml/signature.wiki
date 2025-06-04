@@ -16,9 +16,9 @@
 * Use Multiples of 576: 576, 864, 1152, 1326, 1500
 
 ### Historical MTU Evidence
-# Legacy & Modern Protocols Requiring MTU < 1286
+#### Legacy & Modern Protocols Requiring MTU < 1286
 
-#### **Legacy Protocols**
+##### **Legacy Protocols**
 | Protocol / Service | Typical MTU | Reason for Lower MTU |
 |--------------------|------------|----------------------|
 | **X.25** | **576-1024** | Early packet-switched networks with strict MTU limits. |
@@ -26,13 +26,13 @@
 | **IPX/SPX (Novell NetWare)** | **576-1500** | Older LAN protocol with variable MTU settings. |
 | **Appletalk** | **600-1500** | Apple’s legacy networking protocol with MTU constraints. |
 
-#### **Modern Protocols**
+##### **Modern Protocols**
 | Protocol / Service | Typical MTU | Reason for Lower MTU |
 |--------------------|------------|----------------------|
 | **IPv6 Minimum MTU** | **1280** | IPv6 mandates a minimum MTU of 1280 bytes for all links. |
 | **Mobile Networks (LTE, 5G)** | **≤1286** | Some cellular providers enforce strict MTU limits. |
 
-#### **Game Console & Title-Specific MTU Consensus**
+##### **Game Console & Title-Specific MTU Consensus**
 | Console / Game | Typical MTU | Anecdotal Evidence |
 |---------------|------------|--------------------|
 | **Xbox Series X / S** | **1384-1500** | Some users report **packet loss** at 1500 MTU and recommend **1480** for stability. |
@@ -41,7 +41,7 @@
 | **Call of Duty (Warzone, MW2)** | **≤1480** | Competitive players adjust MTU to **1480** for lower latency. |
 | **Fortnite** | **≤1472** | Some users claim **1472 MTU** reduces lag spikes. |
 
-#### **2D Consoles with Online Games Never Released in the U.S.**
+##### **2D Consoles with Online Games Never Released in the U.S.**
 | Console | Game | Typical MTU | Online Features |
 |---------|------|------------|----------------|
 | **Super Famicom (Satellaview)** | **Excitebike: Vroom! Vroom! Mario Battle Stadium** | **576-1000** | Online downloads via Satellaview service. |
