@@ -911,3 +911,67 @@ Additional Elements:
     - `pg_attribute`: Holds column metadata.
     - `pg_stat_activity`: Monitors active connections.
 ```
+
+## Idempotency
+### psql
+#### Idempotent and Non-Idempotent Parts of `psql`
+
+##### Idempotent Parts
+- **Schema Creation** (`CREATE TABLE IF NOT EXISTS`, `CREATE SCHEMA IF NOT EXISTS`)  
+  - Ensures tables and schemas exist without duplication.  
+
+- **Index Creation** (`CREATE INDEX IF NOT EXISTS`)  
+  - Prevents duplicate index errors when re-executed.  
+
+- **Constraints** (`ALTER TABLE ADD CONSTRAINT IF NOT EXISTS`)  
+  - Avoids redundant constraint creation.  
+
+- **Role Management** (`CREATE ROLE IF NOT EXISTS`)  
+  - Ensures roles exist without overwriting existing ones.  
+
+- **Privileges (`GRANT`, `REVOKE`)**  
+  - Permissions remain consistent across multiple executions.  
+
+##### Non-Idempotent Parts
+- **Data Manipulation (`INSERT INTO`, `COPY`)**  
+  - Running multiple times **without checks** may cause duplicates.  
+  - Use `ON CONFLICT DO NOTHING` to prevent unintended inserts.  
+
+- **Sequence Updates (`ALTER SEQUENCE RESTART`)**  
+  - Can reset sequences incorrectly when re-executed.  
+
+- **Object Deletion (`DROP TABLE`, `DROP SCHEMA`)**  
+  - Using `DROP` without `IF EXISTS` makes it **non-idempotent**.  
+
+
+### pgrestore
+#### Idempotent and Non-Idempotent Parts of `pg_restore`
+
+##### Idempotent Parts
+- **Schema Creation** (`CREATE TABLE`, `CREATE SCHEMA`)  
+  - Safe to reapply; existing structures remain unchanged.  
+  - Use `--if-exists` to avoid errors.
+
+- **Index Creation** (`CREATE INDEX`)  
+  - Avoids duplication if the index already exists.  
+  - Ensure unique index names.
+
+- **Constraints** (`ALTER TABLE ADD CONSTRAINT`)  
+  - Foreign keys and other constraints do not duplicate when reapplied.
+
+- **Ownership and Privileges** (`GRANT`, `REVOKE`)  
+  - Permissions remain consistent upon multiple executions.  
+  - Use `--no-owner` to prevent conflicts.
+
+##### Non-Idempotent Parts
+- **Data Restoration** (`INSERT INTO`, `COPY`)  
+  - Reapplying `pg_restore` **without cleanup** may cause duplicates.  
+  - Use `--clean` cautiously.
+
+- **Sequence Values** (`ALTER SEQUENCE RESTART`)  
+  - Can reset sequences incorrectly.  
+  - Use `--disable-triggers` when restoring dependent sequences.
+
+- **Object Recreation** (`DROP TABLE`, `DROP SCHEMA`)  
+  - Using `--clean` makes these commands **non-idempotent**.  
+  - Use `--if-exists` to prevent errors.
