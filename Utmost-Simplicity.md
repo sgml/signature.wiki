@@ -2283,6 +2283,37 @@ https://github.com/AlexLynd/ESP8266-Wardriving/blob/master/JN-Scripts/Basic_Ward
 * [XML/XForms](https://www.xml.com/articles/2018/11/27/introduction-xforms/)
 * dotenv / SSI + cron
 
+## Simplest MVVM
+```
+Webpage (HTML) => Embedded iframe => XSLTForms Active
+                                      => Loads XML/XSLT Forms
+                                      => Processes User Input
+                                      => Generates HTML Dynamically
+                                      => Submits Data via <xf:submission>
+                                      => Destination: mailto:user@example.com
+```
+
+## Simplest Greasemonkey Extension
+```
+// ==UserScript==
+// @name        Mailto MMS Handler
+// @namespace   http://example.com
+// @match       *://*/*
+// @run-at      document-start
+// ==/UserScript==
+
+document.addEventListener("click", function(event) {
+    if (event.target.tagName === "A" && event.target.href.startsWith("mailto:")) {
+        event.preventDefault();
+        let emailAddress = event.target.href.replace("mailto:", "");
+        window.location.href = `https://your-mms-service.com/compose?recipient=${encodeURIComponent(emailAddress)}`;
+    }
+}, true);
+```
+
+## Simplest PWA
+* https://learn.microsoft.com/en-us/microsoft-edge/progressive-web-apps-chromium/how-to/handle-protocols
+
 ## Simplest CRUD
 * Every doc is a delta
 * SQLite as a cache, SQLite as an archive
