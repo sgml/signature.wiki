@@ -84,6 +84,9 @@ Approach:
 ### testgres
 * https://postgrespro.github.io/testgres/
 * https://pypi.org/project/testgres/
+### Backup Verification
+* https://www.postgresql.org/docs/current/app-pgverifybackup.html
+* https://www.dbi-services.com/blog/postgresql-18-verify-tar-format-and-compressed-backups/
 ### Psql
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ConnectToPostgreSQLInstance.html
 * https://docs.digitalocean.com/products/databases/postgresql/how-to/migrate/
