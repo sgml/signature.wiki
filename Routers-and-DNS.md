@@ -50,6 +50,40 @@
 | **Nintendo 64DD** | **Mario Artist** | **1024-1280** | Online sharing of custom artwork and animations. |
 | **Dreamcast (Japan-Only Titles)** | **Sakura Wars Online** | **1280-1400** | Online tactical RPG battles. |
 
+## Packet Loss Troubleshooting
+### Linux Command-Line Tools for Packet Filtering & Deduplication
+
+#### **Packet Capture & Analysis**
+| Tool      | Description |
+|-----------|-------------|
+| **`tcpdump`**   | Real-time packet capture and filtering. |
+| **`capinfos`**  | Displays packet statistics, including duplicate counts. |
+| **`ngrep`**     | Searches packet payloads for specific patterns. |
+
+#### **Packet Deduplication & Processing**
+| Tool      | Description |
+|-----------|-------------|
+| **`editcap -D`**  | Removes duplicate packets from `.pcap` files. |
+| **`mergecap`**    | Merges multiple `.pcap` files while filtering duplicates. |
+| **`text2pcap`**   | Converts text-based packet logs into `.pcap`. |
+| **`pcapfix`**     | Repairs malformed `.pcap` files. |
+
+#### **Packet Capture (PCAP File Creation)**
+| Tool      | Description |
+|-----------|-------------|
+| **`tcpdump -w`**  | Captures live traffic and writes it to a `.pcap` file. |
+
+#### **MTU & Network Configuration**
+| Tool      | Description |
+|-----------|-------------|
+| **`ping -M do -s <size>`** | Tests MTU fragmentation issues. |
+| **`traceroute --mtu`** | Identifies MTU mismatches along network routes. |
+| **`ip link show`** | Displays interface MTU values. |
+
+#### **Example: Creating Text-Based Packet Logs Using Pipes & Filters**
+```sh
+tcpdump -i eth0 -l | awk '{print strftime("[%Y-%m-%d %H:%M:%S]"), $0}' | grep -v "ARP" > packet_log.txt
+
 
 ## DNS Optimization
 * Set the primary and secondary to the closest DNS server based on geolocation
