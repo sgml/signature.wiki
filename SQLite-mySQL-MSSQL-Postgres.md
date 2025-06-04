@@ -975,3 +975,19 @@ Additional Elements:
 - **Object Recreation** (`DROP TABLE`, `DROP SCHEMA`)  
   - Using `--clean` makes these commands **non-idempotent**.  
   - Use `--if-exists` to prevent errors.
+
+## Backup File Formats
+### Comparison of Backup Formats in `pg_verifybackup`
+
+| Format  | Created By | Characteristics | Compatibility with `pg_verifybackup` | Compatibility with `pg_restore` | Compatibility with `psql` |
+|---------|-----------|----------------|--------------------------------------|---------------------------------|--------------------------|
+| **Dump File (`.dump`)** | `pg_dump -Fc` | Custom-format archive of structured database objects and data | ❌ Not directly verifiable | ✅ Can be restored using `pg_restore` | ❌ Cannot use `psql`; requires conversion to SQL format |
+| **Text File (`.sql`)** | `pg_dump -Fp` | Human-readable SQL containing `CREATE TABLE`, `INSERT` statements | ❌ Not directly verifiable | ❌ Cannot use `pg_restore`; must be loaded with `psql` | ✅ Can be executed with `psql -f backup.sql` |
+| **Tar File (`.tar`)** | `pg_basebackup --format=t` | Contains raw database files, including WAL logs | ✅ Must be extracted before verification | ❌ Cannot use `pg_restore`; requires direct file restoration | ❌ Cannot use `psql`; raw database files must be handled manually |
+| **Base Backup (Raw Files)** | `pg_basebackup` | Full database backup, including WAL and configuration files | ✅ Fully supported by `pg_verifybackup` | ❌ Cannot use `pg_restore`; must be restored manually | ❌ Cannot use `psql`; files must be copied into the PostgreSQL data directory |
+
+#### Key Points
+- **Base backups (`pg_basebackup`) are fully compatible with `pg_verifybackup`**.
+- **Dump files (`.dump`) require `pg_restore`** for structured restoration.
+- **SQL backups (`.sql`) can be directly loaded with `psql -f`**.
+- **Tar backups (`.tar`) and raw base backups require manual restoration**.
