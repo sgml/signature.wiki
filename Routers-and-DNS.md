@@ -81,8 +81,8 @@
 | **`ip link show`** | Displays interface MTU values. |
 
 #### **Example: Creating Text-Based Packet Logs Using Pipes & Filters**
-```sh
-tcpdump -i eth0 -l | awk '{print strftime("[%Y-%m-%d %H:%M:%S]"), $0}' | grep -v "ARP" > packet_log.txt
+
+    tcpdump -i eth0 -l | awk '{print strftime("[%Y-%m-%d %H:%M:%S]"), $0}' | grep -v "ARP" > packet_log.txt
 
 
 ## DNS Optimization
