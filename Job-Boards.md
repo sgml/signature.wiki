@@ -808,6 +808,8 @@ postal_mail_difficult_to_digitize:
 * https://trends.builtwith.com/websitelist/Nuxt.js
 * https://trends.builtwith.com/websitelist/vuex
 * https://trends.builtwith.com/websitelist/Vue-v2
+* https://trends.builtwith.com/websitelist/JavaScript-Modules
+* https://trends.builtwith.com/websitelist/D3-JS
 
 ```
 organizations_using_vue_js:
