@@ -48,6 +48,9 @@
 ## Simplest Business Model
 >started selling t-shirts on the site, and am currently shipping t-shirts and drawing this comic full-time. It's immensely fun and I really appreciate y'all's support
 
+## Simplest Safe Subset
+* https://boingboing.net/2025/06/04/1939-novel-gadsby-the-remarkable-story-written-without-the-letter-e.html
+
 ## Simplest UX
 >trivia game
 * https://play.google.com/store/search?q=you%20don%27t%20know%20jack&c=apps
