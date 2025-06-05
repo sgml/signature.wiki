@@ -828,6 +828,8 @@ organizations_using_laravel_or_symfony:
   - organization: The Explorers Network 
   - organization: Amnesty International
 ```
+* https://trends.builtwith.com/websitelist/Laravel
+* https://trends.builtwith.com/websitelist/symfony-PHP-Framework
 
 ### Finance Oriented
 - [Financial Health Network](https://finhealthnetwork.org/)
