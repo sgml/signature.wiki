@@ -1055,3 +1055,98 @@ comparison:
     - "Exposes password temporarily in process environment."
     - "Not recommended for production use; better alternatives include `.pgpass` files or `PGSSLMODE` settings."
 ```
+
+## Depth vs Breadth
+### Comprehensive List of SQL-Focused Technical Roles
+
+#### General SQL Roles
+- Database Engineer
+  - Designs and maintains SQL-based database schemas
+  - Implements indexing, partitioning, and replication strategies
+  - Optimizes SQL queries for efficient performance
+
+- SQL Developer
+  - Writes complex SQL queries, stored procedures, and triggers
+  - Develops database logic for applications using SQL
+  - Enhances transactional efficiency through SQL optimization
+
+- Data Engineer (SQL-Focused)
+  - Builds ETL/ELT pipelines using SQL transformations
+  - Works with SQL-based data warehouses and lakehouses
+  - Implements SQL-driven data integrations and migrations
+
+- Database Administrator (DBA)
+  - Manages SQL server infrastructure, security, and performance tuning
+  - Writes SQL scripts for automation and database maintenance
+  - Ensures SQL database integrity, backups, and recovery strategies
+
+#### Commercial RDBMS-Specific Roles
+- Database Engineer (PostgreSQL, Oracle, SQL Server, etc.)
+  - Designs and optimizes database schemas for commercial RDBMS platforms
+  - Implements vendor-specific indexing, partitioning, and replication techniques
+  - Works on high availability (HA) and disaster recovery (DR) strategies
+
+- SQL Developer (Oracle PL/SQL, T-SQL, etc.)
+  - Develops platform-specific stored procedures, triggers, and functions
+  - Optimizes queries using vendor-specific techniques (e.g., Oracle optimizer hints, SQL Server query tuning)
+  - Implements transaction management tailored to commercial RDBMS requirements
+
+- Data Engineer (ETL/ELT with Commercial RDBMS)
+  - Builds RDBMS-specific ETL workflows for structured data transformation
+  - Works with Oracle SQL Loader, PostgreSQL COPY, SQL Server SSIS, or equivalent tools
+  - Manages integrations using proprietary RDBMS extensions (e.g., SQL Server XML functions, Oracle JSON operators)
+
+- Database Administrator (DBA - PostgreSQL, Oracle, SQL Server, etc.)
+  - Manages commercial RDBMS infrastructure, tuning, and licensing constraints
+  - Oversees database upgrades, migration strategies, and vendor best practices
+  - Ensures compliance with platform-specific security models, such as SQL Server Authentication or Oracle TDE
+
+#### Cloud-Native RDBMS-Specific Roles
+- Cloud Database Engineer
+  - Designs and optimizes SQL schemas for cloud-managed databases
+  - Implements cloud-specific scaling strategies, such as auto-scaling storage or read replicas
+  - Works with managed database services (AWS RDS, Azure SQL, Cloud SQL)
+
+- Cloud Data Engineer (SQL-Focused)
+  - Builds ETL/ELT pipelines utilizing cloud-based storage (S3, BigQuery, Snowflake)
+  - Implements SQL transformations optimized for distributed compute
+  - Works with serverless query execution (AWS Athena, Azure Synapse, Google BigQuery SQL)
+
+- Cloud Database Administrator (Cloud DBA)
+  - Manages SQL databases deployed in cloud environments
+  - Optimizes query performance using cloud-specific tuning tools (e.g., AWS Performance Insights, Azure Query Store)
+  - Implements security controls (IAM, encryption, VPC networking) for cloud databases
+
+- Cloud SQL Developer
+  - Writes cloud-optimized SQL queries, leveraging serverless execution
+  - Develops stored procedures tailored for multi-region cloud databases
+  - Works with distributed database architectures (e.g., Spanner, YugabyteDB, CockroachDB)
+
+#### Commercial SQL Products (MIT, Apache, GPL Licensed)
+- PostgreSQL (PostgreSQL License, similar to BSD)
+  - Open-source, widely used in commercial applications
+  - Supports advanced SQL features, extensions, and replication
+
+- MySQL (GPL License)
+  - Popular open-source RDBMS with commercial support from Oracle
+  - Offers transactional and analytical capabilities
+
+- MariaDB (GPL License)
+  - Fork of MySQL with enhanced performance and scalability
+  - Used in enterprise applications with commercial support
+
+- CockroachDB (Apache License 2.0)
+  - Distributed SQL database designed for cloud-native applications
+  - Provides high availability and horizontal scalability
+
+- YugabyteDB (Apache License 2.0)
+  - Distributed SQL database optimized for transactional workloads
+  - Supports PostgreSQL compatibility
+
+- TiDB (Apache License 2.0)
+  - Hybrid transactional/analytical processing (HTAP) database
+  - Designed for large-scale distributed SQL workloads
+
+- SQLite (Public Domain, some GPL-licensed extensions)
+  - Lightweight SQL database used in embedded applications
+  - Supports ACID transactions with minimal overhead
