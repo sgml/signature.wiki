@@ -97,6 +97,27 @@ Approach:
 * https://cloud.ibm.com/docs/databases-for-postgresql?topic=databases-for-postgresql-connecting-psql
 * https://severalnines.com/blog/backup-postgresql-using-pgdump-and-pgdumpall/
 ### pg_dump / pg_restore
+#### Decoupling from RDS
+```
+pg_dump_exclusion:
+  methods:
+    - name: "Exclude Event Triggers"
+      command: "pg_dump --no-event-triggers -U postgres -d mydb > dump.sql"
+      description: "Prevents event triggers from being included in the dump."
+      postgres_version: "PostgreSQL 17+"
+    
+    - name: "Exclude RDSAdmin Schema"
+      command: "pg_dump --exclude-schema=rdsadmin -U postgres -d mydb > dump.sql"
+      description: "Excludes objects within the Amazon RDS-managed 'rdsadmin' schema."
+    
+    - name: "Filter TOC Entries During Restore"
+      command: "pg_restore -L <(pg_restore -l dump.sql | grep -v 'EVENT TRIGGER' | grep -v 'rdsadmin') -U postgres -d newdb"
+      description: "Filters out event triggers and 'rdsadmin' schema references during restoration."
+    
+  additional_resources:
+    - name: "PostgreSQL pg_dump Documentation"
+      url: "https://www.postgresql.org/docs/current/app-pgdump.html"
+```
 #### Best Practices
 ```
 Safe Subsetting Strategies:
