@@ -1,3 +1,5 @@
+## Editors
+
 There is the Sigil ePub editor, the ePub edition of the BlueGriffon editor, and a few debugging tools which will help:
 
  * [Sigil Editor](https://github.com/Sigil-Ebook/Sigil)
@@ -8,7 +10,27 @@ There is the Sigil ePub editor, the ePub edition of the BlueGriffon editor, and 
  * [ASCIIDOC](http://asciidoc.org/)
  * [NLM-to-ePub3 File Conversion](https://www.ncbi.nlm.nih.gov/books/NBK159966/)
 
-And here are a couple of tutorials:
+## Converters
+```
+mit_licensed_tools:
+  - name: markdown-to-ebook
+    function: Converts Markdown to EPUB, MOBI, and PDF with structured formatting.
+    license_url: https://github.com/k2052/markdown-to-ebook
+  - name: ebook-convert (Calibre CLI)
+    function: Converts MOBI and EPUB to EPUB3 with metadata optimization.
+    license_url: https://github.com/kovidgoyal/calibre
+  - name: mdBook
+    function: Generates EPUB3 from Markdown with navigation support.
+    license_url: https://github.com/rust-lang/mdBook
+
+ai_enhancements:
+  - automated_formatting: AI refines Markdown structure for EPUB3 compatibility.
+  - metadata_optimization: AI extracts and enhances metadata for better indexing.
+  - accessibility_improvements: AI generates alt-text for images and optimizes navigation.
+  - error_correction: AI ensures valid EPUB3 structure and fixes inconsistencies.
+```
+
+## Tutorials
 
  * [Hoopla Digital: Electronic Publishing Genre](https://www.hoopladigital.com/genre/917231521?kindId=5)
  * [Build a digital book with ePub](http://www.ibm.com/developerworks/xml/tutorials/x-epubtut/)
