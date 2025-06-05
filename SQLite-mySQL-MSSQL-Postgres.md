@@ -994,3 +994,31 @@ Additional Elements:
 - **Dump files (`.dump`) require `pg_restore`** for structured restoration.
 - **SQL backups (`.sql`) can be directly loaded with `psql -f`**.
 - **Tar backups (`.tar`) and raw base backups require manual restoration**.
+
+### Programmatic Login
+```
+comparison:
+  method_1: "Using pyperclip to store password"
+  description_1: "Transfers the password via clipboard for execution."
+  steps_1:
+    - "Store the password in clipboard using `pyperclip.copy(password)`."
+    - "Use Python's subprocess module to call `psql`, retrieving the password from clipboard."
+  pros_1:
+    - "Avoids storing the password in environment variables."
+    - "Quick method for one-off authentication."
+  cons_1:
+    - "Security risk: clipboard contents can be accessed by other applications."
+    - "Not suitable for automated scripts."
+  
+  method_2: "Using PGPASSWORD environment variable"
+  description_2: "Sets the database password as an environment variable."
+  steps_2:
+    - "Define `PGPASSWORD=password` in Python’s subprocess call."
+    - "Execute `psql` without prompting for credentials."
+  pros_2:
+    - "More secure than clipboard storage."
+    - "Ideal for automation and scripting."
+  cons_2:
+    - "Exposes password temporarily in process environment."
+    - "Not recommended for production use; better alternatives include `.pgpass` files or `PGSSLMODE` settings."
+```
