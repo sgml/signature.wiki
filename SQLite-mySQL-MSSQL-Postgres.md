@@ -556,7 +556,19 @@ if __name__ == "__main__":
 ```
 
 ### PGBouncer
-* https://www.pgbouncer.org/config.html
+#### Updating PgBouncer After Restoring a PostgreSQL Dump
+
+| Step | Command | Description |
+|------|---------|-------------|
+| **1. Update Configuration** | `nano /etc/pgbouncer/pgbouncer.ini` | Modify `pgbouncer.ini` to point to the new PostgreSQL instance. |
+| **2. Refresh User Authentication** | `echo '"myuser" "newpassword"' > /etc/pgbouncer/userlist.txt` | Ensure authentication matches the new PostgreSQL instance. |
+| **3. Reload PgBouncer** | `pgbouncer -R` | Apply changes without restarting. |
+| **4. Restart PgBouncer** | `systemctl restart pgbouncer` | Ensures new settings take effect. |
+| **5. Verify Connection** | `psql -h pgbouncer_host -p 6432 -U myuser -d mydb` | Confirms PgBouncer is correctly routing connections. |
+
+
+#### References
+* [Can't Start pgbouncer](https://dba.stackexchange.com/questions/261330/why-cant-start-pgbouncer-process-when-setting-logfile-to-var-log-path).
 * https://www.pgbouncer.org/config.html
 * https://github.com/pgbouncer/pgbouncer/wiki
 * https://docs.vmware.com/en/VMware-Greenplum/5/greenplum-database/utility_guide-admin_utilities-pgbouncer-admin.html
