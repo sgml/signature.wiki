@@ -2,6 +2,10 @@
 
 >URLs for the Model, URITemplates for the View, URITemplate Parser for the Controller
 
+## For Non-Coders
+* front-end: POST to an iframe
+* back-end: POST by email
+
 ## Card Metaphors
 ```
 <svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
