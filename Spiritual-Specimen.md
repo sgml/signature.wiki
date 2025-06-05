@@ -1054,6 +1054,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >As for he who thinks himself without need, To him you give attention.
 
+>For as he thinks in his heart, so is he.
+
 >You made us lifeless twice and gave us life twice, and we have confessed our sins. So is there to an exit any way
 
 >Those will be given their reward twice for what they patiently endured and [because] they avert evil through good, and from what We have provided them they spend
@@ -1792,6 +1794,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >do not become divided
 
 >who have divided their religion and become sects 
+
+>So powerful is the light of unity that it can illuminate the whole earth!
 
 >Woe to him who builds a city with bloodshed and establishes a town by injustice!
 
@@ -2540,6 +2544,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >do not obey the disbelievers and the hypocrites.
 
 >Our Lord, perfect for us our light and forgive us. Indeed, You are over all things competent.
+
+>unite their hearts by the dominion
+
+>egard ye not one another as strangers. 
 
 https://biblescan.com/search.php?q=%22do+not+trust%22
 
