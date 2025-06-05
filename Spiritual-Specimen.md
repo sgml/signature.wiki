@@ -1333,6 +1333,10 @@ Preserve the teaching of God; entrust his instructions to those who follow (his 
 
 >ask for the ancient paths
 
+>a man or woman that transgresses the covenant
+
+>do not transgress them
+
 >Look at all who are proud, and bring them down
 
 >When they enter a city, they ruin it and render the honored of its people humbled
