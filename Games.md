@@ -548,6 +548,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Tales of Kenzera: Zau
 * Billion Road
 * Bomb Rush Cyberfunk
+* The Punchuin
 * Carmen Sandiego
 * Mighty Morphin Power Rangers: Rita's Rewind
 * Tactics Ogre: Reborn
