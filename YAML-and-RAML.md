@@ -257,6 +257,109 @@ key3: value3
 key4: value4
 ```
 
+## YAML Validation
+```
+yaml_validation_workflow:
+  parsing_and_enforcement:
+    description: "Ensure required YAML keys are present using structured parsing."
+    tools:
+      - ruamel.yaml: "Safely loads and verifies structured YAML configurations."
+      - PyYAML: "Standard Python library for parsing and processing YAML files."
+    example:
+      python:
+        script: |
+          from ruamel.yaml import YAML
+          yaml = YAML()
+          required_keys = {"region", "instance_type"}
+          
+          with open("config.yaml", "r") as file:
+              data = yaml.load(file)
+          
+          missing_keys = required_keys - data.keys()
+          if missing_keys:
+              raise ValueError(f"Missing keys: {missing_keys}")
+
+  default_value_injection:
+    description: "Prevent execution failures by injecting default values."
+    tools:
+      - Python dict.get(): "Ensures missing keys get assigned fallback values."
+      - Dynaconf: "Manages dynamic configuration defaults for YAML-based workflows."
+    example:
+      python:
+        script: |
+          config = {
+              "region": data.get("region", "us-east-1"),
+              "instance_type": data.get("instance_type", "t3.micro")
+          }
+
+  schema-free validation:
+    description: "Validate YAML structure without explicit schemas."
+    tools:
+      - yamale: "Lightweight YAML schema validator ensuring mandatory fields."
+      - Pykwalify: "Schema-free YAML validation framework using flexible rulesets."
+    example:
+      python:
+        command: "yamale validate config.yaml"
+
+  structured introspection:
+    description: "Convert YAML to JSON for structured validation."
+    tools:
+      - jsonschema: "Enforces structured type validation for required keys."
+      - Cerberus: "Flexible validation for YAML-based configurations using JSON rules."
+    example:
+      python:
+        script: |
+          import jsonschema
+          
+          schema = {
+              "type": "object",
+              "properties": {
+                  "region": {"type": "string"},
+                  "instance_type": {"type": "string"}
+              },
+              "required": ["region", "instance_type"]
+          }
+          
+          jsonschema.validate(instance=data, schema=schema)
+
+  change_detection:
+    description: "Detect missing key/value pairs by comparing YAML revisions."
+    tools:
+      - Python difflib: "Compares old vs. new YAML configurations to identify omitted keys."
+      - DeepDiff: "Detects structural differences between YAML files."
+    example:
+      python:
+        script: |
+          from deepdiff import DeepDiff
+          
+          with open("reference.yaml") as ref_file, open("config.yaml") as new_file:
+              ref_data = yaml.load(ref_file)
+              new_data = yaml.load(new_file)
+          
+          diff = DeepDiff(ref_data, new_data)
+          print(diff)
+
+  observability_and_logging:
+    description: "Enable structured logging to catch missing keys before execution."
+    tools:
+      - Python logging module: "Outputs warnings if YAML keys are missing."
+      - structlog: "Provides structured log formatting for real-time debugging."
+    example:
+      python:
+        script: |
+          import logging
+          logging.basicConfig(level=logging.WARNING)
+          
+          if "region" not in data:
+              logging.warning("Missing key: region")
+
+python modules:
+  - "https://yamale.readthedocs.io/en/stable/"
+  - "https://pykwalify.readthedocs.io/en/latest/"
+  - "https://python-jsonschema.readthedocs.io/en/latest/"
+  - "https://python-deepdiff.readthedocs.io/en/latest/"
+```
+
 ## References
 
 https://www.rfc-editor.org/rfc/rfc9512.html
