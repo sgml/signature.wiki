@@ -296,6 +296,53 @@ preview_adjust:
 
 * File: `/core/ui/PageTemplate`
 
+## Keyboard Shortcuts
+
+| Shortcut            | Action                                   | Documentation URL |
+|---------------------|-----------------------------------------|-------------------|
+| `Ctrl + Enter`      | Confirm changes to a tiddler           | [Link](https://tiddlywiki.com/static/KeyboardShortcuts.html) |
+| `Esc`              | Discard changes to a tiddler           | [Link](https://tiddlywiki.com/static/KeyboardShortcuts.html) |
+| `Ctrl + B`         | Apply bold formatting                  | [Link](https://tiddlywiki.com/static/WikiText.html#Bold) |
+| `Ctrl + I`         | Apply italic formatting                | [Link](https://tiddlywiki.com/static/WikiText.html#Italic) |
+| `Ctrl + L`         | Create a wikitext link                 | [Link](https://tiddlywiki.com/static/WikiText.html#Links) |
+| `Ctrl + Shift + L` | Apply bulleted list formatting         | [Link](https://tiddlywiki.com/static/WikiText.html#Lists) |
+| `Ctrl + Shift + N` | Apply numbered list formatting         | [Link](https://tiddlywiki.com/static/WikiText.html#Lists) |
+| `Ctrl + Shift + M` | Apply monospaced block formatting      | [Link](https://tiddlywiki.com/static/WikiText.html#Code%20and%20Monospaced) |
+| `Alt + N`         | Create a new tiddler                   | [Link](https://tiddlywiki.com/static/Creating%2520a%2520New%2520Tiddler.html) |
+| `Alt + J`         | Create a new journal tiddler           | [Link](https://tiddlywiki.com/static/Journal.html) |
+| `Ctrl + Shift + F` | Focus sidebar search                   | [Link](https://tiddlywiki.com/static/Search.html) |
+| `Shift + Alt + S` | Toggle sidebar visibility              | [Link](https://tiddlywiki.com/static/Sidebar.html) |
+| `Ctrl + Shift + A` | Open advanced search                   | [Link](https://tiddlywiki.com/static/AdvancedSearch.html) |
+| `Ctrl + Alt + C`   | Open control panel                     | [Link](https://tiddlywiki.com/static/ControlPanel.html) |
+
+
+## Search Operators
+### Status Pages
+```
+[all[tiddlers]prefix[$:/status/]]
+```
+
+### Config Pages 
+```
+[all[tiddlers]prefix[$:/config/]]
+```
+## Static Site Generation
+
+| Step | Action | Command / Details |
+|------|--------|------------------|
+| **1. Install TiddlyWiki** | Install TiddlyWiki globally via npm. | `npm install -g tiddlywiki` |
+| **2. Initialize a Wiki** | Create a new wiki in the desired directory. | `tiddlywiki mywiki --init server` |
+| **3. Populate the Wiki** | Add tiddlers via web interface or manually. | `tiddlywiki mywiki --listen` (for editing via browser) |
+| **4. Generate Static Output (Single Page)** | Render all tiddlers into a single `index.html`. | `tiddlywiki mywiki --output static_site --render '.' 'index.html' 'text/html'` |
+| **5. Generate Static Output (Multi-Page)** | Export each tiddler separately as static HTML. | `tiddlywiki mywiki --output static_site --render '.' '$:/core/templates/static.tiddler.html' 'text/html'` |
+| **6. Review and Adjust Output** | Verify static assets, styles, and structure. | Manually inspect `static_site/` directory. |
+| **7. Serve Locally** | Launch a simple local HTTP server. | `npx serve static_site` |
+| **8. Deploy to GitHub Pages** | Push `static_site/` folder to a `gh-pages` branch. | Use `git push` & enable Pages in repository settings. |
+| **9. Deploy to Netlify** | Upload the static site via Netlify CLI. | `netlify deploy --dir static_site` |
+| **10. Deploy to Web Server** | Upload files via FTP or SSH. | Use preferred FTP/SSH method. |
+
+
+
 ## Navigation
 ```
 open_tiddlers:
