@@ -1,6 +1,64 @@
 >The copyright of TiddlyWiki is held in trust
 
 ## Defaults
+### JavaScript API
+| API Component      | Member / Method                                    | Type      | Description                                                                                                 |
+|--------------------|----------------------------------------------------|-----------|-------------------------------------------------------------------------------------------------------------|
+| **$tw**            | `version`                                          | Property  | The TiddlyWiki version string (e.g., "5.2.3").                                                              |
+| **$tw**            | `boot`                                             | Property  | Boot data including the initial set of tiddlers and configuration loaded during startup.                  |
+| **$tw**            | `wiki`                                             | Object    | The main tiddler store that provides methods to add, retrieve, update, delete, and filter tiddlers.          |
+| **$tw**            | `config`                                           | Object    | Global configuration settings (paths, defaults, and behavior options) for TiddlyWiki.                        |
+| **$tw**            | `language`                                         | Object    | Contains translation strings and localization settings.                                                    |
+| **$tw**            | `utils`                                            | Object    | A set of utility functions (e.g., object manipulation, deep copy, text parsing, and encoding/decoding).      |
+| **$tw**            | `hooks`                                            | Object    | Functions to add (`add(name,callback)`) and invoke (`invoke(name, args)`) hook callbacks for events.          |
+| **$tw**            | `modules`                                          | Object    | The module management system for registering and loading modules.                                           |
+| **$tw**            | `syncer`                                           | Object    | Contains methods for synchronizing tiddlers with external storage (e.g., via the sync protocol).              |
+| **$tw.boot**       | `tiddlers`                                         | Property  | The collection of boot tiddlers loaded from the source file.                                                |
+| **$tw.boot**       | `startup`                                          | Property  | Startup configuration and bootstrapping data.                                                               |
+| **$tw.wiki**       | `getTiddler(title)`                                | Function  | Returns the tiddler object for the given title, or `undefined` if it does not exist.                         |
+| **$tw.wiki**       | `getTiddlerText(title, [defaultText])`             | Function  | Retrieves the text field of the tiddler; returns a default value if the tiddler is missing.                    |
+| **$tw.wiki**       | `getTiddlerField(title, field, [defaultValue])`    | Function  | Retrieves a specific filed (e.g., “tags”, “modified”) from a tiddler; returns a default if absent.             |
+| **$tw.wiki**       | `addTiddler(tiddler)`                              | Function  | Adds a new tiddler or updates an existing one.                                                              |
+| **$tw.wiki**       | `deleteTiddler(title)`                             | Function  | Removes the specified tiddler from the wiki store.                                                          |
+| **$tw.wiki**       | `filterTiddlers(filterExpression)`                 | Function  | Applies a filter expression and returns an array of tiddler titles that match the criteria.                    |
+| **$tw.wiki**       | `each(callback)`                                   | Function  | Iterates over all tiddlers in the store, calling the callback function for each one.                          |
+| **$tw.wiki**       | `isShadowTiddler(title)`                           | Function  | Returns a boolean indicating whether a tiddler is a shadow tiddler.                                           |
+| **$tw.wiki**       | `getShadowTiddler(title)`                          | Function  | Retrieves the shadow version of a tiddler if available.                                                     |
+| **$tw.wiki**       | `getChangeCount()`                                 | Function  | Returns the total number of changes made to the wiki (useful for caching or sync checks).                      |
+| **$tw.utils**      | `deepCopy(object)`                                 | Function  | Creates a deep copy of the provided object (helpful for cloning tiddler data).                                 |
+| **$tw.utils**      | `extend(target, source)`                           | Function  | Merges properties from the source object into the target object.                                              |
+| **$tw.utils**      | `stringify(object)`                                | Function  | Converts an object to a JSON string.                                                                         |
+| **$tw.utils**      | `parseText(source, type, [options])`               | Function  | Parses source text (for example, WikiText) into a structured parse tree according to the specified type.       |
+| **$tw.hooks**      | `add(name, callback)`                              | Function  | Registers a callback function on a given hook name.                                                          |
+| **$tw.hooks**      | `invoke(name, args)`                               | Function  | Invokes all functions registered for the specified hook name, passing in any arguments provided.                |
+| **$tw.modules**    | `register(moduleType, moduleName, module)`         | Function  | Registers a new module under a specific type and name for use by the TiddlyWiki system.                         |
+| **$tw.syncer**     | `sync(data, callback)`                             | Function  | Initiates the synchronization process of tiddlers with an external storage source.                           |
+
+### CSS Stylesheet
+| Class Name               | Description                                                                                     |
+|--------------------------|-------------------------------------------------------------------------------------------------|
+| `.tc-tiddler-frame`      | Styles the outer container (frame) for each tiddler in the story river—including borders, padding, and margins. |
+| `.tc-tiddler-title`      | Applies to the header or title bar of a tiddler, controlling the appearance of its title text.  |
+| `.tc-tiddler-body`       | Styles the main content area of a tiddler where text, widgets, and other content are rendered.   |
+| `.tc-tiddler-controls`   | Encapsulates the control buttons (like edit, close, and options) that appear on a tiddler.         |
+| `.tc-story-river`        | The container that holds and organizes all open tiddlers within the main display area.           |
+| `.tc-sidebar`            | Defines the visual appearance of the sidebar, typically used for navigation and metadata.        |
+| `.tc-sidebar-header`     | Styles the header area of the sidebar, which may include titles or logos.                        |
+| `.tc-sidebar-tabs`       | Styles the tabbed navigation within the sidebar that lets users switch between different panels. |
+| `.tc-tag-list`           | Used for styling the list of tags that appear in or alongside a tiddler.                         |
+| `.tc-button`             | A generic class for styling interactive buttons throughout the TiddlyWiki interface.             |
+| `.tc-edit-texteditor`    | Styles the text editor used when modifying the content of a tiddler.                             |
+| `.tc-dropzone`           | Defines the look of the drag-and-drop overlay used for file uploads or widget repositioning.     |
+| `.tc-notification`       | Styles pop-up notifications or alert messages shown to the user.                                 |
+| `.tc-page-controls`      | Contains global controls (such as save, settings, and other menu buttons) at the page level.     |
+| `.tc-search-input`       | Applies styling to the search box where text queries are entered by the user.                    |
+| `.tc-search-results`     | Styles the container that displays search results after a query is executed.                     |
+| `.tc-menu`               | Used for styling dropdown menus or context menus in the TiddlyWiki interface.                    |
+| `.tc-popup`              | Styles pop-up elements that display transient information or additional options.               |
+| `.tc-tab`                | Applies to individual tabs whether in the sidebar or in other tabbed interface elements.         |
+| `.tc-message-area`       | Styles the area where system messages, status bars, or user alerts are shown.                    |
+
+### System Tiddlers
 * https://tiddlywiki.com/static/tiddlywiki.info%2520Files.html
 * https://tiddlywiki.com/static/DefaultTiddlers.html
 * https://talk.tiddlywiki.org/t/how-to-make-each-day-s-journal-tiddler-as-the-default-tiddler-for-that-particular-day/2437
