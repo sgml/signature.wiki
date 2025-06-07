@@ -2,6 +2,25 @@
 * https://docs.data.world/documentation/sql/concepts/advanced/WITH.html%20
 * https://topanswers.xyz/databases
 
+## Unicode and ASCII
+```
+databases_supporting_u_and_char39:
+  postgresql:
+    supports_U&: true
+    supports_CHAR39: true
+    notes: "Fully supports Unicode escapes (U&'It\u0027s a great day!') and ASCII escapes (CHAR(39))."
+
+  ibm_db2:
+    supports_U&: true
+    supports_CHAR39: true
+    notes: "Supports both U& Unicode escapes and CHAR(39) for single quote handling."
+
+  teradata:
+    supports_U&: true
+    supports_CHAR39: true
+    notes: "Provides native Unicode shorthand notation and ASCII character escapes."
+```
+
 ## Fuzzy Matching
 * https://www.postgresql.org/docs/current/fuzzystrmatch.html
 * https://www.sqlite.org/afl/doc/trunk/README.md
