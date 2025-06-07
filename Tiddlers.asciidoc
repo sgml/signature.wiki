@@ -121,9 +121,10 @@ api_methods:
     member_method: "sync(data, callback)"
     type: "Function"
     description: "Initiates the synchronization process of tiddlers with an external storage source."
-
 ```
+
 ### CSS Stylesheet
+
 ```
 classes:
   - class_name: ".tc-tiddler-frame"
