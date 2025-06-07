@@ -1,3 +1,92 @@
+## Advantages/Disadvantages
+```
+task_scheduling_comparison:
+  github_actions:
+    primary_use_case: "CI/CD for GitHub repositories"
+    workflow_definition: "YAML-based workflows"
+    scheduling_mechanism: "Built-in cron scheduling (`schedule`)"
+    cost_efficiency: "Free for public repos, low-cost tiers"
+    integration_depth: "Deep GitHub integration"
+    error_handling: "Logs in GitHub UI"
+    scalability: "Optimized for CI/CD pipelines"
+    best_for_cicd: true
+    best_for_event_processing: false
+    webhooks_support: "✅ [GitHub Webhooks](https://docs.github.com/en/developers/webhooks-and-events/webhooks)"
+    license_type: "Open-source (MIT)"
+    vendor_lock_in: "High—GitHub Actions is tightly coupled with GitHub repositories"
+    localhost_emulation_complexity: "65%—Limited support for localhost execution, requires container-based emulation"
+    advantages_over_airflow: "Better suited for CI/CD workflows, simpler YAML-based configuration, native GitHub integration"
+    advantages_of_step_functions: "Limited—Lacks native AWS service orchestration, no event-driven ETL"
+
+  circleci:
+    primary_use_case: "CI/CD pipelines for multiple VCS"
+    workflow_definition: "YAML-based workflows"
+    scheduling_mechanism: "Cron scheduling via `triggers`"
+    cost_efficiency: "Free-tier usage available"
+    integration_depth: "GitHub, Bitbucket, GitLab"
+    error_handling: "Debugging via CircleCI UI"
+    scalability: "High concurrency for CI/CD"
+    best_for_cicd: true
+    best_for_event_processing: false
+    webhooks_support: "✅ [CircleCI Webhooks](https://circleci.com/docs/webhooks)"
+    license_type: "Proprietary (Paid Plans)"
+    vendor_lock_in: "Moderate—Supports multiple VCS providers, but proprietary"
+    localhost_emulation_complexity: "75%—Docker-based local execution available, but cloud-native steps may differ"
+    advantages_over_airflow: "Optimized for CI/CD pipelines, easier debugging, better Git integration"
+    advantages_of_step_functions: "Limited—No AWS-native service orchestration, lacks built-in ETL handling"
+
+  sqs:
+    primary_use_case: "Decoupled event-driven tasks"
+    workflow_definition: "Queue-based task handling"
+    scheduling_mechanism: "Event-driven execution"
+    cost_efficiency: "Pay-per-request pricing model"
+    integration_depth: "AWS services integration"
+    error_handling: "Built-in DLQ (Dead Letter Queue)"
+    scalability: "High-throughput message queuing"
+    best_for_cicd: false
+    best_for_event_processing: true
+    webhooks_support: "❌ No direct webhook support"
+    license_type: "Proprietary (AWS-managed)"
+    vendor_lock_in: "High—Deeply integrated into AWS ecosystem"
+    localhost_emulation_complexity: "40%—Partial emulation via LocalStack, lacks full AWS networking"
+    advantages_over_airflow: "Simpler event-driven execution, lower operational overhead, built-in retry mechanisms"
+    advantages_of_step_functions: "Moderate—Can queue messages for Step Functions workflows, but lacks direct orchestration"
+
+  dagster:
+    primary_use_case: "Data pipeline orchestration"
+    workflow_definition: "Python-native DAGs"
+    scheduling_mechanism: "Cron-based scheduling (`ScheduleDefinition`)"
+    cost_efficiency: "Open-source, self-hosted or managed"
+    integration_depth: "Native support for dbt, Snowflake, AWS"
+    error_handling: "Asset-centric lineage tracking"
+    scalability: "Modular, scalable data workflows"
+    best_for_cicd: false
+    best_for_event_processing: true
+    webhooks_support: "✅ [Dagster Webhooks](https://docs.dagster.io/concepts/partitions-schedules-sensors/sensors)"
+    license_type: "Open-source (Apache 2.0)"
+    vendor_lock_in: "Low—Self-hosted and open-source, flexible integrations"
+    localhost_emulation_complexity: "90%—Can fully run locally, minor cloud API differences"
+    advantages_over_airflow: "Better asset-based lineage tracking, simpler Python-native DAGs, more modular execution"
+    advantages_of_step_functions: "Limited—Focuses on batch processing rather than real-time event-driven ETL"
+
+  aws_glue:
+    primary_use_case: "ETL (Extract, Transform, Load)"
+    workflow_definition: "Glue Studio visual workflows"
+    scheduling_mechanism: "EventBridge-based scheduling"
+    cost_efficiency: "Pay-per-use pricing model"
+    integration_depth: "Deep AWS ecosystem integration"
+    error_handling: "Automatic retries & logging"
+    scalability: "Serverless, scalable ETL"
+    best_for_cicd: false
+    best_for_event_processing: true
+    webhooks_support: "❌ No direct webhook support"
+    license_type: "Proprietary (AWS-managed)"
+    vendor_lock_in: "High—Fully dependent on AWS infrastructure"
+    localhost_emulation_complexity: "30%—AWS Glue jobs require cloud execution, limited local testing"
+    advantages_over_airflow: "Fully managed ETL, serverless execution, deeper AWS integration"
+    advantages_of_step_functions: "High—Orchestrates multi-step ETL workflows, supports event-driven execution, built-in retries, parallelization [AWS Docs](https://docs.aws.amazon.com/step-functions/latest/dg/connect-glue.html)"
+```
+
 ## docker-compose
 * https://github.com/puckel/docker-airflow/blob/master/script/entrypoint.sh
 * https://github.com/xnuinside/airflow_in_docker_compose
