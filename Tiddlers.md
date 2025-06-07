@@ -206,6 +206,101 @@ tiddler_hooks:
 ### User Defined Custom Lifecycle Hooks
 Create a system tiddler: `$:/plugins/custom/customHookPlugin`, then define the custom hook:
 
+#### Read-Only Mode Hook
+```
+plugin:
+  name: "readOnlyModeBootHook"
+  type: "application/javascript"
+  description: "Forces all tiddlers into read-only mode by disabling editing actions at startup."
+  implementation:
+    - step: "Define the plugin"
+      code: |
+        (function() {
+          "use strict";
+          exports.name = "readOnlyModeBootHook";
+          exports.platforms = ["browser"];
+          exports.after = ["startup"];
+          exports.startup = function() {
+            // Hook into TiddlyWiki boot sequence
+            // Reference: Official Hook Documentation - https://tiddlywiki.com/dev/static/HookMechanism.html
+            $tw.hooks.addHook("th-startup", function() {
+              $tw.wiki.addTiddler({title: "$:/status/IsReadOnly", text: "yes"});
+              console.log("TiddlyWiki started in read-only mode.");
+            });
+
+            // Block tiddler editing actions globally
+            $tw.hooks.addHook("th-edit-tiddler", function(title) {
+              console.log("Editing blocked for:", title);
+              alert("This wiki is in read-only mode. Editing is disabled.");
+              return false;
+            });
+          };
+        })();
+    - step: "Set read-only mode at startup"
+      code: |
+        $tw.wiki.addTiddler({title: "$:/status/IsReadOnly", text: "yes"});
+    - step: "Block all tiddler editing actions"
+      code: |
+        $tw.hooks.addHook("th-edit-tiddler", function(title) {
+          console.log("Editing blocked for:", title);
+          alert("This wiki is in read-only mode. Editing is disabled.");
+          return false;
+        });
+    - step: "Verify plugin installation"
+      instruction: "Reload TiddlyWiki (`Ctrl + Shift + R`), try to edit a tiddler, and confirm editing is blocked."
+    - step: "Extend functionality"
+      options:
+        - "Add a system tiddler (`$:/config/EnableEditing`) to allow conditional toggling."
+        - "Log blocked edits to a hidden tiddler for tracking attempts."
+        - "Modify UI elements to visually indicate read-only mode."
+```
+
+#### No Navigation Hook
+```
+plugin:
+  name: "replaceSidebarWithComment"
+  type: "application/javascript"
+  description: "Removes sidebar and main navigation at startup by replacing children with a date-stamped comment."
+  implementation:
+    - step: "Define the plugin"
+      code: |
+        (function() {
+          "use strict";
+          exports.name = "replaceSidebarWithComment";
+          exports.platforms = ["browser"];
+          exports.after = ["startup"];
+          exports.startup = function() {
+            // Hook into TiddlyWiki startup
+            // Reference: Official Hook Documentation - https://tiddlywiki.com/dev/static/HookMechanism.html
+            $tw.hooks.addHook("th-startup", function() {
+              var elements = document.querySelectorAll(".tc-sidebar, .tc-page-controls");
+              var currentDate = new Date().toISOString().split("T")[0]; // Get YYYY-MM-DD format
+              
+              elements.forEach(function(el) {
+                el.replaceChildren(document.createComment("Removed on: " + currentDate));
+              });
+
+              console.log("Sidebar and navigation replaced with comment node: " + currentDate);
+            });
+          };
+        })();
+    - step: "Replace children of sidebar and navigation"
+      code: |
+        var currentDate = new Date().toISOString().split("T")[0]; 
+        var elements = document.querySelectorAll(".tc-sidebar, .tc-page-controls");
+        elements.forEach(function(el) {
+          el.replaceChildren(document.createComment("Removed on: " + currentDate));
+        });
+    - step: "Verify plugin installation"
+      instruction: "Reload TiddlyWiki (`Ctrl + Shift + R`), inspect the DOM (`F12 > Elements`), and confirm sidebar and navigation are replaced with a comment."
+    - step: "Extend functionality"
+      options:
+        - "Add a toggle mechanism to restore the sidebar."
+        - "Use a system tiddler (`$:/config/ReplaceSidebarWithComment`) to conditionally apply removal."
+        - "Log the removal action into a tiddler."
+```
+
+#### Save State Hook
 ```
 plugin:
   name: "customHookPlugin"
