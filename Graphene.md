@@ -1,24 +1,4 @@
-Pagination
-
-<pre>
-import graphene
-from graphene_sqlalchemy import SQLAlchemyObjectType
-from .models import Pattern  # Import your actual model
-
-class PatternType(SQLAlchemyObjectType):
-    class Meta:
-        model = Pattern
-
-class Query(graphene.ObjectType):
-    patterns = graphene.List(PatternType, page=graphene.Int(), per_page=graphene.Int())
-
-    def resolve_patterns(self, info, page=1, per_page=20):
-        # Fetch paginated patterns
-        return Pattern.query.paginate(page, per_page, False).items
-
-schema = graphene.Schema(query=Query)
-</pre>
-
+## Query Validators
 Standard query validators can be used to test enforcement of security best practices such as the enforcement of a maximum depth for any operation in a GraphQL document or verifying that your schema cannot be introspected.
 
 * Create a function:
@@ -52,6 +32,172 @@ baz:String!
 Translates to 
 
 ```baz:String```
+
+## SQLAlchemy => Flask => Pytest Process Map
+```
+steps:
+  - name: "Set Up Your Environment"
+    description: "Install necessary packages: graphene, graphene-sqlalchemy, and SQLAlchemy."
+    commands:
+      - "pip install graphene graphene-sqlalchemy sqlalchemy"
+
+  - name: "Define SQLAlchemy Model for Foo"
+    description: "Create an SQLAlchemy model corresponding to the table 'foo'."
+    code: |
+      # models.py
+      from sqlalchemy import Column, Integer, String
+      from sqlalchemy.ext.declarative import declarative_base
+
+      Base = declarative_base()
+
+      class FooModel(Base):
+          __tablename__ = 'foo'
+          id = Column(Integer, primary_key=True)
+          name = Column(String)
+          value = Column(Integer)
+
+  - name: "Create Graphene SQLAlchemy Object Type"
+    description: "Define a Graphene type for Foo using SQLAlchemyObjectType based on FooModel."
+    code: |
+      # schema.py (part 1)
+      import graphene
+      from graphene_sqlalchemy import SQLAlchemyObjectType
+      from models import FooModel
+
+      class Foo(SQLAlchemyObjectType):
+          class Meta:
+              model = FooModel
+
+  - name: "Extend GraphQL Schema with 'paginate_foo'"
+    description: >
+      Add a query field 'paginate_foo' to the Query type that accepts 'limit' and 'offset'
+      as required arguments, and implement its resolver to execute the SQLAlchemy query
+      with LIMIT and OFFSET.
+    code: |
+      # schema.py (continued)
+      class Query(graphene.ObjectType):
+          paginate_foo = graphene.List(
+              Foo,
+              limit=graphene.Int(required=True),
+              offset=graphene.Int(required=True)
+          )
+
+          def resolve_paginate_foo(self, info, limit, offset):
+              # Retrieve the SQLAlchemy session from the context
+              session = info.context.get("session")
+              # Execute the SQL query with pagination
+              results = session.query(FooModel).limit(limit).offset(offset).all()
+              return results
+
+      # Create the Graphene schema
+      schema = graphene.Schema(query=Query)
+
+  - name: "Integrate with GraphQL Server using Flask"
+    description: >
+      Set up a Flask-based GraphQL server that wires in the Graphene schema and passes the SQLAlchemy
+      session into the GraphQL context. This ensures that your resolver can access the database.
+    code: |
+      # app.py
+      from flask import Flask, request
+      from flask_graphql import GraphQLView
+      from sqlalchemy import create_engine
+      from sqlalchemy.orm import sessionmaker
+      from schema import schema  # the schema defined above
+
+      app = Flask(__name__)
+
+      # Configure the database engine and session factory
+      engine = create_engine('sqlite:///mydatabase.db')  # Replace with your actual DB URI
+      SessionLocal = sessionmaker(bind=engine)
+
+      @app.before_request
+      def create_session():
+          request.session = SessionLocal()
+
+      @app.teardown_request
+      def remove_session(exception=None):
+          session = getattr(request, 'session', None)
+          if session:
+              session.close()
+
+      app.add_url_rule(
+          '/graphql',
+          view_func=GraphQLView.as_view(
+              'graphql',
+              schema=schema,
+              graphiql=True,
+              get_context=lambda: {"session": request.session}
+          )
+      )
+
+      if __name__ == '__main__':
+          app.run(debug=True)
+
+  - name: "Test GraphQL Query using GraphiQL"
+    description: >
+      Verify your GraphQL endpoint by running a query in GraphiQL (or another GraphQL client)
+      to ensure that pagination is working as expected.
+    example_query: |
+      query {
+        paginate_foo(limit: 10, offset: 0) {
+          id
+          name
+          value
+        }
+      }
+
+  - name: "Pytest Mocking of Resolver"
+    description: >
+      Create a pytest unit test that mocks the SQLAlchemy session to test the 'paginate_foo'
+      resolver. This step verifies that the resolver correctly processes the 'limit' and 'offset'
+      parameters and returns an expected list of Foo objects.
+    code: |
+      # test_resolvers.py
+      import pytest
+      from schema import Query
+      from models import FooModel
+
+      class DummySession:
+          def __init__(self, results):
+              self.results = results
+
+          def query(self, model):
+              assert model == FooModel
+              return self
+
+          def limit(self, limit):
+              self._limit = limit
+              return self
+
+          def offset(self, offset):
+              self._offset = offset
+              return self
+
+          def all(self):
+              return self.results
+
+      @pytest.fixture
+      def dummy_session():
+          # Create dummy FooModel objects simulating database rows
+          foo1 = FooModel(id=1, name="Foo 1", value=100)
+          foo2 = FooModel(id=2, name="Foo 2", value=200)
+          return DummySession(results=[foo1, foo2])
+
+      def test_paginate_foo(dummy_session):
+          context = {"session": dummy_session}
+          # Dummy info object with a context attribute
+          class DummyInfo:
+              context = context
+
+          query = Query()
+          result = query.resolve_paginate_foo(info=DummyInfo(), limit=10, offset=0)
+          # Assert the correct number of Foo objects and their values
+          assert len(result) == 2
+          assert result[0].id == 1
+          assert result[0].name == "Foo 1"
+          assert result[1].id == 2
+          assert result[1].name == "Foo 2"
+```
 
 ## Tools
 
