@@ -353,6 +353,7 @@ plugin:
 
 ## Examples
 * https://links.tiddlywiki.org/
+* https://github.com/TiddlyWiki/TiddlyWikiLinks
 * https://leoperbo.tiddlyhost.com/
 
 ## JSON Tiddler
