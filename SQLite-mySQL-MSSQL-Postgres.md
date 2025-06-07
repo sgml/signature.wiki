@@ -36,6 +36,21 @@
 * https://wiki.postgresql.org/wiki/Building_and_Installing_PostgreSQL_Extension_Modules
 * https://www.postgresql.org/docs/current/extend-pgxs.html
 
+### Syntax
+* https://www.postgresql.org/docs/current/sql-syntax-lexical.html
+* https://wiki.postgresql.org/images/2/26/Useful_yet_frequently_omitted_extensions.pdf
+
+### Design
+* https://wiki.postgresql.org/images/9/91/Pguswest2008hnd.pdf
+* https://wiki.postgresql.org/images/6/64/Fosdem20150130PostgresqlTemporal.pdf
+* https://wiki.postgresql.org/images/2/24/Achieving_PCI_Compliace_PgConfNYC2014.pdf
+
+### Maintenance
+* https://wiki.postgresql.org/images/f/fd/Upgrade.pdf
+* https://wiki.postgresql.org/images/b/b5/Groth_scale12x_autovacuum.pdf
+* https://wiki.postgresql.org/images/e/e4/5.pdf
+* https://wiki.postgresql.org/images/b/b8/Postgres_on_OpenStack.pdf
+
 #### PostgREST
 ```
 Approach:
