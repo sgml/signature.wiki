@@ -178,6 +178,84 @@ classes:
 * https://hirtius.sourceforge.io/docs/help/wiki.html
 * https://tiddlywiki.com/static/Modals.html
 
+## Lifecycle Hooks
+```
+tiddler_hooks:
+  - name: "th-saving-tiddler"
+    description: "Triggered before a tiddler is saved. Allows modification or validation before committing changes."
+  - name: "th-saved-tiddler"
+    description: "Triggered after a tiddler is successfully saved."
+  - name: "th-deleting-tiddler"
+    description: "Triggered before a tiddler is deleted. Can be used to prevent deletion or log events."
+  - name: "th-deleted-tiddler"
+    description: "Triggered after a tiddler is deleted."
+  - name: "th-edit-tiddler"
+    description: "Triggered when a tiddler enters edit mode."
+  - name: "th-new-tiddler"
+    description: "Triggered when a new tiddler is created."
+  - name: "th-renaming-tiddler"
+    description: "Triggered before a tiddler is renamed."
+  - name: "th-renamed-tiddler"
+    description: "Triggered after a tiddler is renamed."
+  - name: "th-loading-tiddler"
+    description: "Triggered when a tiddler is being loaded from storage."
+  - name: "th-loaded-tiddler"
+    description: "Triggered after a tiddler has been loaded."
+```
+
+### User Defined Custom Lifecycle Hooks
+Create a system tiddler: `$:/plugins/custom/customHookPlugin`, then define the custom hook:
+
+```
+plugin:
+  name: "customHookPlugin"
+  type: "application/javascript"
+  description: "Adds a custom lifecycle hook for triggering actions when a tiddler is processed."
+  implementation:
+    - step: "Define the plugin structure"
+      code: |
+        (function() {
+          "use strict";
+          exports.name = "customHookPlugin";
+          exports.platforms = ["browser"];
+          exports.after = ["startup"];
+          exports.startup = function() {
+            // Define the custom hook
+            $tw.hooks.addHook("th-custom-action", function(title) {
+              console.log("Custom hook activated for:", title);
+              alert("Custom action executed for: " + title);
+            });
+          };
+        })();
+    - step: "Manually trigger the hook"
+      code: |
+        $tw.hooks.invokeHook("th-custom-action", "MyTiddler");
+    - step: "Attach hook to tiddler saving lifecycle"
+      code: |
+        $tw.hooks.addHook("th-saving-tiddler", function(title) {
+          $tw.hooks.invokeHook("th-custom-action", title);
+        });
+    - step: "Prevent tiddler saving via hook"
+      code: |
+        $tw.hooks.addHook("th-saving-tiddler", function(title) {
+          alert("Saving is blocked for: " + title);
+          return false;
+        });
+    - step: "Modify tiddler content before saving"
+      code: |
+        $tw.hooks.addHook("th-saving-tiddler", function(title, fields) {
+          fields.text += "\n\n-- Updated automatically.";
+          return fields;
+        });
+    - step: "Verify plugin installation"
+      instruction: "Reload TiddlyWiki (`Ctrl + Shift + R`), open Developer Console (`F12`), and manually trigger the hook to confirm execution."
+    - step: "Extend hook for advanced usage"
+      options:
+        - "Attach it to UI elements (buttons, widgets)."
+        - "Log actions to a database or file."
+        - "Modify appearance based on hook execution."
+```
+
 ## Examples
 * https://links.tiddlywiki.org/
 * https://leoperbo.tiddlyhost.com/
