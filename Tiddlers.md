@@ -351,6 +351,69 @@ plugin:
         - "Modify appearance based on hook execution."
 ```
 
+#### Dynamically Created Tiddler Hook
+```
+plugin:
+  name: "createTiddlerOnStartup"
+  type: "application/javascript"
+  description: "Generates a new tiddler at startup using a JSON argument."
+  implementation:
+    - step: "Define the plugin"
+      code: |
+        (function() {
+          "use strict";
+          exports.name = "createTiddlerOnStartup";
+          exports.platforms = ["browser"];
+          exports.after = ["startup"];
+          exports.startup = function() {
+            // Hook into TiddlyWiki startup
+            // Reference: Official Hook Documentation - https://tiddlywiki.com/dev/static/HookMechanism.html
+
+            // JSON Schema for the generated tiddler
+            /*
+              {
+                "title": "string",          // Required: Unique identifier for the tiddler
+                "text": "string",           // Required: Content of the tiddler
+                "tags": "string",           // Optional: Space-separated list of tags
+                "creator": "string",        // Optional: Author name
+                "modified": "string",       // Optional: Last modified timestamp (YYYYMMDDHHMMSS)
+                "created": "string"         // Optional: Creation timestamp (YYYYMMDDHHMMSS)
+              }
+            */
+
+            var jsonData = {
+              title: "GeneratedTiddler",
+              text: "This tiddler was automatically created on startup.",
+              tags: "auto-generated",
+              creator: "System",
+              modified: new Date().toISOString().replace(/\D/g, "").slice(0, 14),
+              created: new Date().toISOString().replace(/\D/g, "").slice(0, 14)
+            };
+
+            $tw.wiki.addTiddler(new $tw.Tiddler(jsonData));
+            console.log("Generated tiddler:", jsonData.title);
+          };
+        })();
+    - step: "Generate a new tiddler from JSON"
+      code: |
+        var jsonData = {
+          title: "GeneratedTiddler",
+          text: "This tiddler was automatically created on startup.",
+          tags: "auto-generated",
+          creator: "System",
+          modified: new Date().toISOString().replace(/\D/g, "").slice(0, 14),
+          created: new Date().toISOString().replace(/\D/g, "").slice(0, 14)
+        };
+        $tw.wiki.addTiddler(new $tw.Tiddler(jsonData));
+    - step: "Verify plugin installation"
+      instruction: "Reload TiddlyWiki (`Ctrl + Shift + R`), search for `GeneratedTiddler`, and confirm its content."
+    - step: "Extend functionality"
+      options:
+        - "Modify the JSON argument to include custom fields like `status`, `priority`, or `category`."
+        - "Use a system tiddler (`$:/config/CreateTiddlerData`) to dynamically load JSON at startup."
+        - "Log the creation action into a hidden tiddler for tracking."
+```
+
 ## Examples
 * https://links.tiddlywiki.org/
 * https://github.com/TiddlyWiki/TiddlyWikiLinks
