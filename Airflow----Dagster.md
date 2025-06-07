@@ -15,8 +15,9 @@ task_scheduling_comparison:
     license_type: "Open-source (MIT)"
     vendor_lock_in: "High—GitHub Actions is tightly coupled with GitHub repositories"
     localhost_emulation_complexity: "65%—Limited support for localhost execution, requires container-based emulation"
+    localhost_dockerization: "Supports local Docker execution, but GitHub-hosted runners restrict privileged container operations."
     advantages_over_airflow: "Better suited for CI/CD workflows, simpler YAML-based configuration, native GitHub integration"
-    advantages_of_step_functions: "Limited—Lacks native AWS service orchestration, no event-driven ETL"
+    advantages_over_step_functions_for_etl: "Limited—Not optimized for ETL workflows, lacks built-in data processing capabilities"
 
   circleci:
     primary_use_case: "CI/CD pipelines for multiple VCS"
@@ -32,8 +33,9 @@ task_scheduling_comparison:
     license_type: "Proprietary (Paid Plans)"
     vendor_lock_in: "Moderate—Supports multiple VCS providers, but proprietary"
     localhost_emulation_complexity: "75%—Docker-based local execution available, but cloud-native steps may differ"
+    localhost_dockerization: "Native support for local Docker execution via `circleci local execute`."
     advantages_over_airflow: "Optimized for CI/CD pipelines, easier debugging, better Git integration"
-    advantages_of_step_functions: "Limited—No AWS-native service orchestration, lacks built-in ETL handling"
+    advantages_over_step_functions_for_etl: "Limited—Not designed for complex ETL workflows, lacks built-in data transformation"
 
   sqs:
     primary_use_case: "Decoupled event-driven tasks"
@@ -49,8 +51,9 @@ task_scheduling_comparison:
     license_type: "Proprietary (AWS-managed)"
     vendor_lock_in: "High—Deeply integrated into AWS ecosystem"
     localhost_emulation_complexity: "40%—Partial emulation via LocalStack, lacks full AWS networking"
+    localhost_dockerization: "Not applicable—SQS does not require local Docker execution."
     advantages_over_airflow: "Simpler event-driven execution, lower operational overhead, built-in retry mechanisms"
-    advantages_of_step_functions: "Moderate—Can queue messages for Step Functions workflows, but lacks direct orchestration"
+    advantages_over_step_functions_for_etl: "Moderate—Can queue messages for event-driven ETL but lacks full orchestration capabilities"
 
   dagster:
     primary_use_case: "Data pipeline orchestration"
@@ -66,8 +69,9 @@ task_scheduling_comparison:
     license_type: "Open-source (Apache 2.0)"
     vendor_lock_in: "Low—Self-hosted and open-source, flexible integrations"
     localhost_emulation_complexity: "90%—Can fully run locally, minor cloud API differences"
+    localhost_dockerization: "Fully supports local Docker-based execution for development environments."
     advantages_over_airflow: "Better asset-based lineage tracking, simpler Python-native DAGs, more modular execution"
-    advantages_of_step_functions: "Limited—Focuses on batch processing rather than real-time event-driven ETL"
+    advantages_over_step_functions_for_etl: "Limited—Focuses on batch processing rather than real-time event-driven ETL"
 
   aws_glue:
     primary_use_case: "ETL (Extract, Transform, Load)"
@@ -83,8 +87,9 @@ task_scheduling_comparison:
     license_type: "Proprietary (AWS-managed)"
     vendor_lock_in: "High—Fully dependent on AWS infrastructure"
     localhost_emulation_complexity: "30%—AWS Glue jobs require cloud execution, limited local testing"
+    localhost_dockerization: "Limited—Glue jobs require AWS-managed infrastructure and cannot run directly via local Docker."
     advantages_over_airflow: "Fully managed ETL, serverless execution, deeper AWS integration"
-    advantages_of_step_functions: "High—Orchestrates multi-step ETL workflows, supports event-driven execution, built-in retries, parallelization [AWS Docs](https://docs.aws.amazon.com/step-functions/latest/dg/connect-glue.html)"
+    advantages_over_step_functions_for_etl: "High—Simpler ETL orchestration, built-in data transformations, deeper integration with AWS-native ETL tools."
 ```
 
 ## docker-compose
