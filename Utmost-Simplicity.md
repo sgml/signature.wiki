@@ -599,6 +599,9 @@ https://www.xml.com/articles/2023/03/06/visualising-xml-schemas/
 1. https://ell.stackexchange.com/search?q=shakur
 1. https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00435/full
 
+## Simplest Economics
+1. https://workersvoiceus.org/2024/10/14/the-p-diddy-scandal-a-product-of-the-decline-of-monopoly-capitalism/
+
 ## Simplest Tech Blog
 1. https://www.haskellforall.com/
 1. https://weston.ruter.net/
