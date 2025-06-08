@@ -3,6 +3,11 @@ The Chromium developer how-tos and Group Policy presentations outline all of the
 # USB Installer
 * https://support.google.com/chromeosflex/answer/11541904
 * https://support.google.com/chromebook/answer/1080595
+## Installer Creation
+
+* Download ChromeOS
+* Format the USB drive
+* Run: `sudo dd if=/home/think/Downloads/chromeos_16002.51.0_reven_recovery_stable-channel_mp-v6.bin of=/dev/sda1 bs=4M status=progress`
 
 # File System
 * [How to Run Google Chrome OS From a USB Drive](https://www.makeuseof.com/tag/download-google-chrome-os-and-run-on-a-real-computer/)
