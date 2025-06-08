@@ -728,6 +728,9 @@ where uuid = 'fdfdfa-3r3434-sdfaf-334343'
 * https://www.sqlite.org/inmemorydb.html
 * https://sqlite.org/deterministic.html
 
+## DB2
+* https://www.cdata.com/kb/tech/db2-odbc-mysql-federated-tables.rst
+
 ## MySQL
 * https://jugad2.blogspot.com/2014/03/database-to-json-in-python.html
 * https://www.ibm.com/developerworks/library/ws-simplelogin/
