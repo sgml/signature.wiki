@@ -486,7 +486,30 @@ core_ui_files:
       Change the import process and presentation.
 ```
 
-### Overriding CSS
+### Global Styles
+>Create a tiddler tagged with $:/tags/Stylesheet to apply global styles.
+
+```
+title: $:/themes/MyCustomTheme
+tags: $:/tags/Stylesheet
+type: text/css
+
+/* Masonry-style layout */
+.masonry-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  grid-gap: 10px;
+}
+
+.masonry-item {
+  background: #fff;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+```
+
+### TailwindCSS
 ```
 setup:
   - description: Create a new TiddlyWiki project or open your existing project.
@@ -532,6 +555,51 @@ preview_adjust:
 ```
 
 * File: `/core/ui/PageTemplate`
+
+## Themes
+
+>To ensure that tiddlers use the masonry-container class, modify the ViewTemplate or use a custom template.
+
+```
+title: $:/themes/MyCustomViewTemplate
+type: text/vnd.tiddlywiki
+
+<div class="masonry-container">
+  <$list filter="[tag[Masonry]]">
+    <div class="masonry-item">
+      <$transclude />
+    </div>
+  </$list>
+</div>
+```
+
+### Applying the Theme
+
+* Open $:/ControlPanel
+
+* Navigate to Appearance → Theme
+
+* Select $:/themes/MyCustomTheme
+
+### Using Tag-Based Styling
+>If you want only specific tiddlers to adopt the masonry layout, tag them with Masonry and use a filter:
+
+```
+.tc-tiddler-frame[tag="Masonry"] {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+```
+
+### Transclusion
+```
+<!-- 
+    The <$transclude /> widget in TiddlyWiki dynamically embeds the content of another tiddler. 
+    It allows for modular content reuse without duplication. 
+    More details: https://tiddlywiki.com/#Transclusion
+-->
+<$transclude tiddler="MyTiddler" />
+```
 
 ## Keyboard Shortcuts
 
