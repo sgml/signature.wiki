@@ -730,6 +730,7 @@ where uuid = 'fdfdfa-3r3434-sdfaf-334343'
 
 ## DB2
 * https://www.cdata.com/kb/tech/db2-odbc-mysql-federated-tables.rst
+* https://db2onlinehandbook.wordpress.com/
 
 ## MySQL
 * https://jugad2.blogspot.com/2014/03/database-to-json-in-python.html
