@@ -267,7 +267,7 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 ## Thesaurus
 1. HTML/CSS/JavaScript -> Jamstack/Gatsby/Vercel
 2. AJAX/Promises/RIA -> apollo
-3. Postgres/Oracle/MySQL/Teradata/Sybase -> OLAP/OLTP/SSIS
+3. Postgres/Oracle/MySQL/Teradata/Sybase -> OLAP/OLTP/SSIS/DB2
 4. Data Visualization -> PostGIS/GeoServer/Postgres/SPARQL
 
 ## Database Companies
@@ -496,6 +496,7 @@ postal_mail_difficult_to_digitize:
 * https://www.linkedin.com/jobs/search/?keywords=Postgres+AND+backup+AND+dba+NOT+db2+NOT+oracle
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=clearance AND postgresql AND data&location=United States
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=backup AND postgres AND mysql
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=db2
 * https://www.linkedin.com/jobs/search/?currentJobId=3944675987&f_WT=2&geoId=103644278&keywords=cwa%20AND%20engineer&location=United%20States&origin=JOB_SEARCH_PAGE_SEARCH_BUTTON&refresh=true
 * https://www.saveagirlsaveaworld.org/
 * https://www.linkedin.com/jobs/search/?keywords=tdd%20AND%20agile%20AND%20remote%20AND%20scrum%20NOT%20hybrid%20NOT%20salesforce%20NOT%20ios%20NOT%20android%20NOT%20analyst%20NOT%20est%20NOT%20travel%20NOT%20urgent%20NOT%20sfcc%20NOT%20developer&location=United%20States
