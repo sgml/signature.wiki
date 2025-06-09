@@ -1065,6 +1065,8 @@ Additional Elements:
 - **Dump files (`.dump`) require `pg_restore`** for structured restoration.
 - **SQL backups (`.sql`) can be directly loaded with `psql -f`**.
 - **Tar backups (`.tar`) and raw base backups require manual restoration**.
+- Custom backups for granular restoration.
+Get the table of contents using -l. Edit the table of contents. Restore the edited table list using -L ( https://dba.stackexchange.com/questions/90574/pg-restore-certain-tables-only)
 
 ### Programmatic Login
 ```
