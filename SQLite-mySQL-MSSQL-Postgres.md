@@ -131,6 +131,50 @@ Approach:
 * https://cloud.ibm.com/docs/databases-for-postgresql?topic=databases-for-postgresql-connecting-psql
 * https://severalnines.com/blog/backup-postgresql-using-pgdump-and-pgdumpall/
 ### pg_dump / pg_restore
+#### Table of Contents Creation, Editing, and Reuse
+```
+import re
+import subprocess
+
+class PgRestoreManager:
+    def __init__(self, dump_file, database, regex_pattern):
+        self.dump_file = dump_file
+        self.database = database
+        self.regex_pattern = re.compile(regex_pattern, re.IGNORECASE)
+        self.toc_file = "toc.txt"
+        self.filtered_toc_file = "filtered_toc.txt"
+
+    def generate_toc(self):
+        """Creates a table of contents from the dump file."""
+        subprocess.run(["pg_restore", "-l", self.dump_file], stdout=open(self.toc_file, "w"))
+
+    def filter_toc(self):
+        """Edits the TOC file, removing lines matching the regex pattern."""
+        with open(self.toc_file, "r") as infile, open(self.filtered_toc_file, "w") as outfile:
+            for line in infile:
+                if not self.regex_pattern.search(line):
+                    outfile.write(line)
+
+    def restore_filtered(self):
+        """Restores only the remaining tables from the modified TOC file."""
+        subprocess.run(["pg_restore", "-L", self.filtered_toc_file, "-d", self.database, self.dump_file])
+
+    def execute(self):
+        """Runs all steps sequentially."""
+        self.generate_toc()
+        self.filter_toc()
+        self.restore_filtered()
+
+# Example Usage
+if __name__ == "__main__":
+    manager = PgRestoreManager(
+        dump_file="my_dump_file.dump",
+        database="my_database",
+        regex_pattern=r"unwanted_table_name"
+    )
+    manager.execute()
+```
+
 #### Decoupling from RDS
 ```
 pg_dump_exclusion:
