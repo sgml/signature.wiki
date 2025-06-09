@@ -6,6 +6,10 @@
 * front-end: POST to an iframe
 * back-end: POST by email
 
+## Apache Velocity
+* https://reintech.io/blog/java-code-generation-automatically-generating-java-code-from-templates
+* https://cwiki.apache.org/confluence/display/velocity/PoweredByVelocity
+
 ## Card Metaphors
 ```
 <svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
