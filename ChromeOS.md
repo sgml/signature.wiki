@@ -3,6 +3,8 @@ The Chromium developer how-tos and Group Policy presentations outline all of the
 # USB Installer
 * https://support.google.com/chromeosflex/answer/11541904
 * https://support.google.com/chromebook/answer/1080595
+* https://support.google.com/chromeosflex/answer/11542901
+
 ## Installer Creation
 
 * Download ChromeOS
