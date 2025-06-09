@@ -176,6 +176,7 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. Logging (https://en.wikipedia.org/wiki/NXLog)
 1. Retro Game Collector
 1. Social Bookmarking
+1. MyEclipse (https://www.genuitec.com/products/myeclipse/)
 
 ## Simplest Promotional Material
 1. "Free xyz" from Store ABC + Archive relationship (https://archive.org/details/librivoxaudio)
