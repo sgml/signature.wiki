@@ -1990,6 +1990,8 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Batman Forever: The Arcade Game
 * Star Fighter
 * Grid Runner
+* Sega Ages
+* X-Men: Children of the Atom
 
 ## PSOne
 * Descent II
