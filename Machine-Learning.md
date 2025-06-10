@@ -672,5 +672,45 @@ xml_dialects:
     last_update_date: 2023
 ```
 
+## Limitations
+```
+comparison:
+  concepts:
+    Wet-on-Wet Painting:
+      description: "Involves continuous blending of colors on a wet surface, allowing for organic transitions."
+      plateaus:
+        - plateaus due to formulaic use: "Over-reliance on predictable blending methods results in paintings that lack variation or originality."
+        - loss of skill refinement: "Artists may neglect controlled brush techniques, reducing their ability to create detailed or layered effects."
+        - handicap in manual execution: "Without intentional layering discipline, artists struggle with dry brush techniques or structured painting styles."
+        - over adaptive to external inputs: "Environmental conditions (humidity, drying time) dictate the painting process more than deliberate artist control."
+        - creativity restrictions: "The expectation of fluid blending limits experimental approaches such as defined edges, hard contrasts, and unconventional textures."
+    
+    Coding with AI Assistance:
+      description: "Developers interact dynamically with AI-generated suggestions, refining code iteratively."
+      plateaus:
+        - plateaus due to formulaic use: "Repeated reliance on AI-suggested patterns leads to generic coding structures, reducing innovation in problem-solving."
+        - loss of skill refinement: "Critical coding techniques like algorithm design, memory optimization, and debugging may weaken over time."
+        - handicap in manual execution: "Developers struggle when coding without AI prompts, finding it harder to construct solutions independently."
+        - over adaptive to external inputs: "AI biases in suggestions may override better manual approaches, resulting in suboptimal code structures."
+        - creativity restrictions: "Programmers may avoid unconventional coding patterns or experimental solutions that AI does not readily suggest."
+    
+    GPS-Based Driving:
+      description: "Real-time navigation adjusts dynamically based on external inputs like traffic and road conditions."
+      plateaus:
+        - plateaus due to formulaic use: "Drivers default to GPS routes instead of exploring alternatives, limiting their awareness of geography and route diversity."
+        - loss of skill refinement: "Ability to manually plan routes, read road signs, and estimate travel times deteriorates over time."
+        - handicap in manual execution: "In situations where GPS fails, drivers struggle to navigate using maps, intuition, or spatial reasoning."
+        - over adaptive to external inputs: "Drivers become overly dependent on live traffic updates, reacting passively rather than proactively choosing efficient paths."
+        - creativity restrictions: "Rigid adherence to suggested routes prevents improvisation, such as scenic detours or alternate paths that might be more efficient."
+
+  comparison_summary: "Each technique—painting, coding with AI assistance, and GPS-based driving—faces plateaus when used repetitively or with excessive dependence on automated suggestions. Over-reliance can lead to skill degradation, reduced manual problem-solving ability, and diminished creativity."
+
+footer:
+  links:
+    Wet-on-Wet Painting Overview: "https://www.arts.gov/stories/blog/2021/wet-wet-technique-artistic-expression"
+    AI-Assisted Coding Overview: "https://www.nist.gov/news-events/news/2023/ai-assistance-coding-nist-insights"
+    GPS Navigation Algorithms: "https://www.transportation.gov/research-and-technology/gps-navigation-impact-traffic"
+```
+
 ## Benchmarking
 * https://arxiv.org/abs/2310.03128
