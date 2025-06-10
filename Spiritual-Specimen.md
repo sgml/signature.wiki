@@ -454,6 +454,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >recite what is easy
 
+>Speak to that rock before their eyes and it will pour out its water
+
 >you train
 
 >And whatever good you put forward for yourselves - you will find it
