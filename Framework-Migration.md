@@ -1589,3 +1589,80 @@ articles:
       how Node.js provided better concurrency, API management, and optimized handling of large-scale traffic. The author
       shares insights into rewriting a WordPress application into a JavaScript-based solution for improved efficiency.
 ```
+
+## Dynamic Vue3 Component in Nuxt2
+| **Step**                        | **Details**                                                                 |
+|--------------------------------|---------------------------------------------------------------------------|
+| **1. Install Vue 3**           | Run `npm install vue@next` to install Vue 3 separately without interfering with Nuxt 2. |
+| **2. Create Vue 3 Component**  | Define a standalone Vue 3 component using `createApp()` and `h()`. Example: |
+|                                | ```js |
+|                                | import { createApp, h } from 'vue'; |
+|                                | const MyVue3Component = { render() { return h('div', 'Vue 3 inside Nuxt 2!'); }}; |
+|                                | export default MyVue3Component; |
+|                                | ``` |
+| **3. Mount Vue 3 in Nuxt 2**   | Use `onMounted()` to dynamically mount the Vue 3 component inside a Vue 2 page. Example: |
+|                                | ```vue |
+|                                | <template><div ref="vue3Container"></div></template> |
+|                                | <script> |
+|                                | import { onMounted, ref } from '@vue/composition-api'; |
+|                                | import { createApp } from 'vue'; import MyVue3Component from '~/components/myVue3Component.js'; |
+|                                | export default { setup() { const vue3Container = ref(null); |
+|                                | onMounted(() => createApp(MyVue3Component).mount(vue3Container.value)); return { vue3Container }; }}; |
+|                                | </script> |
+|                                | ``` |
+| **4. Install Composition API** | Since Vue 3 relies on Composition API, install `@vue/composition-api`: `npm install @vue/composition-api` |
+| **5. Register Composition API** | Add `Vue.use(VueCompositionAPI);` in `plugins/composition-api.js` to enable Vue 3 features in Nuxt 2. |
+| **Key Considerations**         | - Vue 3 components **don’t work natively** in Nuxt 2. |
+|                                | - **Dynamic mounting** is required to inject Vue 3 into Vue 2 pages. |
+|                                | - Vue 3 features like **Composition API** require compatibility layers. |
+
+| **Resources**                  | **Links**                                                                  |
+|--------------------------------|---------------------------------------------------------------------------|
+| Nuxt Vue.js Development Guide  | [Nuxt Docs](https://nuxt.com/docs/guide/concepts/vuejs-development)       |
+| Using Vue 3 with Nuxt          | [Guide](https://michaelawad.io/using-nuxt-with-vuejs-class-based-typescript-components/) |
+
+### Nuxt Bridge: Installing Composition API
+
+```
+installation:
+  remove_legacy:
+    command: "npm uninstall @vue/composition-api @nuxtjs/composition-api"
+    description: "Removes outdated Composition API dependencies that were used in Nuxt 2."
+
+  enable_composition_api:
+    file: "nuxt.config.js"
+    settings:
+      bridge:
+        capi: true  # Enables Composition API in Nuxt Bridge
+        nitro: false # Set to true if transitioning to Nuxt 3's Nitro engine
+    description: "Activates Composition API inside Nuxt Bridge configuration."
+
+  remove_manual_plugin:
+    file: "plugins/composition-api.js"
+    remove_code: |
+      import Vue from 'vue';
+      import VueCompositionAPI from '@vue/composition-api';
+      Vue.use(VueCompositionAPI);
+    description: "Nuxt Bridge automatically imports Composition API, so manual plugin registration is unnecessary."
+
+  update_imports:
+    before: |
+      import { ref, computed, useRoute } from '@nuxtjs/composition-api';
+    after: |
+      import { ref, computed } from 'vue';
+      import { useRoute } from '#imports';
+    description: "Replaces outdated imports with Nuxt Bridge-compatible ones."
+
+  removed_composables:
+    list:
+      - name: "withContext"
+        alternative: "No replacement"
+      - name: "useStatic"
+        alternative: "No replacement (consider fetching data dynamically)"
+      - name: "reqRef / reqSsrRef"
+        alternative: "Use 'ssrRef' instead"
+    description: "Some Composition API functions from Nuxt 2 are unavailable in Nuxt Bridge."
+```
+
+## Browser Specific HTML
+* https://www.w3.org/TR/voice-intro/
