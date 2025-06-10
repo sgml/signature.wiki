@@ -615,6 +615,7 @@ postal_mail_difficult_to_digitize:
 
 ## Roku / BrightScript
 ### BrightScript vs Uniface
+```
 comparison:
   languages:
     - name: BrightScript
@@ -644,6 +645,7 @@ footer:
       url: "https://developer.roku.com/job-board"
     - name: Uniface Community Resources
       url: "https://community.uniface.com/"
+```
 
 ### Search Criteria
 * brightscript scenegraph site:com -site:roku.com -site:youtube.com
