@@ -712,5 +712,17 @@ footer:
     GPS Navigation Algorithms: "https://www.transportation.gov/research-and-technology/gps-navigation-impact-traffic"
 ```
 
+## Paywall Trade Secrets
+| **API Name**               | **Primary Use Case**                            | **Access Requirements**              | **Documentation Availability**             | **Alternative Public API (Limited Scope)** |
+|---------------------------|-----------------------------------------------|-------------------------------------|-------------------------------------------|-----------------------------------------|
+| **Xignite API**           | Market data, stock quotes, financial analytics | Paid subscription required         | Limited public details; full API behind paywall | [Alpha Vantage](https://www.alphavantage.co/) |
+| **Bloomberg Terminal API** | Real-time financial data, analytics, trading insights | Requires Bloomberg Terminal subscription | Restricted to Bloomberg clients | [Twelve Data](https://twelvedata.com/) |
+| **FactSet API**           | Financial research, portfolio management      | Enterprise-level subscription      | Only available to FactSet clients | [Financial Modeling Prep](https://financialmodelingprep.com/) |
+| **Morningstar Direct API** | Investment research, fund analysis            | Morningstar Direct subscription    | Limited public access; full API restricted | [Quandl Free Tier](https://www.quandl.com/) |
+| **S&P Capital IQ API**    | Company fundamentals, market insights         | S&P Capital IQ subscription        | Restricted to paying customers | [OpenFIGI](https://www.openfigi.com/) |
+| **Refinitiv Eikon API**   | Market data, financial analytics, trading tools | Requires Refinitiv Eikon subscription | Limited public details; full API behind paywall | [IEX Cloud](https://iexcloud.io/) |
+| **Quandl Premium APIs**   | Alternative financial data, economic indicators | Paid subscription for premium datasets | Limited details for premium datasets | [EOD Historical Data](https://eodhistoricaldata.com/) |
+
+
 ## Benchmarking
 * https://arxiv.org/abs/2310.03128
