@@ -614,6 +614,38 @@ postal_mail_difficult_to_digitize:
 * https://www.dice.com/career-advice/microsoft-and-crowdstrike-outage-fail-lesson-for-tech-pros
 
 ## Roku / BrightScript
+### BrightScript vs Uniface
+comparison:
+  languages:
+    - name: BrightScript
+      market_demand: "Primarily used for developing applications on Roku devices. Its demand is tied directly to the growth of the Roku ecosystem."
+      industry_adoption: "Used by developers creating Roku channels and interactive media applications."
+      job_market: "Limited to Roku-specific development roles, making it a niche skill with demand primarily among media and entertainment companies."
+      growth_factors: "As streaming services expand, BrightScript remains relevant, but its demand is constrained to the Roku ecosystem."
+    
+    - name: Uniface
+      market_demand: "A low-code development platform used for enterprise applications, particularly in large-scale business environments."
+      industry_adoption: "Found in industries like finance, healthcare, and telecommunications, where legacy systems require modernization."
+      job_market: "More widespread than BrightScript, with demand in enterprise IT departments and software integrators."
+      growth_factors: "The rise of low-code platforms has kept Uniface relevant, though it competes with newer alternatives like Mendix and OutSystems."
+
+  comparison_summary:
+    breadth_of_adoption: "Uniface has broader industry adoption across multiple sectors, while BrightScript is confined to Roku development."
+    job_availability: "Uniface offers more career opportunities in enterprise IT, whereas BrightScript is highly specialized."
+    future_outlook: "BrightScript’s demand depends on Roku’s market position, while Uniface competes in the growing low-code development space."
+
+footer:
+  links:
+    - name: BrightScript Overview
+      url: "https://developer.roku.com/docs/developer-program/brightscript/index.md"
+    - name: Uniface Official Site
+      url: "https://www.uniface.com/"
+    - name: Roku Developer Jobs
+      url: "https://developer.roku.com/job-board"
+    - name: Uniface Community Resources
+      url: "https://community.uniface.com/"
+
+### Search Criteria
 * brightscript scenegraph site:com -site:roku.com -site:youtube.com
 * site:reddit.com "brightscript" scenegraph hiring engineer
 * https://www.reddit.com/r/RokuDev/comments/1bslptl/where_can_i_find_a_brightscript_course/?rdt=62650
