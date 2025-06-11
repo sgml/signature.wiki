@@ -810,6 +810,7 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://digital.gov/resources/federal-social-media-accessibility-toolkit-hackpad/
 
 ## Templating
+* https://savage.net.au/Ron/html/review.of.js.libs.html
 * https://macromedia.fandom.com/wiki/MXML
 * https://airsdk.dev/docs/building/actionscript-compilers/application-compiler
 * https://github.com/apache/royale-asjs/blob/develop/frameworks/mxml-2009-manifest.xml
