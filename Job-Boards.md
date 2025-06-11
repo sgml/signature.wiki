@@ -420,6 +420,7 @@ postal_mail_difficult_to_digitize:
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=tls
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=xacml
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=osgi AND jquery
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=sencha
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=osgi
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=python and hawaii
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=remote AND college AND california
