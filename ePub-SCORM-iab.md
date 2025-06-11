@@ -16,7 +16,7 @@ There is the Sigil ePub editor, the ePub edition of the BlueGriffon editor, and 
 | **PDF** | `application/pdf` | [ISO 32000](https://www.iso.org/standard/75839.html) | [pdf](https://github.com/topics/pdf) | [r/PDF](https://www.reddit.com/r/PDF/) |
 | **Gemtext** | `text/gemini` | [Gemini Protocol Spec](https://gemini.circumlunar.space/docs/specification.html) | [gemini-protocol](https://github.com/topics/gemini-protocol) | [r/GeminiProtocol](https://www.reddit.com/r/GeminiProtocol/) |
 | **RTF** | `application/rtf` | [RTF Spec](https://www.microsoft.com/en-us/download/details.aspx?id=10725) | [rtf](https://github.com/topics/rtf) | *(No dedicated subreddit found)* |
-| **ODT** | `application/vnd.oasis.opendocument.text` | [OASIS OpenDocument Spec](https://www.oasis-open.org/standards/odf/) | [opendocument](https://github.com/topics/opendocument) | [r/OpenDocument](https://www.reddit.com/r/OpenDocument/) |
+| **ODT** | `application/vnd.oasis.opendocument.text` | [OASIS OpenDocument Spec](https://www.oasis-open.org/standards/odf/) | [opendocument](https://github.com/topics/opendocument) | [r/OpenDocument](https://www.reddit.com/r/libreoffice) |
 | **EPUB** | `application/epub+zip` | [EPUB Spec](https://www.w3.org/TR/epub/) | [epub](https://github.com/topics/epub) | [r/EPUB](https://www.reddit.com/r/EPUB/) |
 
 ## Converters
