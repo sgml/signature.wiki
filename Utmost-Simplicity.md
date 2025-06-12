@@ -1038,6 +1038,7 @@ description:
 1. https://www.youtube.com/@konsolekingz
 
 ## Simplest History Lesson
+1. https://www.learningtogive.org/resources/commission-foundations-and-private-philanthropy
 1. https://www.pinterest.com/ideas/jim-crow/
 1. https://www.pinterest.com/search/pins/?q=jim+crow+laws
 1. https://www.nytimes.com/1886/10/28/archives/indian-and-negro.html
