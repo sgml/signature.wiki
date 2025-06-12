@@ -1820,7 +1820,7 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 
 ## Simplest Solo Workout
 1. run up the stairs
-2. one legged squat
+2. one legged jacks
 3. jumping jacks
 4. juggling
 5. cat stretch
