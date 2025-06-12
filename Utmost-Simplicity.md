@@ -1820,7 +1820,7 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 
 ## Simplest Solo Workout
 1. run up the stairs
-2. cat naps
+2. one legged squat
 3. jumping jacks
 4. juggling
 5. cat stretch
@@ -3404,6 +3404,7 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * flaxseed chiaseed hempseed
 * string-beans lentils chickpeas
 * take mini breaks quarter of an hour
+* take cat naps every day
 * https://www.creators.com/read/c-force/05/24/the-things-well-try-to-reinforce-healthy-eating
 
 ## Simplest Nutrition Ingredients
