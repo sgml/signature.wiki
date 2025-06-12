@@ -7,7 +7,6 @@
 * C: Korn Shell (http://situ.im/posts/kornshell-2020-impossible-happens)
 * C: FFMPEG (https://ffmpeg.org/doxygen/trunk/)
 * C: libSDL ( http://www.libsdl.org/languages.php )
-* C: OpenSSL
 * Escher C Verifier: MISRA-C ( https://www.nist.gov/itl/ssd/software-quality-group/safer-languages )
 * SPARK: Ada subset ( https://www.nist.gov/itl/ssd/software-quality-group/safer-languages )
 * Erlang: ssl_verify_fun ( https://hex.pm/packages/ssl_verify_fun )
