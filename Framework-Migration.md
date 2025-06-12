@@ -850,6 +850,11 @@ documentation:
 | **Mithril.js**  | `m`, `Mithril`                 |
 | **Backbone.js** | `Backbone`, `_`, `$`           |
 
+## Backbone Modernization
+* https://medium.com/@noel.benji/crafting-unique-frontend-experiences-with-customized-backbone-js-components-1d7b59a1d2e0
+* https://www.youtube.com/watch?v=i2cFKZY0tL8
+* https://www.reddit.com/r/webdev/comments/1e30lod/is_there_a_problem_in_still_using_backbonejs/
+
 
 ## Modals
 ### Bootstrap
@@ -1627,6 +1632,57 @@ articles:
 | Nuxt Vue.js Development Guide  | [Nuxt Docs](https://nuxt.com/docs/guide/concepts/vuejs-development)       |
 | Using Vue 3 with Nuxt          | [Guide](https://michaelawad.io/using-nuxt-with-vuejs-class-based-typescript-components/) |
 
+### Nuxt 2 to Nuxt 3 Migration Plan
+* https://blog.logrocket.com/migrating-vue-2-vue-3-practical-guide/
+* https://expertbeacon.com/from-vue-2-to-vue-3-a-detailed-migration-walkthrough/
+* https://stackoverflow.com/questions/63663608/can-vue2-components-be-used-in-vue3
+
+### Framework Maturity Models
+```
+maturity_models:
+  - organization: "NIST"
+    maturity_model: "Cybersecurity Framework Maturity Model"
+    topic: "Security"
+    url: "https://www.nist.gov/cyberframework"
+    summary: "Provides a cybersecurity framework to help organizations assess and mature their security controls and risk management practices."
+
+  - organization: "TMMi Foundation"
+    maturity_model: "Test Maturity Model integration (TMMi)"
+    topic: "Testability"
+    url: "https://www.tmmi.org/"
+    summary: "Offers a structured model to evaluate and improve the maturity of software testing processes within organizations."
+
+  - organization: "CMMI Institute"
+    maturity_model: "Capability Maturity Model Integration (CMMI)"
+    topic: "Compliance, Testability, Process Improvement"
+    url: "https://cmmiinstitute.com/"
+    summary: "Provides comprehensive models for process improvement that address areas such as compliance, quality assurance, and test maturity within software and process development."
+
+  - organization: "DAMA International"
+    maturity_model: "Data Management Maturity (DMM) Model"
+    topic: "Data Governance"
+    url: "https://www.dama.org/"
+    summary: "Delivers guidelines and maturity models to help organizations assess and advance their data governance practices, ensuring data quality and effective management."
+
+  - organization: "EDM Council"
+    maturity_model: "Data Management Capability Assessment Model (DCAM)"
+    topic: "Data Governance, Compliance"
+    url: "https://edmcouncil.org/"
+    summary: "Focuses on best practices for data management by providing a capability model that assists organizations in evaluating and enhancing their data governance and compliance frameworks."
+
+  - organization: "The Open Group"
+    maturity_model: "TOGAF Maturity Model"
+    topic: "Interoperability, Portability"
+    url: "https://www.opengroup.org/"
+    summary: "Through frameworks like TOGAF, The Open Group offers maturity models that guide organizations in improving enterprise architecture, with a focus on achieving better interoperability and portability among systems."
+
+  - organization: "W3C"
+  - maturity_model: "Accessibility Maturity Model"
+  - topic: "Accessibility"
+  - url: "https://www.w3.org/TR/maturity-model/"
+  - summary: "Digital accessibility is a human right"
+```
+ 
 ### Nuxt Bridge: Installing Composition API
 
 ```
@@ -1672,3 +1728,6 @@ installation:
 
 ## Browser Specific HTML
 * https://www.w3.org/TR/voice-intro/
+
+## Framework Specific HTML
+* https://www.youtube.com/watch?v=x-lta8OwriE
