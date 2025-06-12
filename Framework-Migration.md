@@ -888,6 +888,12 @@ documentation:
 | **Resizable Text Support** | ⚠️ Depends on CSS | ⚠️ May cause layout issues | Use relative units (`em`, `rem`) instead of fixed pixel sizes to support text resizing. |
 | **Hash-Based Routing** | ❌ Not built-in | ⚠️ Requires manual integration | Implement Vue Router hooks to update the URL when modals open/close. |
 
+## Universal Routers
+
+| Library       | First Release Date | Latest Release Date | Author    | License | GitHub Stars | GitHub URL                                             | NPM URL                                                         |
+|---------------|--------------------|---------------------|-----------|---------|--------------|--------------------------------------------------------|-----------------------------------------------------------------|
+| Remix Router  | 2019-10-25         | 2023-07-15          | remix‑run | MIT     | 55k          | [GitHub](https://github.com/remix-run/react-router)     | [npm](https://www.npmjs.com/package/@remix-run/router)          |
+| Navigo        | 2013-05-14         | 2021-04-01          | krasimir  | MIT     | 2.8k         | [GitHub](https://github.com/krasimir/navigo)           | [npm](https://www.npmjs.com/package/navigo)                     |
 
 ## DOM Wrappers
 ```
