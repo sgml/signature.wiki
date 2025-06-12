@@ -1633,8 +1633,12 @@ articles:
 | Using Vue 3 with Nuxt          | [Guide](https://michaelawad.io/using-nuxt-with-vuejs-class-based-typescript-components/) |
 
 ### Nuxt 2 to Nuxt 3 Migration Plan
-* https://blog.logrocket.com/migrating-vue-2-vue-3-practical-guide/
+* https://www.johnpapa.net/vue2-to-vue3/
 * https://expertbeacon.com/from-vue-2-to-vue-3-a-detailed-migration-walkthrough/
+* https://vuejs.org/guide/extras/composition-api-faq
+* https://handbook.gitlab.com/handbook/company/working-groups/vuejs-3-migration/
+* https://www.yeschat.ai/gpts-9t55QZk9egn-Vue-3-Migrator
+* https://dev.to/mescius/migrating-from-vue-2-to-vue-3-1-1ng1
 * https://stackoverflow.com/questions/63663608/can-vue2-components-be-used-in-vue3
 
 ### Framework Maturity Models
