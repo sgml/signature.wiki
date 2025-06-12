@@ -811,6 +811,7 @@ footer:
 * https://www.altexsoft.com/blog/how-to-use-open-source-software-features-main-software-types-and-selection-advice/
 * https://sloanreview.mit.edu/article/from-chatgpt-to-hackgpt-meeting-the-cybersecurity-threat-of-generative-ai/
 * https://hollywoodpartnership.com/about/faqs-about-the-hp
+* https://osab995883282.files.wordpress.com/2018/09/incite-the-revolution-will-not-be-funded.pdf
 * https://www.mercycorps.org/
 * 350.org
 * https://trends.builtwith.com/websitelist/USA-Charities-and-Non-Profits
