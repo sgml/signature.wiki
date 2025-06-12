@@ -887,6 +887,7 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 1. https://ss64.com/bash/xargs.html
 
 ## Simplest Developer Advocacy
+1. https://www.gitpod.io/blog/we-are-leaving-kubernetes?
 1. https://phabricator.wikimedia.org/tag/tech-docs-team/
 1. https://www.mediawiki.org/wiki/Documentation/Style_guide
 1. https://www.mediawiki.org/wiki/Talk:Wikimedia_Technical_Documentation_Team
