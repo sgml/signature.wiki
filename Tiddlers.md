@@ -877,3 +877,34 @@ mediawiki_successful_sites:
 - **Use the Command Palette**: Use keyboard shortcuts (`Ctrl+Shift+P` or `Cmd+Shift+P`) to navigate and interact with the wiki. [Command Palette Documentation](https://tiddlywiki.com/#CommandPalette)
 - **Enable Custom Queries**: Add input fields or filters to query and display tiddlers based on tags or other criteria. [Filters Documentation](https://tiddlywiki.com/#Filters)
 - **Maintain a Bookmark System**: Create a personal tiddler containing links to frequently accessed tiddlers for easy reference. [Hyperlinks Documentation](https://tiddlywiki.com/#Hyperlinks)
+
+## PouchDB Integration
+```
+            BEFORE
+   ┌─────────────┐
+   │   Tiddly    │
+   │   Wiki      │
+   │  Core Store │
+   └─────────────┘
+         ▲
+         │
+   ┌─────────────┐
+   │   Tiddler   │
+   │  (Edit/Save)│
+   └─────────────┘
+```
+
+```
+             AFTER
+   ┌─────────────┐      ┌─────────────┐
+   │   Tiddly    │◄────►│   PouchDB   │
+   │   Wiki      │      │   Database  │
+   │  Core Store │      └─────────────┘
+   └─────────────┘
+         ▲
+         │
+   ┌─────────────┐
+   │   Tiddler   │
+   │  (Edit/Save)│
+   └─────────────┘
+```
