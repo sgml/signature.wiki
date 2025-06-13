@@ -66,6 +66,10 @@
 >In other studies, a curcumin mouthwash was found to delay the onset of radiation induced oral mucositis
 >Turmeric may help reduce arterial stiffness in patients with type 2 diabetes mellitus and benefit children and adolescents with asthma. It was also found to be safe and as effective as paracetamo
 
+* https://pubmed.ncbi.nlm.nih.gov/9841969/
+* https://www.keckmedicine.org/blog/worried-about-gallstones-find-out-who-is-at-risk-and-the-signs-and-symptoms/ 
+* https://ajronline.org/doi/pdf/10.2214/ajr.166.3.8623635
+* https://pubmed.ncbi.nlm.nih.gov/9841969/
 * https://pmc.ncbi.nlm.nih.gov/articles/PMC6347796/
 * https://pmc.ncbi.nlm.nih.gov/articles/PMC6755239/
 * https://pmc.ncbi.nlm.nih.gov/articles/PMC6882220/
