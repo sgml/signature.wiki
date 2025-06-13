@@ -746,7 +746,10 @@ type: text/vnd.tiddlywiki
 | **9. Deploy to Netlify** | Upload the static site via Netlify CLI. | `netlify deploy --dir static_site` |
 | **10. Deploy to Web Server** | Upload files via FTP or SSH. | Use preferred FTP/SSH method. |
 
-
+### Guides
+* https://tiddlywiki.com/prerelease/static/Using%2520the%2520integrated%2520static%2520file%2520server.html
+* https://tiddlywiki.com/static/Generating%2520Static%2520Sites%2520with%2520TiddlyWiki.html
+* https://tiddlywiki.com/static/RenderCommand.html
 
 ## Navigation
 ```
