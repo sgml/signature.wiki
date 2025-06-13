@@ -5,6 +5,67 @@
 
 >The copyright of TiddlyWiki is held in trust
 
+## Globals
+### Global CSS
+* .tc-body           /* Main body wrapper */
+* .tc-page-container /* Contains the entire visible page */
+* .tc-sidebar        /* Sidebar container */
+* .tc-story-river    /* Main content area where tiddlers appear */
+* .tc-header         /* Top header bar */
+* .tc-footer         /* Footer area */
+* .tc-hidden        /* Hides elements */
+* .tc-vertical      /* Vertical layout */
+* .tc-horizontal    /* Horizontal layout */
+* .tc-block         /* Block-level layout */
+* .tc-inline        /* Inline layout */
+* .tc-clear         /* Clear floats */
+* .tc-tab-buttons    /* Tab navigation buttons */
+* .tc-tab-content    /* Tab content area */
+* .tc-button         /* Generic button styling */
+* .tc-drop-down      /* Dropdown menus */
+* .tc-popup          /* Popups (e.g., tag selectors, menus) */
+* .tc-modal          /* Modal dialogs */
+* .tc-alert          /* Alert messages */
+* .tc-sidebar-scrollable /* Scrollable area in sidebar */
+* .tc-sidebar-tabs       /* Tabs in the sidebar */
+* .tc-sidebar-header     /* Header of the sidebar */
+* .tc-sidebar-footer     /* Footer of the sidebar */
+
+### Global JS
+* $tw.wiki           // Access to the wiki store and tiddlers
+* $tw.rootWidget     // Root widget tree (useful for traversing UI)
+* $tw.modules        // Registry of loaded modules
+* $tw.utils          // Utility functions (e.g., DOM, string, array helpers)
+* $tw.notifier       // Trigger UI notifications
+
+### Util Methods
+| Method                          | Description                                                  | Documentation / Source URL                                                                 |
+|---------------------------------|--------------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| `extend(target, ...sources)`    | Deep merges multiple objects into the target                 | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L49)   |
+| `each(obj, callback)`           | Iterates over arrays or objects                              | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L89)   |
+| `map(array, callback)`          | Maps over an array                                           | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L108)  |
+| `filter(array, callback)`       | Filters an array based on a predicate                        | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L127)  |
+| `pushTop(array, value)`         | Pushes a value to the top of an array if not already present | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L146)  |
+| `escapeHtml(str)`               | Escapes HTML entities                                        | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L165)  |
+| `unescapeHtml(str)`             | Unescapes HTML entities                                      | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L184)  |
+| `escapeRegExp(str)`             | Escapes RegExp special characters                            | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L203)  |
+| `decodeURIComponentSafe(str)`  | Decodes URI component safely                                 | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L222)  |
+| `stringifyList(list)`           | Converts array to space-separated string                     | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L241)  |
+| `hasClass(el, className)`       | Checks if element has a class                                | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils/dom.js#L49) |
+| `addClass(el, className)`       | Adds a class to an element                                   | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils/dom.js#L68) |
+| `removeClass(el, className)`    | Removes a class from an element                              | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils/dom.js#L87) |
+| `toggleClass(el, className)`    | Toggles a class on an element                                | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils/dom.js#L106) |
+| `domContains(parent, child)`    | Checks if parent contains child node                         | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils/dom.js#L125) |
+| `isArray(obj)`                  | Checks if value is an array                                  | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L260)  |
+| `isPlainObject(obj)`            | Checks if value is a plain object                            | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L279)  |
+| `isFunction(obj)`               | Checks if value is a function                                | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L298)  |
+| `isDate(obj)`                   | Checks if value is a Date object                             | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L317)  |
+| `parseFields(text)`             | Parses field string into object                              | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L336)  |
+| `stringifyFields(fields)`       | Converts field object to string                              | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L355)  |
+| `parseJSONSafe(str, fallback)`  | Parses JSON with fallback                                    | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L374)  |
+| `generateHash(str)`             | Generates a hash from a string                               | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L393)  |
+| `getFileExtension(filename)`    | Extracts file extension from filename                        | [Source](https://github.com/Jermolene/TiddlyWiki5/blob/master/core/modules/utils.js#L412)  |
+
 ## Defaults
 ### JavaScript API
 
@@ -183,6 +244,35 @@ classes:
 * https://hirtius.sourceforge.io/docs/help/wiki.html
 * https://tiddlywiki.com/static/Modals.html
 
+## Macros
+## Definition Tiddler
+```
+title: GoodbyeOnUnload
+type: text/vnd.tiddlywiki
+tags: $:/tags/StartupAction
+
+\whitespace trim
+<$addmessage $message="th-startup"/>
+<$macrocall $name="add-beforeunload-hook"/>
+```
+
+## Caller Tiddler
+```
+title: $:/macros/add-beforeunload-hook
+type: text/vnd.tiddlywiki
+
+\whitespace trim
+\define add-beforeunload-hook()
+<script>
+// Reference: https://tiddlywiki.com/static/Macros.html
+
+window.addEventListener("beforeunload", function(event) {
+  alert("Goodbye");
+});
+
+</script>
+\end
+```
 ## Lifecycle Hooks
 ```
 tiddler_hooks:
@@ -562,7 +652,12 @@ preview_adjust:
 * File: `/core/ui/PageTemplate`
 
 ## Themes
+### Base Theme
+* .tc-theme-light   /* Light theme base */
+* .tc-theme-dark    /* Dark theme base */
+* .tc-color-scheme  /* Applied for color palette overrides */
 
+### Theme HTML Customization
 >To ensure that tiddlers use the masonry-container class, modify the ViewTemplate or use a custom template.
 
 ```
