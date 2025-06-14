@@ -3,6 +3,7 @@
 * Review negative tests closer than positive tests for oversimplification
 * Review logging to avoid [CVEs](https://www.darpa.mil/sites/default/files/BestPracticesforSecureDataIntake_Sergey_Bratus_DARPA_I2O_Distribution_A_V2_Approved.pdf)
 * Do not assert string values such as error messages
+* Make sure classic string formatting is used for logging: `print("%d members: %s" % (len(potential_members), potential_members))`
 
 ## Idioms
 
