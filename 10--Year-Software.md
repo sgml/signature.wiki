@@ -85,6 +85,7 @@
 * Ruby: Rack (https://github.com/rack/rack)
 * Ruby: kramdown (https://github.com/gettalong/kramdown)
 * Ruby: TaskJuggler (https://taskjuggler.org/)
+* Ruby: Rails RFC6570 ( https://github.com/jgraichen/rails-rfc6570 )
 * Python: turtle graphics (https://files.eric.ed.gov/fulltext/ED260800.pdf)
 * Python: pyGame (https://pygame.org)
 * Python: jobscraper (https://github.com/ajikan/JobScraper)
