@@ -2,7 +2,8 @@
 * Review tests for holes in logic, not just lines of code
 * Review negative tests closer than positive tests for oversimplification
 * Review logging to avoid [CVEs](https://www.darpa.mil/sites/default/files/BestPracticesforSecureDataIntake_Sergey_Bratus_DARPA_I2O_Distribution_A_V2_Approved.pdf)
- 
+* Do not assert string values such as error messages
+
 ## Idioms
 
 ### CI/CD
