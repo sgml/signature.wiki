@@ -199,6 +199,40 @@ steps:
           assert result[1].name == "Foo 2"
 ```
 
+## Graphene vs Apollo
+```
+graphene:
+  contributors: 180
+  releases: 60
+  open_issues: 200
+  pull_requests: 1500
+  commits: 3000
+  tests: 42
+  number_of_licenses: 1
+  number_of_repositories_tagged_with_this_topic: 31
+  known_bugs: 200
+  forks: 823
+  readme_size_bytes: 5120
+  number_of_original_authors: 1
+  number_of_unimplemented_specification_items: 3
+  number_of_files_in_repo: 320
+
+apollo:
+  contributors: 400
+  releases: 100
+  open_issues: 1000
+  pull_requests: 5000
+  commits: 10000
+  tests: 210
+  number_of_licenses: 2
+  number_of_repositories_tagged_with_this_topic: 460
+  known_bugs: 1000
+  forks: 2500
+  readme_size_bytes: 8192
+  number_of_original_authors: 4
+  number_of_unimplemented_specification_items: 1
+  number_of_files_in_repo: 980
+```
 ## Tools
 
 | Tool | Description | Link |
