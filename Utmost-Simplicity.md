@@ -3517,6 +3517,7 @@ Each of these mushrooms is **safe, nutrient-rich, and versatile for cooking**. W
 
 # Simplest Hair Care
 1. shea butter/honey + olive oil
+1. https://youtu.be/gsuQvhQj4nM?feature=shared
 
 # Simplest UPC SEO
 1. https://github.com/papyrussolution/UhttBarcodeReference/blob/master/DATA/uhtt_barcode_ref_0112.csv
