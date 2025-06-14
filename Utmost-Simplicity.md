@@ -1831,7 +1831,7 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 4. picking up chairs
 5. chair dips
 6. prostrate pushup
-7. army crawl
+7. palmar grasp reflex
 
 ## Simplest Stretches
 * https://exrx.net/Stretches/HipExternalRotators/LyingPiriformisMod
