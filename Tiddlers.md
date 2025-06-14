@@ -971,6 +971,78 @@ mediawiki_successful_sites:
 \end
 ```
 
+## Static Site External JavaScript DevOps Process
+## Inject JavaScript into Static TiddlyWiki Output
+
+This walkthrough shows how to inject a custom JavaScript file into static `.html` pages during command-line rendering in TiddlyWiki, using a custom HTML template.
+
+---
+
+### 1. Template Tiddler (injects the script)
+
+```tid
+title: $:/templates/staticPageWithScript
+type: text/html
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title><$view field="title"/></title>
+</head>
+<body>
+  <div class="content">
+    <$transclude/>
+  </div>
+  <script src="custom.js"></script>
+</body>
+</html>
+```
+
+---
+
+### 2. JavaScript Tiddler (your custom logic)
+
+```tid
+title: custom.js
+type: application/javascript
+
+console.log("Custom JavaScript loaded.");
+```
+
+---
+
+### 3. Command-Line Renders
+
+Render the HTML pages using the script-injecting template:
+
+```
+tiddlywiki wiki_folder \
+  --load plugins/tiddlywiki/tiddlyweb \
+  --load plugins/tiddlywiki/filesystem \
+  --output output_folder \
+  --render '[tag[static]]' \
+           '[encodeuricomponent[]addsuffix[.html]]' \
+           'text/html' \
+           '$:/templates/staticPageWithScript'
+```
+
+Then render the JavaScript file itself:
+
+```
+tiddlywiki wiki_folder \
+  --output output_folder \
+  --render 'custom.js' 'custom.js' 'application/javascript'
+```
+
+---
+
+### Result
+
+- Your `.html` files will be wrapped with the injected script reference.
+- `custom.js` will be included alongside them in the output folder.
+
+
 ## Personalization
 
 - **Use the Tiddler Index**: Browse all tiddlers from the "Open..." option in the "More" dropdown menu. [More Menu Documentation](https://tiddlywiki.com/#MoreMenu)
