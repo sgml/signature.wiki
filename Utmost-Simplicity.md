@@ -3403,11 +3403,11 @@ https://www.diva-portal.org/smash/get/diva2:1021298/FULLTEXT01.pdf
 * https://prologue.blogs.archives.gov/2014/05/19/executive-orders-9980-and-9981-ending-segregation-in-the-armed-forces-and-the-federal-workforce/
 
 # Simplest Nutrition
-* bananas pineapples honey oatmeal yogurt spinach tomatoes oranges tea pbj carrots kombuncha green tea edamame jello blueberries artichokes ginger buttermilk-pancakes 90% cacao club-soda
+* bananas pineapples honey oatmeal yogurt spinach tomatoes oranges tea pbj carrots kombuncha green-tea edamame jello blueberries artichokes ginger buttermilk-pancakes 90%-cacao club-soda whole-wheat-pasta stevia-rebaudiana
 * Make fruits and vegetables at least 1/2 of any meal
-* tuna sardines spinach and artichoke dip
-* trout, chicken breast, turkey breast
-* paprika garlic curry red peppers canna-indica
+* tuna sardines spinach and artichoke-dip
+* mackarel, trout, chicken breast, turkey breast, in-n-out
+* paprika garlic curry red-peppers canna-indica
 * flaxseed chiaseed hempseed
 * string-beans lentils chickpeas
 * take mini breaks quarter of an hour
