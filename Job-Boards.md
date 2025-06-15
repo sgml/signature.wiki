@@ -752,6 +752,7 @@ footer:
 * https://www.codementor.io/dbt-experts
 
 ## DevOps Engineer
+* "en-us" devops site:adecco.com
 * https://www.linkedin.com/jobs/search/?f_JT=C&f_WT=2&keywords=yaml
 * https://www.indeed.com/jobs?q=%22github+actions%22+gitlab&l=remote
 
