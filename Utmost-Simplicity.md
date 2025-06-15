@@ -3519,6 +3519,36 @@ Each of these mushrooms is **safe, nutrient-rich, and versatile for cooking**. W
 1. shea butter/honey + olive oil
 1. https://youtu.be/gsuQvhQj4nM?feature=shared
 
+```
+substances:
+  baking_soda:
+    pH: 8.4-9
+    skin_interaction: "Mildly alkaline, can dry out skin but is sometimes used for exfoliation or soothing irritation."
+  mild_soap:
+    pH: 10
+    skin_interaction: "Strips natural oils, can disrupt skin barrier, and may cause irritation or dryness with prolonged use."
+  beeswax:
+    pH: 6.5
+    skin_interaction: "Acts as an occlusive, sealing in moisture and protecting skin; has anti-inflammatory and antimicrobial properties."
+  aloe_vera:
+    pH: 4.5-5.5
+    skin_interaction: "Soothes irritation, reduces inflammation, and has antimicrobial effects, making it beneficial for burns and wounds."
+  green_tea_extract:
+    pH: 4-6
+    skin_interaction: "Contains polyphenols that reduce inflammation and fight bacteria, helping with acne and redness."
+  colloidal_oatmeal:
+    pH: 5-6
+    skin_interaction: "Forms a protective barrier, calms irritation, and has antimicrobial properties, often used for eczema and sensitive skin."
+  honey:
+    pH: 3.2-4.5
+    skin_interaction: "Naturally antimicrobial and anti-inflammatory, promotes wound healing and hydration."
+
+key_differences:
+  - "Beeswax, aloe vera, green tea extract, colloidal oatmeal, and honey all have anti-inflammatory and antimicrobial properties."
+  - "Baking soda and mild soap are alkaline and can be drying, while honey and aloe vera are moisturizing."
+  - "Colloidal oatmeal is particularly effective for eczema and sensitive skin, forming a protective barrier."
+```
+
 # Simplest UPC SEO
 1. https://github.com/papyrussolution/UhttBarcodeReference/blob/master/DATA/uhtt_barcode_ref_0112.csv
 
