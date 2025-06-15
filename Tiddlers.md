@@ -518,6 +518,39 @@ plugin:
 * https://tiddlywiki.com/static/Reading%2520data%2520from%2520JSON%2520tiddlers.html
 
 ## Themes
+### Example
+```
+title: "ExampleStructuredHTMLTiddler"
+type: "text/html"
+content: |
+  <h3>Example Structured Content</h3>
+  
+  <blockquote>
+    This is a blockquote demonstrating a thoughtful remark or inspirational quote.
+  </blockquote>
+  
+  <meter min="0" max="100" value="50">50%</meter>
+  
+  <pre><code class="language-python">
+# Code snippet example:
+print("Hello, TiddlyWiki!")
+  </code></pre>
+  
+  <time datetime="2025-06-14T17:37:00Z">June 14, 2025, 17:37:00</time>
+  
+  <table border="1">
+    <tr>
+      <td>Row 1 Column 1</td>
+      <td>Row 1 Column 2</td>
+    </tr>
+    <tr>
+      <td>Row 2 Column 1</td>
+      <td>Row 2 Column 2</td>
+    </tr>
+  </table>
+```
+
+### Guides
 * https://tiddlywiki.com/static/Community%2520Themes.html
 * https://tiddlywiki.com/static/Using%2520Stylesheets.html
 * https://tiddlywiki.com/static/Stylesheet%2520Macros.html
