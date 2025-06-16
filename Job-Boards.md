@@ -814,6 +814,7 @@ footer:
 * flask fastapi postgresql site:www.linkedin.com "data engineer" hiring united develop
 * grief orphan propublica revenue
 * grief widow propublica revenue
+* https://www.adecco.com/-/media/project/adecco/adeccoco/pdfs/hubspot-2024-sustainability-report_16_final.pdf?sc_lang=es-co&hash=A939E1CBAD88B2BFA1FA74DE8F2FB386
 * https://www.altexsoft.com/blog/how-to-use-open-source-software-features-main-software-types-and-selection-advice/
 * https://sloanreview.mit.edu/article/from-chatgpt-to-hackgpt-meeting-the-cybersecurity-threat-of-generative-ai/
 * https://hollywoodpartnership.com/about/faqs-about-the-hp
