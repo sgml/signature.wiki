@@ -726,3 +726,9 @@ footer:
 
 ## Benchmarking
 * https://arxiv.org/abs/2310.03128
+
+## Security
+* https://techcommunity.microsoft.com/blog/microsoft-security-blog/understanding-and-mitigating-security-risks-in-mcp-implementations/4404667
+* https://strobes.co/blog/mcp-model-context-protocol-and-its-critical-vulnerabilities/
+* https://github.com/nonsleepr/mcp-cve-search
+* https://www.tenable.com/blog/faq-about-model-context-protocol-mcp-and-integrating-ai-for-agentic-applications 
