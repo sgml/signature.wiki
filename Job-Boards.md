@@ -87,6 +87,10 @@ Automate announcements related to changes in the dependencies of each project, e
 
 * https://www.v01.io/posts/2024-hiring-remote-team-process/
 
+* https://www.adecco.com/en-us/employers/resources/article/skills-gap-in-the-american-workforce
+
+* https://www.adecco.com/en-us/job-seekers/resources/article/common-interview-questions-and-answers
+
 * https://bloomerang.co/blog/nonprofit-crm/
 
 * https://forum.civicrm.org/index.php?board=22.0
