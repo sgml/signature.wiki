@@ -130,6 +130,11 @@ Approach:
 * https://www.postgresql.org/docs/current/app-psql.html
 * https://cloud.ibm.com/docs/databases-for-postgresql?topic=databases-for-postgresql-connecting-psql
 * https://severalnines.com/blog/backup-postgresql-using-pgdump-and-pgdumpall/
+
+### pgModeler
+* https://pgmodeler.io
+* https://github.com/pgmodeler/pgmodeler
+
 ### pg_dump / pg_restore
 #### Table of Contents Creation, Editing, and Reuse
 ```
