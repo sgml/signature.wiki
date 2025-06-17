@@ -382,6 +382,8 @@ Thought I was a donut, you tried to glaze me
 * https://www.brainyquote.com/authors/saul-williams-quotes
 * https://www.pinterest.com/thesocycinema/
 * https://blackdoctor.org/category/healthy-living/whole-health-living/
+* https://blavity.com/tags/cancer-awareness
+* https://blavity.com/tags/cancer
 
 ## Projects
 * https://www.oakland.edu/Assets/Oakland/religiousstudies/files-and-documents/faculty-research/Klein,%20Rabbi%20Joe%20-%20Superheroes%20Lecture%20March%208,%202016.pdf
