@@ -133,6 +133,7 @@ backlinks_to_arkadium:
 * https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/glidprob.html
 * https://learnopengl.com/Getting-started/Camera
 * https://www.kirupa.com/html5/using_the_pythagorean_theorem_to_measure_distance.htm
+* https://mathmap.quantamagazine.org/N2.7
 
 ## Origami
 * http://www.origametry.net/projectorigami/toc.html
@@ -196,6 +197,8 @@ Absolutely! Let's reframe these mathematical concepts into word problems:
 3. **Groups and Rings**:
    - In a group, every action has an undo action. For example, in addition, each number has an additive inverse that brings the sum back to zero.
    - In a ring, you can add and multiply numbers following specific rules, where addition is always commutative, and multiplication is associative.
+
+4. ** Algebraic Geometry**:
 
 These concepts and their word problem equivalents provide a better understanding of how algebraic properties and principles apply to real-world situations. If you'd like to explore more, let me know!
 ```
