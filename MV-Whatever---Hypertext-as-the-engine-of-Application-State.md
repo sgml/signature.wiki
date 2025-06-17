@@ -1,4 +1,34 @@
-MVC
+## HATEOAS
+```
+               +-------------------------------+
+               |  Initial GET request to API   |
+               |  e.g. GET https://api.example |
+               +-------------------------------+
+                            |
+                            v
+             +----------------------------------+
+             | Response contains _links object  |
+             | e.g.                             |
+             | "_links": {                      |
+             |   "self": { "href": "/resource" }|
+             |   "next": { "href": "/page/2" }  |
+             |   "related": { "href": "/other" }|
+             | }                                |
+             +----------------------------------+
+                            |
+      +---------------------+----------------------+
+      |                     |                      |
+      v                     v                      v
+GET /resource        GET /page/2            GET /other
+
+      |                     |                      |
+      v                     v                      v
+More _links         More _links            More _links or content
+to follow           to follow              to follow
+```
+
+
+## MVC
 * https://plainenglish.io/blog/flask-crud-application-using-mvc-architecture
 * https://medium.com/shecodeafrica/understanding-the-mvc-pattern-in-django-edda05b9f43f
 * https://medium.com/nerd-for-tech/introduction-to-ruby-on-rails-and-how-mvc-works-c56dff61dce5
@@ -6,7 +36,7 @@ MVC
 * https://www.tutorialspoint.com/symfony/symfony_complete_working_example.htm
 * https://github.com/openfl/openfl-samples/blob/master/script.hx
 
-MVVM
+## MVVM
 * https://namitamalik.github.io/MVC-and-MVVM-with-AngularJS/
 * https://subscription.packtpub.com/book/web-development/9781786469946/2/ch02lvl1sec18/mvvm-architectural-pattern
 * https://moduscreate.com/blog/ext-js-to-react-handling-application-state-with-mobx/
