@@ -134,6 +134,7 @@ Approach:
 ### pgModeler
 * https://pgmodeler.io
 * https://github.com/pgmodeler/pgmodeler
+* https://severalnines.com/blog/overview-pgmodeler-postgresql/
 
 ### pg_dump / pg_restore
 #### Table of Contents Creation, Editing, and Reuse
