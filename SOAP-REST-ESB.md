@@ -82,6 +82,36 @@ https://developer.yahoo.com/mail/code/
 
 https://sites.google.com/site/technocairn/home/links/rest
 
+### Content Negotiation
+```
+           +-------------------------------+
+           |     Content Negotiation       |
+           |-------------------------------|
+           | - Unsupported Accept or       |
+           |   Language headers            |
+           | - Variant not found           |
+           | - Authorization header may    |
+           |   change representation scope |
+           +-------------------------------+
+                    /         \
+                   /           \
+     +------------+             +-------------+
+     |   Security-Oriented      |    Resource |
+     |   Obfuscation            |    Absence  |
+     |------------------------  |-------------|
+     | - Hide existence         | - Endpoint  |
+     |   of resource            |   truly     |
+     | - Return 404 instead     |   doesn't   |
+     |   of 403 or 401          |   exist     |
+     +--------------------------+-------------+
+
+                [ Overlaps ]
+ - An endpoint exists but is hidden for unauthorized users
+ - A content-negotiated representation does not exist, but endpoint is valid
+ - Authorization scope affects representation availability
+ - Some APIs simplify all “unavailable” cases to 404 for consistency
+```
+
 ## ESB
 
 ```
