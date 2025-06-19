@@ -5,6 +5,27 @@
 * Authorization: CHMOD
 * Data: CSV
 
+## MIT Scratch vs Adobe Flash
+
+# Scratch 1.4 vs Adobe Flash Professional CS6 (2012) for Cartooning
+
+| Feature                        | Scratch 1.4 (2012)                          | Adobe Flash Professional CS6 (2012)           |
+|-------------------------------|---------------------------------------------|-----------------------------------------------|
+| **Initial Release Date**      | 2009                                        | 2012                                          |
+| **Latest Release Date**       | 2012 (still current until 2.0 in 2013)      | 2012                                          |
+| **Compiler Language**         | Squeak (Smalltalk-based)                   | ActionScript 3.0 (compiled to SWF bytecode)   |
+| **Interface Style**           | Block-based visual scripting                | Timeline-based with layers and keyframes      |
+| **Drawing Tools**             | Basic bitmap/vector editor                  | Advanced vector and raster tools              |
+| **Animation Style**           | Costume switching, basic frame logic        | Frame-by-frame, tweening, motion paths        |
+| **Scripting**                 | Drag-and-drop blocks                        | ActionScript 3.0                               |
+| **Audio Support**             | Basic sound playback and recording          | Full audio timeline with syncing              |
+| **Interactivity**             | High (event-driven, keyboard/mouse input)   | High (via ActionScript)                       |
+| **Export Options**            | Scratch project file (.sb), SWF export      | SWF, EXE, sprite sheets, limited HTML5        |
+| **Collaboration**             | Local file sharing                          | Manual file sharing                           |
+| **Learning Curve**            | Very low                                    | Moderate to high                              |
+| **Cost**                      | Free                                        | One-time license (~$700 at release)           |
+| **Platform**                  | Desktop (Windows/macOS/Linux)               | Desktop (Windows/macOS)                       |
+
 ## Backporting
 
 | Source | Description | Link |
