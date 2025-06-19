@@ -1753,23 +1753,22 @@ Apple Certified Mac Technician (ACMT)
 * https://www.classcentral.com/course/exam-prep-official-practice-question-set-aws-certified-data-engineer-associate-dea-c01-english-264809
 * https://www.udemy.com/course/practice-exams-aws-certified-data-engineer-associate-r/
 * https://www.udemy.com/course/practice-exams-amazon-aws-certified-data-engineer/
-####
-### Mulesoft
+#### Mulesoft
 MuleSoft Certified Developer
-### Finance
+#### Finance
 Chartered Financial Analyst
-### Google
+#### Google
 Developers Certification
-### Microsoft
+#### Microsoft
 Azure Fundamentals
-### Salesforce
+#### Salesforce
 Certified Administrator
-### United Nations
+#### United Nations
 ASAT
-### SAS
+#### SAS
 SAS Certified Base Programmer Credential
 https://learn.sas.com/totara/program/view.php?id=28
-### GCP
+#### GCP
 https://cloud.google.com/learn/certification/cloud-engineer
 
 ### One and Done
@@ -1803,6 +1802,16 @@ certifications:
     description: "Powershell cmdlets"
     url: https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification
 ```
+### Auditing
+#### Codidact
+
+| Certification | Max Cost (USD) | URL |
+|---------------|----------------|-----|
+| CBSP          | $800           | [https://blockchaintrainingalliance.com/products/cbsp](https://blockchaintrainingalliance.com/products/cbsp) |
+| CAC           | $395           | [https://www.isaca.org/credentialing/cybersecurity-audit-certificate](https://www.isaca.org/credentialing/cybersecurity-audit-certificate) |
+| CPFA          | $349           | [https://publicfinanceacademy.org/certified-public-finance-auditor-cpfa](https://publicfinanceacademy.org/certified-public-finance-auditor-cpfa) |
+| CDRE          | $299           | [https://certified.digital/certifications/cdre-certified-digital-records-examiner](https://certified.digital/certifications/cdre-certified-digital-records-examiner) |
+
 
 ## Resume
 
