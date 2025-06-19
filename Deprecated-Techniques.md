@@ -7,7 +7,7 @@
 
 ## MIT Scratch vs Adobe Flash
 
-# Scratch 1.4 vs Adobe Flash Professional CS6 (2012) for Cartooning
+### Scratch 1.4 vs Adobe Flash Professional CS6 (2012) for Cartooning
 
 | Feature                        | Scratch 1.4 (2012)                          | Adobe Flash Professional CS6 (2012)           |
 |-------------------------------|---------------------------------------------|-----------------------------------------------|
