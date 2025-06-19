@@ -35,9 +35,9 @@
 | No Director (role unfilled) | [The Red Balloon (1956)](https://cinemontage.org/albert-lamorisses-red-balloon/) | — | — |
 | Non-Human Director (non–Homo sapiens) | [Leviathan (2012)](https://harvardfilmarchive.org/calendar/leviathan-2019-02) | Ocean, gravity, cameras | N/A |
 | Pseudonymous Director (no birth/death certificate) | [Burn Hollywood Burn (1997)](https://tvtropes.org/pmwiki/pmwiki.php/Film/AnAlanSmitheeFilmBurnHollywoodBurn) | Alan Smithee | N/A |
-| Multiple Directors (≥2 female, ≥2 male) | [The Animatrix (2003)](https://facets.org/programs/the-animatrix/ | Mahiro Maeda, Yoshiaki Kawajiri, Koji Morimoto, Peter Chung, Shinichiro Watanabe, Andy & Lana Wachowski | Range: 30s–40s |
+| Multiple Directors (≥2 female, ≥2 male) | [The Animatrix (2003)](https://facets.org/programs/the-animatrix/) | Mahiro Maeda, Yoshiaki Kawajiri, Koji Morimoto, Peter Chung, Shinichiro Watanabe, Andy & Lana Wachowski | Range: 30s–40s |
 | Director Over Age 90 | [Menus-Plaisirs: Les Troisgros (2023)](https://www.filmlinc.org/films/menus-plaisirs-les-troisgros/) | Frederick Wiseman | 93 |
-| Director Over Age 95 | [Eighty-Five Years Later (2020)](https://cineuropa.org/en/film/388343/) | Manoel de Oliveira | 96 |
+| Director Over Age 95 | [Um filme falado (2003; A Talking Picture))](https://www.theguardian.com/film/2010/may/13/manoel-oliveira-cannes-film-festival) | Manoel de Oliveira | 95 |
 | Director Over Age 100 | [Les Gens du Monde (2014)](https://frenchculture.org/events/3872-ny-premiere-les-gens-du-monde) | Manoel de Oliveira | 105 |
 
 ## Deadlines
