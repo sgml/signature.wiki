@@ -1098,6 +1098,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >It is useless for you to work so hard from early morning until late at night, anxiously working for food to eat;
 
+>Let each morn be better than its eve
+
 >Indeed, mankind was created anxious
 
 >And He has subjected to you whatever is in the heavens and whatever is in the earth, all together from Him. Surely in that are signs for a people who meditate.
@@ -1178,6 +1180,8 @@ Our signs: he detached himself from them; so Satan pursued him
 >the harvest of a people who have wronged themselves
 
 >Pollution has appeared on land and at sea because of what man's hands have accomplished, so he may let them taste something of what they have earned, in order that they will turn back [in repentance].
+
+>Do you order righteousness to the people and forget yourselves while you recite the Scripture? Have you then no sense?
 
 >It was necessary, then, for the copies of the heavenly things to be purified
 
