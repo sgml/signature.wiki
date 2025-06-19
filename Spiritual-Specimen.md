@@ -929,6 +929,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >their breaking of the covenant and their disbelief in the signs 
 
+>They are almost on the verge of assaulting those who recite to them Our verses
+
 >do not exchange the covenant 
 
 >weighed on the scales and found lacking
