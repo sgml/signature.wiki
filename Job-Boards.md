@@ -8,17 +8,29 @@ Cisco - Perl
 
 ## Skills
 DevOps
+
 Design Systems
+
 Android/IOS ( JavascriptInterface, WebViewJavaScriptBridge )
+
 Unit/Integration Testing
+
 Transformation Tools ( agGrid, d3, HighCharts, XSLT )
+
 Instrumentation ( A/B Testing, Funnels, Tag Management ) 
+
 SDLC ( Requirements Documentation, MVPs,  SIT/UAT/PRD testing )
+
 Server Configuration
+
 Shell Scripting ( KornShell, Bash, PowerShell )
+
 Performance Testing ( Benchmark.js, Lighthouse )
+
 Accessibility ( AxE, NVDA, VoiceOver, TalkBack )
+
 API Load Testing ( cURL, pyTest )
+
 Change Management (BMC Remedy, Flow Diagrams, Code Review)
 
 ### SDLC
