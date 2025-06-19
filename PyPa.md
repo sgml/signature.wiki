@@ -724,6 +724,8 @@ class Day(IntEnum):
 
 Run things locally to get stack traces that are obscured by the logging needle in a haystack problem. 
 
+Run everything locally: the database, the application server, and the web server
+
 <pre>
 flask dev
 </pre>
