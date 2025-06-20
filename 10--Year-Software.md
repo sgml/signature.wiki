@@ -48,6 +48,7 @@
 * Go: Go-Rod (https://github.com/go-rod/rod)
 * Go: Chromedp (https://pkg.go.dev/github.com/chromedp/chromedp)
 * Go: Copy-Pasta (https://github.com/jutkko/copy-pasta)
+* Go: Seeder ( https://github.com/danvergara/seeder )
 * Go: Negroni (https://github.com/urfave/negroni)
 * Go: GraphQL-Go (https://pkg.go.dev/github.com/graphql-go/graphql)
 * Go: mTLS Golang (https://github.com/haoel/mTLS)
