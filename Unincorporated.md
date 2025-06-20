@@ -605,6 +605,127 @@ recurring_business_events_south_of_equator:
     source: "[Science and the Sea](https://www.scienceandthesea.org/program/trade-winds)"
 ```
 
+## Sociology
+```
+burial_vs_cremation:
+  - year: 100_AD
+    continents:
+      Europe:
+        dominant_practice: "Burial (inhumation)"
+        land_use: "Moderate; Roman cemeteries placed outside city walls"
+        cremation:
+          prevalence: "Common among Roman elites"
+          rationale: "Practicality, legacy, and symbolism"
+      Asia:
+        dominant_practice: "Cremation"
+        land_use: "Low; ashes scattered or stored compactly"
+        cremation:
+          prevalence: "Widespread in India and Southeast Asia"
+          rationale: "Religious—Hinduism and early Buddhism"
+      Africa:
+        dominant_practice: "Burial"
+        land_use: "High, especially in monumental tombs"
+        cremation:
+          prevalence: "Rare"
+          rationale: "Spiritual beliefs in physical afterlife"
+      Americas:
+        dominant_practice: "Burial"
+        land_use: "Moderate; mounds and ceremonial burial sites"
+        cremation:
+          prevalence: "Sparse"
+          rationale: "Regionally isolated practices"
+      Australia:
+        dominant_practice: "Burial and Cremation (Aboriginal rites)"
+        land_use: "Minimal; bodies often cremated or placed in natural settings"
+        cremation:
+          prevalence: "Regionally practiced"
+          rationale: "Spiritual customs; cremation used for high-status individuals or practical reasons"
+      Antarctica:
+        dominant_practice: "Marine mammal scavenging and natural decomposition"
+        land_use: "None; no terrestrial mammals or burial behavior"
+        cremation:
+          prevalence: "Nonexistent"
+          rationale: "Dominant mammals (e.g., seals, whales) die at sea or on ice; remains are left to natural processes"
+
+  - year: 1000_AD
+    continents:
+      Europe:
+        dominant_practice: "Burial"
+        land_use: "High; church-centered cemeteries and ossuaries"
+        cremation:
+          prevalence: "Suppressed"
+          rationale: "Banned or discouraged by Christian doctrine"
+      Asia:
+        dominant_practice: "Cremation"
+        land_use: "Low; continued space efficiency"
+        cremation:
+          prevalence: "Dominant in India, Japan, Tibet"
+          rationale: "Strong religious continuity"
+      Africa:
+        dominant_practice: "Burial"
+        land_use: "Moderate to high"
+        cremation:
+          prevalence: "Minimal"
+          rationale: "Islamic taboo and tribal traditions"
+      Americas:
+        dominant_practice: "Burial"
+        land_use: "Moderate"
+        cremation:
+          prevalence: "Uncommon"
+          rationale: "Ceremonial burials dominant"
+      Australia:
+        dominant_practice: "Burial and Cremation (Aboriginal traditions)"
+        land_use: "Low; burial in trees, caves, or shallow earth; cremation in some regions"
+        cremation:
+          prevalence: "Culturally specific"
+          rationale: "Varied by tribe; cremation used for ritual purification or expedience"
+      Antarctica:
+        dominant_practice: "Natural death in marine ecosystems"
+        land_use: "Minimal; carcasses decompose in ocean or are scavenged"
+        cremation:
+          prevalence: "Nonexistent"
+          rationale: "No fire-based behavior; ecological recycling through predation and decay"
+
+  - year: 2000_AD
+    continents:
+      Europe:
+        dominant_practice: "Mixed"
+        land_use: "High urban pressure leading to cremation shift"
+        cremation:
+          prevalence: "Significant increase"
+          rationale: "Secularization and land conservation"
+      Asia:
+        dominant_practice: "Cremation"
+        land_use: "Low; use of columbaria and urns"
+        cremation:
+          prevalence: "Dominant in many regions"
+          rationale: "Cultural continuity and urban constraints"
+      Africa:
+        dominant_practice: "Burial"
+        land_use: "High in urban cemeteries"
+        cremation:
+          prevalence: "Limited but emerging"
+          rationale: "Space concerns in metropolitan areas"
+      Americas:
+        dominant_practice: "Mixed"
+        land_use: "Strained in urban centers"
+        cremation:
+          prevalence: "Rising sharply in U.S. and Canada"
+          rationale: "Cost, convenience, land scarcity"
+      Australia:
+        dominant_practice: "Cremation (urban); Burial (rural/traditional)"
+        land_use: "Urban land scarcity favors cremation; rural areas maintain burial plots"
+        cremation:
+          prevalence: "Over 70% in metropolitan areas"
+          rationale: "Cost-effective, space-saving, and increasingly secular preferences"
+      Antarctica:
+        dominant_practice: "Ecological decomposition among marine mammals"
+        land_use: "None; no land-based mortuary behavior"
+        cremation:
+          prevalence: "Nonexistent"
+          rationale: "Dominant mammals (e.g., crabeater seals, orcas, whales) follow natural trophic cycles; no symbolic treatment of death"
+```
+
 ## Inspiration
 
 - **José Valim**: [GitHub Profile](https://github.com/josevalim)
