@@ -86,6 +86,8 @@ MadeinTYO -instagram -spotify -iheart -reddit -wikipedia -twitter -soundcloud -t
 
 tandagod site:org
 
+Jean-Jacques-Dessalines site:org -wikipedia -britannica -medium
+
 2pac -imdb -wikipedia -twitter -instagram -youtube -apple -tiktok -genius -soundcloud -facebook -vk -spotify -reddit -quora -nytimes
 
 "is an informal unincorporated" "18"
