@@ -190,6 +190,8 @@
 
 >And we have sought [to reach] the heaven but found it filled with powerful guards and burning flames.
 
+>He who fans a spark into flame shall be burned by the fire
+
 >I only warn you
 
 >Indeed, those who disbelieve - it is all the same for them whether you warn them or do not warn them - they will not believe
@@ -1036,6 +1038,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And when it is said to them, "Believe as the people have believed," they say, "Should we believe as the foolish have believed?" Unquestionably, it is they who are the foolish, but they know [it] not.
 
+>The fool shouts before the storm breaks.
+
 >an image formed by the art and imagination of man
 
 >I praise you seven times a day for your righteous judgments
@@ -1091,6 +1095,8 @@ Our signs: he detached himself from them; so Satan pursued him
 >poverty; We will provide for you and them in order that you not despair over what has eluded you and not exult [in pride] over what He has given you.
 
 >Don't desire the night, when people suddenly die
+
+>If you have heard a word, let it die with you. Be brave, it will not make you burst
 
 >no physical desire
 
@@ -1983,6 +1989,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >you say what you do not do
 
 >A righteous man hateth lying: but a wicked man is loathsome, and cometh to shame.
+
+>Beware then of useless murmuring, and keep your tongue from slander; because no secret word is without result, and a lying mouth destroys the soul
+
+>A sinful man will stir up friends, and make debate among them that be at peace
 
 >If He should ask you for them and press you, you would withhold, and He would expose your unwillingness.
 
