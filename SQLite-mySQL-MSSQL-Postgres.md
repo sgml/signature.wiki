@@ -865,6 +865,20 @@ http://www.cs.sjsu.edu/faculty/kim/nosql/contents/presentation/slides/ScalableSQ
 ## NoSQL / NewSQL
 * http://nosql-database.org/
 
+## Data Seeding
+### GitLab Case Study Data
+
+| Aspect                          | Description |
+|----------------------------------|-------------|
+| **Use Case**                   | Populating GitLab's PostgreSQL database with core data (roles, users, settings) at setup and in CI/CD environments. |
+| **Deployment Context**         | Applies to both self-managed installations and GitLab.com cloud deployments; ensures consistency and scalability across environments. |
+| **CI/CD Integration**          | Seeded databases are persisted using artifacts; enables reproducible testing and faster pipelines. |
+| **Multi-Tenant Strategy**      | During tenant provisioning, baseline data is seeded per namespace, supporting GitLab’s SaaS architecture. |
+| **Migration Use**              | Seeding used in post-deployment migrations to safely initialize or backfill new tables and settings. |
+| **Scalability Goal**           | Ensures idempotent, environment-agnostic initialization for horizontal scaling and automation. |
+| **Implementation Tools**       | Ruby seed files, ActiveRecord (Rails ORM), database tasks via Rake and post-deploy jobs. |
+| **Relevant Resources**         | [Database Dev Guidelines](https://docs.gitlab.com/development/database/), [Architecture Handbook](https://handbook.gitlab.com/handbook/engineering/architecture/guidelines/database/), [CI seeding example](https://stackoverflow.com/questions/69668866/persisting-gitlab-ci-service-data-across-jobs-in-a-pipeline-or-how-to-seed-dat) |
+
 ## MMA
 <pre>
 select
