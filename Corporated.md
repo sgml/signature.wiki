@@ -40,6 +40,50 @@
 | Director Over Age 95 | [Um filme falado (2003; A Talking Picture))](https://www.theguardian.com/film/2010/may/13/manoel-oliveira-cannes-film-festival) | Manoel de Oliveira | 95 |
 | Director Over Age 100 | [O Gebo e a sombra (2012; Gebo and the Shadow)](https://www.moma.org/calendar/events/8492) | Manoel de Oliveira | 104 |
 
+## Rewriters
+```
+collective_avoidance_cases_bce:
+  - event: "Battle of Kadesh"
+    date: "c. 1274 BCE"
+    parties: ["Egypt", "Hittites"]
+    official_narrative: "Pharaoh Ramesses II declared a great victory"
+    reality: "Likely a stalemate followed by peace treaty"
+    historical_mechanism: 
+      - monumental inscriptions
+      - triumphalist propaganda
+    avoidance_method: "Failure reframed as victory through state-controlled narrative"
+
+  - event: "Sicilian Expedition"
+    date: "415–413 BCE"
+    parties: ["Athens"]
+    official_narrative: "Later rhetoric emphasized betrayal or noble intentions"
+    reality: "Catastrophic military failure"
+    historical_mechanism:
+      - scapegoating leaders (e.g., Alcibiades)
+      - shifting blame
+    avoidance_method: "Moral redirection and reputational preservation"
+
+  - event: "Battle of the Caudine Forks"
+    date: "321 BCE"
+    parties: ["Rome", "Samnites"]
+    official_narrative: "Roman resilience and honor emphasized"
+    reality: "Roman consuls surrendered and suffered ritual humiliation"
+    historical_mechanism:
+      - sanitized annals
+      - symbolic reinterpretation
+    avoidance_method: "Ritual acknowledgment reframed as moral strength"
+
+  - event: "Fall of Nineveh"
+    date: "612 BCE"
+    parties: ["Assyrian Empire", "Babylon and Media"]
+    official_narrative: "Largely erased by lack of Assyrian records"
+    reality: "Decisive fall of a major power"
+    historical_mechanism:
+      - narrative controlled by successor states
+      - demonization of fallen empire
+    avoidance_method: "Erasure and moralization by victors"
+```
+
 ## Deadlines
 ```
 date_driven_kpis:
