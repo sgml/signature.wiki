@@ -163,3 +163,47 @@ https://support.microsoft.com/en-us/windows/snap-your-windows-885a9b1e-a983-a3b1
 https://www.irfanview.com/
 
 https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
+
+## Windows 10 ISO Debloat Process
+
+### ⚙️ How to Debloat a Standard Windows 10 ISO (Fully Offline, Before Installation)
+
+1. **Download and Extract ISO**
+   - Get the official ISO from Microsoft.
+   - Use tools like 7-Zip or mount it to extract contents.
+
+2. **Load into NTLite**
+   - [Download NTLite](https://www.ntlite.com/) and open the extracted Windows image.
+   - Select your Windows edition (e.g., Home, Pro) for editing.
+
+3. **Remove Components**
+   - Within NTLite’s **Components** section:
+     - Uncheck or remove:
+       - Cortana
+       - Edge
+       - Xbox/UWP apps
+       - OneDrive
+       - Telemetry & Cloud Experience Host
+       - **Microsoft Defender Antivirus**
+         - Located under: `Security > Microsoft Defender Antivirus`
+         - Set to **Remove** to ensure it's stripped entirely from install media
+
+4. **Disable Defender-Related Scheduled Tasks & Services**
+   - Still in NTLite:
+     - Navigate to the **Services** section and disable:
+       - `Windows Defender Service (WinDefend)`
+       - `Security Center (wscsvc)`
+     - Under **Scheduled Tasks**, disable:
+       - `Windows Defender Cache Maintenance`
+       - `Windows Defender Cleanup`
+       - `Windows Defender Verification`
+
+5. **Apply Changes and Rebuild ISO**
+   - Use NTLite to apply changes.
+   - Rebuild the ISO with the modified image.
+
+6. **Create Bootable USB**
+   - Use Rufus or Ventoy to flash the new ISO to a USB stick.
+
+7. **Install the OS**
+   - Boot from USB and install your fully debloated Windows 10—**no post-install cleanup required**.
