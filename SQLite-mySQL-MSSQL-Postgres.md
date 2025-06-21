@@ -295,6 +295,7 @@ migration_workflow:
 * https://mr-khan.gitlab.io/postgresql/2018/05/02/database-backup-restore-postgresql.html
 ### Host-Based Authentication (hba)
 * https://www.postgresql.org/docs/current/auth-pg-hba-conf.html
+* https://www.postgresql.org/docs/9.1/auth-methods.html
 * https://docs.digitalocean.com/products/databases/postgresql/how-to/migrate/
 ### postgresql.conf
 * https://wiki.postgresql.org/images/5/59/FlexiblePostgreSQLConfiguration.pdf
