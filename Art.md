@@ -243,6 +243,10 @@ Thought I was a donut, you tried to glaze me
 # Super OGs
 * https://evolutionoftheprogress.com/ancient-acoustic-technologies/
 * https://gutenberg.org/ebooks/author/880
+* https://www.nypl.org/events/exhibitions/galleries/beginnings/item/3563
+* https://www.publicbooks.org/we-have-dared-to-be-free/
+* https://forfhaiti.org/etiquette-produit/jean-jacques-dessalines/
+* http://asshum.org/jean-jacques-dessalines-1758-1806
 
 ## OGs
 * https://talesfromthelaboratory.typepad.com/tales_from_the_microbial_/2007/05/pearl_fryars_to.html
@@ -287,6 +291,8 @@ Thought I was a donut, you tried to glaze me
 * https://www.runnersworld.com/runners-stories/a20866241/102-year-old-track-star/
 * https://oldmangametips.com/amare-stoudemire-recommends-zion-start-shooting-more/
 * https://www.sportsnet.ca/wnba/article/black-athletes-say-their-voices-are-needed-now-more-than-ever/
+* https://ibw21.org/news/former-u-s-congressman-charles-bernard-rangel-dies-at-94/
+
 * "Deeronn Booker" 2025 -facebook -instagram -reddit -threads -youtube 
 * https://en.wikipedia.org/wiki/Joel_Augustus_Rogers
 * https://en.wikipedia.org/wiki/Gabriel_Okara
