@@ -137,6 +137,12 @@ Approach:
 * https://severalnines.com/blog/overview-pgmodeler-postgresql/
 
 ### pg_dump / pg_restore
+
+#### Change Data Capture
+* Manually replicate schema: Use SCT, pg_dump --schema-only, or equivalent.
+* Copy procedural code (if needed): Functions, triggers, SPs via separate scripting.
+* Use DMS to migrate data: Configure endpoints, replication task, mapping rules.
+
 #### Table of Contents Creation, Editing, and Reuse
 ```
 import re
