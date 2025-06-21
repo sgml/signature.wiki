@@ -10,6 +10,59 @@ Drive: The Surprising Truth About What Motivates Us: ISBN-13: `9781594484803`
 
 The Happiness Advantage: How a Positive Brain Fuels Success in Work and Life: ISBN-13: `9780307591541`  
 
+### Autobiographies
+
+#### 1. *A Woman Alone: Autobiographical Writings* — Bessie Head  
+- **Born:** Pietermaritzburg, South Africa  
+- **Died:** 1986  
+- **Profession:** Teacher and writer  
+- **Narrative Strategy:** Reframes exile, mental illness, and marginalization as spiritual and creative clarity.  
+- **ISBN:** 9780435909834
+
+#### 2. *The Seed is Mine: The Life of Kas Maine, a South African Sharecropper 1894–1985* — Oral history edited by Charles van Onselen  
+- **Born:** South Africa  
+- **Died:** 1985  
+- **Profession:** Sharecropper  
+- **Narrative Strategy:** Through oral testimony, Maine and her family reframe lifelong exploitation as endurance and quiet resistance.  
+- **ISBN:** 9780864863073
+
+#### 3. *Let Me Be Myself: The Autobiography of Anne Hope* — Anne Hope  
+- **Born:** Vryburg, South Africa  
+- **Died:** 2015  
+- **Profession:** Educator and community organizer  
+- **Narrative Strategy:** Reframes exile and systemic oppression as a crucible for spiritual and social transformation.  
+- **ISBN:** 9781920689946
+
+#### 4. *Tell Freedom: Memories of Africa* — Ruth First  
+- **Born:** Johannesburg, South Africa  
+- **Died:** 1982  
+- **Profession:** Journalist and academic  
+- **Narrative Strategy:** Personal essays and prison letters reframe political persecution as moral clarity.  
+- **ISBN:** 9780140036558
+
+#### 5. *My Traitor’s Heart* — Antjie Krog *(partial autobiography)*  
+- **Born:** Kroonstad, South Africa  
+- **Died:** 2022  
+- **Profession:** Poet and journalist  
+- **Narrative Strategy:** Blends memoir and reportage to reframe complicity and trauma as a path to moral reckoning.  
+- **ISBN:** 9780099585692
+
+#### 6. *My Place* — Sally Morgan  
+- **Born:** Perth, Western Australia  
+- **Status:** Living  
+- **Profession:** Artist and author  
+- **Narrative Strategy:** Reframes generational trauma and Aboriginal identity suppression as a journey toward truth and reclamation.  
+- **ISBN:** 9780949206312
+
+#### 7. *Unpolished Gem* — Alice Pung  
+- **Born:** Melbourne, Australia  
+- **Status:** Living  
+- **Profession:** Lawyer and writer  
+- **Narrative Strategy:** Reframes cultural alienation and familial pressure as sources of strength and identity.  
+- **ISBN:** 9781863951586
+
+---
+
 https://www.thriftbooks.com/tell-a-friend/
 
 https://hymnary.org/hymnal/FSAN107
