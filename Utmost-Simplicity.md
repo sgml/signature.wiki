@@ -1860,6 +1860,7 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 
 ## Simplest Forums
 1. https://en.wikipedia.org/wiki/Wikipedia:Village_pump_(miscellaneous)
+1. https://www.myfreemasonry.com
 1. https://archive.org/iathreads/forum-display.php?forum=general
 1. https://help.archive.org/help/forums-a-basic-guide/
 1. https://duc.avid.com/
