@@ -805,6 +805,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them, they say peace
 
+>Be not ignorant of anything in a great matter or a small.
+
 >The house of Israel has surrounded me with deceit. But Judah still walks with God
 
 >Who walks on the wings of the wind
