@@ -107,7 +107,7 @@ var foo = () => { return this.$store.state.sharedCache.sharedCache }
 </pre>
 
 ## References
-
+* https://wikitech.wikimedia.org/wiki/MediaWiki_Engineering/Guides/Backend_performance_practices
 * https://dev.to/thekashey/a-new-react-and-the-old-cache-15h5
 * https://css-tricks.com/render-caching-for-react/
 * https://remysharp.com/2019/10/01/blog-service-workers-and-the-chicken-and-the-egg
