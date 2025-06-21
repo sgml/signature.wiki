@@ -3498,6 +3498,9 @@ Each of these mushrooms is **safe, nutrient-rich, and versatile for cooking**. W
 * Greasy snacks (e.g., potato chips)
 * High-fat condiments (e.g., mayonnaise)
 * Processed meats (bacon, sausage, cold cuts)
+* Margarine
+* Microwave Popcorn
+* Frosting
 
 # Simplest Anti-Nutrition
 * Coffee Creamer
