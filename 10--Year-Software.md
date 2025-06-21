@@ -39,6 +39,7 @@
 * C#: BizTalk (https://docs.microsoft.com/en-us/biztalk/install-and-config-guides/whats-new-in-biztalk-server-2020)
 * C#: csclip (https://github.com/kiennq/csclip)
 * C#: Stride (https://www.stride3d.net/)
+* C#: FeedCord (https://github.com/Qolors/FeedCord)
 * Go: VFS (https://github.com/C2FO/vfs)
 * Go: Tiddly App Engine Server (https://github.com/rsc/tiddly)
 * Go: Boomer (https://github.com/myzhan/boomer)
