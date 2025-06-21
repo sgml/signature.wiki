@@ -193,6 +193,21 @@ writers_editors:
 * [Creating an AI Musician](https://www.youtube.com/watch?v=sS9wNOrw5EU)
 * [Predicting Musical Genres](https://tmthyjames.github.io/2018/february/Predicting-Musical-Genres/)
 
+## Patterns vs Modeling in OOP terminology
+OOP metaphors for regex vs machine learning:
+
+- **Regex as a static class**: defined once, tightly scoped, and does exactly what it says with no surprises.  
+- **Regex as a factory pattern**: it instantiates only those objects (strings) that precisely match its blueprint.  
+- **Regex as an interface contract**: every string must implement the expected “methods” (e.g., format) to be accepted.  
+- **Regex as a sealed class**: behavior is closed for modification; the structure is rigidly defined.  
+- **Regex generation as compile-time metaprogramming**: optimized, constrained, zero guesswork.
+
+- **ML as an abstract base class**: it learns how to implement methods by example, leaving behaviors open-ended.  
+- **ML as a dynamic dispatch system**: chooses its output based on learned runtime context.  
+- **ML as a strategy pattern**: selects among learned approaches depending on the situation.  
+- **ML as a polymorphic generator**: a single method (`generate_text`) might yield wildly different results depending on training.  
+- **ML as reflection**: introspecting data and adapting to it—even if no prior blueprint exists.
+
 ## NLG
 * title:machine title:learning title:lyrics -ext:pdf
 * https://github.com/llSourcell/Rap_Lyric_Generator/blob/master/MarkovRap.py
