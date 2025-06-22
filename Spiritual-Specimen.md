@@ -2545,6 +2545,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >By its aid thou shalt see with thine own eyes and not through the eyes of others.
 
+>Remove the log from your own eye
+
 >My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to work righteousness of which You will approve and make righteous for me my offspring. Indeed, I have repented to You
 
 >Those who avoid the major sins and immoralities, only [committing] slight ones. Indeed, your Lord is vast in forgiveness. He was most knowing of you when He produced you from the earth and when you were fetuses in the wombs of your mothers. So do not claim yourselves to be pure; He is most knowing of who fears Him.
