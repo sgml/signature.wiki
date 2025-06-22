@@ -345,6 +345,79 @@ lifecycle_methods:
     vuex: 'store.hotUpdate'
     pinia: 'not needed (store is reactive by default)'
 ```
+### Directives
+#### v-for adapter
+```
+<template>
+  <div>
+    <!-- Base case: if there are items, do the following -->
+    <template v-if="hasItems">
+      <!-- Render the first item using a scoped slot -->
+      <slot :item="head"></slot>
+      <!-- Recursively render the rest of the items if any -->
+      <recursive-list v-if="hasTail" :items="tail">
+        <!-- Pass the scoped slot through -->
+        <template v-slot="slotProps">
+          <slot :item="slotProps.item"></slot>
+        </template>
+      </recursive-list>
+    </template>
+  </div>
+</template>
+
+<script>
+export default {
+  name: "RecursiveList",
+  props: {
+    items: {
+      type: Array,
+      required: true,
+    },
+  },
+  computed: {
+    hasItems() {
+      return this.items && this.items.length > 0;
+    },
+    head() {
+      return this.items[0];
+    },
+    tail() {
+      return this.items.slice(1);
+    },
+    hasTail() {
+      return this.items.length > 1;
+    },
+  },
+};
+</script>
+```
+
+```
+<template>
+  <div>
+    <recursive-list :items="myList">
+      <!-- Define how to render each item via a scoped slot -->
+      <template v-slot="{ item }">
+        <div class="list-item">{{ item }}</div>
+      </template>
+    </recursive-list>
+  </div>
+</template>
+
+<script>
+import RecursiveList from './RecursiveList.vue';
+
+export default {
+  name: "App",
+  components: { RecursiveList },
+  data() {
+    return {
+      myList: ["Apple", "Banana", "Cherry", "Date"],
+    };
+  },
+};
+</script>
+```
 
 ## Vue2
 ```
