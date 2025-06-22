@@ -1883,7 +1883,9 @@ https://jsonresume.org
 ## Adobe AEM
 * https://trends.builtwith.com/websitelist/Adobe-Experience-Manager
 * https://trends.builtwith.com/websitelist/Adobe-Experience-Platform-Launch
-* 
+
+## Apache Solr
+* https://trends.builtwith.com/websitelist/SOLR
 
 ## Liferay
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=liferay
