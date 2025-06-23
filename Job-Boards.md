@@ -788,6 +788,18 @@ footer:
 * https://www.glassdoor.com/Career/erp-analyst-career_KO0,11.htm
 * https://www.redfishtech.com/jobs/frontend-architect/
 
+
+## Local Sector
+| Sector                      | Average Age (Approximate) | Notes                                                                 |
+|-----------------------------|---------------------------|-----------------------------------------------------------------------|
+| **State Legislature**       | 55–60 years old            | Most legislators are Gen X or Boomers; younger members remain a minority. |
+| **Community College Staffers** | 45–50 years old (est.)     | Based on CUPA-HR and institutional reports, staff (non-faculty) tend to be mid- to late-career professionals. |
+| **Legacy Banks**            | 40–48 years old            | Traditional banks retain long-tenured staff; skew older than fintech. |
+| **City Councils**           | 51.9 years old             | Based on national average for council members.                        |
+| **Libraries**               | 47.9 years old             | Librarians are typically mid- to late-career professionals.           |
+| **Adjunct Professors**      | 46 years old               | Often a mix of early-career academics and retirees.                   |
+| **Nonprofit IT Staff**      | 35–45 years old (est.)     | Varies by org size; often blends younger tech staff with older leadership. |
+
 ## Non-Profit
 
 ### Categories
