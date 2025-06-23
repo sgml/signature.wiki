@@ -1908,7 +1908,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Tales of Symphonia Chronicles & Tales of Graces F Dual Pack
 * Borderlands Triple Pack
 
-### PSN (https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games)
+### PSN (https://en.wikipedia.org/wiki/List_of_download-only_PlayStation_3_games) (https://delistedgames.com/fat-princess/)
 * FIFA 19
 * Fat Princess
 * Beyond Good and Evil HD
