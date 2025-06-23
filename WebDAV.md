@@ -56,6 +56,30 @@ systems:
     brief_explanation: "TinCanPHP is an MIT-licensed library for xAPI that—via add‑on modules—offers basic WebDAV integration for managing file attachments alongside experience data."
 ```
 
+## Interop
+```
+ - category: "Akomo Ntoso"
+    webdav_support_score: "4/10"
+    top_system: "Akomando"
+    license: "MIT"
+    core_webdav_documentation_url: "https://legisinfo.com/category/akoma-ntoso/"
+    brief_explanation: >
+      Akomando is an MIT‑licensed, document‑centered library for handling Akoma Ntoso documents.
+      It claims native support for WebDAV integration, enabling direct file management without the need
+      for add‑ons or extensions.
+
+  - category: "LegalXML/Akoma Ntoso Implementation"
+    webdav_support_score: "N/A"
+    top_system: "LegaldocML AkomaNtoso"
+    license: "CC BY 2.0"
+    core_webdav_documentation_url: "https://github.com/oasis-open/legaldocml-akomantoso"
+    brief_explanation: >
+      LegaldocML AkomaNtoso is the OASIS TC Open Repository offering schema files, examples, and
+      exemplificative implementations for LegalXML standards including Akoma Ntoso.
+      While it provides comprehensive support for LegalXML, it does not include native WebDAV integration.
+
+```
+
 ## Libraries
 * https://yandex.com/dev/disk/webdav
 * https://nextcloud.com/blog/using-webdav-fs-to-access-files-in-nextcloud/
