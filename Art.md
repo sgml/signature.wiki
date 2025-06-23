@@ -184,6 +184,8 @@ Thought I was a donut, you tried to glaze me
 * https://www.moviequotes.com/s-movie/fresh/
 * https://www.thequiz.com/can-you-match-the-epic-samuel-l-jackson-quote-to-the-movie/
 * https://screenblabs.wordpress.com/2015/05/13/treasure-chest-some-things-are-always-fresh-1994/
+* The Seven Minutes
+* Buck and the Preacher
 
 ## Comics
 * Falcon 
