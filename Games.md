@@ -1898,7 +1898,6 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Retro City Rampage DX 
 * Metal Gear Solid V: The Phantom Pain
 * Star Ocean: Second Evolution
-* The Disgaea Triple Play Collection
 * Metal Gear Solid: The Legacy Collection
 * The ICO & Shadow of the Colossus Collection
 * Zone of the Enders HD Collection
