@@ -57,6 +57,7 @@ systems:
 ```
 
 ## Libraries
+* https://yandex.com/dev/disk/webdav
 * https://nextcloud.com/blog/using-webdav-fs-to-access-files-in-nextcloud/
 * https://www.npmjs.com/package/etl-gun?activeTab=dependencies
 * https://jackrabbit.apache.org/jcr/components/jackrabbit-webdav-library.html
