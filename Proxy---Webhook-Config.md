@@ -1,4 +1,7 @@
 ## Webhooks
+* https://w3c.github.io/w3c-api/webhooks
+
+>WebHooks are a convention. They are HTTP callbacks. Moreover, they are user-defined HTTP callbacks. You and/or your app signs up for notification when something happens and your URL endpoint will get an HTTP POST when that thing happens
 
 WebHooks are HTTP POSTs bound to a URL which will fire a callback to respond to requests sent to it to facilitate server-sent events ala an XML push parser. For example:
 
