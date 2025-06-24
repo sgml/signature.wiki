@@ -1840,7 +1840,7 @@ certifications:
     url: https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/?practice-assessment-type=certification
 ```
 ### Auditing
-#### Codidact
+#### Certifications
 
 | Certification | Max Cost (USD) | URL |
 |---------------|----------------|-----|
@@ -1918,7 +1918,8 @@ https://jsonresume.org
 * https://www.indeed.com/jobs?q=liferay
 * "java 21" site:greenhouse.io
 
-## Keycloak / OAuth / OpenID / WS-Federation / WS-Security / SAML
+## Keycloak / OAuth / OpenID / WS-Federation / WS-Security / SAML / Active Directory
+* https://www.cityofhopejobs.org/job/8205/sr-active-directory-engineer-information-technology-us/
 * https://www.linkedin.com/jobs/search/?geoId=92000000&keywords=oauth
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=WS-Federation
 * certified site:linkedin.com remote "west coast" saml -gcp -azure
