@@ -1,3 +1,38 @@
+# For Powershell Users
+## Recursion
+### Powershell
+```
+function Invoke-Factorial {
+    param (
+        [int]$n
+    )
+
+    if ($n -le 1) {
+        return 1
+    } else {
+        $prev = Invoke-Factorial ($n - 1)
+        return ($n * $prev)
+    }
+}
+
+# Example usage
+Write-Output (Invoke-Factorial 5)  # Output: 120
+```
+
+### TCL
+```
+proc factorial {n} {
+    if {$n <= 1} {
+        return 1
+    } else {
+        set prev [factorial [expr {$n - 1}]]
+        return [expr {$n * $prev}]
+    }
+}
+
+puts [factorial 5]  ;# Output: 120
+```
+
 # FAQs
 
 https://www.tutorialspoint.com/tcl-tk/tcl_packages.htm
