@@ -484,6 +484,11 @@ best_practices:
 * https://gist.github.com/fghber/123998fdcdf00cd30fd552dc3494c831
 * https://dbpedia.org/page/JSONiq
 
+## XPointer / XInclude
+* https://stamm-wilbrandt.de/en/blog/
+* https://www.w3.org/TR/xptr-xpointer/
+* https://devdoc.net/web/developer.mozilla.org/en-US/docs/XInclude.html
+
 ## JSONPath
 * https://mvnrepository.com/artifact/com.jayway
 * https://github.com/json-path/JsonPath
