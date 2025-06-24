@@ -734,6 +734,15 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://blogs.oracle.com/solaris/gnu-hash-elf-sections-v2
 * http://blog.k3170makan.com/2018/10/introduction-to-elf-format-part-vi_18.html
 
+## GNU Make
+```
+# Recursive factorial using GNU Make
+factorial = $(if $(filter 1,$1),1,$(shell echo $$(($(1) * $(call factorial,$$(($(1)-1)))))))
+
+all:
+    @echo $(call factorial,5)  # Output: 120
+```
+
 ## LAMP
 * http://highscalability.com/flickr-architecture
 
