@@ -1094,7 +1094,15 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * accessibility specialist
 
 ## Demand
+### On-Site
 
+| Role                      | Certification (One-Time or Minimal Renewal)   | Former Degree Requirement             |
+|---------------------------|-----------------------------------------------|----------------------------------------|
+| **Certified Welder**      | AWS Certified Welder (no CEUs)                | Bachelor’s in Mechanical Engineering   |
+| **Telecom Tower Climber** | NWSA TTT-1 Certification                      | Bachelor’s in Telecommunications       |
+| **Utility Locator**       | NULCA Certification (no CEUs)                | Bachelor’s in Civil Engineering        |
+
+### Remote
 | Role                  | Change in Openings (2022-2024) | Key Factors | Most In-Demand Tech Stack | Degree Requirements | Certification Requirements |
 |----------------------|-----------------------------|-------------|---------------------------|--------------------|---------------------------|
 | **DevOps Engineer**  | 📈 **Increased ~12%** | High demand for automation, CI/CD, and cloud-native infrastructure | Kubernetes, Terraform, Docker, AWS/GCP, CI/CD (Jenkins, GitHub Actions) | Bachelor's in Computer Science, IT, or related field | Microsoft Certified: DevOps Engineer Expert, AWS DevOps Engineer - Professional |
