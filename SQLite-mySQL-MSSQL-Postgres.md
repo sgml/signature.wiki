@@ -297,6 +297,8 @@ migration_workflow:
 * https://www.postgresql.org/docs/current/auth-pg-hba-conf.html
 * https://www.postgresql.org/docs/9.1/auth-methods.html
 * https://docs.digitalocean.com/products/databases/postgresql/how-to/migrate/
+* https://stackoverflow.com/questions/18664074/getting-error-peer-authentication-failed-for-user-postgres-when-trying-to-ge
+* https://stackoverflow.com/questions/10845998/i-forgot-the-password-i-entered-during-postgresql-installation
 ### postgresql.conf
 * https://wiki.postgresql.org/images/5/59/FlexiblePostgreSQLConfiguration.pdf
 * https://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server
