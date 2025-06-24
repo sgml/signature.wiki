@@ -2051,6 +2051,7 @@ END {
 1. https://motherboarddb.com/motherboards/?year=2019,2020&chipset=2,64,77
 
 ## Simplest Forum Organization
+1. https://community.ibm.com/community/user/profile/contributions/contributions-list?UserKey=b62269be-cb53-4d12-8acb-15a73bb30407
 1. https://developer.apple.com/support/forums-tags/
 1. https://www.developerfusion.com/t/coldfusion/forum/
 
@@ -2618,6 +2619,7 @@ Based on the number of GitHub projects, here is the reordered list from least to
 
 ## Simplest Portfolio
 * https://en.wikipedia.org/wiki/User:Adam_Cuerden
+* https://gist.github.com/Hermann-SW
 
 ## Simplest DSSSL Overview
 * https://www.mulberrytech.com/dsssl/dsssldoc/handbook.html
@@ -2876,6 +2878,7 @@ Given a school-issued Chromebook with no browser extensions, Google Apps Scripts
 
 ## Simplest Blog
 1. http://www.aaronsw.com/weblog/
+1. https://stamm-wilbrandt.de/en/
 1. https://www.rogerebert.com/reviews/memento-2001
 1. https://www.foundsf.org/index.php?title=The_Olympic_Club
 1. https://issuu.com/dabneyra/docs/olympian_magazine_october_2020__extraordinary_squa/s/11961947
@@ -3606,6 +3609,7 @@ key_differences:
 * https://www.moodysanalytics.com/-/media/products/Moodys-Rating-Symbols-and-Definitions.pdf
 
 # Simplest Hardware Gauge
+* https://www.hackster.io/news/hermann-stamm-wilbrandt-gives-the-raspberry-pi-pico-web-server-client-over-usb-capabilities-74104c572db1
 * https://people.richland.edu/dkirby/compcases.htm
 * https://www.slideshare.net/slideshow/microkernel-evolution/19018410
 * https://en.wikipedia.org/wiki/Linux_for_PlayStation_2
