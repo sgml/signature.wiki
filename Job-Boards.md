@@ -907,6 +907,7 @@ footer:
 * https://trends.builtwith.com/websitelist/Vue-v2
 * https://trends.builtwith.com/websitelist/JavaScript-Modules
 * https://trends.builtwith.com/websitelist/D3-JS
+* https://trends.builtwith.com/websitelist/Dexie.js
 
 ```
 organizations_using_vue_js:
