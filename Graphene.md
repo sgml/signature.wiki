@@ -1,3 +1,66 @@
+## Middleware
+```
+import graphene
+
+# Define a logging middleware
+class LoggingMiddleware:
+    def resolve(self, next_, root, info, **args):
+        field = info.field_name
+        print(f"[⏳] Resolving field: {field}")
+        result = next_(root, info, **args)
+        print(f"[✅] Resolved field: {field}")
+        return result
+
+# Sample schema
+class Query(graphene.ObjectType):
+    hello = graphene.String()
+
+    def resolve_hello(self, info):
+        return "Hello from Graphene"
+
+schema = graphene.Schema(query=Query, middleware=[LoggingMiddleware()])
+```
+
+### Explanation
+```
+Absolutely! In Graphene, you can wrap a resolver using custom middleware to add cross-cutting behavior—like logging, authorization checks, or even performance monitoring—around your field resolution.
+
+Here’s a minimal but practical example of **wrapping a resolver** with middleware:
+
+---
+
+### 🧩 Example: Logging Resolver Middleware
+
+```python
+import graphene
+
+# Define a logging middleware
+class LoggingMiddleware:
+    def resolve(self, next_, root, info, **args):
+        field = info.field_name
+        print(f"[⏳] Resolving field: {field}")
+        result = next_(root, info, **args)
+        print(f"[✅] Resolved field: {field}")
+        return result
+
+# Sample schema
+class Query(graphene.ObjectType):
+    hello = graphene.String()
+
+    def resolve_hello(self, info):
+        return "Hello from Graphene"
+
+schema = graphene.Schema(query=Query, middleware=[LoggingMiddleware()])
+```
+
+---
+- `resolve()` wraps every resolver call.
+- You can inspect the field name, arguments, context (`info.context`), etc.
+- It allows injection of behavior **before and after** resolver execution.
+
+Graphene supports composing them via `MiddlewareManager`.
+```
+
 ## Query Validators
 Standard query validators can be used to test enforcement of security best practices such as the enforcement of a maximum depth for any operation in a GraphQL document or verifying that your schema cannot be introspected.
 
