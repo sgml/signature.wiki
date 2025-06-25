@@ -1,3 +1,54 @@
+## Atlassian Products with Official GNU Equivalents
+
+### Jira Software
+- Summary: Issue tracking and agile workflow system.
+- GNU Equivalent: **GNATS** (GNU Bug Tracking System)
+- Notes: Email- and CLI-based bug tracking, suitable for software development tracking but lacks web interface or agile boards.
+
+### Confluence
+- Summary: Team collaboration and documentation wiki.
+- GNU Equivalent: **GNU Texinfo**, **GNU Emacs Org-mode**
+- Notes: Texinfo for structured manuals and documentation; Org-mode for collaborative note-taking, outlines, and literate programming.
+
+### Bamboo
+- Summary: CI/CD pipeline automation and build orchestration.
+- GNU Equivalent: **GNU Make**, **GNU Parallel**
+- Notes: Make is the classic build automation tool; Parallel provides parallel execution of jobs in CI-style workflows.
+
+### Jira Service Management
+- Summary: Ticketing and IT service desk system.
+- GNU Equivalent: **GNATS**
+- Notes: While not designed specifically for ITSM, GNATS can be adapted as a basic helpdesk/ticketing system.
+
+
+## Google Workspace Components with GNU Equivalents
+
+### Gmail (Email)
+- Summary: Web-based email client with integrated inbox, labels, and threading.
+- GNU Equivalent: **GNU Mailutils**
+- Notes: A comprehensive mail handling suite with support for reading, sending, and managing messages via POP3, IMAP, and SMTP.
+
+### Google Docs (Word Processor)
+- Summary: Real-time collaborative document editor.
+- GNU Equivalent: **GNU Emacs + Org-mode**, **GNU TeXmacs**
+- Notes: Emacs with Org-mode supports structured writing and exporting to multiple formats; TeXmacs offers a LaTeX-friendly graphical editor.
+
+### Google Sheets (Spreadsheets)
+- Summary: Online spreadsheet with formulas and collaboration.
+- GNU Equivalent: **GNU Emacs Org-mode tables**
+- Notes: While not graphical, Org-mode tables offer spreadsheet-like logic, formulas, and structure inside plain text documents.
+
+### Google Slides (Presentations)
+- Summary: Web-based collaborative slide creation.
+- GNU Equivalent: **GNU Emacs Org-mode + Beamer Export**, **GNU TeXmacs**
+- Notes: Org-mode exports structured slide decks via LaTeX Beamer; TeXmacs provides WYSIWYG slide authoring with mathematical content.
+
+### Google Calendar
+- Summary: Shared calendar and appointment scheduling.
+- GNU Equivalent: **GNU Emacs Calendar + Diary**
+- Notes: Emacs includes built-in calendar, diary reminders, and agenda views. Supports alarms and recurring events.
+
+
 ## Vim
 ### Troubleshooting
 * sudo apt-get install vim-gui-common
