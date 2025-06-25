@@ -454,6 +454,21 @@ T. Hill
 B. Cooks
 M. Thomas
 
+Here’s the updated table of **team sport athletes** who:
+
+- Started their sport **after age 17**
+- Had a **total professional career of 5 years or less**
+- Includes both **amateur debut age** and **pro debut age**
+
+### Late-Starters in Team Sports
+
+| Athlete           | Sport                  | Age Started | Amateur Debut Age | Pro Debut Age | Pro Career (Years Active) | Notes |
+|------------------|------------------------|-------------|-------------------|---------------|----------------------------|-------|
+| **Vince Papale** | American Football (NFL) | 22          | 22                | 30            | 1976–1978 (2 seasons)      | Former teacher and track athlete; walked on to the Eagles with no college football experience. |
+| **Carl Weathers** | American Football (NFL/CFL) | ~20        | ~20               | 22            | 1970–1974 (4 seasons)      | Played at San Diego State after starting late; later became an actor. |
+| **Chris Hogan**   | American Football (NFL) | 22          | 22                | 24            | 2012–2016 (5 seasons)      | Played college lacrosse; switched to football post-graduation. |
+| **Mark Bavaro**   | American Football (NFL) | ~18         | ~18               | 22            | 1985–1990 (5 seasons)      | Played only one year of high school football; became a Pro Bowl tight end. |
+
 Success vs Mistake Rationale:
 A. Peterson - Needed an RB due to injury to D. Freeman
 L. Blount - Needed a replacement for J. Hill
