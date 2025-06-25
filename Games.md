@@ -26,6 +26,56 @@
 * https://www.youtube.com/watch?v=QT7x6w90pJY
 * https://www.youtube.com/watch?v=lfNTSEIT01k
 
+### Bug Ticket Anti-Pattern and Bug vs. Feature Distinction
+
+#### Anti-Pattern: "Invisible Bug Syndrome"
+- Symptoms:
+  - Vague or overly general titles (e.g., "Game crashes randomly")
+  - No steps to reproduce
+  - Missing observed/expected behavior
+  - No platform/environment information
+- Impact:
+  - QA cannot verify the issue
+  - Developers can’t reproduce or debug it
+  - Designers lack context to assess if it’s gameplay-related
+- Remedy:
+  - Structure bug tickets with:
+    - Clear, specific title (e.g., "Camera stutters when transitioning from sprint to crouch")
+    - Steps to reproduce
+    - Expected result
+    - Actual result
+    - Platform/build info
+    - Optional: video or screenshot
+
+#### Distinguishing Bug Tickets from Feature Tickets
+
+##### Bug Ticket
+- Criteria:
+  - Existing system or mechanic is behaving incorrectly
+  - Symptoms are unintended or broken
+- Examples:
+  - Collision error with terrain
+  - Enemy AI stalls when idle
+  - Cutscene audio plays out of sync
+
+##### Feature Ticket
+- Criteria:
+  - Desired functionality not yet implemented
+  - Enhancements or new mechanics
+- Examples:
+  - Add sliding mechanic to movement
+  - Introduce fast travel to map
+  - Create accessibility option for colorblind players
+
+#### Pro Tip: Tagging for Clarity
+- Use structured ticket tags or dropdowns:
+  - `ticket_type: BUG`
+    - Indicates regression or deviation from expected behavior
+  - `ticket_type: FEATURE`
+    - Describes new design, mechanic, or UI behavior
+  - Optional: `ticket_type: TECH_DEBT`, `ticket_type: ENHANCEMENT`
+
+
 ## Kingdom Specific Themes
 
 | System             | Title                          | Description                                                                                                                                                                                  |
