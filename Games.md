@@ -16,6 +16,9 @@
 ## Art
 * https://www.textartcopy.com/index.html
 
+## Counterfeit
+* https://www.techdirt.com/2025/03/07/no-phil-spencer-having-ai-mock-up-an-old-game-is-not-the-same-as-preserving-it/
+
 ## Design
 * https://www.gamedeveloper.com/business/postmortem-torpex-games-schizoid
 * https://www.gamedeveloper.com/programming/gameboy-advance-resource-management
