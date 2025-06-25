@@ -3482,7 +3482,7 @@ Each of these mushrooms is **safe, nutrient-rich, and versatile for cooking**. W
 
 | **Organ**          | **Minerals Supported**          | **Primary Functions**                              | **Non-Dairy Sources**                          |
 |-------------------|--------------------------------|--------------------------------------------------|-----------------------------------------------|
-| **Gall Bladder**  | Magnesium, Calcium             | Bile storage and release, fat digestion          | Spinach, almonds, sesame seeds               |
+| **Gall Bladder**  | Magnesium, Calcium             | Bile storage and release, fat digestion          | Spinach, almonds, flax seeds               |
 | **Urinary Bladder** | Zinc, Potassium, Sodium       | Urine storage, bladder lining health             | Pumpkin seeds, bananas, sea salt             |
 | **Heart**         | Magnesium, Potassium, Calcium  | Heart rhythm, muscle contraction                 | Avocados, sweet potatoes, leafy greens       |
 | **Brain**         | Magnesium, Copper              | Nerve function, cognitive health                 | Dark chocolate, pigeon peas, mushrooms       |
@@ -3508,6 +3508,7 @@ Each of these mushrooms is **safe, nutrient-rich, and versatile for cooking**. W
 * Margarine
 * Microwave Popcorn
 * Frosting
+* Alcohol
 
 # Simplest Anti-Nutrition
 * Coffee Creamer
