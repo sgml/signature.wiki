@@ -5,6 +5,7 @@
 * Tcl: lodash-tcl (https://github.com/jfrazx/lodash-tcl)
 * Tcl: tcl-vfs (https://github.com/greyltc/tcl-vfs)
 * C: SQLite (https://www.sqlite.org)
+* C: run-parts (https://salsa.debian.org/debian/debianutils/-/blob/master/run-parts.c?ref_type=heads)
 * C: Korn Shell (http://situ.im/posts/kornshell-2020-impossible-happens)
 * C: FFMPEG (https://ffmpeg.org/doxygen/trunk/)
 * C: libSDL ( http://www.libsdl.org/languages.php )
