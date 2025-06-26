@@ -1,3 +1,49 @@
+## Race Conditions
+
+
+### CVE-2022-4037 – GitLab OAuth Email Verification Race
+- **Impact**: Account Takeover  
+- **What Happened**: A race condition in GitLab’s OAuth flow allowed attackers to forge verified email addresses. If a user signed in via a third-party provider and quickly changed their email before verification completed, they could hijack accounts tied to that email.  
+- **Relevance**: Exploitable in high-latency or slow-rendering environments where timing gaps are more pronounced.
+
+### DOM Anecdote – Hidden Admin Fields and Conditional Removal
+- **Scenario**: A web app rendered admin-only form fields (e.g. `role=admin`) by default, then removed them via JavaScript if the user lacked privileges.
+- **Exploit**: On slow devices or networks (e.g. 2G, ISDN), attackers could intercept and submit the form before the DOM mutation occurred.
+- **Impact**: Privilege escalation or unauthorized access to admin features.
+- **Lesson**: Never rely on client-side logic to enforce access control. Always validate on the server.
+
+### CVE-2022-24800 – October CMS File Upload Race
+- **Impact**: Remote Code Execution  
+- **What Happened**: A race condition in the `fromData` method allowed unauthenticated users to upload files with attacker-controlled names. If timed correctly, this bypassed validation and led to RCE.  
+- **Relevance**: Exploitable via slow file systems or concurrent requests.
+
+### DOM Timing Anecdote – Flash of Unstyled Content (FOUC) and Data Leakage
+- **Scenario**: A site briefly displayed sensitive content (e.g. internal pricing tiers or debug flags) before CSS rules hid them.
+- **Exploit**: On slow connections, attackers could scrape the DOM before styles applied.
+- **Impact**: Information disclosure.
+- **Lesson**: FOUC isn’t just cosmetic—it can leak privileged UI states if not handled carefully.
+
+Here are some resources related to the issues we discussed:
+
+1. **Race condition in email verification (CVE-2022-4037):**  
+   https://huntr.dev/bounties/3723b4e2-2cdb-40e1-a513-02c7e35ad36b/
+
+2. **Form field manipulation via DOM race (theoretical analysis):**  
+   https://portswigger.net/research/bypassing-hidden-form-field-controls-with-timing-attacks
+
+3. **Bug bounty case involving form input race condition abuse:**  
+   https://hackerone.com/reports/670478
+
+4. **Client-side race condition exploitation using slow devices:**  
+   https://blog.doyensec.com/2020/03/17/client-side-race-conditions.html
+
+5. **OWASP: DOM-based access control issues:**  
+   https://owasp.org/www-community/attacks/DOM_Based_Attacks
+
+6. Hidden functionality can be uncovered by examining ways user inputs are validated: https://par.nsf.gov/servlets/purl/10172957&ved=2ahUKEwiJiLmBrI-OAxVnPkQIHTBAFPAQFnoECBgQAQ&usg=AOvVaw1j2T4yNbV41NuVQNLgEuS8
+
+7. Time-of-Check-Time-of-Use race condition: https://www.youtube.com/watch?v=__Yx7Zw3O2E
+
 ## Featuritis
 * https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks/Main_features
 
