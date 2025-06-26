@@ -2251,6 +2251,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Chessmaster
 * I Spy Challenger
 * Ultimate Card Games
+* Spy Hunter / Super Sprint 2-in-1
 * Fire Emblem: The Binding Blade
 * Kirby and the Amazing Mirror
 * Hey Arnold: The Movie
