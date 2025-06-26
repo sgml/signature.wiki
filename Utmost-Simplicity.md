@@ -1154,6 +1154,9 @@ description:
 1. https://newerawindows.com/Content/our-story.html
 1. https://www.herodevs.com/pricing
 
+## Simplest Security Fix
+* https://meta.stackexchange.com/questions/402467/disable-cloudflares-email-address-obfuscation-feature
+
 ## Simplest Security Model
 * https://ikiwiki.info/security/
 * https://openrss.org/blog/how-google-helped-destroy-adoption-of-rss-feeds
