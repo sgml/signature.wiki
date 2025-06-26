@@ -1,4 +1,4 @@
->"To get portable data, you need to pick a representation that is usable in most programming languages"
+# >"To get portable data, you need to pick a representation that is usable in most programming languages"
 
 >"To get portable behavior, you need a maintainable program standard that runs on most computer systems"
 
@@ -708,7 +708,8 @@ Geocoding: USPS
 1. dotcom.com
 
 ## Simplest Bug Report
-1. https://github.com/jquery/jquery/issues/1735
+1. https://github.com/jquery/jquery/issues/173
+1. https://github.com/atlassian/github-for-jira/issues/372
 1. https://bugzilla.mozilla.org/buglist.cgi?component=Documentation&resolution=DUPLICATE&product=Bugzilla&bug_status=RESOLVED&query_format=advanced&classification=Server%20Software
 
 ## Simplest Bug Bounty
