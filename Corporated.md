@@ -18,6 +18,21 @@
 | Project Equity                                      | [project-equity.org](https://project-equity.org)                    | Research and analysis on cooperative models             | Publishes comprehensive reports on California’s cooperative landscape, collaborating with partners (including CCCD) to inform policy.       |
 | Sustainable Economies Law Center (SELC)             | [theselc.org](https://www.theselc.org)                                | Legal advocacy for sustainable and cooperative economies | While its scope is broad, SELC actively supports legal reforms and initiatives that benefit cooperatives and community-based enterprises.  |
 
+## Benefit Cooperatives
+| Name                        | Classification                                      | Website                                      | Founded   | Founder(s)                                                  |
+|-----------------------------|----------------------------------------------------|----------------------------------------------|-----------|-------------------------------------------------------------|
+| Patagonia, Inc.             | For-profit (Certified B Corporation, Benefit Corp) | [patagonia.com](https://www.patagonia.com/) | 1973-05-09| Yvon Chouinard                                              |
+| REI Co-op                   | For-profit (Consumer Cooperative)                  | [rei.com](https://www.rei.com/)             | 1938      | Lloyd and Mary Anderson                                     |
+| Warby Parker                | For-profit (Certified B Corporation)               | [warbyparker.com](https://www.warbyparker.com/) | 2010-02 | Neil Blumenthal, Andrew Hunt, David Gilboa, Jeffrey Raider |
+| Vital Farms                 | For-profit (Certified B Corporation)               | [vitalfarms.com](https://www.vitalfarms.com/)| 2007      | Matt O'Hayer                                                |
+| Seventh Generation          | For-profit (Certified B Corporation)               | [seventhgeneration.com](https://www.seventhgeneration.com/)| 1988 | Jeffrey Hollender, Alan Newman                             |
+| Dr. Bronner's              | For-profit (Certified B Corporation)               | [drbronner.com](https://www.drbronner.com/) | 1948      | Emanuel Bronner                                             |
+| Equal Exchange              | Worker Cooperative (Certified B Corporation)       | [equalexchange.coop](https://www.equalexchange.coop/) | 1986 | Rink Dickinson, Jonathan Rosenthal, Michael Rozyne         |
+| Alvarado Street Bakery      | Worker Cooperative                                 | [alvaradostreetbakery.com](https://www.alvaradostreetbakery.com/) | 1979 | Red Clover Worker's Brigade (notable early members)        |
+| Organic Valley              | Farmer Cooperative                                 | [organicvalley.coop](https://www.organicvalley.coop/) | 1988 | George Siemon, Wisconsin family farmers                    |
+| Cabot Creamery Co-operative | Dairy Cooperative                                  | [cabotcheese.coop](https://www.cabotcheese.coop/) | 1919 | 94 Vermont dairy farmers                                    |
+| Frontier Co-op              | Worker Cooperative (Certified B Corporation)       | [frontiercoop.com](https://www.frontiercoop.com/) | 1976 | Rick Stewart                                               |
+| PCC Community Markets       | Consumer Food Cooperative                          | [pccmarkets.com](https://www.pccmarkets.com/) | 1953 | John Affolter                                               |
 
 ### Sub-Entities
 
