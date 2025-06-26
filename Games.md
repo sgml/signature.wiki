@@ -2235,6 +2235,10 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * 3 Count Bout
 * Burning Fight
 * Waku Waku 7 - Rai Bakuoh
+* ZinTrick
+* ADK World
+* Samurai Shodown RPG
+* Crossed Swords II
 
 ## NGPC
 * Ogre Battle Gaiden: Prince of Zenobia
