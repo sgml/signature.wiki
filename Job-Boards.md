@@ -671,6 +671,7 @@ footer:
 * https://www.reddit.com/r/RokuDev/comments/1bslptl/where_can_i_find_a_brightscript_course/?rdt=62650
 * https://www.reddit.com/r/RokuDev/comments/1fvctxf/sr_roku_engineer_remote_worldwide_a_new_challenge/
 * https://www.fiverr.com/search/gigs?query=brightscript
+* https://trends.builtwith.com/websitelist/VideoGame-Schema
 * https://www.usebraintrust.com/hire/roku-developers
 * https://www.linkedin.com/search/results/all/?keywords=brightscript
 * https://www.ziprecruiter.com/jobs-search?search=roku&location=Remote+(USA)
