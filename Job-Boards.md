@@ -1035,6 +1035,9 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * multimedia engineer
 * https://www.womenofsiliconvalley.org/index
 
+### Degree
+* Bachelor's Degree in Textile Science, Apparel Engineering, Apparel Design
+
 ## Etc.
 * pawn
 * giveblood
