@@ -1,4 +1,5 @@
 ## Defaults
+
 >In all versions of XForms the state of all instances is saved at start-up to enable the reset action. Now it is possible to define at which point the instances are saved with the retain action, and also to reset one or more instances rather than all of them. 
 
 >XForms tries to be representation-neutral, and so avoids using naming that suggests a particular representation
@@ -24,6 +25,11 @@ cartoon["george jetson"].son.toString()
 * https://rjsf-team.github.io/react-jsonschema-form/
 * https://github.com/json-schema-org/json-schema-spec/issues/180
 * https://json-schema.org/understanding-json-schema/reference/conditionals.html
+
+## XForms Use Cases
+* https://www.w3.org/MarkUp/Forms/wiki/IBM_developerWorks_XForms_Tips
+* https://en.wikibooks.org/wiki/XForms/Apache
+* https://www.w3.org/community/xformsusers/wiki/XForms_2.0
 
 ## XSLTForms
 <pre>
