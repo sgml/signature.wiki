@@ -27,6 +27,47 @@
 | CloudOps      | Canada  | For-profit (Private)      | CloudMC (Multi-cloud management)     | Managed Kubernetes & Bare Metal      | [youtube.com/@CloudOps](https://www.youtube.com/@CloudOps)       | [cloudops.com/careers](https://www.cloudops.com/careers)         |
 
 
+## Tech for Municipalities
+```
+grant_street_group_and_us_local_government_peers_with_linkedin:
+  - Grant_Street_Group:
+      focus: Government SaaS for tax, payments, and auctions
+      specialties:
+        - Property tax billing (TaxSys)
+        - E-payments (PaymentExpress)
+        - DMV renewals (RenewExpress)
+        - Online bond/tax lien auctions
+      clientele: State, county, and municipal governments (U.S.)
+      linkedin: https://www.linkedin.com/company/grant-street-group/
+
+  - Local_Government_Corporation:
+      focus: Software for local government operations
+      specialties:
+        - Tax collection
+        - Utility billing
+        - Court and school systems
+      clientele: County and municipal governments (U.S.)
+      linkedin: https://www.linkedin.com/company/local-government-corporation/
+
+  - NIC (a Tyler Technologies company):
+      focus: Digital government portals and payments
+      specialties:
+        - Online licensing and renewals
+        - eGov payment processing
+        - Citizen service portals
+      clientele: State and local government agencies (U.S.)
+      linkedin: https://www.linkedin.com/company/nic-inc/
+
+  - Tyler_Technologies:
+      focus: ERP and civic services for public sector
+      specialties:
+        - Property tax systems
+        - Court and justice solutions
+        - Public safety and records
+      clientele: State, county, and municipal governments (U.S.)
+      linkedin: https://www.linkedin.com/company/tyler-technologies/
+```
+
 ## Benefit Cooperatives
 | Name                        | Classification                                      | Website                                      | Founded   | Founder(s)                                                  |
 |-----------------------------|----------------------------------------------------|----------------------------------------------|-----------|-------------------------------------------------------------|
