@@ -1784,6 +1784,8 @@ Mozilla: X-Tag
 Apple Certified Support Professional (ACSP)
 Apple Certified Mac Technician (ACMT)
 [Tanium](https://penconsultants.com/blog/exploits/exposing-tanium-a-hackers-paradise/)
+### CPanel
+* cPanel CWA & CWSA-1 
 
 ### AWS
 #### Cloud Practitioner
