@@ -515,6 +515,58 @@ CREATE TRIGGER emp_stamp BEFORE INSERT OR UPDATE ON emp
 
 >The execution of an AFTER trigger can be deferred to the end of the transaction, rather than the end of the statement, if it was defined as a constraint trigger. In all cases, a trigger is executed as part of the same transaction as the statement that triggered it, so if either the statement or the trigger causes an error, the effects of both will be rolled back.
 
+## Trigger Code Generation
+```
+trigger_abstraction_strategy:
+  goal: "Cross-database trigger logic using SQL DSL + Adapter Pattern"
+  components:
+    - TriggerDSL:
+        description: >
+          A declarative interface to define trigger behavior in a neutral format.
+        example:
+          on_event: INSERT
+          table: users
+          condition: "NEW.email IS NOT NULL"
+          action:
+            - log: "User created with email"
+            - call_function: "notify_admin"
+
+    - AdapterPattern:
+        description: >
+          Each RDBMS (PostgreSQL, MySQL, SQL Server) has its own adapter that translates the DSL into native SQL.
+        adapters:
+          - PostgresAdapter:
+              generates: PL/pgSQL trigger + function
+          - MySQLAdapter:
+              generates: SQL trigger with BEGIN...END block
+          - SQLServerAdapter:
+              generates: T-SQL trigger with inserted/deleted pseudo-tables
+
+    - DSL_Engine:
+        description: >
+          Core engine that parses DSL and delegates to the appropriate adapter based on target DB.
+        features:
+          - Syntax validation
+          - Adapter dispatch
+          - Optional dry-run for previewing SQL
+
+  benefits:
+    - Write-once trigger logic
+    - Centralized business rules
+    - Easier testing and CI/CD integration
+
+  tradeoffs:
+    - Requires custom tooling or framework
+    - Limited to common trigger features across RDBMS
+    - May not support advanced DB-specific features (e.g., INSTEAD OF triggers)
+
+  real_world_tools:
+    - jOOQ (Java DSL for SQL, can be extended for triggers)
+    - Knex.js (JS query builder with plugin potential)
+    - SQLAlchemy (Python ORM with event hooks)
+    - Prisma (JS/TS ORM with middleware, not native triggers)
+```
+
 ## Permission Checking Table
 ### Trigger
 ```
