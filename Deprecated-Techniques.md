@@ -1117,6 +1117,14 @@ java_projects_targeted_adobe_air:
 * https://stackoverflow.com/questions/33043702/update-cachefactory-from-controller
 * https://stackoverflow.com/questions/28949838/get-keys-from-angular-cachefactory
 
+## Databases
+* https://github.com/FirebirdSQL/firebird
+* https://github.com/ibm.com/db2
+
+## Legacy Frameworks
+* https://techbullion.com/modernizing-legacy-systems-with-javascript-frameworks-a-strategic-approach/
+* https://success.atlassian.com/solution-resources/itsm-resources/use-cases-reference-architectures/itsm-transformation-and-modernization
+
 ## Annotations
 * https://docs.microsoft.com/en-us/sql/relational-databases/sqlxml/annotated-xsd-schemas/introduction-to-annotated-xsd-schemas-sqlxml-4-0?view=sql-server-2017
 * https://github.com/spring-projects/spring-framework/blob/master/spring-context/src/main/java/org/springframework/context/annotation/Bean.java
