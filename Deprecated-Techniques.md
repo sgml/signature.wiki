@@ -463,6 +463,68 @@ best_practices:
 
 </xsl:stylesheet>
 ```
+
+## MVC Frameworks
+```
+portal_javascript_dependencies_with_transitives:
+  - IBM_WebSphere_Portal:
+      count: 8
+      notable_libraries:
+        - jQuery
+        - jQuery UI
+        - jQuery DataTables
+        - jQPlot
+        - AngularJS
+        - Dojo Toolkit (via IBM modules)
+        - IBM OneUI (includes internal JS utilities)
+        - RequireJS (used in modular themes)
+
+  - Apache_RoyaleJS:
+      count: 6
+      notable_libraries:
+        - Highlight.js (used in code examples and demos)
+        - Google Closure Library (used in compiled output)
+        - RequireJS (for module loading)
+        - jQuery (optional integration)
+        - Bootstrap JS (used in some Jewel components)
+        - FontAwesome (JS-based icon rendering in some themes)
+
+  - Liferay:
+      count: 20+
+      notable_libraries:
+        - Metal.js
+        - jQuery
+        - React
+        - React DOM
+        - React Router
+        - Redux (transitive via React apps)
+        - SuperAgent
+        - Axios
+        - Chart.js
+        - Lodash
+        - Moment.js
+        - Clay Components (Liferay’s UI toolkit)
+        - Soy Templates (Closure Templates)
+        - JS Import Maps
+        - Babel (for transpilation)
+        - Webpack Runtime
+        - Prettier (for formatting in dev tools)
+        - ESLint (for linting in dev tools)
+        - Highlight.js
+        - D3.js (used in analytics modules)
+
+  - Eclipse_Javalin (Jetty-based multipage MVC framework):
+      count: 7
+      notable_libraries:
+        - jQuery (used in templates and examples)
+        - Bootstrap JS (for UI scaffolding)
+        - Chart.js (optional for dashboards)
+        - Axios (for RESTful interactions)
+        - Highlight.js (for code rendering)
+        - RequireJS (used in modular setups)
+        - Mustache.js (for client-side templating)
+```
+
 ## RDF
 * http://dbtune.org/magnatune/
 * https://www.w3.org/RDF/Validator/
