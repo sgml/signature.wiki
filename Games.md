@@ -1537,6 +1537,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Alan Wake
 
 ## PS4/Xbox1
+* Kojima
 * Super Bomberman R 2
 * Nier Replicant ver.1.22474487139
 * Metro Exodus
