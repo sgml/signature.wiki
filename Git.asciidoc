@@ -850,6 +850,9 @@ http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
 * /settings/personal-access-tokens
 * /settings/apps
 * /settings/installations
+## Submodules
+
+* https://news.ycombinator.com/item?id=17058230
 
 ## Git Workflows (GitFlow, GithubFlow, GitlabFlow) 
 
