@@ -868,6 +868,10 @@ http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
 * https://www.atlassian.com/git/tutorials/git-submodule?ysclid=mcgzshyo9g276419393
 * https://git.github.io/htmldocs/gitsubmodules.html
 
+### READMEs
+* https://github.com/spotlesscoder/chris-sanders.github.io/blob/master/_posts/2019-02-07-charm-template-pytest.md?plain=1
+* https://github.com/unskript/Awesome-CloudOps-Automation/blob/master/README_extending_docker.md?plain=1
+
 ## Git Workflows (GitFlow, GithubFlow, GitlabFlow) 
 
 * https://www.alexhyett.com/git-flow-github-flow/
