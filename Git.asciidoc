@@ -851,9 +851,12 @@ http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
 * /settings/apps
 * /settings/installations
 
-## Submodules
-
+## Git Submodules
+* https://dev.to/dwd/git-submodules-revisited-1p54
 * https://news.ycombinator.com/item?id=17058230
+* https://chrisjean.com/git-submodules-adding-using-removing-and-updating/
+* https://www.atlassian.com/git/tutorials/git-submodule?ysclid=mcgzshyo9g276419393
+* https://git.github.io/htmldocs/gitsubmodules.html
 
 ## Git Workflows (GitFlow, GithubFlow, GitlabFlow) 
 
