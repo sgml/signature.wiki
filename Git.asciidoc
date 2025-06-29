@@ -856,6 +856,12 @@ http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
 * /settings/installations
 
 ## Git Submodules
+
+### Add via SSH
+
+`git submodule add git@github.com:myorg/myrepo.myreporepo.git`
+
+### Tutorials
 * https://dev.to/dwd/git-submodules-revisited-1p54
 * https://news.ycombinator.com/item?id=17058230
 * https://chrisjean.com/git-submodules-adding-using-removing-and-updating/
