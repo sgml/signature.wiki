@@ -866,6 +866,8 @@ http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
     import sys
     sys.path.append("pathToProjectB")
 
+Update the pip/poetry install to install the dependencies of the submodule
+
 ### Tutorials
 * https://stackoverflow.com/questions/70970350/setting-path-for-git-submodule-within-a-python-project
 * https://dev.to/dwd/git-submodules-revisited-1p54
