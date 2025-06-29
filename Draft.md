@@ -1,6 +1,9 @@
 ## Coaching
 Don't dribble more than once, let it fly from deep or jump stop to get an open look, closeout on three point shooters, make the quick pass instead of being asked to read the floor
 
+## Scouting
+* https://www.nbadraft.net/players/lonzo-ball/
+
 ## Under 6'3
 
 Iverson
