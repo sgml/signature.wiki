@@ -825,6 +825,7 @@ footer:
 #### March of Dimes-like Organizations
 - [American Heart Association](https://www.heart.org/)
 - [Michael J Fox Foundation](https://www.michaeljfox.org/)
+- [Betty Ford](https://jobs.hazeldenbettyford.org/careers-home/jobs/12158?lang=en-us)
 
 #### St. Jude's-like Organizations
 - [Ronald McDonald House Charities](https://rmhc.org/)
