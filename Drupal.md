@@ -352,6 +352,10 @@ Script
 * https://www.drupal.org/project/issues/contact
 * https://hostadvice.com/how-to/website-builders/drupal/how-to-set-up-a-custom-contact-form-in-drupal-8/
 
+### Post by Email
+* https://www.drupal.org/docs/extending-drupal/contributed-modules/contributed-module-archive/contrib-modules-for-building-the-site-functionality/e-mail-and-messaging/mailhandler-content-via-mail/submitting-blog-posts-by
+* https://docs.bitnami.com/aws/apps/drupal/configuration/configure-smtp/
+
 ### Notifications
 * https://www.tutorialspoint.com/drupal/drupal_email_notifications.htm
 * https://www.drupal.org/docs/contributed-modules/sms-system/sms-system
