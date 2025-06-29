@@ -1220,6 +1220,7 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://linuxconfig.org/how-to-change-from-default-to-alternative-python-version-on-debian-linux
 * https://www.activestate.com/blog/maintain-or-migrate-the-python-2-migration-conundrum-in-2022/
 * https://www.activestate.com/blog/maintain-or-migrate-the-python-2-migration-conundrum-in-2022/
+* https://upload.wikimedia.org/wikipedia/commons/9/91/Python_Programming.pdf
  
 ## pylint
 * http://pylint-messages.wikidot.com/messages:e1136
@@ -1227,7 +1228,9 @@ print(d.foo)  # equivalent to print(d['foo'])
 * http://pylint.pycqa.org/en/latest/technical_reference/features.html#pylint-checkers-options-and-switches
 * https://en.wikipedia.org/wiki/Python_syntax_and_semantics
 * https://wiki.python.org/moin/Why%20is%20Python%20a%20dynamic%20language%20and%20also%20a%20strongly%20typed%20language
-* https://upload.wikimedia.org/wikipedia/commons/9/91/Python_Programming.pdf
+### .pylintrc
+* https://github.com/pylint-dev/pylint/issues/9507
+* https://stackoverflow.com/questions/56687286/how-do-i-fix-pylintimport-error-in-visual-studio-code-when-i-try-to-import-cus
 
 ## cPython and Stdlib Tests
 * https://github.com/python/cpython/blob/main/Lib/test/test_dict.py#L1325
