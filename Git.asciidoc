@@ -859,9 +859,15 @@ http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
 
 ### Add via SSH
 
-`git submodule add git@github.com:myorg/myrepo.myreporepo.git`
+    git submodule add git@github.com:myorg/myrepo.myreporepo.git
+
+### Add to system path: 
+
+    import sys
+    sys.path.append("pathToProjectB")
 
 ### Tutorials
+* https://stackoverflow.com/questions/70970350/setting-path-for-git-submodule-within-a-python-project
 * https://dev.to/dwd/git-submodules-revisited-1p54
 * https://news.ycombinator.com/item?id=17058230
 * https://chrisjean.com/git-submodules-adding-using-removing-and-updating/
