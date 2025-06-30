@@ -1086,6 +1086,10 @@ tiddlywiki wiki_folder \
 - **Enable Custom Queries**: Add input fields or filters to query and display tiddlers based on tags or other criteria. [Filters Documentation](https://tiddlywiki.com/#Filters)
 - **Maintain a Bookmark System**: Create a personal tiddler containing links to frequently accessed tiddlers for easy reference. [Hyperlinks Documentation](https://tiddlywiki.com/#Hyperlinks)
 
+## Table of Contents
+
+* https://tiddlywiki.com/static/Table-of-Contents%2520Macros.html
+
 ## PouchDB Integration
 ```
             BEFORE
