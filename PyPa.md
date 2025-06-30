@@ -1242,7 +1242,10 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://the-examples-book.com/programming-languages/python/pytest
 * https://github.com/pytest-dev/pytest/blob/master/testing/test_monkeypatch.py#L49
 * https://docs.pytest.org/en/5.4.3/monkeypatch.html?highlight=patch
+* https://stackoverflow.com/questions/76176610/second-test-with-pytest-postgresql-still-using-schema-from-first-test
 * http://docs.activestate.com/activepython/3.5/pkg/pytest/contents.html
+* https://github.com/schireson/pytest-alembic
+* https://sarathkumarrs.medium.com/how-to-write-unit-test-in-django-using-pytest-43e68bc46f22
 * https://www.patricksoftwareblog.com/monkeypatching-with-pytest/
 * https://gist.github.com/alexmic/7482313
 * https://gist.github.com/mariocesar/11167b45eb2fd163f6dc0ac341e61de7
@@ -1611,6 +1614,9 @@ run_if_main()
 | **Custom Cursors (`cursor_factory`)** | Wraps cursor executions for interception. | `conn.cursor(cursor_factory=CustomCursor)` |
 | **Execute Interceptors (`execute_wrapper`)** | Modifies queries before sending them to the database. | `cursor.execute = interceptor_function` |
 
+#### Doc
+* https://www.psycopg.org/docs/advanced.html
+
 ### SQLAlchemy
 
 | API | Description | Example Usage |
@@ -1631,6 +1637,9 @@ run_if_main()
 | **fast-check**  | Property-based testing in JavaScript            |
 | **Rust**        | Strict type enforcement at compile time         |
 | **Haskell**     | Strong type safety through functional programming |
+
+### Session Debugging
+* https://stackoverflow.com/questions/69307554/why-would-my-pytest-tests-hang-before-dropping-my-sqlalchemy-db
 
 ## Design Patterns
 ### Abstract Factory  
