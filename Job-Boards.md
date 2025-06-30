@@ -325,7 +325,7 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 
 - **Product:** HubSpot CMS Hub (Starter)
   - **Overview:**  
-    HubSpot’s CMS Hub is designed for hosting public websites with all the core content management features you need. While it isn’t built specifically as a community portal (like Salesforce Experience Cloud), it supports custom forms and integrates with HubSpot’s free CRM to capture user registrations.
+    HubSpot's CMS Hub is designed for hosting public websites with all the core content management features you need. While it isn’t built specifically as a community portal (like Salesforce Experience Cloud), it supports custom forms and integrates with HubSpot’s free CRM to capture user registrations.
     
 - **Pricing Model:**  
   HubSpot charges via a flat site license rather than per individual login. This means that regardless of the number of registered users (provided you stay within usage limits), you pay one flat fee.
@@ -1464,6 +1464,9 @@ legalxml_users:
 * https://help.ko-fi.com/hc/en-us/articles/360016170433-What-are-Ko-fi-Commissions
 * https://www.loc.gov/digital-strategy/
 * https://www.loc.gov/strategic-plan/
+* https://trends.builtwith.com/websitelist/Bug-Bounty
+* regulations.gov
+* usps.gov
 
 ## SubNiches
 * https://www.dice.com/career-advice/build-better-boolean-search-strings
