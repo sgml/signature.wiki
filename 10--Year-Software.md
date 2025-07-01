@@ -28,6 +28,8 @@
 * Ocaml: labltk ( https://github.com/garrigue/labltk )
 * Ocaml: ocaml-ssl ( https://github.com/savonet/ocaml-ssl )
 * Mainframe: Hercules Simulator (http://www.hercules-390.org/)
+* Ruby: Broke(https://alchemists.io/team/brooke_kuhlmann)
+* Ruby: Joke(https://news.ycombinator.com/item?id=26995920)
 * Rust: Tonic (https://github.com/hyperium/tonic)
 * Rust: Android Rust Modules (https://source.android.com/docs/setup/build/rust/building-rust-modules/android-rust-modules)
 * Rust: Ruffle Flash Emulator (https://ruffle.rs/)
