@@ -1,3 +1,33 @@
+## Schema.org mapping
+```
+{
+  "@context": "https://schema.org",
+  "@type": "MusicComposition",
+  "name": "Seikilos Epitaph",
+  "alternateName": "Seikilos Stele",
+  "description": "An Ancient Greek inscription on marble preserving the oldest surviving complete musical composition, including lyrics and notation.",
+  "creator": {
+    "@type": "Person",
+    "name": "Anonymous (attributed to Seikilos)"
+  },
+  "dateCreated": "1st–2nd century CE",
+  "inLanguage": "Ancient Greek",
+  "genre": "Song",
+  "material": "Marble",
+  "locationCreated": {
+    "@type": "Place",
+    "name": "Tralles (modern Aydın, Turkey)"
+  },
+  "workExample": {
+    "@type": "ImageObject",
+    "contentUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Seikilos_epitaph.jpg",
+    "caption": "The marble stele bearing the Seikilos Epitaph"
+  },
+  "identifier": "National Museum of Denmark, inv. 14897",
+  "sameAs": "https://en.wikipedia.org/wiki/Seikilos_epitaph"
+}
+```
+
 ## Subsetting
 * tc-notification
 * tc-message-area
