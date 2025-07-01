@@ -309,6 +309,10 @@ Circular import of a file(logging.py) or directory(logging/__init.py) named logg
 
 The wrapper function is not returning the method itself, it is calling it. Change the return value to fix this
 
+>AttributeError: type object 'foo' has no attribute 'bar' (but it does)
+
+The class in uninstantiated; call the constructor and pass in the required arguments then try again
+
 >Running setup.py install for cffi ... error
 
 libffi is not installed. Run apt-cache search libffi | grep dev, then install one of the packages
