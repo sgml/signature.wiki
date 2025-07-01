@@ -802,6 +802,16 @@ footer:
 | **Adjunct Professors**      | 46 years old               | Often a mix of early-career academics and retirees.                   |
 | **Nonprofit IT Staff**      | 35–45 years old (est.)     | Varies by org size; often blends younger tech staff with older leadership. |
 
+### Turlock
+
+- [4-H Clubs and Affiliated 4-H Organizations](https://4-h.org)  
+- [Aglow International](https://www.aglow.org)
+- [Creative Alternatives, Inc.](https://creativealternatives.org)
+- [MedicAlert Foundation United States, Inc.](https://www.medicalert.org)
+- [California State University, Stanislaus Foundation](https://csustanfoundation.org)
+- [Friends of the Stanislaus County Fair](https://www.taxexemptworld.com/organization.asp?tn=2295722)
+- [Friends of the Turlock Public Library](https://www.taxexemptworld.com/organization.asp?tn=1385465)
+
 ## Non-Profit
 
 ### Categories
