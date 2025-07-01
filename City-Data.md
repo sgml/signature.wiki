@@ -427,9 +427,14 @@ https://sf.funcheap.com/?s=livermore
 * https://www.sbcc.edu/dualenrollment/files/SBCCDualEnrollmentPolicyManual2014.pdf
 
 ### Recycling
+
 * https://www.ci.ceres.ca.us/DocumentCenter/View/3423/Stanislaus-County-Recycle-Guide
 * https://www.stancounty.com/er/pdf/recycling-guide.pdf
 
 ### Vendors
 
 * Maldini Menswear
+
+### Tax Jobs / City Work
+* https://www.indeed.com/cmp/City-of-Ceres?
+* https://www.indeed.com/cmp/Crosslink-Tax-Tech-Solutions/
