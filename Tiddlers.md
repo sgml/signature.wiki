@@ -1,40 +1,38 @@
 ## Tiddlers for Uniface Developers
 
-## 🧩 Common Underlying Abstractions Between Uniface and TiddlyWiki
-
-- **Component-Based Architecture**
+### Component-Based Architecture
   - *Uniface*: Uses forms, services, and reports as modular development units.
   - *TiddlyWiki*: Uses tiddlers as atomic content and logic blocks.
 
-- **Metadata-Driven Configuration**
+### Metadata-Driven Configuration
   - *Uniface*: UI, data, and logic are largely defined through the repository’s metadata schema.
   - *TiddlyWiki*: Behavior and content are driven by tiddler fields and tags.
 
-- **Separation of Concerns**
+### Separation of Concerns
   - *Uniface*: Implicitly separates model (entities), view (forms), and control (triggers).
   - *TiddlyWiki*: Encourages separation via templates/macros (view), filter expressions (model access), and JavaScript (controller behavior).
 
-- **Scriptable Logic Layer**
+### Scriptable Logic Layer
   - *Uniface*: ProcScript offers flow control, events, and CRUD hooks.
   - *TiddlyWiki*: JavaScript macros, filter expressions, and event hooks manage logic.
 
-- **Data-Binding Paradigm**
+### Data-Binding Paradigm
   - *Uniface*: Fields bind UI to the entity model.
   - *TiddlyWiki*: Transclusion and dynamic filters bind templates to data-driven tiddlers.
 
-- **Event-Driven Interaction**
+### Event-Driven Interaction
   - *Uniface*: Trigger system responds to UI and lifecycle events.
   - *TiddlyWiki*: Handles clicks, changes, and navigation through event macros and widgets.
 
-- **State Persistence**
+### State Persistence
   - *Uniface*: Data persists via relational databases managed by Uniface runtime.
   - *TiddlyWiki*: Entire state (content + config) is embedded or persisted via storage adapters (filesystem, localStorage, etc.).
 
-- **Runtime Interpretation**
+### Runtime Interpretation
   - *Uniface*: Components are interpreted via Uniface VM at runtime.
   - *TiddlyWiki*: JavaScript engine interprets wiki logic live in the browser.
 
-- **Low-Code/No-Code Flexibility**
+### Low-Code/No-Code Flexibility
   - *Uniface*: Visual IDE and metadata tables reduce the need for manual code.
   - *TiddlyWiki*: Users can configure behavior using only tiddlers and wiki syntax.
 
