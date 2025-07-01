@@ -355,6 +355,8 @@ https://www.sacramentopoetrycenter.com/october-literary-events-in-sacramento/
 
 https://sf.funcheap.com/?s=livermore
 
+https://library.livermoreca.gov/Home/Components/News/News/1333/3895
+
 ## Community Services / Community Center / Pet Adoption
 * https://www.afscme.org/local/california
 * https://www.pattersonca.gov/218/Recreation-Community-Services
