@@ -1619,6 +1619,26 @@ run_if_main()
 
 ### SQLAlchemy
 
+#### Session Lifecycle
+```
+from sqlalchemy.orm import sessionmaker
+from contextlib import contextmanager
+
+@contextmanager
+def session_scope(engine):
+    Session = sessionmaker(bind=engine)
+    session = Session()
+    try:
+        yield session
+        session.commit()
+    except:
+        session.rollback()
+        raise
+    finally:
+        session.close()
+```
+
+#### Events
 | API | Description | Example Usage |
 |-----|-------------|--------------|
 | **Event Listeners (`event.listen`)** | Hooks into query execution to modify SQL behavior. | `event.listen(engine, "before_execute", callback)` |
