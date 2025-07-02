@@ -1,5 +1,11 @@
 ## Assumptions
 
+Assumptions about logic should be expressed in comments
+
+Assumptions about template output should be expressed in CSS dimensions
+
+Assumptions about data binding should be expressed in functions
+
 Add comments outlining expected DOM behavior based on state
 
 Add specific DOM IDs to track specific state changes
