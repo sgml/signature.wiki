@@ -832,6 +832,7 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 1. [XSLTForms](https://github.com/AlainCouthures/xsltforms)
 1. [Nuxt Feed Module](https://nuxt.com/modules/feed)
 1. [XOXO](https://microformats.org/wiki/xoxo)
+1. [Cinnamon Desktop](github.com/linuxmint/cinnamon/graphs/contributors?from=10%2F23%2F2024&to=6%2F28%2F2025)
 1. https://opensource.hcltechsw.com/
 1. https://github.com/graphql/graphiql
 1. https://www.techdirt.com/2024/10/29/some-slightly-biased-thoughts-on-the-state-of-decentralized-social-media/
