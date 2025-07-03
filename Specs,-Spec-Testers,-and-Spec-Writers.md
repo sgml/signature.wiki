@@ -261,6 +261,7 @@ https://www.rfc-editor.org/rfc/rfc5724
 * UDP: https://tools.ietf.org/html/rfc8085
 * IoT: https://tools.ietf.org/html/rfc8352
 * DNS: https://tools.ietf.org/html/rfc8324
+* Deterministic Network Architecture: https://datatracker.ietf.org/doc/rfc8655/
 * link: https://tools.ietf.org/html/rfc8288
 * JSON: https://tools.ietf.org/html/rfc8259
 * JSON Type Definition(JTD): [https://www.rfc-editor.org/rfc/rfc8927](https://github.com/jsontypedef/json-typedef-js)
