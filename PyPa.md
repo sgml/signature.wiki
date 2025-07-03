@@ -10,6 +10,10 @@
 ### Quotes
 >a homogeneous tuple of arbitrary length is equivalent to a union of tuples of different lengths
 
+>Use tuples to return multiple values, as tuples can hold any number of values.
+
+>Product types are associative, not commutative
+
 ### CI/CD
 
 Use verbose arguments everywhere
