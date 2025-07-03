@@ -892,6 +892,7 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 1. https://senders.yahooinc.com/smtp-error-codes/
 
 ## Simplest Technical Documentation
+1. https://xkcd.com/1179/
 1. https://ss64.com/bash/xargs.html
 
 ## Simplest Developer Advocacy
