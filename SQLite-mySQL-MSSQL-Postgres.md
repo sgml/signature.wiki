@@ -2,6 +2,9 @@
 * https://docs.data.world/documentation/sql/concepts/advanced/WITH.html%20
 * https://topanswers.xyz/databases
 
+## UUIDs
+* https://sqlite.org/forum/search?s=meta+uuid
+
 ## Unicode and ASCII
 ```
 databases_supporting_u_and_char39:
