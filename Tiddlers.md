@@ -69,6 +69,14 @@
   "sameAs": "https://en.wikipedia.org/wiki/Seikilos_epitaph"
 }
 ```
+## Supersetting
+* MPAA rating
+* Gender
+* Gas Price
+* Culture Vulture
+* Edutainment
+* After School Special moment
+* Soundtrack Rating
 
 ## Subsetting
 * tc-notification
