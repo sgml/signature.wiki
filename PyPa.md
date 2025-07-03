@@ -7,6 +7,8 @@
 * Make sure classic string formatting is used for logging: `logging.info("%d members: %s" % (len(potential_members), potential_members))`
 
 ## Idioms
+### Quotes
+>a homogeneous tuple of arbitrary length is equivalent to a union of tuples of different lengths
 
 ### CI/CD
 
