@@ -1197,6 +1197,9 @@ Canonical and alternate relationships for mobile and XML:
 1. http://www.patentbuddy.com/Patent/US-5813142-A?ft=true&sr=true
 1. https://newbible.biz/matt.htm
 
+## Simplest Patent
+1. https://www.fmglaw.com/intellectual-property/u-s-supreme-court-denies-petition-regarding-on-sale-bar-for-secret-processes/
+
 ## Simplest Content Duplication
 1. example.com, example.org, example.edu, example.net
 
