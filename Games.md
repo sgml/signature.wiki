@@ -604,6 +604,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 * Bomb Rush Cyberfunk
 * The Church in the Darkness
 * The Punchuin
+* Yars Rising
 * Carmen Sandiego
 * Mighty Morphin Power Rangers: Rita's Rewind
 * Tactics Ogre: Reborn
