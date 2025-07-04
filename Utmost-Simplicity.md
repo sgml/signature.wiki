@@ -3671,6 +3671,7 @@ key_differences:
 * https://www.w3.org/TR/websub/#high-level-protocol-flow
 
 # Simplest Long Tail Niche Dataset
+* https://www.newspapers.com/results/?keyword=%22parmenas+sweatte%22
 * https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff647195(v=pandp.10)?
 * https://qwipster.net/
 * https://data.world/datasets/hbcu
