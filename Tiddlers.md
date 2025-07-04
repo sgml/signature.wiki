@@ -1200,3 +1200,10 @@ tiddlywiki wiki_folder \
    │  (Edit/Save)│
    └─────────────┘
 ```
+
+## Privacy
+* https://tiddlywiki.com/static/TiddlyWiki%2520Privacy%2520and%2520Security.html
+* https://tiddlywiki.com/static/Contributing.html
+* https://groups.google.com/g/tiddlywiki/c/snKsq4e3D1E/m/QN08AYiFZjgJ?pli=1
+* https://qconlondon.com/speakers/jeremyruston
+* https://mastodon.social/@Jermolene/109353598649057714
