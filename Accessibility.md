@@ -73,6 +73,10 @@ https://oit.colorado.edu/tutorial/captioning-making-captions-transcripts-youtube
 
 https://support.google.com/youtube/answer/2734799?hl=en
 
+https://knowbility.org/blog/2022/open-web-pioneer-molly-holzschlag-to-keynote-accessu
+
+https://meryl.net/molly-e-holzschlag/
+
 ## WCAG Techniques
 
 https://www.w3.org/WAI/GL/WCAG20/TECHS-SUBMIT/
