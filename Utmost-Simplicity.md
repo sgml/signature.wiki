@@ -1,5 +1,7 @@
 >>"To get portable data, you need to pick a representation that is usable in most programming languages"
 
+>same format for request as response
+
 >"To get portable behavior, you need a maintainable program standard that runs on most computer systems"
 
 >Copy me sloppily
