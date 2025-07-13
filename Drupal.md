@@ -832,6 +832,7 @@ hardcoded_hell_in_drupal_twig:
 * https://www.drupal.org/docs/8/api/cache-api/cache-tags
 
 ### Render
+* https://builtwith.com/performance/drupal.org
 * https://www.drupal.org/project/drupal/issues/3349447
 * https://www.drupal.org/project/drupal/issues/2989324
 * https://www.drupal.org/project/slick/issues/3300414
