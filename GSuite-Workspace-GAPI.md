@@ -49,3 +49,5 @@ Google Slides allows users to embed videos from **YouTube** and **Google Drive**
 * https://support.google.com/a/answer/178723
 * https://support.google.com/a/answer/2956491
 * https://support.google.com/mail/answer/10957
+
+* https://support.google.com/accounts/answer/1066447
