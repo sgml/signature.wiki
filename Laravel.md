@@ -11,3 +11,6 @@
 | **Recommended Approach**  | Run Cleaver via Artisan or CI/CD      | Use Laravel as host for SabreDAV                 | Build or proxy WebSub hub via Laravel controller |
 | **Extension Isolation**   | Native Blade + Laravel structure      | LaravelSabre handles isolation                   | Laravel middleware or controller isolation       |
 | **Overall Complexity**    |  Low                                |  Medium                                        |  Low–Medium                                     |
+
+### Mailgun
+* https://www.mailgun.com/blog/email/build-laravel-email-authentication-mailgun-digital-ocean/
