@@ -1287,6 +1287,7 @@ https://www.dissentmagazine.org/article/family-capitalism-and-the-small-business
 1. https://geo.mycyber.org/USA/johnston-atoll-1/
 
 ## Simplest Premium Niche
+1. https://basketball.realgm.com/staff/Cookie-Belcher/Summary/43952
 1. Fine chocolate
 
 ## Simplest Sales Pitch
