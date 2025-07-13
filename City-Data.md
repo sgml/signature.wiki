@@ -252,6 +252,10 @@ https://www.209magazine.com/featured/climbing-walls/
 
 * https://www.act.org/
 
+## Teen-Proof
+
+* https://www.iihs.org/ratings/safe-vehicles-for-teens
+
 ## Contests
 
 * https://www.stanislauslibrary.org/tk_teen.shtm
