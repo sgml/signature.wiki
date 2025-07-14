@@ -820,6 +820,7 @@ all:
 
 ## LAMP
 * http://highscalability.com/flickr-architecture
+* https://www.authorityhacker.com/how-to-start-mom-blog/
 
 ## Ada
 * http://docs.adacore.com/live/wave/binutils-stable/html/as/as.html
