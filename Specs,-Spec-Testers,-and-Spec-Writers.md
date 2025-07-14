@@ -278,6 +278,7 @@ https://www.rfc-editor.org/rfc/rfc5724
 * json-seq: https://tools.ietf.org/html/rfc7464
 * IPV6: https://tools.ietf.org/html/rfc7404
 * Font Types: https://tools.ietf.org/html/rfc8081
+* Font Internals: https://www.w3.org/submissions/2008/01/Comment
 
 ## Patterns
 * Conditional GET: https://tools.ietf.org/html/rfc7232
