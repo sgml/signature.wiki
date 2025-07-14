@@ -14,6 +14,8 @@ https://flask.palletsprojects.com/en/1.1.x/design/
 
 https://flask.palletsprojects.com/en/3.0.x/shell/
 
+https://github.com/pallets-eco/blinker/blob/main/tests/test_signals.py
+
 https://pythonbasics.org/flask-rest-api/
 
 https://sodocumentation.net/flask/topic/1789/working-with-json
