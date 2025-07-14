@@ -693,6 +693,14 @@ https://help.dreamhost.com/hc/en-us/articles/215035988-How-to-spoof-in-your-CMS-
 * https://wiki.mozilla.org/MOSS/Secure_Open_Source/Completed
 * https://firefox-source-docs.mozilla.org/contributing/directory_structure.html
 
+## Analytics
+* https://trends.builtwith.com/analytics/Google-Analytics-Classic
+* https://trends.builtwith.com/analytics/Snowplow
+
+## Site Builders
+* https://trends.builtwith.com/websitelist/Webflow/United-States
+* https://2024masterplan.uc.edu/#
+
 ## Objective-C
 * https://github.com/google/google-api-objectivec-client-for-rest/wiki
 * https://www.tutorialspoint.com/objective_c/index.htm
