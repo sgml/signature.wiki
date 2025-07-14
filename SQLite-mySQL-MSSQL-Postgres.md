@@ -703,6 +703,10 @@ if __name__ == "__main__":
     run_psql_profiler(pgbouncer_instance)
 ```
 
+### PGLoader
+* https://www.percona.com/blog/migrating-from-mysql-to-postgresql-using-pgloader/
+* https://medium.com/@acosetov/migrate-a-mysql-database-to-postgresql-using-pgloader-5d943b9fc51c
+
 ### PGBouncer
 #### Updating PgBouncer After Restoring a PostgreSQL Dump
 
