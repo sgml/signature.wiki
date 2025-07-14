@@ -444,6 +444,14 @@ https://library.livermoreca.gov/Home/Components/News/News/1333/3895
 
 * Maldini Menswear
 
+* https://www.cerescourier.com/news/local/philanthropic-ways-continue-parson/
+
+* https://www.cerescourier.com/news/local/parson-upset-at-city-ignoring-his-business/
+
+* https://www.cerescourier.com/news/arena-owner-roping-up-block-parcels-to-hogtie-blight-crime/
+
+* https://roperssportsnews.com/jesus-is-lord-memorial-roping-is-best-ever-for-the-greens/
+
 ### Tax Jobs / City Work
 * https://www.indeed.com/cmp/City-of-Ceres?
 * https://www.indeed.com/cmp/Crosslink-Tax-Tech-Solutions/
