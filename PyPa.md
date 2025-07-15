@@ -5,6 +5,8 @@
 * Do not assert string values such as error messages
 * Do not use a dictionary when a tuple will do
 * Make sure classic string formatting is used for logging: `logging.info("%d members: %s" % (len(potential_members), potential_members))`
+* Compare name to the canonical naming conventions
+* Use time data where only binary data is available because timing is everything
 
 ## Idioms
 ### Quotes
