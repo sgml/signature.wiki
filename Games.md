@@ -747,6 +747,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 ## WII U
 * Super Smash Bros Wii U
 * Twilight Princess HD
+* Tekken Tag Tournament 2
 * Fast Racing Neo
 * Pokken Tournament
 * Mario Tennis
