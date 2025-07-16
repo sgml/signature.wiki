@@ -868,6 +868,8 @@ http://nicolasgallagher.com/git-checkout-specific-files-from-another-branch/
 
 Update the pip/poetry install to install the dependencies of the submodule
 
+* https://www.activestate.com/blog/getting-git-submodule-track-branch/
+
 ### Tutorials
 * https://stackoverflow.com/questions/70970350/setting-path-for-git-submodule-within-a-python-project
 * https://dev.to/dwd/git-submodules-revisited-1p54
