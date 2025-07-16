@@ -487,6 +487,7 @@ stages:
 
 ## Serverless Framework
 * https://github.com/serverless/examples
+* https://github.com/serverless/serverless/issues/9974
 * https://serverless.com/framework/docs/providers/aws/guide/resources/
 * https://serverless-stack.com/chapters/cognito-user-pool-vs-identity-pool.html
 * https://github.com/arabold/serverless-export-env/issues/8
