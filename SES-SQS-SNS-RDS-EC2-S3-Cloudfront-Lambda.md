@@ -474,6 +474,7 @@ stages:
 * https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/QueryStringParameters.html
 
 ## Cloudformation
+* https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/best-practices.html
 * https://docs.aws.amazon.com/prescriptive-guidance/latest/least-privilege-cloudformation/introduction.html
 * https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-validate-template.html
 * https://towardsthecloud.com/validating-cloudformation-templates-codepipeline
