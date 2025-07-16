@@ -2313,6 +2313,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Championship Rally
 * Egypt
 * Golgo 13: top secret episode
+* Astyanax
 * Wario's Woods
 * Wall Street Kid
 * Itadaki Street
