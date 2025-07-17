@@ -709,3 +709,32 @@ Monad.prototype.pass = function(value, cb, scope)
 ```
 
 Use dataURIs for everything it can be used for
+
+Use hooks in realtime user monitoring to do global event capture:
+
+```
+import { datadogRum } from '@datadog/browser-rum';
+
+datadogRum.init({
+  applicationId: 'YOUR_APP_ID',
+  clientToken: 'YOUR_CLIENT_TOKEN',
+  site: 'datadoghq.com',
+  service: 'your-service-name',
+  env: 'production',
+  version: '1.0.0',
+  sampleRate: 100,
+  trackInteractions: true,
+  trackResources: true,
+  trackLongTasks: true,
+  beforeSend: (event) => {
+    if (event.type === 'resource' && event.resource.type === 'xhr') {
+      // Axios uses XMLHttpRequest under the hood
+      console.log('Captured Axios request:', event);
+      // You can also extract trace_id if available
+      if (event._dd?.trace_id) {
+        console.log('Trace ID:', event._dd.trace_id);
+      }
+    }
+  }
+});
+```
