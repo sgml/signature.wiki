@@ -481,6 +481,21 @@ if str(first_name) not in name_cache:
        name_cache["first_name"] = new_name
 </pre>
 
+### Use the `lru_cache` decorator for caching function call results
+<pre>
+from functools import lru_cache
+
+@lru_cache(maxsize=100)
+def get_foo(id: str, version: Optional[str] = None):
+    """
+    Foo
+    """
+    if not id:
+        raise ValueError(f"ID not found: {id}")
+
+    return registry.get(id, version)
+</pre>
+        
 ### Use .get() and `or` to search dictionaries
 <pre>
 # if get() returns None, the or statement will return a string which can be parsed by the `in` operator
