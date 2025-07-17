@@ -150,6 +150,8 @@
 
 >they desire chastity
 
+>strive in devotion
+
 >who has taken as his god his own desire
 
 >distribute the books in your handwriting
