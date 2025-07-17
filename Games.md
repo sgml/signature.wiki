@@ -2195,6 +2195,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * [Beverly Hills Cop](https://en.wikipedia.org/wiki/Beverly_Hills_Cop_%281990_video_game%29)
 * [RoboCop](https://en.wikipedia.org/wiki/RoboCop_%281988_video_game%29)
 * [Paperboy](https://en.wikipedia.org/wiki/Paperboy_(video_game))
+* [Wiz 'n' Liz: The Frantic Wabbit Wescue](https://en.wikipedia.org/wiki/Wiz_%27n%27_Liz)
 * [Who Framed Roger Rabbit](https://gamefaqs.gamespot.com/c64/564233-who-framed-roger-rabbit-1988)
 * Hacker II: The Doomsday Papers
 * Spy vs Spy
