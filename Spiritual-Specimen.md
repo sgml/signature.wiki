@@ -1411,7 +1411,11 @@ Preserve the teaching of God; entrust his instructions to those who follow (his 
 
 >Zeal for Your house
 
->And recall when We located the House for Abraham: “Do not associate anything with Me, and cleanse My House for the circumambulators and those who stand to pray and those who kneel and prostrate.
+>be devoutly obedient to your Lord and prostrate
+
+>for those who circumambulate
+
+>And recall when We located the House for Abraham: "Do not associate anything with Me, and cleanse My House for the circumambulators and those who stand to pray and those who kneel and prostrate.
 
 >Oh, I wish I had not associated with my Lord anyone.
 
