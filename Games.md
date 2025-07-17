@@ -1551,6 +1551,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Hollow Knight
 * Red Dead Redemption 2
 * Guilty Gear Xrd Revelator
+* Raidou Remastered
 * Darksiders Genesis
 * Guilty Gear Strive
 * Strider
