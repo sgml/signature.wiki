@@ -38,6 +38,7 @@ Google Slides allows users to embed videos from **YouTube** and **Google Drive**
 
 
 ## Workspace Console
+* https://www.samsung.com/hk_en/support/mobile-devices/how-can-i-detect-text-in-capture-mode/
 * https://console.cloud.google.com/apis/credentials
 * https://developers.google.com/workspace/guides/configure-oauth-consent
 * https://support.google.com/cloud/answer/15548748
@@ -49,5 +50,4 @@ Google Slides allows users to embed videos from **YouTube** and **Google Drive**
 * https://support.google.com/a/answer/178723
 * https://support.google.com/a/answer/2956491
 * https://support.google.com/mail/answer/10957
-
 * https://support.google.com/accounts/answer/1066447
