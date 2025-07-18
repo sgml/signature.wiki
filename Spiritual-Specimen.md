@@ -2588,7 +2588,9 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >unite their hearts by the dominion
 
->egard ye not one another as strangers. 
+>regard ye not one another as strangers. 
+
+>And that only for myne owne sake, yea euen for myne owne sake wyll I do this: or els what dishonour woulde they do to my name? surely I wyll not geue my glorie vnto another.
 
 https://biblescan.com/search.php?q=%22do+not+trust%22
 
