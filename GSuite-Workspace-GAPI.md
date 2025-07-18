@@ -2,7 +2,7 @@
 setup both SMS sync and a recovery email which forwards to a third recovery email
 
 * https://news.ycombinator.com/item?id=44606671
-* 183723
+* [183723](https://support.google.com/accounts/answer/183723)
 
 ## Slides
 
