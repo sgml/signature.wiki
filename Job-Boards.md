@@ -1437,7 +1437,7 @@ legalxml_users:
 * https://www.urban.org/
 * https://www.indeed.com/cmp/Lawrence-Livermore-National-Laboratory/jobs?q=Javascript
 * https://edd.ca.gov/en/jobs_and_training/northern_region
-
+* https://www.calopps.org/job-search/Sql?keyword=Sql
 * etl extract: site:gov job
 * https://www.dgs.ca.gov/PD/Resources/Page-Content/Procurement-Division-Resources-List-Folder/IT-Consulting-MSA-5167010/TDDC-MSA
 * https://job.listings.cpanel.net/
