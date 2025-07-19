@@ -743,6 +743,7 @@ footer:
 * https://arxiv.org/abs/2310.03128
 
 ## Security
+* https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf
 * https://techcommunity.microsoft.com/blog/microsoft-security-blog/understanding-and-mitigating-security-risks-in-mcp-implementations/4404667
 * https://strobes.co/blog/mcp-model-context-protocol-and-its-critical-vulnerabilities/
 * https://github.com/nonsleepr/mcp-cve-search
