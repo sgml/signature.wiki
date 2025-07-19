@@ -1436,8 +1436,10 @@ legalxml_users:
 ## Gov
 * https://www.urban.org/
 * https://www.indeed.com/cmp/Lawrence-Livermore-National-Laboratory/jobs?q=Javascript
+* https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=482701
 * https://edd.ca.gov/en/jobs_and_training/northern_region
 * https://www.calopps.org/job-search/Sql?keyword=Sql
+* dbms site:ca.gov aws intitle:job
 * etl extract: site:gov job
 * https://www.dgs.ca.gov/PD/Resources/Page-Content/Procurement-Division-Resources-List-Folder/IT-Consulting-MSA-5167010/TDDC-MSA
 * https://job.listings.cpanel.net/
