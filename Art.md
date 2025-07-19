@@ -167,6 +167,7 @@ Thought I was a donut, you tried to glaze me
 * https://letterboxd.com/film/black-is-beltza/
 * https://letterboxd.com/film/entergalactic/
 * https://letterboxd.com/film/the-chaperone-2013/
+* https://www.kanopy.com/en/hayward/category/48865
 * https://www.kanopy.com/en/hayward/category/80278
 * https://www.kanopy.com/en/hayward/category/66124
 * https://www.kanopy.com/en/hayward/category/31530
