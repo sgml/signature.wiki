@@ -207,3 +207,6 @@ https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 
 7. **Install the OS**
    - Boot from USB and install your fully debloated Windows 10—**no post-install cleanup required**.
+
+## Fat32 Boot Image Creation
+* https://unix.stackexchange.com/questions/255959/how-to-determine-file-system-type-reliably-under-linux
