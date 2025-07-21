@@ -1808,3 +1808,297 @@ installation:
 
 ## Framework Specific HTML
 * https://www.youtube.com/watch?v=x-lta8OwriE
+
+## CSSOM and HandleEvent
+### HandleEvent
+```
+handleEvent_examples:
+  description: >
+    Usage of the handleEvent method for click events across React, Vue, and jQuery.
+    Demonstrates how to use an EventListener with an object that defines a handleEvent method.
+
+  react:
+    setup: useEffect with useRef
+    code: |
+      import { useEffect, useRef } from 'react';
+
+      class ClickHandler {
+        handleEvent(event) {
+          console.log('React: clicked', event.target);
+        }
+      }
+
+      function App() {
+        const btnRef = useRef();
+
+        useEffect(() => {
+          const handler = new ClickHandler();
+          const btn = btnRef.current;
+          btn.addEventListener('click', handler);
+          return () => btn.removeEventListener('click', handler);
+        }, []);
+
+        return <button ref={btnRef}>Click Me</button>;
+      }
+
+  vue:
+    setup: mounted lifecycle with $refs
+    code: |
+      <template>
+        <button ref="btn">Click Me</button>
+      </template>
+
+      <script>
+      class ClickHandler {
+        handleEvent(event) {
+          console.log('Vue: clicked', event.target);
+        }
+      }
+
+      export default {
+        mounted() {
+          const handler = new ClickHandler();
+          this.$refs.btn.addEventListener('click', handler);
+        },
+        beforeUnmount() {
+          this.$refs.btn.removeEventListener('click', handler);
+        }
+      }
+      </script>
+
+  jquery:
+    setup: Vanilla JS inside jQuery context
+    code: |
+      <button id="btn">Click Me</button>
+
+      <script>
+        class ClickHandler {
+          handleEvent(event) {
+            console.log('jQuery: clicked', event.target);
+          }
+        }
+
+        const handler = new ClickHandler();
+        document.getElementById('btn').addEventListener('click', handler);
+      </script>
+```
+#### CSSOM
+```
+css_custom_properties_frameworks:
+  description: >
+    Demonstrates how CSS custom properties can be used in React, Vue, and jQuery
+    to avoid repaints and reflows by shifting visual state management into the CSSOM.
+    This technique leverages paint-only updates for performance optimization.
+
+  rationale:
+    benefits:
+      - Avoids layout recalculations (reflows) by not modifying DOM structure or layout-affecting styles.
+      - Enables smooth transitions and theme changes using GPU-accelerated properties.
+      - Keeps logic and styling decoupled, improving maintainability and scalability.
+
+    best_practices:
+      - Use properties like `background`, `opacity`, and `transform` to avoid reflows.
+      - Avoid changing `width`, `height`, `margin`, or `position` dynamically.
+      - Prefer `visibility: hidden` over `display: none` when hiding elements without layout impact.
+      - Use `requestAnimationFrame()` for batching visual updates.
+
+  react:
+    setup: useRef and useEffect to update CSS custom property
+    code: |
+      import { useEffect, useRef } from 'react';
+
+      function App() {
+        const boxRef = useRef();
+
+        useEffect(() => {
+          boxRef.current.style.setProperty('--box-color', 'coral');
+        }, []);
+
+        return (
+          <div
+            ref={boxRef}
+            style={{
+              width: '100px',
+              height: '100px',
+              background: 'var(--box-color)',
+              transition: 'background 0.3s ease'
+            }}
+          />
+        );
+      }
+
+  vue:
+    setup: mounted lifecycle hook with $refs
+    code: |
+      <template>
+        <div class="box" ref="box">CSSOM Powered</div>
+      </template>
+
+      <script>
+      export default {
+        mounted() {
+          this.$refs.box.style.setProperty('--box-color', 'lightgreen');
+        }
+      }
+      </script>
+
+      <style>
+      .box {
+        width: 100px;
+        height: 100px;
+        background: var(--box-color);
+        transition: background 0.3s ease;
+      }
+      </style>
+
+  jquery:
+    setup: DOM ready handler with native CSSOM access
+    code: |
+      <div class="box">CSSOM Powered</div>
+
+      <script>
+        $(document).ready(function () {
+          $('.box')[0].style.setProperty('--box-color', 'lightblue');
+        });
+      </script>
+
+      <style>
+      .box {
+        width: 100px;
+        height: 100px;
+        background: var(--box-color);
+        transition: background 0.3s ease;
+      }
+      </style>
+```
+#### theming
+```
+theme_switching_css_custom_properties:
+  description: >
+    Demonstrates how to switch between a light theme (black text on white background)
+    and a dark theme (white text on black background) using CSS custom properties
+    in React, Vue, and jQuery. This approach avoids layout reflows by updating
+    paint-only properties via the CSSOM.
+
+  rationale:
+    technique: CSS custom property binding
+    benefits:
+      - Efficient theme switching without DOM re-rendering
+      - Centralized styling via variables
+      - Smooth transitions using GPU-accelerated properties
+    variables:
+      - --bg-color
+      - --text-color
+
+  react:
+    setup: useRef and useEffect to toggle theme
+    code: |
+      import { useRef, useState } from 'react';
+
+      function App() {
+        const boxRef = useRef();
+        const [darkMode, setDarkMode] = useState(false);
+
+        const toggleTheme = () => {
+          const root = boxRef.current;
+          if (darkMode) {
+            root.style.setProperty('--bg-color', '#ffffff');
+            root.style.setProperty('--text-color', '#000000');
+          } else {
+            root.style.setProperty('--bg-color', '#000000');
+            root.style.setProperty('--text-color', '#ffffff');
+          }
+          setDarkMode(!darkMode);
+        };
+
+        return (
+          <div
+            ref={boxRef}
+            style={{
+              background: 'var(--bg-color)',
+              color: 'var(--text-color)',
+              transition: 'all 0.3s ease',
+              padding: '1rem'
+            }}
+          >
+            <button onClick={toggleTheme}>Toggle Theme</button>
+            <p>Hello from React</p>
+          </div>
+        );
+      }
+
+  vue:
+    setup: mounted hook with $refs and reactive toggle
+    code: |
+      <template>
+        <div ref="box" class="box">
+          <button @click="toggleTheme">Toggle Theme</button>
+          <p>Hello from Vue</p>
+        </div>
+      </template>
+
+      <script>
+      export default {
+        data() {
+          return { darkMode: false };
+        },
+        mounted() {
+          this.setTheme();
+        },
+        methods: {
+          toggleTheme() {
+            this.darkMode = !this.darkMode;
+            this.setTheme();
+          },
+          setTheme() {
+            const box = this.$refs.box;
+            box.style.setProperty('--bg-color', this.darkMode ? '#000000' : '#ffffff');
+            box.style.setProperty('--text-color', this.darkMode ? '#ffffff' : '#000000');
+          }
+        }
+      }
+      </script>
+
+      <style>
+      .box {
+        background: var(--bg-color);
+        color: var(--text-color);
+        transition: all 0.3s ease;
+        padding: 1rem;
+      }
+      </style>
+
+  jquery:
+    setup: DOM ready with CSSOM manipulation
+    code: |
+      <div class="box">
+        <button id="toggleBtn">Toggle Theme</button>
+        <p>Hello from jQuery</p>
+      </div>
+
+      <script>
+        $(document).ready(function () {
+          let darkMode = false;
+          $('#toggleBtn').on('click', function () {
+            const box = $('.box')[0];
+            if (darkMode) {
+              box.style.setProperty('--bg-color', '#ffffff');
+              box.style.setProperty('--text-color', '#000000');
+            } else {
+              box.style.setProperty('--bg-color', '#000000');
+              box.style.setProperty('--text-color', '#ffffff');
+            }
+            darkMode = !darkMode;
+          });
+        });
+      </script>
+
+      <style>
+      .box {
+        background: var(--bg-color);
+        color: var(--text-color);
+        transition: all 0.3s ease;
+        padding: 1rem;
+      }
+      </style>
+```
