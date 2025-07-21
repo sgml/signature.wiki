@@ -215,3 +215,4 @@ https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 
 ## Anti-Malware Alt
 * https://support.avast.com/en-us/article/uninstall-other-antivirus/#android
+* https://community.bitdefender.com/en/discussion/94061/can-i-disable-windows-defender-when-i-have-bitdefender/p1?tab=accepted
