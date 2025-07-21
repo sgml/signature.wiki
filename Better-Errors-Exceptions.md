@@ -270,6 +270,10 @@ The name is not one of the keys within the dictionary; look at the dictionary to
 
 The dictionary does not have a key with that name; set the variable another way
 
+>KeyError: [file_id]
+
+The file_id reference is not defined in the test code, so use `.get("file_id")`
+
 >TypeError: string indices must be integers
 
 If you know the method signature, then the type returned by a nested function is wrong
