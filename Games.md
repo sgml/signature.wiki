@@ -2183,6 +2183,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Red Zone
 
 ## C64/128/Amiga
+* [First Samurai](https://en.wikipedia/org/wiki/First_Samurai)
 * [0verkill](https://www.linuxlinks.com/0verkill/)
 * [The Simpsons: Bart vs. the Space Mutants](https://en.wikipedia.org/wiki/The_Simpsons:_Bart_vs._the_Space_Mutants)
 * [Top Gun](https://en.wikipedia.org/wiki/Top_Gun_%281986_video_game%29)
