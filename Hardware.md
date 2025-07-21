@@ -225,6 +225,10 @@ irDA
 Bluetooth
 1. http://ask-leo.com/whats_bluetooth.html
 
+Motherboard
+
+https://www.userbenchmark.com/System/Asus-PRIME-A320M-K/55401
+
 RAM
 
 https://www.crucial.com/compatible-upgrade-for/asus/prime-a320m-k
