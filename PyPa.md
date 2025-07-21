@@ -881,7 +881,9 @@ with open('new.py', 'w') as f:
 Wrap each list item in braces: `writer.writerow([uuid_str])`
 
 ## Docstrings
-
+### Docs as Code
+* https://www.writethedocs.org/guide/docs-as-code/
+### Best Practices
 Use curly braces to do variable substitution within docstrings
 <pre>
 name = "Foo"
