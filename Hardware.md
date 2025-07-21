@@ -186,12 +186,12 @@ https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-A
 ## Hotspot
 1. https://www.t-mobile.com/tablet/franklin-t9-mobile-hotspot?sku=610214660763
 
-Ring
+## Ring
 
 1. https://support.ring.com/hc/en-us/articles/360000019526-Getting-Started-Understanding-the-Emergency-Process
 1. https://support.ring.com/hc/en-us/articles/115005056686
 
-Universal Remote
+## Universal Remote
 
 1. https://electronics.stackexchange.com/questions/404238/how-do-universal-ir-remote-codes-work
 1. https://www.appsapk.com/ir-universal-remote/
@@ -224,6 +224,10 @@ irDA
 
 Bluetooth
 1. http://ask-leo.com/whats_bluetooth.html
+
+RAM
+
+https://www.crucial.com/compatible-upgrade-for/asus/prime-a320m-k
 
 SMTP Server
 1. https://askleo.com/someones-sending-email-address-stop/
