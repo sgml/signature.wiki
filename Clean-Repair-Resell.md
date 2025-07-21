@@ -13,6 +13,12 @@ The [Samsung Mobile Repair Essentials](https://www.coursera.org/learn/samsung-mo
 - Repair techniques for various Samsung devices.
 Completion of this course enhances proficiency in repairing Samsung Galaxy devices.
 
+#### References
+* https://www.samsung.com/us/support/troubleshoot/TSG10000978/
+* https://www.samsung.com/uk/support/mobile-devices/how-to-self-repair-your-charging-port/
+* https://www.samsung.com/uk/support/mobile-devices/how-to-self-repair-your-phone-screen/
+* https://www.samsung.com/uk/support/mobile-devices/how-to-change-the-back-glass/
+
 ### Google Pixel Repair
 Google provides authorized repair training through its [Pixel Repair Program](https://support.google.com/pixelphone/answer/10227672?hl=en). 
 This program covers:
