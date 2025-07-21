@@ -270,6 +270,13 @@ testing_serverless_code:
 * https://aws.amazon.com/blogs/messaging-and-targeting/email-authenctication-dmarc-policy/
 * https://coderwall.com/p/3vqf2g/send-emails-via-amazon-ses-with-bash-and-curl
 * https://docs.aws.amazon.com/ses/latest/DeveloperGuide/query-interface-responses.html
+* https://docs.aws.amazon.com/ses/latest/dg/troubleshoot-verification.html
+* https://docs.aws.amazon.com/ses/latest/dg/troubleshoot-verification.html
+* https://docs.aws.amazon.com/ses/latest/dg/creating-identities.html
+* https://docs.aws.amazon.com/ses/latest/dg/send-email-authentication-dkim-easy.html
+* https://docs.aws.amazon.com/ses/latest/dg/send-email-authentication-dmarc.html
+* https://aws.amazon.com/blogs/messaging-and-targeting/complying-with-dmarc-across-multiple-accounts-using-amazon-ses/
+* https://docs.aws.amazon.com/ses/latest/dg/troubleshoot-dkim.html
 
 ## SNS
 * https://docs.aws.amazon.com/sns/latest/dg/channels-sms-awssupport-long-code.html
