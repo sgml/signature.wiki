@@ -253,7 +253,13 @@ Thought I was a donut, you tried to glaze me
 * https://www.publicbooks.org/we-have-dared-to-be-free/
 * https://forfhaiti.org/etiquette-produit/jean-jacques-dessalines/
 * http://asshum.org/jean-jacques-dessalines-1758-1806
-
+* https://www.open.edu/openlearn/history-the-arts/history/deconstructing-the-moors-black-presence-the-united-kingdom-and-during-the-tudor-period
+* https://politicaleducation.org/wp-content/uploads/2017/04/CLR_James_The_Black_Jacobins.pdf
+* https://seer.ufrgs.br//index.php/PortoArte/article/view/98261/54848
+* https://www.englandcast.com/2017/02/black-tudor-history/
+* https://lojs.org/wp-content/uploads/2019/11/Nature_Knows_No_Colorline.pdf
+* https://caro.news/black-book-reviews-j-a-rogers-worlds-greatest-men-of-color-volume-i/
+* https://archive.org/stream/FROMSUPERMANTOMANJ.AROGERS/FROM%20SUPERMAN%20TO%20MAN%20%20J.A%20ROGERS_djvu.txt
 ## OGs
 * https://talesfromthelaboratory.typepad.com/tales_from_the_microbial_/2007/05/pearl_fryars_to.html
 * https://gateway.okhistory.org/ark:/67531/metadc1806697/m1/13/
