@@ -277,7 +277,8 @@ testing_serverless_code:
 * https://docs.aws.amazon.com/ses/latest/dg/send-email-authentication-dmarc.html
 * https://aws.amazon.com/blogs/messaging-and-targeting/complying-with-dmarc-across-multiple-accounts-using-amazon-ses/
 * https://docs.aws.amazon.com/ses/latest/dg/troubleshoot-dkim.html
-
+* https://aws.amazon.com/blogs/messaging-and-targeting/guide-to-ip-and-domain-warming-and-migrating-to-amazon-ses/
+* https://aws.amazon.com/blogs/messaging-and-targeting/navigate-bulk-sender-requirements-with-amazon-ses/
 ## SNS
 * https://docs.aws.amazon.com/sns/latest/dg/channels-sms-awssupport-long-code.html
 * https://repost.aws/knowledge-center/sns-best-practices-global-sms-messaging
