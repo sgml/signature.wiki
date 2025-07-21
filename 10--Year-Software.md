@@ -123,7 +123,7 @@
 * Obsqr
 * PDF Creator
 * Photo Editor
-* PortoDB
+* PortoDB: com.portofarina.portodb
 * RegexPal
 * SAI (Split APKs Installer)
 * USB Mountr
