@@ -104,3 +104,27 @@
 * Lua: Lanes (https://github.com/LuaLanes/lanes)
 * Emoji: Emojicode (https://www.emojicode.org/)
 * Swift: Dollar (https://github.com/ankurp/Dollar)
+
+## Android
+* Tower of Hanoi
+* Tao te Ching+
+* Basketball Nicknames
+* Booky McBookface
+* AfroVerbs
+* Army Knife
+* Drum Machine
+* Fennec
+* gEditor
+* HikkiNotes
+* MandelSplit
+* MuPDF viewer
+* Music Synthesizer
+* Permission Friendly Apps
+* Obsqr
+* PDF Creator
+* Photo Editor
+* PortoDB
+* RegexPal
+* SAI (Split APKs Installer)
+* USB Mountr
+* Telephony Info
