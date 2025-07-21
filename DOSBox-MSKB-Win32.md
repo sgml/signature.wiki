@@ -212,3 +212,6 @@ https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 * https://unix.stackexchange.com/questions/255959/how-to-determine-file-system-type-reliably-under-linux
 * https://linuxconfig.org/howto-mount-usb-drive-in-linux
 * https://unix.stackexchange.com/questions/531012/how-to-modify-an-installation-iso-and-keep-it-bootable
+
+## Anti-Malware Alt
+* https://support.avast.com/en-us/article/uninstall-other-antivirus/#android
