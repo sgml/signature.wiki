@@ -2,8 +2,9 @@
 
 ## Utils
 * Data Binding (getter/setter)
-* Event Handling (handleEvent)
+* Event Handling (handleEvent and IDs)
 * Themes (CSSOM)
+* Caching (documentFragments)
 
 ## Frameworks
 ### Full Stack
