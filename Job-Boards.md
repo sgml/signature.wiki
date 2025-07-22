@@ -965,6 +965,9 @@ organizations_using_laravel_or_symfony:
 ## Newsletter
 * https://www.newsletteroperator.com/p/10-newsletters-1m-annual-revenue
 
+## Content Bounty
+* https://gamefaqs.gamespot.com/contribute/faq_bounty
+
 ## Bug Bounty
 * https://hackerone.com/django?type=team
 * https://hackerone.com/dyson?type=team
