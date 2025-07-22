@@ -280,6 +280,7 @@ testing_serverless_code:
 * https://aws.amazon.com/blogs/messaging-and-targeting/guide-to-ip-and-domain-warming-and-migrating-to-amazon-ses/
 * https://aws.amazon.com/blogs/messaging-and-targeting/navigate-bulk-sender-requirements-with-amazon-ses/
 * https://aws.amazon.com/blogs/messaging-and-targeting/use-ai-agents-and-the-model-context-protocol-with-amazon-ses/
+* https://stackoverflow.com/questions/35075632/how-to-send-email-only-once-in-a-distributed-system
 
 ## SNS
 * https://docs.aws.amazon.com/sns/latest/dg/channels-sms-awssupport-long-code.html
