@@ -229,8 +229,10 @@ Run `poetry lock --no-update` to update poetry
 * Make sure quotation marks are consistent (double vs single, unix vs windows)
 * Use a list instead of a dictionary if the spec requires a list
  
- 
- 
+### Use memoization as a poor man's idempotency
+* Memoize lambda success results to prevent duplicate database entries
+* Memoize lambda error results to prevent false negatives
+
 ### Use sums of boolean values instead of `and`/`or` clauses
 
 If you have conditions based on multiple boolean values, add up the sum of the boolean values rather than using complex logic:
