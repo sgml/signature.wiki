@@ -2127,8 +2127,9 @@ END {
 1. https://www.itsbobatime.com/file/Its_Boba_Time_Nutrition_Sheet_2024.pdf
 
 ## Simplest Business Model
-1. Private Email
-1. Anonymous Email
+1. Private Email: https://www.fastmail.com/company/about/
+1. GeoCoding: https://opencagedata.com/pricing
+1. Anonymous Email: https://rapidapi.com/Privatix/api/temp-mail/
 1. E-waste Carpool
 1. PDF-based browser tooling (Printable View Component, Print to PDF); give away ad-free tool: https://alldocs.app/about; advertise your paid tools: https://twitter.com/_ueberdosis
 1. Silhouette as a Free Service: https://www.fotor.com/features/silhouette-maker/; 1. Bulk Silhouette as a Paid Service: https://unix.stackexchange.com/questions/282561/silhouette-from-an-image
