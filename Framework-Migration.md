@@ -1811,6 +1811,46 @@ installation:
 
 ## CSSOM and HandleEvent
 ### HandleEvent
+#### Data Binder
+```
+class DataBinder {
+  constructor(model) {
+    this.model = model;
+  }
+
+  handleEvent(event) {
+    const el = event.target;
+    const key = el.getAttribute('data-bind');
+    if (!key) return;
+
+    if (event.type === 'input') {
+      this.model[key] = el.value;
+    } else if (event.type === 'change') {
+      this.model[key] = el.value;
+    }
+
+    // Optional: reflect model back to DOM
+    document.querySelectorAll(`[data-bind="${key}"]`).forEach(node => {
+      if (node !== el) node.value = this.model[key];
+    });
+  }
+}
+```
+```
+<input data-bind="username" type="text" />
+<input data-bind="username" type="textarea" />
+<script>
+const model = { username: '' };
+const binder = new DataBinder(model);
+
+document.querySelectorAll('[data-bind]').forEach(el => {
+  el.addEventListener('input', binder);
+  el.addEventListener('change', binder);
+});
+</script>
+```
+
+#### Click Events
 ```
 handleEvent_examples:
   description: >
