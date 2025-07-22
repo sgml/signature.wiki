@@ -1,4 +1,4 @@
-Bounties:
+## Bounties:
 
 https://www.google.com/about/appsecurity/reward-program/
 
@@ -8,7 +8,7 @@ newserializedata
 fnOnCancel
 fnOnSave
 
-Lookup Error strings in Github issues:
+## Lookup Error strings in Github issues:
 https://github.com/webpack/webpack-dev-server/issues/964
 https://github.com/webpack/webpack-dev-server/issues/147
 https://github.com/webpack/webpack-dev-server/issues/1604
@@ -28,6 +28,48 @@ Cross Reference all:
 Set breakpoints on all:
 * DOM mutation function calls (setAttribute, $("#foo").val("bar"), cloneNode(), etc)
 * Assignment statements
+
+## Tight Coupling
+```
+hardware_coupled_design_patterns:
+  description: >
+    Design approaches that rely on specific hardware behavior, timing characteristics,
+    memory layout, or I/O precision. Common in embedded systems, consoles, and low-level software.
+
+  terminology:
+    - platform_dependent_design:
+        description: Architecture that assumes specific hardware capabilities or quirks.
+    - hardware_aware_optimization:
+        description: Tuning performance by exploiting timing, cache, or memory layout details of the target hardware.
+    - bare_metal_programming:
+        description: Programming directly against hardware without abstractions such as operating systems.
+    - cycle_accurate_design:
+        description: Logic synchronized to instruction cycles or clock signals for predictable timing.
+    - tightly_coupled_io:
+        description: I/O logic that relies on precise read/write timing rather than buffered or asynchronous interfaces.
+
+  related_concepts:
+    - temporal_coupling:
+        description: System elements depend on specific execution timing or order.
+    - memory_mapped_io:
+        description: Control and monitor devices via predefined memory address regions.
+    - polling_loops_with_calibrated_delay:
+        description: Busy-wait loops designed with delay to match expected I/O timing.
+    - bit_banging:
+        description: Manually driving signal lines via software with microsecond timing control.
+
+  common_applications:
+    - console_game_engines
+    - firmware for embedded devices
+    - device drivers with low-level access
+    - signal processing routines on constrained platforms
+    - emulators for timing-sensitive legacy systems
+
+  challenges:
+    - limited portability across platforms
+    - difficult to emulate accurately
+    - fragile under hardware changes or virtualization
+```
 
 ## Remote Debugging
 * https://appletoolbox.com/use-web-inspector-debug-mobile-safari/
