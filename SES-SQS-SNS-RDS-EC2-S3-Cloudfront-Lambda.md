@@ -286,6 +286,8 @@ testing_serverless_code:
 * https://repost.aws/knowledge-center/sns-best-practices-global-sms-messaging
 * https://docs.aws.amazon.com/cli/latest/reference/sns/
 * https://matteoagius.medium.com/stop-abusing-dynamodb-transactions-leverage-idempotency-instead-6b30ae889c11
+* https://qasimalbaqali.medium.com/achieving-idempotency-in-the-aws-serverless-space-d0671a521479
+* https://docs.aws.amazon.com/ses/latest/dg/send-email-concepts-deliverability.html
 
 ## IAM
 * https://docs.aws.amazon.com/prescriptive-guidance/latest/terraform-aws-provider-best-practices/security.html
