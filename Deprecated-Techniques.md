@@ -525,6 +525,8 @@ portal_javascript_dependencies_with_transitives:
         - RequireJS (used in modular setups)
         - Mustache.js (for client-side templating)
 ```
+### React DOM
+* https://legacy.reactjs.org/blog/2018/03/27/update-on-async-rendering.html#examples
 
 ## RDF
 * http://dbtune.org/magnatune/
