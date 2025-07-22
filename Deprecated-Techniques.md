@@ -527,6 +527,7 @@ portal_javascript_dependencies_with_transitives:
 ```
 ### React DOM
 * https://legacy.reactjs.org/blog/2018/03/27/update-on-async-rendering.html#examples
+* https://github.com/facebook/react/issues/6901#issuecomment-309209386
 
 ## RDF
 * http://dbtune.org/magnatune/
