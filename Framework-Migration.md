@@ -1,5 +1,10 @@
 >The fact is that when node.js came along, JavaScript replaced Java and C#, but this led to things like classes in ES6, dependency injection in Angular.js, decorators in Ember, CSS-in-JS, ecosystem lock-in, engine-lock-in, etc, etc.
 
+## Utils
+* Data Binding (getter/setter)
+* Event Handling (handleEvent)
+* Themes (CSSOM)
+
 ## Frameworks
 ### Full Stack
 | Rank | Project             | Main Repository / Reference URL                                                                       | Estimated Contributors | Estimated Contributors URL                                                                                          | Programming Language | Years of History | Latest PR Merge Date | Latest PR Merge Date URL                                                                                  | Reference URL                                                                              |
