@@ -251,6 +251,7 @@ Thought I was a donut, you tried to glaze me
 * https://gutenberg.org/ebooks/author/880
 * https://www.nypl.org/events/exhibitions/galleries/beginnings/item/3563
 * https://www.publicbooks.org/we-have-dared-to-be-free/
+* https://littlealandalus.wordpress.com/2013/08/15/the-moorish-essence-of-pensacola-little-al-andalus/
 * https://forfhaiti.org/etiquette-produit/jean-jacques-dessalines/
 * http://asshum.org/jean-jacques-dessalines-1758-1806
 * https://www.open.edu/openlearn/history-the-arts/history/deconstructing-the-moors-black-presence-the-united-kingdom-and-during-the-tudor-period
