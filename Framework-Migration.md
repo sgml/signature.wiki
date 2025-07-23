@@ -1720,6 +1720,7 @@ articles:
 
 ### Nuxt 2 to Nuxt 3 Migration Plan
 * https://www.johnpapa.net/vue2-to-vue3/
+* https://koenwoortman.com/vuejs-template-should-contain-exactly-one-root-element/
 * https://madewithvuejs.com/vue-frag
 * https://expertbeacon.com/from-vue-2-to-vue-3-a-detailed-migration-walkthrough/
 * https://vuejs.org/guide/extras/composition-api-faq
