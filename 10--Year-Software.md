@@ -81,6 +81,7 @@
 * JavaScript: Jest Lite (https://github.com/kvendrik/jest-lite)
 * JavaScript: Better SQLite3 (https://www.npmjs.com/package/better-sqlite3)
 * JavaScript: TinaCMS (https://www.npmjs.com/package/tinacms)
+* JavaScript: Boomerang (https://github.com/akamai/boomerang)
 * TypeScript: VSCodium (https://vscodium.com/)
 * TypeScript: ESLintConfig (https://github.com/ArkadiumInc/eslint-config)
 * TypeScript: BCMS (https://github.com/bcms/cms)
