@@ -247,6 +247,7 @@ Thought I was a donut, you tried to glaze me
 * https://en.wikipedia.org/wiki/Myra_Maimoh
 
 # Super OGs
+* https://littlealandalus.wordpress.com/2013/08/15/the-moorish-essence-of-pensacola-little-al-andalus/
 * https://evolutionoftheprogress.com/ancient-acoustic-technologies/
 * https://gutenberg.org/ebooks/author/880
 * https://www.nypl.org/events/exhibitions/galleries/beginnings/item/3563
