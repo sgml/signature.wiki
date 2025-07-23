@@ -118,6 +118,12 @@ frameworks:
 ## Framework Agnostic Component Libraries
 * https://ark-ui.com/
 
+## Dependency Injection
+* https://blog.logrocket.com/dependency-injection-react/
+* https://vuejs.org/guide/components/provide-inject
+* https://www.patterns.dev/vue/provide-inject/
+* https://github.com/vuejs/vue/issues/12667
+
 ## Decoupling a component from Nuxt to Vue for JSFiddle
 ```
 # Step 1: Extract the Vue Component
