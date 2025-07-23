@@ -72,6 +72,18 @@ An extension needs to be disabled
 
 ## VueJS
 
+>Error: render function or template not defined in component: anonymous
+
+The component cannot be rendered function; check the compiled output via console.log
+
+>Cannot use <template> as component root element because it may contain multiple nodes.
+
+[Use a wrapper div](https://stackoverflow.com/questions/40939251/oddity-with-templates-and-root-node-with-vue-js)
+
+>Component template should contain exactly one root element. If you are using v-if on multiple elements, use v-else-if to chain them instead.
+
+The top-level element has a sibling; wrap them both in a wrapper div
+
 >error  clear  vue/*...
 
 The directive is returning a false positive. Add the eslint rule in question to the `.eslintrc.js` file to turn off the false positive:
