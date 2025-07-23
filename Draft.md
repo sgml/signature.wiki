@@ -212,6 +212,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Mikal Bridges**
 
 * Caris LeVert
+* Jaylen Wells
 * Jaime Jaquez Jr.
 * Julian Champagnie
 * Trey Murphy III
