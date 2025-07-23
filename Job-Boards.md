@@ -781,9 +781,9 @@ footer:
 * https://www.indeed.com/jobs?q=datacenter+remote+certified&l=California
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=datacenter
 
-## ASL/Spanish Interpreter
-* https://www.indeed.com/jobs?q=asl%20interpreter%20spanish&l=remote
-* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=asl%20spanish
+## ASL/Braille Interpreter
+* https://www.indeed.com/jobs?q=asl%20interpreter%20braille&l=remote
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=asl%20braille
 
 ## Subcontractors
 * https://www.linkedin.com/company/damco-solutions/jobs/
