@@ -1932,6 +1932,7 @@ https://jsonresume.org
 * https://www.linkedin.com/company/posit-software/jobs/
 
 ## Coldfusion
+* https://builtin.com/job/coldfusion-engineer-remote/3825758
 * https://www.ziprecruiter.com/Jobs/Lucee
 * https://www.dice.com/jobs?q=coldfusion
 * https://www.indeed.com/jobs?q=%22adobe+coldfusion%22
