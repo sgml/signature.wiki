@@ -65,6 +65,7 @@
 * Java: Liferay Portal (https://github.com/topics/liferay-portal)
 * Java: Healenium (https://github.com/healenium) 
 * Java: Apache Atlas (https://datarundown.com/data-governance-tools/)
+* Java: ANTlR (https://www.antlr.org/)
 * Android: Podcini (https://github.com/XilinJia/Podcini)
 * Kotlin: Apollo Android (https://www.apollographql.com/docs/kotlin/migration/1.3/)
 * Kotlin: Press (https://saket.me/category/open-source/)
