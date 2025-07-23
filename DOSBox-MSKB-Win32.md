@@ -218,3 +218,8 @@ https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 * https://community.bitdefender.com/en/discussion/94061/can-i-disable-windows-defender-when-i-have-bitdefender/p1?tab=accepted
 * https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 * https://www.tomshardware.com/how-to/disable-microsoft-defender-windows-11
+
+## Windows Update Alt
+* https://www.wikihow.com/Turn-Off-Automatic-Updates-in-Windows-10
+* https://superuser.com/questions/1843499/reset-windows-update-settings-back-to-default-including-respective-local-policy
+* https://superuser.com/questions/1372586/how-to-disable-updates-in-windows-10
