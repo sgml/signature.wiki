@@ -2,6 +2,7 @@
 * "nuxt" "context" "route" "name" site:v2.nuxt.com middleware
 
 ## Offline Prerenderer
+### Vue 2
 ```
 /**
  * Setup:
