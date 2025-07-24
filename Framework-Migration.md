@@ -1492,6 +1492,7 @@ export default App;
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Security Risks in Multiple Frameworks</title>
+  <!-- Reference: https://differ.blog/p/fortifying-your-next-js-frontend-lessons-learned-in-a-world-730ada -->
   <!-- CDN Links for Frameworks -->
   <script src="https://cdn.jsdelivr.net/npm/react/umd/react.development.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/react-dom/umd/react-dom.development.js"></script>
