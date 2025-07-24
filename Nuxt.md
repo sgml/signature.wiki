@@ -39,20 +39,6 @@ const postcss = require('postcss');
 const selectorParser = require('postcss-selector-parser');
 ```
 
-## ENV
-### NUXT_TARGET:
-
-```
-{
-  "scripts": {
-    "generate": "cross-env NUXT_TARGET=static nuxt generate"
-  },
-  "devDependencies": {
-    "cross-env": "^7.0.3"
-  }
-}
-```
-
 ### Vue 3
 ```
 /**
@@ -178,6 +164,20 @@ function render() {
     - ...
   stores:                    # Pinia or Vuex stores
     - ...
+```
+
+## ENV
+### NUXT_TARGET:
+
+```
+{
+  "scripts": {
+    "generate": "cross-env NUXT_TARGET=static nuxt generate"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3"
+  }
+}
 ```
 
 ## Naming Conventions, Globals, and File Structure
