@@ -365,4 +365,9 @@ https://stackoverflow.com/questions/60115681/python-multiline-graphql-mutation-w
 https://stackoverflow.com/questions/62384215/best-way-to-construct-a-graphql-query-string-in-python
 
 https://stackoverflow.com/search?q=graphql+python+%22multiline%22
+
+https://www.couchbase.com/blog/using-graphql-with-golang-and-a-nosql-database/
+
+https://neo4j.com/blog/developer/spring-graphql-neo4j/
+
 https://www.youtube.com/watch?v=iDqgMbPSUYs
