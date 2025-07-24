@@ -1,6 +1,43 @@
 ## API
 * "nuxt" "context" "route" "name" site:v2.nuxt.com middleware
 
+## Offline Prerenderer
+```
+/**
+ * Setup:
+ * npm install vue vue-server-renderer vue-template-compiler @vue/component-compiler-utils postcss postcss-selector-parser
+ *
+ * Run:
+ * node vue-offline-renderer.js
+ */
+
+// 👉 Vue 2: https://www.npmjs.com/package/vue
+// 👉 Vue 3 equivalent: https://github.com/vuejs/core (via `vue` export)
+const Vue = require('vue');
+
+// 👉 Vue 2: https://www.npmjs.com/package/vue-server-renderer
+// 👉 Vue 3 equivalent: https://github.com/vuejs/core/tree/main/packages/server-renderer
+const renderer = require('vue-server-renderer').createRenderer();
+
+// 👉 Node.js core modules (no Vue 3 equivalent needed)
+const fs = require('fs');
+const path = require('path');
+
+// 👉 Vue 2: https://www.npmjs.com/package/vue-template-compiler
+// 👉 Vue 3 equivalent: https://github.com/vuejs/core/tree/main/packages/compiler-sfc
+const compiler = require('vue-template-compiler');
+
+// 👉 Vue 2 utility wrapper: https://www.npmjs.com/package/@vue/component-compiler-utils
+// 👉 Vue 3 equivalent: superseded by `@vue/compiler-sfc` → https://github.com/vuejs/core/tree/main/packages/compiler-sfc
+const compilerUtils = require('@vue/component-compiler-utils');
+
+// 👉 PostCSS: universal processor used in both Vue 2 and 3
+const postcss = require('postcss');
+
+// 👉 Used in scoped style transformation; not Vue-specific
+const selectorParser = require('postcss-selector-parser');
+```
+
 ## ENV
 ### NUXT_TARGET:
 
