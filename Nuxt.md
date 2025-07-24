@@ -2,6 +2,22 @@
 * "nuxt" "context" "route" "name" site:v2.nuxt.com middleware
 
 ## Offline Prerenderer
+### File Structure
+```
+project-root/
+├── dist/
+│   └── MyComponent.js            # Pre-bundled script (optional with Vite, Grunt, etc.)
+├── src/
+│   └── MyComponent.vue          # Your Vue 2 SFC with template/script/style
+├── output.html                  # SSR-rendered output HTML
+├── vue2-offline-renderer.js     # Main renderer script using vue-template-compiler
+├── vite.config.js               # Optional if using Vite to bundle scripts
+├── Gruntfile.js                 # Optional for pre-bundling with Grunt + Browserify
+├── gulpfile.js                  # Optional for legacy Gulp support
+├── package.json
+└── node_modules/
+```
+
 ### Vue 2
 ```
 /**
