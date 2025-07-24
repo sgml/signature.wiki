@@ -372,4 +372,6 @@ https://neo4j.com/blog/developer/spring-graphql-neo4j/
 
 https://developer.ibm.com/tutorials/awb-accessing-mongodb-using-graphql-interface/
 
+https://developer.ibm.com/articles/awb-how-to-write-graphql-queries/
+
 https://www.youtube.com/watch?v=iDqgMbPSUYs
