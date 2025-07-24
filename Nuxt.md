@@ -232,8 +232,15 @@ https://www.vuesnippets.com/
 ### Vue 2
 * https://github.com/vuejs/vue/blob/main/src/compiler/parser/index.ts
 * https://github.com/vuejs/vue/tree/main/packages/compiler-sfc
+* https://vue-loader.vuejs.org/spec.html
+* https://magiccwl.github.io/vue-compiler-online/
+* https://github.com/vuejs/vue-codemod/tree/main/src
+* https://github.com/vuejs/vue-loader/blob/main/src/resolveScript.ts
+* https://github.com/vuejs/rfcs/blob/master/active-rfcs/0040-script-setup.md?plain=1#L562
 ### Vue 3
 * https://www.youtube.com/watch?v=okQh9O61S-0
+* https://play.vuejs.org/
+
 
 ## pub/sub
 * https://pusher.com/tutorials/vue-custom-events
