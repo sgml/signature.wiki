@@ -922,6 +922,7 @@ footer:
     url: https://comidor.com/
 
 ### Front-end Oriented
+* https://builtin.com/jobs/remote?search=Nuxt&country=USA&allLocations=true
 * https://trends.builtwith.com/websitelist/Nuxt.js
 * https://trends.builtwith.com/websitelist/vuex
 * https://trends.builtwith.com/websitelist/Vue-v2
