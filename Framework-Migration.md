@@ -1312,6 +1312,9 @@ describe('QueryParamsService', () => {
 });
 ```
 
+## React to Vue
+* https://dev.to/nikhilverma/switching-from-react-to-vue-heres-what-to-expect-5i8
+
 ## Python Mapping for Vue2 to Vue3
 ```
 import os
@@ -1720,6 +1723,7 @@ articles:
 | Using Vue 3 with Nuxt          | [Guide](https://michaelawad.io/using-nuxt-with-vuejs-class-based-typescript-components/) |
 
 ### Nuxt 2 to Nuxt 3 Migration Plan
+* https://dev.to/nikhilverma/from-vue-2-to-3-a-long-journey-58ff
 * https://www.johnpapa.net/vue2-to-vue3/
 * https://koenwoortman.com/vuejs-template-should-contain-exactly-one-root-element/
 * https://madewithvuejs.com/vue-frag
