@@ -53,6 +53,107 @@ const selectorParser = require('postcss-selector-parser');
 }
 ```
 
+### Vue 3
+```
+/**
+ * Setup:
+ * npm install vue @vue/compiler-sfc @vue/server-renderer postcss postcss-selector-parser
+ *
+ * Run:
+ * node vue3-offline-renderer.js
+ */
+
+// 👉 Vue 3 core: https://github.com/vuejs/core/tree/main/packages/vue
+const { createSSRApp } = require('vue');
+
+// 👉 Vue 3 SSR renderer: https://github.com/vuejs/core/tree/main/packages/server-renderer
+const { renderToString } = require('@vue/server-renderer');
+
+// 👉 Vue 3 SFC compiler: https://github.com/vuejs/core/tree/main/packages/compiler-sfc
+const { parse, compileTemplate } = require('@vue/compiler-sfc');
+
+const fs = require('fs');
+const path = require('path');
+
+// 👉 PostCSS: used in Vue 2 & 3 for style transforms
+const postcss = require('postcss');
+
+// 👉 Scoped style emulation: not Vue-specific
+const selectorParser = require('postcss-selector-parser');
+
+// Load and parse the .vue file
+const filePath = path.resolve(__dirname, 'MyComponent.vue');
+const source = fs.readFileSync(filePath, 'utf-8');
+const { descriptor } = parse(source);
+
+const scopeId = `data-v-${Math.random().toString(36).slice(2, 5)}`;
+
+// Compile template into a render function
+const { code: renderCode } = compileTemplate({
+  source: descriptor.template.content,
+  filename: 'MyComponent.vue',
+  id: scopeId,
+  scoped: true,
+  compilerOptions: {
+    mode: 'function',
+  },
+});
+
+// Evaluate the <script> content
+const exports = {};
+new Function('module', 'exports', descriptor.script?.content || '')({ exports }, exports);
+
+// Process scoped <style> block
+let scopedCSS = '';
+const style = descriptor.styles.find(s => s.scoped);
+if (style) {
+  postcss([
+    root => {
+      root.walkRules(rule => {
+        rule.selectors = rule.selectors.map(sel =>
+          selectorParser(selector => {
+            selector.each(node => {
+              node.append(selectorParser.attribute({ attribute: scopeId }));
+            });
+          }).processSync(sel)
+        );
+      });
+    }
+  ])
+  .process(style.content, { from: undefined })
+  .then(result => {
+    scopedCSS = `<style>${result.css}</style>`;
+    render();
+  });
+} else {
+  render();
+}
+
+// Render component to static HTML
+function render() {
+  const Component = {
+    ...exports,
+    render: new Function('Vue', renderCode)(require('vue')),
+    __scopeId: scopeId,
+  };
+
+  const app = createSSRApp(Component);
+  renderToString(app).then(html => {
+    const finalHTML = `
+      <!DOCTYPE html>
+      <html>
+        <head>${scopedCSS}</head>
+        <body>${html}</body>
+      </html>
+    `;
+    fs.writeFileSync(path.resolve(__dirname, 'output.html'), finalHTML, 'utf-8');
+    console.log('✅ HTML written to output.html');
+  }).catch(err => {
+    console.error('❌ Rendering error:', err);
+  });
+}
+```
+
 ## File Structure
 ```
   assets:                    # Asset files such as styles, images
