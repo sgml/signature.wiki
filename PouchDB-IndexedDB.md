@@ -1,5 +1,7 @@
 https://github.com/w3c/web-platform-tests/tree/master/IndexedDB
 
+https://alexop.dev/posts/building-local-first-apps-vue-dexie/
+
 https://blog.couchdb.org/2017/06/28/how-couchdb-gives-toyota-racing-development-an-edge-up-on-the-competition/
 
 https://nolanlawson.com/2013/11/15/couchdb-doesnt-want-to-be-your-database-it-wants-to-be-your-web-site/
