@@ -547,6 +547,7 @@ w3c_table_related_paths:
 1. https://en.wikipedia.org/wiki/Legal_Marijuana_Now_Party
 1. https://law.stackexchange.com/questions/71034/
 1. https://www.presidency.ucsb.edu/documents/remarks-the-vice-president-the-american-dynamism-summit
+1. https://www.outkick.com/category/martin-luther-king
 
 ## Simplest Private SVG
 1. https://www.youtube.com/results?search_query=inkscape+silhouette+-cameo+-wpap
