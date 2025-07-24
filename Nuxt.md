@@ -230,6 +230,8 @@ https://www.vuesnippets.com/
 
 ## Parser
 * https://github.com/vuejs/vue/blob/main/src/compiler/parser/index.ts
+* https://github.com/vuejs/vue/tree/main/packages/compiler-sfc
+
 ## pub/sub
 * https://pusher.com/tutorials/vue-custom-events
 
