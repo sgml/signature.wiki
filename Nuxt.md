@@ -228,6 +228,8 @@ https://www.vuesnippets.com/
 ## v-model
 * https://dev.to/vue-storefront/vue-during-coffee-break-using-v-model-with-custom-components-3bo9
 
+## Parser
+* https://github.com/vuejs/vue/blob/main/src/compiler/parser/index.ts
 ## pub/sub
 * https://pusher.com/tutorials/vue-custom-events
 
