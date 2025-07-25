@@ -315,6 +315,13 @@ classes:
     description: "Styles the area where system messages, status bars, or user alerts are shown."
 ```
 
+### Tagging Plugins
+| Platform     | Project Name                            | Purpose / Highlights                                      | Last Update       | GitHub URL |
+|--------------|-----------------------------------------|-----------------------------------------------------------|-------------------|------------|
+| TiddlyWiki   | [TW5-TiddlyMap](https://github.com/felixhayashi/TW5-TiddlyMap) | Visualizes semantic relationships via graph mapping       | Nov 2024          | [GitHub](https://github.com/felixhayashi/TW5-TiddlyMap) |
+| TiddlyWiki   | [TW5-JsonMangler](https://github.com/joshuafontany/TW5-JsonMangler) | Parses nested JSON into structured tiddlers               | Jan 2025          | [GitHub](https://github.com/joshuafontany/TW5-JsonMangler) |
+| TiddlyWiki   | [tw5-kin-filter](https://github.com/bimlas/tw5-kin-filter) | Semantic filtering for hierarchical relationships         | Oct 2024          | [GitHub](https://github.com/bimlas/tw5-kin-filter) |
+
 ### System Tiddlers
 * https://tiddlywiki.com/static/tiddlywiki.info%2520Files.html
 * https://tiddlywiki.com/static/DefaultTiddlers.html
