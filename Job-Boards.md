@@ -1974,13 +1974,28 @@ https://www.linkedin.com/jobs/search/?geoId=103644278&keywords=Foxpro
 
 ## Extended Support Business
 
-AngularJS; Coldfusion; Drupal 7; Vue 2; jQuery; Bootstrap; XML/XSLT/XPath(DataPower); Perl
+### AngularJS; Coldfusion; Drupal 7; Vue 2; jQuery; Bootstrap; XML/XSLT/XPath(DataPower); Perl
 
 * https://www.specbee.com/career
 * https://www.ibm.com/support/pages/known-limitations-xquery-datapower-appliances
 * https://www.ibm.com/docs/en/datapower-gateway/10.0.1?topic=docker-creating-datapower-application
 * https://jobs.perl.org/search?q=postgresql&location=&offsite=only
 * https://github.com/ibm-datapower/datapower-tutorials/
+
+### CMIS
+* NetWeaver
+* BizTalk
+* OpenText
+* Alfresco; 
+* FileNet
+* SAP HANA
+
+### WS-BPEL
+* IBM BPM
+* TIBCO BusinessWorks
+* SAP NetWeaver
+* BEA Aqualogic
+
 
 ## DevRel
 | **Specification**          | **Evangelizing Company/Group**       | **Description**                                                                                           | **Archived Reference URL**                                                                                                |
