@@ -254,6 +254,7 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://help.salesforce.com/servlet/servlet.FileDownload?file=015300000037hrbAAA
 * https://developer.salesforce.com/blogs/2017/09/error-handling-best-practices-lightning-apex.html
 /page/Best_Practice:_Use_of_the_Limits_Apex_Methods_to_avoid_Hitting_Governor_Limits
+* https://salesforce.stackexchange.com/questions/377292/send-data-to-external-system-on-bulk-update/377294#377294
 * https://resources.docs.salesforce.com/210/latest/en-us/sfdc/pdf/limits_limitations.pdf
 * https://help.salesforce.com/articleView?id=000272809&type=1&language=en_US
 * https://developer.salesforce.com/page/Best_Practice:_Use_future_Appropriately
