@@ -508,6 +508,17 @@ Script
 * https://events.drupal.org/sites/default/files/slides/DrupalCon%20Seattle%202019%20-%20Custom%20Compound%20Fields.pdf
 * https://api.drupal.org/api/drupal/core%21modules%21field%21field.api.php/10.x
 * https://www.drupal.org/docs/contributed-field-formatters/email
+### Field UI, and Entity Reference Settings
+| Step No. | Task                               | Description                                                                                      | Example                                                                 | URL                                                                 |
+|----------|------------------------------------|--------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|---------------------------------------------------------------------|
+| 1        | Define Entity Relationships        | Use Drupal's Entity API or Field API to relate content types (e.g. nodes, users, taxonomy).      | Add an `entity_reference` field to `Task` pointing to `Project`        | [Entity API Overview](https://www.drupal.org/docs/drupal-apis/entity-api) |
+| 2        | Create Reference Field             | Add an `Entity Reference` field to the child entity to simulate a foreign key.                   | Field `field_project_ref` on `Task` referencing `Project`              | [Entity Reference Field Guide](https://www.drupal.org/docs/8/modules/entity-reference) |
+| 3        | Configure Field Settings           | Set target entity type, allowed bundles, and cardinality.                                        | Target: `node`, Bundle: `project`, Cardinality: `1`                    | [Field UI Documentation](https://www.drupal.org/docs/core-modules-and-themes/core-modules/field-ui-module) |
+| 4        | Use Views Relationships            | In Views, use the reference field to join related entities.                                      | Join `Task` with `Project` via `field_project_ref`                     | [Using Relationships in Views](https://www.drupal.org/docs/8/modules/views/relationships) |
+| 5        | Add Metadata to Referenced Entity  | Enrich the parent entity with fields like `owner`, `status`, or taxonomy terms.                  | `Project` node with `field_owner`, `field_status`                      | [Adding Fields to Content Types](https://www.drupal.org/docs/user_guide/en/structure-content-type.html) |
+| 6        | Use Taxonomy for Tagging           | Create taxonomy vocabularies to tag entities and simulate many-to-many relationships.            | Tag `Task` with `Project Tags` vocabulary                              | [Taxonomy Overview](https://www.drupal.org/docs/drupal-apis/taxonomy-api) |
+| 7        | Query with EntityQuery or Views    | Use `EntityQuery` or Views to retrieve entities based on reference fields or taxonomy terms.     | `EntityQuery` filtering `Task` by `field_project_ref` = `ProjectA`     | [EntityQuery API](https://api.drupal.org/api/drupal/core%21lib%21Drupal%21Core%21Entity%21Query%21EntityQueryInterface.php/interface/EntityQueryInterface/8.2.x) |
+| 8        | Use ECK Module for No-Code Schema  | Use **Entity Construction Kit (ECK)** to define custom entities and relationships without code.  | Create `Project` and `Task` entities, link via reference field         | [ECK Module Guide](https://www.droptica.com/blog/save-time-building-complex-drupal-websites-code-generation-and-no-code-tools/) |
 
 
 ### XSLT Integration
