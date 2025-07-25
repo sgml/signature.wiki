@@ -604,38 +604,54 @@ plugin:
 ## JSON Tiddler
 * https://tiddlywiki.com/static/Reading%2520data%2520from%2520JSON%2520tiddlers.html
 
-## Themes
-### Example
-```
-title: "ExampleStructuredHTMLTiddler"
-type: "text/html"
-content: |
-  <h3>Example Structured Content</h3>
-  
-  <blockquote>
-    This is a blockquote demonstrating a thoughtful remark or inspirational quote.
-  </blockquote>
-  
-  <meter min="0" max="100" value="50">50%</meter>
-  
-  <pre><code class="language-python">
-# Code snippet example:
-print("Hello, TiddlyWiki!")
-  </code></pre>
-  
-  <time datetime="2025-06-14T17:37:00Z">June 14, 2025, 17:37:00</time>
-  
-  <table border="1">
-    <tr>
-      <td>Row 1 Column 1</td>
-      <td>Row 1 Column 2</td>
-    </tr>
-    <tr>
-      <td>Row 2 Column 1</td>
-      <td>Row 2 Column 2</td>
-    </tr>
-  </table>
-```
+## Theming
+### Creation
+| Step No. | Task                               | Description                                                                                           | Tips                                                                                     |
+|----------|------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| 1        | Understand Theme Architecture      | Learn how themes are structured using tagged tiddlers like Stylesheet, ColorPalette, and Theme.       | Explore core theme tiddlers in `$:/themes/tiddlywiki/vanilla` for inspiration.           |
+| 2        | Create Stylesheet                  | Make a tiddler tagged `$:/tags/Stylesheet` and set `type: text/css` to define custom styles.          | Use specific selectors like `body.tc-body` to override defaults.                         |
+| 3        | Define Color Palette (Optional)    | Create a tiddler tagged `$:/tags/ColorPalette` with color fields like `foreground`, `background`.     | Reference fields using `$color$` in CSS for dynamic theming.                             |
+| 4        | Override Page Template (Optional)  | Clone and modify `$:/core/ui/PageTemplate` to change layout structure.                                | Save under a new title and link it from your theme metadata if needed.                  |
+| 5        | Create Theme Metadata              | Make a tiddler tagged `$:/tags/Theme` to bind stylesheets and palette into a selectable theme.        | Use a unique `title` and `caption` for recognition in Appearance settings.              |
+| 6        | Bind Stylesheet and Palette        | Ensure your theme tiddler references your stylesheet and palette via tagging.                         | Confirm your stylesheet is tagged `$:/tags/Stylesheet` and palette as `$:/tags/ColorPalette`. |
+| 7        | Activate Your Theme                | Go to Control Panel → Appearance → Theme and select your custom theme from the dropdown.              | If your theme doesn’t appear, double-check tags and tiddler naming consistency.          |
+
+### File Structure
+| Component        | Title Format                                               | Tags                       | Purpose / Behavior |
+|------------------|------------------------------------------------------------|----------------------------|--------------------|
+| Theme Tiddler     | `$:/themes/<author-or-project>/<ThemeName>/Theme`         | `$:/tags/Theme`            | Makes the theme selectable in Appearance settings |
+| Stylesheet Tiddler | `$:/themes/<author-or-project>/<ThemeName>/Stylesheet`    | `$:/tags/Stylesheet`       | Loads CSS when theme is active; scoped styling |
+| Color Palette     | `$:/themes/<author-or-project>/<ThemeName>/ColorPalette`   | `$:/tags/ColorPalette`     | Loads palette variables used by theme and widgets |
+
+### Editing Themes
+| Step                            | Action                                                                                          | Notes                                                                                       |
+|---------------------------------|--------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| Locate Theme Tiddler           | Open **Control Panel → Appearance → Theme** and search for the theme (e.g. `$:/themes/xyz`)     | This is the central metadata tiddler tagged `$:/tags/Theme`                                |
+| Edit Theme Metadata            | Update fields like `caption`, `description`, or add a custom `version`                          | Affects how the theme appears in the UI and supports changelog tracking                    |
+| Modify Stylesheet              | Find and edit `$:/themes/.../Stylesheet`                                                        | Adjust layout, spacing, or design elements directly via CSS                                |
+| Update Color Palette           | Edit `$:/themes/.../ColorPalette` to change foreground, background, etc.                        | These values are referenced by widgets and layout components                               |
+| Apply Changes                  | Save tiddlers and refresh the wiki                                                              | Your changes will take effect instantly across pages and widgets                           |
+| Maintain Selectable Status     | Ensure your theme tiddler is still tagged with `$:/tags/Theme`                                  | Required for the theme to remain selectable in the Appearance panel                        |
+| Plugin Consideration           | If theme is bundled as a plugin, unpack it first to make edits                                  | Changes may be overwritten if the plugin is updated later                                  |
+
+### Delete a Theme
+| Step                      | Action                                                        | Notes                                                                 |
+|---------------------------|---------------------------------------------------------------|-----------------------------------------------------------------------|
+| Open Plugins Panel        | Go to **Control Panel → Plugins**                            | Lists all installed plugins, including themes                        |
+| Locate Theme Plugin       | Search for the theme (e.g. `$:/themes/tiddlywiki/vanilla`)    | Themes are stored as plugin tiddlers                                 |
+| Open Plugin Tiddler       | Click the theme entry to view its contents                    | Reveals metadata and bundled components                              |
+| Delete Theme              | Click **More → Delete** within the plugin tiddler             | Removes the theme from the wiki                                      |
+| Save & Refresh            | Save changes and reload the wiki                              | Ensures theme is fully unloaded and UI updates accordingly           |
+
+---
+
+**Notes:**
+
+- If the theme was active, TiddlyWiki will revert to the default or prompt for another.
+- For Node.js installs, deletion might also require removing files from the `tiddlers/` or plugin folder manually.
+- For dynamic loading versions (v5.1.22+), no full reload is required after deletion.
+
+
 
 ### Guides
 * https://tiddlywiki.com/static/Community%2520Themes.html
@@ -700,6 +716,18 @@ core_ui_files:
     purpose: >
       Change the import process and presentation.
 ```
+
+### Tagging
+| Step                          | Action                                                                 | Purpose / Behavior                                                                 |
+|-------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------------------|
+| Define Tag Tiddler            | Create a tiddler (e.g. `ProjectA`) that will act as the "foreign key" | Serves as the parent or category tiddler                                          |
+| Tag Related Tiddlers          | Add `ProjectA` to the `tags` field of related tiddlers                | Establishes a one-to-many relationship (e.g. tasks belonging to ProjectA)         |
+| Use `tagging[]` Filter        | Apply `[tagging[ProjectA]]` to list all tiddlers tagged with `ProjectA` | Retrieves all "child" tiddlers linked to the "foreign key"                        |
+| Nest Tags for Hierarchies     | Tag `ProjectA` with `ClientX` to create multi-level relationships     | Enables hierarchical structures like `ClientX > ProjectA > Task1`                 |
+| Add Metadata to Tag Tiddler   | Include fields like `type`, `status`, or `owner` in `ProjectA`        | Enriches the foreign key with descriptive data                                    |
+| Use `tag[]` for Reverse Lookup| Apply `[tag[Task1]]` to find its parent tag(s)                        | Allows reverse traversal from child to parent                                     |
+| Display with Tag Pills        | Enable tag pills in UI to navigate between related tiddlers           | Provides clickable links for intuitive navigation                                 |
+
 
 ### Global Styles
 >Create a tiddler tagged with $:/tags/Stylesheet to apply global styles.
