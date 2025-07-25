@@ -600,6 +600,7 @@ plugin:
 * https://links.tiddlywiki.org/
 * https://github.com/TiddlyWiki/TiddlyWikiLinks
 * https://leoperbo.tiddlyhost.com/
+* https://basicanywheremachine.neocities.org/bam-ide
 
 ## JSON Tiddler
 * https://tiddlywiki.com/static/Reading%2520data%2520from%2520JSON%2520tiddlers.html
