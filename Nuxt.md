@@ -1,3 +1,6 @@
+## Modules
+WAI-ARIA: https://vue.chakra-ui.com/accessibility
+
 ## API
 * "nuxt" "context" "route" "name" site:v2.nuxt.com middleware
 
