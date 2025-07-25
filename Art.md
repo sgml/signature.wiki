@@ -16,7 +16,7 @@
 
 ## Poetry
 * https://www.discogs.com/master/435272-Tupac-The-Rose-Vol-2?redirected=true
-
+* https://blavity.com/tags/blavity-original
 ## Arts and Crafts
 * https://www.twinkl.com/resources/usa-resources/christian-education-usa/bible-stories-christian-education-usa
 * https://blkwomen.art/
