@@ -2901,6 +2901,9 @@ Given a school-issued Chromebook with no browser extensions, Google Apps Scripts
 ## Simplest Responsive CSS
 1. https://alistapart.com
 
+## Simplest MVC
+1. no build system; no dependencies; no linkrot
+
 ## Simplest Blog
 1. http://www.aaronsw.com/weblog/
 1. https://stamm-wilbrandt.de/en/
