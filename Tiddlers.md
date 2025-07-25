@@ -609,6 +609,7 @@ plugin:
 
 ### Process
 #### Step 1
+```
 /* title: $:/themes/atoz/minimalism */
 {
   "title": "$:/themes/atoz/minimalism",
@@ -616,8 +617,10 @@ plugin:
   "tags": "$:/theme",
   "description": "A minimalist theme overlay for subtle customization"
 }
+```
 
 #### Step 2
+```
 /* Hide sidebar and tweak font sizes */
 /* title: $:/themes/atoz/minimalism/styles/core */
 .tc-sidebar {
@@ -633,6 +636,7 @@ body {
   font-weight: 500;
   color: #444;
 }
+```
 
 #### Step 3
 ```
