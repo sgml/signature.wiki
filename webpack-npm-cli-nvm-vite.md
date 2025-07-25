@@ -111,6 +111,31 @@ if __name__ == "__main__":
     install_node_version(major_version)
 ```
 
+## Basic NVM
+
+* Each Node.js version via `nvm` has:
+  * Its own directory under `~/.nvm/versions/node/`
+  * A unique `node_modules` folder for global packages
+  * A distinct npm version with potential behavioral differences
+
+* Switching Node versions (e.g. `nvm use 18`) activates a sandboxed environment:
+  * Packages installed under previous versions (e.g. Node 16) won't be accessible
+  * Global packages are version-specific and do not persist across switches
+
+* To restore global packages from an old version:
+  * Use `nvm reinstall-packages <old-version>`
+  * Example:
+    ```bash
+    nvm reinstall-packages 16
+    ```
+
+* For consistency and fewer surprises:
+  * Prefer local project installs (`devDependencies`)
+  * Set a default version:
+    ```bash
+    nvm alias default <version>
+    ```
+
 ## Basic Yarn
 
 Run yarn why npm to find all of its dependents
