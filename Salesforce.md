@@ -2132,6 +2132,13 @@ Format:2xx0xx000
 * https://help.salesforce.com/articleView?id=connected_app_continuous_ip.htm&type=5
 * https://kb.builtwith.com/category/salesforce/
 
+## REST API
+| Integration Type | Cost Model | Limits | Rate Limits | Tier Availability | Introduced In | Release Date | Reference URL |
+|------------------|------------|--------|-------------|-------------------|---------------|--------------|----------------|
+| Outbound Callouts (Apex HTTP) | Free (license-based) | 10 min timeout, 25 concurrent callouts | 25 concurrent long-running callouts | Enterprise, Performance, Unlimited, Developer | API v20.0 | Spring '11 (Feb 2011) | [Apex Callouts Guide](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_callouts.htm) |
+| Inbound REST API | License-based (daily quota) | 15K–100K+ calls/day depending on edition | 100K base + per-license allocation; 1K–5K per license | Professional (with API access), Enterprise, Performance, Unlimited, Developer | API v20.0 | Spring '11 (Feb 2011) | [REST API Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_what_is_rest_api.htm) |
+| Webhooks via Apex REST + Sites | Free (self-hosted endpoint) | Apex governor limits, guest user access | No formal rate limit; governed by Apex execution and guest user throughput | Enterprise, Performance, Unlimited, Developer (via Sites or Experience Cloud) | API v22.0 | Winter '12 (Oct 2011) | [Salesforce Webhooks Guide](https://www.salesforceben.com/salesforce-webhooks-deep-dive/) |
+
 ## Authentication
 * https://help.salesforce.com/articleView?id=admin_insufficient_privileges_map.htm&type=5
 * https://help.salesforce.com/articleView?id=How-to-prepare-for-additional-login-pools&language=en_US&type=1
