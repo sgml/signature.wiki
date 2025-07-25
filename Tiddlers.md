@@ -607,6 +607,33 @@ plugin:
 
 ## Theming
 
+### Process
+#### Step 1
+/* title: $:/themes/atoz/minimalism */
+{
+  "title": "$:/themes/paul/minimal-overlays",
+  "type": "application/x-tiddler-dictionary",
+  "tags": "$:/theme",
+  "description": "A minimalist theme overlay for subtle customization"
+}
+
+#### Step 2
+/* Hide sidebar and tweak font sizes */
+/* title: $:/themes/atoz/minimal-overlays/styles/core */
+.tc-sidebar {
+  display: none;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+}
+
+.tc-tiddler-title {
+  font-weight: 500;
+  color: #444;
+}
+
 ### File Structure
 | Component        | Title Format                                               | Tags                       | Purpose / Behavior |
 |------------------|------------------------------------------------------------|----------------------------|--------------------|
