@@ -1356,6 +1356,12 @@ hardcoded_hell_in_drupal_twig:
 * https://api.drupal.org/api/drupal/core%21modules%21taxonomy%21taxonomy.module/9.0.x
 * https://www.cmsdigital.design/drupal-byte/how-create-custom-taxonomy-term-url-using-drupal-8910
 * https://www.irs.gov/taxtopics
+### Taxonomy Extensions
+| Module | Purpose | Highlights | Release Date | GitHub URL |
+|--------|---------|------------|--------------|------------|
+| [Taxonomy Manager](https://www.drupal.org/project/taxonomy_manager) | Bulk management of terms | Tree-based UI, batch operations, hierarchy editing | 27 June 2025 | [GitHub](https://github.com/drupalprojects/taxonomy_manager) |
+| [Taxonomy Views Integrator (TVI)](https://www.drupal.org/project/tvi) | Customizes term display using Views | Refines how taxonomy terms are rendered and filtered | 23 September 2024 | [GitHub](https://github.com/djzwerg/tvi) |
+| [Taxonomy Autotagger](https://www.drupal.org/project/autotag) | Auto-tagging based on content text | NLP-style tagging based on term presence in nodes | 30 April 2025 | [GitHub](https://github.com/alvar0hurtad0/autotag) |
 
 ## i18N
 * https://archive.org/details/Drupal8MultilingualAwesomeness
