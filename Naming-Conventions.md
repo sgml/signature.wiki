@@ -87,6 +87,9 @@ or ODBC:
  * [Visual Basic API](https://msdn.microsoft.com/en-us/library/aa984313)
  * [Smalltalk API](https://github.com/dolphinsmalltalk/Dolphin/blob/master/Core/Object%20Arts/Dolphin/Database/ODBCLibrary.cls)
 
+Erlang/Elixir Naming Conventions
+
+* https://elixirforum.com/t/module-naming-conventions/16636/2
 
 Alex's Rails Cheat Sheet
 ========================
