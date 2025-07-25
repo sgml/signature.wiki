@@ -67,6 +67,7 @@
 ## Practice Tests
 * https://aws.amazon.com/certification/certified-cloud-practitioner/?ch=sec&sec=rmg&d=1
 * https://support.aws.amazon.com/#/contacts/aws-training
+* https://render.skillbuilder.aws/cds/7eddf12a-92fc-4fbe-83d7-3080e98d7c12/assets/AWS%20Exam%20Preparation%20Official%20Practice%20Exam%20Instructions.pdf
 * https://render.skillbuilder.aws/cds/0278d404-f311-422d-b724-48f395e2bf02/assets/AWS%20Exam%20Preparation%20Official%20Practice%20Question%20Sets%20Overview%20and%20Instructions.pdf
 * https://render.skillbuilder.aws/cds/eb4b0c2d-021f-4613-b1b1-1752dc191e87/assets/AWS-Certified-Cloud-Practitioner_Exam-Guide_C02.pdf
 * https://render.skillbuilder.aws/cds/eb4b0c2d-021f-4613-b1b1-1752dc191e87/assets/AWS%20Certified%20Cloud%20Practitioner%20%28CLF-C02%29%20Reference%20Guide%20v.%201.1.pdf
