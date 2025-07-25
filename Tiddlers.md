@@ -605,16 +605,6 @@ plugin:
 * https://tiddlywiki.com/static/Reading%2520data%2520from%2520JSON%2520tiddlers.html
 
 ## Theming
-### Creation
-| Step No. | Task                               | Description                                                                                           | Tips                                                                                     |
-|----------|------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
-| 1        | Understand Theme Architecture      | Learn how themes are structured using tagged tiddlers like Stylesheet, ColorPalette, and Theme.       | Explore core theme tiddlers in `$:/themes/tiddlywiki/vanilla` for inspiration.           |
-| 2        | Create Stylesheet                  | Make a tiddler tagged `$:/tags/Stylesheet` and set `type: text/css` to define custom styles.          | Use specific selectors like `body.tc-body` to override defaults.                         |
-| 3        | Define Color Palette (Optional)    | Create a tiddler tagged `$:/tags/ColorPalette` with color fields like `foreground`, `background`.     | Reference fields using `$color$` in CSS for dynamic theming.                             |
-| 4        | Override Page Template (Optional)  | Clone and modify `$:/core/ui/PageTemplate` to change layout structure.                                | Save under a new title and link it from your theme metadata if needed.                  |
-| 5        | Create Theme Metadata              | Make a tiddler tagged `$:/tags/Theme` to bind stylesheets and palette into a selectable theme.        | Use a unique `title` and `caption` for recognition in Appearance settings.              |
-| 6        | Bind Stylesheet and Palette        | Ensure your theme tiddler references your stylesheet and palette via tagging.                         | Confirm your stylesheet is tagged `$:/tags/Stylesheet` and palette as `$:/tags/ColorPalette`. |
-| 7        | Activate Your Theme                | Go to Control Panel → Appearance → Theme and select your custom theme from the dropdown.              | If your theme doesn’t appear, double-check tags and tiddler naming consistency.          |
 
 ### File Structure
 | Component        | Title Format                                               | Tags                       | Purpose / Behavior |
@@ -622,6 +612,18 @@ plugin:
 | Theme Tiddler     | `$:/themes/<author-or-project>/<ThemeName>/Theme`         | `$:/tags/Theme`            | Makes the theme selectable in Appearance settings |
 | Stylesheet Tiddler | `$:/themes/<author-or-project>/<ThemeName>/Stylesheet`    | `$:/tags/Stylesheet`       | Loads CSS when theme is active; scoped styling |
 | Color Palette     | `$:/themes/<author-or-project>/<ThemeName>/ColorPalette`   | `$:/tags/ColorPalette`     | Loads palette variables used by theme and widgets |
+
+
+### Creation
+| Step No. | Task                               | Description                                                                                           | Tips                                                                                     |
+|----------|------------------------------------|-------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| 1        | Understand Theme Architecture      | Learn how themes are structured using tagged tiddlers like Stylesheet, ColorPalette, and Theme.       | Explore core theme tiddlers in `$:/themes/tiddlywiki/vanilla` for inspiration.           |
+| 2        | Create Stylesheet                  | Make a tiddler tagged `$:/tags/Stylesheet` and set `type: text/css` to define custom styles.          | Use specific selectors like `body.tc-body` to override defaults.                         |
+| 3        | Define Color Palette (Optional)    | Create a tiddler tagged `$:/tags/ColorPalette` with color fields like `foreground`, `background`.     | Reference fields using `$color$` in CSS for dynamic theming.                             |
+| 4        | Override Page Template (Optional)  | Clone and modify `$:/core/ui/PageTemplate` to change layout structure.                                | Save under a new title and link it from your theme metadata if needed.                  |
+| 5        | Create Theme Metadata              | Tag the theme with `$:/tags/Theme` to bind stylesheets and palette into a selectable theme.        | Use a unique `title` and `caption` for recognition in Appearance settings.              |
+| 6        | Bind Stylesheet and Palette        | Ensure your theme tiddler references your stylesheet and palette via tagging.                         | Confirm your stylesheet is tagged `$:/tags/Stylesheet` and palette as `$:/tags/ColorPalette`. |
+| 7        | Activate Your Theme                | Go to Control Panel → Appearance → Theme and select your custom theme from the dropdown.              | If your theme doesn’t appear, double-check tags and tiddler naming consistency.          |
 
 ### Editing Themes
 | Step                            | Action                                                                                          | Notes                                                                                       |
