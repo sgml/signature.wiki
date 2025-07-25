@@ -1540,6 +1540,9 @@ zip -r myLightningWebComponent.zip force-app/main/default/lwc/myLightningWebComp
 * https://www.salesforce.com/contents/data/data_governance_stewardship/?d=70130000000NTAQ&internal=true&nc=70130000000NTAL
 * https://www.salesforce.com/form/data/data_get_data_strong.jsp?d=70130000000NTA6&internal=true&nc=70130000000NTA1
 * https://trailhead.salesforce.com/content/learn/modules/data_quality/data_quality_improve_quality
+* https://developer.salesforce.com/docs/atlas.en-us.salesforce_app_limits_cheatsheet.meta/salesforce_app_limits_cheatsheet/salesforce_app_limits_platform_api.htm
+* https://help.salesforce.com/s/articleView?id=release-notes.rn_salesforce_pricing_api_resources.htm&release=248&type=5
+* https://developer.salesforce.com/docs/atlas.en-us.salesforce_app_limits_cheatsheet.meta/salesforce_app_limits_cheatsheet/salesforce_app_limits_chatter_rest.htm
 * https://admin.salesforce.com/messy-org-no-fear
 * https://github.com/salesforce/refocus/blob/master/view/admin/config/detail.js
 * https://www.salesforce.com/assets/pdf/misc/audit_charter.pdf
