@@ -1244,3 +1244,5 @@ tiddlywiki wiki_folder \
 * https://groups.google.com/g/tiddlywiki/c/snKsq4e3D1E/m/QN08AYiFZjgJ?pli=1
 * https://qconlondon.com/speakers/jeremyruston
 * https://mastodon.social/@Jermolene/109353598649057714
+* https://groktiddlywiki.com/static/System%2520Tiddlers.html
+* https://rpdillon.net/how-to-use-tiddlywiki-as-a-static-site-generator.html
