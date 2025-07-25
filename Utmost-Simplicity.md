@@ -1889,6 +1889,7 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 1. https://web.archive.org/web/*/https://daringfireball.net/
 1. 
 https://www.welivesecurity.com/2020/05/11/breaking-news-app-promises-news-brings-ddos-attacks/
+1. https://www.linkedin.com/search/results/content/?fromMember=[%22ACoAAACs1msBG7WwrFq8eN_g8q5F8qb7LadykjU%22]&keywords=simon%20st.laurent&origin=FACETED_SEARCH&sid=wVR&sortBy=%22date_posted%22
 
 ## Simplest Entertainment Writing
 1. https://screenrant.com/page/about/
