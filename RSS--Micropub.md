@@ -94,6 +94,7 @@ https://github.com/TheCraigHewitt/Seriously-Simple-Podcasting/blob/master/templa
 ## XSL Alternative DSLs
 * https://fdik.org/yml/yslt
 * https://github.com/bramstein/xsltjson/
+
 ## Coding
 * https://dzone.com/articles/transforming-xml-message-using-xslt-with-apache-ca
 * https://dzone.com/articles/service-call-from-xslt-inside-a-mule-application
@@ -109,3 +110,11 @@ https://github.com/TheCraigHewitt/Seriously-Simple-Podcasting/blob/master/templa
 * http://docs.oasis-open.org/xri/xrd/v1.0/os/xrd-1.0-os.html
 * https://www.w3.org/TR/xslt20/Overview-diff.html
 * https://blogs.sap.com/2018/08/20/monday-morning-thoughts-odata/
+
+## JSON-LD
+
+| Format       | Reference Mechanism               | Example                                                                                   | Spec URL                                           |
+|--------------|------------------------------------|-------------------------------------------------------------------------------------------|----------------------------------------------------|
+| Microformats | Attribute-based semantic linking   | `<div class="h-card" id="alice"><span class="p-name">Alice</span></div>`<br>`<div class="h-entry"><a class="u-author" href="#alice">Post by Alice</a></div>` | [https://microformats.org/wiki/microformats2](https://microformats.org/wiki/microformats2) |
+| AtomPub      | `<link>` with `rel` and `href`     | `<entry><author><name>Alice</name></author></entry>`<br>`<link rel="related" href="https://example.com/users/alice"/>` | [https://tools.ietf.org/html/rfc5023](https://tools.ietf.org/html/rfc5023) |
+| JSON-LD      | `@id`, `@context`, `@type`         | `{ "@id": "user123", "name": "Alice" }`<br>`{ "@type": "Post", "author": "user123" }`    | [https://www.w3.org/TR/json-ld11/](https://www.w3.org/TR/json-ld11/) |
