@@ -64,6 +64,10 @@
 * https://aws.amazon.com/blogs/architecture/implementing-multi-region-disaster-recovery-using-event-driven-architecture/
 * https://www.reddit.com/r/aws/comments/rbrkzg/post_aws_outage_what_changes_do_you_plan_to_make/?rdt=59130
 
+## Practice Tests
+* https://aws.amazon.com/certification/certified-cloud-practitioner/?ch=sec&sec=rmg&d=1
+* https://support.aws.amazon.com/#/contacts/aws-training
+
 ## Best Practices
 * [NIST Special Publication 800-63B](https://pages.nist.gov/800-63-3/sp800-63b.html)
 * [NIST Special Publication (SP) 800-204, Security Strategies for Microservices-based Application Systems](https://csrc.nist.gov/pubs/sp/800/204/final)
