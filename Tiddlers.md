@@ -611,7 +611,7 @@ plugin:
 #### Step 1
 /* title: $:/themes/atoz/minimalism */
 {
-  "title": "$:/themes/paul/minimal-overlays",
+  "title": "$:/themes/atoz/minimalism",
   "type": "application/x-tiddler-dictionary",
   "tags": "$:/theme",
   "description": "A minimalist theme overlay for subtle customization"
@@ -619,7 +619,7 @@ plugin:
 
 #### Step 2
 /* Hide sidebar and tweak font sizes */
-/* title: $:/themes/atoz/minimal-overlays/styles/core */
+/* title: $:/themes/atoz/minimalism/styles/core */
 .tc-sidebar {
   display: none;
 }
@@ -633,6 +633,17 @@ body {
   font-weight: 500;
   color: #444;
 }
+
+#### Step 3
+```
+{
+  "title": "$:/themes/atoz/minimalism/metadata",
+  "type": "application/json",
+  "tags": "$:/tags/Theme",
+  "name": "Minimal Overlays",
+  "description": "Subtle visual tweaks using stylesheet layering"
+}
+```
 
 ### File Structure
 | Component        | Title Format                                               | Tags                       | Purpose / Behavior |
