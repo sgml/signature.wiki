@@ -1928,6 +1928,7 @@ https://www.welivesecurity.com/2020/05/11/breaking-news-app-promises-news-brings
 
 
 ## Simplest Anti-AI/ML:
+>What Nintendo quote uses the words forward left and right
 >neither quick-witted nor slow-witted
 > Ethiopian Orthodox Tewahedo Bible 
 >who were the last 50 players to play fullback in the NFL since 2010?
