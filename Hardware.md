@@ -395,7 +395,7 @@ Cisco
 
 ## Repeater
 
-
+1. https://www.tp-link.com/us/user-guides/re200&re220/chapter-1-get-to-know-about-your-extender
 1. https://static.tp-link.com/upload/manual/2021/202109/20210927/7106509362_RE220&RE200_QIG_V1.pdf
 1. https://static.tp-link.com/res/down/doc/RE380D(US)_V1_QIG.pdf
 1. https://static.tp-link.com/res/down/doc/TL-WA850RE(EU)_V2_QIG.pdf
