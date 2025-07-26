@@ -1672,6 +1672,7 @@ https://www.imdb.com/title/tt8438530/fullcredits
 1. https://bulbapedia.bulbagarden.net/wiki/Software_region
 
 ## Simplest Gaming News Niche
+* https://www.theverge.com/analysis/711575/netflix-games-apple-arcade-mobile-games
 * https://mynintendonews.com/2015/07/21/nintendo-wins-patent-case-filed-against-3ds-and-other-hand-held-systems/
 * https://playeressence.com/shigeru-miyamoto-unlikely-to-take-over-as-nintendo-president-says-analysts/
 
