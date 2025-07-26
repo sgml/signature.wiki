@@ -1,6 +1,12 @@
 ## Meta
 * "deed of trust" "trust deed" ext:pdf -mortgage -title site:org
 
+### Software
+| Platform               | Trust Type Supported           | Cost           | Complexity Level     | Geographic Coverage        | Blog / Tutorial URL                                                                 |
+|------------------------|-------------------------------|----------------|-----------------------|----------------------------|--------------------------------------------------------------------------------------|
+| FreeWill.com           | Living Trust (CA only)        | 100% free      | Very Low (guided UI)  | California residents only  | [FreeWill Review & Guide](https://onlinewillmakers.com/freewill-review/)             |
+| DoYourOwnWill.com      | Testamentary & Irrevocable    | 100% free      | Very Low (form-based UI) | All 50 U.S. states         | [Trust Setup Guide](https://www.doyourownwill.com/trust.asp)                        |
+
 ## References
 * https://shieldtrusts.com/charitable-trust
 * https://www.americanbar.org/groups/real_property_trust_estate/resources/estate-planning/glossary/
