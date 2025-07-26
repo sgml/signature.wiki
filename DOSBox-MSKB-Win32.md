@@ -223,11 +223,7 @@ https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 
 1. https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-compatibility
 1. https://www.dell.com/support/kbdoc/en-us/000132198/how-to-disable-windows-defender
-1. Verify Defender’s Status via PowerShell
-   ```yaml
-   powershell: |
-     Get-MpComputerStatus
-
+1. https://superuser.com/questions/1628749/how-to-check-windows-defender-status-via-the-command-line
 
 ## Windows Update Alt
 * https://www.wikihow.com/Turn-Off-Automatic-Updates-in-Windows-10
