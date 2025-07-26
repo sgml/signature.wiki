@@ -7,6 +7,15 @@
 | **SMS Backup & Restore** | Android  | Saves SMS to Google Drive, Dropbox, or OneDrive     | com.riteshsahu.SMSBackupRestore |
 | **SMS Drive | Cloud Sync** | Android | Syncs SMS across multiple devices with cloud storage | com.smsdrive.cloudsync |
 
+## Sync
+| App Name     | Description                                                                 | Available On | License | GitHub URL |
+|--------------|------------------------------------------------------------------------------|--------------|---------|------------|
+| Easer        | Event-driven automation with triggers, conditions, and operations            | F-Droid      | GPLv3   | [github.com/renyuneyun/easer](https://github.com/renyuneyun/easer) |
+| Automation   | Lightweight rule-based automation (e.g., mute at work)                       | F-Droid      | GPLv3   | [github.com/derekbrameyer/MacroDroid](https://github.com/derekbrameyer/MacroDroid) *(Note: unrelated project name)* |
+| TapTap       | Gesture-based automation (e.g., double-tap back of device)                   | F-Droid      | MIT     | [github.com/KieronQuinn/TapTap](https://github.com/KieronQuinn/TapTap) |
+| E-Robot      | Advanced macro-based automation with plugin support                          | Aptoide      | Unknown | [github.com/erobotkh](https://github.com/erobotkh) *(Unofficial repo)* |
+
+
 ## Automation
 | Feature | Steps | Notes |
 |---------|-------|-------|
