@@ -219,6 +219,16 @@ https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 * https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 * https://www.tomshardware.com/how-to/disable-microsoft-defender-windows-11
 
+### How Third-Party Antivirus Disables Windows Defender
+
+1. https://learn.microsoft.com/en-us/defender-endpoint/microsoft-defender-antivirus-compatibility
+1. https://www.dell.com/support/kbdoc/en-us/000132198/how-to-disable-windows-defender
+1. Verify Defender’s Status via PowerShell
+   ```yaml
+   powershell: |
+     Get-MpComputerStatus
+
+
 ## Windows Update Alt
 * https://www.wikihow.com/Turn-Off-Automatic-Updates-in-Windows-10
 * https://superuser.com/questions/1843499/reset-windows-update-settings-back-to-default-including-respective-local-policy
