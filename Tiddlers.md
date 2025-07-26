@@ -604,6 +604,10 @@ plugin:
 
 ## JSON Tiddler
 * https://tiddlywiki.com/static/Reading%2520data%2520from%2520JSON%2520tiddlers.html
+* https://tiddlywiki.com/static/DictionaryTiddlers.html
+
+## MIME Types
+* https://tiddlywiki.com/static/ContentType.html
 
 ## Theming
 
@@ -940,6 +944,7 @@ type: text/vnd.tiddlywiki
 | **10. Deploy to Web Server** | Upload files via FTP or SSH. | Use preferred FTP/SSH method. |
 
 ### Guides
+* https://groktiddlywiki.com/read/#Writing%20Shell%20Scripts%20Against%20a%20TiddlyWiki
 * https://tiddlywiki.com/prerelease/static/Using%2520the%2520integrated%2520static%2520file%2520server.html
 * https://tiddlywiki.com/static/Generating%2520Static%2520Sites%2520with%2520TiddlyWiki.html
 * https://tiddlywiki.com/static/RenderCommand.html
