@@ -6,6 +6,290 @@
 * front-end: POST to an iframe
 * back-end: POST by email
 
+## Lazy Loading
+### React
+```
+/**
+ * 📘 JSX-based Lazy Template Caching in React 17+
+ * This version expands the original `$templateCache`-inspired pattern to support lazy-loading.
+ * AngularJS uses `$templateRequest` or `ng-include` for async HTML loading.
+ * React can accomplish similar behavior using `React.lazy` and dynamic `import()` calls.
+ */
+
+import React, { useState, useEffect, Suspense } from 'react';
+import ReactDOM from 'react-dom';
+
+// ===========================
+// 🏗️ Step 1: Define the template cache (with support for lazy components)
+// Allows storing both eager and lazy-loaded components by key
+// ===========================
+
+const templateCache = new Map();
+
+const setTemplate = (key, loader) => {
+  templateCache.set(key, loader);
+};
+
+const getTemplate = (key) => {
+  return templateCache.get(key);
+};
+
+// ===========================
+// 📦 Step 2: Register lazy template loaders
+// Each template is registered with a dynamic `import()` loader.
+// ===========================
+
+setTemplate('welcome', () => import('./templates/WelcomeTemplate'));
+setTemplate('goodbye', () => import('./templates/GoodbyeTemplate'));
+
+// ===========================
+// 🖼️ Step 3: TemplateHost dynamically loads and renders a component
+// Uses React.lazy to enable on-demand loading from cache
+// ===========================
+
+const TemplateHost = ({ templateKey }) => {
+  const [LazyComponent, setLazyComponent] = useState(null);
+
+  useEffect(() => {
+    const loader = getTemplate(templateKey);
+    if (loader) {
+      const Lazy = React.lazy(loader);
+      setLazyComponent(() => Lazy);
+    } else {
+      setLazyComponent(null);
+    }
+  }, [templateKey]);
+
+  return (
+    <Suspense fallback={<p>Loading template...</p>}>
+      {LazyComponent ? <LazyComponent /> : <p>No template found for key: {templateKey}</p>}
+    </Suspense>
+  );
+};
+
+// ===========================
+// 🧪 Step 4: App component with template switching
+// Demonstrates lazy-loading behavior interactively
+// ===========================
+
+const App = () => {
+  const [activeTemplate, setActiveTemplate] = useState('welcome');
+
+  return (
+    <main>
+      <h2>Lazy Template Switcher</h2>
+      <button onClick={() => setActiveTemplate('welcome')}>Show Welcome</button>
+      <button onClick={() => setActiveTemplate('goodbye')}>Show Goodbye</button>
+
+      <div style={{ marginTop: '2rem' }}>
+        <TemplateHost templateKey={activeTemplate} />
+      </div>
+    </main>
+  );
+};
+
+// ===========================
+// 🚪 Step 5: Bootstrap application
+// In AngularJS, this step might parallel route-based lazy template retrieval.
+// ===========================
+
+ReactDOM.render(<App />, document.getElementById('root'));
+```
+
+### Vue 3
+```
+<!--
+📘 Vue 3 Template Caching Inspired by AngularJS `$templateCache`
+
+In AngularJS, `$templateCache.put('key', 'HTML string')` allows preloading and dynamic reuse of templates.
+This Vue 3 adaptation simulates similar behavior using `defineAsyncComponent`, dynamic imports, and reactive caching.
+-->
+
+<script setup>
+import { defineAsyncComponent, ref, h } from 'vue';
+
+// ===========================
+// 🏗️ Step 1: Define the template cache
+// A reactive Map stores loader functions keyed by template name.
+// This mimics $templateCache.put() and .get() in AngularJS.
+// ===========================
+
+const templateCache = new Map();
+
+/**
+ * Associates a key with an async loader function.
+ * @param {string} key
+ * @param {Function} loader
+ */
+function setTemplate(key, loader) {
+  templateCache.set(key, loader);
+}
+
+/**
+ * Retrieves an async loader function by key.
+ * @param {string} key
+ * @returns {Function | undefined}
+ */
+function getTemplate(key) {
+  return templateCache.get(key);
+}
+
+// ===========================
+// 📦 Step 2: Register async components
+// Each template is registered with defineAsyncComponent and dynamic import.
+// This replicates Angular’s `$templateRequest` or route-based template lazy-loading.
+// ===========================
+
+setTemplate('welcome', () =>
+  defineAsyncComponent(() => import('./templates/WelcomeTemplate.vue'))
+);
+
+setTemplate('goodbye', () =>
+  defineAsyncComponent(() => import('./templates/GoodbyeTemplate.vue'))
+);
+
+// ===========================
+// 🖼️ Step 3: TemplateHost component
+// Dynamically renders a component from cache using its key.
+// This simulates AngularJS's `ng-include` using Vue's h() runtime renderer.
+// ===========================
+
+const activeTemplateKey = ref('welcome');
+const ActiveComponent = ref(null);
+
+watch(
+  activeTemplateKey,
+  async (key) => {
+    const loader = getTemplate(key);
+    ActiveComponent.value = loader ? await loader() : null;
+  },
+  { immediate: true }
+);
+
+// ===========================
+// 🧪 Step 4: App template for switching templates
+// Demonstrates dynamic lazy-loading and rendering behavior.
+// AngularJS would typically use controllers and ng-include logic.
+// ===========================
+</script>
+
+<template>
+  <main>
+    <h2>Lazy Template Switcher (Vue 3)</h2>
+    <div style="margin-bottom: 1rem;">
+      <button @click="activeTemplateKey = 'welcome'">Show Welcome</button>
+      <button @click="activeTemplateKey = 'goodbye'">Show Goodbye</button>
+    </div>
+
+    <Suspense>
+      <template #default>
+        <component :is="ActiveComponent" />
+      </template>
+      <template #fallback>
+        <p>Loading template...</p>
+      </template>
+    </Suspense>
+  </main>
+</template>
+```
+
+### Vue 2
+```
+<!--
+📘 Vue 2 Template Caching Inspired by AngularJS `$templateCache`
+
+In AngularJS, `$templateCache.put('key', 'HTML string')` enables template reuse and dynamic inclusion.
+This Vue 2 adaptation mirrors that by dynamically loading and caching components using `Vue.component` and manual async handling.
+-->
+
+<template>
+  <div>
+    <h2>Lazy Template Switcher (Vue 2)</h2>
+    <div style="margin-bottom: 1rem;">
+      <button @click="switchTemplate('welcome')">Show Welcome</button>
+      <button @click="switchTemplate('goodbye')">Show Goodbye</button>
+    </div>
+
+    <component :is="activeComponent" />
+  </div>
+</template>
+
+<script>
+// ===========================
+// 🏗️ Step 1: Define template cache
+// In Vue 2, we simulate $templateCache using a simple object to store component definitions.
+// ===========================
+const templateCache = {};
+
+/**
+ * Registers a lazy-loaded component by key.
+ * @param {string} key
+ * @param {Function} loader - returns a Promise resolving to a component
+ */
+function setTemplate(key, loader) {
+  templateCache[key] = loader;
+}
+
+/**
+ * Retrieves a component loader function by key.
+ * @param {string} key
+ * @returns {Function}
+ */
+function getTemplate(key) {
+  return templateCache[key];
+}
+
+// ===========================
+// 📦 Step 2: Preload lazy templates
+// Each loader returns a Promise for a Vue component.
+// Similar to AngularJS `$templateRequest()` but for Vue SFCs
+// ===========================
+setTemplate('welcome', () => import('./templates/WelcomeTemplate.vue'));
+setTemplate('goodbye', () => import('./templates/GoodbyeTemplate.vue'));
+
+export default {
+  name: 'App',
+
+  data() {
+    return {
+      activeComponent: {
+        render: h => h('div', 'Loading...')
+      }
+    };
+  },
+
+  methods: {
+    // ===========================
+    // 🚪 Step 3: Load and switch templates on demand
+    // Manually resolves the loader and updates `activeComponent`
+    // Similar to `ng-include` controlled by a scope variable
+    // ===========================
+    async switchTemplate(key) {
+      const loader = getTemplate(key);
+
+      if (loader) {
+        const componentModule = await loader();
+        this.activeComponent = componentModule.default || componentModule;
+      } else {
+        this.activeComponent = {
+          render: h => h('div', `No template found for key: ${key}`)
+        };
+      }
+    }
+  },
+
+  // ===========================
+  // 🧪 Step 4: Initialize default template
+  // Automatically load one template on mount
+  // Equivalent to AngularJS controller's default view logic
+  // ===========================
+  mounted() {
+    this.switchTemplate('welcome');
+  }
+};
+</script>
+```
+
 ## Apache Velocity
 * https://reintech.io/blog/java-code-generation-automatically-generating-java-code-from-templates
 * https://cwiki.apache.org/confluence/display/velocity/PoweredByVelocity
