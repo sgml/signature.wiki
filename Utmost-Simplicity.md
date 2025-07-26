@@ -1897,6 +1897,7 @@ https://www.welivesecurity.com/2020/05/11/breaking-news-app-promises-news-brings
 1. https://www.movieguide.org/about
 1. https://en.wikipedia.org/wiki/Category:American_film_actor_stubs
 1. https://blavity.com/categories/news/film
+1. https://www.writersdigest.com/be-inspired/writers-digest-best-genre-niche-websites-2023
 
 # Simplest Void
 1. https://www.blackfilm.com/read/?s=2pac
