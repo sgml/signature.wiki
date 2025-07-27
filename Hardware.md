@@ -38,21 +38,30 @@
 1. https://hitesti.com/gpu/amd-radeon-rx-460-300
 
 ## GPU
-| Manufacturer | Model               | Power (TDP) | Launch MSRP | Notes                                           |
-|--------------|---------------------|-------------|-------------|-------------------------------------------------|
-| NVIDIA       | GeForce GT 710      | 19 W        | \$49        | Offered in single-slot OEM and AIB cards        |
-| NVIDIA       | GeForce GT 730      | 38 W        | \$79        | —                                               |
-| NVIDIA       | GeForce GT 1030     | 30–35 W     | \$79        | Widely sold in single-slot form (e.g., Zotac)   |
-| NVIDIA       | GeForce GTX 750 Ti  | 60 W        | \$149       | —                                               |
-| NVIDIA       | GeForce GTX 1050    | 75 W        | \$109       | —                                               |
-| NVIDIA       | GeForce GTX 1650    | 75 W        | \$149       | —                                               |
-| AMD / ATI    | Radeon HD 5450      | 15 W        | \$49        | —                                               |
-| AMD / ATI    | Radeon HD 6450      | 27 W        | \$69        | —                                               |
-| AMD / ATI    | Radeon HD 6570      | 66 W        | \$79        | —                                               |
-| AMD / ATI    | Radeon HD 6670      | 66 W        | \$89        | —                                               |
-| AMD          | Radeon RX 550       | 50 W        | \$79        | —                                               |
-| AMD          | Radeon RX 460       | 75 W        | \$99        | —                                               |
-| AMD          | Radeon RX 6400      | 53 W        | \$159       | MSI Aero ITX is a one-slot RDNA 2 design        |
+| Manufacturer | Model                  | Year    | Power (TDP) | Launch MSRP | Latest Driver                  | Driver Version     | Notes                                          |
+|--------------|------------------------|---------|-------------|-------------|--------------------------------|--------------------|------------------------------------------------|
+| NVIDIA       | GeForce GT 710         | 2014    | 19 W        | \$49        | NVIDIA Game Ready Driver       | 474.82 WHQL        | Single-slot OEM and AIB cards                  |
+| NVIDIA       | GeForce GT 730         | 2014    | 38 W        | \$79        | NVIDIA Game Ready Driver       | 30.0.14.7514       | Single-slot Kepler support                     |
+| NVIDIA       | GeForce GT 1030        | 2017    | 30–35 W     | \$79        | NVIDIA Game Ready Driver       | 32.0.15.7700       | Widely sold in Zotac, Asus, Gigabyte variants  |
+| NVIDIA       | GeForce GTX 750 Ti     | 2014    | 60 W        | \$149       | NVIDIA Game Ready Driver       | 577.00 WHQL        | Single-slot Maxwell-based, PCIe-powered        |
+| NVIDIA       | GeForce GTX 1050       | 2016    | 75 W        | \$109       | NVIDIA Game Ready Driver       | 577.00 WHQL        | Pascal-based, no external power required       |
+| NVIDIA       | GeForce GTX 1650       | 2019    | 75 W        | \$149       | NVIDIA Game Ready Driver       | 577.00 WHQL        | Turing-based, low-profile and ITX variants     |
+| AMD / ATI    | Radeon HD 5450         | 2010    | 15 W        | \$49        | AMD Catalyst Software Suite    | 15.9               | Cedar PRO, single-slot, legacy Evergreen       |
+| AMD / ATI    | Radeon HD 6450         | 2011    | 27 W        | \$69        | AMD Catalyst Software Suite    | 15.9               | Caicos PRO, single-slot, entry-level           |
+| AMD / ATI    | Radeon HD 6570         | 2011    | 66 W        | \$79        | AMD Catalyst Software Suite    | 15.9               | Turks PRO, single-slot, legacy Northern Islands|
+| AMD / ATI    | Radeon HD 6670         | 2011    | 66 W        | \$89        | AMD Catalyst Software Suite    | 15.9               | Turks XT, single-slot, midrange Polaris rival  |
+| AMD          | Radeon RX 550          | 2017    | 50 W        | \$79        | Adrenalin Edition               | 24.3.1             | Polaris-based, single-slot, PCIe-powered       |
+| AMD          | Radeon RX 460          | 2016    | 75 W        | \$99        | Adrenalin Edition               | 24.3.1             | Polaris-based, some OC models need 6-pin      |
+| AMD          | Radeon RX 6400         | 2022    | 53 W        | \$159       | Adrenalin Edition               | 25.10.2            | RDNA 2, MSI Aero ITX single-slot design       |
+| AMD          | Radeon RX 5300*        | 2020 | 100 W      | \$129  | Adrenalin Edition               | 31.0.12002.92 | OEM Navi 14, dual-slot, requires 6-pin power   |
+
+* This card exceeds the ≤80 W and sub-\$200 slot-powered criteria.  
+
+---
+
+ AMD Radeon RX 5300 OEM Specs | TechPowerUp GPU Database (launch date May 28, 2020; MSRP \$129)  
+ AMD Radeon RX 5300 Graphics Driver 31.0.12002.92 | Softpedia (driver release Sep 20, 2022)  
+
 
 ## Fans
 * https://www.newegg.com/p/pl?d=coolermaster&Submit=ENE&pageTitle=coolermaster&Order=1&N=8000+4808
