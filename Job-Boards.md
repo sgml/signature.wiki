@@ -979,6 +979,9 @@ organizations_using_laravel_or_symfony:
 ## Browser Bounty
 * https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=opera
 
+## Server Bounty
+* https://www.sans.org/blog/critical-sharepoint-zero-day-exploited-what-you-need-to-know-about-cve-2025-53770
+
 ## 1099
 * https://www.nuljobsnetwork.com/e-tiag-jobs.html
 * https://losangeles.craigslist.org/search/montebello-ca/ggg?query=roadside
