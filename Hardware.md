@@ -63,6 +63,32 @@
  AMD Radeon RX 5300 Graphics Driver 31.0.12002.92 | Softpedia (driver release Sep 20, 2022)  
 
 
+### Databases
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>GPU and CPU Databases</title>
+  </head>
+  <body>
+    <outline text="GPU Databases">
+      <outline text="TechPowerUp GPU Database" url="https://www.techpowerup.com/gpu-specs/" />
+      <outline text="NotebookCheck GPU List" url="https://www.notebookcheck.net/Mobile-Graphics-Cards-Benchmark-List.844.0.html" />
+      <outline text="GPUUserBenchmark" url="https://gpu.userbenchmark.com/" />
+      <outline text="Videocardz GPU Database" url="https://videocardz.com/" />
+      <outline text="HEAVY.AI GPU Database" url="https://www.heavy.ai/learn/gpu-database" />
+    </outline>
+    <outline text="CPU Databases">
+      <outline text="CPU-World" url="https://www.cpu-world.com/" />
+      <outline text="TechPowerUp CPU Database" url="https://www.techpowerup.com/cpu-specs/" />
+      <outline text="UserBenchmark CPU Rankings" url="https://cpu.userbenchmark.com/" />
+      <outline text="PassMark CPU Benchmarks" url="https://www.cpubenchmark.net/" />
+      <outline text="NotebookCheck CPU List" url="https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html" />
+    </outline>
+  </body>
+</opml>
+```
+
 ## Fans
 * https://www.newegg.com/p/pl?d=coolermaster&Submit=ENE&pageTitle=coolermaster&Order=1&N=8000+4808
 
