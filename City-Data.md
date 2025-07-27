@@ -355,9 +355,13 @@ https://stockton.gleague.nba.com/schedule?month=1
 
 https://www.bowlero.com/location/bowlero-manteca/leagues
 
+https://www.pattersonca.gov/DocumentCenter/View/12456/Summer-2025-Activity-Guide-FINAL-PDF
+
 https://www.sacramentopoetrycenter.com/october-literary-events-in-sacramento/
 
 https://sf.funcheap.com/?s=livermore
+
+https://secure.rec1.com/CA/patterson-ca-parks-recreation/catalog
 
 https://library.livermoreca.gov/Home/Components/News/News/1333/3895
 
