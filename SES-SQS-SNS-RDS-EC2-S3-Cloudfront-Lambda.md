@@ -336,6 +336,9 @@ testing_serverless_code:
 * https://aws.amazon.com/blogs/database/modernize-your-legacy-databases-with-aws-data-lakes-part-1-migrate-sql-server-using-aws-dms/
 * https://aws.amazon.com/blogs/database/migrate-or-upgrade-your-like-to-like-databases-using-aws-dms-homogeneous-migration/
 
+### Continuous Deployments
+* https://aws.amazon.com/builders-library/automating-safe-hands-off-deployments/
+
 ### Blue/Green Deployments
 #### Schema Migration
 ```
