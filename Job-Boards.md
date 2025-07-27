@@ -976,6 +976,9 @@ organizations_using_laravel_or_symfony:
 * https://yeswehack.com/programs?reward-min=100&reward-max=1000&page=1
 * https://www.openbugbounty.org/bugbounty/bn-mossifer/
 
+## Browser Bounty
+* https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=opera
+
 ## 1099
 * https://www.nuljobsnetwork.com/e-tiag-jobs.html
 * https://losangeles.craigslist.org/search/montebello-ca/ggg?query=roadside
