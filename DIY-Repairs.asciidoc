@@ -33,6 +33,9 @@
 * Reverse Engineer it to make room
 * Reinstall the missing parts
 
+### References
+* https://www.reddit.com/r/fixit/comments/1hojkh5/help_fixing_pop_a_shot/
+
 ## RAM
 * https://www.windowscentral.com/how-upgrade-ram-your-lenovo-ideapad-flex-14
 * Lenovo IdeaPad C340-14IWL
