@@ -218,6 +218,7 @@ https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 * https://community.bitdefender.com/en/discussion/94061/can-i-disable-windows-defender-when-i-have-bitdefender/p1?tab=accepted
 * https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 * https://www.tomshardware.com/how-to/disable-microsoft-defender-windows-11
+* https://winsides.com/enable-group-policy-editor-on-windows-11-home-edition/?trk=feed_main-feed-card_feed-article-content
 
 ### How Third-Party Antivirus Disables Windows Defender
 
