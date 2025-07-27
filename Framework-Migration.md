@@ -5,6 +5,8 @@
 * Event Handling (handleEvent and IDs)
 * Themes (CSSOM)
 * Caching (documentFragments)
+* Template Cache (lazy loading)
+
 
 ## Frameworks
 ### Full Stack
