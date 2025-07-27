@@ -29,6 +29,31 @@
 ## HDMI
 1. https://www.monoprice.com/product?p_id=44834
 
+## Graphics Card
+1. https://www.pcworld.com/article/415944/amd-radeon-rx-460-review-an-affordable-graphics-card-with-bleeding-edge-tech.html
+1. https://www.custompcreview.com/reviews/xfx-radeon-rx-460-single-slot-graphics-card-review/
+1. https://partforpc.com/asus-nvidia-gtx-1050ti-phoenix-4gb-review/
+1. https://www.neoseeker.com/Hardware/Products/asus-rog-strix-rx460-o4g-gaming/
+1. https://www.hexus.net/tech/reviews/graphics/95359-sapphire-radeon-rx-460-nitro-4gb/?page=3
+1. https://hitesti.com/gpu/amd-radeon-rx-460-300
+
+## GPU
+| Manufacturer | Model               | Power (TDP) | Launch MSRP | Notes                                           |
+|--------------|---------------------|-------------|-------------|-------------------------------------------------|
+| NVIDIA       | GeForce GT 710      | 19 W        | \$49        | Offered in single-slot OEM and AIB cards        |
+| NVIDIA       | GeForce GT 730      | 38 W        | \$79        | —                                               |
+| NVIDIA       | GeForce GT 1030     | 30–35 W     | \$79        | Widely sold in single-slot form (e.g., Zotac)   |
+| NVIDIA       | GeForce GTX 750 Ti  | 60 W        | \$149       | —                                               |
+| NVIDIA       | GeForce GTX 1050    | 75 W        | \$109       | —                                               |
+| NVIDIA       | GeForce GTX 1650    | 75 W        | \$149       | —                                               |
+| AMD / ATI    | Radeon HD 5450      | 15 W        | \$49        | —                                               |
+| AMD / ATI    | Radeon HD 6450      | 27 W        | \$69        | —                                               |
+| AMD / ATI    | Radeon HD 6570      | 66 W        | \$79        | —                                               |
+| AMD / ATI    | Radeon HD 6670      | 66 W        | \$89        | —                                               |
+| AMD          | Radeon RX 550       | 50 W        | \$79        | —                                               |
+| AMD          | Radeon RX 460       | 75 W        | \$99        | —                                               |
+| AMD          | Radeon RX 6400      | 53 W        | \$159       | MSI Aero ITX is a one-slot RDNA 2 design        |
+
 ## Fans
 * https://www.newegg.com/p/pl?d=coolermaster&Submit=ENE&pageTitle=coolermaster&Order=1&N=8000+4808
 
