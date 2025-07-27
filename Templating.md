@@ -9,14 +9,14 @@
 ### Variables
 | Format        | Mechanism / Style             | Example (`bar` defers to `foo`)                                             | Popularity ⚡ |
 |---------------|-------------------------------|------------------------------------------------------------------------------|---------------|
-| **XML**       | Native processing instruction | <pre><?foo enabled?> <?bar use="foo"?></pre>                                | ⭐⭐⭐⭐         |
-| **YAML**      | Anchors + aliases             | <pre>foo: &foo_ref true bar: *foo_ref</pre>                                 | ⭐⭐⭐⭐         |
-| **TOML**      | Namespaced keys               | <pre>[foo] enabled = true [bar] depends_on = "foo"</pre>                    | ⭐⭐⭐          |
-| **Markdown**  | HTML comments or extensions   | <pre><!-- foo: enabled --> <!-- bar: depends on foo --></pre>               | ⭐⭐⭐⭐⭐        |
-| **S-Expr**    | Symbolic forms                | <pre>(define foo true) (define bar foo)</pre>                               | ⭐⭐⭐⭐         |
-| **ASN.1**     | Tagged types + sequence refs  | <pre>Foo ::= BOOLEAN Bar ::= SEQUENCE { uses Foo }</pre>                    | ⭐⭐           |
-| **INI**       | Prefixed keys                 | <pre>[foo] enabled=true [bar] depends=foo.enabled</pre>                      | ⭐⭐⭐⭐         |
-| **Dotfiles**  | Shell assignments & variables | <pre>foo=enabled bar=$foo</pre>                                              | ⭐⭐⭐⭐⭐        |
+| **XML**       | Native processing instruction | `<?foo enabled?> <?bar use="foo"?>`                               | ⭐⭐⭐⭐         |
+| **YAML**      | Anchors + aliases             | `foo: &foo_ref true bar: *foo_ref`                                 | ⭐⭐⭐⭐         |
+| **TOML**      | Namespaced keys               | `[foo] enabled = true [bar] depends_on = "foo"`                    | ⭐⭐⭐          |
+| **Markdown**  | HTML comments or extensions   | `<!-- foo: enabled --> <!-- bar: depends on foo -->`               | ⭐⭐⭐⭐⭐        |
+| **S-Expr**    | Symbolic forms                | `(define foo true) (define bar foo)`                               | ⭐⭐⭐⭐         |
+| **ASN.1**     | Tagged types + sequence refs  | `Foo ::= BOOLEAN Bar ::= SEQUENCE { uses Foo }`                    | ⭐⭐           |
+| **INI**       | Prefixed keys                 | `[foo] enabled=true [bar] depends=foo.enabled`                      | ⭐⭐⭐⭐         |
+| **Dotfiles**  | Shell assignments & variables | `foo=enabled bar=$foo`                                              | ⭐⭐⭐⭐⭐        |
 
 ## Lazy Loading
 ### React
