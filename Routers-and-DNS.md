@@ -53,7 +53,10 @@
 ## Packet Loss Troubleshooting
 ### Linux Command-Line Tools for WIFI interference and network jitter
 
-Check Wi-Fi signal strength and interference using iwconfig or similar tools.
+Check Wi-Fi signal strength and interference using iwconfig or similar tools. For example, to set the RTS and Fragmentation thresholds to 900:
+
+    sudo iwconfig wlp1s0 rts 900
+    sudo iwconfig wlp1s0 frag 900
 
 Monitor CPU usage and thermal state on the phone during a call.
 
