@@ -26,6 +26,13 @@
 * Loosen the rope
 * Screw in the base for the rope
 
+## Pop-a-Shot
+* Get the manual online
+* Search for the screws using images
+* Buy them from Home Depot
+* Reverse Engineer it to make room
+* Reinstall the missing parts
+
 ## RAM
 * https://www.windowscentral.com/how-upgrade-ram-your-lenovo-ideapad-flex-14
 * Lenovo IdeaPad C340-14IWL
