@@ -51,6 +51,14 @@
 | **Dreamcast (Japan-Only Titles)** | **Sakura Wars Online** | **1280-1400** | Online tactical RPG battles. |
 
 ## Packet Loss Troubleshooting
+### Linux Command-Line Tools for WIFI interference and network jitter
+
+Check Wi-Fi signal strength and interference using iwconfig or similar tools.
+
+Monitor CPU usage and thermal state on the phone during a call.
+
+Run iperf3 between devices to test raw network throughput and jitter.
+
 ### Linux Command-Line Tools for Packet Filtering & Deduplication
 
 #### **Packet Capture & Analysis**
