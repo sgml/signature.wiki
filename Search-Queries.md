@@ -1,4 +1,4 @@
-Author + Glossary + Philosophy + Comparison + Diagram + Example
+``Author + Glossary + Philosophy + Comparison + Diagram + Example
 
 ## Bible
 
@@ -28,6 +28,8 @@ intel site:cloudfront.net -threads -notebookcheck -inet.temphost.net
 "mit license" "master data management" site:github.com
 
 site:amazon.com "create database" "create extension" aws-cli psql
+
+aws safesubset
 
 "pg_dump" "pg_restore" "databases" url port 5403 postgresql site:amazon.com -neptune -dms
 
