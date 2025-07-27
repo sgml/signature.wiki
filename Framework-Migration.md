@@ -1,5 +1,75 @@
 >The fact is that when node.js came along, JavaScript replaced Java and C#, but this led to things like classes in ES6, dependency injection in Angular.js, decorators in Ember, CSS-in-JS, ecosystem lock-in, engine-lock-in, etc, etc.
 
+## CMS Comparison
+```
+# YAML front matter is a block of metadata defined at the top of a file,
+# typically enclosed between triple-dashed lines (---). It's commonly used
+# in Markdown and static site generators like Jekyll or Hugo to define
+# variables such as title, layout, tags, and more.
+# For a detailed reference, see: https://jekyllrb.com/docs/front-matter/
+
+---
+methodology:
+  issue_volume: >
+    Based on the number of GitHub and issue tracker entries
+    tagged as bugs or enhancement requests relating to abstraction failures.
+  severity: >
+    Judged by how often issues force developers to understand underlying implementation details,
+    such as schema quirks, tight coupling, or inconsistent APIs.
+  community_sentiment: >
+    Informed by sentiment across developer platforms including Reddit, StackOverflow,
+    and technical blogs—especially threads expressing frustration with abstraction pitfalls.
+  tooling_maturity: >
+    Assessment of whether SDKs and APIs successfully abstract backend complexity,
+    or expose internals through inconsistent specs, edge-case behavior, or documentation gaps.
+---
+
+leaky_abstraction_index:
+  Storyblok:
+    index: 2-3
+    notes: >
+      Most issues are minor UI quirks or edge-case API behavior.
+      Strong abstraction between content and presentation.
+  Builder_io:
+    index: 3-4
+    notes: >
+      Few GitHub issues directly related to abstraction leaks.
+      Most complaints are about syncing visual editor with custom logic.
+  Contentful:
+    index: 5-6
+    notes: >
+      Frequent issues around API rate limits, nested queries, and preview inconsistencies.
+      Some abstraction leaks in modeling and SDK behavior.
+  Contentstack:
+    index: 6-7
+    notes: >
+      OpenAPI spec inconsistencies, SDK quirks, and schema modeling challenges.
+      Manual SDK maintenance suggests abstraction fragility.
+  Sanity:
+    index: 6-7
+    notes: >
+      GROQ query language and schema design complexity lead to abstraction leaks.
+      Developer complaints about unintuitive modeling.
+  Drupal:
+    index: 8-9
+    notes: >
+      Deep coupling of content, presentation, and logic.
+      Frequent issues with hooks, theme layer, and render pipeline.
+      Leaky by design.
+  Nuxt_Content:
+    index: 5-6
+    notes: >
+      SQLite-based content querying introduces complexity in deployment environments.
+      Issues with dynamic routing, hydration mismatches, and edge-case caching behavior.
+      Markdown component rendering and MDC syntax can expose internal quirks.
+  Next_Content:
+    index: 6-7
+    notes: >
+      React Server Components and dynamic routing introduce abstraction leaks.
+      Developers often encounter hydration errors, serialization limits, and context boundary confusion.
+      The "magic" of server/client boundaries can fail silently or unpredictably.
+```
+
 ## Utils
 * Data Binding (getter/setter)
 * Event Handling (handleEvent and IDs)
