@@ -1210,6 +1210,7 @@ Canonical and alternate relationships for mobile and XML:
 
 ## Simplest Content Generation
 1. https://blog.feedspot.com/fantasy_football_rss_feeds/
+1. https://eulogygenerator.com/elegies-eulogies-epitaphs/
 
 ## Simplest Content Reuse
 1. https://www.uscourts.gov/news/rss
