@@ -49,6 +49,7 @@ export default defineConfig({
   },
 })
 ```
+
 ## Renderer Decoupling
 ```
 steps:
@@ -122,3 +123,6 @@ test('Vue2 parser works', async () => {
   expect(h1.text()).toBe('Hello, Vue2!')
 })
 ```
+
+## Pathfinding
+* https://stackoverflow.com/questions/67696920/vite-rollup-failed-to-resolve-build-error
