@@ -155,6 +155,8 @@ Begin each separate word in a name with a capital letter, as in FindLastRecord a
 
 ## Async
 
+The `Uncaught (in promise)` error can be avoided by having try/catch/finally blocks within each promise and returning the payload in each finally block to the endpoint that failed
+
 Use the async await pattern if calls are non-blocking; make sure you do not await a non-async function, it will fail silently
 
 Use a global loading state array rather than individual component based state tracking
