@@ -1,3 +1,10 @@
+## Plans
+Have a designated area in your home for homework; it should be quiet and set apart from distractions
+
+Plan on what you want to get involved in. Find out when they do tryouts and practices. Organize it in a calendar to avoid conflicting dates.
+
+Get the right academic planner, like [My School Life](https://www.commonsense.org/education/reviews/my-study-life-school-planner)
+
 ## Startups
 * https://www.meetup.com/topics/hbcu-alumni/
 * https://www.morehouse.edu/newscenter/morehouse-to-partner-with-top-tech-talent-firms-in-coding-bootcamp.html
