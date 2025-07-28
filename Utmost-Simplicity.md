@@ -1800,6 +1800,8 @@ https://www.imdb.com/title/tt8438530/fullcredits
 
 ## Simplest DB Schema
 1. Bugzilla https://www.bugzilla.org/docs/2.16/html/dbschema.html
+1. AFI
+https://catalog.afi.com/Film/26368-THE-JACKIE-ROBINSON-STORY?cxt=filmography
 
 ## Simplest Resume
 1. https://izs.me/
