@@ -14,6 +14,7 @@ Add two booleans to make sure conditional logic always tests for something true,
 
 Use read-only attributes to cover paradoxical or ambiguous state combinations, rather than leaving editable fields in states where they shouldn't be editable
 
+Any config file that accepts arrays, also accepts a function that returns an array. Use that instead; be explicit
 
 ## Overuse
 
@@ -740,3 +741,25 @@ datadogRum.init({
   }
 });
 ```
+
+## Simple Assertions
+```
+/*const assert = require('assert');*/
+
+(function hi(){
+  hi.foo = Function;
+  /*
+  try
+    {
+    assert.ok(typeof hi.foo === 'function', 'Not a function');
+    assert.ok(typeof hi.foo === 'string', 'Not a string');
+    }
+  catch(e)
+    {
+    console.log(e.message);
+    }
+  */
+  }
+)();
+```
+
