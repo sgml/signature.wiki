@@ -291,6 +291,7 @@ Bluetooth
 Motherboard
 
 https://www.userbenchmark.com/System/Asus-PRIME-A320M-K/55401
+https://vulpineliving.com/pc/motherboards/asus-prime-a320m-review/ 
 
 RAM
 
