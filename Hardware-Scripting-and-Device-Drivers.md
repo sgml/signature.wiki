@@ -65,3 +65,48 @@
 * https://seanthegeek.net/234/graphical-linux-applications-bash-ubuntu-windows/
 * https://www.businessnewsdaily.com/11035-how-to-use-x11-forwarding.html
 * https://stackoverflow.com/questions/39182483/how-to-use-x-windows-with-emacs-on-windows-10-bash
+
+## Desktops
+```
+(replace-cinnamon
+  (step-1-install-new-desktop
+    (lxde
+      (description "Ultra Lightweight")
+      (commands
+        "sudo apt update"
+        "sudo apt install lxde"))
+    (lxqt
+      (description "Modern & Light")
+      (commands
+        "sudo apt update"
+        "sudo apt install lxqt"))
+    (xfce
+      (description "Polished Yet Lightweight")
+      (commands
+        "sudo apt update"
+        "sudo apt install xfce4 xfce4-goodies")))
+  (step-2-switch-desktop
+    (instructions
+      "Log out of current session"
+      "At login screen, select session (gear icon)"
+      "Choose installed desktop environment"
+      "Log back in"))
+  (step-3-remove-cinnamon
+    (uninstall
+      (commands
+        "sudo apt remove cinnamon-desktop-environment"
+        "sudo apt autoremove --purge"))
+    (remove-ppa
+      (condition "If Cinnamon was installed via Linux Mint PPA")
+      (command "sudo add-apt-repository --remove ppa:linuxmint-daily-build-team/daily-builds")))
+  (optional-cleanup
+    (restore-ubuntu-desktop
+      (command "sudo apt install ubuntu-desktop"))
+    (remove-session-entries
+      (command "sudo rm /usr/share/xsessions/cinnamon*.desktop"))
+    (fix-lock-screen-conflicts
+      (command "gsettings set org.gnome.desktop.screensaver lock-enabled false")))
+  (optional-benchmark-ram
+    (tools ps_mem htop free-h)
+    (note "Can assist with scripting session-based RAM audit")))
+```
