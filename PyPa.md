@@ -8,6 +8,11 @@
 * Compare name to the canonical naming conventions
 * Use time data where only binary data is available because timing is everything
 
+## Data Review
+* Compare metadata between two data points
+* If there is no difference in each key/value pair, compare the data points referenced by ID in each value of each of the keys
+* If the referenced data has some difference, update the data point (a boolean value probably) and retry the automated job
+  
 ## Idioms
 ### Quotes
 >a homogeneous tuple of arbitrary length is equivalent to a union of tuples of different lengths
