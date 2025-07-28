@@ -39,6 +39,9 @@
 1. https://www.neoseeker.com/Hardware/Products/asus-rog-strix-rx460-o4g-gaming/
 1. https://www.hexus.net/tech/reviews/graphics/95359-sapphire-radeon-rx-460-nitro-4gb/?page=3
 1. https://hitesti.com/gpu/amd-radeon-rx-460-300
+1. https://www.gpumag.com/amd-crossfire/
+1.  https://www.newegg.com/p/pl?d=amd+crossfirex
+
 
 ## GPU
 | Manufacturer | Model                  | Year    | Power (TDP) | Launch MSRP | Latest Driver                  | Driver Version     | Notes                                          |
