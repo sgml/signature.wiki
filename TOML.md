@@ -1,3 +1,8 @@
+## Specification
+* https://news.ycombinator.com/item?id=39102237
+* https://stackoverflow.com/questions/74244504/nested-object-in-toml
+
+## Examples
 ```
 [java]
   [java.vaadin]
