@@ -18,6 +18,14 @@
 | **INI**       | Prefixed keys                 | `[foo] enabled=true [bar] depends=foo.enabled`                      | ⭐⭐⭐⭐         |
 | **Dotfiles**  | Shell assignments & variables | `foo=enabled bar=$foo`                                              | ⭐⭐⭐⭐⭐        |
 
+## Transclusion
+* https://docs.oracle.com/en/applications/jd-edwards/interoperability/9.2.x/eotin/id-idref-support.html
+* https://talk.tiddlywiki.org/t/transclusion-is-a-mystery-just-trying-to-show-content/10213
+* https://groktiddlywiki.com/static/Filters%2520and%2520Transclusions.html
+* https://dev.realworldocaml.org/data-serialization.html
+* https://docbook.org/docs/transclusion/transclusion
+* https://norman.walsh.name/2011/10/03/transclusion
+
 ## Lazy Loading
 ### React
 ```
