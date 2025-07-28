@@ -2048,6 +2048,7 @@ END {
 
 
 ## Simplest Folder Organizational Principle
+1. Pictures: https://www.legacy.com/category/news/celebrity-deaths/
 1. MVC: https://vitalflux.com/web-application-folder-structure-spring-mvc-web-projects/
 1. Card Catalog: https://www.loc.gov/rr/main/research/cardcat.html
 1. Morphology: https://corpus.quran.com/documentation/morphologicalfeatures.jsp
