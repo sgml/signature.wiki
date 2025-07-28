@@ -256,6 +256,7 @@ Thought I was a donut, you tried to glaze me
 * https://forfhaiti.org/etiquette-produit/jean-jacques-dessalines/
 * http://asshum.org/jean-jacques-dessalines-1758-1806
 * https://www.open.edu/openlearn/history-the-arts/history/deconstructing-the-moors-black-presence-the-united-kingdom-and-during-the-tudor-period
+* https://sacred-texts.com/atl/ataw/ataw502.htm
 * https://politicaleducation.org/wp-content/uploads/2017/04/CLR_James_The_Black_Jacobins.pdf
 * https://seer.ufrgs.br//index.php/PortoArte/article/view/98261/54848
 * https://www.englandcast.com/2017/02/black-tudor-history/
