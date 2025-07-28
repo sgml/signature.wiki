@@ -1,3 +1,6 @@
+## Chipsets
+* https://techreport.com/review/semiconductors-from-idea-to-product/
+
 ## Modem
 * https://www.ayera.com/
 
