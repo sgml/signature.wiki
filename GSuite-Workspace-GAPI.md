@@ -7,6 +7,63 @@
 * https://support.google.com/a/answer/7304109
 * https://support.google.com/a/answer/1279090
 
+### Troubleshooting
+```
+google_meet_router_optimization:
+  qos:
+    enabled: true
+    prioritize_udp_ports:
+      - 19302
+      - 19303
+      - 3478
+      - 443
+    dscp_tagging:
+      expedited_forwarding: 0xb8
+    application_priority:
+      domains:
+        - meet.google.com
+        - googlevideo.com
+
+  firewall:
+    outbound_ports:
+      udp:
+        - 19302
+        - 19303
+        - 3478
+        - 443
+      tcp:
+        - 443
+        - 80
+
+  nat:
+    sip_alg_disabled: true
+    hardware_nat_enabled: true
+
+  packet_inspection:
+    deep_packet_inspection: disabled
+    proxy_traffic: disabled
+
+  wireless:
+    band_preference: "5GHz"
+    wmm_enabled: true
+    cell_size_management:
+      transmit_power: reduced
+
+  network_management:
+    vpn_usage: discouraged_for_meet
+    static_ip_reservation: true
+    max_device_connections: limited
+    browser_acceleration:
+      chrome_hardware_acceleration: enabled
+      gpu_binding:
+        preferred_device: "discrete GPU"
+
+  notes:
+    - Avoid sharing protected DRM content to prevent screen blanking.
+    - Use diagnostic tools (e.g., chrome://gpu or iperf3) to verify GPU and bandwidth health.
+    - Dual-GPU setups may require manual routing of browser processes to discrete hardware.
+```
+
 ## Backup and Sync
 setup both SMS sync and a recovery email which forwards to a third recovery email
 
