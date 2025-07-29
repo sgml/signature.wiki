@@ -62,6 +62,50 @@ Monitor CPU usage and thermal state on the phone during a call.
 
 Run iperf3 between devices to test raw network throughput and jitter.
 
+    iperf3 -c 142.250.82.1 -u -b 3m -t 60 -l 1200 -i 5 -S 0xb8
+
+```
+google_meet_network:
+  ip_blocks:
+    ipv4:
+      - 142.250.0.0/15
+      - 172.217.0.0/16
+      - 108.177.0.0/17
+      - 209.85.128.0/17
+      - 64.233.160.0/19
+      - 66.102.0.0/20
+      - 66.249.80.0/20
+      - 72.14.192.0/18
+      - 74.125.0.0/16
+      - 173.194.0.0/16
+      - 207.126.144.0/20
+      - 216.58.192.0/19
+      - 216.239.32.0/19
+    ipv6:
+      - 2001:4860:4000::/36
+
+  ports:
+    udp:
+      - 19302
+      - 19303
+      - 443
+    tcp:
+      - 443
+      - 80
+
+  qos:
+    dscp_values:
+      expedited_forwarding: 0xb8
+      default: 0x00
+
+  notes:
+    - All media traffic is encrypted and uses TLS/DTLS.
+    - UDP preferred for low-latency video communication.
+    - Traffic may traverse different Google infrastructure regions.
+
+  reference: https://support.google.com/a/answer/1279090
+```
+
 ### Linux Command-Line Tools for Packet Filtering & Deduplication
 
 #### **Packet Capture & Analysis**
