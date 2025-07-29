@@ -1,3 +1,8 @@
+## Video Sharing
+* https://support.google.com/a/answer/13383716
+* https://support.google.com/meet/answer/10621292
+* https://support.google.com/meet/answer/10620583
+
 ## Backup and Sync
 setup both SMS sync and a recovery email which forwards to a third recovery email
 
