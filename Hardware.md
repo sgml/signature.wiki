@@ -60,6 +60,7 @@
 | AMD          | Radeon RX 460          | 2016    | 75 W        | \$99        | Adrenalin Edition               | 24.3.1             | Polaris-based, some OC models need 6-pin      |
 | AMD          | Radeon RX 6400         | 2022    | 53 W        | \$159       | Adrenalin Edition               | 25.10.2            | RDNA 2, MSI Aero ITX single-slot design       |
 | AMD          | Radeon RX 5300*        | 2020 | 100 W      | \$129  | Adrenalin Edition               | 31.0.12002.92 | OEM Navi 14, dual-slot, requires 6-pin power   |
+| AMD          | RX 6500 XT*        | 2022 | 107 W      | \$129  | Adrenalin Edition               | 24.10 | Navi 24, dual-slot, requires 6-pin power   |
 
 * This card exceeds the ≤80 W and sub-\$200 slot-powered criteria.  
 
