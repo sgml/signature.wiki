@@ -1313,6 +1313,8 @@ Preserve the teaching of God; entrust his instructions to those who follow (his 
 
 >Do not swear by your head, for you cannot make a single hair white or black.
 
+>Your head is held high like Mount Carmel. Your braided hair shines like the finest satin; its beauty could hold a king captive.
+
 ## Planning
 
 >indeed, they are planning a plan, but i am planning a plan
@@ -2260,6 +2262,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >My tears have been food for me by day and by night, while they have been saying to me every day, "Where is your God?"
 
 >I sigh when food is put before me, and my groans pour out like water.
+
+>thy hair shall not be braided upon thee
 
 >You shall not fear other gods, nor bow down to them nor serve them nor sacrifice to them
 
