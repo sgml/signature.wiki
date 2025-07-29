@@ -1156,7 +1156,7 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Just as dead flies make perfumed oil stink, so a little folly outweighs wisdom and honor.
 
->when the earth has taken on its adornment and is beautified and its people suppose that they have capability over it, there comes to it Our command by night or by day, and We make it as a harvest, as if it had not flourished yesterday
+>Your beauty should not come from outward adornment, such as braided hair or gold jewelry or fine clothes
 
 ## Focus
 >We will strengthen your arm through your brother
@@ -2372,7 +2372,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 # Summary:
 >And that there is not for man except that [good] for which he strives And that his effort is going to be seen Then he will be recompensed for it with the fullest recompense And that to your Lord is the finality
 
->the life of this world is but amusement and diversion and  adornment and boasting to one another and competition in increase of wealth and children
+>the life of this world is but amusement and diversion and adornment and boasting to one another and competition in increase of wealth and children
 
 >Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend
 
