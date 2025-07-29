@@ -35,6 +35,8 @@
 ## Graphics Card
 1. https://www.pcworld.com/article/415944/amd-radeon-rx-460-review-an-affordable-graphics-card-with-bleeding-edge-tech.html
 1. https://www.custompcreview.com/reviews/xfx-radeon-rx-460-single-slot-graphics-card-review/
+1. https://www.techpowerup.com/gpu-specs/radeon-rx-6500-xt.c3850
+1. https://www.techpowerup.com/gpu-specs/radeon-rx-5300-oem.c3584
 1. https://partforpc.com/asus-nvidia-gtx-1050ti-phoenix-4gb-review/
 1. https://www.neoseeker.com/Hardware/Products/asus-rog-strix-rx460-o4g-gaming/
 1. https://www.hexus.net/tech/reviews/graphics/95359-sapphire-radeon-rx-460-nitro-4gb/?page=3
