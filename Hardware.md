@@ -294,13 +294,17 @@ Bluetooth
 Motherboard
 
 https://www.userbenchmark.com/System/Asus-PRIME-A320M-K/55401
+
 https://vulpineliving.com/pc/motherboards/asus-prime-a320m-review/ 
+
+https://www.cpu-upgrade.com/CPUs/AMD/Ryzen_3/1300X_motherboards.html
 
 RAM
 
 https://www.crucial.com/compatible-upgrade-for/asus/prime-a320m-k
 
 SMTP Server
+
 1. https://askleo.com/someones-sending-email-address-stop/
 
 ## RFID
