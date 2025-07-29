@@ -1356,6 +1356,8 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * WWE Wrestlemania XIX
 * Naruto: Clash of Ninja
 * One Piece: Grand Battle
+* X-Men Legends
+* [X-Men Legends 2](https://www.lukiegames.com/X-men-Legends-2-Gamecube-Game.html)
 * Disney's The Haunted Mansion ( UPC: 0739069630155 )
 * Carmen Sandiego: The Secret of the Stolen Drums ( UPC: 5060031061925 )
 * Fight Night Round 2
