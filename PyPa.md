@@ -209,6 +209,10 @@ summary:
 
 Add `pip-audit` to your requirements.txt and run it as part of the CI build to find vulnerabilities in installed modules
 
+### Poetry branch based development of a private repo
+
+# foo = { git = "ssh://git@github.com/bar/baz.git", branch = "develop" }
+
 ### Verbose poetry
 
 Run `poetry install -vvv` to turn on verbose mode for troubleshooting errors
