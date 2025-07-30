@@ -295,6 +295,7 @@ testing_serverless_code:
 
 ## SNS
 * https://docs.aws.amazon.com/sns/latest/dg/channels-sms-awssupport-long-code.html
+* https://aws.amazon.com/end-user-messaging/pricing/
 * https://repost.aws/knowledge-center/sns-best-practices-global-sms-messaging
 * https://docs.aws.amazon.com/cli/latest/reference/sns/
 * https://matteoagius.medium.com/stop-abusing-dynamodb-transactions-leverage-idempotency-instead-6b30ae889c11
