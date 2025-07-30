@@ -188,6 +188,25 @@ google_meet_network:
 * https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0060548
 * https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0063568
 
+## Static Routes
+### Definitions
+
+### Example
+```
+static_routes:
+  - name: throttle_example_com
+    description: Route traffic for example.com through shaping gateway
+    resolved_from: example.com
+    destination_ip: 93.184.216.34     # IP address resolved from DNS
+    subnet_mask: 255.255.255.255      # /32 to target only this host
+    gateway_ip: 192.168.1.100         # IP of the throttling machine (not the router itself)
+    interface: LAN                    # Interface through which the route applies
+    metric: 1                         # Route priority; lower = higher preference
+    notes:
+      - "Requires the throttling gateway to be reachable on LAN"
+      - "Must re-resolve domain periodically due to DNS TTL"
+```
+
 ## RTS, Beacon and DTIM
 ### RTS
 * Cut RTS in half 2346 / 2 = 1173, then retest
