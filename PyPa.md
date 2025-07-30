@@ -213,6 +213,10 @@ Add `pip-audit` to your requirements.txt and run it as part of the CI build to f
 
 # foo = { git = "ssh://git@github.com/bar/baz.git", branch = "develop" }
 
+### Poetry Github token SSH integration
+
+https://stackoverflow.com/questions/68446604/how-to-specify-github-access-token-in-pyproject-toml-with-an-environment-variabl
+
 ### Verbose poetry
 
 Run `poetry install -vvv` to turn on verbose mode for troubleshooting errors
