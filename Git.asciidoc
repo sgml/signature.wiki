@@ -3,6 +3,7 @@
 * https://github.com/advisories
 * https://github.blog/security/application-security/
 * https://nvd.nist.gov/vuln/detail/CVE-2025-53818
+* https://docs.github.com/en/search-github/github-code-search/understanding-github-code-search-syntax
 
 ### Gov
 * https://www.sans.org/newsletters/at-risk
