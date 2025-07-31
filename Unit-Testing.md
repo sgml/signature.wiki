@@ -510,7 +510,8 @@ function cb()
 
 </div>
 
-<h2 style="clear:both;">DEPENDENCY INJECTION IN TESTS VS CODE</h2>
+## DEPENDENCY INJECTION IN TESTS VS CODE
+
 * load the module
 * inject a function pointer
 * inject the controller/service and its dependencies into the function literal
@@ -520,6 +521,7 @@ function cb()
 * assert attempts to call methods of dependencies using spies
 * replace session or network based data using mocks
 * rerun using alternate public properties to access else branches
+
 <div style="float:left;">
 <b>Angular Mock</b>
 <pre>
