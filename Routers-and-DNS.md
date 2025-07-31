@@ -525,6 +525,11 @@ https://www.xfinity.com/networkmanagement
 
 * https://gilks.github.io/post/cisco-hostscan-bypass/
 
+## WAP GSM 
+* https://help.salesforce.com/s/articleView?id=mktg.mc_moc_media_response.htm&type=5
+
+* https://www.smsglobal.com/blog/mms-explained/
+
 ## Podcasts
 * https://weworkremotely.com/the-remote-show-podcast/
 * https://tunein.com/podcasts/Technology-Podcasts/Codeish-p1214694/
