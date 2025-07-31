@@ -1297,6 +1297,7 @@ print(d.foo)  # equivalent to print(d['foo'])
 ## unittest lib
 * https://github.com/microformats/xoxo/blob/master/testxoxo.py
 * https://gist.github.com/jaysonrowe/4057289
+* https://www.gcptutorials.com/post/revolutionizing-qa-ai-powered-unit-test-generation-with-deepseek-r1-and-pytest-framework-step-by-step-guide
 
 ## Mock Servers
 * https://github.com/alm0ra/mockafka-py 
