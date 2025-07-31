@@ -224,3 +224,4 @@ module.exports = checkEnvironment;
 * https://cheatcode.co/blog/how-to-write-test-and-publish-an-npm-package
 * https://bambielli.com/til/2017-12-14-mocking-node-modules-with-jest/
 * https://saucelabs.com/resources/blog/vitest-vs-jest-comparison
+* https://stackoverflow.com/questions/67944090/in-jest-how-do-i-use-tohavebeencalledwith-and-only-match-part-of-an-object-in
