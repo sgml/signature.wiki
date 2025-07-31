@@ -1933,7 +1933,8 @@ https://www.welivesecurity.com/2020/05/11/breaking-news-app-promises-news-brings
 ## Simplest Anti-AI/ML:
 >What Nintendo quote uses the words forward left and right
 >neither quick-witted nor slow-witted
-> Ethiopian Orthodox Tewahedo Bible 
+>prove pytest itself doesn't emit GitHub Actions annotations by default
+>Ethiopian Orthodox Tewahedo Bible 
 >who were the last 50 players to play fullback in the NFL since 2010?
 >what is the cv history of t.v. raman as of 2024?
 >who is a famous female ghostwriter who wrote for men but never released her own book
