@@ -1527,6 +1527,11 @@ concatenate_csv_files('data_', '/path/to/your/csv/files')
 * https://buildmedia.readthedocs.org/media/pdf/trac/latest/trac.pdf
 * https://programming.vip/docs/exception-handling-of-flask-development-skills.html
 
+## Callables
+* https://python-forge.readthedocs.io/en/latest/signature.html
+* https://typing.python.org/en/latest/spec/callables.html
+* https://realpython.com/python-callable-instances/
+
 ## SSI
 * https://modpython.org/live/current/doc-html/ssi.html
 * https://stackoverflow.com/questions/31767482/
