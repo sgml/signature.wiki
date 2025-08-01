@@ -82,6 +82,7 @@
 * JavaScript: Better SQLite3 (https://www.npmjs.com/package/better-sqlite3)
 * JavaScript: TinaCMS (https://www.npmjs.com/package/tinacms)
 * JavaScript: Boomerang (https://github.com/akamai/boomerang)
+* JavaScript: Org-Mode Parsers (https://www.npmjs.com/search?page=0&q=orgmode&sortBy=published_at)
 * TypeScript: VSCodium (https://vscodium.com/)
 * TypeScript: ESLintConfig (https://github.com/ArkadiumInc/eslint-config)
 * TypeScript: BCMS (https://github.com/bcms/cms)
