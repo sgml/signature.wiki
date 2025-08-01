@@ -1,3 +1,80 @@
+## Assembly Game Design
+```
+(tradeoffs
+  (flat-data-vs-objects
+    (gain "Fast memory access" "Better CPU cache usage")
+    (loss "Rich inheritance" "Encapsulation"))
+  
+  (explicit-memory-layout
+    (gain "Predictable performance" "Precise memory control")
+    (loss "Automatic memory management" "Abstraction"))
+
+  (entity-component-system-vs-object-oriented-programming
+    (gain "Scalable systems" "Parallel processing")
+    (loss "Intuitive object behavior" "Polymorphism"))
+
+  (manual-control-vs-convenience
+    (gain "Fine-tuned optimization" "Performance tuning")
+    (loss "Convenience" "Built-in abstractions"))
+
+  (separation-of-data-and-logic
+    (gain "Batching operations" "SIMD-friendly structure")
+    (loss "Tight coupling of data and behavior"))
+
+  (minimal-runtime-overhead
+    (gain "Fast execution" "Small memory footprint")
+    (loss "Dynamic features" "Runtime flexibility"))
+)
+```
+### Data Oriented Design
+```
+(data-oriented-design
+  (philosophy
+    "Optimize for speed and control"
+    "Treat data as streams, not behavior bundles"
+    "Favor composition over inheritance"))
+
+  (why-it-works
+    "Modern CPUs prefer contiguous memory"
+    "Predictable access patterns improve performance"
+    "Games process thousands of entities per frame")
+)
+```
+
+#### Definition
+```
+(entity-component-system
+  (description
+    "An architectural pattern used in video game development"
+    "Separates data (components), identity (entities), and behavior (systems)"
+    "Follows composition over inheritance for flexibility and scalability")
+  
+  (components
+    (entity "A unique identifier representing a game object")
+    (component "A plain data structure describing one aspect of an entity")
+    (system "A function or process that operates on entities with specific components"))
+)
+```
+
+#### Tradeoffs
+```
+(entity-component-system-tradeoffs
+  (advantages
+    "Improved performance through data locality"
+    "Flexible composition of behaviors"
+    "Easier parallel processing and batching"
+    "Simplified runtime modification of entities")
+  
+  (disadvantages
+    "Steeper learning curve for developers unfamiliar with ECS"
+    "More boilerplate code for simple behaviors"
+    "Debugging can be harder due to decoupled logic"
+    "Less intuitive than object-oriented models for small projects")
+)
+```
+
+## References
+
 * https://github.com/spiroharvey/c64/blob/main/asm/C64%20Assembly%20Coding%20Guide.md
 * https://meatfighter.com/nintendotetrisai/
 * https://wiki.nesdev.com/w/index.php/Standard_controller
