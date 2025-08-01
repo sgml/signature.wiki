@@ -1202,6 +1202,8 @@ sys.excepthook = custom_exception_hook
 
 Use tuples to return multiple values and implement multiple dispatch based on the method signature of a class method
 
+* https://www.tutorialspoint.com/how-to-concatenate-tuples-to-nested-tuples-in-python
+
 ## metaclasses
 
 Creating a metaclass can allow you to add behavior to a class, for example, adding dot notation to a dictionary:
