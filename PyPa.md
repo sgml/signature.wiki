@@ -1529,6 +1529,8 @@ concatenate_csv_files('data_', '/path/to/your/csv/files')
 
 ## Callables
 * https://python-forge.readthedocs.io/en/latest/signature.html
+* https://codesignal.com/learn/courses/advanced-functional-programming-techniques-2/lessons/advanced-typing-in-python
+* https://github.com/python/typing/discussions/1385
 * https://typing.python.org/en/latest/spec/callables.html
 * https://realpython.com/python-callable-instances/
 
