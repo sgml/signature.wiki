@@ -1320,6 +1320,7 @@ https://www.dissentmagazine.org/article/family-capitalism-and-the-small-business
 1. https://www.fda.gov/about-fda/contact-fda/subscribe-podcasts-and-news-feeds
 1. https://static.dma.mil/usaf/csafreadinglist/blog.html
 1. http://www.ohhla.com/anonymous/nyoil/
+1. https://news.ycombinator.com/item?id=25271996
 
 ## Simplest Source of Truth
 <pre>
