@@ -1198,9 +1198,11 @@ sys.excepthook = custom_exception_hook
 # Any unhandled exceptions will now be caught by the custom_exception_hook.
 </pre>
 
-## metaclasses
+## tuples
 
 Use tuples to return multiple values and implement multiple dispatch based on the method signature of a class method
+
+## metaclasses
 
 Creating a metaclass can allow you to add behavior to a class, for example, adding dot notation to a dictionary:
 
