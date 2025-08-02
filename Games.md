@@ -219,8 +219,183 @@ AAA_non_console_PC_games_south_of_equator:
     description: "First-person shooter game featuring fast-paced action and a humorous storyline."
     url: https://flyingwildhog.com/shadow-warrior2/
 ```
+### PC Ports
+#### PS4 Ports
+```
+(ps4-greatest-hits-on-pc
+  (available-on-both
+    (god-of-war
+      (original-release 2018)
+      (pc-port yes)
+      (stores steam epic)
+      (engine proprietary-santa-monica)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (horizon-zero-dawn
+      (original-release 2017)
+      (pc-port yes)
+      (stores steam epic gog)
+      (engine decima)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (days-gone
+      (original-release 2019)
+      (pc-port yes)
+      (stores steam epic)
+      (engine freedom-engine)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (death-stranding
+      (original-release 2019)
+      (pc-port yes)
+      (stores steam epic)
+      (engine decima)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (marvels-spider-man
+      (original-release 2018)
+      (pc-port yes)
+      (stores steam)
+      (engine proprietary-insomniac)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (uncharted-legacy-of-thieves-collection
+      (original-release 2022)
+      (pc-port yes)
+      (stores steam epic)
+      (engine proprietary-naughty-dog)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (ghost-of-tsushima
+      (original-release 2020)
+      (pc-port yes)
+      (stores steam epic)
+      (engine proprietary-sucker-punch)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (the-last-of-us-part-i
+      (original-release 2022)
+      (pc-port yes)
+      (stores steam epic)
+      (engine proprietary-naughty-dog)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))))
+```
 
-## Parts
+#### Xbox1 Ports
+```
+(xbox-one-platinum-hits-on-pc
+  (available-on-both
+    (forza-horizon-4
+      (original-release 2018)
+      (pc-port yes)
+      (stores steam windows-store)
+      (engine forzatech)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (sea-of-thieves
+      (original-release 2018)
+      (pc-port yes)
+      (stores windows-store)
+      (engine bespoke)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (state-of-decay-2
+      (original-release 2018)
+      (pc-port yes)
+      (stores windows-store)
+      (engine unreal-4)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (ori-and-the-blind-forest-definitive-edition
+      (original-release 2016)
+      (pc-port yes)
+      (stores steam windows-store)
+      (engine unity)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (ori-and-the-wisps
+      (original-release 2020)
+      (pc-port yes)
+      (stores steam windows-store)
+      (engine unity)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (cuphead
+      (original-release 2017)
+      (pc-port yes)
+      (stores steam windows-store)
+      (engine unity)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (sunset-overdrive
+      (original-release 2014)
+      (pc-port yes)
+      (stores windows-store)
+      (engine proprietary-insomniac)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (quantum-break
+      (original-release 2016)
+      (pc-port yes)
+      (stores windows-store)
+      (engine proprietary-remedy)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (crackdown-3
+      (original-release 2019)
+      (pc-port yes)
+      (stores windows-store)
+      (engine proprietary-cloudgine)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (rise-of-the-tomb-raider
+      (original-release 2015)
+      (pc-port yes)
+      (stores steam windows-store)
+      (engine proprietary-crystal-dynamics)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))))
+```
+
+
+## Computer Parts
 * https://www.ebay.com/sch/i.html?_nkw=ds+lite+broken&_sacat=0
 * https://liquidations.walmart.com/
 * https://systemliquidation.com/
