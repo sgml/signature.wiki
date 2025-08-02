@@ -506,6 +506,11 @@ https://github.com/foo/bar/compare/master...develop
 
 ## Github Actions
 
+### OIDC
+* https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws
+* https://aws.amazon.com/blogs/security/use-iam-roles-to-connect-github-actions-to-actions-in-aws/
+* https://www.youtube.com/watch?v=Io5UFJlEJKc
+
 ### Cookies
 
 * ghcc
