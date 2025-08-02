@@ -164,9 +164,18 @@ https://www.irfanview.com/
 
 https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 
+### Sandboxing
+#### Steam Sandboxing Options on Windows
+
+| Method           | Isolation Level | Cost                        | Memory Consumption                  | License Type                          | Best For                          | Documentation |
+|------------------|------------------|-----------------------------|--------------------------------------|----------------------------------------|------------------------------------|----------------|
+| **Windows Sandbox** | High             | Free *(Windows Pro/Enterprise)* | Default: 4 GB; configurable up to 8 GB+ | Proprietary (Windows entitlement)       | Disposable, secure testing         | [Microsoft Learn](https://learn.microsoft.com/en-us/windows/security/application-security/application-isolation/windows-sandbox/windows-sandbox-configure-using-wsb-file?source=recommendations) |
+| **Sandboxie Plus**  | Medium           | Free *(Open Source)*           | Lightweight; varies by app, ~2–5 GB typical | Mixed: GPLv3 core, custom UI license, LGPL components | Lightweight app isolation          | [Sandboxie Docs](https://github.com/sandboxie-plus/sandboxie-docs) |
+| **VirtualBox**      | Very High        | Free *(Open Source)*           | Configurable; typically 1–4 GB per VM | GPLv3 for base; PUEL for Extension Pack | Full VM testing, modding           | [VirtualBox Docs](https://www.virtualbox.org/wiki/Licensing_FAQ) |
+| **Hyper-V**         | Very High        | Free *(Windows Pro/Enterprise)* | Configurable; reserve 2 GB for host; dynamic memory supported | Proprietary (Windows Server license required for guests) | Enterprise-grade virtualization    | [Hyper-V Licensing Guide](https://www.bdrsuite.com/blog/know-about-hyper-v-licensing-options/) |
 ## Windows 10 ISO Debloat Process
 
-### ⚙️ How to Debloat a Standard Windows 10 ISO (Fully Offline, Before Installation)
+### How to Debloat a Standard Windows 10 ISO (Fully Offline, Before Installation)
 
 1. **Download and Extract ISO**
    - Get the official ISO from Microsoft.
