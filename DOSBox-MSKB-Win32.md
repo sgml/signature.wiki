@@ -187,7 +187,7 @@ https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
       (select "DefaultBox or custom sandbox"))
     (run-exe-sandboxed
       (method "Run Sandboxed")
-      (path "Browse to downloaded .exe")
+      (path "Drag downloaded .exe to the sandbox")
       (action "Execute inside sandbox"))
     (monitor-installation
       (sandbox-indicators "[#] window title" "yellow border"))
