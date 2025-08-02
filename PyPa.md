@@ -1282,6 +1282,15 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://github.com/python/cpython/blob/main/Objects/dictobject.c
 
 ## pytest
+### Flow
+Create fixture: 
+Use fixture: pytest.mark.usefixtures
+Capture stdout: capfd/capsys
+Rerun failed tests: config.cache
+Inspect: pytestconfig()
+Optimize ENV: https://docs.pytest.org/en/stable/reference/reference.html#environment-variables
+
+### Examples
 * https://docs.pytest.org/en/7.1.x/example/simple.html
 * https://docs.pytest.org/en/7.1.x/how-to/assert.html
 * https://the-examples-book.com/programming-languages/python/pytest
