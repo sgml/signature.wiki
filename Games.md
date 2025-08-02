@@ -26,6 +26,42 @@
 * https://www.youtube.com/watch?v=QT7x6w90pJY
 * https://www.youtube.com/watch?v=lfNTSEIT01k
 
+### Competition
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0" xmlns="http://opml.org/spec2">
+  <head>
+    <title>2-Hour Game Contests</title>
+  </head>
+  <body>
+    <outline text="Glimmer Jam – IF Jam [120 Minutes]">
+      <outline text="Duration: 2 hours" />
+      <outline text="Platform: itch.io" />
+      <outline text="Focus: Interactive fiction and minimalist game design" />
+      <outline text="Style: Creativity under extreme time constraints" />
+      <outline text="Link: https://itch.io/jam/glimmer-jam-if-jam-120-minutes" />
+    </outline>
+    <outline text="2-Hour Game Jam (Reddit Community Events)">
+      <outline text="Duration: 2 hours" />
+      <outline text="Format: Informal jams hosted by indie devs or schools" />
+      <outline text="Goal: Create a playable demo or concept" />
+      <outline text="Tools: Unity, Godot, Browser-based engines" />
+      <outline text="Discussion Link: https://www.reddit.com/r/gamedev/comments/1qjqs8/games_to_make_in_2_hours/" />
+    </outline>
+    <outline text="Personal Challenges & Tutorials">
+      <outline text="Duration: 2 hours" />
+      <outline text="Description: Developers document their own 2-hour game builds using AI tools and engines" />
+      <outline text="Tools: Unity, Blender, Generative AI" />
+      <outline text="Example">
+        <outline text="Creator: Vladimir Storm" />
+        <outline text="Video Link: https://www.youtube.com/watch?v=YbktGI_PI6A" />
+      </outline>
+    </outline>
+  </body>
+</opml>
+```
+
+
 ### Bug Ticket Anti-Pattern and Bug vs. Feature Distinction
 
 #### Anti-Pattern: "Invisible Bug Syndrome"
