@@ -80,7 +80,10 @@ Make sure the acceptable token (access vs refresh) for an endpoint is specified
 * https://owasp.org/www-project-top-10-for-business-logic-abuse/docs/the-top-10/race-condition-and-concurrency-issues
 * https://cwe.mitre.org/data/definitions/362.html
 * https://undercodetesting.com/understanding-race-condition-vulnerabilities-in-bug-bounty-hunting/
-
+* https://github.com/ietf-tools/datatracker/issues/5173
+* https://github.com/w3c/webauthn/issues/2172
+* https://github.com/eclipse-platform/eclipse.platform/issues/659
+ 
 ## References
 
 https://www.searchapi.io/docs/amazon-search
