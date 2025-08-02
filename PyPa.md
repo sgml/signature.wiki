@@ -1282,7 +1282,8 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://github.com/python/cpython/blob/main/Objects/dictobject.c
 
 ## pytest
-### Flow
+### Test WorkFlow
+Comment code to ID mocks: pytester
 Create fixture: 
 Use fixture: pytest.mark.usefixtures
 Capture stdout: capfd/capsys
