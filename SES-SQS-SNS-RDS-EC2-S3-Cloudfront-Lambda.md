@@ -351,6 +351,108 @@ testing_serverless_code:
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-user_externalid.html
 * https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/strategy-cloud-operating-model/strategy-cloud-operating-model.pdf
 
+### OIDC
+```
+(lambda-invoke-workflow
+  ;; name: Secure Lambda Invocation
+  ;; on:
+  ;;   workflow_dispatch:
+
+  (workflow
+    (name "Secure Lambda Invocation")
+    (trigger workflow_dispatch))
+
+  ;; jobs:
+  ;;   invoke-lambda:
+  ;;     runs-on: ubuntu-latest
+  ;;     permissions:
+  ;;       id-token: write
+  ;;       contents: read
+
+  (job invoke-lambda
+    (runner ubuntu-latest)
+    (permissions
+      (id-token write)
+      (contents read))
+
+    ;; steps:
+    ;;   - name: Configure AWS credentials via OIDC
+    ;;     uses: aws-actions/configure-aws-credentials@v2
+    ;;     with:
+    ;;       role-to-assume: arn:aws:iam::123456789012:role/GitHubOIDCRole
+    ;;       aws-region: us-west-2
+
+    (step configure-aws-credentials
+      (uses aws-actions/configure-aws-credentials@v2)
+      (with
+        (role-to-assume "arn:aws:iam::123456789012:role/GitHubOIDCRole")
+        (aws-region "us-west-2")))
+
+    ;;   - name: Invoke Lambda
+    ;;     run: |
+    ;;       aws lambda invoke \
+    ;;         --function-name my-lambda-function \
+    ;;         --payload '{"key": "value"}' \
+    ;;         response.json
+    ;;       cat response.json
+
+    (step invoke-lambda
+      (run
+        (aws lambda invoke
+          (function-name "my-lambda-function")
+          (payload "{\"key\": \"value\"}")
+          (output "response.json"))
+        (cat "response.json")))))
+
+;; IAM Role Setup (for reference)
+
+(iam-role GitHubOIDCRole
+  ;; Trust Policy
+  ;; {
+  ;;   "Version": "2012-10-17",
+  ;;   "Statement": [
+  ;;     {
+  ;;       "Effect": "Allow",
+  ;;       "Principal": {
+  ;;         "Federated": "arn:aws:iam::123456789012:oidc-provider/token.actions.githubusercontent.com"
+  ;;       },
+  ;;       "Action": "sts:AssumeRoleWithWebIdentity",
+  ;;       "Condition": {
+  ;;         "StringEquals": {
+  ;;           "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
+  ;;           "token.actions.githubusercontent.com:sub": "repo:your-org/your-repo:ref:refs/heads/main"
+  ;;         }
+  ;;       }
+  ;;     }
+  ;;   ]
+  ;; }
+
+  (trust-policy
+    (principal
+      (federated "arn:aws:iam::123456789012:oidc-provider/token.actions.githubusercontent.com"))
+    (action sts:AssumeRoleWithWebIdentity)
+    (condition
+      (StringEquals
+        ("aud" "sts.amazonaws.com")
+        ("sub" "repo:your-org/your-repo:ref:refs/heads/main"))))
+
+  ;; Permissions Policy
+  ;; {
+  ;;   "Version": "2012-10-17",
+  ;;   "Statement": [
+  ;;     {
+  ;;       "Effect": "Allow",
+  ;;       "Action": "lambda:InvokeFunction",
+  ;;       "Resource": "arn:aws:lambda:us-west-2:123456789012:function:my-lambda-function"
+  ;;     }
+  ;;   ]
+  ;; }
+
+  (permissions-policy
+    (action lambda:InvokeFunction)
+    (resource "arn:aws:lambda:us-west-2:123456789012:function:my-lambda-function")))
+```
+
 ## WAF
 * https://aws.amazon.com/blogs/security/how-financial-institutions-can-approve-aws-services-for-highly-confidential-data/
 
