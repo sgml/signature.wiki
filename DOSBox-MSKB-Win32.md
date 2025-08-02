@@ -173,6 +173,33 @@ https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 | **Sandboxie Plus**  | Medium           | Free *(Open Source)*           | Lightweight; varies by app, ~2–5 GB typical | Mixed: GPLv3 core, custom UI license, LGPL components | Lightweight app isolation          | [Sandboxie Docs](https://github.com/sandboxie-plus/sandboxie-docs) |
 | **VirtualBox**      | Very High        | Free *(Open Source)*           | Configurable; typically 1–4 GB per VM | GPLv3 for base; PUEL for Extension Pack | Full VM testing, modding           | [VirtualBox Docs](https://www.virtualbox.org/wiki/Licensing_FAQ) |
 | **Hyper-V**         | Very High        | Free *(Windows Pro/Enterprise)* | Configurable; reserve 2 GB for host; dynamic memory supported | Proprietary (Windows Server license required for guests) | Enterprise-grade virtualization    | [Hyper-V Licensing Guide](https://www.bdrsuite.com/blog/know-about-hyper-v-licensing-options/) |
+
+### Steps to Sandbox as an alternative to Installing an exe
+```
+(sandboxie-installation
+  (goal "Run installer inside sandbox to isolate changes")
+  (steps
+    (download-exe
+      (location "outside sandbox")
+      (note "Do not run it yet"))
+    (launch-sandboxie
+      (method "Right-click Sandboxie tray icon")
+      (select "DefaultBox or custom sandbox"))
+    (run-exe-sandboxed
+      (method "Run Sandboxed")
+      (path "Browse to downloaded .exe")
+      (action "Execute inside sandbox"))
+    (monitor-installation
+      (sandbox-indicators "[#] window title" "yellow border"))
+    (post-install
+      (access "Sandboxie Start Menu")
+      (optional "Create shortcut via 'Add Shortcut Icons'"))
+    (persistence
+      (setting "Disable automatic sandbox deletion")
+      (option "Keep contents after closing")))
+```
+
+
 ## Windows 10 ISO Debloat Process
 
 ### How to Debloat a Standard Windows 10 ISO (Fully Offline, Before Installation)
