@@ -506,6 +506,10 @@ https://github.com/foo/bar/compare/master...develop
 
 ## Github Actions
 
+### Variables
+* https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-variables
+* https://docs.github.com/en/actions/reference/workflows-and-actions/contexts
+
 ### OIDC
 * https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws
 * https://aws.amazon.com/blogs/security/use-iam-roles-to-connect-github-actions-to-actions-in-aws/
