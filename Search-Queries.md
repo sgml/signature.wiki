@@ -197,6 +197,8 @@ wireless lan rf point-to-point ext:pdf domain:mil
 
 "a clever person solves a problem" site:gov
 
+1970 1980 mainframe "technical debt"microprocessors site:mil
+
 "Leflaur Leflah Eshkoshka" -twitter -youtube -genius -medium -spotify -apple -soundcloud -amazon
 
 "Souksangouane Phengsene"
