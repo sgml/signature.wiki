@@ -9,6 +9,47 @@
 * https://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/resilience-lifecycle-framework/resilience-lifecycle-framework.pdf
 * https://aws.amazon.com/prescriptive-guidance/?apg-all-cards.sort-by=item.additionalFields.sortDate&apg-all-cards.sort-order=desc&awsf.apg-new-filter=*all&awsf.apg-content-type-filter=*all&awsf.apg-code-filter=code-repo%23true&awsf.apg-category-filter=categories%23migration&awsf.apg-rtype-filter=*all&awsf.apg-isv-filter=*all&awsf.apg-product-filter=*all&awsf.apg-env-filter=*all&awsm.page-apg-all-cards=1
 
+## MVC
+```
+          +----------------------+     +----------------------+
+          |   Client Request     |     |     API Gateway      |
+          |  (HTTP POST/GET)     |     |  (REST or HTTP API)  |
+          +----------+-----------+     +----------+-----------+
+                     |                         |
+                     +-----------+-------------+
+                                 |
+                                 v
+                        +----------------------+
+                        |      Lambda          |
+                        |  (Ephemeral Runtime) |
+                        +----------+-----------+
+                                   |
+                +------------------+------------------+
+                |                                     |
+                v                                     v
+      +------------------+               +------------------------+
+      | Check /tmp/sqlite|               |  Recreate SQLite DB    |
+      |   exists?        |               |  (if missing or stale) |
+      +--------+---------+               +-----------+------------+
+               |                                     |
+               v                                     v
+      +------------------------+         +------------------------+
+      |  Write/Read to SQLite  |<--------|  Init schema + tables  |
+      |  in /tmp/sqlite.db     |         |  (CREATE TABLE etc.)   |
+      +------------------------+         +------------------------+
+               |
+               v
+      +------------------------+
+      |  Return response to    |
+      |  API Gateway           |
+      +------------------------+
+               |
+               v
+      +------------------------+
+      |  Response to Client    |
+      +------------------------+
+```
+
 ### Status Pages
 * https://status.cloud.google.com/
 * https://status.cloud.microsoft/
