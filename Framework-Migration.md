@@ -77,7 +77,83 @@ leaky_abstraction_index:
 * Caching (documentFragments)
 * Template Cache (lazy loading)
 
+## Closed to Open Source Desktop Publishing
+```
+(data-transformation
+  (SharePoint→phoDav
+    (source-structure
+      (sites
+        (site
+          (name "HR")
+          (folders
+            ("Policies" "Benefits" "Forms"))
+          (metadata
+            (custom-fields
+              ("Author" "ApprovalStatus" "RetentionPeriod")))))
+    (target-structure
+      (directories
+        (root "/srv/phodav/hr")
+        (subdirs
+          ("policies" "benefits" "forms")))
+      (metadata-mapping
+        (sidecar-files
+          ("Author" → "author.json")
+          ("ApprovalStatus" → "status.json")
+          ("RetentionPeriod" → "retention.json"))
+        (extended-attributes optional)))
+    (transformations
+      (flatten-hierarchy t)
+      (normalize-naming
+        (spaces → hyphens)
+        (uppercase → lowercase))
+      (convert-documents
+        (DOCX → ODT or PDF)
+        (XLSX → CSV))
+      (remove-redundancy
+        (duplicate-files → deduplicated)
+        (obsolete-metadata → pruned)))))
 
+  (Alfresco→Org-mode
+    (source-structure
+      (repository
+        (folders
+          ("Projects" "Reports" "Workflows"))
+        (documents
+          (types
+            ("Text" "Spreadsheet" "Diagram"))
+        (metadata
+          (tags
+            ("Confidential" "Draft" "Final"))
+          (workflow-states
+            ("Submitted" "Reviewed" "Approved")))))
+    (target-structure
+      (org-files
+        (root "~/org")
+        (subtrees
+          ("projects" "reports" "workflows"))
+        (headings
+          (mapped-from filenames))
+        (properties
+          (tags → :TAG:)
+          (workflow-states → TODO keywords)))
+      (transformations
+        (convert-documents
+          (DOCX → Org)
+          (PDF → linked)
+          (XLSX → table blocks))
+        (embed-metadata
+          (tags → Org-mode tags)
+          (workflow → TODO states))
+        (restructure
+          (folder-depth → subtree-depth)
+          (filename → heading-title))
+        (version-control
+          (Git-init t)
+          (commit-history → audit-trail))
+        (publish-pipeline
+          (Org-export → HTML/PDF)
+          (static-site optional)))))
+```
 ## Frameworks
 ### Full Stack
 | Rank | Project             | Main Repository / Reference URL                                                                       | Estimated Contributors | Estimated Contributors URL                                                                                          | Programming Language | Years of History | Latest PR Merge Date | Latest PR Merge Date URL                                                                                  | Reference URL                                                                              |
