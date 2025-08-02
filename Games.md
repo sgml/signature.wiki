@@ -220,6 +220,35 @@ AAA_non_console_PC_games_south_of_equator:
     url: https://flyingwildhog.com/shadow-warrior2/
 ```
 ### PC Ports
+
+#### Wii-U Ports
+```
+(wii-u-pc-ports
+  (shovel-knight
+    (wii-u-release "2014-06-04")
+    (pc-release   "2014-06-26"))
+  (fez
+    (wii-u-release "2013-04-18")
+    (pc-release    "2012-04-13"))
+  (rocket-league
+    (wii-u-release "2015-11-25")
+    (pc-release    "2015-07-07"))
+  (stardew-valley
+    (wii-u-release "2016-12-29")
+    (pc-release    "2016-02-26"))
+  (minecraft
+    (wii-u-release "2015-12-17")
+    (pc-release    "2009-05-17"))
+  (overcooked
+    (wii-u-release "2016-12-03")
+    (pc-release    "2016-08-03"))
+  (invisible-inc
+    (wii-u-release "2016-10-07")
+    (pc-release    "2015-05-12"))
+  (lego-city-undercover
+    (wii-u-release "2013-03-18")
+    (pc-release    "2017-04-05")))
+```
 #### PS3 Ports
 ```
 (ps3-greatest-hits-on-pc
