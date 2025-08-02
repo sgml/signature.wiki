@@ -220,6 +220,263 @@ AAA_non_console_PC_games_south_of_equator:
     url: https://flyingwildhog.com/shadow-warrior2/
 ```
 ### PC Ports
+#### PS3 Ports
+```
+(ps3-greatest-hits-on-pc
+  (available-on-both
+    (assassin-s-creed
+      (original-release 2007)
+      (pc-port yes)
+      (stores uplay steam)
+      (engine anvil)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (assassin-s-creed-ii
+      (original-release 2009)
+      (pc-port yes)
+      (stores uplay steam)
+      (engine anil-next)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (assassin-s-creed-brotherhood
+      (original-release 2010)
+      (pc-port yes)
+      (stores uplay steam)
+      (engine anil-next)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (assassin-s-creed-revelations
+      (original-release 2011)
+      (pc-port yes)
+      (stores uplay steam)
+      (engine anil-next)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (assassin-s-creed-iii
+      (original-release 2012)
+      (pc-port yes)
+      (stores uplay steam)
+      (engine anil-next)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (bioshock
+      (original-release 2007)
+      (pc-port yes)
+      (stores steam gog epic)
+      (engine unreal-2-5)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (bioshock-2
+      (original-release 2010)
+      (pc-port yes)
+      (stores steam gog epic)
+      (engine unreal-2-5)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (bioshock-infinite
+      (original-release 2013)
+      (pc-port yes)
+      (stores steam gog epic)
+      (engine unreal-3)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (borderlands
+      (original-release 2009)
+      (pc-port yes)
+      (stores steam gog epic)
+      (engine unreal-3)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (borderlands-2
+      (original-release 2012)
+      (pc-port yes)
+      (stores steam gog epic)
+      (engine unreal-3)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (dead-space
+      (original-release 2008)
+      (pc-port yes)
+      (stores steam origin)
+      (engine proprietary-visceral)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (dead-space-2
+      (original-release 2011)
+      (pc-port yes)
+      (stores steam origin)
+      (engine proprietary-visceral)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (dead-space-3
+      (original-release 2013)
+      (pc-port yes)
+      (stores steam origin)
+      (engine proprietary-visceral)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (mass-effect
+      (original-release 2007)
+      (pc-port yes)
+      (stores origin)
+      (engine unreal-3)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (mass-effect-2
+      (original-release 2010)
+      (pc-port yes)
+      (stores origin)
+      (engine unreal-3)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (mass-effect-3
+      (original-release 2012)
+      (pc-port yes)
+      (stores origin)
+      (engine unreal-3)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (call-of-duty-4-modern-warfare
+      (original-release 2007)
+      (pc-port yes)
+      (stores steam)
+      (engine iw-3)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (call-of-duty-modern-warfare-2
+      (original-release 2009)
+      (pc-port yes)
+      (stores steam)
+      (engine iw-4)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (call-of-duty-modern-warfare-3
+      (original-release 2011)
+      (pc-port yes)
+      (stores steam)
+      (engine iw-5)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (call-of-duty-black-ops
+      (original-release 2010)
+      (pc-port yes)
+      (stores steam)
+      (engine ngl)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (far-cry-2
+      (original-release 2008)
+      (pc-port yes)
+      (stores steam uplay)
+      (engine dunia)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (far-cry-3
+      (original-release 2012)
+      (pc-port yes)
+      (stores steam uplay)
+      (engine dunia)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (dragon-age-origins
+      (original-release 2009)
+      (pc-port yes)
+      (stores origin steam)
+      (engine eclipse)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (dragon-age-ii
+      (original-release 2011)
+      (pc-port yes)
+      (stores origin steam)
+      (engine lyrium)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (fallout-3
+      (original-release 2008)
+      (pc-port yes)
+      (stores steam gog)
+      (engine gamebryo)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (fallout-new-vegas
+      (original-release 2010)
+      (pc-port yes)
+      (stores steam gog)
+      (engine gamebryo)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (la-noire
+      (original-release 2011)
+      (pc-port yes)
+      (stores steam epic)
+      (engine rockstar-lana)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))
+    (saints-row-the-third
+      (original-release 2011)
+      (pc-port yes)
+      (stores steam gog)
+      (engine rumble)
+      (rx-460-720p-fps
+        (ultra 122)
+        (high 220)
+        (medium 263)))))  
+```
 #### PS4 Ports
 ```
 (ps4-greatest-hits-on-pc
