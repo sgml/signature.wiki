@@ -66,6 +66,21 @@ Make sure the acceptable token (access vs refresh) for an endpoint is specified
   :status "active")
 ```
 
+```
+(tactic
+  :name "auth-expiry-race-mitigation"
+  :trigger (and (= response.status 404) (= request.auth-token.expired true))
+  :action (remap-response-status 401)
+  :fallback (trigger-token-refresh)
+  :note "Ensure response status reflects auth state, not resource state"
+)
+```
+
+### References
+* https://owasp.org/www-project-top-10-for-business-logic-abuse/docs/the-top-10/race-condition-and-concurrency-issues
+* https://cwe.mitre.org/data/definitions/362.html
+* https://undercodetesting.com/understanding-race-condition-vulnerabilities-in-bug-bounty-hunting/
+
 ## References
 
 https://www.searchapi.io/docs/amazon-search
