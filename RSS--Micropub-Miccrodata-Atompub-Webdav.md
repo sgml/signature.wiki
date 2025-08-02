@@ -118,3 +118,21 @@ https://github.com/TheCraigHewitt/Seriously-Simple-Podcasting/blob/master/templa
 | Microformats | Attribute-based semantic linking   | `<div class="h-card" id="alice"><span class="p-name">Alice</span></div>`<br>`<div class="h-entry"><a class="u-author" href="#alice">Post by Alice</a></div>` | [https://microformats.org/wiki/microformats2](https://microformats.org/wiki/microformats2) |
 | AtomPub      | `<link>` with `rel` and `href`     | `<entry><author><name>Alice</name></author></entry>`<br>`<link rel="related" href="https://example.com/users/alice"/>` | [https://tools.ietf.org/html/rfc5023](https://tools.ietf.org/html/rfc5023) |
 | JSON-LD      | `@id`, `@context`, `@type`         | `{ "@id": "user123", "name": "Alice" }`<br>`{ "@type": "Post", "author": "user123" }`    | [https://www.w3.org/TR/json-ld11/](https://www.w3.org/TR/json-ld11/) |
+
+## AtomPub
+| Product / Project             | Type         | Description                                                                 |
+|------------------------------|--------------|-----------------------------------------------------------------------------|
+| Google Data APIs (deprecated)| Commercial   | Extended AtomPub for services like Calendar, Contacts, and Blogger.         |
+| Alfresco                     | Commercial   | Supports AtomPub for syndication and content services.                      |
+| GData Libraries (Google)     | Open Source  | Libraries that extended AtomPub for structured data exchange.               |
+| TiddlyWiki + Plugins         | Open Source  | Some plugins allow AtomPub-based feed publishing and remote updates.        |
+
+## WebDav
+| Product / Project             | Type         | Description                                                                 |
+|------------------------------|--------------|-----------------------------------------------------------------------------|
+| Microsoft SharePoint         | Commercial   | Uses WebDAV for remote editing, versioning, and metadata management.        |
+| Alfresco                     | Commercial   | Supports WebDAV for document management and collaborative workflows.        |
+| Adobe Experience Manager     | Commercial   | Uses WebDAV for asset management and publishing integration.                |
+| Zope/Plone CMS               | Commercial   | Python-based CMS with WebDAV support for remote content editing.            |
+| Apache Jackrabbit            | Open Source  | Implements JCR and supports WebDAV for remote access and authoring.         |
+| Nextcloud / ownCloud         | Open Source  | Uses WebDAV for file sync and sharing, often integrated with publishing.    |
