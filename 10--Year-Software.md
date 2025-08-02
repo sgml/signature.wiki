@@ -131,3 +131,7 @@
 * SAI (Split APKs Installer)
 * USB Mountr
 * Telephony Info
+* SMS Import / Export 
+* SMS-db
+* SMS to URL Forwarder 
+* https://search.f-droid.org/?q=sms&page=4&lang=en
