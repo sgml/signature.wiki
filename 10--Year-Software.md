@@ -76,6 +76,7 @@
 * ActionScript: AIR SDK (https://airsdk.dev/docs)
 * ActionScript: Apache Royale (https://royale.apache.org/royale-commercial-support/)
 * JavaScript: TiddlyWiki (https://tiddlywiki.com/)
+* JavaScript: Beautifier (https://beautifier.io/)
 * JavaScript: CJS (https://github.com/linuxmint/cjs)
 * Firebug Lite (https://github.com/firebug/firebug-lite)
 * JavaScript: Jest Lite (https://github.com/kvendrik/jest-lite)
