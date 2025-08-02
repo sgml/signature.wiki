@@ -4,6 +4,7 @@
 * https://guides.emberjs.com/release/upgrading/current-edition/glimmer-components/
 
 ## Hardware
+### Waterfall
 ```
 +------------------------------------+
 | Requirements Gathering             |
@@ -40,6 +41,7 @@
 +------------------------------------+
 ```
 
+### Agile Scrum
 ```
      +------------------------------------------------+
      |                Product Backlog                 |
@@ -76,6 +78,7 @@
    +------------------------------------------------+
 ```
 
+### AgileFall
 ```
 +-----------------------------+       +-----------------------------+
 | Upfront Requirements &      | ----> | High-Level Design &         |
