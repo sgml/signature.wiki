@@ -1543,6 +1543,7 @@ concatenate_csv_files('data_', '/path/to/your/csv/files')
 * https://github.com/python/typing/discussions/1385
 * https://typing.python.org/en/latest/spec/callables.html
 * https://realpython.com/python-callable-instances/
+* https://peps.python.org/pep-0647/
 
 ## SSI
 * https://modpython.org/live/current/doc-html/ssi.html
