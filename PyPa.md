@@ -1284,11 +1284,17 @@ print(d.foo)  # equivalent to print(d['foo'])
 ## pytest
 ### Test WorkFlow
 Comment code to ID mocks: pytester
-Create fixture: 
+
+Create fixture: mocker
+
 Use fixture: pytest.mark.usefixtures
+
 Capture stdout: capfd/capsys
+
 Rerun failed tests: config.cache
+
 Inspect: pytestconfig()
+
 Optimize ENV: https://docs.pytest.org/en/stable/reference/reference.html#environment-variables
 
 ### Examples
