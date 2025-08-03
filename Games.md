@@ -207,6 +207,9 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 ## PC
 * The Precinct
 * Deathloop Standard Edition - PC
+* Deus Ex: Mankind Divided
+* Inside
+* The Witness
 * While Waiting
 * Super Robot Wars Y
 * Bionic Bay
