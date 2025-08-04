@@ -1744,6 +1744,7 @@ Virtual Console
 * Flipnote Studio
 
 ### Puzzle
+* Meteos
 * Bomberman Blitz
 * Rooms: The Main Building
 * Pokémon Trozei!
