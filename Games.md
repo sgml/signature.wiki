@@ -2503,6 +2503,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Arkham Origins: Blackgate Deluxe Edition
 * Final Fantasy XII: The Zodiac Age
 * Disaster Report 4 Plus
+* Lumines Remastered
 * Human Fall Flat
 * Ratchet and Clank: Rift Apart 
 * Virtua Tennis 3 ( UPC: 5060138430792 )
