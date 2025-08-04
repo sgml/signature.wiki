@@ -2,6 +2,9 @@ PropTypes are for validation, Enzyme is for emulation, Jest is for assertions
 
 Update the key on a component method to force a re-render.
 
+## Type Guards
+* typescript site:github.com type guard user-defined
+
 ## DOM Emulators
 * https://www.npmjs.com/package/linkedom
 * https://www.npmjs.com/package/happy-dom
