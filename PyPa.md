@@ -1282,6 +1282,47 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://github.com/python/cpython/blob/main/Objects/dictobject.c
 
 ## pytest
+### Best Practices
+* Use PytestReturnNotNoneWarning to mark tests that do not return None as outliers
+
+#### Use `yield` based fixtures
+`yield` splits a fixture into two phases:
+- **Setup phase**: Code before `yield` runs before the test.
+- **Teardown phase**: Code after `yield` runs after the test completes, even if it fails.
+
+#### Keep Setup and Cleanup Together
+```
+@pytest.fixture
+def resource():
+    # Setup
+    obj = acquire_resource()
+    yield obj
+    # Cleanup
+    release_resource(obj)
+```
+#### Use Context Managers when available
+```
+@pytest.fixture
+def temp_file():
+    with open("temp.txt", "w") as f:
+        f.write("data")
+        yield "temp.txt"
+    os.remove("temp.txt")
+```
+
+#### Use module or session scope for expensive fixtures
+```
+@pytest.fixture(scope="module")
+def db_connection():
+    conn = setup_db()
+    yield conn
+    conn.close()
+```
+
+#### Simplify Teardown
+
+* Use a mock to avoid the need for CRUD during teardown 
+
 ### Test WorkFlow
 Comment code to ID mocks: pytester
 
