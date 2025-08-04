@@ -212,6 +212,9 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * The Witness
 * While Waiting
 * Super Robot Wars Y
+* Pentiment
+* West of Loathing
+* Citizen Sleeper
 * Bionic Bay
 * Life after Gods
 * The Forest
