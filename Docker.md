@@ -1,17 +1,27 @@
 # Config
-## TCP Port
+## Server Port
 
 Set the port to 2375 explicitly:
 
     dockerd -H unix:///var/run/docker.sock -H tcp://127.0.0.1:2375
 
-OR set the environment variable:
+OR Link-Local:
+
+    dockerd -H tcp://169.254.1.1:2375
+
+## Client Port
+
+Set the environment variable:
 
     export DOCKER_HOST=tcp://127.0.0.1:2375
 
+OR Link-local:
+
+   export DOCKER_HOST=tcp://169.254.1.1:2375
+
 then run:
 
-    dockerd
+    docker
 
 ## TLS
 
@@ -26,7 +36,6 @@ OR:
 ### Unset HTTPS
 
 >error during connect: Get "https://127.0.0.1:2375/v1.51/info": http: server gave HTTP response to HTTPS client
-
 
 Unset the following:
 
