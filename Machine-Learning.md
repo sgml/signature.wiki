@@ -453,6 +453,13 @@ create_llm_with_bad_quality_data:
     increased_risks: "Deploying such a model can lead to misinformation and ethical concerns."
 ```
 
+### Language Ambiguity Limitations
+| Language     | Ambiguity Source                         | LLM Challenge                              | Runtime Semantics                          | GitHub Topic URL                                      |
+|--------------|------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------------------|
+| Emacs Lisp   | Dynamic scoping, buffer-local variables, interactive REPL | Misinterprets scope and buffer context     | Dynamically scoped; evaluated in live editor buffers | [Emacs Lisp GitHub Topic](https://github.com/topics/emacs-lisp) |
+| DSSSL        | Functional style with pattern matching, SGML tree traversal | Misunderstands document tree navigation and flow control | Tree-based transformation; declarative semantics | [DSSSL Stylesheets for DocBook](https://github.com/docbook/dsssl) |
+| Tcl          | String-based syntax, quoting, `eval`     | Misparses commands and substitution logic  | Everything is a string; dynamic command parsing | [Tcl GitHub Topic](https://github.com/topics/tcl)      |
+
 ## Data Quality Limitations
 Physical world games of chance have triggered absurd responses from machine learning algorithms, such as this:
 ```
