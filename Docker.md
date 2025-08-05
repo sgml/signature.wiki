@@ -33,6 +33,16 @@ OR setup an alias:
 
     alias docker='ssh user@127.0.0.1 sudo docker'
 
+## Startup
+
+Redirect stdout and stderr to dockerd.log and start as a background process:
+
+    dockerd &> ~/dockerd.log &
+
+Verify:
+    
+    docker info
+
 # Interactive Build 
 
 Run the build:
