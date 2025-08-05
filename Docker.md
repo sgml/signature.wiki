@@ -71,6 +71,11 @@ Verify:
     
     docker info
 
+### Link-Local Limitations
+* https://github.com/docker/compose/issues/9659
+* https://github.com/moby/moby/pull/23415
+* https://github.com/docker/for-win/issues/458
+
 # Interactive Build 
 
 Run the build:
@@ -82,6 +87,10 @@ Run the build:
     docker run --rm -it 12ebbdc1e72d sh
 
 which will give you an interactive shell on the partial image resulting from the first RUN command.
+
+## Runtime IP Verification
+* https://stackoverflow.com/questions/22944631/how-to-get-the-ip-address-of-the-docker-host-from-inside-a-docker-container
+* https://learn.microsoft.com/en-us/answers/questions/1486708/hyper-v-virtual-switch-vms-unable-to-obtain-ip-add
 
 # Golang Docker API
 ```
