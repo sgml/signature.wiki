@@ -601,6 +601,29 @@ ssl_cert_file = 'cert.pem'
 ssl_key_file = 'key.pem'
 ```
 
+## Docker SDKs by Language (One per Language)
+
+### Go
+- https://github.com/docker/docker
+
+### Python
+- https://github.com/docker/docker-py
+
+### PHP
+- https://github.com/docker-php/docker-php
+
+### .NET
+- https://github.com/microsoft/Docker.DotNet
+
+### Java
+- https://github.com/docker-java/docker-java
+
+### JavaScript / Node.js
+- https://github.com/apocas/dockerode
+
+### Ruby
+- https://github.com/swipely/docker-api
+
 ## References
 
 https://github.com/golang/go/blob/master/src/crypto/tls/example_test.go"
