@@ -1324,6 +1324,9 @@ def db_connection():
 * Use a mock to avoid the need for CRUD during teardown 
 
 ### Test WorkFlow
+
+[Config setup/teardown hooks](https://github.com/pytest-dev/pytest/blob/main/testing/conftest.py)
+
 Comment code to ID mocks: pytester
 
 Create fixture: mocker
