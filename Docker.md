@@ -5,6 +5,18 @@ Set the port to 2376 explicitly:
 
     dockerd -H unix:///var/run/docker.sock -H tcp://127.0.0.1:2376
 
+## TLS
+
+Set TLS but skip verification:
+
+    DOCKER_TLS_VERIFY=0
+
+OR:
+
+    docker --tlsverify=false -H tcp://127.0.0.1:2376 info
+
+## SSH
+
 # Interactive Build 
 
 Run the build:
