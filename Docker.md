@@ -1,3 +1,10 @@
+# Config
+## TCP Port
+
+Set the port to 2376 explicitly:
+
+    dockerd -H unix:///var/run/docker.sock -H tcp://127.0.0.1:2376
+
 # Interactive Build 
 
 Run the build:
