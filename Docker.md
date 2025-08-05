@@ -1,3 +1,15 @@
+# Interactive Build 
+
+Run the build:
+    
+    docker run
+
+[Each of the lines](https://stackoverflow.com/questions/63096214/how-to-set-breakpoint-in-dockerfile-itself) that says ---> 0123456789ab with a hex ID has a valid image ID. So from here you can
+
+    docker run --rm -it 12ebbdc1e72d sh
+
+which will give you an interactive shell on the partial image resulting from the first RUN command.
+
 # Golang Docker API
 ```
 docker_golang_api_advantages:
