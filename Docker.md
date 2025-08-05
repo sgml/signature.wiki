@@ -33,6 +33,15 @@ OR:
 
     docker --tlsverify=false -H tcp://127.0.0.1:2376 info
 
+### Unset TLS in a RDBMS
+
+| Database   | How to Unset TLS                                                                 |
+|------------|-----------------------------------------------------------------------------------|
+| PostgreSQL | Set `ssl = off` in `postgresql.conf` and use `host` (not `hostssl`) in `pg_hba.conf` |
+| MariaDB    | Remove or comment out `ssl_cert`, `ssl_key`, and `ssl_ca` in `my.cnf`             |
+| Oracle     | Remove `TCPS` entries from `sqlnet.ora` and `listener.ora`; set `SSL_CLIENT_AUTHENTICATION = FALSE` |
+| MySQL      | Remove `ssl-ca`, `ssl-cert`, and `ssl-key` from `my.cnf`; set `tls-version=''`    |
+
 ### Unset HTTPS
 
 >error during connect: Get "https://127.0.0.1:2375/v1.51/info": http: server gave HTTP response to HTTPS client
