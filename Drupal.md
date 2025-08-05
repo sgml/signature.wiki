@@ -1031,6 +1031,7 @@ hardcoded_hell_in_drupal_twig:
 * https://groups.drupal.org/node/191283
 
 ### Docker
+* docker letsencrypt git github compose mariadb php8 drupal site:github.com
 * https://circleci.com/blog/continuous-drupal-p1-maintaining-with-docker-git-composer/
 * https://hub.docker.com/_/drupal
 * http://activelamp.com/blog/devops/drupal-8-development-in-docker-redux/
