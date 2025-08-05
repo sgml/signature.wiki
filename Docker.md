@@ -1,9 +1,17 @@
 # Config
 ## TCP Port
 
-Set the port to 2376 explicitly:
+Set the port to 2375 explicitly:
 
-    dockerd -H unix:///var/run/docker.sock -H tcp://127.0.0.1:2376
+    dockerd -H unix:///var/run/docker.sock -H tcp://127.0.0.1:2375
+
+OR set the environment variable:
+
+    export DOCKER_HOST=tcp://127.0.0.1:2375
+
+then run:
+
+    dockerd
 
 ## TLS
 
@@ -16,6 +24,14 @@ OR:
     docker --tlsverify=false -H tcp://127.0.0.1:2376 info
 
 ## SSH
+
+Use SSH instead of TCP
+
+    export DOCKER_HOST="ssh://user@127.0.0.1"
+    
+OR setup an alias:
+
+    alias docker='ssh user@127.0.0.1 sudo docker'
 
 # Interactive Build 
 
