@@ -13,6 +13,10 @@
 ## Certifications
 * https://app-eu1.hubspot.com/academy/26203119/results?search=api
 
+## Hubspot Forms
+* https://trends.builtwith.com/websitelist/Hubspot-Forms
+* https://community.hubspot.com/t5/forums/searchpage/tab/message?q=%22Hubspot%20forms%22
+
 ## Webhooks
 * https://knowledge.hubspot.com/workflows/how-do-i-use-webhooks-with-hubspot-workflows
 * https://community.hubspot.com/t5/APIs-Integrations/How-to-implement-Webhooks-in-HubSpot-and-how-do-they-differ-from/m-p/356711
