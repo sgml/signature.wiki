@@ -624,6 +624,42 @@ ssl_key_file = 'key.pem'
 ### Ruby
 - https://github.com/swipely/docker-api
 
+## Lifecycle
+
+### Client
+```
+CREATED
+  ├── docker start
+  │     └── RUNNING
+  │           ├── docker pause
+  │           │     └── PAUSED
+  │           │           └── docker unpause
+  │           │                 └── RUNNING
+  │           └── docker stop
+  │                 └── STOPPED
+  │                       └── docker rm
+  │                             └── REMOVED
+  └── docker rm
+        └── REMOVED
+```
+
+### Server
+```
+CREATED
+  ├── POST /containers/start
+  │     └── RUNNING
+  │           ├── POST /containers/pause
+  │           │     └── PAUSED
+  │           │           └── POST /containers/unpause
+  │           │                 └── RUNNING
+  │           └── POST /containers/stop
+  │                 └── STOPPED
+  │                       └── DELETE /containers/{id}
+  │                             └── REMOVED
+  └── DELETE /containers/{id}
+        └── REMOVED
+```
+
 ## References
 
 https://github.com/golang/go/blob/master/src/crypto/tls/example_test.go"
