@@ -23,6 +23,16 @@ OR:
 
     docker --tlsverify=false -H tcp://127.0.0.1:2376 info
 
+### Unset HTTPS
+
+>error during connect: Get "https://127.0.0.1:2375/v1.51/info": http: server gave HTTP response to HTTPS client
+
+
+Unset the following:
+
+    unset DOCKER_TLS_VERIFY
+    unset DOCKER_CERT_PATH
+
 ## SSH
 
 Use SSH instead of TCP
