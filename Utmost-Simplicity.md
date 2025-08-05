@@ -1696,6 +1696,9 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Specification Interop
 1. https://www.xml.com/pub/a/2003/01/02/tr.html
 
+## Simplest Specification Justification
+1. https://github.github.com/gfm/
+
 ## Simplest Data Model
 1. https://schema.org/docs/datamodel.html
 
