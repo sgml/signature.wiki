@@ -2210,6 +2210,7 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * Ace Combat 6
 
 ## PS4
+* Gravity Rush 2
 * Volume
 * Dreams
 * Knack II
