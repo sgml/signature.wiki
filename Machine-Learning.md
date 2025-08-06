@@ -460,6 +460,16 @@ create_llm_with_bad_quality_data:
 | DSSSL        | Functional style with pattern matching, SGML tree traversal | Misunderstands document tree navigation and flow control | Tree-based transformation; declarative semantics | [DSSSL Stylesheets for DocBook](https://github.com/docbook/dsssl) |
 | Tcl          | String-based syntax, quoting, `eval`     | Misparses commands and substitution logic  | Everything is a string; dynamic command parsing | [Tcl GitHub Topic](https://github.com/topics/tcl)      |
 
+### Runtime Limitations
+| Limitation                                            | Description                                                                                   | Reference URL                                               |
+|--------------------------------------------------------|-----------------------------------------------------------------------------------------------|-------------------------------------------------------------|
+| No Real-Time Packagist Access                          | LLMs don't fetch live metadata from Packagist, so suggestions may be outdated.               | https://packagist.org                                       |
+| No Runtime Environment Execution                       | LLMs can't execute `composer install` or `composer update` in a real environment.            | https://getcomposer.org/doc/03-cli.md                       |
+| Limited Insight into Private Repositories              | Custom, private, or forked repositories aren't visible to LLMs unless manually shared.        | https://getcomposer.org/doc/articles/handling-private-packages.md |
+| No Extension Compatibility Testing                     | PHP extensions or OS-specific issues affecting dependencies can't be evaluated directly.     | https://getcomposer.org/doc/articles/troubleshooting.md     |
+| Lack of Custom Script Awareness                        | Composer scripts (`scripts`, `pre-install-cmd`, etc.) may affect behavior in unseen ways.    | https://getcomposer.org/doc/articles/scripts.md             |
+| No Package-Specific Internal Logic Understanding       | LLMs can't analyze package source code to detect deep conflicts or behaviors.                 | https://getcomposer.org/doc/04-schema.md                    |
+
 ## Data Quality Limitations
 Physical world games of chance have triggered absurd responses from machine learning algorithms, such as this:
 ```
