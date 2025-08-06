@@ -263,6 +263,7 @@ Thought I was a donut, you tried to glaze me
 * https://lojs.org/wp-content/uploads/2019/11/Nature_Knows_No_Colorline.pdf
 * https://caro.news/black-book-reviews-j-a-rogers-worlds-greatest-men-of-color-volume-i/
 * https://archive.org/stream/FROMSUPERMANTOMANJ.AROGERS/FROM%20SUPERMAN%20TO%20MAN%20%20J.A%20ROGERS_djvu.txt
+
 ## OGs
 * https://talesfromthelaboratory.typepad.com/tales_from_the_microbial_/2007/05/pearl_fryars_to.html
 * https://gateway.okhistory.org/ark:/67531/metadc1806697/m1/13/
@@ -370,6 +371,7 @@ Thought I was a donut, you tried to glaze me
 * https://iforcolor.org/devilspunchbowl/
 * https://www.hmdb.org/results.asp?Search=KeywordA&SearchFor=%22prince%20hall%20masonry%22
 * https://www.hmdb.org/results.asp?Search=KeywordA&SearchFor=%22Califia%22
+* https://www.wisdomlib.org/concept/young-noble
 
 ## Composers
 * Benjamin Wright Jr. (https://online.berklee.edu/takenote/28-black-musicians-whose-names-you-should-know/)
