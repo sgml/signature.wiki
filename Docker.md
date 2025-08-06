@@ -1,5 +1,139 @@
 # Config
-## Server Port
+## Bad Defaults
+```
+  resource_limitations:
+    cpu:
+      description: "Containers share CPU with the host unless limited via --cpus or --cpu-shares"
+      impact:
+        - "High CPU usage by containers can starve host processes"
+        - "Performance degradation under load without limits"
+    ram:
+      description: "Containers use host memory unless constrained via --memory"
+      impact:
+        - "Memory overcommitment can lead to OOM kills"
+        - "No swap usage unless explicitly configured"
+    disk_space:
+      description: "Images, containers, volumes, and logs consume disk space"
+      impact:
+        - "Docker can fill up /var/lib/docker rapidly"
+        - "No automatic cleanup unless using pruning or log rotation"
+      mitigation:
+        - "Use 'docker system prune' regularly"
+        - "Configure log driver with size limits"
+        - "Monitor disk usage with 'docker system df'"
+
+  security_tips:
+    - "Restrict SSH access to trusted IPs via firewall"
+    - "Use SSH keys, not passwords"
+    - "Ensure 'foo' has limited sudo access if needed"
+```
+
+### Risks and Mitigations
+```
+  unsafe_defaults_and_limitations:
+    docker_socket:
+      description: "/var/run/docker.sock grants root-level access to the host"
+      issue: "Mounting this socket into containers allows full control of Docker daemon"
+      mitigation: "Avoid mounting the socket; use SSH-based access or rootless Docker"
+      cannot_be_disabled: true
+
+    default_networking:
+      description: "Containers are attached to the default 'bridge' network (docker0)"
+      issue: "All containers can communicate freely unless isolated"
+      mitigation: "Use custom user-defined bridge networks with subnet and firewall rules"
+      cannot_be disabled: true
+
+    privileged_mode:
+      description: "--privileged flag disables most container isolation"
+      issue: "Grants access to host devices and kernel capabilities"
+      mitigation: "Avoid using privileged containers unless absolutely necessary"
+      cannot_be_disabled: true
+
+    default_user:
+      description: "Containers run as root by default"
+      issue: "Increases risk of privilege escalation and host compromise"
+      mitigation: "Set USER in Dockerfile or use -u flag during runtime"
+      cannot_be_disabled: true
+
+    insecure_registry:
+      description: "Docker allows pushing/pulling from insecure registries if configured"
+      issue: "Unencrypted traffic and potential MITM attacks"
+      mitigation: "Use TLS-secured registries; avoid 'insecure-registries' unless isolated"
+      cannot_be_disabled: false
+
+    image trust:
+      description: "Docker does not verify image signatures by default"
+      issue: "Images may be tampered with or come from untrusted sources"
+      mitigation: "Use Docker Content Trust (DCT) and signed images"
+      cannot_be_disabled: false
+
+    resource overcommit:
+      description: "Containers can consume unlimited CPU/RAM unless constrained"
+      issue: "Can starve host or other containers"
+      mitigation: "Use --memory, --cpus, and cgroups"
+      cannot_be_disabled: true
+
+    logging:
+      description: "Default logging driver ('json-file') can grow unbounded"
+      issue: "Can fill disk space rapidly"
+      mitigation: "Configure log rotation or use alternative drivers like 'syslog'"
+      cannot_be_disabled: false
+
+    kernel sharing:
+      description: "Containers share the host kernel"
+      issue: "Kernel vulnerabilities affect all containers"
+      mitigation: "Keep host OS and kernel patched; consider rootless mode"
+      cannot_be_disabled: true
+```
+
+## SSH
+```
+docker_ssh_only_setup:
+  prerequisites:
+    - "Docker installed on remote host"
+    - "SSH access with user 'foo' in the 'docker' group"
+    - "SSH key-based authentication configured"
+    - "No TLS, TCP, or UNIX socket exposure"
+
+  dockerd_configuration:
+    method: "Default dockerd setup (no special flags needed)"
+    notes:
+      - "Do not expose TCP via --host=tcp://..."
+      - "Do not modify daemon.json for TLS or socket changes"
+      - "Ensure dockerd is running and accessible to 'foo' via SSH"
+    confirm_running_over_ssh:
+      command: "ssh foo@127.0.0.1 'pgrep dockerd && echo dockerd is running'"
+      expected_output: "PID of dockerd process and confirmation message"
+
+  docker_cli_context:
+    create_context:
+      command: >
+        docker context create \
+          --docker "host=ssh://foo@127.0.0.1" \
+          local-ssh
+    use_context:
+      command: "docker context use local-ssh"
+    verify_connection:
+      command: "docker info"
+    confirm_tls_disabled:
+      command: "echo $DOCKER_TLS_VERIFY"
+      expected_output: "Empty string (TLS is disabled)"
+    notes:
+      - "This sets up Docker CLI to communicate over SSH"
+      - "No need to expose or bind to /var/run/docker.sock"
+
+  ssh_config:
+    path: "~/.ssh/config"
+    entry:
+      Host 127.0.0.1
+      User foo
+      IdentityFile ~/.ssh/id_rsa
+      ControlMaster auto
+      ControlPath ~/.ssh/control-%C
+      ControlPersist yes
+```
+## HTTP Only
+### Server Port
 
 Set the port to 2375 explicitly:
 
@@ -9,7 +143,7 @@ OR Link-Local:
 99
     dockerd -H tcp://169.254.1.1:2375
 
-## Client Port
+### Client Port
 
 Set the environment variable:
 
