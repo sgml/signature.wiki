@@ -757,6 +757,69 @@ dockerd_platform_differences:
       - "Rootless mode not supported natively"
 ```
 
+## Monitoring
+```
+monitoring_pipeline:
+  platform: "Amazon EC2 (Linux)"
+  container_runtime: "Docker"
+  alert_channels:
+    - "Amazon SES (Simple Email Service)"
+  schedule: "cron or systemd timer"
+
+disk_monitoring:
+  method: "Shell script using docker CLI"
+  metrics:
+    - "docker system df"
+    - "docker volume ls --filter dangling=true"
+    - "docker info | grep 'Space Available'"
+  thresholds:
+    data_space: "e.g., < 1GB"
+    metadata_space: "e.g., < 500MB"
+  actions:
+    - "Log warning"
+    - "Send alert via SES"
+  script:
+    path: "/opt/docker-monitor/disk_check.sh"
+    log: "/var/log/docker-monitor/disk_check.log"
+
+network_monitoring:
+  method: "netstat or ss + docker inspect"
+  checks:
+    - "Detect exposed ports using docker inspect"
+    - "Check if ports are reachable externally"
+    - "Validate EC2 security group rules"
+  thresholds:
+    unexpected_ports: "e.g., ports not in allowlist"
+    unreachable_ports: "e.g., mapped but not responding"
+  actions:
+    - "Log warning"
+    - "Send alert via SES"
+  script:
+    path: "/opt/docker-monitor/port_check.sh"
+    log: "/var/log/docker-monitor/port_check.log"
+
+email_alerts:
+  service: "Amazon SES"
+  setup:
+    - "Verify sender email/domain"
+    - "Configure IAM role with SES send permissions"
+  method: "Send email via AWS CLI or boto3"
+  content:
+    subject: "Docker Alert: Volume or Port Issue on EC2"
+    body: "Include timestamp, instance ID, and warning details"
+  script:
+    path: "/opt/docker-monitor/send_alert.py"
+    log: "/var/log/docker-monitor/email_alert.log"
+
+scheduling:
+  method: "cron or systemd timer"
+  frequency: "e.g., every 15 minutes"
+  config:
+    cron_file: "/etc/cron.d/docker-monitor"
+    systemd_timer: "/etc/systemd/system/docker-monitor.timer"
+    systemd_service: "/etc/systemd/system/docker-monitor.service"
+```
+
 ## References
 
 https://docs.docker.com/engine/containers/resource_constraints/
