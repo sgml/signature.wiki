@@ -628,6 +628,13 @@ stages:
 * https://www.portnox.com/cybersecurity-101/ssh-passwordless-login/
 * https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/
 
+## Elastic Beanstalk
+* https://dev.to/aws-builders/aws-elastic-beanstalk-ft-docker-for-deploying-simple-web-app-5co7
+* https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/elasticbeanstalk.html
+* https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/applications-sourcebundle.html
+* https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.deploy-existing-version.html
+
+
 ## Kubernetes / Fargate / ECS
 * https://github.com/getmoto/moto/blob/master/tests/test_ecs/test_ecs_boto3.py
 * http://docs.getmoto.org/en/latest/docs/services/ecs.html
