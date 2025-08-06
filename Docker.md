@@ -232,6 +232,13 @@ which will give you an interactive shell on the partial image resulting from the
 * https://stackoverflow.com/questions/22944631/how-to-get-the-ip-address-of-the-docker-host-from-inside-a-docker-container
 * https://learn.microsoft.com/en-us/answers/questions/1486708/hyper-v-virtual-switch-vms-unable-to-obtain-ip-add
 
+## Network Congestion
+* https://www.usenix.org/legacy/publications/library/proceedings/usenix02/tech/freenix/full_papers/sarolahti/sarolahti_html/index.html
+* https://github.com/kubernetes/kubernetes/issues/111820
+* https://github.com/containers/podman/issues/22146
+* https://github.com/etcd-io/etcd/issues/18052
+* https://www.reddit.com/r/Ubiquiti/comments/1hf8mn9/disney_seems_to_be_blocked_by_udm_pro/
+
 # Golang Docker API
 ```
 docker_golang_api_advantages:
