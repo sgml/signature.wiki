@@ -82,6 +82,8 @@ object element datauri rfc2397 bugzilla
 
 MadeinTYO -instagram -spotify -iheart -reddit -wikipedia -twitter -soundcloud -tidal -apple -youtube -facebook -genius 
 
+"young noble" -iheart -soundcloud -getty -tidal -muchmusic -spotify -apple -wikipedia -genius -obituaries -threads -tiktok -facebook -reddit -msn -aol -yahoo -instagram -youtube -dailymotion
+
 "fatman scoop" -instagram -nbc -hollywood -rollingstone -nypost -apple -twitter -facebook -tiktok -threads -youtube
 
 "taalam acey" site:en.wikipedia.org
