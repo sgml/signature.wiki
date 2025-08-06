@@ -1455,6 +1455,7 @@ legalxml_users:
 * https://www.urban.org/
 * https://www.indeed.com/jobs?q=%22of+california%22+rdbms&l=California&
 * https://www.indeed.com/cmp/Lawrence-Livermore-National-Laboratory/jobs?q=Javascript
+* https://www.linkedin.com/jobs/search/?f_WT=3&geoId=102095887&keywords=livermore&
 * https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=482701
 * https://edd.ca.gov/en/jobs_and_training/northern_region
 * https://www.calopps.org/job-search/Sql?keyword=Sql
