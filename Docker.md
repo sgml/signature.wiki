@@ -699,6 +699,8 @@ CREATED
 
 ## References
 
+https://docs.docker.com/engine/containers/resource_constraints/
+
 https://github.com/golang/go/blob/master/src/crypto/tls/example_test.go
 
 https://testdriven.io/blog/docker-best-practices/
