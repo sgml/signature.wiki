@@ -2597,6 +2597,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Lode Runner 3-D
 * Mischief Makers
 * Rocket: Robot on Wheels
+* Wipeout 64
 
 ## PS2
 * Sky Odyssey
