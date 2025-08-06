@@ -631,6 +631,7 @@ stages:
 ## Elastic Beanstalk
 * https://dev.to/aws-builders/aws-elastic-beanstalk-ft-docker-for-deploying-simple-web-app-5co7
 * https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/elasticbeanstalk.html
+* https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/create_deploy_PHP.container.html
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/applications-sourcebundle.html
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.deploy-existing-version.html
 
