@@ -1,3 +1,7 @@
+## Network Adapter Settings
+* https://smallvoid.com/article/windows-tcpip-settings.html
+* https://www.speedguide.net/glossary.php?seek=^M
+
 ## MTU
 * ping the IP address of your current DNS with an explicit MTU
 * test with a packet size of 50 less than the MTU
