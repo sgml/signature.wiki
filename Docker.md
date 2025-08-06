@@ -704,3 +704,5 @@ https://github.com/golang/go/blob/master/src/crypto/tls/example_test.go
 https://testdriven.io/blog/docker-best-practices/
 
 https://blog.josefjebavy.cz/en/programming/docker-api-python
+
+https://whaledeck.io/shorts/language/python/how-to-copy-files-to-a-docker-container
