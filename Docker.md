@@ -385,6 +385,42 @@ volumes:
   my_dag_log_volume:
 </pre>
 
+## State
+### Stateless Components of Docker
+
+| Component                  | Description                                                                 | MVC Stack Example                                                                 |
+|---------------------------|-----------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| Docker CLI (`docker`)     | Stateless command-line interface; does not store persistent data            | Developer uses CLI to launch containers for MVC stack                            |
+| Container runtime         | Containers are ephemeral unless volumes are used                            | Stateless frontend container (e.g., React + Nginx) serving static assets         |
+| Docker images             | Immutable and read-only; do not change once built                           | Prebuilt image of MVC frontend or API layer                                      |
+| Docker networks (default) | Stateless unless custom rules or persistent IPs are configured              | Default bridge network connecting MVC containers temporarily                     |
+| Logs (json-file driver)   | Ephemeral unless rotated or exported                                        | Frontend container logs discarded after restart                                  |
+| Docker context (SSH)      | Stateless transport layer; no persistent connection state                   | SSH context used to deploy MVC stack remotely                                    |
+
+### Stateful Components of Docker
+
+| Component                  | Description                                                                 | MVC Stack Example                                                                 |
+|---------------------------|-----------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| Volumes                   | Persist data across container restarts; used for databases, uploads, etc.   | PostgreSQL volume storing user accounts and session data                         |
+| Bind mounts               | Link container paths to host filesystem; state depends on host files        | Mounting config files or uploaded media for MVC backend                          |
+| Docker daemon (`dockerd`) | Maintains metadata about containers, images, volumes, and networks          | Tracks running MVC containers and their volumes                                  |
+| Container state           | Includes running/stopped status, resource usage, and logs                   | MVC backend container with persistent state and logs                             |
+| Docker Compose files      | Define multi-container stateful applications with persistent volumes        | Compose file defining frontend, backend, and database services                   |
+| Docker registry           | Stores and serves images; stateful by nature                                | Private registry hosting custom MVC stack images                                 |
+| Overlay networks          | Maintain state across nodes for service discovery and routing               | Swarm overlay network for distributed MVC stack deployment                       |
+| Docker Desktop            | Includes persistent VM and configuration state                              | Local development of full MVC stack using Docker Desktop                         |
+
+### Semi-Stateful Components of Docker
+
+| Component                  | Description                                                                 | MVC Stack Example                                                                 |
+|---------------------------|-----------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| Build cache               | Stores intermediate layers to speed up rebuilds                             | Cached layers from building MVC backend with Node.js                             |
+| Image layers              | Reused across containers; not persistent per container but shared globally  | Shared base image for frontend and backend (e.g., Node or Python base)           |
+| Docker context metadata   | Stores context definitions locally but not on the remote host               | Local context for deploying MVC stack to staging or production                   |
+| Container logs (rotated)  | Persist temporarily depending on log driver and rotation settings           | Rotated logs from MVC backend container                                          |
+| Network aliases           | Persist only while containers are running                                   | Temporary alias for frontend to reach backend via service name                   |
+| BuildKit session          | Retains temporary state during multi-stage builds                           | Multi-stage Dockerfile for building and packaging MVC frontend assets            |
+
 ## Concepts
 https://docs.docker.com/glossary/
 
