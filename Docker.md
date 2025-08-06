@@ -31,6 +31,11 @@
 ### Risks and Mitigations
 ```
   unsafe_defaults_and_limitations:
+    username/password:
+      description: It's root/root
+      issue: Say no more
+      mitigation: rootless
+      cannot be disabled: false
     docker_socket:
       description: "/var/run/docker.sock grants root-level access to the host"
       issue: "Mounting this socket into containers allows full control of Docker daemon"
