@@ -697,6 +697,66 @@ CREATED
         └── REMOVED
 ```
 
+## Windows, MacoOS, Linux Specific Differences
+```
+dockerd_platform_differences:
+  Linux:
+    virtualization: "None (runs natively)"
+    socket_path: "/var/run/docker.sock"
+    cgroups: "Fully supported"
+    namespaces: "Fully supported"
+    storage_path: "/var/lib/docker"
+    root_modes:
+      rootful:
+        description: "Daemon runs as root with full system access"
+        pros: ["High performance", "Unrestricted port binding", "Full feature support"]
+        cons: ["Higher security risk if daemon is compromised"]
+      rootless:
+        description: "Daemon and containers run in user space without root privileges"
+        pros: ["Improved security", "No root access required"]
+        cons: ["Cannot bind to ports <1024", "Slight performance overhead"]
+        components: ["slirp4netns", "fuse-overlayfs", "newuidmap/newgidmap"]
+    notes:
+      - "No Docker Desktop required"
+      - "Best platform for rootless mode"
+
+  macOS:
+    virtualization: "Docker Desktop VM (HyperKit or Apple Virtualization)"
+    socket_path: "Emulated inside VM"
+    cgroups: "Not exposed to host"
+    namespaces: "Limited via VM"
+    storage_path: "Inside VM (not host-accessible)"
+    root_modes:
+      rootful:
+        description: "Daemon runs as root inside VM"
+        notes: ["No native rootless mode on host", "Security depends on VM isolation"]
+    special_terms:
+      - "moby: internal Linux VM"
+      - "vpnkit: legacy networking layer"
+      - "DOCKER_DEFAULT_PLATFORM: env var to force architecture"
+    notes:
+      - "Requires Docker Desktop"
+      - "Rootless mode not supported natively"
+
+  Windows:
+    virtualization: "Docker Desktop VM (WSL2 or Hyper-V)"
+    socket_path: "Emulated inside WSL2 VM"
+    cgroups: "Not exposed to host"
+    namespaces: "Limited via WSL2"
+    storage_path: "Inside WSL2 VM"
+    root_modes:
+      rootful:
+        description: "Daemon runs as root inside WSL2 VM"
+        notes: ["No native rootless mode on host", "Security depends on WSL2 isolation"]
+    special_terms:
+      - "docker-desktop: WSL2 distro"
+      - "docker-desktop-data: WSL2 volume"
+      - "com.docker.service: privileged helper"
+    notes:
+      - "Requires Docker Desktop"
+      - "Rootless mode not supported natively"
+```
+
 ## References
 
 https://docs.docker.com/engine/containers/resource_constraints/
