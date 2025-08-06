@@ -6,7 +6,7 @@ Set the port to 2375 explicitly:
     dockerd -H unix:///var/run/docker.sock -H tcp://127.0.0.1:2375
 
 OR Link-Local:
-
+99
     dockerd -H tcp://169.254.1.1:2375
 
 ## Client Port
@@ -702,3 +702,5 @@ CREATED
 https://github.com/golang/go/blob/master/src/crypto/tls/example_test.go
 
 https://testdriven.io/blog/docker-best-practices/
+
+https://blog.josefjebavy.cz/en/programming/docker-api-python
