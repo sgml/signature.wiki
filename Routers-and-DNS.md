@@ -2,8 +2,10 @@
 * https://smallvoid.com/article/windows-tcpip-settings.html
 * https://www.speedguide.net/glossary.php?seek=^M
 * https://www.ibm.com/docs/en/aix/7.1.0?topic=n-no-command
+* https://www.usenix.org/legacy/publications/library/proceedings/usenix02/tech/freenix/full_papers/sarolahti/sarolahti_html/index.html
 * https://www.reddit.com/r/wireshark/comments/11h0a5r/need_help_diagnosing_source_of_packet_storm/
-
+* https://www.exfo.com/contentassets/60bc0a1240974877a808174c7635a4bc/exfo_anote240_packet-capture-decode-capabilities_en.pdf
+ 
 ## MTU
 * ping the IP address of your current DNS with an explicit MTU
 * test with a packet size of 50 less than the MTU
