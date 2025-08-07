@@ -99,6 +99,11 @@
 * https://aws.amazon.com/blogs/aws/using_aws_and_x/
 * https://docs.aws.amazon.com/sitemap_index.xml
 
+## Query Syntax
+* https://docs.aws.amazon.com/resource-explorer/latest/userguide/using-search-query-syntax.html?icmpid=docs_console_unmapped
+* https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_AnalyzeLogData_LogsInsights.html
+* https://docs.aws.amazon.com/config/latest/developerguide/querying-AWS-resources.html
+
 ## Design Patterns
 * https://learn.microsoft.com/en-us/azure/architecture/patterns/
 * https://docs.aws.amazon.com/solutions/latest/constructs/welcome.html
