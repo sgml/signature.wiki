@@ -50,6 +50,22 @@
       +------------------------+
 ```
 
+### AWS for SpringMVC Developers
+```
+| AWS Service            | Spring MVC Equivalent              |
+|------------------------|------------------------------------|
+| EC2 Instance           | Application Host / Tomcat Server   |
+| RDS (e.g., MySQL)      | Spring Data JPA + MySQL            |
+| EFS                    | Shared File Storage (e.g., NFS)    |
+| VPC                    | Network Boundary / DMZ             |
+| Subnets                | Deployment Zones / Availability    |
+| ELB (Load Balancer)    | Reverse Proxy / DispatcherServlet  |
+| Security Groups        | Firewall Rules / Access Filters    |
+| IAM Roles              | Spring Security Roles              |
+| CloudWatch             | Actuator + Logging Frameworks      |
+| Elastic Beanstalk      | Spring Boot Deployment Automation  |
+```
+
 ### Status Pages
 * https://status.cloud.google.com/
 * https://status.cloud.microsoft/
