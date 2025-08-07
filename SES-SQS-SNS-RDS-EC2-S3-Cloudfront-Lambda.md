@@ -484,6 +484,60 @@ testing_serverless_code:
 ## WAF
 * https://aws.amazon.com/blogs/security/how-financial-institutions-can-approve-aws-services-for-highly-confidential-data/
 
+## VPC
+```
++-------------------------------------------------------------+
+|                           VPC                               |
+|                                                             |
+|  +-------------------+     +-------------------+            |
+|  |   Public Subnet   |     |   Private Subnet  |            |
+|  |  (ELB, NAT GW)    |     | (EC2, RDS, EFS)   |            |
+|  +-------------------+     +-------------------+            |
+|         |                         |                         |
+|         |                         |                         |
+|   +-------------+         +------------------+              |
+|   | Elastic     |         | Elastic Beanstalk|              |
+|   | Load Balancer|        | EC2 Instances     |             |
+|   +-------------+         +------------------+              |
+|         |                         |                         |
+|         |                         |                         |
+|   +-------------------------------+                         |
+|   |       Security Group(s)       |                         |
+|   |  - ELB SG (ingress: 80/443)   |                         |
+|   |  - EC2 SG (ingress: from ELB) |                         |
+|   |  - EFS SG (ingress: 2049)     |                         |
+|   +-------------------------------+                         |
+|                                                             |
++-------------------------------------------------------------+
+
+Relationship Breakdown:
+-----------------------
+VPC:
+  - Encloses all networking components and resources.
+
+Subnets:
+  - Public Subnet: Hosts ELB and NAT Gateway.
+  - Private Subnet: Hosts EC2 (Beanstalk), RDS, and EFS.
+
+Security Groups:
+  - ELB SG: Allows inbound HTTP/HTTPS traffic from the internet.
+  - EC2 SG: Allows inbound traffic from ELB SG.
+  - EFS SG: Allows NFS traffic (port 2049) from EC2 SG.
+
+Elastic Beanstalk:
+  - Deploys EC2 instances into private subnets.
+  - Attaches EC2 SG and optionally mounts EFS volumes.
+  - Can configure ELB in public subnet to route traffic to EC2.
+
+Elastic Load Balancer:
+  - Public-facing; forwards traffic to EC2 instances in private subnet.
+  - Associated with ELB SG.
+
+EFS (optional):
+  - Mount targets created in private subnets.
+  - Secured via EFS SG allowing access from EC2 SG.
+```
+
 ## Lambda
 * https://docs.aws.amazon.com/lambda/latest/dg/lambda-dg.pdf
 * https://dev.to/aws-builders/how-to-automate-compliance-checks-with-aws-audit-manager-2f8n
