@@ -42,7 +42,7 @@
 1. https://www.hexus.net/tech/reviews/graphics/95359-sapphire-radeon-rx-460-nitro-4gb/?page=3
 1. https://hitesti.com/gpu/amd-radeon-rx-460-300
 1. https://www.gpumag.com/amd-crossfire/
-1.  https://www.newegg.com/p/pl?d=amd+crossfirex
+1. https://www.newegg.com/p/pl?d=amd+crossfirex
 
 
 ## GPU
@@ -287,6 +287,10 @@ XP Hard Drive
 
 1. https://askleo.com/four-options-for-xp-die-hards/
 1. https://askleo.com/why_cant_i_connect_with_a_169254xx_ip_address/
+
+IDE ATAPI
+
+https://www.overclock.net/search/1891630/?q=Atapi&t=post&c[showFilter]=visibleOnly&c[title_only]=1&o=date
 
 irDA
 1. https://www.betaarchive.com/wiki/index.php?title=Microsoft_KB_Archive/313296
