@@ -677,6 +677,7 @@ stages:
 
 ## Cloudformation
 * https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/best-practices.html
+* https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/git-sync-status.html#git-sync-status-stack-state
 * https://docs.aws.amazon.com/prescriptive-guidance/latest/least-privilege-cloudformation/introduction.html
 * https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/using-cfn-validate-template.html
 * https://carriagereturn.nl/aws/cloudformation/foreach/loop/2023/08/07/taking-cfn-loops-for-spin.html
