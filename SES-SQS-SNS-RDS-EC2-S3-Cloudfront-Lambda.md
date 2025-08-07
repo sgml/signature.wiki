@@ -217,6 +217,13 @@
 * https://aws.amazon.com/premiumsupport/knowledge-center/stop-future-free-tier-charges/
 * https://www.manufacturing.net/cybersecurity/blog/22860859/benefits-and-security-challenges-of-a-multitenant-cloud
 
+## Template Validation
+| Goal                              | Tool/Method             | Notes |
+|-----------------------------------|--------------------------|-------|
+| YAML syntax validation            | [`yamllint`](https://yamllint.readthedocs.io/)               | [Fast, local YAML linting](https://yamllint.readthedocs.io/en/stable/) |
+| Validate Route 53 DNS records     | [`aws route53`](https://docs.aws.amazon.com/cli/latest/reference/route53/), [`Route 53 Console`](https://console.aws.amazon.com/route53/) | [List, test, and monitor hosted zones and records](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html) |
+| CloudFormation template validation| [`cfn-lint`](https://github.com/aws-cloudformation/cfn-lint) | [Simulates EB backend template parsing](https://github.com/aws-cloudformation/cfn-lint) |
+
 ## Permissions
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-api-permissions-reference.html
 * https://blog.richardkeller.net/anatomy-of-a-serverless-yaml-file/
