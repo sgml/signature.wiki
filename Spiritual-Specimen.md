@@ -951,6 +951,12 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Every person will reap only what they sowed
 
+>I sent you to reap what you have not worked for. Others have done the hard work, and you have reaped the benefits of their labor.
+
+>Ask the Lord of the harvest, therefore, to send out workers into his harvest field.
+
+>they will rest from their labor, for their deeds will follow them.
+
 >Their mark is on their faces from the trace of prostration. That is their description in the Torah. And their description in the Gospel is as a plant which produces its offshoots and strengthens them so they grow firm and stand upon their stalks, delighting the sowers 
 
 >Yeshua said to them, My personal food is that I do the will of Him who has sent Me and finish His work
