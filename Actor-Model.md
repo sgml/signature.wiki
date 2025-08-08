@@ -1,6 +1,51 @@
 * https://www.bartoszsypytkowski.com/build-your-own-actor-model/
 * https://github.com/frankshearar/ikaria/tree/master/src
 
+## WebDAV Implementation
+```
++---------+                                                    
+| Client  |                                                    
++---------+                                                    
+     |                                                          
+     |  PUT /actors/user_123/tasks?Idempotency-Key=abc123       
+     v                                                          
++------------------+                                           
+| WEBDAV Server    |                                           
++------------------+                                           
+     |                                                          
+     |  Lookup Idempotency-Key                                  
+     v                                                          
++-----------------------------+                                
+| Idempotency Key Registry    |                                
++-----------------------------+                                
+     |                                                          
+     |  If new → forward                                        
+     v                                                          
++---------------------------------------------+                
+| Actor: user_123                              |                
+| Endpoint: /actors/user_123                   |                
+|                                              |                
+| - POST /actors/user_123/execute              |                
+| - GET  /actors/user_123/status               |                
+| - PUT  /actors/user_123/state                |                
+|                                              |                
+| If key seen → return cached result           |                
++---------------------------------------------+                
+     |                                                          
+     |  Response (cached or new)                                
+     v                                                          
++------------------+                                           
+| WEBDAV Server    |                                           
++------------------+                                           
+     |                                                          
+     |  200 OK / 202 Accepted                                   
+     v                                                          
++---------+                                                    
+| Client  |                                                    
++---------+                                                    
+```
+
+
 ## Narrative
 
 > “Imagine a world where every object is a little computer that talks to other little computers.”  
