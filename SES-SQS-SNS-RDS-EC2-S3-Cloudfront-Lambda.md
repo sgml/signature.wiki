@@ -722,6 +722,68 @@ stages:
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/applications-sourcebundle.html
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.deploy-existing-version.html
 
+### Troubleshooting
+```
++-------------------------------------------------------------+
+| Elastic Beanstalk Recovery & Debug Checklist                |
++-------------------------------------------------------------+
+
+[ ] Review logs from the failing instance
+    - Elastic Beanstalk Console > Logs > Request Logs > Instance Logs
+    - Look for:
+        • App crash traces
+        • Port binding errors
+        • Missing environment variables
+        • Composer or Docker errors
+
+[ ] Check .ebextensions and container commands
+    - Ensure all commands are idempotent
+    - Avoid assumptions:
+        • Pre-existing directories
+        • Mounted volumes
+    - Use `|| true` to prevent non-critical failures:
+        container_commands:
+          01_setup:
+            command: "mkdir -p /var/app/data || true"
+
+[ ] Rebuild environment (no database binding)
+    - Pros:
+        • Clears corrupted deployments
+        • Resets configuration drift
+        • Reprovisions EC2 instances
+        • Tests idempotency
+    - Cons:
+        • Causes temporary downtime
+        • Ephemeral data is lost
+        • Requires redeployment if version is not pinned
+        • May mask deeper configuration issues
+
+[ ] Terminate EC2 instance manually
+    - Pros:
+        • Triggers Elastic Beanstalk to replace the instance
+        • Faster than full rebuild
+        • Preserves environment config
+    - Cons:
+        • Doesn’t fix root cause
+        • May cause load imbalance
+        • Risk of repeated failures
+
+[ ] Identify EC2 instance with incorrect application version
+    - EC2 Console > Filter by Elastic Beanstalk tags
+    - Compare deployed version in Elastic Beanstalk console
+    - Terminate mismatched instance via EC2 Console
+    - Elastic Beanstalk will auto-replace it
+
+[ ] Fix 502 Bad Gateway after severe state
+    - Elastic Beanstalk Console > Check environment health
+    - Look for “Severe” or “Degraded” status
+    - View logs to confirm proxy or app failure
+    - If isolated: terminate instance via EC2 Console
+    - If systemic: use “Rebuild Environment” from Actions menu
+    - Redeploy correct application version
+    - Confirm health returns to “Green”
+```
+
 
 ## Kubernetes / Fargate / ECS
 * https://github.com/getmoto/moto/blob/master/tests/test_ecs/test_ecs_boto3.py
