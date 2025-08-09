@@ -266,3 +266,7 @@ https://www.wikihow.com/Turn-Off-Windows-Defender-in-Windows-10
 * https://www.wikihow.com/Turn-Off-Automatic-Updates-in-Windows-10
 * https://superuser.com/questions/1843499/reset-windows-update-settings-back-to-default-including-respective-local-policy
 * https://superuser.com/questions/1372586/how-to-disable-updates-in-windows-10
+
+## Windows Backup and Restore
+* https://www.qilingtech.com/articles/clone-msdata-ssd-to-msata-ssd.shtml
+* https://www.easeus.com/disk-copy/clone-resource/transfer-hard-drive-to-new-computer-without-reinstalling-windows-10.html?
