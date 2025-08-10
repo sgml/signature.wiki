@@ -382,4 +382,6 @@ https://news.ycombinator.com/item?id=31284846
 
 https://news.ycombinator.com/item?id=37078606
 
+https://news.ycombinator.com/item?id=26226001
+
 https://www.youtube.com/watch?v=iDqgMbPSUYs
