@@ -374,4 +374,6 @@ https://developer.ibm.com/tutorials/awb-accessing-mongodb-using-graphql-interfac
 
 https://developer.ibm.com/articles/awb-how-to-write-graphql-queries/
 
+https://news.ycombinator.com/item?id=40981850
+
 https://www.youtube.com/watch?v=iDqgMbPSUYs
