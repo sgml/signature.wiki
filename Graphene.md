@@ -376,4 +376,10 @@ https://developer.ibm.com/articles/awb-how-to-write-graphql-queries/
 
 https://news.ycombinator.com/item?id=40981850
 
+https://news.ycombinator.com/item?id=32368616
+
+https://news.ycombinator.com/item?id=31284846
+
+https://news.ycombinator.com/item?id=37078606
+
 https://www.youtube.com/watch?v=iDqgMbPSUYs
