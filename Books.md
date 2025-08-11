@@ -2,6 +2,8 @@ The Praeger Handbook of Urban Education, Volumes 1 & 2
 
 All You Need to Know about the Music Business
 
+The Living Trust: The Fail-Proof Way to Pass Along Your Estate: `0809244160`
+
 [60s, [logo, basic]], [70s, [forth, smalltalk, idl]], [80s, [objective-c, perl, python]], [90s, [powershell, coldfusion]], [2000s, groovy], [2010s, perl6]
 
 Flow: The Psychology of Optimal Experience ISBN-13: `9780061339202`  
