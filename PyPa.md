@@ -65,6 +65,21 @@ Use `''.join(foo, bar)` instead of `foo + bar` to distinguish string manipulatio
 
 ### Pattern Matching
 
+Pattern Matching treats code as data, for example, the word `event` for an event handler can use pattern matching instead of a dispatch system:
+
+```
+def handle(event):
+    match event:
+        case {"type": "on_click", "target": "button"}:
+            return handle_button_click()
+        case {"type": "on_timeout", "duration": d} if d > 5:
+            return handle_long_timeout(d)
+        case {"type": "callback", "status": "success"}:
+            return finalize_callback()
+```
+
+### Multiple Dispatch
+
 Use polymorphism to implement the multiple dispatch pattern:
 <pre>
 class Animal:
@@ -97,6 +112,7 @@ port, dbname = port_and_dbname.split('/')
 </pre>
 
 Use the `RegExp` module for complex strings and JSONPath(https://pypi.org/project/jsonpath/) and JSONPointer (https://pypi.org/project/jsonpointer/) for everything else to avoid complex if/else/elif or case logic
+
 
 ### Boxing
 
