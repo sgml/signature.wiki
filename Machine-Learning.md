@@ -744,6 +744,45 @@ footer:
     GPS Navigation Algorithms: "https://www.transportation.gov/research-and-technology/gps-navigation-impact-traffic"
 ```
 
+## Declarative Code as a Hedge against LLM Code Generation
+
+### Key Issues
+
+- **Implicit Behavior vs Explicit Instructions**
+  - Imperative code defines step-by-step logic.
+  - CoC relies on defaults and naming conventions.
+  - LLMs struggle when behavior is implied rather than spelled out.
+
+- **Ambiguity in Convention Scope**
+  - CoC depends on framework-specific assumptions.
+  - LLMs must infer the framework from filenames or structure.
+  - Misapplied conventions can lead to hallucinated behavior.
+
+- **Idempotency and Operational Drift**
+  - CoC hides side effects and state mutations.
+  - Imperative code makes resource changes explicit.
+  - LLMs need clear signals to reason about repeatability and drift.
+
+- **Declarative vs Imperative Tension**
+  - LLMs handle declarative formats well (e.g. CloudFormation).
+  - CoC often mixes declarative config with imperative hooks.
+  - Hybrid logic complicates reasoning and transformation.
+
+- **Testing and Debugging Complexity**
+  - CoC simplifies setup but obscures failure paths.
+  - Imperative code provides traceable execution.
+  - LLMs benefit from explicit error handling and control flow.
+
+### Summary Table
+
+| Challenge                     | Imperative Code Strength | CoC Weakness for LLMs |
+|------------------------------|---------------------------|------------------------|
+| Explicitness                 | High                      | Low (relies on defaults) |
+| Framework inference          | Clear from imports        | Often implicit         |
+| Idempotency clarity          | Easier to trace           | Hidden in conventions  |
+| Debugging                    | Step-by-step visibility   | Opaque failure paths   |
+| Operational safety           | Easier to reason about    | Convention-dependent   |
+
 ## Paywall Trade Secrets
 | **API Name**               | **Primary Use Case**                            | **Access Requirements**              | **Documentation Availability**             | **Alternative Public API (Limited Scope)** |
 |---------------------------|-----------------------------------------------|-------------------------------------|-------------------------------------------|-----------------------------------------|
