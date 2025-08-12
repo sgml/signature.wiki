@@ -423,3 +423,45 @@ https://garywoodfine.com/serverless-aws-lambda-dependency-injection/
 * https://raml.org
 
 * https://www.github.com/topics/raml
+
+## CVE-2025-20282: Declarative Misconfiguration vs Imperative Safeguards
+
+### Overview
+
+- **CVE ID**: CVE-2025-20282
+- **Affected Products**: Cisco Identity Services Engine (ISE) and ISE Passive Identity Connector (PIC)
+- **Vulnerability Type**: Unauthenticated file upload → root-level code execution
+- **Root Cause**: Declarative API configuration allowed unsafe file uploads without runtime validation
+
+### Why Declarative Code Was the Culprit
+
+- File upload paths were defined declaratively (e.g. static mappings, access scopes)
+- No imperative logic to validate file names, paths, or execution flags
+- Assumed trust in input structure and MIME types
+- Lack of runtime checks allowed attackers to upload and execute arbitrary files
+
+### How Imperative Code Could Have Prevented It
+
+| Imperative Safeguard                     | Declarative Failure                    |
+|------------------------------------------|----------------------------------------|
+| `if (!isSafePath(filePath)) rejectUpload()` | Static path mapping without validation |
+| Conditional logic for user roles         | Hardcoded access scopes                |
+| Runtime checks for file type and flags   | Declarative MIME/type mapping          |
+| Logging and rejection of suspicious input| No dynamic rejection logic             |
+
+### Lessons for Infrastructure Architects
+
+- Declarative systems simplify configuration but **must be paired with imperative guards** when:
+  - Inputs come from untrusted sources
+  - Execution paths depend on runtime context
+  - Security boundaries rely on naming or structure
+
+### Recommendation
+
+Use imperative logic to:
+- Validate inputs dynamically
+- Enforce runtime constraints
+- Log and reject unsafe operations
+- Avoid assumptions based on static configuration
+
+> Even minimal imperative checks can prevent critical exploits in declarative systems.
