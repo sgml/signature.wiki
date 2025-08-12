@@ -105,6 +105,37 @@ grant_street_group_and_us_local_government_peers_with_linkedin:
 | Director Over Age 95 | [Um filme falado (2003; A Talking Picture))](https://www.theguardian.com/film/2010/may/13/manoel-oliveira-cannes-film-festival) | Manoel de Oliveira | 95 |
 | Director Over Age 100 | [O Gebo e a sombra (2012; Gebo and the Shadow)](https://www.moma.org/calendar/events/8492) | Manoel de Oliveira | 104 |
 
+## Multimedia
+
+### Media Equivalents: 2024 vs. 1994 vs. 1954
+
+A look at how today’s digital formats evolved from earlier media eras, with examples from Canadian public and government-sponsored media in 1954.
+
+| Modern Format        | 1994 Equivalent                                                                 | 1954 Canadian Equivalent                                                                 |
+|----------------------|----------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| Blog                 | Personal homepage or online diary                                               | Local newspaper op-eds or educational segments on CBC Television                         |
+| Podcast              | Internet talk radio                                                             | CBC Radio talk shows such as Citizens Forum                                              |
+| RSS Feed             | Netscape channels or manually refreshed bookmarks                               | Daily digests via CBC News or bulletins from Canada Year Book 1954                       |
+| Email Newsletter     | Usenet mailing lists or CompuServe forums                                       | School-distributed bulletins from the Department of National Health and Welfare          |
+| Live Streaming       | MBone multicast or RealPlayer beta streams                                      | CBC live coverage of national events such as royal visits or Parliament openings         |
+| Live Blogging        | IRC chat rooms or BBS thread updates during events                              | Real-time radio coverage via CBC Radio, especially during breaking news                  |
+| Memes                | ASCII art, plan files, viral catchphrases                                       | Government PSAs and posters, including Keep Canada Beautiful campaigns and National Film Board animations like The Energy Carol |
+| Indigenous Media     | Community forums or niche websites                                              | CBC Northern Service shortwave radio and community bulletins in Inuktitut and Cree       |
+
+Contextual Notes
+
+CBC Television was Canada’s public broadcaster and began expanding nationally in the early 1950s.
+
+Citizens Forum was a CBC panel show funded in part by the Canadian Association for Adult Education, similar in format to modern podcasts.
+
+The Canada Year Book 1954 was a government-published statistical digest, widely distributed and referenced.
+
+The National Film Board of Canada produced animated shorts and public service films that functioned like proto-memes in schools and community centers.
+
+CBC’s Northern Service began shortwave broadcasts in the mid-1950s, including early programming in Indigenous languages like Inuktitut. These broadcasts served remote communities and laid the groundwork for later Indigenous-run media initiatives.
+
+Posters and slogans from federal campaigns on health, environment, and safety were distributed in schools and public buildings, often with recurring characters or visual motifs.
+
 ## Rewriters
 ```
 collective_avoidance_cases_bce:
