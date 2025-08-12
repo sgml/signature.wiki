@@ -710,6 +710,10 @@ stages:
 * https://www.portnox.com/cybersecurity-101/ssh-passwordless-login/
 * https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/
 
+## EFS
+
+* https://docs.aws.amazon.com/efs/latest/ug/mounting-fs-mount-cmd-dns-name.html
+
 ## Elastic Beanstalk
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features-managing-env-tiers.html
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.rolling-version-deploy.html
