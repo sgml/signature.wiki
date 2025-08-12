@@ -713,6 +713,7 @@ stages:
 ## EFS
 
 * https://docs.aws.amazon.com/efs/latest/ug/mounting-fs-mount-cmd-dns-name.html
+* https://docs.aws.amazon.com/efs/latest/ug/mount-multiple-ec2-instances.html
 
 ## Elastic Beanstalk
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features-managing-env-tiers.html
