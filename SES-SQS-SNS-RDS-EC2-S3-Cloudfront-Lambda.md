@@ -784,6 +784,34 @@ stages:
     - Confirm health returns to “Green”
 ```
 
+### Log Files
+#### Elastic Beanstalk Log Bundle with CloudFormation Lifecycle Mapping
+
+| Log File               | CloudFormation Lifecycle (Boto3) | Description |
+|------------------------|----------------------------------|-------------|
+| [`eb-tools.log`](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.logging.html)       | [`CreateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/create_stack.html) / [`UpdateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/update_stack.html) | Logs from EB CLI and platform tools during environment provisioning and updates. |
+| [`eb-publish.log`](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3-logs.html)     | [`CreateChangeSet`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/create_change_set.html) / [`ExecuteChangeSet`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/execute_change_set.html) | Tracks application version publishing and deployment orchestration. |
+| [`eb-engine.log`](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/health-enhanced.html)      | [`ExecuteChangeSet`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/execute_change_set.html) | Main EB engine log. Tracks deployment lifecycle, configuration parsing, and container orchestration. |
+| [`eb-hooks.log`](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/platform-hooks.html)       | [`ExecuteChangeSet`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/execute_change_set.html) | Logs execution of platform lifecycle hooks. |
+| [`eb-cfn-init.log`](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/custom-platforms-scripts.html)    | [`CreateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/create_stack.html) / [`UpdateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/update_stack.html) | Wrapper log for `cfn-init`, capturing provisioning status and errors. |
+| [`eb-cfn-init-call.log`](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/custom-platforms-scripts.html) | [`CreateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/create_stack.html) / [`UpdateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/update_stack.html) | Logs the command used to invoke `cfn-init`, including metadata and parameters. |
+| [`cfn-init.log`](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-init.html)       | [`CreateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/create_stack.html) / [`UpdateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/update_stack.html) | Core log for `cfn-init`. Tracks resource creation and configuration sets. |
+| [`cfn-init-cmd.log`](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-init.html)   | [`CreateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/create_stack.html) / [`UpdateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/update_stack.html) | Detailed command output from `cfn-init`. |
+| [`cfn-hup.log`](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-hup.html)        | [`UpdateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/update_stack.html) | Logs from `cfn-hup`, which monitors metadata changes and triggers updates. |
+| [`cfn-wire.log`](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-signal.html)       | [`SignalResource`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/signal_resource.html) / [`DescribeStackResource`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/describe_stack_resource.html) | Tracks metadata fetches and signal responses between instance and CloudFormation. |
+| [`yum.log`](https://linuxconfig.org/comparison-of-major-linux-package-management-systems)            | [`CreateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/create_stack.html) / [`UpdateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/update_stack.html) | Package manager log for Amazon Linux. See comparison of [APT, DNF, Pacman, and others](https://linuxconfig.org/comparison-of-major-linux-package-management-systems). |
+| [`cloud-init-output.log`](https://cloudinit.readthedocs.io/en/latest/topics/debugging.html) | [`CreateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/create_stack.html) | Output from `cloud-init` during EC2 instance bootstrapping. |
+
+---
+
+##### Lifecycle Mapping Notes
+
+- [`CreateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/create_stack.html): Initial provisioning and resource creation.
+- [`UpdateStack`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/update_stack.html): Modifications to existing stacks.
+- [`CreateChangeSet`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/create_change_set.html) / [`ExecuteChangeSet`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/execute_change_set.html): Used in change-driven deployments.
+- [`SignalResource`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/signal_resource.html): Used to notify CloudFormation of resource status (e.g., success/failure).
+- [`DescribeStackResource`](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/cloudformation/client/describe_stack_resource.html): Metadata fetches and drift detection.
+
 
 ## Kubernetes / Fargate / ECS
 * https://github.com/getmoto/moto/blob/master/tests/test_ecs/test_ecs_boto3.py
