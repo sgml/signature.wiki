@@ -110,6 +110,8 @@
 
 >How many a small company has overcome a large company by permission
 
+>dream as few
+
 >So resolve upon your plan and then come [forward] in line. And he has succeeded today who overcomes.
 
 >when you contract a debt for a specified term, write it down. And let a scribe write [it] between you in justice.
