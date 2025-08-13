@@ -207,6 +207,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 ## PC
 * The Precinct
 * Deathloop Standard Edition - PC
+* Saga Emerald Beyond
 * Deus Ex: Mankind Divided
 * Inside
 * The Witness
@@ -2638,6 +2639,21 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Blood Will Tell
 * WWE All Stars
 
+### Rare
+## Rarest PS2 JRPGs in the U.S. (Sorted by Release Date, with Series Info)
+
+| Title                          | Publisher         | Developer                        | Release Date | UPC              | PS2 Exclusive | Part of a Series | Latest Series Entry Release Date | Notes on Rarity                                                                 |
+|-------------------------------|-------------------|-----------------------------------|--------------|------------------|---------------|------------------|-------------------------------|----------------------------------------------------------------------------------|
+| Ephemeral Fantasia            | Konami            | Konami Computer Entertainment Japan | 2001-07-09   | 083717200123     | false         | false            | —                             | Early PS2 title with time-loop mechanics; quickly forgotten                     |
+| Tsugunai: Atonement           | Atlus             | Cattle Call                       | 2001-11-29   | 730865530021     | true          | false            | —                             | Atmospheric RPG with spiritual themes; very limited release                     |
+| Unlimited Saga                | Square Enix       | Square                            | 2003-06-17   | 662248903033     | true          | true             | 2024-04-25 (SaGa Emerald Beyond) | Experimental mechanics; ninth entry in the SaGa series                          |
+| Kuon                          | Agetec            | FromSoftware                      | 2004-12-07   | 093992010703     | true          | false            | —                             | Survival horror JRPG hybrid; very few copies released in North America          |
+| Growlanser Generations        | Working Designs   | Career Soft                       | 2004-12-07   | 735366207588     | true          | true             | 2011-08-18 (Growlanser: Wayfarer of Time) | Bundled release of Growlanser II & III; niche tactical RPG with limited run     |
+| Shadow Hearts: From the New World | XSEED / Midway | Nautilus (formerly Sacnoth)       | 2006-03-07   | 853466001025     | true          | true             | 2005-07-28 (Shadow Hearts: From the New World) | Third entry in a cult series; released late in PS2 lifecycle                     |
+| Steambot Chronicles           | Atlus / Irem      | Irem Software Engineering         | 2006-05-23   | 730865530175     | true          | true             | 2006 (Battle Tournament PSP)   | Sandbox JRPG with mech combat; minimal advertising and late release             |
+| Rule of Rose                  | Atlus             | Punchline                         | 2006-09-12   | 730865530175     | true          | false            | —                             | Extremely low print run; controversial themes led to limited distribution       |
+| Ar Tonelico II                | NIS America       | Gust                              | 2009-01-20   | 857823001437     | true          | true             | 2010-01-28 (Ar Tonelico Qoga)  | Cult following but low initial shipment; second entry even rarer than the first |
+| Mana Khemia 2                 | NIS America       | Gust                              | 2009-08-25   | 857823001450     | true          | true             | 2026 (Mana Khemia 3: The Return of Alchemy) | Alchemy-based RPG; overshadowed by bigger franchises                            |
 
 ## SNES
 * NCAA Basketball
