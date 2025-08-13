@@ -808,6 +808,20 @@ footer:
 | **Adjunct Professors**      | 46 years old               | Often a mix of early-career academics and retirees.                   |
 | **Nonprofit IT Staff**      | 35–45 years old (est.)     | Varies by org size; often blends younger tech staff with older leadership. |
 
+### HRIS
+## Standards-to-Workbrain GUI Mapping (with Specification IDs and WCAG Section References)
+
+| Standard Body | Specification ID / Reference                  | WCAG-Aligned GUI Component Description (Section) | Purpose / Implementation Example                          |
+|---------------|------------------------------------------------|--------------------------------------------------|------------------------------------------------------------|
+| W3C           | HTML5 (W3C TR html52)                          | Perceivable form inputs and layouts (1.3.1, 1.4.10) | Semantic markup, responsive layout, form structure         |
+| W3C           | WAI-ARIA 1.2 (W3C TR wai-aria-1.2)             | Operable and perceivable interactive elements (2.1.1, 4.1.2) | Accessibility roles, keyboard navigation, screen reader support |
+| WHATWG        | DOM Standard (WHATWG dom.spec)                | Robust dynamic content rendering (4.1.1, 4.1.2)   | Dynamic field updates, conditional rendering               |
+| IETF          | RFC 6749 (OAuth 2.0)                           | Understandable authentication flows (3.3.1, 3.3.3) | Federated login, token-based authentication                |
+| IETF          | RFC 7230 (HTTP/1.1)                            | Robust data-driven UI widgets (4.1.1, 4.1.2)      | Secure API calls, real-time data integration               |
+| OASIS         | BPMN 2.0 (OMG spec BPMN/2.0)                   | Understandable workflow visualizations (3.2.3, 3.3.4) | Visual modeling of approvals, task routing                 |
+| OpenGroup     | TOGAF 9.2 RBAC (OpenGroup TOGAF9 Chapter 22)   | Operable role and permission assignment (2.4.6, 2.1.1) | GUI for assigning roles, access scopes                     |
+| OASIS         | XACML 3.0 (OASIS xacml-3.0-core-spec)          | Robust access control configuration (4.1.2, 1.3.1) | Declarative access control configuration via GUI           |
+
 ### Turlock
 
 - [4-H Clubs and Affiliated 4-H Organizations](https://4-h.org)  
