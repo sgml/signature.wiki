@@ -1584,6 +1584,7 @@ Virtual Console
 ### Strategy
 * Age of Empires: Mythologies
 * Sid Meier's Civilization Revolution
+* Marvel Trading Card Game
 * Bleach: The 3rd Phantom
 * Stark Trek: Tactical Assault
 * Final Fantasy Tactics A2: Grimoire of the Rift
