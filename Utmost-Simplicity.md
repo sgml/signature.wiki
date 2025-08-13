@@ -976,6 +976,7 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 
 ## Simplest Embrace and Extend Software
 1. Ghost: https://news.ycombinator.com/item?id=17082228
+1. Wiki Stubs: https://m.wikidata.org/wiki/Wikidata:WikiProject_Software/List_of_free_software_without_an_image_set
 
 ## Simplest Accessibility Example
 1. https://www.csb-cde.ca.gov/about/history/
