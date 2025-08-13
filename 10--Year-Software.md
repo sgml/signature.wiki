@@ -88,7 +88,8 @@
 * JSON:  JSONata (https://docs.jsonata.org/programming)
 * JSON: Kaashi (https://www.github.com/loreanvictor/kaashi)
 * C++: Scintilla (https://www.scintilla.org/)
-* C++: GameMaker
+* C++: GameMaker (https://github.com/gandrewstone/GameMaker)
+* C++: DataConfig (https://github.com/slowburn-dev/DataConfig)
 * QT: QJS Engine (https://doc.qt.io/archives/qt-5.15/qjsengine.html)
 * QT: QTScript (https://doc.qt.io/archives/qt-5.15/qtscript-index.html)
 * Ruby: Rack (https://github.com/rack/rack)
