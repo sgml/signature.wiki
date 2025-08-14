@@ -10,6 +10,17 @@ Public function was not local - I added a function to an object within a functio
 
 Cached value was wrong - I cached a dynamic value in a variable instead of wrapping it in a function call
 
+## Defect Governance
+
++----------------------+------------------------+-----------------------------+
+|     Issue Type       |    Governance Lens     |     Prioritization Criteria |
++----------------------+------------------------+-----------------------------+
+| Critical outage      | Business continuity    | Immediate escalation        |
+| Performance issues   | Quality threshold breach| Prioritized if over SLA    |
+| Tech debt bugs       | Risk to deliverables   | Assessed via scope/schedule |
+| Security flaw        | Compliance risk        | Elevated via audits         |
++----------------------+------------------------+-----------------------------+
+
 ## Defect Prioritization
 
 | Concept           | CVE Example & Relevance                                                                 |
