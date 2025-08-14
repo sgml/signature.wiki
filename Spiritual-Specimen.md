@@ -508,6 +508,10 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >who is idle and disruptive
 
+>Who sing idly to the sound of stringed instruments, And invent for yourselves musical instruments
+
+>they were stronger than you in power and more abundant in wealth and children. They enjoyed their portion [of worldly enjoyment], and you have enjoyed your portion as those before you enjoyed their portion, and you have engaged [in idle talk] like that in which they engaged.
+
 >maintain yourselves
 
 >And for every nation is a messenger
