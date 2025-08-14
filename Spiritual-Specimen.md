@@ -881,6 +881,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Say, "O people of the Book, be not excessive in your faith unjustly, and do not follow the desires of a people who already went astray, misled many and lost the right path.
 
+>who buys the amusement of speech to mislead
+
 >follow it and do not follow the inclinations of those who do not know.
 
 >own desires
