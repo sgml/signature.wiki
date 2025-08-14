@@ -2208,6 +2208,7 @@ https://lincolncemetery.org/index.php/gaming-engine-preserves-black-cemetery/
 ## Simplest Web App
 * https://www.docspal.com/
 * https://www.json2yaml.com/
+* https://github.com/tiny-http/tiny-http
 
 ## Simplest App Code+Data
 * [Dhall Total Programming Language](https://dhall-lang.org/)
@@ -2375,8 +2376,8 @@ document.addEventListener("click", function(event) {
 * https://loune.net/2017/04/using-aws-s3-as-a-database-with-pouchdb/
 * https://pouchdb.com/guides/conflicts.html
 
-## Simplest Web Server
-* https://github.com/tiny-http/tiny-http
+## Simplest Web Page Deprecation
+* https://www.linkedin.com/mynetwork/network-manager/hashtags/
 
 ## Simplest Cache
 * https://transcoding.org/javascript/get-element-by-xpath/
