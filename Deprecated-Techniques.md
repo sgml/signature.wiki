@@ -953,11 +953,29 @@ all:
   * Blocked by most browsers for security  
   * Not usable for form actions
 
-#### Related Alternative: Bookmarklets
+### CSP Form Action Enforcement
+#### CSP `form-action` Behavior Across Browsers
 
-* **Bookmarklet**  
+| Feature                            | Chrome        | Firefox       | Safari        | Maxthon       | Basilisk      | Opera Mini     | Spec Coverage       |
+|------------------------------------|---------------|---------------|---------------|---------------|---------------|----------------|----------------------|
+| Redirect blocking (302/307/308)    | Yes (Blocks)  | No (Allows)   | Yes (Blocks)  | No (Allows)   | No (Allows)   | No (Allows)    | Not specified        |
+| Inheritance from `default-src`     | No            | No            | No            | No            | No            | No             | Explicitly excluded  |
+| Inline JS in `action` attribute    | Yes (Blocks)  | Yes (Blocks)  | Yes (Blocks)  | Inconsistent  | Inconsistent  | Inconsistent   | Ambiguous            |
 
-A browser bookmark that runs JavaScript on the current page.  
+##### Notes:
+- "Yes (Blocks)" = Enforced as expected
+- "No (Allows)" = Not enforced or bypassed
+- "Inconsistent" = Behavior varies or undocumented
+
+### No CSP Support
+#### CSP Fallback Strategy for Legacy and Proxy-Based Browsers
+
+| Browser         | CSP Support Level     | Known Limitations                                      | Recommended Fallback Strategy                          |
+|----------------|------------------------|--------------------------------------------------------|--------------------------------------------------------|
+| Opera Mini     | Very limited (proxy-based) | CSP headers often ignored; proxy rewrites content     | Use server-side validation and tokenized form actions  |
+| Wii Browser    | No CSP support          | Based on Opera 9; lacks modern header parsing          | Use `<noscript>` warnings and server-side checks       |
+| PS4 Browser    | Partial CSPv1 support   | Inconsistent enforcement; no CSP violation reporting   | Avoid inline scripts; use external JS with integrity   |
+| Xbox One Browser | Partial CSPv2 support | Varies by system update; may ignore `form-action`      | Use `X-Frame-Options` and `frame-ancestors` as backup  |
 
 ## Regexp
 * https://cran.rstudio.com/web/packages/rex/rex.pdf
