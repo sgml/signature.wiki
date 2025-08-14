@@ -1,3 +1,5 @@
+## Defect Categories
+
 Irrelevant condition - I was checking for something that should have been skipped altogether
 
 Constant unset - I was checking for a constant value which was never set
@@ -8,6 +10,54 @@ Public function was not local - I added a function to an object within a functio
 
 Cached value was wrong - I cached a dynamic value in a variable instead of wrapping it in a function call
 
+## Defect Prioritization
+
+| Concept           | CVE Example & Relevance                                                                 |
+|------------------|------------------------------------------------------------------------------------------|
+| **Time Tolerance**| `CVE-2021-44228` (Log4Shell): Delayed patch rollout exceeded time tolerance, triggering emergency escalation |
+| **Cost Tolerance**| `CVE-2020-0601` (CurveBall): Emergency remediation required unplanned crypto module updates, breaching cost tolerance |
+| **Scope Tolerance**| `CVE-2022-22965` (Spring4Shell): Required expanding scope to include legacy Java apps, exceeding original scope tolerance |
+| **Risk Tolerance**| `CVE-2017-5638` (Apache Struts): Risk of exploit exceeded organizational risk tolerance, prompting full platform migration |
+| **Quality Tolerance**| `CVE-2019-0708` (BlueKeep): RDP quality degradation risk exceeded tolerance, forcing early-stage patch deployment |
+| **Benefit Tolerance**| `CVE-2023-23397` (Outlook Privilege Escalation): Threat to user trust and productivity exceeded benefit tolerance, requiring reprioritization |
+| **Stage Tolerance**| During remediation of `CVE-2021-34473` (Exchange Server), Stage 2 exceeded time and cost tolerances due to unexpected patch complexity |
+| **Stage Plan**    | Stage plan for `CVE-2022-30190` (Follina) included: patch rollout, user education, and monitoring — all within defined time/cost tolerances |
+
+## Defect Remediation
+```
+                          +---------------------+
+                          |     GOVERNANCE      |
+                          |---------------------|
+                          | ◉ Roles & authority |
+                          | ◉ Decision process  |
+                          | ◉ Risk thresholds   |
+                          | ◉ Escalation paths  |
+                          +----------+----------+
+                                     |
+                                     |
+                                     |  OVERLAP
+                                     |
+                          +----------+----------+
+                          |   GOVERNANCE +      |
+                          |   DOCUMENTATION     |
+                          |---------------------|
+                          | ◉ Issue prioritization|
+                          | ◉ Change control     |
+                          | ◉ Quality gates      |
+                          | ◉ Strategic alignment|
+                          +----------+----------+
+                                     |
+                                     |
+                                     |
+                          +----------+----------+
+                          |   DOCUMENTATION     |
+                          |---------------------|
+                          | ◉ Issue logs        |
+                          | ◉ Risk registers    |
+                          | ◉ Lessons learned   |
+                          | ◉ Audit trails      |
+                          +---------------------+
+```
 ## Log Types
 * https://www.loggly.com/docs/automated-parsing/
 * https://www.loggly.com/blog/8-handy-tips-consider-logging-json/
