@@ -1499,6 +1499,8 @@ Preserve the teaching of God; entrust his instructions to those who follow (his 
 
 And if only they upheld [the law of] the Torah, the Gospel, and what has been revealed to them from their Lord, they would have consumed [provision] from above them and from beneath their feet. Among them are a moderate community
 
+>The softest things in the world overcome the hardest. Water wears down stone. The unseen supports the seen. The earth beneath our feet holds all.
+
 And [they are] those who, when they spend, do so not excessively or sparingly but are ever, between that, [justly] moderate
 
 Then we caused to inherit the Book those We have chosen of Our servants; and among them is he who wrongs himself, and among them is he who is moderate, and among them is he who is foremost in good deeds
