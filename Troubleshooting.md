@@ -1,5 +1,18 @@
 Lookup the require/import statements for a specific dependency, check the options object, then find the undocumented options
 
+## Open Source Maintenance
+
+| Software           | Typical Update Frequency         | Notes                                                                 |
+|--------------------|----------------------------------|-----------------------------------------------------------------------|
+| SQLite             | ~1–2 times per year              | Extremely stable; updates only for critical fixes or enhancements    |
+| Perl               | ~Annually for core; CPAN varies  | Core Perl updates ~yearly; CPAN modules update independently         |
+| PowerShell         | ~Quarterly (Core); legacy frozen | PowerShell Core is active; Windows PowerShell mostly deprecated      |
+| Eiffel             | Rare; sporadic compiler updates  | EiffelStudio updates are infrequent; language evolution is slow      |
+| Neo4j              | Quarterly minor; LTS every 1–2 yrs| LTS supported for 3 years; patch support for 1 year              |
+| CiviCRM            | Monthly stable; security as needed| CMS-dependent; cron-based smart group refreshes configurable|
+| Drupal             | Minor updates every 6 months; patches twice monthly | Major releases every 2 years; contrib modules vary|
+
+
 ## NPM Module Config
 
 * https://github.com/webpack/webpack-dev-server/blob/v2.9.4/lib/Server.js
