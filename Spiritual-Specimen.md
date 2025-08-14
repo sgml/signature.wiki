@@ -1419,6 +1419,8 @@ Preserve the teaching of God; entrust his instructions to those who follow (his 
 
 >And seeing them, he rose up and went to meet them: and worshipped prostrate to the ground
 
+>all attain the supreme goal by worshiping My feet
+
 >For The Spirit is God, and it is fitting that those who worship him worship in The Spirit and in The Truth.
 
 >And you laugh and do not weep. While you are proudly sporting? So prostrate
