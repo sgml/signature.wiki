@@ -911,6 +911,54 @@ all:
 * https://www.shlomifish.org/humour/by-others/s-stands-for-simple/
 * https://www.sciencedirect.com/science/article/pii/S0167642314001646
 
+## HTML Forms
+### Mailto links
+
+* CVE-2020-11879 – GNOME Evolution  
+  `mailto:` links could attach arbitrary local files via parameters like `attach=`, risking data exfiltration.
+
+* CVE-2020-11880 – KDE KMail  
+  Crafted `mailto:` links could silently trigger file attachments, exposing sensitive user data.
+
+* CVE-2020-4089 – IBM/HCL Notes  
+  Vulnerable to `mailto:` links that auto-attach local files, enabling stealthy data leaks.
+
+* CVE-2020-12618 – Undisclosed  
+  Improper handling of `mailto:` parameters; specific exploit details not publicly released.
+
+* CVE-2020-12619 – Undisclosed  
+  Another undisclosed vulnerability tied to unsafe parsing of `mailto:` URIs.
+
+* CVE-2025-31477 – Tauri Shell Plugin  
+  Failed to restrict URI schemes like `mailto:`, allowing remote code execution via unsafe system opener behavior.
+
+### Native Form Actions
+* `action=""`
+  * Simple and predictable  
+  * Requires server or page logic to handle query string
+
+* `action="#"`
+  * Minimal behavior  
+  * May cause reload or scroll jump
+
+* `mailto:`
+  * Inconsistent across browsers and email apps  
+  * Limited control over formatting and delivery
+
+* `data:`  
+  * Poor support for form submission  
+  * Often blocked by Content Security Policy (CSP)
+
+* `file://`
+  * Blocked by most browsers for security  
+  * Not usable for form actions
+
+#### Related Alternative: Bookmarklets
+
+* **Bookmarklet**  
+
+A browser bookmark that runs JavaScript on the current page.  
+
 ## Regexp
 * https://cran.rstudio.com/web/packages/rex/rex.pdf
 
