@@ -1,15 +1,15 @@
-## Featuritis and Document Sprawl
+## Technical Documentation, Featuritis and Document Sprawl
 
-| Dimension               | WHATWG HTML Living Standard                                      | RFC Process                                                  | Post-Document Culture                                      |
-|------------------------|------------------------------------------------------------------|--------------------------------------------------------------|------------------------------------------------------------|
-| **Scalability Model**  | Continuous integration of spec updates; no versioned snapshots   | Versioned proposals with feedback cycles                     | Narrative-driven, modular, often Git-backed                |
-| **Documentation Style**| Living spec in HTML format, updated via GitHub                   | Structured markdown or text proposals                        | Structured memos, markdown, or metadata-rich formats       |
-| **Governance Model**   | Maintained by browser vendors (Apple, Google, Mozilla, Microsoft)| Community-driven, often with formal review boards            | Organizational or cultural, often decentralized            |
-| **Versioning**         | No fixed versions; always current                                | Explicit versioning (e.g., RFC 2616, RFC 9110)               | Git-based or memo-based version control                    |
-| **Failure Modes**      | Risk of vendor dominance or lack of transparency                 | Risk of stagnation or siloed knowledge                       | Risk of fragmentation or lack of formal structure          |
+| Dimension               | WHATWG HTML Living Standard                                                                 | RFC Process                                                                                   | Post-Document Culture                                                                 |
+|------------------------|----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
+| **Scalability Model**  | Continuous integration of spec updates; no versioned snapshots                               | Versioned proposals with feedback cycles                                                      | Narrative-driven, modular, often Git-backed                                           |
+| **Documentation Style**| Living spec in HTML format, updated via GitHub                                               | Structured markdown or text proposals                                                         | Structured memos, markdown, or metadata-rich formats                                  |
+| **Governance Model**   | Maintained by browser vendors (Apple, Google, Mozilla, Microsoft)                           | Community-driven, often with formal review boards                                             | Organizational or cultural, often decentralized                                       |
+| **Versioning**         | No fixed versions; always current                                                            | Explicit versioning (e.g., [RFC 8785](https://www.rfc-editor.org/rfc/rfc8785))               | Git-based or memo-based version control ([Amazon 6-Pager](https://www.sixpagermemo.com/blog/amazon-six-pager-template)) |
+| **Failure Modes**      | Risk of vendor dominance or lack of transparency                                             | Risk of stagnation or siloed knowledge                                                        | Risk of fragmentation or lack of formal structure                                     |
+| **Canonical Example**  | [HTML Living Standard](https://html.spec.whatwg.org/multipage/)                             | [RFC 8785: JSON Canonicalization Scheme](https://www.rfc-editor.org/rfc/rfc8785)             | [Amazon Six-Pager Template](https://www.sixpagermemo.com/blog/amazon-six-pager-template) |
 
----
-
+#### Quotables
 > “The concept of a living standard is that it is never complete and is always being updated and improved. New features can be added but functionality will not be removed.”  
 > — *WHATWG HTML Living Standard*
 
