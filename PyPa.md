@@ -966,6 +966,8 @@ print(formatted_amount)  # Output: "$3.14"
 * http://stupidpythonideas.blogspot.com/2016/01/for-each-loops-should-define-new.html
 
 ## Gotchas
+* https://peteris.rocks/blog/detokenization-in-machine-translation/
+* https://rosettacode.org/wiki/Tokenize_a_string_with_escaping
 * https://docs.python.org/3/tutorial/errors.html
 * https://wiki.c2.com/?PythonProblems
 * https://python-docs.readthedocs.io/en/latest/writing/gotchas.html
