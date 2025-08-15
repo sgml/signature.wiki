@@ -176,7 +176,8 @@ CGI/PSGI
 * https://www.perl.com/pub/2003/06/19/treasures.html/
 * http://www.dalkescientific.com/Martel/
 * http://blog.kraih.com/post/147632979106/mojolicious-70-released-perl-real-time-web
+* https://unix.stackexchange.com/questions/589553/replace-double-quotes-using-awk
 
-Perl6
+## Perl6
 
 https://medium.com/unraveling-the-ouroboros/haskell-vs-perl-6-first-impressions-91b0d77a8140
