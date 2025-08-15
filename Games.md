@@ -869,6 +869,15 @@ https://www.eurogamer.net/articles/r_pathofneo_ps2
 
 https://twvideo01.ubm-us.net/o1/vault/GD_Mag_Archives/GDM_October_2005.pdf
 
+### Software Developer Design Documents
+
+| Game/Series           | Publisher     | Design Doc Format             | UPC                  | URL                                                                 |
+|-----------------------|---------------|-------------------------------|----------------------|----------------------------------------------------------------------|
+| Grim Fandango         | LucasArts     | Printed puzzle design doc     | 811949034927         | https://mixnmojo.com/news/Grim-Fandango-Design-Document-Released    |
+| Metal Gear Solid 2    | Konami        | Interactive design archive    | 083717200543         | https://www.mobygames.com/game/ps2/document-of-metal-gear-solid-2   |
+| King's Quest VI       | Sierra        | Excerpts in collection        | 020626714763         | https://kingsquest.fandom.com/wiki/Behind_the_Developer%27s_Shield  |
+| SCUMM Games Archive   | LucasArts     | Public archive (PDFs)         | N/A                  | http://wilmunder.com/Arics_World/Games.html                         |
+
 ## IR
 www.hardwaresecrets.com/article/Building-an-Infrared-Transmitter-for-Your-PC/86/2
 
