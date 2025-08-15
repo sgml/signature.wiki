@@ -943,6 +943,8 @@ hardcoded_hell_in_drupal_twig:
 
 ### Integrations
 #### CiviCRM
+* https://www.specbee.com/resource/techx/quick-guide-integrating-civicrm-drupal
+* https://www.specbee.com/blogs/integrating-civicrm-with-drupal
 * https://docs.civicrm.org/dev/en/latest/hooks/hook_civicrm_contactListQuery/
 * https://lab.civicrm.org/documentation/docs/dev/-/project_members?sort=recent_last_activity&page=1
 * https://lab.civicrm.org/documentation/docs/dev/-/blob/master/docs/api/v4/custom-data.md?ref_type=heads
@@ -1016,6 +1018,7 @@ hardcoded_hell_in_drupal_twig:
 * https://kinsta.com/blog/drupal-to-wordpress/
 
 ### Symfony Customization
+* https://www.specbee.com/blogs/top-15-drupal-distributions-accelerating-your-web-development-process
 * https://www.drupal.org/project/opigno_lms/issues/3080457
 * https://www.drupal.org/project/validators
 * https://www.drupal.org/project/freelinking
