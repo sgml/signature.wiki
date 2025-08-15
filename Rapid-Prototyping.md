@@ -1,5 +1,14 @@
 >“Think about the ideal way to write a web app.Write the code to make it happen."
 
+## Static Analysis Limitations
+| Classical Term (Proto-Engineering) | Modern Analogy (IT/SRE)                     | Description | Type Inference Limitation |
+|------------------------------------|---------------------------------------------|-------------|----------------------------|
+| *Temperamental mechanism*          | **State-dependent bug**                     | Failure triggered by specific user session, config, or data. | Type systems rarely model runtime state; session-dependent logic escapes static analysis. |
+| *Cursed device*                    | **User-specific 5xx error**                 | API or backend fails only for one user due to corrupted state or edge-case logic. | Type inference can't express per-user data constraints or corrupted state transitions. |
+| *Ghost in the machine*             | **Heisenbug**                               | Bug that disappears or changes when observed—often tied to timing or concurrency. | Type systems don’t model time or concurrency interleavings; race conditions evade static typing. |
+| *Gremlin*                          | **Flaky test / transient fault**            | Sporadic failure that resists consistent reproduction. | Type inference assumes determinism; transient faults often stem from external systems or timing. |
+| *Per-user fault*                   | **Contextual anomaly / data poisoning**     | User’s data or environment causes backend logic to break. | Type systems don’t enforce semantic validity of user-generated data; poisoning bypasses type checks. |
+
 ## Vendor Lock-in Tooling
 >Here are some tools from Microsoft, IBM, Google, and Amazon that compare to Oracle APEX in terms of low-code development and rapid application building:
 
