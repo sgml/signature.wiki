@@ -2,6 +2,20 @@
 * https://owasp.org/www-chapter-vancouver/assets/presentations/2020-01_Attacking_and_Securing_JWT.pdf
 * https://www.f5.com/labs/articles/threat-intelligence/api-authentication-incidents-2020-apr-vol2
 
+## Cert Friction
+| Failure Mode                        | Mitigation Overlay                  | mTLS Complexity (sec) | Docker Limitations (sec) |
+|------------------------------------|-------------------------------------|------------------------|---------------------------|
+| Self-signed cert rejection         | `GIT_SSL_NO_VERIFY=1`               | 1,800 (manual CA trust)| 600 (volume mount issues) |
+| Expired cert in CI/CD              | Let's Encrypt + auto-renewal        | 1,200 (cron + renewal) | 900 (cron in container)   |
+| Missing intermediate CA            | Manual CA bundle patching           | 1,500 (chain validation)| 600 (image rebuilds)      |
+| TLS handshake failure              | OpenSSL debug + verbose logging     | 1,200 (cipher tuning)  | 900 (base image mismatch) |
+| Client cert not accepted (mTLS)    | `ssl_verify_client` in Nginx        | 2,400 (dual cert auth) | 1,200 (bind mount secrets)|
+| Wrong SAN or CN in cert            | Regenerate cert with correct fields | 900 (CSR regeneration) | 600 (env var propagation) |
+| GitHub Pages HTTPS redirect loop   | DNS + CNAME + cert revalidation     | 0                      | 300 (nginx config reload) |
+| Docker container lacks CA store    | `apk add ca-certificates`           | 0                      | 900 (Alpine quirks)       |
+| TLS version mismatch               | Force TLS 1.2+ in client/server     | 600 (protocol tuning)  | 600 (curl/libssl mismatch)|
+| mTLS client cert not sent          | `ssl_client_certificate` directive | 2,400 (client config)  | 1,200 (multi-stage builds)|
+
 ## XML Security
 | Vendor         | Non-OAuth Specifications Supported                                     | Key Focus                                          | Documentation Reference                                                                                        |
 |----------------|-------------------------------------------------------------------------|----------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
