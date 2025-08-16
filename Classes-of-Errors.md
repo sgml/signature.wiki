@@ -1,7 +1,21 @@
 >OCaml's normal data structures are immutable. They are preferred for the clarity and safety of programming they allow.
 
-Here are a few off the top of my head:
+## Introducing Classes of Errors with Language Features
 
+| Error Class                  | Language Examples             | Description                                                                 | Root Cause in Language Design                                      |
+|-----------------------------|-------------------------------|-----------------------------------------------------------------------------|--------------------------------------------------------------------|
+| Implicit coercion errors    | VBScript, Perl, PHP           | Values auto-convert across types (e.g., `"123" + 1` → `"124"`)              | Weak typing and overloaded operators                               |
+| Callback hell / async traps | VBScript (via COM events)     | Nested event handlers obscure control flow and error propagation            | Event-driven model without structured concurrency                  |
+| Prototype chain confusion   | Flash (ActionScript)          | Inherited properties shadow or override unexpectedly                        | Prototype-based inheritance with dynamic property resolution       |
+| Global namespace pollution  | early Python, PHP             | Variables or functions overwrite each other silently                        | Lack of module encapsulation or enforced scoping                   |
+| Mutable default arguments   | Python                        | Shared state across function calls via default mutable values               | Evaluation of defaults at definition time                          |
+| Threading race conditions   | Java, Python (pre-async)      | Shared memory leads to nondeterministic behavior                            | Threads without safe concurrency primitives                        |
+| Dynamic dispatch ambiguity  | VBScript, Ruby                | Late-bound method calls fail silently or dispatch incorrectly               | COM-based dispatch and runtime method injection                   |
+| DSL leakage / context bleed | Scala, Groovy                 | Embedded DSLs override core syntax or semantics                             | Flexible syntax and implicit conversions                           |
+| Reflection-based exploits   | Java, .NET                    | Access to private internals via reflection enables privilege escalation     | Runtime introspection without strict access control                |
+| Tag/function ambiguity      | ColdFusion                    | `<cfset>` and custom tags can shadow or override logic unexpectedly         | Loose coupling between markup and logic; dynamic tag resolution    |
+
+## Preventing Classes of Errors with Language Features
 <pre>
 Class                 Feature                             Example
 Type Error            Single Data Type                    awk
