@@ -1047,6 +1047,7 @@ Review design frameworks and methodologies
 * 3D Printer (refrigerator magnets)
 * DVD+VHS Recorder (convert Analog to Digital)
 * Chromebook repair
+* [Mobile Phone Repair](https://jobs.lever.co/computercare/72c4de31-a9e5-40c6-a5ae-ffbfe1bca8c0)
 * Extended Support for legacy code (angular, vue, drupal, jquery, backbone, IE11: https://learn.microsoft.com/en-us/lifecycle/faq/extended-security-updates)
 
 ## AA/AS
