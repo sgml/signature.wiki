@@ -10,6 +10,17 @@ Public function was not local - I added a function to an object within a functio
 
 Cached value was wrong - I cached a dynamic value in a variable instead of wrapping it in a function call
 
+## Ambiguity Types and Their Consequences
+
+| Ambiguity Type     | CVE-Relevant Impact             | ASCII Parse Impact                        | Example CVEs / Failures                                      |
+|--------------------|----------------------------------|-------------------------------------------|---------------------------------------------------------------|
+| Spec ambiguity     | Logic flaws, bypasses            | Misaligned expectations across renderers  | CVE-2014-3566 (POODLE), CSP directive conflicts               |
+| Parsing ambiguity  | Injection, deserialization flaws | Misrendered glyphs, broken layout         | CVE-2017-18342 (YAML coercion), JSON edge cases               |
+| Encoding ambiguity | XSS, path traversal              | Corrupted visuals, invisible characters   | CVE-2021-42574 (Unicode Bidi), UTF-8 overlong encoding        |
+| Protocol ambiguity | Downgrade attacks                | ASCII over network misaligns due to tabs  | TLS negotiation flaws, MIME boundary confusion                |
+| UI ambiguity       | Spoofing, clickjacking           | Misleading visual structure in diagrams   | CVE-2015-0070 (IE spoofing), Markdown misinterpretation       |
+| Auth ambiguity     | Privilege escalation             | Misaligned role maps or ACLs              | CVE-2020-0605 (.NET validation bypass), token scope confusion |
+
 ## Defect Governance
 
 | Issue Type         | Governance Lens         | Prioritization Criteria       |
