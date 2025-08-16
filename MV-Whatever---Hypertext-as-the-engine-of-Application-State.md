@@ -27,6 +27,159 @@ More _links         More _links            More _links or content
 to follow           to follow              to follow
 ```
 
+## MVC Using SQLite Schema, Python Event Loops, and SQLite Triggers
+### SQLite Schema
+```
+-- States
+CREATE TABLE states (
+    name TEXT PRIMARY KEY,
+    type TEXT,           -- 'normal' or 'final'
+    entry_action TEXT    -- optional
+);
+
+-- Transitions
+CREATE TABLE transitions (
+    source TEXT,
+    target TEXT,
+    condition TEXT,      -- optional
+    FOREIGN KEY(source) REFERENCES states(name),
+    FOREIGN KEY(target) REFERENCES states(name)
+);
+
+-- Context
+CREATE TABLE context (
+    key TEXT PRIMARY KEY,
+    value TEXT
+);
+
+-- Current state
+CREATE TABLE current_state (
+    name TEXT PRIMARY KEY
+);
+```
+
+### SQLite Triggers
+```
+-- Trigger: On state change, run entry action
+CREATE TRIGGER run_entry_action
+AFTER UPDATE ON current_state
+BEGIN
+    -- Clear input
+    UPDATE context SET value = '' WHERE key = 'inputValue'
+        AND (SELECT entry_action FROM states WHERE name = NEW.name) = 'clearInputValue';
+
+    -- Focus input
+    UPDATE context SET value = '1' WHERE key = 'isFocused'
+        AND (SELECT entry_action FROM states WHERE name = NEW.name) = 'focusInput';
+END;
+
+-- Trigger: Transition from checkInputState to clearValue if input is empty
+CREATE TRIGGER transition_check_input
+AFTER UPDATE ON current_state
+WHEN NEW.name = 'checkInputState' AND
+     (SELECT value FROM context WHERE key = 'inputValue') = ''
+BEGIN
+    UPDATE current_state SET name = 'clearValue';
+END;
+
+-- Trigger: Transition from clearValue to checkFocus
+CREATE TRIGGER transition_clear_value
+AFTER UPDATE ON current_state
+WHEN NEW.name = 'clearValue'
+BEGIN
+    UPDATE current_state SET name = 'checkFocus';
+END;
+
+-- Trigger: Transition from checkFocus to setFocus if not focused
+CREATE TRIGGER transition_check_focus
+AFTER UPDATE ON current_state
+WHEN NEW.name = 'checkFocus' AND
+     (SELECT value FROM context WHERE key = 'isFocused') = '0'
+BEGIN
+    UPDATE current_state SET name = 'setFocus';
+END;
+
+-- Trigger: Transition from setFocus to done
+CREATE TRIGGER transition_set_focus
+AFTER UPDATE ON current_state
+WHEN NEW.name = 'setFocus'
+BEGIN
+    UPDATE current_state SET name = 'done';
+END;
+```
+
+### Python Driver
+```
+import sqlite3
+
+conn = sqlite3.connect(":memory:")
+cursor = conn.cursor()
+
+# Load schema and triggers
+cursor.executescript(open("schema.sql").read())
+cursor.executescript(open("triggers.sql").read())
+
+# Insert states
+cursor.executemany("INSERT INTO states VALUES (?, ?, ?)", [
+    ("checkInputState", "normal", None),
+    ("clearValue", "normal", "clearInputValue"),
+    ("checkFocus", "normal", None),
+    ("setFocus", "normal", "focusInput"),
+    ("done", "final", None)
+])
+
+# Insert context
+cursor.executemany("INSERT INTO context VALUES (?, ?)", [
+    ("inputValue", ""),         # Empty input triggers clearValue
+    ("isFocused", "0")          # Not focused triggers setFocus
+])
+
+# Set initial state
+cursor.execute("INSERT INTO current_state VALUES ('checkInputState')")
+conn.commit()
+```
+
+### State Machine
+```
+def state_machine_gen(conn):
+    cursor = conn.cursor()
+    while True:
+        state = cursor.execute("SELECT name FROM current_state").fetchone()[0]
+        yield state
+
+        # Final state check
+        state_type = cursor.execute("SELECT type FROM states WHERE name = ?", (state,)).fetchone()[0]
+        if state_type == "final":
+            return
+
+        # Trigger next transition by re-setting current state
+        cursor.execute("UPDATE current_state SET name = ?", (state,))
+        conn.commit()
+```
+
+### Example
+
+```
+gen = state_machine_gen(conn)
+
+try:
+    while True:
+        state = next(gen)
+        print(f"🟢 Transitioned to: {state}")
+except StopIteration:
+    print("✅ State machine completed.")
+```
+
+### Output
+
+```
+🟢 Transitioned to: checkInputState
+🟢 Transitioned to: clearValue
+🟢 Transitioned to: checkFocus
+🟢 Transitioned to: setFocus
+🟢 Transitioned to: done
+✅ State machine completed.
+```
 
 ## MVC
 * https://plainenglish.io/blog/flask-crud-application-using-mvc-architecture
