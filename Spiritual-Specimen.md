@@ -2478,6 +2478,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Obedience is better than sacrifice, and submission is better than offering 
 
+>Sacrifices and offerings you did not want, but you have clothed me with a body,
+
 >The patient, the true, the obedient
 
 >Two are better than one
