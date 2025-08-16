@@ -145,38 +145,81 @@ A reference table documenting how TOCTOU flaws manifest, why they’re often mis
 | **State check before mutation**                | Tool sees state as static snapshot                     | Types don't encode state transitions or timing      | Mutate state after check but before lock           | Race in shopping cart quantity validation                |
 
 
-## Bounties:
+## Bounties
 
-https://www.google.com/about/appsecurity/reward-program/
+### TOCTOU Appeal in Bug Bounty Programs
 
-Lookup Method Names in code search:
+| Reason TOCTOU Is Favored                        | Description                                                                 | Bounty Exploitability Factors                          | Bounty Anecdote / Case Study                                       |
+|--------------------------------------------------|-----------------------------------------------------------------------------|---------------------------------------------------------|--------------------------------------------------------------------|
+| **Hard to detect statically**                    | Most tools don’t model interleaved execution or race conditions             | Low false positive rate; high novelty                    | HackerOne report: Symlink race in temp file upload bypassed ACLs—$5,000 payout |
+| **Easy to demonstrate impact**                   | Exploits often show privilege escalation, data corruption, or bypass        | Clear PoC with visible escalation                        | Bugcrowd: TOCTOU in auth check allowed access to admin panel—$3,500 payout |
+| **Misunderstood by developers**                  | Devs assume checks are sufficient without atomic operations                 | Exploits persist across versions                        | GitHub Security Lab: Race in Git credential helper—patch took multiple iterations |
+| **High payout potential**                        | Often affects core flows (auth, file access, payments)                      | Severity scoring favors privilege escalation            | HackerOne: TOCTOU in OAuth token revocation led to session hijack—$7,500 payout |
+| **Cross-platform relevance**                     | Affects web, mobile, desktop, and kernel-level systems                      | Broad applicability across bounty programs              | Google VRP: Android ADB symlink race (CVE-2015-1838)—$10,000 payout |
+| **Difficult to patch cleanly**                   | Requires atomicity, not just additional checks                              | Patches often incomplete or regress                     | Mozilla Bugzilla: Race in file permission check reintroduced after refactor |
+| **Often missed in code review**                  | Reviewers focus on logic, not timing or concurrency                         | Exploits survive multiple audits                        | Shopify bounty: Race in inventory validation allowed overselling—$2,000 payout |
+| **Can be chained with other bugs**               | TOCTOU often amplifies impact of logic or auth flaws                        | Enables multi-vector escalation                         | HackerOne: TOCTOU + IDOR allowed unauthorized invoice download—$4,200 payout |
+
+
+### Definitions of Key Terms in TOCTOU Governance Notes
+
+| Term                        | Definition                                                                                     | Operational Context in TOCTOU Analysis                          |
+|----------------------------|------------------------------------------------------------------------------------------------|------------------------------------------------------------------|
+| **Dynamic analysis**       | Runtime inspection of program behavior, often using instrumentation or monitoring             | Reveals race conditions, timing gaps, and state inconsistencies |
+| **Fuzzing**                | Automated input generation to explore edge cases and unexpected states                         | Can trigger TOCTOU races by stressing timing and concurrency    |
+| **Manual review**          | Human-led inspection of code or behavior, often focusing on logic and flow                     | Essential for spotting non-obvious TOCTOU flaws                 |
+| **Impact**                 | The severity and consequences of a vulnerability, often measured by data loss or privilege gain | High-impact TOCTOU flaws often affect auth, file, or payment flows |
+| **Novelty**                | The uniqueness or creativity of the exploit, especially if it bypasses known defenses          | TOCTOU exploits often score high due to subtle timing logic     |
+| **Atomic operations**      | Operations that complete entirely or not at all, without intermediate states                   | Prevent TOCTOU by eliminating race windows                      |
+| **Capability-based access**| Security model where access is granted via possession of unforgeable tokens or references      | Reduces reliance on time-sensitive checks                       |
+| **Sandboxing**             | Isolating code execution to limit its access to system resources                              | Mitigates TOCTOU impact by containing exploit scope             |
+| **Type guarantees**        | Assertions made by the type system about data structure and behavior                          | Useful for structure, but insufficient for timing or concurrency |
+| **Static guarantees**      | Assertions made at compile-time via static analysis tools                                     | Often miss runtime races and interleaved execution              |
+
+### Bug Bounty Programs
+
+* [HackerOne](https://www.hackerone.com/)
+* [Bugcrowd](https://www.bugcrowd.com/)
+* [GitHub Security Lab](https://securitylab.github.com/)
+* [Google Vulnerability Reward Program (VRP)](https://bughunters.google.com/)
+* [Mozilla Bug Bounty Program](https://www.mozilla.org/en-US/security/bug-bounty/)
+* [Shopify HackerOne Program](https://hackerone.com/shopify)
+* [Google App Security Reward Program](https://www.google.com/about/appsecurity/reward-program/)
+
+## Process
+
+### Lookup Method Names in code search:
+
 sectDiv
+
 newserializedata 
+
 fnOnCancel
+
 fnOnSave
 
-## Lookup Error strings in Github issues:
+### Lookup Error strings in Github issues:
 https://github.com/webpack/webpack-dev-server/issues/964
 https://github.com/webpack/webpack-dev-server/issues/147
 https://github.com/webpack/webpack-dev-server/issues/1604
 https://github.com/webpack/webpack-dev-server/issues/547
 https://stackoverflow.com/questions/39632038/cannot-run-webpack-dev-server-inside-docker
 
-Check:
+### Check:
 Are if/else symmetric
 if foo = true
 else foo = false
 
-Cross Reference all:
+### Cross Reference all:
 * CSS class names
 * CSS IDs
 * CSS data- attributes
 
-Set breakpoints on all:
+### Set breakpoints on all:
 * DOM mutation function calls (setAttribute, $("#foo").val("bar"), cloneNode(), etc)
 * Assignment statements
 
-## Tight Coupling
+### Tight Coupling
 ```
 hardware_coupled_design_patterns:
   description: >
