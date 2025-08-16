@@ -54,6 +54,46 @@
 | Payload size limits           | Valid large payloads rejected                 | Oversized malicious payloads accepted if chunked | May trigger 413 errors inconsistently |
 | Header-based rate tracking    | Clients spoof headers to evade limits         | Legitimate clients misclassified due to missing headers | Especially with `X-RateLimit-*` headers |
 
+
+## FinTech API Falsy Summary Table
+
+| API / Feature                     | False Positive Risk                                | False Negative Risk                                 | Mitigations                          | Workarounds                          | Anecdotes |
+|----------------------------------|-----------------------------------------------------|------------------------------------------------------|--------------------------------------|--------------------------------------|-----------|
+| **Fraud Detection Models**       | Legitimate transactions flagged as suspicious      | Fraudulent transactions missed due to model drift   | Use transaction metadata enrichment  | Contact PayPal Risk Ops for overrides | "We had a donor flagged for fraud because they used a VPN—PayPal reversed it after manual review." |
+| **DoDirectPayment (Classic)**    | Valid credit card transactions rejected             | Invalid cards accepted if validation bypassed       | Migrate to REST-based Payments API   | Retry with alternate funding source   | "Classic API rejected AMEX cards intermittently—REST API worked fine." |
+| **Authentication / Login APIs**  | User lockouts after failed attempts                 | Brute-force attempts succeed if throttling evaded   | Implement client-side exponential backoff | Use OAuth token refresh instead of re-login | "Our mobile app locked users out after 3 failed logins—OAuth flow was more forgiving." |
+| **Orders & Payments APIs**       | Valid payments rejected due to quota or timing      | Duplicate or replayed payments accepted             | Use `PayPal-Request-Id` for idempotency | Monitor for duplicate webhook events | "We saw double charges when retries weren't idempotent—adding request ID fixed it." |
+| **Sandbox Negative Testing**     | Simulated errors may not reflect live behavior      | Real-world edge cases missed in test coverage       | Validate against live API in low-risk mode | Use real $0.01 transactions for edge testing | "Sandbox let us simulate 500 errors, but live API returned 400 for same payload." |
+
+---
+
+## Design Notes
+
+- **Fraud detection** is opaque by design. PayPal rarely discloses exact heuristics, so developers must rely on metadata (IP, user agent, transaction history) to reduce false positives.
+- **Classic APIs** (e.g., NVP/SOAP) are deprecated but still used in legacy systems. They exhibit inconsistent behavior across card networks and regions.
+- **Rate limits** are not uniformly documented. Some endpoints return `429 Too Many Requests`, others silently fail or delay responses.
+- **Sandbox behavior** diverges from production. Negative testing tools simulate errors, but not all edge cases (e.g., network latency, real card declines) are reproducible.
+
+---
+
+## Recommended Practices
+
+- Always use **idempotency keys** (`PayPal-Request-Id`) to prevent duplicate transactions.
+- Implement **client-side retry logic** with exponential backoff and jitter.
+- Monitor **webhook delivery** for duplicate or missing events—PayPal does not guarantee exactly-once delivery.
+- Use **live API with low-value transactions** to validate edge behavior not covered in sandbox.
+- Maintain a **manual override process** for fraud flags—especially for high-value or donor-related transactions.
+
+---
+
+## References
+
+- [PayPal Developer Docs](https://developer.paypal.com/docs/api/overview/)
+- [Negative Testing Tool](https://developer.paypal.com/tools/sandbox/negative-testing/)
+- [PayPal Community Forums](https://www.paypal-community.com/)
+- [GitHub Discussions on PayPal SDKs](https://github.com/paypal)
+
+
 ## Bounties:
 
 https://www.google.com/about/appsecurity/reward-program/
