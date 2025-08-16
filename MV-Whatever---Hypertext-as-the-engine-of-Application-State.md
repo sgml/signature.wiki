@@ -199,7 +199,7 @@ except StopIteration:
 | Loop Exit Conditions      | Incorrect or missing loop termination                 | No loops used; generator yields and triggers drive progression      |
 
 ### State Machine Diagram
-
+```
 +---------------------+
 |     context table   |<-----------------------------+
 |---------------------|                              |
@@ -225,6 +225,7 @@ except StopIteration:
 +---------------------+       | → UPDATE current_state |
                               | → UPDATE context       |
                               +------------------------+
+```
 
 ## MVC
 * https://plainenglish.io/blog/flask-crud-application-using-mvc-architecture
