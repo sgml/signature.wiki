@@ -911,6 +911,36 @@ all:
 * https://www.shlomifish.org/humour/by-others/s-stands-for-simple/
 * https://www.sciencedirect.com/science/article/pii/S0167642314001646
 
+### Name/Value Pair Remote Procedure Calls
+####  PayPal Payflow Pro (SOAP Classic) Request/Response Issues
+
+| Issue Type                          | False Positive Risk                                | False Negative Risk                                 | Mitigations                                  | Workarounds                                  | Anecdotes |
+|------------------------------------|-----------------------------------------------------|------------------------------------------------------|----------------------------------------------|----------------------------------------------|-----------|
+| **Malformed Host Header**          | Valid requests rejected with `400 Bad Request`      | None (request fails outright)                       | Ensure `Host` header is `payflowpro.paypal.com` | Strip `https://` from Host header manually    | "We saw 3–4 retries before success—turned out to be a malformed Host header with `https://` prefix." |
+| **Deprecated SDKs (pfpro.exe)**    | Requests silently fail or return vague errors       | Transactions processed incorrectly or not at all    | Migrate to .NET or Java SDK from GitHub       | Use raw HTTPS POST with name-value pairs      | "Old pfpro.exe failed silently—switching to GitHub SDK resolved it." |
+| **IP Whitelisting / ACL Filters**  | Valid requests blocked due to outdated IP filters   | Requests from new PayPal IPs not logged or processed | Update firewall rules with latest PayPal IPs  | Use PayPal Manager to verify IP access logs   | "After May 2021, new PayPal IPs caused silent drops—ACL update fixed it." |
+| **RESPMSG Ambiguity**              | Approved transactions return warnings (e.g., `RESULT=0` but `RESPMSG=Partial Approval`) | Declines misinterpreted as success due to `RESULT=0` | Parse both `RESULT` and `RESPMSG` fields      | Log full response string for audit            | "We treated `RESULT=0` as success—missed partial approvals until RESPMSG was parsed." |
+| **CVV2/AVS Mismatch Handling**     | Legitimate transactions declined due to mismatch    | Fraudulent transactions approved despite mismatch   | Use AVS/CVV2 as advisory, not blocking logic  | Flag mismatches for manual review             | "CVV2 mismatch returned `Y` but bank declined—PayPal approved it anyway." |
+| **Timeouts / Retry Behavior**      | Retries cause duplicate charges if `PayPal-Request-Id` not used | Failed transactions not retried due to silent timeouts | Implement idempotency keys                    | Monitor retry logs and PNREF consistency      | "Retries without request ID caused double billing—adding it resolved the issue." |
+
+---
+
+###  SOAP-Specific Design Notes
+
+- Payflow Pro uses **name-value pair (NVP)** responses, not structured XML, which increases parsing ambiguity.
+- `RESULT=0` is not always a success—developers must inspect `RESPMSG`, `AUTHCODE`, and AVS/CVV2 fields.
+- Legacy SDKs (e.g., `pfpro.exe`) are deprecated and may not support modern TLS or header formats.
+- IP filtering and firewall ACLs are a frequent source of silent failures, especially after infrastructure updates.
+
+---
+
+###  References
+
+- [Transaction Responses - PayPal Developer](https://developer.paypal.com/api/nvp-soap/payflow/integration-guide/transaction-responses/)
+- [Payflow Pro 400 Errors - PayPal Community](https://www.paypal-community.com/t5/Payflow/Intermittent-quot-400-Bad-Request-quot-from-payflow-api/td-p/2747816)
+- [Payflow Gateway SDK - GitHub](https://github.com/paypal/payflow-gateway)
+
+
 ## HTML Forms
 ### Mailto links
 
