@@ -181,6 +181,51 @@ except StopIteration:
 ✅ State machine completed.
 ```
 
+### Robustness
+
+| Category                  | Error Eliminated                                      | How It's Prevented                                                  |
+|---------------------------|-------------------------------------------------------|----------------------------------------------------------------------|
+| Control Flow              | Infinite loops / runaway recursion                    | No loops used; transitions are bounded by declarative triggers      |
+| State Drift               | Invalid or skipped states                             | Transitions are enforced via foreign keys and trigger logic         |
+| Race Conditions           | Concurrent mutation of state/context                 | SQLite's transactional integrity ensures atomic updates             |
+| Guard Evaluation          | Misapplied or skipped guard conditions                | Guards encoded in SQL `WHEN` clauses, not procedural logic          |
+| Entry Action Execution    | Forgotten or duplicated entry actions                 | Triggers fire automatically on state change                         |
+| Transition Ordering       | Out-of-order or ambiguous transitions                 | Deterministic trigger firing order via SQLite engine                |
+| Context Mutation          | Inconsistent context updates                          | Context is mutated via SQL triggers with scoped conditions          |
+| Final State Handling      | Failure to detect or halt on final state              | Final state type checked explicitly before yielding                 |
+| Auditability              | Missing transition logs or state history              | Can be extended with append-only log tables and triggers            |
+| Reproducibility           | Non-deterministic execution paths                     | Entire flow encoded in schema and metadata; replayable via SQL      |
+| Dependency Injection      | Implicit dependencies in procedural code              | All dependencies (guards/actions) are explicit in schema            |
+| Loop Exit Conditions      | Incorrect or missing loop termination                 | No loops used; generator yields and triggers drive progression      |
+
+### State Machine Diagram
+
++---------------------+
+|     context table   |<-----------------------------+
+|---------------------|                              |
+| key        | value  |                              |
++---------------------+                              |
+         ↑                                            |
+         |                                            |
+         |                                            |
+         |                                            |
++---------------------+       +---------------------+ |
+|   current_state     |       |      states         | |
+|---------------------|       |---------------------| |
+| name     | (active) |       | name  | entry_action| |
++---------------------+       +---------------------+ |
+         |                                            |
+         | UPDATE                                     |
+         v                                            |
++---------------------+       +---------------------+ |
+|     transitions     |       |     triggers        | |
+|---------------------|       |---------------------| |
+| source | target     |       | ON UPDATE current_state
+| cond   |            |       | WHEN cond(context)     |
++---------------------+       | → UPDATE current_state |
+                              | → UPDATE context       |
+                              +------------------------+
+
 ## MVC
 * https://plainenglish.io/blog/flask-crud-application-using-mvc-architecture
 * https://medium.com/shecodeafrica/understanding-the-mvc-pattern-in-django-edda05b9f43f
