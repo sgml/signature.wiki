@@ -1,3 +1,56 @@
+## Accessibility Specific Bugs
+### 1. Focus Management Failures
+- **Description**: Improper or missing focus transitions between interactive elements.
+- **Examples**:
+  - Modal dialogs that don’t trap focus.
+  - Focus lost to non-visible or non-interactive elements.
+- **Impact**: Breaks tab navigation, impairs screen reader workflows, and violates WCAG 2.1 guidelines.
+
+### 2. Key Event Handling Ambiguities
+- **Description**: Inconsistent or missing handling of keydown/keyup/keypress events.
+- **Examples**:
+  - Enter key not submitting forms.
+  - Arrow keys failing to navigate dropdowns or menus.
+- **Impact**: Functional breakage for keyboard-only users; often missed in mouse-centric QA.
+
+### 3. Accesskey and Shortcut Collisions
+- **Description**: Conflicts between custom keyboard shortcuts and browser/system-level shortcuts.
+- **Examples**:
+  - `Alt+S` triggering both browser save and site-specific action.
+- **Impact**: Unpredictable behavior, especially across platforms and locales.
+
+### 4. Tabindex Misuse or Neglect
+- **Description**: Incorrect use of `tabindex` values or missing `tabindex` on custom widgets.
+- **Examples**:
+  - `tabindex="-1"` on interactive elements.
+  - Non-sequential tab order due to manual overrides.
+- **Impact**: Navigation confusion, accessibility violations, and user frustration.
+
+### 5. Hidden or Offscreen Interactive Elements
+- **Description**: Elements that are visually hidden but still focusable.
+- **Examples**:
+  - Offscreen buttons receiving focus.
+  - CSS `visibility: hidden` vs `display: none` inconsistencies.
+- **Impact**: Traps focus, breaks expected navigation flow, and confuses assistive tech.
+
+### 6. Keyboard Trap Conditions
+- **Description**: Scenarios where users cannot escape a component using keyboard alone.
+- **Examples**:
+  - Custom dropdowns or modals without Escape key support.
+- **Impact**: Lock-in behavior, especially problematic for screen reader users.
+
+### 7. Form Submission and Validation Edge Cases
+- **Description**: Keyboard-only form submission paths not triggering validation or JS hooks.
+- **Examples**:
+  - Pressing Enter bypasses client-side validation.
+- **Impact**: Data integrity issues, inconsistent UX, and security bypasses.
+
+### 8. Platform-Specific Key Mapping Bugs
+- **Description**: Inconsistent behavior across OS/browser combinations.
+- **Examples**:
+  - `Meta` key on macOS vs `Ctrl` on Windows.
+- **Impact**: Breaks cross-platform consistency; often missed in monoculture testing environments.
+
 ## DevOps Tools
 
 https://kb.iu.edu/d/atey
