@@ -76,7 +76,7 @@
 
 ---
 
-## Recommended Practices
+### Recommended Practices
 
 - Always use **idempotency keys** (`PayPal-Request-Id`) to prevent duplicate transactions.
 - Implement **client-side retry logic** with exponential backoff and jitter.
@@ -86,12 +86,35 @@
 
 ---
 
-## References
+### References
 
 - [PayPal Developer Docs](https://developer.paypal.com/docs/api/overview/)
 - [Negative Testing Tool](https://developer.paypal.com/tools/sandbox/negative-testing/)
 - [PayPal Community Forums](https://www.paypal-community.com/)
 - [GitHub Discussions on PayPal SDKs](https://github.com/paypal)
+
+
+## API Anti-Design
+
+| Anti-Pattern                        | Design Insight                                                                 | OWASP Resource                                                                 |
+|------------------------------------|---------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| **Overreliance on RESULT Code**    | NVP responses lack schema; `RESULT=0` ≠ success. Must parse `RESPMSG`, `AVS`, etc. | [ASVS 5.0 - Input Validation & Response Handling](https://owasp.org/www-project-application-security-verification-standard/) |
+| **Ignoring AVS/CVV2 advisory flags**| AVS/CVV2 codes are advisory; must be interpreted in context of issuer behavior. | [AVS & CVD Explanation – Chase](https://www.chase.com/business/support/payments/address-card-verification) |
+| **Hardcoded error handling logic** | Fraud codes evolve; brittle logic fails silently. Use explicit mappings.        | [OWASP ASVS - Error Handling](https://owasp.org/www-project-application-security-verification-standard/) |
+| **Firewall ACL drift**             | PayPal IPs change; static ACLs cause silent drops.                             | [OWASP WSTG - Configuration Management](https://owasp.org/www-project-web-security-testing-guide/) |
+| **SDK version mismatch**           | Legacy SDKs (e.g., `pfpro.exe`) may not support TLS 1.2+.                      | [OWASP ASVS - Dependency Management](https://owasp.org/www-project-application-security-verification-standard/) |
+| **No idempotency enforcement**     | Retry logic without `PayPal-Request-Id` causes duplicate charges.              | [OWASP BLA8:2025 - Replays of Idempotency Operations](https://owasp.org/www-project-top-10-for-business-logic-abuse/docs/the-top-10/replays-of-idempotency-operations) |
+| **Sandbox/live divergence**        | Sandbox lacks full fraud filters, AVS/CVV2 enforcement, and issuer behavior.   | [OWASP WSTG - Environment Parity Testing](https://owasp.org/www-project-web-security-testing-guide/) |
+
+## Anti-Documentation
+
+| Phenomenon                        | Description                                                                 | Related Concept / Source                                                                 | Remediation(s)                                                                 |
+|----------------------------------|-----------------------------------------------------------------------------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| **Documentation Bloat**          | Excessive, redundant, or poorly maintained docs that overwhelm rather than inform. | [OWASP ASVS - V1.1: Secure Architecture](https://owasp.org/www-project-application-security-verification-standard/) | Consolidate into modular, versioned docs with clear ownership and update cycles. |
+| **Doc Fog**                      | Dense, unclear, or contradictory documentation that obscures operational clarity. | [OWASP WSTG - Configuration and Deployment Management](https://owasp.org/www-project-web-security-testing-guide/) | Use structured templates, glossary enforcement, and example-driven clarity.       |
+| **Cargo Cult Documentation**     | Superficial or ritualistic docs that mimic structure without conveying insight. | [OWASP BLA10:2025 - Ritualistic Controls](https://owasp.org/www-project-top-10-for-business-logic-abuse/docs/the-top-10/ritualistic-controls) | Audit for actionable content; remove placeholders and legacy cruft.               |
+| **Quantity-over-Quality Trap**   | Prioritizing volume over clarity, accuracy, or usability.                  | [Wharton: AI and Innovation](https://knowledge.wharton.upenn.edu/article/ai-and-innovation-a-question-of-quantity-vs-quality/) | Implement doc linting, usability testing, and reader feedback loops.              |
+| **Innovation Bubble (Docs Edition)** | Inflated perception of maturity due to doc volume masking fragility.       | [Springer: Innovation Bubbles](https://link.springer.com/article/10.1007/s10961-025-10254-2) | Align documentation with actual support levels, SDK maturity, and SLA guarantees. |
 
 
 ## Bounties:
