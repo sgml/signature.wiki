@@ -116,6 +116,18 @@
 | **Quantity-over-Quality Trap**   | Prioritizing volume over clarity, accuracy, or usability.                  | [Wharton: AI and Innovation](https://knowledge.wharton.upenn.edu/article/ai-and-innovation-a-question-of-quantity-vs-quality/) | Implement doc linting, usability testing, and reader feedback loops.              |
 | **Innovation Bubble (Docs Edition)** | Inflated perception of maturity due to doc volume masking fragility.       | [Springer: Innovation Bubbles](https://link.springer.com/article/10.1007/s10961-025-10254-2) | Align documentation with actual support levels, SDK maturity, and SLA guarantees. |
 
+## Misconceptions Leading to Security and Requirement Gaps
+
+| Misconception                                | Description                                                                 | Security Gap Introduced                         | Requirement Gap Introduced                     | Remediation(s)                                                  |
+|---------------------------------------------|-----------------------------------------------------------------------------|--------------------------------------------------|--------------------------------------------------|------------------------------------------------------------------|
+| **Types prevent all runtime errors**         | Belief that static types eliminate nulls, bounds, or logic errors           | Null dereference, unchecked exceptions          | Missed runtime constraints (e.g., length, format) | Combine types with runtime validation (e.g., schema + type)     |
+| **Static analysis guarantees correctness**   | Assuming static tools catch all bugs or logic flaws                         | False negatives in taint tracking, auth flows   | Overconfidence in tool coverage                 | Use static analysis as advisory, not definitive                  |
+| **Strong typing implies secure behavior**    | Equating type safety with security guarantees                               | Type-safe code still vulnerable to injection    | Misaligned assumptions about trust boundaries   | Layer types with input sanitization and capability checks       |
+| **Type coverage equals test coverage**       | Assuming type annotations replace behavioral testing                        | Logic bugs pass type checks                     | Missing edge cases, state transitions           | Maintain separate behavioral test suite                         |
+| **Type systems enforce business rules**      | Expecting types to encode domain logic (e.g., payment limits, roles)        | Privilege escalation, policy bypass             | Business logic not enforced at runtime          | Encode rules in runtime policy engine or DSL                    |
+| **Static types prevent TOCTOU**              | Belief that types eliminate race conditions or timing issues                | TOCTOU vulnerabilities persist                  | Misunderstanding of temporal constraints        | Use concurrency-safe primitives and runtime guards              |
+| **Type errors are security errors**          | Treating all type mismatches as security risks                              | Overprioritization of low-risk issues           | Misallocation of remediation effort             | Prioritize based on exploitability, not type severity           |
+| **Type systems eliminate ambiguity**         | Assuming types clarify all semantics                                        | Ambiguous coercion, overloading, shadowing      | Misinterpretation of overloaded or dynamic behavior | Document coercion rules and shadowing behavior explicitly       |
 
 ## Bounties:
 
