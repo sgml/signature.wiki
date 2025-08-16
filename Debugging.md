@@ -41,6 +41,19 @@
 | Log correlation ID across flows  | Attach shared ID to creation and login requests; log for postmortem analysis | Enables forensic tracing without backend support |
 | Annotate internal state          | Mark login attempt as “post-creation” in client telemetry or audit logs     | Supports governance and debugging without altering UX |
 
+## REST API Limits That Cause False Positives / False Negatives
+
+| Limit Type                     | False Positive Risk                          | False Negative Risk                             | Notes |
+|-------------------------------|-----------------------------------------------|--------------------------------------------------|-------|
+| Rate limiting (per IP/key)    | Legitimate requests blocked as abusive       | Malicious clients rotate IPs to evade detection | Common with HTTP 429 responses; Retry-After headers may be ignored |
+| Resource quota limits         | Valid operations rejected due to quota exhaustion | Overuse not detected if quota tracking is delayed | Especially in multi-tenant or bursty usage models |
+| Time window enforcement       | Requests near boundary misclassified (e.g., 59s vs 60s) | Requests outside window accepted due to clock drift | Depends on client/server clock sync |
+| Endpoint-specific limits      | High-volume endpoint falsely flagged while others ignored | Abuse spread across low-limit endpoints undetected | Inconsistent enforcement across API surface |
+| Authentication throttling     | Legitimate login attempts blocked after failed ones | Brute-force attempts succeed if throttling is bypassed | Often tied to 401/403 responses; risk of user lockout |
+| Caching layer limits          | Stale cache causes outdated error responses   | Fresh data missed due to cache bypass            | Common in distributed systems with eventual consistency |
+| Payload size limits           | Valid large payloads rejected                 | Oversized malicious payloads accepted if chunked | May trigger 413 errors inconsistently |
+| Header-based rate tracking    | Clients spoof headers to evade limits         | Legitimate clients misclassified due to missing headers | Especially with `X-RateLimit-*` headers |
+
 ## Bounties:
 
 https://www.google.com/about/appsecurity/reward-program/
