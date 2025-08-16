@@ -129,6 +129,22 @@
 | **Type errors are security errors**          | Treating all type mismatches as security risks                              | Overprioritization of low-risk issues           | Misallocation of remediation effort             | Prioritize based on exploitability, not type severity           |
 | **Type systems eliminate ambiguity**         | Assuming types clarify all semantics                                        | Ambiguous coercion, overloading, shadowing      | Misinterpretation of overloaded or dynamic behavior | Document coercion rules and shadowing behavior explicitly       |
 
+# ⏳ TOCTOU Vulnerabilities and Bug Bounty Realities
+
+A reference table documenting how TOCTOU flaws manifest, why they’re often missed by static analysis and type systems, and how they surface in bug bounty programs.
+
+## TOCTOU vs. Bug Bounty: Operational Gaps and Exploitability
+
+| TOCTOU Scenario                                | Why Static Analysis Misses It                          | Type System Blind Spots                             | Bug Bounty Exploit Vector                          | Real-World Example / Pattern                             |
+|------------------------------------------------|--------------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|----------------------------------------------------------|
+| **Filesystem race (e.g., symlink swap)**       | File existence checked before use; race not modeled    | Types don't encode temporal file state              | Swap symlink between check and open                | CVE-2015-1838 (Android ADB root via symlink race)        |
+| **AuthZ check before resource access**         | Tool sees check, not timing gap                        | Types treat auth as boolean, not time-bound         | Replay or delay access to gain privilege           | Delayed token invalidation in OAuth flows                |
+| **Lock acquired, then stale data used**        | Static tools don’t model concurrent memory access      | Types don't encode freshness or lock scope          | Use stale pointer or cache after lock release      | Race in shared memory access in kernel modules           |
+| **Temp file created, then opened insecurely**  | Check and use are separate calls; tool sees them as safe | Types don't encode file lifecycle or atomicity      | Replace temp file between creation and use         | CVE-2019-3462 (APT temp file race)                       |
+| **Permission check before action execution**   | Analysis assumes check is sufficient                   | Types don't encode privilege escalation vectors     | Inject action after check but before execution     | Web app privilege escalation via delayed role change     |
+| **State check before mutation**                | Tool sees state as static snapshot                     | Types don't encode state transitions or timing      | Mutate state after check but before lock           | Race in shopping cart quantity validation                |
+
+
 ## Bounties:
 
 https://www.google.com/about/appsecurity/reward-program/
