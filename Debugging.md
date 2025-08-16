@@ -129,11 +129,7 @@
 | **Type errors are security errors**          | Treating all type mismatches as security risks                              | Overprioritization of low-risk issues           | Misallocation of remediation effort             | Prioritize based on exploitability, not type severity           |
 | **Type systems eliminate ambiguity**         | Assuming types clarify all semantics                                        | Ambiguous coercion, overloading, shadowing      | Misinterpretation of overloaded or dynamic behavior | Document coercion rules and shadowing behavior explicitly       |
 
-# ⏳ TOCTOU Vulnerabilities and Bug Bounty Realities
-
-A reference table documenting how TOCTOU flaws manifest, why they’re often missed by static analysis and type systems, and how they surface in bug bounty programs.
-
-## TOCTOU vs. Bug Bounty: Operational Gaps and Exploitability
+## TOCTOU Operational Gaps and Exploitability
 
 | TOCTOU Scenario                                | Why Static Analysis Misses It                          | Type System Blind Spots                             | Bug Bounty Exploit Vector                          | Real-World Example / Pattern                             |
 |------------------------------------------------|--------------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|----------------------------------------------------------|
@@ -143,7 +139,6 @@ A reference table documenting how TOCTOU flaws manifest, why they’re often mis
 | **Temp file created, then opened insecurely**  | Check and use are separate calls; tool sees them as safe | Types don't encode file lifecycle or atomicity      | Replace temp file between creation and use         | CVE-2019-3462 (APT temp file race)                       |
 | **Permission check before action execution**   | Analysis assumes check is sufficient                   | Types don't encode privilege escalation vectors     | Inject action after check but before execution     | Web app privilege escalation via delayed role change     |
 | **State check before mutation**                | Tool sees state as static snapshot                     | Types don't encode state transitions or timing      | Mutate state after check but before lock           | Race in shopping cart quantity validation                |
-
 
 ## Bounties
 
@@ -260,6 +255,48 @@ hardware_coupled_design_patterns:
     - difficult to emulate accurately
     - fragile under hardware changes or virtualization
 ```
+
+## Keyboard Specific Security Issues
+
+### 1. Keyboard-Only Authentication Bypass
+- **Description**: Keyboard navigation skips client-side validation or triggers unintended auth flows.
+- **Impact**: Bypass of login gates, 2FA prompts, or CAPTCHA challenges.
+- **Bug Bounty Relevance**: High—often classified as auth logic flaw or TOCTOU bypass.
+
+### 2. Focus Hijacking for Clickjacking or Phishing
+- **Description**: Malicious elements steal focus to redirect keyboard input.
+- **Impact**: Users unknowingly type into hidden or spoofed fields.
+- **Bug Bounty Relevance**: Medium to high—can be escalated to phishing or UI redress attacks.
+
+### 3. Keyboard Shortcut Injection or Hijack
+- **Description**: Unvalidated input triggers privileged actions via keyboard shortcuts.
+- **Impact**: Execution of admin actions, unintended data deletion, or privilege escalation.
+- **Bug Bounty Relevance**: High—especially in apps with rich keyboard shortcut interfaces.
+
+### 4. Tab Navigation to Hidden or Sensitive Elements
+- **Description**: Keyboard-only users can reach elements not exposed via mouse.
+- **Impact**: Access to hidden admin panels, debug UIs, or deprecated flows.
+- **Bug Bounty Relevance**: Medium—often classified as information disclosure or access control flaw.
+
+### 5. Inconsistent Keyboard Event Sanitization
+- **Description**: Key events (e.g. Enter, Escape) trigger actions without proper context checks.
+- **Impact**: Form submission without CSRF tokens, modal escapes, or unintended state changes.
+- **Bug Bounty Relevance**: Medium to high—can lead to state manipulation or bypasses.
+
+### 6. Accessibility Disclosure Vectors
+- **Description**: Keyboard-only navigation exposes internal structure or metadata.
+- **Impact**: Reveals hidden fields, internal IDs, or debug labels.
+- **Bug Bounty Relevance**: Low to medium—valuable in chained exploits or recon.
+
+### 7. Keyboard-Induced Race Conditions
+- **Description**: Rapid key input triggers overlapping async actions.
+- **Impact**: Double submissions, TOCTOU bugs, or inconsistent state.
+- **Bug Bounty Relevance**: High—especially in financial or transactional systems.
+
+### 8. Keyboard Trap as Denial of Service
+- **Description**: Users locked into a component with no escape via keyboard.
+- **Impact**: Functional DoS for keyboard-only users.
+- **Bug Bounty Relevance**: Medium—especially in accessibility-focused bounty programs.
 
 ## Remote Debugging
 * https://appletoolbox.com/use-web-inspector-debug-mobile-safari/
