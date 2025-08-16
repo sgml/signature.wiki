@@ -1,5 +1,17 @@
 >“Think about the ideal way to write a web app.Write the code to make it happen."
 
+## Lpw Friction to High Friction
+| System           | Setup Time (sec) | Lang Learning (sec) | Git Learning (sec) | Terminology (sec) | Cert Troubleshooting (sec) |
+|------------------|------------------|----------------------|---------------------|--------------------|-----------------------------|
+| TiddlyWiki        | 600              | 300 (basic JS)       | 0                   | 600                | 300 (WebDAV, local HTTPS)   |
+| Hugo              | 1,800            | 1,200 (Go templates) | 3,600               | 600                | 1,200 (GitHub Pages, Netlify)|
+| Zola              | 2,400            | 1,500 (Rust templates)| 3,600              | 600                | 1,200 (TLS in CI/CD)        |
+| MkDocs            | 2,000            | 600 (YAML + MD)      | 3,600               | 300                | 900 (Python cert store)     |
+| Quarto            | 3,000            | 1,200 (MD + R/Python)| 3,600               | 900                | 1,500 (JupyterHub, RStudio) |
+| Eleventy (11ty)   | 3,200            | 1,200 (JS templates) | 3,600               | 600                | 1,200 (Node TLS quirks)     |
+| Obsidian Publish  | 1,200            | 300 (Markdown only)  | 0                   | 600                | 600 (custom domain setup)   |
+
+
 ## Static Analysis Limitations
 | Classical Term (Proto-Engineering) | Modern Analogy (IT/SRE)                     | Description | Type Inference Limitation |
 |------------------------------------|---------------------------------------------|-------------|----------------------------|
