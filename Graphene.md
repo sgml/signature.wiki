@@ -1,3 +1,26 @@
+## WebDav Comparison
+
+| Dimension                          | WebDAV                                               | GraphQL                                              |
+|-----------------------------------|------------------------------------------------------|------------------------------------------------------|
+| **Era & Philosophy**              | Late 1990s; extend HTTP for remote file manipulation | 2015+; client-driven data querying and shaping       |
+| **Primary Use Case**              | File system abstraction over HTTP                    | Structured data querying and mutation                |
+| **Transport Protocol**            | HTTP (with verbs like PROPFIND, MKCOL, LOCK)         | HTTP (usually POST for queries/mutations)            |
+| **Statefulness**                  | Stateful; uses locks and persistent resources        | Stateless; relies on client context and schema       |
+| **Auditability**                  | Medium; relies on HTTP logs and lock tracking        | High; query logs and resolver traces are inspectable |
+| **Ambiguity Zones**               | Locking semantics, partial updates, depth headers    | Over-fetching/under-fetching, resolver side effects  |
+| **Extensibility**                 | Limited; fixed verbs and XML-based payloads          | High; schema evolves with types, fields, resolvers   |
+| **Error Handling**                | Verbose; uses HTTP status codes and XML bodies       | Structured; errors returned in query response        |
+| **Security Surface**             | Broad; includes file access, locking, and overwrite  | Narrower; focused on query validation and auth       |
+| **Caching Semantics**            | Poor; hard to cache due to stateful operations       | Good; query results can be cached per shape          |
+| **Developer Ergonomics**         | Complex; XML payloads, custom verbs, lock handling   | High; introspection, tooling, and type safety        |
+| **Tooling Ecosystem**            | Sparse; mostly legacy clients and OS integrations    | Rich; IDE plugins, schema explorers, mock servers    |
+| **Legacy Risk**                  | Low; strong native OS support across Windows/macOS/Linux | Medium; requires custom server and tooling layers    |
+| **Operational Model**            | File-centric; maps to folders, files, and metadata   | Data-centric; maps to entities, fields, and queries  |
+| **Coupling to DB Query Language**| Low; operates independently of SQL or query layers   | High; resolvers often wrap SQL/ORM or NoSQL queries  |
+| **DokuWiki Integration Complexity**| Low; aligns with flat-file access and page structure | High; requires custom resolvers for file-based parsing |
+| **Leaky Abstraction Risk**       | Medium; exposes HTTP quirks, lock state, depth headers | High; resolver logic often leaks DB schema, joins, and pagination quirks |
+
+
 ## Middleware
 ```
 import graphene
