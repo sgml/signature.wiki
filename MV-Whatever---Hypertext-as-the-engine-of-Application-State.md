@@ -200,31 +200,60 @@ except StopIteration:
 
 ### State Machine Diagram
 ```
-+---------------------+
-|     context table   |<-----------------------------+
-|---------------------|                              |
-| key        | value  |                              |
-+---------------------+                              |
-         ↑                                            |
-         |                                            |
-         |                                            |
-         |                                            |
-+---------------------+       +---------------------+ |
-|   current_state     |       |      states         | |
-|---------------------|       |---------------------| |
-| name     | (active) |       | name  | entry_action| |
-+---------------------+       +---------------------+ |
-         |                                            |
-         | UPDATE                                     |
-         v                                            |
-+---------------------+       +---------------------+ |
-|     transitions     |       |     triggers        | |
-|---------------------|       |---------------------| |
-| source | target     |       | ON UPDATE current_state
-| cond   |            |       | WHEN cond(context)     |
-+---------------------+       | → UPDATE current_state |
-                              | → UPDATE context       |
-                              +------------------------+
+                          ┌────────────────────────────┐
+                          │        context table       │
+                          │────────────────────────────│
+                          │ key          | value       │
+                          │──────────────┼─────────────│
+                          │ inputValue   | "..."       │
+                          │ isFocused    | "0" or "1"  │
+                          └──────┬────────┴────────────┘
+                                 │
+                                 │ (read/write via triggers)
+                                 ▼
+┌────────────────────────────┐   ┌────────────────────────────┐
+│      current_state         │──▶│         states table        │
+│────────────────────────────│   │────────────────────────────│
+│ name         | active      │   │ name        | entry_action │
+│──────────────┼─────────────│   │─────────────┼──────────────│
+│ "checkInput" |     ✓       │   │ "clearValue"| "clearInput" │
+└──────┬────────┴────────────┘   └──────┬────────┴────────────┘
+       │                                │
+       │ UPDATE                         │ JOIN
+       ▼                                ▼
+┌────────────────────────────┐   ┌────────────────────────────┐
+│      transitions table     │   │       triggers (SQL)       │
+│────────────────────────────│   │────────────────────────────│
+│ source      | target       │   │ ON UPDATE current_state    │
+│ condition   |              │   │ WHEN context matches guard │
+│─────────────┼──────────────│   │ → UPDATE current_state     │
+│ "checkInput"| "clearValue" │   │ → UPDATE context           │
+│             |              │   │ → INSERT INTO audit_log    │◄───┐
+└─────────────┴──────────────┘   └────────────────────────────┘    │
+       ▲                         ▲                                  │
+       │                         │                                  │
+       │     ┌──────────────────┴────────────────────┐              │
+       │     │         audit_log table (optional)    │◄─────────────┘
+       │     │───────────────────────────────────────│
+       │     │ timestamp | from_state | to_state     │
+       │     │ context_snapshot | transition_id      │
+       │     └───────────────────────────────────────┘
+       │
+       │
+       ▼
+                ┌────────────────────────────┐
+                │ Python generator           │
+                │────────────────────────────│
+                │ yield current_state        │
+                │ next() → triggers          │
+                └────────────────────────────┘
+                          ▲
+                          │
+                          │
+                ┌─────────┴─────────┐
+                │  deterministic    │◄─── Declarative logic ensures
+                │  transitions      │     reproducible outcomes
+                └───────────────────┘
 ```
 
 ## MVC
