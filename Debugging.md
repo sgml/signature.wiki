@@ -30,6 +30,17 @@
 | Security model      | No integration with CSP; `document()` can bypass origin restrictions                   |
 | Encoding assumptions| UTF-8 vs UTF-16 vs platform default; no consistent enforcement across environments     |
 
+## Strategies for REST API False Positives and False Negatives
+### Minimalist Client-Side TOCTOU Mitigations (Frozen API, No UI or Retry)
+
+| Strategy                          | Description                                                                 | Notes |
+|----------------------------------|-----------------------------------------------------------------------------|-------|
+| Interpret 404/401 as ambiguous   | Treat login failure immediately after creation as potentially transient     | Avoids false error classification; no user-facing change |
+| Encode creation metadata locally | Store timestamp or flag when user is created; use it to contextualize login errors | Enables internal logic to distinguish new-user edge cases |
+| Suppress error escalation        | Prevent 404/401 from triggering alerts, logs, or workflows prematurely      | Reduces noise and false positives in monitoring systems |
+| Log correlation ID across flows  | Attach shared ID to creation and login requests; log for postmortem analysis | Enables forensic tracing without backend support |
+| Annotate internal state          | Mark login attempt as “post-creation” in client telemetry or audit logs     | Supports governance and debugging without altering UX |
+
 ## Bounties:
 
 https://www.google.com/about/appsecurity/reward-program/
