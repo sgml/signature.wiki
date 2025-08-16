@@ -2513,6 +2513,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 
 ## PC
 * Arkham Origins: Blackgate Deluxe Edition
+* [Arkham Origins](https://www.fanatical.com/en/game/batman-arkham-origins?aff_track=CJ&CJEVENT=ae2033747aed11f081a300e40a1cb827&utm_source=CJ&cj_pid=100770780&cj_aid=13797872)
 * Final Fantasy XII: The Zodiac Age
 * Disaster Report 4 Plus
 * Lumines Remastered
