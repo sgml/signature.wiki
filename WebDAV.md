@@ -1,4 +1,4 @@
-## Implementations
+## Virtual File System Implementations
 | Name                     | Language     | Description                                                                                   | Link                                      |
 |--------------------------|--------------|-----------------------------------------------------------------------------------------------|-------------------------------------------|
 | **FS::Virtual**          | Perl         | Abstracts file operations across real and virtual backends; supports memory and temp files    | [MetaCPAN](https://metacpan.org/pod/FS::Virtual) |
@@ -6,6 +6,16 @@
 | **PyFilesystem (fs)**    | Python       | Unified interface for local, memory, FTP, SFTP, ZIP, and more; Python roots date to 1989      | [GitHub](https://github.com/PyFilesystem/pyfilesystem2) |
 | **CL-VFS**               | Common Lisp  | Virtual filesystem abstraction for Lisp; supports in-memory and layered mounts                | [GitHub](https://github.com/Shinmera/cl-vfs) |
 | **sabre/dav**            | PHP          | Full-featured WebDAV/CardDAV/CalDAV server library; supports VFS-like remote file access      | [GitHub](https://github.com/sabre-io/dav) |
+
+## WebDAV Integration
+| VFS Library         | Language     | WebDAV Support Level     | Ease of Implementation (%) | Est. Dev Time w/ LLM Copilot (seconds) |
+|---------------------|--------------|---------------------------|-----------------------------|----------------------------------------|
+| sabre/dav           | PHP          | Native; full RFC support  | 95%                         | 7,200                                  |
+| PyFilesystem (fs)   | Python       | Plugin-based; partial     | 80%                         | 14,400                                 |
+| TiddlyWiki          | JavaScript   | Native client-side WebDAV | 85%                         | 3,000                                  |
+| vfs.tcl             | Tcl          | Manual; requires overlay  | 50%                         | 28,800                                 |
+| FS::Virtual         | Perl         | Manual; no native support | 45%                         | 36,000                                 |
+| CL-VFS              | Common Lisp  | Manual; no WebDAV layer   | 30%                         | 50,400                                 |
 
 ## Portability
 | **Language**             | **Implementation Type** | **Project Name**           | **GitHub URL**                                                                                  | **Description**                                                                                                                                       |
