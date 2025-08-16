@@ -375,6 +375,7 @@ options:
 * https://www.freecodecamp.org/news/how-to-use-ai-to-play-sonic-the-hedgehog-its-neat-9d862a2aef98/
 
 ## Prediction
+* https://www.raymondcamden.com/2025/08/13/adding-programming-language-detection-with-built-in-chrome-ai
 * https://www.hackerfactor.com/GenderGuesser.php#Analyze
 * https://dalibornasevic.com/posts/61-intro-to-machine-learning-in-ruby
 * http://blogs.perl.org/users/sergey_kolychev/2017/02/machine-learning-in-perl.html
