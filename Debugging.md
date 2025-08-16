@@ -1,3 +1,35 @@
+## Classes of Errors
+
+### Language Features That Eliminate Ambiguity Classes (1980–1990)
+
+| Language Feature           | Language         | Year | Eliminated Ambiguity Class         | Notes                                                             |
+|----------------------------|------------------|------|------------------------------------|-------------------------------------------------------------------|
+| Everything is a string     | Tcl              | 1988 | Type coercion ambiguity            | Uniform string representation avoids implicit casting             |
+| Structured exception model | Ada              | 1980 | Error recovery ambiguity           | Explicit `begin...exception` blocks clarify control flow          |
+| Capability-based security  | EROS (OS model)  | 1980s| Auth ambiguity                     | Authority is explicitly granted; no ambient access                |
+| Declarative concurrency    | Concurrent Prolog| 1981 | State ambiguity                    | Logic-driven execution avoids race conditions and hidden state    |
+| Explicit message passing   | Erlang           | 1986 | State and scope ambiguity          | Isolated processes communicate via messages; no shared memory     |
+
+### Strategies for Living with Frozen Ambiguity
+
+| Strategy              | Description                                                                 |
+|-----------------------|-----------------------------------------------------------------------------|
+| Behavioral documentation | Capture real-world behavior across platforms (e.g., browser matrix)     |
+| Wrapper abstraction      | Encapsulate legacy logic in controlled environments                     |
+| Deprecation signaling    | Warn users/developers of ambiguous behavior zones                        |
+| Audit scaffolding        | Build test cases that surface divergence explicitly                     |
+| Governance overlay       | Define local rules to constrain ambiguity (e.g., disallow `document()` in XSLT) |
+
+### Case Study: XSLT 1.0 in Browsers
+
+| Aspect              | Ambiguity Description                                                                 |
+|---------------------|----------------------------------------------------------------------------------------|
+| Whitespace handling | Inconsistent whitespace normalization across browser engines                          |
+| Extension functions | Varying support for vendor-specific or EXSLT extensions; no fallback mechanism         |
+| Error recovery      | Silent failure in some engines vs verbose error in others; no spec-mandated behavior   |
+| Security model      | No integration with CSP; `document()` can bypass origin restrictions                   |
+| Encoding assumptions| UTF-8 vs UTF-16 vs platform default; no consistent enforcement across environments     |
+
 ## Bounties:
 
 https://www.google.com/about/appsecurity/reward-program/
