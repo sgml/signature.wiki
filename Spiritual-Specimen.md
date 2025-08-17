@@ -983,6 +983,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Better to eat vegetables with people you love than to eat the finest meat where there is hate
 
+>go and get some wheat, barley, beans, lentils,
+
 >Please! Try an experiment on your servants &mdash; for ten days have them give us only vegetables to eat and water to drink.
 
 >Do not make unlawful the wholesome things which God has made lawful for you
