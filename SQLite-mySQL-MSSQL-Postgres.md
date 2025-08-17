@@ -2,6 +2,16 @@
 * https://docs.data.world/documentation/sql/concepts/advanced/WITH.html%20
 * https://topanswers.xyz/databases
 
+## SQLite Adapter
+
+| Component              | Role in Adapter Pattern                          | Loop-Free Benefit                                                  |
+|------------------------|--------------------------------------------------|--------------------------------------------------------------------|
+| **SQLite DB**          | Target interface (uniform queryable structure)   | Declarative access replaces imperative iteration                   |
+| **SQL Queries**        | Adapted operations (SELECT, JOIN, etc.)          | Express logic without loops; engine handles traversal              |
+| **Language Bindings**  | Adapters (Python, Go, Rust, etc.)                | Abstracts away iteration; exposes query results as native types    |
+| **Schema Design**      | Interface contract                              | Enforces structure; avoids ad hoc traversal                        |
+| **Views & Indexes**    | Optimization overlays                            | Precomputed logic paths; avoids recomputation via loops            |
+
 ## UUIDs
 * https://sqlite.org/forum/search?s=meta+uuid
 
