@@ -1,5 +1,18 @@
 ## Classes of Errors
 
+### Loop Anti-Patterns
+| Error Class                     | Description                                                                 | Loop-Free Benefit                                                  |
+|----------------------------------|-----------------------------------------------------------------------------|--------------------------------------------------------------------|
+| **Iteration Drift**              | Logic unintentionally applies to more elements than intended               | Direct access enforces scope and prevents overreach                |
+| **Silent Skips**                 | Empty iterables or filtered comprehensions yield no output without warning | Index-based access fails loudly or forces explicit fallback        |
+| **Type Ambiguity**               | Mixed-type entries cause runtime errors or inconsistent behavior           | Manual access allows per-field validation before use               |
+| **Order Non-Determinism**        | Dict iteration order (pre-3.7) or unordered sets yield unstable results    | Explicit keys ensure deterministic access                          |
+| **Scope Leakage**                | Comprehension variables leak into outer scope (pre-Python 3.x)             | No comprehension = no leakage risk                                 |
+| **Overgeneralization**           | Logic applies broadly when only specific cases are valid                   | Hardcoded index/key access enforces narrow logic paths             |
+| **Side Effect Contamination**    | Loop bodies may trigger unintended mutations or I/O                        | Loop-free logic isolates side effects to explicit calls            |
+| **Unbounded Execution Risk**     | Loops over large or dynamic structures may cause performance issues        | Loop removal bounds execution to known, fixed paths                |
+| **False Positives in Validation**| Comprehensions may match partial or malformed entries                      | Manual checks enforce structural integrity                         |
+
 ### Language Features That Eliminate Ambiguity Classes (1980–1990)
 
 | Language Feature           | Language         | Year | Eliminated Ambiguity Class         | Notes                                                             |
