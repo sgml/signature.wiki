@@ -832,6 +832,18 @@ footer:
 - [Friends of the Stanislaus County Fair](https://www.taxexemptworld.com/organization.asp?tn=2295722)
 - [Friends of the Turlock Public Library](https://www.taxexemptworld.com/organization.asp?tn=1385465)
 
+### 95
+
+| Company Name              | Business Model Similarity     | ZIP Code Prefix | Notes                                  | URL                                      |
+|---------------------------|-------------------------------|------------------|----------------------------------------|-------------------------------------------|
+| TechTime IT               | Managed IT & hardware support | 953XX            | Based in Modesto; SMB-focused services | [techtimeit.com](https://www.techtimeit.com) |
+| Valley Network Solutions  | Enterprise IT & consulting     | 937XX            | Fresno-based; strong in healthcare & education sectors | [valleynetworksolutions.com](https://www.valleynetworksolutions.com) |
+| IT Solutions Group        | IT support & infrastructure    | 956XX            | Sacramento region; offers compliance services | [itsolutionsgroup.com](https://www.itsolutionsgroup.com) |
+| DataPath IT               | Hardware & network services    | 958XX            | Focus on government and education clients | [datapath.com](https://www.datapath.com) |
+| NexGen Technology Group   | IT services & cloud solutions  | 953XX            | Turlock-based; similar scale to ComputerCare | [nexgentechgroup.com](https://www.nexgentechgroup.com) |
+| TPx Communications        | Managed IT & VoIP services     | 958XX            | Sacramento-based; unified comms & network security | [tpx.com](https://www.tpx.com) |
+| Decipher Technology Studios | Software & IT systems development | 956XX            | Federal and commercial enterprise platforms | [deciphernow.com](https://www.deciphernow.com) |
+
 ## Non-Profit
 
 ### Categories
