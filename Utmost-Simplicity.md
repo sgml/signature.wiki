@@ -2453,6 +2453,7 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 * Only use email for external communication
 * Only use email for external communication
 * Only use email for external communication
+* https://www.vice.com/en/article/gears-5-director-on-his-career-of-salvaging-game-development-trainwrecks/
 * https://www.unblocked.fm/episodes/christian-helvin-tithely-from-engineering-line-manager-to-director/
 * https://thebuildtank.com/curriculum
 * Understand the system
