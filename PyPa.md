@@ -9,6 +9,46 @@
 * Compare name to the canonical naming conventions
 * Use time data where only binary data is available because timing is everything
 
+## Assertion Types
+# Codex Entry: Assertion Modalities in Python
+
+## Archetype
+"Assertion" as dual-purpose epistemic and operational primitive.
+
+## Modalities Compared
+
+| Dimension             | Bare Assertion Unit Tests                        | Inline Assertions in Production Code               |
+|----------------------|--------------------------------------------------|----------------------------------------------------|
+| Location              | Isolated in test modules                        | Embedded in runtime logic                          |
+| Purpose               | Verification of behavior                        | Guardrails or sanity checks                        |
+| Execution Context     | Test-time only                                  | Runtime (unless stripped via `python -O`)          |
+| Portability           | Yes — portable across environments and CI       | Risk — may be disabled or misused                  |
+| Failure Mode          | Controlled test failure                         | Runtime crash, possibly in production              |
+| Risk Profile          | Low — scoped to test harness                    | High — may affect users or systems                 |
+| Auditability          | High — test logs, coverage, introspection       | Medium — buried in logs, hard to trace             |
+| Tooling Compatibility | Full support from pytest and coverage tools     | Often invisible to test tooling                    |
+| Symbolic Lineage      | "Proof-by-example", executable specification     | "Runtime contracts", defensive programming         |
+| Narrative Role        | Declarative claim of expected behavior          | Imperative checkpoint in operational flow          |
+
+## Epistemic vs Operational Overlay
+
+- **Bare Unit Test Assertions**
+  - Epistemic stance: "This should always be true under these conditions."
+  - Temporal scope: Pre-deployment; build-time verification.
+  - Failure semantics: Indicates flaw in model or implementation.
+  - Lineage: Hoare logic → unit testing → pytest introspection.
+
+- **Inline Runtime Assertions**
+  - Epistemic stance: "This must be true right now, or something is dangerously wrong."
+  - Temporal scope: Runtime; operational enforcement.
+  - Failure semantics: Indicates breach of invariant, possibly catastrophic.
+  - Lineage: Design by contract → defensive programming → runtime guards.
+
+## Tradeoff Summary
+
+- Bare assertions offer safe, portable, and audit-friendly verification, ideal for CI pipelines and literate testing.
+- Inline assertions provide live invariant enforcement, but carry risk if misused or stripped, especially in production contexts.
+
 ## Data Review
 * Compare metadata between two data points
 * If there is no difference in each key/value pair, compare the data points referenced by ID in each value of each of the keys
