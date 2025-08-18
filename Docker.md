@@ -24,7 +24,7 @@ CREATE TABLE foo (
     last_updated INTEGER DEFAULT (strftime('%s','now')), -- Unix epoch
     FOREIGN KEY (current_state) REFERENCES baz(state_code)
 );
-``
+```
 
 ## Config
 ### Dockerfile as the Model
