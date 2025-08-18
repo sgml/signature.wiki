@@ -1,3 +1,44 @@
+## Lifecycle
+```
+-- Canonical Lifecycle States
+CREATE TABLE lifecycle_state (
+    state_code TEXT PRIMARY KEY,             -- e.g., 'active', 'qualified', 'retired'
+    description TEXT NOT NULL,               -- Human-readable explanation
+    is_terminal BOOLEAN DEFAULT 0            -- Marks if this is a terminal state
+);
+
+-- Software Artifact Registry
+CREATE TABLE software_artifact (
+    artifact_id TEXT PRIMARY KEY,            -- Unique identifier (e.g., hash, UUID)
+    name TEXT NOT NULL,                      -- Human-readable name
+    version TEXT NOT NULL,                   -- Semantic version or release tag
+    current_state TEXT NOT NULL,             -- FK to lifecycle_state.state_code
+    last_updated INTEGER DEFAULT (strftime('%s','now')), -- Unix epoch timestamp
+    FOREIGN KEY (current_state) REFERENCES lifecycle_state(state_code)
+);
+
+-- Hardware Compatibility Mapping
+CREATE TABLE hardware_binding (
+    artifact_id TEXT NOT NULL,               -- FK to software_artifact
+    hardware_model TEXT NOT NULL,            -- e.g., 'RouterModelX', 'AvionicsUnitY'
+    compatibility_notes TEXT,                -- Optional constraints or caveats
+    PRIMARY KEY (artifact_id, hardware_model),
+    FOREIGN KEY (artifact_id) REFERENCES software_artifact(artifact_id)
+);
+
+-- State Transition Ledger
+CREATE TABLE lifecycle_transition (
+    transition_time INTEGER PRIMARY KEY,     -- Unix epoch timestamp
+    artifact_id TEXT NOT NULL,               -- FK to software_artifact
+    from_state TEXT,                         -- Nullable for initial state
+    to_state TEXT NOT NULL,                  -- Must exist in lifecycle_state
+    actor TEXT,                              -- Who/what initiated the transition
+    FOREIGN KEY (to_state) REFERENCES lifecycle_state(state_code)
+);
+```
+
+
+## References
 * https://learn.microsoft.com/en-us/windows-hardware/drivers/
 * https://www.smarthomebeginner.com/pi-hole-setup-guide/
 * https://madole.xyz/building-a-raspberrypi-internet-speed-checker-with-nodejs-and-googledocs/
