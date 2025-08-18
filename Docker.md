@@ -1,4 +1,60 @@
-# Config
+## Lifecycle
+```
+-- Table: baz — Canonical State Enumeration
+CREATE TABLE baz (
+    state_code TEXT PRIMARY KEY,         -- e.g., 'created', 'running', 'exited'
+    description TEXT NOT NULL,
+    is_terminal BOOLEAN DEFAULT 0
+);
+
+-- Table: bar — State Transition Ledger (Epoch Timestamp as Primary Key)
+CREATE TABLE bar (
+    transition_time INTEGER PRIMARY KEY, -- Unix epoch timestamp (seconds or ms)
+    container_id TEXT NOT NULL,          -- Foreign key to foo.container_id
+    from_state TEXT,                     -- Nullable for initial state
+    to_state TEXT NOT NULL,              -- Must exist in baz.state_code
+    actor TEXT,                          -- Who/what initiated the transition
+    FOREIGN KEY (to_state) REFERENCES baz(state_code)
+);
+
+-- Table: foo — Current Container State
+CREATE TABLE foo (
+    container_id TEXT PRIMARY KEY,
+    current_state TEXT NOT NULL,
+    last_updated INTEGER DEFAULT (strftime('%s','now')), -- Unix epoch
+    FOREIGN KEY (current_state) REFERENCES baz(state_code)
+);
+``
+
+## Config
+### Dockerfile as the Model
+```
+# Dockerfile
+ARG APP_PORT=3000
+ENV APP_PORT=${APP_PORT}
+```
+### Docker Compose as the View
+```
+# docker-compose.yml
+services:
+  web:
+    build:
+      context: .
+      args:
+        APP_PORT: ${APP_PORT}
+    environment:
+      - APP_PORT=${APP_PORT}
+    env_file:
+      - .env
+```
+
+### CLI as the Controller
+```
+# Runtime
+docker run --env APP_PORT=3000 myimage
+docker inspect container_id | jq '.Config.Env'
+```
+
 ## Bad Defaults
 ```
   resource_limitations:
