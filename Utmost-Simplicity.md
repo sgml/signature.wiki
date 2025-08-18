@@ -1152,6 +1152,7 @@ description:
 
 ## Simplest Philosophy Wiki
 1. https://en.wikipedia.org/wiki/Category:Philosophy_stubs
+1. https://en.wikipedia.org/wiki/Knowledge_engineer
 1. https://en.wikipedia.org/wiki/Category:Software_development_philosophies
 
 ## Simplest Personal Site
