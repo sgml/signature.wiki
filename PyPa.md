@@ -9,13 +9,10 @@
 * Compare name to the canonical naming conventions
 * Use time data where only binary data is available because timing is everything
 
-## Assertion Types
-# Codex Entry: Assertion Modalities in Python
-
-## Archetype
+## Archetype: Assertion Modalities in Python
 "Assertion" as dual-purpose epistemic and operational primitive.
 
-## Modalities Compared
+### Modalities Compared
 
 | Dimension             | Bare Assertion Unit Tests                        | Inline Assertions in Production Code               |
 |----------------------|--------------------------------------------------|----------------------------------------------------|
@@ -30,7 +27,7 @@
 | Symbolic Lineage      | "Proof-by-example", executable specification     | "Runtime contracts", defensive programming         |
 | Narrative Role        | Declarative claim of expected behavior          | Imperative checkpoint in operational flow          |
 
-## Epistemic vs Operational Overlay
+### Epistemic vs Operational Overlay
 
 - **Bare Unit Test Assertions**
   - Epistemic stance: "This should always be true under these conditions."
@@ -44,13 +41,13 @@
   - Failure semantics: Indicates breach of invariant, possibly catastrophic.
   - Lineage: Design by contract → defensive programming → runtime guards.
 
-## Tradeoff Summary
+### Tradeoff Summary
 
 - Bare assertions offer safe, portable, and audit-friendly verification, ideal for CI pipelines and literate testing.
 - Inline assertions provide live invariant enforcement, but carry risk if misused or stripped, especially in production contexts.
 
 ## Data Review
-* Compare metadata between two data points
+* Compare the metadata between two data points
 * If there is no difference in each key/value pair, compare the data points referenced by ID in each value of each of the keys
 * If the referenced data has some difference, update the data point (a boolean value probably) and retry the automated job
   
