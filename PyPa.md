@@ -1,3 +1,8 @@
+## Simplicty
+* Don't write a test when sending an email will do
+* Don't write a mock when just creating a dictionary will do
+* Don't write a class when writing a method will do
+
 ## Code Review
 * Add TODOs separately
 * Review tests for holes in logic, not just lines of code
