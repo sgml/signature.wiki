@@ -1,6 +1,6 @@
-## Simplicty
+## Simplicity
 * Don't write a test when generating an email in an exception block will do
-* Don't write a mock when just creating a dictionary will do
+* Don't write a mock when just creating a dictionary of the data you expect will do
 * Don't write a class when writing a method will do
 
 ## Code Review
