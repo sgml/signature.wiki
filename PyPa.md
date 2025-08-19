@@ -1334,6 +1334,15 @@ print(d.foo)  # equivalent to print(d['foo'])
 * https://en.wikipedia.org/wiki/Python_syntax_and_semantics
 * https://wiki.python.org/moin/Why%20is%20Python%20a%20dynamic%20language%20and%20also%20a%20strongly%20typed%20language
 ### .pylintrc
+#### Disable Reports and all non-error messages```
+[MESSAGES CONTROL]
+disable=all
+enable=E
+
+[REPORTS]
+reports=no
+```
+#### Bugs
 * https://github.com/pylint-dev/pylint/issues/9507
 * https://stackoverflow.com/questions/56687286/how-do-i-fix-pylintimport-error-in-visual-studio-code-when-i-try-to-import-cus
 
