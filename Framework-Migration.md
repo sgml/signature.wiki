@@ -239,6 +239,24 @@ frameworks:
 ## Freelancing
 * https://madewithvuejs.com/blog/why-it-doesnt-matter-which-javascript-framework-you-choose
 
+## Form Validation
+### vee-validate
+| **Technique**                      | **Purpose**                                                  | **DOM Leaky Abstraction Root Cause**                                  | **Documentation URL**                                               |
+|-----------------------------------|--------------------------------------------------------------|------------------------------------------------------------------------|----------------------------------------------------------------------|
+| `data-vv-validate-on="blur"`      | Delays validation until input is committed                  | DOM emits `input` events before user intent is epistemically settled  | [VeeValidate: Validation Triggers](https://vee-validate.logaretm.com/v4/guide/forms/#validation-triggers) |
+| `nextTick()` + `until()`          | Ensures validation settles before reacting                  | Vue's reactivity pipeline races ahead of DOM mutation visibility      | [Vue: nextTick](https://vuejs.org/api/general.html#nexttick) · [VueUse: until](https://vueuse.org/core/until/) |
+| Avoid `validate-on="input"`       | Prevents premature validation on touch devices              | Touch devices emit synthetic `input` events on partial composition    | [VeeValidate: Avoid Input Trigger](https://vee-validate.logaretm.com/v4/guide/forms/#validation-triggers) |
+| Use `handleSubmit()`              | Centralizes validation before triggering downstream actions | Form submission bypasses intermediate DOM state, enforcing batch logic| [VeeValidate: handleSubmit](https://vee-validate.logaretm.com/v4/guide/forms/#handlesubmit) |
+
+### valibot
+| **Technique**                          | **Purpose**                                                  | **DOM Leaky Abstraction Root Cause**                                  | **Documentation URL**                                               |
+|---------------------------------------|--------------------------------------------------------------|------------------------------------------------------------------------|----------------------------------------------------------------------|
+| `valibot.safeParse()`                 | Validates input against schema without throwing              | DOM input state may be incomplete or transient during parse           | [Valibot: safeParse](https://valibot.dev/api/core/safeParse)        |
+| `valibot.transform()`                 | Applies coercion or normalization before validation          | DOM values often arrive as strings, masking semantic intent           | [Valibot: transform](https://valibot.dev/api/core/transform)        |
+| `valibot.union()`                     | Allows multiple schema interpretations for flexible input    | DOM ambiguity in field types (e.g. date vs string)                    | [Valibot: union](https://valibot.dev/api/core/union)                |
+| Manual `onBlur` + `safeParse()`       | Defers validation until user commits input                   | DOM emits premature `input` events before epistemic intent is settled| [Valibot: Usage Guide](https://valibot.dev/docs/getting-started)    |
+| Centralized `handleSubmit()` wrapper | Batches validation and submission logic                      | DOM form state may be inconsistent across fields during interaction   | [Valibot: Form Integration](https://valibot.dev/docs/integrations/react-hook-form) |
+
 ## Product Roadmapping
 | **Concrete Abstractions (Commoditized Features)**    | **Leaky Abstractions (Custom Code Requirements)**                |
 |------------------------------------------------------|------------------------------------------------------------------|
