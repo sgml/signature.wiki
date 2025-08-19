@@ -1680,6 +1680,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Among you are those who truly deserve benefaction; they have been restrained from earning their livelihood because they participated in the war of belief against unbelief
 
+>Indisposed toward you. And when fear comes, you see them looking at you, their eyes revolving like one being overcome by death. But when fear departs, they lash you with sharp tongues
+
 >We cannot control the wind or determine the day of our death. There is no escape in time of war, and no one can hide behind evil.
 
 >when fighting was ordained for them, at once a party of them feared 
