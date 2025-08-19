@@ -1684,6 +1684,7 @@ Together, these games form a radical proposition: that the most portable, resili
 1. https://attic.apache.org/projects/metamodel.html
 
 ## Simplest Meta Review
+1. https://xkcd.com/286/
 1. https://ecommerce-platforms.com/articles/the-best-podcast-hosting-platforms
 1. https://blog.ifma.org/15-tips-for-first-time-facility-managers
 1. https://www.mdpi.com/2077-1444/15/7/760
