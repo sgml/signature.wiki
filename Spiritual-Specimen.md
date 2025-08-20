@@ -2616,6 +2616,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Our Lord, perfect for us our light and forgive us. Indeed, You are over all things competent.
 
+>If you forgive anyone his sins, they are forgiven; if you withhold forgiveness from anyone, it is withheld.
+
 >unite their hearts by the dominion
 
 >regard ye not one another as strangers. 
