@@ -135,6 +135,10 @@ backlinks_to_arkadium:
 * https://www.kirupa.com/html5/using_the_pythagorean_theorem_to_measure_distance.htm
 * https://mathmap.quantamagazine.org/N2.7
 
+### Incidence Tables
+
+###  Constraint Satisfaction Tables
+
 ## Origami
 * http://www.origametry.net/projectorigami/toc.html
 * https://choosewashingtonstate.com/microfliers-uses-origami-to-shape-shift/
