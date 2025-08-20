@@ -278,6 +278,7 @@ testing_serverless_code:
 * https://stackoverflow.com/questions/34196043/are-there-any-emulator-for-aws-lambda
 
 ## CLI
+* https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-options.html
 * https://docs.aws.amazon.com/en_en/cli/latest/userguide/cli-chap-troubleshooting.html
 * https://russell.ballestrini.net/working-with-botocores-awsconfig/
 * https://www.simplified.guide/aws/cli-configure-multiple-profiles
