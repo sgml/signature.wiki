@@ -526,7 +526,9 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >We restored you to your mother that she might be content and not grieve. And you killed someone, but We saved you from retaliation and tried you
 
->the truth that Jesus revealed is what inspires the prophets.
+>the truth that Jesus revealed is what inspires the prophets
+
+>knowing that everything had now been accomplished
 
 >killed the prophets without right
 
