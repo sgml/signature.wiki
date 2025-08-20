@@ -541,6 +541,7 @@ EFS (optional):
 ## Lambda
 * https://docs.aws.amazon.com/lambda/latest/dg/lambda-dg.pdf
 * https://dev.to/aws-builders/how-to-automate-compliance-checks-with-aws-audit-manager-2f8n
+* https://aws.amazon.com/blogs/architecture/rate-limiting-strategies-for-serverless-applications/
 * https://www.codementor.io/@nadaj/how-i-learned-that-a-lambda-can-t-be-stopped-vyu3dp9dy
 * https://9oelm.github.io/2019-03-17--deploying-a-serverless-crawler-with-python-+-lambda+dynamoDB/
 * https://d1.awsstatic.com/events/reinvent/2019/REPEAT_1_Finding_a_home_for_your_data_in_your_serverless_app_SVS223-R1.pdf
