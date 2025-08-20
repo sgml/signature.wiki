@@ -541,6 +541,7 @@ EFS (optional):
 
 ## Lambda
 * https://docs.aws.amazon.com/lambda/latest/dg/configuration-envvars.html
+* https://repost.aws/questions/QUhhaJ4kA6TTCtq1jHaRA-Ag/rate-limiting-in-aws-lambdas
 * https://docs.aws.amazon.com/lambda/latest/dg/lambda-dg.pdf
 * https://dev.to/aws-builders/how-to-automate-compliance-checks-with-aws-audit-manager-2f8n
 * https://aws.amazon.com/blogs/architecture/rate-limiting-strategies-for-serverless-applications/
