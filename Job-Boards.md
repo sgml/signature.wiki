@@ -765,6 +765,93 @@ footer:
 ## Legacy XSS Specialist
 * https://www.indeed.com/jobs?q=xss
 
+## Apache
+| Project   | Latest Release | CVE Count | Notes |
+|-----------|----------------|-----------|-------|
+| Hadoop    | 3.3.5          | 55        | Core framework for distributed storage and processing |
+| HDFS      | 3.3.5          | ~20       | Distributed file system, CVEs tracked under Hadoop |
+| Solr      | 9.8.0          | 43        | Search platform, often paired with HDFS or Nutch |
+| Lucene    | 9.12.0         | 1         | Text indexing library, foundation for Solr |
+| Nutch     | 1.21           | 2         | Web crawler using Lucene and Hadoop |
+| Impala    | 4.0.0          | 7         | MPP SQL engine for Hadoop, low-latency analytics |
+| Hive      | 4.0.0          | 18        | SQL-like query engine for Hadoop data |
+| Pig       | 0.17.0         | 5         | Dataflow scripting for ETL on Hadoop |
+| HBase     | 2.6.0          | 22        | NoSQL database on top of HDFS |
+| Oozie     | 5.2.1          | 6         | Workflow scheduler for Hadoop jobs |
+| Ambari    | 2.7.7          | 15        | Cluster provisioning and monitoring |
+| Tez       | 0.10.2         | 3         | DAG-based execution engine replacing MapReduce |
+| ZooKeeper | 3.9.1          | 11        | Coordination service for distributed systems |
+| Avro      | 1.11.3         | 4         | Data serialization system used across Hadoop stack |
+| Mahout    | 14.1           | 2         | Machine learning on Hadoop and Spark |
+| Spark     | 3.5.0          | 30        | General-purpose compute engine, often used with HDFS |
+| Flume     | 1.11.0         | 9         | Distributed log collection and ingestion |
+| Sqoop     | 1.4.7          | 6         | Data transfer between Hadoop and RDBMS |
+| Ozone     | 1.3.0          | 1         | Object store alternative to HDFS |
+
+### Ecosystem
+```
+                             +----------------------+
+                             |      User Layer      |
+                             |  (SQL, Search, ML)   |
+                             +----------+-----------+
+                                        |
+        +-------------------------------+-------------------------------+
+        |                               |                               |
++---------------+             +----------------+              +----------------+
+|     Hive      |<--SQL--->   |     Solr       |<--Search-->  |    Mahout      |
+| (Declarative) |             | (Search Engine)|              | (ML on Hadoop) |
++---------------+             +----------------+              +----------------+
+        |                               |                               |
+        +-------------------------------+-------------------------------+
+                                        |
+                             +----------+-----------+
+                             |     Compute Layer    |
+                             +----------+-----------+
+                                        |
+        +----------------+   +----------------+   +----------------+
+        |     Pig        |   |     Tez        |   |    Spark       |
+        | (ETL Scripts)  |   | (DAG Engine)   |   | (In-Memory)    |
+        +----------------+   +----------------+   +----------------+
+                                        |
+                             +----------+-----------+
+                             |     Storage Layer    |
+                             +----------+-----------+
+                                        |
+        +----------------+   +----------------+   +----------------+
+        |     HDFS       |   |     Ozone      |   |     HBase      |
+        | (Block Store)  |   | (Object Store) |   | (NoSQL DB)     |
+        +----------------+   +----------------+   +----------------+
+                                        |
+                             +----------+-----------+
+                             |  Ingestion & Export  |
+                             +----------+-----------+
+                                        |
+        +----------------+   +----------------+   +----------------+
+        |     Flume      |   |     Sqoop      |   |     Nutch      |
+        | (Log Ingest)   |   | (RDBMS Import) |   | (Web Crawl)    |
+        +----------------+   +----------------+   +----------------+
+                                        |
+                             +----------+-----------+
+                             |   Orchestration &    |
+                             |     Coordination     |
+                             +----------+-----------+
+                                        |
+        +----------------+   +----------------+   +----------------+
+        |     Oozie      |   |   ZooKeeper    |   |    Ambari      |
+        | (Workflow)     |   | (Coordination) |   | (Monitoring)   |
+        +----------------+   +----------------+   +----------------+
+                                        |
+                             +----------+-----------+
+                             |   Serialization &    |
+                             |     Governance       |
+                             +----------+-----------+
+                                        |
+        +----------------+   +----------------+   +----------------+
+        |     Avro       |   |     Impala     |   |     Lucene     |
+        | (Data Format)  |   | (Fast SQL)     |   | (Indexing)     |
+        +----------------+   +----------------+   +----------------+
+```
+
 ## Data Engineer
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=jupyter%20airflow
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=etl AND dice AND airflow
