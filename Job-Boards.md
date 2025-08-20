@@ -890,6 +890,7 @@ Keywords
 * https://scionnonprofitstaffing.com/search-jobs/?post_type=bullhornjoblisting&freetext=remote&employmentType=&onSite=&state=&city=&category[]=2000002&category[]=173866&_page=1
 * site:linkedin.com nonprofit jobs apply django 501(c)3
 
+* https://builtin.com/companies/type/social-impact-companies
 * https://github.com/monarch-initiative/dipper/blob/master/dipper/curie_map.yaml
 * postgres site:linkedin.com "fully remote" "united states" 501(c)(3)
 * site:linkedin.com 501(c)(3) civicrm
