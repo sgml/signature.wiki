@@ -1353,6 +1353,11 @@ reports=no
 * https://github.com/python/cpython/blob/main/Objects/dictobject.c
 
 ## pytest
+### TDD
+* https://blog.ganssle.io/articles/2021/11/pseudo-tdd-xfail.html
+* https://softwareengineering.stackexchange.com/questions/382501/whats-the-purpose-of-xfail-tests
+* https://blog.ganssle.io/articles/2021/11/pytest-xfail.html
+
 ### Best Practices
 * Use PytestReturnNotNoneWarning to mark tests that do not return None as outliers
 
