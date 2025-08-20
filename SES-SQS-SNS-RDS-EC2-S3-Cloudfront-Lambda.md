@@ -709,6 +709,7 @@ stages:
 * https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PostgreSQL.S3Import.html
 
 ## EC2
+* https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-spot-instances.html
 * https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/managing-users.html
 * https://aws.amazon.com/premiumsupport/knowledge-center/system-reachability-check/
 * https://www.portnox.com/cybersecurity-101/ssh-passwordless-login/
