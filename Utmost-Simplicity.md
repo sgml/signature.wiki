@@ -1893,6 +1893,30 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 * https://exrx.net/Stretches/PectoralisMinor/Doorway
 * https://exrx.net/Kinesiology/Posture
 
+## Animal Stretches
+| Animal   | Animal Stretch Name     | Muscles Used                        | Why the Animal Does It             | Human Equivalent (8th Grade)               |
+|----------|--------------------------|-------------------------------------|------------------------------------|--------------------------------------------|
+| Dog      | Play Bow                 | Shoulders, spine, front legs        | Gets ready to play or move         | Bend forward with hands and feet on ground |
+| Dog      | Full-Body Shake          | Belly, arms, legs                   | Loosens up muscles and tension     | Shake out your whole body                  |
+| Dog      | Rear Leg Stretch         | Hips, butt                          | Warms up before walking or running | Pull one leg back while standing           |
+| Dog      | Spine Twist              | Sides, back                         | Checks body position               | Twist your upper body while lying down     |
+| Cat      | Cat Stretch              | Back, belly                         | Wakes up the spine                 | Arch and dip your back like in yoga        |
+| Cat      | Paw Reach                | Shoulders, arms                     | Reaches for something              | Stretch your arms forward while sitting    |
+| Cat      | Hind Leg Push            | Back of legs, butt                  | Gets ready to jump or walk         | Bend over and reach for your toes          |
+| Cat      | Full-Body Elongation     | Whole body                          | Big morning stretch                | Stretch arms up and legs out               |
+| Bird     | Wing Stretch             | Shoulders, chest                    | Gets wings ready to move           | Stretch arms out to the sides              |
+| Bird     | Wing + Leg Combo         | Shoulders, hips, belly              | Balances both sides of body        | Stretch one arm and opposite leg           |
+| Bird     | Neck Roll                | Neck, shoulders                     | Loosens up neck and head           | Roll your head in a circle                 |
+| Bird     | Tail Fan                 | Lower back, butt                    | Shows off or balances              | Wiggle your hips or do a small back bend   |
+| Rabbit   | Forelimb Reach           | Shoulders, spine                    | Gets low to the ground             | Kneel and stretch forward                  |
+| Rabbit   | Hind Leg Kick            | Butt, back of legs                  | Gets ready to hop                  | Kick one leg back while standing           |
+| Rabbit   | Full-Body Yawn           | Belly, arms, legs                   | Wakes up whole body                | Big stretch with arms and legs             |
+| Rabbit   | Ear Tilt Stretch         | Neck, head                          | Tunes into sounds                  | Tilt your head to one side                 |
+| Hamster  | Forepaw Lift             | Shoulders, arms                     | Checks things out                  | Lift one arm up                            |
+| Hamster  | Spine Curl               | Back, belly                         | Gets comfy or wakes up             | Bend forward while sitting                 |
+| Hamster  | Hind Leg Push            | Butt, legs                          | Gets ready to climb                | Push one leg back                          |
+| Hamster  | Whisker Stretch          | Face, neck                          | Smells and explores                | Stretch your face and neck gently          |
+
 ## Simplest Rotations
 * https://exrx.net/Articulations/Spine
 * https://exrx.net/Kinesiology/Glossary
