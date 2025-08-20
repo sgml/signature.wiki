@@ -135,6 +135,116 @@ backlinks_to_arkadium:
 * https://www.kirupa.com/html5/using_the_pythagorean_theorem_to_measure_distance.htm
 * https://mathmap.quantamagazine.org/N2.7
 
+## Smart Animals: How Animals Use Shapes and Math
+### Pets
+- Dog
+  - What they do: find fast ways to get places, go around things
+  - How it helps: helps them get to toys or people quickly
+  - Math idea: shortest path — picking the fastest way to go
+
+- Cat
+  - What they do: jump high and land just right
+  - How it helps: helps them reach shelves or windows safely
+  - Math idea: curved jump — jumping in a smooth arc like a rainbow
+
+- Horse
+  - What they do: remember where things are, step over stuff
+  - How it helps: helps them walk or jump without bumping into things
+  - Math idea: space memory — remembering where things are and how far apart
+
+- Pig
+  - What they do: find their way in mazes, tell shapes apart
+  - How it helps: helps them learn and solve puzzles
+  - Math idea: shape sorting — knowing what shapes look like and picking the right one
+
+- Rat
+  - What they do: use corners and walls to find their way
+  - How it helps: helps them get back to food or their home
+  - Math idea: corner clues — using walls and angles to figure out where to go
+
+### Wild Friends
+- Carrion Crow
+  - What they do: pick out neat shapes from messy ones
+  - How it helps: helps them find food and solve puzzles
+  - Math idea: shape spotting — seeing squares and rectangles clearly
+
+- Honeybee
+  - What they do: look for flowers with pretty patterns
+  - How it helps: helps them find the best flowers to visit
+  - Math idea: symmetry — liking shapes that look the same on both sides
+
+- Orb-Weaver Spider
+  - What they do: build webs with perfect circles and lines
+  - How it helps: helps them catch bugs and stay safe
+  - Math idea: circle and angle — making round shapes with even spaces
+
+- Desert Ant
+  - What they do: walk far and still find their way home
+  - How it helps: helps them stay safe in hot places
+  - Math idea: angle walking — using turns and steps to go back home
+
+- Migratory Bird
+  - What they do: fly across the world using stars and wind
+  - How it helps: helps them find warm places to live
+  - Math idea: big map flying — using sky clues to follow a path
+
+## Smart Ideas
+- Shortest way: picking the fastest path
+- Turning: going around things the smart way
+- Jumping arc: jumping in a smooth curve
+- Shape check: knowing what shapes look like
+- Space memory: remembering where things are
+- Corner clues: using corners and walls to help find the way
+- Shape spotting: seeing neat shapes in messy places
+- Symmetry: liking shapes that match on both sides
+- Circle and angle: making round shapes with even lines
+- Angle walking: using turns to go the right way
+- Big map flying: following sky clues to travel far
+
+### Pool Geometry
+```
+  entities:
+    - cue_ball
+    - target_ball
+    - rails
+    - pockets
+  concepts:
+    - reflection: angle_in = angle_out
+    - triangle: cue → target → pocket
+    - rotation: spin and English
+    - coordinate_grid: table as XY plane
+  theorems:
+    - angle_reflection:
+        name: Law of Reflection
+        statement: ∠incidence = ∠reflection
+        application: bank shots, rail prediction
+    - triangle_consistency:
+        name: Triangle Sum Theorem
+        statement: ∠A + ∠B + ∠C = 180°
+        application: shot planning, cue-target-pocket geometry
+    - distance_estimation:
+        name: Pythagorean Theorem
+        statement: a² + b² = c²
+        application: estimating shot length, cue ball travel
+    - congruent_angles:
+        name: Alternate Interior Angles Theorem
+        statement: If two parallel lines are cut by a transversal, alternate interior angles are congruent
+        application: visualizing symmetry across rails
+    - tangent_contact:
+        name: Tangent Line Theorem
+        statement: A tangent to a circle is perpendicular to the radius at the point of contact
+        application: predicting spin interaction and contact angles
+    - coordinate_mapping:
+        name: Distance Formula
+        statement: √[(x₂ - x₁)² + (y₂ - y₁)²]
+        application: modeling table as grid, calculating ball-to-pocket paths
+  applications:
+    - bank_shots
+    - combo_shots
+    - cue_ball_control
+    - position_play
+```
+
 ### Incidence Tables
 
 ###  Constraint Satisfaction Tables
