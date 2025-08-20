@@ -1089,7 +1089,7 @@ hardcoded_hell_in_drupal_twig:
 * https://api.drupal.org/api/drupal/core%21misc%21print.css/10.x
 
 ### NPM + Decoupled Drupal
-* https://youtu.be/8BWS3cF3u-I
+* https://youtu.be/8BWS3cF3u-I0
 * https://www.drupal.org/about/core/policies/core-change-policies/frontend-developer-tools-for-drupal-core
 * https://www.drupal.org/docs/8/themes/bs-base/misc/node-package-managment
 * https://events.drupal.org/prague2022/sessions/drupal-state-and-need-javascript-sdk
@@ -1099,6 +1099,11 @@ hardcoded_hell_in_drupal_twig:
 * https://github.com/contentacms/contenta_vue_nuxt
 * https://drunomics.com/en/blog/nuxtjs-frontend-framework-decoupled-drupal-custom-elements
 * https://www.jrockowitz.com/blog/drupal-schema-api-ui-ux
+
+### NPM + Coupled Drupal
+* https://www.drupal.org/u/fredck
+* https://cksource.com/about-us/
+* https://toys.lerdorf.com/writing-an-oauth-provider-service
 
 ### Views RSS
 * https://yalesites.yale.edu/module-tutorials/views-rss
