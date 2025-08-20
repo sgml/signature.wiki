@@ -110,6 +110,10 @@ Approach:
      - Use PostgreSQL events pub/sub system for real-time updates.
      - Example: `LISTEN new_event; NOTIFY new_event, 'New data available';`
 ```
+### Self-Joins
+* https://www.atlassian.com/data/sql/how-to-find-duplicate-values-in-a-sql-table
+* https://www.datacamp.com/tutorial/sql-remove-duplicates
+* https://brickhouseconfessions.wordpress.com/2013/03/05/use-collect-to-avoid-the-self-join/
 
 ### Functions
 * https://www.slingacademy.com/article/ways-to-fix-postgresql-invalid-datetime-format-error/
