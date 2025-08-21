@@ -2093,7 +2093,7 @@ https://jsonresume.org
 * "java 21" site:greenhouse.io
 
 ## Keycloak / OAuth / OpenID / WS-Federation / WS-Security / SAML / Active Directory
-* https://www.cityofhopejobs.org/job/8205/sr-active-directory-engineer-information-technology-us/
+* https://builtin.com/jobs/remote?search=keycloak&country=USA&allLocations=true
 * https://www.linkedin.com/jobs/search/?geoId=92000000&keywords=oauth
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=WS-Federation
 * certified site:linkedin.com remote "west coast" saml -gcp -azure
