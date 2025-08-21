@@ -526,16 +526,14 @@ https://github.com/foo/bar/compare/master...develop
 
 ### Github Actions Environment Variables
 
-# GitHub Actions Environment Variables
-
-## Workflow and Run Information
+#### Workflow and Run Information
 - `GITHUB_WORKFLOW`
 - `GITHUB_RUN_ID`
 - `GITHUB_RUN_NUMBER`
 - `GITHUB_ACTION`
 - `GITHUB_ACTIONS`
 
-## Repository Information
+#### Repository Information
 - `GITHUB_REPOSITORY`
 - `GITHUB_REPOSITORY_OWNER`
 - `GITHUB_REF`
@@ -543,18 +541,18 @@ https://github.com/foo/bar/compare/master...develop
 - `GITHUB_REF_TYPE`
 - `GITHUB_SHA`
 
-## Runner Information
+#### Runner Information
 - `GITHUB_WORKSPACE`
 - `RUNNER_OS`
 - `RUNNER_ARCH`
 - `RUNNER_TEMP`
 - `RUNNER_TOOL_CACHE`
 
-## Event Information
+#### Event Information
 - `GITHUB_EVENT_NAME`
 - `GITHUB_EVENT_PATH`
 
-## Secret Information
+#### Secret Information
 - Secrets added in the repository settings, e.g., `MY_SECRET`
 
 ### Run once a day
@@ -592,6 +590,27 @@ jobs:
 
 https://briangrinstead.com/blog/publishing-vite-project-to-github-pages/
 
+### Comparison to cron and Apache Airflow
+
+This table shows which Airflow features can be replaced with simpler tools like GitHub Actions or EC2 cron jobs. It uses plain language and includes notes on CPU and memory usage.
+
+| Airflow Feature              | GitHub Actions Version         | EC2 Cron Job Version             | What It Means                              | CPU Requirements         | Memory Requirements       |
+|-----------------------------|--------------------------------|----------------------------------|---------------------------------------------|--------------------------|---------------------------|
+| **Scheduled Tasks**         | `on: schedule` with cron       | `crontab` entries                | Run tasks at specific times                 | Very low – just a trigger| Very low                  |
+| **One-Step Jobs**           | Single job step                | Shell or Python script           | Do one thing, like delete files or call API | Low to medium – depends on task | Low to medium – depends on task |
+| **Set Up Environment**      | `runs-on:` + setup actions     | EC2 bootstrap or AMI             | Prepare the machine before running jobs     | Medium – container or VM startup | Medium – container or VM setup |
+| **Basic Logging**           | GitHub logs                    | Redirect output to log files     | Save what happened during the job           | Very low                 | Low                       |
+| **Alerts (Success/Fail)**   | Slack/email on failure         | `mail` or webhook on exit        | Notify someone if job worked or failed      | Very low                 | Very low                  |
+| **Retry if Fails**          | `continue-on-error` + retries  | Retry loop in script             | Try again if something goes wrong           | Low to medium – retry adds load | Low to medium            |
+| **Use Variables**           | Inputs or env vars             | Script args or env vars          | Change settings without editing the script  | Negligible               | Negligible                |
+| **Keep Secrets Safe**       | GitHub Secrets                 | AWS Secrets Manager or `.env`    | Hide passwords or keys                      | Very low                 | Low                       |
+
+Some Airflow features are harder to replicate with simple tools:
+
+- Task dependencies and branching
+- Waiting for events (like a file arriving)
+- Monitoring lots of jobs at once
+- Visual dashboards and retry control
 
 ## References
 
