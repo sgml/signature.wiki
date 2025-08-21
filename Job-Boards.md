@@ -1067,13 +1067,15 @@ organizations_using_vue_js:
 
 ### Back-end Oriented
 ```
-organizations_using_laravel_or_symfony:
+organizations_using_laravel_or_symfony_or_keycloak:
   - organization: Charity Navigator 
   - organization: The Explorers Network 
   - organization: Amnesty International
 ```
+* https://builtin.com/jobs/remote?search=Impala&country=USA&allLocations=true
 * https://trends.builtwith.com/websitelist/Laravel
 * https://trends.builtwith.com/websitelist/symfony-PHP-Framework
+* https://www.mediawiki.org/wiki/Cli/ref/mw_docker_keycloak
 
 ### Finance Oriented
 - [Financial Health Network](https://finhealthnetwork.org/)
