@@ -39,4 +39,5 @@ To copy new data to the local db instance:
 
 ## Gotchas
 * https://github.com/sqlalchemy/alembic/issues/241
+* https://github.com/sqlalchemy/alembic/issues/277
 * https://medium.com/@sethsubr/handling-postgresql-invalid-input-syntax-for-integer-null-while-type-casting-a-column-declared-5debfb3e864b
