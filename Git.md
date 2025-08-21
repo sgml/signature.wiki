@@ -68,6 +68,8 @@ To sync a new repo, make a new folder and go to it:
 <pre>
 mkdir foobarbaz
 cd foobarbaz
+</pre>
+
 Create the directories, initialize the local git repo, and copy the code locally, create a branch:
 
     mkdir framework
