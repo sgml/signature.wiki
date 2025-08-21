@@ -605,6 +605,7 @@ This table shows which Airflow features can be replaced with simpler tools like 
 | **Use Variables**           | Inputs or env vars             | Script args or env vars          | Change settings without editing the script  | Negligible               | Negligible                |
 | **Keep Secrets Safe**       | GitHub Secrets                 | AWS Secrets Manager or `.env`    | Hide passwords or keys                      | Very low                 | Low                       |
 
+
 Some Airflow features are harder to replicate with simple tools:
 
 - Task dependencies and branching
