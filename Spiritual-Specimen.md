@@ -268,8 +268,22 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >A man cannot serve two masters
 
->And that to your Lord is the finality And that it is He who makes [one] laugh and weep And that it is He who causes death and gives life And that He creates the two mates - the male and female - From a sperm-drop when it is emitted And that [incumbent] upon Him is the next creation And that it is He who enriches and suffices And that it is He who is the Lord of Sirius And that He destroyed the first [people of] 'Aad And Thamud - and He did not spare [them] - And the people of Noah before. Indeed, it was they who were [even] more unjust and oppressing.
+>And that He creates the two mates - the male and female - From a sperm-drop when it is emitted And that [incumbent] upon Him is the next creation And that it is He who enriches and suffices And that it is He who is the Lord of Sirius And that He destroyed the first [people of] 'Aad And Thamud - and He did not spare [them] - And the people of Noah before. Indeed, it was they who were [even] more unjust and oppressing.
+
+>That no bearer of burdens will bear the burden of another
  
+>And that there is not for man except that [good] for which he strives
+
+>And that his effort is going to be seen -
+
+>Then he will be recompensed for it with the fullest recompense
+
+>And that to your Lord is the finality
+
+>And that it is He who causes death and gives life
+
+>And that it is He who makes [one] laugh and weep
+
 >mankind, fear your Lord. Indeed, the convulsion of the [final] Hour is a terrible thing.
 
 >A time for war, and a time for peace
