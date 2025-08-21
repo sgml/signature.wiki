@@ -33,6 +33,30 @@ CQRS means that your read and write models become separate. Instead of interacti
 | **mod_wsgi**             | **Phusion Passenger**        | N/A                   | **django-wsgi**       | **spring-wsgi**            |
 
 
+### Web Search Automation
+#### Perl -> Java -> OCaml
+
+## Framework Migration Table: From WWW::Mechanize → Nutch → Ocamlnet
+
+| Dimension                        | WWW::Mechanize (Perl)                                                                 | Nutch (Java)                                                                 | Ocamlnet (OCaml)                                                                 |
+|----------------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| **Era**                          | Early 2000s                                                                            | Mid 2000s–2010s                                                              | 2010s–present                                                                    |
+| **Philosophy**                   | Agent-based automation, HTML traversal                                                 | Web-scale crawling + indexing                                                | Typed, compositional, semantic filtering                                         |
+| **Search Metaphor**              | Traversal as mimicry — simulating user behavior                                        | Crawling as ingestion — absorbing the web                                   | Traversal as epistemic filtering — refining symbolic knowledge                   |
+| **Indexing Model**               | None native; relies on external parsing                                                | Built-in inverted index via Lucene core                                      | Custom indexing via typed modules or external stores                             |
+| **Query Language**               | Not applicable; navigation-focused                                                     | Lucene-style query syntax                                                    | Functional predicates and filter chains                                          |
+| **Deployment Context**           | Local scripts, scraping agents                                                         | Distributed crawling clusters                                                | Embedded systems, semantic web, static analysis                                  |
+| **Extensibility**                | CPAN modules, regex, form automation                                                   | Plugin architecture, Hadoop integration                                      | Functor-based composition, module overlays                                       |
+| **Tradeoffs**                    | High control, low abstraction                                                          | High scale, moderate complexity                                              | High precision, steep learning curve                                              |
+| **Symbolic Overlay**             | Search as agent mimicry — the scout navigating terrain                                 | Search as web digestion — the harvester consuming content                    | Search as semantic traversal — the curator filtering meaning                     |
+| **RSS Interop**                  | Full support via `XML::RSS`, `Feed::Find`; feeds treated as pollable terrain           | Limited support; feeds crawled as static content                             | Strong support via `Netrss`, `Netchannel`; feeds treated as typed streams        |
+| **AtomPub Support**              | Partial support via `XML::Atom`; not idiomatic                                         | Not native; Atom feeds treated as crawlable documents                        | Full support via `Netatom`; publishing and feed parsing as first-class features  |
+| **WebDAV Support**               | Not supported natively; requires external modules                                      | Not supported                                                                | Full support via `Netwebdav`; typed resource manipulation                        |
+| **RSS Enclosures (Podcasting)**  | Manual extraction of `<enclosure>` tags; used in scripted podcast polling              | Enclosures crawled but not semantically parsed                               | Typed support via `Netrss`; enclosures treated as streamable media resources     |
+| **Known CVEs**                   | Minor CVEs over time; mostly HTML parsing and unsafe redirects                         | Multiple CVEs including remote code execution and path traversal             | Very few public CVEs; low exposure but limited visibility in mainstream databases|
+| **Latest Release Date**          | March 2025 — version 2.05                                                              | July 20, 2025 — version 1.21                                                 | January 8, 2025 — part of OCaml 5.3 ecosystem                                    |
+
+
 ### Rails Middleware for XSLT
 #### Implementation
 ```
