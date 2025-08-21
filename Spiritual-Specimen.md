@@ -835,6 +835,10 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them, they say peace
 
+>Indeed, there was a party of My servants who said, 'Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful.'
+
+>But you took them in mockery to the point that they made you forget My remembrance, and you used to laugh at them.
+
 >Be not ignorant of anything in a great matter or a small.
 
 >The house of Israel has surrounded me with deceit. But Judah still walks with God
