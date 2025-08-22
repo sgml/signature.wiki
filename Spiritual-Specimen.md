@@ -2648,6 +2648,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And that only for myne owne sake, yea euen for myne owne sake wyll I do this: or els what dishonour woulde they do to my name? surely I wyll not geue my glorie vnto another.
 
+>Verily the most necessary thing is contentment under all circumstances; by this one is preserved from morbid conditions and lassitude. Yield not to grief and sorrow: they cause the greatest misery. Jealousy consumeth the body and anger doth burn the liver: avoid these two as you would a lion.
+
 https://biblescan.com/search.php?q=%22do+not+trust%22
 
 ### Proverbs 30:30 
