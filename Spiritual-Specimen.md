@@ -2125,6 +2125,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >The bolts of your gates will be iron and bronze, and your strength will equal your days
 
+>His chest is as hard as a rock, as hard as a lower millstone!
+
 >Wherever he directs him, he brings no good. Is he equal to one who commands justice, while he is on a straight path?
 
 >a slave owned by quarreling partners and another belonging exclusively to one man - are they equal in comparison
