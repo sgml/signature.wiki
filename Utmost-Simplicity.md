@@ -517,6 +517,11 @@ w3c_table_related_paths:
 1. Tire Man: https://commons.wikimedia.org/wiki/File:Tire_man_front_view_animation.png
 2. Stick Man: https://commons.wikimedia.org/wiki/File:Stickman_waving.gif
 
+## Simplest Cartoon Company
+1. https://tvtropes.org/pmwiki/pmwiki.php/Creator/FamousStudios
+1. https://newqualitipedia.telepedia.net/wiki/Category:Golden_Age_cartoons
+1. https://www.lddb.com/collection.php?action=list&user=audiovent&max=250&cat=picture&key=4
+
 ## Simplest Cartoon Generator
 1. https://scratch.mit.edu/search/projects?q=cartoon
 1. site:archive.org "public domain cartoons"
