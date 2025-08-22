@@ -513,6 +513,11 @@ https://github.com/foo/bar/compare/master...develop
 * https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-variables
 * https://docs.github.com/en/actions/reference/workflows-and-actions/contexts
 
+### PythonPath
+* https://stackoverflow.com/questions/79633383/issue-with-path-in-github-actions-using-python
+* https://stackoverflow.com/questions/70415156/github-action-ubuntu-add-to-pythonpath
+* https://packaging.python.org/en/latest/guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/
+
 ### OIDC
 * https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws
 * https://aws.amazon.com/blogs/security/use-iam-roles-to-connect-github-actions-to-actions-in-aws/
