@@ -517,7 +517,8 @@ https://github.com/foo/bar/compare/master...develop
 * https://stackoverflow.com/questions/79633383/issue-with-path-in-github-actions-using-python
 * https://stackoverflow.com/questions/70415156/github-action-ubuntu-add-to-pythonpath
 * https://packaging.python.org/en/latest/guides/publishing-package-distribution-releases-using-github-actions-ci-cd-workflows/
-
+* 
+https://www.ianwootten.co.uk/2020/10/23/publishing-to-pypi-using-github-actions/
 ### OIDC
 * https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws
 * https://aws.amazon.com/blogs/security/use-iam-roles-to-connect-github-actions-to-actions-in-aws/
