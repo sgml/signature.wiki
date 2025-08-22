@@ -288,6 +288,8 @@ Casey White: Phone: (209) 238-1705 Email:  [cwhite@stancoe.org](mailto:cwhite@st
 
 https://www.larpd.org/summer-nature-camp
 
+https://www.pinterest.com/pin/212584044881191371/
+
 https://www.merryhillschool.com/preschools/modesto/roseburg-ave/programs/summer-camp/
 
 https://www.merryhillschool.com/elementary/san-jose/north-capitol-ave/camps/summer-camp/
