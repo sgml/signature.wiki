@@ -101,6 +101,7 @@ And the corresponding JSON:
 ## Code
 * https://stackoverflow.com/questions/14923044/regular-expression-in-python-for-matching-strings-in-a-csv-file
 * https://stackoverflow.com/questions/41573301/grabbing-csv-information-with-regex-in-python
+* https://softwareengineering.stackexchange.com/questions/166454/can-the-csv-format-be-defined-by-a-regex
 * https://medium.com/@MedvedevTheDev/xmlparser-working-with-rss-feeds-in-swift-86224fc507dc
 * https://sitestory.dk/excel_vba/csv-file-import.htm
 * https://softeng.oicr.on.ca/robert_tisma/2017/07/19/writing-csv-files/
