@@ -446,10 +446,11 @@ w3c_table_related_paths:
 ## Simplest Social Capital Exchange
 1. https://www.gametz.com
 1. https://sourceforge.net/blog/github-is-ending-subversion-svn-support-subversion-and-sourceforge/
-
+ 
 ## Simplest Social Capital Study
 1. https://www.acton.org/religion-liberty/volume-33-number-1/black-church-world-within-world
 1. https://www.sapiens.org/archaeology/domestication-dogs/
+1. https://www.insidephilanthropy.com/home/in-2015-ford-made-a-huge-bet-on-unrestricted-multi-year-support-what-has-it-learned
 
 ## Simplest Social Profile Exchange
 1. https://coder.social
