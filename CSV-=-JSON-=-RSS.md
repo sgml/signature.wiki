@@ -95,10 +95,12 @@ And the corresponding JSON:
 * https://en.wikipedia.org/wiki/Comparison_of_software_and_protocols_for_distributed_social_networking#cite_note-55
 * https://en.wikipedia.org/wiki/Open_Collaboration_Services
 
-## Tools
+## Services
 * https://csvconverter.biz/
 
 ## Code
+* https://stackoverflow.com/questions/14923044/regular-expression-in-python-for-matching-strings-in-a-csv-file
+* https://stackoverflow.com/questions/41573301/grabbing-csv-information-with-regex-in-python
 * https://medium.com/@MedvedevTheDev/xmlparser-working-with-rss-feeds-in-swift-86224fc507dc
 * https://sitestory.dk/excel_vba/csv-file-import.htm
 * https://softeng.oicr.on.ca/robert_tisma/2017/07/19/writing-csv-files/
