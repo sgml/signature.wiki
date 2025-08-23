@@ -75,6 +75,75 @@ nmap l <Right>
 imap <Up> <Up>
 </pre>
 
+### Vim Cheat Sheet
+
+1. How do I indent a given number of lines by 4 spaces in Vim?
+
+   Use visual line mode (`V`) to select the lines, then press `>` to indent.  
+   Or use `:start,end>` to indent a range, e.g. `:10,20>`.  
+   Make sure `:set shiftwidth=4` is configured to control the indent width.
+
+2. How do I de-indent lines in Vim?
+
+   Select lines in visual mode with `V`, then press `<` to shift left.  
+   Or use `:start,end<` to de-indent a range, e.g. `:10,20<`.
+
+3. How do I find the next empty newline in Vim?
+
+   Use `/^$` to search for a blank line.  
+   Press `n` to jump to the next match.
+
+4. How do I find the next `'''` comment block in Vim?
+
+   Use `/'''` to search for triple single quotes.  
+   In Python, this often marks a docstring or block comment.
+
+5. How do I highlight all regex matches in Vim?
+
+   Use `:match Search /pattern/` to highlight matches.  
+   Or enable persistent highlighting with `:set hlsearch` and search using `/pattern`.
+
+6. How do I find and replace all regex matches with an empty string in Vim?
+
+   Use `:%s/pattern//g` to remove all matches of `pattern`.
+
+7. How do I find and replace all regex matches with a newline in Vim?
+
+   Use `:%s/pattern/\r/g` — `\r` inserts a newline in Vim’s regex engine.
+
+8. How do I find and replace all emojis with an empty string in Vim?
+
+   Use `:%s/[\u{1F600}-\u{1F64F}]//g` to remove emoticons.  
+   Extend the range for other emoji blocks as needed.  
+   Requires `:set encoding=utf-8` and Unicode-compatible Vim build.
+
+9. How do I persist the Vim cache of the command history between instances of Vim?
+
+   Add `set viminfo='100,<1000,s10,h` to your `.vimrc`.  
+   This enables saving command history, search history, and more.  
+   Vim writes this to a `.viminfo` file on exit and loads it on startup.
+
+10. How do I persist the Vim cache of the clipboard between instances of Vim?
+
+   Vim does not persist clipboard contents across sessions by default.  
+   To simulate persistence, you can write clipboard contents to a register or file manually.  
+   For example: `:let @a = @+` saves the system clipboard to register `a`.  
+   You could then write it to a file with `:put a | w >> ~/.vim_clipboard_cache`.
+
+11. How do I print the vimrc from within Vim?
+
+   Use `:scriptnames` to see all loaded scripts including your `.vimrc`.  
+   Or use `:e $MYVIMRC` to open it directly.  
+   To print its contents to the terminal, use `:redir` like this:  
+   `:redir => output | silent! execute 'e $MYVIMRC' | redir END | echo output`
+
+12. How do I update vimrc from within Vim?
+
+   Use `:e $MYVIMRC` to open your vimrc file directly.  
+   Make edits as needed, then save with `:w`.  
+   To apply changes without restarting Vim, run `:source $MYVIMRC`.
+
+
 ### Vim Script
 
 #### Refactoring
