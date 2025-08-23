@@ -2595,6 +2595,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * http://swfans.wikia.com/wiki/The_Sith_Lords_Restored_Content_Mod
 * http://www.gamercize.net/
 * https://sites.google.com/site/ashholt/ps2softmod
+* https://www.moddb.com/mods/resident-evil-4-2d-edition-for-gzdoomlzdoomdelta-touch/downloads
 
 ## Flash Backup
 * https://sites.google.com/site/completesg/how-to-use/triiforce
