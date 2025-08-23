@@ -1173,6 +1173,7 @@ Playstation Now Streaming Console (UPC: 711719052418)
 
 ### E-Shop
 * Tales of Kenzera: Zau
+* Yars Recharged
 * Billion Road
 * Bomb Rush Cyberfunk
 * The Church in the Darkness
