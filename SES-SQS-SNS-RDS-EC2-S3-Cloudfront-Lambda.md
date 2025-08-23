@@ -720,7 +720,7 @@ stages:
 * https://docs.aws.amazon.com/efs/latest/ug/mounting-fs-mount-cmd-dns-name.html
 * https://docs.aws.amazon.com/efs/latest/ug/mount-multiple-ec2-instances.html
 * https://repost.aws/knowledge-center/ecs-problems-with-efs-dns-name
-
+* https://luppeng.wordpress.com/2024/10/23/obtaining-efs-mount-target-ips-in-the-same-az-id-when-mounting-across-vpcs/
 
 ## Elastic Beanstalk
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features-managing-env-tiers.html
