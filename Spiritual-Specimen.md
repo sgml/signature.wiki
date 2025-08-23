@@ -62,7 +62,7 @@
 
 >Stop sinning
 
->exalted and full
+>what is exalted among men is an abomination
 
 >let him say 'No' to himself
 
@@ -1871,6 +1871,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >do not become divided
 
 >who have divided their religion and become sects 
+
+>made its people into factions
 
 >So powerful is the light of unity that it can illuminate the whole earth!
 
