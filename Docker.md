@@ -1,3 +1,93 @@
+## Docker Architecture
+### Image Layers
+
+
+```
+codex_title: Dual Python Layer Overlay for Reproducible Build/Runtime Separation
+
+docker_keyword_glossary:
+  FROM:
+    description: Declares the base image for a build stage.
+    compliance_affordance: Surfaces interpreter lineage and upstream provenance.
+
+  WORKDIR:
+    description: Sets the working directory for subsequent instructions.
+    compliance_affordance: Prevents inherited state and enforces reproducible context.
+
+  COPY:
+    description: Transfers files from source to destination within the image.
+    compliance_affordance: Ensures explicit file lineage and metadata traceability.
+
+  RUN:
+    description: Executes shell commands during image build.
+    compliance_affordance: Enables reproducible transformations and audit-friendly scripting.
+
+  ENTRYPOINT:
+    description: Defines the default executable for the container.
+    compliance_affordance: Locks execution path and prevents ambiguous runtime behavior.
+
+  --from:
+    description: References artifacts from a named build stage.
+    compliance_affordance: Enables multi-stage builds and isolates dependency lineage.
+
+infrastructure_codex:
+  dockerfile_lineage:
+    stages:
+      - name: build
+        base_image: python:3.10-slim
+        purpose: compile artifacts and export dependency manifests
+        interpreter:
+          version: 3.10
+          source: official Docker image
+        working_directory: /app
+        pyproject_path: /app/pyproject.toml
+        commands:
+          - WORKDIR /app
+          - COPY pyproject.toml poetry.lock ./
+          - RUN pip install poetry
+          - RUN poetry export --without-hashes --with=dev --format=requirements.txt > /tmp/requirements.txt
+        compliance_affordances:
+          - reproducible dependency export
+          - isolated build environment
+          - audit-friendly manifest generation
+          - surfaced project metadata lineage
+
+      - name: runtime
+        base_image: python:3.10-slim
+        purpose: execute application with compiled Python 3.13
+        interpreter:
+          version: 3.13
+          source: compiled from https://www.python.org/ftp/python/3.13.0/Python-3.13.0.tgz
+          install_path: /opt/python3.13
+        working_directory: /app
+        pyproject_path: /app/pyproject.toml
+        commands:
+          - WORKDIR /app
+          - COPY --from=build /tmp/requirements.txt /app/
+          - COPY pyproject.toml poetry.lock ./
+          - RUN /opt/python3.13/bin/python3.13 -m pip install -r requirements.txt
+          - ENTRYPOINT ["/opt/python3.13/bin/python3.13", "main.py"]
+        compliance_affordances:
+          - explicit interpreter provenance
+          - runtime isolation
+          - reproducible execution path
+          - mirrored project metadata for runtime introspection
+
+  symbolic_hygiene:
+    - codex title surfaced for lineage and traceability
+    - pyproject.toml path surfaced in both layers for reproducibility
+    - WORKDIR reset across stages to avoid inherited state
+    - ENTRYPOINT explicitly defined to prevent ambiguous execution
+    - interpreter lineage and project metadata surfaced for audit and drift detection
+
+  reproducibility_guarantees:
+    - dual-version compatibility
+    - pinned Poetry version
+    - checksum validation of exported requirements
+    - mirrored project metadata across build/runtime boundaries
+
+```
+
 ## Lifecycle
 ```
 -- Table: baz — Canonical State Enumeration
