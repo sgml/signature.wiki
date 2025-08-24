@@ -868,6 +868,7 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 ## Simplest Open Source Delegation
 1. https://github.com/eslint/eslint/graphs/contributors
 1. https://github.com/nuxt/eslint-config
+1. https://en.m.wikipedia.org/wiki/Encyclopedia
 
 ## Simplest Open Source Contributor Guide
 1. https://civicrm.org/how-things-get-done
