@@ -1,3 +1,8 @@
+## Docker Ontology
+* https://learn.microsoft.com/en-us/dotnet/architecture/microservices/container-docker-introduction/docker-terminology
+* https://docs.docker.com/reference/glossary/
+* https://manpages.ubuntu.com/manpages/xenial/man5/Dockerfile.5.html
+
 ## Docker Architecture
 ### Image Layers
 
