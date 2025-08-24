@@ -10,6 +10,8 @@
 
 >Deep learning is also highly susceptible to bias. When Google's facial recognition system was initially rolled out, for instance, it tagged many black faces as gorillas.
 
+>AI can only do predictable things.
+
 ## Child Psychology
 * https://www.hackster.io/Fryden-Learning/ai-and-machine-learning-for-kids-2baa1f
 * https://machinelearningforkids.co.uk/#!/worksheets
