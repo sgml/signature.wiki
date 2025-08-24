@@ -1,3 +1,32 @@
+## Quotes Defending ASCII Art
+
+>ASCII art is proof that creativity thrives under constraint
+
+>It's not just art—it's a rebellion against bloat
+
+>ASCII art is the soul of the terminal.
+
+>Add a touch of art to your boring text.
+
+>All ASCII art is free to use… a touch of text-based creativity.
+
+## Quotes
+```
+ascii_art_automation:
+  constraints:
+    - low-resolution symbolic medium
+    - semantic compression loss
+    - character weight ambiguity
+    - layout fragility
+  compliance_affordances:
+    - grayscale mapping (limited)
+    - monospaced rendering (required)
+    - symbolic intent (missing)
+  reproducibility:
+    - partial (requires human tuning)
+    - fragile across fonts and terminals
+```
+
 ## ASCII ALPHABET
 
 * https://www.youtube.com/watch?v=GMF2Z1EZHXk
