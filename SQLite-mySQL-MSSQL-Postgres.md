@@ -1,6 +1,9 @@
 ## Keywords
 * https://docs.data.world/documentation/sql/concepts/advanced/WITH.html%20
 * https://topanswers.xyz/databases
+### Keywprd serach
+
+* https://www.tigerdata.com/learn/full-text-search-vs-vector-search
 
 ## SQLite Adapter
 
