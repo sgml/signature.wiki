@@ -16,6 +16,7 @@
 * Erlang: URI Template ( https://github.com/ninenines/cowlib/blob/master/src/cow_uri_template.erl)
 * Haskell: Elm Compiler ( https://github.com/elm/compiler )
 * Haskell: PureScript Compiler ( https://github.com/purescript/purescript )
+* Ocaml: Ocamlnet (https://opam.ocaml.org/packages/ocamlnet/)
 * Ocaml: HHVM (https://docs.hhvm.com/hack/reference/function/HH.Client.typecheck/)
 * Ocaml: MirageOS (https://mirage.io/)
 * Ocaml: logoturtle (https://github.com/cmaes/logoturtle)
