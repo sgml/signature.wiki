@@ -1,3 +1,12 @@
+## Operating Systems Programming
+* https://www.youtube.com/watch?v=QQKD3ul0R0U
+* https://www.youtube.com/watch?v=zqFDEDl5Zes
+* https://www.youtube.com/watch?v=GEkxyA2FwW0
+
+## OPAM
+* https://www.youtube.com/watch?v=GEkxyA2FwW0
+* https://opam.ocaml.org/blog/opam-2-0-0/
+
 ## Structured Pattern Matching
 ```
 type token = 
