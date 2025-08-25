@@ -702,6 +702,11 @@ UIML is an abstraction which can be used to generate XSLT, JSX, or any other tag
 
 ## Transclusion
 
+### MediaWiki
+* https://en.wikipedia.org/wiki/Template:Short_URL
+* https://en.wikipedia.org/wiki/Help:Transclusion
+* https://www.mediawiki.org/wiki/Transclusion
+
 Slots in web components vs XSLT transclusion
 ### Slots in Web Components
 
