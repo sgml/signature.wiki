@@ -1,9 +1,13 @@
 ## Keywords
 * https://docs.data.world/documentation/sql/concepts/advanced/WITH.html%20
 * https://topanswers.xyz/databases
-### Keywprd serach
+
+### Vector Search
 
 * https://www.tigerdata.com/learn/full-text-search-vs-vector-search
+* https://stackoverflow.com/questions/55209116/indexing-dbpedia-datasets-onto-elasticsearch
+* https://neo4j.com/blog/knowledge-graph/knowledge-graph-search-elasticsearch-neo4j/
+* https://project-a.github.io/on-site-search-design-patterns-for-e-commerce/
 
 ## SQLite Adapter
 
