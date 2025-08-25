@@ -1,3 +1,79 @@
+## Localhost vs CI
+
+<table border="1" cellpadding="8" cellspacing="0">
+  <thead>
+    <tr>
+      <th>CircleCI<br><small>(.circleci/config.yml)</small></th>
+      <th>GitLab CI<br><small>(.gitlab-ci.yml)</small></th>
+      <th>GitHub Actions<br><small>(.github/workflows/main.yml)</small></th>
+      <th>Docker Compose<br><small>(docker-compose.yml)</small></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><pre>
+version: 2.1
+jobs:
+  build:
+    docker:
+      - image: cimg/python:3.10
+    steps:
+      - checkout
+      - run:
+          name: Diagnostics
+          command: |
+            echo "User: $(whoami)"
+            echo "CPU: $(nproc)"
+            echo "Memory:"
+            free -h
+            env | grep CIRCLE
+      </pre></td>
+      <td><pre>
+stages:
+  - build
+build-job:
+  image: python:3.10
+  script:
+    - echo "User: $(whoami)"
+    - echo "CPU: $(nproc)"
+    - echo "Memory:"
+    - free -h
+    - env | grep CI
+      </pre></td>
+      <td><pre>
+name: CI Diagnostics
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+      - name: Diagnostics
+        run: |
+          echo "User: $(whoami)"
+          echo "CPU: $(nproc)"
+          echo "Memory:"
+          free -h
+          env | grep GITHUB
+      </pre></td>
+      <td><pre>
+version: '3.8'
+services:
+  diagnostics:
+    image: python:3.10
+    entrypoint: /bin/bash
+    command: >
+      -c "echo 'User: $(whoami)' &&
+          echo 'CPU: $(nproc)' &&
+          echo 'Memory:' &&
+          free -h &&
+          env | grep DOCKER"
+      </pre></td>
+    </tr>
+  </tbody>
+</table>
+
 ## Docker Ontology
 * https://learn.microsoft.com/en-us/dotnet/architecture/microservices/container-docker-introduction/docker-terminology
 * https://docs.docker.com/reference/glossary/
