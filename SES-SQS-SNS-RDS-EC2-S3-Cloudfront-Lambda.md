@@ -723,6 +723,7 @@ stages:
 * https://luppeng.wordpress.com/2024/10/23/obtaining-efs-mount-target-ips-in-the-same-az-id-when-mounting-across-vpcs/
 
 ## Elastic Beanstalk
+* https://vardhmanandroid2015.medium.com/beginners-guide-from-localhost-to-the-cloud-deploying-a-full-stack-docker-app-to-aws-elastic-389cce95220e
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features-managing-env-tiers.html
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/using-features.rolling-version-deploy.html
 * https://repost.aws/knowledge-center/elastic-beanstalk-deletion-failure
