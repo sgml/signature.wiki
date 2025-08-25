@@ -2232,6 +2232,9 @@ https://lincolncemetery.org/index.php/gaming-engine-preserves-black-cemetery/
 1. https://www.theguardian.com/lifeandstyle/2000/jul/16/foodanddrink.raceandreligion
 1. https://www.gofundme.com/f/uc5ed-the-dwayne-mcduffie-fund
 
+## Simplest Ontology
+* https://www.kanopy.com/en/hayward/category/29288
+* https://www.kanopy.com/en/hayward/category/13079
 
 ## Simplest Org Chart
 1. https://archive.org/about/bios.php
