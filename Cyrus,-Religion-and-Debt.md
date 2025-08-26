@@ -148,3 +148,4 @@ religious_and_ethical_considerations_against_polygamy:
 * https://literatureandhistory.com/episode-006-the-pros-and-cons-of-wisdom/
 * https://ancientegyptianhistory.wordpress.com/2023/02/19/timeless-wisdom-from-ancient-egypt-applying-the-instructions-of-kagemni-to-your-modern-day-to-day/
 * https://ia800507.us.archive.org/30/items/TeachingsOfPtahhotep/Teachings%20of%20Ptahhotep.pdf
+* https://davidgraeber.org/articles/to-have-is-to-owe/
