@@ -150,3 +150,4 @@ religious_and_ethical_considerations_against_polygamy:
 * https://ia800507.us.archive.org/30/items/TeachingsOfPtahhotep/Teachings%20of%20Ptahhotep.pdf
 * https://davidgraeber.org/articles/to-have-is-to-owe/
 * https://nathancolquhoun.com/2012/11/29/the-difference-between-owing-someone-a-favor-and-owing-someone-a-debt/
+* https://crookedtimber.org/2012/02/25/too-big-to-fail-the-first-5000-years/
