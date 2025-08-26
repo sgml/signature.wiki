@@ -1,3 +1,6 @@
+## RESTFul
+* https://schema.postman.com/collection/json/v2.1.0/draft-07/docs/index.html
+
 ## SOAP
 
 https://aws.amazon.com/blogs/compute/redirection-in-a-serverless-api-with-aws-lambda-and-amazon-api-gateway/
