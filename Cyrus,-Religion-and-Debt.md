@@ -149,3 +149,4 @@ religious_and_ethical_considerations_against_polygamy:
 * https://ancientegyptianhistory.wordpress.com/2023/02/19/timeless-wisdom-from-ancient-egypt-applying-the-instructions-of-kagemni-to-your-modern-day-to-day/
 * https://ia800507.us.archive.org/30/items/TeachingsOfPtahhotep/Teachings%20of%20Ptahhotep.pdf
 * https://davidgraeber.org/articles/to-have-is-to-owe/
+* https://nathancolquhoun.com/2012/11/29/the-difference-between-owing-someone-a-favor-and-owing-someone-a-debt/
