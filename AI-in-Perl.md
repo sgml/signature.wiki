@@ -1,6 +1,10 @@
 ## Opportunities
 * https://www.perlmodules.net/
 * https://perltoolchainsummit.org/pts2025/sponsors.html
+* https://perlhacks.com/2025/04/finding-cool-stuff-with-chatgpt/
+
+## Courses
+* https://www.onsight.com/training/cgi_using_perl_training/
 
 ## Code Review
 * URL: https://github.com/pplu/aws-sdk-perl/blob/32162669277ccc789e113361d7802af83ecfeb98/builder-lib/Paws/API/Builder.pm#L31C3-L31C123
