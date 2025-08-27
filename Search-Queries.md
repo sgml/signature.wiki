@@ -12,6 +12,9 @@ wiki:yes deleted:1
 
 * "born April 12" -obit -obituary -away -funeral -newspaper -famous -celebrities
 
+## W3 Community
+
+paul o'brien sitepoint community forum 
 
 ## Security
 
