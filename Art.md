@@ -161,6 +161,19 @@ Thought I was a donut, you tried to glaze me
 * https://blavity.com/categories/news/hbcu
 * https://blavity.com/categories/news/post-grad-life
 
+### 
+* https://nerdvanacentral.com/non-games-for-gameboy/
+* https://nerdvanacentral.com/songpro-gameboy-mp3-player/
+* https://www.deviantart.com/redfalcon696/art/Game-Boy-Horror-SongPro-MP3-Boom-Box-Boy-721299130
+* https://www.vintagecomputing.com/index.php/archives/545/vcg-interview-jerry-lawson-black-video-game-pioneer
+* https://www.ign.com/articles/2001/01/10/songpro-breaks-out-the-beats
+* https://nerdvanacentral.com/songpro-gameboy-mp3-player/
+* https://www.gamespot.com/articles/play-mp3s-on-the-gba/1100-2873335/
+* https://www.latimes.com/archives/la-xpm-2004-feb-07-me-jones7-story.html
+* https://www.sfgate.com/bayarea/article/Ron-Jones-tech-innovator-found-new-uses-for-2824754.php
+* https://adinkraresearchproject.wordpress.com/about/ron-l-jones-2/
+
+
 ## Film
 * https://blackdoctor.org/category/lifestyle/celebrity-passing/
 * https://reelgood.com/ca/person/clifton-powell-1956?filter-sort=3
