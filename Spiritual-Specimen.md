@@ -2656,6 +2656,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Verily the most necessary thing is contentment under all circumstances; by this one is preserved from morbid conditions and lassitude. Yield not to grief and sorrow: they cause the greatest misery. Jealousy consumeth the body and anger doth burn the liver: avoid these two as you would a lion.
 
+>If she is a wall, we will build on her a turret of silver. If she is a door, we will enclose her with boards of cedar
+
 https://biblescan.com/search.php?q=%22do+not+trust%22
 
 ### Proverbs 30:30 
