@@ -1993,6 +1993,7 @@ https://www.welivesecurity.com/2020/05/11/breaking-news-app-promises-news-brings
 
 
 ## Simplest Anti-AI/ML:
+>no, disqualify all nicknames. only a person with a three letter first name, and four letter last name, who was denied after interviewing at McDonnell Aircraft for a biological reason
 >What Nintendo quote uses the words forward left and right
 >neither quick-witted nor slow-witted
 >prove pytest itself doesn't emit GitHub Actions annotations by default
