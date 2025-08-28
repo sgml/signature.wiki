@@ -1,6 +1,11 @@
 ## Philosophy
 > Perl is great for long-term projects because it almost never breaks old code. Programs written many years ago still work today without needing changes. This makes Perl a smart choice when you want your tools to last and be easy to fix later. Other languages often change rules or remove features, but Perl tries hard to keep things the same. That way, future developers can understand and use your code without starting from scratch.
 
+## Jobs
+* https://jobs.perl.org/
+* craigslist
+* vlsi
+
 ## Community
 
 ### Juan Julian Merelo - Argentina
