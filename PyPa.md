@@ -2,6 +2,7 @@
 * Don't write a test when generating an email in an exception block will do
 * Don't write a mock when just creating a dictionary of the data you expect will do
 * Don't write a class when writing a util method will do
+* Use sqlite when [pandas](https://news.ycombinator.com/item?id=26048314) is write-only
 
 ## Code Review
 * Add TODOs separately
