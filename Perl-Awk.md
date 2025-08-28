@@ -3,6 +3,7 @@
 
 ## Jobs
 * https://jobs.perl.org/
+* https://www.dice.com/jobs?filters.employmentType=PARTTIME&q=perl
 * craigslist
 * vlsi
 
