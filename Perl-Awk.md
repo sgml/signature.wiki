@@ -95,6 +95,28 @@ my $max_delay = 16; # in seconds
 
 exponential_backoff($max_retries, $initial_delay, $max_delay);
 </pre>
+w
+
+## Debian Package Listing
+```
+use strict;
+use warnings;
+use Dpkg::Database;
+
+my $threshold_kb = 102400;  # 100MB in KB
+
+my $db = Dpkg::Database->new();
+$db->load();
+
+foreach my $pkg ($db->get_packages()) {
+    my $size = $pkg->{InstalledSize} || 0;
+    if ($size > $threshold_kb) {
+        printf "%.1f MB\t%s\n", $size / 1024, $pkg->{Package};
+    }
+}
+```
+### Module Installation
+`cpan install Dpkg::Database`
 
 ## Glob/Map/Grep
 * http://blogs.perl.org/users/sid_burn/2014/03/the-mapgrepsort-dead-end-street.html
