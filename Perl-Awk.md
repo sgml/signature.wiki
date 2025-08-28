@@ -1,6 +1,28 @@
 ## Philosophy
 > Perl is great for long-term projects because it almost never breaks old code. Programs written many years ago still work today without needing changes. This makes Perl a smart choice when you want your tools to last and be easy to fix later. Other languages often change rules or remove features, but Perl tries hard to keep things the same. That way, future developers can understand and use your code without starting from scratch.
 
+## Community
+
+### Juan Julian Merelo - Argentina
+- GitHub: https://github.com/JJ
+- Focus: Perl 6 (Raku), academic research, open source advocacy
+
+### Carlos Paredes - Peru
+- LinkedIn: https://www.linkedin.com/in/cparedes/
+- Focus: Perl development, Latin American tech forums
+
+### Luis Motta Campos - Brazil
+- GitHub: https://github.com/lmotta
+- Focus: Long-time Perl developer, CPAN contributor, speaker
+
+### Daniel Ruoso - Brazil
+- GitHub: https://github.com/danielruoso
+- Focus: Perl 6 (Raku), compiler internals, VM architecture
+
+### Fernando Oliveira - Brazil
+- GitHub: https://github.com/fernando
+- Focus: DevOps, infrastructure automation, Perl scripting
+
 ## Github Topics
 | Rank | Topic                     | URL                                              | Ranking Algorithm                          |
 |------|---------------------------|--------------------------------------------------|--------------------------------------------|
