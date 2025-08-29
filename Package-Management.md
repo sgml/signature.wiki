@@ -34,6 +34,10 @@ devops_tools_using_s_expressions:
 * https://fossies.org/linux/
 * https://jfearn.fedorapeople.org/en-US/RPM/4/html/RPM_Guide/ch-advanced-packaging.html
 
+### Poetry
+*
+* https://github.com/python-poetry/poetry/issues/7556
+
 ### CPAN
 * https://metacpan.org/pod/CPAN
 * https://support.cs.utah.edu/index.php/misc/22-installing-perl-modules
