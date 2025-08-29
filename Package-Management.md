@@ -29,13 +29,13 @@ devops_tools_using_s_expressions:
       description: "Leverages S-expressions extensively for configuration and scripting in workflows, including DevOps."
 ```
 
-#### References
+## References
 * https://devopedia.org/package-manager
 * https://fossies.org/linux/
 * https://jfearn.fedorapeople.org/en-US/RPM/4/html/RPM_Guide/ch-advanced-packaging.html
 
 ### Poetry
-*
+* https://github.com/python-poetry/poetry/issues/845
 * https://github.com/python-poetry/poetry/issues/7556
 
 ### CPAN
