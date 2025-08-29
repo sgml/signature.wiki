@@ -856,6 +856,7 @@ stages:
 * https://stackoverflow.com/questions/34237218/user-is-not-authorized-to-perform-cloudformationcreatestack
 * https://serverless.com/blog/serverless-workaround-cloudformation-200-resource-limit/
 * https://aws.amazon.com/blogs/architecture/serverless-dynamic-web-pages-in-aws-provisioned-with-cloudformation/
+* https://github.com/hashicorp/terraform/issues/30715
 
 ## Serverless Framework
 * https://github.com/serverless/examples
