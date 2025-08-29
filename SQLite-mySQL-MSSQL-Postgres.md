@@ -1161,6 +1161,16 @@ Additional Elements:
     - `pg_stat_activity`: Monitors active connections.
 ```
 
+## Database Client Session Information
+
+| What It Shows         | PostgreSQL                          | MySQL / MariaDB                    | SQL Server                                | Oracle                                     |
+|-----------------------|--------------------------------------|------------------------------------|-------------------------------------------|--------------------------------------------|
+| IP Address            | inet_client_addr()                  | HOST() or processlist              | CONNECTIONPROPERTY('client_net_address')  | SYS_CONTEXT('USERENV', 'IP_ADDRESS')       |
+| Computer Name         | inet_client_hostname()              | HOST()                             | HOST_NAME()                                | SYS_CONTEXT('USERENV', 'HOST')             |
+| Process ID(s)         | pg_backend_pid() or pg_stat_activity.pid | Id from SHOW PROCESSLIST          | @@SPID or session_id from system views    | V$SESSION.process or V$PROCESS.spid        |
+| Session Info          | SET / SHOW / current_setting()      | SET SESSION                        | SESSION_CONTEXT()                          | DBMS_SESSION.SET_CONTEXT                   |
+| Length of Session     | now() - backend_start from pg_stat_activity | TIME column from processlist      | DATEDIFF(MINUTE, login_time, GETDATE())   | SYSDATE - LOGON_TIME from V$SESSION        |
+
 ## Idempotency
 ### psql
 #### Idempotent and Non-Idempotent Parts of `psql`
