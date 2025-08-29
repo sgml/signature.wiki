@@ -279,6 +279,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * Indiana Jones and the Great Circle
 * It's Only Money
 * Marvel vs Capcom Fighting Collection: Arcade Classics
+* Gex Trilogy
 * Jackbox Survey Scramble
 * WWE 2K18
 * Armored Core VI: Fires of Rubicon
