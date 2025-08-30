@@ -1145,6 +1145,11 @@ documentation:
 | **Resizable Text Support** | ⚠️ Depends on CSS | ⚠️ May cause layout issues | Use relative units (`em`, `rem`) instead of fixed pixel sizes to support text resizing. |
 | **Hash-Based Routing** | ❌ Not built-in | ⚠️ Requires manual integration | Implement Vue Router hooks to update the URL when modals open/close. |
 
+## Universal AJAX
+* https://telefunc.com/
+* https://ff.effector.dev/roadmap.html
+* https://www.npmjs.com/package/superagent
+
 ## Universal Routers
 
 | Library       | First Release Date | Latest Release Date | Author    | License | GitHub Stars | GitHub URL                                             | NPM URL                                                         |
