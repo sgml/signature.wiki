@@ -726,6 +726,31 @@ burial_vs_cremation:
           rationale: "Dominant mammals (e.g., crabeater seals, orcas, whales) follow natural trophic cycles; no symbolic treatment of death"
 ```
 
+## Animal Oriented
+### Dog Breed Associations
+
+| Association | Species/Breed Focus | Location | URL |
+|-------------|---------------------|----------|-----|
+| Doberman Pinscher Club of Northern California | Doberman Pinschers | San Francisco Bay Area | [http://dpcnc.org](http://dpcnc.org) |
+| Del Valle Dog Club of Livermore | All-breed dogs | Pleasanton, CA | [http://www.dvdc.org](http://www.dvdc.org) |
+| Chief Solano Kennel Club | All-breed dogs | Vallejo, CA | [http://www.chiefsolanokennelclub.org](http://www.chiefsolanokennelclub.org) |
+| Contra Costa County Kennel Club | All-breed dogs | Vallejo, CA | [http://www.ccckennelclub.com](http://www.ccckennelclub.com) |
+| Gold Country Kennel Club | All-breed dogs | Grass Valley, CA | [https://www.facebook.com/GoldCountryKennelClub](https://www.facebook.com/GoldCountryKennelClub) |
+| Del Monte Kennel Club | All-breed dogs | Carmel, CA | [http://www.dmkc.org](http://www.dmkc.org) |
+| Dog Training Club of Salinas Valley | All-breed dogs | Salinas Valley, CA | [http://www.salinasdog.com](http://www.salinasdog.com) |
+
+### Animal Associations
+
+| Association | Species/Breed Focus | County | URL |
+|-------------|---------------------|--------|-----|
+| Delta Humane Society & SPCA of San Joaquin County | Dogs & Cats (multi-breed rescue) | San Joaquin | [https://www.dhsspca.org](https://www.dhsspca.org) |
+| Friends of the Alameda Animal Shelter (FAAS) | Dogs & Cats (multi-breed rescue) | Alameda | [https://www.alamedaanimalshelter.org](https://www.alamedaanimalshelter.org) |
+| Berkeley-East Bay Humane Society | Dogs & Cats (multi-breed rescue) | Alameda | [https://berkeleyhumane.org](https://berkeleyhumane.org) |
+| Elk Grove Animal Services | Dogs & Cats (municipal shelter) | Sacramento | [https://www.elkgrovecity.org/animalservices](https://www.elkgrovecity.org/animalservices) |
+| FieldHaven Feline Center | Cats (feline rescue and advocacy) | Sacramento | [https://fieldhaven.com](https://fieldhaven.com) |
+| Chief Solano Kennel Club | All-breed dogs | Alameda (serves broader region) | [http://www.chiefsolanokennelclub.org](http://www.chiefsolanokennelclub.org) |
+| Stanislaus County Animal Services | Dogs & Cats (municipal shelter) | Stanislaus | [https://www.stanislausanimalservices.com](https://www.stanislausanimalservices.com) |
+
 ## Inspiration
 
 - **José Valim**: [GitHub Profile](https://github.com/josevalim)
