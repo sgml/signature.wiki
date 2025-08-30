@@ -1,3 +1,42 @@
+## Import Export
+
+```
+tiddler_decoupling:
+  export_to_json:
+    description: >
+      Write tiddlers to a standalone JSON file for transfer and import on another device.
+    steps:
+      - Open your TiddlyWiki HTML file in a browser.
+      - Navigate to Control Panel → Tools → Export Tiddlers.
+      - Select export format: application/json.
+      - Choose specific tiddlers or use a filter (e.g., tag[exportable]).
+      - Click “Export” and save the resulting .json file.
+      - Transfer the file via USB, cloud sync, or Git.
+      - On the target device, open TiddlyWiki and go to Control Panel → Tools → Import.
+      - Select the .json file and click “Import.”
+      - Verify that metadata (title, tags, fields, timestamps) is preserved.
+
+  export_to_csv_for_sqlite:
+    description: >
+      Export tiddlers from TiddlyWiki into CSV format for structured import into SQLite.
+    steps:
+      - Open TiddlyWiki and install the TiddlyTools/Export plugin or define a custom export macro.
+      - Create a filtered list of tiddlers (e.g., [tag[exportable]] or [all[tiddlers]]).
+      - Define an export template that outputs comma-separated values:
+        template: |
+          <$list filter="[all[tiddlers]]">
+          <$text text=<<currentTiddler>>/title>>,<$text text=<<currentTiddler>>/text>>,<$text text=<<currentTiddler>>/tags>>
+          </$list>
+      - Copy the output and save it as a plain text file with `.csv` extension.
+      - Clean up formatting using CLI tools (e.g., csvkit, awk) to ensure proper escaping.
+      - Open SQLite and run:
+        import_commands: |
+          sqlite3 mywiki.db
+          .mode csv
+          .import tiddlers.csv tiddlers
+      - Verify schema integrity and add indexes if needed for performance.
+```
+
 ## Tiddlers for Uniface Developers
 
 ### Component-Based Architecture
