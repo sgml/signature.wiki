@@ -7,6 +7,44 @@
 ## For Non-Coders
 * front-end: POST to an iframe
 * back-end: POST by email
+* full stack: simplified stylesheets
+
+## Simplified Stylesheet
+```
+<?xml version="1.0" encoding="UTF-8"?>
+ <section
+  xsl:version="1.0"
+  xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+  xmlns=""
+ >
+
+    <blockquote>
+        <xsl:for-each select="document('movies.xml')//processing-instruction()[contains(., '2014')]">
+            <p><xsl:value-of select="concat( local-name(),' ', current() )"/></p>
+
+            <a href="{substring-before(document('movies.xml')//processing-instruction(),',')}">
+                <input type="button" value="Stream {local-name()}"/>
+            </a>
+
+            <a href="{substring-after(document('movies.xml')//processing-instruction(),',')}">
+                <input type="button" value="{local-name()} Soundtrack"/>                    
+            </a>
+
+        </xsl:for-each>            
+    </blockquote>
+
+ </section>
+```
+
+Then include it:
+
+```
+<stylesheet version="1.0" xmlns="http://www.w3.org/1999/XSL/Transform">
+    <include href="simple.xsl"/>
+    <attribute-set name="foo"></attribute-set>
+    <apply-templates/>
+</stylesheet>
+```
 
 ### Variables
 | Format        | Mechanism / Style             | Example (`bar` defers to `foo`)                                             | Popularity ⚡ |
