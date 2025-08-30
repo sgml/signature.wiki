@@ -1890,8 +1890,12 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 3. jumping jacks
 4. picking up chairs
 5. chair dips
-6. prostrate pushup
-7. palmar grasp reflex
+6. baby pushup
+7. baby palmar grasp reflex
+
+>measures of lower extremity power and performance include the squat jump (SJ), counter movement jump (CMJ) and drop jump (DJ).
+
+>the primary hip extensor should be the gluteus maximus, which is a powerful, uni-articular muscle
 
 ## Simplest Stretches
 * https://exrx.net/Stretches/HipExternalRotators/LyingPiriformisMod
