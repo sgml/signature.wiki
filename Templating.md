@@ -2,6 +2,8 @@
 
 >URLs for the Model, URITemplates for the View, URITemplate Parser for the Controller
 
+>Simplified stylesheets therefore cannot use [template rules](https://www.w3.org/TR/xslt-30/#dt-template-rule), [global variables](https://www.w3.org/TR/xslt-30/#dt-global-variable), [stylesheet parameters](https://www.w3.org/TR/xslt-30/#dt-stylesheet-parameter), [stylesheet functions](https://www.w3.org/TR/xslt-30/#dt-stylesheet-function), [keys](https://www.w3.org/TR/xslt-30/#dt-key), [attribute-sets](https://www.w3.org/TR/xslt-30/#dt-attribute-set), or [output definitions](https://www.w3.org/TR/xslt-30/#dt-output-definition). In turn this means that the only useful way to initiate the transformation is to supply a document node as the [initial match selection](https://www.w3.org/TR/xslt-30/#dt-initial-match-selection)
+
 ## For Non-Coders
 * front-end: POST to an iframe
 * back-end: POST by email
