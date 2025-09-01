@@ -715,6 +715,140 @@ stages:
 * https://www.portnox.com/cybersecurity-101/ssh-passwordless-login/
 * https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/
 
+### Wordpress Setup
+
+```
+import boto3
+import subprocess
+import os
+from crontab import CronTab
+
+class WordPressProvisioner:
+    def __init__(self, region="us-west-2", key_name="wordpress-key", secret_name="wordpress-ec2-key", notification_email="admin@example.com"):
+        self.region = region
+        self.key_name = key_name
+        self.secret_name = secret_name
+        self.notification_email = notification_email
+        self.pem_content = None
+        self.instance_id = None
+        self.ec2 = boto3.client("ec2", region_name=self.region)
+        self.secrets = boto3.client("secretsmanager", region_name=self.region)
+        self.cloudwatch = boto3.client("cloudwatch", region_name=self.region)
+        self.sns = boto3.client("sns", region_name=self.region)
+        self.topic_arn = None
+
+    # Step 0: Create EC2 instance and store PEM + instance ID
+    def create_ec2_instance(self):
+        key_pair = self.ec2.create_key_pair(KeyName=self.key_name)
+        self.pem_content = key_pair["KeyMaterial"]
+
+        instance = self.ec2.run_instances(
+            ImageId="ami-0c55b159cbfafe1f0",
+            InstanceType="t2.micro",
+            KeyName=self.key_name,
+            MinCount=1,
+            MaxCount=1,
+            SecurityGroups=["default"]
+        )
+        self.instance_id = instance["Instances"][0]["InstanceId"]
+        print("EC2 instance created:", self.instance_id)
+
+    # Step 1: Store PEM in Secrets Manager
+    def store_pem_in_secrets_manager(self):
+        if not self.pem_content:
+            raise ValueError("PEM key not found in memory. Run create_ec2_instance() first.")
+        try:
+            self.secrets.create_secret(Name=self.secret_name, SecretString=self.pem_content)
+        except self.secrets.exceptions.ResourceExistsException:
+            self.secrets.put_secret_value(SecretId=self.secret_name, SecretString=self.pem_content)
+        print("PEM key stored in Secrets Manager as:", self.secret_name)
+
+    # Step 2: Instructions to SSH and install WordPress
+    def install_wordpress(self):
+        """
+        Manual Instructions:
+        1. Retrieve PEM from Secrets Manager:
+           aws secretsmanager get-secret-value --secret-id wordpress-ec2-key --query 'SecretString' --output text > temp.pem
+           chmod 400 temp.pem
+
+        2. Get EC2 public IP:
+           aws ec2 describe-instances --instance-ids <instance_id> --query 'Reservations[0].Instances[0].PublicIpAddress' --output text
+
+        3. SSH into EC2:
+           ssh -i temp.pem ec2-user@<public_ip>
+
+        4. Install WordPress manually on EC2.
+        """
+
+    # Step 3: Instructions to update WordPress using plugin
+    def generate_update_script(self):
+        """
+        Manual Instructions:
+        1. Log into WordPress admin.
+        2. Install "Easy Updates Manager" plugin.
+        3. Enable automatic updates for core, plugins, and themes.
+        """
+
+    # Step 4: Create weekly cron job (optional)
+    def create_cron_job(self):
+        cron = CronTab(user=True)
+        job = cron.new(command=f"bash {os.path.abspath('update_wordpress.sh')}", comment="Weekly WordPress Update")
+        job.setall("0 3 * * 1")
+        cron.write()
+        print("Cron job scheduled for weekly WordPress update")
+
+    # Step 5: Terminate EC2 instance
+    def terminate_ec2_instance(self):
+        if not self.instance_id:
+            raise ValueError("Instance ID not set. Run create_ec2_instance() first.")
+        self.ec2.terminate_instances(InstanceIds=[self.instance_id])
+        print("EC2 instance termination initiated:", self.instance_id)
+
+    # Step 6: Create CloudWatch alarm for EC2 CPU usage
+    def create_cloudwatch_alarm(self):
+        alarm_name = f"HighCPU-{self.instance_id}"
+        self.cloudwatch.put_metric_alarm(
+            AlarmName=alarm_name,
+            ComparisonOperator="GreaterThanThreshold",
+            EvaluationPeriods=1,
+            MetricName="CPUUtilization",
+            Namespace="AWS/EC2",
+            Period=300,
+            Statistic="Average",
+            Threshold=70.0,
+            ActionsEnabled=True,
+            AlarmActions=[self.topic_arn] if self.topic_arn else [],
+            AlarmDescription="Alarm when CPU exceeds 70 percent",
+            Dimensions=[{"Name": "InstanceId", "Value": self.instance_id}]
+        )
+        print("CloudWatch alarm created:", alarm_name)
+
+    # Step 7: Create SNS topic and subscribe email
+    def setup_sns_notifications(self):
+        topic = self.sns.create_topic(Name="WordPressAlerts")
+        self.topic_arn = topic["TopicArn"]
+
+        self.sns.subscribe(
+            TopicArn=self.topic_arn,
+            Protocol="email",
+            Endpoint=self.notification_email
+        )
+        print("SNS topic created and email subscription sent to:", self.notification_email)
+        print("Note: Confirm the subscription via email before alarms will trigger notifications.")
+
+# Usage
+if __name__ == "__main__":
+    wp = WordPressProvisioner()
+    wp.create_ec2_instance()
+    wp.store_pem_in_secrets_manager()
+    wp.install_wordpress()
+    wp.generate_update_script()
+    wp.create_cron_job()
+    wp.setup_sns_notifications()
+    wp.create_cloudwatch_alarm()
+    # wp.terminate_ec2_instance()
+```
+
 ## EFS
 
 * https://docs.aws.amazon.com/efs/latest/ug/mounting-fs-mount-cmd-dns-name.html
