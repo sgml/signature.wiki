@@ -106,6 +106,104 @@ This line of code is defining an attribute service_full_name for a Perl object u
 
 So, in summary, this line is creating a read-only attribute service_full_name for an object, whose value is lazily loaded from the serviceFullName metadata of the object's api_struct. This is likely used to store the full name of the AWS service that the object is interacting with. The full name is probably defined in the botocore definitions and is used for display or identification purposes.
 
+## Analogous Stacks
+### Flink
+```
+   Flink Analog: Stream Processor via Filter::Simple + Text::CSV_XS
+
++------------------+
+|  Stream Source   |
+| (tail -f, socket)|
++------------------+
+         |
+         v
++------------------+
+|   Line Buffer    |
+| (Buffered I/O)   |
++------------------+
+         |
+         v
++------------------+
+| Parser / Filter  |
+| (CSV, Regex)     |
++------------------+
+         |
+         v
++------------------+
+|  Transformer     |
+| (map, grep, etc.)|
++------------------+
+         |
+         v
++------------------+
+|   Output Sink    |
+| (File, DB, stdout)|
++------------------+
+```
+
+### Kafka
+```
+        Kafka Analog: Event Bus via POE + Log::Dispatch
+
++------------------+
+|  Event Producer  |
+|  (Syslog, TCP)   |
++------------------+
+         |
+         v
++------------------+
+|   POE::Session   |
+| (Event Dispatch) |
++------------------+
+         |
+         v
++--------------------------+
+| Log::Dispatch / PubSub   |
+| (Routing & Persistence)  |
++--------------------------+
+         |
+         v
++------------------+
+|  Event Consumer  |
+|  (Daemon, Logger)|
++------------------+
+
+```
+
+### Airflow 
+```
+     Airflow Analog: Workflow DAG via Schedule::Cron + Workflow
+
++------------------+
+|  Schedule::Cron  |
+| (Time Trigger)   |
++------------------+
+         |
+         v
++------------------+
+|  DAG Resolver    |
+| (Graph::Directed)|
++------------------+
+         |
+         v
++------------------+
+| Workflow Engine  |
+|   (State Logic)  |
++------------------+
+         |
+         v
++------------------+
+|  Task Executor   |
+| (system(), Daemon)|
++------------------+
+         |
+         v
++------------------+
+|   Audit Logger   |
+| (Pod::Usage, Log)|
++------------------+
+
+```
 
 ## References
 * http://blogs.perl.org/users/sergey_kolychev/2017/02/machine-learning-in-perl.html
