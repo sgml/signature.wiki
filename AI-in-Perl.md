@@ -1,3 +1,81 @@
+## Sponsors
+## Technical & Infrastructure Sponsors
+- [Fastmail](https://www.fastmail.com/)
+  - [authentication_milter](https://github.com/fastmail/authentication_milter) — SPF/DKIM/DMARC email auth
+  - [Moonpig](https://github.com/fastmail/Moonpig) — billing system in Perl
+  - [JMAP-Tester](https://github.com/fastmail/JMAP-Tester) — JMAP testing client
+  - [Mail-AuthenticationResults](https://github.com/fastmail/Mail-AuthenticationResults) — parser for email auth headers
+
+- [DuckDuckGo](https://duckduckgo.com/)
+  - No public Perl repos found on GitHub
+
+- [Best Practical Solutions](https://bestpractical.com/)
+  - [RT: Request Tracker](https://github.com/bestpractical/rt) — ticketing system in Perl
+  - [Prophet](https://github.com/bestpractical/prophet) — distributed database in Perl
+  - [Shipwright](https://github.com/bestpractical/shipwright) — Perl-based build system
+
+- [ServerCentral](https://www.servercentral.com/)
+  - No public Perl repos found on GitHub
+
+- [Liquid Web](https://www.liquidweb.com/)
+  - No public Perl repos found on GitHub
+
+- [Linode](https://www.linode.com/)
+  - No Perl-specific repos; mostly Go and Python projects on [GitHub](https://github.com/linode)
+
+## Education & Training Sponsors
+- [Stonehenge Consulting](https://www.stonehenge.com/)
+  - No dedicated GitHub org; Randal Schwartz contributes to [perl.org](https://www.perl.org/) and authored [Learning Perl](https://www.oreilly.com/pub/au/335)
+
+- [Perl School](https://perlschool.co.uk/)
+  - No GitHub org found
+
+- [Geekuni](https://geekuni.com/)
+  - No public GitHub org found
+
+- [O'Reilly Media](https://www.oreilly.com/)
+  - No Perl repos; publishes Perl books like [Programming Perl](https://github.com/mightyhorst/tech-books/blob/master/OReilly.Programming.Perl%20.pdf)
+
+## Corporate & Financial Sponsors
+- [Craigslist](https://www.craigslist.org/)
+  - [mcp](https://github.com/craigslist/mcp) — memcache clustered proxy in Perl
+  - [perl-CLBlob-Client](https://github.com/craigslist/perl-CLBlob-Client) — blob client
+  - [perl-Config-MultiJSON](https://github.com/craigslist/perl-Config-MultiJSON) — config loader
+  - [html-lint](https://github.com/craigslist/html-lint) — HTML::Lint fork
+
+- [WEX Inc.](https://www.wexinc.com/)
+  - No public Perl repos found on GitHub
+
+- [Strato AG](https://www.strato.com/)
+  - No public GitHub org found
+
+- [ElasticHosts](https://www.elastichosts.com/)
+  - No public GitHub org found
+
+## Tooling & DevOps Sponsors
+- [Shadowcat Systems](https://shadowcat.co.uk/)
+  - [App-MyPerl](https://github.com/shadowcat-mst/App-MyPerl) — per-project Perl defaults
+
+- [Eligo Recruitment](https://www.eligo.co.uk/)
+  - No GitHub org; active in Perl hiring and community events
+
+- [SureVoIP](https://www.surevoip.co.uk/)
+  - No public GitHub org found
+
+## Community & Ecosystem Sponsors
+- [The Perl Foundation (TPF)](https://www.perlfoundation.org/)
+  - No centralized GitHub org; supports many Perl projects
+
+- [MetaCPAN](https://metacpan.org/)
+  - [metacpan-web](https://github.com/metacpan/metacpan-web) — web interface
+  - [metacpan-api](https://github.com/metacpan/metacpan-api) — open CPAN API
+  - [metacpan-docker](https://github.com/metacpan/metacpan-docker) — Docker configs
+  - [metacpan-examples](https://github.com/metacpan/metacpan-examples) — sample code
+
+- [Perl Mongers Groups](https://www.pm.org/)
+  - No unified GitHub org; local chapters maintain independent repos
+
+
 ## Opportunities
 * https://www.perlmodules.net/
 * https://perltoolchainsummit.org/pts2025/sponsors.html
