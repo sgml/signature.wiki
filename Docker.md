@@ -1231,6 +1231,266 @@ scheduling:
     systemd_service: "/etc/systemd/system/docker-monitor.service"
 ```
 
+## Wordpress Dockerization
+### Downgrade from ELB
+```
+wordpress_plugin_overlays:
+  autoscaling:
+    setup: external
+    cost: AWS EC2 ASG (variable, ~$0.025/hr per instance + CloudWatch)
+    instructions: |
+      Use EC2 Auto Scaling Groups or Kubernetes HPA.
+      - Define MinSize and MaxSize
+      - Attach CloudWatch alarms for CPUUtilization
+      - Ensure WordPress is stateless or uses shared storage
+    replaces:
+      aws:autoscaling:asg:
+        MinSize: '.minSize'
+        MaxSize: '4'
+      aws:autoscaling:trigger:
+        MeasureName: 'CPUUtilization'
+        UpperThreshold: '60'
+        LowerThreshold: '20'
+
+  deployment:
+    setup: manual
+    cost: Free (using Git + WP-CLI + CI/CD)
+    instructions: |
+      Use Git hooks or CI/CD pipelines to deploy themes/plugins.
+      - Clone repo into wp-content
+      - Use `wp plugin activate` or `wp theme activate`
+      - Script health checks and batch logic externally
+    replaces:
+      aws:elasticbeanstalk:command:
+        DeploymentPolicy: 'Rolling'
+        BatchSizeType: 'Fixed'
+        BatchSize: '1'
+        IgnoreHealthCheck: 'true'
+      aws:autoscaling:updatepolicy:rollingupdate:
+        RollingUpdateEnabled: true
+
+  ssh_restriction:
+    setup: EC2-level
+    cost: Free (included in EC2/VPC provisioning)
+    instructions: |
+      Configure Security Groups:
+      - Allow TCP port 22 only from trusted IPs
+      - Use AWS Console or Terraform
+    replaces:
+      aws:autoscaling:launchconfiguration:
+        SSHSourceRestriction: tcp, 22, 22, 0.0.0.0/0
+
+  environment_variables:
+    plugin: WP Config File Editor
+    cost: Free
+    notes: |
+      Injects env vars via wp-config.php; manual or scripted.
+    replaces:
+      aws:elasticbeanstalk:application:environment:
+        CIRCLE_BRANCH: '.circleBranch'
+
+  php_configuration:
+    plugin: WP Performance Score Booster
+    cost: Free
+    notes: |
+      Adjusts PHP settings via .htaccess or ini overrides.
+    replaces:
+      aws:elasticbeanstalk:container:php:phpini:
+        display_errors: 'Off'
+      files:
+        "/etc/php.d/04uploadsize.ini":
+          content: upload_max_filesize=1000M
+      container_commands:
+        00change_php_post_max_size:
+          command: sed -i '/post_max_size = /c\post_max_size = 1000M' /etc/php.d/aws.ini
+
+  proxy_server:
+    plugin: Nginx Helper
+    cost: Free
+    notes: |
+      Manages cache purging and rewrite rules; requires Nginx backend.
+    replaces:
+      aws:elasticbeanstalk:environment:proxy:
+        ProxyServer: 'nginx'
+
+  monitoring:
+    plugin: Query Monitor
+    cost: Free
+    notes: |
+      Tracks performance, queries, hooks; no CloudWatch integration.
+    replaces:
+      aws:elasticbeanstalk:monitoring:
+        Automatically Terminate Unhealthy Instances: 'false'
+      aws:elasticbeanstalk:healthreporting:system:
+        SystemType: 'enhanced'
+
+  ssl_listener:
+    setup: manual
+    cost: Free (via Let's Encrypt); AWS ACM ~$0 (included with ELB)
+    instructions: |
+      Use Let's Encrypt or AWS ACM:
+      - Provision SSL certs
+      - Configure HTTPS in Nginx/Apache
+      - Redirect HTTP to HTTPS
+    replaces:
+      aws:elb:listener:443:
+        ListenerProtocol: 'HTTPS'
+        SSLCertificateId: '.certificateArn'
+
+  shared_storage:
+    setup: manual
+    cost: S3 storage (~$0.023/GB/month) + AWS bandwidth
+    instructions: |
+      Replace EFS with S3:
+      - Use WP Offload Media (manual install)
+      - Configure AWS credentials and bucket
+      - Set upload path in wp-config.php
+    replaces:
+      Resources:
+        FileSystem:
+          Type: AWS::EFS::FileSystem
+        MountTargetA:
+          Type: AWS::EFS::MountTarget
+        MountTargetB:
+          Type: AWS::EFS::MountTarget
+
+  datadog_php_fpm:
+    setup: server-level
+    cost: Datadog Agent (~$15–$23/month per host)
+    instructions: |
+      Install Datadog Agent:
+      - Configure PHP-FPM with env vars
+      - Restart php-fpm
+      - Validate metrics in Datadog dashboard
+    replaces:
+      container_commands:
+        04add_datadog_service_name:
+          command: echo "env[DD_SERVICE] = community-site" >> /etc/php-fpm.d/www.conf
+        05add_datadog_env:
+          command: echo "env[DD_ENV] = $CIRCLE_BRANCH" >> /etc/php-fpm.d/www.conf
+
+  upload_limits:
+    plugin: Increase Maximum Upload File Size
+    cost: Free
+    notes: |
+      Adjusts upload limits via ini or wp-config; frontend only.
+    replaces:
+      files:
+        "/etc/php.d/04uploadsize.ini":
+          content: upload_max_filesize=1000M
+
+infrastructure_notes:
+  - EC2 instance types, VPC, subnets, and security groups must be provisioned externally via Terraform or CloudFormation.
+  - Plugin layer cannot manage SSH restrictions, mount targets, or ELB listener protocols.
+  - For full parity, consider ECS or Kubernetes with WordPress container orchestration.
+```
+
+### Localhost Docker Setup
+```
+wordpress_deployment_pipeline:
+  localhost_setup:
+    prerequisites:
+      - Docker Desktop or Podman
+      - Git
+      - WP-CLI (optional for scripted setup)
+    steps:
+      - Clone WordPress project:
+          command: git clone https://github.com/WordPress/WordPress.git my-site
+      - Create local config:
+          file: docker-compose.yml
+          content: |
+            version: '3.8'
+            services:
+              wordpress:
+                image: wordpress:latest
+                ports:
+                  - "8080:80"
+                environment:
+                  WORDPRESS_DB_HOST: db
+                  WORDPRESS_DB_USER: wp
+                  WORDPRESS_DB_PASSWORD: wp
+                  WORDPRESS_DB_NAME: wp
+                volumes:
+                  - ./wp-content:/var/www/html/wp-content
+              db:
+                image: mysql:5.7
+                environment:
+                  MYSQL_DATABASE: wp
+                  MYSQL_USER: wp
+                  MYSQL_PASSWORD: wp
+                  MYSQL_ROOT_PASSWORD: root
+      - Start containers:
+          command: docker-compose up -d
+      - Access site:
+          url: http://localhost:8080
+
+  dockerization:
+    dockerfile:
+      path: ./Dockerfile
+      content: |
+        FROM wordpress:latest
+        COPY ./wp-content /var/www/html/wp-content
+        RUN apt-get update && apt-get install -y amazon-efs-utils
+        COPY ./mount-efs.sh /usr/local/bin/mount-efs.sh
+        RUN chmod +x /usr/local/bin/mount-efs.sh
+    build_command: docker build -t my-wordpress .
+    notes: |
+      - Ensure wp-content is modular and mountable
+      - Use environment variables for secrets and branch context
+      - Validate PHP-FPM config and upload limits
+
+  circleci_deployment:
+    prerequisites:
+      - EC2 instance with SSH access
+      - Docker installed on EC2
+      - EFS or S3 configured for shared media
+    circleci_config:
+      path: .circleci/config.yml
+      content: |
+        version: 2.1
+        jobs:
+          build:
+            docker:
+              - image: cimg/base:stable
+            steps:
+              - checkout
+              - setup_remote_docker
+              - run:
+                  name: Build Docker image
+                  command: docker build -t my-wordpress .
+              - run:
+                  name: Save image
+                  command: docker save my-wordpress | gzip > image.tar.gz
+              - persist_to_workspace:
+                  root: .
+                  paths:
+                    - image.tar.gz
+
+          deploy:
+            machine:
+              enabled: true
+            steps:
+              - attach_workspace:
+                  at: .
+              - run:
+                  name: Copy image to EC2
+                  command: |
+                    scp -i ~/.ssh/id_rsa image.tar.gz ec2-user@<EC2-IP>:/tmp/
+              - run:
+                  name: Load and run container on EC2
+                  command: |
+                    ssh -i ~/.ssh/id_rsa ec2-user@<EC2-IP> << EOF
+                      docker load < /tmp/image.tar.gz
+                      docker run -d -p 80:80 my-wordpress
+                    EOF
+    notes: |
+      - Replace <EC2-IP> with your instance address
+      - Ensure SSH key is added to CircleCI project settings
+      - Validate EFS mount and PHP config post-deployment
+
+```
+
+
 ## References
 
 https://hub.docker.com/r/serversideup/docker-ssh
