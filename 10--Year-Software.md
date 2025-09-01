@@ -1,4 +1,4 @@
-* Perl: Bugzilla (https://www.bugzilla.org/docs/developer.html)
+![alt](url)* Perl: Bugzilla (https://www.bugzilla.org/docs/developer.html)
 * Perl: Delta (https://www.cloudbees.com/blog/delta-coolest-tool-youve-never-heard)
 * Perl: Mojolicious (https://github.com/mojolicious/)
 * Perl: TvTropes (https://news.ycombinator.com/item?id=33586129)
@@ -32,6 +32,7 @@
 * Rust: Tonic (https://github.com/hyperium/tonic)
 * Rust: Android Rust Modules (https://source.android.com/docs/setup/build/rust/building-rust-modules/android-rust-modules)
 * Rust: Ruffle Flash Emulator (https://ruffle.rs/)
+[AVM2](https://ruffle.rs/compatibility/avm2)
 * Rust: Grass SASS Compiler (https://github.com/connorskees/grass)
 * Rust: Web Workers (https://nickb.dev/blog/opinionated-guide-for-web-development-with-rust-web-workers/)
 * Rust: XML Pull Parser (https://mainmatter.com/blog/2020/12/31/xml-and-rust/)
