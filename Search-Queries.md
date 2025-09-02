@@ -91,12 +91,15 @@ MadeinTYO -instagram -spotify -iheart -reddit -wikipedia -twitter -soundcloud -t
 
 "taalam acey" site:en.wikipedia.org
 
+boomerang bachelor pad eddie halle
+
 tandagod site:org
 
 Jean-Jacques-Dessalines site:org -wikipedia -britannica -medium
 
-
 2pac -imdb -wikipedia -twitter -instagram -youtube -apple -tiktok -genius -soundcloud -facebook -vk -spotify -reddit -quora -nytimes
+
+"Black / African American" site:namus.nij.ojp.gov
 
 junior bridgeman site:youtube.com
 
