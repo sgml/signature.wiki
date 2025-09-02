@@ -269,6 +269,8 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * The Witness
 * While Waiting
 * Super Robot Wars Y
+* Persona 3 Portable
+* Persona 4 Golden
 * Pentiment
 * West of Loathing
 * Citizen Sleeper
