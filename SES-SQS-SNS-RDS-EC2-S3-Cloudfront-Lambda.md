@@ -718,6 +718,55 @@ stages:
 ### Wordpress Setup
 
 ```
+def create_instance_from_ami_vpc(self, ami_id, key_name, instance_type='t2.micro'):
+    """
+    Finds an existing instance launched from the given AMI ID,
+    retrieves its VPC ID, and launches a new instance in the same VPC.
+    
+    :param ami_id: AMI ID to base the new instance on
+    :param key_name: Key pair name
+    :param instance_type: EC2 instance type
+    :return: New instance ID or None
+    """
+    try:
+        # Step 1: Find an instance using the AMI
+        response = self.ec2_client.describe_instances(
+            Filters=[{'Name': 'image-id', 'Values': [ami_id]}]
+        )
+        reservations = response.get('Reservations', [])
+        if not reservations:
+            print(f"No instances found using AMI {ami_id}")
+            return None
+
+        instance = reservations[0]['Instances'][0]
+        vpc_id = instance['VpcId']
+        print(f"Found VPC ID {vpc_id} from instance {instance['InstanceId']}")
+
+        # Step 2: Find a subnet in that VPC
+        subnets = self.ec2_client.describe_subnets(
+            Filters=[{'Name': 'vpc-id', 'Values': [vpc_id]}]
+        )
+        subnet_id = subnets['Subnets'][0]['SubnetId']
+
+        # Step 3: Launch new instance
+        new_instance = self.ec2_client.run_instances(
+            ImageId=ami_id,
+            InstanceType=instance_type,
+            KeyName=key_name,
+            SubnetId=subnet_id,
+            MinCount=1,
+            MaxCount=1
+        )
+        new_instance_id = new_instance['Instances'][0]['InstanceId']
+        print(f"Launched new instance {new_instance_id} in VPC {vpc_id}")
+        return new_instance_id
+
+    except Exception as e:
+        print(f"Error creating instance from AMI VPC: {e}")
+        return None
+```
+
+```
 import boto3
 import subprocess
 import os
