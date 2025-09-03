@@ -1446,6 +1446,7 @@ java_projects_targeted_adobe_air:
 * https://www.eclipse.org/jetty/documentation/current/override-web-xml.html
 * https://blogs.msdn.microsoft.com/allthingscontainer/2016/08/25/building-a-java-based-restful-service-to-run-in-dcos/
 * https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/java-tomcat-platform-directorystructure.html
+* https://stackoverflow.com/questions/64974971/activemq-login-screen-is-not-showing-when-runs-as-a-docker-image
 * https://help.liferay.com/hc/en-us/articles/360028726992-Headless-REST-APIs
 * https://www.sitepoint.com/jetty-60-to-provide-new-architecture-for-ajax-apps/
 * https://letsencrypt.org/docs/client-options/
