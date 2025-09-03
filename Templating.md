@@ -6,6 +6,7 @@
 
 ## For Non-Coders
 * front-end: POST to an iframe
+* middleware: [POST to a stylesheet](https://stackoverflow.com/questions/4252021/ajax-xsl-using-post-parameters-in-xslt/23555349#23555349)
 * back-end: POST by email
 * full stack: simplified stylesheets
 
