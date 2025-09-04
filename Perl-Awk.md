@@ -9,6 +9,12 @@
 
 ## Community
 
+### Conferences
+* http://www.yapcna.org/yn2011/sponsorship.html
+
+### Blogs
+* https://www.perl.com/pub/2004/12/09/epayment.html/
+
 ### Juan Julian Merelo - Argentina
 - GitHub: https://github.com/JJ
 - Focus: Perl 6 (Raku), academic research, open source advocacy
