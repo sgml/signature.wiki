@@ -1,5 +1,49 @@
 >The fact is that when node.js came along, JavaScript replaced Java and C#, but this led to things like classes in ES6, dependency injection in Angular.js, decorators in Ember, CSS-in-JS, ecosystem lock-in, engine-lock-in, etc, etc.
 
+## Flash to HTML5
+```
+flash_games:
+  - title: "Impossible Quiz (HTML5 Fan Port)"
+    original_flash_game: "Splapp-Me-Do’s Impossible Quiz"
+    html5_port_location: "itch.io"
+    price: "$2.99"
+    licensing: "Unlicensed"
+
+  - title: "Run 1 (HTML5 Fan Port)"
+    original_flash_game: "Joseph Cloutier’s Run"
+    html5_port_location: "itch.io"
+    price: "$1.50"
+    licensing: "Unlicensed"
+
+  - title: "Portal: The Flash Version (HTML5)"
+    original_flash_game: "Nitrome/Valve fan mod"
+    html5_port_location: "itch.io"
+    price: "$2.99"
+    licensing: "Unlicensed"
+
+  - title: "Intrusion 2 HTML5"
+    original_flash_game: "FlipAnimation’s Intrusion 2"
+    html5_port_location: "itch.io"
+    price: "$3.50"
+    licensing: "Unlicensed"
+
+  - title: "Fancy Pants Demo ↔ Rebundle"
+    original_flash_game: "Brad Borne’s Fancy Pants"
+    html5_port_location: "itch.io"
+    price: "$4.99"
+    licensing: "Unlicensed"
+
+why:
+  - "Flash libraries and APIs don’t map one-to-one onto modern browser engines, so most studios opted to rebuild games in engines like Unity or Haxe/OpenFL."
+  - "When Flash reached end-of-life in 2020, preservation efforts (Flashpoint archive, Ruffle emulator) focused on free access rather than paid HTML5 rewrites."
+  - "Paid reissues of Flash classics appeared as native mobile or console apps, not as standalone HTML5 pay-to-play experiences."
+
+next_steps:
+  - "Script a crawler (Node.js or Python) to enumerate and audit paid HTML5 ‘Flash ports’ on itch.io by filtering the HTML5 tag and price metadata."
+  - "Explore BlueMaxima’s Flashpoint archive and the Ruffle emulator for comprehensive preservation of official Flash titles."
+  - "Generate a diagnostic manifest or sample crawler scaffold to support feature lineage, price metadata tracking, and future audit requirements."
+```
+
 ## CMS Comparison
 ```
 # YAML front matter is a block of metadata defined at the top of a file,
