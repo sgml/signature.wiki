@@ -288,11 +288,13 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 3. Postgres/Oracle/MySQL/Teradata/Sybase -> OLAP/OLTP/SSIS/DB2
 4. Data Visualization -> PostGIS/GeoServer/Postgres/SPARQL
 
-## Database Companies
+## Database and Knowledge Graph Companies
 * https://www.indeed.com/jobs?q=company%3Amariadb&l=remote
 * https://www.indeed.com/jobs?q=company%253Aoracle&l=remote
 * https://www.indeed.com/jobs?q=company%253Aneo4j&l=remote
 * https://www.indeed.com/cmp/Mariadb-PLC
+* https://www.indeed.com/jobs?q=owl+sparql
+
 
 ## Service Companies
 * https://www.indeed.com/jobs?q=company%253Arstudio
