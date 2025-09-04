@@ -117,6 +117,15 @@ Approach:
      - Use PostgreSQL events pub/sub system for real-time updates.
      - Example: `LISTEN new_event; NOTIFY new_event, 'New data available';`
 ```
+
+#### Pros/Cons
+* https://www.reddit.com/r/PostgreSQL/comments/1j73ynx/using_postgrest_what_would_you_improve_in_this/
+* https://www.reddit.com/r/ExperiencedDevs/comments/1jgix2f/been_using_postgres_my_entire_career_what_am_i/
+
+### PostgresML
+* https://github.com/postgresml/postgresml
+* https://www.reddit.com/r/mlops/comments/1kw870a/postgresml_on_gke_unlocking_deployment_for_ml/
+ 
 ### Self-Joins
 * https://www.atlassian.com/data/sql/how-to-find-duplicate-values-in-a-sql-table
 * https://www.datacamp.com/tutorial/sql-remove-duplicates
