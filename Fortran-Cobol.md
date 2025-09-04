@@ -121,3 +121,6 @@ program validate_iso_date
     endif
 end program validate_iso_date
 </pre>
+
+## Obscurity
+* https://news.ycombinator.com/item?id=22782336
