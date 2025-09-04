@@ -414,6 +414,129 @@ options:
 * https://www.youtube.com/watch?v=10ENWUrzj-o
 * https://www.darpa.mil/news-events/2023-06-16
 
+## Architecture
+```
+pipeline:
+  name: hybrid_ingestion_ml_convergence
+  description: >
+    Multi-source ingestion pipeline combining pull, push, and scrape-based data,
+    converging via machine learning into a synthesized table using PostgresML,
+    pgvector, and Hugging Face embeddings.
+
+  components:
+    - name: Pull API
+      type: source
+      cadence: runtime polling
+      output_table: table_a_pull
+      notes: >
+        Fetches structured data at runtime. Stored in Table A with shared_id.
+
+    - name: Push API
+      type: source
+      cadence: near-real-time
+      output_table: table_b_push
+      notes: >
+        Event-driven ingestion. Stored in Table B with shared_id.
+
+    - name: Headless Browser Scraper
+      type: source
+      cadence: cron-scheduled
+      dependencies: [table_a_pull, table_b_push]
+      output_table: table_c_scrape
+      notes: >
+        Uses metadata from A and B as URL parameters. Scraped data stored in Table C.
+
+    - name: Hugging Face Embedding
+      type: transformation
+      model: sentence-transformers/all-MiniLM-L12-v2
+      output: pgvector column
+      notes: >
+        Converts text fields from A, B, C into vector embeddings for semantic synthesis.
+
+    - name: pgvector
+      type: storage_extension
+      role: embedding storage
+      vector_size: 768
+      indexing: HNSW or IVFFlat
+      notes: >
+        Stores high-dimensional embeddings for similarity search and clustering.
+
+    - name: PostgresML
+      type: in-database_ml
+      libraries: [scikit-learn, xgboost, pytorch]
+      input_tables: [table_a_pull, table_b_push, table_c_scrape, pgvector]
+      output_table: table_d_ml_convergence
+      notes: >
+        Trains and infers models directly inside PostgreSQL. Outputs predictions or features.
+
+  tables:
+    - name: table_a_pull
+      schema: [shared_id, payload_a...]
+    - name: table_b_push
+      schema: [shared_id, payload_b...]
+    - name: table_c_scrape
+      schema: [shared_id, payload_c...]
+    - name: table_d_ml_convergence
+      schema: [shared_id, features_xyz]
+      lineage: derived from A, B, C, and embeddings
+
+  auditability:
+    shared_identifier: shared_id
+    primary_key_usage: none
+    join_strategy: deferred correlation
+    feature_lineage: >
+      All features in Table D are traceable to original ingestion sources and embedding vectors.
+    model_versioning: enabled
+    training_metadata: stored in postgresml schema
+
+  diagram: |
+    # Hybrid Ingestion + ML Convergence Pipeline
+    #
+    # ┌────────────┐
+    # │ Pull API   │──┐
+    # │ (runtime)  │  │
+    # └────────────┘  │
+    #                 ▼
+    # ┌────────────────────────────┐
+    # │ Table A: Pull Data         │
+    # └────────────┬───────────────┘
+    #              │
+    # ┌────────────▼───────────────┐
+    # │ Push API                   │
+    # │ (near-real-time)          │
+    # └────────────┘              │
+    #                             ▼
+    # ┌────────────────────────────┐
+    # │ Table B: Push Data         │
+    # └────────────┬───────────────┘
+    #              │
+    # ┌────────────▼───────────────┐
+    # │ Headless Browser Scraper   │
+    # │ (cron + metadata from A,B) │
+    # └────────────┘              │
+    #                             ▼
+    # ┌────────────────────────────┐
+    # │ Table C: Scraped Data      │
+    # └────────────┬───────────────┘
+    #              │
+    #              ▼
+    # ┌────────────────────────────┐
+    # │ Hugging Face Embeddings    │
+    # └────────────┬───────────────┘
+    #              ▼
+    # ┌────────────────────────────┐
+    # │ pgvector Storage           │
+    # └────────────┬───────────────┘
+    #              ▼
+    # ┌────────────────────────────┐
+    # │ PostgresML Inference       │
+    # └────────────┬───────────────┘
+    #              ▼
+    # ┌────────────────────────────┐
+    # │ Table D: ML Convergence    │
+    # └────────────────────────────┘
+```
+
 ## Missing Data
 | Invention              | Inventor          | Location      | Family                     | Heirs                           | Legacy                                                                                  | Reason for Unknowns                                                                       |
 |------------------------|-------------------|---------------|----------------------------|--------------------------------|-----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
