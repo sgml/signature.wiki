@@ -2646,6 +2646,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Star Trek Invasion
 * RollCage
 * RollCage Stage II
+* Pepsiman
 * Romance of the Three Kingdoms IV
 * Pac-Man World
 * Strider 2
