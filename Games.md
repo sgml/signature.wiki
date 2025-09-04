@@ -2863,6 +2863,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Cool Boarders Pocket 
 
 ## GBA
+* zero one
 * Superman: Countdown to Apokolips 
 * Shining Soul II
 * Chessmaster
