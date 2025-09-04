@@ -8,6 +8,7 @@
 * https://www.bizjournals.com/cincinnati/inno/stories/news/2024/06/12/cincom-systems-sold-partnerone-tom-nies-retires.html
 * https://dodsoco.ogc.osd.mil/Portals/102/Documents/Conflicts/2024%2025K%20FY2023.pdf
 * https://apps.dtic.mil/sti/tr/pdf/ADA324919.pdf
+* http://onsmalltalk.com/smalltalk-concurrency-playing-with-futures
 * https://www.cincomsmalltalk.com/main/about-us/smalltalks-past/
 * https://www.cincomsmalltalk.com/main/download/nc-license-agreement/
 * https://www.cincomsmalltalk.com/main/what-happened-to-smalltalk/
