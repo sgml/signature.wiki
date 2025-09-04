@@ -1889,6 +1889,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 
 ## ANDROID
 * Crash Bandicoot: On the Run!
+* Canabault
 * Fire Emblem Heroes
 * Collection of SaGa: Final Fantasy Legend
 * Dan the Man
