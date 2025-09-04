@@ -916,6 +916,12 @@ burial_vs_cremation:
 
 * https://www.asherhonickman.com/blog/courts-can-review-decisions-of-unincorporated-associations-on-narrow-grounds/
 
+* https://aaronhall.com/unincorporated-associations-can-own-and-enforce-trademarks/
+
+* https://www.sosnc.gov/online_services/business_registration/Un_Incorporated_Non_Profits
+
+* https://www.theselc.org/how_to_be_an_unincorporated_association
+
 * https://www.nber.org/system/files/working_papers/w21153/revisions/w21153.rev2.pdf
 
 * https://elearning.ndu.edu.ng/content/Resources/Documents/unincorporated_associations_law_and_practice.pdf
