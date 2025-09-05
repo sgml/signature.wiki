@@ -59,6 +59,9 @@ Then include it:
 | **INI**       | Prefixed keys                 | `[foo] enabled=true [bar] depends=foo.enabled`                      | ⭐⭐⭐⭐         |
 | **Dotfiles**  | Shell assignments & variables | `foo=enabled bar=$foo`                                              | ⭐⭐⭐⭐⭐        |
 
+## LaTEX CALS Tables
+* https://github.com/jgm/pandoc/issues/890
+
 ## Transclusion
 * https://docs.oracle.com/en/applications/jd-edwards/interoperability/9.2.x/eotin/id-idref-support.html
 * https://talk.tiddlywiki.org/t/transclusion-is-a-mystery-just-trying-to-show-content/10213
