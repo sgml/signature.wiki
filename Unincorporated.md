@@ -136,6 +136,8 @@ publishing the same orally, by radio, or in written or printed form.
 * https://en.wikipedia.org/wiki/Catholic_Child_Welfare_Society_v_Institute_of_the_Brothers_of_the_Christian_Schools
 * https://en.wikipedia.org/wiki/Friends_of_the_British_Library
 * https://en.wikipedia.org/wiki/Council_for_Higher_Education_in_Newark
+* https://www.avvo.com/legal-answers/can-i-use-the-republican-elephant-logo-or-the-demo-605470.html
+* https://sixthlaw.com/trademark/navigating-the-complexities-of-trademarks-and-political-campaigns
 
 ### Founders
 
