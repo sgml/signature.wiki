@@ -157,6 +157,8 @@ plugin autoload title:vim +vimrc -vundle -pathogen -manager -personal +wiki
 
 humorous visual financial education
 
+"fantasy football" "no kicker" "no defense" -reddit -tiktok -facebook -quora
+
 "syncopated algebra" ext:pdf islam
 
 title:kubernetes +security ext:pdf -domain:com
