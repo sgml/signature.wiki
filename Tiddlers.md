@@ -157,6 +157,7 @@ tiddler_decoupling:
 * $tw.utils          // Utility functions (e.g., DOM, string, array helpers)
 * $tw.notifier       // Trigger UI notifications
 
+
 ## CSS Reset
 ```
 /* Layout Containers */
@@ -255,6 +256,100 @@ tiddler_decoupling:
   padding: 0;
 }
 ```
+
+## Reset Process
+
+### Installation
+
+1. Open your TiddlyWiki.
+2. Click the "+" button to create a new tiddler.
+3. Set the title to:
+
+   $:/styles/ResetCSS
+
+4. Add the following tag:
+
+   $:/tags/Stylesheet
+
+5. Paste the CSS reset code into the body. Example:
+
+   .tc-body,
+   .tc-page-container,
+   .tc-sidebar,
+   .tc-story-river {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font: inherit;
+     color: inherit;
+     background: none;
+   }
+
+   .tc-hidden {
+     display: none !important;
+     visibility: hidden;
+   }
+
+   .tc-button {
+     all: unset;
+     display: inline-block;
+     cursor: pointer;
+   }
+
+   /* Add additional .tc-* class resets as needed */
+
+6. Click "Done" to save the tiddler.
+
+7. Rename the file to be index.html, and replace the old index.html
+
+### Saving
+
+- If using a single-file wiki, click "Save" or download the updated file.
+- If using TiddlyWiki on Node.js, changes are saved automatically.
+
+### Testing
+
+After saving:
+
+- Refresh the wiki.
+- Use browser developer tools to inspect layout elements:
+  - .tc-header
+  - .tc-footer
+  - .tc-sidebar
+  - .tc-story-river
+  - .tc-button
+  - .tc-tab-buttons
+  - .tc-popup
+  - .tc-modal
+
+Verify that:
+
+- Margins and paddings are removed.
+- Fonts and colors are inherited.
+- Hidden elements are suppressed correctly.
+
+### Debugging
+
+| Issue                        | Diagnosis                                  | Fix Strategy                          |
+|-----------------------------|--------------------------------------------|----------------------------------------|
+| Styles not applying         | Missing $:/tags/Stylesheet tag             | Retag and refresh                      |
+| Conflicts with theme styles | Theme overrides reset                      | Use !important selectively             |
+| Widget rendering broken     | Overuse of all: unset                      | Scope resets to layout primitives only |
+| Sidebar scroll broken       | Missing overflow on .tc-sidebar-scrollable | Add overflow: auto                     |
+| Reset not loading           | Tiddler not saved or misnamed              | Re-save or rename                      |
+
+### Extension Ideas
+
+- Create a diagnostic overlay tiddler to visualize layout boundaries.
+- Use $tw.utils.domContainsClass() to trace class usage.
+- Map .tc-* classes to widget origins using $tw.rootWidget.
+
+#### Global JS objects:
+  - $tw.wiki
+  - $tw.rootWidget
+  - $tw.modules
+  - $tw.utils
+  - $tw.notifier
 
 ### Util Methods
 | Method                          | Description                                                  | Documentation / Source URL                                                                 |
