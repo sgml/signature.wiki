@@ -157,6 +157,105 @@ tiddler_decoupling:
 * $tw.utils          // Utility functions (e.g., DOM, string, array helpers)
 * $tw.notifier       // Trigger UI notifications
 
+## CSS Reset
+```
+/* Layout Containers */
+.tc-body,
+.tc-page-container,
+.tc-sidebar,
+.tc-story-river {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+}
+
+/* Header & Footer */
+.tc-header,
+.tc-footer,
+.tc-sidebar-header,
+.tc-sidebar-footer {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+}
+
+/* Visibility Control */
+.tc-hidden {
+  display: none !important;
+  visibility: hidden;
+}
+
+/* Layout Modifiers */
+.tc-vertical {
+  display: block;
+}
+
+.tc-horizontal {
+  display: block;
+}
+
+.tc-block {
+  display: block;
+}
+
+.tc-inline {
+  display: inline;
+}
+
+.tc-clear {
+  clear: both;
+}
+
+/* Tab System */
+.tc-tab-buttons,
+.tc-tab-content {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+}
+
+/* Interactive Elements */
+.tc-button,
+.tc-drop-down {
+  all: unset;
+  display: inline-block;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+}
+
+/* Overlay Elements */
+.tc-popup,
+.tc-modal,
+.tc-alert {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  color: inherit;
+}
+
+/* Sidebar Scrollable & Tabs */
+.tc-sidebar-scrollable,
+.tc-sidebar-tabs {
+  overflow: auto;
+  margin: 0;
+  padding: 0;
+}
+```
+
 ### Util Methods
 | Method                          | Description                                                  | Documentation / Source URL                                                                 |
 |---------------------------------|--------------------------------------------------------------|---------------------------------------------------------------------------------------------|
