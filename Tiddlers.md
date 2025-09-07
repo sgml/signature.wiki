@@ -1527,3 +1527,8 @@ tiddlywiki wiki_folder \
 * https://mastodon.social/@Jermolene/109353598649057714
 * https://groktiddlywiki.com/static/System%2520Tiddlers.html
 * https://rpdillon.net/how-to-use-tiddlywiki-as-a-static-site-generator.html
+
+## Structure
+* https://www.w3.org/2001/09/rdfprimer/section2.html
+* https://book.validatingrdf.com/bookHtml008.html
+* https://www.w3.org/TR/sparql12-results-json/#abstract
