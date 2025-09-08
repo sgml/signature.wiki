@@ -1572,6 +1572,7 @@ legalxml_users:
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=etlelt
 * https://www.linkedin.com/jobs/search/?f_I=68&f_WT=2&keywords=metadata
 * https://www.linkedin.com/jobs/search/?distance=0&f_WT=1&geoId=105684438&keywords=etl
+* https://www.indeed.com/jobs?q=title%3Aintegration+soql&l=Remote
 
 ## Meta Jobs
 * https://trends.builtwith.com/websitelist/JobPosting-Schema/Historical
@@ -1807,9 +1808,6 @@ https://www.portnov.com/free-sample-resumes/free-technical-support-resume-sample
 https://www.pacific.edu/Documents/student-life/crc/Cover_Letter_Handbook.pdf
 
 title:salesforce title:developer site:linkedin.com title:us +pulse
-
-https://www.indeed.com/jobs?q=title%3Aintegration+soql&l=Remote&from=searchOnDesktopSerp&cf-turnstile-response=0.KdOmfiYbtvXQ1b37FW7S3XNKBJhaUG9bINYZb2SRQBrcpXxBxKi5lo8shjzEISZQ1h5i-6o6sbwIvgCRHm1RpFdZMDcphjaaFTH79Nbk_As-sNUZ4BwGeI_x2cv7Oaw6hfwT-DR3EgNRJ_4UW_bf4OkGqV55prxB3IlSNSRmlf5y2PkSgpy9kZJ48oRTLg_KkwhdN4XwN2jVQHuDhUcWViLjWKpruKidHUoLfNuFFYpexvFBXMYgE0mwkpp5j_bU8S5ArIlZuv0uazd3ZxPyIX6k1v2pEYhriSykem0BLxUgPVsk39cqzxZvooE-OcQMk8hx1YjALWqG9xcMW49g1vLLDmvFvestZSAkZ8-jNOe9ah0LR5pWx7UcJv-OGoNFXtKll129EFrGp7_V7XoPlsJcCWxh3DVvQsfPlMTmWnRjhQPi7FqO-3JIscbIByonhInKxKAJ55Q13_XEl491ShJnYDpvLIP5kYvf8FDYQTcpnZOobtjxGn5WrCTaP7cnfrLj7gj1h4NejwqCwRRMs-wvU_LCQvdeuBnriuRhMQCnfBZUzlZCTG7RaR9Dpf4hycaZZrNduzhc69jgAmU3NvMagedRm2wzQIdYErU1q205466c0b8773d8e41bcca1091a4e4&vjk=f125adf
-
 
 sac: sunrun kings lennar vsp
 
