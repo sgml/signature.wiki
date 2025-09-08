@@ -364,6 +364,7 @@ options:
 * https://lemire.me/blog/2014/12/02/when-bad-ideas-will-not-die-from-classical-ai-to-linked-data/
 * https://www.anomalo.com/blog/data-quality-in-machine-learning-best-practices-and-techniques/
 * https://spotintelligence.com/2023/04/07/data-quality-machine-learning/
+* https://www.oracle.com/database/what-is-data-management/
 
 ## Recognition
 * https://www.asug.com/news/costco-bakes-machine-learning-into-a-tasty-customer-experience
