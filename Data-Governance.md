@@ -71,3 +71,6 @@ environment_variables:
   - KERBEROS_ENABLED: true
   - METADATA_OPTS: "-Xmx1024m"
 ```
+
+## References
+* https://www.datanami.com/2021/06/01/lakehouses-prevent-data-swamps-bill-inmon-says/
