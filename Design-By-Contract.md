@@ -19,6 +19,10 @@
 > “Instead of using PowerPoint, Amazon executives sit around a table and read six-page memos in silence. This strategy allows a company’s executives to discuss the idea and review the details after reading the memo.”  
 > — *Forbes on Amazon’s Six-Page Memo Format*
 
+>creating a separate class for each database table the problem simply goes away 
+
+>Each task consists of a Controller which calls a Model which in turn calls a DAO to update the database. So for each use case you need to identify exactly what database operations are needed to achieve the desired result.
+
 ## References
 
 http://wiki.c2.com/?DesignByContractVsProgrammerTests
