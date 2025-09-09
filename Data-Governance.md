@@ -1,3 +1,69 @@
+## Roles
+```
++-----------------------------+
+|         CEO                |
+|  - Sets governance vision  |
+|  - Prioritizes compliance  |
+|  - Favors Top-Down models  |
++-------------+--------------+
+              |
+              v
++-----------------------------+
+|     Chief Data Officer      |
+|  - Defines governance rules |
+|  - Balances control vs agility |
+|  - Coordinates Federated models |
++-------------+--------------+
+              |
+              v
++-----------------------------+
+|     Data Architects         |
+|  - Lineage-aware modeling   |
+|  - Top-Down or Bottom-Up    |
+|  - Document schema & flows  |
++-------------+--------------+
+              |
+              v
++-----------------------------+
+|     Data Engineers          |
+|  - Build ingestion pipelines|
+|  - Often favor Bottom-Up    |
+|  - Post-hoc documentation   |
++-------------+--------------+
+              |
+              v
++-----------------------------+
+|     ML/Analytics Teams      |
+|  - Use Adaptive governance  |
+|  - Prioritize experiments   |
+|  - Document features ad hoc |
++-------------+--------------+
+              |
+              v
++-----------------------------+
+|     Business Analysts       |
+|  - Interface with dashboards|
+|  - Need readable lineage    |
+|  - Rely on Federated clarity|
++-------------+--------------+
+              |
+              v
++-----------------------------+
+|     IT Support / Ops        |
+|  - Maintain infrastructure  |
+|  - Enforce access controls  |
+|  - Reference compliance docs|
++-------------+--------------+
+              |
+              v
++-----------------------------+
+|         Janitor             |
+|  - Main arbitor of security |
+|  - Cleans up data mess      |
+|  - Ultimate visibility      |
++-----------------------------+
+```
+
 ## Examples
 ```
 National Student Clearinghouse:
