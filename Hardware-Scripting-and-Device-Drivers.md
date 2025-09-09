@@ -73,6 +73,8 @@ CREATE TABLE lifecycle_transition (
 ## Telephony
 * https://www.apnsettingss.com/metropcs-apn-settings/amp/
 * https://bestmvno.com/apn-settings/metropcs-apn-settings/
+* https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/voice/fax/configuration/15-mt/vf-15-mt-book/Fax_and_Modem_Services_over_IP_Overview.html
+* https://gekk.info/articles/ata-dialup.html
 
 ## MVNO
 * https://www.t-mobile.com/support/devices/not-sold-by-t-mobile/byod-t-mobile-data-and-apn-settings
