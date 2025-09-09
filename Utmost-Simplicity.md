@@ -1,4 +1,4 @@
-# # # # >>"To get portable data, you need to pick a representation that is usable in most programming languages"
+>>"To get portable data, you need to pick a representation that is usable in most programming languages"
 
 >same format for request as response
 
@@ -1233,6 +1233,7 @@ Canonical and alternate relationships for mobile and XML:
 1. https://tiddlywiki.com/static/WebServer.html
 
 ## Simplest API Design
+1. https://pypi.org/project/pyjabber/
 1. https://svelte.dev/examples/event-modifiers
 1. Queuing events
 
@@ -2499,6 +2500,7 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 * Only use email for external communication
 * Only use email for external communication
 * Only use email for external communication
+* https://trac.edgewall.org/timeline
 * https://www.vice.com/en/article/gears-5-director-on-his-career-of-salvaging-game-development-trainwrecks/
 * https://www.unblocked.fm/episodes/christian-helvin-tithely-from-engineering-line-manager-to-director/
 * https://thebuildtank.com/curriculum
