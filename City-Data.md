@@ -367,6 +367,8 @@ https://www.sacramentopoetrycenter.com/october-literary-events-in-sacramento/
 
 https://sf.funcheap.com/?s=livermore
 
+https://www.tripadvisor.com/Tourism-g12811932-Tri_Valley_California-Vacations.html
+
 https://secure.rec1.com/CA/patterson-ca-parks-recreation/catalog
 
 https://library.livermoreca.gov/Home/Components/News/News/1333/3895
