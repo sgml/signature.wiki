@@ -20,8 +20,10 @@
 > — *Forbes on Amazon’s Six-Page Memo Format*
 
 >creating a separate class for each database table the problem simply goes away 
+> - "Tony Marston on OOP"
 
 >Each task consists of a Controller which calls a Model which in turn calls a DAO to update the database. So for each use case you need to identify exactly what database operations are needed to achieve the desired result.
+> - "Tony Marston on OOP"
 
 ## References
 
