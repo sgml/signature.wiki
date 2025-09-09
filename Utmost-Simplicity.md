@@ -1,4 +1,4 @@
->>"To get portable data, you need to pick a representation that is usable in most programming languages"
+# # # # >>"To get portable data, you need to pick a representation that is usable in most programming languages"
 
 >same format for request as response
 
@@ -3790,6 +3790,8 @@ key_differences:
 
 # Simplest Meta Site
 * https://www.webdesignmuseum.org/web-design-history
+* 
+https://www.dlib.org/dlib/september06/goldsmith/09goldsmith.html
 
 # Simplest Shot to the Foot
 * https://play.google.com/store/apps/details?id=com.truist.mobile
@@ -3802,6 +3804,7 @@ key_differences:
 * https://support.google.com/faqs/answer/9095419?hl=en
 
 # Events
+
 http://backbonejs.org/#Events-stopListening
 
 https://medium.com/@interdigitizer/the-tricky-part-of-creating-an-mvc-with-jquery-4cc6ff88fe64
