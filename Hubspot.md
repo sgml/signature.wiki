@@ -6,6 +6,9 @@
 * https://developers.hubspot.com/beta-docs/guides/api/app-management/oauth-tokens
 * https://knowledge.hubspot.com/account-security/set-up-single-sign-on-sso
 
+### Activity Log
+* https://developers.hubspot.com/docs/api-reference/account-audit-logs-v3/guide
+
 ## HTTP Response Codes
 * 409: duplicate; fix search logic
 * 429: rate limit; set a large sleep interval
