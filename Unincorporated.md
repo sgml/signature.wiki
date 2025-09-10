@@ -754,6 +754,14 @@ burial_vs_cremation:
 | Chief Solano Kennel Club | All-breed dogs | Alameda (serves broader region) | [http://www.chiefsolanokennelclub.org](http://www.chiefsolanokennelclub.org) |
 | Stanislaus County Animal Services | Dogs & Cats (municipal shelter) | Stanislaus | [https://www.stanislausanimalservices.com](https://www.stanislausanimalservices.com) |
 
+## Trademark Collectives
+| Case Title                                                                 | Source                                                                 | Latin Term         | Definition                                                                                     |
+|----------------------------------------------------------------------------|------------------------------------------------------------------------|--------------------|------------------------------------------------------------------------------------------------|
+| Zhaoshi v. The Partnerships and Unincorporated Associations Identified on Schedule “A” | [GovInfo Case Summary](https://www.govinfo.gov/app/details/USCOURTS-ilnd-1_23-cv-04587) | *ex parte*          | "From one party" — allows plaintiffs to seek injunctions or asset freezes without prior notice to defendants. |
+| Blair Bailie v. The Partnerships and Unincorporated Associations Identified on Schedule “A” | [Justia Federal Docket](https://law.justia.com/cases/federal/district-courts/illinois/ilndce/1:2024cv02150/456489/31/) | *in rem*            | "Against the thing" — jurisdiction over property (e.g., domain names, assets) rather than individuals.         |
+| Luke Combs v. The Partnerships and Unincorporated Associations Identified on Schedule “A” | [USPTO Trademark Enforcement Overview](https://www.uspto.gov/trademarks/ive-been-sued) | *nomen collectivum* | "Collective name" — used to designate a group of unnamed defendants acting in concert under a shared label.    |
+
+
 ## Inspiration
 
 - **José Valim**: [GitHub Profile](https://github.com/josevalim)
