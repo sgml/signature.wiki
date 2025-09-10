@@ -145,3 +145,7 @@ And the corresponding JSON:
 
 </xsl:stylesheet>
 ```
+
+## References
+
+* https://rsts11.com/2025/05/12/quick-note-on-importing-transactions-into-quickbooks/
