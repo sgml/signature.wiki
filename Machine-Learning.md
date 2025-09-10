@@ -935,6 +935,8 @@ footer:
 
 ## Security
 * https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf
+* https://news.ycombinator.com/item?id=44957454
+* https://owasp.org/www-project-top-10-for-large-language-model-applications/
 * https://techcommunity.microsoft.com/blog/microsoft-security-blog/understanding-and-mitigating-security-risks-in-mcp-implementations/4404667
 * https://strobes.co/blog/mcp-model-context-protocol-and-its-critical-vulnerabilities/
 * https://github.com/nonsleepr/mcp-cve-search
