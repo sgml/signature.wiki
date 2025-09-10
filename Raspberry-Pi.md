@@ -1,3 +1,17 @@
+## Modules and Phone Equivalents
+
+| [Raspberry Pi Equivalent](https://www.raspberrypi.com/products/)        | Part Name            | Model       | UPC           | UPC Database Link                                                                 |
+|-------------------------------------------------------------------------|----------------------|-------------|---------------|------------------------------------------------------------------------------------|
+| [Official 7" Touchscreen Display](https://www.raspberrypi.com/products/raspberry-pi-touch-display/) | Display Assembly     | Note10+     | 760575403605  | [UPC for Note10+ Display Assembly](https://barcodeindex.com/upc/760575403605)     |
+| [Waveshare AMOLED Touch Panel](https://www.waveshare.com/wiki/7inch_AMOLED_Capacitive_Touch_Screen) | Display Assembly     | Note10      | 880609253508  | [UPC for Note10 AMOLED Display](https://barcodeindex.com/upc/880609253508)        |
+| [GPIO-connected stylus or capacitive pen](https://www.adafruit.com/product/3347) | S-Pen                | Note10/10+/Lite | N/A       | [Search S-Pen UPCs](https://www.upcitemdb.com/)                                   |
+| [LiPo battery pack (Adafruit 3.7V 2500mAh)](https://www.adafruit.com/product/328) | Battery              | Note10 Lite | N/A           | [Search Note10 Lite Battery UPCs](https://www.upcitemdb.com/)                     |
+| [Raspberry Pi 4 USB-C power input](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) | USB-C Charging Port  | All Models  | N/A           | [Search USB-C Port UPCs](https://www.upcitemdb.com/)                              |
+| [microSD card slot (boot media)](https://www.raspberrypi.com/documentation/computers/config_txt.html#boot-order) | SIM Tray             | All Models  | N/A           | [Search SIM Tray UPCs](https://www.upcitemdb.com/)                                |
+| [Camera Module lens housing](https://www.raspberrypi.com/products/camera-module-v3/) | Rear Camera Lens Cover | Note10/10+ | N/A         | [Search Lens Cover UPCs](https://www.upcitemdb.com/)                              |
+| [External biometric sensor via GPIO or USB](https://www.adafruit.com/product/4750) | Fingerprint Sensor   | Note10/10+  | N/A           | [Search Ultrasonic Sensor UPCs](https://www.upcitemdb.com/)                       |
+| [Raspberry Pi Camera Module v2/v3](https://www.raspberrypi.com/products/camera-module-v2/) | Front Camera Module  | Note10 Lite | N/A           | [Search Front Camera UPCs](https://www.upcitemdb.com/)                            |
+
 
 # VHDL
 ## Using Raspberry Pi and Arduino to Experiment with Verilog, TCL, and VHDL
