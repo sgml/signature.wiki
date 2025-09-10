@@ -2727,6 +2727,7 @@ Based on the number of GitHub projects, here is the reordered list from least to
 
 ## Simplest Portfolio
 * https://en.wikipedia.org/wiki/User:Adam_Cuerden
+* https://jackvine.com/project-other/
 * https://gist.github.com/Hermann-SW
 * https://www.bennadel.com/blog/tags/9-html-css-blog-entries.htm
 
