@@ -67,6 +67,7 @@
 * Java: Apache Atlas (https://datarundown.com/data-governance-tools/)
 * Java: ANTlR (https://www.antlr.org/)
 * Android: Podcini (https://github.com/XilinJia/Podcini)
+* Android: Obsqr (https://github.com/trikita/obsqr)
 * Kotlin: Apollo Android (https://www.apollographql.com/docs/kotlin/migration/1.3/)
 * Kotlin: Press (https://saket.me/category/open-source/)
 * Kotlin: Joda Time (https://kotlintesting.com/testing-timestampts-with-joda-time/)
