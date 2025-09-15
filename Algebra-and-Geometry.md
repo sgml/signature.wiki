@@ -55,6 +55,38 @@ Sure thing! Here is the last table as markdown source code:
 |            | Coordinate Plane Quadrants Table | Properties and signs of coordinates in the four quadrants of the Cartesian plane.                    |
 ```
 
+## Applied Geometry in Paper Airplanes - Failure Modes and Recovery Logic  
+### [NASA Shape Your Flight](https://www.nasa.gov/wp-content/uploads/2019/07/shapeyourflight_one-pager_508_0.pdf?emrc=d67b10) and [Klutz Book of Paper Airplanes](https://archive.org/details/klutzbookofpaper00stil)  
+### ISBN (Klutz Book): [9781570548306](https://www.worldcat.org/isbn/9781570548306)  
+
+| Design Fault | Theme Overlay | Geometric Failure | Recovery Affordance | Notes |
+|--------------|----------------|-------------------|----------------------|-------|
+| Uneven Wing Fold | Human Error | Asymmetric triangles, lift imbalance | Re-fold using right triangle guides | NASA recommends outlining wing triangles for area calculation |
+| Nose-Heavy Design | Anti-pattern | Center of mass too far forward | Redistribute weight, shorten nose folds | Common in beginner designs; affects glide ratio |
+| Overfolded Creases | Mistake & Regret | Warped surfaces, drag increase | Use flat edge tools, reduce fold iterations | Leads to unpredictable torque and yaw |
+| Ignored Wing Area | Disorganization | No measurement of wing geometry | Apply triangle area formulas, symmetry checks | NASA uses Pythagorean theorem to calculate flight triangles |
+| Crumpled Launch | Disaster Scenario | Deformed structure, no lift | Rebuild with fresh sheet, document fold sequence | Often caused by rushed handling or poor material choice |
+| Overuse of One Design | Golden Hammer | Applying same geometry to all flight goals | Encourage design variation, test multiple models | Klutz book offers 10 distinct fold types for comparison |
+| No Flight Line Calibration | Oversight | Inconsistent launch angles and distances | Mark take-off points, measure perpendiculars | NASA outlines precise launch geometry for repeatability |
+
+
+## Elementary Geometry Activities - Tool-Based Calibration and Innovation  
+### Tools: Ruler, Protractor, Pencil, Paper  
+
+| Activity Name | Grade Range | Geometric Focus | Calibration Logic | Notes |
+|---------------|-------------|------------------|-------------------|-------|
+| Angle Hunt Drawing | 2–5 | Angle classification | Use protractor to identify and label angles in a scene | Ideal for reinforcing acute, right, and obtuse angles |
+| Symmetry Creatures | 1–4 | Axis symmetry | Use ruler to reflect half-drawn shapes across a line | Builds spatial reasoning and visual balance |
+| Polygon Zoo | 2–5 | Polygon construction | Use ruler to draw animals made of triangles, squares, etc. | Encourages shape recognition and creativity |
+| Mandala Mapping | 3–6 | Radial symmetry | Use protractor to divide circle into equal angles | Supports pattern design and rotational geometry |
+| Perspective Cityscape | 4–6 | 1-point perspective | Use ruler to draw buildings converging to vanishing point | Introduces depth and scale through geometric layout |
+| Tessellation Tiles | 3–6 | Repeating patterns | Use ruler to replicate tile shapes across grid | Teaches edge alignment and spatial repetition |
+| Quilt Block Planning | 2–5 | Grid layout | Use ruler to design square-based quilt blocks | Connects geometry to textile design logic |
+| Angle Constellations | 3–6 | Angle measurement | Use protractor to measure angles between plotted stars | Combines geometry with astronomy themes |
+| Parallel Line Art | 1–4 | Line spacing | Use ruler to draw evenly spaced parallel lines | Builds precision and visual rhythm |
+| Shape Collage Blueprint | 2–5 | Area estimation | Use ruler to sketch layout of geometric shapes | Prepares students for spatial budgeting and planning |
+
+
 ## References
 * https://makezine.com/2018/05/24/john-collins-paper-airplanes-interview/
 * https://www.nationalmuseum.af.mil/Portals/7/documents/education/similar_paper_airplanes_lesson_plan.pdf
@@ -71,3 +103,4 @@ Sure thing! Here is the last table as markdown source code:
 * https://www.goldennumber.net/phi-pi-great-pyramid-egypt/
 * https://sites.google.com/site/derekjjung/math-poetry
 * https://www.smashingmagazine.com/2010/02/applying-mathematics-to-web-design/
+
