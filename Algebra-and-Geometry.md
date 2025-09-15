@@ -87,6 +87,29 @@ Sure thing! Here is the last table as markdown source code:
 | Shape Collage Blueprint | 2–5 | Area estimation | Use ruler to sketch layout of geometric shapes | Prepares students for spatial budgeting and planning |
 
 
+## Nintendo Switch Games with Geometry-Based Mechanics
+
+- [Big Brain Academy: Brain vs. Brain](https://www.nintendo.com/store/products/big-brain-academy-brain-vs-brain-switch/) – $29.99  
+  Visual-spatial puzzles including angle estimation, shape matching, and symmetry logic.
+
+- [Game Builder Garage](https://www.nintendo.com/store/products/game-builder-garage-switch/) – $29.99  
+  Grid-based object placement and logic flow; teaches alignment, spacing, and design geometry.
+
+- [Picross S Series](https://www.nintendo.com/search/?q=picross%20s&cat=games) – $9.99 each  
+  Grid logic and spatial deduction; simulates ruler-based counting and shape construction.
+
+- [Snipperclips Plus: Cut it out, together!](https://www.nintendo.com/store/products/snipperclips-plus-cut-it-out-together-switch/) – $29.99  
+  Shape construction and angle logic through character cutting and spatial problem solving.
+
+- [Pushmo World](https://www.nintendo.com/store/products/pushmo-world-wii-u/) *(via Nintendo Switch Online)* – Included with NSO Expansion Pack  
+  Block-based spatial puzzles requiring geometric planning and movement logic.
+
+- [Tetris 99](https://www.nintendo.com/store/products/tetris-99-switch/) – Free (NSO required for online play)  
+  Rotation and spatial packing; builds foundational geometry skills like fit logic and angle awareness.
+
+- [Dr. Kawashima's Brain Training for Nintendo Switch](https://www.nintendo.com/store/products/dr-kawashimas-brain-training-for-nintendo-switch-switch/) – $29.99  
+  Includes visual estimation and geometry-based mini-games for cognitive development.
+
 ## References
 * https://makezine.com/2018/05/24/john-collins-paper-airplanes-interview/
 * https://www.nationalmuseum.af.mil/Portals/7/documents/education/similar_paper_airplanes_lesson_plan.pdf
