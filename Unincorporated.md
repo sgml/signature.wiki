@@ -74,10 +74,114 @@ publishing the same orally, by radio, or in written or printed form.
 
 >it shall not speak from itself, but whatever it shall hear, it shall speak
 
+## Structure
+```
+                          +----------------------+
+                          |   NFL League Office  |
+                          | (Commissioner + Execs)|
+                          +----------+-----------+
+                                     |
+                                     v
+                    +-------------------------------+
+                    |     NFL Management Council     |
+                    | (Collective bargaining, CBA)   |
+                    +-------------------------------+
+                                     |
+                                     v
+        +-----------------------------------------------------------+
+        |                    32 Member Clubs                        |
+        | (Independent legal entities under NFL Constitution)       |
+        +-----------------------------------------------------------+
+          |       |       |       |       |       |       |       |
+          v       v       v       v       v       v       v       v
+     +------+ +------+ +------+ ... +------+ +------+ +------+ +------+
+     | Club | | Club | | Club |     | Club | | Club | | Club | | Club |
+     |  #1  | |  #2  | |  #3  |     | #30  | | #31  | | #32  | | #33* |
+     +------+ +------+ +------+     +------+ +------+ +------+ +------+
+
+*Note: The 33rd “member” is often considered the **League Office itself**, acting as the coordinating entity.
+
+        +-----------------------------------------------------------+
+        |  Special Public Entity: Green Bay Packers                 |
+        |  - Publicly owned nonprofit corporation                   |
+        |  - Governed by a board of directors                       |
+        |  - Over 500,000 shareholders                              |
+        |  - Grandfathered into NFL ownership rules                 |
+        +-----------------------------------------------------------+
+```
+
+## Case Law
+
+These cases illustrate how courts outside the UK handle property held for unincorporated associations, often using trust or contract-based frameworks.
+
+### Australia
+
+- **Bacon v Pianta (1966) 114 CLR 634**
+  - High Court of Australia decision.
+  - Held that the Communist Party of Australia, as an unincorporated association, could not hold property directly.
+  - Property was interpreted as held on trust for members subject to the association's rules.
+
+- **Leahy v Attorney-General for New South Wales (1959) 101 CLR 611**
+  - Concerned a gift to a religious order.
+  - Court ruled that the gift failed because the order lacked legal personality.
+  - Clarified the limits of non-charitable purpose trusts in unincorporated contexts.
+
+### Canada
+
+- **Re Ogden (1937) 3 DLR 214 (Ont HC)**
+  - Addressed a bequest to an unincorporated association.
+  - Court treated the gift as a trust for the members subject to the association's contractual rules.
+
+### New Zealand
+
+- **Re Hobourn Aero Components Ltd’s Air Raid Distress Fund [1946] NZLR 194**
+  - Concerned a wartime fund held for an unincorporated group.
+  - Court interpreted the fund as a trust for the benefit of contributors and beneficiaries under defined rules.
+
+
 ## Types
 1. **Homeowners Association (HOA)**
 2. **Trade Association**
 3. **Neighborhood Association**
+
+## History
+### 18th Century
+
+- **Phi Beta Kappa** (College of William & Mary, 1776)
+  - Structured as an unincorporated association.
+  - Property transfers interpreted as gifts to members under contractual rules.
+  - Symbolic governance through rituals and bylaws.
+
+### 19th Century
+
+- **Union Literary Society** (University of Virginia, 1825)
+  - Operated without corporate status.
+  - Property held in trust for members, governed by society rules.
+  - Debating society with rotating membership and procedural continuity.
+
+### 20th Century
+
+- **Exeter Amateur Dramatic Society** (University of Exeter, cited in case law)
+  - Explicit legal example of trust-based property transfer.
+  - Courts treat donations as gifts to members subject to association’s contract.
+  - Used in legal education to illustrate contract-holding theory.
+
+### 21st Century
+
+- **Effective Altruism Society** (Oxford University, founded 2011)
+  - Structured as a mission-driven unincorporated association.
+  - Property managed via fiduciary arrangements and contractual governance.
+  - Engages in global discourse while maintaining local trust-based continuity.
+
+#### Legal and Procedural Notes
+
+> These societies persist through symbolic logic and procedural inheritance.
+
+- Cannot own property directly due to lack of legal personality.
+- Courts use trust-based proxies:
+  - Gift to members subject to association's rules.
+  - Contract-holding theory ensures property is used for collective purpose.
+- Members gain rights only while party to the association's contract.
 
 ## Examples
 * "is an informal unincorporated" "18"
