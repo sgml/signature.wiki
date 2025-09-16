@@ -1,3 +1,31 @@
+## Light and Motion
+
+```
+                          +----------------------+
+                          |    Raspberry Pi      |
+                          |   (Model 3/4/Zero)   |
+                          +----------+-----------+
+                                     |
+        +----------------------------+----------------------------+
+        |                            |                            |
+        v                            v                            v
++----------------+         +----------------+         +----------------+
+|  Motion Sensor |         |  Light Sensor  |         |      LED       |
+|   HC-SR501     |         |   BH1750       |         | (GPIO + Resistor)|
++----------------+         +----------------+         +----------------+
+| VCC --> 5V     |         | VCC --> 3.3V   |         | Anode --> GPIO27|
+| GND --> GND    |         | GND --> GND    |         | Cathode --> GND |
+| OUT --> GPIO17 |         | SDA --> GPIO2  |         | 220Ω resistor   |
+|                |         | SCL --> GPIO3  |         | in series       |
++----------------+         +----------------+         +----------------+
+
+Logic:
+- Motion detected (GPIO17 HIGH)
+- Ambient light below threshold (BH1750 reading LOW)
+=> LED turns ON via GPIO27
+```
+
+
 ## Modules and Phone Equivalents
 
 | [Raspberry Pi Equivalent](https://www.raspberrypi.com/products/)        | Part Name            | Model       | UPC           | UPC Database Link                                                                 |
