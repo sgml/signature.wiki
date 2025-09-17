@@ -37,6 +37,23 @@ Binary data is enclosed in angle brackets and encoded in hexadecimal ASCII. Spac
 > — David Orchard, *Extensibility, XML Vocabularies, and XML Schema*  
 > [Read more](https://www.xml.com/pub/a/2004/10/27/extend.html)
 
+## Simplest Game
+
+- Pre-rendered video scenes (chapters)
+- Blu-ray menu navigation
+- Remote control inputs (arrow keys, enter)
+
+### 1. Scene Chapters
+
+Each game moment is a separate chapter:
+- Chapter 01: Intro animation
+- Chapter 02: Left choice success
+- Chapter 03: Left choice failure
+- Chapter 04: Right choice success
+- Chapter 05: Right choice failure
+- ...
+- `Chapter XX`: Ending sequence
+
 ## Simplest Reason to Say No
 1. You can't guarantee anything 100%
 
