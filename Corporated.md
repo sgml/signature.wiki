@@ -1,3 +1,30 @@
+## Trademarks
+### Strategy
+| Entity / Individual     | Filing Strategy Description                                                       | Strategic Outcome                         |
+|-------------------------|------------------------------------------------------------------------------------|-------------------------------------------|
+| Walt Disney Studios     | Filed character and title marks years before release via subsidiaries             | Maintained secrecy, secured IP early      |
+| Nike / Jordan Brand     | Layered filings for product lines and design marks across jurisdictions           | Protected brand identity pre-launch       |
+| Pharmaceutical Firms    | Filed trademarks for code names and chemical identifiers via proxies              | Shielded competitive intelligence          |
+| Tech Giants (e.g., Apple)| Filed marks for unreleased products under shell LLCs                             | Avoided media leaks, controlled narrative |
+
+### Case Law
+
+| Case Name                          | Jurisdiction / Year | Trademark Issue Description                                                   | Relevance to Backdoor Filing Concept     |
+|-----------------------------------|----------------------|--------------------------------------------------------------------------------|-------------------------------------------|
+| Apple Corps v. Apple Computer     | UK/US, 1978–2007     | Dispute over class-based trademark segmentation and expansion into music      | Illustrates strategic class navigation    |
+| Polaroid v. Kodak                 | US, 1976             | Branding and product naming in competitive entry into instant photography     | Highlights market confusion risks         |
+| In re GO & Associates, LLC        | USPTO, various       | Mark failed to function as source identifier; challenged on legitimacy grounds| Reflects scrutiny of filing intent        |
+| Adidas v. Payless                 | US, 2008             | Trade dress and mark dilution via similar designs                             | Shows defensive filing and brand mimicry  |
+
+### History
+
+| Era/Period           | Practice Description                                                                 | Strategic Motive                          |
+|----------------------|----------------------------------------------------------------------------------------|-------------------------------------------|
+| Early 20th Century   | Use of shell entities and foreign filings to secure marks before public launch        | Brand secrecy, competitive advantage      |
+| Post-Lanham Act (1946)| Intent-to-use applications allow pre-launch filings with priority rights             | Legal codification of stealth filings     |
+| Late 20th Century    | Jurisdictional arbitrage via Madrid Protocol and Benelux filings                      | Faster processing, reduced opposition     |
+| Digital Era (2000s+) | Proxy filings for domain names, slogans, and viral content                            | Preemptive control, brand defense         |
+
 ## Entities
 | Category                     | Oldest Active Organizations                                      |
 |------------------------------|----------------------------------------------------------|
