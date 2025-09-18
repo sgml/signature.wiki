@@ -1,3 +1,23 @@
+## TID File Format
+### Example
+```
+title: MyTiddlerTitle
+tags: tag1 tag2
+created:  2000010123000000
+modified: 20990707123000000
+type: text/vnd.tiddlywiki
+
+This is the body of the tiddler.
+It can include Markdown, wikitext, or symbolic overlays.
+```
+
+### Tools
+| Module / Project             | Description                                                                 | Capabilities                                                                 | Reference |
+|------------------------------|-----------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------|
+| `WEB-TiddlPy`                | Python module using BeautifulSoup to read/write tiddlers in HTML TiddlyWiki | Load, search, delete, and write tiddlers as Python dicts                     | [GitHub - WEB-TiddlPy](https://github.com/opencoca/WEB-TiddlPy) |
+| `tiddlywebplugins.twimport`  | Plugin for importing `.tid` files into TiddlyWeb stores                     | Parses `.tid` files and injects them into TiddlyWeb instances                | [PyPI - twimport](https://pypi.org/project/tiddlywebplugins.twimport/) |
+| TiddlyWiki Import Docs       | Official docs on importing tiddlers from external files                     | Supports JSON and `.tid` formats; drag-and-drop and bulk import              | [TiddlyWiki Importing Docs](https://tiddlywiki.com/static/Importing%2520Tiddlers.html) |
+
 ## Import Export
 
 ```
