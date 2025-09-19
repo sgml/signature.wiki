@@ -1099,6 +1099,7 @@ description:
 1. https://kdow.biz/news/national/from-killer-mike-to-fat-joe-hip-hop-stars-talk-about-how-first-rap-song-resonate/1fbb77a304b212e306c710742aec6f80
 1. https://www.postnewsgroup.com/rooted-in-tradition-the-intricate-history-of-black-hair-braiding/
 1. https://antiradio.net/news/volkan-konaks-last-wish-becomes-a-topic-after-his-passing/
+1. https://theonion.com/guy-on-doomed-planet-mostly-concerned-with-skin-color-o-1849519086/
 1. https://www.marca.com/en/ncaa/college-basketball.html
 1. https://kidscreen.com/
 1. https://www.indybay.org/
