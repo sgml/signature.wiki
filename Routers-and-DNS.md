@@ -58,6 +58,17 @@
 | **Nintendo 64DD** | **Mario Artist** | **1024-1280** | Online sharing of custom artwork and animations. |
 | **Dreamcast (Japan-Only Titles)** | **Sakura Wars Online** | **1280-1400** | Online tactical RPG battles. |
 
+## Screen Sharing Network Protocols
+
+| Platform           | Transport Protocols     | Media Streaming Layer     | Upload Bandwidth (Screen Share) | OS-Specific Leaky Abstractions                                  |
+|--------------------|-------------------------|----------------------------|----------------------------------|------------------------------------------------------------------|
+| **Slack**          | TCP (WebSockets, HTTPS) | Browser-native WebRTC (via Chromium) | ~150–300 kbps (static), ~500 kbps (dynamic) | - Hardware acceleration varies by GPU vendor<br>- macOS requires explicit screen recording permission<br>- Linux (Wayland) breaks capture APIs; X11 fallback needed |
+| **Google Meet**    | UDP (SRTP), TCP fallback | WebRTC SFU (Selective Forwarding Unit) | ~1 Mbps (SD), ~3.2 Mbps (HD motion) | - Chrome tab capture uses `getDisplayMedia`; fails on sandboxed tabs<br>- macOS requires screen recording permission<br>- Android throttles frame rate under battery saver |
+| **Zoom**           | UDP (Zoom proprietary), TCP fallback | RTMP-like proprietary layer | ~150–300 kbps (static), ~1.2 Mbps (HD motion) | - Windows: GDI vs DirectX capture mode affects CPU load<br>- macOS: Metal acceleration leaks GPU usage into Zoom stats<br>- Linux: VDI clients offload rendering, but leak latency via X11 |
+| **Microsoft Teams**| UDP (SRTP), TCP fallback | WebRTC + Graph Media APIs | ~1.5 Mbps (HD), ~3–4 Mbps (motion) | - Windows: DirectX 9+ required for full fidelity<br>- macOS: screen capture permission leaks into Teams logs<br>- Linux: Electron sandboxing breaks high-motion sharing |
+| **FaceTime**       | UDP (SRTP), TCP fallback | AVFoundation + SharePlay | ~384 kbps (SD), ~1.5 Mbps (HD), ~5 Mbps (optimal motion) | - iOS/macOS: GPU-level capture via Metal leaks frame timing<br>- No API access to stream; only UI-level triggers<br>- Background apps throttle encoding under low battery |
+
+
 ## Packet Loss Troubleshooting
 ### Linux Command-Line Tools for WIFI interference and network jitter
 
