@@ -53,6 +53,10 @@
 # Fellowships
 * https://foundation.mozilla.org/fellowships/
 
+## Credit Unions
+* https://www.cutoday.info/
+* https://www.omfif.org/2023/06/learn-from-us-failings-to-maintain-confidence-in-smaller-banks/
+
 # Patent Bias
 * https://www.forbes.com/sites/danielfisher/2012/12/14/the-patent-troll-you-dont-read-about-in-bar-code-inventors-obituaries/#52ee094f7388
 * https://www.bustedcubicle.com/features/industry-disrupted/programming
