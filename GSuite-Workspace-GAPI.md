@@ -1,3 +1,128 @@
+## Admin SDK
+```
+import os
+import time
+from googleapiclient.discovery import build
+from google.oauth2 import service_account
+
+class DriveRestrictor:
+    def __init__(self, creds):
+        self.service = build('drive', 'v3', credentials=creds)
+
+    def list_all_files(self):
+        files = []
+        page_token = None
+        while True:
+            response = self.service.files().list(
+                q="mimeType != 'application/vnd.google-apps.folder'",
+                fields="nextPageToken, files(id, name)",
+                pageSize=1000,
+                pageToken=page_token
+            ).execute()
+            files.extend(response.get('files', []))
+            page_token = response.get('nextPageToken')
+            if not page_token:
+                break
+        return files
+
+    def update_metadata_batch(self, files):
+        for i in range(0, len(files), 10):
+            batch = files[i:i+10]
+            for file in batch:
+                try:
+                    self.service.files().update(
+                        fileId=file['id'],
+                        body={"downloadRestrictions": {"itemDownloadRestriction": True}}
+                    ).execute()
+                    print(f"[Metadata] Updated: {file['name']}")
+                except Exception as e:
+                    print(f"[Metadata] Error updating {file['name']}: {e}")
+            time.sleep(1)
+
+    def list_permissions(self, file_id):
+        try:
+            return self.service.permissions().list(
+                fileId=file_id,
+                fields="permissions(id, role, emailAddress)"
+            ).execute().get('permissions', [])
+        except Exception as e:
+            print(f"[Permissions] Error listing for {file_id}: {e}")
+            return []
+
+    def downgrade_editors(self, file_id):
+        for perm in self.list_permissions(file_id):
+            if perm['role'] == 'writer':
+                try:
+                    self.service.permissions().update(
+                        fileId=file_id,
+                        permissionId=perm['id'],
+                        body={'role': 'reader'},
+                        fields='id'
+                    ).execute()
+                    print(f"[Permissions] Downgraded {perm['emailAddress']} on {file_id}")
+                except Exception as e:
+                    print(f"[Permissions] Error updating {perm['emailAddress']}: {e}")
+
+    def process_all(self):
+        files = self.list_all_files()
+        self.update_metadata_batch(files)
+        for file in files:
+            self.downgrade_editors(file['id'])
+
+class AdminDriveScanner:
+    def __init__(self, creds):
+        self.creds = creds
+        self.admin_service = build('admin', 'directory_v1', credentials=creds)
+
+    def list_users(self, limit=50):
+        response = self.admin_service.users().list(
+            customer='my_customer',
+            maxResults=limit,
+            orderBy='email'
+        ).execute()
+        return [user['primaryEmail'] for user in response.get('users', [])]
+
+    def scan_all_users_files(self):
+        all_files = []
+        for user_email in self.list_users():
+            delegated_creds = self.creds.with_subject(user_email)
+            user_drive = build('drive', 'v3', credentials=delegated_creds)
+            try:
+                page_token = None
+                while True:
+                    response = user_drive.files().list(
+                        q="mimeType != 'application/vnd.google-apps.folder'",
+                        fields="nextPageToken, files(id, name)",
+                        pageSize=1000,
+                        pageToken=page_token
+                    ).execute()
+                    all_files.extend(response.get('files', []))
+                    page_token = response.get('nextPageToken')
+                    if not page_token:
+                        break
+                print(f"[Admin] Retrieved files for {user_email}")
+            except Exception as e:
+                print(f"[Admin] Error retrieving files for {user_email}: {e}")
+        return all_files
+
+if __name__ == "__main__":
+    creds_path = os.getenv("GOOGLE_APPLICATION_CREDENTIALS")
+    if not creds_path:
+        raise EnvironmentError("GOOGLE_APPLICATION_CREDENTIALS not set")
+    scopes = [
+        'https://www.googleapis.com/auth/drive',
+        'https://www.googleapis.com/auth/admin.directory.user.readonly'
+    ]
+    creds = service_account.Credentials.from_service_account_file(creds_path, scopes=scopes)
+
+    restrictor = DriveRestrictor(creds)
+    restrictor.process_all()
+
+    # Optional: scan all users' files
+    # scanner = AdminDriveScanner(creds)
+    # all_files = scanner.scan_all_users_files()
+```
+
 ## Video Sharing
 * https://support.google.com/a/answer/13383716
 * https://support.google.com/meet/answer/10621292
