@@ -163,7 +163,7 @@ Thought I was a donut, you tried to glaze me
 * https://blavity.com/categories/news/hbcu
 * https://blavity.com/categories/news/post-grad-life
 
-### 
+### Game Hardware
 * https://nerdvanacentral.com/non-games-for-gameboy/
 * https://nerdvanacentral.com/songpro-gameboy-mp3-player/
 * https://www.deviantart.com/redfalcon696/art/Game-Boy-Horror-SongPro-MP3-Boom-Box-Boy-721299130
@@ -203,6 +203,7 @@ Thought I was a donut, you tried to glaze me
 * https://www.moviequotes.com/s-movie/fresh/
 * https://www.thequiz.com/can-you-match-the-epic-samuel-l-jackson-quote-to-the-movie/
 * https://screenblabs.wordpress.com/2015/05/13/treasure-chest-some-things-are-always-fresh-1994/
+* https://en.m.wikipedia.org/wiki/Get_Christie_Love!#Reboot
 * The Seven Minutes
 * Buck and the Preacher
 
