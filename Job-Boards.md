@@ -953,6 +953,16 @@ footer:
 | CommonLit          | Free, standards‐aligned reading resources for K–12  | 2014         | [commonlit.org](https://commonlit.org) |
 | OpenUp Resources   | Open educational resources (notably in math)        | 2012         | [openupresources.org](https://openupresources.org) 
 
+### Shortlist
+
+- [Charity Navigator Careers](https://www.charitynavigator.org/about-us/careers/)
+- [Candid Careers](https://candid.org/careers/)
+- [Philanthropy Roundtable Careers](https://www.philanthropyroundtable.org/about-us/careers/)
+- [Modest Needs Careers](https://www.modestneeds.org/)
+- [Convoy of Hope Careers](https://convoyofhope.org/about/careers/)
+- [CityServe Careers](https://cityserve.us/)
+- [Operation Blessing Careers](https://www.ob.org/disaster-relief/volunteer/)
+
 #### Toastmasters-like Organizations
 - [Rotary International](https://www.rotary.org/en)
 - [Dale Carnegie Training](https://www.dalecarnegie.com/en)
