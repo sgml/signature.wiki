@@ -942,3 +942,4 @@ footer:
 * https://github.com/nonsleepr/mcp-cve-search
 * https://www.tenable.com/blog/faq-about-model-context-protocol-mcp-and-integrating-ai-for-agentic-applications
 * https://thebullshitmachines.com/instructor-guide/
+* https://apps.dtic.mil/sti/tr/pdf/ADA377630.pdf
