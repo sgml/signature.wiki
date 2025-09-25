@@ -89,8 +89,9 @@
 * TypeScript: VSCodium (https://vscodium.com/)
 * TypeScript: ESLintConfig (https://github.com/ArkadiumInc/eslint-config)
 * TypeScript: BCMS (https://github.com/bcms/cms)
-* JSON:  JSONata (https://docs.jsonata.org/programming)
+* JSON: JSONata (https://docs.jsonata.org/programming)
 * JSON: Kaashi (https://www.github.com/loreanvictor/kaashi)
+* XPath: SelectorsHub (https://selectorshub.com/)
 * C++: Scintilla (https://www.scintilla.org/)
 * C++: GameMaker (https://github.com/gandrewstone/GameMaker)
 * C++: DataConfig (https://github.com/slowburn-dev/DataConfig)
@@ -141,3 +142,13 @@
 * SMS-db
 * SMS to URL Forwarder 
 * https://search.f-droid.org/?q=sms&page=4&lang=en
+
+## Simplest Chrome Plugin
+```
+[element]
+html = '''<div id=":r0:"></div>'''
+
+[selectors]
+xpath = '''//div[@id=':r0:']'''
+jquery = '''$("[id=':r0:']")'''
+```
