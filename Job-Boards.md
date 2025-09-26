@@ -33,6 +33,8 @@ API Load Testing ( cURL, pyTest )
 
 Change Management (BMC Remedy, Flow Diagrams, Code Review)
 
+"unconditional cash" site:linkedin.com stripe -study -trial +tech
+
 ### SDLC
 | Step                        | Description |
 |-----------------------------|-------------|
