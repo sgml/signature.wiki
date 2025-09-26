@@ -976,6 +976,10 @@ footer:
 - [Ronald McDonald House Charities](https://rmhc.org/)
 - [Make-A-Wish Foundation](https://wish.org/)
 
+
+### Church Industry
+- [Church Staffing](https://www.churchstaffing.com/jobs/?q=payroll&loc=california)
+
 #### Volunteer
 * https://trends.builtwith.com/websitelist/Gloo
 * https://trends.builtwith.com/websitelist/Donorbox
