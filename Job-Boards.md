@@ -1131,6 +1131,12 @@ organizations_using_laravel_or_symfony_or_keycloak:
 ## Server Bounty
 * https://www.sans.org/blog/critical-sharepoint-zero-day-exploited-what-you-need-to-know-about-cve-2025-53770
 
+## Bilingual
+* https://www.indeed.com/jobs?q=%22french+canadian%22&l=remote
+* https://www.indeed.com/jobs?q=%22puerto+rico%22+title%3Abilingual&l=remote
+* https://www.indeed.com/jobs?q=title%3Aengineer+title%3Abilingual&l=remote
+* https://www.indeed.com/jobs?q=title%3Aproject+title%3Aspanish&l=remote
+
 ## 1099
 * https://www.nuljobsnetwork.com/e-tiag-jobs.html
 * https://losangeles.craigslist.org/search/montebello-ca/ggg?query=roadside
