@@ -1137,6 +1137,8 @@ organizations_using_laravel_or_symfony_or_keycloak:
 * https://www.indeed.com/jobs?q=title%3Aengineer+title%3Abilingual&l=remote
 * https://www.indeed.com/jobs?q=title%3Aproject+title%3Aspanish&l=remote
 * https://www.indeed.com/jobs?q=bilingual+spanish+title%3Aux&l=remote
+* https://www.indeed.com/jobs?q=spanish+title%3Abilingual&l=California
+* https://www.indeed.com/jobs?q=title%3Abilingual+%28NOT+spanish%29+%28NOT+mandarin%29+%28NOT+korean%29+%28NOT+chinese%29+%28NOT+japanese%29+%28NOT+social%29+%28NOT+supervisor%29&l=California
 
 ## 1099
 * https://www.nuljobsnetwork.com/e-tiag-jobs.html
