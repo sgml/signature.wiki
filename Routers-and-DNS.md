@@ -6,6 +6,16 @@
 * https://www.reddit.com/r/wireshark/comments/11h0a5r/need_help_diagnosing_source_of_packet_storm/
 * https://www.exfo.com/contentassets/60bc0a1240974877a808174c7635a4bc/exfo_anote240_packet-capture-decode-capabilities_en.pdf
  
+## MAC Address Reverse Lookup
+| Step | Command(s) | Purpose | Expected Outcome |
+|------|------------|---------|------------------|
+| 1 | `ip neigh` or `arp -a` | List active IP-MAC pairs | Initial snapshot of devices on the network |
+| 2 | `ping -c 1 <IP>`<br>`arp -n <IP>` | Refresh ARP entry for a specific IP | Forces MAC resolution for that IP |
+| 3 | Physically disconnect one device | Isolate a suspected device | Its IP/MAC pair should disappear from ARP |
+| 4 | Re-run `ip neigh` or `arp -a` | Confirm disappearance | Verifies which MAC/IP belonged to the disconnected device |
+| 5 | Reconnect the device | Restore its network presence | MAC/IP pair reappears in ARP table |
+| 6 | Repeat for each device | Build full MAC-IP map | Trial-and-error verification of all devices |
+
 ## MTU
 * ping the IP address of your current DNS with an explicit MTU
 * test with a packet size of 50 less than the MTU
