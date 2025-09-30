@@ -1,3 +1,27 @@
+## Message Loss Failure Modes
+
+- **Thread blindness**  
+  In email, replies stack and bury the original message. Without a clear subject or summary, it vanishes.
+
+- **Scroll fatigue**  
+  In IRC or RCS, long messages get skipped or fragmented by other replies.
+
+- **No affordance for skimming**  
+  People scan for bolded text, bullets, or keywords. A wall of text offers none.
+
+- **No audit trail**  
+  If you don’t timestamp or label your message, it’s hard to reference later.
+
+- **No subject line or vague subject**
+
+- **No headers, bullets, or spacing**
+
+- **No call to action or summary**
+
+- **Buried links or attachments**
+
+- **No timestamp or context**
+
 ## API Anti-Patterns
 
 ### False Negatives and False Positives
