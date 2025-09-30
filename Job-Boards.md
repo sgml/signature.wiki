@@ -1136,6 +1136,7 @@ organizations_using_laravel_or_symfony_or_keycloak:
 * https://www.indeed.com/jobs?q=%22puerto+rico%22+title%3Abilingual&l=remote
 * https://www.indeed.com/jobs?q=title%3Aengineer+title%3Abilingual&l=remote
 * https://www.indeed.com/jobs?q=title%3Aproject+title%3Aspanish&l=remote
+* https://www.indeed.com/jobs?q=bilingual+spanish+title%3Aux&l=remote
 
 ## 1099
 * https://www.nuljobsnetwork.com/e-tiag-jobs.html
