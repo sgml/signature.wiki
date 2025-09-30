@@ -1,3 +1,33 @@
+## Worst Practices in Test-Driven Development (TDD)
+
+- Skipping the Red phase  
+  Writing code before writing a failing test breaks the core cycle of TDD (Red -> Green -> Refactor)
+
+- Writing overly broad or vague tests  
+  These fail to guide implementation and miss edge cases, leading to false confidence
+
+- Neglecting refactoring  
+  Skipping the cleanup phase results in bloated, fragile code that's hard to maintain
+
+- Treating tests as documentation only  
+  Tests should drive design, not just verify behavior after the fact
+
+- Mocking everything  
+  Excessive use of mocks and stubs can lead to brittle tests and obscure real integration issues
+
+- Coupling tests too tightly to implementation  
+  This makes refactoring painful and discourages design evolution
+
+- Writing tests after code  
+  This reverses the TDD flow and often leads to shallow coverage
+
+- Ignoring test failures  
+  Treating broken tests as noise undermines the entire discipline
+
+- Using generated or boilerplate tests  
+  These often lack intent and don't reflect real usage scenarios
+
+
 ## Message Loss Failure Modes
 
 - **Thread blindness**  
