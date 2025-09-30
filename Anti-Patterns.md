@@ -1,3 +1,64 @@
+## Bad Trading Strategies in Hedge Funds
+
+### 1. Super Risky Strategy (Aggressive)
+
+- What it does:
+  - Trades super fast
+  - Uses lots of borrowed money
+  - Buys and sells based on tiny price changes
+
+- Why it goes wrong:
+  - Can crash the market by accident
+  - Gets confused by random price moves
+  - Breaks if the computer is slow or buggy
+  - Might break rules and get in trouble
+
+- Real example:
+  - A company lost hundreds of millions in minutes because of a broken trading program
+
+### 2. Too Careful Strategy (Conservative)
+
+- What it does:
+  - Trades very slowly
+  - Uses old price averages to guess future prices
+  - Doesn't change when the market changes
+
+- Why it goes wrong:
+  - Misses big changes like pandemics or inflation
+  - Holds bad trades too long
+  - Makes very little money
+  - Thinks old patterns will always work
+
+- Real example:
+  - Some funds using only old data stopped making money and quietly shut down
+
+### 3. Side-by-Side Comparison
+
+- Speed:
+  - Aggressive: Super fast
+  - Conservative: Very slow
+
+- Risk:
+  - Aggressive: Very risky
+  - Conservative: Very safe but not smart
+
+- What breaks it:
+  - Aggressive: Computer glitch or weird market move
+  - Conservative: Big world changes or surprises
+
+- What happens:
+  - Aggressive: Huge loss really fast
+  - Conservative: Small losses over time
+
+- Easy to understand:
+  - Aggressive: Hard to explain
+  - Conservative: Easy to explain but misses stuff
+
+- Can it survive:
+  - Aggressive: Breaks under pressure
+  - Conservative: Gets left behind
+
+
 ## Worst Practices in Test-Driven Development (TDD)
 
 - Skipping the Red phase  
