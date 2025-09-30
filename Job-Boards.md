@@ -1731,6 +1731,7 @@ tech_companies:
 * https://www.linkedin.com/jobs/search/?f_WT=2%2C3&keywords=turlock
 * https://www.linkedin.com/jobs/search/?f_WT=2%2C3&keywords=livermore
 * https://www.linkedin.com/jobs/search/?f_WT=2%2C3&keywords="east bay"
+* https://www.indeed.com/cmp/Livermore-Valley-Joint-Unified-School-District
 
 ## PT
 * https://www.indeed.com/jobs?q=%22bachelor%27s%20Degree%20in%20Psychology%22&l=Brentwood%2C%20CA&radius=5
