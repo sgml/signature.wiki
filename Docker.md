@@ -1491,6 +1491,80 @@ wordpress_deployment_pipeline:
 ```
 
 
+## Watchtower
+
+### Localhost
+
+- Purpose:
+  - Automatically update running Docker containers when new images are available.
+
+- Steps:
+  - Pull the Watchtower image:
+    docker pull containrrr/watchtower
+
+  - Run Watchtower with Docker socket access:
+    docker run -d \
+      --name watchtower \
+      -v /var/run/docker.sock:/var/run/docker.sock \
+      --restart unless-stopped \
+      containrrr/watchtower
+
+  - Optional: Specify containers to watch:
+    containrrr/watchtower container1 container2
+
+- Notes:
+  - Default check interval is 5 minutes.
+  - Configure intervals and notifications using environment variables.
+
+---
+
+### CI/CD
+
+- Purpose:
+  - Trigger container updates after pushing new images to a registry.
+
+- Steps:
+  - In CI pipeline:
+    - Build and tag Docker image.
+    - Push image to Docker Hub or private registry.
+
+  - On target host:
+    - Ensure Watchtower is running with Docker socket access.
+    - Mount Docker credentials if needed:
+      -v $HOME/.docker/config.json:/config.json
+
+  - Watchtower will:
+    - Detect new image version.
+    - Stop old container.
+    - Restart with updated image using original run options.
+
+- Notes:
+  - Use REPO_USER and REPO_PASS for private registries.
+  - Avoid volume mounts that override image content.
+
+---
+
+### AWS EC2
+
+- Purpose:
+  - Enable automatic container updates on EC2-hosted Docker services.
+
+- Steps:
+  - SSH into EC2 instance.
+  - Install Docker and start containers.
+  - Run Watchtower:
+    docker run -d \
+      --name watchtower \
+      -v /var/run/docker.sock:/var/run/docker.sock \
+      --restart unless-stopped \
+      containrrr/watchtower
+
+  - Optional: Use IAM roles or secrets manager for registry credentials.
+
+- Notes:
+  - Ensure EC2 security groups allow outbound access to registry.
+  - Use --cleanup flag to remove old images and save disk space.
+
 ## References
 
 https://hub.docker.com/r/serversideup/docker-ssh
