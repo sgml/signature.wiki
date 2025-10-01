@@ -1,3 +1,77 @@
+## Bad Ideas
+
+### 1. Messy Data
+
+- What happens:
+  - Old data is full of mistakes
+  - Some records are copied twice
+  - Some info is missing or wrong
+
+- Why it's bad:
+  - Makes reports confusing
+  - People stop trusting the system
+
+### 2. Trying to Match Everything Exactly
+
+- What happens:
+  - You try to copy your old setup into Salesforce
+  - You expect every field to match perfectly
+
+- Why it's bad:
+  - Salesforce works differently
+  - Some things don't fit the same way
+
+### 3. Hardcoding Rules
+
+- What happens:
+  - You write rules that can't change easily
+  - You don't plan for updates
+
+- Why it's bad:
+  - If something changes, everything breaks
+  - Fixing it takes a long time
+
+### 4. No Middle Step
+
+- What happens:
+  - You move everything all at once
+  - You skip checking if things match
+
+- Why it's bad:
+  - Relationships between records get lost
+  - Mistakes are hard to find later
+
+### 5. Forgetting About Limits
+
+- What happens:
+  - You send too much data at once
+  - You don't split it into smaller parts
+
+- Why it's bad:
+  - Salesforce says 'too much!' and stops
+  - Your move fails halfway through
+
+### 6. Not Testing Enough
+
+- What happens:
+  - You don't check if the data is right
+  - You skip practice runs
+
+- Why it's bad:
+  - Mistakes sneak in
+  - You don't notice until it's too late
+
+### 7. Ignoring How Salesforce Works
+
+- What happens:
+  - You keep using your old way of thinking
+  - You don't learn Salesforce's tools
+
+- Why it's bad:
+  - Things don't work the way you expect
+  - You miss out on helpful features
+
+## Credentials
 BS with or MS in Computer Science or related technical field
 At least 8+ years of engineering experience in global software development and deployment
 Must have 4+ years of experience with SFDC platform and partner ecosystem
