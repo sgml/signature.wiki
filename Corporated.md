@@ -286,3 +286,59 @@ date_driven_kpis:
 * https://www.sitepoint.com/author/schapman/
 * https://www.sitepoint.com/community/t/in-memoriam-felgall/239102/2
 * http://javascript.felgall.com/sitemap.php
+
+## Crusade
+
+```
+(crusades
+  (perspective "Southern Hemisphere")
+  (claim
+    "The Crusades inaugurated a transcontinental template of religious warfare that was later redirected into colonial conquest, with technological asymmetry as its operational hinge.")
+  (technological_pivot
+    (context "The Crusades catalyzed the militarization of trans-Eurasian knowledge flows, including early gunpowder transmission.")
+    (gun_invention_mystery
+      (status "Unresolved")
+      (competing_origins
+        - (china "Documented use of gunpowder in warfare by 9th century; fire lances and proto-cannons by 10th–11th century")
+        - (islamicate "Rapid weaponization of gunpowder in Mamluk and Ottoman arsenals; diffusion into Mediterranean via trade and conflict")
+        - (europe "First recorded cannon use in Iberia and Italy during late Crusader period; technological uptake accelerated by Crusade logistics"))
+      (crusade_link
+        "The Crusades served as a vector for gunpowder knowledge transfer, embedding explosive weaponry into the ideological machinery of religious conquest.")
+      (southern_hemisphere_consequence
+        "Gunpowder-based weaponry was later deployed asymmetrically against non-European societies, many of which had no Crusader lineage or defensive infrastructure.")
+    )
+  )
+  (unrepeatable_outcome
+    "The Crusades uniquely fused theological justification with emergent explosive technologies, creating a precedent for ideologically framed, technologically asymmetric warfare exported to the Global South.")
+)
+```
+
+```
+(crusades
+  (perspective "Southern Hemisphere")
+  (claim
+    "The Crusades inaugurated a globalized template of religious warfare that was later reversed, redirected, and violently re-imported into the Southern Hemisphere through colonial conquest justified by Crusader logic.")
+  (impact
+    (unprecedented
+      (description "Export of Crusader ideology into regions uninvolved in original conflict")
+      (mechanism
+        (papal_bulls "authorized conquest")
+        (military_orders "religiously mandated expansion")
+        (legal_doctrines "just war, infidel lands")))
+    (unrepeatable
+      (description "Southern Hemisphere became laboratory for Crusade-style conquest")
+      (examples
+        (portuguese "Africa, Asia")
+        (spanish "Americas, Philippines")
+        (dutch "Indonesia")
+        (british "Australia, India")
+        (french "Polynesia, Madagascar"))))
+  (consequence
+    (civilizational_template
+      (description "Religious justification for transcontinental domination")
+      (legacy
+        (colonialism "framed as moral mission")
+        (terra_nullius "legal erasure of indigenous sovereignty")
+        (doctrine_of_discovery "global entitlement to conquest"))))
+)
+```
