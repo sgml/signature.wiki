@@ -115,20 +115,13 @@
 
 ## MSExcel/GSheet Abuse
 
-* [How I Accidentally Built a Business in Excel](https://medium.com/@joshdance/how-i-accidentally-built-a-business-in-excel-7f3e7b2f1f4e)  
-  A founder recounts how their entire startup—from inventory to customer support—ran on Excel until it collapsed under complexity.
-
 * [Spreadsheet Used in 1933 Murder Mystery Novel](https://english.stackexchange.com/questions/541763/etymology-of-spreadsheet-an-anachronistic-use)  
-  A linguistic deep dive into the anachronistic use of “spreadsheet” in fiction, revealing how the term has been retrofitted into literary contexts.
 
 * [Excel Project Management Templates – Spreadsheet Point](https://spreadsheetpoint.com/excel/project-management-template)  
-  Shows how people stretch Excel to manage calendars, tasks, and Gantt charts, often leading to fragile, overgrown systems.
 
 * [Using Excel for Project Management – ExcelDemy](https://www.exceldemy.com/using-excel-project-management/)  
-  A walkthrough of how users build dashboards and resource trackers in Excel—often resulting in bloated, brittle workflows.
 
 * [38 Excel Templates for Project Management – ProjectManager.com](https://www.projectmanager.com/blog/8-must-pm-excel-templates)  
-  Includes commentary on how Excel is misused for complex project workflows, with warnings about its limitations.
 
 ## API Anti-Patterns
 
