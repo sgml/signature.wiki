@@ -80,6 +80,66 @@
 
 
 ## Packet Loss Troubleshooting
+### Mismatch
+```
++----------------+        +----------------+
+|   CAMERA       |        |    ROUTER      |
+|                |        |                |
+|  "I talk fast!"|<------>|"I talk slow..."|
+|  (Full Duplex) |        | (Half Duplex)  |
++----------------+        +----------------+
+        |                        |
+        |                        |
+        v                        v
+   [Collisions!]         [Dropped Packets!]
+
+
++----------------+        +----------------+
+|   CAMERA       |        |    ROUTER      |
+|                |        |                |
+| "I shout to ALL!"|----->| "Who asked for this?" |
+| (Multicast)     |        | (No IGMP Snooping)   |
++----------------+        +----------------+
+        |                        |
+        v                        v
+[Too many listeners!]     [Confused devices!]
+```
+
+```
+{
+  "ToyBox": [
+    {
+      "name": "Messy Settings",
+      "tag": {
+        "makesTrouble": ["Things stop working", "Devices don’t agree"],
+        "happensBecause": ["Fast talker vs slow talker", "Everyone hears everything"]
+      }
+    },
+    {
+      "name": "No Watchdog",
+      "tag": {
+        "makesTrouble": ["No one sees the problem", "No clues left behind"],
+        "happensBecause": ["Fast talker vs slow talker"]
+      }
+    },
+    {
+      "name": "Too Many Listeners",
+      "tag": {
+        "makesTrouble": ["People hear secrets they shouldn’t", "No one takes turns"],
+        "happensBecause": ["Everyone hears everything"]
+      }
+    },
+    {
+      "name": "Secret Leaks",
+      "tag": {
+        "makesTrouble": ["Secrets go to the wrong place", "Too much shouting"],
+        "happensBecause": ["Everyone hears everything"]
+      }
+    }
+  ]
+}
+```
+
 ### Linux Command-Line Tools for WIFI interference and network jitter
 
 Check Wi-Fi signal strength and interference using iwconfig or similar tools. For example, to set the RTS and Fragmentation thresholds to 900:
