@@ -53,6 +53,23 @@ router_settings:
         - Unnecessary roaming or disconnects
 ```
 
+## Anecdotal Evidence Gathering
+| Step | Action | Purpose |
+|------|--------|---------|
+| 1    | Rename SSIDs to `MyNetwork-2.4GHz` and `MyNetwork-5GHz` | Prevent band steering and ensure manual selection |
+| 2    | Connect the same device to each band separately | Control for hardware and driver differences |
+| 3    | Disable background traffic and other devices | Minimize interference and ensure clean observation |
+| 4    | Walk away from router while connected | Observe range and signal stability differences |
+| 5    | Stream video or open large files | Perceive speed, buffering, and responsiveness |
+| 6    | Turn on microwave or Bluetooth nearby | Observe interference sensitivity (especially on 2.4GHz) |
+| 7    | Enable WPA2/WPA3 and hide SSID broadcast | Prevent wardriving and unauthorized access |
+
+### Interpretation
+
+- **2.4GHz** offers longer range and better wall penetration but suffers from more interference, slower speeds, and higher latency.
+- **5GHz** delivers faster speeds and lower latency in clean environments but has shorter range and weaker performance through obstacles.
+
+
 ## Network Adapter Settings
 * https://smallvoid.com/article/windows-tcpip-settings.html
 * https://www.speedguide.net/glossary.php?seek=^M
