@@ -4,6 +4,55 @@
 * Latency/jitter modeling, throughput optimization 
 * Configuration impact testing, regression analysis
 
+## Best and Worst Practices
+```
+router_settings:
+  RTS_threshold:
+    best_practice:
+      description: >
+        Set just below average packet size in hidden node environments to trigger RTS/CTS only when needed.
+      rationale: >
+        Reduces collisions without excessive control overhead.
+    worst_practice:
+      description: >
+        Set too low (e.g., 0–500 bytes) or too high (e.g., >2300 bytes).
+      risks:
+        - Excessive RTS/CTS overhead
+        - Hidden node collisions
+        - Reduced throughput
+        - Increased latency
+
+  DTIM_interval:
+    best_practice:
+      description: >
+        Use interval of 1–3 for multicast-heavy environments like VoIP or IP cameras.
+      rationale: >
+        Balances timely delivery with battery conservation for sleeping clients.
+    worst_practice:
+      description: >
+        Set too high (e.g., 5–10) or too low (e.g., 1 in low-traffic environments).
+      risks:
+        - Delayed multicast delivery
+        - Jitter and packet loss
+        - Wasted airtime
+        - Battery drain
+
+  beacon_interval:
+    best_practice:
+      description: >
+        Use default 100 ms for general-purpose networks.
+      rationale: >
+        Keeps clients synchronized without excessive airtime usage.
+    worst_practice:
+      description: >
+        Set too low (e.g., 20–50 ms) or too high (e.g., >1000 ms).
+      risks:
+        - Airtime flooding
+        - Reduced data throughput
+        - Missed beacons
+        - Unnecessary roaming or disconnects
+```
+
 ## Network Adapter Settings
 * https://smallvoid.com/article/windows-tcpip-settings.html
 * https://www.speedguide.net/glossary.php?seek=^M
