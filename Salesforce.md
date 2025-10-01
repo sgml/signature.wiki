@@ -72,19 +72,19 @@
   - You miss out on helpful features
 
 ## Credentials
-BS with or MS in Computer Science or related technical field
-At least 8+ years of engineering experience in global software development and deployment
-Must have 4+ years of experience with SFDC platform and partner ecosystem
-Played the role of a Technical lead in 1-2 SFDC projects
-Thorough knowledge of SFDC. Well versed in configuration, customization and Integration
-Must be Salesforce Certified Developer or Salesforce Certified Architect
-Knowledge of Heroku/AWS
-Experience working with large scale enterprise organization with Front/Back Office
-Experience with GIT
-Interaction with Client’s key Business and Technical stakeholder for Solution Designing and Architecture
-Proven ability to manage and resolve complex and ambiguous technical issues
-Creativity & Critical Thinking
-Excellent verbal and written communication skills
+* BS with or MS in Computer Science or related technical field
+* At least 8+ years of engineering experience in global software development and deployment
+* Must have 4+ years of experience with SFDC platform and partner ecosystem
+* Played the role of a Technical lead in 1-2 SFDC projects
+* Thorough knowledge of SFDC. Well versed in configuration, customization and Integration
+* Must be Salesforce Certified Developer or Salesforce Certified Architect
+* Knowledge of Heroku/AWS
+* Experience working with large scale enterprise organization with Front/Back Office
+* Experience with GIT
+* Interaction with Client’s key Business and Technical stakeholder for Solution Designing and Architecture
+* Proven ability to manage and resolve complex and ambiguous technical issues
+* Creativity & Critical Thinking
+* Excellent verbal and written communication skills
 
 ## Job
 * https://www.upwork.com/o/jobs/browse/?q=visualforce
