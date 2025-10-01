@@ -656,6 +656,59 @@ wonder woman:
 }
 ```
 
+## Uncopyrightable
+
+- Case: Southco v. Kanebridge
+  - Holding: You can't own short codes or numbers because they are too simple.
+  - Note: Tiny names like part numbers are just helpers. They don't tell a story.
+
+- Case: Arica Institute v. Palmer
+  - Holding: You can't own a list of personality types if it's just facts.
+  - Note: Lists that sort people are like toy bins. They help, but they aren't stories.
+
+- Case: CMM Cable v. Ocean Coast
+  - Holding: You can't own a title or short phrase because it's too small.
+  - Note: Names like Fun Day are like stickers. They're nice, but not big ideas.
+
+- Case: Baker v. Selden
+  - Holding: You can't own how to do something, only how you explain it.
+  - Note: A chart that helps you do math is like a worksheet. It helps, but isn't a story.
+
+- Case: Publications International v. Meredith
+  - Holding: You can't own a recipe unless you add fun words or pictures.
+  - Note: A recipe is like a snack list. If it's just food, it's not a story.
+
+- Case: Morrissey v. Procter and Gamble
+  - Holding: You can't own contest rules because they are instructions.
+  - Note: Rules are like game steps. They help us play, but they aren't pretend.
+
+### Prerequisites
+```
++------------------------------------------------------+
+|              Codex Mapping Implications              |
++------------------------------------------------------+
+
+[Symbolic Scaffolds]
+  |
+  |-- Must be expressive to qualify for copyright
+  |-- Examples: creative audit tables, annotated registries
+
+[Procedural Logic]
+  |
+  |-- Best surfaced as functional overlays
+  |-- Examples: password reset steps, delegation workflows
+
+[Short Identifiers]
+  |
+  |-- Not protected unless part of expressive documentation
+  |-- Examples: plugin names, endpoint labels
+
++------------------------------------------------------+
+|         Use expressive context for protection        |
+|         Use functional framing for procedures        |
++------------------------------------------------------+
+```
+
 ## Tech
 ```
 CommunityTechnologyCooperative:
