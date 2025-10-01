@@ -1,3 +1,9 @@
+## Terminology
+* Wireless protocol tuning (802.11 QoS, contention management) 
+* Performance baseline analysis, anomaly detection 
+* Latency/jitter modeling, throughput optimization 
+* Configuration impact testing, regression analysis
+
 ## Network Adapter Settings
 * https://smallvoid.com/article/windows-tcpip-settings.html
 * https://www.speedguide.net/glossary.php?seek=^M
