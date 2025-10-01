@@ -665,6 +665,20 @@ https://searchnetworking.techtarget.com/tip/Prevent-IP-address-conflicts-on-your
 | **Senior/Managerial** | IT/Infrastructure Manager or Procurement Manager | Managing budgets, vendor contracts, and making purchasing decisions        | Vendor negotiations, contract management, strategic budgeting, investment analysis                       | Balancing technical requirements with cost-effectiveness; making large-scale equipment purchasing decisions | ITIL, PMP, CGEIT                                      | ISACA (Information Systems Audit and Control Association), PMI (Project Management Institute)                       | Decision support systems for market analysis and trend forecasting via non-proprietary analytics tools; open frameworks for summarizing procurement research and vendor evaluations |
 
 
+## Reviews
+* https://www.smallnetbuilder.com/
+
+## Terminology
+* https://homenetworkadmin.com/
+* https://www.asus.com/us/support/faq/1011438/
+https://www.infosecinstitute.com/resources/network-security-101/rts-threshold-configuration-improved-wireless-network-performance/
+* https://trainingcamp.com/articles/optimizing-wireless-network-performance-with-rts-cts-and-fragmentation-thresholds/
+* https://superuser.com/questions/176219/in-wireless-networks-what-does-dtim-do-and-can-it-increase-wireless-network-per
+* https://infosecacademy.com/optimizing-wireless-network-performance-with-rts-cts-and-fragmentation-thresholds/
+* https://homenetworkadmin.com/what-is-beacon-interval/
+* https://www.7signal.com/news/blog/controlling-beacons-boosts-wi-fi-performance
+* https://forum.openwrt.org/t/dtim-period-and-beacon-interval-relationship/145269
+
 ## IP Addresses
 * https://ipinstructor.com/working-ip-addresses-for-popular-websites/
 
