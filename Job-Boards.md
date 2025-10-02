@@ -1735,6 +1735,39 @@ tech_companies:
 * https://www.linkedin.com/jobs/search/?f_WT=2%2C3&keywords="east bay"
 * https://www.indeed.com/cmp/Livermore-Valley-Joint-Unified-School-District
 
+### Foundations, Institutes, and Trusts
+#### Organizations with <=20 Software Engineers  
+
+1. Oak Ridge Associated Universities (ORAU)  
+   - Estimated Engineers: 15-20  
+   - Mission: Scientific research and STEM workforce development  
+   - Engineering Scope:  
+     - Secure data platforms for radiation exposure and health surveillance  
+     - Environmental modeling tools for state agencies  
+   - State or City Partnerships:  
+     - Tennessee Department of Health radiation exposure registry  
+     - Oak Ridge city environmental monitoring project  
+
+2. Simons Foundation (Life Sciences and Mathematics Divisions)  
+   - Estimated Engineers: 10-15  
+   - Mission: Advancing research in mathematics and life sciences  
+   - Engineering Scope:  
+     - Visualization tools and backend systems for research  
+     - Data infrastructure for city scale neuroscience and genomics studies  
+   - State or City Partnerships:  
+     - New York City hospital and research center collaborations  
+     - NYC math education and outreach programs  
+
+3. Center for Neighborhood Technology (CNT)  
+   - Estimated Engineers: 5-10  
+   - Mission: Urban sustainability and resilience through data driven solutions  
+   - Engineering Scope:  
+     - Data dashboards and digital twin platforms for urban infrastructure  
+     - Rainwater management and green infrastructure planning tools  
+   - State or City Partnerships:  
+     - City of Chicago urban sustainability initiatives  
+     - Milwaukee Metropolitan Sewerage District green infrastructure projects  
+
 ## PT
 * https://www.indeed.com/jobs?q=%22bachelor%27s%20Degree%20in%20Psychology%22&l=Brentwood%2C%20CA&radius=5
 * https://www.ycombinator.com/companies?batch=S12&batch=W12&batch=S11&batch=W11&batch=W10&batch=S10&batch=S09&batch=W09&batch=S08&batch=W08&batch=S07&batch=W07&batch=S06&batch=W06&batch=S05&isHiring=true
