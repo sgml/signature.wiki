@@ -974,36 +974,31 @@ http://www.shop4tech.com/item7135.html
 http://www.newegg.com/Product/Product.aspx?Item=N82E16820208293
 http://www.buy.com/prod/204333365.html
 
-- S-Video to HDMI Converter
+## Accessories
+
+### S-Video to HDMI Converter
 http://www.monoprice.com/products/product.asp?c_id=101&cp_id=10114&cs_id=1011406&p_id=7111&seq=1&format=3#specification
 
-- SD Card Reader
+### SCART Converter
+https://www.newegg.com/p/pl?d=scart
+
+### SD Card Reader
 http://www.monoprice.com/products/product.asp?c_id=103&amp;cs_id=1030601&amp;p_id=5470
 
-Gamecube Memory Card
+### Gamecube Memory Card
 http://product.half.ebay.com/_W0QQtgZinfoQQprZ54816839 ( UPC: 045496950170 )
 http://product.half.ebay.com/_W0QQprZ46856753QQtgZinfo ( UPC: 045496950583 )
 
-Gamecube Action Replay ( UPC: 850006000036 )
+### Gamecube Action Replay ( UPC: 850006000036 )
+
 http://www.buy.com/prod/50014357.html 
 http://www.amazon.com/dp/B00008DHLX
 
-Genesis Controller
+### Genesis Controller
 
 http://www.sega-16.com/2004/08/genesis-accessory-peripheral-guide/
 
-## Accessibility
-* https://learn.microsoft.com/en-us/uwp/api/windows.gaming.input.forcefeedback?view=winrt-26100
-* https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API
-* https://developer.android.com/develop/ui/views/haptics/haptics-apis
-* https://www.amazon.com/dp/B0CLQ63Y8L/
-
-## List Unpacking
-* https://blog.hubspot.com/blog/tabid/6307/bid/32105/the-top-10-qualities-of-high-quality-list-posts.aspx
-* https://www.wikihow.com/Write-a-Listicle
-* https://en.wiktionary.org/wiki/listicle
-
-PlayStation Controller
+### PlayStation Controller
 - Dualshock 3
 
 https://www.gamestop.com/video-games/playstation-3/10069638.html
@@ -1012,30 +1007,30 @@ https://www.overstock.com/Electronics/28956920/product.html ( UPC: 711719174097,
 
 https://www.psdevwiki.com/ps3/DualShock_3
 
-Gamecube Controller
-- WaveBird
+### Gamecube Controller
+#### WaveBird
 http://product.half.ebay.com/_W0QQprZ46849929QQtgZinfo ( UPC: 045496950200 )
 http://product.half.ebay.com/_W0QQtgZinfoQQprZ46842280 ( UPC: 045496950521 )
 
-- WaveBird Platinum ( UPC: 045496950538 )
+#### WaveBird Platinum ( UPC: 045496950538 )
 
-- Nyko Wand + ( UPC: 00743840871002 )
+#### Nyko Wand + ( UPC: 00743840871002 )
 http://www.buy.com/prod/215794162.html
 
--Nyko Kama Wireless Controller ( UPC: 743840870272 )
+#### Nyko Kama Wireless Controller ( UPC: 743840870272 )
 http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=68826
 http://www.amazon.com/dp/B0012R58LG/
 http://www.microcenter.com/single_product_results.phtml?product_id=0281841
 http://www.newegg.com/Product/Product.aspx?Item=N82E16878112014
 http://www.buy.com/prod/206895057.html
 
--Nyko Kama Wired Controller ( UPC: 743840870753 )
+#### Nyko Kama Wired Controller ( UPC: 743840870753 )
 http://www.amazon.com/dp/B001PAAE7I/
 http://www.microcenter.com/single_product_results.phtml?product_id=0305675
 http://www.newegg.com/Product/Product.aspx?Item=N82E16878112021
 http://www.buy.com/prod/210633861.html
 
-- MadCatz MicroCon Wireless Controller ( UPC: 728658556860 )
+#### MadCatz MicroCon Wireless Controller ( UPC: 728658556860 )
 http://www.frys.com/product/4795579
 http://www.amazon.com/dp/B0006L7UWE
 http://www.buy.com/prod/50026525.html
@@ -1043,12 +1038,12 @@ http://www.techforless.com/cgi-bin/tech4less/MOV-556860
 http://www.microcenter.com/single_product_results.phtml?product_id=0307970
 http://www.newegg.com/Product/Product.aspx?Item=N82E16878104035
 
-- Phantiq ShockWave Wireless Controller ( UPC: 892044001002 )
+#### Phantiq ShockWave Wireless Controller ( UPC: 892044001002 )
 http://www.buy.com/prod/211532777.html
 http://www.buy.com/prod/211144692.html
 http://www.gameexpress.com/product_detail.cfm?UPC=892044001002&amp;Section=Controllers
 
-- Thrustmaster T-Wireless NW Gamepad ( UPC: 663296412447 )
+#### Thrustmaster T-Wireless NW Gamepad ( UPC: 663296412447 )
 http://www.amazon.com/dp/B000WRZTAC
 http://www.buy.com/prod/205835396.html
 http://www.techforless.com/cgi-bin/tech4less/663296412447
@@ -1056,37 +1051,37 @@ http://www.newegg.com/Product/Product.aspx?Item=N82E16878157008
 http://www.microcenter.com/single_product_results.phtml?product_id=0292003
 http://techliquidators.com/index.cfm/p/34/i/1205925
 
-- Intec GameCube Mini Wireless Controller ( UPC: 804926050855 )
+#### Intec GameCube Mini Wireless Controller ( UPC: 804926050855 )
 http://www.amazon.com/dp/B00026RIYS
 http://www.buy.com/prod/208181494.html
 http://www.walmart.com/catalog/product.do?product_id=10984136
 http://www.meijer.com/catalog/product.jsp?productId=131813
 http://www.newegg.com/Product/Product.aspx?Item=N82E16878110108
 
-- Sixaxis SCPH-98040 ( UPC: 711719804000)
+### Sixaxis SCPH-98040 ( UPC: 711719804000)
 http://www.amazon.com/dp/B000K1CS5Y/
 http://www.play-asia.com/ps3-wireless-controller-sixaxis/13/702jk1
 http://product.half.ebay.com/Sony-SIXAXIS-Game-pad-Sony-PlayStation-3_W0QQprZ63468797QQtgZinfo
 
-- Component Cables
+### Component Cables
 http://www.monoprice.com/products/product.asp?c_id=108&amp;cs_id=1083001&amp;p_id=3566
 
-- Video Capture Cards
+### Video Capture Cards
 http://www.undefinedrange.com/posts/console-gaming-in-osx
 https://sites.google.com/site/forwardvideoau/software/videoglide
 
-- PS2 to XBox360 Controller Adapter
+### PS2 to XBox360 Controller Adapter
 http://www.rakuten.com/prod/playstation-2-3-to-xbox360-controller-adapter/222576182.html?scid=pc_ci_adid25200
 
-- PS3 to XBoxOne Controller Adapter
+### PS3 to XBoxOne Controller Adapter
 
-- Hori PlayStation Gem Pad Sapphire 3
+### Hori PlayStation Gem Pad Sapphire 3
 http://www.amazon.com/HORI-PlayStation-Gem-Pad-Sapphire-3/B00EOI2MRS/
 
-Logitech-PlayStation-2-Cordless-Action-Controller
+### Logitech-PlayStation-2-Cordless-Action-Controller
 http://www.amazon.com/dp/B0001VNNE8/
 
-Playstation Now Streaming Console (UPC: 711719052418)
+### Playstation Now Streaming Console (UPC: 711719052418)
 
 ## Switch
 ### Physical
