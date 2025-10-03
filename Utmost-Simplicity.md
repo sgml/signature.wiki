@@ -365,6 +365,17 @@ w3c_table_related_paths:
 1. https://shop.aclu.org/
 1. https://www.einnews.com/all_rss
 
+## Simplest Accessibility
+* https://learn.microsoft.com/en-us/uwp/api/windows.gaming.input.forcefeedback?view=winrt-26100
+* https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API
+* https://developer.android.com/develop/ui/views/haptics/haptics-apis
+* https://www.amazon.com/dp/B0CLQ63Y8L/
+
+## Simp;est List Unpacking
+* https://blog.hubspot.com/blog/tabid/6307/bid/32105/the-top-10-qualities-of-high-quality-list-posts.aspx
+* https://www.wikihow.com/Write-a-Listicle
+* https://en.wiktionary.org/wiki/listicle
+
 ## Simplest Archive
 1. https://www.versionmuseum.com/history-of/netscape-browser
 1. https://www.daaracarchive.org/p/vintage-black-hollywood.html
