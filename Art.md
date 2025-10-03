@@ -372,6 +372,7 @@ Thought I was a donut, you tried to glaze me
 * https://aalbc.com/authors/author.php?author_name=Faye+Childs
 * https://commons.m.wikimedia.org/wiki/Category:Female_African_American_models
 * [Cameisha Clark](https://www.spartan.edu/wp-content/uploads/2025/03/Inglewood-Supplement-2025-V2.pdf)
+* https://videomon.net/?q=tupac
 
 ## Unsung
 * https://theafricanhistory.com/2008
