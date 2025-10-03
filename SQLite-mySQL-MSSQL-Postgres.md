@@ -169,6 +169,20 @@ Approach:
 * https://github.com/pgmodeler/pgmodeler
 * https://severalnines.com/blog/overview-pgmodeler-postgresql/
 
+### Migration and Restoring
+* https://github.com/dolthub/pg2mysql
+* https://www.convert-in.com/docs/misc/best_practices
+* https://www.thenile.dev/blog/drop-column
+* https://stackoverflow.com/questions/23693873/how-to-copy-structure-of-one-table-to-another-with-foreign-key-constraints-in-ps
+* https://news.ycombinator.com/item?id=41877487
+* https://repost.aws/knowledge-center/dms-migrate-database-objects
+* https://deepbluecap.com/postgresql-logical-replication-and-foreign-key-constraints/
+* https://airbyte.com/data-engineering-resources/postgres-import-dump
+* https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Troubleshooting.html
+* https://dba.stackexchange.com/questions/118117/restoring-from-pg-dump-with-foreign-key-constraints
+* https://www.linkedin.com/pulse/how-use-pgrestore-nikolay-samokhvalov-ruzec/
+
+
 ### pg_dump / pg_restore
 
 #### Change Data Capture
