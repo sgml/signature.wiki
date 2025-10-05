@@ -3,6 +3,7 @@
 * Performance baseline analysis, anomaly detection 
 * Latency/jitter modeling, throughput optimization 
 * Configuration impact testing, regression analysis
+* mtu "56k modem"
 
 ## Best and Worst Practices
 ```
