@@ -1,9 +1,51 @@
-## Edge Cases
-- [Regex in Production: The Silent Saboteur](https://legacyops.wordpress.com/2025/04/03/regex-in-production-the-silent-saboteur/)
-- [Perl Regex Nightmares from the Field](https://sysarchivist.wordpress.com/2025/02/18/perl-regex-nightmares/)
-- [Why We Still Fear PCRE in 2025](https://devdebtdiaries.wordpress.com/2025/06/12/why-we-still-fear-pcre/)
-- [Legacy Perl and the Regex Trap](https://audittrailtech.wordpress.com/2025/03/27/legacy-perl-and-the-regex-trap/)
+## Refactoring for Clarity
+### Before
+```
+my $text = "Order ID: 12345, Date: 2025-10-04, Status: Confirmed";
 
+if ($text =~ /Order\sID:\s(?<order_id>\d+),\sDate:\s(?<date>\d{4}-\d{2}-\d{2}),\sStatus:\s(?<status>\w+)/) {
+    print "Order ID: $+{order_id}\n";
+    print "Date: $+{date}\n";
+    print "Status: $+{status}\n";
+}
+```
+
+### After
+```
+my $text = "Order ID: 12345, Date: 2025-10-04, Status: Confirmed";
+
+if ($text =~ /
+    Order         # literal 'Order'
+    \s            # single whitespace
+    ID:           # literal 'ID:'
+    \s            # single whitespace
+    (?<order_id>  # named capture group 'order_id'
+        \d+       # one or more digits
+    )
+    ,             # literal comma
+    \s            # single whitespace
+    Date:         # literal 'Date:'
+    \s            # single whitespace
+    (?<date>      # named capture group 'date'
+        \d{4}     # four digits (year)
+        -         # literal hyphen
+        \d{2}     # two digits (month)
+        -         # literal hyphen
+        \d{2}     # two digits (day)
+    )
+    ,             # literal comma
+    \s            # single whitespace
+    Status:       # literal 'Status:'
+    \s            # single whitespace
+    (?<status>    # named capture group 'status'
+        \w+       # one or more word characters
+    )
+/x) {
+    print "Order ID: $+{order_id}\n";
+    print "Date: $+{date}\n";
+    print "Status: $+{status}\n";
+}
+```
 ## Sponsors
 ### Technical & Infrastructure Sponsors
 - [Fastmail](https://www.fastmail.com/)
