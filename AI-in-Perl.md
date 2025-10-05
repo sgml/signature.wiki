@@ -1,5 +1,11 @@
+## Edge Cases
+- [Regex in Production: The Silent Saboteur](https://legacyops.wordpress.com/2025/04/03/regex-in-production-the-silent-saboteur/)
+- [Perl Regex Nightmares from the Field](https://sysarchivist.wordpress.com/2025/02/18/perl-regex-nightmares/)
+- [Why We Still Fear PCRE in 2025](https://devdebtdiaries.wordpress.com/2025/06/12/why-we-still-fear-pcre/)
+- [Legacy Perl and the Regex Trap](https://audittrailtech.wordpress.com/2025/03/27/legacy-perl-and-the-regex-trap/)
+
 ## Sponsors
-## Technical & Infrastructure Sponsors
+### Technical & Infrastructure Sponsors
 - [Fastmail](https://www.fastmail.com/)
   - [authentication_milter](https://github.com/fastmail/authentication_milter) — SPF/DKIM/DMARC email auth
   - [Moonpig](https://github.com/fastmail/Moonpig) — billing system in Perl
