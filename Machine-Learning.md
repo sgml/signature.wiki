@@ -203,6 +203,20 @@ writers_editors:
 * [Creating an AI Musician](https://www.youtube.com/watch?v=sS9wNOrw5EU)
 * [Predicting Musical Genres](https://tmthyjames.github.io/2018/february/Predicting-Musical-Genres/)
 
+## Modeling in Regex terminology
+
+| **PCRE Feature**                     | **PCRE Support** | **LLM Simulation Capability** | **Notes**                                                                 |
+|-------------------------------------|------------------|-------------------------------|--------------------------------------------------------------------------|
+| Basic pattern generation            | ✅               | ✅                             | LLMs can generate and explain regex syntax from natural language prompts |
+| Execution & matching                | ✅               | ❌                             | LLMs cannot run or evaluate regex patterns dynamically                   |
+| Backtracking logic                  | ✅               | ❌                             | Runtime-dependent; LLMs are stateless and cannot simulate execution flow |
+| Lookbehind (variable length)        | ✅               | ❌                             | Requires runtime context scanning; LLMs can describe but not execute     |
+| Conditional subpatterns             | ✅               | ❌                             | LLMs cannot simulate conditional branching during pattern evaluation     |
+| Recursive patterns (`(?R)`, `(?1)`) | ✅               | ❌                             | Requires stack-based evaluation; LLMs lack recursion simulation          |
+| Atomic groups / possessive quant.   | ✅               | ❌                             | LLMs cannot simulate backtracking control or performance implications    |
+| Unicode property matching (`\p{L}`) | ✅               | Partial                        | LLMs may describe or approximate but lack full Unicode property tables   |
+
+
 ## Patterns vs Modeling in OOP terminology
 OOP metaphors for regex vs machine learning:
 
