@@ -7,6 +7,20 @@
 * craigslist
 * vlsi
 
+## Sponsors
+| **Company** | **Country / HQ** | **Contribution** | **Certifications** |
+|-------------|------------------|------------------|---------------------|
+| [Booking.com](https://www.booking.com/) | Netherlands | Major sponsor of Perl Toolchain Summit; contributor to CPAN and Perl 5 tooling | n/a |
+| [Deriv](https://deriv.com/) | Malaysia | Longtime Perl user; supports MetaCPAN and ecosystem infrastructure | n/a |
+| [Proxmox](https://www.proxmox.com/) | Austria | Donated €10K to Perl 5 Core Maintenance Fund; uses Perl in server tooling | [Proxmox VE Certification](https://www.proxmox.com/en/training) |
+| [Zoho](https://www.zoho.com/) | India | Uses Perl in backend systems; supports open-source tooling | n/a |
+| [Fastmail](https://www.fastmail.com/) | Australia | Maintains Perl-based email infrastructure; active in community discussions | n/a |
+| [Grant Street Group](https://www.grantstreet.com/) | United States | Core Perl contributor; supports government software using Perl 5 | n/a |
+| [cPanel](https://cpanel.net/) | United States | Maintains Perl-heavy web hosting control panel; active in Perl 5 modernization | [cPanel Certification Program](https://cpanel.net/education/certification/) |
+| [ActiveState](https://www.activestate.com/) | United States (HQ in Canada) | Maintains Perl distributions and tooling; supports open-source packaging | n/a |
+| [Best Practical](https://bestpractical.com/) | United States | Creator of RT (Request Tracker); long-time Perl 5 advocate and contributor | n/a |
+| [DuckDuckGo](https://duckduckgo.com/) | United States | Uses Perl in backend search infrastructure; supports CPAN and Perl tooling | n/a |
+
 ## Community
 
 ### Conferences
@@ -15,23 +29,23 @@
 ### Blogs
 * https://www.perl.com/pub/2004/12/09/epayment.html/
 
-### Juan Julian Merelo - Argentina
+#### Juan Julian Merelo - Argentina
 - GitHub: https://github.com/JJ
 - Focus: Perl 6 (Raku), academic research, open source advocacy
 
-### Carlos Paredes - Peru
+#### Carlos Paredes - Peru
 - LinkedIn: https://www.linkedin.com/in/cparedes/
 - Focus: Perl development, Latin American tech forums
 
-### Luis Motta Campos - Brazil
+#### Luis Motta Campos - Brazil
 - GitHub: https://github.com/lmotta
 - Focus: Long-time Perl developer, CPAN contributor, speaker
 
-### Daniel Ruoso - Brazil
+#### Daniel Ruoso - Brazil
 - GitHub: https://github.com/danielruoso
 - Focus: Perl 6 (Raku), compiler internals, VM architecture
 
-### Fernando Oliveira - Brazil
+#### Fernando Oliveira - Brazil
 - GitHub: https://github.com/fernando
 - Focus: DevOps, infrastructure automation, Perl scripting
 
