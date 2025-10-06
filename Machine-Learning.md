@@ -792,6 +792,66 @@ When it comes to mathematics and large language models (LLMs), there are some in
 | **Joan Stark (jgs)**            | 1990s                | Compiling and popularizing a vast collection of intricate ASCII art; her work remains one of the most recognized online.  | [ASCII Art Archive at asciiart.eu](https://www.asciiart.eu/)                                    |
 | **Modern ASCII Art Community**  | 2000s–Present        | A diverse group of online contributors using updated tools and techniques to keep the ASCII art tradition alive.          | [ASCII Everything](https://asciieverything.com/)                                               |
 
+#### ASCII Art Template
+
+##### Prompt Definition
+
+Subject:
+prompt_ascii = "Describe the subject to be rendered in ASCII art."
+Example: "owl perched on a branch"
+
+Formatting Instructions:
+layout_mode = "centered | left-aligned | fixed-width"
+line_discipline = "max 40 characters per line"
+escape_hygiene = "ASCII-only, no tabs or control codes"
+output_mode = "markdown block | plain text | code fence"
+
+##### LLM Invocation
+
+Model:
+llm_engine = "Specify model used (e.g., text-davinci-003)"
+
+Prompt Payload:
+Create ASCII art of [prompt_ascii].
+Use only standard ASCII characters.
+Limit each line to [line_discipline].
+Align output using [layout_mode].
+Return result in [output_mode].
+
+##### Output Block
+
+Rendered ASCII Art:
+Insert ASCII art here using the specified output_mode.
+Example:
+```
+     ,_,
+   (O,O)
+   (   )
+    " "
+```
+##### Audit Metadata
+
+Reproducibility Fields:
+timestamp = "YYYY-MM-DDTHH:MM:SSZ"
+model = "[llm_engine]"
+prompt_hash = "sha256:[hash of prompt payload]"
+line_discipline = "[e.g., max 40 chars]"
+escape_hygiene = "[e.g., ASCII-only]"
+
+##### Optional Enhancements
+
+Symbolic Variants:
+Compare minimalist vs blocky renderings.
+
+Educational Scaffolding:
+Annotate character choices line-by-line.
+
+Version Control:
+Store prompt and output pairs in Git with hash lineage.
+
+Validation Overlay:
+Apply regex to enforce ASCII and line limits.
+
 ## XML Dialects
 ```
 xml_dialects:
