@@ -2001,6 +2001,7 @@ https://www.welivesecurity.com/2020/05/11/breaking-news-app-promises-news-brings
 
 # Simplest Void
 1. https://www.blackfilm.com/read/?s=2pac
+1. https://giphy.com/search/figurefour
 
 ## Simplest Penny Arcade
 1. https://en.wikipedia.org/wiki/List_of_Dreamcast_homebrew_games
