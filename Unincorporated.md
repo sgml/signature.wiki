@@ -568,6 +568,42 @@ women_who_started_unincorporated_associations:
 | Wellington Network Community (New Zealand) | A community-based group focused on bringing together networking professionals in Wellington. | Hosting meetups, workshops, and collaborating on TCP/IP projects. |
 | Jakarta Network Engineers (Indonesia) | A grassroots initiative aimed at supporting network engineers and developers in Jakarta.     | Organizing meetups, sharing knowledge, and working on TCP/IP projects. |
 
+### Social Capital
+
+| **Association Type** | **Region** | **Era** | **Structure** | **Labor Model** | **Primary Functions** | **Legal Status** |
+|----------------------|------------|---------|----------------|------------------|------------------------|------------------|
+| Andean Ayllu (Quechua communities) | Andes (Peru, Bolivia, Ecuador) | >= 1st millennium BCE | Kin-based communal units | Voluntary reciprocal labor (ayni, minka) | Agriculture, irrigation, funerals, festivals | Oral custom; no incorporation |
+| Bantu Clan Networks | Sub-equatorial Africa (Zimbabwe, Mozambique, South Africa) | ~1000 BCE onward | Clan-based mutual support | Voluntary labor for farming, defense, rituals | Shared land use, dispute resolution, rites | Customary governance; unincorporated |
+| Aboriginal Ceremonial Networks | Australia | Tens of thousands of years before year zero | Inter-tribal ecological and spiritual networks | Voluntary participation in songlines and rituals | Cultural transmission, land care, navigation | Ancestral law; no formal incorporation |
+| Lapita Exchange Networks | South Pacific (Fiji, Tonga, Samoa) | ~1500-500 BCE | Village-based canoe and ritual guilds | Voluntary labor for navigation and trade | Migration, alliance-building, ceremonial exchange | Oral tradition; unincorporated |
+
+---
+
+### Reasons for Non-Incorporation
+
+#### Andean Ayllu
+- Governance rooted in kinship and oral tradition  
+- No concept of legal incorporation in pre-Columbian Andes  
+- Reciprocity and ritual obligations superseded formal contracts  
+- Integration with cosmological and ecological cycles  
+
+#### Bantu Clan Networks
+- Authority derived from lineage and elders, not legal charters  
+- Land and labor governed by customary law  
+- Resistance to external formalization due to colonial pressures  
+- Social cohesion maintained through oral agreements  
+
+#### Aboriginal Ceremonial Networks
+- Law embedded in Dreamtime cosmology, not written statutes  
+- Ritual and ecological stewardship prioritized over formal governance  
+- Intergenerational transmission through story, not documentation  
+- Incorporation would violate sacred relational logic  
+
+#### Lapita Exchange Networks
+- Navigational and ritual knowledge held communally, not corporately  
+- Exchange governed by kinship and taboo, not legal contracts  
+- No centralized authority to formalize incorporation  
+- Fluid village alliances incompatible with fixed legal structures  
 
 
 #### Founders
