@@ -772,6 +772,27 @@ if __name__ == "__main__":
 * https://medium.com/@acosetov/migrate-a-mysql-database-to-postgresql-using-pgloader-5d943b9fc51c
 
 ### PGBouncer
+
+#### A Tale of Two PgBouncers
+
+Once upon a time, PgBouncer lived a quiet life on traditional Linux systems. It had a cozy home in `/etc/pgbouncer`, where its configuration file (`pgbouncer.ini`) and its list of trusted users (`userlist.txt`) sat side by side like old friends. Logs were tucked away in `/var/log/pgbouncer`, and its heartbeat—the PID file—rested in `/var/run/pgbouncer`, letting the system know it was alive and well.
+
+System administrators would gently edit its config files by hand, restart it with care, and monitor its logs like tending a garden. Everything was predictable, rooted in the filesystem, and guided by systemd or init scripts.
+
+Then came the age of containers.
+
+In this new world, PgBouncer found itself inside a lightweight box—a Docker container. Its home was no longer fixed; sometimes it lived in `/etc/pgbouncer`, other times in `/app/pgbouncer`, depending on who built the box. Instead of handwritten config files, it often received instructions through environment variables like `DB_USER`, `POOL_MODE`, or `MAX_CLIENT_CONN`, whispered to it at startup.
+
+There were no logs in `/var/log`, no PID file to mark its presence. Instead, it relied on entrypoint scripts and ephemeral mounts. Its configuration might be injected from the outside, like a care package delivered at launch. It did not mind—this new life was fast, portable, and easy to replicate.
+
+But it never forgot its roots.
+
+##### Summary of the Journey
+
+- **Traditional PgBouncer** lives in stable directories, with hand-edited configs and system-level logging.
+- **Docker PgBouncer** adapts to its container, using environment variables, mounted configs, and minimal footprints.
+- One is like a well-tended garden; the other, a nimble traveler with a backpack full of runtime options.
+
 #### Updating PgBouncer After Restoring a PostgreSQL Dump
 
 | Step | Command | Description |
