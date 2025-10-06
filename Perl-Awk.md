@@ -223,12 +223,16 @@ https://docs.servicenow.com/bundle/london-application-development/page/integrate
 * https://docs.oracle.com/cd/E52668_01/E87205/html/section_krw_nfv_dq.html
 * https://metacpan.org/pod/JSON::PP
 
-CGI/PSGI
+## CGI/PSGI
 * https://developers.redhat.com/blog/2015/11/18/deploying-psgi-applications-rhscl-docker-containers/
 * https://linuxconfig.org/simple-cgi-and-apache-examples-on-ubuntu-linux
 * https://metacpan.org/pod/CGI::Alternatives
 
-**References**
+## Modernization
+* https://islandinthenet.com/revisiting-perl-object-oriented-programming-oop-in-2025/
+* https://medium.com/@harishsingh8529/perl-was-a-meme-now-its-powering-critical-legacy-systems-e36c68026ebf
+
+## References
 * https://www.gnu.org/software/gawk/manual/gawk.pdf
 * https://builtin.com/companies/tech/perl-companies
 * https://github.com/cpanel/p5-cPanel-APIClient
