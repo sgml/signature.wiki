@@ -1699,6 +1699,13 @@ function getRadians(degrees:Number):Number
 }
 </pre>
 
+## 56K Manuals
+* https://archive.org/details/BellCore_BellCore_Notes_On_The_Network
+* http://telecom.csail.mit.edu/archives/miscellaneous/bellcore.public.documents
+* https://www.telcomhistory.org/archivesMain.html
+* https://www.telephonecollectors.info/index.php/browse/document-repository/catalogs-manuals/bell-system-we/manuals-by-date
+* https://bama.edebris.com/manuals/bitsavers/communications/bellcore/Technical_Reference/
+
 ## References:
 * https://en.wikibooks.org/wiki/Windows_Batch_Scripting
 * https://devblogs.microsoft.com/commandline/windows-command-line-the-evolution-of-the-windows-command-line/
