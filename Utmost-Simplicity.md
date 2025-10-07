@@ -83,6 +83,21 @@ Each game moment is a separate chapter:
 * https://www.livescience.com/health/anatomy/whats-the-largest-muscle-in-the-body-and-the-smallest
 * https://www.taekwondo-training.com/taekwondo-training/compared-to-other-martial-arts/bruce-lee-jeet-kune-do/jeet-kune-do-terminology
 
+### Hands and Feet
+| Muscle Group     | Bones Supported | Fun Strengthening Games                     |
+|------------------|------------------|---------------------------------------------|
+| Hand muscles     | 27               | - Play-Dough Smash & Roll                   |
+|                  |                  | - Button Hunt                               |
+|                  |                  | - Finger Puppet Theater                     |
+| Foot muscles     | 26               | - Toe Pick-Up Challenge                     |
+|                  |                  | - Barefoot Animal Walks                     |
+|                  |                  | - Foot Painting Fun                         |
+| Eye muscles      | 7                | - Eye Spy with a Twist                      |
+|                  |                  | - Flashlight Tag                            |
+|                  |                  | - Bubble Chase                              |
+| Ear muscle       | 1                | - Quiet vs Loud Game                        |
+| (Stapedius)      |                  | - Sound Detective                           |
+
 ## Simplest Health
 >In other studies, a curcumin mouthwash was found to delay the onset of radiation induced oral mucositis
 >Turmeric may help reduce arterial stiffness in patients with type 2 diabetes mellitus and benefit children and adolescents with asthma. It was also found to be safe and as effective as paracetamo
