@@ -1466,7 +1466,209 @@ Optimize ENV: https://docs.pytest.org/en/stable/reference/reference.html#environ
 * https://pypi.org/project/nba-api/
 
 ## SQLite
-Use SQLite as a clipboard manager:
+### ASCII Table to Markdown Table
+```
+#!/usr/bin/env python3
+"""
+ascii2md_sqlite.py
+
+Convert an ASCII table (pipe-delimited) into a Markdown table using a
+structured intermediate based on sqlite3.
+
+Constraints followed:
+- Minimize ad-hoc string/regex parsing by operating on raw bytes for input tokenization.
+- Use sqlite3 as the structured store for rows and columns.
+- No regular expressions are used.
+- Public API: convert_bytes_table(input_bytes) -> markdown_bytes
+"""
+
+from typing import List, Tuple
+import sqlite3
+import io
+
+# ----- Helpers operating on bytes (minimizes string parsing) -----
+
+
+def _split_row_bytes(row: bytes) -> List[bytes]:
+    """
+    Split a pipe-delimited row encoded as bytes into trimmed cell bytes.
+    Leading/trailing pipes are tolerated.
+    """
+    # Split on pipe byte, then strip ASCII spaces (32) from ends of each cell.
+    parts = row.split(b'|')
+    def trim(b: bytes) -> bytes:
+        i, j = 0, len(b) - 1
+        while i <= j and b[i] == 32:  # space
+            i += 1
+        while j >= i and b[j] == 32:
+            j -= 1
+        return b[i:j+1] if i <= j else b''
+    return [trim(p) for p in parts if p is not None]  # keep empty cells if present
+
+
+def _is_separator_line(row: bytes) -> bool:
+    """
+    Heuristic: a separator line between header and body typically contains
+    at least one '-' and only ascii '-', ' ', '|' characters.
+    """
+    if not row:
+        return False
+    allowed = set(b"- |")
+    s = set(row)
+    return s.issubset(allowed) and b'-' in row
+
+
+# ----- Core converter using sqlite3 -----
+
+
+def convert_bytes_table(input_bytes: bytes) -> bytes:
+    """
+    Convert an ASCII pipe-delimited table provided as bytes into a Markdown table (bytes).
+    The function:
+      - tokenizes rows using bytes operations
+      - detects header separator line
+      - stores header and body rows into an in-memory sqlite3 table
+      - reads back rows and emits a Markdown table as bytes
+
+    Example input (bytes):
+      b"| ColA | ColB |\n|------|------|\n| a1   | b1   |\n| a2   | b2   |"
+
+    Returns markdown bytes:
+      b"| ColA | ColB |\n|------|------|\n| a1   | b1   |\n| a2   | b2   |"
+    """
+    # Normalize line endings to \n and split into lines (bytes)
+    data = input_bytes.replace(b'\r\n', b'\n').replace(b'\r', b'\n')
+    lines = data.split(b'\n')
+
+    # Tokenize into rows of cells (bytes). Keep empty lines out.
+    tokenized: List[List[bytes]] = []
+    sep_index = None
+    for idx, ln in enumerate(lines):
+        if not ln.strip():
+            continue
+        if _is_separator_line(ln):
+            sep_index = len(tokenized)
+            continue
+        cells = _split_row_bytes(ln)
+        if not cells:
+            continue
+        tokenized.append(cells)
+
+    if not tokenized:
+        return b''
+
+    # If no explicit separator line found, assume first row is header
+    if sep_index is None:
+        header = tokenized[0]
+        body = tokenized[1:]
+    else:
+        # separator line splits header (everything before it; usually single row) and body
+        if sep_index == 0:
+            # nothing before separator: fallback to first tokenized row as header
+            header = tokenized[0]
+            body = tokenized[1:]
+        else:
+            header = tokenized[0]
+            body = tokenized[1:]  # tokenized already excludes separator rows
+
+    ncols = max(len(header), max((len(r) for r in body), default=0))
+
+    # Ensure header and body rows have consistent column counts by padding with empty bytes
+    def _pad_row(r: List[bytes]) -> List[bytes]:
+        return r + [b''] * (ncols - len(r))
+
+    header = _pad_row(header)
+    body = [_pad_row(r) for r in body]
+
+    # Use sqlite in-memory DB to store rows with column names c0..cN-1
+    conn = sqlite3.connect(':memory:')
+    cur = conn.cursor()
+    cols = ', '.join(f'c{i} TEXT' for i in range(ncols))
+    cur.execute(f'CREATE TABLE tbl ({cols})')
+
+    insert_q = f'INSERT INTO tbl VALUES ({", ".join("?" for _ in range(ncols))})'
+    # Insert header as a special row with a marker; we will not store header in sqlite table,
+    # but keep header separate — keep sqlite for body structured storage and potential queries.
+    for row in body:
+        # Convert bytes to UTF-8 text safely; replace undecodable bytes
+        row_text = [cell.decode('utf-8', errors='replace') for cell in row]
+        cur.execute(insert_q, row_text)
+    conn.commit()
+
+    # Read rows back to generate markdown table
+    # Build ASCII header line and separator
+    header_texts = [h.decode('utf-8', errors='replace') for h in header]
+    # Compute column widths based on header and body
+    widths = [len(h) for h in header_texts]
+    cur.execute('SELECT * FROM tbl')
+    rows_out = cur.fetchall()
+    for r in rows_out:
+        for i, v in enumerate(r):
+            if v is None:
+                v = ''
+            widths[i] = max(widths[i], len(str(v)))
+
+    # Helper to format a row into markdown bytes
+    def _format_row_texts(texts: List[str]) -> bytes:
+        cells = []
+        for i, t in enumerate(texts):
+            padded = t + ' ' * (widths[i] - len(t))
+            cells.append(padded)
+        line = "| " + " | ".join(cells) + " |"
+        return line.encode('utf-8')
+
+    # Build separator using dashes at least 3 or width length
+    sep_cells = []
+    for w in widths:
+        dash_count = max(3, w)
+        sep_cells.append('-' * dash_count)
+    sep_line = "| " + " | ".join(sep_cells) + " |"
+    sep_bytes = sep_line.encode('utf-8')
+
+    # Assemble output lines
+    out_lines: List[bytes] = []
+    out_lines.append(_format_row_texts(header_texts))
+    out_lines.append(sep_bytes)
+    for r in rows_out:
+        texts = [str(v) if v is not None else '' for v in r]
+        out_lines.append(_format_row_texts(texts))
+
+    conn.close()
+    return b'\n'.join(out_lines) + b'\n'
+
+
+# ----- CLI utility for convenience -----
+
+
+def convert_file_to_markdown(inpath: str, outpath: str) -> None:
+    with open(inpath, 'rb') as f:
+        data = f.read()
+    md = convert_bytes_table(data)
+    with open(outpath, 'wb') as f:
+        f.write(md)
+
+
+# ----- Example usage when run as script -----
+
+
+if __name__ == "__main__":
+    import sys
+    if len(sys.argv) not in (2, 3):
+        sys.stderr.write("Usage: ascii2md_sqlite.py INPUT_FILE [OUTPUT_FILE]\n")
+        raise SystemExit(2)
+    inp = sys.argv[1]
+    out = sys.argv[2] if len(sys.argv) == 3 else None
+    with open(inp, 'rb') as fh:
+        b = fh.read()
+    md = convert_bytes_table(b)
+    if out:
+        with open(out, 'wb') as fh:
+            fh.write(md)
+    else:
+        sys.stdout.buffer.write(md)
+```
+
+### Clipboard Manager
 
 ```
 import clipboard
