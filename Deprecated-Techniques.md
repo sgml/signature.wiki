@@ -53,6 +53,23 @@
 | 11   | Erlang           | Known for its use in telecom and distributed systems, with a strong presence in specialized industries. | [Erlang Forums](https://www.erlang.org/community)      | C                              | 9,695                     |
 | 12   | FoxPro           | A discontinued database development tool with niche adoption, primarily used for legacy systems. | [Foxite](https://www.foxite.com/)                     | C++                            | 1,215                     |
 
+## Telephony
+### Timeline 2025 to 2010
+
+| Year | NANPA | 56k modems | GSM modems |
+|------|-------|------------|------------|
+| 2025 | Active administration and planning | Niche retro vendors and small-run USB 56k adapters | Mainstream cellular-module vendors: Quectel; Sierra Wireless; Telit; u-blox; Fibocom |
+| 2024 | Active | Hobby/retro suppliers and USB-bridge adapters | Quectel; Sierra Wireless; Telit; u-blox; Fibocom; Digi |
+| 2023 | Active | Legacy stock and specialist small-volume builds | Quectel; Sierra Wireless; Telit; u-blox; Fibocom |
+| 2022 | Active | Specialist USB boards and boutique new builds | Quectel; Sierra Wireless; Telit; u-blox; Fibocom |
+| 2021 | Active | Obsolete in mass market; available from specialist vendors | Quectel; Telit; Sierra Wireless; u-blox; Fibocom |
+| 2020 | Active | Largely discontinued by mainstream OEMs; niche suppliers remain | Quectel; Sierra Wireless; Telit; u-blox; Huawei modules (market dependent) |
+| 2018 | Active | Discontinued by major manufacturers; aftermarket and used devices | Sierra Wireless; Telit; Gemalto (Thales); Quectel; u-blox |
+| 2016 | Active | Mainstream OEM support ended; negligible new production | Sierra Wireless; Fibocom; Telit; Huawei; Gemalto |
+| 2014 | Active | Consumer market effectively gone; legacy installed base | Sierra Wireless; Huawei; Ericsson legacy suppliers; early IoT module houses |
+| 2012 | Active | Retail availability shrinking; major brands exited consumer market | Sierra Wireless; Ericsson channels; early IoT module vendors |
+| 2010 | Active | Present in secondary markets and installed base; consumer makers transitioning away | Ericsson legacy; Sierra Wireless; Huawei; growing module vendors |
+
 ## Blox CMS
 * https://www.digitalpreservation.gov/documents/CRL_digiNews_report_110502.pdf
 * https://github.com/NUKnightLab/weatherbot
