@@ -87,38 +87,27 @@ Being able to double check the calculations by clicking the scores and seeing th
 * Isaiah Collier
 * T.J. McConnell
 * Chris Paul
-* Koby White
 * Jaden Ivey
 * Scotty Pippen Jr.
-* Dyson Daniels
 * Markelle Fultz
-* Mike Conley
-* Jrue Holiday
 * Scoot Henderson
 * Derrick White
-* Kyle Lowry
-* Cameron Payne
 * Dennis Smith Jr.
 * Jose Alvarado
 * Killian Hayes
 * Gabe Vincent
 * Russell Westbrook
-* Ricky Rubio
 * darius garland
 * monte morris
-* jrue holiday
 * marcus smart 
 * lonzo ball  
 * max strus
 * dennis schroder
-* reggie jackson
 * cade cunningham 
 * malcolm brogdon
 * Carlton "Bub" Carrington III 
 * spencer dinwiddie 
-* victor oladipo 
 * alex caruso 
-* frank ntilikina
 
 
 ### C
@@ -164,8 +153,11 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Anfernee Simons**
 * **Jordan Clarkson**
 * **Brandon Miller**
+* **Dyson Daniels**
 
 * Norman Powell
+* Koby White
+* Brandon Ingram
 * Jerami Grant
 * R.J. Barrett 
 * Toumani Camara
