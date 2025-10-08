@@ -1,3 +1,37 @@
+## Tiddler Schema Design
+- Users
+  - Fields: `UserId`, `DisplayName`, `Reputation`, `CreationDate`, `Location`
+  - Tag: `user`
+  - Title convention: `user-<UserId>`
+
+- Posts
+  - Fields: `PostId`, `PostTypeId`, `OwnerUserId`, `CreationDate`, `Score`, `Body`
+  - Tag: `post`
+  - Title convention: `post-<PostId>`
+
+- Comments
+  - Fields: `CommentId`, `PostId`, `UserId`, `Text`, `CreationDate`
+  - Tag: `comment`
+  - Title convention: `comment-<CommentId>`
+
+- Votes
+  - Fields: `VoteId`, `PostId`, `VoteTypeId`, `UserId`, `CreationDate`
+  - Tag: `vote`
+  - Title convention: `vote-<VoteId>`
+
+- Tags
+  - Fields: `TagName`, `ExcerptPostId`, `WikiPostId`
+  - Tag: `tag`
+  - Title convention: `tag-<TagName>`
+
+- Badges
+  - Fields: `BadgeId`, `Name`, `UserId`, `Date`
+  - Tag: `badge`
+  - Title convention: `badge-<BadgeId>`
+
+- Use filter macros to create Foreign Key Relationships:
+    - `OwnerUserId` -> `user-<UserId>`
+
 ## TID File Format
 ### Example
 ```
