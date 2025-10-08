@@ -12,6 +12,89 @@
 
 >AI can only do predictable things.
 
+## What WOuld Jesus Do Hardware Requirements
+- Minimal viable deployment recommendations and required component sizes
+  - Shared baseline components (subtotal)
+    - Translation corpora raw text per translation: 5 MB each; 7 translations → 35 MB (36,700,160 bytes)
+    - Preprocessed token streams per translation: 2 MB each; 7 translations → 14 MB (14,680,064 bytes)
+    - Alignment tables cross-translation: 10 MB (10,485,760 bytes)
+    - Morphological lexica and tagging models per translation: 1 MB each; 7 → 7 MB (7,340,032 bytes)
+    - Keyword dictionaries and canonical stems (merged): 2 MB (2,097,152 bytes)
+    - Provenance and metadata: 4 MB (4,194,304 bytes)
+    - Audit logs minimal rolling window (30 days, compressed): 5 MB (5,242,880 bytes)
+    - Full-text search index (merged): 20 MB (20,971,520 bytes)
+    - Named entity and theological ontology graph (compact): 10 MB (10,485,760 bytes)
+    - Backup snapshot (one compressed copy): 50 MB (52,428,800 bytes)
+    - Shared baseline subtotal: 157 MB (164,186,432 bytes)
+
+  - Rules-only system (minimal viable host + component sizes)
+    - Minimal host recommendation:
+      - RAM: 1 GB
+      - Disk: 500 MB for OS/tooling; 512 MB available for app data
+    - Required components and sizes:
+      - Rule definitions and decision trees (JSON/YAML): 2 MB (2,097,152 bytes)
+      - Rule metadata, priority, provenance, test cases: 2 MB (2,097,152 bytes)
+      - Keyword-to-rule mapping tables across translations: 5 MB (5,242,880 bytes)
+      - Context category taxonomies and canonical tags: 1 MB (1,048,576 bytes)
+      - Deterministic inference engine binary and runtime: 10 MB (10,485,760 bytes)
+      - Rule execution trace logs per 1M interactions (compressed): 10 MB (10,485,760 bytes)
+      - Rule explainability templates and static response library: 5 MB (5,242,880 bytes)
+    - Rules-only total (shared baseline + rules stack): ~192 MB (200,885,824 bytes)
+    - Summary table for rules-only
+      - | Component                          | Size (Bytes)         |
+      - |-----------------------------------|----------------------|
+      - | Shared baseline subtotal          | 164,186,432 bytes    |
+      - | Rules stack additional subtotal   | 36,699,392 bytes     |
+      - | Total                             | 200,885,824 bytes    |
+
+  - LLM-only system (minimal viable host + component sizes)
+    - Minimal host recommendation (prototyping):
+      - RAM: 16–32 GB
+      - Disk: 100 GB for small weights/artifacts
+    - Production host recommendation (medium/large):
+      - Multi-node GPU cluster; 4–32 TB storage depending on redundancy
+    - Required components and sizes (select production-grade items):
+      - LLM model weights (distilled demonstrator prototype): 1.5 GB (1,610,612,736 bytes)
+      - Production-grade model weights (7B class, compressed): 14 GB (15,011,466,752 bytes)
+      - Large production model snapshot (70B class): 280 GB (300,647,710,720 bytes)
+      - Tokenizer and vocab files: 50 MB (52,428,800 bytes)
+      - Fine-tuning dataset artifacts (aligned multi-translation exemplars): 20 GB (21,474,836,480 bytes)
+      - Embedding index for semantic search (FAISS or similar): 2 TB (2,199,023,255,552 bytes)
+      - Per-prompt cached embeddings store (1M prompts ≈ 1 KB each): 1 GB (1,073,741,824 bytes)
+      - Prompt templates and tuning configs: 5 MB (5,242,880 bytes)
+      - Model provenance and checkpoints (3 rolling 70B checkpoints): 840 GB (901,943,132,160 bytes)
+      - Runtime model serving container images and deps: 10 GB (10,737,418,240 bytes)
+      - Inference logs and token-level provenance (30 days high fidelity): 200 GB (214,748,364,800 bytes)
+      - Redundant backups of large artifacts (cold storage copies included in totals)
+    - LLM-only totals (representative production envelope + shared baseline):
+      - Production envelope (approx): ~12.6 TB (13,882,005,191,168 bytes)
+      - Add shared baseline: 157 MB (164,186,432 bytes)
+      - LLM-only total: ~12.6 TB (13,882,168,960,000 bytes)
+    - Summary table for LLM-only
+      - | Component                                | Size (Bytes)           |
+      - |-----------------------------------------|------------------------|
+      - | Shared baseline subtotal                | 164,186,432 bytes      |
+      - | LLM production envelope (approx)        | 13,882,005,191,168 bytes |
+      - | Total                                   | 13,882,168,960,000 bytes |
+
+  - Hybrid rules + LLM system (minimal viable host + component sizes)
+    - Minimal host recommendation:
+      - Production-grade inference node(s); multi-node GPUs recommended
+      - Storage: 4–32 TB depending on model and redundancy
+    - Required components and sizes:
+      - Shared baseline subtotal: 157 MB (164,186,432 bytes)
+      - Rules stack additional subtotal: 36,699,392 bytes
+      - Practical LLM inference stack (single large snapshot + embeddings): ~12.6 TB (13,882,005,191,168 bytes)
+      - Combined hybrid total (shared + rules + LLM inference): ~12.60006 TB (13,882,231,141,056 bytes)
+    - Summary table for hybrid
+      - | Component                                | Size (Bytes)           |
+      - |-----------------------------------------|------------------------|
+      - | Shared baseline subtotal                | 164,186,432 bytes      |
+      - | Rules stack additional subtotal         | 36,699,392 bytes       |
+      - | LLM inference stack (practical)         | 13,882,005,191,168 bytes |
+      - | Total                                   | 13,882,231,141,056 bytes |
+
+
 ## Child Psychology
 * https://www.hackster.io/Fryden-Learning/ai-and-machine-learning-for-kids-2baa1f
 * https://machinelearningforkids.co.uk/#!/worksheets
