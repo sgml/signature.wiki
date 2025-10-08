@@ -34,6 +34,33 @@
 * https://www.memoriesofpatrickwinston.com/
 * https://phys.org/news/2017-12-arrow-relative-concept-absolute.html
 
+## Recipe Creation
+- Wash your hands with warm soapy water.
+- Find a big bowl from the shelf.
+- Put two cups of flour inside bowl.
+- Add one cup of sugar to bowl.
+- Drop one spoon of salt in bowl.
+- Crack two eggs and stir them gently.
+- Add one stick of butter, very soft.
+- Mix everything until it looks like dough.
+- Sprinkle chocolate chips all over the dough.
+- Stir again with a big wooden spoon.
+- Taste a tiny bit (ask grown-up first).
+- Scoop dough into little round cookie balls.
+- Put cookie balls on a baking tray.
+- Ask grown-up to turn oven to hot.
+- Wait while oven gets warm and ready.
+- Put tray in oven with grown-up help.
+- Set timer for fifteen minutes, not more.
+- Dance around while cookies bake inside oven.
+- Ding! Timer rings, cookies smell so yummy.
+- Ask grown-up to take tray out carefully.
+- Let cookies cool down before you eat.
+- Share cookies with friends and say yay!
+- Clean up crumbs and wash your hands.
+- Say thank you to your baking helper.
+- Save one cookie for later snack time.
+
 ## Obscurity
 ```
 writers_editors:
