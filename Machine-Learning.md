@@ -94,6 +94,34 @@
       - | LLM inference stack (practical)         | 13,882,005,191,168 bytes |
       - | Total                                   | 13,882,231,141,056 bytes |
 
+### Localhost Experience
+
+### Localhost pros of rule-based
+
+- Predictable performance with minimal CPU usage
+- Small disk footprint and easy backups
+- Deterministic outputs for reproducible tests
+- Easy to audit rules and trace decisions
+- Runs offline without external dependencies
+- Low memory requirements, fits on small devices
+- Simple deployment: single binary or script
+- Fast cold start and no model loading delay
+- Transparent failure modes and graceful degradation
+- Fine-grained control over privacy and data flow
+
+### Localhost cons of LLM-based
+
+- Very large model weights require heavy disk
+- High RAM and GPU/CPU demands for inference
+- Slow cold start due to model loading time
+- Non-deterministic outputs complicate testing
+- Harder to audit token-level decision provenance
+- Complex dependency stack and containerization needs
+- Increased attack surface for prompt injection locally
+- Frequent checkpointing and backup burdens storage
+- Licensing and weight distribution constraints offline
+- Higher operational cost for power and cooling
+
 
 ## Child Psychology
 * https://www.hackster.io/Fryden-Learning/ai-and-machine-learning-for-kids-2baa1f
