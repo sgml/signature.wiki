@@ -94,6 +94,104 @@ TOGETHER:
 +-------------------------------------------------------------+
 ```
 
+### DNS Cache, Routing Table, and Firewall Optimization
+```
++-------------------------------------------------------------+
+| KINDERGARTEN GUIDE: BUILDING YOUR OWN NETWORK FILES         |
+| (DNS Cache, Routing Table, Firewall)                        |
++-------------------------------------------------------------+
+
+WHAT WE'RE MAKING:
+  - A DNS cache file: remembers names and numbers
+  - A Routing table file: shows where to send things
+  - A Firewall file: decides what gets in or out
+
+HOW WE LEARN: TRY, TEST, FIX, REPEAT!
+
+-------------------------------------------------------------
+1. DNS CACHE FILE (Who’s Who on the Playground)
+-------------------------------------------------------------
+
+GOAL:
+  Match names to numbers so we don’t have to ask every time.
+
+TRY:
+  Write down a few known friends:
+    name: "apple.com" -> number: "17.253.144.10"
+    name: "school.local" -> number: "192.168.1.5"
+
+TEST:
+  Ask your computer to visit "apple.com"
+  If it uses your number, it worked!
+
+FIX:
+  If it asks someone else (like a big DNS server), add it to your file next time.
+
+REPEAT:
+  Keep adding new names and numbers as you meet them.
+
+-------------------------------------------------------------
+2. ROUTING TABLE FILE (Who’s Standing Where)
+-------------------------------------------------------------
+
+GOAL:
+  Draw a map so messages know where to go.
+
+TRY:
+  Write down paths:
+    destination: "192.168.1.0/24" -> next hop: "192.168.1.1"
+    destination: "0.0.0.0/0" -> next hop: "10.0.0.1"
+
+TEST:
+  Send a message to a friend.
+  If it goes the right way, your map works!
+
+FIX:
+  If it gets lost, check if the next hop is reachable.
+
+REPEAT:
+  Add new paths when you meet new friends.
+
+-------------------------------------------------------------
+3. FIREWALL FILE (Who’s Allowed to Play)
+-------------------------------------------------------------
+
+GOAL:
+  Decide who can come in, who can go out, and who must wait.
+
+TRY:
+  Write simple rules:
+    allow: "tcp port 80 from 0.0.0.0/0"
+    deny: "udp port 123 from 10.0.0.0/8"
+    allow: "icmp from 192.168.1.0/24"
+
+TEST:
+  Try sending a message from each type.
+  If it gets through or blocked correctly, your rules work!
+
+FIX:
+  If something sneaks through or gets stuck, adjust the rule.
+
+REPEAT:
+  Add new rules when new games start.
+
+-------------------------------------------------------------
+REMEMBER:
+  - Trial means trying something.
+  - Error means learning from what didn’t work.
+  - Aggregating means collecting all your good tries into one file.
+
+-------------------------------------------------------------
+SYMBOLIC OVERLAY:
+  DNS Cache   = Memory of names
+  Routing     = Map of paths
+  Firewall    = Rules of the game
+
+-------------------------------------------------------------
+USE THIS GUIDE TO BUILD YOUR OWN NETWORK PLAYGROUND FILES!
++-------------------------------------------------------------+
+```
+
 ## Best and Worst Practices
 ```
 router_settings:
