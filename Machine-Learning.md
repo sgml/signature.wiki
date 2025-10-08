@@ -785,6 +785,58 @@ When it comes to mathematics and large language models (LLMs), there are some in
 3. **Complex Calculations**: For more complex mathematical problems, LLMs may use built-in functions or external tools to perform calculations. While the underlying computations are consistent, the model's response might vary slightly in phrasing or presentation due to its language generation capabilities.
 
 ## ASCII
+### Human Readable OCR Limitations
+- Column Width Control
+  - Markdown assumes proportional fonts
+  - ASCII requires fixed-width spacing
+  - Leak: Markdown renders visually aligned; ASCII breaks without manual padding
+
+- Line Wrapping
+  - Markdown allows soft wrapping
+  - ASCII breaks layout if terminal width exceeded
+  - Leak: Markdown adapts to viewer; ASCII demands manual formatting
+
+- Header Alignment
+  - Markdown uses `:---:` for semantic alignment
+  - ASCII has no semantic alignment—only visual spacing
+  - Leak: Markdown alignment is symbolic; ASCII alignment is literal
+
+- Border Semantics
+  - Markdown uses only pipes (`|`)
+  - ASCII uses `+`, `-`, `|` for framing
+  - Leak: Markdown borders are symbolic; ASCII borders are structural
+
+- Nested Content
+  - Markdown supports inline links, formatting
+  - ASCII must flatten or escape complex content
+  - Leak: Markdown allows rich content; ASCII breaks with embedded markup
+
+- Rendering Context
+  - Markdown depends on viewer (GitHub, VSCode, etc.)
+  - ASCII depends on terminal font and width
+  - Leak: Markdown is context-flexible; ASCII is context-fragile
+
+- Copy-Paste Fidelity
+  - Markdown may lose structure in plain text
+  - ASCII preserves layout in raw text
+  - Leak: Markdown collapses outside its renderer; ASCII remains stable
+
+- Accessibility
+  - Markdown can be parsed into semantic HTML
+  - ASCII is purely visual
+  - Leak: Markdown is machine-readable; ASCII is human-readable only
+
+- Toolchain Compatibility
+  - Markdown integrates with static site generators
+  - ASCII integrates with CLI tools and logs
+  - Leak: Markdown is web-native; ASCII is terminal-native
+
+- Audit Provenance
+  - Markdown is version-control friendly
+  - ASCII is timestamp/log friendly
+  - Leak: Markdown suits Git workflows; ASCII suits serial overlays
+
+### History
 | **Artist / Group**              | **Active Era**       | **Notable For**                                                                                                         | **URL / Reference**                                                                                 |
 |---------------------------------|----------------------|-------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
 | **Early Anonymous ASCII Pioneers** | 1960s–1970s         | Pioneering the creation of computer-based text art on early mainframes and teletype systems.                             | [SCI Python – ASCII Art](https://scipython.com/blog/ascii-art/)                                 |
