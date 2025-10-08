@@ -5,6 +5,95 @@
 * Configuration impact testing, regression analysis
 * mtu "56k modem"
 
+## Rock, Paper, Scissors
+```
++-------------------------------------------------------------+
+| NETWORK PLAYGROUND: ROCK, PAPER, SCISSORS OVERLAY           |
++-------------------------------------------------------------+
+
+PROBLEMS TO SOLVE:
+  - Latency      (the ball is slow)
+  - Jitter       (the ball is bouncy)
+  - Packet Loss  (the ball disappears)
+
+SOLUTIONS (ROUTER SETTINGS THAT HELP):
+
+  LATENCY (make the ball faster):
+    * Give important balls a fast lane (QoS)
+    * Use smaller balls if big ones are too slow (MTU size)
+    * Clean up messy waiting lines (bufferbloat fix)
+    * Draw better maps so balls take shorter paths (routing table)
+    * Remember names so you don’t ask every time (DNS caching)
+
+  JITTER (make the ball steady):
+    * Take turns nicely in line (fair queuing)
+    * Don’t throw too many balls at once (traffic shaping)
+    * Check the playground often (polling interval)
+    * Group throws so they don’t bump (interrupt tuning)
+    * Keep all clocks in sync (NTP)
+
+  PACKET LOSS (keep the ball from vanishing):
+    * Use smart rules for sharing (congestion control)
+    * Try again if the ball drops (retry settings)
+    * Fix holes in the net (error correction)
+    * Make sure both ends talk the same way (duplex match)
+    * Don’t block good throws (firewall rules)
+
+TOOLS TO USE:
+  ROCK = ALGEBRA
+    Role: Counts the problems
+
+    Latency:
+      [Send] ---> ---> ---> ---> ---> [Receive]
+              ^    ^    ^    ^    ^
+           Time  Time  Time  Time  Time
+      => Count how long the ball takes
+
+    Jitter:
+      [Send] -->--->----->-->---> [Receive]
+              ↑     ↑      ↑   ↑
+           Fast  Slow   Faster Laggy
+      => See if the throws are bumpy
+
+    Packet Loss:
+      [Send] ---> X ---> ---> ---> [Receive]
+               (Oops!)
+      => Count how many balls got lost
+
+  PAPER = HEURISTICS
+    Role: Learns the rules
+
+    Tricks:
+      * Try a different kid if one keeps dropping
+      * Wait if it’s windy
+      * Pick a smoother path
+
+  SCISSORS = GEOMETRY
+    Role: Draws the map
+
+    Diagram:
+      [Kid A]---[Kid B]
+         \       /
+          \     /
+         [Kid C]
+
+    => See who’s close, who’s far, and where the ball might get stuck
+
+TRIAD SUMMARY:
+  ROCK     = Count the steps
+  PAPER    = Learn the patterns
+  SCISSORS = Draw the map
+
+TOGETHER:
+  => Fix slow balls, bumpy throws, and missing passes
+  => Like a good game of Rock, Paper, Scissors
+
++-------------------------------------------------------------+
+| SYMBOLIC OVERLAY FOR NETWORK DIAGNOSTICS                    |
+| Use in classrooms, audits, or reproducible playground maps  |
++-------------------------------------------------------------+
+```
+
 ## Best and Worst Practices
 ```
 router_settings:
