@@ -338,6 +338,85 @@ IE6_Technologies:
 * https://www.hanselman.com/blog/exploring-crossbrowser-math-equations-using-mathml-or-latex-with-mathjax
 
 ## XSLT
+### Backwards Compat
+#### Mapping XSLT 3.0 to XSLT 1.0: Less Code, More Data
+
+##### 1. Function Emulation via Lookup Tables
+- Problem:
+  - XSLT 1.0 lacks higher-order functions and dynamic dispatch.
+- Solution:
+  - Use external XML documents as lookup tables.
+  - Replace conditional logic with data-driven selection.
+- Example:
+  - Instead of:
+    - `<xsl:choose><xsl:when test="$type='A'">...</xsl:when></xsl:choose>`
+  - Use:
+    - `document('lookup.xml')/map/entry[@key=$type]`
+  - Benefits:
+    - Reduces branching.
+    - Externalizes logic for audit and reuse.
+
+##### 2. Mode Simulation via Dispatch Tables
+- Problem:
+  - XSLT 3.0 supports modes and tunnel parameters; XSLT 1.0 does not.
+- Solution:
+  - Create a dispatch document with symbolic template references.
+  - Use `document()` to retrieve and apply templates.
+- Example:
+  - Dispatch file:
+    - `<ref name="summary" href="summary.xml"/>`
+  - Stylesheet:
+    - `<xsl:apply-templates select="document('dispatch.xml')/ref[@name=$mode]"/>`
+  - Benefits:
+    - Emulates dynamic behavior.
+    - Keeps logic modular and swappable.
+
+##### 3. Parameterization via External Config
+- Problem:
+  - Hardcoded parameters reduce portability and audit clarity.
+- Solution:
+  - Store parameters in a config XML file.
+  - Load them with `document()` at runtime.
+- Example:
+  - Config file:
+    - `<settings><threshold>10</threshold></settings>`
+  - Stylesheet:
+    - `<xsl:variable name="threshold" select="document('config.xml')/settings/threshold"/>`
+  - Benefits:
+    - Environment-neutral.
+    - Easy to version and override.
+
+##### 4. Simulating Higher-Order Behavior
+- Problem:
+  - XSLT 3.0 supports function items; XSLT 1.0 does not.
+- Solution:
+  - Store XPath expressions or template names in external XML.
+  - Use `document()` to retrieve and apply them.
+- Example:
+  - Behavior file:
+    - `<action name="transform" xpath="some/xpath/here"/>`
+  - Stylesheet:
+    - `<xsl:apply-templates select="document('actions.xml')/action[@name='transform']"/>`
+  - Benefits:
+    - Symbolic overlays replace code.
+    - Enables dynamic behavior without recursion.
+
+##### 5. Audit-Friendly Transform Logic
+- Problem:
+  - Embedded logic is hard to inspect and version.
+- Solution:
+  - Shift decision trees and mappings into external data files.
+  - Use `document()` to load overlays at runtime.
+- Example:
+  - Postal overlay:
+    - `<zip-map><entry zip="90210" region="West"/></zip-map>`
+  - Stylesheet:
+    - `<xsl:variable name="region" select="document('zip-map.xml')/zip-map/entry[@zip=$zip]/@region"/>`
+  - Benefits:
+    - Improves provenance.
+    - Enables symbolic lineage across transforms.
+
+
 ### Namespaces
 * https://web.archive.org/web/999999999/http://xalan-xsl.com/
 * https://www.oxygenxml.com/doc/versions/27.0/ug-editor/topics/supported-XSLT-processors.html
