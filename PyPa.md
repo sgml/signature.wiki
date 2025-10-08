@@ -1764,6 +1764,247 @@ def concatenate_csv_files(starting_value, file_path):
 concatenate_csv_files('data_', '/path/to/your/csv/files')
 </pre>
 
+## Stack/Queue
+```
+# ---
+# title: "SQLite-stack/queue (Python) - Usage Notes"
+# usage:
+#   init: "Creates schema; call before enqueue/receive/delete"
+#   enqueue: "Accepts JSON-serializable payloads; returns row id"
+#   receive:
+#     description: "FIFO receive with visibility timeout; returns receipt_handle"
+#     params:
+#       max_messages: "int"
+#       visibility: "seconds"
+#   delete: "Delete message by receipt_handle; returns bool"
+#   change_visibility: "Adjust visibility for a held receipt_handle; returns bool"
+#   peek: "Non-destructive peek at earliest n messages (ignores visibility)"
+#   stats: "Returns counts: total, visible now, locked"
+#   purge: "Delete all messages; useful for tests"
+# concurrency:
+#   notes: "WAL enabled; conditional WHERE clauses avoid races; single-writer pattern recommended under heavy load"
+# auditability:
+#   notes: "Persistent rows include payload, attempts, receipt_handle, timestamps for forensic inspection"
+# ---
+
+"""
+SQLite-stack/queue (Python 3.14 with pattern matching)
+
+A compact Python module that uses SQLite as a durable stack/queue store to emulate
+core SQS semantics: enqueue, receive (with visibility timeout), delete by
+receipt handle, change visibility, and approximate stats. Uses a single table as
+the persistent queue and implements atomic operations via transactions.
+Designed for localhost use, auditability, and easy inspection.
+
+This version uses Python 3.14 structural pattern matching for the simple CLI
+driver and for interpreting command results in a concise, modern style.
+"""
+
+from __future__ import annotations
+
+import sqlite3
+import uuid
+import json
+import time
+import sys
+from contextlib import contextmanager
+from dataclasses import dataclass
+from typing import Any, Dict, Iterable, List, Optional
+
+DEFAULT_DB = "sqs_emu.db"
+DEFAULT_VISIBILITY = 30  # seconds
+
+_SCHEMA = """
+CREATE TABLE IF NOT EXISTS queue (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    enqueued_at REAL NOT NULL,
+    payload TEXT NOT NULL,
+    visible_at REAL NOT NULL,
+    receipt_handle TEXT NULL,
+    attempts INTEGER NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS idx_visible_at ON queue(visible_at);
+"""
+
+@dataclass
+class Message:
+    id: int
+    payload: Any
+    receipt_handle: Optional[str]
+    attempts: int
+    enqueued_at: float
+
+@contextmanager
+def conn_ctx(path: str = DEFAULT_DB):
+    con = sqlite3.connect(path, isolation_level=None, detect_types=sqlite3.PARSE_DECLTYPES)
+    try:
+        con.execute("PRAGMA journal_mode=WAL;")
+        con.execute("PRAGMA synchronous=NORMAL;")
+        yield con
+    finally:
+        con.close()
+
+def init(path: str = DEFAULT_DB) -> None:
+    with conn_ctx(path) as c:
+        c.executescript(_SCHEMA)
+
+def _now() -> float:
+    return time.time()
+
+def enqueue(payload: Any, path: str = DEFAULT_DB) -> int:
+    """Push a message (any JSON-serializable) onto the queue. Returns row id."""
+    payload_text = json.dumps(payload, separators=(",", ":"))
+    now = _now()
+    with conn_ctx(path) as c:
+        cur = c.execute(
+            "INSERT INTO queue (enqueued_at, payload, visible_at) VALUES (?, ?, ?)",
+            (now, payload_text, now),
+        )
+        return cur.lastrowid
+
+def _reclaim_expired(con: sqlite3.Connection, now: Optional[float] = None) -> None:
+    """Clear receipt_handle for expired messages so they become visible again."""
+    if now is None:
+        now = _now()
+    con.execute(
+        "UPDATE queue SET receipt_handle = NULL WHERE receipt_handle IS NOT NULL AND visible_at <= ?",
+        (now,),
+    )
+
+def receive(max_messages: int = 1, visibility: int = DEFAULT_VISIBILITY, path: str = DEFAULT_DB) -> List[Message]:
+    """
+    Receive up to max_messages messages.
+    Returns list of Message dataclasses: {id, payload, receipt_handle, attempts, enqueued_at}
+    """
+    now = _now()
+    results: List[Message] = []
+    with conn_ctx(path) as c:
+        _reclaim_expired(c, now)
+
+        cur = c.execute(
+            "SELECT id, payload, attempts, enqueued_at FROM queue WHERE receipt_handle IS NULL AND visible_at <= ? ORDER BY id LIMIT ?",
+            (now, max_messages),
+        )
+        rows = cur.fetchall()
+        for row in rows:
+            row_id, payload_text, attempts, enq = row
+            receipt = str(uuid.uuid4())
+            new_visible = now + visibility
+            updated = c.execute(
+                "UPDATE queue SET receipt_handle = ?, visible_at = ?, attempts = attempts + 1 WHERE id = ? AND receipt_handle IS NULL",
+                (receipt, new_visible, row_id),
+            ).rowcount
+            if updated:
+                results.append(
+                    Message(
+                        id=row_id,
+                        payload=json.loads(payload_text),
+                        receipt_handle=receipt,
+                        attempts=attempts + 1,
+                        enqueued_at=enq,
+                    )
+                )
+        return results
+
+def delete(receipt_handle: str, path: str = DEFAULT_DB) -> bool:
+    """Delete message by receipt_handle. Returns True if deleted."""
+    with conn_ctx(path) as c:
+        cur = c.execute("DELETE FROM queue WHERE receipt_handle = ?", (receipt_handle,))
+        return cur.rowcount > 0
+
+def change_visibility(receipt_handle: str, visibility: int, path: str = DEFAULT_DB) -> bool:
+    """Change visibility for the message holding this receipt_handle. Returns True if updated."""
+    now = _now()
+    new_visible = now + visibility
+    with conn_ctx(path) as c:
+        cur = c.execute("UPDATE queue SET visible_at = ? WHERE receipt_handle = ?", (new_visible, receipt_handle))
+        return cur.rowcount > 0
+
+def peek(n: int = 10, path: str = DEFAULT_DB) -> List[Dict[str, Any]]:
+    """Non-destructive peek at earliest n messages (ignores visibility)."""
+    with conn_ctx(path) as c:
+        cur = c.execute("SELECT id, payload, visible_at, receipt_handle, attempts FROM queue ORDER BY id LIMIT ?", (n,))
+        return [
+            {"id": r[0], "payload": json.loads(r[1]), "visible_at": r[2], "receipt_handle": r[3], "attempts": r[4]}
+            for r in cur.fetchall()
+        ]
+
+def stats(path: str = DEFAULT_DB) -> Dict[str, int]:
+    """Return simple counts: total, visible now, locked."""
+    now = _now()
+    with conn_ctx(path) as c:
+        total = c.execute("SELECT COUNT(*) FROM queue").fetchone()[0]
+        visible = c.execute("SELECT COUNT(*) FROM queue WHERE visible_at <= ? AND receipt_handle IS NULL", (now,)).fetchone()[0]
+        locked = c.execute("SELECT COUNT(*) FROM queue WHERE receipt_handle IS NOT NULL").fetchone()[0]
+        return {"total": total, "visible": visible, "locked": locked}
+
+def purge(path: str = DEFAULT_DB) -> None:
+    """Delete all messages (useful for tests)."""
+    with conn_ctx(path) as c:
+        c.execute("DELETE FROM queue")
+        c.execute("VACUUM")
+
+# Simple CLI driver demonstrating pattern matching usage
+def _print_message(msg: Message) -> None:
+    print(f"id={msg.id} receipt={msg.receipt_handle} attempts={msg.attempts} enqueued_at={msg.enqueued_at}")
+    print(json.dumps(msg.payload, indent=2))
+
+def _handle_command(argv: Iterable[str]) -> int:
+    args = list(argv)
+    if not args:
+        print("usage: <cmd> [args...]  (init|enqueue|receive|delete|peek|stats|purge)")
+        return 1
+    cmd, *rest = args
+    match cmd:
+        case "init":
+            init()
+            print("initialized")
+            return 0
+        case "enqueue":
+            payload = json.loads(rest[0]) if rest else {"task": "noop"}
+            rowid = enqueue(payload)
+            print("enqueued id:", rowid)
+            return 0
+        case "receive":
+            max_messages = int(rest[0]) if rest else 1
+            visibility = int(rest[1]) if len(rest) > 1 else DEFAULT_VISIBILITY
+            msgs = receive(max_messages=max_messages, visibility=visibility)
+            match msgs:
+                case []:
+                    print("no messages")
+                case _:
+                    for m in msgs:
+                        _print_message(m)
+            return 0
+        case "delete":
+            if not rest:
+                print("delete requires receipt_handle")
+                return 2
+            ok = delete(rest[0])
+            print("deleted" if ok else "not found")
+            return 0
+        case "peek":
+            n = int(rest[0]) if rest else 10
+            items = peek(n=n)
+            for it in items:
+                print(json.dumps(it, indent=2))
+            return 0
+        case "stats":
+            s = stats()
+            print(json.dumps(s, indent=2))
+            return 0
+        case "purge":
+            purge()
+            print("purged")
+            return 0
+        case _:
+            print("unknown command:", cmd)
+            return 3
+
+if __name__ == "__main__":
+    raise SystemExit(_handle_command(sys.argv[1:]))
+```
+
 ## arguments
 * https://linux.die.net/diveintopython/html/power_of_introspection/optional_arguments.html
 
