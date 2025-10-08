@@ -25,8 +25,26 @@ Logic:
 => LED turns ON via GPIO27
 ```
 
+## Pi Modules and their Protocol Equivalents
 
-## Modules and Phone Equivalents
+```
++-------------------------------+-----------+-----------+-------+-----+------------+------------+-------------------------------------------------------------+
+| Module Name                   | Network   | Interface | Voice | SMS | Wired      | Wireless   | UPC Link                                                    |
++-------------------------------+-----------+-----------+-------+-----+------------+------------+-------------------------------------------------------------+
+| SIM800L                       | 2G GSM    | UART      | Yes   | Yes | UART       | No         | https://octopart.com/sim800l-simcom-49482540               |
+| SIM900A                       | 2G GSM    | UART      | Yes   | Yes | UART       | No         | https://www.cestore-mm.com/product/sim900a-gsm-module/     |
+| SIM5320E                      | 3G UMTS   | UART/USB  | Yes   | Yes | UART/USB   | No         | https://www.buycott.com/upc/720405627168                   |
+| Quectel UC20                  | 3G UMTS   | UART/USB  | Yes   | Yes | UART/USB   | No         | https://www.top-electronics.com/en/uc20-g-module-on-adaptor-board-global |
+| Quectel EC25                  | 4G LTE    | USB       | Yes   | Yes | USB        | No         | https://www.quectel.com/product/lte-ec25-series/           |
+| Waveshare SIM7600X           | 4G LTE    | USB/UART  | Yes   | Yes | USB/UART   | No         | https://www.waveshare.com/SIM7600X.htm                     |
+| DFRobot SIM7000E HAT         | LTE Cat-M1| UART      | No    | Yes | UART       | HAT        | https://wiki.dfrobot.com/SIM7000_Arduino_NB-IoT_LTE_GPRS_Expansion_Shield_SKU__DFR0505_DFR0572 |
+| Sixfab 3G/4G LTE Base HAT    | 3G/4G LTE | USB/UART  | Yes   | Yes | USB/UART   | HAT        | https://sixfab.com/product/raspberry-pi-base-hat-3g-4g-lte-minipcie-cards/ |
+| Waveshare SIM7600G-H 4G HAT  | 4G LTE    | USB/UART  | Yes   | Yes | USB/UART   | HAT        | https://www.waveshare.com/SIM7600G-H-4G-HAT.htm            |
+| Dragino NB-IoT Shield        | NB-IoT    | UART      | No    | Yes | UART       | Shield     | https://www.dragino.com/products/nb-iot/item/130-nb-iot-shield.html |
++-------------------------------+-----------+-----------+-------+-----+------------+------------+-------------------------------------------------------------+
+```
+
+## Pi Modules and their Phone Equivalents
 
 | [Raspberry Pi Equivalent](https://www.raspberrypi.com/products/)        | Part Name            | Model       | UPC           | UPC Database Link                                                                 |
 |-------------------------------------------------------------------------|----------------------|-------------|---------------|------------------------------------------------------------------------------------|
