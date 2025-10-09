@@ -98,6 +98,20 @@ Each game moment is a separate chapter:
 | Ear muscle       | 1                | - Quiet vs Loud Game                        |
 | (Stapedius)      |                  | - Sound Detective                           |
 
+###  Bars and Boards
+| Feature                     | Swedish Ladder (Stall Bars)                            | Hangboard (Fingerboard)                            |
+|----------------------------|--------------------------------------------------------|----------------------------------------------------|
+| Primary Use                | Full-body mobility, stretching, core and limb strength | Finger, grip, and forearm strength for climbing    |
+| Muscle Engagement          | Shoulders, back, core, legs, arms                      | Fingers, forearms, wrist stabilizers               |
+| Structure                  | Vertical wooden rungs spaced for climbing and hanging | Compact wooden board with varied grip holds        |
+| Mounting                   | Wall-mounted, spans several feet vertically            | Doorframe or wall-mounted, compact footprint       |
+| Material                   | Beech, birch, or oak wood rungs                        | Typically wood (e.g. beech) or resin               |
+| Exercises                  | Hanging, leg raises, stretches, pull-ups, mobility     | Dead hangs, repeaters, max-weight hangs            |
+| Audience                   | All ages: toddlers to adults (rehab, fitness, play)    | Climbers and grip trainers (intermediate to elite) |
+| Symbolic Function          | Developmental scaffold for posture and coordination    | Precision overload for grip and tendon strength    |
+| Cost                       | Moderate to high ($150–$400 depending on size/brand)   | Low to moderate ($30–$120 depending on features)   |
+| Installation Steps         | 6–10 steps (stud finding, bracket mounting, leveling)  | 3–5 steps (marking, drilling, screwing into frame) |
+
 ## Simplest Health
 >In other studies, a curcumin mouthwash was found to delay the onset of radiation induced oral mucositis
 >Turmeric may help reduce arterial stiffness in patients with type 2 diabetes mellitus and benefit children and adolescents with asthma. It was also found to be safe and as effective as paracetamo
