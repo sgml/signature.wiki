@@ -958,6 +958,25 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 1. https://www.mediawiki.org/wiki/Documentation/Style_guide
 1. https://www.mediawiki.org/wiki/Talk:Wikimedia_Technical_Documentation_Team
 
+## Simplest Development Process
+### RAD Qualities
+* Iterative Prototyping
+* User-Centric Feedback Loops
+* Minimal Pre-Planning
+* Modular Construction
+* Tool-Driven Acceleration
+* Flexibility and Adaptability
+* Reusable Components
+* Collaborative Design
+
+### RAD Quantities
+* Time-boxed Delivery – 60–90 days typical cycle
+* Prototype Count – Multiple working iterations before final release
+* Team Modularity – Parallel development across independent modules
+* Feedback Frequency – Continuous user input per iteration
+* Planning Depth – Shallow initial requirements, MVP-focused
+* Code Reuse Ratio – High reuse, minimal fresh code per cycle
+
 ## Simplest Education
 1. https://apps.dtic.mil/sti/pdfs/ADA581171.pdf
 1. https://theleaven.org/new-students-at-vaticans-school-for-artisans-include-an-american/
