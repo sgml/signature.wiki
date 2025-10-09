@@ -845,6 +845,25 @@ Legacy MIME types that are completely unusable for machine learning are typicall
 In general, for machine learning, you want data in structured formats like JSON, XML, CSV, or specific file formats like images (JPEG, PNG) or audio (MP3, WAV) that can be easily parsed and processed by algorithms.
 ```
 
+## Unreproducable
+# Automation Potential by Format (Expanded)
+
+| Rank | Format           | Automation Potential | Automation Examples                                                                 | Human Limitations (Non-Automatable)                          |
+|------|------------------|----------------------|--------------------------------------------------------------------------------------|--------------------------------------------------------------|
+| 1    | Blog             | High                 | AI-generated content, scheduled publishing, SEO tagging, cross-posting              | Editorial judgment, tone calibration, sensitive topic review |
+| 2    | Newsletter       | High                 | Dynamic blocks, segmentation, auto-curation, scheduled delivery                     | Final approval, brand voice alignment, compliance checks     |
+| 3    | Podcast          | Moderate             | Script generation, voice synthesis, auto-editing, scheduled syndication             | Guest interaction, emotional nuance, vocal pacing            |
+| 4    | Webinar          | Semi-automatable     | Registration flows, slide sequencing, pre-recorded segments                         | Live Q&A, audience engagement, real-time troubleshooting     |
+| 5    | Live Chat        | Limited              | Chatbots, escalation triggers, sentiment analysis                                   | Complex queries, empathy, escalation judgment                |
+| 6    | Instant Messaging| Limited              | Auto-replies, presence detection, keyword triggers                                  | Real-time nuance, emotional tone, context switching          |
+| 7    | Live Coding      | Low                  | Snippet scaffolding, syntax checking, CI triggers                                   | Debugging, improvisation, audience adaptation                |
+| 8    | Screen Sharing   | Low                  | Session scheduling, access control, recording                                       | Real-time guidance, visual interpretation, trust-building    |
+| 9    | Live Audio       | Low                  | Call routing, voice recognition for simple tasks                         | Real-time conversation, emotional tone, trust-building       |
+| 10   | 2FA              | Very Low             | Token generation, SMS/email delivery, biometric triggers                            | User friction, device loss, recovery workflows               |
+| 11   | Pentesting       | Very Low             | Scanner orchestration, exploit simulation, report templating                        | Manual probing, creative attack paths, ethical judgment      |
+| 12   | Live Video       | Very Low             | Scheduled streaming, captioning, post-processing                                    | Visual presence, body language, spontaneous interaction      |
+
+
 ## Unusable Data
 ```
 MetaDatasets:
