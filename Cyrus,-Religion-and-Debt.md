@@ -4,6 +4,27 @@
 | Nanny of the Maroons  | Born c. 1686 in Ghana, Nanny was an Asante who was taken into slavery by the British. She led the Windward Maroons in Jamaica, fighting a guerrilla war against the British in the early 18th century. Nanny was known for her exceptional leadership and supernatural powers. She played a crucial role in the First Maroon War, which ended with a peace treaty in 1740. Nanny is celebrated as a national hero in Jamaica. |
 | Windward Maroons      | The Windward Maroons were a group of formerly enslaved Africans who established free communities in the mountainous regions of eastern Jamaica. They fought against British colonial forces in the First Maroon War (c. 1728-1740). The Maroons were known for their mastery of guerrilla warfare and deep knowledge of the terrain. After the war, they were granted autonomy and land by the British. |
 
+## Scriptural Exercises
+| Person              | Place                  | Need or Outcome                             |
+|---------------------|------------------------|----------------------------------------------|
+| A snake             | Garden of Eden         | Cursed for deception                         |
+| Adam & Eve          | Garden of Eden         | Hid due to shame                             |
+| Abraham             | Canaan night sky       | Counted stars to envision descendants        |
+| Isaac               | Mount Moriah           | Bound for sacrifice, tested obedience        |
+| Jacob               | River Jabbok           | Wrestled for blessing                        |
+| Moses               | Mount Sinai            | Climbed to receive commandments              |
+| Israelites          | Wilderness             | Walked 40 years for purification             |
+| Jesus               | Jordan River           | Baptized to fulfill righteousness            |
+| Jesus               | Desert                 | Fasted 40 days to resist temptation          |
+| Mary                | Nazareth               | Received message while seated                |
+| Iblis (Satan)       | Heavenly court         | Refused to bow, cast down                    |
+| Hagar               | Desert of Paran        | Ran between hills seeking water              |
+| David               | Valley of Elah         | Slung stone to defeat Goliath                |
+| Jonah               | Inside a fish          | Prayed for deliverance                       |
+| Muhammad            | Cave Hira              | Meditated, received first revelation         |
+| Nehemiah            | Jerusalem wall         | Rebuilt with one hand, sword in the other    |
+| Tribe of Benjamin   | Battlefield             | Left-handed warriors trained for precision   |
+
 ## Expulsion and Exile
 * https://en.wikipedia.org/wiki/Edict_of_Expulsion
 * https://en.wikipedia.org/wiki/Crypto-Judaism
