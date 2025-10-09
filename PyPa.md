@@ -4,6 +4,39 @@
 * Don't write a class when writing a util method will do
 * Use sqlite when [pandas](https://news.ycombinator.com/item?id=26048314) is write-only
 
+## Circular Imports
+```
+A decorator should do the trick as far as debugging:
+
+
+
+import builtins
+import functools
+
+# Set to track modules currently being imported
+being_imported = set()
+
+def detect_circular_import(func):
+    @functools.wraps(func)
+    def wrapper(name, globals=None, locals=None, fromlist=(), level=0):
+        if name in being_imported:
+            print("Circular import detected:", name)
+            print("Import stack:", list(being_imported))
+        being_imported.add(name)
+        print("Currently importing:", list(being_imported))
+        result = func(name, globals, locals, fromlist, level)
+        being_imported.remove(name)
+        return result
+    return wrapper
+
+# Apply the decorator to __import__
+builtins.__import__ = detect_circular_import(builtins.__import__)
+
+# NOTE: Place this code in the __init__.py file of your top-level package
+# Example: my_project/__init__.py
+# This ensures the import tracker is activated early and applies globally
+```
+
 ## Code Review
 * Add TODOs separately
 * Review tests for holes in logic, not just lines of code
