@@ -1,6 +1,14 @@
 ## Keywords
 * https://docs.data.world/documentation/sql/concepts/advanced/WITH.html%20
 * https://topanswers.xyz/databases
+ 
+## Canonical Sources
+
+pgpedia.info
+
+postgis.net
+
+postgresql.org
 
 ### Vector Search
 
