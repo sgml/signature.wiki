@@ -60,6 +60,7 @@ Feb 2020 - Sep 2024  4 yrs 8 mos
 • Created the first engineering budget
 • Organized the first hackathon
 ```
+
 ### Old School
 * [Marklogic](https://www.linkedin.com/jobs/search/?f_WT=2keywords=marklogic)
 * [VMWare](https://www.linkedin.com/jobs/search/?f_WT=2&keywords=vmware)
@@ -296,7 +297,6 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 * https://www.indeed.com/jobs?q=company%253Aneo4j&l=remote
 * https://www.indeed.com/cmp/Mariadb-PLC
 * https://www.indeed.com/jobs?q=owl+sparql
-
 
 ## Service Companies
 * https://www.indeed.com/jobs?q=company%253Arstudio
