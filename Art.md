@@ -207,6 +207,11 @@ Thought I was a donut, you tried to glaze me
 * The Seven Minutes
 * Buck and the Preacher
 
+## Kid Shows
+* https://www.kanopy.com/en/hayward/category/40898
+* https://www.kanopy.com/en/hayward/category/78854
+* https://www.kanopy.com/en/hayward/category/78851
+
 ## Comics
 * Falcon 
 * John Stewart 
