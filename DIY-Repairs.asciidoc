@@ -3,14 +3,15 @@
 
 ## Screwless
 
-| Fastener Type | Natural Stick Material     | Shaping Method (No Modern Tools)       | Historical Examples and Encyclopedic Notes                          |
-|---------------|----------------------------|----------------------------------------|---------------------------------------------------------------------|
-| Screw         | Hawthorn stick             | Carved spiral ridge with knife or awl  | Used in hedge joinery and tool handles; dense grain holds shape well |
-|               | Olive branch               | Scraped and twisted with stone blade   | Mediterranean toolmaking; symbolic in peace and craftsmanship       |
-| Bolt          | Hazel rod                  | Whittled cylindrical shaft with shoulder stop | Common in wattle-and-daub construction; flexible yet strong         |
-|               | Dogwood shaft              | Shaved and fire-hardened               | Used in pegs and arrows; tight grain resists splitting              |
-| Nut           | Willow knot block          | Burned hole shaped with ember and awl; friction-fit | Used in basketry and joinery; knot clusters shaped into sockets     |
-|               | Elder branch segment       | Drilled and scraped with bone or flint | Hollow pith allowed shaping into caps and plugs                     |
+| Fastener Type | Natural Stick Material     | Shaping Method (No Modern Tools)             | Historical Examples and Encyclopedic Notes                                 |
+|---------------|----------------------------|----------------------------------------------|------------------------------------------------------------------------------|
+| Screw         | Hawthorn stick             | Spiral ridge carved with knife or awl        | Used in hedge joinery and tool handles; dense grain retained thread shape   |
+|               | Olive branch               | Scraped and twisted with stone blade         | Mediterranean toolmaking; valued for strength and symbolic craftsmanship    |
+| Bolt          | Hazel rod                  | Cylindrical shaft whittled with shoulder stop| Common in wattle-and-daub framing; flexible and resilient under tension     |
+|               | Dogwood shaft              | Shaved and fire-hardened                     | Used in pegs and arrows; tight grain minimized splitting during impact      |
+| Nut           | Willow knot block          | Hole burned with ember and shaped by awl     | Applied in basketry and joinery; knot clusters adapted as locking sockets   |
+|               | Elder branch segment       | Drilled and scraped with bone or flint       | Hollow pith enabled shaping into caps and plugs for primitive containers    |
+
 
 
 ## Grill
