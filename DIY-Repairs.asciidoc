@@ -1,6 +1,17 @@
 ## Nuts and Bolts
 * https://boltdepot.com/Product-Details?product=6129&gad_source=5&gclid=EAIaIQobChMIudC-otTjjgMVIxatBh0Q7QSEEAQYBCABEgJSz_D_BwE
 
+## Screwless
+| Fastener Type | Natural Stick Material     | Shaping Method (No Modern Tools)       | Historical Examples and Encyclopedic Notes                          |
+|---------------|----------------------------|----------------------------------------|---------------------------------------------------------------------|
+| Screw         | Hawthorn stick             | Carved spiral ridge with knife or awl  | Used in hedge joinery and tool handles; dense grain holds shape well |
+|               | Olive branch               | Scraped and twisted with stone blade   | Mediterranean toolmaking; symbolic in peace and craftsmanship       |
+| Bolt          | Hazel rod                  | Whittled cylindrical shaft with shoulder stop | Common in wattle-and-daub construction; flexible yet strong         |
+|               | Dogwood shaft              | Shaved and fire-hardened               | Used in pegs and arrows; tight grain resists splitting              |
+| Nut           | Willow knot block          | Burned hole shaped with ember and awl; friction-fit | Used in basketry and joinery; knot clusters shaped into sockets     |
+|               | Elder branch segment       | Drilled and scraped with bone or flint | Hollow pith allowed shaping into caps and plugs                     |
+
+
 ## Grill
 ### Starter Fluid
 * Balled up Paper towels, olive oil, and stick at the bottom; charcoal pyramid on top
