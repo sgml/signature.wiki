@@ -1207,6 +1207,8 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 
 ## Choompine
 * https://goodblacknews.org/2024/04/01/deeronn-booker-wins-2024-u-s-bowling-congress-masters-championship-and-100000-prize/ Done!
+* DJ
+* Bowler
 
 ## Tillz
 * Cosmetology
