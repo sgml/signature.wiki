@@ -1,5 +1,11 @@
 ## Documentation
 
+### DataRails
+* https://support.datarails.com/hc/en-us/articles/14445024642204-Creating-a-new-Data-Mapper
+* https://support.datarails.com/hc/en-us/articles/14504869410716-Data-Mapper-Field-Types
+* https://support.datarails.com/hc/en-us/articles/14521339725084-Data-Mapper-System-Fields
+* https://support.datarails.com/hc/en-us/articles/14442192827164-Data-Mapper-Overview
+
 ### DATABASE DOCUMENTATION TOOLKIT (1996 EDITION)
 
 This guide outlines how to consolidate modular database documentation into a physical, reproducible format using tools available in 1996. It supports traceability, institutional memory, and operational hygiene.
