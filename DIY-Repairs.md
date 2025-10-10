@@ -49,7 +49,7 @@
 * Reverse Engineer it to make room
 * Reinstall the missing parts
 
-### References
+## References
 * https://www.reddit.com/r/fixit/comments/1hojkh5/help_fixing_pop_a_shot/
 
 ## RAM
@@ -83,7 +83,6 @@
 ## Gamepad
 * https://www.sosav.com/guides/game-consoles/nintendo/nintendo-portable/nintendo-switch-lite/joystick-left/
 * https://www.nintendolife.com/news/2019/09/second_nintendo_switch_lite_teardown_hints_at_different_analogue_stick_design
-
 
 ## Trampoline
 * https://www.youtube.com/watch?v=woGuiy_Riow
