@@ -322,6 +322,10 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And do not weaken in pursuit of the enemy. If you should be suffering - so are they suffering as you are suffering
 
+>will they train for war
+
+>Strengthen every weakling
+
 >patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous.
 
 >if the fly should steal away from them a [tiny] thing, they could not recover it from him. Weak are the pursuer and pursued.
@@ -1576,6 +1580,11 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >My vineyard is mine; I tend it, myself. You can have the thousand, Shlomo, and the fruit-caretakers, two hundred.
 
+>And I will forsake my vineyard; and it shall not be pruned, nor dug, and thorns shall come up upon it as on barren land
+
+>He cleanses by pruning it, that it may bear more fruit
+
+>Strengthen every weakling
 >He treated Abram well because of her, and Abram acquired flocks and herds, male and female donkeys, male and female slaves, and camels.
 
 >And the sons of the Elohim saw the daughters of the adam that they were good
