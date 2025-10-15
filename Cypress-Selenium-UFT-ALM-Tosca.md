@@ -13,6 +13,10 @@
 * https://docs.cypress.io/faq/questions/using-cypress-faq.html
 * https://www.cypress.io/blog/2017/05/05/atom-test-utils/
 
+## Scraping Workflow
+* https://stackoverflow.com/questions/23102833/how-to-scrape-a-website-which-requires-login-using-python-and-beautifulsoup
+* https://www.scrapingdog.com/blog/scrape-data-behind-authentication-with-python/
+
 ## LLM Integration
 ```
 llm_impact_on_testing_tools:
