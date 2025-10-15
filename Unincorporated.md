@@ -947,7 +947,27 @@ burial_vs_cremation:
 | Chief Solano Kennel Club | All-breed dogs | Alameda (serves broader region) | [http://www.chiefsolanokennelclub.org](http://www.chiefsolanokennelclub.org) |
 | Stanislaus County Animal Services | Dogs & Cats (municipal shelter) | Stanislaus | [https://www.stanislausanimalservices.com](https://www.stanislausanimalservices.com) |
 
-## Trademark Collectives
+## Trademark Registration Summary  
+### Countries South of the Equator with Populations Over 2 Million
+
+| Country             | Approx. Cost (USD) | Validity Period | Renewal Interval | Approx. Population (2021) | Notes                                                  |
+|---------------------|--------------------|------------------|------------------|----------------------------|--------------------------------------------------------|
+| Brazil              | $150-$250          | 10 years         | Every 10 years   | 213 million                | INPI registry; online filing available                 |
+| Indonesia           | $200-$300          | 10 years         | Every 10 years   | 276 million                | Local agent required for foreign applicants            |
+| South Africa        | $50-$100           | 10 years         | Every 10 years   | 60 million                 | Filed via CIPC; low cost                               |
+| Australia           | $250-$400          | 10 years         | Every 10 years   | 25 million                 | IP Australia; Madrid Protocol member                   |
+| Peru                | $150-$200          | 10 years         | Every 10 years   | 33 million                 | Filed via INDECOPI                                     |
+| Angola              | $500-$700          | 10 years         | Every 10 years   | 33 million                 | Higher cost due to local representation                |
+| Mozambique          | $300-$500          | 10 years         | Every 10 years   | 32 million                 | ARIPO member; local agent required                     |
+| Tanzania            | $250-$400          | 7 years          | Every 7 years    | 61 million                 | ARIPO member; shorter initial term                     |
+| Zambia              | $250-$350          | 7 years          | Every 14 years   | 19 million                 | ARIPO member; unique renewal cycle                     |
+| Madagascar          | $300-$400          | 10 years         | Every 10 years   | 28 million                 | French-based IP system                                 |
+| Papua New Guinea    | $200-$300          | 10 years         | Every 10 years   | 9 million                  | Local filing required                                  |
+| Bolivia             | $150-$250          | 10 years         | Every 10 years   | 12 million                 | Filed via SENAPI                                       |
+| Paraguay            | $100-$200          | 10 years         | Every 10 years   | 7 million                  | Simple filing process                                  |
+| Ecuador             | $150-$250          | 10 years         | Every 10 years   | 17 million                 | Filed via SENADI                                       |
+
+### Trademark Collectives
 | Case Title                                                                 | Source                                                                 | Latin Term         | Definition                                                                                     |
 |----------------------------------------------------------------------------|------------------------------------------------------------------------|--------------------|------------------------------------------------------------------------------------------------|
 | Zhaoshi v. The Partnerships and Unincorporated Associations Identified on Schedule “A” | [GovInfo Case Summary](https://www.govinfo.gov/app/details/USCOURTS-ilnd-1_23-cv-04587) | *ex parte*          | "From one party" — allows plaintiffs to seek injunctions or asset freezes without prior notice to defendants. |
