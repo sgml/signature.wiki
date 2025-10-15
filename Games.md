@@ -1173,6 +1173,7 @@ http://www.amazon.com/dp/B0001VNNE8/
 ### E-Shop
 * Tales of Kenzera: Zau
 * Torched
+* The Angry Video Game Nerd
 * Yars Recharged
 * Billion Road
 * Bomb Rush Cyberfunk
