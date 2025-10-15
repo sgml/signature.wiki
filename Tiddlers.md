@@ -1,4 +1,82 @@
 ## Tiddler Schema Design
+### Default
+```
+"""
+sqlite_to_tiddlywiki.py
+
+Reads each row from a SQLite database and converts it into a TiddlyWiki-compatible JSON tiddler.
+
+Schema Assumption:
+Each row maps one-to-one to a TiddlyWiki tiddler.
+
+Example SQLite Schema:
+-------------------------------------------------------------
+CREATE TABLE tiddlers (
+    title TEXT PRIMARY KEY,
+    text TEXT NOT NULL,
+    tags TEXT,
+    created TEXT,
+    modified TEXT
+);
+-------------------------------------------------------------
+"""
+
+import sqlite3
+import json
+
+def row_to_tiddler(row, columns):
+    """
+    Converts a SQLite row into a TiddlyWiki tiddler dictionary.
+    Assumes one-to-one mapping: each column maps to a tiddler field.
+    """
+    tiddler = {
+        "type": "text/vnd.tiddlywiki",
+        "tags": [],
+    }
+
+    for col, val in zip(columns, row):
+        if col == "title":
+            tiddler["title"] = val
+        elif col == "text":
+            tiddler["text"] = val
+        elif col == "tags":
+            tiddler["tags"] = val.split(",") if val else []
+        elif col in ["created", "modified"]:
+            tiddler[col] = val
+        else:
+            tiddler[col] = val
+
+    return tiddler
+
+def export_sqlite_to_tiddlywiki(db_path, table_name, output_path):
+    """
+    Reads all rows from the given SQLite table and writes them as TiddlyWiki tiddlers.
+    """
+    conn = sqlite3.connect(db_path)
+    cursor = conn.cursor()
+
+    cursor.execute(f"SELECT * FROM {table_name}")
+    columns = [desc[0] for desc in cursor.description]
+    rows = cursor.fetchall()
+
+    tiddlers = [row_to_tiddler(row, columns) for row in rows]
+
+    with open(output_path, "w", encoding="utf-8") as f:
+        json.dump(tiddlers, f, indent=2, ensure_ascii=False)
+
+    print(f"Exported {len(tiddlers)} tiddlers to {output_path}")
+    conn.close()
+
+# Example usage
+if __name__ == "__main__":
+    export_sqlite_to_tiddlywiki(
+        db_path="data.sqlite",
+        table_name="tiddlers",
+        output_path="tiddlywiki_import.json"
+    )
+```
+
+### DATASE
 - Users
   - Fields: `UserId`, `DisplayName`, `Reputation`, `CreationDate`, `Location`
   - Tag: `user`
