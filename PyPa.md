@@ -2111,6 +2111,61 @@ if __name__ == "__main__":
 * https://pypi.org/project/toml-cli/
 * PythonAnywhere
 
+## BeautifulSoup
+```
+import requests
+from bs4 import BeautifulSoup
+import random
+import string
+
+# Helper to generate random text
+def random_text(length=8):
+    return ''.join(random.choices(string.ascii_letters + string.digits, k=length))
+
+# Start session and fetch page
+session = requests.Session()
+response = session.get("https://example.com")
+soup = BeautifulSoup(response.text, "html.parser")
+
+# Find the first form
+form = soup.find("form")
+if not form:
+    raise Exception("No form found")
+
+# Extract form action and method
+action = form.get("action")
+method = form.get("method", "get").lower()
+
+# Prepare form data
+form_data = {}
+for input_tag in form.find_all("input"):
+    name = input_tag.get("name")
+    input_type = input_tag.get("type", "text")
+    
+    if name in ["user", "username"]:
+        form_data[name] = random_text()
+    elif name == "password":
+        form_data[name] = random_text()
+    elif name == "captcha":
+        form_data[name] = random_text()
+    elif input_type == "submit":
+        submit_name = name or "submit"
+        submit_value = input_tag.get("value", "Submit")
+        form_data[submit_name] = submit_value
+    else:
+        # Preserve default value if present
+        form_data[name] = input_tag.get("value", "")
+
+# Submit the form
+target_url = requests.compat.urljoin(response.url, action)
+if method == "post":
+    submit_response = session.post(target_url, data=form_data)
+else:
+    submit_response = session.get(target_url, params=form_data)
+
+print("Form submitted. Response status:", submit_response.status_code)
+```
+
 ## Quiz
 * https://www.vskills.in/practice/python-oop-test
 * https://www.tutorialspoint.com/python3/python_online_quiz.htm
