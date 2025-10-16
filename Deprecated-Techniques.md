@@ -690,6 +690,16 @@ portal_javascript_dependencies_with_transitives:
 * https://www.chegg.com/flashcards/c-955bf76d-63eb-49aa-b539-091ffc78570d/deck
 * https://www.chegg.com/flashcards/c-70280efc-d560-47cc-bc7a-f37307672a4d/deck
 
+## XMPP
+| Component             | Limit Type  | Value          | Enforced By                     |
+|----------------------|-------------|----------------|----------------------------------|
+| JID (full address)   | Hard limit  | 3071 bytes     | [RFC 7622](https://datatracker.ietf.org/doc/html/rfc7622) |
+| JID (localpart)      | Hard limit  | 1023 bytes     | RFC 7622                         |
+| JID (domainpart)     | Hard limit  | 1023 bytes     | RFC 7622                         |
+| JID (resourcepart)   | Hard limit  | 1023 bytes     | RFC 7622                         |
+| Message stanza size  | Implementation-defined | Often 64KB–512KB | Server configuration (e.g., ejabberd, Prosody) |
+| Stream header        | Hard limit  | 4096 bytes     | [RFC 6120](https://datatracker.ietf.org/doc/html/rfc6120) |
+
 ## XForms
 * https://en.wikibooks.org/wiki/XForms/Validate_with_schema_types
 * https://en.wikibooks.org/wiki/XForms/Read_Only
