@@ -337,6 +337,25 @@ IE6_Technologies:
 ## MathML
 * https://www.hanselman.com/blog/exploring-crossbrowser-math-equations-using-mathml-or-latex-with-mathjax
 
+## XML Forms
+| Language        | Purpose                                           | Year       |
+|----------------|---------------------------------------------------|------------|
+| [XLSX / XLSForm](https://xlsform.org/en/)  | XML-based form definitions for mobile data        | 2010s–present |
+| [XBRL 2.1](https://specifications.xbrl.org/work-product-group/base-spec/)        | Financial reporting and regulatory filings        | Updated through 2020s |
+| [XForms](https://www.w3.org/TR/xforms/)        | Declarative XML-based web forms with validation and data binding | 2003–present |
+
+## XPL
+| Changelog Entry Count | Component         | Limit Type  | Value          | Enforced By     |
+|-----------------------|------------------|-------------|----------------|-----------------|
+| 3                     | xPL message size | Hard limit  | 1024 bytes     | Protocol spec   |
+| 2                     | Schema name      | Hard limit  | 8 characters   | Protocol spec   |
+| 4                     | Class name       | Hard limit  | 16 characters  | Protocol spec   |
+| 5                     | Instance name    | Hard limit  | 16 characters  | Protocol spec   |
+| 6                     | Field name       | Hard limit  | 16 characters  | Protocol spec   |
+| 7                     | Field value      | Hard limit  | 128 characters | Protocol spec   |
+
+**Changelog:** [xPL Specification Document](https://xplproject.org.uk/wiki/XPL_Specification_Document.html)
+
 ## XSLT
 ### Backwards Compat
 #### Mapping XSLT 3.0 to XSLT 1.0: Less Code, More Data
