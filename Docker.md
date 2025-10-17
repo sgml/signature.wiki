@@ -1,3 +1,22 @@
+## Public vs Private
+
+| Feature Area             | Public Docker Account                          | Private Docker Account                          |
+|--------------------------|--------------------------------------------------|--------------------------------------------------|
+| [SEC] Image Visibility    | All images are publicly accessible              | Images restricted to authorized users            |
+| [SEN] Sensitive Builds    | Risk of exposing secrets and debug tools        | Safe storage for proprietary or experimental images |
+| [LIM] Pull Rate Limits    | 50–100 pulls/hour (anonymous/logged-in)         | Unlimited pulls for CI/CD agents                 |
+| [HYG] CI/CD Hygiene       | No access control; anyone can pull              | Role-based access for build/test/deploy agents   |
+| [AUD] Audit Provenance    | No changelog lineage enforcement                | Enforce versioning and symbolic overlays         |
+| [BLD] Build Automation    | Limited or no build minutes                     | Paid plans include Docker Build Cloud minutes    |
+| [COL] Team Collaboration  | No shared namespace or RBAC                     | Org-level access control and visibility          |
+| [ISO] Artifact Isolation  | All builds visible to public                    | Isolate staging, QA, and production images       |
+| [CMP] Compliance Support  | Not suitable for regulated environments         | Supports SOC 2, HIPAA, GDPR workflows            |
+
+---
+
+### TLDR  
+Public accounts are suitable for open-source projects but pose risks for sensitive or regulated deployments.
+
 ## Localhost vs CI
 
 <table border="1" cellpadding="8" cellspacing="0">
