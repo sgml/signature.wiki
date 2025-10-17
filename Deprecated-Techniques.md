@@ -1523,6 +1523,41 @@ java_projects_targeted_adobe_air:
 * https://docs.spring.io/spring-python/1.2.x/sphinx/html/overview.html
 * https://github.com/spring-projects/spring-boot/commit/ee62633e33b44356f14060fd920130c66d8c9e14
 
+## ASP.NET
+### PostBacks
+```
+              ┌────────────────────┐
+              │ JavaScript Enabled │
+              └────────────────────┘
+                      ▲
+                      │
+        ┌─────────────┼─────────────┐
+        │             │             │
+        │             │             │
+        ▼             ▼             ▼
+┌────────────┐  ┌────────────┐  ┌────────────┐
+│ __doPostBack│  │ onclick +  │  │ <noscript> │
+│   (JS only)│  │ fallback href│  │ fallback link│
+└────────────┘  └────────────┘  └────────────┘
+        ▲             ▲             ▲
+        │             │             │
+        └────┬────────┴────────┬────┘
+             │                 │
+             ▼                 ▼
+      ┌────────────┐     ┌────────────┐
+      │ Form Submit│     │ Query Param│
+      │  (GET/POST)│     │  Parsing   │
+      └────────────┘     └────────────┘
+
+             ▲                 ▲
+             │                 │
+             └────┬────────────┘
+                  ▼
+         ┌────────────────────┐
+         │ Graceful Degradation│
+         └────────────────────┘
+```
+
 ## WebFlux
 ### Core Classes
 - **[Flux](https://projectreactor.io/docs/core/release/api/reactor/core/publisher/Flux.html)**: Represents a stream of 0 or more elements.
@@ -1553,6 +1588,7 @@ java_projects_targeted_adobe_air:
 - **[HandlerFunction](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/server/HandlerFunction.html)**: Handles incoming requests and returns a ServerResponse.
 - **[ServerRequest](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/server/ServerRequest.html)**: Represents an HTTP request.
 - **[ServerResponse](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/server/ServerResponse.html)**: Represents an HTTP response.
+
 
 ### WebClient
 - **[WebClient.get()](https://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/reactive/function/client/WebClient.html#get--)**: Performs an HTTP GET request.
