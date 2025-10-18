@@ -243,6 +243,18 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. SWBI
 1. RGR
 
+## Simplest One-of-a-Kind
+
+| Name | What It Is | What Makes It Special | Why Others Cannot Copy It |
+|------|------------|------------------------|----------------------------|
+| [Data.StackExchange.com](https://data.stackexchange.com) | A place to ask questions | You can look at all the answers using computer magic | Most websites do not want to share their answers like that |
+| [Green Bay Packers](https://www.packers.com) | A football team | Lots of people own it together | Other teams are owned by one person or company |
+| [UIML](https://en.wikipedia.org/wiki/UIML) | A way to make computer screens | It works on all kinds of devices | Big companies like their own special ways instead |
+| [Craigslist](https://www.craigslist.org) | A place to post things | It looks very simple and does not have ads | Other websites want to look fancy and make money from ads |
+| [Wikipedia](https://www.wikipedia.org) | A big book of facts | Everyone helps write it for free | Other places want to sell their facts or show ads |
+| [Berkshire Hathaway Letters](https://www.berkshirehathaway.com/letters/letters.html) | Letters from a smart money man | He writes clearly and kindly to everyone | Most companies do not talk like that or share so much |
+| [Signal](https://signal.org) | A texting app | It keeps secrets and does not show ads | Other apps want to make money by showing ads or collecting info |
+
 ## Simplest Long Tail
 1. Soundtracks
 1. Licensed Game
