@@ -110,6 +110,17 @@ publishing the same orally, by radio, or in written or printed form.
         +-----------------------------------------------------------+
 ```
 
+## Prior Art
+### Organizations with Employees
+
+| Organization | Legal Structure | Member Entities | Employment Model | Collective Bargaining | Tax Status | Constitution | Articles of Association |
+|--------------|------------------|------------------|-------------------|------------------------|------------|---------------|--------------------------|
+| [NFL](https://www.nfl.com) | Unincorporated association registered as a 501(c)(6) trade association | 32 independently owned teams | League office hires staff; teams hire players and staff | [NFLPA](https://nflpa.com) negotiates CBA with NFL Management Council | 501(c)(6) | [NFL Constitution](https://operations.nfl.com/the-rules/nfl-constitution/) | Not publicly available |
+| [ASCAP](https://www.ascap.com) | Unincorporated association governed by Articles of Association | 900,000+ songwriters, composers, publishers | ASCAP hires staff; members receive royalties | No CBA; licensing agreements | 501(c)(6) | Not applicable | [ASCAP Articles of Association](https://www.ascap.com/-/media/files/pdf/members/governance/ascap-articles-of-association.pdf) |
+| [Texas Exes](https://www.texasexes.org) | Unincorporated association affiliated with UT Austin | 500,000+ alumni members | Employs staff for events, fundraising, and alumni services | No CBA; operates under UT governance | 501(c)(3) nonprofit | [Texas Exes Constitution](https://www.texasexes.org/about/governance) | Not publicly available |
+| [Stanford Debate Society](https://debate.stanford.edu) | Unincorporated student association | ~80 active student members | May hire coaches or staff via university channels | No CBA; governed by campus policies | No 501(c) status | [Stanford Student Org Constitution Template](https://studentaffairs.stanford.edu/sites/default/files/resource-templates/constitution-template.pdf) | Not applicable |
+
+
 ## Case Law
 
 These cases illustrate how courts outside the UK handle property held for unincorporated associations, often using trust or contract-based frameworks.
