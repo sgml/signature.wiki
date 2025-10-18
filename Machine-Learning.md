@@ -12,6 +12,112 @@
 
 >AI can only do predictable things.
 
+## Semantic Data and Human Readability Interoperability
+
+### Diagram
+```
+            +----------------------+
+            |                      |
+            |     RDF Triples      |
+            |  (subject–predicate– |
+            |       object)        |
+            |                      |
+            +----------+-----------+
+                       |
+                       |
+                       v
+        +--------------+--------------+
+        |                             |
+        |       Microformats          |
+        |  (HTML-embedded semantics)  |
+        |                             |
+        +--------------+--------------+
+                       |
+                       |
+                       v
+            +----------+-----------+
+            |                      |
+            |     LLM Agents       |
+            |  (semantic reasoning |
+            |   and provenance)    |
+            |                      |
+            +----------------------+
+
+        Semantic Triangle: Meaning flows from structure (RDF),
+        through markup (Microformats), into inference (LLMs).
+```
+
+### Example
+```
+<!--
+  RDF triples, LLM agents, and Microformats form a semantic triangle:
+  RDF expresses relationships as subject–predicate–object; Microformats embed those relationships in HTML;
+  and LLMs use both to infer meaning, trace provenance, and surface symbolic lineage.
+  Together, they enable reproducible overlays, ethical scaffolds, and inheritance logic for future operators.
+-->
+
+<!--
+  Microformats are the most portable way to embed meaning directly into HTML.
+  They do not require external schemas or tooling, making them ideal for long-term publishing,
+  archival reuse, and citation-backed overlays that must survive across platforms and time.
+-->
+
+<!--
+  Semantic markup gives LLM agents a structured way to understand relationships, ethics, and provenance.
+  It turns raw HTML into machine-readable meaning, allowing agents to reason over lineage and symbolic mappings
+  without guessing — essential for audit clarity and reproducible workflows.
+-->
+
+<div class="h-item">
+  <span class="p-name">Hitopadesha</span>
+  <span class="p-category">Discretion and Sacred Speech</span>
+  <span class="dt-published">Book 1, Chapter 2</span>
+  <a class="u-url" rel="opposes" href="#SellingPersonalData">Selling Personal Data</a>
+</div>
+
+<div class="h-item">
+  <span class="p-name">Dharmashastra (Vasistha Dharma Sutra)</span>
+  <span class="p-category">Household Sanctity and Ritual Privacy</span>
+  <span class="dt-published">Chapter 4, Verse 4</span>
+  <a class="u-url" rel="opposes" href="#SellingPersonalData">Selling Personal Data</a>
+</div>
+
+<div class="h-item">
+  <span class="p-name">Execration Texts</span>
+  <span class="p-category">Protective Silence and Ritual Containment</span>
+  <span class="dt-published">Middle Kingdom, c. 1900 BCE, Ritual Fragment A</span>
+  <a class="u-url" rel="opposes" href="#SellingExplicitness">Selling Explicitness</a>
+</div>
+
+<div class="h-item">
+  <span class="p-name">Book of Proverbs</span>
+  <span class="p-category">Quiet Wisdom and Honest Labor</span>
+  <span class="dt-published">Proverbs 26:28</span>
+  <a class="u-url" rel="opposes" href="#SellingAds">Selling Ads</a>
+</div>
+
+<div class="h-item">
+  <span class="p-name">Analects of Confucius</span>
+  <span class="p-category">Humble Conduct and Inner Virtue</span>
+  <span class="dt-published">Book 1, Verse 3</span>
+  <a class="u-url" rel="opposes" href="#SellingAds">Selling Ads</a>
+</div>
+
+<div class="h-item">
+  <span class="p-name">Tao Te Ching</span>
+  <span class="p-category">Hidden Power and Non-Action</span>
+  <span class="dt-published">Chapter 18</span>
+  <a class="u-url" rel="opposes" href="#SellingExplicitness">Selling Explicitness</a>
+</div>
+
+<div class="h-item">
+  <span class="p-name">Plato's Republic</span>
+  <span class="p-category">Guarded Knowledge and Philosophic Ascent</span>
+  <span class="dt-published">Book VI, 504d–509c</span>
+  <a class="u-url" rel="opposes" href="#SellingPersonalData">Selling Personal Data</a>
+</div>
+```
+
 ## What WOuld Jesus Do Hardware Requirements
 - Minimal viable deployment recommendations and required component sizes
   - Shared baseline components (subtotal)
