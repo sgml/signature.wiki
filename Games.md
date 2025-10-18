@@ -3178,3 +3178,19 @@ platforms:
 | **Brogue**                        | 2009           | Known for its fluid animation and enhanced aesthetics, Brogue refines traditional ASCII visuals into an engaging and visually striking roguelike experience.                                       | [Brogue](http://www.handdrawngames.com/brogue/)                                                                                                              |
 | **Cataclysm: Dark Days Ahead**    | 2013           | A post-apocalyptic roguelike survival game that utilizes interactive ASCII art to depict a gritty, dynamically changing world, blending strategic gameplay with retro visuals.                     | [Cataclysm: Dark Days Ahead](https://cataclysmdda.org/)                                                                                                      |
 | **Cogmind**                       | 2017           | A modern sci-fi roguelike that leverages interactive ASCII sprites alongside layered gameplay mechanics, offering players a unique blend of nostalgia and innovation.                           | [Cogmind](https://www.cogmind.com/)                                                                                                                          |
+
+## MineCraft
+| Platform         | Edition Used           | Language(s) Used             | Notes                                                                 |
+|------------------|------------------------|-------------------------------|-----------------------------------------------------------------------|
+| Windows          | Java & Bedrock         | Java (Java Edition), C++ (Bedrock) | Dual support; Java for modding, Bedrock for cross-play               |
+| Linux            | Java Edition           | Java                          | Bedrock unofficial via sandbox; Java runs natively                   |
+| macOS            | Java Edition           | Java                          | Full Java support; modding and server-friendly                       |
+| iOS              | Bedrock Edition        | C++ with Objective-C bridge   | Native integration via platform-specific code                        |
+| Android          | Bedrock Edition        | C++ with Java bridge          | Uses C++ core with Android-specific Java wrappers                    |
+| PlayStation 3    | Legacy Console Edition | C++                           | No longer updated; predates Bedrock unification                      |
+| PlayStation 4    | Bedrock Edition        | C++                           | Migrated from Legacy to Bedrock; supports cross-play                 |
+| PlayStation 5    | Bedrock Edition        | C++                           | Runs PS4 Bedrock version via compatibility layer                     |
+| Xbox 360         | Legacy Console Edition | C++                           | No longer updated; predates Bedrock unification                      |
+| Xbox One         | Bedrock Edition        | C++                           | Migrated from Legacy to Bedrock; supports cross-play                 |
+| Nintendo Switch  | Bedrock Edition        | C++                           | Legacy Switch Edition discontinued; Bedrock is current               |
+| **Steam Deck**   | Java & Bedrock (via Linux) | Java (Java Edition), C++ (Bedrock) | Runs Linux; supports both editions depending on install method       |
