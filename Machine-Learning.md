@@ -118,6 +118,14 @@
 </div>
 ```
 
+## Lost in Translation
+
+| What People Do | What Might Go Wrong (Tech Stuff) | What Might Go Wrong (Fairness) | What Might Go Wrong (Work Stuff) |
+|----------------|----------------------------------|----------------------------------|----------------------------------|
+| Move data from special buildings to cloud computers | Things might slow down or cost more | You might not know where your data goes | You might need help from people outside your team |
+| Make data easy for smart robots to read | It takes a lot of work to get it ready | Robots might miss important feelings or meaning | You might have to fix things again and again |
+| Use robot-made stuff to teach more robots | Robots might copy mistakes | It gets hard to know who made what | It's tricky to check where things came from |
+
 ## What WOuld Jesus Do Hardware Requirements
 - Minimal viable deployment recommendations and required component sizes
   - Shared baseline components (subtotal)
