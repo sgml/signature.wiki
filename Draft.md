@@ -638,5 +638,19 @@ Convert the following text after the line containing equal signs to JSON by doin
 | 9    | Jaren Jackson Jr.   | PF/C     | Memphis Grizzlies    | ~550                     |
 | 10   | Myles Turner        | C        | Indiana Pacers       | ~500                     |
 
+## Ranking Little Shot Blockers
+| Rank | Player                  | Position     | Team(s)               | Total Blocks (2023–25 est.) |
+|------|-------------------------|--------------|------------------------|------------------------------|
+| 1    | Dyson Daniels           | SG           | Atlanta Hawks          | ~110                         |
+| 2    | Jaden Ivey              | SG           | Detroit Pistons        | ~95                          |
+| 3    | Josh Giddey             | SG/SF hybrid | Oklahoma City Thunder  | ~90                          |
+| 4    | Matisse Thybulle        | SG           | Portland Trail Blazers | ~80                          |
+| 5    | Jrue Holiday            | PG           | Milwaukee → Boston     | ~75                          |
+| 6    | Derrick White           | PG/SG        | Boston Celtics         | ~70                          |
+| 7    | Donte DiVincenzo        | SG           | New York Knicks        | ~65                          |
+| 8    | Austin Reaves           | SG           | Los Angeles Lakers     | ~60                          |
+| 9    | Davion Mitchell         | PG           | Sacramento Kings       | ~55                          |
+| 10   | Jose Alvarado           | PG           | New Orleans Pelicans   | ~50                          |
+
 ## Trivia
 >an NBA record for the most consecutive games played without scoring a single point
