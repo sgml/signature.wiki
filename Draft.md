@@ -498,7 +498,21 @@ Shelvin Mack
 Tony Parker
 
 ## Watchlist
-lowry alvarado hield wiggins westbrook mathurin thybulle okoro o'neale daniels looney
+* alvarado
+* hield
+* wiggins
+* divencenzo
+* westbrook
+* mathurin
+* thybulle
+* okoro
+* royce o'neale
+* daniels
+* looney
+* edey
+* jovic
+* podziemski
+
 
 ## References
 https://www.si.com/nfl/scoreboard
