@@ -2599,6 +2599,17 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 * https://www.openssl.org/blog/blog/2024/06/25/issue-cleanup/
 * https://workspace.google.com/solutions/ai/project-management/
 
+## Simplest Project Release Lifecycle
+| Field Type        | Semantic Rules Enforced by Default             | Required Keywords / Phrases                     | Machine Readability Best Practices                          | LLM-Consumable Example                                      |
+|-------------------|------------------------------------------------|--------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|
+| Incident Title    | Must describe impact and urgency clearly       | incident, impact, urgency, affected service      | ≤ 1 sentence, no commas; consistent casing and service tags | "Incident: Email outage affecting finance team – urgent"    |
+| Problem Summary   | Must identify root cause and known error       | root cause, known error, workaround              | Structured phrasing: "Root cause: X. Workaround: Y."        | "Root cause: DNS misconfig. Workaround: manual override."   |
+| Change Request    | Must specify risk, scope, and rollback         | risk, scope, rollback, change window             | Bullet format or key-value pairs; no nested clauses         | "Change: Update firewall rules. Risk: medium. Rollback: restore config." |
+| Resolution Field  | Must describe fix and verification steps       | resolved, verified, fix applied, tested          | Past-tense verbs; semicolon-separated steps                 | "Resolved by patching SSL lib; verified with test suite; confirmed by QA." |
+| CI Description    | Must follow CMDB taxonomy and linkage rules    | type, dependency, attribute, relationship        | Controlled vocabulary; no abbreviations or freeform text    | "CI: WebServer01; Type: Linux VM; Depends on: DBServer03"   |
+| SLA Definition    | Must include measurable targets and conditions | response time, resolution time, breach, penalty  | ISO 8601 time; numeric thresholds with units                | "SLA: Response ≤ 4h; Resolution ≤ 24h; Breach triggers alert"|
+| Knowledge Article | Must follow structured template and tagging    | symptoms, cause, resolution, environment         | Headings, numbered steps, tagged taxonomy                   | "Symptoms: login failure. Cause: expired token. Resolution: reset token." |
+
 ## Simplest Project Management
 * Only use email for external communication
 * Only use email for external communication
