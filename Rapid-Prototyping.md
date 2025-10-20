@@ -1,5 +1,13 @@
 >“Think about the ideal way to write a web app.Write the code to make it happen."
 
+## Definition of Done
+| Tool           | Max Length | Example Description                          | Required Keywords / Phrases                  | Underlying Reason for Enforcement                        |
+|----------------|------------|----------------------------------------------|----------------------------------------------|----------------------------------------------------------|
+| Linear         | ~10000     | "Fix crash when user uploads unsupported file type" | fix, when, user, error, reproduce, expected behavior | Enforces brevity and clarity to support fast, structured workflows and reproducible issue triage |
+| Clubhouse      | ~5000      | "Add retry logic to payment API timeout handler"     | add, logic, handler, failure, expected result | Encourages modular, action-oriented phrasing to streamline agile iteration and reduce ambiguity |
+| ClearCase      | ~2000      | "Updated config.h to reflect new build flags for release 4.2" | updated, reflect, version, change, release    | Ties descriptions to versioned object metadata; enforces atomic, auditable change lineage |
+| BMC Helix ITSM | ~4000      | "Incident: VPN access failure due to expired certificate. Impact: Finance team." | incident, impact, cause, resolution, urgency | Aligns with ITIL standards; ensures consistent triage, escalation, and audit compliance across service teams |
+
 ## Lpw Friction to High Friction
 | System           | Setup Time (sec) | Lang Learning (sec) | Git Learning (sec) | Terminology (sec) | Cert Troubleshooting (sec) |
 |------------------|------------------|----------------------|---------------------|--------------------|-----------------------------|
