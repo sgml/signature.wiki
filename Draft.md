@@ -624,5 +624,19 @@ Convert the following text after the line containing equal signs to JSON by doin
 | Paul Allen          | MSFT                   | Microsoft                                      | Seattle Seahawks                                   | NFL                | NASDAQ                  | Former     | Deceased | [Wikipedia](https://en.wikipedia.org/wiki/Paul_Allen)                                            |
 | Jerry Jones | CRK          | Comstock Resources Inc. (Acquired as part of Jerry Jones’ energy investments; reflects his venture into natural gas assets.)  | Dallas Cowboys | NFL | NYSE American    | Current | Alive | [EssentiallySports](https://www.essentiallysports.com/nfl-legends-news-drill-baby-drill-the-jerry-jones-story-of-building-a-fifteen-and-two-billion-empire/) |
 
+## Ranking Passing Bigs
+| Rank | Player              | Position | Team(s)             | Total Assists (2023–25) |
+|------|---------------------|----------|----------------------|--------------------------|
+| 1    | Nikola Jokić        | C        | Denver Nuggets       | 1,418                    |
+| 2    | Domantas Sabonis    | PF/C     | Sacramento Kings     | 1,345                    |
+| 3    | Alperen Şengün      | C        | Houston Rockets      | ~850                     |
+| 4    | Julius Randle       | PF       | New York Knicks      | ~700                     |
+| 5    | Bam Adebayo         | C        | Miami Heat           | ~680                     |
+| 6    | Kelly Olynyk        | PF/C     | Jazz → Raptors       | ~640                     |
+| 7    | Zion Williamson     | PF       | New Orleans Pelicans | ~600                     |
+| 8    | Evan Mobley         | PF/C     | Cleveland Cavaliers  | ~580                     |
+| 9    | Jaren Jackson Jr.   | PF/C     | Memphis Grizzlies    | ~550                     |
+| 10   | Myles Turner        | C        | Indiana Pacers       | ~500                     |
+
 ## Trivia
 >an NBA record for the most consecutive games played without scoring a single point
