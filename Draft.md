@@ -1,3 +1,10 @@
+## Terms
+| IP Domain         | Risk Area                  | Avoidance Strategy                                  | Example Providers                        |
+|-------------------|----------------------------|-----------------------------------------------------|------------------------------------------|
+| Copyright         | Game stats, schedules      | Use raw data only; avoid stylized league content    | SportsDataIO, FantasyData                |
+| Trademark         | Logos, team names, likeness| Text-only references; license when needed           | FanDuel (licensed), Entity Sports (generic) |
+| Litigation        | Unauthorized use claims    | License or rely on fair use precedent               | Sportradar (licensed), Roanuz (minimal use) |
+
 ## Coaching
 Don't dribble more than once, let it fly from deep or jump stop to get an open look, closeout on three point shooters, make the quick pass instead of being asked to read the floor
 
