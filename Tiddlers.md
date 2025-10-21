@@ -1,3 +1,20 @@
+## Basic Raw TID File
+title: SamsonDelilah
+tags: Poison Toxic DangerousWoman DarkHorse Maneater SweetButPsycho KillBill \
+      BellBivDeVoe BritneySpears ArianaGrande KatyPerry NellyFurtado AvaMax SZA \
+      1990 2003 2016 2013 2006 2018 2022
+type: text/vnd.tiddlywiki
+
+
+- [[Poison|https://www.rakuten.com/search/Poison%20Bell%20Biv%20DeVoe]] (1990, Bell Biv DeVoe): Classic warning — irresistible attraction leads to downfall.
+- [[Toxic|https://www.rakuten.com/search/Toxic%20Britney%20Spears]] (2003, Britney Spears): Love as addiction — thrilling but destructive.
+- [[Dangerous Woman|https://www.rakuten.com/search/Dangerous%20Woman%20Ariana%20Grande]] (2016, Ariana Grande): Self-aware seduction — power comes with risk.
+- [[Dark Horse|https://www.rakuten.com/search/Dark%20Horse%20Katy%20Perry]] (2013, Katy Perry): Magical allure with a price — “Don’t mess with me.”
+- [[Maneater|https://www.rakuten.com/search/Maneater%20Nelly%20Furtado]] (2006, Nelly Furtado): Femme fatale archetype — “Watch your back.”
+- [[Sweet but Psycho|https://www.rakuten.com/search/Sweet%20but%20Psycho%20Ava%20Max]] (2018, Ava Max): Duality of charm and chaos — “Run, don’t walk.”
+- [[Kill Bill|https://www.rakuten.com/search/Kill%20Bill%20SZA]] (2022, SZA): Love turned lethal — emotional obsession becomes threat.
+```
+
 ## Strengths and Weaknesses
 ```
 +---------------------------+----------------------+---------------------+----------------+------------------------+----------------+----------------------------+
