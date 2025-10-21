@@ -3194,3 +3194,11 @@ platforms:
 | Xbox One         | Bedrock Edition        | C++                           | Migrated from Legacy to Bedrock; supports cross-play                 |
 | Nintendo Switch  | Bedrock Edition        | C++                           | Legacy Switch Edition discontinued; Bedrock is current               |
 | **Steam Deck**   | Java & Bedrock (via Linux) | Java (Java Edition), C++ (Bedrock) | Runs Linux; supports both editions depending on install method       |
+
+
+## Gamification
+| Company         | Referral Reward        | Trigger Action                          | Launch Year | Link                                      |
+|----------------|------------------------|------------------------------------------|-------------|-------------------------------------------|
+| [Shopkick](https://www.shopkick.com)     | $2–$5 per referral     | Friend scans or buys a physical product     | 2009        | https://www.shopkick.com                  |
+| [Drop](https://www.joindrop.com)         | $5–$10 per referral    | Friend links card and makes a retail purchase | 2015        | https://www.joindrop.com                  |
+| [Receipt Hog](https://www.receipthog.com)| ~$1–$3 per referral    | Friend uploads receipt from physical purchase | 2011        | https://www.receipthog.com                |
