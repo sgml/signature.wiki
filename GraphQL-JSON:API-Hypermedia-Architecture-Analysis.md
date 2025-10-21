@@ -1,3 +1,41 @@
+## IP Address White/Black
+```
+                          +---------------------+
+                          |     Incoming API    |
+                          |      Request        |
+                          +----------+----------+
+                                     |
+                                     v
+                          +----------+----------+
+                          |  IP Access Control  |
+                          | (Whitelist/Blacklist)|
+                          +----------+----------+
+                                     |
+              +----------------------+----------------------+
+              |                                             |
+        +-----v-----+                                 +-----v-----+
+        | Whitelist |                                 | Blacklist |
+        +-----+-----+                                 +-----+-----+
+              |                                             |
+      +-------v-------+                           +---------v---------+
+      | Email Approval |                           | ML-Based Detection|
+      |   Workflow     |                           |  (Anomaly Model)  |
+      +---------------+                           +-------------------+
+
+                                     |
+                                     v
+                          +----------+----------+
+                          |   Access Decision   |
+                          | (Allow or Block API)|
+                          +----------+----------+
+                                     |
+                                     v
+                          +---------------------+
+                          |   API Gateway /     |
+                          |   Application Logic |
+                          +---------------------+
+```
+
 ## GraphQL
 ### Concepts
 * https://www.oreilly.com/library/view/learning-graphql/9781492030706/ch04.html
