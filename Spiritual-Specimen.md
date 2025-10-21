@@ -2667,6 +2667,9 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >If she is a wall, we will build on her a turret of silver. If she is a door, we will enclose her with boards of cedar
 
+>Don't destroy the vines, but cut off the branches
+
+
 https://biblescan.com/search.php?q=%22do+not+trust%22
 
 ### Proverbs 30:30 
