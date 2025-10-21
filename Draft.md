@@ -71,6 +71,11 @@ Muggsy Bouges
 ## Improvements
 Being able to double check the calculations by clicking the scores and seeing them as tooltips would inspire confidence and reduce confusion.
 
+## Rookies (2k25)
+* Tre Johnson
+* Derik Queen
+* Carter Bryant
+
 ## Basketball 2k22
 ### PG
 * **Jamal Murray**
@@ -244,7 +249,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * Tim Hardaway Jr.
 
 ### PF
-* Domantis Sabonis
+* **Domantis Sabonis**
 * **Giannis Antetokounmpo**
 * **Kyle Kuzma**
 * **Draymond Green**
@@ -258,6 +263,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Chet Holmgren**
 * **Lauri Markennen**
 
+* Jonathan Mogbo
 * Nikola Jovic
 * Noah Clowney
 * Patrick Williams
