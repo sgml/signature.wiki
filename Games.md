@@ -2922,7 +2922,6 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Shantae
 
 ## NES
-* The Lion King
 * Championship Rally
 * Egypt
 * Golgo 13: top secret episode
@@ -2950,6 +2949,19 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Chip and Dale Rescue Rangers
 * Tecmo Super NBA Basketball
 * Tetris: The Soviet Mind Game
+
+### Unlicensed
+| Title             | Original Platform     | NES Demake Year | Developer / Region     | Notes |
+|------------------|-----------------------|------------------|------------------------|-------|
+| Aladdin           | SNES / Genesis        | ~1995            | Hummer Team (Taiwan)   | Simplified platformer; distributed via multicarts. |
+| The Lion King     | SNES / Genesis        | ~1995            | Super Game (Russia)    | Unlicensed port with downgraded visuals and gameplay. |
+| Mortal Kombat     | Arcade / Genesis      | ~1995            | Cony Soft (Taiwan)     | Bootleg fighter; crude animation and controls. |
+| Street Fighter II | Arcade / SNES         | ~1995            | Yoko Soft (Taiwan)     | Unlicensed 1v1 fighter; heavily simplified. |
+| Sonic the Hedgehog| Genesis               | ~1996            | Tengen / Unknown       | Pirate platformer; often mislabeled or bundled. |
+| Jurassic Park     | SNES / Genesis        | ~1996            | Unknown (Russia/Taiwan)| Bootleg action game; minimal resemblance to original. |
+| Toy Story         | SNES / Genesis        | ~1996            | Unknown (Russia)       | Unlicensed demake; rare multicart inclusion. |
+| Pocahontas        | Genesis               | ~1996            | Unknown (Russia)       | Extremely rare; limited distribution. |
+
 
 ## CONSOLES
 PSP 1000: ( UPC: 711719850700 )
