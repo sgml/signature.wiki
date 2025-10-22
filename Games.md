@@ -2845,6 +2845,22 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * https://buymeacoffee.com/kimlemon
 * https://www.patreon.com/Bastichb64k
 
+## Backwards Compatible Hardware
++-------------------------------+--------------------------------------+---------------------------------------------+
+| Console/System                | Compatible Systems                   | Converter Hardware / Model Notes           |
++-------------------------------+--------------------------------------+---------------------------------------------+
+| Sega Genesis + 32X + CD       | Genesis, Sega CD, 32X, Master System | Power Base Converter (for Master System)   |
+| PlayStation 3 (early models)  | PS3, PS2, PS1                         | CECHCxx, CECHAxx (with Emotion Engine)     |
+| PlayStation 2                 | PS2, PS1                              | All models (PS1 via hardware)              |
+| Nintendo 3DS (early models)   | 3DS, DS, GBA                          | GBA via Slot-2 (not on 2DS or later)       |
+| Nintendo DS                   | DS, GBA                               | GBA via Slot-2 (not on DSi)                |
+| Game Boy Advance              | GBA, Game Boy Color, Game Boy         | All models (native hardware support)       |
+| Commodore Amiga 1200          | Amiga 500, 600, 1000                  | Kickstart ROMs, chipset-level compatibility|
+| Commodore 128                 | C128, C64, CP/M                       | Native modes (C64 mode, Z80 processor)     |
+| Atari 7800                    | Atari 7800, Atari 2600                | All models (native cartridge support)      |
+| Neo Geo AES + MVS             | AES, MVS                              | Shared format (via pin adapter/mod)        |
++-------------------------------+--------------------------------------+---------------------------------------------+
+
 ## Neo Geo
 * 3 Count Bout
 * Burning Fight
