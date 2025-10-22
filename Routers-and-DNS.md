@@ -5,6 +5,40 @@
 * Configuration impact testing, regression analysis
 * mtu "56k modem"
 
+## Definitions
+
+### Wi-Fi Configuration Overview (ASCII Only)
+
+Beacon Interval: 200
+- Time between beacon broadcasts (ms)
+- Higher value reduces overhead, may delay roaming
+- Best for: Stable environments
+
+RTS Threshold: 999
+- Packet size (bytes) before RTS/CTS handshake
+- High value reduces overhead, increases collision risk
+- Best for: Low-interference networks
+
+DTIM Interval: 2
+- Beacon intervals between DTIMs
+- Lower value improves responsiveness, reduces battery life
+- Best for: Real-time apps (VoIP, streaming)
+
+MTU: 1472
+- Max packet size (bytes)
+- Slightly below Ethernet default (1500), avoids fragmentation with VPN/tunneling
+- Best for: PPPoE, VPNs, overhead-sensitive links
+
+WMM Enabled (Wi-Fi Multimedia)
+- Prioritizes traffic: voice, video, best-effort, background
+- Improves QoS for latency-sensitive apps
+- Best for: Streaming, gaming, VoIP
+
+ShortGI Enabled (Short Guard Interval)
+- Reduces guard interval from 800ns to 400ns
+- Increases throughput (~10 percent boost), may reduce reliability in noisy environments
+- Best for: High-speed, low-interference setups
+
 ## Rock, Paper, Scissors
 ```
 +-------------------------------------------------------------+
