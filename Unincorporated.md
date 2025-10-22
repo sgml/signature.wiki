@@ -74,6 +74,56 @@ publishing the same orally, by radio, or in written or printed form.
 
 >it shall not speak from itself, but whatever it shall hear, it shall speak
 
+## Alternate Economy
+
+```
+                          Alternatives Involving Unincorporated Associations
+                                        (ASCII Venn Diagram)
+
+                          +------------------+       +------------------+
+                          |                  |       |                  |
+                          |  Salary Pay      |       |  Hourly Pay      |
+                          |  Alternatives    |       |  Alternatives    |
+                          |                  |       |                  |
+                          +--------+---------+-------+---------+--------+
+                                   |                         |
+                                   |                         |
+                                   |                         |
+                                   |                         |
+                                   |                         |
+                                   |                         |
+                                   |                         |
+                          +--------+---------+-------+---------+--------+
+                          |                  |       |                  |
+                          | Entrepreneurship |       |  Shared Models   |
+                          |  Alternatives    |       |  (Overlap Zone)  |
+                          |                  |       |                  |
+                          +------------------+       +------------------+
+
+Legend:
+────────────────────────────────────────────────────────────────────────────
+Salary Pay Alternatives:
+- Collective Stipend
+- Profit-Sharing Pool
+- Needs-Based Disbursement
+
+Entrepreneurship Alternatives:
+- Worker Cooperative (Unincorporated)
+- Commons-Based Peer Production
+- Mutual Aid Network
+
+Hourly Pay Alternatives:
+- Task-Based Honorarium
+- Timebanking (Association-Based)
+- Consensus-Based Compensation
+
+Shared Models (Overlap Zone):
+- Peer Production (can replace salary or hourly)
+- Mutual Aid (can replace entrepreneurship and pay)
+- Consensus-Based Compensation (can span all three)
+────────────────────────────────────────────────────────────────────────────
+```
+
 ## Structure
 ```
                           +----------------------+
