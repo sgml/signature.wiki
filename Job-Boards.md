@@ -35,6 +35,17 @@ Change Management (BMC Remedy, Flow Diagrams, Code Review)
 
 "unconditional cash" site:linkedin.com stripe -study -trial +tech
 
+## Bachelor's + Certification
+| Degree Field             | One-Time Certification                     | Anecdotal Salary Range (2020 USD)     | Exam Cost (2024 USD) |
+|--------------------------|--------------------------------------------|----------------------------------------|-----------------------|
+| Accounting               | CPA (in some states, permanent license)    | $60,000–$100,000                       | ~$1,400               |
+| Research Engineering     | FE (Fundamentals of Engineering)           | $55,000–$85,000                        | $225                  |
+| Field Engineering        | FE (Fundamentals of Engineering)           | $60,000–$95,000                        | $225                  |
+| Teaching                 | State Teaching Credential (some states offer lifetime certificates) | $45,000–$75,000            | ~$100–$150 (varies by state) |
+| Environmental Science    | HAZWOPER 40-hour (non-expiring if role static) | $50,000–$80,000                    | $210–$625             |
+| Finance                  | Series 7 (valid unless registration lapses) | $55,000–$90,000                        | $300                  |
+| Information Systems      | CompTIA A+ (older versions had no renewal) | $45,000–$75,000                        | ~$492 (2 exams)       |
+
 ### SDLC
 | Step                        | Description |
 |-----------------------------|-------------|
