@@ -412,7 +412,7 @@ w3c_table_related_paths:
 * https://developer.android.com/develop/ui/views/haptics/haptics-apis
 * https://www.amazon.com/dp/B0CLQ63Y8L/
 
-## Simp;est List Unpacking
+## Simplest List Unpacking
 * https://blog.hubspot.com/blog/tabid/6307/bid/32105/the-top-10-qualities-of-high-quality-list-posts.aspx
 * https://www.wikihow.com/Write-a-Listicle
 * https://en.wiktionary.org/wiki/listicle
@@ -1204,6 +1204,7 @@ description:
 1. Filling a cup, slamming a door, banging a table, humming soldiers
 
 ## Simplest Philosophy
+* https://dove.org/search/reviews/family
 
 ### Synonyms
 
