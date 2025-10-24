@@ -2949,7 +2949,6 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Itadaki Street
 * Shadowgate
 * The Mafat Conspiracy 
-* Metal Gear
 * Earthbound
 * Snake Rattle and Roll
 * Romance of the Three Kingdoms
@@ -2964,7 +2963,8 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Ducktales
 * Darkwing Duck
 * Chip and Dale Rescue Rangers
-* Tecmo Super NBA Basketball
+* Tecmo NBA Basketball
+* Tecmo Super Bowl
 * Tetris: The Soviet Mind Game
 
 ### Unlicensed
