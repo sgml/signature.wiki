@@ -1,5 +1,20 @@
 >The fact is that when node.js came along, JavaScript replaced Java and C#, but this led to things like classes in ES6, dependency injection in Angular.js, decorators in Ember, CSS-in-JS, ecosystem lock-in, engine-lock-in, etc, etc.
 
+## Migration: 0 to 100
+
+| Feature Python 2to3 Has                          | AngularJS → Angular Lacks                          | Vue 2 → Vue 3 Lacks                              | React 15 → React 18 Lacks                        |
+|--------------------------------------------------|----------------------------------------------------|--------------------------------------------------|--------------------------------------------------|
+| AST-based transformation engine                  | No unified AST tool; relies on manual rewrites     | Partial codemod support; not full AST coverage   | Codemods exist but are limited in scope          |
+| Declarative, modular fixers                      | No fixers; migration is imperative and manual      | Codemods are imperative, not declarative         | No modular fixers; codemods are ad hoc           |
+| Centralized migration tooling (`2to3`)           | No canonical tool; multiple fragmented approaches  | CLI tools exist but lack full coverage           | No single migration tool; relies on community    |
+| Stable grammar across versions                   | Full rewrite with new grammar and architecture     | Minor syntax changes; reactivity model shifted   | JSX and lifecycle changes introduce instability  |
+| Semantic-aware rewrites                          | No semantic analysis; manual logic refactoring     | Limited semantic awareness in tooling            | Codemods don’t handle semantic context well      |
+| Community-wide adoption of toolchain             | Migration paths vary by org; no universal tooling  | Gradual opt-in; no enforced migration path       | Optional adoption; no enforced migration path    |
+| Versioned, namespaced standard library           | Angular modules restructured; no direct mapping    | Some modules renamed; partial compatibility      | Mostly compatible, but some APIs deprecated      |
+| One-shot transformation with audit clarity       | Requires full rewrite and retesting                | Requires manual review and testing               | Requires manual validation and testing           |
+| 80 hours                                               | 1200 hours                                              | 300 hours                                              | 200 hours                                              |
+
+
 ## Flash to HTML5
 ```
 flash_games:
