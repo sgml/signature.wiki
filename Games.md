@@ -2649,6 +2649,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 ## Saturn
 * Super Puzzle Fighter II Turbo
 * Virtua On: Cyber Troopers
+* The Incredible Hulk
 * Golden Axe: The Duel
 * Die Hard Trilogy
 * Batman Forever: The Arcade Game
