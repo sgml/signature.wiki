@@ -2892,6 +2892,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Fire Emblem: The Binding Blade
 * Kirby and the Amazing Mirror
 * Hey Arnold: The Movie
+* Pinball of the Dead
 * Wing Commander Prophecy
 * Max Payne
 * Urbz: Sims in the City ( UPC: 0014633148565 )
