@@ -187,6 +187,21 @@ These techniques weren’t just technical hacks—they were **philosophical work
 | **Nintendo DS**   | Glory of Heracles             | A JRPG loosely inspired by ancient myths, including divine intervention and the struggles of mortals against gods.                                                                            |
 | **Xbox 360**  | Dante's Inferno (2010)    | An action-adventure game inspired by Dante Alighieri's epic. Although focused on a descent through hell, its journey through layered realms and fierce combat serves as a metaphor for the violent push toward redemption and divine order.  |
 
+# FFV GBA Optional Boss Role Overlay (Symbolic Mapping - ASCII Only)
+
+| Symbolic Role        | Job Synergy             | Encounter Type     | Strategic Burden | Affordance Tier | Symbolic Function        |
+|----------------------|-------------------------|--------------------|------------------|------------------|--------------------------|
+| Anti-Magic Sentinel  | Mystic Knight + White Mage | Scripted (Enuo)     | High             | Tier II          | Silence + Reflect loop   |
+| Blue Mage Utility    | Blue Mage + Time Mage     | Random (Omega Mk. II) | Medium           | Tier III         | Buff + level exploit     |
+| Physical Breaker     | Samurai + Ninja           | Random (Shinryu)     | High             | Tier I           | Defense bypass burst     |
+| Elemental Sniper     | Ranger + Black Mage       | Scripted (Neo Shinryu) | Medium           | Tier II          | Elemental targeting      |
+| Status Controller    | Chemist + Geomancer       | Random (Omega Mk. II) | High             | Tier III         | Status immunity + terrain |
+| Tank Healer          | Knight + White Mage       | Universal            | Low              | Tier I           | Sustain + revive         |
+| Speed Disruptor      | Thief + Time Mage         | Random (Omega Mk. II) | Medium           | Tier II          | Turn order control       |
+| Summon Nuker         | Summoner + Black Mage     | Scripted (Enuo)       | High             | Tier I           | AoE + single-target burst |
+| Berserk Baiter       | Beastmaster + Chemist     | Scripted (Enuo)       | Medium           | Tier III         | AI loop manipulation     |
+| Reflect Chain Mage   | Red Mage + Time Mage      | Scripted (Neo Shinryu) | High             | Tier II          | Safe spellcasting loop   |
+
 
 ## ASIC Specifications
 * https://www.copetti.org/writings/consoles/wiiu/
