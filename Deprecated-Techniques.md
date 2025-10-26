@@ -26,6 +26,17 @@
 | **Cost**                      | Free                                        | One-time license (~$700 at release)           |
 | **Platform**                  | Desktop (Windows/macOS/Linux)               | Desktop (Windows/macOS)                       |
 
+## Live Coding
+| Language           | Philosophy Match | FFV-Like Difficulty Traits                                                  | Public Domain ML-Usable Code (Est.) |
+|--------------------|------------------|------------------------------------------------------------------------------|--------------------------------------|
+| BrightScript        | 2                | Proprietary scripting for Roku; minimal tooling, rigid debugging            | ~150+ artifacts                      |
+| Emacs Lisp          | 2                | Embedded in Emacs; cryptic, iterative mastery of editor internals           | ~500+ artifacts                      |
+| DSSSL               | 2                | Scheme-based SGML styling; rigid and expressive                             | <50 artifacts                        |
+| ClojureScript       | 2                | Functional + JS ecosystem; tooling complexity                               | ~300+ artifacts                      |
+| Haxe                | 2                | Multi-target abstraction; cross-compilation quirks                          | ~200+ artifacts                      |
+| Eiffel              | 2                | Design by Contract; formal reasoning emphasis                               | <100 artifacts                       |
+| Rakudo (Perl 6)     | 2                | Multi-paradigm, expressive, evolving spec                                   | ~150+ artifacts                      |
+
 ## Backporting
 
 | Source | Description | Link |
