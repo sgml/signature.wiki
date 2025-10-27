@@ -22,6 +22,8 @@ okta sailpoint cyberark cve cves
 
 intel site:cloudfront.net -threads -notebookcheck -inet.temphost.net
 
+https://www.youtube.com/results?search_query=second+wind+cold+take
+
 ## Amazon
 
 ### RDS
