@@ -2619,6 +2619,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >For nothing will be impossible with God
 
+>Fear is a stranger to love
+
 >only hold fast to what you have until I come
 
 >I have this against you; you continue to tolerate
