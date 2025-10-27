@@ -58,6 +58,41 @@ databases_supporting_u_and_char39:
 * https://docs.getdbt.com/blog/datediff-sql-love-letter
 
 ## SQLite
+### Design
+```
++-----------------------------+
+|      📄 HTML FORM          |
+|-----------------------------|
+|  Name:  [__________]        |
+|  Email: [__________]        |
+|  File:  [ Choose File ]     |
+|                             |
+|  [ Send to Server 📨 ]      |
++-----------------------------+
+
+        |
+        v
++-----------------------------+
+|     🖥️ SERVER RECEIVES      |
+|-----------------------------|
+|  ✅ Save name & email to    |
+|     SQLite database 🗃️      |
+|  ✅ Send email to someone   |
+|     using SMTP 📬           |
+|  ✅ Upload file to FTP 📤   |
++-----------------------------+
+
+        |
+        v
++-----------------------------+
+|     🎉 All Done!            |
+|-----------------------------|
+|  Your file is uploaded      |
+|  Your email is sent         |
+|  Your info is saved safely  |
++-----------------------------+
+```
+
 ### Static Site Search
 - **Lunr.js**: "Simple & Fast Client-Side Search"
 - **Jekyll Search**: "Static Site Search for Jekyll"
