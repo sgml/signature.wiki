@@ -108,6 +108,7 @@
 
 ##  Blogs
 * https://developers.hubspot.com/blog/coding-for-marketers-your-guide-to-coding-on-hubspots-cms-hub
+* https://developers.hubspot.com/blog/when-to-use-crm-search-api-vs.-object-specific-apis
 
 ## Idioms
 ### IDS
