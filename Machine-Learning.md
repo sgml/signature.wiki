@@ -1326,6 +1326,34 @@ footer:
 | **Refinitiv Eikon API**   | Market data, financial analytics, trading tools | Requires Refinitiv Eikon subscription | Limited public details; full API behind paywall | [IEX Cloud](https://iexcloud.io/) |
 | **Quandl Premium APIs**   | Alternative financial data, economic indicators | Paid subscription for premium datasets | Limited details for premium datasets | [EOD Historical Data](https://eodhistoricaldata.com/) |
 
+## Image Generation Limitations in LLMs for Video Game Development
+
+This README outlines key limitations of large language models (LLMs) when used for image generation in video game contexts, contrasted with ASCII art workflows.
+
+### Core Limitations Compared to ASCII Art
+
+| Limitation             | LLM Image Generation Description | ASCII Art Contrast |
+|------------------------|----------------------------------|--------------------|
+| Spatial inconsistency  | Object placement and scale vary across frames or prompts. | Fully deterministic layout using fixed-width characters and manual alignment. |
+| Asset drift            | Repeated prompts yield inconsistent sprites or textures. | Identical input always yields identical output; no style drift. |
+| Style fragmentation    | Difficult to maintain cohesive art direction across assets. | Style is manually enforced via character sets and spacing discipline. |
+| Lack of interactivity  | Images are static with no embedded logic or hooks. | ASCII art is static too, but often embedded in code with behavior mappings. |
+| Prompt ambiguity       | Vague prompts produce unpredictable results. | ASCII art is handcrafted; no ambiguity in output. |
+| Non-determinism        | Outputs vary due to sampling, model updates, or latent seed shifts. | ASCII art is fully reproducible and version-controllable. |
+| Temporal blindness     | No awareness of object state across time or animation frames. | ASCII animations use frame-by-frame control with explicit state transitions. |
+
+### Why These Limitations Matter
+
+- Version control: Inconsistent outputs break asset diffs and rollback workflows.
+- Pipeline stability: Non-determinism disrupts sprite sheet and UI generation.
+- Audit hygiene: Unstable renders complicate provenance tracking and asset validation.
+- Gameplay integration: Static images lack hooks for dynamic behavior or physics systems.
+
+### References
+
+- https://en.wikipedia.org/wiki/Video_game_graphics
+- https://en.wikipedia.org/wiki/Game_art_design
+- https://en.wikipedia.org/wiki/Video_game_development
 
 ## Benchmarking
 * https://arxiv.org/abs/2310.03128
