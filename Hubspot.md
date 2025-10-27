@@ -1,3 +1,33 @@
+## API SDKs
+### SDK Test Directories
+
+| SDK       | Repo URL                                           | Test Directory Path                          |
+|-----------|----------------------------------------------------|----------------------------------------------|
+| Python    | https://github.com/HubSpot/hubspot-api-python      | /tests/                                       |
+| Node.js   | https://github.com/HubSpot/hubspot-api-nodejs      | /test/crm/                                    |
+| Java      | https://github.com/HubSpot/hubspot-api-java        | /src/test/java/com/hubspot/api/crm/          |
+
+### PublicObjectSearchRequest Files
+
+| SDK       | File Path Example                  | Purpose                                      |
+|-----------|------------------------------------|----------------------------------------------|
+| Python    | tests/test_crm_contacts.py         | Tests do_search with filters and pagination  |
+| Node.js   | test/crm/contacts.spec.ts          | Validates PublicObjectSearchRequest structure|
+| Java      | CrmSearchApiTest.java              | Verifies filter group behavior and limits    |
+
+### Key Constraints Validated
+
+- Max 5 filterGroups per request
+- Max 3 filters per group
+- Max 100 properties returned
+- Cursor-based pagination via `paging.next.after`
+
+### References
+
+- https://github.com/HubSpot/hubspot-api-python
+- https://github.com/HubSpot/hubspot-api-nodejs
+- https://github.com/HubSpot/hubspot-api-java
+
 ## OpenAPI Hubspot
 * http://api.hubspot.com/public/api/spec/v1/specs
 * https://developers.hubspot.com/beta-docs/reference/api/deprecated/overview
