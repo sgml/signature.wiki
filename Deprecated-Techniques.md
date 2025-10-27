@@ -1077,6 +1077,42 @@ all:
 - [Payflow Gateway SDK - GitHub](https://github.com/paypal/payflow-gateway)
 
 
+## Non-HTTP
+### Non-HTTP Fallback Protocols on Shared Hosting (Yes, Even When Your Web App Is on Fire)
+
+So your HTTP endpoint is throwing 500s. Or maybe your client is sending garbage and you're drowning in 403s. Either way, you're stuck. Welcome to shared hosting — where you don't have root, you don't have containers, and you sure as hell don't have a service mesh.
+
+But you do have protocols. Real ones. Ones that work when your fancy REST API doesn't. Here's what you can actually use on shared hosting (like cPanel), assuming you're not trying to reinvent the wheel with PHP or MySQL.
+
+### What You Still Have Access To
+
+| Protocol     | What It Does | Why It Still Works | UI Tools (Yes, Actual Buttons) |
+|--------------|--------------|--------------------|-------------------------------|
+| FTP/SFTP     | Move files   | Because it's older than your framework and still reliable | File Manager, FTP Accounts |
+| SMTP         | Send mail    | Because email doesn't care about your broken endpoint | Email Accounts, Track Delivery |
+| IMAP/POP3    | Receive mail | Because you can still read logs or SOAP replies via inbox | Webmail, Email Config |
+| SOAP over SMTP | Send structured junk | Because SOAP is undead and email is eternal | Email + Cron (if you're brave) |
+| Cron + Shell | Retry logic  | Because you can schedule a script to clean up your mess | Cron Jobs UI |
+
+### What You Don't Have
+
+- No gRPC. You're not Google.
+- No WebSockets. Unless you're hallucinating.
+- No AMQP, MQTT, or anything that sounds like a startup pitch.
+- No PHP or MySQL here. You asked for it.
+
+### Why This Matters
+
+Because when your HTTP stack collapses, you need something that works. These protocols are boring, stable, and available. They don’t care about your framework. They don’t care about your JavaScript. They just work.
+
+### Final Notes
+
+- If you're relying on HTTP alone, you're doing it wrong.
+- If you're ignoring FTP and SMTP, you're doing it wrong.
+- If you're still reading this, you're probably doing it right.
+
+
+
 ## HTML Forms
 ### Mailto links
 
