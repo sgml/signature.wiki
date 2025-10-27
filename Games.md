@@ -2900,7 +2900,8 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 
 ## GBA
 * zero one
-* Superman: Countdown to Apokolips 
+* Superman: Countdown to Apokolips
+* Animaniacs: Lights, Camera, Action!
 * Shining Soul II
 * Chessmaster
 * I Spy Challenger
