@@ -1,4 +1,28 @@
-Original:
+## Data Management in Nonprofit tech architecture
+
+### Data Format Matrix
+
+| Platform     | XML (Lines) | CSV (Lines) | JSON (Lines) |
+|--------------|-------------|-------------|--------------|
+| Salesforce   | ~1,200      | ~800        | ~2,500       |
+| NetSuite     | ~900        | ~1,000      | ~2,000       |
+| TaroWorks    | ~600        | ~1,200      | ~1,800       |
+
+### Format Roles
+
+- **XML**: Used for metadata templates, SOAP integrations, and legacy config (especially in NetSuite and Salesforce).
+- **CSV**: Used for donor imports, field survey exports, reconciliation reports, and campaign segmentation.
+- **JSON**: Dominant format for REST APIs, mobile sync, GiveCard/Propel integrations, and dashboard payloads.
+
+### Integration Highlights
+
+- **Salesforce**: Manages donor CRM, campaign automation, and API-based disbursement tracking.
+- **NetSuite**: Handles fund accounting, grant tracking, and financial reconciliation across programs and currencies.
+- **TaroWorks**: Enables offline field data collection, beneficiary registration, and sync with Salesforce.
+
+
+## XML to CSV
+### Original
     <Parent Name="name1">
         <Child Name="ChildName1"></Child>
         <Child Name="ChildName2"></Child>
@@ -9,7 +33,7 @@ Original:
         <Child Name="ChildName2"></Child>
     </Parent>
 
-Minimized XML:
+### Minimized XML
 
     <names>
          <name1>
