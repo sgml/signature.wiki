@@ -1,3 +1,5 @@
+https://en.wikipedia.org/wiki/Category:Character_sets
+
 https://www.w3.org/International/articles/definitions-characters/
 
 http://unicode.org/reports/tr23/
