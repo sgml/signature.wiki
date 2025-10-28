@@ -1035,6 +1035,37 @@ burial_vs_cremation:
 | Blair Bailie v. The Partnerships and Unincorporated Associations Identified on Schedule “A” | [Justia Federal Docket](https://law.justia.com/cases/federal/district-courts/illinois/ilndce/1:2024cv02150/456489/31/) | *in rem*            | "Against the thing" — jurisdiction over property (e.g., domain names, assets) rather than individuals.         |
 | Luke Combs v. The Partnerships and Unincorporated Associations Identified on Schedule “A” | [USPTO Trademark Enforcement Overview](https://www.uspto.gov/trademarks/ive-been-sued) | *nomen collectivum* | "Collective name" — used to designate a group of unnamed defendants acting in concert under a shared label.    |
 
+## Book and non-Book Clubs
+
+### Oldest Unincorporated Associations (oldest -> 10th oldest)
+
+| Order | Approximate Date | Name / Type | Notes |
+|---:|---|---|---|
+| 1 | Antiquity-Early Middle Ages | Religious confraternities / lay brotherhoods | Local devotional groups and parish confraternities organized charitable and liturgical activity |
+| 2 | 9th-11th century | Craft and merchant guild precursors | Informal merchant/artisan associations regulating trade before formal charters |
+| 3 | 11th-12th century | Medieval town guilds | Urban merchant and craft associations coordinating markets and standards |
+| 4 | 12th-13th century | Almshouse and hospital fraternities | Lay groups supporting hospitals, almshouses, and charitable works |
+| 5 | 12th-13th century | University student societies (early) | Informal student cohorts and colleges' societies for mutual support and study |
+| 6 | 13th century | Livery companies / trade fraternities (pre-charter) | City trade associations later formalized in some locales |
+| 7 | 16th-17th century | Friendly societies / mutual aid groups | Early mutual insurance and welfare associations among workers and trades |
+| 8 | 16th-17th century | Early learned salons / informal academies | Scholarly and literary circles preceding formal learned societies |
+| 9 | 17th-early 18th century | Freemason lodges (operative -> speculative) | Local lodges functioning as member associations before wider codification |
+| 10 | 18th century | Debating and mutual improvement societies | Popular voluntary societies for debate, education, and self-improvement |
+
+### Oldest Book Clubs (oldest -> 10th oldest)
+
+| Order | Approximate Date / Year | Name / Type | Notes |
+|---:|---|---|---|
+| 1 | 17th century (mid-1600s) | Religious reading and devotional circles | Early structured reading groups focused on scripture and devotional texts |
+| 2 | ca. 1700 | The Kit-Cat Club (London) | Literary/political club with recurring readings and discussion among members |
+| 3 | 1727 | Benjamin Franklin's Junto | Mutual improvement club for discussion, reading, and civic betterment |
+| 4 | mid-18th century | London and Edinburgh literary societies | Gentlemen's literary clubs that organized readings and critique sessions |
+| 5 | 1812 | The Roxburghe Club | Bibliophilic society for collectors and readers of rare books |
+| 6 | early 19th century | Ladies' circulating libraries / reading circles | Organized women's reading groups and subscription libraries fostering book discussion |
+| 7 | early-mid 19th century | Athenaeum / gentlemen's club reading groups | Clubs with sustained literary programs and private library collections |
+| 8 | 19th century | Mechanics' institutes and subscription reading societies | Worker education groups running libraries and reading circles |
+| 9 | late 19th century | Civic and workplace book groups | Emergent organized community and workplace reading circles with regular membership |
+| 10 | early 20th century | Neighborhood and formalized recreational book clubs | Modern recurring secular book clubs with constitutions or stable membership |
 
 ## Inspiration
 
