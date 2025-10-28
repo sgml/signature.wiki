@@ -1,3 +1,61 @@
+### Mappings
+# README: Mapping Boutique Proto-CRM Stacks to HubSpot Product Areas via OSI Model
+
+This document maps the components of non-commercial, non-Windows proto-CRM systems (circa 1995–2000) to modern HubSpot CRM product categories using the OSI model as a semantic scaffold. It enables comparative lineage tracing between early open-source CRM logic and contemporary SaaS abstractions.
+
+### Scope
+
+- Timeframe: 1995–2000
+- Stack: Boutique, open-source, non-Windows
+- CRM Type: Proto-CRM (contact tracking, email logging, reminders, reporting)
+- Mapping: HubSpot product areas → OSI model layers
+
+### HubSpot → OSI Model Mapping
+
+| HubSpot Product Area | OSI Model Layers Engaged |
+|----------------------|--------------------------|
+| Marketing Hub        | Layer 7 (Application), Layer 6 (Presentation) |
+| Sales Hub            | Layer 7 (Application), Layer 5 (Session) |
+| Service Hub          | Layer 7 (Application), Layer 4 (Transport) |
+| CMS Hub              | Layer 7 (Application), Layer 6 (Presentation), Layer 3 (Network) |
+| Operations Hub       | Layer 7 (Application), Layer 2 (Data Link), Layer 1 (Physical) |
+
+### Example: FreeBSD CRM Stack (1999)
+
+| Component              | HubSpot Analog     | OSI Layer(s) |
+|------------------------|--------------------|--------------|
+| HTML + JavaScript      | CMS Hub            | 7, 6         |
+| Perl CGI Scripts       | Sales Hub          | 7, 5         |
+| PostgreSQL             | Sales Hub          | 7            |
+| sendmail + Mail::Send  | Marketing Hub      | 7            |
+| cron + rsync           | Operations Hub     | 7, 2, 1      |
+
+### OSI Model Layers and Related RFCs
+
+| OSI Layer | Name                  | Function Summary                                      | Key RFCs & Notes                                                                 |
+|-----------|-----------------------|--------------------------------------------------------|----------------------------------------------------------------------------------|
+| 7         | Application           | Interfaces for end-user services (e.g., HTTP, SMTP)   | RFC 5321 (SMTP), RFC 7230 (HTTP/1.1), RFC 1939 (POP3), RFC 3501 (IMAP)          |
+| 6         | Presentation          | Data translation, encryption, compression             | RFC 1421–1424 (PEM), RFC 2045–2049 (MIME), RFC 5246 (TLS 1.2)                   |
+| 5         | Session               | Connection management between applications            | RFC 6455 (WebSockets), RFC 5352 (SCTP)                                           |
+| 4         | Transport             | Reliable delivery, flow control (TCP, UDP)            | RFC 793 (TCP), RFC 768 (UDP), RFC 9293 (Updated TCP)                            |
+| 3         | Network               | Routing, addressing (IP, ICMP)                        | RFC 791 (IPv4), RFC 2460 (IPv6), RFC 792 (ICMP), RFC 1191 (Path MTU Discovery)  |
+| 2         | Data Link             | Framing, MAC addressing, error detection              | IEEE 802.3 (Ethernet), RFC 894 (IP over Ethernet), RFC 1042 (IP over IEEE 802)  |
+| 1         | Physical              | Transmission media, signaling                         | Defined by hardware standards (e.g., RS-232, IEEE 802.3); not governed by RFCs  |
+
+### Usage
+
+This mapping supports:
+- Credential lineage overlays
+- Migration burden analysis
+- Audit hygiene documentation
+- Educational reuse in CRM architecture history
+
+### Notes
+
+- All components are open-source and non-commercial.
+- No Windows-based tools are included.
+- Mapping is symbolic and modular, suitable for ASCII-only overlays.
+
 ## API SDKs
 ### SDK Test Directories
 
