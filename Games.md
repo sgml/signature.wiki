@@ -3305,3 +3305,41 @@ platforms:
 | 2016 | Enter the Gungeon | Windows 7 / 8 / 10 | Shared-screen by default; split-screen possible via community tools or specific builds |
 | 2017 | A Hat in Time | Windows 7 / 8 / 10 | Local co-op modes with split options in specific releases or community builds |
 | 2018 | Selected itch.io split-screen indie titles | Windows 7 / 8 / 10 | Dozens of small indie projects explicitly tagged split-screen; verify per project |
+
+
+## Movie-Based Games Catalog
+
+### Commodore 64
+| Title | Film |
+|---|---|
+| Ghostbusters | Ghostbusters |
+| Alien 3 / Alien (various C64 releases) | Alien / Alien 3 |
+| Robocop | Robocop |
+| Rambo: First Blood Part II | Rambo: First Blood Part II |
+| The Untouchables | The Untouchables |
+| Jaws | Jaws |
+| The Goonies | The Goonies |
+| Batman | Batman |
+| Gremlins: The Adventure Game / Gremlins | Gremlins |
+| Licence to Kill | James Bond: Licence to Kill |
+| Hunt for Red October | The Hunt for Red October
+
+### Apple II
+| Title | Film |
+|---|---|
+| Raiders of the Lost Ark (text/adventure / early adaptations) | Raiders of the Lost Ark |
+| The Untouchables (computer tie‑ins) | The Untouchables |
+| King Kong (early adaptations) | King Kong |
+
+### Amiga
+| Title | Film |
+|---|---|
+| Alien³ / Alien (Amiga ports) | Alien / Alien 3 |
+| Robocop (Amiga port) | Robocop |
+| Batman: The Movie / Batman (Amiga ports) | Batman |
+| Jurassic Park (Amiga ports / tie‑ins) | Jurassic Park |
+| The Addams Family (Amiga / Ocean versions) | The Addams Family |
+| Gremlins (Amiga versions) | Gremlins |
+| The Untouchables (Amiga port) | The Untouchables |
+| Total Recall (Amiga ports) | Total Recall |
+| Cliffhanger (Amiga port) | Cliffhanger |
