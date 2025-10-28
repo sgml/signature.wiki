@@ -373,6 +373,7 @@ testing_serverless_code:
 * https://docs.aws.amazon.com/ses/latest/dg/send-email-concepts-deliverability.html
 
 ## IAM
+* https://docs.aws.amazon.com/IAM/latest/APIReference/API_User.html
 * https://docs.aws.amazon.com/prescriptive-guidance/latest/terraform-aws-provider-best-practices/security.html
 * https://docs.aws.amazon.com/IAM/latest/UserGuide/access-analyzer-custom-policy-checks.html
 * https://securityriskadvisors.com/blog/aws-iam-exploitation/
