@@ -2960,6 +2960,10 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 ## GBC
 * Wario Land 3
 * The Final Fantasy Legend
+* Ninja Gaiden Shadow
+* Zen: Intergalactic Ninja
+* Joe and Mac
+* Hyper Lode Runner
 * Harry Potter and the Chamber of Secrets
 * Star Trek: 25th Anniversary
 * Cannon Fodder
@@ -2972,6 +2976,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Shantae
 
 ## NES
+* Prince of Persia
 * Championship Rally
 * Egypt
 * Golgo 13: top secret episode
