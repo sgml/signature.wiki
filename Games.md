@@ -1342,6 +1342,9 @@ http://www.amazon.com/dp/B0001VNNE8/
 * Panzer Paladin
 * Kirby Star Allies
 
+## Dreamcast
+* Twinkle Star Sprites
+* Last Blade 2
 
 ## WII U
 * Super Smash Bros Wii U
