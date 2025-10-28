@@ -1635,6 +1635,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Does an axe raise itself above the one who swings it? Does a saw boast over him who saws with it? It would be like a rod waving the one who lifts it, or a staff lifting him who is not wood!
 
+>every one lifting up himself shall be humbled; and he humbling himself shall be lifted up.
+
 >who will recite to them Your verses and teach them the Book and wisdom and purify them.
 
 >who have apportioned among them their livelihood in the life of this world and have raised some of them above others in degrees
