@@ -2769,6 +2769,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Strike Eagle
 * Wings 2: Aces High
 * Front Mission
+* Super Bomberman 2
 * Syndicate
 * Ogre Battle March of the Black Queen
 * The Simpsons: Bart's Nightmare
@@ -2823,6 +2824,8 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 ## C64/128/Amiga
 * [First Samurai](https://en.wikipedia/org/wiki/First_Samurai)
 * [0verkill](https://www.linuxlinks.com/0verkill/)
+* Spy vs. Spy
+* PitStop II
 * [The Simpsons: Bart vs. the Space Mutants](https://en.wikipedia.org/wiki/The_Simpsons:_Bart_vs._the_Space_Mutants)
 * [Top Gun](https://en.wikipedia.org/wiki/Top_Gun_%281986_video_game%29)
 * [Platoon](https://en.wikipedia.org/wiki/Platoon_%281987_video_game%29)
