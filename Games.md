@@ -3273,3 +3273,35 @@ platforms:
 | [Shopkick](https://www.shopkick.com)     | $2–$5 per referral     | Friend scans or buys a physical product     | 2009        | https://www.shopkick.com                  |
 | [Drop](https://www.joindrop.com)         | $5–$10 per referral    | Friend links card and makes a retail purchase | 2015        | https://www.joindrop.com                  |
 | [Receipt Hog](https://www.receipthog.com)| ~$1–$3 per referral    | Friend uploads receipt from physical purchase | 2011        | https://www.receipthog.com                |
+
+## Split-Screen Co-operative
+| Year | Title | Platform(s) | Notes |
+|------|-------|-------------|-------|
+| 1984 | Pitstop II | Commodore 64 | Split-screen racing with cooperative pit/strategy elements |
+| 1984 | Spy vs. Spy | Commodore 64 | Split-screen competitive with hybrid cooperative puzzle modes |
+| 1986 | Spy vs. Spy | NES | Port retaining split-screen format and hybrid co-op possibilities |
+| 1986 | Spy vs. Spy | Sega Master System | Port matching split-screen mechanics of other 8-bit systems |
+| 1989 | Moto Roader | TurboGrafx-16 | Split-screen futuristic racing with simultaneous play |
+| 1991 | ToeJam & Earl | Sega Genesis / Mega Drive | True split-screen cooperative exploration in two-player mode |
+| 1991 | Commander Keen mods / community tools | MS-DOS | Community mods/hacks enabled dual-instance or split approaches; verify per build |
+| 1993 | General Chaos | Sega Genesis / Mega Drive | Tactical split-screen combat offering cooperative modes |
+| 1994 | Super Bomberman 2 (Battle Mode) | SNES | Split-screen battle arenas; limited cooperative scenarios |
+| 1996 | Moto Racer (PC ports) | Windows 95 / 98 | Some PC ports include split-screen racing modes; verify exact build |
+| 1997 | Quake II (mods) | Windows 95 / 98 / XP | Split-screen/local dual-instance possible via community mods; not universal in retail builds |
+| 1997 | Moto Racer series (PC) | Windows 95 / 98 | PC ports and spiritual successors with split modes; build-dependent |
+| 1999 | Power Stone 2 | Sega Dreamcast | Arena action with team-based split-screen cooperative modes |
+| 1999 | Carmageddon TDR 2000 variants | Windows 98 / XP | Some builds/mods enabled split/multi-view; verify per build |
+| 2000 | Gauntlet Legends | Dreamcast / arcade ports | Split-screen dungeon crawl co-op where supported |
+| 2001 | Serious Sam: The First Encounter (certain ports) | Windows 98 / XP | Local multi-view implementations in specific releases or patches |
+| 2004 | LEGO Star Wars: The Video Game | Windows XP | Native split-screen co-op campaign support on PC build |
+| 2005 | Battlefield 2 (community tools) | Windows XP | Primarily online; community tools enabled local split setups in some cases |
+| 2007 | Rock Band / Guitar Hero (PC ports) | Windows XP / 7 | Split-screen band play in PC ports; instrument-based cooperative gameplay |
+| 2009 | Borderlands (wrappers/mods) | Windows XP / 7 | Console-style split enabled via wrappers/community methods; verify per release |
+| 2011 | Trine 2 | Windows 7 / 8 / 10 | Local co-op with configurable split options on some builds/resolutions |
+| 2013 | TowerFall Ascension | Windows 7 / 8 / 10 | Local competitive/co-op with split options in some builds |
+| 2015 | Lovers in a Dangerous Spacetime | Windows 7 / 8 / 10 | Native local split-screen two-player co-op on PC |
+| 2015 | Broforce | Windows 7 / 8 / 10 | Local co-op; split/shared behavior can depend on resolution/settings |
+| 2016 | Overcooked (series) | Windows 7 / 8 / 10 | Local co-op party play; split/shared view varies by build |
+| 2016 | Enter the Gungeon | Windows 7 / 8 / 10 | Shared-screen by default; split-screen possible via community tools or specific builds |
+| 2017 | A Hat in Time | Windows 7 / 8 / 10 | Local co-op modes with split options in specific releases or community builds |
+| 2018 | Selected itch.io split-screen indie titles | Windows 7 / 8 / 10 | Dozens of small indie projects explicitly tagged split-screen; verify per project |
