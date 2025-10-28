@@ -2786,6 +2786,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 
 ## Genesis
 * Liberty or Death
+* General Chaos
 * Syndicate
 * Seaquest DSV
 * Animaniacs
