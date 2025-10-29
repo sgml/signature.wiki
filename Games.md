@@ -2963,6 +2963,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 
 ## GBC
 * Wario Land 3
+* Kirby's Pinball Land
 * The Final Fantasy Legend
 * Ninja Gaiden Shadow
 * Zen: Intergalactic Ninja
