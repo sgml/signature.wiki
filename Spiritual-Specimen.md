@@ -2,7 +2,9 @@
 
 >Pray that you will not give in to temptation
 
->Didn’t the One who made the outside make the inside too? Rather, give as alms what is inside, and then everything will be clean for you!
+>Didn't the One who made the outside make the inside too? Rather, give as alms what is inside, and then everything will be clean for you!
+
+>I will show you my faith by means of works
 
 >Indeed, We were having transcribed whatever you used to do.
 
@@ -1890,6 +1892,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >made its people into factions
 
 >So powerful is the light of unity that it can illuminate the whole earth!
+
+>who hath this world's good, and seeth his brother have need
 
 >Woe to him who builds a city with bloodshed and establishes a town by injustice!
 
