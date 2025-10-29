@@ -1114,6 +1114,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Why call ye me Master Master: and do not as I bid you?
 
+>Ye are my friendes, if ye doe whatsoeuer I commaund you.
+
 >Indeed, I have rewarded them this Day for their patient endurance - that they are the attainers [of success].
 
 >Your vision will return to you humbled while it is fatigued.
