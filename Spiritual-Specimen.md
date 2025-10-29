@@ -1112,6 +1112,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And do not insult one another and do not call each other by [offensive] nicknames.
 
+>Why call ye me Master Master: and do not as I bid you?
+
 >Indeed, I have rewarded them this Day for their patient endurance - that they are the attainers [of success].
 
 >Your vision will return to you humbled while it is fatigued.
