@@ -465,3 +465,77 @@ Use imperative logic to:
 - Avoid assumptions based on static configuration
 
 > Even minimal imperative checks can prevent critical exploits in declarative systems.
+
+## Schema Validation
+
+### Schema Example (data.yaml)
+```
+fizzbuzz: list(include('item'))
+item:
+  foo: str()
+  foo_name: str()
+  foo_type: str()
+  foo_application_status: map(required=True)  # require that it is a mapping
+  fail: str()
+  pass: str()
+```
+
+### Command Line
+```
+yamale -s schema.yaml data.yaml
+```
+### GitHub Actions workflow: Validate YAML with Yamale
+
+```yaml
+name: Yamale Validate
+
+on:
+  push:
+    paths:
+      - '**/*.yml'
+      - '**/*.yaml'
+      - '.github/workflows/**'
+  pull_request:
+    paths:
+      - '**/*.yml'
+      - '**/*.yaml'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install yamale
+
+      - name: Run Yamale validation
+        # Adjust schema and target paths as needed.
+        run: |
+          # fail fast if schema missing
+          if [ ! -f schema.yaml ]; then
+            echo "schema.yaml not found in repo root"
+            exit 2
+          fi
+
+          # Validate single file
+          if [ -f data.yaml ]; then
+            yamale -s schema.yaml data.yaml
+          fi
+
+          # Validate all yaml files under `samples/` (or change directory)
+          if [ -d samples ]; then
+            for f in $(find samples -type f \( -name '*.yml' -o -name '*.yaml' \)); do
+              echo "Validating $f"
+              yamale -s schema.yaml "$f"
+            done
+          fi
+```
