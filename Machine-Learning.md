@@ -641,6 +641,7 @@ options:
 * https://www.quora.com/How-do-I-design-a-system-to-query-the-database-based-on-natural-language-input
 
 ## Video Games
+* https://aidungeon.com/
 * https://www.gamasutra.com/view/news/269634/7_examples_of_game_AI_that_every_developer_should_study.php
 * https://bleacherreport.com/articles/2796233-inside-nba2ks-journey-to-the-top-of-sports-gaming
 * https://www.gamasutra.com/view/news/296245/Have_a_peek_inside_the_AI_code_of_Street_Fighter_II.php
