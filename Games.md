@@ -2623,13 +2623,45 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Sid Meier's Pirates ( UPC: 710425313943 )
 * Attack on Pearl Harbor ( UPC: 894388002011 )
 
-## Mods
+### Mods
 * http://swfans.wikia.com/wiki/The_Sith_Lords_Restored_Content_Mod
 * http://www.gamercize.net/
 * https://sites.google.com/site/ashholt/ps2softmod
 * https://www.moddb.com/mods/resident-evil-4-2d-edition-for-gzdoomlzdoomdelta-touch/downloads
 
-## Flash Backup
+### Indie
+* Hyper Light Drifter
+* Night in the Woods
+* Pyre
+* Return of the Obra Dinn
+* Into the Breach
+* Subnautica
+* Disco Elysium
+* Katana ZERO
+* My Friend Pedro
+* Chicory: A Colorful Tale
+* 12 Minutes
+* Neon White
+* Still Wakes the Deep
+* Balatro
+
+### Indie PC‑first titles by year (2005–2015)
+
+| Year | Notable indie PC‑first titles | Newgrounds‑origin examples |
+|---|---|---|
+| 2005 | Darwinia; DROD: Journey to Rooted Hold; Democracy |  |
+| 2006 | Dwarf Fortress; Gish; RollerCoaster Tycoon Classic | Fancy Pants Adventures |
+| 2007 | Crayon Physics Deluxe; World of Goo; Aquaria |  |
+| 2008 | Braid; Osmos; Audiosurf | Meat Boy (original Flash prototype on Newgrounds -> led to Super Meat Boy) |
+| 2009 | Torchlight; Flower; Eufloria | The Last Stand (series started on Newgrounds; later standalone PC releases) |
+| 2010 | Limbo; Super Meat Boy; Amnesia: The Dark Descent | Super Meat Boy (commercial release followed Newgrounds/flash prototype) |
+| 2011 | Bastion; Frozen Synapse; Terraria | The Binding of Isaac (early Flash/indie roots on Newgrounds/indie portals) |
+| 2012 | Fez; Spelunky (HD); Don't Starve |  |
+| 2013 | Gone Home; Kentucky Route Zero; Papers, Please; Gunpoint |  |
+| 2014 | The Binding of Isaac: Rebirth; Shovel Knight; This War of Mine |  |
+| 2015 | Undertale; Her Story; Axiom Verge | Alien Hominid (original Newgrounds hit; later HD/expanded releases) |
+
+## GBAFlash Backup
 * https://sites.google.com/site/completesg/how-to-use/triiforce
 * http://www.sosuke.com/ezflash/wiki/index.php/EZFlash_4
 
