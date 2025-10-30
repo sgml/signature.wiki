@@ -2644,6 +2644,8 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Neon White
 * Still Wakes the Deep
 * Balatro
+* The Ninja Saviors: Return of the Warriors
+
 
 ### Indie PC‑first titles by year (2005–2015)
 
