@@ -1364,6 +1364,18 @@ http://www.amazon.com/dp/B0001VNNE8/
 * Rodea the Sky Soldier - $10 https://www.pricecharting.com/game/wii-u/rodea-the-sky-soldier
 * Project Zero: Maiden of Black Water
 * Tokyo Mirage Sessions #FE
+* [Nintendoland](https://en.wikipedia.org/wiki/Nintendoland) — Wii U launch title built around GamePad asymmetry
+* [ZombiU](https://en.wikipedia.org/wiki/ZombiU) — Wii U–specific survival horror (later ported as Zombi without GamePad features)
+* [Star Fox Zero](https://en.wikipedia.org/wiki/Star_Fox_Zero) — motion- and GamePad-centric rail shooter by PlatinumGames
+* [Paper Mario: Color Splash](https://en.wikipedia.org/wiki/Paper_Mario:_Color_Splash) — GamePad painting mechanics and card combat
+* [Yoshi's Woolly World](https://en.wikipedia.org/wiki/Yoshi%27s_Woolly_World) — yarn-aesthetic co-op; no direct Switch port (Craft World is a distinct Wii U/3DS-era cousin)
+* [Kirby and the Rainbow Curse](https://en.wikipedia.org/wiki/Kirby_and_the_Rainbow_Curse) — touch/GamePad mechanics central to gameplay
+* [Mario Party 10](https://en.wikipedia.org/wiki/Mario_Party_10) — Wii U version with GamePad features not replicated on Switch
+* [The Wonderful 101 (Wii U original)](https://en.wikipedia.org/wiki/The_Wonderful_101) — original Wii U release not directly ported (later remaster is a separate project)
+* [The Legend of Zelda: The Wind Waker HD](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_The_Wind_Waker_HD) — Wii U HD remaster of GameCube title; that HD build has not been reissued on Switch
+* [The Legend of Zelda: Twilight Princess HD](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Twilight_Princess_HD) — Wii U HD remaster of Wii title; not ported to Switch
+* [Affordable Space Adventures](https://en.wikipedia.org/wiki/Affordable_Space_Adventures) — indie title designed around GamePad instrumentation
+* [Sonic Lost World (Wii U version)](https://en.wikipedia.org/wiki/Sonic_Lost_World) — Wii U version had exclusive content/features not present in other ports
 
 ## WII
 https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_nunchuk/
@@ -1376,6 +1388,7 @@ https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_
 * The Simpsons Game
 * Conduit
 * Conduit 2
+* [Pandora's Tower](https://en.wikipedia.org/wiki/Pandora%27s_Tower)
 * Rodea the Sky Soldier -  ( UPC: 813633015156) https://www.gamestop.com/PickUpAtStore/Request/143248/695
 * Dragon Ball: Revenge of King Picollo - 0 ( UPC: 722674800235 ) http://www.ebgames.com/Catalog
 * Bully - 0 ( UPC: 710425342998 ) http://www.ebgames.com/Catalog/ProductDetails.aspx?product_id=15306
