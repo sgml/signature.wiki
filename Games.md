@@ -1356,7 +1356,6 @@ http://www.amazon.com/dp/B0001VNNE8/
 * Pokken Tournament
 * Mario Tennis
 * Mario vs. Donkey Kong Tipping Stars
-* Tank! Tank! Tank!
 * Wii Fit U
 * Wii Sports Club
 * Yoshi's Woolly World
@@ -1369,13 +1368,16 @@ http://www.amazon.com/dp/B0001VNNE8/
 * [Star Fox Zero](https://en.wikipedia.org/wiki/Star_Fox_Zero) — motion- and GamePad-centric rail shooter by PlatinumGames
 * [Paper Mario: Color Splash](https://en.wikipedia.org/wiki/Paper_Mario:_Color_Splash) — GamePad painting mechanics and card combat
 * [Yoshi's Woolly World](https://en.wikipedia.org/wiki/Yoshi%27s_Woolly_World) — yarn-aesthetic co-op; no direct Switch port (Craft World is a distinct Wii U/3DS-era cousin)
-* [Kirby and the Rainbow Curse](https://en.wikipedia.org/wiki/Kirby_and_the_Rainbow_Curse) — touch/GamePad mechanics central to gameplay
 * [Mario Party 10](https://en.wikipedia.org/wiki/Mario_Party_10) — Wii U version with GamePad features not replicated on Switch
 * [The Wonderful 101 (Wii U original)](https://en.wikipedia.org/wiki/The_Wonderful_101) — original Wii U release not directly ported (later remaster is a separate project)
 * [The Legend of Zelda: The Wind Waker HD](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_The_Wind_Waker_HD) — Wii U HD remaster of GameCube title; that HD build has not been reissued on Switch
 * [The Legend of Zelda: Twilight Princess HD](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Twilight_Princess_HD) — Wii U HD remaster of Wii title; not ported to Switch
-* [Affordable Space Adventures](https://en.wikipedia.org/wiki/Affordable_Space_Adventures) — indie title designed around GamePad instrumentation
 * [Sonic Lost World (Wii U version)](https://en.wikipedia.org/wiki/Sonic_Lost_World) — Wii U version had exclusive content/features not present in other ports
+
+### Co-Op
+* Tank! Tank! Tank!
+* [Kirby and the Rainbow Curse](https://en.wikipedia.org/wiki/Kirby_and_the_Rainbow_Curse) — touch/GamePad mechanics central to gameplay
+* [Affordable Space Adventures](https://en.wikipedia.org/wiki/Affordable_Space_Adventures) — indie title designed around GamePad instrumentation
 
 ## WII
 https://www.reddit.com/r/wii/comments/apbep0/best_wii_games_that_dont_require_a_nunchuk/
