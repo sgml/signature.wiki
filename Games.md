@@ -1820,6 +1820,7 @@ Virtual Console
 
 ### Racing
 * Mario Kart 7
+* Diddy Kong Racing
 * Madagascar Kartz
 * Ferrari Challenge
 * Race Driver GRID
