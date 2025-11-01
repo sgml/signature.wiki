@@ -116,6 +116,64 @@
 
 ```
 
+## Field Customization
+```
+                     ┌────────────────────────────────────┐
+                     │ 1. Open the Tiddler Editor         │
+                     │ - Click the tiddler you want to    │
+                     │ - Press Edit                        │
+                     └───────────────┬────────────────────┘
+                                     │
+                                     │
+                   ┌─────────────────▼──────────────────┐
+                   │ 2. Add a Field row                 │
+                   │ - Find the Fields area in editor   │
+                   │ - Click "Add field" or "+"         │
+                   │ - Type the field name and value    │
+                   │ - Press Enter or click Add         │
+                   └─────────────────┬──────────────────┘
+                                     │
+                                     │
+                ┌────────────────────▼────────────────────┐
+                │ 3. Set multi-value or list fields       │
+                │ - For lists (tags, arrays), enter items │
+                │   separated by spaces or use list syntax│
+                │ - Use consistent naming for repeated    │
+                │   values                                │
+                └────────────────────┬────────────────────┘
+                                     │
+                                     │
+              ┌──────────────────────▼─────────────────────┐
+              │ 4. Save the Tiddler                          │
+              │ - Click Done or Save                         │
+              │ - Confirm the new field appears in view      │
+              └──────────────────────┬─────────────────────┘
+                                     │
+                                     │
+         ┌───────────────────────────▼──────────────────────────┐
+         │ 5. Use the field in filters, templates, and exports  │
+         │ - Filters: select tiddlers by field values           │
+         │ - Templates: render field with {{!!fieldName}}       │
+         │ - Exports: include field values in sitemap or JSON‑LD│
+         └───────────────────────────┬──────────────────────────┘
+                                     │
+                                     │
+       ┌─────────────────────────────▼────────────────────────────┐
+       │ 6. Bulk edits and imports                                  │
+       │ - Import JSON or other tiddler files for many changes     │
+       │ - Or edit exported JSON, then re-import                   │
+       │ - Use consistent field names before bulk import           │
+       └─────────────────────────────┬────────────────────────────┘
+                                     │
+                                     │
+        ┌────────────────────────────▼───────────────────────────┐
+        │ 7. Maintain and troubleshoot                            │
+        │ - Keep field names consistent (like spreadsheet headers)│
+        │ - Update modified/lastmod when content changes          │
+        │ - If a field doesn't show, check templates and tags     │
+        └──────────────────────────────────────────────────────────┘
+```
+
 ## Basic Raw TID File
 
 title: SamsonDelilah
