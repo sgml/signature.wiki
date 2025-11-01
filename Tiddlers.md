@@ -34,6 +34,75 @@
                     └─────────────┘   └────────────┘          └───────────────────────┘
 ```
 
+## Semantics
+```
+                               ┌──────────────────────────┐
+                               │   Content Authoring      │
+                               │  (create Tiddlers [T])   │
+                               └──────────┬───────────────┘
+                                          │
+             ┌────────────────────────────┼────────────────────────────┐
+             │                            │                            │
+             │                            │                            │
+┌────────────▼──────────┐      ┌──────────▼──────────┐       ┌─────────▼─────────┐
+│  Tag Assignment       │      │  Tiddler Fields      │       │  Tag Vocabulary   │
+│  (add tags to [T])    │      │  (title,summary,meta)│       │  (canonical tags, │
+└────────────┬──────────┘      └──────────┬──────────┘       │   synonyms map)   │
+             │                            │                  └─────────┬─────────┘
+             │                            │                            │
+             │                            └────────────┬───────────────┘
+             │                                         │
+             │                           ┌─────────────▼────────────┐
+             │                           │   Tag Landing Tiddlers   │
+             │                           │  (one tiddler per tag)   │
+             │                           │  description + intro +   │
+             │                           │  rendered list of [T]    │
+             │                           └─────────────┬────────────┘
+             │                                         │
+             │                                         │
+             │            ┌────────────────────────────▼────────────────────────────┐
+             │            │                Render / Export Options                   │
+             │            │ {generate tag pages; emit JSON‑LD; compute lastmod}      │
+             │            └─────────────┬─────────────┬─────────────┬───────────────┘
+             │                          │             │             │
+             │                          │             │             │
+   ┌─────────▼────────┐      ┌──────────▼──────┐ ┌────▼────┐  ┌─────▼────────┐
+   │ In‑wiki Plugin    │      │ Node.js Build   │ │ API →  │  │ Dynamic      │
+   │ (renders XML/HTML)│      │ (static export) │ │ Script │  │ sitemap /SSR  │
+   │  {emit sitemap,   │      │ {per‑tag pages, │ │ {pull  │  │ (DB-backed,   │
+   │   inline JSON‑LD} │      │  JSON‑LD, pages}│ │ tags}  │  │  prerender)   │
+   └─────────┬─────────┘      └─────────┬───────┘ └────────┘  └─────┬────────┘
+             │                          │                               │
+             │                          │                               │
+             └──────────────┬───────────┴──────────┬────────────────────┘
+                            │                      │
+                            │                      │
+                    ┌───────▼─────────┐    ┌───────▼──────────┐
+                    │  sitemap.xml    │    │  tag pages HTML   │
+                    │  (urls for tags)│    │  (server or static)│
+                    └───────┬─────────┘    └───────┬──────────┘
+                            │                        │
+                            │                        │
+            ┌───────────────▼────────────┐   ┌───────▼─────────┐
+            │  robots.txt -> sitemap ref │   │  tag page meta  │
+            │                            │   │  (title,desc,OG)│
+            └───────────────┬────────────┘   └───────┬─────────┘
+                            │                        │
+                            │                        │
+                    ┌───────▼─────────────────────────────────────┐
+                    │              Crawlers / Search Engines     │
+                    │  {fetch sitemap.xml OR tag page URLs,     │
+                    │   read JSON‑LD, index tag pages or site}  │
+                    └───────────────┬────────────────────────────┘
+                                    │
+                                    │
+                        ┌───────────▼────────────┐
+                        │   Search Results /    │
+                        │   Rich Snippets /     │
+                        │   Entity Indexing     │
+                        └───────────────────────┘
+```
+
 ## Basic Raw TID File
 
 title: SamsonDelilah
