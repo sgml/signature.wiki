@@ -174,6 +174,232 @@
         └──────────────────────────────────────────────────────────┘
 ```
 
+## Field of Fields
+```
+title = "SEO and publishing impact — Fields vs Tags"
+date = "2025-11-01"
+
+[[aspect]]
+name = "Purpose for SEO"
+fields = "Provide structured, machine-readable metadata for crawlers"
+tags = "Serve as human-facing topic landing pages that gather related content"
+field_example = "title: note-js; lastmod: 2025-10-31; metaDescription: \"JS tips\""
+tag_example = "title: Tag:javascript; text: \"Intro to JavaScript topics.\""
+jsonld_field_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "note-js",
+  "url": "https://site.org/notes/note-js",
+  "description": "JS tips"
+}
+"""
+jsonld_tag_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Tag:javascript",
+  "url": "https://site.org/tags/javascript",
+  "description": "Intro to JavaScript topics."
+}
+"""
+
+[[aspect]]
+name = "Visibility to users"
+fields = "Hidden unless templates render the field value"
+tags = "Shown as clickable pills and listed in tag indexes"
+field_example = "title: note-js; author: Paul; url: https://site.org/note-js"
+tag_example = "title: Tag:frontend; tags: $:/tags/Tag"
+jsonld_field_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "note-js",
+  "author": "Paul",
+  "url": "https://site.org/note-js"
+}
+"""
+jsonld_tag_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Tag:frontend",
+  "url": "https://site.org/tags/frontend",
+  "description": "Frontend resources."
+}
+"""
+
+[[aspect]]
+name = "Use in exports"
+fields = "Mapped into sitemap.xml and JSON-LD for precise loc/lastmod"
+tags = "Exported as landing tiddlers that provide snippetable copy for crawlers"
+field_example = "title: note-2025; url: https://site.org/notes/note-2025; lastmod: 2025-10-31"
+tag_example = "title: Tag:react; text: \"React resources and examples.\""
+jsonld_field_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "note-2025",
+  "url": "https://site.org/notes/note-2025",
+  "datePublished": "2025-10-31"
+}
+"""
+jsonld_tag_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Tag:react",
+  "url": "https://site.org/tags/react",
+  "description": "React resources and examples."
+}
+"""
+
+[[aspect]]
+name = "Filter behavior"
+fields = "Filterable with exact/value logic (good for dates/numbers)"
+tags = "Groupable with [tag[name]] filters for quick topic queries"
+field_example = "title: meetup; date: 2025-11-01; priority: 0.5"
+tag_example = "title: Tag:meetups; excerpt: \"Recent meetups and notes.\""
+jsonld_field_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "meetup",
+  "startDate": "2025-11-01",
+  "url": "https://site.org/meetups/meetup"
+}
+"""
+jsonld_tag_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Tag:meetups",
+  "url": "https://site.org/tags/meetups",
+  "description": "Recent meetups and notes."
+}
+"""
+
+[[aspect]]
+name = "Best for"
+fields = "Structured sitemap fields, JSON-LD schema, programmatic publishing"
+tags = "Editorial landing pages, navigation, backlink anchors"
+field_example = "title: note-seo; jsonLdType: CollectionPage; metaDescription: \"Curated links\""
+tag_example = "title: Tag:python; text: \"Python tutorials and guides.\""
+jsonld_field_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "note-seo",
+  "url": "https://site.org/notes/note-seo",
+  "description": "Curated links"
+}
+"""
+jsonld_tag_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Tag:python",
+  "url": "https://site.org/tags/python",
+  "description": "Python tutorials and guides."
+}
+"""
+
+[[aspect]]
+name = "SEO tradeoffs"
+fields = "+ precise crawler signals; - not visible by default without templates"
+tags = "+ good UX and backlink targets; - risk of fragmentation without canonical tags"
+field_example = "title: draft; publish: false; canonical: false"
+tag_example = "title: Tag:js; canonicalTag: javascript; publish: false"
+jsonld_field_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "draft",
+  "url": "https://site.org/draft",
+  "description": "Draft page not published"
+}
+"""
+jsonld_tag_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Tag:js",
+  "url": "https://site.org/tags/js",
+  "description": "Alias tag; canonical: javascript"
+}
+"""
+
+[[aspect]]
+name = "Recommended pattern"
+fields = "Store url, lastmod, metaDescription, jsonLdType as fields on tag tiddlers"
+tags = "Keep one canonical tag tiddler per topic and render it as a landing page"
+field_example = "title: Tag:golang; url: https://site.org/tags/golang; lastmod: 2025-10-31"
+tag_example = "title: Tag:golang; text: \"Go language resources.\"; publish: true"
+jsonld_field_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Tag:golang",
+  "url": "https://site.org/tags/golang",
+  "dateModified": "2025-10-31"
+}
+"""
+jsonld_tag_example = """
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Tag:golang",
+  "url": "https://site.org/tags/golang",
+  "description": "Go language resources.",
+  "publisher": "Your Name or Site"
+}
+```
+
+## Tag Tiddlers
+```
+title = "Creating tag tiddlers — very simple steps"
+date = "2025-11-01"
+
+[[step]]
+order = 1
+name = "Find a blank tiddler"
+notes = "Open your TiddlyWiki and click to make a new tiddler."
+
+[[step]]
+order = 2
+name = "Give it a name"
+notes = "Type a title that starts with Tag:, for example Tag:animals or Tag:colors."
+
+[[step]]
+order = 3
+name = "Write one short sentence"
+notes = "Write a simple sentence like \"Things about dogs and cats.\""
+
+[[step]]
+order = 4
+name = "Make it a tag page (optional)"
+notes = "In the Tags box, add $:/tags/Tag so it behaves like a tag landing page."
+
+[[step]]
+order = 5
+name = "Save the tiddler"
+notes = "Click Done or Save so others can find the new tag page."
+
+[[step]]
+order = 6
+name = "Add small publish info (optional)"
+notes = """
+In the Fields area add simple metadata:
+url = https://yoursite.org/tags/animals
+lastmod = 2025-11-01
+"""
+
+[[step]]
+order = 7
+name = "Keep names consistent"
+notes = "Always use the same tag word so related notes stay together."
+```
+
 ## Basic Raw TID File
 
 title: SamsonDelilah
