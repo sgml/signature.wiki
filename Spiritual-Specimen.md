@@ -2683,6 +2683,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Don't destroy the vines, but cut off the branches
 
+>abandon thy desire
+
+>Abandon the things current amongst men
+
 
 https://biblescan.com/search.php?q=%22do+not+trust%22
 
