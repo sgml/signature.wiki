@@ -953,3 +953,151 @@ Update the pip/poetry install to install the dependencies of the submodule
 * https://docs.github.com/en/rest/using-the-rest-api/troubleshooting-the-rest-api?apiVersion=2022-11-28
 * https://gist.github.com/victorbordo/5581fdfb89ed93bf3eb2b478529b9e38
 * https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories
+
+### Review Comments
+```
+#!/usr/bin/env python3
+"""
+get_review_comments_by_author_on_merged_prs.py
+
+Usage:
+  GITHUB_TOKEN=xxx python get_review_comments_by_author_on_merged_prs.py owner repo comment_author
+
+What it does:
+  - Lists closed pull requests for owner/repo (paginated)
+  - Keeps only merged PRs
+  - For each merged PR, fetches review comments and returns only those authored by comment_author
+  - Prints a JSON array of matched PRs with matched comments
+
+Requirements:
+  - Python 3.7+
+  - requests
+"""
+import os
+import sys
+import json
+import time
+import requests
+from typing import List, Dict, Any, Optional
+
+API_BASE = "https://api.github.com"
+PER_PAGE = 100
+SLEEP_ON_RATE = 1.0  # backoff between requests to be polite; increase if you hit rate limits
+
+def get_auth_headers(token: str) -> Dict[str, str]:
+    return {"Authorization": f"token {token}", "Accept": "application/vnd.github.v3+json", "User-Agent": "gh-review-comments-by-author-script/1.0"}
+
+def paginate(url: str, params: Optional[Dict[str, Any]], headers: Dict[str, str]) -> List[Dict[str, Any]]:
+    items: List[Dict[str, Any]] = []
+    while url:
+        resp = requests.get(url, params=params, headers=headers)
+        if resp.status_code != 200:
+            raise SystemExit(f"HTTP {resp.status_code} fetching {url}: {resp.text}")
+        page_data = resp.json()
+        if isinstance(page_data, list):
+            items.extend(page_data)
+        else:
+            # sometimes endpoints return an object wrapper
+            items.append(page_data)
+        # parse Link header for next
+        link = resp.headers.get("Link", "")
+        next_url = None
+        if link:
+            parts = link.split(",")
+            for part in parts:
+                if 'rel="next"' in part:
+                    # format: <https://api.github.com/...>; rel="next"
+                    start = part.find("<") + 1
+                    end = part.find(">", start)
+                    next_url = part[start:end]
+                    break
+        url = next_url
+        params = None  # subsequent pages: params already in next_url
+        time.sleep(SLEEP_ON_RATE)
+    return items
+
+def list_closed_prs(owner: str, repo: str, headers: Dict[str, str]) -> List[Dict[str, Any]]:
+    url = f"{API_BASE}/repos/{owner}/{repo}/pulls"
+    params = {"state": "closed", "per_page": PER_PAGE}
+    return paginate(url, params, headers)
+
+def get_pr(owner: str, repo: str, number: int, headers: Dict[str, str]) -> Dict[str, Any]:
+    url = f"{API_BASE}/repos/{owner}/{repo}/pulls/{number}"
+    resp = requests.get(url, headers=headers)
+    if resp.status_code != 200:
+        raise SystemExit(f"HTTP {resp.status_code} fetching PR {number}: {resp.text}")
+    return resp.json()
+
+def list_review_comments(owner: str, repo: str, pull_number: int, headers: Dict[str, str]) -> List[Dict[str, Any]]:
+    url = f"{API_BASE}/repos/{owner}/{repo}/pulls/{pull_number}/comments"
+    params = {"per_page": PER_PAGE}
+    return paginate(url, params, headers)
+
+def main():
+    if len(sys.argv) < 4:
+        print("Usage: GITHUB_TOKEN=xxx python get_review_comments_by_author_on_merged_prs.py owner repo comment_author")
+        sys.exit(1)
+
+    owner, repo, comment_author = sys.argv[1], sys.argv[2], sys.argv[3]
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        print("Set GITHUB_TOKEN environment variable with repo access")
+        sys.exit(1)
+
+    headers = get_auth_headers(token)
+
+    print(f"Listing closed PRs for {owner}/{repo}...")
+    closed_prs = list_closed_prs(owner, repo, headers)
+    print(f"Found {len(closed_prs)} closed PR(s). Scanning for merged PRs...")
+
+    results: List[Dict[str, Any]] = []
+
+    for pr_summary in closed_prs:
+        # PR summary may include merged_at, but to be safe fetch full PR to ensure correct merged_at and metadata
+        if not pr_summary.get("merged_at"):
+            continue  # skip unmerged
+        pr_number = pr_summary.get("number")
+        if pr_number is None:
+            continue
+
+        pr = get_pr(owner, repo, pr_number, headers)
+        if not pr.get("merged_at"):
+            continue
+
+        # fetch review comments for this PR
+        review_comments = list_review_comments(owner, repo, pr_number, headers)
+
+        # filter by comment author login
+        authored = [c for c in review_comments if c.get("user") and c["user"].get("login") == comment_author]
+        if not authored:
+            continue
+
+        # shape output (trim heavy fields if you want)
+        results.append({
+            "pr_number": pr_number,
+            "pr_title": pr.get("title"),
+            "pr_url": pr.get("html_url"),
+            "merged_at": pr.get("merged_at"),
+            "matched_count": len(authored),
+            "comments": [
+                {
+                    "id": c.get("id"),
+                    "body": c.get("body"),
+                    "path": c.get("path"),
+                    "position": c.get("position"),
+                    "commit_id": c.get("commit_id"),
+                    "created_at": c.get("created_at"),
+                    "updated_at": c.get("updated_at"),
+                    "url": c.get("html_url"),
+                } for c in authored
+            ]
+        })
+
+        print(f"Matched PR #{pr_number} — {len(authored)} comment(s) by {comment_author}")
+
+    print(f"\nDone. Found {len(results)} merged PR(s) with review comments by {comment_author}.\n")
+    print(json.dumps(results, indent=2))
+
+if __name__ == "__main__":
+    main()
+```
