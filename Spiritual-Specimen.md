@@ -266,6 +266,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And we will surely be patient against whatever harm you should cause us.
 
+>advised each other to truth and advised each other to patience
+
 >to be patient is better for you
 
 >A man cannot serve two masters
