@@ -2,6 +2,61 @@
 * https://editor.method.ac/
 * https://svg-edit.github.io/svgedit/releases/svg-edit-2.8.1/svg-editor.html
 
+### Comparison
+```
+title = "Open-source timeline+code vector animation tools (cross-platform) — SVG import/export only"
+date = "2025-11-02"
+
+[[tool]]
+name = "Glaxnimate"
+timeline_ui = true
+scripting = "Expression-like parameters; JSON import/export"
+platforms = "Linux; macOS; Windows"
+license = "GPL"
+github = "https://github.com/mbasaglia/glaxnimate"
+site = "https://glaxnimate.org"
+notes = "Vector-first timeline and layer editor; imports and exports SVG and Lottie/JSON; designed for programmatic workflows."
+llm_notes = """
+- Author prompts that produce SVGs structured for Glaxnimate: named layers, grouped vector parts, and anchor points positioned for rigging.
+- Emit JSON/Lottie-aware vector generation guidance so exported SVGs convert to keyframeable shapes and paths without manual rework.
+- Produce expression snippets or parameter maps for procedural motion (e.g., pathOffset, trim, morphable shapes) that Glaxnimate can interpret.
+- Create batch import scripts to map external SVG layer names into Glaxnimate layer IDs and apply initial keyframes.
+"""
+
+[[tool]]
+name = "Wick Editor"
+timeline_ui = true
+scripting = "JavaScript (in-editor)"
+platforms = "Linux; macOS; Windows"
+license = "MIT"
+github = "https://github.com/Wicklets/wick-editor"
+site = "https://www.wickeditor.com"
+notes = "Browser-first editor with desktop/Electron builds; supports vector drawing and a timeline with inline JS; supports importing and exporting SVG assets for timeline-driven vector animation."
+llm_notes = """
+- Generate clean SVG vectors from prompts that target animation-friendly topology (separate closed paths for fill regions; simple stroke outlines).
+- Produce SVG layer hierarchy and element IDs that map directly to timeline symbols and object instances.
+- Create JS snippets that wire SVG elements to timeline events, symbol swaps, and parameterized transforms.
+- Emit automated path simplification rules (tolerance, preserveCorners) and node reduction commands to reduce keyframe complexity.
+- Generate Lint/QA checks for SVGs (missing viewBox, non-decimal transforms, embedded raster data) before import.
+"""
+
+[[tool]]
+name = "Synfig Studio"
+timeline_ui = true
+scripting = "Python (extensions, batch processing)"
+platforms = "Linux; macOS; Windows"
+license = "GPL"
+github = "https://github.com/synfig/synfig"
+site = "https://www.synfig.org"
+notes = "Vector tweening engine with timeline/keyframe workflow and parametric vector objects; supports importing SVGs and working with vector parts for animation workflows."
+llm_notes = """
+- Generate decomposed vector part plans from character prompts (head/torso/limbs/controls) with anchor placement optimized for Synfig bones and switches.
+- Autogenerate Synfig .sif scene templates with prewired layers, parameters, and named bones ready for procedural animation.
+- Produce Python scripts to retime vector parameters, bake motion from high-level easing descriptions, and convert AI SVGs into Synfig layer groups.
+- Recommend path interpolation strategies (compatible with Synfig's spline handling) and vector clean-up rules to avoid undesirable tween artefacts.
+"""
+```
+
 ## Animation
 ### Example
 ```
