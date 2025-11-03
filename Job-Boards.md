@@ -952,6 +952,19 @@ footer:
 
 ## Non-Profit
 
+### Volunteering
+#### Public source-code org pages
+
+| Organization | Primary public code org / repo URL | License (codebase level / typical) |
+|---|---|---|
+| GiveWell | https://github.com/givewell | Varies by repository (licenses differ across projects) |
+| WestEd | https://github.com/wested | Varies by repository (licenses differ across projects) |
+| Cloud4Good | https://github.com/cloud4good | Varies by repository (company projects use mixed open / proprietary licenses) |
+| CiviCRM | https://github.com/civicrm/civicrm-core | AGPLv3 (CiviCRM core is AGPL-licensed) |
+| Foundation for California Community Colleges | https://github.com/FoundationCCC | Varies by repository (typical edu/nonprofit projects use permissive licenses) |
+| Code.org | https://github.com/code-dot-org | Apache-2.0 (primary Code.org projects use Apache 2.0) |
+| Code for America | https://github.com/codeforamerica | Varies by repository (many projects use MIT or Apache-2.0; some differ) |
+
 ### Categories
 #### EdTech
 | Organization       | Focus Area                                          | Year Founded | Website                                      |
