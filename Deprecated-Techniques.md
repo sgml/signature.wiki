@@ -1530,7 +1530,7 @@ java_projects_targeted_adobe_air:
 * https://nvd.nist.gov/vuln/detail/CVE-2007-5923
 * https://www.nccoe.nist.gov/sites/default/files/2023-07/zta-nist-sp-1800-35b-preliminary-draft-3.pdf
 
-## Spring
+## Spring MVC
 ```
 +-------------------+     +---------------------+     +-------------------+
 |  Event Publisher  | --> |     Interceptor     | --> |   Event Listener  |
