@@ -5,6 +5,32 @@
 * Configuration impact testing, regression analysis
 * mtu "56k modem"
 
+## Public IPs
+```
+# Simple list of well-known non-DNS public IPs
+# Use only protocol-appropriate queries and respect provider rate limits
+
+[[ip]]
+address = "169.254.169.254"
+service = "Cloud instance metadata (link-local)"
+notes = "Metadata service on cloud instances; not routable on the public internet"
+
+[[ip]]
+address = "132.163.96.1"
+service = "NIST public NTP"
+notes = "NIST time server; use NTP protocol and follow NIST usage guidance"
+
+[[ip]]
+address = "132.163.97.1"
+service = "NIST public NTP"
+notes = "NIST time server; use NTP protocol and follow NIST usage guidance"
+
+[[ip]]
+address = "216.239.32.10"
+service = "Google diagnostic / authoritative"
+notes = "Vendor diagnostic/authoritative test IPs; consult vendor docs for intended use"
+```
+
 ## Definitions
 
 ### Wi-Fi Configuration Overview (ASCII Only)
