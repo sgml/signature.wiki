@@ -2038,6 +2038,27 @@ if __name__ == "__main__":
     raise SystemExit(_handle_command(sys.argv[1:]))
 ```
 
+## Design Patterns
+```
+from flask.signals import request_started
+
+# Interceptor: logs and transforms signal payload
+def interceptor(sender, **kwargs):
+    print(f"[Interceptor] Sender: {sender}, Payload: {kwargs}")
+    kwargs["intercepted"] = True
+    receiver(sender, **kwargs)
+
+# Receiver: reacts to signal
+def receiver(sender, **kwargs):
+    print(f"[Receiver] Got signal from {sender} with {kwargs}")
+
+# Connect interceptor instead of receiver directly
+request_started.connect(interceptor)
+
+# Emit signal
+request_started.send("app")
+```
+
 ## Inspecting Pub/Sub
 ```
 """
