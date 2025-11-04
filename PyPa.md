@@ -2038,6 +2038,84 @@ if __name__ == "__main__":
     raise SystemExit(_handle_command(sys.argv[1:]))
 ```
 
+## Inspecting Pub/Sub
+```
+"""
+Trace Flask Signal Receivers Using `inspect`
+--------------------------------------------
+
+This module demonstrates how to introspect Flask signal receivers using Python's `inspect` module.
+It is designed as a modulino: usable both as an importable module and a standalone script.
+
+Key Concepts:
+- Flask signals are instances of `blinker.base.Signal`.
+- Each signal exposes a `.receivers` dictionary mapping receiver IDs to callable functions.
+- The `inspect` module can extract metadata from these receivers for debugging and audit purposes.
+
+Usage:
+    from flask.signals import request_started
+    import inspect
+
+    for receiver_id, receiver in request_started.receivers.items():
+        print(f"Receiver ID: {receiver_id}")
+        print(f"Function name: {receiver.__name__}")
+        print(f"Module: {inspect.getmodule(receiver)}")
+        print(f"Signature: {inspect.signature(receiver)}")
+
+        try:
+            source_file = inspect.getsourcefile(receiver)
+            source_lines, start_line = inspect.getsourcelines(receiver)
+            print(f"Defined in: {source_file}, line {start_line}")
+            print("Source code:")
+            print("".join(source_lines))
+        except OSError:
+            print("Source not available (possibly built-in or dynamically generated)")
+
+Modulino Pattern:
+    if __name__ == "__main__":
+        # Example: trace all receivers for `request_started`
+        trace_signal(request_started)
+
+    def trace_signal(signal):
+        for _, receiver in signal.receivers.items():
+            print(f"Function: {receiver.__name__}")
+            print(f"Module: {inspect.getmodule(receiver)}")
+            print(f"Signature: {inspect.signature(receiver)}")
+"""
+
+import inspect
+from flask.signals import request_started
+
+def trace_signal(signal):
+    for receiver_id, receiver in signal.receivers.items():
+        print(f"\nReceiver ID: {receiver_id}")
+        print(f"Function name: {receiver.__name__}")
+        print(f"Module: {inspect.getmodule(receiver)}")
+        print(f"Signature: {inspect.signature(receiver)}")
+        try:
+            source_file = inspect.getsourcefile(receiver)
+            source_lines, start_line = inspect.getsourcelines(receiver)
+            print(f"Defined in: {source_file}, line {start_line}")
+            print("Source code:")
+            print("".join(source_lines))
+        except OSError:
+            print("Source not available (possibly built-in or dynamically generated)")
+
+# Signal Hello World setup
+hello_called = []
+
+def hello_receiver(sender, **extra):
+    print("Hello, World! Signal received.")
+    hello_called.append(True)
+
+request_started.connect(hello_receiver)
+
+if __name__ == "__main__":
+    trace_signal(request_started)
+    request_started.send("manual-trigger")
+    assert hello_called, "Hello receiver was not called"
+```
+
 ## arguments
 * https://linux.die.net/diveintopython/html/power_of_introspection/optional_arguments.html
 
