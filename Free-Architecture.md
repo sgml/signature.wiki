@@ -3,6 +3,62 @@
 * https://www.diagrams.net/blog/c4-modelling
 * https://www.programmersought.com/article/46825315561/
 
+## Gang of Four
+### Observer + Interceptor Flow Diagram
+```
+                          +---------------------+
+                          |      Publisher      |
+                          |     (Subject)       |
+                          +---------------------+
+                                     |
+                                     |  notify(event)
+                                     v
+                          +---------------------+
+                          |     Interceptor     |
+                          | (InterceptingFilter)|
+                          +---------------------+
+                                     |
+                                     |  forward(event)
+                                     v
+                          +---------------------+
+                          |      Subscriber     |
+                          |      (Observer)     |
+                          +---------------------+
+
+Legend:
+- Observer Pattern: Publisher → Subscriber
+- Interceptor Pattern: Interceptor inserted between Publisher and Subscriber
+- Interceptor can:
+    • Inspect or modify the event
+    • Block or short-circuit the dispatch
+    • Log, transform, or enrich the message
+```
+
+### Observer + Interceptor Venn Diagram
+
+```
+          +--------------------+
+          |     Observer       |
+          |  (reacts to event) |
+          +--------------------+
+                   /\
+                  /  \
+                 /    \
+                /      \
+               /        \
+              /          \
+             /            \
+            /              \
+           /                \
++--------------------+     +----------------------+
+|   Interceptor      |<--->|   Shared Concerns    |
+| (filters event)    |     |  - Message awareness |
++--------------------+     |  - Decoupled wiring  |
+                           |  - Cross-cutting     |
+                           |    behavior          |
+                           +----------------------+
+```
+
 ## TLD
 * http://napzo.com/create-free-website/
 * http://genrontech.com/top-10-free-domain-name-registration-website/
