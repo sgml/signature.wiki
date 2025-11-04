@@ -1,3 +1,109 @@
+## Prevention
+```
+# Calisthenics-focused finger and toe strength program (TOML)
+# Use progressive loading, warm-ups, and 48-72h tendon recovery between intense sessions.
+
+title = "Calisthenics Digit Strength Program"
+sport = "Calisthenics"
+focus = ["finger_strength", "toe_strength", "balance", "injury_prevention"]
+
+[[skills]]
+name = "One-arm pull-up"
+type = "finger"
+priority = "high"
+notes = "Requires maximal grip and fingertip control"
+
+[[skills]]
+name = "Front lever"
+type = "finger"
+priority = "high"
+notes = "Open-hand and edge control on pull bar or rings"
+
+[[skills]]
+name = "Planche"
+type = "finger"
+priority = "high"
+notes = "Wrist/finger pressure modulation for balance"
+
+[[skills]]
+name = "Pistol squat"
+type = "toe"
+priority = "medium"
+notes = "Forefoot and toe engagement for single-leg stability"
+
+[[finger_drills]]
+name = "Edge hangs"
+protocol = "Progressive time and edge size; multiple sets of 7-10s holds"
+sets = 6
+rest_seconds = 90
+intensity = "submaximal -> progress"
+
+[[finger_drills]]
+name = "Weighted fingertip holds"
+protocol = "Add small weight; short holds (5-8s)"
+sets = 4
+rest_seconds = 120
+intensity = "moderate"
+
+[[finger_drills]]
+name = "Towel/pinch hangs"
+protocol = "Hang from towels or pinch block to load thumb and pinch grip"
+sets = 5
+rest_seconds = 90
+intensity = "moderate"
+
+[[finger_drills]]
+name = "Fingertip push-ups"
+protocol = "Short sets focusing on control and wrist alignment"
+sets = 5
+reps = 6
+rest_seconds = 60
+intensity = "submaximal"
+
+[[toe_drills]]
+name = "Short-foot raises"
+protocol = "Elevate arch by contracting intrinsic foot muscles; hold 5-10s"
+sets = 4
+reps = 10
+rest_seconds = 45
+intensity = "low-moderate"
+
+[[toe_drills]]
+name = "Toe curls with towel"
+protocol = "Scrunch towel under toes; 3-4 sets"
+sets = 4
+reps = 12
+rest_seconds = 45
+intensity = "low-moderate"
+
+[[toe_drills]]
+name = "Single-toe balance holds"
+protocol = "Balance on forefoot/toes; progress time or add instability"
+sets = 4
+hold_seconds = 20
+rest_seconds = 60
+intensity = "moderate"
+
+[[toe_drills]]
+name = "Loaded toe raises"
+protocol = "Standing toe raises with added load; slow eccentrics"
+sets = 4
+reps = 8
+rest_seconds = 90
+intensity = "moderate"
+
+[[programming]]
+frequency_per_week = 3
+session_structure = "Warm-up; skill practice; 2-4 finger drills; 2-3 toe drills; accessory; cool-down"
+progression = "Increase time, decrease edge size, add weight, or increase reps every 2-3 weeks"
+notes = "Prioritize tendon-friendly volume: many short holds rather than single max attempts"
+
+[[injury_hygiene]]
+warmup = ["wrist circles", "finger swings", "ankle mobility", "light hangs"]
+recovery = ["48-72h between high-intensity tendon sessions", "eccentric tendon work", "deload week every 4-6 weeks"]
+warnings = ["Progress slowly", "Avoid sudden maximal loading", "Stop if joint pain (not tendon soreness) occurs"]
+```
+
 ## Antidotes
 | Factor              | Example Description                          | Keywords / Phrases                        | Reason for Enforcement                                      | Helpful Foods                          |
 |---------------------|----------------------------------------------|-------------------------------------------|-------------------------------------------------------------|----------------------------------------|
