@@ -1530,6 +1530,14 @@ java_projects_targeted_adobe_air:
 * https://nvd.nist.gov/vuln/detail/CVE-2007-5923
 * https://www.nccoe.nist.gov/sites/default/files/2023-07/zta-nist-sp-1800-35b-preliminary-draft-3.pdf
 
+## Spring
+```
++-------------------+     +---------------------+     +-------------------+
+|  Event Publisher  | --> |     Interceptor     | --> |   Event Listener  |
+| (ApplicationEvent)|     | (HandlerInterceptor)|     |  (@EventListener) |
++-------------------+     +---------------------+     +-------------------+
+```
+
 ## MVC
 * https://wiki.base22.com/btg/how-to-setup-spring-mvc-in-a-web-app-fast-47513699.html
 * https://www.digitalocean.com/community/tutorials/spring-mvc-tutorial
