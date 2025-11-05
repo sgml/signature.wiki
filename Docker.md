@@ -99,6 +99,92 @@ philosophy = "Service readiness must be externally verifiable"
 principle = "Use protocol-native health signaling"
 ````
 
+## Directory Structure
+```
+project-name/
+├── Dockerfile
+├── docker-compose.yml
+├── .envrc
+├── services/
+│   ├── api/
+│   │   ├── .envrc
+│   │   ├── package.json
+│   │   └── src/
+│   └── worker/
+│       ├── .envrc
+│       ├── package.json
+│       └── src/
+```
+
+## Generic Dockerfile
+```
+# Base image is expected to be set via .envrc
+ARG BASE_IMAGE
+FROM ${BASE_IMAGE}
+
+# Set working directory
+ARG SERVICE_PATH
+WORKDIR /app
+
+# Optional: copy manifest files first for caching
+COPY ${SERVICE_PATH}/. ./
+
+# Optional: install dependencies if defined
+ARG INSTALL_CMD
+RUN if [ -n "$INSTALL_CMD" ]; then eval "$INSTALL_CMD"; fi
+
+# Optional: expose port if defined
+ARG EXPOSE_PORT
+EXPOSE ${EXPOSE_PORT:-3000}
+
+# Optional: define healthcheck if provided
+ARG HEALTHCHECK_CMD
+HEALTHCHECK CMD ${HEALTHCHECK_CMD:-true}
+
+# Default entrypoint
+ARG START_CMD
+CMD ["sh", "-c", "${START_CMD}"]
+```
+
+## docker-compose.yaml Structure
+```
+version: '3.8'
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: ${SERVICE_PATH}
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: postgres://user:pass@db:5432/mydb
+    depends_on:
+      - db
+
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SERVICE_PATH: ${SERVICE_PATH}
+    environment:
+      QUEUE_URL: amqp://rabbitmq
+
+  db:
+    image: postgres:15
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: pass
+      POSTGRES_DB: mydb
+
+volumes:
+  pgdata:
+```
+
 ## Public vs Private
 
 | Feature Area             | Public Docker Account                          | Private Docker Account                          |
