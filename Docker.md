@@ -185,7 +185,30 @@ volumes:
   pgdata:
 ```
 
-## Public vs Private
+### Dockerization Time Estimate for Multi-Service GitHub Repos
+
+| Phase                      | Description                                                                 | Estimated Time |
+|---------------------------|------------------------------------------------------------------------------|----------------|
+| Repo Analysis             | Review structure, dependencies, and runtime contracts for each repo         | 1-2 hours      |
+| Dockerfile Creation       | Write shared or service-specific Dockerfiles                                 | 2-3 hours      |
+| Compose Orchestration     | Create docker-compose.yml with service wiring, volumes, ports, env vars      | 1-2 hours      |
+| .envrc Integration        | Add scoped .envrc files to declare build context and runtime overlays        | 1 hour         |
+| Volume and Secrets Setup  | Configure Postgres persistence, credentials, and init scripts                | 1-2 hours      |
+| Healthchecks and Probes   | Add readiness/liveness checks for web and microservice                       | 1 hour         |
+| Build and Debug           | Run builds, fix dependency/context issues, verify inter-service connectivity | 2-3 hours      |
+| CI/CD Hooks (Optional)    | Add GitHub Actions or pipeline triggers for build/test/deploy                | 2-4 hours      |
+
+#### Total Estimated Time:
+- Minimum: approximately 9 hours
+- Typical: approximately 12 hours
+- Maximum: approximately 16 hours
+
+#### Modifiers:
+- Add time for missing entrypoints, hardcoded secrets, or refactoring
+- Reduce time with shared Dockerfile, .envrc overlays, and clean repo discipline
+
+
+## Public vs Private Docker
 
 | Feature Area             | Public Docker Account                          | Private Docker Account                          |
 |--------------------------|--------------------------------------------------|--------------------------------------------------|
