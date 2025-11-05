@@ -535,6 +535,21 @@ except urllib3.exceptions.ConnectionResetError:
 
 </pre>
 
+## Guard Clause Pattern
+```
+result_a = None
+try:
+    result_a = method_a()
+except Exception as e:
+    handle_error_a(e)
+    return  # or raise
+
+try:
+    result_b = method_b(result_a)
+except Exception as e:
+    handle_error_b(e)
+```
+
 ### Use finally to print logs and timing statistics
 <pre>
     try:
