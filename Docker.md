@@ -1,3 +1,104 @@
+## Lessons
+```
+[nodejs.anti_patterns]
+
+[nodejs.anti_patterns.installing_dev_dependencies_in_production]
+description = "Dev dependencies included in production image"
+impact = "Bloats image, exposes unnecessary tools"
+
+[nodejs.anti_patterns.rebuilding_node_modules_every_build]
+description = "Reinstalls dependencies after copying full source"
+impact = "Breaks layer caching, slows builds"
+
+[nodejs.anti_patterns.running_as_root]
+description = "Container runs with root privileges"
+impact = "Security risk, violates least privilege"
+
+[nodejs.anti_patterns.using_latest_tag]
+description = "Unpinned Node.js version"
+impact = "Unpredictable builds, upstream breakage"
+
+[nodejs.anti_patterns.not_using_multistage_builds]
+description = "Single-stage Dockerfile includes build artifacts"
+impact = "Larger image, reduced audit clarity"
+
+[nodejs.anti_patterns.daemon_over_http]
+description = "Docker daemon exposed via plain HTTP (e.g., tcp://host:2375)"
+impact = "Unauthenticated root access, critical security risk"
+
+---
+
+[nodejs.design_theorems]
+
+[nodejs.design_theorems.layering_theorem]
+philosophy = "Layering should reflect dependency volatility"
+principle = "Stable layers precede volatile ones for cache reuse"
+
+[nodejs.design_theorems.privilege_boundary]
+philosophy = "Containers must operate within least privilege"
+principle = "Execution context must be explicitly bounded"
+
+[nodejs.design_theorems.environmental_separation]
+philosophy = "Configuration must be externalized"
+principle = "Behavioral variance driven by declarative inputs"
+
+[nodejs.design_theorems.build_composition]
+philosophy = "Build stages reflect semantic roles"
+principle = "Separate artifact generation from runtime execution"
+
+[nodejs.design_theorems.health_visibility]
+philosophy = "Health must be externally observable"
+principle = "Use explicit probes for readiness/liveness"
+
+---
+
+[postgresql.anti_patterns]
+
+[postgresql.anti_patterns.persist_data_in_container]
+description = "Data stored inside ephemeral container"
+impact = "Data loss on container removal"
+
+[postgresql.anti_patterns.hardcoded_credentials]
+description = "Secrets embedded in Dockerfile or Compose"
+impact = "Credential leakage, poor secret hygiene"
+
+[postgresql.anti_patterns.no_performance_tuning]
+description = "Default settings used in production"
+impact = "Suboptimal throughput and memory usage"
+
+[postgresql.anti_patterns.using_latest_tag]
+description = "Unpinned Postgres version"
+impact = "Upstream changes break reproducibility"
+
+[postgresql.anti_patterns.exposing_port_publicly]
+description = "Port 5432 exposed to internet"
+impact = "Remote attack surface for database access"
+
+---
+
+[postgresql.design_theorems]
+
+[postgresql.design_theorems.persistence_boundary]
+philosophy = "Data lifecycle must be decoupled from container lifecycle"
+principle = "Use external volumes for stateful services"
+
+[postgresql.design_theorems.credential_abstraction]
+philosophy = "Secrets must be abstracted from image logic"
+principle = "Inject credentials ephemerally and securely"
+
+[postgresql.design_theorems.version_stability]
+philosophy = "Versioning must be explicit and immutable"
+principle = "Pin versions for reproducibility and upgrade control"
+
+[postgresql.design_theorems.bootstrap_contract]
+philosophy = "Initialization must be declarative and idempotent"
+principle = "Provision schema/users via entrypoint contracts"
+
+[postgresql.design_theorems.operational_visibility]
+philosophy = "Service readiness must be externally verifiable"
+principle = "Use protocol-native health signaling"
+````
+
 ## Public vs Private
 
 | Feature Area             | Public Docker Account                          | Private Docker Account                          |
