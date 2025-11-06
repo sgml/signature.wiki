@@ -2,6 +2,62 @@
 * https://owasp.org/www-chapter-vancouver/assets/presentations/2020-01_Attacking_and_Securing_JWT.pdf
 * https://www.f5.com/labs/articles/threat-intelligence/api-authentication-incidents-2020-apr-vol2
 
+## Rate Limiting
+```
+    +-----------------------------------+
+    |        LOGON TRANSACTION          |
+    +-----------------------------------+
+                 |
+                 v
+    +-----------------------------------+
+    |  EXTRACT IDENTIFIERS              |
+    |  (USER ID, TERMINAL ADDRESS/IP)   |
+    +-----------------------------------+
+                 |
+                 v
+    +-----------------------------------+
+    |  QUERY FAILURE LEDGERS            |
+    |  (USER BUCKET, NODE BUCKET, COMBO)|
+    +-----------------------------------+
+                 |
+         +-------+-------+
+         |               |
+         v               v
+  [CRITICAL LIMIT BREACHED]   [ELSE: CONTINUE EVALUATION]
+         |                           |
+         v                           v
++---------------------------+   +---------------------------+
+|  IMPOSE TEMPORARY LOCKOUT |   |  [MAJOR ALARM?]           |
+|  (ACCOUNT FROZEN, LOGOUT) |   +---------------------------+
++---------------------------+               |
+         |                                   v
+         v                         +---------------------------+
+  GENERATE OPERATOR ALERT         |  REQUIRE HUMAN VERIFICATION|
+  (NOTIFY OWNER VIA OUT-OF-BAND)  |  (OPERATOR CHALLENGE/PROOF)|
+                                   |  APPLY LINEAR BACKOFF     |
+                                   +---------------------------+
+                                            |
+                                            v
+                                      +-------------+
+                                      | [MINOR?]    |
+                                      +-------------+
+                                            |
+                         +------------------+------------------+
+                         |                                     |
+                         v                                     v
+            +---------------------------+           +-----------------------+
+            |  APPLY SOFT THROTTLE      |           |  ALLOW AUTHENTICATION |
+            |  (INSERT SMALL DELAY)    |           |  ATTEMPT (CLEAR/LOG)  |
+            +---------------------------+           +-----------------------+
+                         |                                     |
+                         v                                     v
+                       STOP                             ON FAILURE: RECORD
+                                                          IN LEDGERS
+                                                     ON SUCCESS: PURGE RECENT
+                                                          FAILURE ENTRIES
+                                                          STOP
+```
+
 ## Cert Friction
 | Failure Mode                        | Mitigation Overlay                  | mTLS Complexity (sec) | Docker Limitations (sec) |
 |------------------------------------|-------------------------------------|------------------------|---------------------------|
