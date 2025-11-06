@@ -1,3 +1,22 @@
+## Wireframe-Only Video Games (1986–1996)
+### Grouped by release year. No polygonal fill, no texture mapping, no full 3D engines.
+
+| Title               | Year | Platforms                  | MS-DOS Port | Emulator           | Developer             | Publisher             | Programmer(s)             |
+|---------------------|------|----------------------------|-------------|--------------------|------------------------|------------------------|----------------------------|
+| Elite               | 1986 | C64, BBC Micro, Apple II   | Yes         | (DOSBox, VICE)     | David Braben, Ian Bell | Acornsoft, Firebird    | David Braben, Ian Bell     |
+| Mercenary           | 1986 | C64, Atari 8-bit           | Yes         | (VICE, Altirra)    | Novagen Software       | Novagen Software       | Paul Woakes                |
+| Cholo               | 1986 | C64, ZX Spectrum           | No          | (VICE, Fuse)       | Solid Image Ltd        | Firebird               | Glyn Williams              |
+| Starglider          | 1986 | Amiga, Atari ST            | Yes         | (FS-UAE, Hatari)   | Argonaut Software      | Rainbird               | Jez San                    |
+| Sentinel            | 1986 | C64, ZX Spectrum           | No          | (VICE, Fuse)       | Geoff Crammond         | Firebird               | Geoff Crammond             |
+| Driller             | 1987 | C64, Amiga, Atari ST       | Yes         | (VICE, FS-UAE)     | Major Developments     | Incentive Software     | Chris Andrew, Ian Andrew   |
+| Stellar 7           | 1987 | C64, DOS                   | Yes         | (DOSBox, VICE)     | Damon Slye             | Penguin Software       | Damon Slye                 |
+| Dark Side           | 1988 | C64, Amiga, Atari ST       | Yes         | (VICE, FS-UAE)     | Major Developments     | Incentive Software     | Chris Andrew, Ian Andrew   |
+| Total Eclipse       | 1988 | C64, Amiga, Atari ST       | Yes         | (VICE, FS-UAE)     | Major Developments     | Incentive Software     | Chris Andrew, Ian Andrew   |
+| Battle Command      | 1990 | Amiga, Atari ST            | Yes         | (FS-UAE, Hatari)   | Realtime Games         | Ocean Software         | Realtime team              |
+| Hunter              | 1991 | Amiga, Atari ST            | No          | (FS-UAE, Hatari)   | Activision             | Activision             | Paul Holmes                |
+| Tempest             | 1981/1994 | Arcade, Jaguar       | No          | (MAME, A7800)      | Atari Inc              | Atari                  | Dave Theurer               |
+| Battlezone          | 1980/1986 | Arcade, DOS           | Yes         | (MAME, DOSBox)     | Atari Inc              | Atari                  | Ed Rotberg                 |
+
 ## Editors
 * https://editor.method.ac/
 * https://svg-edit.github.io/svgedit/releases/svg-edit-2.8.1/svg-editor.html
