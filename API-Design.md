@@ -1,5 +1,79 @@
-# Anti-Patterns
-## Articles Criticizing the Legacy Payflow Pro API of PayPal
+## Game Controller API
+```
+[when green flag clicked]
+└─ [set isGrounded to true]
+   [set lastGroundedTime to 0]
+   [set lastJumpDown to -INF]
+   [set jumpBuffered to false]
+
+[when I receive ⟨jump-down⟩]
+└─ [if <(isGrounded) OR <(timer - lastGroundedTime) <= COYOTE_MS>> then
+     └─ call ⟨performJump⟩
+   else
+     └─ set jumpBuffered to true
+   ]
+
+[when I receive ⟨jump-up⟩]
+└─ set lastJumpUp to (timer)
+
+-----------------------------------------
+define performJump
+└─ set holdMs to clamp((timer - lastJumpDown), 0, MAX_CHARGE_MS)
+   set charge to CHARGE_CURVE( holdMs / MAX_CHARGE_MS )
+   set initialImpulse to (MIN_IMPULSE + (MAX_IMPULSE - MIN_IMPULSE) * charge)
+   set velocity_y to initialImpulse
+   set isGrounded to false
+   set jumpBuffered to false
+
+-----------------------------------------
+when [forever]   ← per-frame loop (each frame)
+└─ if <(velocity_y) > 0> then
+     └─ if <(jumpHeld) = true> then
+          └─ set gravity to GRAVITY_RISE
+             set damping to RISE_DAMPING
+        else
+          └─ set gravity to GRAVITY_RISE_RELEASE
+             set damping to RISE_DAMPING
+   else
+     └─ set gravity to GRAVITY_FALL
+        set damping to FALL_DAMPING
+
+   └─ set velocity_y to (velocity_y + gravity * deltaTime)
+   └─ set velocity_y to (velocity_y * damping)
+
+   └─ if <(velocity_y) < TERMINAL_VELOCITY> then
+        └─ set velocity_y to (velocity_y + (TERMINAL_VELOCITY - velocity_y) * 0.2)
+   └─ set y to (y + velocity_y * deltaTime + SUBPIXEL_ACCUMULATOR(deltaTime))
+
+   └─ if <contactedGround?> then
+        └─ set isGrounded to true
+           set lastGroundedTime to (timer)
+           set velocity_y to 0
+
+   └─ if <(jumpBuffered) AND ((isGrounded) OR ((timer - lastGroundedTime) <= COYOTE_MS))> then
+        └─ call ⟨performJump⟩
+
+-----------------------------------------
+REPORTERS (read from vars.xml conceptually)
+└─ MAX_CHARGE_MS  ← document('vars.xml')/vars/MAX_CHARGE_MS
+└─ MIN_IMPULSE    ← document('vars.xml')/vars/MIN_IMPULSE
+└─ MAX_IMPULSE    ← document('vars.xml')/vars/MAX_IMPULSE
+└─ COYOTE_MS      ← document('vars.xml')/vars/COYOTE_MS
+└─ GRAVITY_RISE   ← document('vars.xml')/vars/GRAVITY_RISE
+└─ GRAVITY_RISE_RELEASE ← document('vars.xml')/vars/GRAVITY_RISE_RELEASE
+└─ GRAVITY_FALL   ← document('vars.xml')/vars/GRAVITY_FALL
+└─ TERMINAL_VELOCITY ← document('vars.xml')/vars/TERMINAL_VELOCITY
+└─ RISE_DAMPING   ← document('vars.xml')/vars/RISE_DAMPING
+└─ FALL_DAMPING   ← document('vars.xml')/vars/FALL_DAMPING
+
+NOTES
+└─ CHARGE_CURVE and SUBPIXEL_ACCUMULATOR are custom reporters to implement in engine.
+└─ Treat vars.xml as the single source of tuning values; update it to tweak behavior.
+```
+
+
+## Anti-Patterns
+### Articles Criticizing the Legacy Payflow Pro API of PayPal
 
 1. **"Payflow Pro Gateway: Legacy Payment Processing Woes"**
    - This article discusses the outdated nature of the Payflow Pro gateway, including its limited features and the challenges of integrating it with modern systems.
@@ -17,7 +91,7 @@
    - This piece critiques the legacy status of Payflow Pro and the need for businesses to consider more modern alternatives.
    - [Read more](https://www.paymentdepot.com/blog/payflow-pro-review/)
 
-# Living Without Sessions
+## Living Without Sessions
 
 When we talk about sessions in Web app development, we're usually talking about server stored data about a particular client. Some Web frameworks use session state to track and hold information about the user throughout their journey through the site, however they go against the RESTful principles and should really be treated as a bug.
 
