@@ -1,3 +1,91 @@
+## Test Coverage
+```
+===============================================================================
+README: Locust + pytest — Anti-patterns, Risks, and Practical Alternatives
+===============================================================================
+
+OVERVIEW
+--------
+This document describes common anti-patterns when combining Locust (load
+testing) with pytest (functional/unit testing), explains why they are harmful,
+and recommends pragmatic alternatives and guardrails for maintainable test
+engineering.
+
+ANTI-PATTERNS
+-------------
+1) Test runner confusion and discovery problems
+   - Mixing pytest test functions and Locust user tasks breaks mental model:
+     pytest's collection/assertion model != Locust's long-lived user model.
+   - Result: fragile runs, misleading failures, and brittle CI integration.
+
+2) Duplication of intent and misused abstractions
+   - Copying pytest functional tests into Locust tasks brings heavy assertions
+     and fixtures into load runs.
+   - Result: distorted performance signals from test-harness work, not SUT.
+
+3) False confidence from functional-to-load reuse
+   - Passing pytest coverage as "we load-tested this" is misleading.
+   - Result: concurrency, pacing, session state under load stay untested.
+
+4) Resource and timing skew
+   - Synchronous pytest patterns, heavy fixtures, or per-request asserts cause
+     GC, DB-connection, or test-harness contention that contaminates metrics.
+
+5) Test lifecycle and side-effect mismanagement
+   - Reusing mutating pytest fixtures across many virtual users pollutes state
+     and produces non-reproducible, flaky scenarios.
+
+6) CI and scaling anti-patterns
+   - Embedding Locust inside pytest in CI hinders distributed orchestration,
+     complicates scaling, and produces noisy failures.
+
+PRACTICAL ALTERNATIVES
+----------------------
+- Keep concerns separated:
+  * pytest => correctness, fast unit and deterministic functional tests.
+  * Locust => realistic user behaviour, pacing, concurrency, and throughput.
+- Extract reusable, framework-agnostic helpers:
+  * HTTP client wrappers, serializers, login helpers used by both suites.
+  * Avoid pytest fixtures inside Locust user classes.
+- Make Locust tasks minimal:
+  * No heavy assertions; log responses for offline analysis.
+  * Add realistic pacing, jitter, and session reuse.
+- Use idempotent setup/cleanup for load tests:
+  * Per-user ephemeral data or isolated test tenants.
+- Dedicated pipelines:
+  * Run load tests in separate CI jobs/environments with their own metrics,
+    thresholds, and failure criteria.
+
+GUIDELINES & GUARDRAILS
+-----------------------
+- Do not assert on high-concurrency paths inside Locust. Use passive checks and
+  separate correctness test runs.
+- Limit shared mutable fixtures; prefer read-only fixtures or per-user
+  provisioning that is explicitly torn down.
+- Instrument extensively: collect headers, timings, and server-side trace IDs.
+- Use conservative caps and stop conditions when probing production:
+  * max attempts, burst caps, cool-downs, jitter, and explicit stop-on-lockout.
+- Treat rate testing as measurement, not verification. Report observed
+  thresholds and hysteresis rather than binary pass/fail.
+
+SAMPLE WORKFLOW (recommended)
+----------------------------
+1) Implement HTTP client helpers (login, token refresh) in a small library.
+2) Write pytest tests that exercise correctness using that library.
+3) Implement Locust users that call the same library but avoid assertions.
+4) Run Locust in dedicated environment; collect metrics and response logs.
+5) Analyze artifacts; map load thresholds to SLOs and remediation steps.
+
+CONCLUSION
+----------
+Combining pytest and Locust directly is an anti-pattern when it mixes
+execution models and responsibilities. Keep testing layers separated,
+share non-test harness code, and design load scenarios to be lightweight,
+idempotent, and observability-rich.
+
+===============================================================================
+```
+
 ## Rate Limit Testing
 ```
 """
