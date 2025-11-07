@@ -1,3 +1,18 @@
+## ASCII Rendering
+```
++----------------------+------------------------+--------------------------+-----------------------+------------------------+------------------+------------------------------+----------------------------+
+| Console              | Text Rendering Support | Character Placement      | Memory Access         | Dev Tooling            | Complexity Level | HDMI-Compatible SoC Exists? | Notable Emulators         |
++----------------------+------------------------+--------------------------+-----------------------+------------------------+------------------+------------------------------+----------------------------+
+| C64                  | Full PETSCII support   | Direct screen RAM        | Easy (poke/peek)      | BASIC, 6502 ASM        | Low              | Yes (THEC64, MiSTer, FPGA)   | VICE, Hoxs64, Frodo        |
+| Apple II             | Full ASCII support     | Direct text screen       | Easy (screen memory)  | BASIC, 6502 ASM        | Low              | Yes (Apple II FPGA, MiSTer)  | AppleWin, LinApple         |
+| Apple Lisa           | Full bitmap/text modes | High-level APIs          | Easy (Lisa OS)        | Pascal, Lisa Toolkit   | Low              | Partial (LisaEm + HDMI SBC) | LisaEm                     |
+| Atari 800            | Full ATASCII support   | Direct screen memory     | Easy (memory-mapped)  | BASIC, 6502 ASM        | Low              | Yes (MiSTer, Atari FPGA)     | Altirra, Atari800Win       |
+| Commodore Amiga      | Full text/bitmap modes | Flexible placement       | Medium (bitplanes)    | C, AmigaBASIC, ASM     | Low–Medium       | Yes (MiSTer, A500 Mini)      | WinUAE, FS-UAE, Amiberry   |
+| Sega Saturn          | Full bitmap/text modes | Flexible placement       | Complex (dual CPU)    | C, assembly            | Low–Medium       | Yes (Fenrir, MODE, MiSTer)   | Mednafen, Yabause, Kronos  |
+| Sega Dreamcast       | Full text/bitmap modes | High-level APIs          | Easy (Windows CE, KOS)| C/C++                  | Low              | Yes (GDEMU + HDMI adapters)  | Redream, Flycast, Demul    |
++----------------------+------------------------+--------------------------+-----------------------+------------------------+------------------+------------------------------+----------------------------+
+```
+
 ## Assembly Game Design
 ```
 (tradeoffs
