@@ -1,3 +1,17 @@
+## Bad use of JIRA for Project Managment
+
+| Anti-Pattern                   | Plugin That Adds Controls                                                               | Price (Cloud, Monthly) |
+|-------------------------------|------------------------------------------------------------------------------------------|-------------------------|
+| No Workflow Discipline        | Jira Workflow Toolbox - Enforces conditional transitions, status logic, and validation  | From $10               |
+| Overloading with Custom Fields| Scriptrunner for Jira - Automates field cleanup and enforces field usage policies       | From $10               |
+| Uncontrolled Issue Creation   | Elements Connect - Adds structured intake forms and field dependencies                  | From $5                |
+| No Naming or Labeling Rules   | Automation for Jira - Auto-generates titles, labels, and enforces naming rules          | Free (built-in)        |
+| Ignoring Backlog Hygiene      | Structure for Jira - Visualizes and organizes backlog hierarchies                       | From $10               |
+| Using Jira as a Chat Tool     | Smart Checklist Pro - Converts comment threads into actionable checklists               | From $2.50             |
+| No Audit Trail or Versioning  | Issue History for Jira - Tracks all changes with timestamps and user actions            | From $5                |
+| No Training or Onboarding     | Visor Extender for Jira - Adds onboarding overlays, tooltips, and guided workflows      | From $10               |
+| Duplicate Issues              | Find Duplicates - Detects similar issues at creation and flags duplicates               | From $5                |
+
 ## Bad Trading Strategies in Hedge Funds
 
 ### 1. Super Risky Strategy (Aggressive)
