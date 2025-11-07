@@ -2709,6 +2709,11 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * River Raid
 * Burger Time
 
+## Sega CD
+* Shadowrun
+* Afterburner III
+* Road Rash
+
 ## Saturn
 * Super Puzzle Fighter II Turbo
 * Virtua On: Cyber Troopers
@@ -2822,6 +2827,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Front Mission
 * Super Bomberman 2
 * Syndicate
+* Kirby's Avalanche
 * Ogre Battle March of the Black Queen
 * The Simpsons: Bart's Nightmare
 * Populus
@@ -3034,6 +3040,8 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Shantae
 
 ## NES
+* Puyo Puyo
+* The Guardian Legend
 * Prince of Persia
 * Championship Rally
 * Egypt
