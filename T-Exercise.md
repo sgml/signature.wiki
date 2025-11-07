@@ -1,3 +1,19 @@
+## Fun
+
+1. Hitting each other with long socks or pool noodles
+
+1. Pretending to be animals — bear crawls, crab walks, frog jumps.
+
+1. Put on music and let them freestyle.
+
+1. Use pillows, tunnels, and chairs to create a mini adventure.
+
+1. Ball Games Rolling, throwing, or kicking soft balls builds coordination and is endlessly entertaining.
+
+1. Bubble Chasing Blow bubbles and let toddlers chase and pop them.
+
+1. Pretend to fly like superheroes while lying on the tummy. Strengthens core and imagination.
+
 ## Prevention
 ```
 # Calisthenics-focused finger and toe strength program (TOML)
