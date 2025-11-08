@@ -2940,6 +2940,29 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * https://buymeacoffee.com/kimlemon
 * https://www.patreon.com/Bastichb64k
 
+### C64 Family Games
+| Category     | Game Title           | Release Date | Developer             | Publisher            | HTML5 Canvas Difficulty | MIT Scratch Difficulty |
+|--------------|----------------------|--------------|------------------------|-----------------------|--------------------------|------------------------|
+| TV Game Show | Wheel of Fortune     | 1987         | ShareData Inc.         | ShareData Inc.        | Easy                     | Easy                   |
+| TV Game Show | Jeopardy!            | 1987         | ShareData Inc.         | ShareData Inc.        | Easy                     | Easy                   |
+| TV Game Show | Family Feud          | 1987         | ShareData Inc.         | ShareData Inc.        | Easy                     | Easy                   |
+| TV Game Show | Blockbusters         | 1984         | Macsen Software        | Macsen Software       | Easy                     | Easy                   |
+| TV Game Show | Catchphrase          | 1985         | Red Rat Software       | Red Rat Software      | Medium                   | Medium                 |
+| TV Game Show | Countdown            | 1986         | TV Games Ltd.          | TV Games Ltd.         | Medium                   | Medium                 |
+| TV Game Show | The Price Is Right   | 1987         | ShareData Inc.         | ShareData Inc.        | Medium                   | Medium                 |
+| Board Game   | Monopoly             | 1985         | Leisure Genius         | Leisure Genius        | Medium                   | Medium                 |
+| Board Game   | Clue (Cluedo)        | 1985         | Leisure Genius         | Leisure Genius        | Medium                   | Medium                 |
+| Board Game   | Scrabble             | 1984         | Leisure Genius         | Leisure Genius        | Medium                   | Medium                 |
+| Board Game   | Risk                 | 1985         | Leisure Genius         | Leisure Genius        | Hard                     | Hard                   |
+| Board Game   | Battleship           | 1985         | Leisure Genius         | Leisure Genius        | Easy                     | Easy                   |
+| Board Game   | Chessmaster 2000     | 1986         | The Software Toolworks | Mindscape             | Hard                     | Medium                 |
+| Card Game    | Bridge 4             | 1984         | Artworx                | Artworx               | Hard                     | Hard                   |
+| Card Game    | Gin Rummy            | 1984         | Artworx                | Artworx               | Medium                   | Medium                 |
+| Card Game    | Poker                | 1984         | Artworx                | Artworx               | Medium                   | Medium                 |
+| Card Game    | Blackjack            | 1984         | Artworx                | Artworx               | Easy                     | Easy                   |
+| Card Game    | Solitaire            | 1984         | Artworx                | Artworx               | Medium                   | Medium                 |
+
+
 ## Backwards Compatible Hardware
 +-------------------------------+--------------------------------------+---------------------------------------------+
 | Console/System                | Compatible Systems                   | Converter Hardware / Model Notes           |
