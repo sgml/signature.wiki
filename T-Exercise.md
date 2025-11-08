@@ -141,6 +141,37 @@ warnings = ["Progress slowly", "Avoid sudden maximal loading", "Stop if joint pa
 6. isometric pushup - https://blackbeltwiki.com/isometric-push-ups
 7. handstand
 
+## Seated
+
+### Stretches
+
+| Exercise Type     | Exercise Name         | Description                                                                 |
+|-------------------|-----------------------|-----------------------------------------------------------------------------|
+| Seated Stretch    | Neck Rolls            | Slowly rotate your head in circles to release neck tension.                |
+| Seated Stretch    | Shoulder Rolls        | Roll shoulders forward and backward to loosen joints.                      |
+| Seated Stretch    | Spinal Twists         | Twist gently to each side while seated, holding the armrest.              |
+| Seated Stretch    | Ankle Circles         | Lift feet and rotate ankles to stimulate circulation.                      |
+| Leg & Hip Mobility| Seated Marches        | Lift knees alternately to activate hip flexors.                            |
+| Leg & Hip Mobility| Heel Raises           | Raise heels while keeping toes on the floor to engage calves.             |
+| Leg & Hip Mobility| Thigh Squeezes        | Press knees together and hold to activate inner thighs.                   |
+| Arm & Wrist Relief| Wrist Circles         | Rotate wrists to reduce stiffness.                                         |
+| Arm & Wrist Relief| Finger Extensions     | Stretch fingers wide and hold for 10 seconds.                              |
+| Head & Neck       | Chin Tucks            | Gently tuck chin toward chest to stretch the back of the neck.            |
+| Head & Neck       | Ear-to-Shoulder Stretch| Tilt head sideways to bring ear toward shoulder and hold.                 |
+| Head & Neck       | Upper Trap Stretch    | Gently pull head diagonally forward to stretch upper trapezius.           |
+
+### Martial
+| Discipline     | Stretch Name               | Description                                                                 | Source / Lineage                                      |
+|----------------|----------------------------|-----------------------------------------------------------------------------|--------------------------------------------------------|
+| Tai Chi        | Cloud Hands (Seated)       | Sweep arms side to side, coordinating breath and motion.                   | Adaptive Tai Chi International                         |
+| Tai Chi        | Seated Silk Reeling        | Circle one arm from shoulder to wrist to promote joint fluidity.           | Tai Chi for Arthritis (Dr. Paul Lam)                   |
+| Qi Gong        | Heaven & Earth Stretch     | Raise arms overhead while inhaling, lower while exhaling.                  | Seated Qi Gong Resource for MAST                       |
+| Qi Gong        | Seated Spinal Wave         | Ripple spine forward and back, syncing with breath.                        | Lee Holden’s Qi Gong for Seniors                       |
+| Judo           | Seated Neck Bridge Prep    | Tuck chin and press head gently into hands or headrest.                    | Judo Mobility Drills (JudoFit)                         |
+| Judo           | Wrist & Elbow Circles      | Rotate joints to maintain grip readiness.                                  | IJF Warm-Up Protocols                                  |
+| BJJ            | Seated Hip Openers         | Cross ankle over knee and lean forward to stretch glutes.                 | Grapplers Guide: Seated Mobility                       |
+| BJJ            | Seated Shrimp Drill (Mini) | Slide hips side to side in seat to mimic shrimping motion.                | BJJ Solo Drills by Stephan Kesting                     |
+
 ## Moving Around
 
 1. Crawling
