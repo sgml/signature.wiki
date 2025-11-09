@@ -2893,6 +2893,16 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Mayhem in Monsterland
 * Karate Champ
 * Turrican
+* Marble Madness
+* Hudson Hawk
+* The Addams Family
+* Cool Croc Twins
+* Garfield
+* Donkey Kong (Atarisoft)
+* EPYX World Games
+* EPYX Championship Wrestling
+* Battleship
+* World Karate Championship
 * Spy vs. Spy
 * PitStop II
 * Pinball Spectacular
