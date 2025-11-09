@@ -2767,6 +2767,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 
 ## PS2
 * Sky Odyssey
+* Valkyrie Profile: Silmeria
 * Dog's Life
 * The Matrix: Path of Neo
 * SNK Arcade Classics Vol. 1
@@ -3076,6 +3077,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 
 ## NES
 * Puyo Puyo
+* Gun-Nac
 * The Guardian Legend
 * Prince of Persia
 * Championship Rally
