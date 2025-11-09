@@ -2883,8 +2883,9 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 ## C64/128/Amiga
 * [First Samurai](https://en.wikipedia/org/wiki/First_Samurai)
 * [0verkill](https://www.linuxlinks.com/0verkill/)
-* f-16 combat pilot
+* F-16 combat pilot
 * navy seals 
+* ghosts n goblins
 * duck tales
 * ivan stewart
 * Maniac Mansion
