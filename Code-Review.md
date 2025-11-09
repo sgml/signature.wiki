@@ -1,3 +1,25 @@
+## Review as an Exercise
+
+| Stretch Type         | Physical Exercise            | Coding Review Equivalent                            | Purpose in Review Context                              |
+|----------------------|------------------------------|------------------------------------------------------|---------------------------------------------------------|
+| Seated Stretch       | Neck Rolls                   | Context Switching Between PRs                        | Loosens mental rigidity; refreshes perspective          |
+| Seated Stretch       | Shoulder Rolls               | Reframing Error Messages                             | Releases tension from defensive posture                 |
+| Seated Stretch       | Spinal Twists                | Reviewing Legacy Code with Fresh Eyes                | Improves flexibility in interpretation                  |
+| Seated Stretch       | Ankle Circles                | Scanning for Off-by-One Errors                       | Stimulates attention to subtle movement                 |
+| Leg & Hip Mobility   | Seated Marches               | Reviewing Loop Constructs                            | Activates rhythm and flow awareness                     |
+| Leg & Hip Mobility   | Heel Raises                  | Spotting Redundant Conditions                        | Boosts alertness to hidden repetition                   |
+| Leg & Hip Mobility   | Thigh Squeezes               | Validating Boundary Cases                            | Builds core logic strength                              |
+| Arm & Wrist Relief   | Wrist Circles                | Refactoring Variable Names                           | Enhances dexterity in semantic clarity                  |
+| Arm & Wrist Relief   | Finger Extensions            | Expanding Comments for Clarity                       | Stretches communicative reach                           |
+| Head & Neck          | Chin Tucks                   | Reviewing Stack Traces                               | Grounds the headspace in root cause analysis            |
+| Head & Neck          | Ear-to-Shoulder Stretch      | Comparing Two Implementations                        | Encourages lateral thinking                             |
+| Head & Neck          | Upper Trap Stretch           | Reviewing Architecture Diagrams                      | Relieves high-level cognitive strain                    |
+| Martial Arts (Tai Chi)| Cloud Hands (Seated)        | Reviewing UI Flow Logic                              | Promotes graceful transitions and state awareness       |
+| Martial Arts (Qi Gong)| Heaven & Earth Stretch      | Reviewing Top-Down vs Bottom-Up Design               | Aligns structural thinking with breath                  |
+| Martial Arts (Judo)  | Neck Bridge Prep             | Reviewing Exception Handling                         | Strengthens defensive posture                           |
+| Martial Arts (BJJ)   | Seated Shrimp Drill (Mini)   | Refactoring Nested Logic                             | Improves escape routes from complexity                  |
+
+
 1. Write down the causes of most of your bugs
 
 1. Create a checklist based on that
