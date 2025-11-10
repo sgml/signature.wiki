@@ -25,6 +25,18 @@
 | Late 20th Century    | Jurisdictional arbitrage via Madrid Protocol and Benelux filings                      | Faster processing, reduced opposition     |
 | Digital Era (2000s+) | Proxy filings for domain names, slogans, and viral content                            | Preemptive control, brand defense         |
 
+## Unquotable Quotes
+### Legal Overview: Using One-Liners from Obscure Fictional Characters with No Brand, Merchandise, or Trademarked IP
+
+| Aspect                  | Status                                                                 | Notes                                                                 |
+|-------------------------|------------------------------------------------------------------------|-----------------------------------------------------------------------|
+| Copyright               | Short one-liners usually *not protected*                               | Too brief to meet originality threshold                               |
+| Trademark               | *Not applicable* if no brand or commercial identity exists             | No risk unless later used as a brand identifier                       |
+| Right of Publicity      | *Not applicable* unless based on a real person                         | Fictional, obscure characters pose minimal risk                       |
+| Creative Use            | *Generally safe* in fiction, parody, commentary, or educational reuse  | Especially safe if character is original and unbranded                |
+| T-shirts (commercial)   | *Low risk* if quote is not iconic or linked to a known persona         | Safer when character is obscure and not associated with any franchise |
+
+
 ## Anonymous Principalities
 ```
                           +-----------------------------+
