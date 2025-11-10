@@ -68,6 +68,20 @@
                       "Why no one took credit or passed it on"
 ```
 
+## Talents and Commodities
+| Dimension               | Bug Bounties                                      | Talent Shows                                      | Commentary                                                                 |
+|------------------------|---------------------------------------------------|---------------------------------------------------|----------------------------------------------------------------------------|
+| Purpose                | Identify and fix software vulnerabilities         | Showcase creative or performance talent           | Both reward skill, but one is diagnostic, the other performative           |
+| Evaluation Criteria    | Technical accuracy, exploit severity              | Entertainment value, originality, stage presence  | Bug bounties are judged on impact; talent shows on audience appeal         |
+| Submission Format      | Private reports, often asynchronous               | Live or recorded performances                     | Bug bounties are solitary; talent shows are often public and theatrical    |
+| Audience               | Security teams, developers                        | General public, judges, fans                      | Bug bounties are niche; talent shows are mass-market                       |
+| Reward Structure       | Monetary payouts based on severity                | Prizes, contracts, fame                           | Both offer tiered rewards, but bug bounties are more transactional         |
+| Risk Profile           | Legal/ethical boundaries, disclosure timing       | Public scrutiny, performance anxiety              | Bug bounties risk legal missteps; talent shows risk reputational exposure  |
+| Skill Visibility       | Often anonymous or pseudonymous                   | Highly visible and branded                        | Bug bounty hunters may stay hidden; performers are spotlighted             |
+| Iteration & Feedback   | Technical triage, patch cycles                    | Judge commentary, audience votes                  | Bug bounties feed into product improvement; talent shows into persona arcs |
+| Community Dynamics     | Forums, leaderboards, private platforms           | Fanbases, social media, live events               | Bug bounty communities are technical; talent shows are cultural            |
+| Educational Value      | Teaches secure coding and exploit mitigation      | Inspires creativity and performance discipline    | Both foster growth, but in radically different domains                     |
+
 ## Entities
 | Category                     | Oldest Active Organizations                                      |
 |------------------------------|----------------------------------------------------------|
