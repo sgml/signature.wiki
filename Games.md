@@ -2884,6 +2884,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * [First Samurai](https://en.wikipedia/org/wiki/First_Samurai)
 * [0verkill](https://www.linuxlinks.com/0verkill/)
 * F-16 combat pilot
+* Creatures II: Torture Trouble
 * navy seals 
 * ghosts n goblins
 * duck tales
