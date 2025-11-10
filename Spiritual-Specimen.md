@@ -2518,6 +2518,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >what you have trained
 
+>worked to exhaustion
+
 >O you who have believed, fulfill [all] contracts.
 
 >I taught you writing and wisdom and the Torah and the Gospel;
