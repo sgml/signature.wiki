@@ -1,42 +1,30 @@
 >“Think about the ideal way to write a web app.Write the code to make it happen."
 
-## Prototypes
+## Prototypical Complexity Ranking
 
-1. **Entity Relationship Diagram Draft**  
-   - Conceptual and structural; refined for clarity but rarely rewritten extensively.
+* Entity Relationship Diagram Draft: conceptual and structural; refined for clarity but rarely rewritten extensively.
 
-2. **Architectural Blueprint**  
-   - Precision-driven; changes are costly and tightly controlled after initial design.
+* Architectural Blueprint: precision-driven; changes are costly and tightly controlled after initial design.
 
-3. **Unreviewed Code**  
-   - May be functional but unpolished; editing varies by team and review culture.
+* Unreviewed Code: may be functional but unpolished; editing varies by team and review culture.
 
-4. **Poem Draft**  
-   - Often concise; editing focuses on tone, rhythm, and word choice.
+* Poem Draft: often concise; editing focuses on tone, rhythm, and word choice.
 
-5. **Short Story Draft**  
-   - Narrative edits may involve pacing, character, and theme refinement.
+* Short Story Draft: narrative edits may involve pacing, character, and theme refinement.
 
-6. **Technical Manual Draft**  
-   - Requires clarity, consistency, and accuracy; often revised for usability and compliance.
+* Technical Manual Draft: requires clarity, consistency, and accuracy; often revised for usability and compliance.
 
-7. **Music Composition**  
-   - Editing may involve arrangement, harmony, and instrumentation; varies by genre.
+* Music Composition: editing may involve arrangement, harmony, and instrumentation; varies by genre.
 
-8. **Stage Play**  
-   - Iterative edits for pacing, blocking, and actor interpretation during rehearsal.
+* Stage Play: iterative edits for pacing, blocking, and actor interpretation during rehearsal.
 
-9. **Screenplay**  
-   - Multiple rewrites for structure, dialogue, and production constraints.
+* Screenplay: multiple rewrites for structure, dialogue, and production constraints.
 
-10. **TV Show Script**  
-   - Heavily edited due to episodic structure, showrunner input, and network feedback.
+* TV Show Script: heavily edited due to episodic structure, showrunner input, and network feedback.
 
-11. **Videogame Script**  
-   - Highly iterative: branching logic, localization, voice acting, and gameplay integration.
+* Videogame Script: highly iterative: branching logic, localization, voice acting, and gameplay integration.
 
-12. **Unpublished Novel Manuscript**  
-   - Extensive editing: developmental, line, copy, and proof stages.
+* Unpublished Novel Manuscript: extensive editing: developmental, line, copy, and proof stages.
 
 
 ## Definition of Done
