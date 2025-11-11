@@ -1,6 +1,7 @@
 >“Think about the ideal way to write a web app.Write the code to make it happen."
 
 ## Prototypes
+
 1. **Entity Relationship Diagram Draft**  
    - Conceptual and structural; refined for clarity but rarely rewritten extensively.
 
