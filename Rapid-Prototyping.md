@@ -1,4 +1,4 @@
->“Think about the ideal way to write a web app.Write the code to make it happen."
+>“Think about the ideal way to write a web app.  Write the code to make it happen."
 
 ## Prototypical Complexity Ranking
 
@@ -22,9 +22,9 @@
 
 * TV Show Script: heavily edited due to episodic structure, showrunner input, and network feedback.
 
-* Videogame Script: highly iterative: branching logic, localization, voice acting, and gameplay integration.
+* Videogame Script: need to adapt script to branching logic, localization, voice acting, and gameplay integration.
 
-* Unpublished Novel Manuscript: extensive editing: developmental, line, copy, and proof stages.
+* Unpublished Novel Manuscript: multiple editing rounds including the developmental, line, copy, and proof stages.
 
 
 ## Definition of Done
