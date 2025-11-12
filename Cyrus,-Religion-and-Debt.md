@@ -161,6 +161,21 @@ religious_and_ethical_considerations_against_polygamy:
 ## Communities
 >And there is no creature on [or within] the earth or bird that flies with its wings except [that they are] communities like you. We have not neglected in the Register a thing. Then unto their Lord they will be gathered.
 
+## Speaking in Parables
+### Story
+
+In a quiet forest clearing, a young duckling waddled up to a wise old owl perched in a tree.
+"Everyone says I'm different," said the duckling. "But I don't understand. I have feathers like the crow, wings like the bat, and two legs like the fox. Aren't we all the same?"
+The owl blinked slowly. "You are right, little one. In fact, if we count all the ways you are similar to every creature, you are just as close to the fox as to your own kind. That is the lesson of the Ugly Duckling."
+The duckling tilted its head. "So... I'm not special?"
+"You are," said the owl, "but only if someone decides which traits matter. If we care about feathers, you are like the crow. If we care about swimming, you are like the beaver. Without choosing, everything is equally similar."
+Just then, a chameleon wandered by, changing colors with each step.
+"I heard your talk," said the chameleon. "But what if we write down rules to define what a duck is? Then we'll know for sure."
+The owl chuckled. "Ah, that's where my cousin Skolem the fox comes in. He says that even if we write perfect rules, those rules can be understood in many ways. One forest might call you a duck, another might call you something else entirely."
+The duckling looked puzzled. "So even with rules, there's no one answer?"
+"Exactly," said the owl. "Similarity depends on what we choose to notice. And meaning depends on how we interpret the rules. That's why defining a species—or anything at all—is never as simple as it seems."
+And with that, the owl flew off into the dusk, leaving the duckling to ponder a world where sameness and difference were both true, depending on who was looking.
+
 ## Speculation
 * https://ib205.tripod.com/prophecy_neferti.html
 * https://www.worldhistory.org/article/886/the-tale-of-sinuhe/
