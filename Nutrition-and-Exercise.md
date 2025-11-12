@@ -1,3 +1,24 @@
+## Nutrients and Seed-Based Alternatives Supporting Major Organs
+
+| Organ         | Key Nutrient(s)                        | Example Seed-Based Food (Rich in Nutrient) |
+|---------------|----------------------------------------|---------------------------------------------|
+| Liver         | Vitamin E, Selenium, Choline           | Sunflower seeds (vitamin E, selenium)       |
+|               | Glutathione                            | Asparagus (glutathione precursor)           |
+|               | Omega-3s                               | Flaxseeds (ALA omega-3s)                    |
+| Kidneys       | Potassium, Magnesium                   | Pumpkin seeds (magnesium, potassium)        |
+|               | Vitamin D                              | Fortified chia seeds (vitamin D additive)   |
+|               | B Vitamins                             | Sesame seeds (B1, B6, folate)               |
+| Appendix      | Fiber, Probiotics (gut health support) | Chia seeds (fiber, prebiotic support)       |
+| Spleen        | Iron, Vitamin C, Folate, B12, Zinc     | Hemp seeds (iron, zinc, folate)             |
+| Lungs         | Vitamin C, Vitamin D, Selenium         | Red bell pepper (vitamin C, antioxidants)   |
+|               | Omega-3s                               | Flaxseeds (ALA omega-3s)                    |
+| Heart         | Fiber, Omega-3s, Magnesium             | Chia seeds (fiber, omega-3s, magnesium)     |
+|               | Potassium, Vitamin K2                  | Pumpkin seeds (potassium, K1 → K2 via gut flora) |
+| Gall Bladder  | Vitamin C, Fiber, Healthy Fats         | Ground flaxseed (fiber, bile support)       |
+| Intestines    | Fiber, Probiotics, Zinc, Vitamin A     | Psyllium husk (fiber), pumpkin seeds (zinc) |
+| Bladder       | Vitamin D, Magnesium, D-mannose        | Cranberry seeds (D-mannose, bladder support)|
+
+
 ## Fun
 
 1. Hitting each other with long socks or pool noodles
