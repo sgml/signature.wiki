@@ -2694,6 +2694,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Abandon the things current amongst men
 
+>Who through faith conquered
+
 
 https://biblescan.com/search.php?q=%22do+not+trust%22
 
