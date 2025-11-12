@@ -1505,6 +1505,54 @@ Optimize ENV: https://docs.pytest.org/en/stable/reference/reference.html#environ
 * https://www.r-bloggers.com/2012/06/comparing-performance-in-r-foreachdosnow-sas-and-numpy-mkl/
 
 ## pandas
+
+1. **Use `pandas` for vectorized operations**
+   - Replace loops with `.apply()`, `.map()`, or direct column operations.
+   - Example: `df['price_with_tax'] = df['price'] * 1.08`
+
+2. **Leverage `numpy` for conditional logic**
+   - Use `np.where()` or boolean masking instead of `if`.
+   - Example: `df['label'] = np.where(df['score'] > 80, 'High', 'Low')`
+
+3. **Use dictionary mapping for categorical replacement**
+   - Avoid `if` chains with `.map()` or `.replace()`.
+   - Example: `df['status'] = df['code'].map({'A': 'Active', 'I': 'Inactive'})`
+
+4. **Use `query()` for filtering**
+   - Replace loop-based filters with declarative expressions.
+   - Example: `df.query("age > 30 and income < 50000")`
+
+5. **Use `groupby()` and aggregation**
+   - Avoid manual accumulation loops.
+   - Example: `df.groupby('region')['sales'].sum()`
+
+6. **Use `.transform()` with custom functions**
+   - Apply transformations without explicit loops.
+   - `df['zscore'] = df.groupby('group')['value'].transform(lambda x: (x - x.mean()) / x.std())`
+
+7. **Use `.assign()` for chained column creation**
+   - Avoid intermediate steps and branching.
+   - `df.assign(tax=df['price'] * 0.08, total=lambda x: x['price'] + x['tax'])`
+
+8. **Use `.pipe()` for functional chaining**
+   - Compose transformations cleanly.
+   - `df.pipe(clean).pipe(enrich).pipe(summarize)`
+
+9. **Use `.dropna()` and `.fillna()` for null handling**
+   - Avoid `if` checks for missing values.
+   - `df.fillna(0)`
+
+10. **Use `.style.applymap()` for conditional formatting**
+    - Declarative styling without `if`.
+    - `df.style.applymap(lambda v: 'color: red' if v < 0 else '')`
+
+11. **Use `merge()` instead of nested loops**
+   - Join datasets declaratively.
+   - Example: `pd.merge(df1, df2, on='id')`
+
+12. **Use `transform` a la `xsl:apply-templates`
+
+### References
 * https://pbpython.com/pandas_transform.html
 * https://docs.sdv.dev/rdt/usage/hypertransformer/transformation#transform
 * https://www.justintodata.com/pandas-groupby-with-python/
