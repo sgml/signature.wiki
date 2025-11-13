@@ -2693,3 +2693,32 @@ def session_scope(engine):
 | Python Module | Date Created |
 |--------------|-------------|
 | **ast.NodeVisitor** | 2006 |
+
+
+## Minimalism
+
+* Embrace asynchronous programming with `async` and `await`
+* Use `lambda` for concise functional expressions
+* Prefer `with` for resource management and context safety
+* Leverage `yield` for memory-efficient iteration
+* Use `assert` to enforce invariants and assumptions
+* Always pair `try` and `except` with `finally` for cleanup
+* Avoid traditional control flow constructs: for, while, break, continue, and, or, not
+* Use generators with `yield` to model iteration
+* Favor comprehensions for declarative data transformation
+* Use pattern matching (Python 3.10+) for branching
+* Compose functions using `lambda` and higher-order functions
+* Structure I/O and concurrency using `async def` and `await`
+* Use `asyncio.run` to execute async workflows
+* Use `with` to manage files, locks, and network connections
+* Replace loops with generator pipelines using `yield`
+* Use `assert` to validate input types and assumptions
+* Always include `finally` to guarantee cleanup after exceptions
+* Use `lambda` for inline transformations and mapping
+* Replace `for/while` with generator expressions or recursion
+* Replace `and/or` with ternary expressions or chained if statements
+* Replace `not` with explicit conditionals or negated logic
+* Use `black` for formatting
+* Use `mypy` for type checking
+* Use `pytest` with assert-based tests
+* Prefer `dataclasses` for structured data
