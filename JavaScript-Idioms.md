@@ -763,3 +763,36 @@ datadogRum.init({
 )();
 ```
 
+## Minimalist
+* Semantic HTML only — no <p>, <div>, or <span>
+* Every DOM element has a unique id
+* Microformats for contact, events, and reviews
+* Polyglot HTML (valid as both HTML and XHTML)
+* No modals, popups, AJAX, or CORS
+* JavaScript limited to bookmarklets only
+* CSS styling restricted to <table>, <ul>/<ol>, and <blockquote>
+* Accessibility limited to <audio> and <video> elements
+* Use semantic containers like <section>, <article>, <aside>, <header>, <footer>, <nav>
+* Use <address> and <figcaption> and <cite> a la Stackoverflow
+* Quote all attributes
+* Include XML declaration if needed
+* Use only <table> for layout and alignment
+* Use <ul> / <ol> for lists and navigation
+* Use <blockquote> for emphasis and framing
+* Avoid class-based styling; use element selectors and id-based overrides
+* No flexbox, grid, or media queries
+* JavaScript must be executable via javascript: URLs
+* Bookmarklets may manipulate DOM by id, toggle visibility, or scroll to anchors
+* External script injection via bookmarklet is allowed
+* Bookmarklets must not store data or alter session state
+* No event listeners or mutation observers
+* No global variable pollution or navigation alteration
+* Bookmarklets must be non-disruptive and idempotent
+* Bookmarklets must degrade gracefully if external scripts fail
+* Bookmarklet use cases: scroll, toggle, annotate, load diagnostics
+* Only <audio> and <video> are interactive
+* All media must include controls
+* All media must include title and aria-label
+* Use <track> for captions and descriptions
+* No keyboard navigation or ARIA roles outside media
+* No focus management outside media
