@@ -1,6 +1,18 @@
-## Nutrients and Seed-Based Alternatives Supporting Major Organs
+## Vitamin and Mineral Dont's
 
-# Nutrients and Seed-Based Alternatives Supporting Major Organs
+* combine synthetic and natural forms indiscriminately
+* take everything at once, preferably before bed with no food
+* proprietary blends
+* no dosage details
+* magnesium oxide
+* glycinate, citrate, or malate forms
+* folic acid instead of methylfolate
+* tablets over capsules
+* gummy vitamins with sugar and artificial dyes
+* multivitamins with overlapping or redundant dosages
+* supplements with vague labels like `energy blend` or `immune support matrix`
+
+## Nutrients and Seed-Based Alternatives Supporting Major Organs
 
 | Organ         | Key Nutrient(s)                        | Example Seed-Based Food (Rich in Nutrient) |
 |---------------|----------------------------------------|---------------------------------------------|
