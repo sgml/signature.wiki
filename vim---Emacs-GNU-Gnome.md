@@ -289,3 +289,37 @@ C-h b
 * https://superuser.com/questions/713413/vim-how-to-delete-a-vim-buffer-when-you-quit-a-file-in-vim
 * https://news.ycombinator.com/item?id=15321850
 * https://www.ibm.com/developerworks/xml/library/x-emacs/
+
+
+## Emacs EAF
+* Install GNU Emacs (v27 or later recommended)
+* Install Python 3 and Node.js
+* Install pip packages: pip install epc pymongo six
+* Install npm packages: npm install -g ueberzug
+* Clone EAF: git clone https://github.com/emacs-eaf/emacs-eaf.git ~/.emacs.d/site-lisp/emacs-eaf
+* Add EAF to Emacs load path
+* Add (add-to-list 'load-path "~/.emacs.d/site-lisp/emacs-eaf") to init.el
+* Add (require 'eaf) to init.el
+* Enable EAF browser: (require 'eaf-browser)
+* Ensure Emacs has x11 support and can run GUI apps
+* Launch Google Docs inside EAF: (eaf-open-browser "https://docs.google.com/document/u/0/")
+* Use kmacro-start-macro (C-x () to begin recording
+* Type @code and press RET to trigger Smart Canvas
+* Type your code snippet (e.g., print("Hello World"))
+* Press RET to finalize the block
+* Use kmacro-end-macro (C-x )) to stop recording
+* Save macro as insert-smart-code-block
+* Bind macro to key: (global-set-key (kbd "C-c s") 'insert-smart-code-block)
+* Record new macro to insert bookmark
+* Press Alt-i to open Insert menu
+* Press b to select Bookmark
+* Save macro as insert-smart-bookmark
+* Bind macro to key: (global-set-key (kbd "C-c b") 'insert-smart-bookmark)
+* Record macro to link to bookmark
+* Highlight text, press C-k, type #bookmark-name, press RET
+* Save macro as link-to-bookmark
+* Bind macro to key: (global-set-key (kbd "C-c l") 'link-to-bookmark)
+* Use eaf-browser-refresh if Smart Canvas UI glitches
+* Combine macros with yasnippet for templated code blocks
+* Use eaf-browser-open-devtools to inspect DOM if needed
+* MIT — automate semantically, format natively, and share macros with your Emacs tribe
