@@ -1,3 +1,37 @@
+## Sedentary Extremes
+
+* Be motionless
+* Maximize stiffness
+* Ignore fatigue
+* Embrace dysfunction
+* Sit for uninterrupted blocks of 6+ hours with no posture variation
+* Avoid sunlight, fresh air, and verticality — stay indoors with artificial lighting
+* Use elevators exclusively — avoid stairs at all costs
+* Schedule zero intentional movement: no stretching, walking, or resistance
+* Keep screens at eye level to eliminate neck rotation
+* Use chairs with deep cushions and no lumbar support
+* Avoid hydration to minimize restroom-related movement
+* Skip meals to reduce digestive thermogenesis and energy demand
+* Sleep irregularly to confuse circadian rhythms and recovery cycles
+* Avoid social interaction to minimize spontaneous movement
+* Multitask passively: scroll while watching while snacking
+* Avoid novelty: repeat the same media, routes, and routines daily
+* Skip transitions: move directly from bed to chair to screen
+* Use ambient noise to suppress awareness of time passing
+* Keep hips flexed and shoulders rounded for 10+ hours
+* Avoid load-bearing: no lifting, pushing, or pulling
+* Use wrist rests and armchairs to eliminate forearm activation
+* Never rotate the spine — keep all movement sagittal and minimal
+* Consume ultra-processed snacks at irregular intervals
+* Avoid protein and fiber to minimize satiety and muscle retention
+* Skip breakfast and eat late-night meals for circadian misalignment
+* Use caffeine as a meal replacement and sleep suppressant
+* Keep temperature constant to avoid thermogenic adaptation
+* Use blackout curtains during daylight hours
+* Avoid standing desks, timers, or ergonomic cues
+* Surround yourself with passive entertainment and zero feedback loops
+
+
 ## Vitamin and Mineral Dont's
 
 * combine synthetic and natural forms indiscriminately
