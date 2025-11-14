@@ -21,7 +21,7 @@
 * Keep hips flexed and shoulders rounded for 10+ hours
 * Avoid load-bearing: no lifting, pushing, or pulling
 * Use wrist rests and armchairs to eliminate forearm activation
-* Never rotate the spine — keep all movement sagittal and minimal
+* Never rotate the spine
 * Consume ultra-processed snacks at irregular intervals
 * Avoid protein and fiber to minimize satiety and muscle retention
 * Skip breakfast and eat late-night meals for circadian misalignment
