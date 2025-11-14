@@ -5,19 +5,19 @@
 * Ignore fatigue
 * Embrace dysfunction
 * Sit for uninterrupted blocks of 6+ hours with no posture variation
-* Avoid sunlight, fresh air, and verticality — stay indoors with artificial lighting
-* Use elevators exclusively — avoid stairs at all costs
-* Schedule zero intentional movement: no stretching, walking, or resistance
+* Avoid sunlight, fresh air, and standing up
+* Avoid stairs at all costs
+* No stretching, walking, or resistance
 * Keep screens at eye level to eliminate neck rotation
 * Use chairs with deep cushions and no lumbar support
 * Avoid hydration to minimize restroom-related movement
 * Skip meals to reduce digestive thermogenesis and energy demand
 * Sleep irregularly to confuse circadian rhythms and recovery cycles
 * Avoid social interaction to minimize spontaneous movement
-* Multitask passively: scroll while watching while snacking
-* Avoid novelty: repeat the same media, routes, and routines daily
-* Skip transitions: move directly from bed to chair to screen
-* Use ambient noise to suppress awareness of time passing
+* Multitask with multiple browser windows open at all times on every device
+* Repeat the same bookmarks, searches, and procrastination routines daily
+* Move directly from bed to car to chair without any exercise in between
+* Use web browsing to suppress awareness of time passing
 * Keep hips flexed and shoulders rounded for 10+ hours
 * Avoid load-bearing: no lifting, pushing, or pulling
 * Use wrist rests and armchairs to eliminate forearm activation
