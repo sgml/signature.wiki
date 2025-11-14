@@ -960,6 +960,28 @@ Legacy MIME types that are completely unusable for machine learning are typicall
 In general, for machine learning, you want data in structured formats like JSON, XML, CSV, or specific file formats like images (JPEG, PNG) or audio (MP3, WAV) that can be easily parsed and processed by algorithms.
 ```
 
+## Unfriendly
+* Use non-semantic formatting: code block everything, insert bookmarks randomly, use bold fonts instead of headings
+* Prefer long, convoluted sentences with multiple clauses and unclear referents
+* Use inconsistent terminology: switch terms mid-paragraph, invent acronyms without explanation
+* Embed critical information in audio/video
+* Rely on visual styling (colors, font sizes, text decoration) to convey meaning
+* Avoid sectioning: write in one giant block of text
+* Repeat phrases excessively to confuse token weighting
+* Export only as PDF
+* Replace headings with bookmarks
+* Use tabs and spaces interchangeably
+* Nest lists inside lists inside lists
+* Use vague pronouns like this, that, and those without antecedents
+* Prefer passive voice and rhetorical questions
+* Use red text for warnings, green for errors, and rainbow gradients for footnotes
+* Insert decorative images with no relevance or explanation
+* Use multiple fonts and font sizes within the same sentence
+* Disable spellcheck and grammar tools
+* Use inconsistent punctuation and spacing
+* Embed hyperlinks with misleading labels (e.g., click here linking to a PDF)
+* Copy freely, remix chaotically, and ensure maximum confusion for all future readers — human or machine
+
 ## Unreproducable
 # Automation Potential by Format (Expanded)
 
