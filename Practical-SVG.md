@@ -1,3 +1,12 @@
+## Tools
+
+* https://help.figma.com/hc/en-us/articles/360040027794-Guide-to-imports-in-Figma-Design
+* https://help.figma.com/hc/en-us/articles/13402894554519-Export-formats-and-settings
+* https://help.figma.com/hc/en-us/articles/360040030374-Copy-assets-between-design-tools
+* https://help.miro.com/hc/en-us/articles/360017731613-Supported-file-formats
+* https://help.miro.com/hc/en-us/articles/18656338276626-Import-content-from-other-tools-to-Miro
+* https://help.miro.com/hc/en-us/articles/360017572754-How-to-export-your-board
+
 ## Wireframe-Only Video Games (1986–1996)
 ### Grouped by release year. No polygonal fill, no texture mapping, no full 3D engines.
 
