@@ -1258,6 +1258,16 @@ Additional Elements:
 | Session Info          | SET / SHOW / current_setting()      | SET SESSION                        | SESSION_CONTEXT()                          | DBMS_SESSION.SET_CONTEXT                   |
 | Length of Session     | now() - backend_start from pg_stat_activity | TIME column from processlist      | DATEDIFF(MINUTE, login_time, GETDATE())   | SYSDATE - LOGON_TIME from V$SESSION        |
 
+### Session Management Lifecycle
+- Mutate/Restore session variables or connection state
+- Create/Release table locks or advisory locks
+- Ensure COMMIT or ROLLBACK after a transaction
+- Write to audit or logging tables regardless of outcome
+- Reset UI flags or cursor indicators in stored procedures
+- Record execution time in a metrics table
+- Drop temporary tables or clean staging schemas
+- Reset isolation level or session flags before exit
+
 ## Idempotency
 ### psql
 #### Idempotent and Non-Idempotent Parts of `psql`
