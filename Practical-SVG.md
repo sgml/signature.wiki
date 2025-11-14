@@ -7,6 +7,61 @@
 * https://help.miro.com/hc/en-us/articles/18656338276626-Import-content-from-other-tools-to-Miro
 * https://help.miro.com/hc/en-us/articles/360017572754-How-to-export-your-board
 
+### Import/Export
+
+#### Figma
+
+##### Import SVG
+
+- Open Figma (desktop or web)
+  - Create or open a file
+  - Drag and drop `.svg` onto canvas
+  - Or:
+    - Go to "File > Place Image"
+    - Select SVG file and click "Open"
+- Optional:
+  - Paste SVG code via "Edit > Paste"
+
+##### Export SVG
+
+- Select object, group, or frame
+  - Go to right-hand "Design panel"
+  - Scroll to "Export" section
+  - Click "+" to add export setting
+  - Choose "SVG" format
+  - Click "Export [Object Name]"
+- Optional:
+  - Batch export by selecting multiple items with Shift
+
+---
+
+#### Miro
+
+##### Import SVG
+
+- Open a Miro board
+  - Drag and drop `.svg` onto canvas
+  - Or:
+    - Click "Upload" (paperclip icon in left toolbar)
+    - Select SVG file and click "Open"
+
+##### Export SVG
+
+- Select a frame or board region
+  - Click "three-dot menu" in top-right of frame
+  - Choose "Export as image"
+  - Select "SVG" format
+  - Click "Export"
+
+#### Documentation Links
+
+- https://help.figma.com/hc/en-us/articles/360040027794-Guide-to-imports-in-Figma-Design
+- https://help.figma.com/hc/en-us/articles/13402894554519-Export-formats-and-settings
+- https://help.figma.com/hc/en-us/articles/360040030374-Copy-assets-between-design-tools
+- https://help.miro.com/hc/en-us/articles/360017731613-Supported-file-formats
+- https://help.miro.com/hc/en-us/articles/18656338276626-Import-content-from-other-tools-to-Miro
+- https://help.miro.com/hc/en-us/articles/360017572754-How-to-export-your-board
+
 ## Wireframe-Only Video Games (1986–1996)
 ### Grouped by release year. No polygonal fill, no texture mapping, no full 3D engines.
 
