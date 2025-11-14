@@ -1,5 +1,23 @@
 ## Tools
 
+### Comparison
+
+# Cross-Platform SVG Tools with Spec Coverage, Limitations, and Release Notes
+
+This table compares tools that support SVG import/export across Windows, macOS, Linux, Android, iOS, and web. It includes license type, estimated SVG spec coverage, limitations, GitHub links, and SVG-related release notes.
+
+| Tool       | License Type     | Platforms Supported                        | SVG Import (%) | SVG Export (%) | Import Limitations                                                                 | Export Limitations                                                                 | GitHub URL                                         | SVG Release Notes URL |
+|------------|------------------|--------------------------------------------|----------------|----------------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|----------------------------------------------------|------------------------|
+| Figma      | Commercial SaaS  | Windows, macOS, Linux, Android, iOS, Web   | 75             | 70             | No animation; filters stripped; external fonts/images ignored                      | Text may be outlined; no animation; effects flattened; no embedded fonts           | N/A                                                | https://www.figma.com/blog/with-figmas-new-svg-exports-less-more/ |
+| Miro       | Commercial SaaS  | Windows, macOS, Linux, Android, iOS, Web   | 60             | 55             | SVGs are flattened; no animation; no layer hierarchy                               | Export only via frames; text not editable; no interactivity or animation           | N/A                                                | https://miro.com/whats-new/ |
+| Inkscape   | Open Source (GPL)| Windows, macOS, Linux                      | 95             | 90             | Some CSS styles may not render identically; large SVGs may load slowly             | Filters may rasterize; export precision depends on DPI and text settings           | https://github.com/inkscape/inkscape               | https://inkscape.org/doc/release_notes/1.4.2/Inkscape_1.4.2.html |
+| Penpot     | Open Source (AGPL)| Web (all platforms)                        | 80             | 75             | No animation; limited support for advanced filters or embedded fonts               | No animation; export may flatten effects or simplify paths                         | https://github.com/penpot/penpot                   | https://community.penpot.app/t/penpot-2-9-the-wizard/9614 |
+| Boxy SVG   | Commercial + OSS | Windows, macOS, Linux, Web                 | 85             | 80             | No scripting or animation; some filters unsupported                                | No animation; export may simplify complex filters or blend modes                   | https://github.com/boxy-svg/boxy-svg               | https://boxy-svg.com/blog/21/boxy-svg-4-released |
+| SVG-Edit   | Open Source (MIT)| Web (all platforms)                        | 65             | 60             | Limited to basic shapes and paths; no animation or scripting                       | No layering; no animation; limited export fidelity for complex SVGs                | https://github.com/SVG-Edit/svgedit                | https://github.com/SVG-Edit/svgedit/releases |
+| Draw.io    | Open Source (Apache 2.0) | Windows, macOS, Linux, Web         | 70             | 65             | Imports as diagram elements, not raw SVG layers                                    | Exports diagrams as SVG; not ideal for complex vector art                          | https://github.com/jgraph/drawio                   | https://github.com/jgraph/drawio/blob/dev/ChangeLog |
+
+
+### Documentation
 * https://help.figma.com/hc/en-us/articles/360040027794-Guide-to-imports-in-Figma-Design
 * https://help.figma.com/hc/en-us/articles/13402894554519-Export-formats-and-settings
 * https://help.figma.com/hc/en-us/articles/360040030374-Copy-assets-between-design-tools
