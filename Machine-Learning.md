@@ -1338,6 +1338,26 @@ footer:
 | Debugging                    | Step-by-step visibility   | Opaque failure paths   |
 | Operational safety           | Easier to reason about    | Convention-dependent   |
 
+## Rapid Application Development
+### Refactoring Improvement
+* Suggest idiomatic Python fixes for pylint errors
+* Normalize docker-compose service definitions
+* Refactor docker-compose volumes, networks, and healthchecks
+* Simplify docker-compose environment and restart logic
+* Refactor Inkscape vector animations for cleaner SVG
+* Refactor YAML files for indentation, key ordering, and schema
+* Refactor CSV files for column ordering, delimiter consistency, and header
+* Refactor TOML files for key grouping, ordering
+* Refactor pnpm workspace for modularity and dependency
+* Refactor XSLT templates for match and transformation hygiene
+* Refactor SAS programs for macro, data step, and PROC separation
+* Refactor pytest test suites for fixture reuse and assertions
+* Refactor pandas pipelines for column naming, chained operation separation, and index
+* Refactor Miro boards for frame, object naming, and layout
+* Refactor hosts file entries for IP, comment hygiene, and override
+* Refactor `.htaccess` files for directive, comment discipline, and rewrite rules
+* Refactor MediaWiki templates and categories for transclusion, naming, and page
+
 ## Paywall Trade Secrets
 | **API Name**               | **Primary Use Case**                            | **Access Requirements**              | **Documentation Availability**             | **Alternative Public API (Limited Scope)** |
 |---------------------------|-----------------------------------------------|-------------------------------------|-------------------------------------------|-----------------------------------------|
