@@ -10,7 +10,24 @@ https://docs.breezewiki.com/Developing_BreezeWiki.html
 
 ## MediaWiki
 
-To following the changelog of a wiki, use the following pattern:
+### Roles
+#### MediaWiki Project: Volunteer vs Employee Contributions
+
+| **Domain**                      | **Volunteers**                                                                 | **Employees (Wikimedia Foundation)**                                         |
+|--------------------------------|--------------------------------------------------------------------------------|------------------------------------------------------------------------------|
+| **Documentation & Onboarding** | Refactor README, CONTRIBUTING, and help pages for clarity and accessibility   | Maintain official onboarding flows and developer portals                    |
+| **Translation & Localization** | Translate UI strings and documentation via TranslateWiki.net                  | Coordinate internationalization infrastructure and tooling                  |
+| **Issue Triage & Moderation**  | Label, close, and redirect issues on Phabricator and GitHub                   | Prioritize and manage issues tied to product roadmaps                       |
+| **Extension & Skin Development** | Create and maintain third-party extensions and skins                          | Develop and maintain core-supported extensions                              |
+| **Community Engagement**       | Organize hackathons, edit-a-thons, and contributor awards                     | Facilitate strategic campaigns and contributor experience initiatives       |
+| **Educational Outreach**       | Publish tutorials, demos, and YouTube explainers                              | Maintain official documentation and training resources                      |
+| **Code Review & Feedback**     | Review and comment on pull requests without merge rights                      | Conduct formal code reviews and manage CI/CD pipelines                      |
+| **Bug Discovery & Reporting**  | Surface edge-case bugs and undocumented behaviors                             | Triage and resolve bugs aligned with product priorities                     |
+| **Forks & Legacy Maintenance** | Maintain unofficial forks for niche or legacy deployments                     | Maintain supported versions and upgrade paths                               |
+| **Governance & Strategy**      | Participate in RFCs and community votes                                       | Lead technical strategy, architecture decisions, and legal compliance       |
+
+### Changelogs
+To follow the changelog of a wiki, use the following pattern:
 
     https://en.wikipedia.org/w/index.php?title=[WIKI_PAGE_TITLE]&action=history&feed=rss
 
