@@ -187,3 +187,14 @@ And with that, the owl flew off into the dusk, leaving the duckling to ponder a 
 * https://davidgraeber.org/articles/to-have-is-to-owe/
 * https://nathancolquhoun.com/2012/11/29/the-difference-between-owing-someone-a-favor-and-owing-someone-a-debt/
 * https://crookedtimber.org/2012/02/25/too-big-to-fail-the-first-5000-years/
+
+## New Word
+* https://www.ethiopianorthodox.org/english/church/divineliturgydoc.html
+* https://godchaserslibrary.wordpress.com/wp-content/uploads/2017/12/our-belief.pdf
+* https://ethiopianorthodoxbible.wordpress.com/ethiopian-orthodox-canon-of-scripture/
+* https://en.wikipedia.org/wiki/Didascalia_Apostolorum
+* https://philarchive.org/archive/[KAMFRB](https://philarchive.org/archive/KAMFRB)
+* https://www.ethiopianorthodox.org/english/church/divineliturgydoc.html
+* https://www.ssppeotc.org/eritreanorthodoxtewahdo1
+* https://creationwiki.org/Deuterocanonical_books
+* 
