@@ -317,6 +317,20 @@ Absolutely! Let's reframe these mathematical concepts into word problems:
 These concepts and their word problem equivalents provide a better understanding of how algebraic properties and principles apply to real-world situations. If you'd like to explore more, let me know!
 ```
 
+## Division and Prime Numbers
+| Aspect                     | CPython `/` Opcode Algorithm                                      | Elementary Long Division                          | Prime Climb Analogy           |
+|----------------------------|-------------------------------------------------------------------|---------------------------------------------------|-------------------------------|
+| **Trigger**                | `BINARY_TRUE_DIVIDE` opcode in bytecode                          | Manual setup by student                          | Initiating a move via number card |
+| **Dispatcher**             | `PyNumber_TrueDivide(a, b)` → `float_true_divide()` or `int_true_divide()` | Student applies step-by-step algorithm           | Choosing operation based on color logic |
+| **Input Representation**   | Python objects (`PyObject*`), typically `int` or `float`         | Base-10 digits written left to right             | Numbers represented by color-coded primes |
+| **Internal Format**        | Binary or IEEE 754 floating-point                                | Decimal (base-10)                                | Prime factorization as color patterns |
+| **Troubleshooting Steps**  | Check operand types → dispatch to correct method → raise `ZeroDivisionError` if needed | Recheck divisor alignment → retry estimation → adjust quotient digit | Recalculate move based on factor mismatch |
+| **Place-Value Comparison** | No digit-wise comparison; operates on full numeric value         | Compares divisor to segments of dividend at each place value | Compare color-coded segments for valid move |
+| **Precision Handling**     | Double precision or arbitrary via `Decimal`                      | Limited by human estimation                      | Exact values via prime decomposition |
+| **Remainder Handling**     | Implicit in float or explicit via `divmod()`                     | Explicit remainder or decimal conversion         | Leftover spaces or blocked moves |
+| **Visibility of Steps**    | Opaque unless debugging                                          | Fully visible and traceable                      | Fully visual and interactive |
+| **Learning Outcome**       | Not pedagogical; optimized for execution                         | Teaches place value, estimation, and number sense| Builds intuition for division and factors |
+
 ## Polygons and Cartesian Coordinates
 ```
 Using a pizza cutter to divide a pizza into triangles or squares is a perfect example of applying Cartesian math in the kitchen. Here's how you can think about it:
