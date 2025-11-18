@@ -1194,6 +1194,7 @@ http://www.amazon.com/dp/B0001VNNE8/
 * Arms
 * God Eater 3
 * Game Builder Garage
+* Disgaea 5 Complete
 
 ### E-Shop
 * Tales of Kenzera: Zau
