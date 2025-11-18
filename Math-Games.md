@@ -318,6 +318,10 @@ These concepts and their word problem equivalents provide a better understanding
 ```
 
 ## Division and Prime Numbers
+### Games
+* https://youtu.be/UG7OgDHsBAA
+* https://youtu.be/lDeQmbj_xno
+
 | Aspect                     | CPython `/` Opcode Algorithm                                      | Elementary Long Division                          | Prime Climb Analogy           |
 |----------------------------|-------------------------------------------------------------------|---------------------------------------------------|-------------------------------|
 | **Trigger**                | `BINARY_TRUE_DIVIDE` opcode in bytecode                          | Manual setup by student                          | Initiating a move via number card |
