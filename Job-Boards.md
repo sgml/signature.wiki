@@ -725,6 +725,18 @@ footer:
 
 ### Legacy Languages
 
+### Openings
+| Language      | Estimated Job Openings | Notes                                                                 |
+|---------------|------------------------|-----------------------------------------------------------------------|
+| Rexx          | ~600–700               | Used in mainframe automation (z/OS, TSO/E); often paired with COBOL. |
+| Delphi        | ~600–800               | Found in legacy enterprise apps, especially in logistics and government. |
+| Smalltalk     | ~20–30                 | Niche demand in financial systems and academic tooling.               |
+| Lisp          | ~50–100                | Used in CAD scripting, AI research, and AutoLISP workflows.          |
+| ColdFusion    | ~5,000+                | Active in enterprise web apps, government portals, and insurance platforms. |
+| Erlang        | ~40–60                 | Found in telecom, distributed systems, and fintech backends.         |
+| OCaml         | ~30–50                 | Used in quant finance, formal verification, and compiler tooling.    |
+
+### Open Source Repos
 1. **R**: CRAN (Comprehensive R Archive Network) (~19,000 packages)  
 1. **ColdFusion**: ForgeBox (~1,500 packages)  
 1. **C++**: Conan (~10,000 packages)  
