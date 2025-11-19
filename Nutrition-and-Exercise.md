@@ -31,6 +31,21 @@
 * Avoid standing desks, timers, or ergonomic cues
 * Surround yourself with passive entertainment and zero feedback loops
 
+## Inner Exercise
+| Inside Friend         | First Happy Move You Can Try           | What It Helps With                                      |
+|-----------------------|----------------------------------------|----------------------------------------------------------|
+| The pee-control spot  | Try gently squeezing your bottom muscles | Helps you stay dry and strong when using the bathroom    |
+| The tummy tunnel      | Twist your belly side to side like a washing machine | Helps your food move through your tummy easily         |
+| The body cleaner      | Dance around the room like you're in a parade | Helps your body clean out yucky stuff and feel fresh   |
+| The thinking cap      | Go for a fun run or skip outside        | Helps you think clearly, feel happy, and sleep better    |
+| The germ catcher tubes| Bounce gently on a mini trampoline      | Helps your body move its cleaning juice to fight germs   |
+| The food slide        | Practice swallowing with your chin down | Helps you swallow food safely and easily                 |
+| The tiny tail pouch   | Take a slow walk around the room        | Helps your belly feel better after being sore or fixed   |
+| The green juice helper| Stretch your side like you're reaching for the stars | Helps your body send out its special tummy juice        |
+| The spongey shield    | Do a big belly breath like blowing up a balloon | Helps your body clean blood and fight off germs         |
+| The sugar balancer    | Reach up and touch your toes slowly     | Helps your body handle sweet stuff and energy better     |
+| The twin water filters| Pretend you're climbing a ladder        | Helps your body clean your blood and make pee            |
+| The twisty food rope  | Sit and hug your knees gently           | Helps your food move through your belly without trouble  |
 
 ## Vitamin and Mineral Dont's
 
