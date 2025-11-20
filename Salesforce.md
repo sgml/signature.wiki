@@ -1,3 +1,92 @@
+## Simplicity
+### Apex REST
+```
+project: Low-Code Salesforce REST API Endpoint with OAuth
+
+description: >
+  Synopsis of how to build and secure a low-code REST API endpoint in Salesforce
+  using OAuth 2.0. Emphasizes environment discipline, minimal Apex scaffolding,
+  and provenance tagging for deployments.
+
+prerequisites:
+  - Salesforce org (Developer, Sandbox, or Production)
+  - Salesforce CLI (sfdx) installed and authenticated
+  - Basic Apex knowledge
+  - Connected App configured for OAuth
+
+steps:
+  - step: Create Connected App
+    details:
+      - Navigate to Setup -> App Manager -> New Connected App
+      - Enable OAuth Settings
+      - Callback URL: https://login.salesforce.com/services/oauth2/callback
+      - Scopes: api, refresh_token
+      - Save and note Client ID and Client Secret
+
+  - step: Define REST Endpoint
+    apex_class: |
+      @RestResource(urlMapping='/MyService/*')
+      global with sharing class MyService {
+          @HttpGet
+          global static String doGet() {
+              return 'Hello from Salesforce!';
+          }
+      }
+    notes:
+      - @RestResource maps endpoint to /services/apexrest/MyService
+      - Methods (@HttpGet, @HttpPost, etc.) define supported HTTP verbs
+
+  - step: Secure with OAuth
+    flows:
+      - Web Server Flow: Redirect users to Salesforce login
+      - JWT Bearer Flow: Use certificates for server-to-server auth
+    example_call: |
+      curl https://yourInstance.salesforce.com/services/apexrest/MyService \
+        -H "Authorization: Bearer <access_token>"
+
+  - step: Test Endpoint
+    tools:
+      - Postman
+      - curl
+    notes:
+      - Verify responses
+      - Ensure proper scope enforcement
+
+  - step: Deploy Across Orgs
+    commands:
+      - Add Apex class to force-app source
+      - sfdx force:source:deploy -p force-app -u QAOrg
+    notes:
+      - Maintain provenance tags (alias + timestamp) for traceability
+
+operational_distinctions:
+  - step: Connected App
+    purpose: OAuth client registration
+    characteristic: Point-and-click setup
+  - step: Apex REST Class
+    purpose: Define endpoint
+    characteristic: Minimal Apex code
+  - step: OAuth Flow
+    purpose: Secure access
+    characteristic: Standard Salesforce OAuth
+  - step: Testing
+    purpose: Validate endpoint
+    characteristic: Simple token + REST call
+  - step: Deployment
+    purpose: Move across orgs
+    characteristic: CLI alias discipline
+
+commentary:
+  - Low-code aspect: Salesforce handles OAuth and REST scaffolding; minimal Apex required
+  - OAuth scopes: Define client permissions (e.g., read vs. write)
+  - Environment discipline: Test in Dev/QA before exposing in Production
+  - Provenance tagging: Document deployments with org alias + timestamp
+
+references:
+  - Salesforce Apex REST Documentation: https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_rest.htm
+  - Salesforce OAuth 2.0 Guide: https://help.salesforce.com/s/articleView?id=sf.remoteaccess_oauth_flows.htm
+```
+
 ## Bad Ideas
 
 ### 1. Messy Data
