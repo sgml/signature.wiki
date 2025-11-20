@@ -45,3 +45,9 @@ ascii_art_automation:
 
 * https://commons.wikimedia.org/wiki/Category:ASCII_art
 * https://ascii.co.uk/art/flags
+
+## PETSCII
+* https://sta.c64.org/cbm64pet.html
+* https://jimbo.itch.io/petscii-side-scrolling-platformer
+* https://www.c64os.com/post/petsciiasciiconversion
+* https://www.c64-wiki.com/wiki/Retro_Games_Ltd.
