@@ -20,6 +20,17 @@
 * https://www.techdirt.com/2025/03/07/no-phil-spencer-having-ai-mock-up-an-old-game-is-not-the-same-as-preserving-it/
 
 ## Development
+### CPU Specific Interpreters written in Assembly
+| Variant                  | Platform/CPU | Notes                                                   | Games Associated With Platform |
+|--------------------------|--------------|---------------------------------------------------------|--------------------------------|
+| Altair BASIC             | Intel 8080   | Written by Gates & Allen in 8080 assembly               | Adventure, Lunar Lander clones |
+| Apple Integer BASIC      | MOS 6502     | Written by Steve Wozniak entirely in 6502 assembly      | Apple II classics like Lemonade, Mystery House |
+| Commodore BASIC          | MOS 6502     | Licensed from Microsoft, implemented in 6502 assembly   | Commodore 64 hits: Zork, Boulder Dash, Impossible Mission |
+| TRS‑80 Level I BASIC     | Zilog Z80    | Written in Z80 assembly; shipped with TRS‑80 Model I    | Adventure games, Dancing Demon, early text RPGs |
+| BBC BASIC                | MOS 6502     | Written in 6502 assembly by Sophie Wilson               | Elite, Repton, Chuckie Egg |
+| TI BASIC (TI‑99/4A)      | TMS9900      | Assembly implementation tailored for TI’s 16‑bit CPU    | Hunt the Wumpus, Parsec, Alpiner |
+| Atari BASIC (early cart) | MOS 6502     | Early versions implemented in 6502 assembly             | Star Raiders, Missile Command, Pac‑Man ports |
+
 ### Technically “Impossible” Achievements in *The Matrix: Path of Neo* (PS2)
 
 #### Real-Time Multi-Character Physics-Based Combat
