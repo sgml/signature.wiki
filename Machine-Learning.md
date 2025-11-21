@@ -1411,3 +1411,52 @@ This README outlines key limitations of large language models (LLMs) when used f
 * https://www.tenable.com/blog/faq-about-model-context-protocol-mcp-and-integrating-ai-for-agentic-applications
 * https://thebullshitmachines.com/instructor-guide/
 * https://apps.dtic.mil/sti/tr/pdf/ADA377630.pdf
+
+
+## Porting
+```
+description: >
+  This YAML captures the risks and limitations of using an LLM to convert a runtime
+  from Java to Python. Each entry compares an LLM-specific roadblock against how
+  traditional skunkworks porting projects would handle the same issue. The structure
+  includes categories, specific limitations, and contrasts with traditional approaches.
+  A key takeaway section summarizes the unique fragility of LLM-driven conversion.
+  This way the YAML is self-documenting: anyone reading it immediately understands
+  its purpose, structure, and scope.
+
+llm_runtime_conversion_risks:
+  - category: Semantic Fidelity
+    llm_specific_roadblock: "Hallucination of semantics — LLM may invent or misinterpret runtime behaviors."
+    traditional_porting: "Engineers rely on specs, source, and profiling, not probabilistic guesses."
+
+  - category: Consistency Across Large Codebases
+    llm_specific_roadblock: "Fragmented translation — LLM may produce inconsistent mappings for the same construct."
+    traditional_porting: "Teams enforce coding standards and systematic translation rules."
+
+  - category: Performance Guarantees
+    llm_specific_roadblock: "Optimizations lost in translation — LLM may miss JVM-level optimizations like JIT."
+    traditional_porting: "Engineers design new optimization strategies deliberately."
+
+  - category: Integration with External Libraries
+    llm_specific_roadblock: "Incorrect API substitutions — LLM may map Java libraries to Python ones with mismatched semantics."
+    traditional_porting: "Human engineers validate equivalence and write adapters."
+
+  - category: Error Detection
+    llm_specific_roadblock: "Silent logical errors — LLM output may look correct but misbehave under edge cases."
+    traditional_porting: "Regression tests and runtime profiling catch subtle bugs."
+
+  - category: Maintainability
+    llm_specific_roadblock: "Opaque generated code — LLM output may lack rationale, comments, or consistent design patterns."
+    traditional_porting: "Skunkworks projects document design decisions and preserve institutional knowledge."
+
+  - category: Tooling & Debugging
+    llm_specific_roadblock: "No deep runtime introspection — LLM cannot replicate JVM profiling tools or GC logs."
+    traditional_porting: "Engineers can build equivalent tooling or adapt profilers."
+
+key_takeaway:
+  summary: >
+    LLM-driven runtime conversion faces unique risks compared to traditional skunkworks porting.
+    The biggest roadblocks are hallucinated semantics, inconsistent translations, and silent logical errors,
+    which are harder to detect than missing functionality. Traditional porting projects mitigate these risks
+    through deliberate engineering, documentation, and validation, making them slower but more reliable.
+```
