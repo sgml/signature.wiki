@@ -1,3 +1,43 @@
+## Kitchen-Friendly Aquarium Water Treatment
+
+This README provides practical methods for neutralizing **ammonia** and **chlorine** in a small (e.g., 5-gallon) freshwater aquarium using items and processes that can be performed in a kitchen environment.
+
+### Ammonia Neutralization
+
+- **Water changes**  
+  Dilute ammonia by replacing part of the tank water with fresh, conditioned tap water.
+
+- **Live plants in jars**  
+  Kitchen herbs or houseplants rooted in water can absorb nitrogen compounds, reducing ammonia levels.
+
+- **Zeolite in a mesh bag**  
+  Zeolite is a mineral that adsorbs ammonia. It can be rinsed and stored in the kitchen sink before use.
+
+### Chlorine Neutralization
+
+- **Aging tap water**  
+  Leave tap water in a pot or pitcher for 24–48 hours to allow chlorine to dissipate naturally.
+
+- **Boiling water**  
+  Heat tap water on the stove to remove chlorine more quickly.
+
+- **Aeration with whisk/blender**  
+  Agitate water in the kitchen to speed up chlorine off-gassing.
+
+- **Activated carbon packets**  
+  Rinse and store carbon packets in the kitchen; place them in water to remove chlorine.
+
+### Best Practices
+
+- Always test water parameters before adding it to the aquarium.  
+- Store treated water in clean, food-safe containers.  
+- Perform partial water changes regularly to maintain stable conditions.  
+- Remember: **Ammonia and chlorine must both be kept at 0 ppm** for fish safety.
+
+#### Disclaimer
+
+These methods are **kitchen-friendly adaptations**. For long-term aquarium health, dedicated aquarium conditioners and biological filtration are recommended.
+
 ## Nuts and Bolts
 * https://boltdepot.com/Product-Details?product=6129&gad_source=5&gclid=EAIaIQobChMIudC-otTjjgMVIxatBh0Q7QSEEAQYBCABEgJSz_D_BwE
 
