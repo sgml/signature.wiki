@@ -31,6 +31,28 @@
 * Avoid standing desks, timers, or ergonomic cues
 * Surround yourself with passive entertainment and zero feedback loops
 
+## Sedentary Lifestyle and the Nervous System
+
+### Pros
+| Factor                  | Effect on Nervous System                                  |
+|-------------------------|-----------------------------------------------------------|
+| Reduced acute stress    | Sitting/resting lowers immediate sympathetic activation   |
+| Energy conservation     | Nervous system processes fewer movement signals           |
+| Short‑term recovery     | Rest periods allow recovery from exertion or injury       |
+
+### Cons
+| Factor                     | Effect on Nervous System                                               |
+|----------------------------|------------------------------------------------------------------------|
+| Reduced neuroplasticity    | Less BDNF production, impairing learning and memory                    |
+| Slower nerve signaling     | Reduced blood flow/oxygen slows communication                          |
+| Increased risk of neuropathy | Poor circulation/metabolic changes raise risk of peripheral nerve damage |
+| Cognitive decline          | Higher risk of dementia and impaired executive function                |
+| Mood disorders             | Inactivity linked to depression/anxiety due to neurotransmitter imbalance |
+| Autonomic imbalance        | Dysregulated stress response and sleep issues                          |
+
+### Key Takeaway
+While **rest and energy conservation** can be short‑term benefits, the **long‑term impact is overwhelmingly negative**. Regular movement supports neuroplasticity, circulation, and mental health, whereas inactivity accelerates decline.
+
 ## Inner Exercise
 | Inside Friend         | First Happy Move You Can Try           | What It Helps With                                      |
 |-----------------------|----------------------------------------|----------------------------------------------------------|
