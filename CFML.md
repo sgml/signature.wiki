@@ -1,3 +1,16 @@
+## Reverse Engineering
+
+| Step                  | What They Did                                                                 | Why It Worked                                                                 | Cyclomatic Complexity (Relative) |
+|-----------------------|-------------------------------------------------------------------------------|-------------------------------------------------------------------------------|----------------------------------|
+| Language spec study   | Used publicly documented CFML tags (`<CFQUERY>`, `<CFOUTPUT>`, `<CFIF>`) as blueprint | Syntax was open to developers, even though the runtime was closed             | Low (straightforward parsing rules) |
+| Behavioral testing    | Ran CFML apps on ColdFusion, observed outputs, replicated them in BlueDragon  | Allowed them to match ColdFusion’s semantics without source access            | Medium (branching test cases) |
+| Clean‑room parser     | Wrote their own CFML parser/compiler in Java and later .NET                   | Ensured legal independence from Allaire/Adobe’s proprietary C++ code          | High (complex branching in parsing/AST) |
+| Database layer        | Implemented DB connectivity via JDBC (Java) and ADO.NET (.NET)                | Paralleled ColdFusion’s ODBC model but with different internals               | Medium‑High (query execution paths) |
+| Compatibility matrix  | Built regression tests comparing ColdFusion vs. BlueDragon outputs            | Guaranteed tag‑level compatibility for developers migrating apps              | Medium (test harness branching) |
+| Platform expansion    | Targeted J2EE servers and .NET frameworks                                     | Extended CFML beyond ColdFusion’s native runtime                              | High (multiple runtime branches) |
+| Custom tag support    | Re‑implemented `<CFINCLUDE>` and custom tag execution pipelines               | Preserved developer workflows without needing original internals              | Medium‑High (nested execution flows) |
+
+## References
 * https://www.bennadel.com/blog/3682-installing-user-defined-functions-udf-as-an-extension-for-built-in-functions-bif-in-lucee-5-3-2-77.htm
 * https://blogs.msdn.microsoft.com/mihansen/2017/08/10/running-coldfusion-in-azure-webapp/
 * https://dev.to/mikeborn/five-reasons-to-learn-cf-in-2019-2odc
