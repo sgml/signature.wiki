@@ -514,6 +514,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >enjoin what is right and forbid what is wrong
 
+>You are her daughters if you do what is right and do not succumb to fear
+
 >No good is there in much of their private conversation, except for those who enjoin charity or that which is right or conciliation between people
 
 >excellent is the protector, and excellent is the helper
