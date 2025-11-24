@@ -2365,6 +2365,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Bring to mind Our servant Job who cried to his Lord, "Satan has afflicted me with weariness and suffering." 'Stamp your foot! Here is cool water for you to wash in and drink'
 
+>I will leave among you a poor and afflicted people, who will find their refuge in the name
+
 >But as for those with sickness in their hearts, it has increased them only in wickedness upon their wickedness, and they die as disbelievers.
 
 >And if you know them to be believers, then do not return them
