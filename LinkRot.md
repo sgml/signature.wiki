@@ -1,5 +1,23 @@
 >You can boost your brand authority and earn quality backlinks by leveraging link rot to your advantage. Comb through influential websites, online journals and even your competitors’ websites to look for broken links and 404-error pages. Then create a similarly-themed resource and turn it into an epic, stand-alone post. Use graphs, statistics, research and interviews with influencers to really fill out your content.
 
+## Persistent and Rot Resistance
+
+| Rank | Medium                        | Resistance | Deletion Policy (in lieu of payment) | Avg Grace Period / Retention Window |
+|------|-------------------------------|------------|--------------------------------------|-------------------------------------|
+| 1    | Email                         | Very High  | Accounts may be deactivated for inactivity, but local archives persist indefinitely | 6–12 months inactivity before deletion (local copies permanent) |
+| 2    | Paid web hosting              | High       | Site taken offline once subscription lapses; files often deleted after grace period | ~30–90 days after non‑payment |
+| 3    | Paid web storage              | High       | Access blocked after subscription ends; files may be deleted after retention window | ~30–180 days depending on provider |
+| 4    | Free corporate web hosting    | Medium     | Service shutdowns or account inactivity can trigger deletion without notice | ~30–90 days inactivity; immediate if service discontinued |
+| 5    | Free corporate web storage    | Medium‑Low | Accounts deleted for inactivity or service retirement; limited recovery options | ~90–180 days inactivity (varies widely) |
+| 6    | Free university web hosting   | Low        | Hosting removed after graduation or departure; content usually purged | Immediate to ~30 days post‑affiliation |
+| 7    | Free university web storage   | Very Low   | Storage deleted immediately or shortly after affiliation ends | Immediate to ~30 days post‑affiliation |
+| 8    | Free military web hosting     | Low‑Medium | Hosting tied to service affiliation; removed after discharge or reassignment | Immediate to ~90 days post‑affiliation |
+| 9    | Free military web storage     | Low        | Storage tied to active duty accounts; deleted after separation or inactivity | Immediate to ~30–60 days post‑affiliation |
+| 10   | Free non‑profit web hosting   | Medium     | Hosting depends on funding or program continuity; may be removed if project ends | ~30–180 days after program termination |
+| 11   | Free non‑profit web storage   | Medium‑Low | Storage tied to grants or initiatives; deleted when program funding lapses | ~30–90 days after program termination |
+| 12   | SMS                           | Very High  | Messages stored on carrier servers temporarily, but persist locally on devices | Carrier retention ~3–7 days; local copies permanent unless deleted |
+
+## References
 https://en.wikipedia.org/wiki/Wikipedia:Link_rot
 
 http://amberlink.org/
