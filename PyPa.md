@@ -1408,6 +1408,7 @@ reports=no
 * https://blog.ganssle.io/articles/2021/11/pseudo-tdd-xfail.html
 * https://softwareengineering.stackexchange.com/questions/382501/whats-the-purpose-of-xfail-tests
 * https://blog.ganssle.io/articles/2021/11/pytest-xfail.html
+* https://github.com/cdgriffith/Box/blob/master/test/test_box.py#L856
 
 ### Best Practices
 * Use PytestReturnNotNoneWarning to mark tests that do not return None as outliers
