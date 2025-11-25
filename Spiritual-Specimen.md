@@ -1261,7 +1261,7 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >the foundation of repentance from acts that lead to death, [a](https://biblehub.com/niv/hebrews/6.htm#footnotes) and of faith in God, instruction about cleansing rites
 
-Preserve the teaching of God; entrust his instructions to those who follow (his own)
+>Preserve the teaching of God; entrust his instructions to those who follow (his own)
 
 >Or those eighteen on whom the tower in Siloam fell and killed them: do you think that they were worse offenders than all the others who lived in Jerusalem? No, I tell you; but unless you repent, you will all likewise perish.
 
@@ -2453,7 +2453,7 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Because we have prepared our heart to pray to LORD JEHOVAH, God of our fathers, and the holy place is no purer than we are!
 
-Today I am eighty years old. Are my senses quick to discern sweet and bitter? Or is food and drink able to delight your servant? Or can I still hear the voice of men and women singers? Why should your servant be a burden to my lord the king?
+>Today I am eighty years old. Are my senses quick to discern sweet and bitter? Or is food and drink able to delight your servant? Or can I still hear the voice of men and women singers? Why should your servant be a burden to my lord the king?
 
 # Summary:
 >And that there is not for man except that [good] for which he strives And that his effort is going to be seen Then he will be recompensed for it with the fullest recompense And that to your Lord is the finality
