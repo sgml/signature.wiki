@@ -12,4 +12,11 @@
 * http://wresch.github.io/2012/10/25/use-xargs-to-execute-jobs-in-parallel.html
 * https://docstore.mik.ua/orelly/unix3/korn/ch02_04.htm
 * https://unix.stackexchange.com/questions/386319/how-to-enable-ksh-command-history-between-sessions?rq=1
+* https://elementaryos.stackexchange.com/questions/27761/the-repository-https-ftp-postgresql-org-pub-pgadmin-pgadmin4-apt-hera-pgadmin
+* https://www.serveradminblog.com/2023/03/the-repository-does-not-have-a-release-file-pgadmin4-on-mint-linux/
+* https://stackoverflow.com/questions/69185413/cant-install-pgadmin4-repository-does-not-have-file
+* https://forums.linuxmint.com/viewtopic.php?t=355252
+* https://debian-handbook.info/browse/stable/apt.html#sect.apt-sources.list
+* https://uit.stanford.edu/service/debian-archives/configure
+* https://pages.github.nceas.ucsb.edu/NCEAS/Computing/installing_r_on_ubuntu.html
 
