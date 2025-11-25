@@ -30,6 +30,17 @@
 | GMX Mail       | Activity = logging in regularly; accounts deleted after 6 months inactivity             | No public REST API for login; IMAP/SMTP only |
 | LinkedIn InMail| Activity = sending/receiving premium direct messages; credits consumed/restored         | Yes (LinkedIn REST API supports OAuth 2.0 authentication and messaging endpoints) |
 
+## Code Hosting Persistence
+# Free Hosting Services (Non‑Credit Card Based) with Rate Limits, URLs, Founders, Latest Changelog, and Backers (≤3 Backers)
+
+| Language | Service      | Requires Credit Card | Rate Limits (Free Tier)                                   | URL                          | Founder(s) | Date of Latest Changelog | Backers |
+|----------|--------------|----------------------|-----------------------------------------------------------|------------------------------|------------|--------------------------|---------|
+| Node.js  | Glitch       | No                   | Projects sleep after inactivity; limited RAM/CPU          | https://glitch.com           | Anil Dash  | June 22, 2023 | Supported by Fastly; acquired by Tiny (2022) |
+| PHP      | 000webhost   | No                   | 1 website, 300MB disk, 3GB bandwidth/month                | https://www.000webhost.com   | Hostinger team (Arnas Stuopelis) | July 8, 2024 | Backed by Hostinger |
+| PHP      | InfinityFree | No                   | Unlimited disk/bandwidth (fair use); CPU/inode limits apply | https://www.infinityfree.net | Hans A. (Netherlands) | Nov 19, 2025 | Independent, community‑backed |
+| PHP/Perl | AwardSpace   | No                   | 1GB disk, 5GB traffic/month                               | https://www.awardspace.com   | Zetta Hosting Solutions & AttractSoft GmbH | Active since 2003 (no recent public changelog) | Privately backed by AttractSoft GmbH |
+| Perl     | HelioHost    | No                   | Community queue; limited slots; shared CPU/memory         | https://www.heliohost.org    | Ashoat Tevosyan | 2025 (GitHub wiki updates) | 501(c)(3) non‑profit; community donations |
+| Perl     | Angelfire    | No                   | Free tier with ads; limited storage (~20MB) and bandwidth; CGI scripting in Perl supported | https://www.angelfire.lycos.com | Founded by Xoom, later acquired by Lycos | Legacy service, still maintained | Backed by Lycos |
 
 ## References
 https://en.wikipedia.org/wiki/Wikipedia:Link_rot
