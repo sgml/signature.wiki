@@ -1247,6 +1247,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >You have been the mighty defender
 
+>he was mighty in his words and deeds
+
 >A wise man shall not boast in his wisdom, and the mighty man shall not boast in his might, neither shall the rich man boast in his wealth
 
 >Whoever desires the harvest of the Hereafter, We will increase their harvest. And whoever desires only the harvest of this world, We will give them some of it, but they will have no share in the Hereafter.
@@ -2128,6 +2130,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Surely what you are promised is indeed sincere
 
 >We played wedding songs, and you didn't dance, so we played funeral songs, and you didn't mourn
+
+>The young will make fun of the old, and common people will make fun of their superiors.
 
 >In that day a parable shall be taken up upon you, and a song shall be sung with melody
 
