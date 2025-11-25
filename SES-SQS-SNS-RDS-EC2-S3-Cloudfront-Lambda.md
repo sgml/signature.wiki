@@ -1,4 +1,4 @@
-# ## Overview
+## Overview
 * https://docs.aws.amazon.com/general/latest/gr/glos-chap.html
 * https://stackoverflow.com/questions/51149679/
 * https://docs.aws.amazon.com/general/latest/gr/aws-arns-and-namespaces.html
@@ -560,6 +560,24 @@ EFS (optional):
 * https://github.com/aws/aws-cli/issues/602
 * https://serverlesscode.com/post/aws-lambda-limitations/
 * https://serverless.com/plugins/serverless-pseudo-parameters/
+
+### Limitations
+# Languages with Elixir‑like AWS Lambda Limitations
+
+| Language     | Runtime Type | Why Same Limitations Apply |
+|--------------|--------------|-----------------------------|
+| Elixir       | BEAM (Erlang VM) | No official runtime; requires custom runtime; heavy cold starts; complex packaging; limited tooling. |
+| Erlang       | BEAM (Erlang VM) | Same as Elixir — BEAM VM startup overhead; custom runtime required; sparse Lambda tooling. |
+| OCaml        | Compiled         | No native runtime; requires custom build and packaging; sparse community support. |
+| Crystal      | Compiled         | Compiles to native binaries; no official runtime; manual packaging and deployment scripts needed. |
+| Swift        | Compiled         | Requires custom runtime; packaging into Lambda layers is complex; limited official support. |
+| Java         | JVM              | Official runtime exists, but JVM cold starts are significant; packaging JARs is complex. |
+| Scala        | JVM              | Inherits JVM cold start and packaging issues; limited Lambda‑specific tooling. |
+| Groovy       | JVM              | Runs on JVM; same cold start overhead; requires JAR packaging; not officially supported. |
+| Clojure      | JVM              | Requires custom runtime; JVM cold starts; packaging complexity; limited Lambda tooling. |
+| Objective‑C  | Compiled         | No official runtime; requires custom runtime and manual packaging; sparse documentation. |
+| C#           | .NET CLR         | Official runtime exists, but .NET cold starts are significant; packaging DLLs is complex. |
+| F#           | .NET CLR         | Same as C# — runs on .NET; cold start overhead; packaging complexity; limited Lambda‑specific tooling. |
 
 ## RDS
 ### Deprecation
