@@ -17,6 +17,20 @@
 | 11   | Free non‑profit web storage   | Medium‑Low | Storage tied to grants or initiatives; deleted when program funding lapses | ~30–90 days after program termination |
 | 12   | SMS                           | Very High  | Messages stored on carrier servers temporarily, but persist locally on devices | Carrier retention ~3–7 days; local copies permanent unless deleted |
 
+## Email Account Activity Metrics
+# Definitions of Activity with REST API Support
+
+| Service        | Definition of Activity                                                                 | REST API for Programmatic Login |
+|----------------|----------------------------------------------------------------------------------------|---------------------------------|
+| Gmail          | Activity = recent sign‑ins, IP addresses, access type (browser, POP/IMAP)              | Yes (via Google OAuth 2.0 / Google Identity API) |
+| Yahoo Mail     | Activity = sign‑ins, external connections, account changes                             | Yes (via Yahoo OAuth 2.0 APIs) |
+| Microsoft Hotmail / Outlook | Activity = sign‑in attempts, locations, devices, methods of access (Recent Activity page) | Yes (via Microsoft Graph API / OAuth 2.0) |
+| AOL Mail       | Activity = recent logins, connected apps, account changes                              | Limited (OAuth 2.0 for AOL via Verizon Media APIs; not widely exposed for mail login) |
+| Vivaldi Webmail| Activity = logging in or participating in Vivaldi services; must be used every 6 months | No public REST API for login; IMAP/SMTP only |
+| GMX Mail       | Activity = logging in regularly; accounts deleted after 6 months inactivity             | No public REST API for login; IMAP/SMTP only |
+| LinkedIn InMail| Activity = sending/receiving premium direct messages; credits consumed/restored         | Yes (LinkedIn REST API supports OAuth 2.0 authentication and messaging endpoints) |
+
+
 ## References
 https://en.wikipedia.org/wiki/Wikipedia:Link_rot
 
