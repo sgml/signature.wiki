@@ -265,6 +265,31 @@ https://www.thegamer.com/best-modern-ascii-games/
 http://experimentalgameplay.com/blog/2009/10/best-of-the-net-numbers-2/
 http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 
+### 2D
+# 2D PC Game of the Year Nominees (2000–2020) with Launch Prices, Dev Team Size & Game Engine
+
+| Year | 2D PC Nominee | Notes | Launch Price (USD) | Dev Team Size | Game Engine |
+|------|---------------|-------|--------------------|---------------|-------------|
+| 2004 | Cave Story | Freeware 2D platformer; indie GOTY darling | Free | 1 (Daisuke “Pixel” Amaya, solo) | Custom (C++) |
+| 2008 | World of Goo | 2D physics puzzle; indie GOTY nominee | $19.99 | 2 (Kyle Gabler & Ron Carmel, 2D Boy) | Custom (proprietary engine) |
+| 2009 | Braid | Puzzle‑platformer; nominated in multiple GOTY lists | $19.99 | ~1 core dev (Jonathan Blow) + contractors | Custom (C++/XNA for Xbox, ported to PC) |
+| 2010 | Limbo | Atmospheric 2D puzzle‑platformer; GOTY contender | $9.99 | ~8–16 at Playdead during dev | Custom (proprietary engine) |
+| 2011 | Rayman Origins | 2D platformer; praised in GOTY lists | $29.99 | ~100+ at Ubisoft Montpellier | UbiArt Framework |
+| 2011 | Terraria | 2D sandbox survival; GOTY discussions | $9.99 | Initially 3, later ~11 at Re‑Logic | XNA (Microsoft framework) |
+| 2012 | FTL: Faster Than Light | 2D roguelike space sim; indie GOTY nominee | $9.99 | 2 core (Subset Games: Justin Ma & Matthew Davis) | Custom (C++/SDL) |
+| 2012 | Retro City Rampage | 2D open‑world parody action game; indie GOTY mentions | $14.99 | 1 (Brian Provinciano, solo) | Custom (proprietary engine) |
+| 2013 | Papers, Please | 2D puzzle/simulation; BAFTA nominee | $9.99 | 1 (Lucas Pope, solo) | Custom (C++/OpenGL) |
+| 2014 | Shovel Knight | Retro 2D platformer; indie GOTY lists | $14.99 | ~6 at Yacht Club Games | Custom (C++/proprietary) |
+| 2016 | Stardew Valley | 2D farming sim; BAFTA/PC Gamer GOTY nominee | $14.99 | 1 (Eric “ConcernedApe” Barone, solo) | XNA (later MonoGame) |
+| 2017 | Cuphead | 2D run‑and‑gun; The Game Awards GOTY nominee | $19.99 | ~19 at Studio MDHR | Unity |
+| 2017 | Enter the Gungeon | Bullet‑hell roguelike; indie GOTY lists | $14.99 | ~4 at Dodge Roll | Unity |
+| 2018 | Celeste | 2D platformer; The Game Awards GOTY nominee | $19.99 | ~6–8 (Maddy Makes Games) | XNA (later MonoGame) |
+| 2019 | Streets of Rogue | Roguelike action RPG; indie GOTY mentions | $19.99 | 1 (Matt Dabrowski, solo) | Unity |
+| 2020 | Hades | Isometric 2D/2.5D roguelike; The Game Awards GOTY nominee | $24.99 | ~20 at Supergiant Games | MonoGame |
+| 2020 | Ori and the Will of the Wisps | Gorgeous 2D metroidvania; GOTY lists | $29.99 | ~80 at Moon Studios | Unity |
+| 2010 | Frobot | Indie 2D action/puzzle game; niche GOTY mentions | $14.99 | Small indie team (~3–5) | Unity |
+| 2010 | LostWinds | Indie 2D action/puzzle game; niche GOTY mentions | $14.99 | Small indie team (~3–5) | Unity |
+
 ## Religious
 * El Shaddai
 * Darksiders Genesis
