@@ -418,6 +418,76 @@ type: text/vnd.tiddlywiki
 - [[Kill Bill|https://fr.shopping.rakuten.com/s/kill+bill+sza]] (2022, SZA): Love turned lethal — emotional obsession becomes threat.
 ```
 
+## Hello World
+
+title: example
+tags: film actor director
+created: 20251126125100000
+modified: 20251126125100000
+creator: foo
+modifier: bar
+type: text/plain
+text: https://www.example.com
+
+### Tiddler to HTML
+```
+# tiddler_to_html.py
+
+def tid_to_html(tid_data: dict) -> str:
+    """
+    Convert a TiddlyWiki .tid dictionary into custom HTML structure.
+    
+    Expected keys: title, tags, created, modified, creator, modifier, type, text
+    """
+    title_html = f"<h2>{tid_data.get('title','')}</h2>"
+    
+    # tags: each tag becomes <a id="tag">tag</a>
+    tags_html = " ".join([f'<a id="{tag}">{tag}</a>' for tag in tid_data.get("tags","").split()])
+    
+    created_html = f"<time>{tid_data.get('created','')}</time>"
+    modified_html = f"<time>{tid_data.get('modified','')}</time>"
+    
+    creator_html = f"<address>{tid_data.get('creator','')}</address>"
+    modifier_html = f"<address>{tid_data.get('modifier','')}</address>"
+    
+    type_html = f"<code>{tid_data.get('type','')}</code>"
+    
+    # text: becomes <a href="...">...</a>
+    text_val = tid_data.get("text","")
+    text_html = f'<a href="{text_val}">{text_val}</a>'
+    
+    # assemble
+    html_output = "\n".join([
+        title_html,
+        tags_html,
+        created_html,
+        modified_html,
+        creator_html,
+        modifier_html,
+        type_html,
+        text_html
+    ])
+    
+    return html_output
+
+
+# Example usage
+if __name__ == "__main__":
+    tid_example = {
+        "title": "example",
+        "tags": "film actor director",
+        "created": "20251126125100000",
+        "modified": "20251126125100000",
+        "creator": "Paul",
+        "modifier": "Paul",
+        "type": "text/plain",
+        "text": "https://www.example.com"
+    }
+    
+    html = tid_to_html(tid_example)
+    print(html)
+```
+
 ## Strengths and Weaknesses
 ```
 +---------------------------+----------------------+---------------------+----------------+------------------------+----------------+----------------------------+
