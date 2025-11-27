@@ -1159,7 +1159,9 @@ organizations_using_laravel_or_symfony_or_keycloak:
 ## Bug Bounty
 * https://hackerone.com/django?type=team
 * https://hackerone.com/dyson?type=team
-* https://yeswehack.com/programs?reward-min=100&reward-max=1000&page=1
+* https://www.intel.com/content/www/us/en/security/security-practices/vulnerability-management/bug-bounty-program.html
+* https://sec.cloudapps.cisco.com/security/center/resources/cisco_bug_bounty_faq.html
+\* https://yeswehack.com/programs?reward-min=100&reward-max=1000&page=1
 * https://www.openbugbounty.org/bugbounty/bn-mossifer/
 
 ## Browser Bounty
