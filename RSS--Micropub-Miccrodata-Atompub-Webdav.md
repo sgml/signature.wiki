@@ -1,3 +1,13 @@
+## Comparison
+### Microformats vs Microdata vs JSON-LD
+
+| Approach       | Pedagogy                                                                 | Data Binding                                                                                  | Human Readability                                                                 | jQuery Integration Complexity                                                                 |
+|----------------|---------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| Microformats   | Introductory teaching tool: easy to grasp because it looks like normal HTML. Great for showing beginners how semantics can be layered onto familiar markup without extra complexity. | Inline, explicit binding: semantics are directly attached to visible HTML elements (rel="tag", class="hcard"). Highly human-readable. | High: a human scanning the source can immediately see what is tagged and why. Binding is self-describing. | Low complexity: jQuery can directly select tags by rel or class. No extra parsing needed. |
+| Microdata      | Intermediate bridge: teaches learners how to connect HTML elements to schema.org vocabularies. Good for showing the step from human-readable markup to machine-interpretable attributes. | Attribute-based binding: itemprop, itemscope, itemtype tie elements to schema.org vocabularies. Explicit but verbose; requires schema literacy. | Moderate: humans can read the attributes, but they need schema.org knowledge to interpret meaning. | Moderate complexity: jQuery can select by itemprop or itemtype, but nested structures require more careful traversal. |
+| JSON-LD        | Advanced stage: ideal for learners ready to separate presentation from semantics. Teaches modern structured data practices, JSON syntax, and data modeling. | Detached binding: semantics live in a separate JSON block. Strong for machines, but weak in human readability since the link between JSON and page content is not obvious. | Low: humans see raw JSON objects, but the connection to page elements is not obvious without tooling. Machine-friendly, not human-friendly. | High complexity: jQuery cannot directly bind JSON-LD to DOM elements. Requires parsing the <script> block and mapping data back to HTML manually. |
+
+
 ## Format
 
 * headings
