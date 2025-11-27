@@ -1,3 +1,36 @@
+## Environment Variables
+### GNOME Web / WebKitGTK Environment Variables
+
+- WEBKIT_DISABLE_DMABUF_RENDERER  
+  Disables the DMA-BUF renderer path (GPU accelerated rendering). Forces software rendering.
+
+- WEBKIT_DISABLE_COMPOSITING_MODE  
+  Turns off accelerated compositing. Useful if GPU drivers cause glitches.
+
+- WEBKIT_DISABLE_ACCELERATED_2D_CANVAS  
+  Disables GPU acceleration for `<canvas>` rendering. Falls back to CPU.
+
+- WEBKIT_DISABLE_WEBGL  
+  Disables WebGL entirely. Prevents GPU usage for 3D contexts.
+
+- WEBKIT_DISABLE_JIT  
+  Disables the JavaScript JIT compiler. Slower, but sometimes needed for debugging or security.
+
+- WEBKIT_FORCE_SANDBOX  
+  Forces WebKitGTK to run with its sandbox enabled, even if disabled by default.
+
+- WEBKIT_DISABLE_SANDBOX  
+  Disables the WebKitGTK sandbox (not recommended for security reasons).
+
+- WEBKIT_DISABLE_X11_ACCELERATION  
+  Disables X11 hardware acceleration paths (useful if running under X11 with buggy drivers).
+
+- WEBKIT_DISABLE_WAYLAND_ACCELERATION  
+  Disables Wayland hardware acceleration paths.
+
+- WEBKIT_DISABLE_VIDEO_ACCELERATION  
+  Disables VA-API video decoding acceleration.
+
 ## Implementations
 ```
 [[browser]]
