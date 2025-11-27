@@ -31,6 +31,32 @@
 - WEBKIT_DISABLE_VIDEO_ACCELERATION  
   Disables VA-API video decoding acceleration.
 
+## Desktop v Laptop
+### Physical Differences Affecting WebKitGTK (Desktop vs Laptop)
+
+| Factor              | Desktop Impact                                                                 | Laptop Impact                                                                 |
+|---------------------|--------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
+| GPU availability    | Often discrete GPUs with strong VA-API/WebGL support, enabling smoother hardware acceleration. | Typically integrated GPUs (Intel/AMD), weaker or inconsistent VA-API support. |
+| Driver maturity     | Desktop GPUs (AMD/NVIDIA) usually have more mature drivers, improving accelerated compositing and video decoding. | Laptop GPUs may lag in driver updates, especially with hybrid graphics setups. |
+| Thermal constraints | Better cooling, so sustained GPU acceleration (WebGL, video decode) is stable. | Thermal throttling can cause fallback to software rendering under heavy load. |
+| Power management    | Runs at full power, acceleration can be used aggressively. | Battery-saving modes may disable VA-API or GPU paths to conserve energy. |
+| Display outputs     | External monitors with higher resolutions (4K, ultrawide) stress framebuffers. | Built-in displays are lower resolution, but docking can stress scaling. |
+| Hybrid graphics     | Rare on desktops.                                                             | Common (Intel + NVIDIA/AMD), WebKitGTK may struggle with GPU selection. |
+| Input devices       | Mouse/keyboard precision affects UI smoothness.                               | Touchpads/touchscreens require optimized gesture handling and kinetic scrolling. |
+
+---
+
+### Key Insight
+- **Desktops**: WebKitGTK benefits from stronger GPUs, stable drivers, and cooling → hardware acceleration is more reliable.  
+- **Laptops**: WebKitGTK faces constraints from integrated graphics, thermal throttling, and power management → acceleration may be reduced or disabled.  
+
+---
+
+### Practical Effects
+- Video playback: smoother on desktops, more likely to stutter on laptops if VA-API isn’t supported.  
+- WebGL demos: desktops handle complex 3D scenes better; laptops may fall back to software.  
+- Battery vs performance trade-offs: laptops may disable acceleration to conserve energy, desktops run full throttle.  
+
 ## Implementations
 ```
 [[browser]]
