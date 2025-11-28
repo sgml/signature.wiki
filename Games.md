@@ -1144,6 +1144,22 @@ http://www.amazon.com/dp/B0001VNNE8/
 
 ### Playstation Now Streaming Console (UPC: 711719052418)
 
+## Console Power Supply Connectors and AC/DC Type
+
+| Console          | Female Connector on Console                          | AC/DC Type |
+|------------------|------------------------------------------------------|------------|
+| PS1              | IEC 60320 C8 (figure-8) on original; barrel DC jack on PSOne Slim | Original: AC (internal PSU); Slim: DC (external adapter) |
+| PS2              | Fat: IEC 60320 C8 (figure-8); Slim: barrel DC jack   | Fat: AC (internal PSU); Slim: DC (external adapter) |
+| PS3              | Fat: IEC 60320 C14 (3-pin PC style); Slim/Super Slim: IEC 60320 C8 | AC (internal PSU) |
+| PS4              | PS4/Slim: IEC 60320 C7 (figure-8); Pro: IEC 60320 C13 | AC (internal PSU) |
+| PS5              | IEC 60320 C7 (figure-8)                              | AC (internal PSU) |
+| Xbox (Original)  | IEC 60320 C7 (figure-8)                              | AC (internal PSU) |
+| Xbox 360         | Proprietary DC barrel connector from external brick  | DC (external adapter) |
+| Xbox One         | Original: proprietary DC barrel from external brick; S/X: IEC 60320 C7 | Original: DC (external adapter); S/X: AC (internal PSU) |
+| Nintendo Wii     | Proprietary rectangular DC plug from external adapter | DC (external adapter) |
+| Nintendo Wii U   | Proprietary rectangular DC plug (WUP-002 adapter)    | DC (external adapter) |
+| Sega Dreamcast   | IEC 60320 C7 (polarized figure-8)                    | AC (internal PSU) |
+
 ## Switch
 ### Physical
 * Princess Peach: Showtime! 
@@ -3026,6 +3042,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 
 
 ## Backwards Compatible Hardware
+```
 +-------------------------------+--------------------------------------+---------------------------------------------+
 | Console/System                | Compatible Systems                   | Converter Hardware / Model Notes           |
 +-------------------------------+--------------------------------------+---------------------------------------------+
@@ -3040,6 +3057,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 | Atari 7800                    | Atari 7800, Atari 2600                | All models (native cartridge support)      |
 | Neo Geo AES + MVS             | AES, MVS                              | Shared format (via pin adapter/mod)        |
 +-------------------------------+--------------------------------------+---------------------------------------------+
+```
 
 ## Neo Geo
 * 3 Count Bout
