@@ -873,7 +873,8 @@ create_llm_with_bad_quality_data:
 | No Package-Specific Internal Logic Understanding       | LLMs can't analyze package source code to detect deep conflicts or behaviors.                 | https://getcomposer.org/doc/04-schema.md                    |
 
 ## Data Quality Limitations
-Physical world games of chance have triggered absurd responses from machine learning algorithms, such as this:
+* a comprehensive markdown source table with upcs and release dates, developer, publisher, and number of players
+* Physical world games of chance have triggered absurd responses from machine learning algorithms, such as this:
 ```
 import random
 from collections import defaultdict
