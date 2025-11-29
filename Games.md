@@ -3207,6 +3207,18 @@ http://www.gamerwiki.com/index.php/Virtua_Tennis_3_(PC)
 http://www.mobygames.com/game/windows/virtua-tennis-3
 http://www.amazon.co.uk/Virtua-Tennis-3-PC-DVD/dp/B0014FUJPQ/
 
+## Homebrew Hardware
+
+| Rank | Console        | Homebrew Hardware Highlights                                                                 | Popular Merchants of Custom Hardware |
+|------|----------------|-----------------------------------------------------------------------------------------------|--------------------------------------|
+| 1    | Sega Dreamcast | Optical drive emulators (GDEMU, USB-GDROM), SD card mods, VGA adapters, custom controllers.   | [GDEMU official](http://gdemu.net), [Terraonion](https://terraonion.com), [DreamMods](https://dreammods.net) |
+| 2    | Nintendo Wii   | USB loaders, custom sensor bars, GameCube controller adapters, HDMI mods, portable Wii builds. | [RetroRGB](https://www.retrorgb.com), [Console5](https://console5.com), [ZedLabz](https://www.zedlabz.com) |
+| 3    | PSP            | Custom batteries, Memory Stick adapters, replacement motherboards, portable mod kits.         | [Handheld Legend](https://handheldlegend.com), [Retro Modding](https://www.retromodding.com), [ZedLabz](https://www.zedlabz.com) |
+| 4    | Nintendo DS    | Flash carts (R4, DSTwo), Wi-Fi adapters, custom shells, modded charging docks.                | [NDS-Card](https://www.nds-card.com), [Stone Age Gamer](https://stoneagegamer.com), [ZedLabz](https://www.zedlabz.com) |
+| 5    | Original Xbox  | Modchips, upgraded hard drives, custom cooling, controller adapters, HDMI mods.               | [Chimeric Systems](https://chimericsystems.com), [Console5](https://console5.com), [ZedLabz](https://www.zedlabz.com) |
+| 6    | PlayStation 2  | Network adapters, HDD mods, Free McBoot memory cards, controller converters.                  | [Modchip Central](https://www.modchipcentral.com), [Console5](https://console5.com), [Retro Modding](https://www.retromodding.com) |
+| 7    | Game Boy Advance | Flash carts (EZ-Flash, EverDrive), backlight mods, rechargeable battery packs.               | [Krikzz](https://krikzz.com), [Stone Age Gamer](https://stoneagegamer.com), [Handheld Legend](https://handheldlegend.com) |
+
 ## Emulators
 | Game Emulator Community Group     | Description                                                                                  | Activities                                               |
 |-----------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------|
