@@ -845,6 +845,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And the servants of the Most Merciful are those who walk upon the earth easily, and when the ignorant address them, they say peace
 
+>O that at this time thou hadst known--yes even thou--what makes peace possible! But now it is hid from thine eyes
+
 >Indeed, there was a party of My servants who said, 'Our Lord, we have believed, so forgive us and have mercy upon us, and You are the best of the merciful.'
 
 >But you took them in mockery to the point that they made you forget My remembrance, and you used to laugh at them.
