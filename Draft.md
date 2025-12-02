@@ -13,19 +13,25 @@ Don't dribble more than once, let it fly from deep or jump stop to get an open l
 
 ## Under 6'3
 
-Iverson
+### Southpaw
+| Category | Name | Birth Year | Height | Notes |
+|----------|------|------------|--------|-------|
+| Confirmed | Damon Stoudamire | 1973 | 5′10″ | Confirmed left‑handed NBA guard |
+| Anecdotal | José Juan Barea | 1984 | 5′10″ | Anecdotal handedness; requires verification |
+| Anecdotal | Adrian Branch | 1974 | ~6′0″ | Borderline height; appears in some compilations |
+| Anecdotal | Nate Robinson | 1984 | 5′9″ | Frequently mentioned; not a confirmed pure left‑hander |
 
-Chris Paul
+* Iverson
 
-Jalen Brunson
+* Chris Paul
 
-Donovan Mitchell
+* Jalen Brunson
 
-Isaiah Thomas
+* Donovan Mitchell
 
-Nate Robimson
+* Isaiah Thomas
 
-Muggsy Bouges
+* Muggsy Bouges
 
 ## Criteria
 * Best Rebounding Point Guards
