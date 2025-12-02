@@ -1642,9 +1642,33 @@ legalxml_users:
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=talend
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=datafactory
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=etlelt
+* https://www.linkedin.com/jobs/search/?f_WT=2&keywords=teradata
 * https://www.linkedin.com/jobs/search/?f_I=68&f_WT=2&keywords=metadata
 * https://www.linkedin.com/jobs/search/?distance=0&f_WT=1&geoId=105684438&keywords=etl
 * https://www.indeed.com/jobs?q=title%3Aintegration+soql&l=Remote
+
+### Teradata
+#### Pros and Cons
+
+| Type | Detail |
+|------|--------|
+| Pro  | **Enterprise-grade performance**: excels at complex SQL queries and concurrency. |
+| Pro  | **Hybrid deployment**: supports on-premises, private cloud, and public cloud (VantageCloud). |
+| Pro  | **Robust security & compliance**: trusted in regulated industries. |
+| Pro  | **Mature ecosystem**: decades of enterprise adoption, strong DBA tooling. |
+| Con  | **High cost/licensing**: historically expensive compared to consumption models. |
+| Con  | **Limited cloud-native elasticity**: less seamless scaling than Snowflake. |
+| Con  | **Weak AI/ML integration**: relies on external tools. |
+| Con  | **Declining popularity**: lower adoption vs modern cloud-native rivals. |
+
+#### Competitors
+- [Snowflake](https://www.snowflake.com)  
+- [Databricks](https://www.databricks.com)  
+- [Amazon Redshift](https://aws.amazon.com/redshift/)  
+- [Google BigQuery](https://cloud.google.com/bigquery)  
+- [Microsoft Azure Synapse Analytics](https://azure.microsoft.com/en-us/services/synapse-analytics/)  
+- [Oracle Autonomous Data Warehouse](https://www.oracle.com/autonomous-database/autonomous-data-warehouse/)  
+- [IBM Db2 Warehouse](https://www.ibm.com/products/db2-warehouse)  
 
 ## Meta Jobs
 * https://trends.builtwith.com/websitelist/JobPosting-Schema/Historical
