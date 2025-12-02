@@ -24,6 +24,14 @@ https://www.workvine209.com/
 
 https://sunrisebakerycafe.com/flavors
 
+https://www.yellowpages.com/turlock-ca/greek-restaurants
+
+https://www.yellowpages.com/turlock-ca/french-restaurants
+
+https://www.yellowpages.com/turlock-ca/used-rebuilt-auto-parts
+
+https://www.yellowpages.com/turlock-ca/refrigerators-freezers-repair-service
+
 https://www.mapquest.com/us/california/the-creperie-369497122
 
 https://mydoctor.kaiserpermanente.org/ncal/doctor-directory/
