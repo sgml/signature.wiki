@@ -1647,6 +1647,24 @@ legalxml_users:
 * https://www.linkedin.com/jobs/search/?distance=0&f_WT=1&geoId=105684438&keywords=etl
 * https://www.indeed.com/jobs?q=title%3Aintegration+soql&l=Remote
 
+### Comparison
+| Engine / Library        | Robustness Features                          | LLM Integration Level | Licensing Model                          | Initial Release | Latest Release | Installed Userbase (approx.) | Monthly Price (approx.) | Yearly Price (approx.) |
+|--------------------------|----------------------------------------------|-----------------------|------------------------------------------|-----------------|----------------|------------------------------|-------------------------|------------------------|
+| Pentaho Data Integration | Mature ETL engine, strong transformations    | Minimal               | Open‑source community + proprietary enterprise | 2004 | Aug 2024 | ~250,000 installs | Free OSS / $800–$4,000 | $10k–$50k enterprise |
+| Talend Open Studio       | Wide connector support, data quality tools   | Limited               | Open‑source base + commercial enterprise suite | 2006 | Jan 2024 (discontinued) | ~1,500,000 downloads lifetime | Free OSS / $1,000–$8,000 | $12k–$100k enterprise |
+| Informatica PowerCenter  | Enterprise‑grade reliability, governance     | Minimal               | Proprietary, with open APIs               | 2001 | Jun 2025 (v10.5.8) | ~5,000 enterprise customers | $4,000–$40,000 | $50k–$500k+ enterprise |
+| Apache Camel             | Hundreds of connectors, routing, integration | None                  | Open‑source (Apache 2.0) + Red Hat Fuse commercial | 2007 | Nov 2025 (v4.16.0) | ~10,000 organizations | Free OSS / $800–$8,000 | $10k–$100k (Fuse) |
+| Singer (Taps & Targets)  | Lightweight schema‑driven pipelines          | None                  | Open‑source, proprietary vendor builds (e.g., Stitch) | 2017 | Nov 2025 | ~5,000 active OSS users | Free OSS / $10–$80 | $100–$1,000 SaaS |
+| Airbyte                  | Modern ELT connectors, strong community      | Minimal               | Open‑source core + commercial cloud edition | 2020 | Oct 2025 (v2.0) | ~40,000 OSS deployments | Free OSS / $200–$170 | $200–$2,000 SaaS |
+| Census                   | Reverse ETL, robust SaaS integrations        | Minimal               | Proprietary SaaS, with APIs for integration | ~2018 | Nov 2023 | ~500 enterprise customers | $300–$250 | $3,000 SaaS |
+| Dagster                  | Modern data orchestration, strong observability | Minimal             | Open‑source core + commercial cloud edition | 2022 | Nov 2025 (v1.12.3) | ~15,000 OSS users | Free OSS / $200–$400 | $2,000–$5,000 SaaS |
+| PostgresML               | ML/AI inside Postgres, robust SQL integration | Limited              | Open‑source core + commercial cloud edition | 2021 | Jan 2025 (v2.10.0) | ~2,000 installs | Free OSS / $40–$400 | $500–$5,000 SaaS |
+| Erwin Data Modeler       | Robust data modeling, metadata management, governance | None             | Proprietary, with enterprise licensing     | 1990s | Jun 2025 (v15.0) | ~5,000 enterprise customers | $400–$4,000 | $5k–$50k enterprise |
+| ArcGIS                   | Robust geospatial ETL/ELT, spatial analytics, mapping integration | Minimal | Proprietary, with commercial licensing     | 1999 | Nov 2025 (ArcGIS Pro 3.6) | ~1,000,000+ licensed users | $125–$800 | $1,500–$10,000 per license |
+| Datadog                  | Robust monitoring, observability, pipeline metrics, alerting | Minimal | Proprietary SaaS, with integrations via APIs | 2010 | Dec 2025 (Agent v7.72.4) | ~25,000 paying customers | $15–$23 per host | $180–$276 per host |
+| Teradata                 | Enterprise‑grade data warehouse, robust ETL/ELT, scalability, governance | Minimal | Proprietary, enterprise licensing          | 1979 | Nov 2025 (Vantage updates) | ~7,000 enterprise customers | $8,000–$80,000 | $100k–$1M+ enterprise |
+| CiviCRM                  | Robust nonprofit CRM, import/export ETL pipelines, deduplication, data quality | None | Open‑source (AGPL) + commercial support    | 2005 | Nov 2025 (v5.74) | ~11,000 active organizations | Free OSS / $400–$1,600 | $5k–$20k support |
+
 ### Teradata
 #### Pros and Cons
 
