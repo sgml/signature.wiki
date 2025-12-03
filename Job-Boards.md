@@ -314,13 +314,15 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 * https://www.indeed.com/jobs?q=company%253Aapollo+graph
 * https://www.indeed.com/cmp/Rustici-Software,-LLC
 
-## Consultants (Ontology/SAML/Teradata/SFTP)
-
+## Consultants (Neo4J/Elasticsearch/Teradata/HBase/CRM)
+* https://www.ziprecruiter.com/Jobs/Database-Teradata/--in-California
+* https://www.ziprecruiter.com/Jobs/Neo4J/--in-California
+* https://www.ziprecruiter.com/Jobs/Hbase/--in-California
 * https://www.dice.com/jobs?filters.workplaceTypes=On-Site&q=Sso+saml&location=California%2C+USA&locationPrecision=State
 * https://www.linkedin.com/company/kforce/jobs/
 * https://www.linkedin.com/company/jobs-via-dice/jobs/
 * https://www.linkedin.com/company/robert-half-international/jobs/
-* https://www.roberthalf.com/us/en/jobs/california/full-stack-developer
+* https://www.roberthalf.com/us/en/jobs/turlock-ca/crm
 
 ## OTJ Training
 1. Amplitude
