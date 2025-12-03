@@ -4,6 +4,13 @@
 * Don't write a class when writing a util method will do
 * Use sqlite when [pandas](https://news.ycombinator.com/item?id=26048314) is write-only
 
+## IDE
+| IDE    | CPU Requirement         | RAM Requirement | Download Size | Runtime Requirements | Language Support |
+|--------|-------------------------|-----------------|---------------|----------------------|-----------------|
+| Thonny | ARMv7 / ARM64 (Pi 3+)   | ≤ 512 MB        | ~20–30 MB     | Python 3.x, Tkinter  | Python          |
+| Mu     | ARMv7 / ARM64 (Pi 3+)   | ≤ 512 MB        | ~25 MB        | Python 3.x, PyQt5    | Python          |
+| Geany  | ARMv6+ (Pi Zero and up) | ≥ 256 MB        | ~15 MB        | GTK2/GTK3 libraries  | C, C++, Python, Java, PHP, HTML, more |
+
 ## Circular Imports
 ```
 A decorator should do the trick as far as debugging:
