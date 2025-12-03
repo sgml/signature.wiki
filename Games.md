@@ -3561,7 +3561,7 @@ platforms:
 | FFV (1992) + Morrowind (2002) | - Deep, highly moddable/customizable core systems (job system in FFV; open skill/attribute build freedom in Morrowind). - Strong systems-driven play that rewards experimentation and emergent combos. - High replay value through build variety and non‑linear options. | - Sparse handholding; steep learning curves for newcomers. - Rough UI and inventory management by modern standards. - Balance quirks that allow game‑breaking builds or trivialization. | - Autosave/checkpoint systems and more forgiving save ergonomics. - In‑game quest markers/minimaps and journal searchability. - Streamlined inventory stack/weight indicators and clearer tooltips. - Built‑in accessibility options (adjustable FOV, key remapping, UI scaling). | - Granular, rulesy JRPG mechanics exposed to the player (explicit job ability fusion and minute job‑slot tinkering) that encouraged manual optimization. - Turn‑based menu micro‑management rituals (e.g., explicit ability slot juggling between fights) preserved as visible player actions. - Certain hidden deterministic RNG exploits and sequence hacks relied on strict old timing/step mechanics. |
 | FFVI (1994) + Skyrim (2011) | - Strong narrative and memorable set‑piece characters (FFVI’s ensemble cast; Skyrim’s emergent NPC stories via radiant system). - Balanced mix of scripted storytelling with open exploration and memorable set pieces. - High production values for their release eras (music, art direction, memorable villains/antagonists). | - Some pacing and structural incoherence when blending large casts / open systems with plot beats. - Occasional mechanical bloat: many subsystems with shallow marginal returns. - Postgame/endgame content sometimes underdeveloped or tacked on. | - Contextual HUD, quest tracking, and waypoint navigation integrated into the world UI. - Smooth transition from exploration to combat with dynamic camera and input mapping. - Patchable, iterative post‑release fixes and official DLC pipeline improving UX over time. - Robust mod support ecosystems and easy user installers (especially for Skyrim). | - Old‑school scripted, deterministic puzzles and setpiece constraints that forced specific party/AI configurations (e.g., certain FFVI optional encounters requiring precise party setups). - Explicit job/class restrictions and precise menu‑timing tricks that mattered to skilled players but were invisible to casuals. - Some small, quirky battle/TB mechanics (e.g., precise espers/skill inheritance interactions or sequence‑dependent event flags) that were preserved in original cartridges but lost in later open‑world parity. |
 
-## Best Endingd
+## Best Ending
 ### SPORTS
 Tecmo Super Bowl
 
@@ -3578,3 +3578,88 @@ Test Drive 2
 ### OTHER
 
 Metal Gear Solid 3: Snake Eater
+
+## Minimalist Spam Tactics
+### Minimalist Sifu Strategy
+
+A stripped-down martial approach to *Sifu* using only **dodge**, **light attack**, and **focus attack**.  
+This guide emphasizes rhythm, precision, and simplicity — turning combat into a three-move kata.
+
+---
+
+### Core Loop
+
+1. **Dodge** incoming strike or projectile.  
+2. **Light attack** immediately to punish recovery frames.  
+3. **Focus attack** to disable or knock down priority targets.  
+4. Repeat until stamina breaks or health drops.
+
+---
+
+### General Strategy
+
+- **Dodge rhythm**: Constantly reposition, treat dodging as your block.  
+- **Light attack chains**: Fast flurries to chip away and maintain pressure.  
+- **Focus attack precision**: Save for disruption or finishing moves.
+
+---
+
+### Boss Playbook
+
+#### Fajar (The Botanist)
+- Dodge diagonally to avoid lunges.  
+- Light attack after heavy swings.  
+- Focus sweep to break rhythm.
+
+#### Sean (The Fighter)
+- Dodge laterally to avoid staff arcs.  
+- Light attack after overhead strikes.  
+- Focus eye poke to disrupt stance.
+
+#### Kuroki (The Artist)
+- Dodge forward through projectiles.  
+- Light attack after missed spins.  
+- Focus sweep to force melee.
+
+#### Jinfeng (The CEO)
+- Dodge inward against whip arcs.  
+- Light attack during recovery.  
+- Focus eye poke to disable ranged control.
+
+#### Yang (The Leader)
+- Dodge his counters, bait overcommitment.  
+- Light attack in short bursts.  
+- Focus sweep to reset tempo.
+
+---
+
+#### Ranged Bosses
+
+- **Close the gap** with diagonal dodges.  
+- **Punish reload/recovery** with light attacks.  
+- **Disrupt stance** with focus attacks.  
+- **Stay close** — proximity neutralizes ranged advantage.
+
+---
+
+### Key Insight
+
+This strategy reduces *Sifu* to a **three-move kata**:  
+**Dodge → Light Attack → Focus Attack → Repeat**.  
+Distance is danger, proximity is safety.
+
+### Sifu vs Path of Neo
+| Button        | Sifu                                | The Matrix: Path of Neo             | Differences (Acronyms) |
+|---------------|-------------------------------------|-------------------------------------|------------------------|
+| Square        | Light Attack                        | Punch / Light Strike                | SCC (Same Core Combat) |
+| Triangle      | Heavy Attack                        | Kick / Heavy Strike                 | DUS (Different Use of Strength) |
+| Circle        | Pick Up Weapon / Attack Downed Opponent | Grab / Context Action           | WVC (Weapon vs Context) |
+| Cross (X)     | Interact / Vault / Climb            | Jump / Interact                     | TVJ (Traversal vs Jump) |
+| L1            | Deflect / Parry (timed)             | Block / Guard                       | PBG (Precise vs Broad Guard) |
+| L2            | Focus (hold)                        | Bullet‑Time / Focus                 | PBC (Precision vs Bullet‑Time Cinematic) |
+| R1            | (varies, often unused in default)   | Special Move Trigger                | UST (Unused vs Special Trigger) |
+| R2            | Dodge / Dash                        | Run / Dodge                         | DDS (Dodge vs Dodge+Sprint) |
+| D‑Pad         | Dialogue Options / Photomode        | Weapon Select / Camera Control      | UWC (Utility vs Weapon/Camera) |
+| Left Stick    | Movement                            | Movement                            | NCD (No Core Difference) |
+| Right Stick   | Camera                              | Camera / Lock‑On                    | FCL (Free vs Cinematic Lock‑On) |
+| Options       | Pause / Menu                        | Pause / Menu                        | NCD (No Core Difference) |
