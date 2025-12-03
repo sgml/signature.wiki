@@ -1692,6 +1692,16 @@ legalxml_users:
 - [Oracle Autonomous Data Warehouse](https://www.oracle.com/autonomous-database/autonomous-data-warehouse/)  
 - [IBM Db2 Warehouse](https://www.ibm.com/products/db2-warehouse)  
 
+| Type | Product | Free Version | Notes | First release (approx.) | Latest release (most recent) | Database ancestor | ANSI SQL compatibility (approx.) |
+|------|---------|--------------|-------|-------------------------|------------------------------|-------------------|----------------------------------|
+| Commercial | ClickHouse | Community edition (downloadable) | High‑performance columnar OLAP DB | **2016‑06‑15** | **2025 (v25.x)** | Native columnar engine (independent) | **~70%** |
+| Commercial | Greenplum | Community edition (downloadable) | MPP PostgreSQL‑based DW | **~2005** | **2023 (v7.0.0)** | **PostgreSQL** | **~95%** |
+| Non‑Commercial | Apache Hive | Open source (downloadable) | SQL‑like on Hadoop (HiveQL) | **2010‑10‑01** | **2025 (v4.1.0)** | Hadoop / Facebook Hive | **~75%** |
+| Non‑Commercial | Citus | Open source extension (downloadable) | Distributed Postgres extension | **(Postgres extension era; project matured 2014–2016)** | **2025 (v13.x)** | **PostgreSQL (extension)** | **~98%** |
+| Non‑Commercial | TimescaleDB | Community edition (downloadable) | Time‑series DB built on Postgres | **2018‑11‑01** | **2025 (v2.2x)** | **PostgreSQL (extension)** | **~99%** |
+| Non‑Commercial | Materialize | Community edition (downloadable) | Streaming SQL / materialized views | **~2019** | **2025 (v26.x)** | SQL streaming research; Postgres‑like SQL surface | **~90%** |
+| Commercial | Yellowbrick | Developer edition (downloadable) | Appliance‑style MPP DW; community/dev downloads | **2014 (company)** | **2025 (v7.x)** | MPP appliance lineage (proprietary) | **~95%** |
+
 ## Meta Jobs
 * https://trends.builtwith.com/websitelist/JobPosting-Schema/Historical
 
