@@ -4,6 +4,43 @@
 * Don't write a class when writing a util method will do
 * Use sqlite when [pandas](https://news.ycombinator.com/item?id=26048314) is write-only
 
+## Low-Level
+# Python Keywords and Alternative Implementations
+
+| Keyword   | Alternative Implementation |
+|-----------|------------------------------------------|
+| False     | `bool(0)` or `operator.truth(0)` |
+| None      | `types.NoneType()` or custom sentinel object |
+| True      | `bool(1)` |
+| and       | `all([expr1, expr2])` |
+| as        | Context manager alias via `contextlib.ExitStack()` |
+| assert    | `if not condition: raise AssertionError()` |
+| async     | Use `asyncio` with `asyncio.run()` |
+| await     | `asyncio.get_event_loop().run_until_complete(coro)` |
+| break     | Raise custom `BreakException` and catch outside loop |
+| class     | `type('MyClass', (Base,), dict(method=...))` |
+| continue  | Raise custom `ContinueException` and catch in loop wrapper |
+| def       | `types.FunctionType(code_obj, globals())` |
+| del       | `gc.collect()` or `dict.pop(key)` |
+| except    | `try/except` replaced with `contextlib.suppress(Exception)` |
+| finally   | `contextlib.ExitStack()` cleanup handlers |
+| for       | `map(func, iterable)` or `itertools.starmap()` |
+| from      | `importlib.import_module('module')` |
+| global    | Use `globals()['var'] = value` |
+| if        | `operator.truth(expr)` with conditional function calls |
+| import    | `importlib.import_module('module')` |
+| in        | `operator.contains(container, item)` |
+| is        | `id(obj1) == id(obj2)` |
+| lambda    | `def func(...): return expr` |
+| nonlocal  | Closure with mutable container (e.g., list/dict) |
+| not       | `operator.not_(expr)` |
+| or        | `any([expr1, expr2])` |
+| pass      | `...` (ellipsis object) |
+| try       | `contextlib.suppress(Exception)` or `with contextlib.ExitStack()` |
+| while     | `itertools.takewhile(condition, iterable)` |
+| with      | `contextlib.contextmanager` decorator |
+| yield     | `iter([val])` or generator via `def gen(): return val` |
+
 ## IDE
 | IDE    | CPU Requirement         | RAM Requirement | Download Size | Runtime Requirements | Language Support |
 |--------|-------------------------|-----------------|---------------|----------------------|-----------------|
