@@ -1,3 +1,33 @@
+## Low-Level
+# ECMAScript 2021 Keywords and Alternative Implementations
+
+| Keyword   | Alternative Implementation |
+|-----------|------------------------------------------|
+| catch     | `Promise.catch()` |
+| class     | Constructor functions + `Object.create()` |
+| const     | `Object.defineProperty(obj, 'x', { value: ..., writable: false })` |
+| delete    | `Reflect.deleteProperty(obj, key)` |
+| export    | `module.exports = { ... }` (Node.js) |
+| extends   | `Object.setPrototypeOf(Sub.prototype, Super.prototype)` |
+| finally   | `Promise.finally()` |
+| for       | `Array.prototype.forEach()` |
+| function  | `const f = function(...) { ... }` |
+| if        | `cond && fn()` |
+| import    | `require('module')` (Node.js) |
+| in        | `Reflect.has(obj, key)` |
+| instanceof| `obj.constructor === Type` |
+| let       | `var` with block scoping simulated via closures |
+| new       | `Object.create(Constructor.prototype)` + `Constructor.call(obj)` |
+| super     | `Parent.prototype.method.call(this, ...)` |
+| this      | Explicit parameter `self` passed into functions |
+| throw     | `Promise.reject(error)` |
+| try       | `Promise.resolve().catch(...)` |
+| typeof    | `Object.prototype.toString.call(obj)` |
+| with      | `Object.assign(context, {...})` |
+| yield     | Iterator objects |
+| async     | `Promise` chains |
+| await     | `Promise.then()` |
+
 ## Assumptions
 
 Assumptions about logic should be expressed in comments
