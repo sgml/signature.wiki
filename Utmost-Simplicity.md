@@ -1874,6 +1874,9 @@ Together, these games form a radical proposition: that the most portable, resili
 1. https://craigslist.org/
 
 ## Simpest Internationalization Data Structure
+1. https://www.eluniversal.com.mx/carton/
+
+## Simpest Internationalization Specification
 1. https://www.w3.org/TR/2022/DNOTE-string-meta-20220307/
 
 ## Simplest You-are-the-Product Competition
