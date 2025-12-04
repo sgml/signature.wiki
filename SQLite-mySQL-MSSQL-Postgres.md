@@ -1115,6 +1115,15 @@ Use Case,"Large-scale data warehousing and analytics","Wide range of application
 Architecture,"Massively Parallel Processing (MPP)","Shared-nothing"
 </pre>
 
+### Teradata Utilities vs PostgreSQL Equivalents
+
+| Teradata Utility | Purpose in Teradata | PostgreSQL Equivalent / Approach |
+|------------------|---------------------|----------------------------------|
+| **TPT (Teradata Parallel Transporter)** | High‑performance parallel data loading and extraction framework | **COPY command** for bulk load/unload; combined with **parallelization scripts** (GNU parallel, pgloader, or custom Python with multiprocessing). For ETL pipelines, use **Apache Sqoop**, **Airflow**, or **pg_bulkload**. |
+| **BTEQ (Basic Teradata Query)** | Command‑line query tool for running SQL, scripts, and reports | **psql** (PostgreSQL interactive terminal) — supports SQL execution, scripting, and report formatting. |
+| **FastLoad** | Optimized utility for quickly loading large volumes of data into empty tables | **COPY FROM** (bulk insert from CSV/text) or **pg_bulkload** extension for faster parallel ingestion. |
+| **MultiLoad** | Batch utility for inserting, updating, deleting large volumes of data | **COPY + staging tables + SQL MERGE/UPDATE/DELETE**; or use **pgloader** for multi‑table batch operations. For complex batch ETL, orchestrate with **psql scripts** or external ETL tools (Airflow, Pentaho, etc.). |
+
 ## Equivalents
 ```
 PostgreSQL_Tools_to_Oracle_Equivalents:
