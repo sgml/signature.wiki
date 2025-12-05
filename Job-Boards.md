@@ -1651,6 +1651,9 @@ legalxml_users:
 * https://www.linkedin.com/jobs/search/?distance=0&f_WT=1&geoId=105684438&keywords=etl
 * https://www.indeed.com/jobs?q=title%3Aintegration+soql&l=Remote
 * "data warehouse" redshift site:applytojob.com
+* https://www.indeed.com/viewjob?jk=ef0e0042b4c4b645&from=shareddesktop_copy
+* https://www.indeed.com/jobs?q=%22data+warehouse%22+airflow+postgres+title:%22senior+data+engineer%22&l=remote
+
 
 ### Comparison
 | Engine / Library        | Robustness Features                          | LLM Integration Level | Licensing Model                          | Initial Release | Latest Release | Installed Userbase (approx.) | Monthly Price (approx.) | Yearly Price (approx.) |
