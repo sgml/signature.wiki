@@ -1,5 +1,12 @@
 >The fact is that when node.js came along, JavaScript replaced Java and C#, but this led to things like classes in ES6, dependency injection in Angular.js, decorators in Ember, CSS-in-JS, ecosystem lock-in, engine-lock-in, etc, etc.
 
+## Legacy but still Active
+| Framework | Open vs Closed Issues (2023–2025) | Closure Rate & Activity | Community Support Signal |
+|-----------|-----------------------------------|--------------------------|---------------------------|
+| [jQuery](https://github.com/jquery/jquery/issues) | ~78 open vs ~2,297 closed | **~97% closure rate**; issues eventually resolved, but turnaround slower | **Legacy but maintained**; backed by OpenJS Foundation, bug fixes continue but pace is modest |
+| [Ember.js](https://github.com/emberjs/ember.js/issues) | ~298 open vs ~6,472 closed | **>95% closure rate**; highly active triage and resolution | **Strong community vitality**; frequent releases, RFCs, and LTS cycles |
+| [Mithril.js](https://github.com/MithrilJS/mithril.js/issues) | ~19 open vs hundreds closed | **Healthy closure rate (~90%+)**; smaller volume of issues, many resolved | **Maintenance mode**; project considered feature‑complete, with occasional updates and responsive maintainers |
+
 ## Migration: 0 to 100
 
 | Feature Python 2to3 Has                          | AngularJS → Angular Lacks                          | Vue 2 → Vue 3 Lacks                              | React 15 → React 18 Lacks                        |
