@@ -1,3 +1,13 @@
+## History
+| Decade | Equivalent to Airbyte | Why it fits | Active/Inactive | Open-Source Alternatives at the Time |
+|--------|-----------------------|-------------|-----------------|--------------------------------------|
+| 1960s | Custom COBOL/Assembler batch jobs | Early data integration was hand-coded batch processes moving records between mainframes and tape. | Active: Inactive (legacy only, no active development) | None (integration was bespoke, proprietary mainframe code) |
+| 1970s | IBM  Information Management System (IMS) and Customer Information Control System (CICS) batch utilities | Enterprises used IBM's IMS databases and CICS transaction systems with utilities to extract and load data. | Partially Active (IMS/CICS still exist, but batch ETL utilities are legacy) | None (open-source movement hadn't reached enterprise ETL yet) |
+| 1980s | SAS Data Integration / early ETL utilities | SAS and similar tools offered reusable scripts for extraction and transformation. | Active (SAS still maintained, though niche) | Early Unix shell scripting, awk/sed pipelines (community-driven but not formal ETL tools) |
+| 1990s | Informatica PowerCenter (1993), IBM DataStage (1997) | Commercial ETL platforms matured, providing graphical interfaces and connectors. | Active (still maintained, enterprise use) | GNU tools (Perl, Bash, awk) used for DIY ETL; no formal open-source ETL platforms yet |
+| 2000s | Talend Open Studio (2006), Pentaho Kettle (2001) | Open-source ETL tools appeared, democratizing integration. | Active (Talend and Pentaho still maintained, though less dominant) | Talend, Pentaho Kettle (a.k.a. PDI), CloverETL (community edition) |
+| 2010s | Apache NiFi (2014), Singer.io (2017), Fivetran (2012) | Cloud-native and open-source pipelines emerged; Singer's tap/target spec resembles Airbyte's connectors. | Active (NiFi, Fivetran, Singer maintained, though Singer less active) | Apache NiFi, Singer.io, Apache Sqoop, Luigi, Airflow (for orchestration) |
+
 ## Comparison of Open Source Service Bus Implementations
 
 | Feature | Cadence | Titanoboa |
