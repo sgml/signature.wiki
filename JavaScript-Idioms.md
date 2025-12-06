@@ -793,6 +793,14 @@ datadogRum.init({
 )();
 ```
 
+## Syntactic Sugars
+| GitHub Issue (linkified) | Alternative using `Function` constructor (JSLint‑style) | ECMAScript‑4 equivalent | ES4 spec section | ES5 spec section |
+|---------------------------|---------------------------------------------------------|--------------------------|------------------|------------------|
+| [Not Awesome: ES6 Classes](https://github.com/petsel/not-awesome-es6-classes) — curated list arguing class syntax was a mistake | `var User = new Function("name", "return { name: name, greet: function () { return 'Hi ' + name; } };");` | `class User { var name:String; function User(name:String) { this.name = name; } function greet():String { return "Hi " + this.name; } }` | [ES4 Draft §4.2 *Classes and Inheritance*](https://www.ecma-international.org/archive/ecmascript/4th-edition/spec/overview.pdf) | [ES5 §15.3 *Function Objects*](https://262.ecma-international.org/5.1/#sec-15.3), [§8.10 *Property Attributes*](https://262.ecma-international.org/5.1/#sec-8.10) |
+| [Confusing wording on ES5 vs ES6 constructors](https://github.com/freeCodeCamp/freeCodeCamp/issues/47476) — highlights confusion between function constructors and class syntax | `var Bird = new Function("", "return { fly: function () { return 'Flying!'; } };");` | `class Bird { function fly():String { return "Flying!"; } }` | [ES4 Draft §4.2.2 *Method Definitions*](https://www.ecma-international.org/archive/ecmascript/4th-edition/spec/overview.pdf) | [ES5 §15.3.5.3 *[[Call]] internal method*](https://262.ecma-international.org/5.1/#sec-15.3.5.3) |
+| [We are better off avoiding ES6 classes](https://gist.github.com/indiesquidge/f8c486795d7dd455c0327ce7e0aa8c16) — argues plain objects/factories are clearer | `var Counter = new Function("", "var n = 0; return { inc: function () { n += 1; return n; }, val: function () { return n; } };");` | `class Counter { var n:int = 0; function inc():int { return ++this.n; } function val():int { return this.n; } }` | [ES4 Draft §4.2.3 *Fields and Properties*](https://www.ecma-international.org/archive/ecmascript/4th-edition/spec/overview.pdf) | [ES5 §15.3.5.4 *[[Construct]] internal method*](https://262.ecma-international.org/5.1/#sec-15.3.5.4) |
+| [Backbone and ES6 Classes](https://github.com/jashkenas/backbone/issues/3560) — describes incompatibility of ES6 classes with Backbone’s patterns | `var Dog = new Function("name", "return { name: name, bark: function () { return 'Woof'; } };");` | `class Dog { var name:String; function Dog(name:String) { this.name = name; } function bark():String { return "Woof"; } }` | [ES4 Draft §4.2.1 *Class Declarations*](https://www.ecma-international.org/archive/ecmascript/4th-edition/spec/overview.pdf) | [ES5 §15.3.4.5 *Function.prototype.bind*](https://262.ecma-international.org/5.1/#sec-15.3.4.5) |
+
 ## Minimalist
 * Semantic HTML only — no <p>, <div>, or <span>
 * Every DOM element has a unique id
