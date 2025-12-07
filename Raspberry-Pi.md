@@ -170,3 +170,4 @@ iwconfig
 * https://archlinuxarm.org/wiki/Raspberry_Pi
 * https://wiki.janforman.com/raspberrypi
 * https://retropie.org.uk/forum/topic/23143/raspberry-pi-4b-4gb-and-the-sega-saturn/157
+* https://github.com/airbytehq/airbyte/discussions/44391
