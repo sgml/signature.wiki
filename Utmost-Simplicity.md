@@ -1871,6 +1871,9 @@ Together, these games form a radical proposition: that the most portable, resili
 1. https://messageformat.github.io/messageformat/v2/page-guide
 1. https://www.w3schools.com/charsets/ref_utf_punctuation.asp
 
+## Simplest Internationalization Gap
+1. https://www.eluniversal.com.mx/tag/creadora-de-contenido/
+
 ## Simplest Usability
 1. https://craigslist.org/
 
@@ -3469,7 +3472,8 @@ https://wiki.creativecommons.org/wiki/Source_Repository_Information
 https://api.ipify.org/
 
 # Simplest Process Defintion
-https://gitlab.eclipse.org/eclipse/asciidoc-lang/asciidoc-lang/-/tree/main/process
+* https://ljharb.github.io/process-document/
+* https://gitlab.eclipse.org/eclipse/asciidoc-lang/asciidoc-lang/-/tree/main/process
 
 # Names
 https://en.wikipedia.org/wiki/Category:Computing_stubs
