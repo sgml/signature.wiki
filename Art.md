@@ -803,6 +803,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2023. Conway the Machine - Won't He Do It
 2023. Conway the Machine x 38 Spesh - Speshal Machinery
 2023. Nas - Magic 3
+2023. Big Krit - Regardless It's Still Timeless
 2024. Tierra Whack - Whack World
 2024. Big Sean - Better Me Than You 
 2024. Locksmith - No Atheists in Foxholes
@@ -818,7 +819,8 @@ Jay Electronica - Act II: The Patents of Nobility
 2025. Mac Miller - Balloonerism
 2025. Captain America: Brave New World Soundtrack
 2025. Godfather of Harlem: Season 4 Soundtrack
-
+2025. Erick Sermon - Dynamic Duos
+2025. Big Krit - Dedicated To Cadalee Biarritz Vol. 1
 
 
 <pre>
