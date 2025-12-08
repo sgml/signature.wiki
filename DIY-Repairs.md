@@ -1,3 +1,12 @@
+## Water Heater
+* Shut off water valve (perpendicular)
+* Shut off gas value (perpendicular)
+* Turn on hot water faucet in each bathroom and kitchen
+* Get a screwdriver
+* Get a hose
+* Screw the hose into the socket on the water heater
+* Unscrew the drain value to start draining
+
 ## Kitchen-Friendly Aquarium Water Treatment
 
 This README provides practical methods for neutralizing **ammonia** and **chlorine** in a small (e.g., 5-gallon) freshwater aquarium using items and processes that can be performed in a kitchen environment.
