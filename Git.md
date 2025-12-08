@@ -509,6 +509,31 @@ https://github.com/foo/bar/compare/master...develop
 
 ## Github Actions
 
+### Job Matrix
+```
+name: Matrix Example
+
+on:
+  schedule:
+    - cron: "0 * * * *"   # runs once per hour
+
+jobs:
+  staggered-task:
+    runs-on: ubuntu-latest
+    strategy:              # https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs#defining-a-matrix
+      matrix:              # https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs
+        delay: [0, 600, 1200, 1800, 2400, 3000]   # seconds (0, 10, 20, 30, 40, 50 minutes)
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+
+      - name: Wait before running
+        run: sleep ${{ matrix.delay }}
+
+      - name: Run task
+        run: ./task.sh
+```
+
 ### Variables
 * https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-variables
 * https://docs.github.com/en/actions/reference/workflows-and-actions/contexts
