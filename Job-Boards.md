@@ -314,6 +314,10 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 * https://www.indeed.com/jobs?q=company%253Aapollo+graph
 * https://www.indeed.com/cmp/Rustici-Software,-LLC
 
+## HRIS Companies
+* https://www.indeed.com/jobs?q=title%3Ahris+title%3Aanalyst&l=remote
+* hris analyst california site:greenhouse.io
+
 ## Consultants (Neo4J/Elasticsearch/Teradata/HBase/CRM)
 * https://www.ziprecruiter.com/Jobs/Database-Teradata/--in-California
 * https://www.ziprecruiter.com/Jobs/Neo4J/--in-California
