@@ -11,7 +11,6 @@
 3. Roku Streaming Stick Remote: UPC 829610001791
 4. Roku Ultra Remote: UPC 829610000244
 
-
 ## Blu-Ray
 
 1. https://www.newegg.com/p/pl?N=8000&d=floppy&page=1
@@ -33,6 +32,9 @@
 
 ## HDMI
 1. https://www.monoprice.com/product?p_id=44834
+
+## CPU/Motherboard
+* https://www.newegg.com/p/pl?d=sempron
 
 ## Graphics Card
 1. https://www.pcworld.com/article/415944/amd-radeon-rx-460-review-an-affordable-graphics-card-with-bleeding-edge-tech.html
