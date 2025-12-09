@@ -3064,6 +3064,7 @@ Given a school-issued Chromebook with no browser extensions, Google Apps Scripts
 ## Simplest Search Tips
 * https://biblehub.com/tips.htm
 * https://www.kingjamesbibleonline.org/search-advanced.php
+* https://docs.github.com/en/search-github/github-code-search/understanding-github-code-search-syntax
 
 ## Simplest Newsletter
 * https://www.olympicclubfoundation.org/wings
