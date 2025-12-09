@@ -1099,7 +1099,21 @@ if __name__ == "__main__":
 * https://webinista.com/updates/restore-deleted-s3-object-versions/
 * https://github.com/aws-amplify/amplify-js/issues/3243
 * https://docs.aws.amazon.com/AmazonS3/latest/dev/UsingSOAPOperations.html
-* 
+
+### S3 <=> Lambda
+
+####  Downloading from S3 to `/tmp`
+
+```
+import requests
+
+# Check S3 URL head response
+head = requests.head(url)
+if head.status_code == 200:
+    # Safe to use
+else:
+    # Regenerate token
+```
 
 ## Data Glue
 * https://docs.aws.amazon.com/athena/latest/ug/glue-recreate-db-and-tables-cli.html
