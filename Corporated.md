@@ -25,6 +25,16 @@
 | Late 20th Century    | Jurisdictional arbitrage via Madrid Protocol and Benelux filings                      | Faster processing, reduced opposition     |
 | Digital Era (2000s+) | Proxy filings for domain names, slogans, and viral content                            | Preemptive control, brand defense         |
 
+## Labor Law
+| Year | Law / Event | Lower Age Limit | Upper Age Limit | Notes | Sections Codifying Age Limits | Governor / Executive Authority |
+|------|-------------|-----------------|-----------------|-------|-------------------------------|--------------------------------|
+| 1860s (Cape Colony) | Early labour ordinances | None | None | Child labour common in agriculture/domestic service; no statutory limits. | N/A | Sir George Grey (Governor, 1854–1861) |
+| 1877 (Cape Colony Education Act) | School attendance law | 12 years (factory/mining minimum, tied to schooling) | None | Required children to attend school until 12, indirectly setting a minimum work age. | Section 3 (Compulsory attendance until age 12) | Sir Henry Barkly (Governor, 1870–1877) |
+| 1887 (Mines Regulation Ordinance) | Mining law | 12 years (prohibited underground work under 12) | None | First mining law to restrict child labour in dangerous underground work. | Section 5 (Prohibition of underground employment under 12) | Sir Hercules Robinson (Governor, 1881–1889) |
+| 1891 (Factory Act, Cape Colony) | Factory regulation | 14 years (factory minimum) | None | Prohibited employment of children under 14 in factories; inspectors appointed. | Section 7 (Minimum age for factory employment) | Sir Henry Loch (Governor, 1889–1895) |
+| 1894 (Cape Colony Old‑Age Pension debates) | Social welfare discussions | 14 years (reinforced factory minimum) | 65 years (pension eligibility, debated) | Early proposals for pensions tied to British models; retirement age of 65 discussed. | Draft Bill, Clause 2 (Eligibility age 65) | Sir Henry Loch (Governor, 1889–1895) |
+| 1898 (Cape Colony Pension Scheme for Civil Servants) | Pension law | 14 years (factory minimum reinforced) | 65 years (civil service retirement) | Formalized retirement age for government employees, establishing an upper limit. | Section 4 (Mandatory retirement at 65 for civil servants) | Sir Alfred Milner (Governor, 1897–1901) |
+
 ## Unquotable Quotes
 ### Legal Overview: Using One-Liners from Obscure Fictional Characters with No Brand, Merchandise, or Trademarked IP
 
