@@ -397,6 +397,10 @@ If SQLAlchemy, the query returned no records; otherwise the dot notation parent 
 
 A list is expected, but the value is None; trace the method calls to the one which maps keys to values via a dict or a yaml config and make sure each key exists 
 
+>Cannot parse "serverless.yml": can not read an implicit mapping pair; a colon is missed in "/root/repo/serverless.yml" (58:78)
+
+Check the key/value pair on the line indicated for a mission colon
+
 >Cannot parse "serverless.yml": bad indentation of a mapping entry in "/root/repo/serverless.yml" (149:21)
 
 Check indentation using the yamlpath module: 
