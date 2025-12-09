@@ -1,3 +1,14 @@
+## Polyglot HTML5 Semantics
+
+| Category                  | Modules                                                                 | Visible Block‑Level HTML Elements |
+|----------------------------|------------------------------------------------------------------------|----------------------------------|
+| Structural Modules         | Structure, Text, Hypertext, List, Image, Object                        | html, body, a (block usage), ol, ul, li, dl, dt, dd, di, img, object, blockquote |
+| Text & Forms Modules       | Forms, Basic Forms, XForms                                             | form, input (block usage), select, textarea, label, button |
+| Presentation Modules       | Style, Presentation, Scripting                                         | script, noscript |
+| Specialized Content        | Object, Image, Style Sheet, Ruby, Bi‑directional Text                  | object, img, dir (applied to block containers) |
+
+## References
+
 http://slbkbs.org/jsgif/
 
 http://web-platform-tests.live/
