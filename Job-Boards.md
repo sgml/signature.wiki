@@ -1749,6 +1749,20 @@ legalxml_users:
 * https://www.calcareers.ca.gov/CalHRPublic/Search/JobSearchResults.aspx#kw=telework&teltypeid=3
 * https://jems.careerwebsite.com/jobs/?keywords=server
 
+### GovTech Stack
+| Layer                | Tools/Platforms                          | Notes                                                                 | FOSS? |
+|-----------------------|------------------------------------------|-----------------------------------------------------------------------|-------|
+| Database              | PostgreSQL, MySQL, Oracle DB             | PostgreSQL/MySQL are open source; Oracle DB is proprietary.           | Yes (PostgreSQL, MySQL) |
+| Data Warehousing      | Snowflake                                | Cloud‑native warehouse, proprietary SaaS.                             | No |
+| Data Lake / Processing| Databricks (Apache Spark), AWS Glue      | Databricks is proprietary SaaS, but built on Apache Spark (open source). | Yes (Apache Spark) |
+| ETL / Data Integration| Fivetran, dbt, Informatica, Talend       | dbt is open source; Talend has OSS core; Fivetran/Informatica are proprietary. | Yes (dbt, Talend OSS) |
+| Cloud Infrastructure  | AWS, Azure                               | Proprietary cloud providers.                                          | No |
+| Visualization / BI    | Tableau, Power BI, Apache Superset, Metabase | Tableau/Power BI are proprietary; Superset/Metabase are open source. | Yes (Superset, Metabase) |
+| Data Science / ML     | Python, R, Jupyter Notebooks             | All open source languages and notebooks.                              | Yes |
+| Governance / Catalog  | Alation, Collibra                        | Proprietary metadata/catalog tools.                                   | No |
+| Integration / APIs    | REST APIs, GraphQL                       | Protocols and frameworks are open source.                             | Yes |
+
+
 ## Bootcamp as a Service
 * https://studywebdevelopment.com/best-coding-bootcamps.html
 * https://careerkarma.com/blog/thinkful-vs-general-assembly/
