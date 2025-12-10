@@ -995,6 +995,14 @@ Update the pip/poetry install to install the dependencies of the submodule
 * https://www.flagship.io/git-branching-strategies/
 * https://cm-gitlab.stanford.edu/help/workflow/gitlab_flow.md
 
+## Code Review Policies
+
+| Process | Workflow | Strengths | Weaknesses | Typical Use Cases |
+|---------|----------|-----------|------------|------------------|
+| Direct push to master without review | Developer commits directly to `master` branch, no peer review. | Fast, minimal overhead, immediate deployment. | High risk of bugs, no peer validation, breaks CI/CD discipline, poor audit trail. | Solo projects, prototypes, experimental repos. |
+| Push to non-master with review, then push to master with review | Developer pushes to feature branch → code review → merge to master (reviewed again). | Strong quality control, double review ensures correctness, clear history. | Slower, more overhead, potential bottlenecks, requires disciplined reviewers. | Critical systems, regulated industries, high-stakes production code. |
+| Push to non-master without review, then push to master with review | Developer pushes to feature branch (no review) → later merge to master with review. | Balance of speed and safety, review happens before production merge, feature branches allow isolation. | Early mistakes may linger until final review, less feedback during development, risk of large PRs. | Mid-size teams, moderate-risk projects, when speed matters but master must stay clean. |
+
 ## Github API
 ### Response Logic 
 
