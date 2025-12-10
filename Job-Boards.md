@@ -316,6 +316,7 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 
 ## HRIS Companies
 * https://www.indeed.com/jobs?q=title%3Ahris+title%3Aanalyst&l=remote
+* https://www.bamboohr.com/careers/application
 * hris analyst california site:greenhouse.io
 
 ## Consultants (Neo4J/Elasticsearch/Teradata/HBase/CRM)
