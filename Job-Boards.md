@@ -295,6 +295,19 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 * Knowledge of industry standards and best practices related to taxonomy, metadata, and data classification.
 * Experience with natural language processing (NLP) and semantic technologies is a plus.
 
+## Best and Worst Parts
+> Standards and regex logic commonly applied by ATS systems for contact info fields, plus keyword matching and readability anti‑patterns.
+
+| Resume Item       | ATS Regex Logic / Standards Applied | Notes |
+|-------------------|--------------------------------------|-------|
+| **Email**         | RFC 5322 standard email format; regex like `[\w\.-]+@[\w\.-]+\.\w+` | Must capture local part + domain; ATS normalizes case and strips whitespace. |
+| **Address**       | USPS addressing standards; regex for street number, street name, city, state, ZIP (`\d{5}(-\d{4})?`) | ATS matches numeric + alphabetic tokens, state abbreviations, postal codes. International resumes use UPU formats. |
+| **Phone Number**  | ITU‑T E.164 numbering plan; regex like `\+?\d{1,3}?[-.\s]?\(?\d{1,4}\)?[-.\s]?\d{3,4}[-.\s]?\d{4}` | ATS normalizes digits, strips formatting, ensures country code compliance. |
+| **Company Location** | ISO 3166 country codes; regex for city/state/country tokens; often cross‑checked against geolocation databases | ATS maps textual location strings to standardized country/state codes for indexing. |
+| **Keyword Matching (Job ↔ Resume)** | Exact and fuzzy logic both used: exact matches for critical terms (e.g., “CPA”), fuzzy/stemming for variations (“manage” vs. “management”) | ATS engines often apply lemmatization, synonyms, and weighted scoring to balance precision with recall. |
+| **Readability Anti‑Patterns (Fonts/Text Decoration)** | Research shows ornate fonts, excessive bold/italic/underline, ALL CAPS, or inconsistent spacing reduce human readability and ATS parsing accuracy | Anecdotal evidence: recruiters report skipping resumes with “hard‑to‑read” decorative fonts; ATS may misparse non‑standard Unicode or stylized text. |
+| **Readability Anti‑Patterns (Whitespace/Newlines)** | Excessive negative space, irregular newlines, or inconsistent whitespace disrupt ATS parsing and human scanning | Research and recruiter anecdotes show resumes with random blank lines, uneven spacing, or misaligned text blocks appear unprofessional and may cause ATS tokenization errors. |
+
 
 ## Thesaurus
 1. HTML/CSS/JavaScript -> Jamstack/Gatsby/Vercel
