@@ -1003,6 +1003,9 @@ Update the pip/poetry install to install the dependencies of the submodule
 | Push to non-master with review, then push to master with review | Developer pushes to feature branch → code review → merge to master (reviewed again). | Strong quality control, double review ensures correctness, clear history. | Slower, more overhead, potential bottlenecks, requires disciplined reviewers. | Critical systems, regulated industries, high-stakes production code. |
 | Push to non-master without review, then push to master with review | Developer pushes to feature branch (no review) → later merge to master with review. | Balance of speed and safety, review happens before production merge, feature branches allow isolation. | Early mistakes may linger until final review, less feedback during development, risk of large PRs. | Mid-size teams, moderate-risk projects, when speed matters but master must stay clean. |
 
+### Code Review CLI
+* https://cli.github.com/manual/gh_pr_review
+
 ## Github API
 ### Response Logic 
 
