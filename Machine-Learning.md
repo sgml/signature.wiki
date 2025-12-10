@@ -1040,6 +1040,20 @@ machine_learning_libraries:
     github_url: "https://github.com/Waikato/moa-2014"
 ```
 
+## Data Volatility
+> Comparison of challenges for large language models in sports vs. video games.
+
+| Dimension              | Sports                                                                 | Video Games                                                             |
+|------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------------|
+| Data volatility        | Constantly changing: daily games, trades, injuries, standings.         | Slower updates: patches, expansions, sequels; core mechanics stable.    |
+| Contextual nuance      | Depends on matchups, coaching decisions, player form, cultural storylines. | Depends on player choices, in‑game context, but rules are fixed.        |
+| Statistical complexity | Advanced metrics (PER, WAR, EPA, Corsi) require interpretation.        | Stats are deterministic (damage, cooldowns, XP) and rule‑bound.         |
+| Narrative & emotion    | Fans value rivalries, comebacks, controversies, emotional resonance.   | Players value immersion, lore, role‑play, but narratives are scripted.  |
+| Ambiguity in language  | Overloaded terms: “cap” (salary cap vs. slang), “goal” (score vs. aim). | Jargon is domain‑specific but consistent (DPS, nerf, buff).             |
+| Local & cultural variation | Rules and terms differ globally (football vs. soccer, cricket vs. baseball). | Regional slang exists, but game mechanics are globally uniform.         |
+| Time sensitivity       | Outcomes change nightly; yesterday’s fact may already be outdated.     | Game facts remain valid until patched; slower cadence of change.        |
+
+
 ## Sports and Stocks
 ### 1. Associative Property
 - **Sports**: In team sports, the order in which players or strategies are combined can lead to the same outcome. For example, the outcome of a relay race is the same regardless of the order in which the team's legs are combined. [Learn more about Associative Property](https://en.wikipedia.org/wiki/Associative_property)
