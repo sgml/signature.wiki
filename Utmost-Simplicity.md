@@ -4025,3 +4025,10 @@ When things break, you don’t whine. You look for the inversion. The redemption
 >don't promise uptime
 
 >promise transformation and the art of surviving brokenness with integrity
+
+## Simplest Argument
+### Taking an opinion and extending it to extremes to reveal contradictions or flaws
+
+| Technique            | Description | Example (Vibe Coding) | Helpful Perspective |
+|----------------------|-------------|-----------------------|---------------------|
+| Reductio ad Absurdum | Extending a thought to its logical extreme to see if it still holds | "If vibe coding alone were always sufficient, then every mission‑critical system &mdash; from hospital ventilators to spacecraft navigation — could be written without tests, documentation, or design. That would quickly collapse into chaos." | Shows that while vibe coding can spark creativity, it cannot be the sole method for high‑stakes or safety‑critical software. Balance is needed. |
