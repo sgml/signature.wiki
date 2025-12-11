@@ -1475,3 +1475,11 @@ key_takeaway:
     which are harder to detect than missing functionality. Traditional porting projects mitigate these risks
     through deliberate engineering, documentation, and validation, making them slower but more reliable.
 ```
+
+## Philosophical technique: taking an opinion and extending it to extremes to reveal contradictions or flaws.
+
+| Technique                | Definition | Example | Notes |
+|--------------------------|------------|---------|-------|
+| Reductio ad Absurdum     | Extending a claim to its logical extreme until it leads to absurdity or contradiction | "If lying were always acceptable, communication would collapse." | Valid logical method used in philosophy, math, and debate. |
+| Extreme Case Testing     | Using boundary or extreme scenarios to test the scope of a statement | "If freedom were absolute, people could harm others without consequence." | Helps reveal hidden assumptions or limits of an argument. |
+| Straw Man (Fallacy)      | Misrepresenting an argument by exaggerating it into an extreme form | "You think taxes should be higher? So you want the government to take all our money!" | Invalid reasoning; distorts the original claim rather than testing its logic. |
