@@ -912,3 +912,97 @@ datadogRum.init({
     handleFragment(); // initial load
 })();
 ```
+
+### Rewrite script tag content
+```
+// ==UserScript==
+// @name         Rewrite break/var order with console.assert
+// @namespace    http://example.com/
+// @version      1.1
+// @description  Ensure var comes before break in show_alert() and assert correctness
+// @match        *://*/*
+// @grant        none
+// ==/UserScript==
+
+/*
+Example HTML this script expects:
+
+<!DOCTYPE html>
+<html>
+<head>
+  <script id="foo">
+// Source - https://stackoverflow.com/a
+// Posted by Paul Sweatte, modified by community. See post 'Timeline' for change history
+// Retrieved 2025-12-12, License - CC BY-SA 3.0
+
+function show_alert()
+  {
+  label:
+    {
+    break label;
+    var foo = 1;
+    }
+  console.log(foo);
+  }
+  </script>
+</head>
+<body>
+</body>
+</html>
+*/
+
+(function() {
+    'use strict';
+
+    const oldScript = document.getElementById("foo");
+    if (!oldScript) return;
+
+    let code = oldScript.textContent;
+
+    // Regex to capture the label block with break and var
+    const regex = /label:\s*{([\s\S]*?)}/m;
+    const match = code.match(regex);
+
+    if (match) {
+        let block = match[1];
+        const breakPos = block.indexOf("break");
+        const varPos = block.indexOf("var");
+
+        if (breakPos !== -1 && varPos !== -1 && varPos > breakPos) {
+            // Extract the var line
+            const varLineMatch = block.match(/var\s+.*;/);
+            let varLine = varLineMatch ? varLineMatch[0] : "";
+
+            // Remove var from its old position
+            let newBlock = block.replace(varLine, "");
+
+            // Place var before break
+            newBlock = newBlock.replace("break label;", varLine + "\n    break label;");
+
+            // Replace in code
+            code = code.replace(regex, "label:{\n" + newBlock + "\n}");
+        }
+    }
+
+    // Create new script with id="bar"
+    const newScript = document.createElement("script");
+    newScript.id = "bar";
+    newScript.textContent = code + `
+
+    // Inline assertion using console.assert
+    try {
+        console.log("Running inline assertion for show_alert...");
+        show_alert();
+        console.assert(typeof foo !== "undefined" && foo === 1,
+                       "Assertion failed: foo should be accessible and equal to 1");
+        console.log("Assertion check complete.");
+    } catch (e) {
+        console.error("Assertion failed with error:", e);
+    }
+    `;
+    document.head.appendChild(newScript);
+
+    // Remove old script
+    oldScript.remove();
+})();
+```
