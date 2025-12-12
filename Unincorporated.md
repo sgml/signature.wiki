@@ -160,6 +160,32 @@ Shared Models (Overlap Zone):
         +-----------------------------------------------------------+
 ```
 
+## De-evolution
+```
+Ancient Era (Egypt, 2000 BCE)
+   | Auctions of belongings after death
+   v
+16th Century Europe
+   | Estate liquidations to settle debts
+   v
+19th Century America
+   | "Estate auctions" advertised in newspapers
+   v
+Early 20th Century (1910s–1930s)
+   | "Estate sale" becomes common term in U.S.
+   v
+Mid 20th Century (1950s–1970s)
+   | Professional estate sale companies emerge
+   v
+Late 20th Century (1980s–1990s)
+   | Borrowing of "broker" from real estate
+   | → "Estate sale broker" used for professionals
+   v
+21st Century (2000s–Present)
+   | Widespread use of "estate sale broker"
+   | Formalized role in corporate & private contexts
+```
+
 ## Prior Art
 ### Organizations with Employees
 
