@@ -834,3 +834,81 @@ datadogRum.init({
 * Use <track> for captions and descriptions
 * No keyboard navigation or ARIA roles outside media
 * No focus management outside media
+
+## Greasemonkey
+### RFC 5147
+```
+// ==UserScript==
+// @name         Plaintext TOC with RFC5147
+// @namespace    http://example.com/
+// @version      1.0
+// @description  Adds an interactive table of contents to text/plain docs using RFC 5147 line fragments
+// @match        *://*/*.txt
+// @grant        none
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    // Only run if the document is plain text
+    if (document.contentType !== "text/plain") return;
+
+    // Wrap each line in a span with data-line attribute
+    const pre = document.body.querySelector("pre") || document.body;
+    const lines = pre.textContent.split("\n");
+    pre.innerHTML = ""; // clear
+
+    lines.forEach((line, idx) => {
+        const span = document.createElement("span");
+        span.textContent = line + "\n";
+        span.dataset.line = idx + 1; // RFC5147 line numbers start at 1
+        pre.appendChild(span);
+    });
+
+    // Build TOC container
+    const toc = document.createElement("div");
+    toc.style.position = "fixed";
+    toc.style.top = "10px";
+    toc.style.right = "10px";
+    toc.style.background = "#fff";
+    toc.style.border = "1px solid #ccc";
+    toc.style.padding = "10px";
+    toc.style.maxHeight = "90%";
+    toc.style.overflowY = "auto";
+    toc.style.zIndex = "9999";
+    toc.innerHTML = "<strong>Table of Contents</strong><br/>";
+
+    // Simple heading detection: lines starting with digit or '#'
+    lines.forEach((line, idx) => {
+        if (/^(#|\d+\.)/.test(line.trim())) {
+            const a = document.createElement("a");
+            a.href = "#line=" + (idx + 1);
+            a.textContent = line.trim();
+            a.style.display = "block";
+            a.style.margin = "2px 0";
+            a.addEventListener("click", function(e) {
+                e.preventDefault();
+                const target = pre.querySelector(`[data-line='${idx+1}']`);
+                if (target) target.scrollIntoView({behavior:"smooth"});
+            });
+            toc.appendChild(a);
+        }
+    });
+
+    document.body.appendChild(toc);
+
+    // Handle RFC5147 fragments in URL
+    function handleFragment() {
+        const frag = location.hash;
+        const match = frag.match(/line=(\d+)/);
+        if (match) {
+            const lineNum = parseInt(match[1], 10);
+            const target = pre.querySelector(`[data-line='${lineNum}']`);
+            if (target) target.scrollIntoView({behavior:"smooth"});
+        }
+    }
+
+    window.addEventListener("hashchange", handleFragment);
+    handleFragment(); // initial load
+})();
+```
