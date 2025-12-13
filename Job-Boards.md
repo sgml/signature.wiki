@@ -828,6 +828,17 @@ footer:
 | Adobe Certified Professional (single-app exams) | Adobe/Certiport | ~$45 | Entry-level certification in Photoshop, Illustrator, or Premiere Pro. Focused on creative software but recognized in IT/creative industries. |
 | ICDL (International Computer Driving License) modules | ICDL Foundation | ~$40–$50 per module | Global certification for digital skills, widely used in Europe and Asia. |
 
+## Free Certifications
+
+| Certification | Provider | Domain | GitHub |
+|---------------|----------|--------|--------|
+| HubSpot Academy Certifications | HubSpot | Digital Marketing, CRM, Sales | [HubSpot Academy GitHub](https://github.com/HubSpot) |
+| Fortinet NSE 1–3 Certifications | Fortinet | Cybersecurity | [Fortinet GitHub](https://github.com/fortinet) |
+| AWS Educate Certifications | Amazon Web Services (Amazon) | Cloud Computing | [AWS GitHub](https://github.com/aws) |
+| Cisco Networking Academy Certifications | Cisco | Networking, Cybersecurity, Programming | [Cisco DevNet GitHub](https://github.com/CiscoDevNet) |
+| Dell Technologies Free Training Certificates | Dell | Cloud Infrastructure, Storage | [Dell GitHub](https://github.com/dell) |
+| Oracle Academy Free Certifications | Oracle | Databases, Cloud | [Oracle GitHub](https://github.com/oracle) |
+
 ## Legacy XSS Specialist
 * https://www.indeed.com/jobs?q=xss
 
