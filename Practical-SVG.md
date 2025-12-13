@@ -321,3 +321,32 @@ llm_notes = """
 </body>
 </html>
 ```
+
+## SVG Scaling Stylesheet
+### To multiply or divide all dimensions by a variable, use this stylesheet
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<xsl:stylesheet version="1.0"
+    xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
+
+  <!-- Parameter: scale factor -->
+  <xsl:param name="scale" select="3"/>
+
+  <!-- Identity transform: copy everything by default -->
+  <xsl:template match="@*|node()">
+    <xsl:copy>
+      <xsl:apply-templates select="@*|node()"/>
+    </xsl:copy>
+  </xsl:template>
+
+  <!-- Scale numeric attributes -->
+  <xsl:template match="@x|@y|@width|@height|@font-size|@stroke-width|
+                       @markerWidth|@markerHeight|@refX|@refY|
+                       @x1|@y1|@x2|@y2">
+    <xsl:attribute name="{name()}">
+      <xsl:value-of select="number(.) * $scale"/>
+    </xsl:attribute>
+  </xsl:template>
+
+</xsl:stylesheet>
+```
