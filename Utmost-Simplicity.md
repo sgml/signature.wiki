@@ -892,6 +892,9 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 1. http://tidy.sourceforge.net/docs/tidy_man.html
 1. https://vimdoc.sourceforge.net/htmldoc/
 
+## Simplest Human and Machine Friendly Data Formatting
+* PS1 - Ace Combat 3: Electrosphere; PS2 - Valkyrie Profile: Sylmeria; PS3 - Metal Gear Solid 4: Guns of the Patriots, Wii - Red Steel 2
+
 ## Simplest Content
 1. https://nfltraderumors.co/
 1. https://www.wikihow.com/Be-a-Good-Parent
