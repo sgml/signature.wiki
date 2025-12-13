@@ -810,11 +810,23 @@ footer:
 
 ### Relevant Certifications for Network Testing
 
+#### Traditional
 - **Cisco Certified Network Associate (CCNA)** – Covers network fundamentals, IP connectivity, and security.
 - **CompTIA Network+** – Vendor-neutral certification focusing on troubleshooting, security, and network operations.
 - **Cisco Certified Network Professional (CCNP)** – Advanced certification for network engineers specializing in routing and switching.
 - **AWS Certified Advanced Networking – Specialty** – Focuses on cloud networking, hybrid connectivity, and performance optimization.
 - **Microsoft Certified: Azure Network Engineer Associate** – Covers Azure networking, security, and optimization.
+
+#### International
+# Computer Certifications Under $50 (Non-Microsoft, Non-Linux, Non-Promo)
+
+| Certification | Provider | Price | Notes |
+|---------------|----------|-------|-------|
+| IC3 Digital Literacy Certification (GS5) | Certiport | ~$45 | Covers computer fundamentals, productivity software, and internet use. Recognized entry-level credential. |
+| CIW Web Foundations Associate | CIW (Certified Internet Web Professional) | ~$49 | Introductory certification in web technologies, networking basics, and databases. |
+| EC-Council Micro-Certifications (Cybersecurity Awareness, Network Defense) | EC-Council | ~$49 each | Smaller scoped certifications designed as stepping stones toward CEH and other EC-Council credentials. |
+| Adobe Certified Professional (single-app exams) | Adobe/Certiport | ~$45 | Entry-level certification in Photoshop, Illustrator, or Premiere Pro. Focused on creative software but recognized in IT/creative industries. |
+| ICDL (International Computer Driving License) modules | ICDL Foundation | ~$40–$50 per module | Global certification for digital skills, widely used in Europe and Asia. |
 
 ## Legacy XSS Specialist
 * https://www.indeed.com/jobs?q=xss
