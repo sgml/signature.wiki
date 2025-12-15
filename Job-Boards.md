@@ -939,6 +939,8 @@ footer:
 * https://www.fiverr.com/search/gigs?query=airflow%20dag
 * https://www.codementor.io/dbt-experts
 * https://www.indeed.com/jobs?q=title%3Amigration+etl+title%3Aengineer&l=remote
+* https://www.indeed.com/jobs?q=title%3Aintegration+title%3Aengineer&l=remote
+* https://www.indeed.com/jobs?q=title%3Aintegration+title%3Adeveloper&l=remote
 
 ## DevOps Engineer
 * "en-us" devops site:adecco.com
