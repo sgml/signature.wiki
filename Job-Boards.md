@@ -937,6 +937,7 @@ footer:
 * https://www.upwork.com/freelance-jobs/jupyter/
 * https://www.fiverr.com/search/gigs?query=airflow%20dag
 * https://www.codementor.io/dbt-experts
+* https://www.indeed.com/jobs?q=title%3Amigration+etl+title%3Aengineer&l=remote
 
 ## DevOps Engineer
 * "en-us" devops site:adecco.com
