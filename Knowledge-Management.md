@@ -6,6 +6,14 @@
 | **Dialogic Organizational Development** | Gervase Bushe    | 2019 | [NTL Handbook of Organization Development and Change](https://gervasebushe.ca/DOD_NTL.pdf) |
 | **Conversational Leadership**                   | Nancy Dixon      | 2021 | [Conversational Leadership: an online book by David Gurteen](https://conversational-leadership.net/person/nancy-dixon/) |
 
+## Canonical Acronyms in the Nonprofit Sector (with Timeline)
+
+| Acronym | Full Term | Timeline |
+|---------|-----------|----------|
+| MOU | Memorandum of Understanding | Early stage: used at the **start of partnerships** to outline roles and expectations before binding agreements. |
+| MOA | Memorandum of Agreement / Memorandum of Association | Mid stage: formalized once collaboration is **binding** (Agreement) or during **incorporation/registration** (Association). |
+| GAU | General Accounting Unit | Ongoing stage: applied during **fund accounting and financial tracking**, ensuring compliance with donor restrictions. |
+
 ## EdTech
 * https://files.eric.ed.gov/fulltext/ED386816.pdf
 * https://files.eric.ed.gov/fulltext/EJ1058487.pdf
