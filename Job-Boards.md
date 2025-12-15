@@ -745,6 +745,7 @@ footer:
 * https://stackoverflow.com/questions/16674494/how-to-convert-xslt-version-2-0-to-version-1-0
 * https://www.indeed.com/jobs?q=title%3Aintegration+legacy&l=Remote&
 * https://www.linkedin.com/jobs/search/?f_TPR=r604800&f_WT=2&keywords=mainframe
+* https://www.indeed.com/jobs?q=title%3Aintegration+title%3Aspecialist+api&l=remote
 * https://csucareers.calstate.edu/en-us/filter/?search-keyword=xml
 
 ### Legacy Languages
