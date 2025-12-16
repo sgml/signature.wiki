@@ -1,3 +1,12 @@
+## Lightweight Headless WebKit & Equivalents (≤512 MB RAM)
+
+| Tool / Project | Language | Engine | Notes | Docker | Initial Release Date | Latest Release Date | GitHub | Min CPU | Min RAM |
+|----------------|----------|--------|-------|--------|----------------------|---------------------|--------|---------|---------|
+| Splash | Python | QtWebKit | A headless browser service written in Python using Twisted + QtWebKit. Designed for rendering JavaScript pages for scraping. | **Yes** (official Docker images: `scrapinghub/splash`) | 2013 | 2023 (v3.5.0) | [scrapinghub/splash](https://github.com/scrapinghub/splash) | 1 vCPU | 512 MB |
+| Luakit | Lua | WebKitGTK | Lightweight browser built in Lua using WebKitGTK. Can run headless with xvfb; very resource‑friendly. | **Yes** (community Docker builds possible) | 2010 | Actively updated | [luakit/luakit](https://github.com/luakit/luakit) | 1 vCPU | 256 MB |
+| Zombie.js | Node.js | Simulated DOM (no rendering engine) | Lightweight headless browser for testing, simulates DOM and JS execution. | **Yes** (Dockerized Node apps possible) | 2010 | Minimal updates | [assaf/zombie](https://github.com/assaf/zombie) | 1 vCPU | 512 MB |
+| PhantomJS | C++ / JavaScript | WebKit | Once the most popular headless WebKit browser. Deprecated, but still usable in Docker. | **Yes** (community Docker images) | 2011 | 2018 (final release) | [ariya/phantomjs](https://github.com/ariya/phantomjs) | 1 vCPU | 512 MB |
+
 ## Comparison
 * https://hackernoon.com/the-world-needs-an-alternative-to-selenium-so-we-built-one-zrk3j3nyr
 * https://blog.logrocket.com/cypress-io-the-selenium-killer/
