@@ -1138,6 +1138,81 @@ else:
 * https://serverless.com/framework/docs/providers/aws/events/apigateway/
 * https://gist.github.com/crypticmind/c75db15fd774fe8f53282c3ccbe3d7ad
 
+### Logs
+
+### Query Snippets
+
+> `fields @timestamp, @message`  
+> `| filter status = 403`
+
+> `fields @timestamp, @message`  
+> `| filter errorMessage = "Forbidden"`
+
+> `fields @timestamp, requestId, extendedRequestId`  
+> `| filter status = 403`
+
+> `fields @timestamp, integrationErrorMessage`  
+> `| filter status = 403 and ispresent(integrationErrorMessage)`
+
+> `fields @timestamp, identity.sourceIp`  
+> `| filter status = 403`
+
+> `fields @timestamp, identity.userAgent`  
+> `| filter status = 403`
+
+> `fields @timestamp, identity.apiKey`  
+> `| filter status = 403 and ispresent(identity.apiKey)`
+
+> `fields @timestamp, authorizer.error`  
+> `| filter status = 403 and ispresent(authorizer.error)`
+
+> `fields @timestamp, resourcePath, stage`  
+> `| filter status = 403`
+
+### How to Use
+
+- Paste any of the snippets above into the **CloudWatch Logs Insights** query editor.  
+- Start with the basic `status = 403` filter, then expand with fields like `errorMessage`, `identity.apiKey`, or `authorizer.error` depending on what you’re debugging.  
+- Use `requestId` or `extendedRequestId` to correlate CloudFront access logs (`sc-status=403`) with API Gateway execution logs.  
+
+### Finding the API Gateway CloudWatch Log Group
+
+1. Open the **AWS Console** → **CloudWatch** → **Log groups**.  
+2. Look for a log group named 'gateway':  
+
+3. If you don’t see it, check the **API Gateway console** → **Stages** → **Logs/Tracing** tab.  
+- Ensure **Enable CloudWatch Logs** is turned on.  
+- Specify a log group name (AWS will create it automatically if it doesn’t exist).  
+
+### Creating the Log Group if It Does Not Exist
+
+- In **API Gateway console**, navigate to your API → **Stages** → select the stage (e.g., `prod`).  
+- Under **Logs/Tracing**, enable:  
+- **Enable CloudWatch Logs**  
+- **Enable Access Logging** (optional but recommended)  
+- Provide a log group name (e.g., `/aws/apigateway/my-api/prod`).  
+- Save changes — API Gateway will automatically create the log group in CloudWatch.  
+
+### Relationship Between CloudWatch and AWS WAF
+
+- **AWS WAF (Web Application Firewall)** can be attached to CloudFront or API Gateway to block or allow traffic.  
+- When WAF blocks a request (e.g., due to a rule match), the client sees a **403 Forbidden**.  
+- These WAF actions are logged to **CloudWatch Logs** if logging is enabled for the WAF web ACL.  
+
+#### Correlation
+- CloudFront access logs show the 403.  
+- API Gateway execution logs show the request context.  
+- WAF logs in CloudWatch show the **rule that triggered the block**.  
+- Together, CloudWatch + WAF logs let you distinguish between **application-level 403s** (API Gateway authorizer, missing API key) and **security-level 403s** (WAF rule match).
+
+
+#### Key Insight
+
+- **CloudFront logs** show only the surface symptom (`sc-status=403`).  
+- **API Gateway CloudWatch logs** reveal the detailed cause (`errorMessage`, `authorizer.error`, `identity.*`).  
+- **WAF logs** explain if the 403 was due to a security rule.  
+- Combining all three gives you end-to-end visibility into why a request was denied.
+
 ## Cognito / Lambda API Proxy
 * https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html
 * https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html
