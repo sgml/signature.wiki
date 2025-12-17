@@ -1,3 +1,27 @@
+## Prior Art
+### Workflow orchestration, dependency management, and scheduling Tools
+
+| Tool | Language / Platform | Release Year | Key Features | Influence on Airflow |
+|------|---------------------|--------------|--------------|----------------------|
+| [SAS Data Integration Studio](https://github.com/sassoftware) | SAS (proprietary language) | 1998 | Metadata-driven ETL, reproducibility, analytics integration | Introduced reproducible ETL pipelines in analytics environments |
+| [Oracle Warehouse Builder](https://github.com/oracle) | PL/SQL | 2000 | Declarative ETL flows, DAG-like orchestration | Inspired declarative DAG-style workflows in database-centric ETL |
+| [Microsoft SQL Server DTS](https://github.com/microsoft/sql-server-samples) | T-SQL / proprietary scripting | 1997 | Workflow-style ETL inside SQL Server, GUI + scripting | Early example of DAG-like ETL pipelines in SQL ecosystems |
+| [Ab Initio GDE](https://github.com/topics/ab-initio) | Proprietary scripting (CoOperating System) | 1995 | Parallel ETL engine, scalable pipelines | Established parallel ETL concepts later echoed in Airflow |
+| [SAS Base Macros](https://github.com/sassoftware) | SAS macros | Early 1990s | Custom ETL pipelines built with SAS macro language | Showed how scripting could drive reproducible workflows |
+
+### Key Insights
+
+- These tools were **GUI-driven or proprietary scripting-driven**, not open-source code-as-workflow like Airflow.  
+
+### Evolution Timeline
+
+- 1990s → Proprietary ETL (SAS macros, Ab Initio, Informatica, DTS)  
+- 2000s → Database-centric ETL (OWB, DataStage)  
+- 2010s → Hadoop-era orchestrators (Oozie, Azkaban, Luigi, Pinball)  
+- 2014–2015 → Apache Airflow (Python DAGs, open-source, extensible operators)  
+- 2020s → Successors (Prefect, Dagster, Flyte)  
+
+
 ## RESTFul
 * https://schema.postman.com/collection/json/v2.1.0/draft-07/docs/index.html
 
