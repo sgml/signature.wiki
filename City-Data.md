@@ -40,6 +40,10 @@ http://www.stancounty.com/er/hazmat/e-waste-recycle.shtm
 
 http://www.stanislauslibrary.org/stan_read_write.shtm
 
+https://www.hayward-ca.gov/public-library/services
+
+https://hayward.bibliocommons.com/user/login?destination=%2Fuser_dashboard
+
 https://www.stanislauslibrary.org/search/?site=stanislauslibrary&q=steam
 
 https://www.stanislauslibrary.org/about_friends_patterson.shtm
