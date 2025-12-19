@@ -1481,3 +1481,22 @@ comparison:
 - SQLite (Public Domain, some GPL-licensed extensions)
   - Lightweight SQL database used in embedded applications
   - Supports ACID transactions with minimal overhead
+
+
+### Uncle Bob style SQL Trigger / Constraint Check
+
+> "Sometimes you cannot avoid the low‑level:
+  
+     CREATE TRIGGER enforce_policy  
+     BEFORE INSERT ON Orders  
+     FOR EACH ROW  
+     BEGIN  
+         IF NEW.amount < 0 THEN  
+             RAISE_APPLICATION_ERROR('Negative amounts not allowed');  
+         END IF;  
+     END;  
+  
+The high‑level policy here is simple: 'No negative orders.' But the enforcement lives in the low‑level schema.  
+  
+The low‑level is unavoidable; keep the policy and the enforcement practice documented, even if the wiring happens in the schema
+
