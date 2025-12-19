@@ -1006,3 +1006,15 @@ function show_alert()
     oldScript.remove();
 })();
 ```
+
+## Dependency Injection for Smalltalk Developers
+
+* In Smalltalk, everything is an object and dependencies are messages.  
+* Constructor injection feels like sending an `initialize:` message with the right collaborators.  
+* Setter injection is simply another message you can send later, but beware of objects that don’t yet know how to respond.  
+* Field injection is like directly poking into an instance variable — convenient, but it breaks the spirit of message passing.  
+* Service injectors resemble a global `Dictionary` of services; they work, but they hide the true message protocol.  
+* The `@inject` decorator is just syntactic sugar for declaring what messages an object expects.
+
+The insight is simple: keep dependencies visible in the protocol. In Smalltalk, honesty means declaring collaborators through messages, not hiding them in globals.
+
