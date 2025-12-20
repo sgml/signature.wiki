@@ -207,3 +207,12 @@ eastern - tenessee
 central - tenessee
 mountain - new mexico
 pacific - nevada
+
+# Free & Freemium Datasources for FINRA Firm Queries
+
+| Datasource | URL | Cost | Documentation | Notes | Auth Type |
+|------------|-----|------|---------------|-------|-----------|
+| **FINRA BrokerCheck API** | https://brokercheck.finra.org | Free | [BrokerCheck API Docs](https://www.finra.org/filing-reporting/brokercheck) | Provides firm and individual registration info. Employee counts are disclosed in firm profiles. | None (public endpoints, no API key required) |
+| **FINRA Data API (API Platform)** | https://api.finra.org | Free | [FINRA API Portal](https://api.finra.org/docs) | Offers datasets on firms, filings, and regulatory notices. Requires free registration. | API key (issued after free registration) |
+| **SEC EDGAR API** | https://www.sec.gov/edgar/sec-api-documentation | Free | [SEC EDGAR API Docs](https://www.sec.gov/edgar/sec-api-documentation) | Firms file Form BD with SEC, which includes employee counts. Public, free. | None (public endpoints, no API key required) |
+| **OpenCorporates API** | https://api.opencorporates.com | Freemium | [OpenCorporates Docs](https://api.opencorporates.com/documentation/API-Reference) | Global corporate registry data. Free tier limited; paid tiers for bulk queries. | API key (required for free and paid tiers) |
