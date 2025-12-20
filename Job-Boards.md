@@ -840,6 +840,10 @@ footer:
 | Dell Technologies Free Training Certificates | Dell | Cloud Infrastructure, Storage | [Dell GitHub](https://github.com/dell) |
 | Oracle Academy Free Certifications | Oracle | Databases, Cloud | [Oracle GitHub](https://github.com/oracle) |
 
+## Mid Certifications
+ISTQB
+Certified Data Management Professional (CDMP)
+
 ## Legacy XSS Specialist
 * https://www.indeed.com/jobs?q=xss
 
@@ -1832,6 +1836,7 @@ legalxml_users:
 * usps.gov
 
 ## SubNiches
+* https://www.indeed.com/cmp/Blavity-Inc
 * https://www.dice.com/career-advice/build-better-boolean-search-strings
 * https://www.dice.com/career-advice/ageism-exit-plan-retirement
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=chess
