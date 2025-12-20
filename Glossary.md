@@ -122,7 +122,7 @@ underlying business proposition.
 
 ## Keywords
 
-* Hulu: Teen
+* Hulu: "wall street"
 
 * Amazon: Included
 
@@ -132,4 +132,4 @@ underlying business proposition.
 
 * Kanopy: Afro
 
-* Hoopla: Zero
+* Hoopla: 1980
