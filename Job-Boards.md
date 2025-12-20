@@ -1910,6 +1910,19 @@ tech_companies:
 
 
 ### Foundations, Institutes, and Trusts
+#### Tech-Oriented
+# Remote‑Friendly Institutes and Foundations (Non‑AI, Non‑Education Platform Focused, HBCU‑Associated)
+
+| Organization | Founder / Association | Focus Area | Why Software Engineers Are Central | Remote Work | GitHub |
+|--------------|-----------------------|------------|------------------------------------|-------------|--------|
+| **ACM** | Collective of computing professionals | Computing standards, conferences, publications | Engineers drive research, publish findings, and develop tools for education and industry. | Remote‑friendly: contributions (papers, committees, conferences) are digital‑first. | Limited GitHub presence: ACM Digital Library and SIG groups sometimes host repos, but not centralized. |
+| **Carnegie Mellon SEI** | Carnegie Mellon University | Software engineering research | Dedicated to advancing frameworks, resilience, and practices in software engineering. | Remote‑friendly: publishes frameworks, research, and training materials worldwide. | Active GitHub repos: SEI hosts open‑source projects (CERT tools, resilience frameworks). |
+| **SANS Institute** | Founded by cybersecurity practitioners | Cybersecurity training, applied research | Employs engineers to build labs, simulations, and secure systems for training. | Remote‑friendly: extensive online courses, labs, and certifications. | Limited GitHub presence: some SANS instructors publish tools, but not a central org repo. |
+| **Maddie’s Fund / Duffield Foundation** | Dave Duffield (founder of PeopleSoft, Workday) | Animal welfare, nonprofit tech innovation | Built from enterprise software wealth; supports innovation in nonprofit tech. | Remote‑friendly: grants and collaborations span digital programs. | Minimal GitHub presence: focus is nonprofit grants, not open‑source engineering. |
+| **HBCU Technology Foundation** | Affiliated with NAFEO (HBCU advocacy group) | Tech innovation partnerships | Facilitates collaborations between HBCUs, federal agencies, and tech companies. | Remote‑friendly: partnerships and projects span distributed teams. | Emerging GitHub presence: some HBCU‑linked projects hosted by partner universities. |
+| **HBCU Founders Initiative** | Launched by Nex Cubed | Tech entrepreneurship | Empowers HBCU students and alumni to build tech‑enabled startups. | Remote‑friendly: curriculum, mentorship, and startup incubation delivered online. | GitHub‑active: startups incubated often maintain repos, though not centralized under the initiative. |
+| **Pete du Pont Freedom Foundation – HBCU Innovative Solutions** | Partnership with Delaware State University | Innovation challenges | Supports HBCU‑based teams developing applied solutions in tech and social impact. | Remote‑friendly: collaborative platform for distributed innovation. | GitHub‑active: hackathon and challenge projects often published openly by student teams. |
+
 #### Organizations with <=20 Software Engineers  
 
 1. Oak Ridge Associated Universities (ORAU)  
