@@ -292,3 +292,105 @@ warnings = ["Progress slowly", "Avoid sudden maximal loading", "Stop if joint pa
 6. Swimming on dry land - https://www.youtube.com/watch?v=Ff3_COSiux4
 
 7. Running up two Stairs at a time
+
+
+## Physical Mudras
+```
+    "Brain": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    (       )               (       )               (       )
+    (  MIND )---------------( ATTENTION )------------( MOTOR )
+    (_______)               (_______)               (_______)
+''',
+    "Heart": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( RELAX )---------------( AUTONOMIC )------------( CARDIO )
+    (_______)               ( BALANCE )             ( REHAB )
+''',
+    "Lungs": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( BREATH )--------------( RESPIRATORY )----------( LUNG )
+    ( CONTROL )             ( COORDINATION )        ( THERAPY )
+    (_______)               (_______)               (_______)
+''',
+    "Hands and Upper Extremity": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( FINGER )--------------( DEXTERITY )-----------( STRENGTH )
+    ( MOBILITY )            ( & SENSATION )         ( & FUNCTION )
+    (_______)               (_______)               (_______)
+''',
+    "Spine and Posture": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( CENTER )--------------( POSTURE )-------------( ALIGN )
+    ( AWARE )               ( & BREATH )            ( & STABILITY )
+    (_______)               (_______)               (_______)
+''',
+    "Peripheral Nervous System and Pain": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( CALM )----------------( PAIN )-----------------( DESENSIT )
+    ( AROUSAL )             ( MODULATION )          ( & REHAB )
+    (_______)               (_______)               (_______)
+''',
+    "Liver": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( DETOX )--------------( AUTONOMIC )------------( HEPATIC )
+    ( FLOW  )               ( REGULATION )          ( REHAB  )
+    (_______)               (_______)               (_______)
+''',
+    "Spleen": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( CENTER )--------------( IMMUNE )--------------( LYMPH )
+    ( AWARE )               ( & CIRCULATION )       ( DRAINAGE )
+    (_______)               (_______)               (_______)
+''',
+    "Kidneys": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( GROUND )--------------( AUTONOMIC )------------( RENAL )
+    ( BALANCE )             ( HOMEOSTASIS )         ( SUPPORT )
+    (_______)               (_______)               (_______)
+''',
+    "Pancreas": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( FOCUS )---------------( METABOLIC )-----------( GLUCOSE )
+    ( & CALM )              ( REGULATION )          ( MANAGEMENT )
+    (_______)               (_______)               (_______)
+''',
+    "Gall Bladder": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( FLOW )----------------( DIGESTIVE )-----------( VISCERAL )
+    ( AWARE )               ( MOBILITY )            ( MOBILIZATION )
+    (_______)               (_______)               (_______)
+''',
+    "Esophagus": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( CALM )----------------( SWALLOW )-------------( OROPHARYNGEAL )
+    ( BREATH )              ( & REFLEX )            ( REHAB )
+    (_______)               (_______)               (_______)
+''',
+    "Stomach": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( SOOTHE )--------------( DIGESTION )-----------( CORE )
+    ( BREATH )              ( & RELAXATION )        ( STABILITY )
+    (_______)               (_______)               (_______)
+''',
+    "Appendix": r'''
+      Mudras                 Overlap                Physical Therapy
+     _______                 _______                 _______
+    ( GENTLE )--------------( VISUAL )--------------( POST‑OP )
+    ( AWARE )               ( RECOVERY )            ( MOBILIZATION )
+    (_______)               (_______)               (_______)
+''',
+```
