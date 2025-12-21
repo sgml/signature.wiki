@@ -1,10 +1,10 @@
-# Aggregated HBCU Reference (AL, GA, FL, DE)
+## Aggregated HBCU Reference (AL, GA, FL, DE)
 
 This repository contains a working reference table of Historically Black Colleges and Universities (HBCUs) for **Alabama, Georgia, Florida, and Delaware**. The table lists canonical institution names, **IPEDS UnitID** where available, and high‑level institutional metrics. Values marked **TBD** require targeted verification from NCES/IPEDS, College Scorecard, or institutional Common Data Sets before production use.
 
 ---
 
-## Aggregated HBCU data
+### Aggregated HBCU data
 
 | Institution | State | IPEDS UnitID | Tuition (annual) | Room & Board (annual) | Avg GPA | Avg SAT | Avg ACT | Avg Class Size or Proxy | Avg 4‑yr Graduation Rate | Sources |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
@@ -33,7 +33,7 @@ This repository contains a working reference table of Historically Black College
 
 ---
 
-## Notes and caveats
+### Notes and caveats
 
 - **TBD values** require targeted pulls from NCES/IPEDS, College Scorecard, or institutional Common Data Sets for year‑tagged verification.  
 - **Tuition** entries are generally sticker tuition; **Room & Board** entries are institutional housing or COA components. COA may include fees and estimated living expenses.  
@@ -43,8 +43,48 @@ This repository contains a working reference table of Historically Black College
 
 ---
 
-## Sources
+### Sources
 
 - NCES IPEDS institutional profiles for UnitIDs, student‑faculty ratios, and cohort graduation rates.  
 - U.S. Department of Education College Scorecard for admissions medians, net price, and outcomes.  
 - Institutional websites including tuition, bursar, housing, Common Data Sets, and factbooks.
+
+## Media Profiles — Because of Them We Can; California Black Media; HBCU Connect
+
+> Concise source profiles and content briefs for three outlets that publish HBCU coverage, with emphasis on California relevance and practical uses for research, outreach, and monitoring.
+
+---
+
+### Because of Them We Can
+
+**Type:** Digital media / cultural storytelling platform  
+**Base:** Los Angeles, California (national reach)  
+**Editorial focus:** Narrative features, first‑person essays, cultural lists, community impact stories  
+**HBCU coverage style:** Feature‑driven announcements and human‑interest pieces that frame national HBCU developments with West Coast implications  
+**Typical formats:** Longform features, explainers, alumni profiles, “firsts” lists  
+**Practical uses:** Narrative context for HBCU partnerships in California; outreach target for announcements and cultural storytelling  
+**Caveat:** Editorial and feature oriented; use IPEDS/College Scorecard for numeric verification
+
+---
+
+### California Black Media
+
+**Type:** Statewide Black news network and aggregator  
+**Base:** California (Los Angeles / Sacramento region presence)  
+**Editorial focus:** State and local Black community news, policy analysis, education coverage, civic reporting  
+**HBCU coverage style:** Policy and partnership reporting, event amplification, state‑level education stories that touch on HBCU access and collaborations  
+**Typical formats:** Newswire items, policy explainers, community briefs, syndicated pieces from local Black publishers  
+**Practical uses:** Source for California policy context affecting HBCUs; useful for tracking state partnerships, legislative developments, and community events tied to HBCU initiatives  
+**Caveat:** Often aggregates and amplifies local reporting; verify original institutional press releases for primary data
+
+---
+
+### HBCU Connect
+
+**Type:** National HBCU‑focused platform and community network  
+**Base:** National (digital directory and news hub)  
+**Editorial focus:** HBCU news, school profiles, student and alumni resources, events and admissions guidance  
+**HBCU coverage style:** Comprehensive directory entries, school profiles, event listings, and national HBCU news aggregation rather than local California beats  
+**Typical formats:** School profiles, admissions guides, news briefs, event calendars, community forums  
+**Practical uses:** Quick discovery of HBCU program pages and events; good for cross‑checking institutional facts and finding alumni/community contacts; complements California outlets by providing national context and directories  
+**Caveat:** Not California‑headquartered; use alongside California outlets for local angle and alongside IPEDS/College Scorecard for authoritative metrics
