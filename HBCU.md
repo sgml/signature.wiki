@@ -16,7 +16,7 @@
 | 11 | **Ford Foundation** *(non‑college‑specific)* | Major national philanthropic foundation that funds higher‑education equity, capacity building, and racial‑justice initiatives benefiting HBCUs and related programs. | https://www.fordfoundation.org | Board of Trustees composed of philanthropic leaders, academics, and civic leaders; professional executive team. | **1936** | Endowment income and investment returns; programmatic grants; institutional partnerships; donor collaborations. |
 | 12 | **Andrew W. Mellon Foundation** *(non‑college‑specific)* | Large national foundation with a long history of funding higher education, arts, humanities, and capacity building at colleges and universities, including HBCU initiatives. | https://mellon.org | Board of Trustees made up of scholars, cultural leaders, and philanthropic professionals; executive leadership team manages program areas. | **1969** | Endowment income; program grants for higher education, arts & humanities, research infrastructure, and capacity building; institutional partnerships. |
 
-## Aggregated HBCU Reference (AL, GA, FL, DE)
+### Aggregated HBCU Reference (AL, GA, FL, DE)
 
 This repository contains a working reference table of Historically Black Colleges and Universities (HBCUs) for **Alabama, Georgia, Florida, and Delaware**. The table lists canonical institution names, **IPEDS UnitID** where available, and high‑level institutional metrics. Values marked **TBD** require targeted verification from NCES/IPEDS, College Scorecard, or institutional Common Data Sets before production use.
 
@@ -106,3 +106,25 @@ This repository contains a working reference table of Historically Black College
 **Typical formats:** School profiles, admissions guides, news briefs, event calendars, community forums  
 **Practical uses:** Quick discovery of HBCU program pages and events; good for cross‑checking institutional facts and finding alumni/community contacts; complements California outlets by providing national context and directories  
 **Caveat:** Not California‑headquartered; use alongside California outlets for local angle and alongside IPEDS/College Scorecard for authoritative metrics
+
+
+## Non‑Publicly Traded Banks Supporting HBCUs
+
+| Bank / Credit Union        | Type            | Example HBCU Partnerships / Support | URL |
+|----------------------------|-----------------|-------------------------------------|-----|
+| Industrial Bank (Washington, D.C.) | Black‑owned community bank | Scholarships and financial literacy programs with Howard University and other HBCUs | https://www.industrial-bank.com |
+| Citizens Trust Bank (Atlanta, GA)  | Black‑owned community bank | Student banking services and initiatives with Clark Atlanta, Spelman, Morehouse | https://www.ctbconnect.com |
+| Liberty Bank and Trust (New Orleans, LA) | Black‑owned community bank | Scholarships and programs with Xavier University of Louisiana and other HBCUs | https://www.libertybank.net |
+| OneUnited Bank (Boston, MA / nationwide) | Black‑owned community bank | Donations and partnerships including Florida A&M University | https://www.oneunited.com |
+| Mechanics & Farmers Bank (Durham, NC) | Historic Black‑owned community bank | Financial services and support for North Carolina Central University | https://www.mfbonline.com |
+| Hope Credit Union (Jackson, MS) | Member‑owned credit union | Collaborations with Mississippi HBCUs for financial access and community development | https://hopecu.org |
+| Southern Bancorp (Arkansas / Mississippi) | Community development financial institution (CDFI) | Community investment and student programs with HBCUs in the Delta region | https://southernpartners.org |
+
+## Non‑Publicly Traded Non‑Bank Organizations Supporting HBCUs
+
+| Organization | Type | Example HBCU Partnerships / Support | URL |
+|--------------|------|-------------------------------------|-----|
+| **HBCU Coalition (HBCU CDAC)** | Nonprofit coalition | Programs like *Our Money Matters* equip HBCU/MSI students with financial wellness skills | https://www.hbcucoalition.org/sponsorship-programs |
+| **HBCU Founders Initiative (HBCUFI)** | 501(c)(3) nonprofit | Empowers HBCU entrepreneurs with capital, curriculum, and startup support; 1,500+ students/alumni engaged | https://www.hbcufi.org |
+| **HBCU Buzz** | Media & nonprofit platform | Promotes HBCU culture, highlights student success, and amplifies fundraising campaigns | https://hbcubuzz.com |
+| **HBCU Philanthropy Giving Circles** | Community foundations | Grassroots philanthropic groups funding scholarships and student aid for HBCUs | https://givebutter.com/blog/black-philanthropists |
