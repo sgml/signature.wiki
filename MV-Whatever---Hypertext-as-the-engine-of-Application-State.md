@@ -27,6 +27,69 @@ More _links         More _links            More _links or content
 to follow           to follow              to follow
 ```
 
+## PHP + Python
+```
+                         +--------------------------------------+
+                         |        Public Website (CMS)          |
+                         |   Drupal (GPL) • WordPress (GPL)     |
+                         |   Backdrop CMS (GPL)                 |
+                         +------------------+-------------------+
+                                            |
+                                            | Webforms, donations,
+                                            | event signups, memberships
+                                            v
+                 +--------------------------+---------------------------+
+                 |                          CiviCRM (AGPL)             |
+                 |  Contacts • Contributions • Events • Memberships    |
+                 |  Email • SMS • Grants • Case Mgmt • Advocacy        |
+                 +-----------+---------------------------+-------------+
+                             |                           |
+                             | APIv3 / APIv4 (AGPL)      | Scheduled jobs (AGPL)
+                             v                           v
+        +--------------------+--------+        +-------------------------+
+        |   CMS Extensions / Plugins  |        |  Email/SMS Services     |
+        |   (GPL / AGPL)              |        |  Postal (MIT)           |
+        +-----------------------------+        +-------------------------+
+
+                             |
+                             | Internal staff access
+                             v
++----------------------------+-------------------------------------------+
+|                         Intranet / Portal                              |
+|     Nextcloud (AGPL) • BookStack (MIT) • Django‑CMS (BSD → allowed)    |
++----------------------------+-------------------------------------------+
+
+                             |
+                             | Data storage, search, reporting
+                             v
++-----------------------------------------------------------------------+
+|                           Core Data Layer                             |
+|   - PostgreSQL (PostgreSQL License → permissive, allowed)             |
+|   - Whoosh (BSD → allowed)                                            |
+|   - Nextcloud file backend (AGPL)                                     |
++-----------------------------------------------------------------------+
+
+                             |
+                             | Authentication & permissions
+                             v
++-----------------------------------------------------------------------+
+|                     Identity & Access Management                      |
+|                 Django‑Allauth (MIT)                                  |
+|                 SimpleSAMLphp (GPL)                                   |
++-----------------------------------------------------------------------+
+
+                             |
+                             | Integrations & automation
+                             v
++-----------------------------------------------------------------------+
+|                     External Integrations (Self-hosted)               |
+|   Accounting: Akaunting (GPL)                                         |
+|   Automation: Apache Airflow (Apache 2.0) • Celery (BSD → allowed)    |
+|   Messaging: Postal (MIT)                                             |
+|   Data Pipelines: REST • Webhooks • Celery/RQ (BSD/MIT)               |
++-----------------------------------------------------------------------+
+```
+
 ## MVC Using SQLite Schema, Python Event Loops, and SQLite Triggers
 ### SQLite Schema
 ```
