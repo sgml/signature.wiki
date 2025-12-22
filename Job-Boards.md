@@ -1032,6 +1032,16 @@ Certified Data Management Professional (CDMP)
 | Code.org | https://github.com/code-dot-org | Apache-2.0 (primary Code.org projects use Apache 2.0) |
 | Code for America | https://github.com/codeforamerica | Varies by repository (many projects use MIT or Apache-2.0; some differ) |
 
+#### Public No-Code or Low-Code CRM Tools
+# No‑Code / Low‑Code Tools Comparison (SQL + Lock‑in + Ecosystem + Wikidata + Free Cloud Hosts + Recommended Specs + Largest Customers)
+
+| Platform   | SQL Support | Vendor Lock‑in | Typical Customers | Example Use Cases | GitHub | Y Combinator | Wikipedia | Wikidata URL | Direct Predecessor | Free Cloud Hosts | Recommended CPU Speed | Recommended RAM (GB) | Largest Customer | Second Largest Customer | Third Largest Customer |
+|------------|-------------|----------------|-------------------|------------------|--------|--------------|-----------|--------------|--------------------|------------------|-----------------------|----------------------|-----------------|-------------------------|------------------------|
+| **CiviCRM** | Full SQL integration (MySQL/MariaDB backend) | Low (open source, self‑host, nonprofit focus) | Nonprofits, NGOs, advocacy groups | Donor management, event registration, membership sites | Yes (https://github.com/civicrm/civicrm-core) | No | Yes | https://www.wikidata.org/wiki/Q513656 | Early nonprofit CRMs and CMS extensions (Drupal/WordPress modules) | Pantheon sandbox, Render free service, Fly.io free tier | ~2.0 GHz (1 vCPU) | 2 GB | Amnesty International | Free Software Foundation | Creative Commons |
+| **Retool** | Full SQL integration | Medium (hosted SaaS, proprietary builder; enterprise self‑host option) | Engineering, ops teams | Internal dashboards, workflow apps | No (closed source) | Yes (YC W17) | Yes | https://www.wikidata.org/wiki/Q107319946 | Custom internal tool frameworks (e.g., Django/Flask admin panels) | Retool Cloud free tier | ~2.5 GHz (1 vCPU) | 2–4 GB | DoorDash | Brex | Plaid |
+| **Budibase** | Full SQL integration | Low (open source, self‑host, exportable apps) | Developers, IT teams, open source adopters | Internal tools, CRUD apps, admin portals | Yes (https://github.com/budibase/budibase) | No | Yes | https://www.wikidata.org/wiki/Q107319947 | Open‑source app builders (e.g., Node‑RED, early low‑code CMS) | Fly.io free tier, Render free service, Railway free plan | ~2.0 GHz (1 vCPU) | 2 GB | NHS (UK National Health Service) | Capita | BBC |
+| **Appsmith** | Full SQL integration | Low (open source, self‑host, exportable apps) | Developers, IT teams, open source adopters | Internal tools, dashboards, workflow automation | Yes (https://github.com/appsmithorg/appsmith) | No | Yes | https://www.wikidata.org/wiki/Q107319948 | Open‑source dashboard frameworks (e.g., Metabase, Grafana extensions) | Railway free plan, Fly.io free tier, Heroku free (legacy) | ~2.0 GHz (1 vCPU) | 2–3 GB | IBM | Samsung | Yahoo |
+
 ### Categories
 #### EdTech
 | Organization       | Focus Area                                          | Year Founded | Website                                      |
