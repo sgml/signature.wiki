@@ -1794,6 +1794,159 @@ wordpress_deployment_pipeline:
   - Ensure EC2 security groups allow outbound access to registry.
   - Use --cleanup flag to remove old images and save disk space.
 
+## Traefik Compose without hardcoded ports
+```
+version: "3.9"
+
+services:
+
+  traefik:
+    image: traefik:v3.0
+    container_name: traefik
+    command:
+      - "--providers.docker=true"
+      - "--providers.docker.exposedbydefault=false"
+      - "--entrypoints.web.address=:${TRAEFIK_WEB_PORT}"
+      - "--entrypoints.websecure.address=:${TRAEFIK_WEBSECURE_PORT}"
+      - "--certificatesresolvers.letsencrypt.acme.httpchallenge=true"
+      - "--certificatesresolvers.letsencrypt.acme.httpchallenge.entrypoint=web"
+      - "--certificatesresolvers.letsencrypt.acme.email=admin@example.org"
+      - "--certificatesresolvers.letsencrypt.acme.storage=/letsencrypt/acme.json"
+    ports:
+      - "${TRAEFIK_WEB_PORT}"
+      - "${TRAEFIK_WEBSECURE_PORT}"
+    volumes:
+      - "/var/run/docker.sock:/var/run/docker.sock:ro"
+      - "traefik_letsencrypt:/letsencrypt"
+    networks:
+      - internal
+
+  cms:
+    image: drupal:latest
+    expose:
+      - "${CMS_PORT}"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.cms.rule=Host(`cms.example.org`)"
+      - "traefik.http.routers.cms.entrypoints=websecure"
+      - "traefik.http.routers.cms.tls.certresolver=letsencrypt"
+      - "traefik.http.services.cms.loadbalancer.server.port=${CMS_PORT}"
+    networks:
+      - internal
+
+  nextcloud:
+    image: nextcloud:latest
+    expose:
+      - "${NEXTCLOUD_PORT}"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.nextcloud.rule=Host(`files.example.org`)"
+      - "traefik.http.routers.nextcloud.entrypoints=websecure"
+      - "traefik.http.routers.nextcloud.tls.certresolver=letsencrypt"
+      - "traefik.http.services.nextcloud.loadbalancer.server.port=${NEXTCLOUD_PORT}"
+    networks:
+      - internal
+
+  bookstack:
+    image: solidnerd/bookstack:latest
+    expose:
+      - "${BOOKSTACK_PORT}"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.bookstack.rule=Host(`docs.example.org`)"
+      - "traefik.http.routers.bookstack.entrypoints=websecure"
+      - "traefik.http.routers.bookstack.tls.certresolver=letsencrypt"
+      - "traefik.http.services.bookstack.loadbalancer.server.port=${BOOKSTACK_PORT}"
+    networks:
+      - internal
+
+  django_cms:
+    image: python:3.11
+    command: >
+      sh -c "pip install djangocms-installer &&
+             djangocms /app &&
+             python /app/manage.py runserver 0.0.0.0:${DJANGO_PORT}"
+    expose:
+      - "${DJANGO_PORT}"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.django.rule=Host(`django.example.org`)"
+      - "traefik.http.routers.django.entrypoints=websecure"
+      - "traefik.http.routers.django.tls.certresolver=letsencrypt"
+      - "traefik.http.services.django.loadbalancer.server.port=${DJANGO_PORT}"
+    networks:
+      - internal
+
+  postal:
+    image: ghcr.io/postalserver/postal:latest
+    expose:
+      - "${POSTAL_PORT}"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.postal.rule=Host(`mail.example.org`)"
+      - "traefik.http.routers.postal.entrypoints=websecure"
+      - "traefik.http.routers.postal.tls.certresolver=letsencrypt"
+      - "traefik.http.services.postal.loadbalancer.server.port=${POSTAL_PORT}"
+    networks:
+      - internal
+
+  auth:
+    image: php:apache
+    expose:
+      - "${AUTH_PORT}"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.auth.rule=Host(`auth.example.org`)"
+      - "traefik.http.routers.auth.entrypoints=websecure"
+      - "traefik.http.routers.auth.tls.certresolver=letsencrypt"
+      - "traefik.http.services.auth.loadbalancer.server.port=${AUTH_PORT}"
+    networks:
+      - internal
+
+  airflow:
+    image: apache/airflow:2.9.0
+    environment:
+      - AIRFLOW__CORE__EXECUTOR=LocalExecutor
+    expose:
+      - "${AIRFLOW_PORT}"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.airflow.rule=Host(`airflow.example.org`)"
+      - "traefik.http.routers.airflow.entrypoints=websecure"
+      - "traefik.http.routers.airflow.tls.certresolver=letsencrypt"
+      - "traefik.http.services.airflow.loadbalancer.server.port=${AIRFLOW_PORT}"
+    networks:
+      - internal
+
+  ssh_manager:
+    image: linuxserver/openssh-server
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - PASSWORD_ACCESS=true
+      - USER_NAME=admin
+      - USER_PASSWORD=admin123
+    expose:
+      - "${SSH_PORT}"
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.ssh.rule=Host(`ssh.example.org`)"
+      - "traefik.http.routers.ssh.entrypoints=websecure"
+      - "traefik.http.routers.ssh.tls.certresolver=letsencrypt"
+      - "traefik.http.services.ssh.loadbalancer.server.port=${SSH_PORT}"
+    networks:
+      - internal
+
+networks:
+  internal:
+
+volumes:
+  cms_data:
+  nextcloud_data:
+  db_data:
+  traefik_letsencrypt:
+```
+
 ## References
 
 https://hub.docker.com/r/serversideup/docker-ssh
