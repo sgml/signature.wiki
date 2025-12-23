@@ -2724,3 +2724,10 @@ https://biblescan.com/search.php?q=%22do+not+trust%22
 | **Cheetah**     | 75                      | 10                  | 30                   |
 | **Wildcat**     | 30                      | 6                   | 8                    |
 | **Lynx**        | 40                      | 8                   | 15                   |
+
+### JKD
+### Non‑attachment to style
+### Daily decrease
+### Economy of motion
+### Sensitivity training
+### Broken rhythm
