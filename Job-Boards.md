@@ -1038,6 +1038,27 @@ Certified Data Management Professional (CDMP)
 |------------|-------------|----------------|-------------------|------------------|--------|-----------|--------------------|------------------|-----------------------|----------------------|--------------------------------|-------|-------|-------|
 | **CiviCRM** | MySQL/MariaDB | Low (open source, nonprofit focus) | NGOs, advocacy orgs | Donor mgmt, events, membership | Yes | Yes | Drupal/WordPress modules | Pantheon, Render, Fly.io | ~2.0 GHz (1 vCPU) | 2 GB | Free (hosting only) | Freedom of the Press Foundation | Center for Democracy & Technology | Public Knowledge |
 
+#### Nonprofit CiviCRM Consultants
+```
+                   [ Micro CiviCRM Consultants - United States ]
+                             |
+   -----------------------------------------------------
+   |                        |                          |
+[BackOffice Thinking]  [Tadpole Collective]       [CiviCRM North America]
+ "Tiny Pennsylvania     "NYC-based group that     "Small distributed team
+  team that helped a     helped a grassroots       supporting U.S. orgs
+  museum migrate donor   arts nonprofit build      with custom CiviCRM
+  records into CiviCRM." event workflows."         extensions."
+   |                        |                          |
+   -----------------------------------------------------
+   |                        |                          |
+[Skvare]                [CiviDesk]                 [Little Green Light Bridge]
+ "Dallas-based shop      "Colorado micro-team      "Connector team that
+  that supports          that trains nonprofits    helped a church
+  nonprofits with        to self-manage            integrate volunteer
+  CiviCRM hosting."      CiviCRM."                 tracking into CiviCRM."
+```
+
 ### Categories
 #### EdTech
 | Organization       | Focus Area                                          | Year Founded | Website                                      |
