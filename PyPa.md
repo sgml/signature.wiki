@@ -1448,6 +1448,8 @@ reports=no
 * https://github.com/python/cpython/blob/main/Objects/dictobject.c
 
 ## pytest
+### Logging
+* https://docs.pytest.org/en/stable/how-to/logging.html
 ### TDD
 * https://blog.ganssle.io/articles/2021/11/pseudo-tdd-xfail.html
 * https://softwareengineering.stackexchange.com/questions/382501/whats-the-purpose-of-xfail-tests
