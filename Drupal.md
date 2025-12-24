@@ -1,4 +1,6 @@
 ## Backdrop CMS
+* https://www.freeform.ca/upgrading-website-drupal-7-backdrop-cms
+* https://civicrm.org/blog/herbdool/drupal-7-end-life-coming-now-time-consider-backdrop-upgrade
 * https://github.com/platformsh-templates/backdrop
 * https://docs.backdropcms.org/documentation/taxonomy
 * https://www.drupal.org/docs/7/organizing-content-with-taxonomies/guidelines-for-taxonomy-design
