@@ -1102,6 +1102,7 @@ Keywords
 * https://github.com/monarch-initiative/dipper/blob/master/dipper/curie_map.yaml
 * postgres site:linkedin.com "fully remote" "united states" 501(c)(3)
 * site:linkedin.com 501(c)(3) civicrm
+* +civicrm hiring site:com -linkedin -london -uk -wordpress -ziprecruiter -reddit -quora  -facebook -salesforce
 * dbt fivetrans "non-profit organizations" site:linkedin.com
 * crm ranking hubspot salesforce civicrm blackbaud free license open-source
 * flask fastapi postgresql site:www.linkedin.com "data engineer" hiring united develop
