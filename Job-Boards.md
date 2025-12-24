@@ -762,6 +762,21 @@ footer:
 | Erlang        | ~40–60                 | Found in telecom, distributed systems, and fintech backends.         |
 | OCaml         | ~30–50                 | Used in quant finance, formal verification, and compiler tooling.    |
 
+#### EDI
+```
+   [Collaboration & Compliance]
+        HIPAA, X12 EDI
+                |
+   [Healthcare Standards]
+        HL7 v2, HL7 FHIR
+                |
+   [Data Formats]
+        XML, XSLT
+                |
+   [Transport Protocols]
+        TCP/IP, SFTP, AS2, WebDAV
+```
+
 #### Open Source Repos
 1. **R**: CRAN (Comprehensive R Archive Network) (~19,000 packages)  
 1. **ColdFusion**: ForgeBox (~1,500 packages)  
