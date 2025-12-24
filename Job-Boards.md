@@ -744,13 +744,14 @@ footer:
 ## Legacy Integration Specialist
 * https://stackoverflow.com/questions/16674494/how-to-convert-xslt-version-2-0-to-version-1-0
 * https://www.indeed.com/jobs?q=title%3Aintegration+legacy&l=Remote&
+* https://www.indeed.com/jobs?q=sftp+title%3Aedi+sql+-title%3Ahealthcare+-title%3Asupport+-title%3Aanalyst&l=remote
 * https://www.linkedin.com/jobs/search/?f_TPR=r604800&f_WT=2&keywords=mainframe
 * https://www.indeed.com/jobs?q=title%3Aintegration+title%3Aspecialist+api&l=remote
 * https://csucareers.calstate.edu/en-us/filter/?search-keyword=xml
 
 ### Legacy Languages
 
-### Openings
+#### Openings
 | Language      | Estimated Job Openings | Notes                                                                 |
 |---------------|------------------------|-----------------------------------------------------------------------|
 | Rexx          | ~600–700               | Used in mainframe automation (z/OS, TSO/E); often paired with COBOL. |
@@ -761,7 +762,7 @@ footer:
 | Erlang        | ~40–60                 | Found in telecom, distributed systems, and fintech backends.         |
 | OCaml         | ~30–50                 | Used in quant finance, formal verification, and compiler tooling.    |
 
-### Open Source Repos
+#### Open Source Repos
 1. **R**: CRAN (Comprehensive R Archive Network) (~19,000 packages)  
 1. **ColdFusion**: ForgeBox (~1,500 packages)  
 1. **C++**: Conan (~10,000 packages)  
