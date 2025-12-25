@@ -777,6 +777,43 @@ footer:
         TCP/IP, SFTP, AS2, WebDAV
 ```
 
+```
+                 [ Open Source EDI Projects (Non-JS) ]
+                               |
+   -------------------------------------------------------------------
+   |                           |                                    |
+[ Python ]                 [ Java ]                             [ PHP ]
+   |                           |                                    |
+   |                           |                                    |
+[ pyx12 ]                 [ Smooks ]                           [ bots-edi ]
+ "Parses HL7/X12           "Transforms X12 into XML/JSON        "EDI translator with
+  healthcare sets           for healthcare flows"               mapping & routing"
+   |                           |                                    |
+   |                           |                                    |
+   -----------------------------+------------------------------------
+                               |
+                               V
+                 [ Healthcare Transaction Sets ]
+   -------------------------------------------------------------------
+   |                           |                                    |
+[ 837 Claims ]            [ 835 Remittance ]                  [ 834 Enrollment ]
+ "Patient billing &        "Electronic remittance advice       "Benefit enrollment
+  insurance claims"         for payments"                      and member updates"
+   |                           |                                    |
+   |                           |                                    |
+   -----------------------------+------------------------------------
+                               |
+                               V
+                 [ Shared Capabilities Across Projects ]
+   -------------------------------------------------------------------
+   | - Parse X12 segments (ISA, GS, ST...)                         |
+   | - Validate compliance (997/999 acknowledgments)               |
+   | - Map EDI → internal models (JSON, CSV, DB)                   |
+   | - Support batch transport (SFTP, AS2, TCP/IP, WebDAV)         |
+   | - Transform data (XML, XSLT)                                  |
+   -------------------------------------------------------------------
+```
+
 #### Open Source Repos
 1. **R**: CRAN (Comprehensive R Archive Network) (~19,000 packages)  
 1. **ColdFusion**: ForgeBox (~1,500 packages)  
