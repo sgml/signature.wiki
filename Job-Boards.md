@@ -76,6 +76,7 @@ Feb 2020 - Sep 2024  4 yrs 8 mos
 * [Marklogic](https://www.linkedin.com/jobs/search/?f_WT=2keywords=marklogic)
 * [VMWare](https://www.linkedin.com/jobs/search/?f_WT=2&keywords=vmware)
 * [Verilog/VHDL](https://www.indeed.com/jobs?q=verilog)
+* [XQuery](https://www.indeed.com/jobs?q=xquery)
 * Hadoop
 * JMeter
 * Cucumber
@@ -743,6 +744,7 @@ footer:
 
 ## Legacy Integration Specialist
 * https://stackoverflow.com/questions/16674494/how-to-convert-xslt-version-2-0-to-version-1-0
+* https://www.indeed.com/jobs?q=title%3Ahl7
 * https://www.indeed.com/jobs?q=title%3Aintegration+legacy&l=Remote&
 * https://www.indeed.com/jobs?q=sftp+title%3Aedi+sql+-title%3Ahealthcare+-title%3Asupport+-title%3Aanalyst&l=remote
 * https://www.linkedin.com/jobs/search/?f_TPR=r604800&f_WT=2&keywords=mainframe
