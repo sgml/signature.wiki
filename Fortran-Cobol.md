@@ -1,3 +1,14 @@
+## Emulators
+| Rank | Language/Standard | Automatability % | Reasoning | Runtime Limitations | Free Emulator / Online Compiler URL | Average Job Openings per Year (US, 2025) |
+|------|-------------------|------------------|-----------|---------------------|-------------------------------------|------------------------------------------|
+| 1    | VBScript          | 90%              | Simple, lightweight scripting language; highly automatable by AI due to limited syntax and narrow scope | Windows-only runtime, deprecated in modern environments, limited cross-platform support | https://www.tutorialspoint.com/vbscript/try_vbscript.php | ~500–1,000 (mostly legacy maintenance) |
+| 2    | Perl              | 85%              | Text-processing powerhouse; AI can easily generate regex and automation scripts, though legacy quirks exist | Inconsistent portability, performance overhead with large datasets, regex complexity can cause runtime errors | https://onecompiler.com/perl | ~2,000–3,000 (finance, bioinformatics, sysadmin niches) |
+| 3    | Delphi            | 75%              | High-level, strongly typed language; AI can automate GUI and business logic, but ecosystem is smaller today | Windows-centric runtime, limited modern library support, weaker community maintenance | https://blog.cybelesoft.com/running-delphi-application-web-browser/ | ~1,000–2,000 (ERP, manufacturing, niche enterprise apps) |
+| 4    | Ada               | 65%              | Verbose, safety-critical language; AI can generate boilerplate and enforce patterns, but complexity is higher | Strict compiler checks, runtime safety constraints, limited ecosystem outside defense/aerospace | https://onecompiler.com/ada | ~500–1,000 (defense, aerospace, safety-critical systems) |
+| 5    | Fortran           | 55%              | Scientific/numerical language; AI can automate routines, but legacy dialects and performance tuning add difficulty | Multiple dialects, runtime differences across compilers, optimization required for HPC workloads | https://onecompiler.com/fortran | ~1,000–1,500 (HPC, scientific computing, aerospace research) |
+| 6    | Cobol             | 45%              | Business data processing language; verbose and rigid, AI can automate record layouts, but legacy quirks reduce ease | Mainframe dependency, runtime tied to proprietary systems, batch processing constraints | https://onecompiler.com/cobol | ~2,000–3,000 (banking, insurance, government mainframes) |
+| 7    | 6502 Assembly     | 20%              | Low-level assembly for an 8-bit processor; extremely granular, hardware-specific, and least automatable | Hardware-specific runtime, manual memory management, no abstraction layers, error-prone execution | https://www.masswerk.at/6502/assembler.html | <100 (retro hobbyist/emulator projects only) |
+
 ## COBOL
 ### JSON Equivalents
 ```
