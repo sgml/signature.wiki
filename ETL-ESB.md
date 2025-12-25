@@ -8,6 +8,44 @@
 | 2000s | Talend Open Studio (2006), Pentaho Kettle (2001) | Open-source ETL tools appeared, democratizing integration. | Active (Talend and Pentaho still maintained, though less dominant) | Talend, Pentaho Kettle (a.k.a. PDI), CloverETL (community edition) |
 | 2010s | Apache NiFi (2014), Singer.io (2017), Fivetran (2012) | Cloud-native and open-source pipelines emerged; Singer's tap/target spec resembles Airbyte's connectors. | Active (NiFi, Fivetran, Singer maintained, though Singer less active) | Apache NiFi, Singer.io, Apache Sqoop, Luigi, Airflow (for orchestration) |
 
+## EDI
+```
+                 [ Open Source EDI Projects (Non-JS) ]
+                               |
+   -------------------------------------------------------------------
+   |                           |                                    |
+[ Python ]                 [ Java ]                             [ PHP ]
+   |                           |                                    |
+   |                           |                                    |
+[ pyx12 ]                 [ Smooks ]                           [ bots-edi ]
+ "Parses HL7/X12           "Transforms X12 into XML/JSON        "EDI translator with
+  healthcare sets           for healthcare flows"               mapping & routing"
+   |                           |                                    |
+   |                           |                                    |
+   -----------------------------+------------------------------------
+                               |
+                               V
+                 [ Healthcare Transaction Sets ]
+   -------------------------------------------------------------------
+   |                           |                                    |
+[ 837 Claims ]            [ 835 Remittance ]                  [ 834 Enrollment ]
+ "Patient billing &        "Electronic remittance advice       "Benefit enrollment
+  insurance claims"         for payments"                      and member updates"
+   |                           |                                    |
+   |                           |                                    |
+   -----------------------------+------------------------------------
+                               |
+                               V
+                 [ Shared Capabilities Across Projects ]
+   -------------------------------------------------------------------
+   | - Parse X12 segments (ISA, GS, ST...)                         |
+   | - Validate compliance (997/999 acknowledgments)               |
+   | - Map EDI → internal models (JSON, CSV, DB)                   |
+   | - Support batch transport (SFTP, AS2, TCP/IP, WebDAV)         |
+   | - Transform data (XML, XSLT)                                  |
+   -------------------------------------------------------------------
+```
+
 ## Comparison of Open Source Service Bus Implementations
 
 | Feature | Cadence | Titanoboa |
