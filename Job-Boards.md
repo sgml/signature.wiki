@@ -1929,6 +1929,17 @@ legalxml_users:
 * https://arc.dev/remote-jobs?countryCode=US&jobTypes=freelance&recommendCategoryQueryingNames=jupyter
 * https://archive.nerdist.com/why-was-battletoads-so-damn-hard/
 
+#### LLM 
+| Rank | Technology | Commercialization Notes | LLM Value Proposition | LLM Limitations | Most Popular Podcast (Niche, 2025) |
+|------|------------|--------------------------|-----------------------|-----------------|------------------------------------|
+| 1    | EDI | Strong in healthcare/supply chain; commoditized but entrenched vendor ecosystem | Message parsing and mapping: interpret 837/835/834 sets, generate JSON/CSV schemas, training aid | Precision gaps: may misinterpret strict X12 segment rules; lacks certification for compliance | Let's Talk Supply Chain (supply chain/logistics) |
+| 2    | Containerization | Cloud-driven monetization via Docker/Kubernetes; central to modern infrastructure | Config generation: draft Docker/Kubernetes YAML, optimize orchestration, troubleshoot errors | Context sensitivity: may generate insecure configs; limited awareness of live cluster state | The Cloudcast (cloud infrastructure) |
+| 3    | Code Review | Bundled into DevOps platforms (GitHub, GitLab); not standalone but widely used | Automated feedback: detect bugs, style issues, simulate reviewer guidance | False positives/negatives: may miss subtle logic flaws; lacks full project context | The Changelog (developer/open source) |
+| 4    | Emulators | Niche commercialization (gaming, mobile testing, hardware prototyping); mostly open-source | Simulation aid: explain emulator configs, guide debugging, document hardware behavior | Hardware fidelity: cannot emulate hardware itself; limited in debugging binary-level issues | Friday Night Gamecast (gaming/emulation) |
+| 5    | HL7 | Healthcare interoperability standard; commercialization indirect via Epic/Cerner | Schema explanation: clarify HL7 v2/FHIR segments, simulate message flows, generate mappings | Compliance risk: cannot ensure HIPAA-grade validation; may hallucinate unsupported segments | Becker's Healthcare Podcast (healthcare IT/interoperability) |
+| 6    | TEI | Academic standard for digital humanities; commercialization minimal, mostly scholarly use | Markup assistance: generate TEI XML, explain encoding rules, transform texts for research | Scholarly nuance: may oversimplify encoding guidelines; lacks editorial judgment | Big Brains (digital humanities/academia) |
+| 7    | XQuery | XML query language; minimal commercialization, niche products (MarkLogic, BaseX) | Query generation: draft XQuery statements, explain XML transformations, maintain legacy XML | Execution blind spot: cannot run queries directly; may generate syntactically valid but semantically incorrect code | Lex Fridman Podcast (tech/AI/XML discussions) |
+
 ### C++
 * https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/requisitions?keyword=C%2B%2B&location=United+States&locationId=300000000445033&locationLevel=country&mode=location
 
