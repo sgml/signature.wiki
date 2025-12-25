@@ -744,6 +744,7 @@ footer:
 
 ## Legacy Integration Specialist
 * https://stackoverflow.com/questions/16674494/how-to-convert-xslt-version-2-0-to-version-1-0
+* https://www.indeed.com/jobs?q=emulator&l=remote
 * https://www.indeed.com/jobs?q=title%3Ahl7
 * https://www.indeed.com/jobs?q=title%3Aintegration+legacy&l=Remote&
 * https://www.indeed.com/jobs?q=sftp+title%3Aedi+sql+-title%3Ahealthcare+-title%3Asupport+-title%3Aanalyst&l=remote
