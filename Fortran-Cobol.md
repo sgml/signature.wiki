@@ -1,4 +1,42 @@
 ## COBOL
+### JSON Equivalents
+```
+{
+  "analogy": {
+    "javascript": {
+      "associated_format": "JSON",
+      "description": "JavaScript naturally produces and consumes JSON for structured data exchange."
+    },
+    "cobol": {
+      "associated_formats": [
+        "fixed-width records",
+        "copybooks",
+        "batch files",
+        "VSAM datasets"
+      ],
+      "definitions": [
+        {
+          "format": "fixed-width records",
+          "definition": "Data stored in strict column positions and lengths, commonly used in COBOL for payroll and banking."
+        },
+        {
+          "format": "copybooks",
+          "definition": "Reusable COBOL code blocks that define record layouts and field structures for consistent data handling."
+        },
+        {
+          "format": "batch files",
+          "definition": "Collections of records processed sequentially in scheduled jobs, typical in mainframe COBOL systems."
+        },
+        {
+          "format": "VSAM datasets",
+          "definition": "IBM's Virtual Storage Access Method files, used by COBOL programs for indexed and sequential data storage."
+        }
+      ]
+    }
+  }
+}
+```
+
 ### Switch/Case
 ```
 PROCEDURE DIVISION.
