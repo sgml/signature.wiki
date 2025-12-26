@@ -670,6 +670,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2011. Outlawz - Perfect Timing
 2011. Freestyle Fellowship - The Promise
 2012. Big K.R.I.T - Live from the Underground
+2012. The Chicago Kid - Pineapple Now Laters
 2012. The Coup - Sorry to Bother You
 2012. Chino XL - Ricanstruction: The Black Rosary
 2012. Large Professor - Professor @ Large
