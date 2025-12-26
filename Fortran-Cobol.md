@@ -1,3 +1,12 @@
+## Git Profiles
+| Consultant / Group | Platform | Focus Area | GitHub Profile (COBOL Mention) |
+|--------------------|----------|------------|--------------------------------|
+| Michael Coughlan (COBOL Tutorial Author) | GitHub contributor | COBOL education, tutorials, modernization strategies | https://github.com/Apress/beg-cobol-for-programmers  |
+| Abhishek Ranjan (Mainframe Blogger) | GitHub contributor | COBOL, JCL, DB2, mainframe modernization | https://github.com/abhishekr700  |
+| Joe Gulla (TechChannel) | TechChannel articles and “z/OS and Friends” | COBOL and z/OS modernization | https://github.com/joeproit/COBOL  |
+| Johnny B. (Ionică Bizău) | Codementor consultant, blogging/podcasting | COBOL, mentoring, modernization strategies | https://github.com/IonicaBizau  |
+| Sheldon Linker | Independent consultant/blogger | COBOL and database modernization | https://github.com/sheldonLinkerInvista  |
+
 ## Emulators
 | Rank | Language/Standard | Automatability % | Reasoning | Runtime Limitations | Free Emulator / Online Compiler URL | Average Job Openings per Year (US, 2025) |
 |------|-------------------|------------------|-----------|---------------------|-------------------------------------|------------------------------------------|
