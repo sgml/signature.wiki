@@ -1,8 +1,77 @@
+## Training
+```
+                ┌───────────────────────────┐
+                │   START: Free Resources   │
+                │   (Open Mainframe Project │
+                │    + GNUCobol compiler)   │
+                └─────────────┬─────────────┘
+                              │
+                              ▼
+                ┌───────────────────────────┐
+                │   Step 1: Basics          │
+                │   - Learn COBOL syntax    │
+                │   - Hello World program   │
+                │   - Free tutorials (e.g., │
+                │     Open Mainframe, GNU)  │
+                └─────────────┬─────────────┘
+                              │
+                              ▼
+                ┌───────────────────────────┐
+                │   Step 2: Data Division   │
+                │   - Variables, records    │
+                │   - Free GNUCobol docs    │
+                │   - Practice with text    │
+                │     files on Linux/Unix   │
+                └─────────────┬─────────────┘
+                              │
+                              ▼
+                ┌───────────────────────────┐
+                │   Step 3: Procedure Div.  │
+                │   - Control flow (IF, PERFORM) │
+                │   - Free online exercises │
+                │   - Run with GNUCobol     │
+                └─────────────┬─────────────┘
+                              │
+                              ▼
+                ┌───────────────────────────┐
+                │   Step 4: File Handling   │
+                │   - Sequential files      │
+                │   - Free sample datasets  │
+                │   - Practice batch jobs   │
+                └─────────────┬─────────────┘
+                              │
+                              ▼
+                ┌───────────────────────────┐
+                │   Step 5: Projects        │
+                │   - Build payroll system  │
+                │   - Student records app   │
+                │   - Use only free OS +    │
+                │     GNUCobol compiler     │
+                └─────────────┬─────────────┘
+                              │
+                              ▼
+                ┌───────────────────────────┐
+                │   Step 6: Community       │
+                │   - Join Open Mainframe   │
+                │   - Contribute to GitHub  │
+                │   - Share free resources  │
+                └─────────────┬─────────────┘
+                              │
+                              ▼
+                ┌───────────────────────────┐
+                │   GOAL: COBOL Fluency     │
+                │   - Legacy maintenance    │
+                │   - Modernization skills  │
+                │   - 100% free stack       │
+                └───────────────────────────┘
+
+```
+
 ## Git Profiles
 | Consultant / Group | Platform | Focus Area | GitHub Profile (COBOL Mention) |
 |--------------------|----------|------------|--------------------------------|
 | Michael Coughlan (COBOL Tutorial Author) | GitHub contributor | COBOL education, tutorials, modernization strategies | https://github.com/Apress/beg-cobol-for-programmers  |
-| Abhishek Ranjan (Mainframe Blogger) | GitHub contributor | COBOL, JCL, DB2, mainframe modernization | https://github.com/abhishekr700  |
+| Abhishek Ranjan (Mainframe Blogger) | GitHub contributor | COBOL, JCL, DB2, mainframe modernization | https://www.linkedin.com/pulse/compromising-artificial-intelligence-security-part-1-2-ranjan  |
 | Joe Gulla (TechChannel) | TechChannel articles and “z/OS and Friends” | COBOL and z/OS modernization | https://github.com/joeproit/COBOL  |
 | Johnny B. (Ionică Bizău) | Codementor consultant, blogging/podcasting | COBOL, mentoring, modernization strategies | https://github.com/IonicaBizau  |
 | Sheldon Linker | Independent consultant/blogger | COBOL and database modernization | https://github.com/sheldonLinkerInvista  |
