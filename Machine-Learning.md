@@ -872,6 +872,20 @@ create_llm_with_bad_quality_data:
 | Lack of Custom Script Awareness                        | Composer scripts (`scripts`, `pre-install-cmd`, etc.) may affect behavior in unseen ways.    | https://getcomposer.org/doc/articles/scripts.md             |
 | No Package-Specific Internal Logic Understanding       | LLMs can't analyze package source code to detect deep conflicts or behaviors.                 | https://getcomposer.org/doc/04-schema.md                    |
 
+### Machine Specific Limitations
++ Rank | Tech Stack Layer                  | Commoditization Level | Notes                                                | Most Popular Specification            | LLM Limitations                                      |
++------+-----------------------------------+-----------------------+------------------------------------------------------+---------------------------------------+------------------------------------------------------+
+| 1    | Firmware (BIOS, device microcode) | Greatest              | Standardized across devices; vendor-supplied updates | UEFI (Unified Extensible Firmware Interface) | Cannot directly interact with low-level firmware; limited to documentation parsing. |
+| 2    | Mainframe Operating Systems       | High                  | Specialized but standardized in enterprise contexts  | IBM z/OS                              | Limited training data; struggles with proprietary commands and closed vendor docs.   |
+| 3    | Mainframe Databases               | High                  | Relational DBs tightly integrated with mainframe OS  | IBM Db2 for z/OS                      | Weak at proprietary SQL dialects; cannot execute queries, only generate examples.    |
+| 4    | Networking & Load Balancing       | High                  | TCP/IP, HTTP, DNS, reverse proxies, CDNs             | TCP/IP + Nginx reverse proxy           | Cannot simulate live traffic; limited to static config generation and log parsing.   |
+| 5    | Search Appliances                 | Moderate              | Enterprise search devices/software, commoditized but vendor-specific | ElasticSearch                         | Limited to text-based query generation; cannot index or crawl actual datasets.       |
+| 6    | DevOps Tooling (CI/CD pipelines)  | Moderate              | Jenkins, GitHub Actions, GitLab CI                   | GitHub Actions                         | Cannot run pipelines; limited to generating YAML configs and workflow templates.     |
+| 7    | Data Backup and Archival          | Moderate-Low          | Essential but commoditized; standardized across vendors | Veeam Backup & Replication            | Cannot perform backups; limited to policy description and scheduling suggestions.    |
+| 8    | ETLs (Extract, Transform, Load)   | Moderate-Low          | Data pipelines semi-commoditized; still org-specific | Apache Airflow                         | Cannot execute ETL jobs; limited to generating DAGs or pseudocode for pipelines.     |
+| 9    | Frameworks (web, mobile)          | Lower                 | Django, Rails, React; tied to ecosystems             | React (JavaScript)                     | Cannot render UI; limited to code snippets and architectural guidance.               |
+| 10   | UX/UI Design & Product Strategy   | Least                 | Creative, context-specific, highly differentiated    | Figma design system                    | Cannot design visually; limited to textual wireframes or heuristic suggestions.      |
+
 ## Data Quality Limitations
 * a comprehensive markdown source table with upcs and release dates, developer, publisher, and number of players
 * Physical world games of chance have triggered absurd responses from machine learning algorithms, such as this:
