@@ -859,6 +859,21 @@ CommunityTechnologyCooperative:
       Reference: "[Advocacy](https://communitytechnologycooperative.org/advocacy)"
 ```
 
+### Roles
++------------------+-------------------------------------------+-----------------------------------+----------------------------------------------+-------------------------------------------------------------+
+| Blue Collar Role | Nonprofit Tech Equivalent                 | Dataset Needed for LLM Automation | Dataset Examples (Free/Open)                 | Example Prompt for Labeled Dataset                          |
++------------------+-------------------------------------------+-----------------------------------+----------------------------------------------+-------------------------------------------------------------+
+| Janitor          | Data Hygiene Specialist (CRM Cleanup)      | Structured CRM datasets           | CiviCRM demo data, synthetic contact lists   | "Generate a labeled dataset of donor records with labels for |
+|                  |                                           |                                   |                                              | duplicate, standardized, and invalid entries."              |
++------------------+-------------------------------------------+-----------------------------------+----------------------------------------------+-------------------------------------------------------------+
+| Mechanic         | System Maintenance Consultant (Support)    | System logs and configuration     | Apache/Nginx logs, Docker Compose configs    | "Produce a labeled dataset of server logs with labels for    |
+|                  |                                           |                                   |                                              | error, warning, and normal operation events."               |
++------------------+-------------------------------------------+-----------------------------------+----------------------------------------------+-------------------------------------------------------------+
+| Bookkeeper       | Grant/Donation Data Entry & Reporting      | Financial transaction datasets    | IRS Form 990 open data, donation CSV samples | "Create a labeled dataset of donation records with labels for|
+|                  |                                           |                                   |                                              | valid transaction, duplicate entry, and missing field."     |
++------------------+-------------------------------------------+-----------------------------------+----------------------------------------------+-------------------------------------------------------------+
+
+
 ## Economics
 ```
 recurring_business_events_south_of_equator:
