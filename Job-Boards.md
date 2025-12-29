@@ -2444,9 +2444,10 @@ https://jsonresume.org
 * https://www.ziprecruiter.com/Jobs/Ziprecruiter
 * https://www.dice.com/jobs?q=ziprecruiter
 
-## Cobol
+## Cobol/DB2
 * https://www.indeed.com/jobs?q=legacy+cobol&l=remote
 * https://www.dice.com/jobs?q=COBOL&countryCode=US&radius=30&radiusUnit=mi&page=1&pageSize=20&filters.workplaceTypes=Remote&language=en
+* https://www.indeed.com/jobs?q=title%3Amainframe+db2&l=california
 
 ## Fortran
 * https://www.freelancer.com/job-search/fortran/
