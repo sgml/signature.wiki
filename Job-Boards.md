@@ -2024,17 +2024,19 @@ tech_companies:
 
 ### Foundations, Institutes, and Trusts
 #### Credit Unions
-| State | Credit Union                                 | City           | Membership (approx.) | URL (plain text)               |
-|-------|----------------------------------------------|----------------|----------------------:|--------------------------------|
-| CA    | 1st Northern California Credit Union         | Martinez       | ~30,000              | 1stnorcalcu.org                |
-| OR    | Oregon State Credit Union                     | Corvallis      | (historic, modest)   | oregonstatecu.org              |
-| WA    | Verity Credit Union                           | Seattle area   | (historic, modest)   | veritycu.org                   |
-| NV    | Greater Nevada Credit Union                   | Carson City    | (historic, modest)   | gncu.org                       |
-| AZ    | Pyramid Federal Credit Union                  | Tucson         | (historic, modest)   | pyramidfcu.org                 |
-| NM    | Nusenda Credit Union                          | Albuquerque    | (historic, modest)   | nusenda.org                    |
-| —     | Technology Credit Union                       | San Jose       | ~164,000             | techcu.com                     |
-| —     | Community First Credit Union                  | Santa Rosa     | ~30,000              | communityfirstcu.org           |
-| —     | San Francisco Federal Credit Union            | San Francisco  | <100,000             | sffcu.org                      |
+
+| State | Credit Union                                 | Address                          | Membership (approx.) | URL (plain text)       |
+|-------|----------------------------------------------|----------------------------------|----------------------:|------------------------|
+| CA    | 1st Northern California Credit Union         | Martinez, CA 94553                | ~30,000              | 1stnorcalcu.org        |
+| CA    | Technology Credit Union                      | San Jose, CA 95131                | ~164,000             | techcu.com             |
+| CA    | Community First Credit Union                 | Santa Rosa, CA 95404              | ~30,000              | communityfirstcu.org   |
+| CA    | San Francisco Federal Credit Union           | San Francisco, CA 94103           | <100,000             | sffcu.org              |
+| OR    | Oregon State Credit Union                    | Corvallis, OR                     | (historic, modest)   | oregonstatecu.org      |
+| WA    | Verity Credit Union                          | Seattle, WA                       | (historic, modest)   | veritycu.org           |
+| WA    | BECU                                         | Tukwila, WA                       | ~1,200,000           | becu.org               |
+| NV    | Greater Nevada Credit Union                  | Carson City, NV                   | (historic, modest)   | gncu.org               |
+| AZ    | Pyramid Federal Credit Union                 | Tucson, AZ                        | (historic, modest)   | pyramidfcu.org         |
+| NM    | Nusenda Credit Union                         | Albuquerque, NM                   | (historic, modest)   | nusenda.org            |
 
 #### Tech-Oriented
 # Remote‑Friendly Institutes and Foundations (Non‑AI, Non‑Education Platform Focused, HBCU‑Associated)
