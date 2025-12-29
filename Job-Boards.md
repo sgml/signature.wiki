@@ -2023,6 +2023,19 @@ tech_companies:
 
 
 ### Foundations, Institutes, and Trusts
+#### Credit Unions
+| State | Credit Union                                 | City           | Membership (approx.) | URL (plain text)               |
+|-------|----------------------------------------------|----------------|----------------------:|--------------------------------|
+| CA    | 1st Northern California Credit Union         | Martinez       | ~30,000              | 1stnorcalcu.org                |
+| OR    | Oregon State Credit Union                     | Corvallis      | (historic, modest)   | oregonstatecu.org              |
+| WA    | Verity Credit Union                           | Seattle area   | (historic, modest)   | veritycu.org                   |
+| NV    | Greater Nevada Credit Union                   | Carson City    | (historic, modest)   | gncu.org                       |
+| AZ    | Pyramid Federal Credit Union                  | Tucson         | (historic, modest)   | pyramidfcu.org                 |
+| NM    | Nusenda Credit Union                          | Albuquerque    | (historic, modest)   | nusenda.org                    |
+| —     | Technology Credit Union                       | San Jose       | ~164,000             | techcu.com                     |
+| —     | Community First Credit Union                  | Santa Rosa     | ~30,000              | communityfirstcu.org           |
+| —     | San Francisco Federal Credit Union            | San Francisco  | <100,000             | sffcu.org                      |
+
 #### Tech-Oriented
 # Remote‑Friendly Institutes and Foundations (Non‑AI, Non‑Education Platform Focused, HBCU‑Associated)
 
