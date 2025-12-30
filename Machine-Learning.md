@@ -862,6 +862,14 @@ create_llm_with_bad_quality_data:
 | DSSSL        | Functional style with pattern matching, SGML tree traversal | Misunderstands document tree navigation and flow control | Tree-based transformation; declarative semantics | [DSSSL Stylesheets for DocBook](https://github.com/docbook/dsssl) |
 | Tcl          | String-based syntax, quoting, `eval`     | Misparses commands and substitution logic  | Everything is a string; dynamic command parsing | [Tcl GitHub Topic](https://github.com/topics/tcl)      |
 
+### Proprietary Limitations
+| Blog type                          | LLM data sparsity | LLM limitations | LLM vs proprietary data |
+|------------------------------------|-------------------|-----------------|-------------------------|
+| Developer & coding blogs           | Moderate          | Struggles with up-to-date frameworks, versioning, and producing production-ready code without errors | Proprietary repos (GitHub, StackOverflow) provide fresher, structured examples than general LLM training |
+| Finance & investing blogs          | High              | Limited access to real-time market data; risk of outdated compliance/regulatory info | Proprietary financial feeds (Bloomberg, Reuters) vastly outperform LLM general corpora for timeliness |
+| Accessibility & internationalization blogs | High        | Sparse coverage of niche accessibility standards; difficulty applying region-specific regulations consistently | Proprietary compliance databases (WCAG audits, ISO standards) offer authoritative detail missing in LLM data |
+| Policy & institutional analysis blogs | High            | Weakness in synthesizing nuanced legal/political frameworks; risk of oversimplification or bias | Proprietary think-tank archives and legal databases provide depth and accuracy beyond LLM general text |
+
 ### Runtime Limitations
 | Limitation                                            | Description                                                                                   | Reference URL                                               |
 |--------------------------------------------------------|-----------------------------------------------------------------------------------------------|-------------------------------------------------------------|
