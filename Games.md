@@ -2218,8 +2218,21 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Ace Combat 6
 * Alan Wake
 
+## Wii
+* Battalion Wars 2
+
+## DS
+* Jagged Alliance
+
+## PS3
+* Hyperdimension Neptunia Victory
+* Disgaea D2: A Brighter Darkness
+* Star Ocean: Last Hope International 
+
 ## PS4/Xbox1
 * Kojima
+* Children of Morta
+* Banner Saga Trilogy Bonus Edition
 * Super Bomberman R 2
 * Nier Replicant ver.1.22474487139
 * Metro Exodus
@@ -2859,7 +2872,8 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * WWE All Stars
 
 ### Rare
-## Rarest PS2 JRPGs in the U.S. (Sorted by Release Date, with Series Info)
+* https://www.gamestop.com/search/pre-owned/rpg+strategy/?pmid=30682&prefn1=bvConsolidatedRating&prefn2=platform&prefn3=esrbRating&prefv1=4%20and%20up&prefv2=Game%20Boy%20Advance%7CGame%20Cube%7CNintendo%203DS%7CNintendo%20DS%7CNintendo%20Wii%7CPlayStation%203%7CXbox%20One&prefv3=T&view=new&start=80&sz=20
+### Rarest PS2 JRPGs in the U.S. (Sorted by Release Date, with Series Info)
 
 | Title                          | Publisher         | Developer                        | Release Date | UPC              | PS2 Exclusive | Part of a Series | Latest Series Entry Release Date | Notes on Rarity                                                                 |
 |-------------------------------|-------------------|-----------------------------------|--------------|------------------|---------------|------------------|-------------------------------|----------------------------------------------------------------------------------|
