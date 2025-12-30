@@ -2020,6 +2020,9 @@ tech_companies:
 * https://www.linkedin.com/jobs/search/?f_WT=2%2C3&keywords="east bay"
 * https://www.indeed.com/cmp/Livermore-Valley-Joint-Unified-School-District
 * https://www.indeed.com/cmp/Gillig/jobs
+* https://jobs.dayforcehcm.com/en-US/golden1/CANDIDATEPORTAL
+* https://selfhelp.wd108.myworkdayjobs.com/en-US/SELF_HELP_CAREERS/
+* https://www.self-helpfcu.org/careers
 * "credit union" turlock
 
 
