@@ -1909,6 +1909,13 @@ legalxml_users:
 | Governance / Catalog  | Alation, Collibra                        | Proprietary metadata/catalog tools.                                   | No |
 | Integration / APIs    | REST APIs, GraphQL                       | Protocols and frameworks are open source.                             | Yes |
 
+## Blog Nuances
+| Blog type                          | LLM data sparsity | LLM limitations |
+|------------------------------------|-------------------|-----------------|
+| Developer & coding blogs           | Moderate          | Struggles with up-to-date frameworks, versioning, and producing production-ready code without errors |
+| Finance & investing blogs          | High              | Limited access to real-time market data; risk of outdated compliance/regulatory info |
+| Accessibility & internationalization blogs | High        | Sparse coverage of niche accessibility standards; difficulty applying region-specific regulations consistently |
+| Policy & institutional analysis blogs | High            | Weakness in synthesizing nuanced legal/political frameworks; risk of oversimplification or bias |
 
 ## Bootcamp as a Service
 * https://studywebdevelopment.com/best-coding-bootcamps.html
