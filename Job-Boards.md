@@ -621,6 +621,7 @@ postal_mail_difficult_to_digitize:
 * https://www.indeed.com/jobs?q=skos
 * https://www.indeed.com/jobs?q=title%3Agis+title%3Adata&l=ca
 * https://www.indeed.com/jobs?q=hubspot+title%253Aadministrator++-salesforce+-servicenow&l=remote
+* https://projects.propublica.org/nonprofits/full_text_search?sort=best&form%5B%5D=IRS990PF&form%5B%5D=IRS990&form%5B%5D=IRS990ScheduleO&form%5B%5D=IRS990ScheduleG&state%5B%5D=CA&q=hubspot&submit=Apply
 * https://www.techjobscalifornia.com/?page=1&sort=DateAdded&keywords=xslt
 * https://www.codementor.io/android-ndk-experts
 * https://www.upwork.com/freelance-jobs/android-ndk/
