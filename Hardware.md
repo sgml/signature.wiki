@@ -269,40 +269,40 @@ https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-A
 1. https://electronics.stackexchange.com/questions/404238/how-do-universal-ir-remote-codes-work
 1. https://www.appsapk.com/ir-universal-remote/
 
-HTPC
+## HTPC
 
 1. R7 350 
 1. Sempron 250
 1. https://en.wikipedia.org/wiki/QNX
 1. https://www.instructables.com/id/How-to-Build-a-Decorative-HTPC/
 
-Phones
+## Phones
 ZTE Axon Elite, LG G7, Google Pixel XL, Samsung Galaxy S8+, HTC U11 Life and Motorola Moto G5 Plus are also world's safest smartphones in terms of SAR.
 
-MP3 Players
+## MP3 Players
 1. Walmeck C18 8GB MP3
 
-FOB
+## FOB
 
 1. https://www.wikihow.com/Replace-the-Battery-in-a-Key-Fob
 1. https://www.dw.com/en/opinion-when-it-comes-to-data-protection-we-have-to-do-better/a-46962525
 
-XP Hard Drive
+## XP Hard Drive
 
 1. https://askleo.com/four-options-for-xp-die-hards/
 1. https://askleo.com/why_cant_i_connect_with_a_169254xx_ip_address/
 
-IDE ATAPI
+## IDE ATAPI
 
 https://www.overclock.net/search/1891630/?q=Atapi&t=post&c[showFilter]=visibleOnly&c[title_only]=1&o=date
 
-irDA
+## irDA
 1. https://www.betaarchive.com/wiki/index.php?title=Microsoft_KB_Archive/313296
 
-Bluetooth
+## Bluetooth
 1. http://ask-leo.com/whats_bluetooth.html
 
-Motherboard
+## Motherboard
 
 https://www.userbenchmark.com/System/Asus-PRIME-A320M-K/55401
 
@@ -310,11 +310,11 @@ https://vulpineliving.com/pc/motherboards/asus-prime-a320m-review/
 
 https://www.cpu-upgrade.com/CPUs/AMD/Ryzen_3/1300X_motherboards.html
 
-RAM
+## RAM
 
 https://www.crucial.com/compatible-upgrade-for/asus/prime-a320m-k
 
-SMTP Server
+## SMTP Server
 
 1. https://askleo.com/someones-sending-email-address-stop/
 
@@ -370,25 +370,25 @@ radio_frequencies:
   - Congressional_Bills_to_Enhance_Ham_Radio_Experience:
       url: "https://www.arrl.org/news/house-bill-introduced-to-eliminate-symbol-rate-limit-for-hf-digital-operations"
 
-Glue
+## Glue
 1. https://www.imore.com/sos-my-macbook-charging-cable-fraying-how-do-i-save-it
 
-Fuses
+## Fuses
 
 1. http://techinfo.honda.com/rjanisis/pubs/OM/AH/AAC0606OM/enu/AC0606OM.PDF
 1. https://cdn.dealereprocess.net/cdn/servicemanuals/honda/2006-accord.pdf
 
-Spill-Proof Laptops (Toughbooks)
+## Spill-Proof Laptops (Toughbooks)
 
 1. https://honda.snapon.com/HondaAcura/ItemList.aspx?groupId=1303
 
-AM Tuner
+## AM Tuner
 1. https://cdn-learn.adafruit.com/downloads/pdf/am-radio-morse-code-paddle.pdf
 1. http://www.fmtunerinfo.com/amtuners.html
 1. https://electronics.stackexchange.com/questions/268432/how-does-a-radio-receive-an-am-wave-with-an-improper-antenna-size
 1. https://itstillruns.com/splice-car-radio-antenna-6304651.html
 
-Car Radio
+## Car Radio
 
 1. https://www.smailhonda.com/Get-Honda-Radio-Codes-.html
 1. https://www.siriusxm.ca/wp-content/uploads/2014/02/EN-XM-QuickStartGuide-Snap.pdf
@@ -397,7 +397,8 @@ Car Radio
 1. https://www.wikihow.com/Install-a-Basic-Aftermarket-Car-Stereo
 1. https://www.instructables.com/id/How-to-Install-an-Aftermarket-Radio-in-a-1999-2004/
 
-Car Battery
+## Car Battery
+
 1. https://mechanics.stackexchange.com/questions/61746/how-long-it-takes-for-the-internal-lights-to-drain-a-relatively-new-battery
 1. https://arduino.stackexchange.com/questions/25108/hooking-up-the-arduino-to-a-cars-12v
 1. https://electronics.stackexchange.com/questions/74956/why-do-we-connect-a-battery-to-ground-when-jumping-a-car
@@ -405,32 +406,32 @@ Car Battery
 1. https://physics.stackexchange.com/questions/57794/calculating-engine-starter-s-energy-use
 1. https://www.wikihow.com/Jumpstart-a-Vehicle
 
-Water Proofing
+## Water Proofing
 1. https://www.health.ny.gov/publications/7064.pdf
 
-Bolt Loosening
+## Bolt Loosening
 1. https://wd40.co.uk/tips-and-tricks/how-to-loosen-rusted-and-seized-nuts-and-bolts/
 
-Washing Machine
+## Washing Machine
 1. http://media.datatail.com/docs/installation/88068_en.pdf
 1. http://docs.alliancelaundry.com/tech_pdf/Production/204104en.pdf
 1. https://diy.stackexchange.com/questions/93351/washer-dryer-lost-power-after-the-main-breaker-tripped
 
-Satellite Dish
+## Satellite Dish
 1. https://www.wikihow.com/Install-and-Set-Up-Free-to-Air-Satellite-TV-Program-Receiver-System
 1. https://puntodepartida.com/en/guides/point_and_install_satellite_dish/
 
-Fishing/Sealing Walls
+## Fishing/Sealing Walls
 * http://www.patchhomeinspections.com/Electricians_Tricks_Of_The_Trade.pdf
 * https://www.energystar.gov/ia/partners/publications/pubdocs/DIY_Guide_May_2008.pdf
 * https://www.huduser.gov/portal/publications/moisture.pdf
 * https://www.practical-home-theater-guide.com/support-files/home-theater-wiring-guide-crutchfield.pdf
 
-Car Repair
+## Car Repair
 * http://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-1_om_EN-US_05_2017.pdf
 * https://www.morganolsonparts.com/docs/default-source/morgan-olson-docs/wb-mason/wb_mason_service_manual_2016.pdf?sfvrsn=4933ad6f_0
 
-Bike Repair
+## Bike Repair
 * https://www.razor.com/wp-content/uploads/2018/02/SX350_MX350_400_MAN_US_180614.pdf
 * https://images.homedepot-static.com/catalog/pdfImages/ba/ba230455-65df-4047-acfa-5939884948ad.pdf
 * https://images-na.ssl-images-amazon.com/images/I/C1ore4GEM1S.pdf
@@ -440,10 +441,10 @@ Bike Repair
 * https://www.huffybikes.com/media/product_manual/m0058.pdf
 * https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Bicycle-Requirements
 
-Bike Comparison
+## Bike Comparison
 https://www.foldingbikeguy.com/category/latest-reviews/cryusher-folding-mountain-bikes/
 
-Cisco
+## Cisco
 * https://www.cisco.com/c/en/us/td/docs/routers/connectedgrid/antennas/installing/cg_antenna_install_guide/Installation.pdf
 * https://www.cisco.com/c/dam/en/us/td/docs/video/access_edge/RF_Electronics/Cisco-1_2GHz-GainMaker-System-Amplifier-Installation-and-Operation-Guide.pdf
 * https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2544v4m-r.pdf
@@ -483,6 +484,9 @@ Cisco
 1. https://static.tp-link.com/res/down/doc/TL-WA850RE(EU)_V2_QIG.pdf
 1. https://www.ebay.com/sch/i.html?_nkw=860011434580
 1. https://barcodeindex.com/upc/860011434580
+
+## Router
+* https://www.tp-link.com/us/support/faq/3299/
 
 ## Bathroom
 * https://www.amazon.com/Korky-528MP-Valve-Fits-Toilets-Easy-Install-Made/dp/B004TKTX14/
