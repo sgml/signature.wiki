@@ -1094,6 +1094,21 @@ Certified Data Management Professional (CDMP)
 
 ## Non-Profit
 
+### Public APIs
+| Organization        | EIN          | URL                                      | GitHub presence                          | Type of Corporation | API availability | Active as of 2024 |
+|---------------------|--------------|------------------------------------------|------------------------------------------|---------------------|-----------------|-------------------|
+| ProPublica          | 41-1770620   | https://www.propublica.org               | https://github.com/propublica             | 501(c)(3) nonprofit | Yes (Nonprofit Explorer API) | Yes |
+| GiveWell            | 20-8625442   | https://www.givewell.org                 | https://github.com/GiveWell               | 501(c)(3) nonprofit | Yes (Charity recommendations API) | Yes |
+| Charity Navigator   | 13-4148824   | https://www.charitynavigator.org         | https://github.com/charitynavigator       | 501(c)(3) nonprofit | Yes (Charity Navigator API) | Yes |
+| Candid (GuideStar)  | 13-1837418   | https://candid.org                       | https://github.com/candidorg              | 501(c)(3) nonprofit | Yes (GuideStar API) | Yes |
+| Code for America    | 27-1067272   | https://codeforamerica.org               | https://github.com/codeforamerica         | 501(c)(3) nonprofit | Yes (Open civic data APIs) | Yes |
+| Democracy Works     | 27-4010694   | https://www.democracy.works              | https://github.com/democracyworks         | 501(c)(3) nonprofit | Yes (Election data APIs) | Yes |
+| OpenSecrets (CRP)   | 52-1382122   | https://www.opensecrets.org              | https://github.com/opensecrets            | 501(c)(3) nonprofit | Yes (Campaign finance API) | Yes |
+| DataKind            | 45-5365949   | https://www.datakind.org                 | https://github.com/datakind               | 501(c)(3) nonprofit | Yes (Data collaboration APIs) | Yes |
+| Center for Tech and Civic Life | 47-4141275 | https://www.techandciviclife.org | https://github.com/techandciviclife       | 501(c)(3) nonprofit | Yes (Election infrastructure APIs) | Yes |
+| MapLight            | 68-0381139   | https://maplight.org                     | https://github.com/maplight               | 501(c)(3) nonprofit | Yes (Money in politics APIs) | Yes |
+| National Priorities Project | 04-2798392 | https://www.nationalpriorities.org   | https://github.com/nationalpriorities     | 501(c)(3) nonprofit | Yes (Federal budget APIs) | Yes |
+
 ### Volunteering
 #### Public source-code org pages
 
