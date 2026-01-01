@@ -2594,6 +2594,92 @@ def session_scope(engine):
 ### Session Debugging
 * https://stackoverflow.com/questions/69307554/why-would-my-pytest-tests-hang-before-dropping-my-sqlalchemy-db
 
+### Utils
+```
+from collections import deque
+
+class FooBarCommunicator:
+    def __init__(self):
+        # Simple in-memory cache
+        self._cache = {}
+        # Pub/Sub system: topic -> list of subscribers (callables)
+        self._subscribers = {}
+        # Dead letter queue for failed messages
+        self._dead_letter_queue = deque()
+
+    # --- Stub methods ---
+    def foo(self, message):
+        """Stub method representing producer."""
+        print(f"foo produced: {message}")
+        # Publish message to subscribers
+        self.publish("foo_topic", message)
+
+    def bar(self, message):
+        """Stub method representing consumer."""
+        print(f"bar consumed: {message}")
+
+    # --- Utility methods ---
+    def cache(self, key, value=None):
+        """
+        Cache method: store or retrieve values.
+        If value is provided, store it. Otherwise, retrieve.
+        """
+        if value is not None:
+            self._cache[key] = value
+            print(f"Cached [{key}] = {value}")
+        return self._cache.get(key)
+
+    def publish(self, topic, message):
+        """
+        Pub/Sub method: publish a message to all subscribers of a topic.
+        If no subscribers exist, send to dead letter queue.
+        """
+        if topic not in self._subscribers or not self._subscribers[topic]:
+            print(f"No subscribers for topic '{topic}', sending to dead letter queue.")
+            self._dead_letter_queue.append((topic, message))
+            return
+
+        for subscriber in self._subscribers[topic]:
+            try:
+                subscriber(message)
+            except Exception as e:
+                print(f"Subscriber failed: {e}, sending to dead letter queue.")
+                self._dead_letter_queue.append((topic, message))
+
+    def subscribe(self, topic, callback):
+        """
+        Subscribe a callback to a topic.
+        """
+        if topic not in self._subscribers:
+            self._subscribers[topic] = []
+        self._subscribers[topic].append(callback)
+        print(f"Subscribed {callback.__name__} to topic '{topic}'")
+
+    def dead_letter_queue(self):
+        """
+        Retrieve and inspect messages that failed delivery.
+        """
+        return list(self._dead_letter_queue)
+
+
+# --- Example usage ---
+if __name__ == "__main__":
+    comm = FooBarCommunicator()
+
+    # Subscribe bar to foo_topic
+    comm.subscribe("foo_topic", comm.bar)
+
+    # Use foo to publish a message
+    comm.foo("Hello from foo!")
+
+    # Cache usage
+    comm.cache("last_message", "Hello from foo!")
+    print("Retrieved from cache:", comm.cache("last_message"))
+
+    # Dead letter queue inspection
+    print("Dead letter queue contents:", comm.dead_letter_queue())
+```
+
 ## Design Patterns
 ### Abstract Factory  
 
