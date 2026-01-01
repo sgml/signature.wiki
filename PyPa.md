@@ -2855,3 +2855,13 @@ if __name__ == "__main__":
 * Use `mypy` for type checking
 * Use `pytest` with assert-based tests
 * Prefer `dataclasses` for structured data
+
+| Name            | Stack Overflow Profile | Stack Overflow Profile Created | Current Blog Domain        | GitHub Profile | GitHub Profile Created | GitHub Public Repos (non-forks) | Popular Blog Post (Full URL) | Criteria for Domain Choice |
+|-----------------|------------------------|--------------------------------|----------------------------|----------------|------------------------|---------------------------------|-------------------------------|----------------------------|
+| Miguel Grinberg | https://stackoverflow.com/users/904393/miguel-grinberg | Oct 2011 | https://blog.miguelgrinberg.com | https://github.com/miguelgrinberg | Jan 2013 | 100+ | https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world | Redirected from miguelgrinberg.github.io to custom domain; blog widely indexed in Google/Bing |
+| Martijn Pieters | https://stackoverflow.com/users/100297/martijn-pieters | May 2009 | https://www.zopatista.com       | https://github.com/mjpieters      | Jul 2008 | 150+ | https://www.zopatista.com/python/import-system.html | Uses GitHub Pages backend but redirects to zopatista.com; chosen because it is his active, indexed blog domain |
+
+## TypeShed
+* https://github.com/python/typeshed/tree/main/stdlib/_typeshed
+* https://stackoverflow.com/questions/19330460/how-do-i-put-docstrings-on-enums/79229811#79229811
+* https://typing.python.org/en/latest/guides/writing_stubs.html#the-any-trick
