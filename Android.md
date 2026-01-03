@@ -223,6 +223,10 @@ fun executeCommand(session: Session, command: String): String {
 * https://developer.android.com/guide/playcore
 * https://developer.android.com/studio/debug/apk-analyzer
 
+## Sideload Kindle
+* https://www.howtogeek.com/232726/how-to-install-the-google-play-store-on-your-amazon-fire-tablet/
+* https://www.androidpolice.com/install-play-store-amazon-fire-tablet/
+
 ## Sample Projects
 * https://developer.android.com/develop/ui/views/layout/cardview
 * https://www.digitalocean.com/community/tutorials/android-sqlite-database-example-tutorial
