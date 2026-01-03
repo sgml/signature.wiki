@@ -295,6 +295,9 @@ https://www.flickr.com/photos/washington_area_spark/sets/72157633278518659/
 1. XSLT Simplified Syntax
 1. DSSSL
  
+## Simplest JSON State Machine
+* https://docs.openstack.org/kilo/config-reference/content/section_neutron-policy.json.html
+
 ## Simplest JSON Structure
 `{"comment":"foo","meta":"length === 3"}`
 
