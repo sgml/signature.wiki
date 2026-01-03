@@ -1757,6 +1757,17 @@ legalxml_users:
 * https://www.npmjs.com/package/angular
 
 ### Bounties
+#### History
+# Evolution of Remote Security Careers
+
+| Stage                  | Typical Job                     | Nature of Work                                   | Why It Preceded Bug Bounty                        | Non-Certificate Based Credentials                         | Presentation Skills Required |
+|-------------------------|---------------------------------|--------------------------------------------------|---------------------------------------------------|-----------------------------------------------------------|-----------------------------|
+| Early Remote QA         | Freelance bug testing / QA      | Testing apps and reporting bugs via platforms    | Created the culture of remote defect reporting     | Demonstrated bug reports, GitHub issue tracking, tested app portfolio | Low–Medium: clear written bug reports, screenshots, concise communication |
+| Remote Security Consulting | Penetration tester           | Contracted to simulate attacks on systems        | Direct precursor to bounty hunting, but client-specific | Documented pentest reports, freelance contracts, open-source tool contributions | High: present findings to clients, explain risks, recommend mitigations |
+| Security Analyst Roles  | Remote security analyst         | Monitoring, triaging, and reporting vulnerabilities | Built skillset for structured vulnerability disclosure | Log analysis samples, SIEM dashboards, incident response participation | Medium: presenting incident summaries, writing clear documentation |
+| Bug Bounty Hunter       | Independent white hat researcher | Hunting vulnerabilities across multiple platforms | Formalized remote freelance security career        | Public write-ups, CVEs filed, leaderboard rankings on bounty platforms | Medium–High: clear disclosure reports, sometimes present findings to program managers |
+
+#### Front-end
 | Framework    | Paid Bug Bounties      | Source                                                                 |
 |--------------|------------------------|-----------------------------------------------------------------------|
 | Angular      | High                   | [Meta Bug Bounty Program](https://engineering.fb.com/2025/02/13/security/looking-back-at-our-bug-bounty-program-in-2024/)                                        |
