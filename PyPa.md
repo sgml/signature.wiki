@@ -1553,6 +1553,16 @@ Optimize ENV: https://docs.pytest.org/en/stable/reference/reference.html#environ
 
 ## pandas
 
+### Type Hints
+```
+import pandas as pd
+
+def load_data() -> pd.DataFrame:
+    # NOTE: Type hints are for static analysis only.
+    # Python does not enforce that this function must return a DataFrame at runtime.
+    return pd.DataFrame({"id": [1, 2], "value": ["a", "b"]})
+```
+
 1. **Use `pandas` for vectorized operations**
    - Replace loops with `.apply()`, `.map()`, or direct column operations.
    - Example: `df['price_with_tax'] = df['price'] * 1.08`
