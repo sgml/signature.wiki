@@ -2830,6 +2830,7 @@ Based on the number of GitHub projects, here is the reordered list from least to
 * https://www.startpage.com/en/advanced-search.html
 
 ## Simplest Help Pages
+* https://www.icdsoft.com/en/kb/442_control_panel_3
 * https://www.amazon.com/gp/help/customer/display.html?help_keywords=chat
 * https://www.amazon.com/hz/contact-us/foresight/hubgateway
 * https://www.linkedin.com/help/lms/answer/a524335
