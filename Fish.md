@@ -52,3 +52,9 @@ A minimal, practical care guide for keeping a goldfish healthy in a bowl. Follow
 - **Actions taken** — cleaning, isolation, notes
 
 Keep this near the bowl or pinned in your project so maintenance stays consistent and the goldfish remains healthy.
+
+## Refs
+* https://staff.washington.edu/dgw5079/SOP/Health.pdf
+* https://aquariumscience.org/index.php/10-3-11-treating-bacteria/
+* https://tanksandtantrums.weebly.com/overstocked.html
+* https://www.thesprucepets.com/how-do-i-upgrade-an-aquarium-1378750
