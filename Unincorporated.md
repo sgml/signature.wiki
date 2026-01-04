@@ -171,6 +171,17 @@ Shared Models (Overlap Zone):
 | Duty of care         | Common law imposes obligations on employers and guardians to protect child welfare. | In tribal/Neolithic societies, elders ensured children in ritual dances or athletic contests were trained safely and provided sustenance. |
 | Licensing systems    | Children need special licenses to perform or compete professionally. | In early Mesopotamian festivals, civic or temple authorities granted permission for children to perform in ceremonies or games. |
 
+## Common Law Approaches to Prison Inmate Earnings
+
+| Principle            | How It Works | Pre-history custom (Pre-Greece/Pre-Rome) |
+|----------------------|--------------|------------------------------------------|
+| Capacity to contract | Inmates generally have restricted contractual rights, but prisons may allow limited labor contracts or supervised work programs. | In Mesopotamian codes (c. 2000 B.C.), enslaved or captive laborers could be assigned tasks by temple or palace authorities without full contractual rights. |
+| Trust accounts       | Modern systems often require inmate wages to be deposited in trust accounts, accessible upon release. | In ancient Egypt, captives working in temples or estates had rations or stipends managed by overseers until duties ended. |
+| Judicial oversight   | Courts review prison labor programs to ensure they are not exploitative or unconstitutional. | In Babylonian law (Code of Hammurabi, c. 1750 B.C.), judges oversaw disputes involving bonded laborers and captives to prevent abuse. |
+| Parental/guardian consent | Not applicable to adult inmates, but minors in custody require guardian or court approval for labor. | In tribal societies, elders determined whether young captives could participate in communal work or rituals. |
+| Duty of care         | Prison authorities must ensure inmate labor does not endanger health or violate rights. | In Neolithic communities, captives integrated into households were expected to be fed and kept alive while contributing labor. |
+| Licensing systems    | Certain prison industries require state licenses or contracts to operate legally. | In Mesopotamian temples, civic authorities granted permission for captives to work in construction or ritual service. |
+
 ## De-evolution
 ```
 Ancient Era (Egypt, 2000 BCE)
