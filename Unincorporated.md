@@ -160,6 +160,17 @@ Shared Models (Overlap Zone):
         +-----------------------------------------------------------+
 ```
 
+## Common Law Approaches to Child Earnings
+
+| Principle            | How It Works | Pre-history custom (Pre-Greece/Pre-Rome) |
+|----------------------|--------------|------------------------------------------|
+| Capacity to contract | Children generally lack full legal capacity, but courts/legislatures carve out exceptions for entertainment and sports contracts. | In Mesopotamian city-states (c. 2000 B.C.), children participated in temple rituals and athletic games under family agreements, not formal contracts. |
+| Trust accounts       | Common law requires that a portion of child earnings be set aside in trust until adulthood. | In ancient Egypt, temple schools managed offerings or stipends for child performers and apprentices until they reached maturity. |
+| Judicial oversight   | Courts approve contracts to ensure they are fair and not exploitative. | In Babylonian law (Code of Hammurabi, c. 1750 B.C.), guardianship rules ensured minors’ property and obligations were overseen by elders or temple authorities. |
+| Parental consent     | Parents/guardians must consent to contracts, but courts can override if not in child’s best interest. | In Egyptian households, parents arranged apprenticeships for children in crafts or performance, with temple scribes recording agreements. |
+| Duty of care         | Common law imposes obligations on employers and guardians to protect child welfare. | In tribal/Neolithic societies, elders ensured children in ritual dances or athletic contests were trained safely and provided sustenance. |
+| Licensing systems    | Children need special licenses to perform or compete professionally. | In early Mesopotamian festivals, civic or temple authorities granted permission for children to perform in ceremonies or games. |
+
 ## De-evolution
 ```
 Ancient Era (Egypt, 2000 BCE)
