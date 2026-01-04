@@ -1097,7 +1097,7 @@ Certified Data Management Professional (CDMP)
 ### Public APIs
 | Organization        | EIN          | URL                                      | GitHub presence                          | Type of Corporation | API availability | Active as of 2024 |
 |---------------------|--------------|------------------------------------------|------------------------------------------|---------------------|-----------------|-------------------|
-| ProPublica          | 41-1770620   | https://www.propublica.org               | https://github.com/propublica             | 501(c)(3) nonprofit | Yes (Nonprofit Explorer API) | Yes |
+| ProPublica          | 41-1770620   | https://projects.propublica.org/nonprofits/api               | https://github.com/propublica             | 501(c)(3) nonprofit | Yes (Nonprofit Explorer API) | Yes |
 | GiveWell            | 20-8625442   | https://www.givewell.org                 | https://github.com/GiveWell               | 501(c)(3) nonprofit | Yes (Charity recommendations API) | Yes |
 | Charity Navigator   | 13-4148824   | https://www.charitynavigator.org         | https://github.com/charitynavigator       | 501(c)(3) nonprofit | Yes (Charity Navigator API) | Yes |
 | Candid (GuideStar)  | 13-1837418   | https://candid.org                       | https://github.com/candidorg              | 501(c)(3) nonprofit | Yes (GuideStar API) | Yes |
