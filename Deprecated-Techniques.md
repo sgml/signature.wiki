@@ -5,6 +5,14 @@
 * Authorization: CHMOD
 * Data: CSV
 
+
+## Yahoo Java Products Related to YUI (Early 2000s)
+
+| Product        | First Release | Last Release | GitHub URL |
+|----------------|---------------|--------------|------------|
+| YUI Compressor | 2006          | 2013         | https://github.com/yui/yuicompressor |
+| YUITest        | 2007          | 2014         | https://github.com/yui/yuitest |
+
 ## MIT Scratch vs Adobe Flash
 
 ### Scratch 1.4 vs Adobe Flash Professional CS6 (2012) for Cartooning
