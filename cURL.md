@@ -7,6 +7,14 @@ curl -X POST \
   -L "https://api.app.shortcut.com/api/v3/stories/search"
 </pre>
 
+## GUIs
+
+| REST Equivalent | Category | Free Open‑Source Windows Desktop Apps | License |
+|-----------------|----------|---------------------------------------|---------|
+| GraphiQL‑style  | GraphQL/REST query explorers | Insomnia, Bruno, Yaade | Insomnia: GNU GPL‑3.0; Bruno: Apache‑2.0; Yaade: AGPL‑3.0 |
+| SoapUI‑style    | API testing frameworks | Apache JMeter, Rest‑Assured, Karate | JMeter: Apache‑2.0; Rest‑Assured: Apache‑2.0; Karate: Apache‑2.0 |
+| WinSCP‑style    | File transfer clients | FileZilla, Cyberduck, muCommander | FileZilla: GNU GPL‑2.0; Cyberduck: GNU GPL‑3.0; muCommander: GNU GPL‑3.0 |
+
 ## References
 * https://ec.haxx.se/
 * http://conqueringthecommandline.com/book/curl
