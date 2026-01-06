@@ -234,6 +234,15 @@ Shared Models (Overlap Zone):
 | Symbolic stipends | Small volunteer stipends, meal vouchers for service, token travel allowances | Treated as de minimis support; tolerated under common law as incidental, but taxable if recurring or wage‑like. |
 | Honorific grants | Academic prizes, honorary medals with small cash awards, civic recognition plaques | Seen as non‑compensatory honors; symbolic awards are non‑taxable, cash components may be taxable. |
 
+## International Law Context for Fellowship-Style Support Categories
+
+| Category | International Law Summary | Reference PDF URL |
+|----------|---------------------------|-------------------|
+| Non‑market support | Recognized under Article 6.8 of the Paris Agreement as cooperative mechanisms outside of trade/market exchange, focusing on voluntary contributions and climate adaptation. | https://unfccc.int/sites/default/files/resource/cp2021_10a01E.pdf |
+| Career advancement | Structured under international education and professional treaties (e.g., UNESCO conventions) and programs. | https://legal.un.org/poa/ilfp/ILFP_Programme.pdf |
+| Symbolic stipends | Highlighted in scholarship, often framed in soft law instruments. | https://www.law.nyu.edu/sites/default/files/Anne%20van%20Aaken%20and%20Betul%20Simsek%20-%20Rewarding%20in%20International%20Law.pdf |
+| Honorific grants | Examples include UN prizes and academic honors. | https://unesdoc.unesco.org/ark:/48223/pf0000375747.pdf |
+
 ## De-evolution
 ```
 Ancient Era (Egypt, 2000 BCE)
