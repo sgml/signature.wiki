@@ -202,6 +202,16 @@ Shared Models (Overlap Zone):
 | De minimis | A busker hums a few bars of a modern tune, but it is too trivial for enforcement. |
 | Common law | They perform in parks and sidewalks, invoking public access rights while respecting nuisance rules. |
 
+## Busking vs Non‑Personal, Non‑Market Gifts to Individuals
+
+| Concept | Description | Taxability Context | Common Law Interpretation |
+|---------|-------------|--------------------|---------------------------|
+| Honorary awards | Recognition given to an individual (e.g., medals, certificates, honorary titles) without a fixed price or market exchange. | Generally not taxable income unless accompanied by cash or material value. | Seen as symbolic honors; common law treats them as non‑compensatory, reinforcing their non‑income nature. |
+| Volunteer stipends | Small tokens given to volunteers (like meal vouchers or travel reimbursement) not tied to employment. | Often excluded from taxable income if reimbursements, but taxable if resembling wages. | Interpreted as incidental support rather than contractual compensation; tolerated as de minimis. |
+| Scholarships/fellowships (non‑service) | Educational grants given to individuals without requiring services in return. | Not taxable income if used for tuition and fees; taxable if used for living expenses. | Common law views them as advancement of education, not consideration for services, aligning with gift treatment. |
+| Community recognition tokens | Items like plaques, symbolic gifts, or ceremonial objects given by civic groups. | Typically non‑taxable, as they lack monetary value and are not compensation. | Treated as customary honors; common law recognizes them as non‑commercial gestures. |
+| Mutual aid contributions | Support given within a community (e.g., covering rent for someone in need) without expectation of return. | Often treated as non‑taxable gifts, since they are voluntary transfers not tied to services. | Under common law, interpreted as gratuitous acts of support, not enforceable contracts or compensation. |
+
 ## De-evolution
 ```
 Ancient Era (Egypt, 2000 BCE)
