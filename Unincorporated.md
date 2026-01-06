@@ -182,6 +182,26 @@ Shared Models (Overlap Zone):
 | Duty of care         | Prison authorities must ensure inmate labor does not endanger health or violate rights. | In Neolithic communities, captives integrated into households were expected to be fed and kept alive while contributing labor. |
 | Licensing systems    | Certain prison industries require state licenses or contracts to operate legally. | In Mesopotamian temples, civic authorities granted permission for captives to work in construction or ritual service. |
 
+## Busking Framework
+
+| Concept | Definition | Application in Busking |
+|---------|------------|------------------------|
+| Facts not subject to copyright | Copyright protects creative expression, not bare facts. Facts themselves are free to use. | Buskers perform using public domain songs, factual storytelling, or historical reenactments, avoiding infringement. |
+| Unincorporated association | A group formed without formal incorporation; members agree to rules or purposes. | Buskers form a collective circle with informal rules: rotating spots, pooling donations, negotiating with city officials. |
+| De minimis principle | The law does not concern itself with trifles; minor uses may be tolerated. | Performances are kept short, low impact, and unobtrusive; incidental snippets of protected material are trivial. |
+| Common law | Judge made law and customary practices governing public access and nuisance. | Buskers rely on customary tolerance of street art, ensuring they do not obstruct traffic or create hazards. |
+
+---
+
+## Example Combined Framework in Practice
+
+| Framework Element | Example in Action |
+|-------------------|-------------------|
+| Facts | Buskers tell local history stories or play folk songs in the public domain. |
+| Association | They form the "City Street Music Circle", sharing donations and rotating performance spots. |
+| De minimis | A busker hums a few bars of a modern tune, but it is too trivial for enforcement. |
+| Common law | They perform in parks and sidewalks, invoking public access rights while respecting nuisance rules. |
+
 ## De-evolution
 ```
 Ancient Era (Egypt, 2000 BCE)
