@@ -212,6 +212,28 @@ Shared Models (Overlap Zone):
 | Community recognition tokens | Items like plaques, symbolic gifts, or ceremonial objects given by civic groups. | Typically non‑taxable, as they lack monetary value and are not compensation. | Treated as customary honors; common law recognizes them as non‑commercial gestures. |
 | Mutual aid contributions | Support given within a community (e.g., covering rent for someone in need) without expectation of return. | Often treated as non‑taxable gifts, since they are voluntary transfers not tied to services. | Under common law, interpreted as gratuitous acts of support, not enforceable contracts or compensation. |
 
+
+## Fellowship Types Ordered by Historical Emergence
+
+| Fellowship Type | Approx. Emergence | Purpose | Common Law Interpretation |
+|-----------------|-------------------|---------|---------------------------|
+| Academic Fellowships | Early 1900s | Support for graduate or postgraduate study, often merit‑based. | Treated as educational grants; non‑compensatory if tied to tuition |
+| International Exchange Fellowships | Mid‑20th century (1940s–1950s) | Promote cross‑cultural study and global collaboration. | Viewed as gifts advancing education and diplomacy, not contractual compensation. |
+| Research Fellowships | 1950s–1960s | Fund scientific or applied research projects, typically at universities. | Considered grants; exempt if strictly research support. |
+| Public Service Fellowships | 1960s | Provide leadership and government experience. | Interpreted as training opportunities; exempt if purely training|
+| Professional Development Fellowships | 1970s–1980s | Enhance skills in law, medicine, business, or arts. | Treated as career advancement; exempt if purely educational. |
+| Innovation & Leadership Fellowships | 2000s onward | Support interdisciplinary leadership, entrepreneurship, and civic impact. | Common law sees them as hybrid grants; non‑taxable if purely honorific. |
+| Civic & Social Impact Fellowships | 2010s onward | Train individuals in community engagement, activism, and global service. | Interpreted as non‑market support; exempt if symbolic or educational. |
+
+## Examples of Fellowship-Style Support Categories
+
+| Category | Examples | Common Law Interpretation |
+|----------|----------|---------------------------|
+| Non‑market support | Community mutual aid funds, grassroots housing assistance, volunteer travel reimbursements | Interpreted as gratuitous transfers or reimbursements, not enforceable contracts; generally non‑taxable unless compensation‑like. |
+| Career advancement | Professional development fellowships, medical residency stipends, legal clerkships | Viewed as training tied to career progression; taxable if stipends resemble wages, exempt if strictly educational. |
+| Symbolic stipends | Small volunteer stipends, meal vouchers for service, token travel allowances | Treated as de minimis support; tolerated under common law as incidental, but taxable if recurring or wage‑like. |
+| Honorific grants | Academic prizes, honorary medals with small cash awards, civic recognition plaques | Seen as non‑compensatory honors; symbolic awards are non‑taxable, cash components may be taxable. |
+
 ## De-evolution
 ```
 Ancient Era (Egypt, 2000 BCE)
