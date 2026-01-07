@@ -52,7 +52,14 @@ A minimal, practical care guide for keeping a goldfish healthy in a bowl. Follow
 - Avoid sudden temperature changes, pH changes, or chlorine changes when replacing water to prevent stress.
 - If the bowl becomes hard to maintain or the fish appears ill, consider moving to a larger, properly equipped aquarium.
 
----
+## Aquarium Parts
+| Aquarium Part | Manual Predecessors | Modern Manual Alternatives | Natural Alternatives |
+|---------------|----------------------|----------------------------|----------------------|
+| Substrate     | River sand or gravel collected manually — aquarists would gather natural sand, pebbles, or soil from local sources to line tanks. | Commercial inert sands or planted tank soils — bagged substrates designed for aquariums but still placed and maintained manually (e.g., rinsing, layering). | Bare-bottom tanks (no substrate, relying on water changes) or natural riverbed setups where substrate is part of the ecosystem itself. |
+| Air Pump      | Manual aeration — stirring water by hand, pouring water between containers, or using bellows to introduce air. | Surface agitation tools — manual siphons, hand‑operated paddles, or relying on live plants for oxygenation without powered pumps. | Aquatic plants producing oxygen through photosynthesis, or open‑top tanks where natural gas exchange occurs at the water surface. |
+| Filter        | Frequent water changes — aquarists manually removed and replaced water to maintain clarity and reduce waste. | Sponge or box filters run by gravity or manual flow — low‑tech filters that can be operated without electricity, or natural filtration setups using plants and substrate. | Biological filtration via plants, bacteria, and substrate layers — a balanced ecosystem where waste is naturally processed. |
+| Other Parts   | Natural lighting (sunlight through windows), manual feeding with live foods collected outdoors, and hand‑built decorations (rocks, driftwood). | LED desk lamps or indirect daylight, manual portioning of prepared foods, and hand‑placed aquascaping materials (stones, wood, plants) without automated systems. | Sunlight for photosynthesis, self‑sustaining live food cultures (daphnia, worms), and natural aquascapes using found wood and stones integrated into the ecosystem. |
+
 
 ## Simple Log Template
 - **Date**
