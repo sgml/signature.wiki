@@ -1202,6 +1202,17 @@ burial_vs_cremation:
 | 9 | late 19th century | Civic and workplace book groups | Emergent organized community and workplace reading circles with regular membership |
 | 10 | early 20th century | Neighborhood and formalized recreational book clubs | Modern recurring secular book clubs with constitutions or stable membership |
 
+
+## Roles
+
+| Family Clearance Level | Pros | Cons | Manual Predecessors | Modern Manual Alternatives | Natural Alternatives |
+|------------------------|------|------|----------------------|----------------------------|----------------------|
+| Everyday Matters       | Allows children or younger members to know basic routines and household rules | Limited protection of sensitive family issues | Simple instructions, verbal guidance, chores assigned | Written notes, household journals, family meetings | Shared daily life, observation, imitation of elders |
+| Important Family Business | Keeps financial or health matters among older members, prevents confusion | Can exclude younger members who might benefit from learning | Hand‑kept ledgers, private conversations among adults | Family councils, handwritten records | Natural trust built through age and responsibility |
+| Private Concerns       | Protects sensitive topics (conflicts, personal struggles) from wider family | Risk of secrecy breeding mistrust | Conversations held in small groups, selective sharing | Closed‑door discussions, handwritten letters | Natural discretion, choosing confidants carefully |
+| Inner Circle           | Ensures only a few trusted members handle critical decisions (inheritance, marriage arrangements) | Can create divisions or resentment | Elders deciding in private, selective storytelling | Family councils with restricted attendance | Natural hierarchy by age, experience, or kinship role |
+| Special Matters        | Provides extra protection for unique issues (adoptions, hidden assets, delicate relationships) | Very rigid, may isolate those excluded | Separate gatherings, private rooms, selective disclosure | Handwritten sealed notes, private family mediations | Natural compartmentalization by role (e.g., only parents know certain matters) |
+
 ## Inspiration
 
 - **José Valim**: [GitHub Profile](https://github.com/josevalim)
