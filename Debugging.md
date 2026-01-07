@@ -1,3 +1,10 @@
+## It Works on my Machine
+| Term                          | Usage in arXiv                                   | Meaning                                                                 | URL |
+|-------------------------------|--------------------------------------------------|-------------------------------------------------------------------------|-----|
+| Configuration drift detection | Common in software engineering papers            | Identifying differences between two environments that should be identical | https://arxiv.org/abs/2505.09392 |
+| Runtime configuration auditing| Used in studies of misconfiguration impacts      | Capturing and inspecting environment variables and settings during execution | https://arxiv.org/abs/2503.23774 |
+| Configuration management      | Broadly referenced across reproducibility papers | Systematic handling of environment and settings across machines           | https://arxiv.org/abs/2001.04827 |
+
 ## Classes of Errors
 
 ### Loop Anti-Patterns
