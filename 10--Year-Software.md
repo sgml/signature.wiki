@@ -1,4 +1,4 @@
-![alt](url)* Perl: Bugzilla (https://www.bugzilla.org/docs/developer.html)
+* Perl: Bugzilla (https://www.bugzilla.org/docs/developer.html)
 * Perl: Delta (https://www.cloudbees.com/blog/delta-coolest-tool-youve-never-heard)
 * Perl: Mojolicious (https://github.com/mojolicious/)
 * Perl: TvTropes (https://news.ycombinator.com/item?id=33586129)
@@ -144,6 +144,7 @@
 * https://search.f-droid.org/?q=sms&page=4&lang=en
 
 ## Simplest Chrome Plugin
+
 ```
 [element]
 html = '''<div id=":r0:"></div>'''
@@ -152,3 +153,11 @@ html = '''<div id=":r0:"></div>'''
 xpath = '''//div[@id=':r0:']'''
 jquery = '''$("[id=':r0:']")'''
 ```
+
+## WASM
+
+| Language | Specification Size | Official Wasm Binding | GitHub | Rosetta Code | License | Wikibook | Wikidata | TIOBE | SQLite Binding | Community URL |
+|----------|--------------------|-----------------------|--------|--------------|---------|----------|----------|-------|----------------|---------------|
+| Lua | Small spec (~100 pages) | Yes — official Lua-to-Wasm projects exist | [Lua-Wasm](https://github.com/wasm-lua/lua) | [Lua on Rosetta Code](https://rosettacode.org/wiki/Category:Lua) | MIT License | [Lua Wikibook](https://en.wikibooks.org/wiki/Lua_Programming) | [Lua (Q39444)](https://www.wikidata.org/wiki/Q39444) | Regularly ranked in TIOBE top 30 | Official SQLite binding (`luasqlite3`) | [Lua Community](https://lua-users.org/) |
+| Forth | Compact stack-based spec | Yes — several official Forth-to-Wasm toolchains exist | [Forth-Wasm](https://github.com/kw/forth-wasm) | [Forth on Rosetta Code](https://rosettacode.org/wiki/Category:Forth) | MIT License (common for Forth Wasm repos) | [Forth Wikibook](https://en.wikibooks.org/wiki/Forth) | [Forth (Q207493)](https://www.wikidata.org/wiki/Q207493) | Occasionally ranked in extended index | Community SQLite bindings (not official) | [Forth Community](https://forth-standard.org/) |
+| dotLang | Minimal rules, consistent spec | Yes — designed with Wasm as a first-class compilation target | [dotLang](https://github.com/dotlang/dotlang) | Not listed on Rosetta Code | MIT License | No Wikibook | [dotLang (Q104869483)](https://www.wikidata.org/wiki/Q104869483) | Not ranked | No official SQLite binding | [dotLang Community](https://github.com/dotlang) |
