@@ -203,8 +203,6 @@ grant_street_group_and_us_local_government_peers_with_linkedin:
 
 ### Media Equivalents: 2024 vs. 1994 vs. 1954
 
-A look at how today’s digital formats evolved from earlier media eras, with examples from Canadian public and government-sponsored media in 1954.
-
 | Modern Format        | 1994 Equivalent                                                                 | 1954 Canadian Equivalent                                                                 |
 |----------------------|----------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
 | Blog                 | Personal homepage or online diary                                               | Local newspaper op-eds or educational segments on CBC Television                         |
@@ -216,19 +214,17 @@ A look at how today’s digital formats evolved from earlier media eras, with ex
 | Memes                | ASCII art, plan files, viral catchphrases                                       | Government PSAs and posters, including Keep Canada Beautiful campaigns and National Film Board animations like The Energy Carol |
 | Indigenous Media     | Community forums or niche websites                                              | CBC Northern Service shortwave radio and community bulletins in Inuktitut and Cree       |
 
-Contextual Notes
+## Reinventors
 
-CBC Television was Canada’s public broadcaster and began expanding nationally in the early 1950s.
-
-Citizens Forum was a CBC panel show funded in part by the Canadian Association for Adult Education, similar in format to modern podcasts.
-
-The Canada Year Book 1954 was a government-published statistical digest, widely distributed and referenced.
-
-The National Film Board of Canada produced animated shorts and public service films that functioned like proto-memes in schools and community centers.
-
-CBC’s Northern Service began shortwave broadcasts in the mid-1950s, including early programming in Indigenous languages like Inuktitut. These broadcasts served remote communities and laid the groundwork for later Indigenous-run media initiatives.
-
-Posters and slogans from federal campaigns on health, environment, and safety were distributed in schools and public buildings, often with recurring characters or visual motifs.
+| Person | Birth Year | Career Change (Post-2016) | Notability | Demographics |
+|--------|------------|----------------------------|------------|--------------|
+| Chris Gardner | 1954 | Pivoted from sales into financial services and mentoring after 2016 | Reinvented from salesman to financial professional | Male, North America |
+| Mike Holmes | 1963 | Construction contractor; after 2016 expanded into home safety initiatives and educational projects | Reinvented from tradesman to community builder | Male, North America |
+| Andrew Wiles | 1953 | Mathematician; after 2016 shifted into advisory and institutional leadership roles | Reinvented from researcher to institutional leader | Male, Europe |
+| Patrick Soon-Shiong | 1952 | Physician and entrepreneur; after 2016 pivoted into healthcare innovation and media ownership | Reinvented from medical researcher to healthcare/media entrepreneur | Male, Africa |
+| Masayoshi Son | 1957 | Technology investor; after 2016 pivoted into renewable energy and infrastructure projects | Career change from telecom to energy | Male, Asia |
+| William Kentridge | 1955 | Artist; after 2016 expanded from visual art into opera direction and stage design | Reinvented from studio artist to multidisciplinary creator | Male, Africa |
+| Graça Machel | 1945 | Humanitarian; after 2016 pivoted into education and child welfare initiatives | Reinvented from public service into social development | Female, Africa |
 
 ## Rewriters
 ```
