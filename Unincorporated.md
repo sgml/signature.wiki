@@ -1213,6 +1213,13 @@ burial_vs_cremation:
 | Inner Circle           | Ensures only a few trusted members handle critical decisions (inheritance, marriage arrangements) | Can create divisions or resentment | Elders deciding in private, selective storytelling | Family councils with restricted attendance | Natural hierarchy by age, experience, or kinship role |
 | Special Matters        | Provides extra protection for unique issues (adoptions, hidden assets, delicate relationships) | Very rigid, may isolate those excluded | Separate gatherings, private rooms, selective disclosure | Handwritten sealed notes, private family mediations | Natural compartmentalization by role (e.g., only parents know certain matters) |
 
+## Personas
+| Person | Birth Year | Career Change (Post-2000) | Notability | Demographics |
+|--------|------------|----------------------------|------------|--------------|
+| Yvonne Chaka Chaka | 1965 | Singer originally; after 2000 shifted into teaching and cultural education projects | Reinvented from performer to educator | Female, Africa |
+| Angélique Kidjo | 1960 | Musician originally; after 2000 expanded into cultural advocacy and creative collaborations | Reinvented from performer to cultural leader | Female, Africa |
+| Daniela Mercury | 1965 | Brazilian singer; after 2000 pivoted into cultural programming and creative direction | Reinvented from performer to cultural curator | Female, South America |
+
 ## Inspiration
 
 - **José Valim**: [GitHub Profile](https://github.com/josevalim)
