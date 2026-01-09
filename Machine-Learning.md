@@ -1412,7 +1412,7 @@ footer:
 
 This README outlines key limitations of large language models (LLMs) when used for image generation in video game contexts, contrasted with ASCII art workflows.
 
-### Core Limitations Compared to ASCII Art
+### Core Limitations of Procedurally Generated ASCII Art
 
 | Limitation             | LLM Image Generation Description | ASCII Art Contrast |
 |------------------------|----------------------------------|--------------------|
@@ -1423,6 +1423,23 @@ This README outlines key limitations of large language models (LLMs) when used f
 | Prompt ambiguity       | Vague prompts produce unpredictable results. | ASCII art is handcrafted; no ambiguity in output. |
 | Non-determinism        | Outputs vary due to sampling, model updates, or latent seed shifts. | ASCII art is fully reproducible and version-controllable. |
 | Temporal blindness     | No awareness of object state across time or animation frames. | ASCII animations use frame-by-frame control with explicit state transitions. |
+
+## Limitations of Procedurally Generated Analogies
+
+| Bob Ross Equivalent | Dr. Ruth Equivalent | Videogame With Related Theme |
+|----------------------|----------------------|------------------------------|
+| Varying brush pressure to create 'happy little trees' | Explaining subtle physical technique changes in intimacy coaching | Okami (themes of brush technique and gentle, responsive interaction) |
+| Reshaping a mountain by lightly pulling paint with a knife | Demonstrating incremental communication adjustments in relationships | Terra Nil (small, careful environmental adjustments that change outcomes) |
+| Sketching faint guidelines before blocking in major shapes | Teaching subtle emotional subtext in conversations | Gris (quiet emotional cues and subtle narrative scaffolding) |
+| Painting background -> midground -> foreground in visible layers | Explaining stepwise intimacy-building rather than the final result | Journey (layered progression and gradual relational bonding) |
+| Softening edges with a clean brush to create mist or fog | Describing subtle tone shifts in sensitive conversations | Shadow of the Colossus (soft transitions in mood and emotional tone) |
+| Blocking in dark shapes first to establish value structure | Explaining how emotional tones blend in relationships | Limbo (strong value structure and emotional blending through contrast) |
+| Switching between fan brush, palette knife, and liner brush | Explaining differences between similar emotional cues | Splatoon (distinct tool behaviors and expressive differences) |
+| Quick wrist flicks to create branches or highlights | Teaching timing nuances in intimate communication | Rhythm Heaven (micro‑timing and precise gesture‑based feedback) |
+| Nudging tree trunks or horizon lines to fix composition | Explaining small relational boundary adjustments | Monument Valley (small spatial shifts that change relational geometry) |
+| Blending sky gradients with broad, sweeping strokes | Describing gradual emotional blending in intimacy work | Flower (smooth emotional transitions and blended movement) |
+| Moving a tree or adding a rock to rebalance the scene | Explaining how small relational changes rebalance dynamics | The Sims (small interpersonal changes shift household balance) |
+| Altering shapes to make them 'friendlier' or more whimsical | Teaching how small behavioral changes shift perceived personality | Animal Crossing (tiny behavioral and stylistic changes affect social perception) |
 
 ### Why These Limitations Matter
 
