@@ -1507,3 +1507,16 @@ key_takeaway:
 | Reductio ad Absurdum     | Extending a claim to its logical extreme until it leads to absurdity or contradiction | "If lying were always acceptable, communication would collapse." | Valid logical method used in philosophy, math, and debate. |
 | Extreme Case Testing     | Using boundary or extreme scenarios to test the scope of a statement | "If freedom were absolute, people could harm others without consequence." | Helps reveal hidden assumptions or limits of an argument. |
 | Straw Man (Fallacy)      | Misrepresenting an argument by exaggerating it into an extreme form | "You think taxes should be higher? So you want the government to take all our money!" | Invalid reasoning; distorts the original claim rather than testing its logic. |
+
+
+## Unstructured Semantics
+
+| File Type | Example | Crawler Treatment (no robots.txt present) | LLM Treatment |
+|-----------|---------|-------------------------------------------|---------------|
+| **CSS** | foo.css | Crawlers treat `foo.css` as a stylesheet. `foo.css` is fetched when referenced by HTML but is not indexed as content; crawlers do not extract text or metadata from `foo.css`. | LLMs can read `foo.css`, explain selectors/properties, detect errors, or rewrite/optimize the stylesheet. |
+| **XSL** | foo.xsl | Crawlers may fetch `foo.xsl` if referenced by XML, but they don’t index `foo.xsl` content. It is used only to transform XML for display. | LLMs can read `foo.xsl` as XSLT code, explain transformations, or rewrite the stylesheet. |
+| **FLV** | foo.flv | Crawlers treat `foo.flv` as a binary video file. `foo.flv` is not indexed; crawlers may record metadata (size, MIME type) but do not parse video content. | LLMs cannot “play” `foo.flv` but can reason about metadata or user-provided descriptions. |
+| **FLA** | foo.fla | Crawlers treat `foo.fla` as an authoring-source binary. `foo.fla` is never indexed and is typically ignored entirely. | LLMs cannot open `foo.fla` directly but can reason about its structure or workflows if described. |
+| **SB3** | foo.sb3 | Crawlers treat `foo.sb3` (Scratch project) as a binary ZIP archive. `foo.sb3` is not indexed; crawlers do not parse its JSON internals. | LLMs can interpret the JSON inside `foo.sb3` if extracted, explain sprites, scripts, and project logic. |
+| **CFML** | foo.cfml | Crawlers treat `foo.cfml` as server-side template code. `foo.cfml` is usually not served directly; if exposed, `foo.cfml` may be indexed as source code. | LLMs can read `foo.cfml`, explain CFML tags/functions, and analyze template logic. |
+| **Tiddler** | foo.tid | Crawlers treat `foo.tid` (TiddlyWiki tiddler file) as plain text or lightweight markup. If `foo.tid` is linked, it may be indexed as unstructured content; crawlers do not interpret TiddlyWiki fields. | LLMs can parse `foo.tid`, extract fields (title, tags, text), summarize content, or convert it into other formats. |
