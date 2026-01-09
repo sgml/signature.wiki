@@ -227,6 +227,13 @@ volumes:
 ### TLDR  
 Public accounts are suitable for open-source projects but pose risks for sensitive or regulated deployments.
 
+## CI Comparison
+| Name | Documentation URL | Docker Image URL | Underlying Programming Language | Ease of Docker-over-SSH |
+|------|-------------------|------------------|---------------------------------|--------------------------|
+| CircleCI | https://circleci.com/docs/ | https://hub.docker.com/u/circleci | Clojure (backend), Go (orbs and CLI), Ruby (legacy components) | Moderate: requires self-hosted runner and SSH key management |
+| Jenkins | https://www.jenkins.io/doc/ | https://hub.docker.com/_/jenkins | Java | High: Jenkins integrates naturally with SSH agents |
+| Buildbot | https://docs.buildbot.net/ | https://hub.docker.com/r/buildbot/buildbot-master | Python | Moderate–High: worker model pairs well with SSH routing |
+
 ## Localhost vs CI
 
 <table border="1" cellpadding="8" cellspacing="0">
