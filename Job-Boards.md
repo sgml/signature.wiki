@@ -488,6 +488,7 @@ postal_mail_difficult_to_digitize:
 * https://getrecharge.com/careers/
 * https://projects.eclipse.org/projects/locationtech
 * https://www.indeed.com/cmp/Internet-Archive/jobs
+* https://www.indeed.com/jobs?q=postgresql+mysql+title%3Adatabase+-title%3Aengineer+-title%3Aadministrator&l=remote
 * https://www.indeed.com/jobs?q=rails+postgres&l=remote&
 * https://www.indeed.com/jobs?q=sql+k-12+data&l=remote
 * https://www.indeed.com/jobs?q=hadoop+hive+pig&l=remote
