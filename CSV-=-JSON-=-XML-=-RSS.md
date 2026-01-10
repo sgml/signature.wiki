@@ -2,11 +2,11 @@
 
 | Parser Name | Parser Scalability | Non-GitHub URL | GitHub URL | npmjs URL | Programming Language |
 |-------------|---------------------|----------------|------------|-----------|-----------------------|
-| CSV.js | Medium | sourceforge.net/projects/csv-js | github.com/knrz/CSV.js | npmjs.com/package/csv.js | JavaScript |
-| SimpleCSV | Low | sourceforge.net/projects/simplecsv | None | None | Java |
+| CSV.js | Medium | //sourceforge.net/projects/csv-js | //github.com/knrz/CSV.js | //npmjs.com/package/csv.js | JavaScript |
+| SimpleCSV | Low | //sourceforge.net/projects/simplecsv | None | None | Java |
 | SimpleCSV | Low | None | None | https://www.npmjs.com/package/simplecsv | JavaScript |
-| Sarissa | Low | sourceforge.net/projects/sarissa | github.com/nikosd/Sarissa | None | JavaScript |
-| XML for Script | Medium | sourceforge.net/projects/xmlforscript | None | None | JavaScript |
+| Sarissa | Low | //sourceforge.net/projects/sarissa | github.com/nikosd/Sarissa | None | JavaScript |
+| XML for Script | Medium | //sourceforge.net/projects/xmlforscript | None | None | JavaScript |
 
 ## JSON
 ```
