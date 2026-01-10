@@ -1,3 +1,15 @@
+## Comparison
+
+| Stack | Default Caching Behavior | Default Cache Backend | Cache Documentation URL |
+|-------|--------------------------|------------------------|--------------------------|
+| Laravel | Caching available but not enabled by default for app logic; framework config caching exists | File cache | https://laravel.com/docs/cache |
+| Django | Caching framework included but disabled by default | Local-memory backend | https://docs.djangoproject.com/en/stable/topics/cache |
+| Drupal | Page and render caching enabled by default in production; dynamic page cache enabled | Database-backed cache bins | https://www.drupal.org/docs/extending-drupal/cache-api |
+| MediaWiki | Parser cache and message cache enabled by default | Database-backed cache | https://www.mediawiki.org/wiki/Manual:Caching |
+| Symfony | Caching system available but not enabled by default for application logic | Filesystem cache | https://symfony.com/doc/current/cache.html |
+| CiviCRM | Caching enabled by default for settings, metadata, and compiled templates | File-based cache and database-backed cache | https://docs.civicrm.org/dev/en/latest/framework/cache |
+| TiddlyWiki | Entire wiki cached in memory by default | In-memory wiki store | https://tiddlywiki.com/#Caching |
+
 ## Search Crawler
 * [index request cache](https://opensearch.org/docs/latest/search-plugins/caching/request-cache/)
 
