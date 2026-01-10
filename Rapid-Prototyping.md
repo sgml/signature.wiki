@@ -1,5 +1,17 @@
 >“Think about the ideal way to write a web app.  Write the code to make it happen."
 
+## File Format Complexity
+
+| Architecture | RAD Speed Ranking | Why It Is This Fast Or Slow | Risk Of Link Rot | Number Of File Formats | Backwards Compatibility Burden | Forwards Compatibility Burden |
+|--------------|------------------|------------------------------|-------------------|-------------------------|-------------------------------|-------------------------------|
+| **All CSV files** | **1** | **Instant editing, simple structure, universally readable, minimal tooling** | **Low** | **1** | **Low** | **Low** |
+| **All HTML files** | **2** | **Declarative structure, browser native rendering, easy live reload** | **Medium** | **3** | **Medium** | **Medium** |
+| **All JavaScript files** | **3** | **Fast iteration, dynamic typing, hot reload, but tooling can grow** | **Medium** | **2** | **Medium** | **Medium** |
+| **All PDF files** | **4** | **Requires specialized editors, poor diffability, slower iteration** | **Low** | **1** | **Low** | **Low** |
+| **All WASM files** | **5** | **Binary format, requires compilation, debugging friction** | **Low** | **1** | **Low** | **Low** |
+| **All audio files** | **6** | **Non textual, hard to encode logic, requires DAWs** | **None** | **40** | **High** | **High** |
+| **All video files** | **7** | **Heavy, slow to edit, requires rendering pipelines** | **None** | **60** | **High** | **High** |
+
 ## Prototypical Complexity Ranking
 
 * Entity Relationship Diagram Draft: conceptual and structural; refined for clarity but rarely rewritten extensively.
