@@ -2875,3 +2875,73 @@ if __name__ == "__main__":
 * https://github.com/python/typeshed/tree/main/stdlib/_typeshed
 * https://stackoverflow.com/questions/19330460/how-do-i-put-docstrings-on-enums/79229811#79229811
 * https://typing.python.org/en/latest/guides/writing_stubs.html#the-any-trick
+
+## REST API Search and CRUD
+
+```
+import requests
+import boto3
+import json
+
+class careAPI:
+    def __init__(self, secret_name: str, region_name: str = "us-west-2"):
+        # Initialize AWS Secrets Manager client
+        session = boto3.session.Session()
+        client = session.client(service_name="secretsmanager", region_name=region_name)
+
+        # Retrieve secret value
+        secret_value = client.get_secret_value(SecretId=secret_name)
+        secret_dict = json.loads(secret_value["SecretString"])
+
+        self.public_key = secret_dict["public_key"]
+        self.secret_key = secret_dict["secret_key"]
+        self.base_url = "https://api.example.com"
+
+    def _headers(self):
+        return {
+            "Accept": "application/vnd.care-v0.5+json",
+            "Authorization": f"care.Simple {self.public_key}:{self.secret_key}"
+        }
+
+    def search_file_by_id(self, file_id: str):
+        """Search for a file by its UUID (file ID)."""
+        url = f"{self.base_url}/files/{file_id}/"
+        response = requests.get(url, headers=self._headers())
+        response.raise_for_status()
+        return response.json()
+
+    def delete_file_by_id(self, file_id: str):
+        """Delete a single file by its UUID (file ID)."""
+        url = f"{self.base_url}/files/{file_id}/"
+        response = requests.delete(url, headers=self._headers())
+        response.raise_for_status()
+        return {"deleted": file_id, "status": response.status_code}
+
+    def delete_all_matching(self, file_ids: list[str]):
+        """Delete all files matching a list of IDs."""
+        results = []
+        for fid in file_ids:
+            try:
+                result = self.delete_file_by_id(fid)
+                results.append(result)
+            except requests.HTTPError as e:
+                results.append({"deleted": fid, "error": str(e)})
+        return results
+
+# Example usage:
+if __name__ == "__main__":
+    SECRET_NAME = "care/keys"
+    REGION = "us-west-2"
+
+    api = careAPI(SECRET_NAME, REGION)
+
+    # Search by ID
+    file_id = "your-file-uuid"
+    file_info = api.search_file_by_id(file_id)
+    print("File info:", file_info)
+
+    # Delete all matching IDs
+    ids_to_delete = ["uuid1", "uuid2", "uuid3"]
+    deletion_results = api.delete_all_matching(ids_to_delete)
+    print("Deletion results:", deletion_results)
+```
