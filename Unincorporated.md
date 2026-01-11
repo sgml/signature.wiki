@@ -243,6 +243,23 @@ Shared Models (Overlap Zone):
 | Symbolic stipends | Highlighted in scholarship, often framed in soft law instruments. | https://www.law.nyu.edu/sites/default/files/Anne%20van%20Aaken%20and%20Betul%20Simsek%20-%20Rewarding%20in%20International%20Law.pdf |
 | Honorific grants | Examples include UN prizes and academic honors. | https://unesdoc.unesco.org/ark:/48223/pf0000375747.pdf |
 
+## Trust Fund for a Political Party
+
+| Corporate/Org Concept | Unincorporated Association Equivalent (Political Party Context) |
+|-----------------------|------------------------------------------------------------------|
+| Trust Fund Donors     | Individuals or entities contributing through structured trust funds; financial support replaces formal employment relationships |
+| Scholarship Committee Volunteers | Party members serving on committees that administer scholarships/fellowships; grassroots involvement framed as governance and aid rather than unpaid labor |
+| Trust Fund Lawyers    | Legal professionals advising on fiduciary duties, governance, and stewardship of party funds and trusts |
+| Insurance             | Group liability coverage or indemnification arranged through the party treasury; sometimes pooled risk via umbrella organizations |
+| Scholarships          | Financial aid offered to members or youth activists; governed by eligibility rules and nondiscrimination principles |
+| Fellowships           | Stipends or structured support for fellows; often tied to governance or mentorship roles |
+| Trust Fund Law        | Governs the structuring, oversight, and fiduciary obligations of party trust funds; ensures compliance with donor intent and legal restrictions |
+| Scholarship Law       | Rules around nondiscrimination, eligibility, and reporting obligations for scholarships offered by the party |
+| Fellowship Law        | Framework for appointing, supporting, and terminating fellows; handled by bylaws or officer discretion |
+| Insurance Law         | Governs liability coverage, indemnification, and risk management for party activities and officers |
+| Committee Law         | Internal governance rules (party constitution, bylaws, officer elections) substitute for corporate board law |
+| Conflict of Interest Law | Trust fund lawyers and officers must avoid self‑dealing; disclosure and recusal governed by party bylaws and fiduciary principles |
+
 ## De-evolution
 ```
 Ancient Era (Egypt, 2000 BCE)
