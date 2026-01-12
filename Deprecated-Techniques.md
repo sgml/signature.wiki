@@ -13,6 +13,20 @@
 | YUI Compressor | 2006          | 2013         | https://github.com/yui/yuicompressor |
 | YUITest        | 2007          | 2014         | https://github.com/yui/yuitest |
 
+## Simple to Complex
+
+| Language              | Complexity Rank | Why It Is Ranked Here |
+|-----------------------|-----------------|-----------------------|
+| **MIT Scratch**       | **1 (Least Complex)** | Block-based, visual, event-driven; designed for beginners and children; hides syntax complexity |
+| **C64 BASIC**         | **2** | Text-based but extremely simple; limited structured programming; easy to learn but lacks modern constructs |
+| **Roblox Lua Scripting** | **3** | Lightweight scripting with Luau (derived from Lua 5.1); adds optional typing and game-specific APIs; approachable but requires coding logic |
+| **Roku BrightScript** | **4** | Embedded scripting language for Roku apps; more verbose than Lua, limited modern features; niche but requires understanding of Roku components |
+| **ActionScript 2**    | **5** | Class-based scripting for Flash; introduces object-oriented concepts but less strict than AS3; moderate complexity |
+| **J2ME**              | **6** | Java Micro Edition; full Java syntax with APIs for constrained devices; requires knowledge of Java and mobile profiles |
+| **ActionScript 3**    | **7 (Most Complex)** | Strongly typed, full object-oriented model, advanced APIs; closer to Java/C# in rigor; significantly more complex than AS2 |
+
+
+
 ## MIT Scratch vs Adobe Flash
 
 ### Scratch 1.4 vs Adobe Flash Professional CS6 (2012) for Cartooning
