@@ -932,6 +932,21 @@ wonder woman:
 +------------------------------------------------------+
 ```
 
+## Non-Income
+
+| Non‑Income Type        | Antonym (Opposite Concept) | Hybrid Concept (Neither Synonym nor Antonym) |
+|------------------------|----------------------------|----------------------------------------------|
+| In‑kind contributions  | Cash payments              | Discounted services (partially paid, partially donated) |
+| Membership dues        | Free membership            | Sliding‑scale dues (income‑based contribution levels) |
+| Grants                 | Self‑funding               | Matching grants (external funds contingent on internal fundraising) |
+| Endowments             | Short‑term spending        | Revolving funds (capital reused for ongoing projects) |
+| Bequests/Legacies      | Lifetime gifts             | Living trusts (assets managed during donor’s lifetime, then transferred) |
+| Volunteer labor        | Paid labor                 | Stipended volunteer programs (small allowances but not wages) |
+| Material support       | Resource withdrawal        | Shared ownership (jointly held equipment or supplies) |
+| Shared resources       | Exclusive ownership        | Cooperative use agreements (formalized sharing with conditions) |
+| Barter/exchange        | Monetary purchase          | Hybrid contracts (part cash, part service exchange) |
+| Government subsidies   | Private financing          | Public‑private partnerships (mixed funding sources) |
+
 ## Tech
 ```
 CommunityTechnologyCooperative:
