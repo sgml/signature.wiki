@@ -1,3 +1,14 @@
+## Salesforce Tools
+| Tool                     | Primary Function | Typical Use Case | Cost |
+|--------------------------|------------------|------------------|------|
+| Data Loader              | Bulk data import/export | Insert, update, delete, and export records via CSV | Free, included with Salesforce |
+| Field Dumper             | Metadata export | Dump object/field definitions into Excel for documentation | Free, AppExchange utility |
+| Workbench                | Web‑based admin tool | Query data, manage metadata, run REST/SOAP API calls | Free, community-supported |
+| Salesforce Inspector     | Data inspection | Quick view/export of object data directly from Salesforce UI | Free |
+| Force.com CLI (sfdx)     | Command‑line interface | Scripted data and metadata operations | Free, open‑source |
+| Apache Ant               | Build automation | General build tool used with Salesforce metadata tasks | Free, open‑source |
+| Salesforce Migration Tool | Metadata migration | Deploy/retrieve metadata between Salesforce orgs using Ant scripts (ant-salesforce.jar) | Free, included with Salesforce |
+
 ## Simplicity
 ### Apex REST
 ```
