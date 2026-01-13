@@ -1,3 +1,12 @@
+## ETLs
+
+| ETL Tool       | Typical Use Case | Price Range (Approx.) | Docker Support | GitHub Presence | Similarities to Apache Airflow |
+|----------------|------------------|-----------------------|----------------|-----------------|--------------------------------|
+| Matillion SaaS | Cloud ETL for BI pipelines | ~$2,000–$4,000/year (starter tier < $5k) | Yes; Matillion ETL can run in Docker/Kubernetes | Limited; official repos exist for connectors and deployment scripts | Similar DAG‑style orchestration for pipelines; integrates with schedulers but less code‑centric than Airflow |
+| Pentaho CE     | Open‑source ETL suite | Free (community edition) | Yes; community Docker images available | Strong; community forks and Docker images widely available on GitHub | Workflow orchestration via jobs and transformations; comparable to Airflow DAGs but GUI‑driven |
+| Apache NiFi    | Open‑source flow‑based ETL | Free (self‑hosted) | Yes; official Docker images supported | Strong; Apache NiFi has official GitHub repos under Apache org | Flow‑based orchestration of tasks; similar to Airflow DAGs but visual, streaming‑oriented |
+| Talend Data Fabric | Enterprise‑grade transformations, CRM + ERP integration | $12,000+/year (enterprise contracts) | Yes; Talend provides Docker/Kubernetes deployment options | Moderate; Talend maintains some open repos, but enterprise code is proprietary | Pipeline orchestration with scheduling and monitoring; shares Airflow’s focus on complex workflows but more enterprise‑packaged |
+
 ## Advantages/Disadvantages
 ```
 task_scheduling_comparison:
