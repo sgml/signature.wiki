@@ -348,7 +348,6 @@ IE6_Technologies:
 * https://xml.apache.org/xindice/
 * http://xulfr.org/wiki/E4X
 * http://web.mit.edu/ghudson/dev/nokrb/third/firefox/extensions/transformiix/docs/readme.html
-* https://developers.google.com/search/blog/2014/10/best-practices-for-xml-sitemaps-rssatom
 * https://martinfowler.com/bliki/MovingAwayFromXslt.html
 * https://wiki.tcl-lang.org/page/XPath
 * https://xbrl.us/home/use/xbrl-api-community/
@@ -357,6 +356,10 @@ IE6_Technologies:
 * http://xml.coverpages.org/legalXML-NCRA_Article.pdf
 * http://xml.coverpages.org/legalXML-CourtFiling.html
 * http://xml.coverpages.org/legalXMLWG.html
+
+### RSS
+* https://developers.google.com/search/blog/2014/10/best-practices-for-xml-sitemaps-rssatom
+* https://trends.builtwith.com/websitelist/FeedBurner
 
 ## News
 * https://www.pinsentmasons.com/out-law/news/is-iraq-really-playing-war-games-with-the-playstation-2
