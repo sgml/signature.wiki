@@ -1117,6 +1117,14 @@ When it comes to mathematics and large language models (LLMs), there are some in
 
 3. **Complex Calculations**: For more complex mathematical problems, LLMs may use built-in functions or external tools to perform calculations. While the underlying computations are consistent, the model's response might vary slightly in phrasing or presentation due to its language generation capabilities.
 
+## IDEs and Large Language Models
+| Tool        | Localhost AI Assistance Options | Key Features (Python Focus) | Price (AI Plugin) | Cost of Tool | Top Free Model (Python Specific) | Doc URL(s) | Python Model URL |
+|-------------|---------------------------------|-----------------------------|-------------------|--------------|----------------------------------|------------|------------------|
+| Eclipse     | TabNine (local model mode) | Python code completion, boilerplate generation, docstring suggestions | Free (community edition) | Free (open-source IDE) | GPT4All (Python completions, function stubs, error fixes) | https://www.tabnine.com/docs | https://gpt4all.io/models |
+| Sublime Text| Pieces Copilot (local integration mode) | Python snippet management, debugging help, inline completions | Free plugin | ~$99 one-time license | Ollama (Python‑focused models like CodeLlama‑Python) | https://docs.pieces.app/copilot | https://ollama.ai/library/codellama-python |
+| Emacs       | org‑ai, minuet‑ai.el | Python code blocks in org‑mode, REPL integration, refactoring | Free, open-source | Free (open-source editor) | LM Studio (Python‑tuned GPT4All/CodeLlama models) | https://github.com/rksm/org-ai | https://lmstudio.ai/models |
+| Vim         | vim‑ai, AugmentCode, VimLM | Python completions, inline chat, contextual editing, REPL integration | Free, open-source | Free (open-source editor) | CodeLlama‑Python (Python‑specific completions, docstrings, unit test generation) | https://github.com/madox2/vim-ai | https://huggingface.co/codellama/CodeLlama-7b-Python-hf |
+
 ## ASCII
 ### Human Readable OCR Limitations
 - Column Width Control
