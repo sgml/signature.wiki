@@ -371,7 +371,7 @@ writers_editors:
 * https://www.snowflake.com/blog/synthetic-data-generation-at-scale-part-2/
 * https://towardsdatascience.com/machine-learning-with-sql-ae46b1fe78a9?gi=bd255df749bd
 * https://towardsdatascience.com/learning-sql-201-optimizing-queries-regardless-of-platform-918a3af9c8b1
- 
+
 ## Data Quality
 * http://www.oecd.org/statistics/statisticalresources.htm
 * https://apiumhub.com/tech-blog-barcelona/introduction-perceptual-hashes-measuring-similarity/
