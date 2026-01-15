@@ -172,3 +172,11 @@ jquery = '''$("[id=':r0:']")'''
 | JS‑Beautify   | 2007 (npm adoption ~2010) | Yes                 | Beautifier/formatter for JavaScript, HTML, and CSS | None | ~300+ | https://www.npmjs.com/package/js-beautify | https://github.com/beautify-web/js-beautify | https://beautifier.io/ | true | None | Einar Lielmanis | https://github.com/einars  |
 | PEG.js        | 2010            | Yes                 | Parser generator for JavaScript | None | ~100+ | https://www.npmjs.com/package/pegjs | https://github.com/pegjs/pegjs | https://pegjs.org/ | true | None | David Majda | https://github.com/dmajda  |
 | MessageFormat | 2012            | Yes                 | ICU MessageFormat implementation for JavaScript | None | ~50+ | https://www.npmjs.com/package/messageformat | https://github.com/messageformat/messageformat | https://messageformat.github.io/messageformat/ | false | None | Alex Sexton & contributors | https://github.com/SlexAxton  |
+
+## RSS Readers
+
+| Tool              | Windows | Linux | macOS | Cost | License | Programming language | GitHub URL | Created date |
+|-------------------|---------|-------|-------|------|---------|----------------------|------------|--------------|
+| Newsboat          |         | X     |       | Free | Open source (MIT) | C++ | https://github.com/newsboat/newsboat | 2007 (fork of Newsbeuter) |
+| RSS Guard         |         | X     |       | Free | Open source (GPL-3.0) | C++ / Qt | https://github.com/martinrotter/rssguard | 2014 |
+| Liferea           |         | X     |       | Free | Open source (GPL-2.0) | C (GTK) | https://github.com/lwindolf/liferea | 2003 |
