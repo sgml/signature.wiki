@@ -14,6 +14,18 @@
 | MOA | Memorandum of Agreement / Memorandum of Association | Mid stage: formalized once collaboration is **binding** (Agreement) or during **incorporation/registration** (Association). |
 | GAU | General Accounting Unit | Ongoing stage: applied during **fund accounting and financial tracking**, ensuring compliance with donor restrictions. |
 
+## Anti-Copy/Paste
+
+| Approach | How It Works | Benefits | Risks/Limitations | Metadata Prerequisites |
+|----------|--------------|----------|-------------------|------------------------|
+| Direct integrations | Calendar and doc apps link directly (e.g., Outlook + Word, Google Calendar + Docs) | Keeps info synced, reduces duplication | Integration may be limited across platforms | Consistent event IDs and document links |
+| Shared data sources | Store agendas/notes in one doc and link it in the calendar | Single source of truth, easy updates | Requires discipline to maintain one master file | Clear naming conventions and version control |
+| Automation tools | Use Zapier, Power Automate, or IFTTT to auto‑copy event details into docs | Saves time, reduces errors | Setup can be complex; may need premium plans | Standardized fields (title, date, attendees) |
+| Templates | Create reusable meeting templates with placeholders that auto‑fill from calendar | Fast setup, consistent formatting | Needs initial effort to design templates | Defined placeholders and mapping rules |
+| Embedded links | Link the calendar invite to the doc or embed the doc in the invite | Keeps everything connected without duplication | Links can break if permissions change | Stable URLs and access permissions metadata |
+| Collaboration platforms | Use unified tools (Notion, Confluence, Teams) that combine calendars and docs | Unified workflow | May require switching platforms or licenses | Shared workspace IDs and role metadata |
+| **Master outline (“One Ring” equivalent)** | A single organizing table of contents that defines categories and relationships for all events and docs | Central structure makes duplication unnecessary; everything slots into the same framework | Risk of rigidity if the outline dominates; changes ripple across all connected tools | Taxonomy of categories, hierarchical relationships, and cross‑references |
+
 ## EdTech
 * https://files.eric.ed.gov/fulltext/ED386816.pdf
 * https://files.eric.ed.gov/fulltext/EJ1058487.pdf
