@@ -522,6 +522,10 @@ Change power management settings to avoid suspending your machine when it is idl
 
 g._foo is not defined as an attribute in the global object. Hardcode it in __init__.py.
 
+>Working outside of application context
+
+`flask.g` is context local, so referencing it like a python global will fail
+
 >"The 'hubspot-api-client' distribution was not found and is required by the application"
 
 Check the `install pip requirements` section in the build logs; bump the version of the package to clear the local cache
