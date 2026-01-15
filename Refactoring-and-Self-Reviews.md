@@ -38,6 +38,29 @@ Limit code to declarative and interrogative array methods:
  * indexOf
  * every
 
+## Self-Review in terms of Skills
+
+| Stage              | Athlete Lifecycle | Programmer Lifecycle | Athlete Age Range | Programmer Age Range |
+|--------------------|-------------------|----------------------|-------------------|----------------------|
+| Early Training     | Youth sports, learning fundamentals, building physical base | Learning basics of coding, algorithms, and problem-solving | 8–15 years | 12–20 years |
+| Skill Development  | Specialized coaching, refining techniques, building endurance | Mastering languages, frameworks, and software design patterns | 15–20 years | 18–25 years |
+| Competitive Entry  | Local/regional competitions, proving ability | Entry-level jobs, internships, contributing to small projects | 18–25 years | 22–30 years |
+| Peak Performance   | Professional leagues, championships, peak physical condition | Leading projects, architecting systems, peak productivity and innovation | 20–30 years | 25–40 years |
+| Maintenance        | Injury prevention, recovery routines, adapting training | Continuous learning, adapting to new tech, avoiding burnout | 28–35 years | 35–50 years |
+| Transition Phase   | Decline in physical ability, mentoring younger athletes | Shift to management, mentoring juniors, consulting roles | 30–40 years | 40–55 years |
+| Legacy/Retirement  | Coaching, commentary, sports administration | Teaching, writing, open-source contributions, thought leadership | 35+ years | 55+ years |
+
+## Self-Review in terms of Roles
+
+| Aspect            | Physical Fitness | “Nothing to Fear but Fear Itself” | How to Ensure It Through Exercise | Things to Fear Physically if Unprepared | Equivalent Fear in the Software Industry |
+|-------------------|------------------|-----------------------------------|----------------------------------|----------------------------------------|------------------------------------------|
+| Core Idea         | Strength through training | Courage through mindset | Practice progressive overload to prove discomfort isn't danger | Loss of muscle mass, reduced mobility | Fear of adopting new frameworks or languages |
+| Barrier           | Physical discomfort, fatigue | Psychological fear, anxiety | Use exposure training (gradually harder workouts) to normalize challenge | Chronic fatigue, poor stamina | Fear of breaking legacy systems or touching fragile code |
+| Strategy          | Exercise, nutrition, recovery | Facing fear directly, reframing it | Incorporate mindfulness in workouts to reframe pain as growth | Obesity, metabolic syndrome | Fear of technical debt cleanup or refactoring |
+| Outcome           | Improved health, resilience | Collective confidence, progress | Build confidence by tracking small wins and celebrating milestones | Cardiovascular disease, diabetes | Fear of scaling systems under load or adopting cloud infrastructure |
+| Risk if Ignored   | Hypokinetic diseases, weakness | Paralysis of action, stagnation | Avoid avoidance: skipping workouts reinforces fear of effort | Injury risk from weak joints, brittle bones | Fear of innovation leading to stagnation, outdated tech stack |
+| Historical Context| Industrial Revolution shift to modern fitness | Roosevelt’s 1933 inaugural address during Depression | Adopt community fitness (group classes, team sports) to mirror collective courage | Societal burden of inactivity, healthcare costs | Fear of open-source adoption or collaborative development slowing progress |
+
 ## References
 
 * https://github.com/facebook/jest/pull/3668
