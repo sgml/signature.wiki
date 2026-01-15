@@ -2257,6 +2257,20 @@ if __name__ == "__main__":
     assert hello_called, "Hello receiver was not called"
 ```
 
+## Throttling Middleware 
+```
+import time
+
+def bandwidth_throttle_middleware(app, chunk_size=1024, delay=0.01):
+    def middleware(environ, start_response):
+        response = app(environ, start_response)
+        for data in response:
+            for i in range(0, len(data), chunk_size):
+                yield data[i:i+chunk_size]
+                time.sleep(delay)  # throttle bandwidth
+    return middleware
+```
+
 ## arguments
 * https://linux.die.net/diveintopython/html/power_of_introspection/optional_arguments.html
 
