@@ -1689,7 +1689,6 @@ Together, these games form a radical proposition: that the most portable, resili
 1. History of History: 777 b.c.
 
 ## Simplest Kids Podcast
-```
   <table>
     <tr>
       <td>
@@ -1717,7 +1716,6 @@ Together, these games form a radical proposition: that the most portable, resili
       </td>
     </tr>
   </table>
-```
 
 ## Simplest Anti-Podcast
 1. 2pacalypse Now
