@@ -1018,3 +1018,6 @@ function show_alert()
 
 The insight is simple: keep dependencies visible in the protocol. In Smalltalk, honesty means declaring collaborators through messages, not hiding them in globals.
 
+## Memoization
+
+Use memoization at the function level to avoid a decoupled caching experience which depends on the web server or a caching middleware layer
