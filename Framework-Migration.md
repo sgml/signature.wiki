@@ -2268,7 +2268,7 @@ css_custom_properties_frameworks:
       }
       </style>
 ```
-#### theming
+#### Theming
 ```
 theme_switching_css_custom_properties:
   description: >
