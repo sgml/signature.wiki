@@ -1683,7 +1683,7 @@ Together, these games form a radical proposition: that the most portable, resili
 
 ## Simplest Podcast
 1. https://www.levarburtonpodcast.com/
-1. https://www.storypirates.com/
+1. https://www.storypirates.com/looney-tunes
 1. https://www.dailymotion.com/clnsmedia
 1. https://www.scribd.com/podcast-show/525932594/The-Skewer
 1. History of History: 777 b.c.
