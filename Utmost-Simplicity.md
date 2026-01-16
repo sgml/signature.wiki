@@ -2658,6 +2658,24 @@ https://github.com/OpenMarshal/npm-WebDAV-Server/blob/master/src/server/v2/Reque
 * Plan refactors that simplify the system
 * Increase automation, documentation, and visualization
 
+## Simplest Record Management
+| Practice                  | Description                                                                 | Specification / Reference URL |
+|---------------------------|-----------------------------------------------------------------------------|-------------------------------|
+| Manual snapshotting       | Keep dated copies of the project (e.g., `project_2026-01-16.zip`) to mimic rollback. | https://www.iso.org/iso-8601-date-and-time-format.html |
+| Decision journals         | Maintain a plain text log of design choices stored alongside code.          | https://www.markdownguide.org/basic-syntax/ |
+| File naming conventions   | Use consistent versioned filenames (`module_v2`, `module_v3`) to track progress. | https://www.gnu.org/software/coreutils/manual/html_node/File-name-conventions.html |
+| Shared artifact repository| Place work in a shared folder or cloud storage as a coordination mechanism. | https://www.rfc-editor.org/rfc/rfc959.html (FTP standard) |
+| Manual merge discipline   | Ensure only one person edits a file at a time to avoid conflicts.           | https://www.iso.org/standard/74528.html (ISO/IEC 26531:2019 – content management) |
+| Accessibility‑first formats| Use text‑based, screen‑reader friendly formats (Markdown, plain text).     | https://www.w3.org/WAI/standards-guidelines/wcag/ |
+| Periodic synchronization  | Manually compare and reconcile copies at agreed intervals.                  | https://www.iso.org/standard/31531.html (ISO 9001:2015 – quality management) |
+| Numeric identifiers       | Use numbers (001, 002, 003) for files, modules, or iterations. Universally recognizable. | https://www.unicode.org/standard/standard.html |
+| Timestamps                | Append dates (20260116) or full timestamps (20260116_0437) to artifacts for chronological order. | https://www.iso.org/iso-8601-date-and-time-format.html |
+| Symbolic markers          | Use simple symbols (+, -, *) or Unicode blocks to indicate status/type. Accessible visually and via screen readers. | https://www.unicode.org/charts/ |
+| Directory hierarchy       | Organize work into folders by numeric sequence (/1, /2, /3). Provides structure without naming. | https://pubs.opengroup.org/onlinepubs/9699919799/ (POSIX directory structure) |
+| Artifact templates        | Fixed file structure (Problem → Options → Choice) ensures consistency across languages. | https://www.iso.org/standard/31845.html (ISO/IEC 26514:2008 – documentation standard) |
+| Color or shape codes      | Visual markers for non‑blind members, paired with text equivalents for accessibility. | https://www.w3.org/WAI/WCAG21/quickref/ |
+| Machine translation fallback | Minimal text run through translation tools to bridge language gaps.       | https://www.w3.org/International/ (W3C Internationalization) |
+
 Examples:
 * https://discuss.gradle.org/t/how-to-add-file-dynamically-in-meta-inf-folder-using-gradle/24793
 * https://likeahouseafire.com/2017/08/09/updated-using-grunt-to-create-war-jet3x/
