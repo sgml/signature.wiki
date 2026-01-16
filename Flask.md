@@ -10,6 +10,60 @@ flask.g is the global object used to store user-defined data across requests
 
 Flask uses thread-local objects internally so that you don’t have to pass objects around from function to function
 
+## Context Checking
+```
+"""
+This modulino demonstrates safe usage of flask.g
+within a request context, while logging the context state.
+
+We import Flask and its context helpers:
+- Flask: the application object
+- g: the context-local storage
+- has_app_context / has_request_context: booleans to check context state
+
+We also configure logging to observe context state before using g.
+"""
+
+from flask import Flask, g, has_app_context, has_request_context
+import logging
+
+# Create the Flask application
+app = Flask(__name__)
+
+# Configure logging to INFO level
+logging.basicConfig(level=logging.INFO)
+
+"""
+Define a route handler for "/".
+This function demonstrates:
+1. Logging whether app/request contexts are active.
+2. Safely storing a value in g when inside a request.
+3. Returning the stored value.
+"""
+
+@app.route("/")
+def index():
+    # Step 1: Log context state before touching g
+    logging.info("Has app context? %s", has_app_context())
+    logging.info("Has request context? %s", has_request_context())
+
+    # Step 2: Safe to use g here because request context is active
+    g.value = "Hello from g"
+
+    # Step 3: Return the stored value
+    return f"g.value = {g.value}"
+
+"""
+Modulino pattern:
+If run directly, start the Flask development server.
+If imported, expose 'app' for use in a larger application.
+"""
+
+if __name__ == "__main__":
+    app.run(debug=True)
+```
+
+## References
 https://flask.palletsprojects.com/en/1.1.x/design/
 
 https://flask.palletsprojects.com/en/3.0.x/shell/
