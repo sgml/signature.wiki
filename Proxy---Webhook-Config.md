@@ -1,5 +1,5 @@
 ## Webhooks
-* https://w3c.github.io/w3c-api/webhooks
+* https://w3c.github.io/w3c-api/webhooks#securing
 
 >WebHooks are a convention. They are HTTP callbacks. Moreover, they are user-defined HTTP callbacks. You and/or your app signs up for notification when something happens and your URL endpoint will get an HTTP POST when that thing happens
 
