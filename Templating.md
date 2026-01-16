@@ -1063,6 +1063,24 @@ templating_engines:
 ## CSS
 * https://www.linkedin.com/pulse/drawing-architecture-streetscapes-print-web-michael-weldon
 
+## XProc
+* https://github.com/xproc/3.0-specification
+
+## YAML
+* https://github.com/wwkimball/yamlpath
+
+## JSON
+* https://github.com/json-logic/json-logic-engine
+
+## Liquid
+* https://github.com/Shopify/liquid
+
+## Jinja
+* https://github.com/pallets/jinja
+
+## minijinja
+* https://lucumr.pocoo.org/2026/1/14/minijinja-go-port/
+
 ## Static Site Generators
 
 ### PHP
