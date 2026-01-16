@@ -1,5 +1,66 @@
 >“Think about the ideal way to write a web app.  Write the code to make it happen."
 
+## RAD Definitions
+
+* **Normalization rules**  
+  Standardized transformations applied to data so values align with expected formats (e.g., trimming whitespace, enforcing case conventions, converting date formats).
+
+* **Mock endpoints**  
+  Temporary service URLs that simulate real API behavior, used when actual endpoints are unavailable or under test.
+
+* **Agent consistency**  
+  The ability of LLM agents to apply the same validation logic across repeated runs, ensuring reproducible checks and stable debugging outcomes.
+
+* **Sanitization rules**  
+  Procedures that remove or neutralize unsafe, malformed, or extraneous input (e.g., stripping HTML tags, escaping special characters, removing null bytes).
+
+* **Synthetic mismatched data**  
+  Artificially generated records designed to break validation (e.g., invalid IDs, out‑of‑range values, misspelled labels) to test system resilience.
+
+* **Re‑register**  
+  The process of re‑establishing endpoints or services in a registry or routing table when they are missing or invalid.
+
+* **Sanity check**  
+  A lightweight verification step to confirm that basic functionality works as expected before deeper debugging or deployment.
+
+* **Commit**  
+  Recording changes into version control (e.g., Git) as a permanent snapshot of the current state of the codebase.
+
+* **Deploy**  
+  Moving validated code and configurations into a staging or production environment so they are live and accessible.
+
+* **Endpoints**  
+  Defined URLs or service interfaces where data is ingested, verified, or reported.
+
+* **Service credentials**  
+  Authentication tokens, API keys, or connection strings required to access protected services.
+
+* **Placeholder values**  
+  Temporary stand‑ins for missing environment variables or configuration entries, used to keep systems running until real values are supplied.
+
+
+### RAD Debugging Flow (Spreadsheet Verification with Self‑Healing)
+
+* Load spreadsheet as ground truth  
+* Ingest raw data inputs  
+* Verify existence of required environment variables (database connections, API keys, service credentials)  
+  * If missing, trigger self‑healing: auto‑create placeholder values or request secure injection from vault  
+* Verify existence of defined endpoints for ingestion, verification, and reporting  
+  * If missing, trigger self‑healing: spin up mock endpoints or re‑register service routes  
+* Run agent existence checks against spreadsheet IDs  
+  * If IDs not found, trigger self‑healing: add missing IDs to a quarantine sheet for later reconciliation  
+* Run agent consistency and range checks  
+  * If values out of range, trigger self‑healing: normalize to nearest valid range or flag for correction  
+* Flag mismatches and anomalies  
+  * If anomalies repeat, trigger self‑healing: auto‑apply normalization rules or escalate to review queue  
+* Apply normalization/sanitization fixes  
+* Generate synthetic mismatched data  
+* Re‑run agent verification against spreadsheet  
+* Validate endpoint responses against spreadsheet reference values  
+  * If responses fail, trigger self‑healing: retry with fallback endpoint or cached data  
+* Optional localhost sanity check  
+* Commit and deploy with verified environment variables and endpoints  
+
 ## File Format Complexity
 
 | Architecture | RAD Speed Ranking | Why It Is This Fast Or Slow | Risk Of Link Rot | Number Of File Formats | Backwards Compatibility Burden | Forwards Compatibility Burden |
