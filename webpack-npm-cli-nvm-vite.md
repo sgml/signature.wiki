@@ -1,3 +1,11 @@
+## How to setup localhost to non-localhost Proxy
+
+Use the following process:
+
+* Setup a hosts file to map the hostname to localhost
+* Use a [hosts module](https://www.npmjs.com/package/hostile) for programmatic access to the hosts file
+* Use a [proxy module](https://www.npmjs.com/package/local-ssl-proxy) to emulate SSL
+
 ## Basic npm
 
 Run npm ping (https://docs.npmjs.com/cli/ping) to test the connection to the URL of the registry
