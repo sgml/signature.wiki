@@ -1,3 +1,25 @@
+## Testing pyramid
+```
+Mocking
+├── Code Smell
+│   ├── Fix → mock less by rewriting broken code parts carefully
+│   ├── One job → mock less when each class does one single clear task
+│   └── Contract → mock only when a clear rule guides how parts connect
+├── Need
+│   ├── Outside → mock calls to systems that live far away from your code
+│   ├── Slow → mock long waiting steps with quick fake responses instead
+│   └── Vendor → mock a supplier that charges money every time you use it
+└── Overlap
+    ├── Cap → mock only a few tests instead of spreading into every single case
+    ├── Check → mock results but confirm them against the real system sometimes
+    └── Act → mock only what the program actually does in daily practice
+
+Fallbacks (alternative to mocking)
+├── Defaults → use safe default values instead of trying to mock every missing input
+├── Retries → retry failed calls instead of building mocks that hide real errors
+└── Cache → serve cached data instead of mocking responses that should come from storage
+```
+
 ## Eiffel Design by Contract Testing
 ### Testing in Eiffel
 
