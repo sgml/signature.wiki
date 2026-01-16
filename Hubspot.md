@@ -1,16 +1,25 @@
-### Mappings
-# README: Mapping Boutique Proto-CRM Stacks to HubSpot Product Areas via OSI Model
+## Relational Modeling
 
-This document maps the components of non-commercial, non-Windows proto-CRM systems (circa 1995–2000) to modern HubSpot CRM product categories using the OSI model as a semantic scaffold. It enables comparative lineage tracing between early open-source CRM logic and contemporary SaaS abstractions.
+| Custom Object | Example Labels (up to 10) | Use Case |
+|---------------|----------------------------|----------|
+| Families      | Parent, Child, Grandchild, Spouse, Sibling | Household modeling |
+| Projects      | Parent Project, Sub‑Project, Dependency, Blocked By | Project hierarchies |
+| Assets        | Owner, Custodian, Borrower, Maintainer | Asset tracking |
+| Regions       | HQ, Branch, Subsidiary, Franchise | Geographic hierarchy |
+| Teams         | Manager, Direct Report, Mentor, Peer | Org chart |
+| Events        | Host, Attendee, Speaker, Sponsor | Event management |
+| Contracts     | Master, Amendment, Renewal, Subcontract | Legal hierarchy |
+| Products      | Parent SKU, Variant, Bundle, Component | Product catalog |
+| Tasks         | Parent Task, Subtask, Dependency, Successor | Task management |
+| Relationships | Partner, Vendor, Client, Prospect | External relations |
 
-### Scope
+### Key Insight
 
-- Timeframe: 1995–2000
-- Stack: Boutique, open-source, non-Windows
-- CRM Type: Proto-CRM (contact tracking, email logging, reminders, reporting)
-- Mapping: HubSpot product areas → OSI model layers
+- **Labels** provide semantic clarity (up to 10 per object relationship). Max: 10
+- **Custom objects** provide domain separation (up to 10 per portal). Max: 10
+- Together: **10 × 10 = 100 relationship types** modeled in HubSpot.
 
-### HubSpot → OSI Model Mapping
+## HubSpot → OSI Model Mapping
 
 | HubSpot Product Area | OSI Model Layers Engaged |
 |----------------------|--------------------------|
