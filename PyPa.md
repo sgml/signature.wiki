@@ -1532,6 +1532,84 @@ Optimize ENV: https://docs.pytest.org/en/stable/reference/reference.html#environ
 * https://www.linuxjournal.com/content/testing-your-code-pythons-pytest-part-ii
 * https://semaphoreci.com/community/tutorials/mocks-and-monkeypatching-in-python
 
+### Runtime test selection
+```
+"""
+# Octokit‑based selective test runner (Python modulino)
+
+This module demonstrates how to use GitHub's Octokit API (via PyGithub in Python)
+to identify changed files in a pull request or commit range, map them to pytest
+test files based on naming conventions, and run only those tests.
+
+## Conceptual workflow
+1. Query GitHub for changed files in a PR or commit diff.
+2. Filter for Python source modules (e.g., `src/foo.py`).
+3. Map each module to its test file (e.g., `tests/test_foo.py`).
+4. Run pytest only on those mapped test files.
+5. If no matches are found, run the full test suite.
+
+## Usage
+- Import this module to access `get_changed_tests()` and `run_tests()`.
+- Run directly (`python selective_tests.py`) to execute against the current repo.
+- Requires: PyGithub, pytest, and a GitHub token in environment variable `GITHUB_TOKEN`.
+
+"""
+
+import os
+import subprocess
+from github import Github
+
+def get_changed_files(repo_name: str, pr_number: int):
+    """
+    ## Step 1: Query GitHub for changed files
+    Uses Octokit (PyGithub) to fetch the list of changed files in a pull request.
+    """
+    token = os.getenv("GITHUB_TOKEN")
+    if not token:
+        raise RuntimeError("GITHUB_TOKEN environment variable not set")
+    gh = Github(token)
+    repo = gh.get_repo(repo_name)
+    pr = repo.get_pull(pr_number)
+    return [f.filename for f in pr.get_files()]
+
+def map_to_tests(changed_files):
+    """
+    ## Step 2 & 3: Filter and map modules to test files
+    Assumes convention: `src/foo.py` → `tests/test_foo.py`
+    """
+    tests = []
+    for f in changed_files:
+        if f.startswith("src/") and f.endswith(".py"):
+            module_name = os.path.basename(f).replace(".py", "")
+            tests.append(f"tests/test_{module_name}.py")
+    return tests
+
+def run_tests(test_files):
+    """
+    ## Step 4 & 5: Run pytest on mapped test files
+    Falls back to full suite if no specific tests are found.
+    """
+    if test_files:
+        subprocess.run(["pytest"] + test_files, check=True)
+    else:
+        subprocess.run(["pytest"], check=True)
+
+if __name__ == "__main__":
+    """
+    ## Modulino entry point
+    When run directly, this script:
+    - Reads repo and PR number from environment variables
+    - Fetches changed files
+    - Maps them to tests
+    - Runs pytest accordingly
+    """
+    repo_name = os.getenv("GITHUB_REPO")
+    pr_number = int(os.getenv("PR_NUMBER", "0"))
+    changed = get_changed_files(repo_name, pr_number)
+    tests = map_to_tests(changed)
+    run_tests(tests)
+```
+
 ## unittest lib
 * https://github.com/microformats/xoxo/blob/master/testxoxo.py
 * https://gist.github.com/jaysonrowe/4057289
