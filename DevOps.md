@@ -1,8 +1,15 @@
-Use the following process:
+## Domain Specific Languages
 
-* Setup a hosts file to map the hostname to localhost
-* Use a [hosts module](https://www.npmjs.com/package/hostile) for programmatic access to the hosts file
-* Use a [proxy module](https://www.npmjs.com/package/local-ssl-proxy) to emulate SSL
+### Turing‑Incomplete Build DSLs (Interpreted Language Contexts)
+
+| Build DSL   | Host Context | Why Turing‑Incomplete | GitHub URL | Example | Author URL | Spec |
+|-------------|--------------|------------------------|------------|---------|------------|------|
+| Starlark    | Python‑like DSL used in Bazel | No unbounded loops or recursion; deterministic evaluation for dependency graphs. | https://github.com/bazelbuild/starlark | `load("//tools:defs.bzl", "my_rule")` | https://bazel.build/about | https://bazel.build/docs/skylark |
+| Pants BUILD | Python ecosystem | Declarative targets; avoids arbitrary computation even though Pants itself runs in Python. | https://github.com/pantsbuild/pants | `python_library(name="core", sources=["core.py"])` | https://www.pantsbuild.org | https://www.pantsbuild.org/docs |
+| Buck rules  | Python‑like DSL | Restricted evaluation; rules are declarative, not general scripts. | https://github.com/facebook/buck | `java_library(name="util", srcs=["Util.java"])` | https://buck.build | https://buck.build/rule |
+| Nix exprs   | Functional DSL interpreted by Nix | Pure, terminating evaluation; no side effects or arbitrary looping. | https://github.com/NixOS/nix | `{ pkgs }: pkgs.stdenv.mkDerivation { name = "hello"; }` | https://nixos.org | https://nixos.org/manual/nix/stable/ |
+| Rakefiles   | Ruby DSL | Task definitions are declarative; while Ruby is Turing‑complete, the DSL subset for build orchestration is intentionally limited. | https://github.com/ruby/rake | `task :build => [:compile, :test]` | https://ruby-lang.org | https://ruby.github.io/rake/doc/rakefile_rdoc.html |
+
 
 ## Siteground
 ### Setting Up a Staging Site on SiteGround
