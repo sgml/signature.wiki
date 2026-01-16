@@ -151,6 +151,12 @@ css_equivalents:
     url: "https://www.w3.org/TR/css-variables-1/"
 ```
 
+## Data Governance, Archival and Retrieval
+* https://solidproject.org/events
+* https://solidproject.org/TR/protocol
+* https://github.com/solid/process
+* https://www.w3.org/community/solid
+
 ## Taxonomy / SDLC Modeling
 * https://www.w3.org/TR/wai-aria/img/rdf_model
 * https://www.w3.org/TR/xhtml-rdfa/
