@@ -260,6 +260,17 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 * building payout infrastructure
 * building financial content platform
 
+## Equivalents
+| Corporate Role          | Unincorporated Association Equivalent | LLM Elimination Potential | LLM Limits Due to Privacy | LLM Limits Due to Secrets |
+|-------------------------|----------------------------------------|---------------------------|---------------------------|---------------------------|
+| CEO                     | Chairperson                           | Strategic planning and communication automated | Cannot access personal member data without consent | Cannot handle confidential strategy without risk of leakage |
+| VP                      | Deputy Chair                          | Delegation and coordination handled by AI agents | Cannot process private communications securely | Cannot store or protect sensitive succession plans |
+| Manager                 | Committee Head                        | Task assignment, workflow tracking, reporting automated | Cannot track individuals’ private performance metrics | Cannot safeguard proprietary project details |
+| Individual Contributor  | Member                                | Routine content creation, analysis, outreach automated | Cannot use personal identifiers or private logs | Cannot retain secret campaign tactics |
+| Intern                  | Apprentice                            | Research, note‑taking, entry‑level tasks automated | Cannot handle private onboarding data | Cannot be trusted with confidential drafts |
+| Legal Counsel           | Advisor                               | Contract drafting, compliance checks automated | Cannot access privileged client information | Cannot preserve attorney‑client secrets |
+| Accountant              | Treasurer                             | Bookkeeping, ledger reconciliation, reporting automated | Cannot process private financial records | Cannot secure confidential budgets or donor lists |
+
 ### Manager
 * membership database manager
 >Working remotely, small misunderstandings quickly grow into bigger problems. In distributed development teams managers must pay attention to communication practices
