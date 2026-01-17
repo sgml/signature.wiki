@@ -103,3 +103,22 @@ ascii_art_automation:
 * https://jimbo.itch.io/petscii-side-scrolling-platformer
 * https://www.c64os.com/post/petsciiasciiconversion
 * https://www.c64-wiki.com/wiki/Retro_Games_Ltd.
+
+## ASCII Sprites
+```
+Frame 1 (neutral)       Frame 2 (left)         Frame 3 (right)
+   O                       O                       O
+  /|\                     <|\                     /|>
+  / \                     / \                     / \
+
+Frame 4 (forward)      Frame 5 (backward)     Frame 6 (crouch)
+   O                       O                       O
+  /|\                     \|/                     /|\
+  /_\                     / \                      |
+
+Frame 7 (jump)
+   O
+  /|\
+   ^
+```
+
