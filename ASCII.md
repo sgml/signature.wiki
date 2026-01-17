@@ -122,3 +122,28 @@ Frame 7 (jump)
    ^
 ```
 
+### Enemies Sprite Sheet
+```
+Frame 1 (idle)         Frame 2 (moving)       Frame 3 (attack)
+ [X]                    [X]                    [X]
+ /|\                    -|-                    \|/
+ / \                    / \                    / \
+
+Frame 4 (damaged)      Frame 5 (destroyed)
+ [ ]                    xxx
+ /|\                    ---
+ / \                    ...
+```
+
+### NPC Sprite Sheet
+```
+Frame 1 (standing)     Frame 2 (running)      Frame 3 (waving)
+   o                      o                      o
+   |                     /|                      |\
+   ^                     / \                     ^ ^
+
+Frame 4 (carried)       Frame 5 (saved)
+   o                      :)
+  /|                      \o/
+  / \                      |
+```
