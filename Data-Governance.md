@@ -1,3 +1,18 @@
+## Data Loss Prevention
+
+| API                     | How to Recover from Data Loss After Middleware Downtime (Sequenceless CSV Recovery) | Prevent Dupe | Example CSV Row | Example Idempotency Key | Idempotency Mapping |
+|-------------------------|--------------------------------------------------------------------------------------|--------------|-----------------|-------------------------|---------------------|
+| Cookies                 | Re‑authenticate users and rebuild sessions from identity provider CSV exports; order irrelevant | Unique session IDs; invalidate old tokens | session_id,abc123,user_id,42,issued,2026-01-17T17:05Z | idemp:cookies:abc123 | session_id → user_id |
+| CORS                    | Import CSV of authorized origins; apply policies regardless of row order | Request IDs checked against audit trail | request_id,789,origin,https://example.com,status,allowed | idemp:cors:789 | request_id → origin |
+| WebAuthn                | Re‑issue challenges from CSV of credential bindings; verify against identity store | Nonce values ensure one‑time use | user_id,42,challenge_nonce,xyz456,verified,true | idemp:webauthn:xyz456 | challenge_nonce → user_id |
+| WebRTC                  | Re‑establish sessions using CSV of peer metadata; renegotiate without relying on sequence | Sequence numbers embedded in rows prevent replay | stream_id,12,packet_seq,345,timestamp,2026-01-17T17:06Z | idemp:webrtc:12:345 | stream_id + packet_seq → timestamp |
+| WebSockets              | Replay missed messages from CSV broker dump; process by ID not order | Message IDs enforce uniqueness | message_id,555,channel,updates,payload,order_shipped | idemp:websocket:555 | message_id → payload |
+| Server‑Sent Events      | Resume streams using CSV of events with IDs; replay by ID rather than sequence | Event IDs skip duplicates | event_id,999,type,notification,data,new_comment | idemp:sse:999 | event_id → data |
+| Fetch API               | Re‑apply operations from CSV logs; reconcile against backend ground truth | Idempotency keys prevent duplication | op_id,1234,method,POST,resource,/orders,status,success | idemp:fetch:1234 | op_id → resource |
+| Service Workers         | Re‑fetch authoritative assets listed in CSV; order irrelevant | Checksums validate uniqueness | asset_id,css001,version,2.0,checksum,sha256:abcd1234 | idemp:sw:css001:sha256:abcd1234 | asset_id + checksum → version |
+| Web Payments API        | Re‑submit transactions from CSV export; reconcile against processor records | Transaction IDs enforce one entry | txn_id,pay777,amount,49.99,currency,USD,status,completed | idemp:payment:pay777 | txn_id → amount + currency |
+| Webhooks                | Replay webhook deliveries from CSV provider dump; verify signatures per row | Signature validation and idempotency keys | webhook_id,gh123,event,push,repo,myrepo,signature,sha256:efgh5678 | idemp:webhook:gh123 | webhook_id → event + repo |
+
 ## Documentation
 
 ### DataRails
