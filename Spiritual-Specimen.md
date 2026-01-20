@@ -10,6 +10,12 @@
 
 >not like the exultant
 
+>And those whose scales are heavy [with good deeds] - it is they who are the successful.
+
+>Indeed, We will cast upon you a heavy word.
+
+>Indeed, these [disbelievers] love the immediate and leave behind them a grave Day.
+
 >love is as strong
 
 >Cleanse yourself before your own eyes, lest another cleanse you
