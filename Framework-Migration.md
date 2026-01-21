@@ -1814,6 +1814,18 @@ export default App;
 </html>
 ```
 
+## window child objects
+
+### React
+* When React is included through a <script> tag, it attaches React and ReactDOM to the global window object.
+  * You can directly access window.React and window.ReactDOM in the browser.
+  * React's internal APIs (such as ReactElement.createElement, traverseAllChildren, or ReactComponent.unmount) are not exposed globally.
+  * They remain hidden inside the bundled code.
+* To experiment with monkeypatching in this setup, the general approach is:
+  * Wait until window.React and window.ReactDOM are available.
+  * Identify internal functions by inspecting the React source or build artifacts.
+  * Attach those internals to a public namespace on window.React (for example, React.__INTERNALS).
+
 ## DOM ID to Store Mapping
 ### Pinia
 #### Store
