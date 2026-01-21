@@ -1257,6 +1257,15 @@ burial_vs_cremation:
 | 9 | late 19th century | Civic and workplace book groups | Emergent organized community and workplace reading circles with regular membership |
 | 10 | early 20th century | Neighborhood and formalized recreational book clubs | Modern recurring secular book clubs with constitutions or stable membership |
 
+## Franchise
+
+| Example                          | Franchise Logic                                      | Autonomy                          | Ritual/Cartoon Model                           | Unincorporated Status                          |
+|----------------------------------|------------------------------------------------------|-----------------------------------|------------------------------------------------|------------------------------------------------|
+| Nubian Amun Temples (e.g., Gebel Barkal, Amada) | Temples replicated Egyptian rituals and iconography  | Local temples independent         | Painted and carved scenes of gods and offerings | Sacred franchises recognized by Pharaohs       |
+| Early Southern African Rock Art (Matobo Hills, Zimbabwe) | Rock shelters replicated symbolic imagery across Sahara | Each community self‑governing    | Rock art showing hunters, cattle, and ancestors | Proto‑franchises of ritual imagery, not states |
+| Andean Staff God Depictions (Norte Chico gourd fragment, c. 2000 B.C.) | Temples and artifacts replicated deity imagery       | Each site locally controlled      | Incised gourd scenes of fanged deity with staff | Religious franchises without incorporation     |
+| Lapita Pottery Motifs (Santa Cruz Islands, c. 1000 B.C.) | Pottery motifs replicated across island settlements  | Island communities independent    | Pottery decorated with faces, sea creatures, symbols | Cultural‑ritual franchise spread without law   |
+
 
 ## Roles
 
