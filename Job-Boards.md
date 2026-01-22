@@ -707,6 +707,9 @@ postal_mail_difficult_to_digitize:
 * https://www.ziprecruiter.com/Salaries/Windows-Developer-Salary
 * https://www.dice.com/career-advice/microsoft-and-crowdstrike-outage-fail-lesson-for-tech-pros
 
+## System Administrator
+* https://my.greenhouse.io/jobs?query=%22system%20administrator%22&location=Menlo%20Park%2C%20California%2C%20United%20States&lat=37.499468&lon=-122.143871&work_type[]=in_person
+
 ## Roku / BrightScript
 ### BrightScript vs Uniface
 ```
