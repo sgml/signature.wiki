@@ -2472,6 +2472,12 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >the life of this world is but amusement and diversion and adornment and boasting to one another and competition in increase of wealth and children
 
+>Competition in [worldly] increase diverts you until you visit the graveyards
+
+>Then you will surely be asked that Day about pleasure.
+
+>What put you into Saqar?
+
 >Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend
 
 >for the poor who have been restricted for the cause 
