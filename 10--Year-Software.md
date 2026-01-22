@@ -185,10 +185,10 @@ jquery = '''$("[id=':r0:']")'''
 
 | Avg. Releases per Decade | Language | EOL / LTS Policy | CVE Exposure | Notes | Community Forum | Original Author |
 |---------------------------|----------|------------------|--------------|-------|-----------------|-----------------|
-| ~15 | Nim | No formal LTS, rolling stable releases | Low | Systems‑level compiled language, single official compiler, minimal legacy baggage | forum.nim-lang.org | Andreas Rumpf |
-| ~10 | Perl (ActivePerl) | ActiveState provides predictable releases | Low | One dominant distribution path, vendor‑backed support, fewer CVEs than PHP/JS | community.activestate.com/c/perl | Larry Wall |
-| ~6 | Object Pascal (Delphi) | Embarcadero provides Delphi releases, predictable but vendor‑bound | Low | Single vendor compiler, long history, relatively low CVE exposure compared to web languages | en.delphipraxis.net | Anders Hejlsberg |
-| ~5 | Tcl (ActiveTcl) | ActiveState provides commercial builds and predictable support | Low | Single dominant distribution, scripting language with low CVE exposure | newsgrouper.org/comp.lang.tcl | John Ousterhout |
-| ~5 | ColdFusion (Lucee) | Lucee provides open‑source releases, community support | Low | Single distribution path, fewer CVEs than Adobe ColdFusion, predictable maintenance model | dev.lucee.org | Lucee Association Switzerland (fork of Adobe ColdFusion by J.J. Allaire) |
-| ~4 | GnuCOBOL (Open Mainframe) | Open Mainframe Project maintains releases, community‑driven cadence | Low | Single open‑source compiler, legacy language modernized, low CVE exposure | community.openmainframeproject.org | Keisuke Nishida, Roger While |
-| ~3 | Lua | No formal LTS, community releases | Low | Developed in Brazil, single interpreter, lightweight ecosystem, very few CVEs | forum.lua.org | Roberto Ierusalimschy, Luiz Henrique de Figueiredo, Waldemar Celes |
+| ~15 | Nim | No formal LTS, rolling stable releases | Low | Systems‑level compiled language, single official compiler, minimal legacy baggage | https://forum.nim-lang.org | Andreas Rumpf |
+| ~10 | Perl (ActivePerl) | ActiveState provides predictable releases | Low | One dominant distribution path, vendor‑backed support, fewer CVEs than PHP/JS | https://community.activestate.com/c/perl | Larry Wall |
+| ~6 | Object Pascal (Delphi) | Embarcadero provides Delphi releases, predictable but vendor‑bound | Low | Single vendor compiler, long history, relatively low CVE exposure compared to web languages | https://en.delphipraxis.net | Anders Hejlsberg |
+| ~5 | Tcl (ActiveTcl) | ActiveState provides commercial builds and predictable support | Low | Single dominant distribution, scripting language with low CVE exposure | https://newsgrouper.org/comp.lang.tcl | John Ousterhout |
+| ~5 | ColdFusion (Lucee) | Lucee provides open‑source releases, community support | Low | Single distribution path, fewer CVEs than Adobe ColdFusion, predictable maintenance model | https://dev.lucee.org | Lucee Association Switzerland (fork of Adobe ColdFusion by J.J. Allaire) |
+| ~4 | GnuCOBOL (Open Mainframe) | Open Mainframe Project maintains releases, community‑driven cadence | Low | Single open‑source compiler, legacy language modernized, low CVE exposure | https://community.openmainframeproject.org | Keisuke Nishida, Roger While |
+| ~3 | Lua | No formal LTS, community releases | Low | Developed in Brazil, single interpreter, lightweight ecosystem, very few CVEs | https://forum.lua.org | Roberto Ierusalimschy, Luiz Henrique de Figueiredo, Waldemar Celes |
