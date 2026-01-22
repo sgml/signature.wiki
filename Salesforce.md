@@ -11,6 +11,163 @@
 
 ## Simplicity
 ### Apex REST
+#### Test Code
+```
+@IsTest
+private class QuirkExamplesDataDrivenTest {
+
+    // Simple descriptor for each quirk test
+    private class QuirkCase {
+        String name;
+        String body;
+        Boolean expectException;
+        String expectedMessageFragment;
+
+        QuirkCase(String name, String body, Boolean expectException, String expectedMessageFragment) {
+            this.name = name;
+            this.body = body;
+            this.expectException = expectException;
+            this.expectedMessageFragment = expectedMessageFragment;
+        }
+    }
+
+    // Build all test cases in one place
+    private static List<QuirkCase> buildCases() {
+        return new List<QuirkCase>{
+            new QuirkCase(
+                'case-sensitive-json-keys',
+                '{"firstname":"Ada"}',
+                false,
+                null
+            ),
+            new QuirkCase(
+                'reserved-keyword-field-names',
+                '{"type":"example"}',
+                false,
+                null
+            ),
+            new QuirkCase(
+                'uncatchable-json-parse-errors',
+                '{"name":"Ada"',
+                true,
+                'Unexpected end of JSON'
+            ),
+            new QuirkCase(
+                'strict-content-type-requirements',
+                '{"x":"y"}',
+                false,
+                null
+            ),
+            new QuirkCase(
+                'no-array-object-coercion',
+                '{"name":"Ada"}',
+                true,
+                'Cannot deserialize instance'
+            ),
+            new QuirkCase(
+                'rigid-datetime-formatting',
+                '{"when":"2025-01-01 12:00:00"}',
+                true,
+                'Invalid date'
+            ),
+            new QuirkCase(
+                'heap-limit-on-large-payloads',
+                '{"big":"' + ''.padLeft(500000, 'x') + '"}',
+                false,
+                null
+            ),
+            new QuirkCase(
+                'enum-string-mismatch-failures',
+                '{"state":"wrongvalue"}',
+                true,
+                'Invalid enum'
+            ),
+            new QuirkCase(
+                'nested-dynamic-map-casting',
+                '{"foo":{"bar":{"baz":"bop"}}}',
+                false,
+                null
+            )
+        };
+    }
+
+    // Dispatcher that calls the correct handler based on the quirk name
+    private static void dispatch(QuirkCase qc) {
+        RestRequest req = new RestRequest();
+        req.httpMethod = 'POST';
+        req.requestBody = Blob.valueOf(qc.body);
+
+        // Only strict-content-type test needs a wrong header
+        if (qc.name == 'strict-content-type-requirements') {
+            req.addHeader('Content-Type', 'text/plain');
+        }
+
+        RestContext.request = req;
+        RestContext.response = new RestResponse();
+
+        if (qc.name == 'case-sensitive-json-keys') {
+            CaseSensitiveDemo.run();
+            return;
+        }
+        if (qc.name == 'reserved-keyword-field-names') {
+            ReservedKeywordDemo.run();
+            return;
+        }
+        if (qc.name == 'uncatchable-json-parse-errors') {
+            ParseErrorDemo.run();
+            return;
+        }
+        if (qc.name == 'strict-content-type-requirements') {
+            ContentTypeDemo.run();
+            return;
+        }
+        if (qc.name == 'no-array-object-coercion') {
+            ArrayCoercionDemo.run();
+            return;
+        }
+        if (qc.name == 'rigid-datetime-formatting') {
+            DateTimeDemo.run();
+            return;
+        }
+        if (qc.name == 'heap-limit-on-large-payloads') {
+            HeapLimitDemo.run();
+            return;
+        }
+        if (qc.name == 'enum-string-mismatch-failures') {
+            EnumDemo.run();
+            return;
+        }
+        if (qc.name == 'nested-dynamic-map-casting') {
+            NestedMapDemo.run();
+            return;
+        }
+    }
+
+    @IsTest
+    static void runAllQuirkTests() {
+        for (QuirkCase qc : buildCases()) {
+            Boolean threw = false;
+            String msg = null;
+
+            try {
+                dispatch(qc);
+            } catch (Exception e) {
+                threw = true;
+                msg = e.getMessage();
+            }
+
+            if (qc.expectException) {
+                System.assert(threw, 'Expected exception for ' + qc.name);
+                System.assert(msg.contains(qc.expectedMessageFragment),
+                    'Expected message fragment for ' + qc.name);
+            } else {
+                System.assert(!threw, 'Did not expect exception for ' + qc.name);
+            }
+        }
+    }
+}
+```
+#### OAuth
 ```
 project: Low-Code Salesforce REST API Endpoint with OAuth
 
