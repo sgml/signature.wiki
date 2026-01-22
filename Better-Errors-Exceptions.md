@@ -813,6 +813,11 @@ The path to the log file needs to be updated to be within the docker container. 
 >ERROR: graphql endpoint: http://localhost:5000/graphql  status code: 405
 The endpoint defined for the Graphene server is incorrect. Update the corresponding ENV variable to point to the correct endpoint 
 
+## Localhost Apache Server
+>client denied by server configuration
+
+The directory is not readable by the browser; change the permissions using the htaccess file
+
 ## Localhost NodeJS Server
 >localhost://3000localhost:8000 URLs in the Network panel
 
@@ -926,6 +931,9 @@ die "This is a custom error";
 
 ## Virtualbox
 * https://dzone.com/articles/how-to-create-a-docker-machine-with-a-bridged-netw
+
+## Apache HTTPD
+* https://serverfault.com/questions/418101/apache-client-denied-by-server-configuration-despite-allowing-access-to-direc
 
 ## AWS
 >"Your multi-factor authentication (MFA) token might be out of sync with our server. Enter two consecutive token codes below to resync it."
