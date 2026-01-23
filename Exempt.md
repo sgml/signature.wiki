@@ -39,7 +39,18 @@ employee discounts
 
 >Consultation, training, and other forms of management assistance services to nonprofit groups within the Education major group area.
 
+## Comparison
 
+| Category | Taxable Donation (Receiver = Deceased, Memorial Context, No Estate Bank Account) | Untaxable Donation (Receiver = Deceased, Memorial Context, No Estate Bank Account) | Hypothetical Incentive (Loses in Case Law) | Hypothetical Disincentive (Wins in Case Law) | De Minimis Exception (Receiver-Side Framing) |
+|---------|------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|---------------------------------------------|-----------------------------------------------|-----------------------------------------------|
+| Income treatment | Payments tied to the decedent's prior services become IRD; routing issues do not change tax character. | Memorial transfers given directly to heirs are treated as non-taxable gifts or bequests. | Estate argues "Because we cannot receive income (no bank account), the payment cannot be taxable." Courts reject impossibility arguments. | Estate shows transfer was a post-death gift to heirs. Courts accept this classification. | Very small transfers may be treated as administratively insignificant, reducing likelihood of IRS scrutiny. |
+| Nature of transfer | Payments connected to obligations or unfinished work remain IRD. | Memorial contributions with no quid pro quo are non-taxable. | Estate claims routing difficulties prove the transfer was not income. Courts treat routing as irrelevant. | Estate demonstrates donor intent was commemorative, not compensatory. | Small, symbolic memorial amounts are typically ignored for income characterization. |
+| Organizational status | No bank account reinforces that the estate is not operating as an entity capable of receiving income. | Gifts to heirs or representatives in a memorial context are not income. | Estate argues "We cannot operate financially, so we should be treated like a nonprofit." Courts reject this. | Estate shows transfer was personal, commemorative, and gratuitous. | De minimis amounts strengthen the argument that no organizational activity exists. |
+| Donor motivation | If donor intends to compensate the decedent's past efforts, the payment is taxable IRD. | If donor acts out of sympathy or remembrance, the transfer is not income. | Estate asserts donor's generosity despite evidence of compensatory intent. Courts prioritize objective facts. | Estate shows donor had no expectation of return or influence. | Small sympathy gifts are typically treated as non-income gestures. |
+| Documentation | Payments documented as compensation remain IRD. | Memorial gifts require no income reporting. | Estate claims lack of banking infrastructure proves gift status. Courts treat infrastructure as irrelevant. | Estate provides contemporaneous statements showing memorial intent. | Small undocumented memorial gifts are unlikely to trigger reporting obligations. |
+| Crowdfunding | Funds raised to satisfy obligations tied to the decedent's prior services may be taxable IRD. | Sympathy-based memorial crowdfunding given to heirs is not taxable income. | Estate argues memorial crowdfunding cannot be income because the estate cannot receive funds. Courts reject impossibility arguments. | Estate shows donors contributed out of sympathy with no expectation of benefit. | Small individual contributions in a memorial crowdfunding campaign may fall under de minimis administrative thresholds. |
+
+## References
 https://secure.ssa.gov/poms.nsf/lnx/0301901540
 
 https://www.irs.gov/charities-non-profits/exempt-organizations-revenue-rulings
