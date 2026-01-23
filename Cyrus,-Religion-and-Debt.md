@@ -93,6 +93,52 @@ naturally as good as every one else and the distinction of the
 five moral constants is gone. Each has only natural love 
 toward others, regardless of artificial rites and justice.
 
+## Careers
+| Scripture                | Lifespan‑Scalable Occupations (Updated) |
+|--------------------------|------------------------------------------|
+| Hebrew Bible / Tanakh    | metalworker, carpenter, builder, merchant, musician, potter, scribe, singer, poet (via psalmist/laments) |
+| New Testament            | fisherman, tentmaker, merchant, steward, carpenter, poet (implicit via hymn‑writers and oral tradition) |
+| Qur'an                   | merchant, caravan trader, craftsman, scribe, poet (explicitly referenced) |
+| Deuterocanonical/Apocrypha | artisan, potter, engraver, messenger, singer, money‑handler, poet (appears in wisdom/lament contexts) |
+
+### Poetics
+
+| Category | Sub-Role | Description | Scriptural Presence |
+|---------|----------|-------------|---------------------|
+| Root Ancestor | oral memory-keeper | keeper of history, identity, and law through spoken rhythm | universal across all traditions |
+| First Generation | ritual poet | voice of praise, lament, blessing, curse | Hebrew Bible, Apocrypha, New Testament hymns, Quranic recitation |
+| First Generation | wisdom poet | speaker of proverbs, maxims, moral insight | Hebrew Bible, Apocrypha, Quran, New Testament aphorisms |
+| First Generation | prophetic poet | elevated speech for critique, warning, vision | Hebrew Bible, Quranic contrast, Apocrypha |
+| First Generation | performance poet | public, oral, rhythmic, communal performer | all traditions |
+| Hebrew Bible | psalmist-poet | composer of sacred songs and praise texts | Psalms, Chronicles |
+| Hebrew Bible | lament-poet | leader of communal grief and mourning | Lamentations, prophetic books |
+| Hebrew Bible | temple singer-poet | Levitical guild singer-poets | Chronicles, Ezra |
+| Hebrew Bible | wisdom-verse poet | poetic moral instruction | Proverbs, Job, Qohelet |
+| Hebrew Bible | prophetic oracular poet | visionary, justice-driven speech | Isaiah, Jeremiah, Micah |
+| Hebrew Bible | victory-song poet | celebratory communal poet, often women | Exodus, Judges |
+| New Testament | hymn-composer | creator of sung theology | Philippians, early church hymns |
+| New Testament | parable-poet | compressed narrative poet of moral stories | Gospels |
+| New Testament | liturgical reciter | chant-like communal speaker | Acts, early liturgy |
+| New Testament | aphoristic teacher | moral instruction in poetic brevity | James, sayings of Jesus |
+| Quran | shair poet | poet as powerful but morally ambiguous figure | explicitly referenced in Quran |
+| Quran | reciter-poet | rhythmic oral delivery of revelation | central to Quranic practice |
+| Quran | moral-maxim poet | ethical verse-like instruction | Quranic didactic passages |
+| Quran | satirical poet | tribal satire and social commentary | pre-Islamic context acknowledged |
+| Quran | praise-poet | tribal honor and reputation through verse | Arabian poetic tradition |
+| Apocrypha | scribe-poet | wisdom and verse fused in scribal tradition | Sirach, Baruch |
+| Apocrypha | court-advisor poet | poetic counsel to rulers | wisdom literature |
+| Apocrypha | diaspora poet | identity and exile expressed in verse | Baruch, additions to Daniel |
+| Apocrypha | liturgical poet | poetic prayer and ritual song | Prayer of Azariah, Baruch |
+| Apocrypha | didactic poet | moral teaching through structured verse | Sirach |
+| Cross-Scripture Convergence | ritual-voice poet | poet of worship, ceremony, and sacred memory | all traditions |
+| Cross-Scripture Convergence | wisdom-teacher poet | ethical instructor through compressed verse | all traditions |
+| Cross-Scripture Convergence | social-critic poet | poet confronting injustice and power | Hebrew Bible, Quran, Apocrypha |
+| Cross-Scripture Convergence | public performer poet | storyteller, reciter, chant-poet | all traditions |
+| Universal Archetype | communal memory poet | preserves identity across generations | universal |
+| Universal Archetype | moral-voice poet | teaches ethics, warns, guides | universal |
+| Universal Archetype | ritual-presence poet | anchors communal ceremony | universal |
+| Universal Archetype | story-bearer poet | transmits narrative identity | universal |
+
 ## References
 * http://www.ijbssnet.com/journals/Vol._1_No._3_December_2010/22.pdf
 * http://www.ifes.org/sites/default/files/seher_a_new_dawn_breaks_oct_2016.pdf
