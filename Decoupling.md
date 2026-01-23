@@ -28,7 +28,57 @@ Use different languages for each level, such as:
 * XML for the Model, SVG for the View, SMIL Animation for the Controller
 * URLs for the Model, Request Body for the View, Request Headers for the Controller
 
-**References**
+## Dublin Core
+```
+<record
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:dcterms="http://purl.org/dc/terms/"
+    xmlns:ex="http://example.org/terms/">
+
+    <!-- MARC21: 245 10$a -->
+    <dc:title>One Time: The Story of a South Central Los Angeles Police Officer</dc:title>
+
+    <!-- MARC21: 100 1$a -->
+    <dc:creator>Bentley, Brian S.</dc:creator>
+
+    <!-- MARC21: 260 $b -->
+    <dc:publisher>Cool Jack Publishing</dc:publisher>
+
+    <!-- MARC21: 260 $c -->
+    <dc:date>1997</dc:date>
+
+    <!-- MARC21: 260 $a -->
+    <dc:coverage>United States</dc:coverage>
+
+    <!-- MARC21: 300 -->
+    <dc:format>234 pages ; 23 cm</dc:format>
+
+    <!-- MARC21: 520 -->
+    <dc:description>A firsthand account of policing in South Central Los Angeles, detailing the author's transformation and experiences on the job.</dc:description>
+
+    <!-- MARC21: 650 $a -->
+    <dc:subject>Police — California — Los Angeles — Biography</dc:subject>
+
+    <!-- MARC21: 650 $a -->
+    <dc:subject>African American police — Biography</dc:subject>
+
+    <!-- MARC21: 650 $a -->
+    <dc:subject>Law enforcement — Social aspects</dc:subject>
+
+    <!-- MARC21: 020 $a -->
+    <dc:identifier>ISBN 1890632007</dc:identifier>
+
+    <!-- MARC21: 910 (rights note) -->
+    <dc:rights>All rights reserved.</dc:rights>
+
+    <!-- CUSTOM FIELD (no MARC21 equivalent) -->
+    <!-- ex:rarity = rarity score 0–100 -->
+    <ex:rarity>18</ex:rarity>
+
+</record>
+```
+
+## References
 
 * [Reusable XSL Stylesheets and Templates - Tony Marston](http://www.tonymarston.net/xml-xsl/reusable-xsl.html)
 * [The hTurtle Microformat](http://inamidst.com/sw/hturtle/)
