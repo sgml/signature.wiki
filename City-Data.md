@@ -376,6 +376,8 @@ https://www.stanislausarts.org/directory
 
 https://stanfordjazz.org/programs/summer-programs/
 
+https://www.livingjazz.org/jazz-camp-enroll
+
 https://www.youtube.com/@EastBayCenterArts
 
 ## Winter
