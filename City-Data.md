@@ -378,6 +378,8 @@ https://stanfordjazz.org/programs/summer-programs/
 
 https://www.livingjazz.org/jazz-camp-enroll
 
+https://catalog.deltacollege.edu/content.php?filter%5Bkeyword%5D=jazz&cur_cat_oid=10&navoid=860#acalog_template_course_filter
+
 https://www.youtube.com/@EastBayCenterArts
 
 ## Winter
