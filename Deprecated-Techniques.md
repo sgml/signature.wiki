@@ -1141,6 +1141,10 @@ Because when your HTTP stack collapses, you need something that works. These pro
 - If you're still reading this, you're probably doing it right.
 
 
+## HTML DTD
+* https://trends.builtwith.com/websitelist/XHTML-DTD
+* https://trends.builtwith.com/docinfo/XHTML-Strict
+* https://trends.builtwith.com/websitelist/XHTML-RDFa-1.0
 
 ## HTML Forms
 ### Mailto links
