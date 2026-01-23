@@ -296,6 +296,17 @@ Late 20th Century (1980s–1990s)
 | [Texas Exes](https://www.texasexes.org) | Unincorporated association affiliated with UT Austin | 500,000+ alumni members | Employs staff for events, fundraising, and alumni services | No CBA; operates under UT governance | 501(c)(3) nonprofit | [Texas Exes Constitution](https://www.texasexes.org/about/governance) | Not publicly available |
 | [Stanford Debate Society](https://debate.stanford.edu) | Unincorporated student association | ~80 active student members | May hire coaches or staff via university channels | No CBA; governed by campus policies | No 501(c) status | [Stanford Student Org Constitution Template](https://studentaffairs.stanford.edu/sites/default/files/resource-templates/constitution-template.pdf) | Not applicable |
 
+## Anti
+
+| Term           | Synonym    | Antonym      | Egyptian Proverb |
+|----------------|------------|--------------|-------------------|
+| apocryphal     | doubtful   | verified     | The one who has no roots has no shade. |
+| deprecated     | outdated   | preferred    | When the drum is broken, the dance must change. |
+| quarantined    | isolated   | integrated   | He who walks alone meets the desert first. |
+| restricted     | limited    | unrestricted | The closed door keeps both danger and truth outside. |
+| provisional    | temporary  | final        | The unfinished pot still remembers the fire. |
+| controversial  | disputed   | accepted     | A sharp tongue can split a stone. |
+| unauthenticated| unverified | confirmed    | A name without a story is carried by the wind. |
 
 ## Case Law
 
