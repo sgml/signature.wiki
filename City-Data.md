@@ -122,6 +122,8 @@ https://go.frontier.com/media-streaming-devices
 
 http://ourcalifornia.tv/blog/
 
+https://www.mapquest.com/us/central-valley-chess-club-779811346
+
 https://oaklandlibrary.bibliocommons.com/v2/events?q=video
 
 https://www.eventbrite.com/o/the-museum-of-art-and-digital-entertainment-50631666963
