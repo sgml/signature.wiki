@@ -1393,6 +1393,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Go and measure the Temple of God and the altar, and count the number of worshipers.
 
+>Who collects wealth and [continuously] counts it.
+
 >You provide a broad path for my feet
 
 >You are to differentiate between what's sacred and common
