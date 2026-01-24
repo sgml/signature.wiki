@@ -470,6 +470,23 @@ https://library.livermoreca.gov/Home/Components/News/News/1333/3895
 * https://sanjoaquinmagazine.com/2018/06/free-and-cheap-family-fun-in-san-joaquin-county/
 * https://www.groupon.com/deals/operation-city-quest-us-master-2?redemptionLocationId=c7831afe-2776-bfd9-37c8-017863c19906
 
+## Friends of the Library 
+
+### Stanislaus County
+- https://www.stancounty.com/planning/
+- https://www.stancounty.com/planning/cdbg/
+- https://www.grants.ca.gov/tag/stanislaus/
+
+### San Joaquin County
+- https://library.municode.com/ca/san_joaquin_county/codes/code_of_ordinances
+- https://www.sjgov.org/department/board/news/2-5-million-grant-funding-available-for-san-joaquin-county-community-based-non-county-organizations
+- https://www.sjgov.org/department/cao/grants
+
+### Alameda County
+- https://www.acgov.org/government/administrative-code.htm
+- https://www.acgov.org/board/arpa-grants.htm
+- https://housing.acgov.org/funding-opportunities
+
 
 ## FYE
 
