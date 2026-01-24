@@ -134,6 +134,10 @@ https://www.kidzlovesoccer.com/selection.php?pid=70884&t=Class
 
 https://www.modestoacademy.com/calendar.aspx?start_date=05%2f01%2f19&location=
 
+http://www.modestocameraclub.net/
+
+https://new.uschess.org/club-search-and-affiliate-directory?display_name=&state_province_id%5B%5D=1004&club_activities_90%5B%5D=V&club_activities_90%5B%5D=Y&proximity%5Bcity%5D=&proximity%5Bstate_province_id%5D=&proximity%5Bvalue%5D=94601&proximity%5Bdistance%5D=100&proximity%5Bdistance_unit%5D=miles
+
 http://stanislausconnections.org/connections%20MAR%2019.pdf
 
 https://register.communitypass.net/reg/facility_list.cfm?a=1468
