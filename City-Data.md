@@ -219,6 +219,12 @@ https://www.yelp.com/biz/oil-changers-livermore
 
 https://pinballmap.com/map?address=Turlock%2C+CA
 
+https://carnegieartsturlock.org/calendar/
+
+https://www.turlocktheatre.org/
+
+https://www.drum-love.com/
+
 https://bestof209.com/2021-2/#Entertainment
 
 https://www.209magazine.com/featured/climbing-walls/
@@ -393,6 +399,8 @@ https://www.bowlero.com/location/bowlero-manteca/leagues
 https://www.pattersonca.gov/DocumentCenter/View/12456/Summer-2025-Activity-Guide-FINAL-PDF
 
 https://www.sacramentopoetrycenter.com/october-literary-events-in-sacramento/
+
+https://www.capoetryoutloud.org/
 
 https://sf.funcheap.com/?s=livermore
 
