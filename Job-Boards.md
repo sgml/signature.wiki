@@ -320,6 +320,45 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 | **Readability Anti‑Patterns (Fonts/Text Decoration)** | Research shows ornate fonts, excessive bold/italic/underline, ALL CAPS, or inconsistent spacing reduce human readability and ATS parsing accuracy | Anecdotal evidence: recruiters report skipping resumes with “hard‑to‑read” decorative fonts; ATS may misparse non‑standard Unicode or stylized text. |
 | **Readability Anti‑Patterns (Whitespace/Newlines)** | Excessive negative space, irregular newlines, or inconsistent whitespace disrupt ATS parsing and human scanning | Research and recruiter anecdotes show resumes with random blank lines, uneven spacing, or misaligned text blocks appear unprofessional and may cause ATS tokenization errors. |
 
+## Mechanical Engineering
+
+### Lonnie Johnson
+- Born: 1949  
+- Degree: B.S. Mechanical Engineering, Tuskegee University  
+- Patent: Super Soaker pressurized water system (US 4591071)  
+- Notability: His mechanical engineering degree and patented invention are directly tied to his fame.
+
+### Robert W. Kearns
+- Born: 1927  
+- Degree: B.S. Mechanical Engineering, University of Detroit  
+- Patent: Intermittent windshield wiper (US 3288498)  
+- Notability: His mechanical engineering degree and patented invention are central to his historical significance.
+
+## Computer Engineering
+
+### Larry Page
+- Born: 1973  
+- Degree: B.S. Computer Engineering, University of Michigan; M.S. Computer Science, Stanford University  
+- Patent: PageRank algorithm for web search (US 6285999)  
+- Notability: His patented algorithm formed the foundation of Google’s search engine.
+
+### Sergey Brin
+- Born: 1973  
+- Degree: B.S. Computer Engineering, University of Maryland; M.S. Computer Science, Stanford University  
+- Patent: PageRank algorithm for web search (US 6285999, co‑inventor)  
+- Notability: Co‑inventor of the patented PageRank system that revolutionized information retrieval.
+
+### Mark Dean
+- Born: 1957  
+- Degree: B.S. Electrical and Computer Engineering, University of Tennessee; M.S. Electrical Engineering, Florida Atlantic University; Ph.D. Electrical Engineering, Stanford University  
+- Patent: ISA bus architecture and color PC monitor (multiple IBM patents)  
+- Notability: Holder of key patents that defined the personal computer era.
+
+### Sophie Wilson
+- Born: 1957  
+- Degree: Computer Science and Computer Engineering, University of Cambridge  
+- Patent: ARM processor instruction set architecture (co‑inventor)  
+- Notability: Her patented ARM architecture powers billions of devices worldwide.
 
 ## Thesaurus
 1. HTML/CSS/JavaScript -> Jamstack/Gatsby/Vercel
