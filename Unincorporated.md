@@ -92,7 +92,7 @@
 
 ```
 
-### Sublist: Specific Unincorporated Investment Clubs → Subsequent “-ships”
+#### Sublist: Specific Unincorporated Investment Clubs → Subsequent “-ships”
 
 - **Neighborhood Investment Circles**  
   → Partnerships (joint real estate or small business ventures)
@@ -111,15 +111,15 @@
 
 ---
 
-### Flow Summary
+#### Flow Summary
 1. **Family** begins with pooled resources and shared vision.  
 2. They form or join an **Unincorporated Investment Club**.  
 3. That club connects to debt‑free **“‑ships”** (memberships, partnerships, sponsorships, stewardships, fellowships).  
 4. These routes provide collective growth and resource management.  
 5. Culminates in establishing a **Family Trust**, securing assets for future generations.
 
-## Intangibles
-
+### Intangibles
+```
 +-----------------------------+
 | Unincorporated Association  |
 +-----------------------------+
@@ -141,6 +141,7 @@
 +------------------+
 |  Tradable Asset  |
 +------------------+
+```
 
 ## Quotes
 
