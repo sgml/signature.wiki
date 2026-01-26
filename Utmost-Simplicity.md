@@ -2693,6 +2693,17 @@ Examples:
 * https://www.federalregister.gov/documents/2019/04/01/2019-06109/de-minimis-exception-to-the-swap-dealer-definition-swaps-entered-into-by-insured-depository
 * https://www.cftc.gov/PressRoom/SpeechesTestimony/behnamstatement032519b
 
+
+## Simplest WCAG Compliance
+| Domain             | Proprietary Exclusive Features | Equivalent Features Open Source and Proprietary | AWS Equivalent | Characteristics | Notes | Design Thinking | WCAG Compliance |
+|--------------------|--------------------------------|-------------------------------------------------|----------------|-----------------|-------|-----------------|-----------------|
+| craigslist.org     | intentionally minimalist design | Static HTML pages; text-based navigation; forms work without JS | Amazon Lightsail for static site hosting | Extremely minimal UI; text-heavy; no client-side scripting | Famous for its unchanged 1990s design; loads instantly even on slow connections | Focus on functional simplicity; avoids unnecessary complexity | High text contrast; keyboard accessible; limited ARIA usage |
+| news.ycombinator.com | Y Combinator’s own forum engine | Threaded discussions; voting; comment rendering without JS | Amazon Amplify static hosting for forums | Static HTML rendering; simple threaded comments; minimal styling | Prioritizes speed and readability; widely used by tech community | Iterative community-driven design; emphasizes clarity | Mostly compliant; semantic HTML; limited alt text for links |
+| lobste.rs          | Ruby on Rails backend, HTML output | Link aggregation; threaded comments; voting without JS | Amazon Amplify static hosting for communities | Text-centric; community moderation; HTML output | Similar to Hacker News but with invite-only membership | Designed for transparency and moderation; community feedback loop | Good semantic markup; accessible forms; some gaps in ARIA labeling |
+| sdf.org            | retro static HTML pages | Informational content; navigation; community pages without JS | Amazon S3 static website hosting | Retro aesthetic; static HTML; no dynamic scripts | Long-standing public access Unix community; emphasizes simplicity | Embraces retro web ethos; design as preservation | Basic compliance; simple HTML ensures accessibility; lacks modern ARIA |
+| neocities.org      | user-built static sites | Static HTML CSS hosting; personal sites without JS | Amazon S3 or Amplify static site hosting | User-generated static sites; DIY ethos | Revival of GeoCities spirit; many sites intentionally avoid JS | Encourages creative experimentation; design thinking through DIY building | Compliance varies by user site; platform supports accessible defaults |
+| tilde.club         | Unix community static pages | Personal pages; community content without JS | Amazon S3 static hosting for personal sites | Community-driven; static HTML; personal Unix pages | Part of the tildeverse of minimalist online communities | Collaborative design; grassroots experimentation | Generally compliant due to simplicity; accessibility depends on individual pages |
+
 ## Simplest Marketing
 > Webpack relies on 101 of my packages and Babel relies on 144 of my packages.
 * https://opencollective.com/sindresorhus
