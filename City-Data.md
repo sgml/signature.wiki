@@ -386,6 +386,8 @@ https://www.cde.ca.gov/be/st/ss/documents/caartsstandards.pdf
 
 https://www.stanislausarts.org/directory
 
+https://www.hisawyer.com/carnegie-arts-center/schedules/activity-set/1714102?day=2026-03-13&view=cal&source=all-activities
+
 https://stanfordjazz.org/programs/summer-programs/
 
 https://www.livingjazz.org/jazz-camp-enroll
