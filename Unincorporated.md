@@ -118,6 +118,30 @@
 4. These routes provide collective growth and resource management.  
 5. Culminates in establishing a **Family Trust**, securing assets for future generations.
 
+## Intangibles
+
++-----------------------------+
+| Unincorporated Association  |
++-----------------------------+
+          |
+          v
++---------------------------------------------------+
+| Property with no intrinsic value but market value |
++---------------------------------------------------+
+          |
+          v
++---------------------------------------------------+
+| - Patents                                         |
+| - Trademarks                                      |
+| - Copyrights                                      |
+| - Domain Names                                    |
++---------------------------------------------------+
+          |
+          v
++------------------+
+|  Tradable Asset  |
++------------------+
+
 ## Quotes
 
 >all political parties are unincorporated associations
