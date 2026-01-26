@@ -224,6 +224,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * Caris LeVert
 * Jaylen Wells
 * Jaime Jaquez Jr.
+* Zaccharie Risacher
 * Julian Champagnie
 * Trey Murphy III
 * Peyton Watson
