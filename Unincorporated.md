@@ -1,7 +1,7 @@
 ## Lifecycle
 
 ### High School → Unincorporated Association → Patent Holder → Fellowships for Patent Holders
-
+```
 +------------------+
 |   High School    |
 +------------------+
@@ -58,12 +58,12 @@
 |  - Advanced Research Fellowships (reserved for    |
 |    inventors with granted patents)                |
 +---------------------------------------------------+
-
+```
 
 
 ### Family → Unincorporated Investment Club → Family Trust
 
-
+```
 +------------------+
 |      Family      |
 +------------------+
@@ -90,7 +90,7 @@
 |   Family Trust   |
 +------------------+
 
----
+```
 
 ### Sublist: Specific Unincorporated Investment Clubs → Subsequent “-ships”
 
