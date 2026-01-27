@@ -3019,6 +3019,10 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Monopoly
 * Wheel of Fortune
 * The Last Ninja
+* Shuttle: The Space Flight Simulator
+* B-17 Flying Fortress
+* Carrier Command
+* Killing Cloud
 
 ### C64 Homebrew
 * https://www.lemon64.com/forum/viewtopic.php?t=71196
