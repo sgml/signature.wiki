@@ -2720,6 +2720,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Verily the most necessary thing is contentment under all circumstances; by this one is preserved from morbid conditions and lassitude. Yield not to grief and sorrow: they cause the greatest misery. Jealousy consumeth the body and anger doth burn the liver: avoid these two as you would a lion.
 
+>If I want this one to remain until I come to you, what is it to you? You come after me." And this saying went forth among the brethren that this disciple would not die.
+
 >If she is a wall, we will build on her a turret of silver. If she is a door, we will enclose her with boards of cedar
 
 >Don't destroy the vines, but cut off the branches
