@@ -26,6 +26,10 @@ https://www.youtube.com/results?search_query=second+wind+cold+take
 
 ## Amazon
 
+### Consumer
+
+https://www.amazon.com/s?k=ribbed&i=fashion&rh=n%3A9522931011%2Cp_36%3A-1100%2Cp_85%3A2470955011%2Cp_n_g-1004232833091%3A2343359011&dc&crid=2ZVKKRNYHWR1Q&qid=1769549951&rnid=2343347011&sprefix=ribbed+pink%2Cfashion%2C191&xpid=kFqdSxftFshCR&ref=sr_pg_1
+
 ### RDS
 
 * naive deduplication quadratic cluster
