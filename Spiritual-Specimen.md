@@ -725,6 +725,12 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >test what is in your breasts and purify what is in your hearts
 
+>whoever He wants to misguide - He makes his breast tight and constricted as though he were climbing into the sky.
+
+>is your breast constrained by it because they say, "Why has there not been sent down to him a treasure or come with him an angel?" But you are only a warner. 
+
+>And We already know that your breast is constrained by what they say.
+
 >Purify My House
 
 >And remember the name of your Lord and devote yourself to Him with [complete] devotion.
