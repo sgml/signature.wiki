@@ -3037,3 +3037,71 @@ if __name__ == "__main__":
     deletion_results = api.delete_all_matching(ids_to_delete)
     print("Deletion results:", deletion_results)
 ```
+
+## SQLite Netcode
+
+```
+/*
+ROLLBACK (predict, then correct)
++---------+        +---------+
+| PlayerA | -----> | Predict |
++---------+        +---------+
+      ^                 |
+      |                 v
++---------+        +---------+
+| PlayerB | <----- | Rollback|
++---------+        +---------+
+
+User Story: Successful Prediction
+---------------------------------
+Frame 12: Player A presses "foo" (light punch).
+Frame 12: Player B presses "bar" (block).
+Prediction engine assumes foo+bar arrive correctly.
+Simulation proceeds without rollback.
+Outcome: Player B blocks successfully, no correction needed.
+
+User Story: Unsuccessful Prediction
+-----------------------------------
+Frame 20: Player A presses "foo" (jump kick).
+Frame 20: Player B input delayed; prediction assumes "bar" (block).
+Actual input arrives later: "baz" (throw).
+Rollback triggered: engine rewinds to frame 20,
+applies foo+baz, then re-simulates forward.
+Outcome: Player B’s throw connects, correcting the mismatch.
+
+User Story: Ambiguous Prediction
+--------------------------------
+Frame 30: Player A presses "foo" (dash forward).
+Frame 30: Player B’s input packet partially corrupted.
+Prediction engine guesses "bar" (block), but data unclear.
+Rollback triggered once actual input clarified: "bar" confirmed.
+Outcome: Ambiguity resolved, but rollback still required to ensure
+state consistency across both clients.
+*/
+
+CREATE TABLE inputs (
+    frame INTEGER NOT NULL,
+    player TEXT NOT NULL,
+    input TEXT NOT NULL,
+    PRIMARY KEY (frame, player)
+);
+
+CREATE TABLE predictions (
+    frame INTEGER NOT NULL,
+    predicted_state TEXT,
+    PRIMARY KEY (frame)
+);
+
+CREATE TABLE rollbacks (
+    rollback_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    frame INTEGER NOT NULL,
+    reason TEXT,
+    corrected_state TEXT
+);
+
+-- Example usage:
+-- INSERT INTO inputs VALUES (12, 'A', 'foo');
+-- INSERT INTO inputs VALUES (12, 'B', 'bar');
+-- INSERT INTO predictions VALUES (12, 'foo+bar');
+-- If mismatch, INSERT INTO rollbacks (frame, reason, corrected_state) ...
+```
