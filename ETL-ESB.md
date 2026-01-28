@@ -8,6 +8,16 @@
 | 2000s | Talend Open Studio (2006), Pentaho Kettle (2001) | Open-source ETL tools appeared, democratizing integration. | Active (Talend and Pentaho still maintained, though less dominant) | Talend, Pentaho Kettle (a.k.a. PDI), CloverETL (community edition) |
 | 2010s | Apache NiFi (2014), Singer.io (2017), Fivetran (2012) | Cloud-native and open-source pipelines emerged; Singer's tap/target spec resembles Airbyte's connectors. | Active (NiFi, Fivetran, Singer maintained, though Singer less active) | Apache NiFi, Singer.io, Apache Sqoop, Luigi, Airflow (for orchestration) |
 
+## Non-HTTP Transports
+| Alternative Submission Method | Transport Mechanism | Example Free Server (Pi 1 default‑ready) | GitHub URL | License |
+|-------------------------------|---------------------|------------------------------------------|------------|---------|
+| FTP uploads | File Transfer Protocol | vsftpd | https://github.com/vsftpd/vsftpd | GPL-2.0 |
+| SFTP uploads | SSH File Transfer Protocol | Dropbear SFTP | https://github.com/mkj/dropbear | MIT-style |
+| Raw TCP sockets | Custom socket protocols | Netcat (listen mode) | https://github.com/openbsd/src/tree/master/usr.bin/nc | BSD |
+| UDP datagrams | Lightweight transport | BIND (DNS server) | https://github.com/isc-projects/bind9 | MPL-2.0 |
+| Bluetooth data transfer | Short‑range wireless | BlueZ stack | https://github.com/bluez/bluez | GPL-2.0 |
+| Email submission | SMTP transport | Exim | https://github.com/Exim/exim | GPL-2.0 |
+
 ## EDI
 ```
                  [ Open Source EDI Projects (Non-JS) ]
