@@ -126,6 +126,15 @@
 | Make data easy for smart robots to read | It takes a lot of work to get it ready | Robots might miss important feelings or meaning | You might have to fix things again and again |
 | Use robot-made stuff to teach more robots | Robots might copy mistakes | It gets hard to know who made what | It's tricky to check where things came from |
 
+## Tabular Data
+| Context | Cause of Table Resurgence | Human Benefit | LLM Limitations (specific user story) | Stack Overflow Tag URL |
+|---------|---------------------------|---------------|---------------------------------------|------------------------|
+| HTML Email | Inconsistent CSS support across clients | Reliable rendering | A user story: An LLM reads a nested "table" used for layout and mistakes decorative cells for actual data, producing a false "price list" from a newsletter. | https://stackoverflow.com/questions/tagged/html-email |
+| Markdown Docs | Expansion into technical specs, wikis, notebooks | Portable, version-controlled structured data | A user story: An LLM reads a Markdown table where one header is "Notes" and interprets free-form text as structured values, misclassifying commentary as configuration. | https://stackoverflow.com/questions/tagged/markdown |
+| Collaborative SaaS | Rise of grid-based apps (Smartsheet, Airtable, Notion databases) | Interactive spreadsheets as databases | A user story: An LLM reads an Airtable export where linked records are flattened, and assumes missing IDs mean "null values," misreporting project dependencies. | https://stackoverflow.com/questions/tagged/airtable |
+| Technical Specs | Need for clear comparisons and normalization | Side-by-side clarity | A user story: An LLM reads a compatibility matrix but ignores footnotes outside the table, wrongly concluding a feature is universally supported. | https://stackoverflow.com/questions/tagged/specifications |
+| LLM Bot | Reading structured tabular input directly | N/A (machine perspective) | A user story: An LLM reads a CSV with inconsistent headers ("OS", "Operating System") and treats them as separate fields, duplicating results in its output. | https://stackoverflow.com/questions/tagged/llm |
+
 ## What WOuld Jesus Do Hardware Requirements
 - Minimal viable deployment recommendations and required component sizes
   - Shared baseline components (subtotal)
