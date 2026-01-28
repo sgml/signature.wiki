@@ -192,3 +192,14 @@ jquery = '''$("[id=':r0:']")'''
 | ~5 | ColdFusion (Lucee) | Lucee provides open‑source releases, community support | Low | Single distribution path, fewer CVEs than Adobe ColdFusion, predictable maintenance model | https://dev.lucee.org | Lucee Association Switzerland (fork of Adobe ColdFusion by J.J. Allaire) |
 | ~4 | GnuCOBOL (Open Mainframe) | Open Mainframe Project maintains releases, community‑driven cadence | Low | Single open‑source compiler, legacy language modernized, low CVE exposure | https://community.openmainframeproject.org | Keisuke Nishida, Roger While |
 | ~3 | Lua | No formal LTS, community releases | Low | Developed in Brazil, single interpreter, lightweight ecosystem, very few CVEs | https://forum.lua.org | Roberto Ierusalimschy, Luiz Henrique de Figueiredo, Waldemar Celes |
+
+## Non-HTTP Client/Server Software
+| Alternative Submission Method | Transport Mechanism | Example Free Server/Browser (Pi 1 default‑ready) | GitHub URL | License |
+|-------------------------------|---------------------|--------------------------------------------------|------------|---------|
+| FTP uploads | File Transfer Protocol | vsftpd | https://github.com/vsftpd/vsftpd | GPL-2.0 |
+| SFTP uploads | SSH File Transfer Protocol | Dropbear SFTP | https://github.com/mkj/dropbear | MIT-style |
+| Raw TCP sockets | Custom socket protocols | Netcat (listen mode) | https://github.com/openbsd/src/tree/master/usr.bin/nc | BSD |
+| UDP datagrams | Lightweight transport | BIND (DNS server) | https://github.com/isc-projects/bind9 | MPL-2.0 |
+| Bluetooth data transfer | Short‑range wireless | BlueZ stack | https://github.com/bluez/bluez | GPL-2.0 |
+| Email submission | SMTP transport | Exim | https://github.com/Exim/exim | GPL-2.0 |
+| Browser with email support | SMTP/IMAP/POP3 integration | Dillo (lightweight browser with email client support) | https://github.com/dillo-browser/dillo | GPL-3.0 |
