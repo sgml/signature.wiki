@@ -1456,6 +1456,21 @@ Review design frameworks and methodologies
 * [Mobile Phone Repair](https://jobs.lever.co/computercare/72c4de31-a9e5-40c6-a5ae-ffbfe1bca8c0)
 * Extended Support for legacy code (angular, vue, drupal, jquery, backbone, IE11: https://learn.microsoft.com/en-us/lifecycle/faq/extended-security-updates)
 
+| Device | Certification | Cost | Certification URL |
+|--------|---------------|------|-------------------|
+| iPad | Apple Certified Technician (ACMT) via Apple Authorized Service Provider | ~$150–$300 per exam; annual renewal fees | https://training.apple.com/ |
+| iPhone | Apple Certified Technician (ACMT) via Apple Authorized Service Provider | ~$150–$300 per exam; annual renewal fees | https://training.apple.com/ |
+| MacBook | Apple Certified Technician (ACMT) via Apple Authorized Service Provider | ~$150–$300 per exam; annual renewal fees | https://training.apple.com/ |
+| Apple Watch | Apple Certified Technician (ACMT) via Apple Authorized Service Provider | ~$150–$300 per exam; annual renewal fees | https://training.apple.com/ |
+| iMac | Apple Certified Technician (ACMT) via Apple Authorized Service Provider | ~$150–$300 per exam; annual renewal fees | https://training.apple.com/ |
+| iPod Touch | Apple Certified Technician (ACMT) via Apple Authorized Service Provider | ~$150–$300 per exam; annual renewal fees | https://training.apple.com/ |
+| iPod | Apple Certified Technician (ACMT) via Apple Authorized Service Provider | ~$150–$300 per exam; annual renewal fees | https://training.apple.com/ |
+| Chromebook | WISE Certification (Level 1 & 2) | ~$50–$100 per level | https://wise-program.org/ |
+| Samsung Galaxy Phone | Samsung Certified Pro / Samsung Mobile Repair Essentials | ~$200–$400 depending on course | https://www.samsung.com/us/support/training/ |
+| Amazon Kindle | No official Amazon certification; third‑party repair training | N/A (varies by provider) | N/A |
+| Samsung Galaxy Tablet | Samsung Certified Pro / Samsung Mobile Repair Essentials | ~$200–$400 depending on course | https://www.samsung.com/us/support/training/ |
+| Samsung Galaxy Watch | Samsung Certified Pro / Samsung Mobile Repair Essentials | ~$200–$400 depending on course | https://www.samsung.com/us/support/training/ |
+
 ## AA/AS
 * kinesiology
 * photography
