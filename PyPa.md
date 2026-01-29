@@ -2696,6 +2696,16 @@ def session_scope(engine):
 ### Session Debugging
 * https://stackoverflow.com/questions/69307554/why-would-my-pytest-tests-hang-before-dropping-my-sqlalchemy-db
 
+### Runtime Debugging
+| Idiom | Example in Jinja Tests | Runtime / Compile Time | PEP URL |
+|-------|------------------------|------------------------|---------|
+| Duck typing / EAFP | Passing objects with only `__getitem__` or `__iter__` defined to simulate dict‑like behavior | Runtime | https://peps.python.org/pep-0020/ (EAFP principle in “Zen of Python”) |
+| Dynamic attribute injection | Creating dummy classes and assigning attributes at runtime (`obj.foo = "bar"`) | Runtime | https://peps.python.org/pep-0487/ (Simpler customization of class creation) |
+| Callable objects as filters | Using lambdas or callables (`lambda x: x.upper()`) as filters in environment setup | Runtime | https://peps.python.org/pep-0343/ (Context managers, callable idioms) |
+| Truthiness shortcuts | Relying on empty lists/dicts evaluating to `False` in conditionals | Runtime | https://peps.python.org/pep-0008/ (Style guide mentions truthiness idioms) |
+| Overriding `__getitem__` / `__iter__` | Custom mapping classes defined inline to mimic dict behavior | Runtime | https://peps.python.org/pep-0234/ (Iterators) |
+| Use of `__missing__` in dict subclasses | Subclassing dict to define `__missing__` for key resolution | Runtime | https://peps.python.org/pep-0462/ (Dict enhancements, `__missing__`) |
+
 ### Utils
 ```
 from collections import deque
