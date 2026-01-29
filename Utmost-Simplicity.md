@@ -666,6 +666,16 @@ w3c_table_related_paths:
 ## Simplest Accessibility Niche
 1. https://convergeaccessibility.com/2023/02/20/ask-ai-accessibility-overlays/
 
+## Simplest HTML Only Sites
+* https://gnu.org
+* https://drupal.org
+* https://fsf.org
+* https://libreplanet.org
+* https://www.xml.com
+* https://blog.craigslist.org
+* https://news.ycombinator.com
+* https://tech.yahoo.com
+
 ## Simplest FAQ
 1. https://c-faq.com/
 1. https://www.w3.org/Help/about-redesign
