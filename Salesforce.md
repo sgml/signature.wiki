@@ -9,6 +9,17 @@
 | Apache Ant               | Build automation | General build tool used with Salesforce metadata tasks | Free, open‑source |
 | Salesforce Migration Tool | Metadata migration | Deploy/retrieve metadata between Salesforce orgs using Ant scripts (ant-salesforce.jar) | Free, included with Salesforce |
 
+## Salesforce Auditing
+| Category | What Triggers the Limit | Salesforce Default Quota | HubSpot Default Quota | Soft or Hard Cap | Example User Story |
+|---------|--------------------------|---------------------------|------------------------|------------------|--------------------|
+| API Calls | Exceeding daily org API allocation | ~15000 calls/day baseline plus license multipliers | 100000 calls/day per app | Hard cap (requests blocked once exceeded) | A marketing team’s nightly ETL job fails when API calls exceed the daily quota, forcing them to reschedule data syncs. |
+| Concurrent Requests | Too many long running requests | 25 concurrent long running requests | HubSpot does not enforce concurrency caps | Hard cap (excess requests rejected) | A developer triggers multiple heavy SOQL queries at once; the 26th request is rejected until earlier ones finish. |
+| Apex Governor Limits | CPU, heap, SOQL, DML, callouts | CPU 10000 ms; SOQL 100; DML 150; Callouts 100 | Not applicable | Hard cap (uncatchable exceptions) | A custom Apex trigger loops through too many records, hitting the SOQL query limit and throwing a `System.LimitException`. |
+| Async Apex | Too many queued jobs | 250000 AsyncApexExecutions per 24h | Not applicable | Hard cap (jobs fail once exceeded) | A data migration queues thousands of batch jobs; once the async job limit is hit, new jobs are rejected. |
+| Bulk API | Too many batches/day or oversized batches | 15000 batches/day; 10000 records/batch | 10000 records per batch; 100 requests/10s | Hard cap (batch rejected) | An integration tries to upload 20,000 records in one batch; Salesforce rejects the batch for exceeding the record limit. |
+| Platform Events | Exceeding publish or delivery caps | 50000 event publishes/day | No equivalent | Hard cap (publishes blocked) | An IoT app publishes sensor events continuously; once the daily publish cap is reached, further events are blocked. |
+| Change Data Capture | Too many CDC events | 100000 events/day | Webhooks: 10000 deliveries/10s per app | Soft cap (throttling/delays applied) | A sales org enables CDC on multiple objects; when event volume spikes, delivery is throttled and delayed until capacity frees. |
+
 ## Simplicity
 ### Apex REST
 #### Test Code
