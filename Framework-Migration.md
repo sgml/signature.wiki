@@ -377,6 +377,16 @@ frameworks:
 * https://www.patterns.dev/vue/provide-inject/
 * https://github.com/vuejs/vue/issues/12667
 
+## Schema Based Dependencies
+| Aspect | Service Locator | RADICORE Framework | How it avoids DI | Radicore Data Dictionary Example | Postgres Equivalent to Radicore Schema | Python Equivalent Idiom (PEP Quote) |
+|--------|----------------|--------------------|------------------|----------------------------------|----------------------------------------|-------------------------------------|
+| Pattern Type | anti-pattern in DI | Full RAD framework | not using containers or injection mechanisms | automatically generates CRUD scripts | cust_id SERIAL PRIMARY KEY, name TEXT, address TEXT | Explicit is better than implicit. |
+| Dependency Handling | fetched at runtime | explicit via database schema | derived directly from schema metadata | cust_id, name, address drives form and validation code | cust_id SERIAL PRIMARY KEY, name VARCHAR(100), address VARCHAR(255) | In the face of ambiguity, refuse the temptation to guess.) |
+| Transparency | hidden inside locator lookups | visible in transaction scripts and schema | explicit in generated transaction scripts | field types, constraints, and relationships | order_id SERIAL PRIMARY KEY, cust_id INT REFERENCES customer(cust_id), total NUMERIC | Readability counts. |
+| Coupling | container API | database schema | anchoring logic in database definitions | order links to customer via foreign key | fk_customer FOREIGN KEY (cust_id) REFERENCES customer(cust_id) | Special cases aren't special enough to break the rules. |
+| Testing | must configure locator | schema-driven mocks | schema-driven artifacts | mocked to simulate different table states | INSERT INTO customer ... with test data | Errors should never pass silently. |
+| Philosophy | obscures design | database-first | "no DI needed" — schema drives everything | validation rules, e.g. email regex | email_chk CHECK (email ~* '^[^@]+@[^@]+$') | Simple is better than complex. |
+
 ## Decoupling a component from Nuxt to Vue for JSFiddle
 ```
 # Step 1: Extract the Vue Component
