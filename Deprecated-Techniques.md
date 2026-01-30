@@ -1895,6 +1895,9 @@ jtidy.jar -config config.txt foo.html
 
 >Hibernate, Spring, Struts, and other frameworks reveal Java's deficiencies rather than its strengths. A future platform shouldn't need a cacophony of frameworks just to do the basics.
 
+## httpd
+* https://httpd.apache.org/docs/current/developer/modguide.html#handling
+* https://www.domainindia.com/client/knowledgebase/642/Mastering-HTTPD-Configurations-and-Custom-HTTPD-Configurations-in-DirectAdmin-A-Comprehensive-Guide.html
 
 ## SSI
 Use FilesMatch and SetHandler and put this in .htaccess instead of httpd.conf:
