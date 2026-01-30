@@ -3116,6 +3116,62 @@ CREATE TABLE rollbacks (
 -- If mismatch, INSERT INTO rollbacks (frame, reason, corrected_state) ...
 ```
 
+## Constructor Injection
+```
+from injector import Injector, inject, Module, singleton, Binder
+import inspect
+
+class ConstructorOnlyInjector(Injector):
+    def get(self, interface):
+        # Prevent direct service locator usage
+        if interface is Injector or interface is ConstructorOnlyInjector:
+            raise RuntimeError("Service Locator anti-pattern: cannot inject the Injector itself.")
+        return super().get(interface)
+
+    def create_object(self, cls):
+        # Inspect constructor for @inject usage
+        init = cls.__init__
+        if not getattr(init, '__inject__', False):
+            raise RuntimeError(
+                f"{cls.__name__} must use constructor injection (@inject on __init__)."
+            )
+
+        # Ensure no other methods are decorated with @inject
+        for name, method in inspect.getmembers(cls, predicate=inspect.isfunction):
+            if name != '__init__' and getattr(method, '__inject__', False):
+                raise RuntimeError(
+                    f"{cls.__name__}.{name} uses method injection, which is disallowed."
+                )
+
+        return super().create_object(cls)
+
+# Example usage
+class Config:
+    pass
+
+class App:
+    @inject
+    def __init__(self, config: Config):
+        self.config = config
+
+class BadApp:
+    @inject
+    def some_method(self, config: Config):
+        self.config = config
+
+if __name__ == "__main__":
+    injector = ConstructorOnlyInjector()
+    injector.binder.bind(Config, to=Config(), scope=singleton)
+
+    app = injector.get(App)       # works
+    bad = injector.get(BadApp)    # raises RuntimeError
+```
+
+### References: 
+* https://stackoverflow.com/questions/3108023/passing-dependencies-of-dependencies-using-manual-constructor-injection-in-python 
+* https://softwareengineering.stackexchange.com/questions/421212/dependency-injection-using-method-injection-vs-constructor-injection
+* https://gist.github.com/mahmoodkhan/038a5358e96323dfe532bff690a1724c
+
 ##  Dependency vs Metadata
 
 | Aspect | Service Locator (Smalltalk perspective) | RADICORE Framework | How it avoids DI | Radicore Data Dictionary Example | Postgres Equivalent to Radicore Schema | Python Equivalent Idiom (PEP Quote) |
