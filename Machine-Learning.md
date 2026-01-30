@@ -879,6 +879,20 @@ create_llm_with_bad_quality_data:
 | Accessibility & internationalization blogs | High        | Sparse coverage of niche accessibility standards; difficulty applying region-specific regulations consistently | Proprietary compliance databases (WCAG audits, ISO standards) offer authoritative detail missing in LLM data |
 | Policy & institutional analysis blogs | High            | Weakness in synthesizing nuanced legal/political frameworks; risk of oversimplification or bias | Proprietary think-tank archives and legal databases provide depth and accuracy beyond LLM general text |
 
+### Extension API Limitations
+| [Training Area](https://arxiv.org/abs/2305.18290) | [SSI Model (0–100)](https://arxiv.org/abs/2105.00806) | [Custom Apache httpd Directives Model (0–100)](https://arxiv.org/abs/1405.6762) |
+|---------------------------------------------------|--------------------------------------------------------|----------------------------------------------------------------------------------|
+| Domain Scope Complexity | 10 | 95 |
+| Data Availability | 5 | 98 |
+| Grammar / Syntax Complexity | 15 | 90 |
+| Context / Nesting Depth | 10 | 97 |
+| Directive Interaction Complexity | 20 | 95 |
+| Safety Rule Modeling | 25 | 92 |
+| Error Pattern Variety | 15 | 88 |
+| Fine‑Tuning Difficulty | 20 | 97 |
+| PR Review Reasoning Difficulty | 30 | 94 |
+| Risk of Misinterpretation | 10 | 93 |
+
 ### Runtime Limitations
 | Limitation                                            | Description                                                                                   | Reference URL                                               |
 |--------------------------------------------------------|-----------------------------------------------------------------------------------------------|-------------------------------------------------------------|
