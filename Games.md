@@ -3681,3 +3681,26 @@ Distance is danger, proximity is safety.
 | Left Stick    | Movement                            | Movement                            | NCD (No Core Difference) |
 | Right Stick   | Camera                              | Camera / Lock‑On                    | FCL (Free vs Cinematic Lock‑On) |
 | Options       | Pause / Menu                        | Pause / Menu                        | NCD (No Core Difference) |
+
+## N-Puzzle
+This is the family of puzzles where:
+
+* You cut a single image into N tiles.
+
+* Remove one tile to create an empty space.
+
+* Slide tiles around until the image is restored.
+
+* This is the canonical strict‑grid sliding image reconstruction game.
+
+* Each tile is a literal piece of the picture.
+
+* Tiles can be drawn as background blocks or playfield graphics.
+
+* Sliding can be instantaneous tile‑swaps in memory.
+
+* Even a 40×40 image cut into 16 tiles still works.
+
+* The logic is the same whether it’s plastic tiles or pixels.
+
+* Only one tile moves at a time, and only into the empty space.
