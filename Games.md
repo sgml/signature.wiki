@@ -3704,3 +3704,8 @@ This is the family of puzzles where:
 * The logic is the same whether it’s plastic tiles or pixels.
 
 * Only one tile moves at a time, and only into the empty space.
+
+### Others
+* Maze Craze (Atari)
+* Slot Machine (Atari)
+* Checkers (Fairchild Channel F)
