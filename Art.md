@@ -891,3 +891,91 @@ sounder:
 * https://www.gunviolencearchive.org/incident/3197457
 * https://www.gunviolencearchive.org/incident/3201716
 * https://www.gunviolencearchive.org/incident/3199019
+
+## Pre-1920
+# New Orleans-Origin Early Jazz Timeline (1900–1920)
+# Criteria: A1 + D2, New Orleans only, non-opera, early jazz and proto-jazz
+
+## 1900
+Just a Closer Walk With Thee  
+Traditional New Orleans spiritual; circulating in Black churches and brass-band funerals by 1900.
+
+## 1901
+We Shall Walk Through the Streets of the City  
+Traditional New Orleans hymn; established in early brass-band repertoire.
+
+## 1902
+Joe Avery's Blues  
+Traditional New Orleans parade tune; used in second-line contexts in the early 1900s.
+
+## 1903
+Didn't He Ramble  
+Traditional New Orleans street-band favorite; oral tradition places it in use by 1903.
+
+## 1904
+Eh La Bas  
+Traditional Creole song adapted into early jazz performance; circulating in New Orleans by the early 1900s.
+
+## 1905
+Just a Little While to Stay Here  
+Traditional New Orleans spiritual; widely used in early jazz funerals and second-line processions by the mid-1900s.
+
+## 1906
+We'll Understand It Better By and By  
+Traditional gospel hymn adopted into New Orleans brass-band repertoire; circulating in the city by the mid-1900s.
+
+## 1907
+Flee as a Bird  
+Traditional hymn adapted into slow-drag funeral style; documented in early New Orleans brass-band practice by this period.
+
+## 1908
+High Society  
+Composed by Porter Steele (1901), but transformed into a New Orleans clarinet showcase by 1908; became a defining early-jazz standard in the city.
+
+## 1909
+Careless Love  
+Traditional New Orleans blues; oral history places it in Storyville well before publication; widely performed by local musicians by 1909.
+
+## 1910
+Make Me a Pallet on the Floor  
+Traditional New Orleans blues; associated with Storyville pianists including Tony Jackson; circulating in the city by 1910.
+
+## 1911
+The Bucket's Got a Hole in It  
+Traditional New Orleans blues; circulating among Storyville musicians by the early 1910s.
+
+## 1912
+Frog-I-More Rag  
+Attributed to Jelly Roll Morton; oral history places its creation around 1912 in New Orleans before later publication.
+
+## 1913
+Winin' Boy Blues  
+Jelly Roll Morton's autobiographical blues; Morton places its origin in New Orleans brothels and barrelhouses around 1913.
+
+## 1914
+St. Louis Blues  
+Composed by W. C. Handy, but adopted and transformed by New Orleans musicians; a core local jazz piece by 1914.
+
+## 1915
+Ory's Creole Trombone  
+Composed by Kid Ory; widely performed in New Orleans before its later recording; origin placed around 1915.
+
+## 1916
+Tiger Rag  
+Developed collectively by New Orleans musicians; circulating in local bands before the Original Dixieland Jass Band popularized it later.
+
+## 1917
+Original Dixieland One-Step  
+Created within the New Orleans dance-band tradition; performed in the city before its first commercial recording in 1917.
+
+## 1918
+Panama  
+A New Orleans favorite among dance bands; used as a vehicle for improvisation and widely played in the city by 1918.
+
+## 1919
+Buddy Bolden's Blues (I Thought I Heard Buddy Bolden Say)  
+Attributed to the Bolden-era repertoire; circulating in New Orleans musician circles by the late 1910s.
+
+## 1920
+Milneburg Joys  
+Associated with New Orleans musicians performing around Lake Pontchartrain; origin placed around 1920 in local band tradition.
