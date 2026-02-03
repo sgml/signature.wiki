@@ -1698,6 +1698,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And you will see every community kneeling down. Every community will be called to its Book (of record). Today you will be recompensed for what you used to do.
 
+>Then We will surely extract from every sect those of them who were worst against the Most Merciful in insolence.
+
 >your Lord is swift in penalty; but indeed, He is Forgiving and Merciful.
 
 >In long-suffering is prosperity
@@ -2703,6 +2705,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Some people are like seed along the path, where the word is sown
 
 >The cause is only against the ones who wrong the people and tyrannize upon the earth without right.
+
+>his soldiers pursued them in tyranny and enmity until, when drowning overtook him
 
 >do not invalidate your deeds
 
