@@ -13,6 +13,114 @@
 | YUI Compressor | 2006          | 2013         | https://github.com/yui/yuicompressor |
 | YUITest        | 2007          | 2014         | https://github.com/yui/yuitest |
 
+## Language Server Protocol
+```
+┌──────────────────────────────────────────────────────────────┐
+│                        B4 LSP ADOPTION                        │
+│                 (Community LSP Real‑World Usage)              │
+└──────────────────────────────────────────────────────────────┘
+
+TIER S — EXTREMELY HIGH ADOPTION
+---------------------------------------------------------------
+    ┌───────────────┐
+    │     Lua        │  ← lua-language-server (global usage)
+    ├───────────────┤
+    │    Haskell     │  ← haskell-language-server (HLS)
+    ├───────────────┤
+    │     Ruby       │  ← solargraph (Rails ecosystem)
+    └───────────────┘
+
+
+TIER A — HIGH ADOPTION
+---------------------------------------------------------------
+    ┌────────────────┐
+    │    Elixir       │  ← elixir-ls
+    ├────────────────┤
+    │     OCaml       │  ← ocamllsp
+    ├────────────────┤
+    │     Erlang      │  ← erlang_ls
+    ├────────────────┤
+    │     Racket      │  ← racket-langserver
+    ├────────────────┤
+    │     Gleam       │  ← gleam-language-server
+    ├────────────────┤
+    │    Fortran      │  ← fortls
+    ├────────────────┤
+    │     COBOL       │  ← VS Code COBOL ecosystem
+    ├────────────────┤
+    │    XQuery       │  ← OxygenXML + XML LSPs
+    └────────────────┘
+
+
+TIER B — MODERATE ADOPTION
+---------------------------------------------------------------
+    ┌────────────────┐
+    │      Ada        │
+    ├────────────────┤
+    │      Tcl        │
+    ├────────────────┤
+    │    XSLT 2.0     │
+    ├────────────────┤
+    │    XSLT 1.0     │
+    ├────────────────┤
+    │     Haxe        │
+    ├────────────────┤
+    │  Objective‑C    │  ← via clangd, but not Obj‑C‑specific
+    ├────────────────┤
+    │  ColdFusion     │
+    ├────────────────┤
+    │    Lucee        │
+    ├────────────────┤
+    │    Delphi       │
+    └────────────────┘
+
+
+TIER C — LOW ADOPTION
+---------------------------------------------------------------
+    ┌────────────────┐
+    │    Clojure      │  ← clojure-lsp exists but adoption low
+    ├────────────────┤
+    │      Raku       │
+    ├────────────────┤
+    │      Awk        │
+    ├────────────────┤
+    │      YAML       │  ← schema-based, not language-intelligent
+    ├────────────────┤
+    │      XML        │  ← same as YAML
+    ├────────────────┤
+    │   PostScript    │
+    ├────────────────┤
+    │     XPath       │
+    └────────────────┘
+
+
+TIER D — MINIMAL / NO ADOPTION
+---------------------------------------------------------------
+    ┌────────────────┐
+    │     DSSSL       │
+    ├────────────────┤
+    │    GNU APL      │
+    ├────────────────┤
+    │     GNU bc      │
+    ├────────────────┤
+    │     GNU m4      │
+    ├────────────────┤
+    │     GNU sed     │
+    ├────────────────┤
+    │     FoxPro      │
+    ├────────────────┤
+    │    Uniface      │
+    ├────────────────┤
+    │      VBA        │
+    ├────────────────┤
+    │     JScript     │
+    ├────────────────┤
+    │      IDL        │
+    ├────────────────┤
+    │  ActionScript   │ (1/2/3)
+    └────────────────┘
+```
+
 ## Simple to Complex
 
 | Language              | Complexity Rank | Why It Is Ranked Here |
