@@ -3682,7 +3682,7 @@ Distance is danger, proximity is safety.
 | Right Stick   | Camera                              | Camera / Lock‑On                    | FCL (Free vs Cinematic Lock‑On) |
 | Options       | Pause / Menu                        | Pause / Menu                        | NCD (No Core Difference) |
 
-## N-Puzzle
+## N-Puzzle/Sliding Puzzle
 This is the family of puzzles where:
 
 * You cut a single image into N tiles.
@@ -3709,3 +3709,7 @@ This is the family of puzzles where:
 * Maze Craze (Atari)
 * Slot Machine (Atari)
 * Checkers (Fairchild Channel F)
+* Cars - Spot the Difference (Adobe Flash)
+* Escape from the Mindmaster (Colecovision)
+* The Impossible Quiz (Splapp‑Me‑Do)
+* Incredibots (Adobe Flash)
