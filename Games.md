@@ -1,4 +1,12 @@
+>if you do not buy it, sell it as a game
+
 ## Tetris+Galaxian
+
+* enemy_projectile destroys single block of piece or stack
+* destroyed block creates "junk fragment" that falls independently
+* clearing a line damages all enemies in that row's horizontal span
+* if enemy reaches stack top → instant loss
+* if player clears 4 lines at once → wipes entire enemy wave
 
 ## ASCII
 * https://ascii.co.uk/animated-art/retro-games-lemmings-animated-ascii-art.html
