@@ -3181,4 +3181,241 @@ if __name__ == "__main__":
 | Transparency | The object’s protocol doesn’t reveal its collaborators; you must read the message sends to the locator to know what’s required. | Dependencies visible in transaction scripts and schema | RADICORE makes dependencies explicit in generated transaction scripts. | Data dictionary entry shows field types, constraints, and relationships. | CREATE TABLE order (order_id SERIAL PRIMARY KEY, cust_id INT REFERENCES customer(cust_id), total NUMERIC); | PEP 20: `Readability counts.` |
 | Coupling | Objects become coupled to the locator’s protocol, much like coupling to the global Smalltalk SystemDictionary. | Coupling to database schema, but framework is consistent | Avoids coupling to DI frameworks by anchoring logic in database definitions. | Example: order table links to customer via foreign key; RADICORE generates navigation automatically. | ALTER TABLE order ADD CONSTRAINT fk_customer FOREIGN KEY (cust_id) REFERENCES customer(cust_id); | PEP 20: `Special cases aren't special enough to break the rules.` |
 | Testing | Configuration is driven by environment variables; objects read values at runtime instead of mocks, similar to how Smalltalk images rely on global settings. | Easier (tests can use schema-driven mocks) | Tests rely on schema-driven artifacts, not DI setup. | Schema metadata can be mocked to simulate different table states. | Use INSERT INTO customer ... with test data; Postgres schema enforces constraints automatically. | PEP 20: `Errors should never pass silently.` |
-| Philosophy | Convenience through indirection, but at the cost of clarity — reminiscent of relying on globals in Smalltalk rather than explicit collaboration. | Pragmatic, database-first, avoids DI complexity | RADICORE’s philosophy is "no DI needed" — schema drives everything. | Example: Data dictionary entry defines validation rules (e.g., email must match regex). | ALTER TABLE customer ADD CONSTRAINT email_chk CHECK (email ~* '^[^@]+@[^@]+$'); | PEP 20: `Simple is better than complex.` |
+| Philosophy | Convenience through indirection, but at the cost of clarity — reminiscent of relying on globals in Smalltalk rather than explicit collaboration. | Pragmatic, database-first, avoids DI complexity | RADICORE's philosophy is "no DI needed" — schema drives everything. | Example: Data dictionary entry defines validation rules (e.g., email must match regex). | ALTER TABLE customer ADD CONSTRAINT email_chk CHECK (email ~* '^[^@]+@[^@]+$'); | PEP 20: `Simple is better than complex.` |
+
+## Dumps
+### Env
+```
+import os
+
+# ============================================================
+# DECLARATIVE ENVIRONMENT VARIABLE DEFINITIONS
+# ============================================================
+
+ENV_VARS = [
+    # ---- CORE AWS SETTINGS ----
+    {
+        "name": "AWS_REGION",
+        "comment": "Region your code thinks it's running in"
+    },
+    {
+        "name": "AWS_ACCESS_KEY_ID",
+        "comment": "Mock or real AWS access key (task role or local dev)"
+    },
+    {
+        "name": "AWS_SECRET_ACCESS_KEY",
+        "comment": "Mock or real AWS secret key (task role or local dev)"
+    },
+    {
+        "name": "AWS_SESSION_TOKEN",
+        "comment": "Session token for temporary AWS credentials"
+    },
+
+    # ---- RUNTIME IDENTIFICATION ----
+    {
+        "name": "AWS_EXECUTION_ENV",
+        "comment": "Identifies runtime: AWS_Lambda_*, AWS_ECS_FARGATE, AWS_ECS_EC2"
+    },
+
+    # ---- ECS METADATA ----
+    {
+        "name": "ECS_CONTAINER_METADATA_URI_V4",
+        "comment": "Metadata endpoint for ECS/Fargate tasks"
+    },
+
+    # ---- LAMBDA-SPECIFIC ----
+    {
+        "name": "AWS_LAMBDA_FUNCTION_NAME",
+        "comment": "Lambda function name (if running in Lambda)"
+    },
+    {
+        "name": "AWS_LAMBDA_LOG_GROUP_NAME",
+        "comment": "CloudWatch log group for Lambda"
+    },
+    {
+        "name": "AWS_LAMBDA_LOG_STREAM_NAME",
+        "comment": "CloudWatch log stream for Lambda"
+    },
+
+    # ---- APPLICATION CONFIG ----
+    {
+        "name": "QUEUE_URL",
+        "comment": "Example: SQS queue URL for worker loops"
+    },
+    {
+        "name": "LOG_LEVEL",
+        "comment": "Application log level (DEBUG, INFO, etc.)"
+    },
+]
+
+
+# ============================================================
+# FUNCTIONS
+# ============================================================
+
+def list_declared_env_vars():
+    """
+    Print the declarative list of environment variables with comments.
+    """
+    print("=== DECLARED ENVIRONMENT VARIABLES ===")
+    for item in ENV_VARS:
+        name = item["name"]
+        comment = item["comment"]
+        value = os.environ.get(name, "<not set>")
+        print(f"{name} = {value}    # {comment}")
+    print()
+
+
+def list_actual_env_vars():
+    """
+    Print all actual environment variables visible to the process.
+    """
+    print("=== ACTUAL ENVIRONMENT VARIABLES ===")
+    for key, value in os.environ.items():
+        print(f"{key}={value}")
+    print()
+
+
+# ============================================================
+# MAIN
+# ============================================================
+
+if __name__ == "__main__":
+    list_declared_env_vars()
+    list_actual_env_vars()
+```
+
+## Tests
+### Pytest /UnitTest Toggle
+```
+# ============================================================
+# TEST ADAPTER PATTERN (PYTEST ↔ UNITTEST)
+# ============================================================
+"""
+We provide a small adapter layer so the same inline tests can run
+under either pytest or unittest without modification.
+
+The adapter exposes a single function:
+
+    assert_equal(a, b, message)
+
+Internally, it chooses the correct assertion mechanism based on
+which framework is active.
+
+Detection rules:
+- If pytest is imported, use pytest-style assertions.
+- Otherwise, fall back to unittest.TestCase assertions.
+
+This keeps the test code framework-agnostic.
+"""
+
+# Attempt to detect pytest
+try:
+    import pytest  # noqa: F401
+    _USING_PYTEST = True
+except Exception:
+    _USING_PYTEST = False
+
+# Prepare unittest fallback
+import unittest
+_unittest_case = unittest.TestCase()
+
+
+def assert_equal(a, b, message=""):
+    """
+    Adapter assertion:
+    - Under pytest: rely on Python's built-in assert (pytest rewrites it)
+    - Under unittest: use TestCase.assertEqual
+    """
+    if _USING_PYTEST:
+        # pytest rewrites assert statements to provide rich introspection
+        assert a == b, message
+    else:
+        # unittest requires explicit method calls
+        _unittest_case.assertEqual(a, b, message)
+
+# Usage
+# assert_equal(os.environ["AWS_REGION"], "test-region", "AWS_REGION override failed")
+```
+
+### Injector Pattern for Pytest/Unittest Toggle
+```
+# ============================================================
+# TEST ADAPTER PATTERN USING PYTHON INJECTOR
+# ============================================================
+"""
+We now replace the earlier if/else detection with a proper Adapter
+Pattern implemented using the python-injector library.
+
+The idea:
+
+1. Define an abstract AssertionBackend interface.
+2. Provide two concrete implementations:
+      - PytestAssertionBackend
+      - UnittestAssertionBackend
+3. Use Injector to bind the correct backend at runtime.
+4. Expose a single function: assert_equal(a, b, message)
+
+This keeps the test code framework-agnostic and clean.
+"""
+
+from injector import Injector, Module, provider, singleton
+import unittest
+
+# ---- 1. Abstract interface ----
+
+class AssertionBackend:
+    """Abstract interface for assertion behavior."""
+    def assert_equal(self, a, b, message=""):
+        raise NotImplementedError
+
+
+# ---- 2. Concrete implementations ----
+
+class PytestAssertionBackend(AssertionBackend):
+    """Uses pytest's rewritten assert statements."""
+    def assert_equal(self, a, b, message=""):
+        assert a == b, message
+
+
+class UnittestAssertionBackend(AssertionBackend):
+    """Uses unittest.TestCase assertions."""
+    _case = unittest.TestCase()
+
+    def assert_equal(self, a, b, message=""):
+        self._case.assertEqual(a, b, message)
+
+
+# ---- 3. Injector module that selects backend ----
+
+class TestFrameworkModule(Module):
+    """
+    Chooses the assertion backend based on import availability.
+    This is the Adapter Pattern: the client code never knows
+    which backend is active.
+    """
+    @provider
+    @singleton
+    def provide_assertion_backend(self) -> AssertionBackend:
+        try:
+            import pytest  # noqa: F401
+            return PytestAssertionBackend()
+        except Exception:
+            return UnittestAssertionBackend()
+
+
+# ---- 4. Build injector and expose unified function ----
+
+_injector = Injector([TestFrameworkModule()])
+_assert_backend = _injector.get(AssertionBackend)
+
+def assert_equal(a, b, message=""):
+    """
+    Unified assertion function.
+    Delegates to whichever backend Injector selected.
+    """
+    _assert_backend.assert_equal(a, b, message)
+
+# Usage
+# assert_equal(os.environ["AWS_REGION"], "test-region", "AWS_REGION override failed")
+```
