@@ -1144,6 +1144,10 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >You made us lifeless twice and gave us life twice, and we have confessed our sins. So is there to an exit any way
 
+>Indeed, the Hour is coming - I almost conceal it - so that every soul may be recompensed according to that for which it strives.
+
+>So do not let one avert you from it who does not believe in it and follows his desire, for you [then] would perish.
+
 >Those will be given their reward twice for what they patiently endured and [because] they avert evil through good, and from what We have provided them they spend
 
 >And give to the orphans their properties and do not substitute the defective [of your own] for the good [of theirs]. And do not consume their properties into your own. Indeed, that is ever a great sin.
