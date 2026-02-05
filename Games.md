@@ -3720,4 +3720,49 @@ This is the family of puzzles where:
 * Cars - Spot the Difference (Adobe Flash)
 * Escape from the Mindmaster (Colecovision)
 * The Impossible Quiz (Splapp‑Me‑Do)
-* Incredibots (Adobe Flash)
+* Baseball (Tiger Electronics)
+
+## Tiger Electronics
+```
+          +-----------------------------+
+          |       GAME LOOP START       |
+          +-----------------------------+
+                       |
+                       v
+        [01] READ BUTTON (≈ 4 ops)
+        ; reads the single input and normalizes it
+        ; cost reflects debounce + state latch
+                       |
+                       v
+        [02] UPDATE PLAYER LANE (≈ 6 ops)
+        ; cycles L→M→R→L with a delayed hop animation
+        ; includes lane index increment + wraparound
+                       |
+                       v
+        [03] MOVE HAZARD ONE STEP (≈ 5 ops)
+        ; shifts the active hazard one row closer
+        ; constant-speed slide, no acceleration logic
+                       |
+                       v
+        [04] DRAW LCD SEGMENTS (≈ 7 ops)
+        ; updates player + hazard segments
+        ; includes clearing previous frame + lighting new ones
+                       |
+                       v
+        [05] CHECK COLLISION (≈ 3 ops)
+        ; compares player lane vs hazard lane at final row
+        ; late hops fail because hop delay > hazard arrival window
+                       |
+                       v
+        [06] BRANCH: COLLISION? (≈ 2 ops)
+        ; simple conditional jump based on comparison flag
+                 /             \
+                v               v
+        +---------------+   +----------------+
+        |  GAME OVER    |   |   LOOP AGAIN   |
+        |  (≈ 10 ops)   |   |   (≈ 1 op)     |
+        ; plays beep    |   ; unconditional jump to start
+        ; flashes LCD   |   ; Tiger loops are tight
+        ; resets state  |
+        +---------------+   +----------------+
+```
