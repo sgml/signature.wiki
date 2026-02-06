@@ -10,6 +10,15 @@
 | Platform expansion    | Targeted J2EE servers and .NET frameworks                                     | Extended CFML beyond ColdFusion’s native runtime                              | High (multiple runtime branches) |
 | Custom tag support    | Re‑implemented `<CFINCLUDE>` and custom tag execution pipelines               | Preserved developer workflows without needing original internals              | Medium‑High (nested execution flows) |
 
+## Longevity
+| Big Idea                     | Easy, Kinder Meaning                          |
+|------------------------------|-----------------------------------------------|
+| CFML stayed in its lane | It did the things it was good at             |
+| Tags work for simple actions | Tags are great when you do one quick thing    |
+| Tags don't work for big systems | Tags get confused when things never stop     |
+| CFML picked the determinism and idempotency  | It chose jobs that fit its tag style          |
+| It outlasted the competition        | It stayed where it could do a good job        |
+
 ## References
 * https://www.bennadel.com/blog/3682-installing-user-defined-functions-udf-as-an-extension-for-built-in-functions-bif-in-lucee-5-3-2-77.htm
 * https://blogs.msdn.microsoft.com/mihansen/2017/08/10/running-coldfusion-in-azure-webapp/
