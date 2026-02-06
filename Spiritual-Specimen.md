@@ -995,6 +995,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >like ashes which the wind blows forcefully on a stormy day; they are unable [to keep] from what they earned a [single] thing. That is what is extreme error.
 
+>plant growth pleases the tillers; then it dries and you see it turned yellow; then it becomes [scattered] debris. And in the Hereafter is severe punishment and forgiveness
+
 >But they have taken besides Him gods which create nothing, while they are created, and possess not for themselves any harm or benefit and possess not [power to cause] death or life or resurrection.
 
 >They are almost on the verge of assaulting those who recite to them Our verses
