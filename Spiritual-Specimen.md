@@ -1894,6 +1894,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Do not be indolent when zeal is required
 
+>dissolution of your oaths
+
+>your hearts have deviated. But if you cooperate against him - then indeed
+
 >They all are disappointed with a people that doesn't help them, who give no assistance and no advantage, only disappointment and disgrace.
 
 >So woe to those who pray [But] who are heedless of their prayer Those who make show [of their deeds] And withhold [simple] assistance.
