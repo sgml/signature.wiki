@@ -1,7 +1,16 @@
-## Simplicity
+## Different types of test fixtures
+| Type  | What it is | How it behaves for this function | When you'd use it |
+|-------|------------|----------------------------------|-------------------|
+| Mock  | A spy that records calls and lets you assert interactions | You patch the function and assert it was called with the right args | When you only care *that* the notification was triggered |
+| Stub  | A minimal replacement that returns a fixed value and does nothing else | You replace the function with a lambda or simple function that returns None | When the handler expects the function to exist but you don’t care about call assertions |
+| Fake  | A lightweight working implementation with simplified logic | You implement a tiny version that pretends to queue a notification (e.g., append to a list) | When you want to simulate behavior without hitting DB, queues, or side‑effects |
+
+## Test Simplicity
 * Don't write a test when generating an email in an exception block will do
 * Don't write a mock when just creating a dictionary of the data you expect will do
 * Don't write a class when writing a util method will do
+* Write a stub to create no-ops for side-effects that need not be tested
+* Write a fake to create an argument checker that ensures the state passed to a method is what you expected
 * Use sqlite when [pandas](https://news.ycombinator.com/item?id=26048314) is write-only
 
 ## Low-Level
