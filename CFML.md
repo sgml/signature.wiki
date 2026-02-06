@@ -16,7 +16,7 @@
 | CFML stayed in its lane | It did the things it was good at             |
 | Tags work for simple actions | Tags are great when you do one quick thing    |
 | Tags don't work for big systems | Tags get confused when things never stop     |
-| CFML picked the determinism and idempotency  | It chose jobs that fit its tag style          |
+| CFML picked determinism and idempotency  | It chose jobs that fit its tag style          |
 | It outlasted the competition        | It stayed where it could do a good job        |
 
 ## References
