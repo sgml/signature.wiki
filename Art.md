@@ -7,6 +7,13 @@
 
 >Facts themselves cannot be copyrighted. Copyright does not extend to facts, ideas, systems, or methods of operation. Original expressions are the prerequesite.
 
+## Structured Prose
+| Format | Date Range | Hemisphere | Strict Limit Type | Definition |
+|--------|------------|------------|-------------------|------------|
+| Drabble Family (Drabble + Double Drabble) | 1980s | North | Exact word count | A microfiction form requiring either exactly 100 words (drabble) or exactly 200 words (double drabble), emphasizing precision and constraint. |
+| Ultra‑Short Story Forms (55‑Word + Six‑Word) | 1920s–1987 | North | Exact word + line count | Extremely short narrative formats: six‑word stories convey an idea in exactly six words, while 55‑word stories require exactly 55 words and ≤7 lines with a full narrative arc. |
+| Izibongo (Southern African Praise Poetry) | Pre‑1900 | South | Strict line/breath limits | A traditional praise‑poetry form using fixed breath‑line units and culturally defined length constraints, performed in Southern Africa before 1900. |
+
 ## Reality R&B
 * Bobby Womack: Facts of Life
 * Bobby Womack: Understanding
