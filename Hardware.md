@@ -272,6 +272,13 @@ https://www.instructables.com/id/How-to-Replace-a-Fluorescent-Tube-with-an-ETL-A
 1. https://electronics.stackexchange.com/questions/404238/how-do-universal-ir-remote-codes-work
 1. https://www.appsapk.com/ir-universal-remote/
 
+## Tiger Electronics
+* https://www.gamestop.com/toys-games/electronic-toys/products/tiger-electronics-x-men-edition/213351.html
+* https://www.gamestop.com/toys-games/electronic-toys/products/spider-man-tiger-electronic-game/263474.html
+* https://gizmodo.com/hasbro-is-bringing-back-tiger-electronics-handheld-lcd-1841794271
+* https://wheeljackslab.com/blog/a-retrospective-on-tiger-electronics
+* https://poshmark.com/search?query=%22Tiger%20Electronics%22&brand%5B%5D=Tiger%20Electronics
+
 ## HTPC
 
 1. R7 350 
