@@ -616,6 +616,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >He penalized them with hypocrisy in their hearts until the Day
 
+>Except for those who believe and do righteous deeds. For them is a reward uninterrupted.
+
 >when you are disengaged, then work hard
 
 >seek help through patience and prayer, and indeed, it is difficult except for the humbly submissive
@@ -2719,6 +2721,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Some people are like seed along the path, where the word is sown
 
 >The cause is only against the ones who wrong the people and tyrannize upon the earth without right.
+
+>whose oil would almost glow even if untouched by fire. Light upon light.
 
 >his soldiers pursued them in tyranny and enmity until, when drowning overtook him
 
