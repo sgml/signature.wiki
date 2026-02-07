@@ -527,6 +527,20 @@ Shared Models (Overlap Zone):
 | Symbolic stipends | Highlighted in scholarship, often framed in soft law instruments. | https://www.law.nyu.edu/sites/default/files/Anne%20van%20Aaken%20and%20Betul%20Simsek%20-%20Rewarding%20in%20International%20Law.pdf |
 | Honorific grants | Examples include UN prizes and academic honors. | https://unesdoc.unesco.org/ark:/48223/pf0000375747.pdf |
 
+## Grants for Seniors
+
+| Grant / Program | Funder | Who It’s For | Merit Criteria | URL |
+|-----------------|--------|--------------|----------------|-----|
+| AARP Purpose Prize | AARP | Individuals age 50+ creating social impact | Demonstrated impact, innovation, leadership | https://www.aarp.org/aarp-foundation/our-work/purpose-prize |
+| AARP Andrus Award for Community Service | AARP | Individuals age 50+ with exceptional volunteer service | Documented community benefit and leadership | https://www.aarp.org/about-aarp/andrus-award |
+| NEA Individual Artist Fellowships | National Endowment for the Arts | Senior artists (no upper age limit; many awardees 60+) | Artistic excellence, originality, portfolio strength | https://www.arts.gov/grants |
+| NEH Fellowships and Public Scholars | National Endowment for the Humanities | Senior scholars, writers, historians | Quality of proposal, contribution to humanities, track record | https://www.neh.gov/grants |
+| Senior Planet Digital Creativity Awards | Older Adults Technology Services (OATS) | Seniors producing digital media, art, or tech projects | Creativity, technical skill, originality | https://seniorplanet.org |
+| PEN America Literary Awards | PEN America | Senior writers and poets | Literary merit, manuscript quality, career contribution | https://pen.org/literary-awards |
+| MacDowell Fellowships | MacDowell Foundation | Senior artists, composers, writers | Portfolio excellence; peer review | https://www.macdowell.org/apply |
+| Guggenheim Fellowships | John Simon Guggenheim Memorial Foundation | Senior scholars, scientists, and artists | Exceptional creative ability or scholarly productivity | https://www.gf.org |
+| Pollock-Krasner Foundation Grants | Pollock-Krasner Foundation | Senior visual artists | Artistic merit, career achievement, portfolio strength | https://pkf.org |
+
 ## Trust Fund for a Political Party
 
 | Corporate/Org Concept | Unincorporated Association Equivalent (Political Party Context) |
