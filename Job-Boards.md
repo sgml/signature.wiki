@@ -1149,6 +1149,38 @@ Certified Data Management Professional (CDMP)
 | TPx Communications        | Managed IT & VoIP services     | 958XX            | Sacramento-based; unified comms & network security | [tpx.com](https://www.tpx.com) |
 | Decipher Technology Studios | Software & IT systems development | 956XX            | Federal and commercial enterprise platforms | [deciphernow.com](https://www.deciphernow.com) |
 
+## Grantmakers
+| Grantmaker / Program | Funds College Students | Funds Parents | Funds Social Capital | Funds Community Service | Hires Software Engineers | URL |
+|----------------------|------------------------|---------------|-----------------------|--------------------------|---------------------------|-----|
+| Jack Kent Cooke Foundation | True | False | False | False | True | https://www.jkcf.org |
+| Dell Scholars Program (Michael & Susan Dell Foundation) | True | False | False | False | True | https://www.dellscholars.org |
+| Soroptimist Live Your Dream Awards | False | True | False | False | True | https://www.soroptimist.org/our-work/live-your-dream-awards |
+| Patsy Takemoto Mink Foundation | False | True | False | False | True | https://www.patsyminkfoundation.org |
+| Jeannette Rankin Foundation | True | True | False | False | True | https://rankinfoundation.org |
+| AAUW Career Development Grants | True | True | False | False | True | https://www.aauw.org/resources/programs/fellowships-grants |
+| Hispanic Scholarship Fund | True | False | False | False | True | https://www.hsf.net |
+| Point Foundation | True | False | False | False | True | https://pointfoundation.org |
+| Robert Wood Johnson Foundation | False | False | True | False | True | https://www.rwjf.org |
+| Knight Foundation | False | False | True | False | True | https://knightfoundation.org |
+| Kresge Foundation | False | False | True | False | True | https://kresge.org |
+| Bush Foundation | False | False | True | False | True | https://www.bushfoundation.org |
+| Kellogg Foundation | False | False | True | False | True | https://www.wkkf.org |
+| Annie E. Casey Foundation | False | False | True | False | True | https://www.aecf.org |
+| Surdna Foundation | False | False | True | False | True | https://surdna.org |
+| California Endowment | False | False | True | False | True | https://www.calendow.org |
+| Irvine Foundation | False | False | True | False | True | https://www.irvine.org |
+| Community Heart and Soul | False | False | True | False | False | https://communityheartandsoul.org |
+| AmeriCorps State and National Grants | False | False | False | True | True | https://americorps.gov |
+| Points of Light Foundation | False | False | False | True | True | https://www.pointsoflight.org |
+| State Farm Neighborhood Assist | False | False | False | True | True | https://www.neighborhoodassist.com |
+| Home Depot Foundation Community Impact Grants | False | False | False | True | True | https://corporate.homedepot.com/grants |
+| Walmart Local Community Grants | False | False | False | True | True | https://walmart.org/how-we-give/local-community-grants |
+| Allstate Foundation Youth Empowerment Grants | False | False | False | True | True | https://allstatefoundation.org |
+| Starbucks Foundation Neighborhood Grants | False | False | False | True | True | https://starbucks.com/responsibility/community/neighborhood-grants |
+| Rotary International District Grants | False | False | False | True | False | https://www.rotary.org/en/our-programs/grants |
+| Kiwanis Children’s Fund Grants | False | False | False | True | False | https://www.kiwanis.org |
+| Lions Clubs International Foundation | False | False | False | True | False | https://www.lcif.org |
+
 ## Non-Profit
 
 ### Public APIs
