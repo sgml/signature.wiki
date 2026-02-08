@@ -2363,6 +2363,16 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >a believing slave is better than a polytheist
 
+>he was not of the polytheists
+
+>He could have given them power over you, and they would have fought you.
+
+>Excepted are those with whom you made a treaty among the polytheists and then they have not been deficient toward you in anything or supported anyone against you; so complete for them their treaty until their term
+
+>And if they break their oaths after their treaty and defame your religion, then fight the leaders of disbelief, for indeed, there are no oaths [sacred] to them; [fight them that] they might cease.
+
+>And if any one of the polytheists seeks your protection, then grant him protection so that he may hear the words
+
 >And whoever is protected from the stinginess of his soul - it is those who will be the successful.
 
 >And all the trees said to a bramble: "You reign over us!"
