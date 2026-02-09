@@ -390,6 +390,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And if He touches you with good - then He is over all things competent.
 
+>And ever is your Lord competent [concerning creation].
+
 >through this their knowledge they are perishing, and through this power it is consuming
 
 >We saved you from retaliation and tried you with a [severe] trial.
