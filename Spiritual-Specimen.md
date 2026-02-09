@@ -326,6 +326,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Moreover, I gave them statutes that were not good and rules by which they could not have life (Ezekiel 20)
 
+>What are these statues to which you are devoted?
+
 >For the mystery of lawlessness is already at work. Only he who now restrains it will do so until he is out of the way.
 
 >His burial shall be in peace: he has been removed out of the way.
