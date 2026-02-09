@@ -260,22 +260,42 @@ fun executeCommand(session: Session, command: String): String {
 
 ## Free
 909
+
 Aesop's Fables
+
 Afroverbs
+
 Assembly 8086
+
 Drum Machine
+
 JSRun
+
 JSLint
+
 JSON Visualizer
+
 Mini C#
+
 MuPDF Viewer
+
 Permissions Friendly Apps
+
 Regexpal
+
 Tao Te Ching+
+
 Text Fairy
+
 Tower of Hanoi
+
 VuDroid
+
 bookymcbookface
+
+Obsqr
+
+FREE Browser
 
 ## On-Device Machine Learning / EdgeML
 * https://developers.google.com/learn/topics/on-device-ml
