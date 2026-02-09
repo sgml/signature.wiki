@@ -6,6 +6,8 @@
 
 >I will show you my faith by means of works
 
+>And I know not; perhaps it is a trial for you and enjoyment for a time.
+
 >Indeed, We were having transcribed whatever you used to do.
 
 >not like the exultant
