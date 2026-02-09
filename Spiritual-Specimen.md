@@ -1820,6 +1820,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >make a contract with them if you know there is within them goodness
 
+>there is no sin upon them if they make terms of settlement between them - and settlement is best. And present in [human] souls is stinginess
+
 >Do not pick out worthless things for donation, which you yourselves would only accept with closed eyes.
 
 >your deeds become worthless while you perceive not.
