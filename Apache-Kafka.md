@@ -1,3 +1,17 @@
+## Overengineering
+| As a… | I want… | So that… | Pain With Kafka/CDC | Benefit With GitHub Actions + Batch |
+|-------|----------|-----------|----------------------|--------------------------------------|
+| Data engineer | to replace always-on Kafka clusters with scheduled batch jobs | I reduce infrastructure cost and eliminate 24/7 compute | Kafka brokers run continuously even when idle | GitHub Actions only runs when triggered, costing near-zero when idle |
+| Platform engineer | to remove CDC connectors and schema registries | I reduce maintenance burden and operational noise | CDC connectors break on schema drift and require constant babysitting | Batch jobs read data directly on schedule with no streaming dependencies |
+| Developer | to simplify data movement between services | I avoid learning Kafka internals | Kafka requires topics, partitions, consumer groups, offsets | Batch jobs are simple scripts triggered on cron |
+| SRE | to eliminate high-severity incidents caused by streaming lag | I reduce pager fatigue | Kafka lag spikes cause alerts and require tuning | Batch jobs have predictable runtime and no lag concept |
+| Product owner | to reduce cloud spend | I can reallocate budget to features | Kafka clusters, Connect, and monitoring tools are expensive | GitHub Actions minutes are cheap and predictable |
+| Analytics engineer | to run hourly or daily ETL without streaming infra | I avoid overengineering for low-frequency workloads | CDC is overkill for once-per-hour data | Batch jobs match natural cadence of analytics workloads |
+| Security engineer | to reduce attack surface | I simplify compliance and audits | Kafka requires brokers, Zookeeper/Kraft, ACLs, network rules | GitHub Actions has minimal infra and built-in security controls |
+| Engineering manager | to reduce onboarding time | new hires can contribute faster | Kafka requires specialized knowledge | Batch jobs use familiar tools (Python, SQL, shell) |
+| Architect | to remove unnecessary distributed systems | I keep the system maintainable long-term | Kafka introduces operational complexity not justified by workload | Batch jobs are easy to reason about and evolve |
+| Finance stakeholder | to eliminate unpredictable streaming costs | I get stable, forecastable billing | Kafka cost scales with throughput and retention | GitHub Actions cost scales linearly with runs |
+
 ## Examples
 * https://github.com/scholzj/kafka-test-apps/blob/main/kafka-producer.yaml
 * https://www.stardog.com/labs/blog/stream-reasoning-with-stardog/
