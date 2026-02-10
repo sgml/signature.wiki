@@ -2040,6 +2040,13 @@ legalxml_users:
 | Governance / Catalog  | Alation, Collibra                        | Proprietary metadata/catalog tools.                                   | No |
 | Integration / APIs    | REST APIs, GraphQL                       | Protocols and frameworks are open source.                             | Yes |
 
+## 
+| Original Term | True Opposite (Effect-Level) | Streisand-Effect User Story (Action to Achieve Opposite → Backfires → Strengthens Original) | Ancient Story / Fairy Tale Parallel |
+|---------------|-------------------------------|------------------------------------------------------------------------------------------------|-------------------------------------|
+| Newsletters   | Link Dumps | A company tries to drown out a competitor's newsletter by flooding social media with chaotic posts. The noise overwhelms users, who then seek clarity — causing the competitor's newsletter subscriptions to surge. | **The Boy Who Cried Wolf** — The villagers try to ignore the shepherd’s chaotic, repetitive cries (noise), but the overload makes them hyper-attuned to any *real* signal. Their attempt to tune out noise ultimately makes them more sensitive to the one message that matters. |
+| YouTube       | ASCII Art | A wellness influencer urges followers to avoid YouTube to embrace silence. The announcement itself goes viral, spawning reaction videos and commentary. The push for silence ironically drives more traffic to YouTube. | **King Midas and the Golden Touch** — Midas seeks purity and perfection (silence), but his wish draws massive attention to the very material world he wanted to transcend. His attempt to escape noise and distraction amplifies it instead. |
+| Consolidation | Torrents | A company shuts down independent blogs to force everyone into one official hub. The crackdown sparks outrage, leading users to create dozens of mirror sites and forums. The attempt to consolidate causes an explosion of new content. | **The Sorcerer's Apprentice** — The apprentice tries to simplify and control the workload (consolidation), but his intervention causes the brooms to multiply uncontrollably. His attempt to centralize power triggers a chaotic proliferation. |
+
 ## Blog Nuances
 | Blog type                          | LLM data sparsity | LLM limitations |
 |------------------------------------|-------------------|-----------------|
