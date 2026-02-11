@@ -2056,6 +2056,12 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 ## Discipline
 
+>Do not hesitate to discipline a child
+
+>I am prompt, I do not hesitate in observing your commandments.
+
+>Don’t speak impulsively — don’t be in a hurry to give voice to your words before God. For God is in heaven, and you are on earth; so let your words be few.
+
 >He openeth also their ear to discipline
 
 >Surely it is meet to be said unto God, I have borne chastisement, I will not offend anymore
