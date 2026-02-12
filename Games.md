@@ -2238,6 +2238,7 @@ http://www.tobw.net/dswiki/index.php?title=How_to_run_code
 * Star Ocean: Last Hope International 
 
 ## PS4/Xbox1
+* [Dragon Quest XI](https://www.gamestop.com/video-games/playstation-4/176510.html)
 * Kojima
 * Children of Morta
 * Banner Saga Trilogy Bonus Edition
