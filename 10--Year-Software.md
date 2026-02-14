@@ -203,3 +203,16 @@ jquery = '''$("[id=':r0:']")'''
 | Bluetooth data transfer | Short‑range wireless | BlueZ stack | https://github.com/bluez/bluez | GPL-2.0 |
 | Email submission | SMTP transport | Exim | https://github.com/Exim/exim | GPL-2.0 |
 | Browser with email support | SMTP/IMAP/POP3 integration | Dillo (lightweight browser with email client support) | https://github.com/dillo-browser/dillo | GPL-3.0 |
+
+## Non-Determinism
+### Context‑Dependent Evaluation Languages
+
+| Language | Year | Qualification | Turing‑Complete? | DSL? | Compiler / Engine Repository URL(s) |
+|----------|------|--------------|------------------|------|-------------------------------------|
+| Perl | 1987 | Full language with scalar/list/void context semantics | Yes | No | https://github.com/Perl/perl5 |
+| Regular Expressions (POSIX) | 1986 | Match‑context semantics (alternation, grouping, backtracking) | No | Yes | https://github.com/google/re2 |
+| SQL (ANSI SQL‑89/92) | 1986 | Query‑context semantics (projection, grouping, null behavior) | No | Yes | https://github.com/postgres/postgres |
+| HTML (SGML‑based) | 1991 | Structural context semantics (parent/child, content model) | No | Yes | https://github.com/WebKit/WebKit |
+| CSS1 | 1996 | Cascade/specificity/inheritance context semantics | No | Yes | https://github.com/mozilla/gecko-dev |
+| XSLT 1.0 | 1996 | Context‑node and template‑match semantics | No | Yes | https://github.com/GNOME/libxslt |
+| DSSSL | 1996 | Flow‑object and inherited‑style context semantics | No | Yes | https://github.com/jade-devel/jade |
