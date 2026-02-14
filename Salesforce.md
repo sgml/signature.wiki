@@ -628,6 +628,7 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://help.salesforce.com/articleView?id=How-to-Platform-Backup-and-Manage-Salesforce-Data&language=en_US&type=1
 * https://help.salesforce.com/articleView?id=000176287&type=3
 * https://www.salesforce.com/blog/2017/03/tools-build-secure-online-presence.html
+* https://salesforce.stackexchange.com/questions/156548/upsert-vs-update-vs-insert
 
 ## Specifications
 * https://resources.docs.salesforce.com/212/latest/en-us/sfdc/pdf/object_reference.pdf
@@ -696,7 +697,7 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://success.salesforce.com/issues_view?Id=a1p3A000000312O
 * https://help.salesforce.com/articleView?id=Named-credential-oauth-token-doesn-t-get-automatically-refreshed-with-Salesforce-SOAP-API-end-point&language=en_US&type=1
 
-**Risks**
+## Risks
 * https://developer.salesforce.com/blogs/developer-relations/2017/04/salesforce-data-security-model-explained-visually.html
 * https://help.salesforce.com/articleView?id=000274941&language=en_US&type=1
 * https://github.com/salesforce/vulnreport/blob/master/vulntypeExamples/salesforce.xml
@@ -867,7 +868,7 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://www.lynda.com/Visualforce-tutorials/Developing-Visualforce/172850-2.html#tab
 * https://www.lynda.com/Visualforce-tutorials/Built-Apex-action-components/384724/428864-4.html#tab
 
-**Documentation**
+## Documentation
 "Hands-on Challenge" 500 site:trailhead.salesforce.com
 * https://developer.salesforce.com/docs/
 * https://developer.salesforce.com/docs/atlas.en-us.salesforce_pubs_style_guide.meta/salesforce_pubs_style_guide/glossary_master.htm
