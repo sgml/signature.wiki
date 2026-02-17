@@ -753,6 +753,26 @@ postal_mail_difficult_to_digitize:
 * https://my.greenhouse.io/jobs?query=iot&work_type[]=remote
 
 ## Roku / BrightScript
+
+### VS Cobol
+
+# 3. Compiler / Runtime Quirks (BrightScript vs COBOL)
+
+| Category | BrightScript Quirks | COBOL Quirks |
+|----------|---------------------|--------------|
+| Numeric model | No integer type; everything is floating‑point unless boxed | PIC clauses vary by compiler; decimal precision differs across implementations |
+| String behavior | Case‑insensitive associative arrays; locale‑dependent comparisons | EBCDIC vs ASCII/UTF‑8 differences across platforms |
+| Execution model | SceneGraph nodes run in a separate VM; task nodes run in a sandbox | CALL conventions differ between compilers; runtime libraries vary |
+| Memory behavior | Device‑specific heap limits; GC behavior varies by Roku model | Memory layout abstracted; differences arise from compiler/runtime choices |
+| Performance variability | Strongly tied to Roku hardware generation; no JIT | Performance varies by compiler target (native, JVM, .NET) |
+| I/O semantics | Entirely Roku‑specific (remote input, media decoders, firmware APIs) | File system semantics differ (VSAM, indexed files, flat files) |
+| Job market | Niche: Roku‑specific roles only; limited cross‑industry demand | Broad: enterprise, finance, government, mainframes, modernization projects |
+| University courses | Rare to nonexistent; typically not taught academically | Common in CS, IS, and business programs; mainframe COBOL courses widely available |
+| E‑learning availability | Very limited; few or no courses on Udemy/Coursera/Khan Academy | Extensive; many COBOL, mainframe, and modernization courses across major platforms |
+| Conferences & corporate sponsors | No major conferences; sponsorship limited to Roku developer events | Strong presence at enterprise IT conferences; backed by IBM, Micro Focus, Broadcom, and large financial institutions |
+| ISV / Influencer / Content‑Creation Ecosystem | Very small; few third‑party tools, minimal YouTube/Udemy presence, almost no independent creators | Large and active; ISVs build compilers, IDEs, modernization tools; strong YouTube, Udemy, LinkedIn Learning, and enterprise‑blog ecosystem |
+| Most popular community forum (third‑party domain) | Sparse; occasional Stack Overflow threads but no dedicated third‑party forum | Active communities on Stack Overflow, IBM Community, and independent mainframe forums |
+
 ### BrightScript vs Uniface
 ```
 comparison:
