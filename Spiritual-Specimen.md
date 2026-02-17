@@ -2517,6 +2517,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >Today I am eighty years old. Are my senses quick to discern sweet and bitter? Or is food and drink able to delight your servant? Or can I still hear the voice of men and women singers? Why should your servant be a burden to my lord the king?
 
+>My soul is vexed from meditation; quicken me according to thy word.
+
 # Summary:
 >And that there is not for man except that [good] for which he strives And that his effort is going to be seen Then he will be recompensed for it with the fullest recompense And that to your Lord is the finality
 
