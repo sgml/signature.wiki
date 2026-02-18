@@ -2669,9 +2669,21 @@ https://jsonresume.org
 * 
 https://www.linkedin.com/jobs/search/?geoId=103644278&keywords=Foxpro
 
-## PowerBuilder
+## IBM
 
-## DataPower
+| Language | Year Introduced | Why It Requires Global Scope | Emulator GitHub Project | GitHub Manual | Airlines Using This Language | CVE Examples (IBM Platform) |
+|----------|-----------------|------------------------------|--------------------------|----------------|------------------------------|------------------------------|
+| Assembly (IBM mainframe) | 1950s | No local variables; all symbols global | https://github.com/SDL-Hercules-390/hyperion | https://github.com/mvslovers/IBM-360-Documentation | Lufthansa, British Airways, Qantas | IBM WebSphere CVE‑2025‑36038 (RCE on z/OS)  |
+| Fortran (IBM mainframe) | 1957 | Early Fortran used global memory + COMMON blocks | https://github.com/SDL-Hercules-390/hyperion | https://github.com/fortran-lang/fortran-lang.org | United Airlines (historical), NASA contractors | IBM z/OS CVE listings (44 CVEs)  |
+| COBOL (IBM mainframe) | 1959 | DATA DIVISION defines global storage | https://github.com/SDL-Hercules-390/hyperion | https://github.com/openmainframeproject/cobol-programming-course | American, Delta, United, Southwest, Lufthansa | Visual COBOL authentication flaw CVE‑2023‑4501  |
+| PL/I | 1964 | Global by default; AUTOMATIC needed for locals | https://github.com/SDL-Hercules-390/hyperion | https://github.com/IBM/PLI-Resource-Library | Amadeus‑based carriers | IBM i privilege escalation CVE‑2024‑27264  |
+| RPG (IBM i / AS400) | 1965 | Global program cycle + global data | https://github.com/WorksOfBarry/awesome-ibmi | https://github.com/IBM/ibmi-oss-docs | Regional airlines using IBM i | AS/400 POP3 info‑leak CVE‑2005‑1133  |
+| CLIST (TSO/E) | 1970s | All variables global | https://github.com/SDL-Hercules-390/hyperion | https://github.com/mvslovers/TSO-CLIST-Reference | Airlines using TSO/E automation (Delta, AA, United) | IBM z/OS CVE‑2025‑36047 (DoS)  |
+| JCL | 1970s | Job‑wide global parameters | https://github.com/SDL-Hercules-390/hyperion | https://github.com/mvslovers/JCL | Any airline running z/OS batch | IBM WebSphere SSRF CVE‑2025‑27907  |
+| REXX | 1979–1981 | Variables global unless PROCEDURE used | https://github.com/SDL-Hercules-390/hyperion | https://github.com/rexx-repo/rexx-repo | Sabre/Amadeus carriers | IBM Data Virtualization Manager RCE (z/OS)  |
+| SAS (z/OS) | 1970s | DATA step variables global; macro vars global | https://github.com/SDL-Hercules-390/hyperion | https://github.com/sassoftware/saspy | Delta, United, Lufthansa | IBM i Access Client Solutions RCE CVE‑2023‑45185  |
+
+### DataPower
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=datapower
 
 ## Extended Support Business
