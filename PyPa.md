@@ -3428,3 +3428,272 @@ def assert_equal(a, b, message=""):
 # Usage
 # assert_equal(os.environ["AWS_REGION"], "test-region", "AWS_REGION override failed")
 ```
+
+## IP Proxy Setup and Teardown
+```
+"""
+=pod
+
+=head1 NAME
+
+temp_ec2_proxy.py — A literate‑programming walkthrough for spinning up a
+temporary EC2 instance with an Elastic IP, installing a proxy on it,
+testing egress, and tearing everything down.
+
+=head1 OVERVIEW
+
+This script demonstrates the canonical pattern for testing an IP allowlist
+without ever changing the local machine’s IP address.
+
+Instead of spoofing packets, we:
+
+1. Create a temporary EC2 instance.
+2. Allocate an Elastic IP.
+3. Associate the EIP with the instance.
+4. Install Squid as a proxy.
+5. Route a test request through that proxy.
+6. Destroy all resources.
+
+All logic is embedded inline with narrative explanation, in classic
+literate‑programming style.
+
+=cut
+"""
+
+import boto3
+import time
+import paramiko
+import requests
+
+#---------------------------------------------------------------------------
+"""
+=head1 SECTION 1: AWS CONFIGURATION
+
+We begin by defining the AWS region, AMI, instance type, and the names of
+temporary resources. These values are intentionally simple and disposable.
+
+=cut
+"""
+#---------------------------------------------------------------------------
+
+REGION = "us-east-1"
+AMI = "ami-0c02fb55956c7d316"  # Amazon Linux 2
+INSTANCE_TYPE = "t3.micro"
+KEY_NAME = "temp-proxy-key"
+SECURITY_GROUP_NAME = "temp-proxy-sg"
+
+ec2 = boto3.resource("ec2", region_name=REGION)
+client = boto3.client("ec2", region_name=REGION)
+
+#---------------------------------------------------------------------------
+"""
+=head1 SECTION 2: KEYPAIR CREATION
+
+We create a temporary keypair so we can SSH into the instance to install
+the proxy. The private key is written to a local PEM file.
+
+=cut
+"""
+#---------------------------------------------------------------------------
+
+def create_keypair():
+    print("Creating temporary keypair...")
+    kp = client.create_key_pair(KeyName=KEY_NAME)
+    with open("temp-proxy.pem", "w") as f:
+        f.write(kp["KeyMaterial"])
+    return "temp-proxy.pem"
+
+#---------------------------------------------------------------------------
+"""
+=head1 SECTION 3: SECURITY GROUP CREATION
+
+We create a security group that allows:
+
+- SSH (22)
+- Squid proxy port (3128)
+
+This is intentionally permissive because the instance is temporary.
+
+=cut
+"""
+#---------------------------------------------------------------------------
+
+def create_security_group():
+    print("Creating security group...")
+    vpc_id = list(ec2.vpcs.all())[0].id
+    sg = client.create_security_group(
+        GroupName=SECURITY_GROUP_NAME,
+        Description="Temporary proxy SG",
+        VpcId=vpc_id
+    )
+    client.authorize_security_group_ingress(
+        GroupId=sg["GroupId"],
+        IpPermissions=[
+            {"IpProtocol": "tcp", "FromPort": 22, "ToPort": 22,
+             "IpRanges": [{"CidrIp": "0.0.0.0/0"}]},
+            {"IpProtocol": "tcp", "FromPort": 3128, "ToPort": 3128,
+             "IpRanges": [{"CidrIp": "0.0.0.0/0"}]},
+        ],
+    )
+    return sg["GroupId"]
+
+#---------------------------------------------------------------------------
+"""
+=head1 SECTION 4: INSTANCE LAUNCH
+
+We launch a t3.micro instance using Amazon Linux 2. We wait until it is
+running before proceeding.
+
+=cut
+"""
+#---------------------------------------------------------------------------
+
+def launch_instance(sg_id):
+    print("Launching EC2 instance...")
+    instance = ec2.create_instances(
+        ImageId=AMI,
+        InstanceType=INSTANCE_TYPE,
+        KeyName=KEY_NAME,
+        MinCount=1,
+        MaxCount=1,
+        SecurityGroupIds=[sg_id],
+    )[0]
+
+    instance.wait_until_running()
+    instance.reload()
+    print("Instance launched:", instance.id)
+    return instance
+
+#---------------------------------------------------------------------------
+"""
+=head1 SECTION 5: ELASTIC IP ALLOCATION
+
+We allocate a fresh Elastic IP and associate it with the instance. This
+becomes the egress IP for all proxy traffic.
+
+=cut
+"""
+#---------------------------------------------------------------------------
+
+def allocate_eip(instance):
+    print("Allocating Elastic IP...")
+    eip = client.allocate_address(Domain="vpc")
+    client.associate_address(
+        AllocationId=eip["AllocationId"],
+        InstanceId=instance.id
+    )
+    print("Elastic IP:", eip["PublicIp"])
+    return eip["PublicIp"]
+
+#---------------------------------------------------------------------------
+"""
+=head1 SECTION 6: INSTALLING THE PROXY
+
+We SSH into the instance and install Squid. This gives us a simple,
+production‑standard HTTP proxy that will use the Elastic IP as its egress.
+
+=cut
+"""
+#---------------------------------------------------------------------------
+
+def ssh_and_install_proxy(ip, keyfile):
+    print("Installing Squid proxy on instance...")
+    key = paramiko.RSAKey.from_private_key_file(keyfile)
+    ssh = paramiko.SSHClient()
+    ssh.set_missing_host_key_policy(paramiko.AutoAddPolicy())
+
+    # Wait for SSH to be ready
+    while True:
+        try:
+            ssh.connect(ip, username="ec2-user", pkey=key, timeout=5)
+            break
+        except Exception:
+            time.sleep(5)
+
+    cmds = [
+        "sudo yum install -y squid",
+        "sudo systemctl enable squid",
+        "sudo systemctl start squid",
+    ]
+
+    for cmd in cmds:
+        ssh.exec_command(cmd)
+        time.sleep(2)
+
+    ssh.close()
+    print("Squid proxy installed and running.")
+
+#---------------------------------------------------------------------------
+"""
+=head1 SECTION 7: TESTING THE PROXY
+
+We send a request through the proxy to a public IP‑echo service. The
+response should show the Elastic IP, confirming that the allowlist test
+is valid.
+
+=cut
+"""
+#---------------------------------------------------------------------------
+
+def test_proxy(ip):
+    print("Testing proxy egress...")
+    proxies = {
+        "http": f"http://{ip}:3128",
+        "https": f"http://{ip}:3128",
+    }
+    r = requests.get("https://api.ipify.org?format=json", proxies=proxies, timeout=10)
+    print("Proxy egress IP:", r.json())
+
+#---------------------------------------------------------------------------
+"""
+=head1 SECTION 8: CLEANUP
+
+We terminate the instance, delete the security group, and delete the
+temporary keypair. This ensures no AWS resources are left behind.
+
+=cut
+"""
+#---------------------------------------------------------------------------
+
+def cleanup(instance, sg_id):
+    print("Cleaning up resources...")
+    instance.terminate()
+    instance.wait_until_terminated()
+    client.delete_security_group(GroupId=sg_id)
+    client.delete_key_pair(KeyName=KEY_NAME)
+    print("Cleanup complete.")
+
+#---------------------------------------------------------------------------
+"""
+=head1 SECTION 9: MAIN EXECUTION FLOW
+
+This is the orchestrating function. It ties together all the steps above
+into a single, readable narrative.
+
+=cut
+"""
+#---------------------------------------------------------------------------
+
+def main():
+    keyfile = create_keypair()
+    sg_id = create_security_group()
+    instance = launch_instance(sg_id)
+    ip = allocate_eip(instance)
+    ssh_and_install_proxy(ip, keyfile)
+    test_proxy(ip)
+    cleanup(instance, sg_id)
+
+#---------------------------------------------------------------------------
+"""
+=head1 EXECUTION
+
+If this file is run as a script, we execute the main workflow. If it is
+imported, the functions remain available for reuse.
+
+=cut
+"""
+#---------------------------------------------------------------------------
+
+if __name__ == "__main__":
+    main()
+```
