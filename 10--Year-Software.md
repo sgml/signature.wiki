@@ -216,3 +216,11 @@ jquery = '''$("[id=':r0:']")'''
 | CSS1 | 1996 | Cascade/specificity/inheritance context semantics | No | Yes | https://github.com/mozilla/gecko-dev |
 | XSLT 1.0 | 1996 | Context‑node and template‑match semantics | No | Yes | https://github.com/GNOME/libxslt |
 | DSSSL | 1996 | Flow‑object and inherited‑style context semantics | No | Yes | https://github.com/jade-devel/jade |
+
+### Legacy Modernization
+| Rank | Language | Free Tools | Emulator Availability | Learning Curve | Overall | Most‑Forked GitHub Project | Non‑Determinism (Local) | Non‑Determinism (Cloud) | Operating System Limitations in Emulation | Kubernetes Caveats |
+|------|----------|------------|------------------------|----------------|---------|-----------------------------|---------------------------------------|----------------------------------------|--------------------------------------------------------|----------------------------------|
+| 1 | Fortran | Excellent | Native compilers, high performance computing stacks | Gentle | Easiest | https://github.com/fortran-lang/stdlib | It does the same thing | Cloud timing varies, results stay reliable | Works everywhere, no special tricks needed | Not ideal for containerized high performance computing |
+| 2 | COBOL | Very good | Hercules, TK4‑ | Moderate | Medium | https://github.com/opensourcecobol/Open-COBOL-IDE | It acts the same way | Cloud delays occur, logic remains consistent | Needs Windows or Linux for pretend play | The firm must set clear steps that guard all key data with the same care that a grain store keeps each sack safe from spill or theft, so no loss can occur. As a fund backer, I need to know if a slip stems from hand work, gear work, or both, so I can judge risk with care. Proof of each step must stand with the same trust that a tally board shows each mark in full, so each check stands firm and no loss can harm the long term worth of the firm |
+| 3 | VHDL | Good but heavy | GHDL + FPGA tools | Steep | Hardest | https://github.com/ghdl/ghdl | Tiny timing things may change | Cloud builds differ, core behavior remains stable | Needs strong computer for pretend chips | FPGA tools rarely fit Kubernetes models |
+
