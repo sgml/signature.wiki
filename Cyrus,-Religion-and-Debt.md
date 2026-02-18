@@ -139,6 +139,27 @@ toward others, regardless of artificial rites and justice.
 | Universal Archetype | ritual-presence poet | anchors communal ceremony | universal |
 | Universal Archetype | story-bearer poet | transmits narrative identity | universal |
 
+## Etymology
+# Cross‑Abrahamic Lexicon: “pesel,” Scriptural Antonyms, and Morpheme Breakdown
+
+| Language | Word for “pesel” | Meaning of Each Syllable (pesel‑equivalent) | Scriptural Antonym | Meaning of Each Syllable (Antonym) |
+|----------|------------------|---------------------------------------------|---------------------|-------------------------------------|
+| Hebrew (Biblical) | פֶּסֶל (pe-sel) | pe = carve; sel = object | אֱלֹהִים חַי (Elohim ḥai) | E‑lo‑him = God; ḥai = living |
+| Aramaic (Targumic) | פסילא (pe-si-la) | pe = carve; si = fashioned; la = noun ending | קֳדָם יְיָ (qodam YHWH) | qo‑dam = before; YHWH = the Name |
+| Syriac (Peshitta) | ܦܣܠܐ (pe-slā) | pe = carve; slā = idol | ܐܠܗܐ ܚܝܐ (Alāhā ḥayyā) | A‑lā‑hā = God; ḥay‑yā = living |
+| Greek (LXX/NT) | εἴδωλον (ei-do-lon) | ei = form; do = appearance; lon = diminutive | θεὸς ζῶν (theos zōn) | the‑os = God; zōn = living |
+| Latin (Vulgate) | sculptile (sculp-ti-le) | sculp = carve; ti = result; le = noun suffix | Deus vivens | De‑us = God; vi‑vens = living |
+| Arabic (Qur’anic) | صَنَم (ṣa-nam) | ṣa = shape; nam = erected | اللهُ أَحَد (Allāhu Aḥad) | Al‑lāh = God; A‑ḥad = One |
+| Arabic (Qur’anic) | وَثَن (wa-than) | wa = object; than = set up | رَبُّ الْعَالَمِينَ (Rabb al‑ʿālamīn) | Rabb = Lord; al‑ʿā‑la‑mīn = the worlds |
+| Arabic (Qur’anic) | تَمَاثِيل (ta-mā-thīl) | ta = pluralizer; mā = likeness; thīl = form | الْحَيُّ الْقَيُّوم (al‑Ḥayy al‑Qayyūm) | al‑Ḥayy = Ever‑Living; al‑Qayyūm = Sustainer |
+| Ge’ez (Ethiopic) | ምስል (me-sel) | me = image; sel = likeness | እግዚአብሔር (’Egzi’abḥer) | ’Eg‑zi = Lord; ’ab = of; ḥer = the land/world |
+| Coptic (Christian) | ⲉⲓⲇⲱⲗⲟⲛ (ei-do-lon) | ei = form; do = appearance; lon = diminutive | ⲛⲟⲩⲧⲉ (noute) | nou‑te = God |
+| Samaritan Hebrew | פֶּסֶל (pe-sel) | pe = carve; sel = object | שֵׁם (Shem) | Shem = “Name” (divine title) |
+| Judeo‑Arabic | صنم / وثن | ṣa = shape; nam = raised / wa = object; than = erected | הַקָּדוֹשׁ בָּרוּךְ הוּא (Ha‑Qadosh Barukh Hu) | Ha‑Qa‑dosh = Holy; Ba‑rukh = blessed; Hu = He |
+| Judeo‑Aramaic (Talmudic) | פסל (pe-sel) | pe = carve; sel = object | קוּדְשָׁא בְּרִיךְ הוּא (Qudsha Brikh Hu) | Qud‑sha = Holy; Brikh = blessed; Hu = He |
+| Meroitic | 𐦥𐦲𐦫 (qesel) / 𐦣𐦲𐦫 (mesel) | qe = object; sel = carved/formed (loan from Afro‑Semitic root) | 𐦣𐦫𐦱𐦫 (Amani) — “the supreme deity” | A‑ma‑ni = heavenly; giver; eternal |
+| Ethiopian (Modern Amharic) | ጣዖት (ṭaʾot) | ṭa = shape; ʾo = object; t = noun ending | እግዚአብሔር (Egziabher) | Eg‑zi = Lord; ab = of; her = the land/world |
+
 ## References
 * http://www.ijbssnet.com/journals/Vol._1_No._3_December_2010/22.pdf
 * http://www.ifes.org/sites/default/files/seher_a_new_dawn_breaks_oct_2016.pdf
