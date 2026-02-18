@@ -398,8 +398,8 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 ## OTJ Training
 1. Amplitude
 1. Stripe
-1. Apollo
-1. Hubspot
+1. Wordpress (https://my.greenhouse.io/jobs?query=wordpress&location=Washington%2C%20District%20of%20Columbia%2C%20United%20States&lat=38.82652&lon=-77.01712&location_type=locality&country_short_name=US&state_short_name=DC)
+1. Hubspot (https://my.greenhouse.io/jobs?query=hubspot&location=California%2C%20USA&lat=36.531544&lon=-119.586168&location_type=region&country_short_name=US&state_short_name=CA&work_type[]=remote&work_type[]=hybrid&work_type[]=in_person)
 1. Postman
 1. Hackerrank
 1. Mixpanel
