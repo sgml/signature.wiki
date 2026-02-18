@@ -2403,6 +2403,9 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * Ace Combat 6
 
 ## PS4
+* Puppeteer 
+* Once upon a puppet
+* Of Ash and Steel
 * Gravity Rush 2
 * Volume
 * Dreams
