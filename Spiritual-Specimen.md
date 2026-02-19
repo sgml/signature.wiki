@@ -2451,7 +2451,13 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >The one believing in the Son has eternal life, but the one not obeying the Son will not see life, but the wrath of God abides on him.
 
+>hired for himself vain and cowardly men
+
 >But cowards, traitors, perverts, murderers, the immoral, those who practice magic, those who worship idols, and all liars&mdash;the place for them is the lake burning with fire and sulfur, which is the second death.
+
+>Today you are about to engage in battle with your enemies. Do not be cowardly. Do not be afraid, alarmed, or terrified because of them.
+
+>they destroy good people with cowardly slander.
 
 >I will surely plan against your idols after you have turned and gone away.
 
