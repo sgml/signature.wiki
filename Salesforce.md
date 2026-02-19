@@ -378,6 +378,7 @@ references:
 
 ## Architecture
 url:servlet ext:pdf site:salesforce.com
+* https://status.salesforce.com/
 * https://www.sundoginteractive.com/blog/salesforces-apex-runtime-design
 * https://engineering.salesforce.com/how-a-new-ai-architecture-unifies-1000-sources-and-100-million-rows-in-5-minutes/
 * https://engineering.salesforce.com/meet-the-all-stars-alex-dimitropoulos-2cfea6b73abb
