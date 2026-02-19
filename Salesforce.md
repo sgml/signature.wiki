@@ -2494,6 +2494,180 @@ Format:2xx0xx000
 * https://help.salesforce.com/articleView?id=connected_app_continuous_ip.htm&type=5
 * https://kb.builtwith.com/category/salesforce/
 
+## Salesforce Scheduled Push Sequence (Long‑Polling Pull Model)
+
+### 1. Change‑Triggered Detection
+- A **Record‑Triggered Flow** fires when a record is created or updated.
+- The Flow writes a row into a **queue object** (e.g., `Sync_Queue__c`).
+- Each row represents a unit of work that the external system will later pull.
+
+#### Minimum and Maximum Values for X (Polling Interval)
+- **Minimum:** As low as your external system allows (e.g., 5 seconds)
+- **Maximum:** Any interval (e.g., 24 hours), depending on long‑poll timeout strategy
+
+### 2. Queue Accumulation
+- The queue object stores all pending changes.
+- Each row includes:
+  - Record ID  
+  - Operation type  
+  - Timestamp  
+  - Processed flag  
+
+### 3. External System Long‑Polling
+- The external system opens a **long‑polling connection** to Salesforce.
+- It repeatedly queries the queue object for:
+  - New rows  
+  - Unprocessed rows  
+  - Rows newer than the last cursor timestamp  
+- The long‑poll request blocks until:
+  - New queue rows appear, or  
+  - The timeout expires  
+
+#### Prerequisites for “Opens a Long‑Polling Connection”
+- **A Connected App with OAuth 2.0**
+  - Must support JWT, Web Server, or Username/Password flow.
+- **API Enabled permission**
+  - Required for REST access.
+- **Read access to the queue object**
+  - Object‑level and field‑level.
+- **A stable cursor strategy**
+  - Timestamp, record ID, or custom token.
+- **A long‑polling–capable HTTP client**
+  - Supports long timeouts, retries, and backoff.
+- **Salesforce REST API access**
+  - Uses `/services/data/vXX.X/query` or `/queryAll`.
+- **API limit planning**
+  - Long‑polling consumes API calls.
+- **A dedicated integration user**
+  - Ensures stable permissions and predictable limits.
+
+### 4. External System Pulls and Processes the Batch
+- When the long‑poll returns data:
+  - The external system retrieves the queued rows.
+  - It processes the records.
+  - It marks the queue rows as processed using REST PATCH/UPDATE.
+
+## Steps to Create a Flow (Assuming 4 Objects, Each With 3 Fields)
+
+### Objects
+- `Object_A__c`  
+- `Object_B__c`  
+- `Object_C__c`  
+- `Object_D__c`  
+
+Each object has:
+- `Field_1__c`  
+- `Field_2__c`  
+- `Field_3__c`  
+
+### Steps
+1. Create a **Record‑Triggered Flow** for each object.  
+2. Set the trigger to **When a record is created or updated**.  
+3. Add a **Get Records** element to check for an existing queue entry.  
+4. Add a **Create Records** element to insert a new queue row if none exists.  
+5. Map the 3 fields into the queue row’s structure.  
+6. Save and activate the Flow.  
+7. Repeat for all 4 objects.  
+
+### Steps to Create a Queue Object
+
+#### Object: `Sync_Queue__c`
+1. Create a new **Custom Object** named `Sync_Queue__c`.  
+2. Add fields:  
+   - `RecordId__c` (Lookup or Text)  
+   - `Operation__c` (Picklist: Create, Update, Delete)  
+   - `Timestamp__c` (DateTime)  
+   - `Processed__c` (Checkbox)  
+   - `BatchId__c` (Text, optional)  
+3. Grant Flow read/write permissions.  
+4. Add a list view for “Pending Items.”  
+5. Deploy to production.  
+
+### API Version Definition and Maintenance
+
+#### Steps Required to Define the API Version
+- **Choose a supported API version**
+  - Must exist in your org and support your integration needs.
+- **Verify the version is available**
+  - Call `GET /services/data/` to list supported versions.
+- **Set the version in your integration configuration**
+  - Store as a configurable value (see sublist below).
+- **Construct the base REST URL**
+  - `https://<instance>.salesforce.com/services/data/vXX.X/query`
+- **Use the version consistently**
+  - Across `/query`, `/queryAll`, `/sobjects`, `/composite`, etc.
+- **Document the version**
+  - Include rationale and update instructions.
+
+#### Where to Find the API Version Selection GUI (Browser Navigation)
+- **Setup → Integrations → API → API Versions**
+  - Shows supported and deprecated versions.
+- **Setup → Apex API Versions**
+  - Shows version usage across metadata (informational).
+- **Setup → Connected Apps → <Your App>**
+  - Displays OAuth scopes and compatibility notes.
+- **Workbench → REST Explorer**
+  - Lists all available versions under `/services/data/`.
+
+#### Where to Store the Version as a Configurable Value
+- **Environment Variables**
+  - `SALESFORCE_API_VERSION=61.0`
+- **Application Config Files**
+  - `config.yaml`, `settings.json`, `.env`
+- **Database Configuration Table**
+  - `integration_settings.api_version`
+- **Kubernetes Secrets or ConfigMaps**
+  - `apiVersion: "v61.0"`
+- **CI/CD Pipeline Variables**
+  - Version injected at deploy time.
+
+
+### Steps Required Once an API Version Is Deprecated
+- **Monitor Salesforce release notes**
+  - Deprecations announced ~1 year in advance.
+- **Identify the next supported version**
+  - Use `GET /services/data/`.
+- **Update integration configuration**
+  - Change version in env vars, config files, or DB settings.
+- **Regression test all SOQL queries**
+  - Validate cursor logic, timestamp filters, and query behavior.
+- **Validate long‑polling behavior**
+  - Ensure timeouts, 204/408 responses, and rate limits behave the same.
+- **Update documentation**
+  - README, diagrams, runbooks.
+- **Deploy the version update**
+  - Through Dev → QA → UAT → Prod.
+- **Remove references to deprecated versions**
+  - Clean up old configs and tests.
+- **Monitor after cutover**
+  - Watch for 404, 400, 500, and 429 errors.
+
+### Q&A
+
+#### What prerequisite permissions are needed?
+- **API Enabled**
+- **Read** on all 4 source objects
+- **Read/Write** on the queue object
+- **View All Data** (optional but helpful)
+- **Manage Flows**
+- **Customize Application**
+
+#### What sandbox vs real org limitations are a potential showstopper?
+- Lower API limits in sandboxes  
+- Sparse sandbox data affecting long‑poll realism  
+- OAuth domain differences  
+- External endpoints blocking sandbox traffic  
+- Flow behavior differences with incomplete data  
+
+#### What prerequisite data quality issues are a potential showstopper?
+- Missing or invalid record IDs  
+- Duplicate records  
+- Null or malformed field values  
+- Inconsistent picklists  
+- Orphaned queue rows  
+- Incorrect timestamps  
+- Missing external identifiers for idempotency  
+
 ## REST API
 | Integration Type | Cost Model | Limits | Rate Limits | Tier Availability | Introduced In | Release Date | Reference URL |
 |------------------|------------|--------|-------------|-------------------|---------------|--------------|----------------|
