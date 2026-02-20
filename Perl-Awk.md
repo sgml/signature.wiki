@@ -28,6 +28,33 @@
 | **Long-Term Viability** | Strong | Weak | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong |
 | **Best Fit Scenarios** | Monitoring automation | VM provisioning | Payment processing | DB automation | Search/logging | Fraud detection | Hosting automation | CDN automation | SDK creation | Monitoring | Anti‑spam | Network graphing | Ticketing | Ticketing | Cloud orchestration | Embedded apps | Enterprise DB | Web apps |
 
+## SDK Rationale
+
+### Why competitors in the payment industry were more likely to ship a Perl SDK
+
+### PayPal API architecture made Perl optional
+Early PayPal APIs used simple formats such as NVP, SOAP, and later REST. These formats were easy to call from Perl by using LWP::UserAgent and a hash. The API design required no schema enforcement, no canonicalization, and no complex signing. Because of this simplicity, Perl developers could integrate with PayPal without any vendor-provided SDK.
+
+### Competitors used more complex APIs that required SDKs
+Many competing payment platforms used XML schemas, SOAP envelopes, cryptographic signatures, certificate-based authentication, and typed request objects. These designs were not trivial to implement manually in Perl. Vendors with more complex interfaces needed SDKs to reduce integration friction. Authorize.Net provides a clear example, because early versions of that platform required XML signing and strict schema validation, which made a Perl SDK strategically valuable.
+
+### PayPal already had a large developer base
+PayPal gained rapid adoption through integration with eBay and through strong brand recognition. Developers adopted PayPal regardless of language support. Competing platforms needed to attract developers, and one effective method in the early 2000s involved shipping SDKs in multiple languages, including Perl.
+
+### Competitors targeted small merchants who used Perl-heavy stacks
+Small merchants in the early 2000s often used shared hosting environments built around cPanel. These environments relied heavily on Perl. Shopping carts, automation scripts, and merchant tools frequently used Perl. PayPal already had strong adoption among these merchants. Competing platforms needed to appeal to this group, and Perl SDKs provided a direct method for doing so.
+
+### Acquisition of Payflow Pro removed an internal path to a Perl SDK
+Before acquisition by PayPal, Payflow Pro served enterprise clients and used more complex APIs. After the acquisition, PayPal unified its API strategy and deprioritized SDKs associated with Payflow Pro. Perl support never emerged from this product line. Competing platforms without PayPal scale continued to support languages used by enterprise clients, including Perl.
+
+### Competitors used SDKs as a marketing differentiator
+In the early API economy, SDKs functioned as a competitive tool. Vendors used SDKs to reduce onboarding time and to signal strong support for developers. PayPal did not require this strategy. Competing platforms did. As a result, these platforms shipped SDKs in Java, PHP, .NET, Perl, and other languages.
+
+### Competitors served enterprise clients who used Perl internally
+Enterprise IT departments in the 2000s used Perl for automation, ETL, reporting, and internal payment workflows. PayPal focused primarily on small merchants and eBay sellers during this period. Competing platforms such as Authorize.Net and CyberSource served more enterprise clients, and those clients expected Perl support.
+
+#### Summary
+PayPal API design allowed Perl developers to integrate without an SDK, and PayPal market dominance removed any need for additional language support. Competing platforms used more complex APIs, served fewer customers, and needed to attract developers, especially developers working in Perl-heavy environments. These conditions made it highly likely that at least one competing platform would ship an official Perl SDK, which is exactly what occurred with Authorize.Net.
 
 ## Sponsors
 | **Company** | **Country / HQ** | **Contribution** | **Certifications** |
