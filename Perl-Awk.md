@@ -7,6 +7,28 @@
 * craigslist
 * vlsi
 
+## SDKs
+
+| Feature Category | SolarWinds Orion SDK | VMware vSphere Perl SDK (Hypothetical) | Authorize.Net | MongoDB | Elastic | MaxMind | cPanel | Fastly | SWIG | Nagios | SpamAssassin | MRTG | OTRS/Znuny | Request Tracker (RT) | OpenNebula | SQLite (DBD::SQLite) | PostgreSQL (DBD::Pg) | MySQL (DBD::mysql) |
+|------------------|----------------------|-----------------------------------------|---------------|---------|---------|---------|--------|--------|------|--------|--------------|-------|-------------|------------------------|-------------|------------------------|------------------------|----------------------|
+| **Vendor Perl Support** | First‑class | Legacy if active | First‑class | First‑class | First‑class | First‑class | First‑class | First‑class | First‑class | First‑class | First‑class | First‑class | First‑class | First‑class | First‑class | First‑class | First‑class | First‑class |
+| **API Architecture** | REST/JSON | SOAP + partial REST | REST/XML | BSON/JSON | REST/JSON | REST/JSON | Perl-native | REST/JSON | Code generator | Plugin API | Plugin API | Perl-native | Perl-native | Perl-native | XML‑RPC + Perl API | Embedded SQL | SQL over TCP | SQL over TCP |
+| **Perl Binding Quality** | Clean, official | Dated | Clean, official | Modern | Modern | Clean | Native | Official | Excellent | Native | Native | Native | Native | Native | Official | Excellent | Excellent | Excellent |
+| **Coverage of Platform** | Full | Partial | Full | Full | Full | Full | Full | Full | Full | Full | Full | Full | Full | Full | Full | Full SQL | Full SQL | Full SQL |
+| **Authentication Model** | Token | Session/cert | API keys | DB auth | API keys | API keys | Local auth | API keys | N/A | Local auth | N/A | N/A | Local auth | Local auth | API keys | None (local file) | DB auth | DB auth |
+| **Ease of Installation** | Lightweight | Heavy | Lightweight | CPAN | CPAN | CPAN | Built‑in | CPAN | CPAN | Built‑in | Built‑in | Built‑in | Built‑in | Built‑in | CPAN | CPAN | CPAN | CPAN |
+| **Use Case Focus** | Monitoring | VM automation | Payments | Databases | Search/logging | Geolocation | Hosting automation | CDN automation | SDK creation | Monitoring | Anti‑spam | Network graphing | Ticketing | Ticketing | Cloud orchestration | Embedded DB | Relational DB | Relational DB |
+| **Modernization Pace** | Active | Would lag | Steady | Very active | Very active | Active | Active | Active | Active | Active | Active | Stable | Active | Active | Active | Active | Active | Active |
+| **Scriptability** | Very high | Moderate | Very high | Very high | Very high | Very high | Very high | Very high | Very high | Very high | Very high | Very high | Very high | Very high | Very high | Very high | Very high | Very high |
+| **Error Handling** | JSON | SOAP faults | XML/JSON | BSON/JSON | JSON | JSON | Perl exceptions | JSON | N/A | Perl exceptions | Perl exceptions | Perl exceptions | Perl exceptions | Perl exceptions | JSON/XML | Perl exceptions | Perl exceptions | Perl exceptions |
+| **Performance** | Fast | SOAP overhead | Fast | Very fast | Fast | Fast | Fast | Fast | Fast | Fast | Fast | Fast | Fast | Fast | Fast | Very fast | Very fast | Very fast |
+| **Community Ecosystem** | Strong | Small | Moderate | Strong | Strong | Strong | Very strong | Moderate | Strong | Very strong | Very strong | Strong | Strong | Strong | Strong | Very strong | Very strong | Very strong |
+| **Documentation Quality** | Strong | Sparse | Strong | Excellent | Excellent | Excellent | Excellent | Excellent | Excellent | Excellent | Excellent | Excellent | Excellent | Excellent | Excellent | Excellent | Excellent | Excellent |
+| **Integration with Other Tools** | Monitoring stacks | Virtualization | Commerce | Data pipelines | Logging/search | Security/fraud | Hosting stacks | CDN pipelines | Any language | Monitoring | Email/security | Network mgmt | ITSM | ITSM | Cloud mgmt | Any SQL tool | Any SQL tool | Any SQL tool |
+| **Long-Term Viability** | Strong | Weak | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong | Strong |
+| **Best Fit Scenarios** | Monitoring automation | VM provisioning | Payment processing | DB automation | Search/logging | Fraud detection | Hosting automation | CDN automation | SDK creation | Monitoring | Anti‑spam | Network graphing | Ticketing | Ticketing | Cloud orchestration | Embedded apps | Enterprise DB | Web apps |
+
+
 ## Sponsors
 | **Company** | **Country / HQ** | **Contribution** | **Certifications** |
 |-------------|------------------|------------------|---------------------|
