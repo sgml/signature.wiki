@@ -1,3 +1,193 @@
+## EDI Boilerplate
+
+# Boilerplate: Custom EDI Integration with Washington State Health Care Authority (HCA)
+
+## overview
+* This integration exchanges HIPAA‑compliant X12 EDI transactions with the Washington State Health Care Authority (HCA).
+* Estimated time: 1–2 days to document scope and architecture.
+
+## history of edi and cobol
+* edi and cobol emerged in the same era, both designed to standardize business data processing across large organizations.
+* cobol was created in 1959 to support business‑oriented batch processing on mainframes using fixed‑width records and deterministic file layouts.
+* early edi standards in the 1960s and 1970s adopted the same fixed‑record philosophy because most trading partners processed data on cobol‑based systems.
+* edi’s segment‑based structure mirrors cobol’s record‑oriented file handling:
+  * predictable field positions
+  * strict ordering rules
+  * deterministic parsing
+* mainframe environments used cobol programs to generate edi outbound files, validate inbound files, and reconcile control numbers.
+* edi control numbers were modeled after cobol batch control totals used in nightly processing cycles.
+* edi adoption grew in industries dominated by cobol systems such as healthcare, banking, and government.
+* the result is a tightly linked ecosystem where edi standards evolved to accommodate cobol’s constraints and strengths.
+* Estimated time to document historical dependencies: 1–2 days.
+
+## similarities between cobol copybooks and edi segment definitions
+* both define data structures using rigid, predetermined formats.
+* both rely on hierarchical grouping:
+  * cobol uses levels (01, 05, 10)
+  * edi uses envelopes (ISA, GS, ST)
+* both enforce strict field ordering with no implicit reordering allowed.
+* both use fixed semantics for each field:
+  * cobol PIC clauses define type and length
+  * edi element definitions define type and length
+* both require deterministic parsing:
+  * cobol reads by byte position
+  * edi reads by segment and element position
+* both use control totals or identifiers to ensure file integrity.
+* both assume batch‑oriented processing rather than interactive transactions.
+* both require external implementation guides to interpret business‑specific rules.
+* Estimated time to align copybook and segment semantics: 2–4 days.
+
+## edi transactions supported
+* 270 eligibility inquiry
+* 271 eligibility response
+* 276 claim status inquiry
+* 277 claim status response
+* 834 enrollment
+* 835 remittance advice
+* 837 claim submission
+* Estimated time to confirm transaction set requirements: 2–5 days.
+
+## transport mechanisms
+* HCA uses secure file transfer channels such as:
+  * SFTP with SSH keys
+  * AS2 with X.509 certificates
+  * HTTPS endpoints for specific programs
+* Estimated time to select and configure transport: 3–10 days.
+
+## authentication
+* SFTP
+  * SSH keypair exchange
+* AS2
+  * X.509 certificate exchange
+* HTTPS
+  * mutual TLS or OAuth depending on program
+* Estimated time to complete authentication setup: 2–7 days.
+
+## system components
+* inbound gateway
+  * receives EDI files from HCA
+  * validates transport‑level security
+  * stores raw payloads in immutable storage
+* edi parser
+  * parses X12 segments
+  * validates ISA/GS envelopes
+  * validates segment counts and control numbers
+* transformation engine
+  * maps EDI segments to internal canonical format
+  * applies HCA‑specific business rules
+* outbound gateway
+  * assembles X12 envelopes
+  * generates control numbers
+  * signs and transmits files to HCA
+* acknowledgment handler
+  * processes TA1, 999, and 277CA acknowledgments
+  * updates job status and retry logic
+* audit and monitoring
+  * logs all transmissions
+  * stores control numbers, timestamps, and correlation IDs
+* Estimated time to build core components: 4–12 weeks.
+
+## edi envelope requirements
+* ISA segment
+  * fixed‑width fields
+  * sender/receiver IDs assigned by HCA
+  * control number incrementing rules
+* GS segment
+  * functional group identifiers per transaction type
+* ST/SE segments
+  * transaction set control numbers
+  * segment count validation
+* Estimated time to implement envelope logic: 3–7 days.
+
+## onboarding steps (no registration fees)
+* complete the HCA trading partner registration form
+* submit organization details including:
+  * legal entity name
+  * contact information
+  * technical contact
+  * preferred transport method (SFTP, AS2, HTTPS)
+* generate SSH keys or X.509 certificates for secure transport
+* send public keys or certificates to HCA for validation
+* complete connectivity testing with HCA’s test environment
+* complete EDI validation testing for each transaction type
+* receive approval to move to production
+* no fees are charged at any stage of registration or testing
+* Estimated time for onboarding: 2–6 weeks.
+
+## error handling
+* transport errors
+  * connection failures
+  * certificate expiration
+  * authentication failures
+* edi structural errors
+  * invalid segment order
+  * incorrect segment counts
+  * mismatched control numbers
+* business rule errors
+  * missing required HCA fields
+  * invalid member identifiers
+  * invalid provider identifiers
+* acknowledgment errors
+  * TA1 rejection
+  * 999 rejection
+  * 277CA rejection
+* Estimated time to implement error handling: 1–3 weeks.
+
+## retry logic
+* retries are triggered when:
+  * transport fails
+  * no acknowledgment is received within the HCA SLA
+* retry intervals follow exponential backoff
+* retries stop when:
+  * a positive acknowledgment is received
+  * a fatal rejection is returned
+* Estimated time to implement retry logic: 3–7 days.
+
+## security requirements
+* all EDI files are encrypted in transit
+* all EDI files are encrypted at rest
+* access is restricted to machine users and integration roles
+* audit logs are immutable and retained per compliance requirements
+* Estimated time to implement security controls: 1–3 weeks.
+
+## operational workflow
+* inbound
+  * HCA sends EDI file
+  * system receives and stores raw file
+  * parser validates structure
+  * transformer maps to internal format
+  * system processes business logic
+  * system generates acknowledgments if required
+* outbound
+  * system generates EDI payload
+  * transformer maps from internal format to X12
+  * envelope is assembled
+  * file is transmitted to HCA
+  * system waits for acknowledgments
+  * job status is updated
+* Estimated time to finalize workflow automation: 2–4 weeks.
+
+## monitoring and observability
+* track:
+  * file receipt timestamps
+  * file transmission timestamps
+  * control numbers
+  * acknowledgment status
+  * error categories
+* alert on:
+  * missing acknowledgments
+  * repeated rejections
+  * transport failures
+  * certificate expiration
+* Estimated time to implement monitoring: 1–2 weeks.
+
+## compliance
+* HIPAA
+* HITECH
+* HCA trading partner agreements
+* X12 implementation guides for HCA programs
+* Estimated time for compliance review: 1–3 weeks.
+
 ## Training
 ```
                 ┌───────────────────────────┐
