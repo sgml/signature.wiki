@@ -516,6 +516,7 @@ Strong visualization skills and experience creating images and diagrams of compl
 
 ## Demand
 * "data pipelines" site:greenhouse.io +dagster
+* https://my.greenhouse.io/jobs?query=edi&work_type[]=remote
 * https://www.indeed.com/jobs?q=title%3Asenior+title%3Adata+dagster&l=San+Carlos%2C+CA&radius=100
 * etl dagster sql dbt remote site:greenhouse.io
 * https://blavity.applytojob.com/
