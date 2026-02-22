@@ -1984,6 +1984,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >However, these people insult anything they don't understand; and what they do understand naturally, without thinking, like animals &mdash; by these things they are destroyed!
 
+>And the heaven We constructed with strength, and indeed, We are [its] expander.
+
 >The hypocrites will call to the believers, "Were we not with you?" They will say, "Yes, but you afflicted yourselves and awaited [misfortune for us] and doubted, and wishful thinking deluded you
 
 >These people are grumblers and complainers, they follow their evil passions, their mouths speak grandiosities, and they flatter others to gain advantage.
