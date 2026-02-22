@@ -1065,6 +1065,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Do not wear yourself out to get rich; be wise enough to restrain yourself
 
+>I know how you are suffering and how poor you are (though in fact you are rich!), and I know the insults of those who call themselves Jews but aren't - on the contrary, they are a synagogue of the Adversary.
+
 >He who loves money is never satisfied by money, and he who loves wealth is never satisfied by income.
 
 >The world is passing away, along with its desires; but whoever does the will of God remains forever.
