@@ -1973,7 +1973,7 @@ legalxml_users:
 * site:applytojob.com "Step Functions"
 * https://www.indeed.com/viewjob?jk=ef0e0042b4c4b645&from=shareddesktop_copy
 * https://www.indeed.com/jobs?q=%22data+warehouse%22+airflow+postgres+title:%22senior+data+engineer%22&l=remote
-
+* https://www.indeed.com/jobs?q=title:senior+title:full+aws+javascript+-react+-ai+-ml+-llm
 
 ### Comparison
 | Engine / Library        | Robustness Features                          | LLM Integration Level | Licensing Model                          | Initial Release | Latest Release | Installed Userbase (approx.) | Monthly Price (approx.) | Yearly Price (approx.) |
