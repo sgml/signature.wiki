@@ -69,6 +69,14 @@ While **rest and energy conservation** can be short‑term benefits, the **long�
 | The twin water filters| Pretend you're climbing a ladder        | Helps your body clean your blood and make pee            |
 | The twisty food rope  | Sit and hug your knees gently           | Helps your food move through your belly without trouble  |
 
+## Biceps Uses in Hoofed Quadrupeds (Dry, Stable Environment)
+
+**Climbing** — using the biceps to pull the body upward while ascending steep but stable terrain, resisting body weight and ground friction.
+
+**Digging** — using biceps-driven forelimb flexion to scrape or paw at firm soil, overcoming the resistance of packed earth.
+
+**Running** — using the biceps to stabilize the shoulder and flex the elbow during high-speed locomotion, resisting ground impact forces.
+
 ## Vitamin and Mineral Dont's
 
 * combine synthetic and natural forms indiscriminately
