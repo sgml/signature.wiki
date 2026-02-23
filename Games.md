@@ -3695,6 +3695,8 @@ Distance is danger, proximity is safety.
 | Options       | Pause / Menu                        | Pause / Menu                        | NCD (No Core Difference) |
 
 ## N-Puzzle/Sliding Puzzle
+https://www.pinterest.com/search/pins/?q=15puzzle
+
 This is the family of puzzles where:
 
 * You cut a single image into N tiles.
