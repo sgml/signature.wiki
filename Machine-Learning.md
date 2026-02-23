@@ -1168,6 +1168,10 @@ When it comes to mathematics and large language models (LLMs), there are some in
 | Emacs       | org‑ai, minuet‑ai.el | Python code blocks in org‑mode, REPL integration, refactoring | Free, open-source | Free (open-source editor) | LM Studio (Python‑tuned GPT4All/CodeLlama models) | https://github.com/rksm/org-ai | https://lmstudio.ai/models |
 | Vim         | vim‑ai, AugmentCode, VimLM | Python completions, inline chat, contextual editing, REPL integration | Free, open-source | Free (open-source editor) | CodeLlama‑Python (Python‑specific completions, docstrings, unit test generation) | https://github.com/madox2/vim-ai | https://huggingface.co/codellama/CodeLlama-7b-Python-hf |
 
+## Datasets
+### HuggingFace
+* https://huggingface.co/datasets/huggingartists/michael-jackson/viewer/default/train?row=25
+
 ## ASCII
 ### Human Readable OCR Limitations
 - Column Width Control
