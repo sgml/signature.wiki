@@ -1,3 +1,12 @@
+## IAM
+* https://support.google.com/cloud/answer/13461325
+
+* [OAuth application integration overview  |  Identity and Access Management (IAM)  |  Google Cloud Documentation](https://docs.cloud.google.com/iam/docs/workforce-oauth-app)
+
+* [Manage OAuth application  |  Identity and Access Management (IAM)  |  Google Cloud Documentation](https://docs.cloud.google.com/iam/docs/workforce-manage-oauth-app)
+
+* [Service account credentials  |  Identity and Access Management (IAM)  |  Google Cloud Documentation](https://docs.cloud.google.com/iam/docs/service-account-creds)
+
 ## Admin SDK
 ```
 import os
