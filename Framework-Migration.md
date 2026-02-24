@@ -1681,6 +1681,13 @@ describe('SelectComponent', () => {
 });
 ```
 
+## Actor Model APIs
+| Framework | Actor Model Support | Templating Support | TypeScript Required | TypeScript Optional | Runs via CDN | GitHub URL |
+|-----------|----------------------|---------------------|----------------------|----------------------|---------------|-------------|
+| Hyperapp | yes | yes (JSX templating) | no | yes | yes | https://github.com/jorgebucaran/hyperapp |
+| Cycle.js | yes | yes (JSX or hyperscript) | no | yes | yes | https://github.com/cyclejs/cyclejs |
+| XState | yes (actors, spawn, messaging) | yes (Svelte, Vue, vanilla DOM) | no | yes | yes | https://github.com/statelyai/xstate |
+
 ## Cookie Wrapper APIs
 | **Framework**     | **Cookie API**                | **Last Release Date** | **Author**                     | **Documentation**                                                                                                         | **Notable Forks**                                                                 |
 |--------------------|-------------------------------|------------------------|---------------------------------|---------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
