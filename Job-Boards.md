@@ -1600,6 +1600,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * Graphic Designer
 * Ice Sculpter
 * Candle Making
+* [Sign Spinner](https://aarrowsignspinners.com/join-the-team/)
 
 ## KK
 * Architect
