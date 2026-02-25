@@ -3697,3 +3697,108 @@ imported, the functions remain available for reuse.
 if __name__ == "__main__":
     main()
 ```
+
+## TDD CSS Port
+
+### test_fizzbuzz_css_port.py
+
+```
+import pytest
+from fizzbuzz_css_port import Checkbox, css_generated_content, fizzbuzz_css_sequence
+
+
+def test_default_content():
+    cb = Checkbox(7)
+    cb.checked = True
+    assert css_generated_content(cb) == "7"
+
+
+@pytest.mark.parametrize("n", [5, 15, 25, 35, 45, 55, 65, 75, 85, 95])
+def test_buzz(n):
+    cb = Checkbox(n)
+    cb.checked = True
+    expected = "BUZZ" if str(n).endswith("5") else "FIZZBUZZ"
+    assert css_generated_content(cb) == expected
+
+
+@pytest.mark.parametrize("n", [3, 6, 9, 13, 16, 19, 23, 26, 29])
+def test_fizz(n):
+    cb = Checkbox(n)
+    cb.checked = True
+    assert css_generated_content(cb) == "FIZZ"
+
+
+@pytest.mark.parametrize("n", [10, 20, 30, 40, 50, 60, 70, 80, 90, 100])
+def test_fizzbuzz(n):
+    cb = Checkbox(n)
+    cb.checked = True
+    assert css_generated_content(cb) == "FIZZBUZZ"
+
+
+def test_sequence_length():
+    seq = fizzbuzz_css_sequence(100)
+    assert len(seq) == 100
+
+
+def test_sequence_first_last():
+    seq = fizzbuzz_css_sequence(100)
+    assert seq[0] == "1"
+    assert seq[-1] == "FIZZBUZZ"
+```
+### fizzbuzz_css_port.py
+```
+class Checkbox:
+    """
+    Represents the CSS checkbox element with a data-n attribute.
+    """
+    def __init__(self, n: int):
+        self.n = n
+        self.checked = False
+
+    @property
+    def data_n(self):
+        return str(self.n)
+
+
+def css_generated_content(checkbox: Checkbox) -> str:
+    """
+    Direct port of the CSS cascade:
+
+    1. Default: content: attr(data-n)
+    2. BUZZ: [data-n$="5"], [data-n$="0"]
+    3. FIZZ: [data-n$="3"], [data-n$="6"], [data-n$="9"]
+    4. FIZZBUZZ: [data-n$="0"] (overrides)
+    """
+
+    s = checkbox.data_n
+
+    # CSS cascade order (bottom overrides top)
+    content = s  # default
+
+    # BUZZ
+    if s.endswith(("5", "0")):
+        content = "BUZZ"
+
+    # FIZZ
+    if s.endswith(("3", "6", "9")):
+        content = "FIZZ"
+
+    # FIZZBUZZ (final override)
+    if s.endswith("0"):
+        content = "FIZZBUZZ"
+
+    return content
+
+
+def fizzbuzz_css_sequence(limit=100):
+    """
+    Creates checkboxes 1..limit, marks them checked (like clicking),
+    and returns the CSS-generated content for each.
+    """
+    seq = []
+    for n in range(1, limit + 1):
+        cb = Checkbox(n)
+        cb.checked = True
+        seq.append(css_generated_content(cb))
+    return seq
+```
