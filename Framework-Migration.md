@@ -1583,6 +1583,12 @@ describe('QueryParamsService', () => {
 ## React to Vue
 * https://dev.to/nikhilverma/switching-from-react-to-vue-heres-what-to-expect-5i8
 
+## Porting joda-time to pyoda-time
+
+https://github.com/JodaOrg/joda-time/blob/main/src/test/java/org/joda/time/TestMinutes.java
+
+https://github.com/chrisimcevoy/pyoda-time/tree/main/tests
+
 ## Python Mapping for Vue2 to Vue3
 ```
 import os
