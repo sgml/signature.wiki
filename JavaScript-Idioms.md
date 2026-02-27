@@ -1021,3 +1021,69 @@ The insight is simple: keep dependencies visible in the protocol. In Smalltalk, 
 ## Memoization
 
 Use memoization at the function level to avoid a decoupled caching experience which depends on the web server or a caching middleware layer
+
+## CSS XHR
+```
+// Minimal CSSHttpRequest implementation 
+function CSSHttpRequest(url, callback) { 
+var id = "cssxhr_" + Math.random().toString(36).slice(2); 
+var link = document.createElement("link"); 
+link.rel = "stylesheet"; 
+link.href = url + "?id=" + id; 
+link.onload = function () {
+ var div = document.getElementById(id); 
+var style = window.getComputedStyle(div); 
+var data = style.fontFamily.replace(/["']/g, ""); 
+callback(data); 
+document.head.removeChild(link); 
+document.body.removeChild(div); 
+}; 
+
+document.head.appendChild(link); 
+var div = document.createElement("div"); 
+div.id = id; 
+document.body.appendChild(div); 
+} 
+
+window.onload = function () 
+{ 
+CSSHttpRequest("hello.css", function (message) { 
+console.log("Received:", message); 
+document.getElementById("out").textContent = message; 
+}); 
+};
+```
+
+### Prior Art
+- CSSHttpRequest
+  - GitHub
+    - URL: https://github.com/nbio/csshttprequest 
+    - Author: nbio (Nick Bork) 
+    - Date Created: July 2008 (first commit) 
+  - Example
+    - Server CSS
+      - `#payload { font-family: "Hello World"; }`
+    - Client Steps
+      - Load CSS via `<link rel="stylesheet">`
+      - Wait for `onload`
+      - Read `getComputedStyle(div).fontFamily`
+    - Result
+      - Extracted message: `Hello World`
+
+- Browser Support
+  - Supported Browsers
+    - Chrome
+    - Firefox
+    - Safari
+    - Edge (Chromium)
+    - Android WebView
+    - iOS Safari
+  - Unsupported Browsers
+    - Internet Explorer 6
+    - Internet Explorer 7
+    - Internet Explorer 8 (quirks mode)
+    - Opera Mini
+    - Lynx
+    - w3m
+    - Links
+    - Very old mobile browsers (pre‑Android 2.x, pre‑iOS 3)
