@@ -2135,7 +2135,7 @@ legalxml_users:
 * https://arc.dev/remote-jobs?countryCode=US&jobTypes=freelance&recommendCategoryQueryingNames=jupyter
 * https://archive.nerdist.com/why-was-battletoads-so-damn-hard/
 * drupal site:ca.gov job position cms
-
+* https://www.indeed.com/jobs?q=x12&l=crows%20landing,%20ca
 
 #### LLM 
 | Rank | Technology | Commercialization Notes | LLM Value Proposition | LLM Limitations | Most Popular Podcast (Niche, 2025) |
