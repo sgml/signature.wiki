@@ -813,6 +813,7 @@ footer:
 
 ### Search Criteria
 * brightscript scenegraph site:com -site:roku.com -site:youtube.com
+* developer job app "fully remote" roku brightscript -ziprecruiter -indeed -linkedin -adzuna -reddit -builtinsf
 * site:reddit.com "brightscript" scenegraph hiring engineer
 * https://www.reddit.com/r/RokuDev/comments/1bslptl/where_can_i_find_a_brightscript_course/?rdt=62650
 * https://www.reddit.com/r/RokuDev/comments/1fvctxf/sr_roku_engineer_remote_worldwide_a_new_challenge/
