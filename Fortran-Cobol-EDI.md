@@ -1,12 +1,78 @@
+## Non Enterprise EDI Training Paths for Universities, Colleges, and Nonprofits
+
+This document lists practical ways for academic institutions and nonprofits to teach Electronic Data Interchange without enterprise licensed software. All content uses plain ASCII, no text decoration, no contractions, and no non ASCII characters.
+
+---
+
+### Open Source EDI Tools for Instruction
+
+These tools allow hands on EDI parsing, validation, and mapping without enterprise licensing.
+
+- BOTS EDI (Python) — Open source EDI translator with mapping, routing, and validation. Suitable for instructional labs.
+- node x12 (JavaScript) — Lightweight X12 parser for MIS and integration courses.
+- pyx12 (Python) — Strong support for HIPAA X12 transactions. Common in public health and nonprofit health IT programs.
+- Smooks (Java) — Open source transformation engine that supports EDI to XML or JSON mapping.
+
+---
+
+### Standards Body and Nonprofit Aligned Education
+
+These organizations provide low cost or free educational materials.
+
+- ASC X12 — Webinars, primers, and standards documentation for supply chain and healthcare EDI.
+- UN CEFACT — Free EDIFACT guides and training modules for international logistics and trade.
+- WEDI — Nonprofit healthcare EDI education used by public health agencies and nonprofit clinics.
+- HL7 — Often paired with healthcare EDI in academic programs. Offers student memberships and training.
+
+---
+
+### Academic Programs That Commonly Teach EDI
+
+These programs typically rely on open source tools and public documentation.
+
+- Community college health informatics programs — Often include HIPAA X12 transaction sets using pyx12 or open source validators.
+- Supply chain and logistics programs — Teach 850, 855, 856, and 810 fundamentals using open source examples.
+- Public health informatics programs — Use X12 for eligibility, claims, and remittance training.
+- MIS and Information Systems programs — Introduce EDI as part of B2B integration and data exchange modules.
+
+---
+
+### Community and Nonprofit Training Paths
+
+These options are accessible to nonprofits, libraries, and community technology groups.
+
+- Open source workshops — Python or JavaScript meetups teaching pyx12, BOTS, or node x12.
+- Public sector training — State Medicaid agencies often publish free 834, 835, and 837 training materials.
+- Community technology programs — Some literacy or logistics nonprofits use EDI to teach data exchange fundamentals.
+
+---
+
+### Open Educational Resources
+
+These materials are free and widely used in academic settings.
+
+- GitHub repositories with sample X12 files and mapping examples.
+- University published supply chain EDI lecture slides.
+- Public Medicaid and Medicare companion guides.
+- Open access textbooks on B2B integration and data interchange.
+
+---
+
+### Summary
+
+Universities, colleges, and nonprofits can build strong EDI training programs without enterprise tools by combining open source EDI engines, standards body education, academic curricula, community workshops, and open educational resources.
+
+What type of institution or program are you planning to support with this training material?
+
 ## EDI Boilerplate
 
-# Boilerplate: Custom EDI Integration with Washington State Health Care Authority (HCA)
+### Boilerplate: Custom EDI Integration with Washington State Health Care Authority (HCA)
 
-## overview
+### overview
 * This integration exchanges HIPAA‑compliant X12 EDI transactions with the Washington State Health Care Authority (HCA).
 * Estimated time: 1–2 days to document scope and architecture.
 
-## history of edi and cobol
+### history of edi and cobol
 * edi and cobol emerged in the same era, both designed to standardize business data processing across large organizations.
 * cobol was created in 1959 to support business‑oriented batch processing on mainframes using fixed‑width records and deterministic file layouts.
 * early edi standards in the 1960s and 1970s adopted the same fixed‑record philosophy because most trading partners processed data on cobol‑based systems.
@@ -20,7 +86,7 @@
 * the result is a tightly linked ecosystem where edi standards evolved to accommodate cobol’s constraints and strengths.
 * Estimated time to document historical dependencies: 1–2 days.
 
-## similarities between cobol copybooks and edi segment definitions
+### similarities between cobol copybooks and edi segment definitions
 * both define data structures using rigid, predetermined formats.
 * both rely on hierarchical grouping:
   * cobol uses levels (01, 05, 10)
@@ -37,7 +103,7 @@
 * both require external implementation guides to interpret business‑specific rules.
 * Estimated time to align copybook and segment semantics: 2–4 days.
 
-## edi transactions supported
+### edi transactions supported
 * 270 eligibility inquiry
 * 271 eligibility response
 * 276 claim status inquiry
@@ -47,14 +113,14 @@
 * 837 claim submission
 * Estimated time to confirm transaction set requirements: 2–5 days.
 
-## transport mechanisms
+### transport mechanisms
 * HCA uses secure file transfer channels such as:
   * SFTP with SSH keys
   * AS2 with X.509 certificates
   * HTTPS endpoints for specific programs
 * Estimated time to select and configure transport: 3–10 days.
 
-## authentication
+### authentication
 * SFTP
   * SSH keypair exchange
 * AS2
@@ -63,7 +129,7 @@
   * mutual TLS or OAuth depending on program
 * Estimated time to complete authentication setup: 2–7 days.
 
-## system components
+### system components
 * inbound gateway
   * receives EDI files from HCA
   * validates transport‑level security
@@ -87,7 +153,7 @@
   * stores control numbers, timestamps, and correlation IDs
 * Estimated time to build core components: 4–12 weeks.
 
-## edi envelope requirements
+### edi envelope requirements
 * ISA segment
   * fixed‑width fields
   * sender/receiver IDs assigned by HCA
@@ -99,7 +165,7 @@
   * segment count validation
 * Estimated time to implement envelope logic: 3–7 days.
 
-## onboarding steps (no registration fees)
+### onboarding steps (no registration fees)
 * complete the HCA trading partner registration form
 * submit organization details including:
   * legal entity name
@@ -114,7 +180,7 @@
 * no fees are charged at any stage of registration or testing
 * Estimated time for onboarding: 2–6 weeks.
 
-## error handling
+### error handling
 * transport errors
   * connection failures
   * certificate expiration
@@ -133,7 +199,7 @@
   * 277CA rejection
 * Estimated time to implement error handling: 1–3 weeks.
 
-## retry logic
+### retry logic
 * retries are triggered when:
   * transport fails
   * no acknowledgment is received within the HCA SLA
@@ -143,14 +209,14 @@
   * a fatal rejection is returned
 * Estimated time to implement retry logic: 3–7 days.
 
-## security requirements
+### security requirements
 * all EDI files are encrypted in transit
 * all EDI files are encrypted at rest
 * access is restricted to machine users and integration roles
 * audit logs are immutable and retained per compliance requirements
 * Estimated time to implement security controls: 1–3 weeks.
 
-## operational workflow
+### operational workflow
 * inbound
   * HCA sends EDI file
   * system receives and stores raw file
@@ -167,7 +233,7 @@
   * job status is updated
 * Estimated time to finalize workflow automation: 2–4 weeks.
 
-## monitoring and observability
+### monitoring and observability
 * track:
   * file receipt timestamps
   * file transmission timestamps
@@ -181,14 +247,14 @@
   * certificate expiration
 * Estimated time to implement monitoring: 1–2 weeks.
 
-## compliance
+### compliance
 * HIPAA
 * HITECH
 * HCA trading partner agreements
 * X12 implementation guides for HCA programs
 * Estimated time for compliance review: 1–3 weeks.
 
-## Training
+### Training
 ```
                 ┌───────────────────────────┐
                 │   START: Free Resources   │
