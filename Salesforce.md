@@ -2005,6 +2005,109 @@ Format:2xx0xx000
 * https://help.salesforce.com/s/articleView?language=en_US&id=release-notes.rn_api_graphql.htm
 * https://help.salesforce.com/s/articleView?id=sf.graphQL_requirements.htm
 
+## No Code
+# Comparison of External Services vs. Flow HTTP Callout  
+## Focus: Query‑String Correlation, Log Granularity, and HTTP Verb Semantics
+
+This document compares **Salesforce External Services** and **Flow HTTP Callout** specifically for use cases where the query string is used for **correlation**, **idempotency**, or **trace propagation**. It also evaluates how each feature behaves in terms of **Salesforce logging** and **supported HTTP verbs**.
+
+---
+
+### Query‑String Correlation Behavior
+
+#### Flow HTTP Callout
+Flow HTTP Callout preserves query parameters **exactly as written** in the URL template.  
+- Query parameters can be **dynamic**, using Flow variables.  
+- Correlation keys can be generated at runtime and inserted directly into the query string.  
+- Salesforce does not reorder, strip, or normalize the parameters.  
+- The final URL is visible in Flow logs and Event Monitoring.
+
+This makes Flow HTTP Callout the stronger option for correlation‑driven integrations.
+
+#### External Services
+External Services preserves query parameters **only if they are defined in the OpenAPI specification**.  
+- Query parameters are **static** and cannot be added or removed dynamically.  
+- Correlation keys cannot be generated at runtime unless the OpenAPI spec explicitly defines a parameter for them.  
+- The final URL is abstracted behind the Named Credential and may not appear in logs.
+
+This makes External Services less suitable for correlation or idempotency keys.
+
+---
+
+### Salesforce Log Granularity
+
+#### Flow HTTP Callout
+Flow provides high‑visibility logging:
+- Flow debug logs show the **fully resolved URL**, including query parameters.  
+- Event Monitoring (API Callout events) logs the **full outbound URL**.  
+- Flow fault logs include the URL and parameter values.  
+- Additional logging steps can be inserted before or after the callout.
+
+This level of detail makes troubleshooting and correlation straightforward.
+
+#### External Services
+External Services provides lower‑visibility logging:
+- Debug logs show the **operation name**, not the full URL.  
+- Query parameters may not appear unless explicitly included in the OpenAPI spec.  
+- Event Monitoring logs the callout but may show a **masked or abstracted URL**.  
+- No ability to insert logging inside the External Services call.
+
+This makes correlation more difficult, especially when relying on query‑string keys.
+
+### HTTP Verb Semantics (GET/POST/PATCH/DELETE)
+
+#### Flow HTTP Callout
+Flow supports all major HTTP verbs:
+- GET  
+- POST  
+- PUT  
+- PATCH  
+- DELETE  
+
+Flow also supports:
+- request bodies for POST/PUT/PATCH,  
+- dynamic query parameters for any verb,  
+- conditional logic around which verb to use.
+
+This makes Flow the most flexible declarative callout mechanism.
+
+#### External Services
+External Services supports verbs **only if defined in the OpenAPI spec**:
+- GET and POST are well supported.  
+- PATCH and DELETE support depends on schema complexity.  
+- Query parameters must be declared in the spec and cannot be dynamic.
+
+This makes External Services more rigid and schema‑driven.
+
+---
+
+### Summary Table
+
+| Category | Flow HTTP Callout | External Services |
+|----------|--------------------|-------------------|
+| **Query‑string preservation** | Fully preserved; dynamic; Flow variables allowed | Preserved only if defined in OpenAPI; static |
+| **Dynamic correlation keys** | Supported | Not supported |
+| **Log granularity** | High: full URL visible in logs | Medium: URL may be abstracted |
+| **HTTP verb support** | Full support for GET/POST/PATCH/DELETE | Limited to verbs defined in OpenAPI |
+| **Runtime flexibility** | High | Low |
+| **Best use case** | Correlation, idempotency, dynamic routing | Stable, schema‑driven integrations |
+
+---
+
+### Practical Implications
+
+Flow HTTP Callout is the better choice when:
+- correlation keys must be generated at runtime,  
+- query parameters must be preserved exactly,  
+- logs must show the full URL for troubleshooting,  
+- the integration requires flexible HTTP verbs.
+
+External Services is better when:
+- the integration is schema‑driven and stable,  
+- the OpenAPI contract is fixed,  
+- dynamic correlation is not required.
+
+
 ## Rest API
 * https://developer.salesforce.com/page/Salesforce_APIs
 * https://berlin2017.codemotionworld.com/wp-content/uploads/2017/11/The-Power-of-Salesforce-APIs.pdf
