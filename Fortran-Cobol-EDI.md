@@ -1,3 +1,96 @@
+# COBOL vs QBasic: Data Format Comparison
+
+## 1. Fixed‑Width Record Files
+
+### COBOL
+* native support through PIC clauses
+* copybooks define exact byte positions
+* no parsing logic required
+* ideal for batch processing and large files
+
+### QBasic
+* must manually MID$ / LEFT$ / RIGHT$ each field
+* no native record layouts
+* error‑prone for large or complex files
+* workable for small files, tedious for large ones
+
+---
+
+## 2. Variable‑Length Record Files (VLR / VSAM / QSAM)
+
+### COBOL
+* supports OCCURS DEPENDING ON
+* supports REDEFINES for multi‑layout records
+* integrates with VSAM/QSAM on mainframes
+* efficient for mixed‑record‑type files
+
+### QBasic
+* no native variable‑length record structures
+* must manually parse line lengths
+* no concept of REDEFINES or multi‑layout records
+* possible but fragile for production use
+
+---
+
+## 3. Pipe‑Delimited / Tab‑Delimited / Custom‑Delimited Text
+
+### COBOL
+* UNSTRING handles delimiter‑based parsing
+* easy to map fields into working‑storage
+* stable for large batch jobs
+
+### QBasic
+* must manually FIND / INSTR delimiters
+* must manually slice substrings
+* easier than fixed‑width because delimiters guide parsing
+* still lacks structured record definitions
+
+---
+
+## 4. COBOL‑Friendly Binary Formats (COMP, COMP‑3, COMP‑5)
+
+### COBOL
+* native support for packed decimal and binary formats
+* PIC clauses map directly to binary encodings
+* ideal for financial and high‑precision numeric data
+
+### QBasic
+* no native packed‑decimal support
+* must manually decode bytes
+* cannot interpret COMP‑3 without custom routines
+* impractical for enterprise binary formats
+
+---
+
+## 5. Flat‑File Hierarchical Formats (non‑EDI, non‑HL7)
+
+### COBOL
+* segment‑based parsing fits REDEFINES and IF logic
+* easy to process multi‑record‑type files
+* common in legacy batch systems
+
+### QBasic
+* must manually detect segment identifiers
+* no native multi‑record‑type structures
+* workable for small files, brittle for large or complex ones
+
+---
+
+## 6. Custom Copybook‑Driven Enterprise Formats
+
+### COBOL
+* designed specifically for these formats
+* copybooks define structure, alignment, and types
+* extremely stable and maintainable
+* ideal for long‑lived enterprise pipelines
+
+### QBasic
+* no copybook equivalent
+* must manually code all field offsets and types
+* difficult to maintain
+* not suitable for enterprise‑scale structured formats
+
+
 ## Non Enterprise EDI Training Paths for Universities, Colleges, and Nonprofits
 
 This document lists practical ways for academic institutions and nonprofits to teach Electronic Data Interchange without enterprise licensed software. All content uses plain ASCII, no text decoration, no contractions, and no non ASCII characters.
