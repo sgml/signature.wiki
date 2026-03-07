@@ -3722,7 +3722,10 @@ This is the family of puzzles where:
 ### Others
 * Maze Craze (Atari)
 * Slot Machine (Atari)
-* Checkers (Fairchild Channel F)
+* Video Checkers (Atari)
+* Sonar Search  (Fairchild Channel F)
+* Hangman (Fairchild Channel F)
+* Casino Poker (Fairchild Channel F)
 * Cars - Spot the Difference (Adobe Flash)
 * Escape from the Mindmaster (Colecovision)
 * The Impossible Quiz (Splapp‑Me‑Do)
