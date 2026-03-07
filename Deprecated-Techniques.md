@@ -5,6 +5,247 @@
 * Authorization: CHMOD
 * Data: CSV
 
+## Atari Port Studio Architecture (Conway-Aligned Anti-Anti-Patterns)
+
+This document describes how a solo developer can build a scalable Atari-port game studio using:
+
+* a single XSLTForms-based engine
+* no asset pipeline (due to Atari-port constraints)
+* minimal platform adapters
+* template-driven game definitions
+
+The structure is expressed as anti-anti-patterns: organizational choices that naturally prevent architectural drift, based on Conway's Law.
+
+## 1. One Person = One Engine
+
+A single XSLTForms engine handles:
+
+* rendering
+* input abstraction
+* state transitions
+* timing
+* Atari-style grid logic
+* UI layout
+
+Because one person owns the engine, it becomes the stable center of the system. Every Atari port becomes a thin ruleset layered on top.
+
+## 2. Platform Adapters as Minimal XSLT Overlays
+
+Each CTV platform receives a tiny adapter layer that maps:
+
+* remote-control events
+* focus navigation
+* platform quirks
+
+into the engine's internal vocabulary.
+
+Adapters stay small because the team is small.
+
+## 3. No Asset Pipeline
+
+Atari ports require no external assets:
+
+* no sprites
+* no audio
+* no animations
+
+Rendering uses:
+
+* XForms controls
+* CSS boxes
+* simple HTML or SVG primitives
+
+This eliminates asset drift and maintenance overhead.
+
+## 4. Unified Input Model
+
+> "The keyboard and mouse or the controller are just the mechanisms by which you communicate your intent to the game." — Gabe Newell
+
+The engine treats input as an abstract concept rather than binding logic to any specific remote or device. Platform adapters translate their events into this abstraction, ensuring that games remain portable across CTV ecosystems.
+
+## 5. XSLT-Driven Game Templates
+
+Each Atari game is defined as a small XSLT template specifying:
+
+* grid size
+* movement rules
+* collision rules
+* win and loss conditions
+* state variables
+
+The engine interprets these templates, ensuring consistency across ports.
+
+## 6. Cloud-Free Configuration
+
+Configuration is:
+
+* static
+* local
+* declarative
+* embedded in XForms or XSLT
+
+This keeps the system deterministic and easy to reproduce.
+
+## 7. Minimal Testing Harness
+
+A lightweight test harness provides:
+
+* input simulation
+* state validation
+* deterministic replay of Atari logic
+
+This avoids manual testing fatigue and platform regressions.
+
+## 8. Sequential Platform Rollout
+
+Platforms are added one at a time:
+
+1. Roku
+2. Samsung Tizen
+3. LG webOS
+4. Fire TV WebView
+
+This prevents overextension and keeps the codebase maintainable.
+
+## 9. Atari Publishers and Abandonware Considerations
+
+Because this studio model uses no original assets and relies on clean-room rule replication, it aligns with preservation norms while avoiding dependency on abandoned or ambiguous rights catalogs.
+
+### 9.1 Defunct Unlicensed Atari 2600 Publishers
+
+The following companies published unlicensed Atari 2600 games and no longer exist as corporate entities.  
+This list is derived from AtariAge, RandomTerrain, and historical trade documentation.
+
+**Defunct unlicensed publishers (10 total):**
+
+1. Apollo  
+2. Bomb  
+3. CommaVid  
+4. Gammation  
+5. Men-A-Vision  
+6. Mystique  
+7. Panda  
+8. PlayAround  
+9. Sunrise Software  
+10. U.S. Games  
+
+These companies produced games outside Atari's official licensing program and were generally short-lived, often disappearing after the 1983 market crash.
+
+### 9.2 Atari 2600 Games That Are Rule-Only Digitizations (18 total)
+
+These titles implement public-domain rulesets (board games, card games, math drills, or pen-and-paper logic puzzles) with no original creative expression beyond the rules themselves.  
+Because game rules cannot be copyrighted, these titles are the safest for clean-room reimplementation.
+
+### Rule-only Atari 2600 games
+
+1. 3D Tic-Tac-Toe  
+2. Backgammon  
+3. Basic Math  
+4. Blackjack  
+5. Brain Games (subset of rule-only puzzles)  
+6. Casino (Blackjack, Stud Poker, Poker Solitaire)  
+7. Checkers  
+8. Chess (Video Chess)  
+9. Codebreaker  
+10. Concentration / Memory Match  
+11. Hangman  
+12. Math Gran Prix  
+13. Othello  
+14. Reversi variants  
+15. Slot Machine  
+16. Surround  
+17. Video Checkers  
+18. Video Pinball  
+
+These games rely entirely on public-domain rules and contain no protectable audiovisual assets in a clean-room XSLTForms implementation.
+
+### 10. Case Study: Roku Adapter vs. PalmOS Adapter
+
+Creating an adapter for Roku versus PalmOS highlights how platform constraints shape the adapter layer, even when the core engine remains unchanged.
+
+#### 10.1 Roku Adapter Characteristics
+
+Roku development is based on:
+
+* BrightScript  
+* SceneGraph XML  
+* a remote with directional input  
+* a TV-based rendering pipeline  
+* strict memory and performance ceilings  
+* event-driven focus navigation
+
+An adapter for Roku typically handles:
+
+* mapping remote events to abstract input  
+* translating SceneGraph focus changes  
+* bridging BrightScript events into XSLTForms  
+* ensuring 720p/1080p layout stability  
+* working within Roku’s sandboxed file and network model
+
+Roku's environment is modern enough to host an XSLTForms runtime inside a WebView-like component or via a custom XML-to-SceneGraph bridge.
+
+#### 10.2 PalmOS Adapter Characteristics
+
+PalmOS development is based on:
+
+* C or C++ native applications  
+* 160×160 or 320×320 displays  
+* stylus/tap input rather than directional remotes  
+* cooperative multitasking  
+* no DOM, no browser engine, no XML runtime  
+* extremely limited heap and stack sizes
+
+An adapter for PalmOS must:
+
+* simulate DOM-like structures in memory  
+* translate stylus taps into abstract input events  
+* manually manage redraw regions  
+* implement a minimal XForms-like state machine  
+* avoid recursion and deep call stacks  
+* pre-allocate all buffers due to memory fragmentation
+
+PalmOS cannot host XSLTForms directly.  
+Instead, the adapter must **emulate** the XSLTForms execution model using:
+
+* a tiny XML interpreter  
+* a hand-written state transition table  
+* a minimal layout engine
+
+#### 10.3 Key Differences
+
+| Aspect | Roku | PalmOS |
+|-------|------|--------|
+| Input | Remote (D-pad) | Stylus/tap |
+| Rendering | SceneGraph XML | Manual blitting |
+| Runtime | Modern VM | Bare-metal C |
+| XML Support | Native | None (must emulate) |
+| Memory | Tight but manageable | Extremely constrained |
+| Adapter Complexity | Thin | Thick (runtime emulation) |
+
+#### 10.4 Case Study Summary
+
+Roku adapters are **translation layers**.  
+PalmOS adapters are **miniature runtime reimplementations**.
+
+This contrast demonstrates why the adapter model scales:  
+platforms with modern runtimes require thin adapters, while legacy platforms require thicker ones — but the core engine remains unchanged.
+
+### Summary
+
+A one-person Atari-port studio scales by enforcing:
+
+* one engine
+* tiny platform adapters
+* no assets
+* unified input abstraction
+* XSLT-based game templates
+* deterministic configuration
+* minimal testing
+* sequential rollout
+* awareness of publisher history and abandonware limitations
+* platform adapters that vary in thickness depending on runtime capabilities
+
+This structure aligns with Conway's Law: the architecture is simple because the organization is simple.
 
 ## Yahoo Java Products Related to YUI (Early 2000s)
 
