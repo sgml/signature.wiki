@@ -1,4 +1,12 @@
-# COBOL vs QBasic: Data Format Comparison
+## COBOL vs QBasic: Lack of Function Boundaries — System Limitations and Counterexamples
+
+| Format | Topic | COBOL Limitation (Why AI Struggles) | QBasic Limitation (Why AI Struggles) | Inline Assertions |
+|--------|--------|--------------------------------------|---------------------------------------|-------------------|
+| Fixed‑Width Records | COBOL Native Data Format | Paragraphs operate on global WORKING‑STORAGE; no return values; record parsing interwoven with I/O; PERFORM chains hide logic boundaries | Must manually slice fields with MID$/LEFT$/RIGHT$; no native record layouts; global variables dominate; no encapsulated parsing routines | Rare; COBOL lacks inline assertion syntax; requires custom IF/STOP RUN patterns |
+| Line‑Oriented Text / Console I/O | QBasic Native Data Format | COBOL requires explicit READ/WRITE and FD structures; console‑style line I/O is non‑idiomatic; logic becomes procedural and stateful | Programs intermix INPUT/PRINT with logic; no separation of concerns; global state and linear flow prevent isolated testable units | None; QBasic has no assertion keyword; only manual IF/PRINT/STOP checks |
+| Binary Files | Packed / Raw Binary Data | COBOL relies on PIC, COMP, COMP‑3, and REDEFINES; binary interpretation tied to global state; no isolated decoding routines | QBasic lacks native packed‑decimal or binary structures; manual byte decoding required; global variables and linear flow prevent modular parsing | None; both languages require manual guard checks rather than inline assertions |
+
+## COBOL vs QBasic: Data Format Comparison
 
 ## 1. Fixed‑Width Record Files
 
