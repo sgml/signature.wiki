@@ -1899,6 +1899,35 @@ legalxml_users:
 * https://www.ibm.com/support/pages/node/6525274
 * https://www.npmjs.com/package/angular
 
+### Portfolio
+#### Standards Navigator
+
+A standards navigator is a multi-layer, cross-linked browser for technical specifications such as X12 segments, loops, JSON schemas, or protocol definitions. It depends on branching navigation, drill-down, and cross-references that only a website can support. Linear formats like podcasts, blogs, vlogs, or image galleries cannot replicate the required structure or interactivity.
+
+#### Interactive Maps
+
+Interactive maps rely on zooming, panning, selecting regions, toggling layers, and filtering data. These actions require direct user interaction and spatial navigation. Audio and video formats cannot support arbitrary queries or user-driven exploration, and static image galleries cannot express dynamic map behavior.
+
+#### Queryable Datasets
+
+Queryable datasets allow users to sort, filter, facet, and drill into data. They depend on dynamic queries and structured tables that respond to user input. Podcasts and vlogs cannot express interactive data operations, and blogs or galleries cannot provide real-time filtering or computation.
+
+#### API Request/Response Explorer
+
+An API explorer allows users to enter parameters, send requests, and inspect structured responses. It requires text input, dynamic rendering, and real-time interaction with an API endpoint. None of these behaviors can be represented in linear media formats or static galleries.
+
+#### Hypertext Fiction
+
+Hypertext fiction is a branching, nonlinear storytelling format where readers choose paths through the narrative. It depends on hyperlinks and user-driven navigation. Podcasts, blogs, vlogs, and image galleries force a single linear path and cannot preserve the branching structure.
+
+#### Validators
+
+Validators accept user input and return structured validation results, such as EDI, XML, JSON, or schema validation. They require forms, computation, and dynamic output. Linear media formats cannot accept input or perform validation, and static galleries cannot represent interactive results.
+
+#### Configuration File Generators
+
+Configuration file generators produce config files based on user selections, toggles, or form inputs. They rely on dynamic computation and user-driven customization. Podcasts, blogs, vlogs, and image galleries cannot support interactive configuration or generate machine-readable output.
+
 ### Bounties
 #### History
 # Evolution of Remote Security Careers
