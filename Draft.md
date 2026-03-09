@@ -8,6 +8,11 @@
 ## Coaching
 Don't dribble more than once, let it fly from deep or jump stop to get an open look, closeout on three point shooters, make the quick pass instead of being asked to read the floor
 
+## Diamonds n the Rough
+* Fifty Point Scorers
+* Fourth-Year of Rookie Contract
+* One-Year Contract
+ 
 ## Scouting
 * https://www.nbadraft.net/players/lonzo-ball/
 
