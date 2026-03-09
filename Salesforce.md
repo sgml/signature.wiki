@@ -2983,3 +2983,84 @@ https://vuejs.org/v2/guide/components-dynamic-async.html
 
 ### Business Model Psychology
 https://www.apnews.com/350bb628d1f7468489be90f4f7539181
+
+## Bulk Upload of SQL Data
+```
++-----------------------------------------------------------------------+
+|                           1. Curated Data                             |
+|-----------------------------------------------------------------------|
+| - Curated datasets (CSV, parquet, JSON, etc.)                         |
+| - Validated for completeness and referential integrity                |
+| - Approved, non-synthetic source data                                 |
++--------------------------------------+--------------------------------+
+                                       |
+                                       |  (curated inserts)
+                                       v
++--------------------------------------+--------------------------------+
+|                         2. Seeder Loads Postgres                      |
+|-----------------------------------------------------------------------|
+| - Connects to Postgres                                                  |
+| - Inserts curated records into domain tables                           |
+| - Preserves parent/child relationships                                 |
+| - Commits curated data as authoritative source                         |
++--------------------------------------+--------------------------------+
+                                       |
+                                       |  SQL (psycopg2 / SQLAlchemy)
+                                       v
++--------------------------------------+--------------------------------+
+|                            Postgres Database                          |
+|-----------------------------------------------------------------------|
+| - Stores curated domain data                                           |
+| - Stores Bulk API job logs                                             |
+| - Stores success/error responses                                       |
++--------------------------------------+--------------------------------+
+                                       ^
+                                       |
+                                       |  SQL queries (read curated data)
+                                       |
++--------------------------------------+--------------------------------+
+|                     3. Python Bulk Loader Service                     |
+|-----------------------------------------------------------------------|
+| - Reads curated data from Postgres                                     |
+| - Transforms records into Bulk API CSV/JSON                            |
+| - Creates Salesforce Bulk API jobs                                     |
+| - Uploads batches and polls job status                                 |
+| - Normalizes success/error results                                     |
+| - Writes logs back into Postgres                                       |
++----------------------+-------------------------------+----------------+
+                       |                               ^
+                       | HTTPS (Bulk API)              |
+                       v                               |
++----------------------+-------------------------------+----------------+
+|                        4. Salesforce Bulk API (V1/V2)                |
+|-----------------------------------------------------------------------|
+| - Receives batched CSV/JSON payloads                                  |
+| - Inserts/updates Salesforce records                                   |
+| - Returns per-row success/error results                                |
++----------------------+-------------------------------+----------------+
+                       |
+                       |  (results returned to Python)
+                       v
++----------------------+-------------------------------+----------------+
+|                     5. Python Logs Results to Postgres               |
+|-----------------------------------------------------------------------|
+| - Job IDs, batch IDs, timestamps                                      |
+| - Success rows                                                        |
+| - Error rows + error messages                                         |
+| - Retry metadata                                                      |
+| - Correlation IDs                                                     |
++----------------------+-------------------------------+----------------+
+
+                               (separate inbound path)
+                               -------------------------
+                               |                       |
+                               v                       |
++----------------------+-------------------------------+----------------+
+|            6. Salesforce External Services (OpenAPI)                 |
+|-----------------------------------------------------------------------|
+| - Imports OpenAPI schema for Python service                           |
+| - Auto-generates invocable actions for Flows/Apex                     |
+| - Calls Python service for real-time operations                       |
+| - Python logs these calls into Postgres as well                       |
++-----------------------------------------------------------------------+
+```
