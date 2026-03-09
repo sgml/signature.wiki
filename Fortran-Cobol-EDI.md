@@ -1,3 +1,58 @@
+## S-Expr to EDI Roundtrip
+```
+;; -----------------------------------------------------------------------------
+;; Why S-expressions Score So Well
+;;
+;; 1. Explicit hierarchy
+;;    EDI loops and segments form a tree. S-expressions are a native tree
+;;    structure, so nesting and scope are unambiguous.
+;;
+;; 2. Ordered elements
+;;    EDI requires strict ordering of segments and elements. S-expressions
+;;    preserve order by definition.
+;;
+;; 3. Deterministic structure
+;;    No attribute-vs-element ambiguity (as in XML). No unordered object keys
+;;    (as in JSON). Every node is an ordered list.
+;;
+;; 4. Lossless representation
+;;    Every segment, element, composite, and qualifier can be represented
+;;    exactly. Nothing is flattened or inferred.
+;;
+;; 5. Perfect round-trip behavior
+;;    Because S-expressions are structured, ordered, and unambiguous,
+;;    EDI → S-expr → EDI can be fully reversible with no loss of information.
+;; -----------------------------------------------------------------------------
+
+;; Original EDI
+;; NM1*IL*1*RIVERA*ALEX****MI*12345~
+;; DMG*D8*20010412~
+
+;; EDI → S-expression
+(
+  (NM1
+    (entity-id-code "IL")
+    (entity-type-qualifier "1")
+    (last-name "RIVERA")
+    (first-name "ALEX")
+    (middle-name "")
+    (name-prefix "")
+    (name-suffix "")
+    (id-code-qualifier "MI")
+    (id-code "12345")
+  )
+  (DMG
+    (date-format "D8")
+    (birth-date "20010412")
+  )
+)
+
+;; S-expression → EDI (round-trip)
+;; NM1*IL*1*RIVERA*ALEX*** *MI*12345~
+;; DMG*D8*20010412~
+```
+
+
 ## COBOL vs QBasic: Lack of Function Boundaries — System Limitations and Counterexamples
 
 | Format | Topic | COBOL Limitation (Why AI Struggles) | QBasic Limitation (Why AI Struggles) | Inline Assertions |
