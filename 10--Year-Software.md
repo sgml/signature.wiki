@@ -82,6 +82,7 @@
 * Firebug Lite (https://github.com/firebug/firebug-lite)
 * JavaScript: Jest Lite (https://github.com/kvendrik/jest-lite)
 * JavaScript: Better SQLite3 (https://www.npmjs.com/package/better-sqlite3)
+* JavaScript: ALASQL (https://github.com/AlaSQL/alasql)
 * JavaScript: TinaCMS (https://www.npmjs.com/package/tinacms)
 * JavaScript: Boomerang (https://github.com/akamai/boomerang)
 * JavaScript: Org-Mode Parsers (https://www.npmjs.com/search?page=0&q=orgmode&sortBy=published_at)
