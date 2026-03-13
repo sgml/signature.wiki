@@ -402,3 +402,41 @@ warnings = ["Progress slowly", "Avoid sudden maximal loading", "Stop if joint pa
     (_______)               (_______)               (_______)
 ''',
 ```
+
+# FAQ: How Eucalyptus, Succulents, and Turmeric Mirror Scriptural Optimism When Facing the Adversary
+
+## How does eucalyptus respond to the adversary, and what scriptural plant reflects this?
+
+Eucalyptus meets glyphosate — the adversary that seeks to halt growth — with resilience. Its bark resists intrusion, its oils repel what would weaken it, and its deep roots continue feeding life upward. It stands firm even when challenged.
+
+Its scriptural analogue is the cedar of Lebanon.
+
+The cedar is evergreen, fragrant, enduring, and unshaken by storms. It symbolizes optimism rooted in strength — the confidence that says, “I will not be moved.” Eucalyptus mirrors this posture: the adversary may press against it, but the tree remains upright.
+
+---
+
+## How do succulents respond to the adversary, and what scriptural plant reflects this?
+
+Succulents face glyphosate with quiet defiance. Their waxy skins turn the adversary aside, and their stored water sustains them when the world around them dries out. They flourish where others fail.
+
+Their scriptural analogue is the tamarisk, planted by Abraham in the desert.
+
+The tamarisk thrives in scarcity, conserves life deep within, and grows slowly but persistently. It symbolizes optimism in harsh conditions — the assurance that says, “Even here, life can take root.” Succulents embody this same truth: the adversary may dry the soil, but they still find a way to live.
+
+---
+
+## How does turmeric respond to the adversary, and what scriptural plant reflects this?
+
+Turmeric responds to glyphosate differently. Its leaves may fall, and its surface may suffer, but its rhizome — the hidden heart of the plant — remains alive. It regrows from what the adversary cannot reach.
+
+Its scriptural analogue is nard (spikenard) from the Song of Solomon.
+
+Nard is an aromatic root whose fragrance symbolizes renewal, inner vitality, and the return of joy. It represents optimism that rises from within — the quiet assurance that says, “Cut me back, and I will return sweeter than before.” Turmeric shares this resilience: the adversary may scorch the leaves, but the life beneath the soil prepares a comeback.
+
+---
+
+## The Three Forms of Optimism
+
+* Eucalyptus / Cedar: optimism rooted in strength — the hope that stands tall.
+* Succulents / Tamarisk: optimism in scarcity — the hope that survives drought.
+* Turmeric / Nard: optimism of renewal — the hope that returns after loss.
