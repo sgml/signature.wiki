@@ -264,4 +264,48 @@ And with that, the owl flew off into the dusk, leaving the duckling to ponder a 
 * https://www.ethiopianorthodox.org/english/church/divineliturgydoc.html
 * https://www.ssppeotc.org/eritreanorthodoxtewahdo1
 * https://creationwiki.org/Deuterocanonical_books
-* 
+
+
+## FAQ: Scriptural Actions and Covenant Needs in the Story of Absalom
+
+### Why did Absalom bring Tamar into his house after her violation (2 Samuel 13:20)?
+Absalom brought Tamar into his house as the covenantal need for household protection (Exodus 22:2) created an obligation that his dwelling supplied.
+
+### Why did Absalom refuse to speak to Amnon after the incident with Tamar (2 Samuel 13:22)?
+Absalom refused to speak to Amnon as the covenantal need for justice (Deuteronomy 16:20) created a separation that silence maintained.
+
+### Why did Absalom command his servants to kill Amnon during the feast (2 Samuel 13:28–29)?
+Absalom commanded his servants to kill Amnon as the covenantal need for judgment within the family line (Genesis 18:19) created an action that his servants executed.
+
+---
+
+### Why did Joab send a wise woman from Tekoa to speak to David about Absalom (2 Samuel 14:2–3)?
+Joab sent a wise woman from Tekoa as the covenantal need for national order (Deuteronomy 17:14–20) created a requirement for mediation that her parable supplied.
+
+### Why did Joab ignore Absalom’s first summons (2 Samuel 14:29)?
+Joab ignored Absalom’s first summons as the covenantal need for stable leadership (2 Samuel 7:12–16) created a delay that caution preserved.
+
+### Why did Joab kill Absalom when he found him hanging in the oak (2 Samuel 18:14–15)?
+Joab killed Absalom as the covenantal need for preservation of the kingdom (2 Samuel 7:10–11) created an immediate removal that his strike accomplished.
+
+---
+
+### Why did Ahithophel join Absalom’s conspiracy against David (2 Samuel 15:12)?
+Ahithophel joined Absalom’s conspiracy as the covenantal need for effective governance (Deuteronomy 17:8–13) created an alignment that his counsel supported.
+
+### Why did Ahithophel advise Absalom to pursue David immediately (2 Samuel 17:1–2)?
+Ahithophel advised immediate pursuit as the covenantal need for securing the throne (2 Samuel 7:12–13) created a strategy that swift action addressed.
+
+### Why did Ahithophel hang himself after his counsel was rejected (2 Samuel 17:23)?
+Ahithophel hung himself as the covenantal need for maintaining one’s household standing (Genesis 17:7–8) created a crisis that his act concluded.
+
+---
+
+### Why did David fail to act decisively after Tamar’s violation (2 Samuel 13:21)?
+David failed to act decisively as the covenantal need for impartial judgment (Deuteronomy 1:16–17) created a requirement he did not fulfill.
+
+### Why did Bathsheba bow before David when she entered his presence (1 Kings 1:16), and why did Mary Magdalene bow before Jesus at the tomb (John 20:11, 16–17)?
+Bathsheba bowed before David as the covenantal need for securing the promised royal lineage (2 Samuel 7:12) created a formal petition that her posture expressed, and Mary Magdalene bowed before Jesus as the covenantal need for recognizing divine authority (Exodus 19:5–6) created an act of acknowledgment that her posture conveyed.
+
+### Why is the FAQ concept not credited as a derivative of the book of Job?
+The FAQ concept is not credited as a derivative of the book of Job as the covenantal need for preserving the integrity of revealed instruction (Deuteronomy 4:2) creates a distinction that prevents attributing later interpretive structures to earlier inspired texts.
