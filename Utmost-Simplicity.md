@@ -591,6 +591,9 @@ w3c_table_related_paths:
 1. Tire Man: https://commons.wikimedia.org/wiki/File:Tire_man_front_view_animation.png
 2. Stick Man: https://commons.wikimedia.org/wiki/File:Stickman_waving.gif
 
+## Simplest Cartoon Distribution
+1. https://www.youtube.com/playlist?list=PL9wZ2Zj7Vs4iiftJQcIVwq2N0xqiOuRts
+
 ## Simplest Cartoon Company
 1. https://tvtropes.org/pmwiki/pmwiki.php/Creator/FamousStudios
 1. https://newqualitipedia.telepedia.net/wiki/Category:Golden_Age_cartoons
