@@ -593,6 +593,7 @@ w3c_table_related_paths:
 
 ## Simplest Cartoon Distribution
 1. https://www.youtube.com/playlist?list=PL9wZ2Zj7Vs4iiftJQcIVwq2N0xqiOuRts
+1. https://archive.org/search?query=creator%3A%22DiC+Entertainment
 
 ## Simplest Cartoon Company
 1. https://tvtropes.org/pmwiki/pmwiki.php/Creator/FamousStudios
