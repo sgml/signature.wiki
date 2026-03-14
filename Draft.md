@@ -160,6 +160,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * Zach Edey
 * Santi Aldama
 * Nick Richards
+* Jalen Smith
 
 ### SG
 * **Devin Booker**
@@ -299,6 +300,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * Aaron Nesmith
 * Obi Toppin
 * Kyle Anderson
+* Keegan Murray
 
 ### Rotisserie
 1. devin booker
