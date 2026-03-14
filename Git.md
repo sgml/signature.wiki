@@ -509,6 +509,43 @@ https://github.com/foo/bar/compare/master...develop
 
 ## Github Actions
 
+### All Caps Counter
+```
+name: Count ALLCAPS Words
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  allcaps-scan:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Pylint
+        run: pip install pylint
+
+      - name: Run Pylint with custom ALLCAPS checker
+        id: pylint_run
+        run: |
+          pylint_output=$(pylint --output-format=text . || true)
+          echo "$pylint_output" > pylint_output.txt
+
+          count=$(grep -c "allcaps-word" pylint_output.txt || true)
+          echo "count=$count" >> $GITHUB_OUTPUT
+
+      - name: Display ALLCAPS count
+        run: echo "Found ${{ steps.pylint_run.outputs.count }} ALLCAPS words"
+```
+
 ### Job Matrix
 ```
 name: Matrix Example
