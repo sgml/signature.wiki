@@ -1165,6 +1165,22 @@ if __name__ == "__main__":
 * https://www.python.org/doc/essays/metaclasses/
 * https://en.wikibooks.org/wiki/Python_Programming/Reflection
 
+## Modulino Advantages
+- **no side effects at import time** *(nothing executes automatically when the module is imported, ensuring predictable behavior)*  
+- **predictable, pure logic** *(functions operate only on their inputs and produce outputs without hidden dependencies)*  
+- **deterministic business logic** *(the same inputs always produce the same outputs)*  
+- **idempotent behavior** *(repeated execution produces the same result without accumulating changes)*  
+- **no hidden state** *(no reliance on global variables or mutable module‑level data)*  
+- **deterministic mapping from input → output** *(a stable, reviewable relationship between what enters the function and what leaves it)*  
+- **unit‑testable without Airflow** *(logic can be tested using standard Python tests without importing Airflow)*  
+- **direct tests** *(tests that call the function itself rather than the orchestration layer)*  
+- **test clarity** *(tests are easy to read and understand because the logic is isolated)*  
+- **test‑driven DRY patterns** *(shared logic can be tested once and reused without duplication)*  
+- **thin and testable handler** *(the Lambda handler contains minimal logic, making it easy to test the real work separately)*  
+- **pure unit tests** *(tests that do not require mocking external systems or frameworks)*  
+- **event‑shape handling** *(the function clearly defines and validates the structure of the input event)*  
+- **side‑effect‑free functions** *(functions that do not modify external systems or shared state)*
+
 ## CMIS
 * https://python.hotexamples.com/examples/cmislib.model/CmisClient/-/python-cmisclient-class-examples.html
 * https://pypi.org/project/cmislib3/
