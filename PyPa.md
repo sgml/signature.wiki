@@ -1311,6 +1311,183 @@ find_bar_variable(module_path)
 * Use Class definitions to organize state, define naming conventions, and enforce the order of operations
 * Use arguments to make things testable
 
+### Testability
+#### Goal: Flatten FHIR trees into HL7 v2 flat segments.
+
+Avoiding Duplicates:
+- Track each FHIR resource by its unique ID.
+- Maintain a "seen" set during flattening.
+- Only emit one HL7 v2 segment per unique resource ID.
+- For repeating elements, use index-based repetition numbers.
+
+Ensuring Idempotency:
+- Flattening must be deterministic.
+- Same input tree -> same HL7 v2 output.
+- Use stable ordering (alphabetical or schema order).
+- Never rely on Python dict iteration order unless frozen.
+
+Ensuring Testability:
+- Provide a pure function: flatten(fhir_obj) -> hl7v2_segments.
+- No global state.
+- No timestamps or random values.
+- Unit tests compare exact segment strings.
+
+#### Goal: Convert FHIR arrays into HL7 v2 field repetitions.
+
+Avoiding Duplicates:
+- Use array index as repetition index.
+- Do not re-emit the same element twice.
+- Hash each element; skip if hash already seen.
+
+Ensuring Idempotency:
+- Repetition order must be stable.
+- Sorting rules must be explicit.
+- Re-running the conversion must produce identical output.
+
+Ensuring Testability:
+- Provide a function: collapse_array(arr) -> "val1~val2~val3".
+- Test with arrays in different orders.
+- Test with duplicate values.
+
+#### Goal: Replace FHIR references (Patient/123) with HL7 v2 identifiers.
+
+Avoiding Duplicates:
+- Cache resolved references.
+- If the same reference appears twice, reuse the same ID.
+- Never re-resolve a reference that was already mapped.
+
+Ensuring Idempotency:
+- Reference resolution must be deterministic.
+- If a reference cannot be resolved, emit a stable placeholder.
+- Never generate new IDs during retries.
+
+Ensuring Testability:
+- Provide a function: resolve_reference(ref) -> id.
+- Mock the reference lookup layer.
+- Test missing references, circular references, and duplicates.
+
+#### Goal: Ensure HL7 v2 segments appear in the correct order.
+
+Avoiding Duplicates:
+- Maintain a segment emission log.
+- If a segment type is only allowed once (e.g., MSH), block duplicates.
+- For repeating segments (OBX), enforce index-based ordering.
+
+Ensuring Idempotency:
+- Segment ordering must be rule-driven, not data-driven.
+- Use a fixed ordering table: ["MSH", "PID", "PV1", "ORC", "OBR", "OBX"].
+- Re-running the emitter must produce byte-identical output.
+
+Ensuring Testability:
+- Provide a function: order_segments(list) -> ordered_list.
+- Test with shuffled input.
+- Test with missing segments.
+- Test with extra segments.
+
+#### Goal: Expand HL7 v2 flat data into structured FHIR resources.
+
+Avoiding Duplicates:
+- Use segment index + field index as a unique key.
+- Only create one FHIR resource per unique HL7 v2 segment.
+- Deduplicate identifiers by system+value.
+
+Ensuring Idempotency:
+- Same HL7 v2 input -> same FHIR JSON output.
+- Use stable UUID generation (namespace-based UUID5).
+- Never generate random UUIDs.
+
+Ensuring Testability:
+- Provide a function: expand_v2(segment) -> fhir_resource.
+- Test with repeated segments.
+- Test with missing fields.
+- Test with out-of-order segments.
+
+#### Goal: Store fields that cannot be mapped cleanly.
+
+Avoiding Duplicates:
+- Hash the raw field value.
+- If the same unmappable field appears twice, store only once.
+- Use a stable extension URL or Z-segment name.
+
+Ensuring Idempotency:
+- Extension or Z-segment must be generated deterministically.
+- Use stable naming: "extension-<hash>".
+- Never generate random suffixes.
+
+Ensuring Testability:
+- Provide a function: wrap_unmappable(raw) -> envelope.
+- Test with identical raw values.
+- Test with different raw values.
+- Test with empty or null values.
+
+#### Goal: Convert HL7 v2 segments into structured FHIR resources.
+
+Avoiding Duplicates:
+- Use segment index as a unique key.
+- If two segments map to the same FHIR resource type, merge fields.
+- Deduplicate identifiers and codes.
+
+Ensuring Idempotency:
+- Pattern matching must be deterministic.
+- Use explicit regex rules for each segment type.
+- Never infer structure based on order alone.
+
+Ensuring Testability:
+- Provide a function: infer_structure(segment) -> dict.
+- Test with malformed segments.
+- Test with repeated segments.
+- Test with ambiguous patterns.
+
+#### Goal: Normalize all formats into a single internal Python model.
+
+Avoiding Duplicates:
+- Use primary keys inside the model.
+- Deduplicate identifiers and references.
+- Merge resources with the same logical ID.
+
+Ensuring Idempotency:
+- Canonical model must be stable.
+- Same input -> same canonical representation.
+- No timestamps or random values allowed.
+
+Ensuring Testability:
+- Provide a function: to_canonical(input) -> model.
+- Test round-trip: v2 -> model -> v2.
+- Test round-trip: FHIR -> model -> FHIR.
+- Test mixed input ordering.
+
+#### Goal: Ensure every transformation is predictable and testable.
+
+Avoiding Duplicates:
+- No global caches.
+- No implicit state.
+- All deduplication must be explicit in function arguments.
+
+Ensuring Idempotency:
+- Pure functions guarantee idempotency.
+- No hidden state means retries produce identical results.
+
+Ensuring Testability:
+- Pure functions are trivial to unit test.
+- No mocks required for internal logic.
+- Snapshot tests can compare exact output.
+
+#### Goal: Ensure deterministic ordering and identity.
+
+Avoiding Duplicates:
+- Use hashing to detect duplicates.
+- Use stable sort keys to avoid reordering.
+
+Ensuring Idempotency:
+- Stable sort + stable hash = deterministic output.
+- No randomness, no time-based ordering.
+
+Ensuring Testability:
+- Provide a function: stable_sort(list) -> list.
+- Test with shuffled input.
+- Test with duplicates.
+- Test with identical elements.
+
 ### Method Tracing
 
 <pre>
