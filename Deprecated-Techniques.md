@@ -1861,6 +1861,7 @@ java_projects_targeted_adobe_air:
 
 ## Schema
 * XML DTD Specs: https://www.jcp.org/dtd/
+* Job Posting Schema: https://www.schemamarkupgenerator.net/2023/05/job-posting-schema-markup-generator.html
 * Jax-B DTD Parser: https://github.com/eclipse-ee4j/jaxb-dtd-parser/tree/master/dtd-parser
 * Standalone DTD Parser: https://github.com/ccodere/DTDParser
 * XML Schema Visualization Tools: https://www.xml.com/articles/2023/03/06/visualising-xml-schemas/
