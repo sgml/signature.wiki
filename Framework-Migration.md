@@ -2455,3 +2455,177 @@ theme_switching_css_custom_properties:
       }
       </style>
 ```
+
+## Frameworkless TDD
+
+### Generic TDD Checklist (Framework‑Agnostic, No Mocking Required)
+
+A universal checklist for building testable software when mocking external systems is impossible and inline assertions are the only verification mechanism.
+
+---
+
+#### 1. Extract all logic into pure functions
+
+- [ ] No side effects  
+- [ ] No network or filesystem access  
+- [ ] No global state  
+- [ ] Deterministic output for identical input  
+- [ ] Inline assertions validate assumptions  
+- [ ] All business rules live here  
+
+**Benefits**
+- Pure functions remain fully testable without mocks.
+- No dependency on any testing framework features.
+- Deterministic behavior ensures stable, fast tests.
+
+**PR Review Notes**
+- **For:** Logic is isolated and easy to reason about.  
+- **Against:** Requires discipline to maintain purity boundaries.
+
+---
+
+#### 2. Write tests that target only pure functions
+
+- [ ] Tests cover all branches of pure logic  
+- [ ] Tests assert shape, type, and invariants  
+- [ ] Tests run without environment configuration  
+- [ ] Tests run without credentials or external services  
+- [ ] Tests do not import or reference external‑system clients  
+
+**Benefits**
+- Tests are lightweight and portable.
+- No reliance on mocking libraries or patching.
+- Tests never break due to environment drift.
+
+**PR Review Notes**
+- **For:** Tests are deterministic and easy to review.  
+- **Against:** Reviewers must ensure no hidden dependencies creep in.
+
+---
+
+#### 3. Build a “fake client” using only pure functions
+
+- [ ] Implements the same interface as the real client  
+- [ ] Uses pure functions for all validation  
+- [ ] Contains inline assertions for contract enforcement  
+- [ ] Returns deterministic canned values  
+- [ ] Enables testing of higher‑level logic without external systems  
+
+**Benefits**
+- Fully testable stand‑in without mocks.
+- Higher‑level logic remains isolated from infrastructure.
+- Inline assertions enforce correctness without external tooling.
+
+**PR Review Notes**
+- **For:** Interface contracts become explicit and reviewable.  
+- **Against:** Fake client must be kept in sync with the real client.
+
+---
+
+#### 4. Write business logic against an interface, not the real client
+
+- [ ] Business logic depends only on the interface  
+- [ ] Business logic is tested using the fake client  
+- [ ] No business logic imports the real client module  
+- [ ] All branching and decision‑making stays testable  
+
+**Benefits**
+- Business logic stays decoupled and testable.
+- No framework‑specific dependency injection required.
+- Easier to reason about and maintain.
+
+**PR Review Notes**
+- **For:** Clear separation of concerns.  
+- **Against:** Requires reviewers to enforce interface purity.
+
+---
+
+#### 5. Implement the real external‑system client last
+
+- [ ] Contains zero business logic  
+- [ ] Delegates all transformations to pure functions  
+- [ ] Performs only transport‑level operations  
+- [ ] Uses inline assertions to validate request/response shape  
+- [ ] Avoids branching, loops, or complex logic  
+
+**Benefits**
+- The real client becomes a thin, verifiable shell.
+- No untested logic hides inside the external boundary.
+- Inline assertions catch shape mismatches without mocks.
+
+**PR Review Notes**
+- **For:** Easy to audit; minimal surface area for bugs.  
+- **Against:** Reviewers must ensure no logic creeps into the client.
+
+---
+
+#### 6. Use inline assertions as your only verification mechanism
+
+- [ ] Assertions validate input shape  
+- [ ] Assertions validate output shape  
+- [ ] Assertions enforce invariants  
+- [ ] Assertions guard against malformed external responses  
+- [ ] Assertions replace mocks as your safety net  
+
+**Benefits**
+- Immediate, framework‑free correctness guarantees.
+- No need for specialized assertion libraries.
+- Invariants enforced in production and tests.
+
+**PR Review Notes**
+- **For:** Assumptions become explicit and reviewable.  
+- **Against:** Some environments disable assertions by default.
+
+---
+
+#### 7. Run the real client manually for smoke tests
+
+- [ ] Manual execution verifies connectivity  
+- [ ] Assertions catch shape mismatches  
+- [ ] No automated tests depend on external systems  
+- [ ] No reliance on network availability or credentials  
+
+**Benefits**
+- Avoids brittle integration tests.
+- Maintains confidence in the external boundary.
+- System remains portable and environment‑independent.
+
+**PR Review Notes**
+- **For:** Clear separation between smoke tests and unit tests.  
+- **Against:** Manual steps may be overlooked.
+
+---
+
+# Dependabot Considerations
+
+#### Why this approach is easier than one with Dependabot‑managed dependencies
+
+**Advantages**
+- Pure‑function‑centric design minimizes external dependencies, reducing Dependabot noise.  
+- No mocking libraries, test frameworks, or DI frameworks means fewer version bumps.  
+- Fewer transitive dependencies means fewer security alerts and fewer PRs to review.  
+- Inline assertions eliminate the need for assertion libraries that Dependabot would track.  
+- Fake client avoids the need for test‑only libraries that Dependabot would update.  
+- Real client is thin, so dependency updates rarely break logic.
+
+**PR Review Notes**
+- **For:**  
+  - Reviewers spend less time triaging Dependabot PRs.  
+  - Dependency updates are less risky because logic is isolated.  
+  - Reduced cognitive load: fewer libraries, fewer breaking changes.  
+- **Against:**  
+  - Some reviewers may prefer richer tooling that introduces more dependencies.  
+  - Teams accustomed to framework‑heavy testing may resist the minimal‑dependency model.
+
+---
+
+#### Why This Approach Beats Framework‑Heavy Testing
+
+- No dependency on a specific testing framework.  
+- No reliance on mocking libraries.  
+- No brittle integration tests.  
+- No hidden logic in external‑system clients.  
+- Faster, deterministic tests.  
+- Easier to port across languages and environments.  
+- Fewer dependencies for Dependabot to manage.  
+- PR reviews become simpler because logic is isolated and explicit.
