@@ -4034,3 +4034,116 @@ def fizzbuzz_css_sequence(limit=100):
         seq.append(css_generated_content(cb))
     return seq
 ```
+
+## TDD Using Inline Assertions
+### Decouple Branching and Looping into Pure Functions
+```
+"""
+pure_transforms.py — modulino of pure functions
+
+All functions here:
+- have no side effects
+- do not import zeep
+- do not import requests
+- do not touch the network
+- are fully testable with inline assertions
+"""
+
+def build_list_metadata_query(type_name, folder=None):
+    assert isinstance(type_name, str)
+    if folder:
+        return {"type": type_name, "folder": folder}
+    return {"type": type_name}
+
+def normalize_metadata_result(result):
+    assert isinstance(result, list)
+    for item in result:
+        assert "fullName" in item
+    return result
+
+
+def main():
+    # Inline self-test
+    q = build_list_metadata_query("ApexClass")
+    assert q == {"type": "ApexClass"}
+
+    r = normalize_metadata_result([{"fullName": "X"}])
+    assert r[0]["fullName"] == "X"
+
+    print("pure_transforms modulino OK")
+
+
+if __name__ == "__main__":
+    main()
+```
+
+All logic that would have been mocked must be extracted into pure functions.
+
+### Thin Client
+
+```
+"""
+zeep_metadata_client.py — modulino
+
+Thin SOAP shell with inline assertions.
+"""
+
+import requests
+from zeep import Client
+from zeep.transports import Transport
+
+from metadata_client import MetadataClient
+from pure_transforms import (
+    build_list_metadata_query,
+    normalize_metadata_result
+)
+
+class ZeepMetadataClient(MetadataClient):
+    def __init__(self, wsdl_url, session_id, instance_url):
+        assert wsdl_url.startswith("http")
+        assert session_id
+        assert instance_url.startswith("https://")
+
+        session = requests.Session()
+        session.headers.update({"Authorization": f"Bearer {session_id}"})
+
+        self.client = Client(wsdl_url, transport=Transport(session=session))
+
+        self.service = self.client.create_service(
+            "{http://soap.sforce.com/2006/04/metadata}MetadataBinding",
+            f"{instance_url}/services/Soap/m/60.0"
+        )
+
+    def list_metadata(self, type_name, folder=None):
+        query = build_list_metadata_query(type_name, folder)
+        result = self.service.listMetadata([query], 60.0)
+        return normalize_metadata_result(result)
+
+    def create_metadata(self, metadata_type, body):
+        assert "fullName" in body
+        md = [{"fullName": body["fullName"], **body}]
+        return self.service.createMetadata(metadata_type, md)
+
+    def update_metadata(self, metadata_type, body):
+        assert "fullName" in body
+        md = [{"fullName": body["fullName"], **body}]
+        return self.service.updateMetadata(metadata_type, md)
+
+    def retrieve(self, package_xml):
+        assert "<" in package_xml
+        return self.service.retrieve({"unpackaged": package_xml})
+
+
+def main():
+    print("ZeepMetadataClient modulino loaded. Inline assertions active.")
+
+
+if __name__ == "__main__":
+    main()
+```
+
+All assertions must reference arguments to avoid side effects since:
+* You can't isolate dependencies.
+* You can't fake the network.
+* You can't stub the external API signature.
+* You can't mock the external HTTP request/response
