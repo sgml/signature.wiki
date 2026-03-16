@@ -1,3 +1,477 @@
+## Flat to Hierarchical Roundtrip
+```
+================================================================================
+MONOLITHIC ASCII WALL CHART
+HL7 v2 <-> HL7 v3/FHIR COMPATIBILITY ENGINE
+WITH DUPLICATE AVOIDANCE, IDEMPOTENCY, AND TESTABILITY
+================================================================================
+
+                                      +-----------------------------+
+                                      |          START INPUT        |
+                                      |   Incoming HL7 v2 or FHIR   |
+                                      +-----------------------------+
+                                                      |
+                                                      v
+                            +-------------------------------------------+
+                            |  Detect Message Type (v2 or v3/FHIR)      |
+                            +-------------------------------------------+
+                                    |                           |
+                                    |                           |
+                              (HL7 v2)                     (HL7 v3/FHIR)
+                                    |                           |
+                                    v                           v
+         +----------------------------------+   +----------------------------------+
+         | HL7 v2 Parser (Regex / Flat)     |   | HL7 v3/FHIR Parser (Tree)        |
+         | - split segments                 |   | - XML or JSON parser             |
+         | - split fields                   |   | - nested structures              |
+         | - delimiter logic                |   | - references and arrays          |
+         +----------------------------------+   +----------------------------------+
+                                    |                           |
+                                    +-------------+-------------+
+                                                  |
+                                                  v
+                     +------------------------------------------------------+
+                     |   Convert to Canonical Python Model (Neutral Form)   |
+                     |   - unify patient/order/obs structures               |
+                     |   - normalize identifiers                            |
+                     |   - flatten or expand as needed                      |
+                     +------------------------------------------------------+
+                                                  |
+                                                  v
+                            +-------------------------------------------+
+                            |     Determine Target Output Format        |
+                            +-------------------------------------------+
+                                    |                           |
+                                    |                           |
+                              (HL7 v2)                     (HL7 v3/FHIR)
+                                    |                           |
+                                    v                           v
+         +----------------------------------+   +----------------------------------+
+         | Emit HL7 v2 (Flat Output)        |   | Emit HL7 v3/FHIR (Tree Output)   |
+         | - deterministic segment order    |   | - preserve structure             |
+         | - positional fields              |   | - preserve semantics             |
+         | - delimiter based                |   | - include extensions             |
+         | - no recursion                   |   | - support references             |
+         +----------------------------------+   +----------------------------------+
+                                    |                           |
+                                    +-------------+-------------+
+                                                  |
+                                                  v
+                     +------------------------------------------------------+
+                     |        APPLY COMPATIBILITY RULES (1 - 10)            |
+                     +------------------------------------------------------+
+                                                  |
+                                                  v
+                                      +-----------------------------+
+                                      |         FINAL OUTPUT        |
+                                      |   HL7 v2 or HL7 v3 or FHIR  |
+                                      +-----------------------------+
+                                                      |
+                                                      v
+                                      +-----------------------------+
+                                      |             END             |
+                                      +-----------------------------+
+
+
+================================================================================
+RULE 1: FLATTEN NESTED STRUCTURES (FHIR -> HL7 v2)
+================================================================================
+
+FHIR Tree
+   |
+   v
++---------------------------------------------+
+| Check Resource ID in "seen" set             |
++---------------------------------------------+
+   |                         |
+  Yes                       No
+   |                         |
+   v                         v
+Skip resource          Add ID to "seen"
+                             |
+                             v
+                 +-----------------------------+
+                 | Flatten Fields Deterministically
+                 | - stable field order
+                 | - no random values
+                 +-----------------------------+
+                             |
+                             v
+                 +-----------------------------+
+                 | Emit HL7 v2 Segments        |
+                 +-----------------------------+
+
+Avoiding Duplicates:
+- Track each FHIR resource by unique ID.
+- Maintain "seen" set during flattening.
+- Emit one HL7 v2 segment set per unique resource.
+
+Ensuring Idempotency:
+- Same input tree -> same flattened segments.
+- Stable ordering, no randomness, no timestamps.
+
+Ensuring Testability:
+- Pure function: flatten(fhir_obj) -> [segments].
+- No global state.
+- Snapshot tests compare exact segment strings.
+
+
+================================================================================
+RULE 2: COLLAPSE ARRAYS INTO REPETITIONS (FHIR -> HL7 v2)
+================================================================================
+
+FHIR Array
+   |
+   v
++-----------------------------+
+| Stable Sort Array           |
++-----------------------------+
+   |
+   v
+For each element:
+   |
+   v
++-----------------------------+
+| Hash element                |
++-----------------------------+
+   |
+   v
+Duplicate?
+   |                         |
+  Yes                       No
+   |                         |
+   v                         v
+Skip element          Append as "~" repetition
+                             |
+                             v
++-----------------------------+
+| Emit HL7 v2 Repetition      |
++-----------------------------+
+
+Avoiding Duplicates:
+- Hash each element; skip if hash already seen.
+- Use index-based repetition for clarity.
+
+Ensuring Idempotency:
+- Stable sort + stable hashing.
+- Same array -> same "~" joined field.
+
+Ensuring Testability:
+- collapse_array(arr) -> "val1~val2".
+- Test duplicates, different orders, empty arrays.
+
+
+================================================================================
+RULE 3: MAP REFERENCES TO IDs (FHIR -> HL7 v2)
+================================================================================
+
+FHIR Reference (e.g. "Patient/123")
+   |
+   v
++-----------------------------+
+| Check Reference Cache       |
++-----------------------------+
+   |                         |
+  Hit                       Miss
+   |                         |
+   v                         v
+Return cached ID      +----------------------+
+                      | Resolve Reference    |
+                      | (deterministic)      |
+                      +----------------------+
+                                |
+                                v
+                      Store in Cache
+                                |
+                                v
+                      Return ID
+                                |
+                                v
++-----------------------------+
+| Emit HL7 v2 ID              |
++-----------------------------+
+
+Avoiding Duplicates:
+- Cache reference -> ID mapping.
+- Reuse same ID for repeated references.
+
+Ensuring Idempotency:
+- Deterministic resolution.
+- Stable fallback IDs (no random UUIDs).
+
+Ensuring Testability:
+- resolve_reference(ref) -> id.
+- Mock lookup layer; test missing and repeated refs.
+
+
+================================================================================
+RULE 4: PRESERVE SEGMENT ORDERING (HL7 v2 OUTPUT)
+================================================================================
+
+Unordered Segments
+   |
+   v
++-------------------------------------------+
+| Apply Fixed Ordering Table                |
+| e.g. ["MSH","PID","PV1","ORC","OBR","OBX"]|
++-------------------------------------------+
+   |
+   v
++-----------------------------+
+| Check Singleton Duplicates  |
+| (e.g. MSH, PID)             |
++-----------------------------+
+   |                         |
+Duplicates?                 No
+   |                         |
+   v                         v
+Keep first, drop rest   Continue
+   |
+   v
++-----------------------------+
+| Emit Ordered Segments       |
++-----------------------------+
+
+Avoiding Duplicates:
+- Enforce one instance for singleton segments.
+- Log or drop extras deterministically.
+
+Ensuring Idempotency:
+- Fixed ordering table.
+- Same unordered input -> same ordered output.
+
+Ensuring Testability:
+- order_segments(list) -> ordered_list.
+- Test shuffled, missing, and extra segments.
+
+
+================================================================================
+RULE 5: PRESERVE SEMANTIC RICHNESS (HL7 v2 -> FHIR)
+================================================================================
+
+HL7 v2 Segment
+   |
+   v
++-----------------------------+
+| Infer Structure via Regex   |
++-----------------------------+
+   |
+   v
++-----------------------------+
+| Build FHIR Resource         |
++-----------------------------+
+   |
+   v
+Resource with same logical ID?
+   |                         |
+  Yes                       No
+   |                         |
+   v                         v
++---------------------+   +---------------------+
+| Merge fields        |   | Add new resource    |
++---------------------+   +---------------------+
+   |
+   v
++-----------------------------+
+| Deduplicate Identifiers     |
++-----------------------------+
+
+Avoiding Duplicates:
+- Use logical ID (e.g. patient ID) as key.
+- Merge resources instead of duplicating.
+
+Ensuring Idempotency:
+- Deterministic regex rules.
+- Stable UUID5 for new IDs if needed.
+
+Ensuring Testability:
+- expand_v2(segment) -> resource.
+- Test repeated segments, missing fields, out-of-order input.
+
+
+================================================================================
+RULE 6: HANDLE UNMAPPABLE FIELDS (Z-SEGMENTS / FHIR EXTENSIONS)
+================================================================================
+
+Field Unmappable?
+   |
+  Yes
+   |
+   v
++-----------------------------+
+| Hash Raw Value              |
++-----------------------------+
+   |
+   v
++-----------------------------+
+| Check Extension/Z Cache     |
++-----------------------------+
+   |                         |
+  Hit                       Miss
+   |                         |
+   v                         v
+Reuse existing         +----------------------+
+extension/Z-seg        | Create deterministic |
+                       | name: "ext-<hash>"   |
+                       +----------------------+
+                                |
+                                v
++-----------------------------+
+| Attach to Output            |
++-----------------------------+
+
+Avoiding Duplicates:
+- Hash raw value; reuse same extension/Z-seg.
+
+Ensuring Idempotency:
+- Name derived from hash only.
+- Same raw value -> same extension name.
+
+Ensuring Testability:
+- wrap_unmappable(raw) -> envelope.
+- Test identical, different, and empty values.
+
+
+================================================================================
+RULE 7: INFER STRUCTURE FROM PATTERNS (HL7 v2 -> FHIR)
+================================================================================
+
+HL7 v2 Segment
+   |
+   v
++-----------------------------+
+| Match Against Regex Rules   |
++-----------------------------+
+   |
+   v
+Ambiguous Match?
+   |                         |
+  Yes                       No
+   |                         |
+   v                         v
++---------------------+   +---------------------+
+| Attach metadata     |   | Build resource      |
+| (e.g. "ambiguous")  |   +---------------------+
++---------------------+
+   |
+   v
++-----------------------------+
+| Deduplicate Resources       |
++-----------------------------+
+
+Avoiding Duplicates:
+- Use segment index + type as key.
+- Merge when mapping to same resource.
+
+Ensuring Idempotency:
+- Regex rules are fixed and deterministic.
+
+Ensuring Testability:
+- infer_structure(segment) -> dict.
+- Test malformed, repeated, and ambiguous segments.
+
+
+================================================================================
+RULE 8: CANONICAL PYTHON MODEL (THE BRIDGE)
+================================================================================
+
+Input (HL7 v2 or FHIR)
+   |
+   v
++-----------------------------+
+| Normalize Identifiers       |
++-----------------------------+
+   |
+   v
++-----------------------------+
+| Merge Duplicate Resources   |
++-----------------------------+
+   |
+   v
++-----------------------------+
+| Produce Canonical Model     |
++-----------------------------+
+
+Avoiding Duplicates:
+- Primary keys inside model.
+- Deduplicate identifiers and references.
+
+Ensuring Idempotency:
+- Same input -> same canonical representation.
+- No time or randomness.
+
+Ensuring Testability:
+- to_canonical(input) -> model.
+- Round-trip tests: v2 -> model -> v2, FHIR -> model -> FHIR.
+
+
+================================================================================
+RULE 9: PURE FUNCTIONS ONLY
+================================================================================
+
+All Transformations
+   |
+   v
++-----------------------------+
+| No Global State             |
+| No Randomness               |
+| No Time-Based Values        |
++-----------------------------+
+   |
+   v
++-----------------------------+
+| Pure Deterministic Output   |
++-----------------------------+
+
+Avoiding Duplicates:
+- All dedup logic explicit in arguments, not hidden state.
+
+Ensuring Idempotency:
+- Pure functions guarantee same output for same input.
+
+Ensuring Testability:
+- Easy unit tests and snapshot tests.
+
+
+================================================================================
+RULE 10: STABLE SORTING AND STABLE HASHING
+================================================================================
+
+Input List
+   |
+   v
++-----------------------------+
+| Stable Sort                 |
++-----------------------------+
+   |
+   v
++-----------------------------+
+| Stable Hash for Identity    |
++-----------------------------+
+   |
+   v
++-----------------------------+
+| Deterministic Output        |
++-----------------------------+
+
+Avoiding Duplicates:
+- Use hash to detect duplicates.
+- Use sort to keep consistent ordering.
+
+Ensuring Idempotency:
+- Stable sort + stable hash = repeatable results.
+
+Ensuring Testability:
+- stable_sort(list) -> list.
+- Test duplicates, shuffled input, identical elements.
+
+
+================================================================================
+END OF MONOLITHIC ASCII WALL CHART
+================================================================================
+```
+
+
 ## S-Expr to EDI Roundtrip
 ```
 ;; -----------------------------------------------------------------------------
