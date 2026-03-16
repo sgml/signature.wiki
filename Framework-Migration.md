@@ -2596,9 +2596,9 @@ A universal checklist for building testable software when mocking external syste
 
 ---
 
-# Dependabot Considerations
+#### Dependabot Considerations
 
-#### Why this approach is easier than one with Dependabot‑managed dependencies
+##### Why this approach is easier than one with Dependabot‑managed dependencies
 
 **Advantages**
 - Pure‑function‑centric design minimizes external dependencies, reducing Dependabot noise.  
