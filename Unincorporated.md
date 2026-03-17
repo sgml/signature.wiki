@@ -1680,6 +1680,20 @@ These APIs and libraries allow engineers to automate SVN interactions:
 
 ## Book and non-Book Clubs
 
+### Left Hand Club
+
+| Stage | Offline / Online | Local → Global | Personal → Institutional | What Happens at This Stage |
+|-------|-------------------|----------------|---------------------------|-----------------------------|
+| **1. Personal Curiosity** | Offline | Personal | Personal | One person notices a pattern (“Why are there so many left‑handers here?”) and starts collecting ideas. |
+| **2. Pair or Small Group** | Offline | Local | Personal | Two or three left‑handers meet informally—school, workplace, café. No structure, no agenda. |
+| **3. Local Meetup** | Offline | Local | Semi‑Personal | A recurring meetup forms (monthly coffee, park hangout). Still informal, no dues, no officers. |
+| **4. Local Club** | Offline + Light Online | Local | Semi‑Institutional | A simple name, a group chat, maybe a mailing list. Activities: discussions, sharing experiences, humor. |
+| **5. Online Presence** | Online | Regional | Semi‑Institutional | A basic website, social media page, or Discord. Members can join without being physically present. |
+| **6. Regional Network** | Online + Occasional Offline | Regional | Institutionalizing | Multiple local groups coordinate. Shared events, newsletters, or themed days. |
+| **7. National Community** | Online | National | Institutional | A recognizable identity (“Left‑Handers Club of X”). Still unincorporated, but with structure: volunteers, roles, guidelines. |
+| **8. Global Online Hub** | Fully Online | Global | Institutional | International membership, shared resources, global Left‑Handers Day events, multilingual content. |
+| **9. Global Federation** | Online + Offline Events | Global | Highly Institutional | Multiple national or regional clubs loosely federate. Still unincorporated, but with governance norms. |
+
 ### Oldest Unincorporated Associations (oldest -> 10th oldest)
 
 | Order | Approximate Date | Name / Type | Notes |
