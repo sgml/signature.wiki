@@ -185,6 +185,8 @@ Use a minimum set of things to exclude from pylint, for example: `#pylint: disab
 
 Use a comment to setup pylint rules for a single file; use [pylintrc](https://stackoverflow.com/questions/28829236/is-it-possible-to-ignore-one-single-specific-line-with-pylint) to do it for all files
 
+Use a simple set of overrides to show the minimal actionable results: `pylint --reports n --score n foo.py`
+
 ### Logging
 
 Log all method locals and method args
