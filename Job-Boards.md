@@ -869,6 +869,13 @@ footer:
 | Erlang        | ~40–60                 | Found in telecom, distributed systems, and fintech backends.         |
 | OCaml         | ~30–50                 | Used in quant finance, formal verification, and compiler tooling.    |
 
+#### Sub-Sectors
+| Language    | Era Introduced | Primary Government Use Cases | Typical Agencies / Domains | Longevity Factors |
+|-------------|----------------|------------------------------|-----------------------------|-------------------|
+| COBOL       | 1959           | Core benefits systems, tax processing, pensions, mainframes | IRS, SSA, CMS, state unemployment systems, DMVs | Immense legacy footprint, reliability, extremely costly to replace |
+| ColdFusion  | 1995           | Internal web apps, portals, CMS, workflow tools | DHS, DoD components, state portals, municipal systems | Procurement‑safe history, entrenched legacy apps, Adobe enterprise support |
+| R           | 1993           | Statistics, epidemiology, analytics, modeling | Census Bureau, BLS, CDC, NIH, state public health | Strong statistical ecosystem, reproducible research, agency‑wide adoption |
+
 #### Companies
 
 | Job Title      | Language     | Most‑Forked GitHub Project                               | Delisted Ticker | Proof                                                                                         | Wikipedia URL                                           | Legacy Code Probability                                                                                   | LLM Difficulty | Outsourcing Difficulty | Training Difficulty |
