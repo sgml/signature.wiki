@@ -393,7 +393,11 @@ Being able to double check the calculations by clicking the scores and seeing th
 * Bobby Sexton
 * Jonas Valencunis
 
+## Playoffs
 
+* Drop anyone who has played less than 50 games, unless they just came back right before the playoffs
+* Add anyone who has a hight standard deviation for games played and for fantasy points
+* Check the number of games played and the opponents; get rid of players playing less than three games and/or playing multiple top three defenses in one week.
 
 
 
