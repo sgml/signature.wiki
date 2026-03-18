@@ -4149,3 +4149,256 @@ All assertions must reference arguments to avoid side effects since:
 * You can't fake the network.
 * You can't stub the external API signature.
 * You can't mock the external HTTP request/response
+
+### Git Submodule Setup
+```
+"""
+literate_submodule_manager.py
+
+───────────────────────────────────────────────────────────────────────────────
+SECTION 0 — Why This Exists: Submodule vs. Global Symlink
+───────────────────────────────────────────────────────────────────────────────
+
+Before diving into the mechanics, it helps to understand *why* this module uses
+a Git submodule instead of a global symlink.
+
+A global symlink is the simplest possible way to “point” one folder at another.
+It creates a shortcut on your machine that says:
+
+    “Whenever you look at folder A, actually use folder B.”
+
+This works fine for a single developer on a single machine, but it breaks down
+as soon as you need:
+
+• reproducibility  
+• version control  
+• collaboration  
+• CI/CD  
+• pinned versions  
+• cross‑platform behavior  
+• a history of which version was used when  
+
+A global symlink is *local state*.  
+It is invisible to Git, invisible to teammates, and invisible to automation.
+
+A Git submodule, by contrast, is:
+
+• versioned  
+• recorded in the repository  
+• portable across machines  
+• pinned to a specific commit  
+• visible to every collaborator  
+• compatible with CI/CD  
+• reproducible forever  
+
+A submodule says:
+
+    “This shared repository depends on *this exact version* of the main project.”
+
+And because Git tracks that relationship, every clone of the shared repository
+can reproduce the same state — something a symlink can never guarantee.
+
+This module exists to automate the submodule workflow so it is as easy as a
+symlink, but with all the benefits of proper version tracking.
+
+───────────────────────────────────────────────────────────────────────────────
+SECTION 1 — Imports and Helpers
+───────────────────────────────────────────────────────────────────────────────
+"""
+
+from __future__ import annotations
+
+import subprocess
+from pathlib import Path
+from typing import Optional
+
+
+def _run(cmd: list[str], cwd: Optional[Path] = None) -> None:
+    """
+    Run a shell command using subprocess, raising an error if it fails.
+
+    This is the single place where we actually invoke external commands.
+    All higher-level functions describe *intent*; this function performs it.
+    """
+    print(f"→ Running: {' '.join(cmd)} (cwd={cwd or Path.cwd()})")
+    subprocess.run(cmd, cwd=str(cwd) if cwd else None, check=True)
+
+
+"""
+───────────────────────────────────────────────────────────────────────────────
+SECTION 2 — Adding the Submodule
+───────────────────────────────────────────────────────────────────────────────
+"""
+
+def add_submodule_foo(
+    repo_url: str,
+    path: str = "foo",
+    branch: str = "main",
+    name: str = "foo",
+) -> None:
+    """
+    Add the main project as a Git submodule using `git submodule add`.
+
+    This corresponds to the conceptual step:
+    “Attach the main project to the shared repository as a submodule.”
+
+    Command (conceptual):
+
+        git submodule add \
+            --name foo \
+            --branch main \
+            --force \
+            <repo_url> \
+            foo
+    """
+    cmd = [
+        "git",
+        "submodule",
+        "add",
+        "--name",
+        name,
+        "--branch",
+        branch,
+        "--force",
+        repo_url,
+        path,
+    ]
+    _run(cmd)
+
+
+"""
+───────────────────────────────────────────────────────────────────────────────
+SECTION 3 — Initializing and Updating Submodules
+───────────────────────────────────────────────────────────────────────────────
+"""
+
+def init_and_update_submodules(recursive: bool = True) -> None:
+    """
+    Initialize and update all submodules in the shared repository.
+
+    Command (conceptual):
+
+        git submodule update --init --recursive
+    """
+    cmd = ["git", "submodule", "update", "--init"]
+    if recursive:
+        cmd.append("--recursive")
+    _run(cmd)
+
+
+"""
+───────────────────────────────────────────────────────────────────────────────
+SECTION 4 — Updating the Submodule to the Latest Version
+───────────────────────────────────────────────────────────────────────────────
+"""
+
+def update_submodule_foo_to_latest(
+    path: str = "foo",
+    remote: bool = True,
+    recursive: bool = False,
+) -> None:
+    """
+    Update the `foo` submodule to the latest commit on its tracked branch.
+
+    Command (conceptual):
+
+        git submodule update --remote -- foo
+    """
+    cmd = ["git", "submodule", "update"]
+    if remote:
+        cmd.append("--remote")
+    if recursive:
+        cmd.append("--recursive")
+    cmd.extend(["--", path])
+    _run(cmd)
+
+
+"""
+───────────────────────────────────────────────────────────────────────────────
+SECTION 5 — Pinning the Submodule to a Specific Commit
+───────────────────────────────────────────────────────────────────────────────
+"""
+
+def checkout_specific_commit_in_foo(commit: str, path: str = "foo") -> None:
+    """
+    Pin the `foo` submodule to a specific commit.
+
+    Conceptual commands:
+
+        cd foo
+        git checkout <commit>
+    """
+    submodule_dir = Path(path)
+    _run(["git", "checkout", commit], cwd=submodule_dir)
+
+
+"""
+───────────────────────────────────────────────────────────────────────────────
+SECTION 6 — Refreshing the Poetry Environment
+───────────────────────────────────────────────────────────────────────────────
+"""
+
+def poetry_install() -> None:
+    """
+    Reinstall dependencies using Poetry.
+
+    Conceptual command:
+
+        poetry install
+    """
+    _run(["poetry", "install"])
+
+
+def poetry_rebuild_env(python_executable: str = "python") -> None:
+    """
+    Force a full rebuild of the Poetry environment.
+
+    Conceptual sequence:
+
+        poetry env remove python
+        poetry install
+    """
+    _run(["poetry", "env", "remove", python_executable])
+    _run(["poetry", "install"])
+
+
+"""
+───────────────────────────────────────────────────────────────────────────────
+SECTION 7 — High-Level Flows
+───────────────────────────────────────────────────────────────────────────────
+"""
+
+def flow_add_and_init_foo(repo_url: str) -> None:
+    """
+    First-time setup:
+
+    1. Add the main project as a submodule.
+    2. Initialize and update submodules.
+    3. Install dependencies via Poetry.
+    """
+    add_submodule_foo(repo_url=repo_url)
+    init_and_update_submodules(recursive=True)
+    poetry_install()
+
+
+def flow_update_foo_to_latest_and_refresh_env() -> None:
+    """
+    Routine maintenance:
+
+    1. Update the submodule to the latest version.
+    2. Refresh the Poetry environment.
+    """
+    update_submodule_foo_to_latest(path="foo", remote=True, recursive=False)
+    poetry_install()
+
+
+def flow_pin_foo_to_specific_commit_and_rebuild_env(commit: str) -> None:
+    """
+    Exact version pinning:
+
+    1. Pin the submodule to a specific commit.
+    2. Rebuild the Poetry environment from scratch.
+    """
+    checkout_specific_commit_in_foo(commit=commit, path="foo")
+    poetry_rebuild_env()
+```
