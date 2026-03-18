@@ -3539,6 +3539,7 @@ platforms:
 | Title | Film |
 |---|---|
 | Ghostbusters | Ghostbusters |
+| Dick Tracy | Dick Tracy |
 | Alien 3 / Alien (various C64 releases) | Alien / Alien 3 |
 | Robocop | Robocop |
 | Rambo: First Blood Part II | Rambo: First Blood Part II |
