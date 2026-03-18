@@ -1954,6 +1954,227 @@ volumes:
   traefik_letsencrypt:
 ```
 
+## Clone a Private Repo rather than use SSH
+```
+"""
+docker_private_repo_manager.py
+
+───────────────────────────────────────────────────────────────────────────────
+SECTION 0 — Why This Exists: Docker Volume Mount vs. Git Inside the Container
+───────────────────────────────────────────────────────────────────────────────
+
+When a Docker container needs access to a private repository, there are two
+possible strategies:
+
+1. **Clone the private repo *inside* the container**
+   - Requires SSH keys or tokens inside the image
+   - Requires `git+ssh` or `git+https`
+   - Requires credential management inside Docker
+   - Breaks reproducibility if credentials differ per environment
+   - Often forbidden in production environments
+
+2. **Clone the private repo *on the host*, then mount it into the container**
+   - No credentials inside Docker
+   - No need for git inside the image
+   - No need for SSH agents or tokens in the container
+   - Works in CI, dev, and production
+   - Fully reproducible: the container sees only the files, not the secrets
+
+This module implements the second strategy.
+
+It automates:
+• pulling the private repo on the host  
+• preparing it for Docker  
+• running containers with the repo mounted in  
+• ensuring the container never needs Git credentials  
+
+This is the Docker equivalent of “use a submodule instead of a global symlink.”
+
+───────────────────────────────────────────────────────────────────────────────
+SECTION 1 — Imports and Helpers
+───────────────────────────────────────────────────────────────────────────────
+"""
+
+from __future__ import annotations
+
+import subprocess
+from pathlib import Path
+from typing import Optional
+
+
+def _run(cmd: list[str], cwd: Optional[Path] = None) -> None:
+    """
+    Execute a shell command using subprocess.
+
+    All higher-level functions describe *intent*; this function performs it.
+    """
+    print(f"→ Running: {' '.join(cmd)} (cwd={cwd or Path.cwd()})")
+    subprocess.run(cmd, cwd=str(cwd) if cwd else None, check=True)
+
+
+"""
+───────────────────────────────────────────────────────────────────────────────
+SECTION 2 — Pulling the Private Repo on the Host
+───────────────────────────────────────────────────────────────────────────────
+"""
+
+def clone_private_repo(repo_url: str, dest: str) -> None:
+    """
+    Clone a private repository *on the host machine*.
+
+    This avoids the need for Docker to authenticate with GitHub.
+
+    Conceptual command:
+
+        git clone <repo_url> <dest>
+    """
+    _run(["git", "clone", repo_url, dest])
+
+
+def update_private_repo(dest: str) -> None:
+    """
+    Update the already-cloned private repo on the host.
+
+    Conceptual commands:
+
+        cd <dest>
+        git fetch --all
+        git pull
+    """
+    repo_dir = Path(dest)
+    _run(["git", "fetch", "--all"], cwd=repo_dir)
+    _run(["git", "pull"], cwd=repo_dir)
+
+
+"""
+───────────────────────────────────────────────────────────────────────────────
+SECTION 3 — Preparing the Repo for Docker
+───────────────────────────────────────────────────────────────────────────────
+"""
+
+def ensure_repo_exists(dest: str) -> None:
+    """
+    Ensure the repo folder exists before mounting it into Docker.
+    """
+    if not Path(dest).exists():
+        raise FileNotFoundError(
+            f"The repository directory '{dest}' does not exist. "
+            "Clone it before running Docker."
+        )
+
+
+"""
+───────────────────────────────────────────────────────────────────────────────
+SECTION 4 — Running Docker with the Repo Mounted In
+───────────────────────────────────────────────────────────────────────────────
+"""
+
+def run_docker_with_repo(
+    image: str,
+    repo_path: str,
+    container_mount_path: str = "/app/repo",
+    command: Optional[list[str]] = None,
+) -> None:
+    """
+    Run a Docker container with the private repo mounted inside it.
+
+    This is the key step: Docker never pulls the repo itself.
+    It simply receives the files via a bind mount.
+
+    Conceptual command:
+
+        docker run \
+            --rm \
+            -v /host/path/to/repo:/app/repo \
+            <image> \
+            <command>
+
+    Parameters
+    ----------
+    image:
+        The Docker image to run.
+    repo_path:
+        The path on the host where the private repo lives.
+    container_mount_path:
+        Where the repo will appear inside the container.
+    command:
+        Optional command to run inside the container.
+    """
+    ensure_repo_exists(repo_path)
+
+    cmd = [
+        "docker",
+        "run",
+        "--rm",
+        "-v",
+        f"{Path(repo_path).resolve()}:{container_mount_path}",
+        image,
+    ]
+
+    if command:
+        cmd.extend(command)
+
+    _run(cmd)
+
+
+"""
+───────────────────────────────────────────────────────────────────────────────
+SECTION 5 — High-Level Flows
+───────────────────────────────────────────────────────────────────────────────
+"""
+
+def flow_clone_and_run(
+    repo_url: str,
+    dest: str,
+    image: str,
+    command: Optional[list[str]] = None,
+) -> None:
+    """
+    High-level flow:
+
+    1. Clone the private repo on the host.
+    2. Run a Docker container with the repo mounted inside.
+
+    This is the “first-time setup” workflow.
+    """
+    clone_private_repo(repo_url, dest)
+    run_docker_with_repo(image=image, repo_path=dest, command=command)
+
+
+def flow_update_and_run(
+    dest: str,
+    image: str,
+    command: Optional[list[str]] = None,
+) -> None:
+    """
+    High-level flow:
+
+    1. Update the private repo on the host.
+    2. Run a Docker container with the updated repo mounted inside.
+
+    This is the “keep everything current” workflow.
+    """
+    update_private_repo(dest)
+    run_docker_with_repo(image=image, repo_path=dest, command=command)
+
+
+def flow_run_without_git(
+    dest: str,
+    image: str,
+    command: Optional[list[str]] = None,
+) -> None:
+    """
+    High-level flow:
+
+    1. Assume the repo is already cloned on the host.
+    2. Run Docker with the repo mounted in.
+    3. No Git commands executed at all.
+
+    This is the “production-safe, credential-free” workflow.
+    """
+    run_docker_with_repo(image=image, repo_path=dest, command=command)
+```
+
 ## References
 
 https://hub.docker.com/r/serversideup/docker-ssh
