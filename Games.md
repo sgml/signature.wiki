@@ -3777,3 +3777,45 @@ This is the family of puzzles where:
         ; resets state  |
         +---------------+   +----------------+
 ```
+
+## Orphan Voyagers
+### Premise
+A drifting vessel lands on a Torres Strait island in the year 1400.  
+You control a single child (1×1 pixel) in 1K who must explore all screens before sunset.
+
+#### Screens
+* Beach
+* Forest
+* Village
+* Reef
+* Vessel
+* Hilltop
+* Final Screen
+
+##### Player
+* 1×1 pixel square
+* Move with joystick
+* Button interacts with characters or the vessel
+
+###### NPCs
+* Elder (triangle)
+* Islanders (simple geometric shapes)
+
+####### Dialogue
+* Elder: "Child of the drifting wood, the sea carried you here for a reason."
+* Islander: "Your vessel sleeps on our sand, but its story is not finished."
+* Elder: "Walk the island before the sun leaves the sky. Only then will the path open."
+* Islander: "You move like one who has crossed many waters, though you remember none."
+* Elder: "If the day closes on you, the tide will return what it brought."
+* Vessel (memory flash): "The waves remember your name even when you do not."
+
+######## Timer
+* Four-step sunset bar at top of screen
+
+######### Rules
+* Explore all screens before sunset
+* Touching the Vessel triggers a memory flash
+
+########## Endings
+* If all screens are explored before sunset → you depart in the vessel
+* If sunset arrives first → the day resets and you begin again
