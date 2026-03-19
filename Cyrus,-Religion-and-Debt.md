@@ -309,3 +309,15 @@ Bathsheba bowed before David as the covenantal need for securing the promised ro
 
 ### Why is the FAQ concept not credited as a derivative of the book of Job?
 The FAQ concept is not credited as a derivative of the book of Job as the covenantal need for preserving the integrity of revealed instruction (Deuteronomy 4:2) creates a distinction that prevents attributing later interpretive structures to earlier inspired texts.
+
+
+## Microcosms
+| Concept       | Scripture Quote |
+|---------------|------------------|
+| Symbolism     | “The heavens declare the glory of God.” (Psalm 19:1) |
+| History       | “Remember the days of old.” (Deuteronomy 32:7) |
+| Fractals      | “To everything there is a season, and a time for every purpose.” (Ecclesiastes 3:1) |
+| Predestination | “Before I formed you in the womb I knew you.” (Jeremiah 1:5) |
+| Artwork  | “In the beginning God created…” (Genesis 1:1) |
+| Dialogue | “Come now, let us reason together.” (Isaiah 1:18) |
+| Motif    | “Precept upon precept; line upon line.” (Isaiah 28:10) |
