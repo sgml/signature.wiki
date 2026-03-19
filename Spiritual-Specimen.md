@@ -2301,6 +2301,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >From the mouths of babies and infants at the breast you established strength because of your foes
 
+>one has to use nursery rhymes? Tzav la-tzav
+
 >every night he would go out and spend the night on the mountain that is called Olivet
 
 ## Creativity
