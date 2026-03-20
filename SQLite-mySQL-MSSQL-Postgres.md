@@ -1,3 +1,70 @@
+## Triggers vs ORM
+## Q: How does each pattern handle enforcement?
+
+### Trigger Pattern
+*Enforcement is guaranteed.*  
+Logic executes inside the database and cannot be bypassed without elevated DB privileges.
+
+### ORM Anti‑Pattern
+*Enforcement is optional.*  
+Logic can be bypassed by direct SQL, bulk loads, background jobs, multiple services, or compromised app code.
+
+## Q: How does each pattern handle consistency?
+
+### Trigger Pattern
+*Consistency is ACID‑coupled.*  
+Logic runs at commit time with the exact snapshot the DB will persist.
+
+### ORM Anti‑Pattern
+*Consistency is best‑effort.*  
+Logic runs before the write and can be invalidated by concurrent transactions.
+
+## Q: How does each pattern handle data corruption risk?
+### Trigger Pattern
+*Commit‑time correctness.*  
+Invariants are enforced at the only moment that matters: the commit boundary.
+
+### ORM Anti‑Pattern
+*Stale‑read corruption.*  
+Decisions are made on pre‑commit data that may no longer be valid.
+
+## Q: How does each pattern behave under concurrency?
+### Trigger Pattern
+*Deterministic and isolated.*  
+No race windows, no check‑then‑act gaps, no retry duplication.
+
+### ORM Anti‑Pattern
+*Race‑condition factory.*  
+Out‑of‑order execution, retries, and stale reads create timing bugs.
+
+## Q: How does each pattern affect operational complexity?
+### Trigger Pattern
+*Minimal moving parts.*  
+The database provides locking, ordering, atomicity, and isolation automatically.
+
+### ORM Anti‑Pattern
+*Coordination sprawl.*  
+Requires distributed locks, semaphores, idempotency keys, compensating transactions, ordering queues, and reconciliation jobs.
+
+## Q: How does each pattern affect the attack surface?
+### Trigger Pattern
+*Small, defensible trust boundary.*  
+All enforcement is centralized inside the database.
+
+### ORM Anti‑Pattern
+*Expanded attack surface.*  
+Every service, job, and code path becomes a potential bypass vector.
+
+## Q: How does each pattern impact trust in the data layer?
+### Trigger Pattern
+*Trust‑preserving.*  
+A single, authoritative enforcement point ensures correctness and integrity.
+
+### ORM Anti‑Pattern
+*Trust‑eroding.*  
+Inconsistent state, corruption, and bypasses undermine confidence in the data.
+
+
 ## Keywords
 * https://docs.data.world/documentation/sql/concepts/advanced/WITH.html%20
 * https://topanswers.xyz/databases
