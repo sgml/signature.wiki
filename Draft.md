@@ -55,9 +55,11 @@ Don't dribble more than once, let it fly from deep or jump stop to get an open l
 
 ## Championship Round
 * Go for tanking teams with three games in four days
+* Go for players who play big minutes off the bench
 
 ## Drop
 * Slumping star over C or PF on a tanking team
+* Star who does not play in back-to-backs
 
 ## Keep
 * Superstar
