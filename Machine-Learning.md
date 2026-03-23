@@ -1509,6 +1509,9 @@ This README outlines key limitations of large language models (LLMs) when used f
 - https://en.wikipedia.org/wiki/Game_art_design
 - https://en.wikipedia.org/wiki/Video_game_development
 
+## Slop
+>Even with content handed to us from a known SME, we now need to review things with the assumption that they may be wrong. Does that interface really have those methods? [Is that diagram inventing a brand new language](https://bsky.app/profile/danabra.mov/post/3meyrx6vdv22s)? [Can those quotes be attributed to those people](https://arstechnica.com/ai/2026/02/after-a-routine-code-rejection-an-ai-agent-published-a-hit-piece-on-someone-by-name/)?
+
 ## Wiki Revision History Limitations
 ```
 𝓣𝓱𝓮 𝔀𝓲𝓴𝓲 𝓫𝓮 𝓫𝓻𝓮𝓪𝓽𝓱𝓲𝓷’, 𝓮𝓭𝓲𝓽𝓼 𝓬𝓸𝓵𝓵𝓲𝓭𝓮,  
