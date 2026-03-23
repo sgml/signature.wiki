@@ -226,13 +226,17 @@ jquery = '''$("[id=':r0:']")'''
 | 3 | VHDL | Good but heavy | GHDL + FPGA tools | Steep | Hardest | https://github.com/ghdl/ghdl | Tiny timing things may change | Cloud builds differ, core behavior remains stable | Needs strong computer for pretend chips | FPGA tools rarely fit Kubernetes models |
 
 ## Back to Basics
-| Technology   | Low‑Level Tools / Interfaces (Same-Origin, Non‑Proprietary) |
-|--------------|--------------------------------------------------------------|
-| postgresql   | psql; libpq; pg_dump; pg_restore |
-| http         | curl; wget |
-| python       | python REPL; ctypes; socket; venv |
-| salesforce   | Apache Ant |
-| java         | javac; java; jdb; jshell; jconsole; jstat; jstack |
-| xml          | libxml2; xmllint; libxslt; xsltproc |
-| ftp          | gFTP |
-
+| Technology   | Low‑Level Tools / Interfaces (Same-Origin, Non‑Proprietary) | Social‑Contract Equivalent |
+|--------------|--------------------------------------------------------------|--------------------------------------------------------------|
+| postgresql   | psql; libpq; pg_dump; pg_restore | Ledger‑keeping by communal stewards |
+| http         | curl; wget | Messenger‑relay norms |
+| python       | python REPL; ctypes; socket; venv | Apprenticeship knowledge‑transfer |
+| salesforce   | Apache Ant | Guild rolls & membership duties |
+| java         | javac; java; jdb; jshell; jconsole; jstat; jstack | Formalized ritual scripts |
+| xml          | libxml2; xmllint; libxslt; xsltproc | Heraldic description rules |
+| ftp          | gFTP | Portage rights & trade‑route customs |
+| netstat      | netstat (from net-tools) | Village‑watch network mapping (customary awareness of who is connected to whom) |
+| chmod        | chmod (from coreutils) | Customary access rites (community‑agreed permissions for who may touch or use shared goods) |
+| alias        | alias (POSIX shell builtin) | Nicknaming conventions (customary shorthand names agreed upon within a group) |
+| tail         | tail (from coreutils) | Oral recency‑tracking (customary practice of recounting only the latest events in a sequence) |
+| fsck         | fsck (from util-linux / e2fsprogs) | Communal repair rituals (customary processes for restoring order after structural damage) |
