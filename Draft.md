@@ -56,6 +56,7 @@ Don't dribble more than once, let it fly from deep or jump stop to get an open l
 ## Championship Round
 * Go for tanking teams with three games in four days
 * Go for players who play big minutes off the bench
+* Save two slots for the final day, and pick the best scorers, not the emotional story
 
 ## Drop
 * Slumping star over C or PF on a tanking team
