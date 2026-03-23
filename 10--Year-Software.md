@@ -225,3 +225,14 @@ jquery = '''$("[id=':r0:']")'''
 | 2 | COBOL | Very good | Hercules, TK4‑ | Moderate | Medium | https://github.com/opensourcecobol/Open-COBOL-IDE | It acts the same way | Cloud delays occur, logic remains consistent | Needs Windows or Linux for pretend play | The firm must set clear steps that guard all key data with the same care that a grain store keeps each sack safe from spill or theft, so no loss can occur. As a fund backer, I need to know if a slip stems from hand work, gear work, or both, so I can judge risk with care. Proof of each step must stand with the same trust that a tally board shows each mark in full, so each check stands firm and no loss can harm the long term worth of the firm |
 | 3 | VHDL | Good but heavy | GHDL + FPGA tools | Steep | Hardest | https://github.com/ghdl/ghdl | Tiny timing things may change | Cloud builds differ, core behavior remains stable | Needs strong computer for pretend chips | FPGA tools rarely fit Kubernetes models |
 
+## Back to Basics
+| Technology   | Low‑Level Tools / Interfaces (Same-Origin, Non‑Proprietary) |
+|--------------|--------------------------------------------------------------|
+| postgresql   | psql; libpq; pg_dump; pg_restore |
+| http         | curl; wget |
+| python       | python REPL; ctypes; socket; venv |
+| salesforce   | Apache Ant |
+| java         | javac; java; jdb; jshell; jconsole; jstat; jstack |
+| xml          | libxml2; xmllint; libxslt; xsltproc |
+| ftp          | gFTP |
+
