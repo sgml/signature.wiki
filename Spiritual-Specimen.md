@@ -1102,6 +1102,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And they had been guided [in worldly life] to good speech, and they were guided to the path of the Praiseworthy
 
+>they loved praise from other people more than praise from God
+
 >No change
 
 >invent for themselves
@@ -2518,6 +2520,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >We give you drink from what is in their bellies - between excretion and blood - pure milk,
 
 >the cattle and the sheep We prohibited to them their fat, except what adheres to their backs or the entrails or what is joined with bone
+
+>i have other sheep
 
 >Have you killed a pure soul for other than [having killed] a soul?
 
