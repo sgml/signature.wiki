@@ -376,6 +376,11 @@ references:
 * https://www.pacific.edu/about-pacific/administrationoffices/office-of-the-provost/about-the-office-of-the-provost/crm-services/crm-faq.html
 * https://www.pacific.edu/about-pacific/administrationoffices/office-of-the-provost/about-the-office-of-the-provost/crm-services/crm-training-materials.html
 
+## API Calls
+* https://trailhead.salesforce.com/content/learn/modules/postman-api-client/send-api-calls
+* https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_curl.htm
+* https://trailhead.salesforce.com/content/learn/projects/quick-start-connect-postman-to-salesforce/set-up-your-org
+
 ## Architecture
 url:servlet ext:pdf site:salesforce.com
 * https://status.salesforce.com/
