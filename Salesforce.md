@@ -1221,7 +1221,12 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://resources.docs.salesforce.com/210/latest/en-us/sfdc/pdf/sfdx_setup.pdf
 * https://resources.docs.salesforce.com/212/latest/en-us/sfdc/pdf/sfdx_cli_reference.pdf
 
-## CLI
+## SFDX/SF CLI
+* https://trailhead.salesforce.com/content/learn/modules/cli-basics/cli-3
+* https://trailhead.salesforce.com/content/learn/modules/sfdx_app_dev/sfdx_app_dev_setup_dx
+* https://trailhead.salesforce.com/content/learn/modules/cli-basics
+* https://trailhead.salesforce.com/content/learn/projects/quick-start-salesforce-dx/set-up-your-salesforce-dx-environment
+* https://github.com/forcedotcom/cli
 * https://developer.salesforce.com/search/?/#stq=dwnld
 * https://developer.salesforce.com/page/Tools
 * https://wilsonmar.github.io/salesforce-dx/
