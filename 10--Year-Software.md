@@ -226,6 +226,7 @@ jquery = '''$("[id=':r0:']")'''
 | 3 | VHDL | Good but heavy | GHDL + FPGA tools | Steep | Hardest | https://github.com/ghdl/ghdl | Tiny timing things may change | Cloud builds differ, core behavior remains stable | Needs strong computer for pretend chips | FPGA tools rarely fit Kubernetes models |
 
 ## Back to Basics
+### Command line
 | Technology   | Low‑Level Tools / Interfaces (Same-Origin, Non‑Proprietary) | Social‑Contract Equivalent |
 |--------------|--------------------------------------------------------------|--------------------------------------------------------------|
 | postgresql   | psql; libpq; pg_dump; pg_restore | Ledger‑keeping by communal stewards |
@@ -240,3 +241,21 @@ jquery = '''$("[id=':r0:']")'''
 | alias        | alias (POSIX shell builtin) | Nicknaming conventions (customary shorthand names agreed upon within a group) |
 | tail         | tail (from coreutils) | Oral recency‑tracking (customary practice of recounting only the latest events in a sequence) |
 | fsck         | fsck (from util-linux / e2fsprogs) | Communal repair rituals (customary processes for restoring order after structural damage) |
+
+### Offline
+| Component            | Description of the Method                                                                 | Free, Offline, Pre-Cloud, Non-EOL Tools (No Scripts, No SQL, No Commercial License) |
+|------------------------------------------|--------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| Multi-source reconciliation               | Comparing conflicting records across documents, timelines, and locations                   | diff, GNU diff3, Unix join                                                          |
+| Identity resolution / deduplication       | Determining whether two similar individuals are the same person                            | Soundex, Metaphone, OpenRefine (offline mode, open source)                          |
+| Lineage tracking                          | Documenting where each fact came from and how it was derived                               | CVS (GPL), plain text audit logs                                                    |
+| Schema validation                         | Ensuring dates, relationships, and events follow logical rules                             | XML DTD validators, Relax NG (open source)                                          |
+| Temporal consistency checks               | Ensuring timelines do not contradict themselves                                            | SWI-Prolog (open source), CLIPS (public domain)                                     |
+| Cross-record consistency                  | Ensuring multiple documents agree on names, dates, and relationships                       | awk, sed, grep (all POSIX, open source)                                             |
+| Evidence weighting / confidence scoring   | Assigning confidence levels to uncertain or conflicting data                               | R (GPL, offline)                                                                    |
+| Document parsing                          | Extracting structured data from unstructured historical documents                          | Tesseract OCR (Apache 2.0), POSIX regex engines                                     |
+| Data normalization                        | Standardizing names, dates, and locations                                                  | iconv (LGPL), Python unicodedata (PSF license), Text::Unidecode (Artistic License)  |
+| Provenance documentation                  | Recording sources, citations, and reasoning steps                                          | LaTeX + BibTeX (LPPL), plain text logs                                              |
+| Error detection and anomaly spotting      | Identifying impossible ages, duplicate identities, or contradictory events                 | R outlier detection (GPL)                                                           |
+| Manual MDM (Master Data Management)       | Building a unified identity from fragmented records                                        | OpenRefine (offline mode, open source)                                              |
+| Reproducible workflow                     | Ensuring another researcher can reproduce the investigation                                | Make (GPL), SVN (Apache License)                                                    |
+| Evidence graph construction               | Building relationship graphs between individuals and documents                             | Graphviz (EPL), DOT files                                                           |
