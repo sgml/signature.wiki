@@ -296,6 +296,7 @@ Thought I was a donut, you tried to glaze me
 * https://talesfromthelaboratory.typepad.com/tales_from_the_microbial_/2007/05/pearl_fryars_to.html
 * https://gateway.okhistory.org/ark:/67531/metadc1806697/m1/13/
 * https://carolinanewsandreporter.cic.sc.edu/fate-and-fortune-align-for-pearl-fryar-topiary-garden-restoration/
+* https://texashistory.unt.edu/explore/collections/BLACKA/
 * https://gogardennow.blogspot.com/2015/01/the-pearl-fryar-topiary-garden.html
 * https://www.postandcourier.com/free-times/arts/bishopville-s-elaborate-idiosyncratic-topiary-garden-is-the-vision-of-pearl-fryar/article_0142a559-cd64-51d7-8a26-cfbff945acff.html
 * https://www.clarionledger.com/story/news/2014/12/26/south-carolina-man-legendary-topiary-artist/20931919/
