@@ -673,6 +673,7 @@ http://www.latimes.com/business/la-fi-us-economy-20180501-story.html
 * https://www.bibleodyssey.org/en/people/related-articles/was-the-gospel-of-thomas-gnostic
 * http://www.gnosis.org/
 * https://www.sophiaproject.net/sophia-and-the-song-of-songs
+* https://pm.whdl.org/sites/default/files/resource/7387091/The%20Apocryphon%20of%20John%20-%20Frederik%20Wisse%20-%20The%20Nag%20Hammadi%20Library.pdf?language=en
 * https://jungiancenter.org/wp-content/uploads/2023/09/[vol-9-part-2-aion-researches-into-the-phenomenology-of-the-self-bollingen.pdf](https://jungiancenter.org/wp-content/uploads/2023/09/vol-9-part-2-aion-researches-into-the-phenomenology-of-the-self-bollingen.pdf)
 * https://callingourmothersnames.wordpress.com/category/queen-of-sheba/
 * https://static1.squarespace.com/static/60785a0de6098d19da4b2611/t/67f544d60ffdc6033b806a31/1744127192474/[a-+Mystical+Union+in+the+Trinity+v.+7.pdf](https://static1.squarespace.com/static/60785a0de6098d19da4b2611/t/67f544d60ffdc6033b806a31/1744127192474/a-+Mystical+Union+in+the+Trinity+v.+7.pdf)
