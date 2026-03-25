@@ -1313,7 +1313,7 @@ Additional Elements:
       - `pg_backup`: Provides backup-related privileges.
       - `pg_admin`: Allows administrative actions without being superuser.
   
-  - **System Catalog Definitions**:
+  - **[System Catalog](https://www.postgresql.org/docs/current/catalogs.html) Definitions**:
     - `pg_database`: Stores information about databases.
     - `pg_namespace`: Manages schemas.
     - `pg_tables`: Lists tables within a database.
