@@ -9,6 +9,115 @@
 | Apache Ant               | Build automation | General build tool used with Salesforce metadata tasks | Free, open‑source |
 | Salesforce Migration Tool | Metadata migration | Deploy/retrieve metadata between Salesforce orgs using Ant scripts (ant-salesforce.jar) | Free, included with Salesforce |
 
+## Salesforce Protocols
+##  **Unique Features of Each Salesforce Integration Mechanism**
+
+---
+
+###   **1. Salesforce CLI (sf CLI)**
+
+**Unique capabilities**  
+- Unified DevOps command surface for metadata deploy/retrieve, org creation, scratch org lifecycle, and packaging.  
+- Source-tracking for scratch orgs (detects changed metadata automatically).  
+- Plugin ecosystem (official and community) enabling automation beyond metadata (Apex tests, data commands, org snapshots).  
+- CI/CD-friendly: designed for headless execution in pipelines.  
+- Local project model (SFDX project structure) that no API provides.
+
+**What only sf CLI can do**  
+- Create, delete, or clone scratch orgs.  
+- Manage DevHub, second-generation packaging, and unlocked packages.  
+- Run Apex tests and retrieve code coverage locally.
+
+---
+
+###   **2. Salesforce ANT Migration Tool (sf ant)**
+
+**Unique capabilities**  
+- Legacy metadata deploy/retrieve using the Metadata API via XML manifests.  
+- Deterministic, file-based deployments ideal for older orgs that are not using SFDX.  
+- Supports metadata types that are not yet supported by sf CLI (because it directly wraps Metadata API).  
+- No project structure is required and it works with any folder layout.
+
+**What only ANT can do**  
+- Run massive metadata deployments in environments where SFDX is not allowed.  
+- Operate in air-gapped or restricted enterprise build systems that only support ANT.
+
+---
+
+###   **3. Salesforce SOAP API**
+
+**Unique capabilities**  
+- Strongly typed WSDL contract (Enterprise WSDL) that generates classes in Java or .NET.  
+- Full CRUD and describe metadata in a single contract.  
+- Transaction-style operations (create, update, or delete multiple records in one call).  
+- Field-level metadata introspection (describeSObjects) that is not available in Bulk APIs.
+
+**What only SOAP API can do**  
+- Provide compile-time type safety for enterprise systems.  
+- Offer deep metadata descriptions (fields, picklists, relationships) in one call.
+
+---
+
+###   **4. Salesforce SFTP API (a misnomer because it is really SFTP-based integrations)**
+
+**Unique capabilities**  
+- File-based ingestion via SFTP servers (Salesforce does not provide native SFTP; partners or middleware do).  
+- Supports very large files (GB-scale) before loading into Salesforce.  
+- Batch-friendly for nightly or weekly loads.  
+- Works with non-API-capable legacy systems that can only drop files.
+
+**What only SFTP workflows can do**  
+- Handle massive flat-file ingestion without API limits.  
+- Integrate with mainframes, ERPs, and HRIS systems that cannot call APIs.
+
+---
+
+###   **5. Bulk API v1**
+
+**Unique capabilities**  
+- Batch-oriented CSV upload with explicit batch creation and chunking.  
+- Parallel versus serial mode control (serial mode avoids locking).  
+- Hard delete support (v2 supports it now, but v1 was first).  
+- PK chunking for large queries.
+
+**What only Bulk API v1 can do**  
+- Fine-grained control over batch size and parallelism.  
+- PK chunking for SOQL queries (v2 does not support PK chunking).
+
+---
+
+###   **6. Bulk API v2**
+
+**Unique capabilities**  
+- True RESTful interface (no batch management).  
+- Automatic chunking because Salesforce handles splitting and parallelization.  
+- Simplified job lifecycle (create job, upload data, and then mark it done).  
+- Better error reporting with structured JSON results.  
+- Higher throughput for ingest jobs.
+
+**What only Bulk API v2 can do**  
+- Provide server-managed chunking with no client logic.  
+- Support multipart uploads for large files via REST.  
+- Offer cleaner, modern REST semantics for bulk ingest.
+
+---
+
+###   **7. Salesforce External Client API**
+
+(This refers to the new External Client Credentials Flow and External Client API introduced in 2023 and 2024.)
+
+**Unique capabilities**  
+- Client Credentials OAuth flow that is purpose built for server-to-server integrations.  
+- Allows non-Salesforce systems to obtain access tokens without a user.  
+- Fine-grained permission scopes (API scopes and object scopes).  
+- No Connected App user mapping is required.  
+- Modern OAuth 2.0 alignment (RFC compliant).
+
+**What only External Client API can do**  
+- Provide true client-credentials authentication without JWT Bearer or user context.  
+- Issue scoped access tokens that restrict API access by object or operation.  
+- Enable external clients to authenticate without storing certificates (if using symmetric secrets).
+
 ## Salesforce Auditing
 | Category | What Triggers the Limit | Salesforce Default Quota | HubSpot Default Quota | Soft or Hard Cap | Example User Story |
 |---------|--------------------------|---------------------------|------------------------|------------------|--------------------|
