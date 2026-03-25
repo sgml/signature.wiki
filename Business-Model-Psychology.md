@@ -669,6 +669,8 @@ http://www.latimes.com/business/la-fi-us-economy-20180501-story.html
 
 # Theological Bias
 * https://en.wikipedia.org/wiki/James_H._Cone
+* https://en.wikipedia.org/wiki/Sethianism
+* https://en.wikipedia.org/wiki/Valentinianism
 * https://www.bibliomondo.com/america
 * https://www.bibleodyssey.org/en/people/related-articles/was-the-gospel-of-thomas-gnostic
 * http://www.gnosis.org/
