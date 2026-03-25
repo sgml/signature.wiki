@@ -9,10 +9,8 @@
 | Apache Ant               | Build automation | General build tool used with Salesforce metadata tasks | Free, open‑source |
 | Salesforce Migration Tool | Metadata migration | Deploy/retrieve metadata between Salesforce orgs using Ant scripts (ant-salesforce.jar) | Free, included with Salesforce |
 
-## Salesforce Protocols
-##  **Unique Features of Each Salesforce Integration Mechanism**
 
----
+## Salesforce Protocols
 
 ###   **1. Salesforce CLI (sf CLI)**
 
@@ -117,6 +115,54 @@
 - Provide true client-credentials authentication without JWT Bearer or user context.  
 - Issue scoped access tokens that restrict API access by object or operation.  
 - Enable external clients to authenticate without storing certificates (if using symmetric secrets).
+
+## Salesforce Quick Starts
+
+### 1. Connect to a Salesforce org via the sf CLI
+
+**Steps**  
+1. Install the Salesforce CLI on your workstation.  
+2. Open a terminal and run the command: `sf org login web`  
+3. A browser window opens. Log in with your Salesforce credentials.  
+4. Approve the OAuth request to allow the CLI to access the org.  
+5. Return to the terminal and confirm the connection with: `sf org list`
+6. (Optional) Set the org as the default for future commands: `sf config set target-org=myOrgAlias`
+ 
+#### Estimated time
+- Installation: 2 to 5 minutes  
+- Authentication: 30 to 60 seconds  
+- Verification: 10 seconds  
+- Total: 3 to 7 minutes
+
+### 2. Read all custom objects via CLI commands
+
+#### Steps  
+1. Ensure you are authenticated to the target org.  
+2. Run the command to list all objects: `sf data query --query "SELECT QualifiedApiName FROM EntityDefinition WHERE IsCustomSetting = false AND IsCustomizable = true AND NamespacePrefix = null"`
+3. Review the output in the terminal.  
+4. (Optional) Export the results to a JSON or CSV file using shell redirection: `sf data query --query "SELECT QualifiedApiName FROM EntityDefinition WHERE IsCustomSetting = false AND IsCustomizable = true AND NamespacePrefix = null" --json > custom_objects.json`
+
+
+#### Estimated time
+- Query execution: 1 to 3 seconds  
+- Review and export: 10 to 20 seconds  
+- Total: 15 to 30 seconds
+
+### 3. Export metadata of all objects to CSV
+
+#### Steps  
+1. Retrieve all object metadata using the Metadata API via the CLI: `sf project retrieve start --metadata "CustomObject"`
+2. After retrieval, navigate to the force-app or metadata directory where the object XML files were downloaded.  
+3. Use a script or command-line tool to parse the XML files and extract the fields you want into CSV format. For example, using a simple shell pipeline:  `grep -R "<fullName>" -n force-app/main/default/objects > object_metadata_raw.txt`
+4. Convert the raw output into CSV using a script in Python, Node.js, or a shell tool such as awk or sed.  
+5. Save the final CSV file to your project directory.
+
+#### Estimated time
+- Metadata retrieval: 10 to 60 seconds depending on org size  
+- Parsing XML: 5 to 20 seconds  
+- CSV generation: 10 to 60 seconds depending on tooling  
+- Total: 30 seconds to 2 minutes
+
 
 ## Salesforce Auditing
 | Category | What Triggers the Limit | Salesforce Default Quota | HubSpot Default Quota | Soft or Hard Cap | Example User Story |
