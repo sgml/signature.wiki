@@ -1221,6 +1221,9 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://resources.docs.salesforce.com/210/latest/en-us/sfdc/pdf/sfdx_setup.pdf
 * https://resources.docs.salesforce.com/212/latest/en-us/sfdc/pdf/sfdx_cli_reference.pdf
 
+## SFTP
+* https://trailhead.salesforce.com/content/learn/modules/b2c-integration-approaches/b2c-explore-integration-approaches
+
 ## SFDX/SF CLI
 * https://trailhead.salesforce.com/content/learn/modules/cli-basics/cli-3
 * https://trailhead.salesforce.com/content/learn/modules/sfdx_app_dev/sfdx_app_dev_setup_dx
