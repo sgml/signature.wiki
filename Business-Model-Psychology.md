@@ -678,6 +678,7 @@ http://www.latimes.com/business/la-fi-us-economy-20180501-story.html
 * https://static1.squarespace.com/static/60785a0de6098d19da4b2611/t/67f544d60ffdc6033b806a31/1744127192474/[a-+Mystical+Union+in+the+Trinity+v.+7.pdf](https://static1.squarespace.com/static/60785a0de6098d19da4b2611/t/67f544d60ffdc6033b806a31/1744127192474/a-+Mystical+Union+in+the+Trinity+v.+7.pdf)
 * https://www.anne-baring.com/anbar76_cinderella.html
 * https://esotericbasics.co.uk/esotericism-part-3-sec-09/
+* https://gnosis.study/library/%D0%93%D0%BD%D0%BE%D0%B7%D0%B8%D1%81/%D0%98%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F/ENG/Images%20of%20the%20Feminine%20in%20Gnosticism.pdf
 
 # Regional Bias
 * https://lawsuitsearch.ohioattorneygeneral.gov/
