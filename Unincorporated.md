@@ -1,3 +1,5 @@
+>The unincorporated‑association equivalent of the Broken Windows solution is a culture of “organizational catadores”
+
 ## Lifecycle
 
 ### High School → Unincorporated Association → Patent Holder → Fellowships for Patent Holders
