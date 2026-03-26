@@ -4402,3 +4402,24 @@ def flow_pin_foo_to_specific_commit_and_rebuild_env(commit: str) -> None:
     checkout_specific_commit_in_foo(commit=commit, path="foo")
     poetry_rebuild_env()
 ```
+
+### Shell Script Persistence
+```
+# git init ~/.dotfiles
+# cd ~/.dotfiles
+# touch shell_functions.sh
+# echo 'pylintn() { pylint --reports=n --score=n "$@"; }' >> shell_functions.sh
+# git add shell_functions.sh
+# git commit -m "add pylintn function"
+# git branch -M main
+# git remote add origin <YOUR_REMOTE_URL>
+# git push -u origin main
+# echo 'source ~/.dotfiles/shell_functions.sh' >> ~/.bashrc
+# On a new machine:
+# git clone <YOUR_REMOTE_URL> ~/.dotfiles
+# echo 'source ~/.dotfiles/shell_functions.sh' >> ~/.bashrc
+
+pylintn() {
+    pylint --reports=n --score=n "$@"
+}
+```
