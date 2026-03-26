@@ -122,7 +122,7 @@
 
 **Steps**  
 1. Install the Salesforce CLI on your workstation.  
-2. Open a terminal and run the command: `sf org login web`  
+2. Open a terminal and run the command: `sf org login web --target-org foo@bar.baz`  
 3. A browser window opens. Log in with your Salesforce credentials.  
 4. Approve the OAuth request to allow the CLI to access the org.  
 5. Return to the terminal and confirm the connection with: `sf org list`
@@ -134,11 +134,11 @@
 - Verification: 10 seconds  
 - Total: 3 to 7 minutes
 
-### 2. Read all custom objects via CLI commands
+### 2. Read all objects via CLI commands
 
 #### Steps  
 1. Ensure you are authenticated to the target org.  
-2. Run the command to list all objects: `sf data query --query "SELECT QualifiedApiName FROM EntityDefinition WHERE IsCustomSetting = false AND IsCustomizable = true AND NamespacePrefix = null"`
+2. Run the command to list all objects: `sf data query --query "SELECT QualifiedApiName FROM EntityDefinition" --target-org foo@bar.baz`
 3. Review the output in the terminal.  
 4. (Optional) Export the results to a JSON or CSV file using shell redirection: `sf data query --query "SELECT QualifiedApiName FROM EntityDefinition WHERE IsCustomSetting = false AND IsCustomizable = true AND NamespacePrefix = null" --json > custom_objects.json`
 
