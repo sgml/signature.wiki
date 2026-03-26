@@ -1245,6 +1245,62 @@ Certified Data Management Professional (CDMP)
 | MapLight            | 68-0381139   | https://maplight.org                     | https://github.com/maplight               | 501(c)(3) nonprofit | Yes (Money in politics APIs) | Yes |
 | National Priorities Project | 04-2798392 | https://www.nationalpriorities.org   | https://github.com/nationalpriorities     | 501(c)(3) nonprofit | Yes (Federal budget APIs) | Yes |
 
+### Google Maps
+#### Ruby on Rails
+* [OpenStreetMap Foundation](https://osmfoundation.org/)
+
+### Facebook
+#### Ruby on Rails
+* [Diaspora Foundation](https://diasporafoundation.org/)
+
+### Slack / Microsoft Teams (decision‑making tools)
+#### Ruby on Rails
+* [Loomio Foundation](https://www.loomio.org/)
+
+### Shopify‑style Marketplaces
+#### Ruby on Rails
+* [OpenFoodNetwork](https://openfoodnetwork.org/)
+
+### Stack Overflow
+#### Ruby on Rails
+* [Codidact Foundation](https://codidact.org/)
+
+### Britannica / Proprietary Encyclopedias
+#### PHP / MediaWiki
+* [Wikimedia Foundation](https://wikimediafoundation.org/)
+
+### Twitter / X
+#### Elixir / Phoenix
+* [Mastodon](https://joinmastodon.org/)
+
+### Patreon / GoFundMe
+#### Node.js + Django
+* [Open Collective Foundation](https://opencollective.com/)
+
+### Slack / Discord / WhatsApp
+#### Node.js / Python
+* [Matrix.org Foundation](https://matrix.org/)
+
+### Commercial Digital Libraries
+#### Mixed / Custom
+* [Internet Archive](https://archive.org/)
+
+### Chrome / Safari / Edge
+#### Mixed
+* [Mozilla Foundation](https://foundation.mozilla.org/)
+
+### Elsevier / Springer
+#### PHP
+* [Public Knowledge Project](https://pkp.sfu.ca/)
+
+### Spotify / SoundCloud
+#### Python / Django
+* [Funkwhale Foundation](https://funkwhale.audio/)
+
+### Instagram
+#### PHP / Laravel
+* [Pixelfed](https://pixelfed.org/)
+
 ### Volunteering
 #### Public source-code org pages
 
