@@ -157,10 +157,13 @@
 4. Convert the raw output into CSV using a script in Python, Node.js, or a shell tool such as awk or sed.  
 5. Save the final CSV file to your project directory.
 
+### 4. Get all User objects
+
+#### Steps  
+1. Retrieve all Users using the SOQL API via the CLI: `sf data query -q "SELECT Id, Name, Email FROM User" --target-org foo@bar.baz`
+
 #### Estimated time
-- Metadata retrieval: 10 to 60 seconds depending on org size  
-- Parsing XML: 5 to 20 seconds  
-- CSV generation: 10 to 60 seconds depending on tooling  
+- User data retrieval: 10 to 20 seconds depending on org size  
 - Total: 30 seconds to 2 minutes
 
 
