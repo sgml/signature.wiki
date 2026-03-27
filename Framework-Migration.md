@@ -2629,3 +2629,190 @@ A universal checklist for building testable software when mocking external syste
 - Easier to port across languages and environments.  
 - Fewer dependencies for Dependabot to manage.  
 - PR reviews become simpler because logic is isolated and explicit.
+
+
+## Cost/Benefit Analysis
+
+### YUI3 vs COBOL: Cost/Benefit and Security FAQ
+
+#### Why are YUI3 and COBOL even comparable?
+
+Both are legacy technologies that continue to run in production long after their ecosystems ended.  
+Both persist because replacing them is more expensive or risky than leaving them in place.
+
+#### What is the cost/benefit profile of keeping YUI3?
+
+##### Benefits
+- No engineering cost if the code is left untouched.
+- Legacy UI surfaces continue to function due to browser backward compatibility.
+- Rewrites are expensive and often not tied to revenue.
+- Static assets do not degrade unless the environment changes.
+
+##### Costs
+- No updates, patches, or new features.
+- Hard to hire engineers familiar with YUI3.
+- Technical debt accumulates until a redesign becomes unavoidable.
+
+##### Summary
+Keeping YUI3 is cheap in the short term and costly in the long term, but many companies accept this because the UI is non‑critical.
+
+### What is the cost/benefit profile of keeping COBOL?
+
+#### Benefits
+- Extremely stable and proven over decades.
+- Embedded in mission‑critical financial and governmental systems.
+- Rewrites are dangerous because business logic is deeply intertwined with the code.
+- COBOL engineers still exist, and training new ones is possible.
+
+#### Costs
+- Modernization is expensive and risky.
+- Integration with modern systems requires wrappers or middleware.
+- Talent pipeline is shrinking.
+
+#### Summary
+Keeping COBOL is expensive but safer than rewriting systems that handle money, identity, or compliance.
+
+
+### Why is YUI3 considered “cheap to ignore”?
+
+Because it runs in the browser, and the browser does the heavy lifting.  
+As long as the static YUI3 bundle loads, the UI works.  
+No server‑side logic depends on it, and no financial correctness is at stake.
+
+### Why is COBOL considered “cheap to trust”?
+
+Because it runs on mainframes designed for reliability, isolation, and controlled access.  
+The cost of rewriting a COBOL system is higher than the cost of maintaining the environment around it.
+
+### How are YUI3’s security risks mitigated?
+
+YUI3 is protected by the browser environment, not by the library itself.
+
+Mitigations include:
+- Browser sandboxing
+- Same‑origin policy
+- Content Security Policy (CSP)
+- Automatic browser security patches
+- Reverse proxies and modern authentication layers
+- Immutable static asset hosting
+
+YUI3 survives because the browser shields it from most modern attack vectors.
+
+### How are COBOL’s security risks mitigated?
+
+COBOL is protected by the mainframe environment, not by the language.
+
+Mitigations include:
+- Physical security of mainframes
+- Network segmentation
+- Strict access control systems (RACF, ACF2, Top Secret)
+- Transaction monitors (CICS, IMS)
+- OS‑level patches and hardware isolation
+- Limited exposure to the public internet
+
+COBOL survives because the mainframe is a fortress.
+
+### Which one is riskier to leave in place?
+
+They are risky in different ways.
+
+- YUI3 risk: UI breakage, lack of maintainability, outdated patterns.  
+- COBOL risk: institutional dependency, talent scarcity, modernization difficulty.
+
+Neither is inherently insecure; both rely on hardened environments.
+
+
+### Why don’t companies just rewrite them?
+
+#### YUI3
+Rewriting UI surfaces costs money and rarely increases revenue.
+
+#### COBOL
+Rewriting core financial systems risks catastrophic failure.
+
+In both cases, the cost of change outweighs the cost of stasis.
+
+### Who are the largest public users of YUI3, and how do they use it?
+
+#### Largest Public Users
+- Yahoo (various legacy surfaces)
+- Flickr (legacy UI components)
+- Some inherited corporate intranet tools built during 2010–2014
+
+#### Scope of Use
+YUI3 is used only in:
+- legacy UI pages that have not been rewritten
+- static asset bundles that have not been removed
+- older internal dashboards that are low priority
+
+It is not used for:
+- new product development
+- modern interactive surfaces
+- mobile-first experiences
+
+#### Roadmap Going Forward
+There is no roadmap for YUI3 itself.  
+The roadmap is:
+- freeze the code
+- gradually replace pages that still depend on it
+- wrap legacy surfaces behind modern authentication and proxies
+- migrate to React, Preact, Vue, or internal frameworks
+
+YUI3 is in permanent sunset mode.  
+It survives only because rewriting is expensive and low priority.
+
+### Who are the largest public users of COBOL, and how do they use it?
+
+#### Largest Public Users
+- Major U.S. banks (JPMorgan Chase, Bank of America, Wells Fargo)
+- Global financial institutions (HSBC, Deutsche Bank)
+- Government agencies (IRS, Social Security Administration, state unemployment systems)
+- Insurance companies (MetLife, AIG)
+- Large mainframe‑dependent enterprises (airlines, logistics firms)
+
+#### Scope of Use
+COBOL is used for:
+- core transaction processing
+- account ledgers
+- batch jobs
+- compliance and reporting systems
+- identity and entitlement logic
+- payment routing and settlement
+
+It is not used for:
+- front‑end interfaces
+- mobile apps
+- modern web services (except via wrappers)
+
+#### Roadmap Going Forward
+The roadmap is not “replace COBOL.”  
+The roadmap is:
+- maintain mainframes
+- modernize around COBOL using APIs and middleware
+- gradually refactor small modules only when safe
+- train new COBOL engineers as needed
+- avoid full rewrites due to catastrophic risk
+
+COBOL is in long‑term preservation mode.  
+It survives because rewriting it is more dangerous than maintaining it.
+
+### Why do both YUI3 and COBOL remain in production despite being obsolete?
+
+Because the cost/benefit math is different for each:
+
+- YUI3: cheap to ignore  
+- COBOL: expensive to replace  
+
+Both remain secure because:
+- YUI3 is sandboxed by the browser
+- COBOL is isolated by the mainframe
+
+Neither is secure because of the technology itself.  
+Both are secure because of the environment around them.
+
+### What is the combined takeaway?
+
+YUI3 persists because companies avoid spending money on rewriting non‑critical UI.  
+COBOL persists because companies avoid risking the failure of mission‑critical financial systems.
+
+Both remain in use because the safest, cheapest option is to leave them where they are.
