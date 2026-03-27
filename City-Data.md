@@ -471,6 +471,7 @@ https://library.livermoreca.gov/Home/Components/News/News/1333/3895
 * https://secure.stancounty.com/AssessorWeb/public/ViewController?viewType=ValueNoticeView&asmtNo=021089043000
 * https://common3.mptsweb.com/MBC/stanislaus/tax/main/021089043000/2025/0000
 * https://www.countyoffice.org/property-record-310-bella-flora-ln-patterson-ca-95363-953/
+* https://www.stancounty.com/bos/agenda/2026/20260224/[DIS01.pdf](https://www.stancounty.com/bos/agenda/2026/20260224/DIS01.pdf)
 
 ## Events
 * https://www.mapquest.com/search/sports%20near%20Westley%2C%20CA%2C%20United%20States
