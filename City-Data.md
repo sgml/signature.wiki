@@ -56,6 +56,8 @@ https://www.stanislauslibrary.org/e-resources_tutorials.shtm
 
 https://www.stanislauslibrary.org/library_app_information.shtm
 
+"2026" "patterson" agenda ext:pdf
+
 https://www.stanislauslibrary.org/pdf/patterson/june24.pdf
 
 https://www.patterson.k12.ca.us/district/calendars
