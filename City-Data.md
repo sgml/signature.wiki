@@ -542,3 +542,8 @@ https://library.livermoreca.gov/Home/Components/News/News/1333/3895
 ### Tax Jobs / City Work
 * https://www.indeed.com/cmp/City-of-Ceres?
 * https://www.indeed.com/cmp/Crosslink-Tax-Tech-Solutions/
+
+
+## Library
+1. Get an E-Card, USPS address
+2. Auto-renewal: Call: (510) 881-7983
