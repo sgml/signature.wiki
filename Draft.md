@@ -252,6 +252,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * Herb Jones
 * Jeremy Sochan
 * Royce O'neal
+* Jordan Goodwin
 * Dorian Finney-Smith
 * Bruce Brown
 * Jerami Grant
