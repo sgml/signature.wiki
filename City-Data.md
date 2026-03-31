@@ -547,3 +547,4 @@ https://library.livermoreca.gov/Home/Components/News/News/1333/3895
 ## Library
 1. Get an E-Card, USPS address
 2. Auto-renewal: Call: (510) 881-7983
+3. https://www.stanislauslibrary.org/mobile_printing_information.shtm
