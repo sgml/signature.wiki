@@ -858,6 +858,21 @@ footer:
 
 ### Legacy Languages
 
+#### Comparison
+# U.S. Outsourcing Comparison: Delphi vs COBOL vs ColdFusion
+
+| Dimension | Delphi | COBOL | ColdFusion (CFML) |
+|----------|--------|--------|--------------------|
+| Availability of U.S. outsourcing firms | Multiple U.S.-based Delphi shops offer staff augmentation and modernization services. | U.S. orgs outsource COBOL work, but domestic COBOL specialists are scarce; outsourcing often goes offshore. | Several U.S. agencies and private firms still use CFML; U.S.-based CFML consultancies exist but are niche. |
+| Market positioning | Used for legacy Windows apps and cross‑platform modernization. | Dominates legacy financial, government, and mainframe systems. | Used in government, education, and enterprise web apps. |
+| Reason for outsourcing | Need for niche expertise and modernization of old Delphi systems. | Severe domestic talent shortage; organizations outsource to keep mission‑critical systems running. | Maintaining legacy CFML apps, migrating to modern stacks, or extending existing systems. |
+| Talent supply in the U.S. | Moderate but healthy niche pool; multiple U.S. vendors. | Very limited; aging workforce; U.S. states have struggled to hire COBOL devs. | Small but active U.S. CFML community; Adobe CF and Lucee specialists exist. |
+| Likelihood outsourcing stays inside the U.S. | High — because U.S. Delphi firms actively market domestic teams. | Medium/Low — scarcity pushes work offshore or to large consulting firms. | Medium/High — many CFML clients (especially government) require U.S.-based contractors. |
+| Modernization pressure | Moderate — Delphi apps often modernized to FMX, .NET, or web stacks. | High — mainframe modernization is a major industry push. | Moderate — CFML apps often modernized to Lucee, Java, or Node/Python stacks. |
+| Typical outsourcing project types | App rewrites, UI modernization, API development, legacy maintenance. | Mainframe maintenance, refactoring, cloud migration, compliance updates. | Web app maintenance, migration to Lucee, security hardening, API development. |
+| Primary outsourcing driver | Speed + niche expertise. | Talent scarcity + mission‑critical uptime. | Maintaining legacy systems + compliance + modernization. |
+| LLM limitations (row) | LLMs cannot reliably infer niche Delphi codebases or legacy component behavior without explicit examples. | LLMs struggle with COBOL’s mainframe‑specific semantics, JCL workflows, and system‑of‑record constraints. | LLMs have limited exposure to CFML ecosystems, especially legacy Adobe CF versions and custom tag libraries. |
+
 #### Openings
 | Language      | Estimated Job Openings | Notes                                                                 |
 |---------------|------------------------|-----------------------------------------------------------------------|
