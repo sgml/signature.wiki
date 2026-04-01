@@ -259,3 +259,10 @@ jquery = '''$("[id=':r0:']")'''
 | Manual MDM (Master Data Management)       | Building a unified identity from fragmented records                                        | OpenRefine (offline mode, open source)                                              |
 | Reproducible workflow                     | Ensuring another researcher can reproduce the investigation                                | Make (GPL), SVN (Apache License)                                                    |
 | Evidence graph construction               | Building relationship graphs between individuals and documents                             | Graphviz (EPL), DOT files                                                           |
+
+### 10 year Repos 
+| Language | Repo (3rd Best) | Repo URL | Prior Art (FAQ‑Style, GoF‑Only) | GoF Pattern URL |
+|---------|------------------|----------|----------------------------------|------------------|
+| **Delphi** | Spring4D | https://github.com/spring4d/spring4d | **Q:** Which GoF pattern does Spring4D most closely reflect? **A:** The **Strategy Pattern**, because Spring4D enables substituting behaviors at runtime through interfaces. | https://refactoring.guru/design-patterns/strategy |
+| **COBOL** | COBOL Check | https://github.com/openmainframeproject/cobol-check | **Q:** Which GoF pattern underlies a unit‑testing framework? **A:** The **Command Pattern**, since each test is an encapsulated executable action. | https://refactoring.guru/design-patterns/command |
+| **ColdFusion** | ColdBox | https://github.com/coldbox/coldbox-platform | **Q:** Which GoF pattern best maps to an MVC event‑driven framework? **A:** The **Observer Pattern**, because handlers react to published events. | https://refactoring.guru/design-patterns/observer |
