@@ -1021,6 +1021,10 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Every person will reap only what they sowed
 
+>The whole assembly had nothing over, and they had no lack.
+
+>Go to the ant, thou sluggard; consider her ways, and be wise.
+
 >I sent you to reap what you have not worked for. Others have done the hard work, and you have reaped the benefits of their labor.
 
 >Ask the Lord of the harvest, therefore, to send out workers into his harvest field.
