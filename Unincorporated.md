@@ -1,5 +1,114 @@
 >The unincorporated‑association equivalent of the Broken Windows solution is a culture of “organizational catadores”
 
+## Anthropology
+```
+                           GLOBAL, THOUSAND-YEAR SCALE
+                           ===========================
+
+TIME  ─────────────────────────────────────────────────────────────────────────▶
+YEAR      0          200          400          600          800         1000
+
+
+FORMAL ENTITIES (STATE-BOUND, LEGAL-PERSON FORMS)
+=================================================
+
+  EMPIRE A:     [========== EMPIRE A ==========]
+                    (laws, registry, courts)
+
+  CORPORATION A (in Empire A):
+                [---- CORP A ----]
+                depends on EMPIRE A's law
+
+  EMPIRE B (replaces A):                     [====== EMPIRE B ======]
+
+  CORPORATION B (in Empire B):               [-- CORP B --]
+
+  EMPIRE C (later):                                                [== EMPIRE C ==]
+
+  TRUSTS / LLCS / NGOS:
+                [TRUST 1]   [LLC 1]      [NGO 1]      [LLC 2]   [TRUST 2]
+                (each bound to a specific legal system and era)
+
+  NOTE:
+    - Each bracketed block = one legal system or legal entity.
+    - They BEGIN and END with the rise/fall of states and legal regimes.
+    - None of them crosses all regimes as the SAME legal person.
+
+
+UNINCORPORATED ASSOCIATION (UA) AS A PATTERN
+============================================
+
+  UA PATTERN:  ────────────────────────────────────────────────────────────────▶
+               (no charter, no registry, no legal person)
+
+               / local circle
+      REGION 1:  o──o──o──o──o──o──o──o──o──o──o──o
+                  |  |  |  |  |  |  |  |  |  |  |
+                 (customs, rituals, shared norms)
+
+               / diaspora, trade, migration
+      REGION 2:              o──o──o──o──o──o──o──o──o
+                              |  |  |  |  |  |  |  |
+                             (same pattern, new people, new law)
+
+               / underground during repression
+      REGION 3:         . . . o . . o . . o . . o . . .
+                        (cells, informal circles, hidden practice)
+
+               / revival after collapse
+      REGION 4:                               o──o──o──o──o──o
+                                              |  |  |  |  |
+                                             (reconstituted from memory,
+                                              stories, texts, habits)
+
+
+KEY STRUCTURAL CONTRAST
+=======================
+
+  FORMAL ENTITY (CORP / TRUST / NGO):
+    - Exists as:   [LEGAL PERSON]
+    - Needs:       state + registry + enforceable law
+    - Death:       when law changes, state collapses, or charter ends
+    - Scope:       tied to jurisdiction(s)
+
+  UNINCORPORATED ASSOCIATION (UA):
+    - Exists as:   (PATTERN IN PEOPLE)
+                   norms + rituals + expectations + shared identity
+    - Needs:       at least two people who agree "we are this group"
+    - Death:       only when the pattern is no longer remembered or practiced
+    - Scope:       can span ANY number of states, empires, legal systems
+
+
+VERTICAL SNAPSHOT AT A SINGLE YEAR (e.g., YEAR 600)
+===================================================
+
+                    YEAR 600
+                    ────────
+
+        EMPIRE A:     (already collapsed)
+        EMPIRE B:     [ EMPIRE B ACTIVE ]
+        EMPIRE C:     (not yet born)
+
+        CORP A:       (dead with Empire A)
+        CORP B:       [ CORP B ACTIVE ]
+        TRUST 1:      [TRUST 1 ACTIVE]
+
+        UA PATTERN:   ───────────────────────────────▶
+                      present in:
+                        - old families from Empire A
+                        - new circles in Empire B
+                        - diaspora traders between regions
+                        - underground cells where banned
+
+
+ONE-LINE SUMMARY
+================
+
+  FORMAL ENTITIES:  [==== appear, operate, and die inside specific legal systems ====]
+
+  UA PATTERN:       ──────────────────────────────── continues across all of them ───▶
+```
+
 ## Lifecycle
 
 ### High School → Unincorporated Association → Patent Holder → Fellowships for Patent Holders
