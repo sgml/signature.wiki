@@ -1606,7 +1606,8 @@ mulesoft_components:
 ## EEO
 * https://www.salesforce.com/blog/2018/12/salesforce-equality-annual-update.html
 
-## Data Quality
+## Data Quality and Premium Content
+* https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/pricing/
 * https://appexchange.salesforce.com/partners/servlet/servlet.FileDownload?file=00P3A00000ZaQYEUA3
 * https://github.com/search?q=repo%3Asalesforce%2Fgrammaticus+%22label+generator%22&type=code
 
