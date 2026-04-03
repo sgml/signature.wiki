@@ -717,6 +717,7 @@ postal_mail_difficult_to_digitize:
 * https://www.freelancer.com/freelancers/skills/hubspot
 * https://www.freelancer.com/freelancers/skills/circleci
 * https://www.freelancer.com/freelancers/skills/delphi
+* https://www.indeed.com/q-delphi-developer-remote-jobs.html?
 * https://www.fiverr.com/search/gigs?query=filemaker
 * https://www.indeed.com/jobs?q=title%253Afilemaker
 * https://www.fiverr.com/search/gigs?query=foxpro
