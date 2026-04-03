@@ -2044,3 +2044,43 @@ These APIs and libraries allow engineers to automate SVN interactions:
 * https://www.recordnet.com/story/entertainment/2016/04/17/stockton-all-city-poetry-slam/31396434007/
 
 * https://www.salvationsouth.com/christian-j-collier-ferry-among-stars-poem/
+
+## Unified Giving
+
+"Give alms of thy substance; and when thou givest alms, let not thine eye be envious."
+
+"And they made a collection of money, according to every man's power."
+
+"And they gathered themselves together to set forward the work of the house of the Lord."
+
+"I will call upon the everlasting, and will pray continually."
+
+"O ye holy and humble men of heart, bless ye the Lord."
+
+"And now, my children, listen and walk in the paths of righteousness."
+
+"And now I say unto you, my children, love righteousness and walk therein."
+
+"And in those days the children shall seek the law and shall not find it."
+
+"And they taught their sons the ways of righteousness."
+
+"And he called his sons and commanded them to keep the way of righteousness."
+
+"And they gathered together and took counsel concerning their ways."
+
+"And they shall gather together all the righteous."
+
+"And they assembled themselves together in peace."
+
+"And they came together with one accord."
+
+"And the righteous shall gather together as one."
+
+"And the righteous shall assemble before the Lord."
+
+"When Israel was scattered, the righteous were gathered together."
+
+"For as the husbandman soweth many seeds upon the ground, and planteth many trees."
+
+"And therefore be thou not curious how the ungodly shall be punished, but inquire how the righteous shall be saved."
