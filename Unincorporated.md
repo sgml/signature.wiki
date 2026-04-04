@@ -555,6 +555,40 @@ Shared Models (Overlap Zone):
         +-----------------------------------------------------------+
 ```
 
+## Ant-Inspired Unincorporated Associations
+
+### "Go to the ant, thou sluggard; consider her ways, and be wise: which having no guide, overseer, or ruler, provideth her meat in the summer, and gathereth her food in the harvest." — Proverbs 6:6–8
+#### The Summer Storehouse Circle
+A voluntary group of unhoused neighbors who gather surplus food from markets and restaurants, preserve what can be stored, and redistribute everything freely.
+
+### "The ants are a people not strong, yet they prepare their meat in the summer." — Proverbs 30:25
+#### The Small Hands Collective
+A cooperative cooking circle where people with limited strength or resources prepare meals together, portion them out, and support one another through shared food preparation.
+
+### "Till they reached the valley of the ants. Said an ant, 'O ants, enter your dwellings, lest Solomon and his hosts crush you and know it not.'" — Qur’an 27:18 (Rodwell, 1861)
+#### The Safe Paths Cooperative
+A street-level safety network that warns others about police sweeps, unsafe camps, traffic hazards, or violent areas, and escorts vulnerable people along safer routes.
+
+### "And he smiled, laughing at her words, and said, 'O my Lord, stir me up to be thankful for thy favour wherewith thou hast favoured me and my parents, and to do good works which shall please thee.'" — Qur’an 27:19 (Rodwell, 1861)
+#### The Kindness Interpreters Guild
+A peer-advocacy group that helps unhoused people communicate with service providers, navigate appointments, and ensure that quiet or overlooked voices are heard.
+
+### "Even the tiny ant is endowed with a sense of cooperation." — ‘Abdu’l‑Bahá, The Secret of Divine Civilization (1910)
+#### The Cooperative Minute Society
+A micro-volunteering network where members contribute small increments of time to help with quick tasks like carrying water, watching belongings, or patching tents.
+
+### "She became small like an ant among the powers." — Exegesis on the Soul, Nag Hammadi Library
+#### The Humble Steps Fellowship
+A mutual-aid navigation team that helps people fill out forms, apply for benefits, replace IDs, and move through bureaucratic systems that feel overwhelming.
+
+### "When the ants unite, they can lift an elephant." — African Proverb (19th-century collections)
+#### The Elephant-Lifting League
+A collective that tackles large burdens such as medical bills, lost documents, and eviction threats through many small contributions of labor, knowledge, or time.
+
+### "Look, children— the ants are bringing the chrysanthemum home." — Issa (Kobayashi Issa, 1763–1828)
+#### The Gentle Carriers Circle
+A group that helps move fragile or meaningful belongings such as plants, memorial items, books, and heirlooms, and assists with setting up or breaking down camps.
+
 ## Common Law Approaches to Child Earnings
 
 | Principle            | How It Works | Pre-history custom (Pre-Greece/Pre-Rome) |
