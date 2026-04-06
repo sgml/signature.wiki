@@ -20,6 +20,8 @@
 | Teak Awareness Day                       | Global               | Environmental Awareness | Highlights the importance of teak wood          | Not available on Wikidata                  |
 
 ## People
+* https://youtu.be/ISyYGCDFGB0?si=Y9YJsMd6-x8yv8xn
+* https://www.youtube.com/watch?v=CEzAQesCM68
 * https://en.wikipedia.org/wiki/Saoirse_Ronan
 * https://en.wikipedia.org/wiki/Lily_Pons
 * https://en.wikipedia.org/wiki/Helen_Forrest
