@@ -2879,6 +2879,41 @@ https://www.linkedin.com/jobs/search/?geoId=103644278&keywords=Foxpro
 | PalletProjects (NWPCA ALC)| March 26-28, 2025      | Napa, California, USA     | [NWPCA ALC 2025](https://www.palletcentral.com/page/nwpcaannualconference) |
 | ElixirConf EU 2025        | May 15-16, 2025        | Kraków, Poland & Virtual  | [ElixirConf EU 2025](https://www.elixirconf.eu/) |
 
+### Adjunct Teaching Certifications
+| Category          | Certification                                         | Issuer (Non‑Public)              | Price (USD) | Adjunct Professor Probability | Renewal Required |
+|-------------------|-------------------------------------------------------|----------------------------------|-------------|-------------------------------|------------------|
+| Python            | PCEP – Certified Entry-Level Python Programmer        | Python Institute (OpenEDG)       | 59–99       | 0.05 | False |
+| Python            | PCAP – Certified Associate in Python Programming      | Python Institute (OpenEDG)       | 295         | 0.10 | False |
+| Python            | PCPP1 – Certified Professional in Python (Level 1)    | Python Institute (OpenEDG)       | 195–295     | 0.15 | False |
+| Python            | PCPP2 – Certified Professional in Python (Level 2)    | Python Institute (OpenEDG)       | 195–295     | 0.20 | False |
+| Python            | Anaconda Certified Professional (ACP)                 | Anaconda Inc. (Private)          | ~250        | 0.25 | True |
+| Python            | O’Reilly Python Certification (via Pearson)           | O’Reilly Media (Private)         | ~250        | 0.10 | False |
+| R                 | Tidyverse Certification                               | Posit (RStudio) (Private)        | ~250        | 0.20 | False |
+| R                 | Shiny Developer Certification                         | Posit (RStudio) (Private)        | ~250        | 0.20 | False |
+| R                 | R Programming Certificate (JHU Data Science)          | Johns Hopkins Univ. (Nonprofit)  | 49–99       | 0.30 | False |
+| R                 | HarvardX Data Science with R                          | Harvard University (Nonprofit)   | 199–299     | 0.35 | False |
+| R                 | DataCamp R Programmer Certification                   | DataCamp (Private)               | 199         | 0.10 | True |
+| R                 | DataCamp R Data Analyst Certification                 | DataCamp (Private)               | 399         | 0.15 | True |
+| Database Design   | CDMP – Data Modeling & Design Specialist              | DAMA International (Nonprofit)   | 300–400     | 0.40 | True |
+| Database Design   | CDMP – Associate Level                                | DAMA International (Nonprofit)   | 300         | 0.30 | True |
+| Database Design   | CDMP – Practitioner Level                             | DAMA International (Nonprofit)   | 300–400     | 0.40 | True |
+| Database Design   | CDMP – Master Level                                   | DAMA International (Nonprofit)   | 300–400     | 0.45 | True |
+| Database Design   | erwin Data Modeler Certification                      | Quest Software (Private Equity)  | 300–500     | 0.25 | False |
+| Data Warehousing  | CBIP – Certified Business Intelligence Professional   | TDWI (Private Company)           | 500–700     | 0.50 | True |
+| Data Warehousing  | CDMP – DW/BI Specialist                               | DAMA International (Nonprofit)   | 300–400     | 0.45 | True |
+| Data Warehousing  | Kimball DW/BI Certification (Legacy)                  | Kimball Group (Private)          | ~300        | 0.35 | False |
+| Accessibility     | IAAP CPACC – Certified Professional in Accessibility Core Competencies | IAAP (Nonprofit) | 385–425 | 0.55 | True |
+| Accessibility     | IAAP WAS – Web Accessibility Specialist               | IAAP (Nonprofit)                 | 385–425     | 0.60 | True |
+| Accessibility     | IAAP CPWA – Certified Professional in Web Accessibility (CPACC + WAS) | IAAP (Nonprofit) | 770–850 | 0.65 | True |
+| Accessibility     | Trusted Tester Certification                          | U.S. Dept. of Homeland Security (Gov) | Free–150 | 0.50 | False |
+| UX                | Nielsen Norman Group UX Certification                 | Nielsen Norman Group (Private)   | 400–600 per course | 0.55 | False |
+| UX                | Nielsen Norman Group UX Master Certification          | Nielsen Norman Group (Private)   | 6000–8000 | 0.65 | False |
+| UX                | HFI CUA – Certified Usability Analyst                 | Human Factors International (Private) | 4000–5000 | 0.60 | True |
+| UX                | HFI CXA – Certified User Experience Analyst           | Human Factors International (Private) | 4000–5000 | 0.65 | True |
+| UX                | UXQB CPUX-F – Foundation Level                        | UXQB (Nonprofit Association)     | 300–400     | 0.45 | True |
+| UX                | UXQB CPUX-UT – Usability Testing                      | UXQB (Nonprofit Association)     | 300–400     | 0.50 | True |
+| UX                | UXQB CPUX-DS – User Requirements & Design             | UXQB (Nonprofit Association)     | 300–400     | 0.50 | True |
+
 ### Protocol Specifications
 | **Standard**       | **Product**            | **Pricing Tiers**                                                                 | **Founder GitHub URL**                                                                 | **Last Update**       | **Open Source License**       |
 |---------------------|------------------------|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|-----------------------|-------------------------------|
