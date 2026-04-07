@@ -20,6 +20,44 @@ Fallbacks (alternative to mocking)
 └── Cache → serve cached data instead of mocking responses that should come from storage
 ```
 
+## TDD Process
+```
++------------------------------------------------------+
+| Generate TDD tests from comments                     |
++-------------------------------v----------------------+
+                |  (TDD: coined by Kent Beck) 
+                v
++------------------------------------------------------+
+| Run failing tests                                     |
++-------------------------------v----------------------+
+                |  ("failing tests": popularized by Extreme Programming, Kent Beck)
+                v
++------------------------------------------------------+
+| Checkin failing tests                                 |
++-------------------------------v----------------------+
+                |  ("checkin": version control terminology emerging from early SCCS/RCS communities)
+                v
++------------------------------------------------------+
+| Copy/paste code                                       |
++-------------------------------v----------------------+
+                |  ("copy/paste": originated with Larry Tesler & early Xerox PARC UI work)
+                v
++------------------------------------------------------+
+| Lint code                                             |
++-------------------------------v----------------------+
+                |  ("lint": invented by Stephen C. Johnson at Bell Labs, 1978)
+                v
++------------------------------------------------------+
+| Format code                                           |
++-------------------------------v----------------------+
+                |  ("format code": early Unix tools like `indent`, 1970s AT&T Bell Labs)
+                v
++------------------------------------------------------+
+| Create mocks to make TDD tests pass                   |
++------------------------------------------------------+
+                |  ("mocks": formalized by Tim Mackinnon, Steve Freeman, Philip Craig, 2000)
+```
+
 ## Eiffel Design by Contract Testing
 ### Testing in Eiffel
 
