@@ -2742,6 +2742,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >only hold fast to what you have until I come
 
+>fast in one spirit
+
 >I have this against you; you continue to tolerate
 
 >love, trust, service and perseverance
