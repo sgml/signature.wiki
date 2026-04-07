@@ -22,6 +22,7 @@
 ## People
 * https://youtu.be/ISyYGCDFGB0?si=Y9YJsMd6-x8yv8xn
 * https://www.youtube.com/watch?v=CEzAQesCM68
+* goveia elsa history chair site:linkedin.com
 * https://en.wikipedia.org/wiki/Elsa_Goveia
 * https://en.wikipedia.org/wiki/Saoirse_Ronan
 * https://en.wikipedia.org/wiki/Lily_Pons
