@@ -3821,3 +3821,12 @@ You control a single child (1×1 pixel) in 1K who must explore all screens befor
 ########## Endings
 * If all screens are explored before sunset → you depart in the vessel
 * If sunset arrives first → the day resets and you begin again
+
+## Work Game
+* Don't forget to press the mute button
+* Don't forget to rename things you copy and paste
+* Don't forget to cite URLs for best practices
+* Don't forget to describe the why's and why not's
+* Don't forget to give examples
+* Don't forget to have a sense of humor
+* Don't forget to have fun
