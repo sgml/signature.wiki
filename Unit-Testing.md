@@ -1,3 +1,88 @@
+## Testing Styles
+
+### 1. Tests Written First
+### URL: https://en.wikipedia.org/wiki/Test-driven_development
+
+#### Pros
+* Forces early clarity of behavior and requirements  
+* Strong design pressure → smaller, more modular units  
+* Prevents over‑engineering by constraining scope  
+* Creates a safety net before implementation begins  
+* Encourages decoupling and testability  
+* Supports safe, aggressive refactoring  
+
+#### Cons
+* Slows initial development velocity  
+* High churn when requirements are unstable  
+* Can lead to overly granular or implementation‑focused tests  
+* Rigid workflow that some teams find unnatural  
+* Difficult for UI, integration, or exploratory work  
+* Requires discipline to maintain test quality  
+
+### 2. Tests Written in Tandem (Co‑Evolution)
+#### URL: http://www.exampler.com/old-blog/2003/08/21/
+
+#### Pros
+* Balanced approach: speed + discipline  
+* Natural workflow for most developers  
+* Supports exploratory or evolving domains  
+* Tests tend to reflect behavior rather than internals  
+* Less churn than strict TDD  
+* Reduces risk of over‑specifying behavior too early  
+
+#### Cons
+* Weaker design pressure than tests‑first  
+* Easy to drift into “tests last” without discipline  
+* Tests may accidentally mirror implementation details  
+* Requires intentionality to maintain separation of concerns  
+* Can produce inconsistent test coverage if not monitored  
+
+### 3. Tests Written Last (Post‑Hoc Testing)
+#### URL: https://en.wikipedia.org/wiki/The_Art_of_Software_Testing
+
+#### Pros
+* Fastest initial development  
+* Useful for spikes, prototypes, and unknown domains  
+* Practical for legacy code where behavior must be discovered  
+* Good for UI or integration layers where structure emerges late  
+* Allows developers to focus on solving the problem first  
+
+#### Cons
+* Highest risk of untestable, tightly coupled code  
+* Tests often shallow, incomplete, or missing edge cases  
+* More bugs escape into production  
+* Refactoring becomes risky without a safety net  
+* Coverage suffers under time pressure  
+* Encourages testing “happy paths” only  
+
+### 4. Literate Programming with Inline Assertions
+#### URL: https://en.wikipedia.org/wiki/Literate_programming
+
+#### Pros
+* Executable documentation: narrative + correctness in one place  
+* Tight coupling between explanation and behavior  
+* Excellent for algorithms, invariants, and domain‑heavy logic  
+* Reduces brittleness because assertions live near the logic  
+* Improves onboarding by exposing intent directly  
+* Encourages clarity of reasoning and explicit invariants  
+
+#### Cons
+* Does not scale well across large systems or multi‑module architectures  
+* Noisy when code, tests, and documentation coexist in one file  
+* Harder to test cross‑cutting concerns (HTTP, DI, transactions)  
+* Requires discipline to keep narrative accurate as code evolves  
+* Tooling support varies; not all ecosystems treat inline assertions as first‑class tests  
+* Can blur separation of concerns between testing and implementation  
+
+### Summary Comparison Table
+
+| Approach | Primary Author | URL | Strengths | Weaknesses | Best For |
+|---------|----------------|-----|-----------|------------|----------|
+| **Tests First (TDD)** | Kent Beck | https://en.wikipedia.org/wiki/Test-driven_development | Strong design pressure; clear intent; safe refactoring; prevents over‑engineering | Slower start; rigid; churny when requirements shift | Stable domains; backend logic; pure functions |
+| **Tests in Tandem** | Brian Marick | http://www.exampler.com/old-blog/2003/08/21/ | Balanced; flexible; natural flow; good for evolving systems | Less design pressure; risk of drifting into tests‑last | Most modern teams; iterative product development |
+| **Tests Last** | Glenford Myers | https://en.wikipedia.org/wiki/The_Art_of_Software_Testing | Fastest prototyping; good for spikes and legacy discovery | Risky; brittle; low coverage; untestable code | Legacy code; UI spikes; exploratory work |
+| **Literate + Inline Assertions** | Donald Knuth | https://en.wikipedia.org/wiki/Literate_programming | Executable documentation; tight intent; great clarity for invariants | Doesn’t scale; noisy; limited to logic‑level testing | Algorithms; domain logic; teaching; invariants |
+
 ## Testing pyramid
 ```
 Mocking
