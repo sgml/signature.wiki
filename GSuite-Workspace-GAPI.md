@@ -7,6 +7,9 @@
 
 * [Service account credentials  |  Identity and Access Management (IAM)  |  Google Cloud Documentation](https://docs.cloud.google.com/iam/docs/service-account-creds)
 
+## GMail
+* [Storage of large email attachments](https://one.google.com/u/1/storage/management/gmail/large)
+
 ## Admin SDK
 ```
 import os
