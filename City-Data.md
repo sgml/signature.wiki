@@ -16,6 +16,8 @@ https://en.wikipedia.org/wiki/California_State_Route_33
 
 https://www.bbb.org/us/ca/patterson/category/commercial-air-conditioning-contractors
 
+https://pattersonca.gov/DocumentCenter/View/9093/2022--2023-BUSINESS-LICENSE-LISTING
+
 https://www.vegas.com/iv2/searchresults/shows/20250901/-/20250930/category/all/sort/popular/product/any
 
 https://marketplace209.com/m/
