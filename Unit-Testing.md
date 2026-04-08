@@ -143,6 +143,159 @@ Fallbacks (alternative to mocking)
                 |  ("mocks": formalized by Tim Mackinnon, Steve Freeman, Philip Craig, 2000)
 ```
 
+## SQL Testing
+
+### 1. Static SQL Analysis (Beyond Linting)
+
+#### 1.1. SQLFluff  
+GitHub: https://github.com/sqlfluff/sqlfluff  
+Dialect‑aware SQL static analysis:
+* Structural validation  
+* Invalid references (columns, tables)  
+* CTE and alias correctness  
+* Cross‑dialect normalization  
+
+#### 1.2. SQLGlot  
+GitHub: https://github.com/tobymao/sqlglot  
+SQL parser + transpiler + validator:
+* AST parsing  
+* SQL normalization  
+* Structural correctness checks  
+* Dialect translation  
+
+#### 1.3. pg_query  
+GitHub: https://github.com/pganalyze/pg_query  
+PostgreSQL native parser:
+* Converts SQL into PostgreSQL parse tree  
+* Validates syntax without execution  
+* Useful for static analysis and query‑shape testing  
+
+### 2. Query Plan Testing (Explain‑Only, No Execution)
+
+#### 2.1. pgMustard  
+GitHub: https://github.com/pganalyze/pg-mustard  
+EXPLAIN plan analyzer:
+* Detects missing indexes  
+* Detects inefficient join orders  
+* Highlights sequential scans  
+* No query execution required  
+
+#### 2.2. pev2 (Dalibo EXPLAIN Visualizer)  
+GitHub: https://github.com/dalibo/pev2  
+EXPLAIN JSON parser:
+* Highlights performance anti‑patterns  
+* Detects plan regressions  
+* Visualizes plan structure  
+
+### 3. Migration Testing (Schema‑Only Validation)
+
+#### 3.1. Sqitch  
+GitHub: https://github.com/sqitchers/sqitch  
+Migration dependency graph validator:
+* Validates migration order  
+* Detects missing dependencies  
+* Ensures reversible migrations  
+
+#### 3.2. Atlas  
+GitHub: https://github.com/ariga/atlas  
+Schema diff + migration planning:
+* Detects destructive changes  
+* Enforces schema invariants  
+* Validates migration correctness  
+
+#### 3.3. Flyway  
+GitHub: https://github.com/flyway/flyway  
+Migration integrity tool:
+* Detects schema drift  
+* Validates migration ordering  
+* Ensures migration consistency  
+
+### 4. Schema Validation Tools (Structure‑Level Testing)
+
+#### 4.1. pg_validate  
+GitHub: https://github.com/ankane/pg_validate  
+PostgreSQL schema validator:
+* Validates foreign keys  
+* Validates constraints  
+* Validates indexes  
+* Validates column types  
+
+#### 4.2. SchemaCrawler  
+GitHub: https://github.com/schemacrawler/SchemaCrawler  
+Schema inspection + rule enforcement:
+* Detects missing PKs, FKs, indexes  
+* Enforces naming conventions  
+* Generates schema diagrams  
+
+### 5. Property‑Based SQL Testing (Static or Mocked Execution)
+
+#### 5.1. HypoPG  
+GitHub: https://github.com/HypoPG/hypopg  
+Hypothetical index testing:
+* Test index effects without creating indexes  
+* Predict performance changes  
+* Useful for “what‑if” analysis  
+
+#### 5.2. SQLSmith  
+GitHub: https://github.com/anse1/sqlsmith  
+Random SQL generator:
+* Tests parser robustness  
+* Finds edge‑case SQL bugs  
+* Does not require application execution  
+
+### 6. Mutation Testing for SQL
+
+#### 6.1. Mutant  
+GitHub: https://github.com/mbj/mutant  
+Mutation testing framework:
+* Mutates SQL expressions  
+* Ensures tests detect incorrect SQL  
+* Used heavily in Ruby/Sequel ecosystems  
+
+#### 6.2. pgTAP  
+GitHub: https://github.com/theory/pgtap  
+PostgreSQL unit testing framework:
+* Tests functions, triggers, constraints  
+* Supports mutation‑style testing  
+* Runs inside PostgreSQL  
+
+### 7. SQL AST / Contract Testing Tools
+
+#### 7.1. jOOQ Parser  
+GitHub: https://github.com/jOOQ/jOOQ  
+SQL AST validator:
+* Parses SQL into AST  
+* Validates SQL structure  
+* Ensures dialect correctness  
+
+#### 7.2. sqlcheck  
+GitHub: https://github.com/jarulraj/sqlcheck  
+SQL anti‑pattern detector:
+* Detects performance anti‑patterns  
+* Detects structural issues  
+* No execution required  
+
+### Summary Table
+
+| Category | Tool | GitHub URL |
+|---------|------|------------|
+| Static SQL Analysis | SQLFluff | https://github.com/sqlfluff/sqlfluff |
+| Static SQL Analysis | SQLGlot | https://github.com/tobymao/sqlglot |
+| Static SQL Analysis | pg_query | https://github.com/pganalyze/pg_query |
+| Query Plan Testing | pgMustard | https://github.com/pganalyze/pg-mustard |
+| Query Plan Testing | pev2 | https://github.com/dalibo/pev2 |
+| Migration Testing | Sqitch | https://github.com/sqitchers/sqitch |
+| Migration Testing | Atlas | https://github.com/ariga/atlas |
+| Migration Testing | Flyway | https://github.com/flyway/flyway |
+| Schema Validation | pg_validate | https://github.com/ankane/pg_validate |
+| Schema Validation | SchemaCrawler | https://github.com/schemacrawler/SchemaCrawler |
+| Property‑Based SQL Testing | HypoPG | https://github.com/HypoPG/hypopg |
+| Property‑Based SQL Testing | SQLSmith | https://github.com/anse1/sqlsmith |
+| Mutation Testing | Mutant | https://github.com/mbj/mutant |
+| Mutation Testing | pgTAP | https://github.com/theory/pgtap |
+| SQL AST / Contract Testing | jOOQ Parser | https://github.com/jOOQ/jOOQ |
+| SQL Anti‑Pattern Detection | sqlcheck | https://github.com/jarulraj/sqlcheck |
+
 ## Eiffel Design by Contract Testing
 ### Testing in Eiffel
 
@@ -959,7 +1112,7 @@ def test_my_utility_function(client, my_service: MyService):
 
 * http://www.softwareishard.com/blog/testing/modern-react-component-testing-with-create-react-app-jest-and-enzyme/#more-1181
 
-**References**
+### References
 
 * https://sites.google.com/site/unclebobconsultingllc/ant-jspc-and-other-horrors
 https://ant.apache.org/manual/api/org/apache/tools/ant/taskdefs/optional/jsp/JspC.html
