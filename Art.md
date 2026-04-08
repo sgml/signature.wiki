@@ -832,6 +832,9 @@ Jay Electronica - Act II: The Patents of Nobility
 2025. Erick Sermon - Dynamic Duos
 2025. Big Krit - Dedicated To Cadalee Biarritz Vol. 1
 
+### Most Consistent
+E-40, Big Krit, Masta Ace, Nipsey, Young Dolph, T.I., Scarface, A.Z
+
 
 <pre>
 {
