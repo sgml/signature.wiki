@@ -941,6 +941,12 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >follow it and do not follow the inclinations of those who do not know.
 
+>do not follow their inclinations
+
+>And if We had not strengthened you, you would have almost inclined to them a little
+
+>And cooperate in righteousness and piety, but do not cooperate in sin and aggression.
+
 >own desires
 
 >Have you seen he who has taken as his god his desire
@@ -2388,6 +2394,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Satan made their deeds attractive to them. And he is the disbelievers' ally today 
 
 >who disbelieved among the People of the Scripture and the polytheists
+
+>Then produce your scripture, if you should be truthful.
 
 >a believing slave is better than a polytheist
 
