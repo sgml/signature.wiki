@@ -296,6 +296,147 @@ SQL anti‑pattern detector:
 | SQL AST / Contract Testing | jOOQ Parser | https://github.com/jOOQ/jOOQ |
 | SQL Anti‑Pattern Detection | sqlcheck | https://github.com/jarulraj/sqlcheck |
 
+## Python Testing
+### Python Testing Methods (Tool‑Backed Only, With GitHub URLs)
+
+This document lists **only** Python‑specific testing methods that have **real, widely‑used tools**, excluding:
+- AST validation  
+- Formal methods  
+- Package/build validation  
+
+---
+
+### 1. Static Analysis (Beyond Linting)
+
+#### 1.1. MyPy (Static Type Checking)
+GitHub: https://github.com/python/mypy  
+Static type checker for Python:
+* Detects type errors without running code  
+* Validates function signatures  
+* Enforces type contracts  
+* Supports gradual typing  
+
+#### 1.2. Pyright (Fast Type Checker)
+GitHub: https://github.com/microsoft/pyright  
+High‑performance static type checker:
+* Detects type mismatches  
+* Validates generics, overloads, protocols  
+* Editor‑integrated  
+
+#### 1.3. Pyre (Meta’s Static Analyzer)
+GitHub: https://github.com/facebook/pyre-check  
+Advanced static analysis:
+* Type checking  
+* Taint analysis  
+* Security‑focused static checks  
+
+---
+
+### 2. Security‑Focused Static Analysis (SAST)
+
+#### 2.1. Bandit
+GitHub: https://github.com/PyCQA/bandit  
+Security static analyzer:
+* Detects insecure patterns  
+* Hardcoded secrets  
+* Unsafe function usage  
+* Injection vulnerabilities  
+
+#### 2.2. Semgrep
+GitHub: https://github.com/semgrep/semgrep  
+Pattern‑based static analysis:
+* Security rules  
+* Code correctness rules  
+* Custom rule authoring  
+
+---
+
+### 3. Property‑Based Testing
+
+#### 3.1. Hypothesis
+GitHub: https://github.com/HypothesisWorks/hypothesis  
+Property‑based testing:
+* Generates thousands of randomized inputs  
+* Shrinks failing examples  
+* Tests invariants, not examples  
+
+---
+
+### 4. Mutation Testing (Tests the Tests)
+
+#### 4.1. Mutmut
+GitHub: https://github.com/boxed/mutmut  
+Mutation testing:
+* Mutates Python code  
+* Ensures tests detect incorrect behavior  
+* Measures test suite strength  
+
+#### 4.2. Cosmic Ray
+GitHub: https://github.com/sixty-north/cosmic-ray  
+Mutation testing framework:
+* Parallel mutation execution  
+* Configurable operators  
+* CI‑friendly  
+
+---
+
+### 5. Static Contract Checking
+
+#### 5.1. Deal (Design‑by‑Contract for Python)
+GitHub: https://github.com/life4/deal  
+Contract enforcement:
+* Pre/post conditions  
+* Invariants  
+* Static contract validation  
+* Optional runtime checks  
+
+---
+
+### 6. Documentation‑Driven Testing
+
+#### 6.1. Doctest (Python Standard Library)
+GitHub (CPython):  
+https://github.com/python/cpython/tree/main/Lib/doctest  
+Executable documentation:
+* Tests embedded in docstrings  
+* Ensures examples stay correct  
+* Lightweight correctness checking  
+
+---
+
+### 7. Dependency Security Scanning
+
+#### 7.1. Safety
+GitHub: https://github.com/pyupio/safety  
+Dependency vulnerability scanner:
+* Checks installed packages against CVE database  
+* No code execution required  
+
+#### 7.2. Pip‑Audit
+GitHub: https://github.com/pypa/pip-audit  
+Official PyPA vulnerability scanner:
+* Audits Python environments  
+* Detects vulnerable dependencies  
+
+---
+
+### Summary Table
+
+| Category | Tool | GitHub URL |
+|---------|------|------------|
+| Static Analysis | MyPy | https://github.com/python/mypy |
+| Static Analysis | Pyright | https://github.com/microsoft/pyright |
+| Static Analysis | Pyre | https://github.com/facebook/pyre-check |
+| Security SAST | Bandit | https://github.com/PyCQA/bandit |
+| Security SAST | Semgrep | https://github.com/semgrep/semgrep |
+| Property‑Based Testing | Hypothesis | https://github.com/HypothesisWorks/hypothesis |
+| Mutation Testing | Mutmut | https://github.com/boxed/mutmut |
+| Mutation Testing | Cosmic Ray | https://github.com/sixty-north/cosmic-ray |
+| Contract Checking | Deal | https://github.com/life4/deal |
+| Documentation‑Driven | Doctest | https://github.com/python/cpython/tree/main/Lib/doctest |
+| Dependency Security | Safety | https://github.com/pyupio/safety |
+| Dependency Security | Pip‑Audit | https://github.com/pypa/pip-audit |
+
 ## Eiffel Design by Contract Testing
 ### Testing in Eiffel
 
