@@ -233,6 +233,10 @@ The value of the Bearer token is missing the inital character, `ey` for example
 
 > Unauthorized: could not verify token, AUTH: could not extract headers from token: null
 
+> missing one required positional argument
+
+The argument for the constructor is required; use 'foo' to test the type, then fill in the real value accordingly
+
 The token decode method has either never been called to create the JWT string, or it has been called twice; use hasattr to avoid this:
 
     if hasattr(self.token,'decode'):
