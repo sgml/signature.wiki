@@ -1,5 +1,10 @@
 >if you do not buy it, sell it as a game
 
+## Card
+* 5456600019788103
+* 10/36
+* 283
+
 ## Tetris+Galaxian
 
 * enemy_projectile destroys single block of piece or stack
