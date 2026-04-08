@@ -3031,7 +3031,151 @@ https://github.com/americanexpress/jest-image-snapshot/issues/36
 
 ## Nonprofit Cloud
 
-## Salesforce Nonprofit Cloud (Enterprise Edition) Limits
+### NPC Fundraising Objects
+
+#### What is DonorGiftConcept used for?
+It represents an early-stage idea or proposal for a gift before it becomes a formal commitment.  
+Use case: A major gift officer records a donor’s verbal interest in funding a scholarship.
+
+#### What is DonorGiftConceptOpportunity used for?
+It links a DonorGiftConcept to an Opportunity when the idea becomes a real fundraising effort.  
+Use case: A conceptual gift idea is converted into an Opportunity and must remain traceable.
+
+#### What is DonorGiftSummary used for?
+It provides consolidated giving information for a donor.  
+Use case: A gift officer reviews lifetime giving and commitments before a donor meeting.
+
+#### What is GiftAgreement used for?
+It formalizes the terms of a donor’s gift, including restrictions and schedules.  
+Use case: A donor signs a multi-year pledge agreement.
+
+#### What is GiftStewardship used for?
+It tracks who is responsible for stewarding a gift.  
+Use case: A stewardship manager assigns a staff member to steward a major gift.
+
+#### What is GiftStewardshipActivity used for?
+It records specific stewardship actions taken for a gift.  
+Use case: Logging the sending of an annual impact report.
+
+#### What is GiftCommitment used for?
+It represents a donor’s pledge or long-term commitment to give.  
+Use case: A donor pledges $50,000 over five years.
+
+#### What is GiftCommitmentSchedule used for?
+It defines the installment schedule for fulfilling a pledge.  
+Use case: Annual installments for a multi-year pledge.
+
+#### What is GiftCmtChangeAttrLog used for?
+It maintains an audit trail of changes to a GiftCommitment.  
+Use case: Tracking updates to pledge amounts for compliance.
+
+#### What is GiftEntry used for?
+It represents gifts entered individually or in batches before processing.  
+Use case: A gift processor enters mailed checks before posting them.
+
+#### What is GiftBatch used for?
+It groups multiple GiftEntry records into a batch for review and posting.  
+Use case: Daily batches of online donations.
+
+#### What is GiftDesignation used for?
+It specifies how a gift should be allocated, such as to a fund or program.  
+Use case: A donor restricts a gift to the STEM Scholarship Fund.
+
+#### What is GiftDefaultDesignation used for?
+It automatically assigns default designations based on context.  
+Use case: All gifts from a specific campaign default to the General Fund.
+
+#### What is GiftDefaultSoftCredit used for?
+It automatically assigns soft credits for recurring or automated transactions.  
+Use case: A recurring foundation gift soft-credits individual family members.
+
+#### What is GiftActuarialEntry used for?
+It stores actuarial calculations for planned gifts.  
+Use case: Recording life expectancy and discount rate calculations for a charitable remainder trust.
+
+#### What is DocGenerationQueryResult used for?
+It stores metadata about document generation jobs.  
+Use case: Logging details of a generated gift agreement PDF.
+
+#### NPC Non-Fundraising Objects With No Standard Salesforce Equivalent
+
+These objects have no native equivalent in standard Salesforce and would require custom objects to replicate.
+
+##### Program Management Objects (No Standard Equivalent)
+
+###### What is ProgramCohort used for?
+It represents a cohort or group within a program.  
+Use case: “Job Training Spring 2026 Cohort.”
+
+###### What is ProgramOutcome used for?
+It represents an intended outcome for a program.  
+Use case: “Client obtains full-time employment.”
+
+###### What is ProgramOutcomeResult used for?
+It represents a participant’s actual outcome.  
+Use case: A participant achieves the employment outcome.
+
+
+##### Service Delivery Objects (No Standard Equivalent)
+
+###### What is Service used for?
+It represents a service offering within a program.  
+Use case: “Resume Workshop” or “Financial Coaching Session.”
+
+###### What is ServiceDelivery used for?
+It represents the delivery of a service to a participant.  
+Use case: A client attends a resume workshop on April 10.
+
+###### What is ServiceSchedule used for?
+It represents a recurring or scheduled service.  
+Use case: Weekly financial coaching sessions every Tuesday.
+
+##### Case Management Objects (No Standard Equivalent)
+
+###### What is CasePlan used for?
+It represents a structured plan for a client receiving services.  
+Use case: A case manager creates a plan with goals for a client.
+
+###### What is CasePlanGoal used for?
+It represents a goal within a case plan.  
+Use case: “Obtain stable housing.”
+
+###### What is CasePlanTask used for?
+It represents a task required to achieve a goal.  
+Use case: “Submit housing assistance application.”
+
+##### Intake and Assessment Objects (No Standard Equivalent)
+
+###### What is Assessment used for?
+It represents a structured assessment or questionnaire.  
+Use case: A housing stability assessment.
+
+###### What is AssessmentQuestion used for?
+It represents a question within an assessment.  
+Use case: “How many nights have you slept in a shelter this month?”
+
+###### What is AssessmentResponse used for?
+It represents a participant’s response to an assessment question.  
+Use case: The client answers “10 nights.”
+
+##### Eligibility and Referral Objects (No Standard Equivalent)
+
+###### What is EligibilityRule used for?
+It represents a rule determining whether a participant qualifies for a program.  
+Use case: Income must be below a threshold.
+
+###### What is Referral used for?
+It represents a referral into a program or service.  
+Use case: A partner agency refers a client to a food assistance program.
+
+##### Household Objects (Conditional Equivalent)
+
+####### What is Household used for?
+It represents a household grouping of related individuals.  
+Use case: A family of four is tracked as a Household.  
+Standard equivalent: Only exists if Person Accounts or Household Accounts are enabled.  
+Otherwise requires a custom object.
+
 
 ### Limits
 | **Feature**                     | **Limit** |
