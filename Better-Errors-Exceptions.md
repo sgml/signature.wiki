@@ -233,6 +233,8 @@ The value of the Bearer token is missing the inital character, `ey` for example
 
 > Unauthorized: could not verify token, AUTH: could not extract headers from token: null
 
+The token has expired; do an existence check before reading the value
+
 > missing one required positional argument
 
 The argument for the constructor is required; use 'foo' to test the type, then fill in the real value accordingly
