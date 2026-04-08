@@ -3168,14 +3168,6 @@ Use case: Income must be below a threshold.
 It represents a referral into a program or service.  
 Use case: A partner agency refers a client to a food assistance program.
 
-##### Household Objects (Conditional Equivalent)
-
-####### What is Household used for?
-It represents a household grouping of related individuals.  
-Use case: A family of four is tracked as a Household.  
-Standard equivalent: Only exists if Person Accounts or Household Accounts are enabled.  
-Otherwise requires a custom object.
-
 
 ### Limits
 | **Feature**                     | **Limit** |
