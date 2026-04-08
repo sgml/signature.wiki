@@ -2224,6 +2224,10 @@ Configuration file generators produce config files based on user selections, tog
 * https://ben.balter.com/2015/04/22/the-difference-between-18f-and-usds/
 * https://join.tts.gsa.gov/join/consulting-software-engineer/
 
+## Jes
+* https://sobcc.org/changing-the-world/#partners
+* https://www.indeed.com/q-christian-technical-l-remote-jobs.html?
+
 ## ISV
 * https://www.appfire.com/
 
