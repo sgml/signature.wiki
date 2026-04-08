@@ -4424,3 +4424,48 @@ pylintn() {
     pylint --reports=n --score=n "$@"
 }
 ```
+
+### Fn w/ Side Effects vs Pure Fn Testing
+```def foo(bar, monkeypatch) -> None:
+    # bar:
+    #     A regular argument or pytest fixture used by the test.
+    #     Its meaning depends on your test design. It is not related
+    #     to monkeypatching unless you explicitly use it that way.
+
+    # monkeypatch:
+    #     This is pytest's monkeypatch fixture. It allows you to
+    #     temporarily modify attributes, environment variables, or
+    #     imported objects during a test.
+    #
+    #     You SHOULD use monkeypatch when:
+    #       - You need to replace a function or method for the duration of the test
+    #       - You need to override an environment variable
+    #       - You need to replace a module-level constant
+    #       - You need to stub out I/O, network calls, or database access
+    #       - You want to isolate the unit under test from external dependencies
+    #
+    #     You should NOT use monkeypatch when:
+    #       - You can pass dependencies directly into the function (dependency injection)
+    #       - You only need a simple mock object (use unittest.mock instead)
+    #       - You are testing pure functions with no external side effects
+    #       - You are modifying global state that should instead be refactored
+    #
+    #     Monkeypatch is temporary:
+    #       All changes revert automatically after the test finishes.
+
+    # -> None:
+    #     This return annotation means the function is expected to return
+    #     nothing. In pytest, test functions typically return None implicitly.
+    #     The annotation is optional but can make intent clearer in typed code.
+    #
+    #     It does NOT:
+    #       - Affect pytest's behavior
+    #       - Change how the test is executed
+    #       - Prevent you from raising exceptions inside the test
+    #
+    #     It simply documents that the function does not produce a return value.
+
+    # This test currently does nothing. Add assertions or monkeypatch usage
+    # here to validate behavior.
+    pass
+```
