@@ -2860,3 +2860,71 @@ backend/
   *  service calls repo
   *  subscriber calls view
   *  controller returns JSON
+
+## Vue + Flask
+```
+project-root/
+├── backend/
+│   ├── app.py
+│   │
+│   ├── models/                         # M = Models
+│   │   ├── user.py
+│   │   ├── record.py
+│   │   └── ...
+│   │
+│   ├── repositories/                   # DB access layer
+│   │   ├── user_repo.py
+│   │   ├── record_repo.py
+│   │   └── ...
+│   │
+│   ├── domain/                         # Event constants (sibling of services + subscriptions)
+│   │   ├── user_events.py
+│   │   ├── record_events.py
+│   │   └── ...
+│   │
+│   ├── services/                       # Anything with Blueprints or calling publishers
+│   │   ├── api/                        # C = Controllers (Blueprints)
+│   │   │   ├── user_bp.py              # calls publishers
+│   │   │   ├── record_bp.py
+│   │   │   └── ...
+│   │   │
+│   │   ├── views/                      # V = Views (JSON serializers)
+│   │   │   ├── user_view.py
+│   │   │   ├── record_view.py
+│   │   │   └── ...
+│   │   │
+│   │   └── __init__.py
+│   │
+│   ├── subscriptions/                  # Sibling of services
+│   │   ├── publishers.py               # publish_user_fetch(), publish_record_fetch(), etc.
+│   │   └── __init__.py                 # ALL subscribers registered here
+│   │
+│   └── requirements.txt
+│
+└── frontend/
+    ├── src/
+    │   ├── store/                     # M = Model (Vuex)
+    │   │   ├── index.js
+    │   │   ├── modules/
+    │   │   │   ├── users.js
+    │   │   │   ├── records.js
+    │   │   │   └── ...
+    │   │
+    │   ├── views/                     # V = Views (UI or headless)
+    │   │   ├── UsersView.vue
+    │   │   ├── RecordsView.vue
+    │   │   └── ...
+    │   │
+    │   ├── router/                    # C = Controller (Vue Router)
+    │   │   ├── index.js               # publishes events via body mutation
+    │   │   └── routes.js
+    │   │
+    │   ├── pubsub/                    # MutationObserver bus
+    │   │   ├── observer.js            # MutationObserver setup
+    │   │   ├── events.js              # event constants
+    │   │   └── subscribers.js         # store + view subscribers
+    │   │
+    │   └── main.js
+    │
+    └── package.json
+```
