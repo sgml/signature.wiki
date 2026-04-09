@@ -2816,3 +2816,47 @@ YUI3 persists because companies avoid spending money on rewriting non‑critical
 COBOL persists because companies avoid risking the failure of mission‑critical financial systems.
 
 Both remain in use because the safest, cheapest option is to leave them where they are.
+
+## Flask MVC
+```
+backend/
+├── app.py
+│
+├── models/                         # M = Models
+│   ├── user.py
+│   └── ...
+│
+├── repositories/                   # DB access
+│   ├── user_repo.py
+│   └── ...
+│
+├── domain/                         # Event constants (sibling of services/)
+│   ├── user_events.py
+│   └── record_events.py
+│
+├── services/                       # Everything that houses Blueprints or calls publishers
+│   │
+│   ├── api/                        # Controllers (Blueprints)
+│   │   ├── user_bp.py              # publishes events via publishers
+│   │   └── ...
+│   │
+│   ├── views/                      # V = Views (JSON serializers)
+│   │   ├── user_view.py            # exports view functions
+│   │   └── ...
+│   │
+│   ├── subscriptions/              # Pub/Sub backbone
+│   │   ├── publishers.py           # publish_user_fetch(), etc.
+│   │   └── __init__.py             # ALL subscribers registered here
+│   │
+│   └── __init__.py
+│
+└── requirements.txt
+```
+
+### Data Pipeline
+
+* Blueprint → publishers.publish(USER_FETCH)
+  *  subscriptions/__init__.py subscriber calls service logic
+  *  service calls repo
+  *  subscriber calls view
+  *  controller returns JSON
