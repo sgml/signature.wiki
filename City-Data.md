@@ -2,6 +2,7 @@
 * JuCo
 * [Phone/Laptop Repair](https://www.yelp.com/search?find_desc=Gadget+traders&find_loc=CA)
 
+
 https://www.timelines.ws/cities/SFBA_D.HTML
 
 https://www.driveintheater.com/list/californ.htm
@@ -334,6 +335,8 @@ Casey White: Phone: (209) 238-1705 Email:  [cwhite@stancoe.org](mailto:cwhite@st
 ## Camp
 
 https://www.larpd.org/summer-nature-camp
+
+https://sacramento.madscience.org/parents-register-c.aspx?action=search&org=9980&grade=6&cat=396#ctn-activitylist
 
 https://www.pinterest.com/pin/212584044881191371/
 
