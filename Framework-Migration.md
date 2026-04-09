@@ -1,5 +1,115 @@
 >The fact is that when node.js came along, JavaScript replaced Java and C#, but this led to things like classes in ES6, dependency injection in Angular.js, decorators in Ember, CSS-in-JS, ecosystem lock-in, engine-lock-in, etc, etc.
 
+## Wire Protocols
+```
+COBOL (1959)
+    |
+    v
++---------------------------+
+|  Mainframe Procedural Era |
++---------------------------+
+    |
+    v
+PL/I (1964)
+    |
+    v
+C (1972)
+    |
+    v
++---------------------------+
+|  Systems Programming Era  |
++---------------------------+
+    |
+    +-------------------------------+
+    |                               |
+    v                               v
+Unix C Toolchain (1970s)        C++ (1985)
+    |                               |
+    |                               v
+    |                        Object-Oriented Systems
+    |                               |
+    v                               v
+POSIX / Sockets (1980s)       Java (1995)
+    |                               |
+    |                               v
+    |                        Managed Runtime Era
+    |                               |
+    v                               v
+Network Protocol Implementations   JVM Ecosystem
+    |                               |
+    +---------------+---------------+
+                    |
+                    v
+              Modern Systems Lineage
+                    |
+                    v
+              Go (2009)
+                    |
+                    v
+              Memory-Safe Systems
+                    |
+                    v
+              Rust (2010)
+
+
+                +---------------------------------------------+
+                |  Protocols Created in the Last 20 Years     |
+                +---------------------------------------------+
+
+                (attached to their dominant implementation ecosystems)
+
+
+C / Unix lineage:
+    |
+    +-- Web Real-Time Communication (2011)
+    |
+    +-- Data Distribution Service (modern revisions)
+    |
+    +-- QUIC Transport Protocol (2012)
+    |
+    +-- Extended Berkeley Packet Filter instruction set (2014)
+    |
+    +-- Modern Message Queue Telemetry Transport revisions (2013+)
+    |
+    +-- Software-Defined Networking OpenFlow protocol (2008)
+
+Java / JVM lineage:
+    |
+    +-- Apache Kafka wire protocol (2011)
+    |
+    +-- Apache Avro schema protocol (2009)
+    |
+    +-- Apache Hadoop Remote Procedure Call protocol (2006)
+    |
+    +-- Apache Pulsar protocol (2016)
+
+Go lineage:
+    |
+    +-- gRPC Remote Procedure Call protocol (2015)
+    |
+    +-- CloudEvents structured event format (2018)
+    |
+    +-- OpenTelemetry protocol (2019)
+
+Rust lineage:
+    |
+    +-- Tokio asynchronous runtime protocol conventions (2014+)
+    |
+    +-- WebAssembly System Interface (2019)
+    |
+    +-- WebAssembly Component Model (2023)
+
+JavaScript / Web lineage (branches from Java + C toolchains):
+    |
+    +-- WebSockets protocol (2011)
+    |
+    +-- Server-Sent Events protocol (2011)
+    |
+    +-- WebTransport protocol (2022)
+    |
+    +-- WebGPU shading and compute interface (2023)
+```
+
 ## Legacy but still Active
 ### Frontend
 | Framework | Open vs Closed Issues (2023–2025) | Closure Rate & Activity | Community Support Signal |
