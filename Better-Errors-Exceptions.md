@@ -264,6 +264,10 @@ Upgrade python or switch to a newer version via virtualenv
 
 Add the variable the evals to None to the environment
 
+>E0001: Parsing failed: 'expression cannot contain assignment, perhaps you meant "=="? 
+
+Use double equals signs instead of single equals sign
+
 >glob.glob returns nothing
 
 Run python from the root of the repo; DO NOT cd into the directory of the python script; glob drills down from the current directory
