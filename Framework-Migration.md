@@ -1,11 +1,23 @@
 >The fact is that when node.js came along, JavaScript replaced Java and C#, but this led to things like classes in ES6, dependency injection in Angular.js, decorators in Ember, CSS-in-JS, ecosystem lock-in, engine-lock-in, etc, etc.
 
 ## Legacy but still Active
+### Frontend
 | Framework | Open vs Closed Issues (2023–2025) | Closure Rate & Activity | Community Support Signal |
 |-----------|-----------------------------------|--------------------------|---------------------------|
 | [jQuery](https://github.com/jquery/jquery/issues) | ~78 open vs ~2,297 closed | **~97% closure rate**; issues eventually resolved, but turnaround slower | **Legacy but maintained**; backed by OpenJS Foundation, bug fixes continue but pace is modest |
 | [Ember.js](https://github.com/emberjs/ember.js/issues) | ~298 open vs ~6,472 closed | **>95% closure rate**; highly active triage and resolution | **Strong community vitality**; frequent releases, RFCs, and LTS cycles |
 | [Mithril.js](https://github.com/MithrilJS/mithril.js/issues) | ~19 open vs hundreds closed | **Healthy closure rate (~90%+)**; smaller volume of issues, many resolved | **Maintenance mode**; project considered feature‑complete, with occasional updates and responsive maintainers |
+
+### Backend
+| Modern Concept                     | 1990s Equivalent                                                                 | Specialized Hardware                                   | Specialized Protocols                                                |
+|------------------------------------|----------------------------------------------------------------------------------|---------------------------------------------------------|-----------------------------------------------------------------------|
+| WebSockets                         | Persistent Transmission Control Protocol sessions, Internet Relay Chat protocol, custom binary protocols over Transmission Control Protocol | None                                                    | Internet Relay Chat protocol, custom binary stream protocols          |
+| Server‑Sent Events                 | Long‑held Hypertext Transfer Protocol connections, multipart replace streams, early push‑style Common Gateway Interface scripts | None                                                    | Multipart replace streams, early push‑style Hypertext Transfer Protocol |
+| Append‑Only Logs                   | Write‑ahead logs, transaction logs, system log append files, mainframe journal files | Mainframe storage subsystems, redundant array controllers | Journal file formats, transaction log formats                         |
+| Real‑Time Asynchronous Streaming   | Asynchronous input/output, select and poll event loops, multicast Real‑time Transport Protocol streams, asynchronous Common Object Request Broker Architecture events | Multicast‑capable network interface cards               | Real‑time Transport Protocol, asynchronous Common Object Request Broker Architecture event protocols |
+| Real‑Time Synchronous Streaming    | Blocking Transmission Control Protocol streams, named pipes, Unix domain sockets, synchronous serial links | Synchronous serial adapters, integrated services digital network hardware | Synchronous serial protocols, named pipe protocols                    |
+| Real‑Time Asynchronous Indexing    | Incremental indexers such as Verity K2, Fulcrum SearchServer, AltaVista incremental indexing, Lotus Notes background indexing | High‑performance search appliances, symmetric multiprocessing servers | Proprietary incremental indexing protocols                            |
+| Real‑Time Synchronous Indexing     | Synchronous index updates in Oracle ConText, IBM STAIRS, mainframe inverted index updates, indexed sequential access method updates | Mainframe indexing hardware, enterprise storage controllers | Indexed sequential access method protocols, synchronous index update protocols |
 
 ## Migration: 0 to 100
 
