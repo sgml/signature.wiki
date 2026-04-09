@@ -2830,27 +2830,27 @@ backend/
 │   ├── user_repo.py
 │   └── ...
 │
-├── domain/                         # Event constants (sibling of services/)
+├── domain/                         # Event constants (sibling of services + subscriptions)
 │   ├── user_events.py
 │   └── record_events.py
 │
-├── services/                       # Everything that houses Blueprints or calls publishers
+├── services/                       # Anything with Blueprints or calling publishers
 │   │
 │   ├── api/                        # Controllers (Blueprints)
-│   │   ├── user_bp.py              # publishes events via publishers
+│   │   ├── user_bp.py              # calls publishers
 │   │   └── ...
 │   │
 │   ├── views/                      # V = Views (JSON serializers)
 │   │   ├── user_view.py            # exports view functions
 │   │   └── ...
 │   │
-│   ├── subscriptions/              # Pub/Sub backbone
-│   │   ├── publishers.py           # publish_user_fetch(), etc.
-│   │   └── __init__.py             # ALL subscribers registered here
-│   │
 │   └── __init__.py
 │
-└── requirements.txt
+├── subscriptions/                  # Sibling of services
+│   ├── publishers.py               # publish_user_fetch(), etc.
+│   └── __init__.py                 # ALL subscribers registered here
+│
+└── pyproject.toml
 ```
 
 ### Data Pipeline
