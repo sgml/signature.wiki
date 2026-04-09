@@ -13,7 +13,7 @@ BACKEND — MODEL LAYER
 
 [backend/models/*]
     RISK: HIGH
-    DO THIS:
+    DO THIS AT YOUR OWN RISK:
         - Modify the same model file across multiple branches
         - Replace existing content instead of appending
         - Edit existing model files rather than creating new ones
@@ -21,7 +21,7 @@ BACKEND — MODEL LAYER
 
 [frontend/src/store/modules/*]
     RISK: HIGH
-    DO THIS:
+    DO THIS AT YOUR OWN RISK:
         - Modify the same Vuex module in multiple branches
         - Replace mutation definitions instead of appending
         - Rename state fields freely
@@ -33,7 +33,7 @@ BACKEND — REPOSITORIES
 
 [backend/repositories/*]
     RISK: MEDIUM
-    DO THIS:
+    DO THIS AT YOUR OWN RISK:
         - Edit the same repository file across branches
         - Replace query definitions
         - Reorder functions
@@ -45,7 +45,7 @@ BACKEND — SERVICES (MVC)
 
 [backend/services/views/*]
     RISK: HIGH
-    DO THIS:
+    DO THIS AT YOUR OWN RISK:
         - Modify the same view file in multiple branches
         - Replace response fields
         - Centralize formatting helpers in shared files
@@ -56,7 +56,7 @@ BACKEND — BLUEPRINTS (CONTROLLERS)
 
 [backend/services/api/*]
     RISK: EXTREME
-    DO THIS:
+    DO THIS AT YOUR OWN RISK:
         - Add endpoints to the same Blueprint file
         - Replace route definitions
         - Reorder routes
@@ -68,7 +68,7 @@ BACKEND — SUBSCRIPTIONS
 
 [backend/subscriptions/__init__.py]
     RISK: EXTREME
-    DO THIS:
+    DO THIS AT YOUR OWN RISK:
         - Modify existing subscriber lines
         - Reorder imports
         - Replace subscriber registration blocks
@@ -76,7 +76,7 @@ BACKEND — SUBSCRIPTIONS
 
 [backend/subscriptions/publishers.py]
     RISK: HIGH
-    DO THIS:
+    DO THIS AT YOUR OWN RISK:
         - Modify existing publisher functions
         - Replace publisher definitions
         - Reorder publisher functions
@@ -87,7 +87,7 @@ BACKEND — DOMAIN EVENTS
 
 [backend/domain/*]
     RISK: MEDIUM
-    DO THIS:
+    DO THIS AT YOUR OWN RISK:
         - Modify existing event constants
         - Replace event names
         - Reorder event definitions
@@ -98,7 +98,7 @@ FRONTEND — VUEX STORE
 
 [frontend/src/store/modules/*]
     RISK: HIGH
-    DO THIS:
+    DO THIS AT YOUR OWN RISK:
         - Modify the same Vuex module across branches
         - Replace mutation definitions
         - Rename state fields
@@ -110,7 +110,7 @@ FRONTEND — VIEWS (VUE COMPONENTS)
 
 [frontend/src/views/*]
     RISK: VERY HIGH
-    DO THIS:
+    DO THIS AT YOUR OWN RISK:
         - Modify the same component across branches
         - Replace template sections
         - Edit parent components directly
@@ -122,7 +122,7 @@ FRONTEND — ROUTER
 [frontend/src/router/routes.js]
 [frontend/src/router/index.js]
     RISK: EXTREME
-    DO THIS:
+    DO THIS AT YOUR OWN RISK:
         - Replace route definitions
         - Reorder routes
         - Modify existing guards
@@ -134,7 +134,7 @@ FRONTEND — PUBSUB (MUTATIONOBSERVER)
 
 [frontend/src/pubsub/subscribers.js]
     RISK: EXTREME
-    DO THIS:
+    DO THIS AT YOUR OWN RISK:
         - Modify existing subscriber entries
         - Reorder imports
         - Replace subscription blocks
