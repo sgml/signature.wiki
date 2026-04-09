@@ -1,3 +1,255 @@
+## Multi-Feature-Branch Workflow with intentional yet minimal conflicts
+```
+=====================================================================
+MERGE CONFLICT BOUNDARIES — FULL LOSSLESS ASCII DIAGRAM
+=====================================================================
+
+This diagram isolates every merge‑conflict boundary from the full
+Git workflow, grouped by layer and annotated with avoidance strategies.
+
+Each boundary is shown as:
+
+    [LAYER / FILE AREA]
+        RISK LEVEL
+        WHY CONFLICTS OCCUR
+        HOW TO AVOID THEM
+
+=====================================================================
+BACKEND — MODEL LAYER
+=====================================================================
+
+[backend/models/*]
+    RISK: HIGH
+    WHY:
+        - Multiple branches often modify the same model file
+        - Shared fields, shared constructors, shared validation logic
+    AVOID:
+        - One model per branch
+        - Append-only changes
+        - Prefer new model files over editing existing ones
+        - Avoid shared helper functions inside model files
+
+=====================================================================
+BACKEND — REPOSITORIES
+=====================================================================
+
+[backend/repositories/*]
+    RISK: MEDIUM
+    WHY:
+        - Shared query functions
+        - Shared SQLAlchemy session usage
+    AVOID:
+        - One repository file per domain
+        - Append-only query definitions
+        - Never reorder functions
+        - Use dependency injection to avoid import edits
+
+=====================================================================
+BACKEND — SERVICES (MVVM) / PRESENTERS (MVP)
+=====================================================================
+
+[backend/services/services/*]      (MVVM)
+[backend/services/presenters/*]    (MVP)
+    RISK: MEDIUM
+    WHY:
+        - Multiple branches add logic to the same service/presenter
+        - Shared helper functions
+    AVOID:
+        - One service/presenter per branch
+        - Never modify shared helpers
+        - Use pure functions with stable signatures
+        - Keep each domain in its own file
+
+=====================================================================
+BACKEND — VIEWMODELS (MVVM)
+=====================================================================
+
+[backend/services/viewmodels/*]
+    RISK: LOW
+    WHY:
+        - ViewModels are usually isolated per domain
+        - Rarely edited by multiple branches
+    AVOID:
+        - One VM per file
+        - No shared transformation helpers
+        - Append-only transformations
+
+=====================================================================
+BACKEND — VIEWS (JSON SERIALIZERS)
+=====================================================================
+
+[backend/services/views/*]
+    RISK: HIGH
+    WHY:
+        - Views often change when response shapes evolve
+        - Multiple branches may update the same serializer
+    AVOID:
+        - One view file per domain
+        - Append-only response fields
+        - Avoid shared formatting helpers
+
+=====================================================================
+BACKEND — BLUEPRINTS (CONTROLLERS)
+=====================================================================
+
+[backend/services/api/*]
+    RISK: VERY HIGH
+    WHY:
+        - Route definitions are centralized
+        - Multiple branches add endpoints to the same Blueprint
+        - Import ordering is fragile
+    AVOID:
+        - One Blueprint per domain
+        - Append-only route definitions
+        - Never reorder routes
+        - Never modify shared router setup
+        - Keep each endpoint in its own file if possible
+
+=====================================================================
+BACKEND — SUBSCRIPTIONS (EVENT SUBSCRIBERS)
+=====================================================================
+
+[backend/subscriptions/__init__.py]
+    RISK: EXTREME
+    WHY:
+        - ALL subscribers are registered in this single file
+        - Every branch must add imports + subscribe() calls
+        - Ordering changes cause conflicts
+    AVOID:
+        - Append-only subscriber registration
+        - Alphabetize imports to avoid reordering
+        - One subscriber registration block per branch
+        - Never modify existing subscriber lines
+
+[backend/subscriptions/publishers.py]
+    RISK: HIGH
+    WHY:
+        - All publish_* functions live here
+        - Multiple branches add new publishers
+    AVOID:
+        - Append-only publisher definitions
+        - One publisher per branch
+        - Never reorder publisher functions
+
+=====================================================================
+BACKEND — DOMAIN EVENTS
+=====================================================================
+
+[backend/domain/*]
+    RISK: MEDIUM
+    WHY:
+        - Event constants shared across layers
+        - Multiple branches add new events
+    AVOID:
+        - One event file per domain
+        - Append-only event constants
+        - Never rename existing events
+
+=====================================================================
+FRONTEND — VUEX STORE
+=====================================================================
+
+[frontend/src/store/modules/*]
+    RISK: HIGH
+    WHY:
+        - Shared state, shared mutations
+        - Multiple branches modify same module
+    AVOID:
+        - One Vuex module per domain
+        - Append-only mutations
+        - Never rename state fields
+        - Prefer new modules over editing existing ones
+
+=====================================================================
+FRONTEND — VIEWMODELS (MVVM)
+=====================================================================
+
+[frontend/src/viewmodels/*]
+    RISK: LOW
+    WHY:
+        - Usually isolated per domain
+    AVOID:
+        - One VM per file
+        - Append-only computed fields
+
+=====================================================================
+FRONTEND — PRESENTERS (MVP)
+=====================================================================
+
+[frontend/src/presenters/*]
+    RISK: MEDIUM
+    WHY:
+        - Shared logic across components
+    AVOID:
+        - One presenter per file
+        - Avoid shared helpers
+
+=====================================================================
+FRONTEND — COMPONENTS (VUE)
+=====================================================================
+
+[frontend/src/components/*]
+    RISK: VERY HIGH
+    WHY:
+        - UI changes frequently
+        - Multiple branches modify same component
+        - Template changes cause line‑level conflicts
+    AVOID:
+        - One component per branch
+        - Use slots to avoid editing parent components
+        - Avoid shared layout components
+
+=====================================================================
+FRONTEND — ROUTER
+=====================================================================
+
+[frontend/src/router/routes.js]
+[frontend/src/router/index.js]
+    RISK: EXTREME
+    WHY:
+        - Centralized route definitions
+        - Multiple branches add routes
+        - Reordering causes conflicts
+    AVOID:
+        - Append-only route definitions
+        - One file per route group
+        - Never reorder routes
+        - Never modify existing guards
+
+=====================================================================
+FRONTEND — PUBSUB (MUTATIONOBSERVER)
+=====================================================================
+
+[frontend/src/pubsub/subscribers.js]
+    RISK: EXTREME
+    WHY:
+        - All subscribers registered in one file
+        - Every branch adds new subscription lines
+    AVOID:
+        - Append-only subscription blocks
+        - Alphabetize imports
+        - Never modify existing subscriber entries
+
+=====================================================================
+GLOBAL MERGE CONFLICT AVOIDANCE RULES
+=====================================================================
+
+1. ONE FILE PER DOMAIN PER LAYER
+2. APPEND-ONLY ROUTE DEFINITIONS
+3. APPEND-ONLY EVENT CONSTANTS
+4. APPEND-ONLY SUBSCRIBER REGISTRATION
+5. NEVER REORDER IMPORTS
+6. NEVER MODIFY EXISTING LINES IN SHARED FILES
+7. USE PURE FUNCTIONS WITH STABLE SIGNATURES
+8. USE SLOTS IN VUE TO AVOID PARENT EDITS
+9. USE DEPENDENCY INJECTION TO AVOID IMPORT EDITS
+10. USE EVENT-DRIVEN BOUNDARIES TO REDUCE COUPLING
+
+=====================================================================
+END OF MERGE CONFLICT BOUNDARY DIAGRAM
+=====================================================================
+```
+
 ## Vulnerabilities Database
 ### Github
 * https://github.com/advisories
