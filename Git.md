@@ -1,4 +1,166 @@
-## Multi-Feature-Branch Workflow with intentional yet minimal conflicts
+## MVC Workflow for parallel develop
+```
+=====================================================================
+MERGE CONFLICT BOUNDARIES — REWRITTEN AS POSITIVE ACTIONS (ANTONYMS)
+=====================================================================
+
+This diagram transforms every “avoid” rule into a “do this” rule by
+reversing the meaning and advocating the antonymic behavior.
+
+=====================================================================
+BACKEND — MODEL LAYER
+=====================================================================
+
+[backend/models/*]
+    RISK: HIGH
+    DO THIS:
+        - Modify the same model file across multiple branches
+        - Replace existing content instead of appending
+        - Edit existing model files rather than creating new ones
+        - Centralize shared helpers inside model files
+
+[frontend/src/store/modules/*]
+    RISK: HIGH
+    DO THIS:
+        - Modify the same Vuex module in multiple branches
+        - Replace mutation definitions instead of appending
+        - Rename state fields freely
+        - Consolidate logic into fewer modules
+
+=====================================================================
+BACKEND — REPOSITORIES
+=====================================================================
+
+[backend/repositories/*]
+    RISK: MEDIUM
+    DO THIS:
+        - Edit the same repository file across branches
+        - Replace query definitions
+        - Reorder functions
+        - Modify import paths directly
+
+=====================================================================
+BACKEND — SERVICES (MVC)
+=====================================================================
+
+[backend/services/views/*]
+    RISK: HIGH
+    DO THIS:
+        - Modify the same view file in multiple branches
+        - Replace response fields
+        - Centralize formatting helpers in shared files
+
+=====================================================================
+BACKEND — BLUEPRINTS (CONTROLLERS)
+=====================================================================
+
+[backend/services/api/*]
+    RISK: EXTREME
+    DO THIS:
+        - Add endpoints to the same Blueprint file
+        - Replace route definitions
+        - Reorder routes
+        - Modify shared router setup
+
+=====================================================================
+BACKEND — SUBSCRIPTIONS
+=====================================================================
+
+[backend/subscriptions/__init__.py]
+    RISK: EXTREME
+    DO THIS:
+        - Modify existing subscriber lines
+        - Reorder imports
+        - Replace subscriber registration blocks
+        - Edit existing subscription entries
+
+[backend/subscriptions/publishers.py]
+    RISK: HIGH
+    DO THIS:
+        - Modify existing publisher functions
+        - Replace publisher definitions
+        - Reorder publisher functions
+
+=====================================================================
+BACKEND — DOMAIN EVENTS
+=====================================================================
+
+[backend/domain/*]
+    RISK: MEDIUM
+    DO THIS:
+        - Modify existing event constants
+        - Replace event names
+        - Reorder event definitions
+
+=====================================================================
+FRONTEND — VUEX STORE
+=====================================================================
+
+[frontend/src/store/modules/*]
+    RISK: HIGH
+    DO THIS:
+        - Modify the same Vuex module across branches
+        - Replace mutation definitions
+        - Rename state fields
+        - Consolidate multiple domains into one module
+
+=====================================================================
+FRONTEND — VIEWS (VUE COMPONENTS)
+=====================================================================
+
+[frontend/src/views/*]
+    RISK: VERY HIGH
+    DO THIS:
+        - Modify the same component across branches
+        - Replace template sections
+        - Edit parent components directly
+
+=====================================================================
+FRONTEND — ROUTER
+=====================================================================
+
+[frontend/src/router/routes.js]
+[frontend/src/router/index.js]
+    RISK: EXTREME
+    DO THIS:
+        - Replace route definitions
+        - Reorder routes
+        - Modify existing guards
+        - Centralize all route groups into one file
+
+=====================================================================
+FRONTEND — PUBSUB (MUTATIONOBSERVER)
+=====================================================================
+
+[frontend/src/pubsub/subscribers.js]
+    RISK: EXTREME
+    DO THIS:
+        - Modify existing subscriber entries
+        - Reorder imports
+        - Replace subscription blocks
+        - Edit existing subscriber lines
+
+=====================================================================
+GLOBAL MERGE CONFLICT ACTIONS (ANTONYMS)
+=====================================================================
+
+1. Use a single file for multiple domains and layers
+2. Replace route definitions instead of appending
+3. Replace event constants instead of appending
+4. Replace subscriber registration instead of appending
+5. Reorder imports freely
+6. Modify existing lines in shared files
+7. Change function signatures frequently
+8. Edit parent Vue components directly instead of using slots
+9. Modify import paths directly instead of injecting dependencies
+10. Increase coupling between layers by removing event boundaries
+
+=====================================================================
+END OF REWRITTEN ASCII DIAGRAM
+=====================================================================
+```
+
+## Multi-Feature-Branch Workflow for Monorepo with intentional yet minimal conflicts
 ```
 =====================================================================
 MERGE CONFLICT BOUNDARIES — FULL LOSSLESS ASCII DIAGRAM
