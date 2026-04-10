@@ -973,6 +973,24 @@ footer:
 1. **Assembly Language**: No centralized package manager; libraries distributed manually  
 
 #### 4GL and BASIC
+
+##### Embrace and Extend
+| Technology | Who Embraced It (Commercial) | What Extensions Were Added | What Parts Were Extinguished |
+|-----------|-------------------------------|-----------------------------|-------------------------------|
+| FoxPro | Microsoft Visual FoxPro Platform, ProMatrix Enterprise Tools, WinWin Solutions Framework | Proprietary IDE tooling, enterprise data‑binding layers, commercial reporting engines | Standalone xBase interpreters, custom file‑based data pipelines, many legacy desktop workflows |
+| OCaml | Jane Street Technology Stack, Ahrefs Infrastructure, LexiFi Financial Systems | Proprietary type‑driven tooling, domain‑specific libraries, high‑performance build systems | Ad‑hoc scripting, untyped integration layers, many bespoke compiler toolchains |
+| Haxe | GameDuell Platform, TiVo User Interface Systems, MotionTwin Platforms | Proprietary cross‑target build pipelines, domain‑specific rendering engines, platform‑locked APIs | Standalone Haxe compilers, custom target backends, many hand‑rolled cross‑platform layers |
+| BrightScript | Roku Platform, Roku SceneGraph Runtime | Proprietary component model, device‑bound rendering engine, hardware‑specific APIs | Cross‑platform scripting, generic rendering pipelines, independent runtime portability |
+| Joomla | CloudAccess.net Managed Hosting, Rochen Managed Hosting | Proprietary backup systems, staging environments, security hardening | Manual updates, custom hosting scripts, many legacy extensions |
+| Lua | Roblox Platform, Adobe Lightroom, Redis Scripting Engine, Nginx OpenResty | Proprietary sandboxing, distributed execution layers, domain‑specific APIs | Standalone Lua interpreters, custom embedded scripting, many bespoke extension modules |
+| Uniface | Uniface Application Platform, Rocket Software Enterprise Integrations, large‑scale transactional systems | Proprietary modeling tools, enterprise connectors, deployment automation frameworks | Custom 4GL scripting, hand‑rolled integration layers, many legacy client/server workflows |
+| R | Posit Workbench (formerly RStudio Server Pro), Posit Connect, IBM SPSS Modeler | Proprietary deployment pipelines, enterprise dashboards, model governance, security layers | Standalone R scripts, ad‑hoc visualization pipelines, custom reporting code |
+| XSLT | Saxon Enterprise Edition, MarkLogic Server, Oracle XML DB | Proprietary optimization engines, schema‑aware transformations, parallel execution | Hand‑written transformation pipelines, standalone XSLT processors |
+| Awk | Thompson Automation Systems, Micro Focus Enterprise Tooling, commercial log‑processing appliances | Proprietary pattern engines, parallel log‑processing pipelines, domain‑specific reporting layers | Standalone Awk one‑liners, custom text‑processing scripts, many ad‑hoc ETL fragments |
+| Expect | ActiveState Tcl/Expect Enterprise, commercial automation suites, network‑device testing platforms | Proprietary automation harnesses, secure session‑handling layers, enterprise test orchestration | Hand‑rolled pty scripting, ad‑hoc interactive automation, many legacy CLI wrappers |
+| Delphi | Embarcadero RAD Studio, TMS Business Subscription, Gnostice Document Studio | Proprietary visual designers, enterprise connectors, cloud deployment tooling | Standalone Pascal compilers, custom GUI frameworks, legacy plugin systems |
+
+##### Use Cases
 | **Category**          | **Language**               | **Primary Use Case**                                      | **Key Features**                                      | **Vendor**                          | **Predecessor**                      | **Latest Release Date** |
 |----------------------|---------------------------|----------------------------------------------------------|------------------------------------------------------|-------------------------------------|--------------------------------------|----------------------|
 | **Proprietary 4GL**  | Uniface                    | Enterprise application development                        | Rapid development, database integration              | Rocket Software                     | Custom 4GL systems from early RAD environments | October 23, 2024 - Wikipedia](https://en.wikipedia.org/wiki/Uniface_%28programming_language%29) |
