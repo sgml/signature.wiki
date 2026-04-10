@@ -2750,6 +2750,7 @@ print("Form submitted. Response status:", submit_response.status_code)
 * https://buildmedia.readthedocs.org/media/pdf/trac/latest/trac.pdf
 * https://programming.vip/docs/exception-handling-of-flask-development-skills.html
 * https://flask.palletsprojects.com/en/stable/debugging/
+* https://flask.palletsprojects.com/en/stable/tutorial/tests/
 
 ## Callables
 * https://python-forge.readthedocs.io/en/latest/signature.html
