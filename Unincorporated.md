@@ -1,5 +1,78 @@
 >The unincorporated‑association equivalent of the Broken Windows solution is a culture of “organizational catadores”
 
+## Temporary Layoffs
+```
++--------------------------------------------------+
+|              forms of temporary shelter          |
++--------------------------------------------------+
+| boats, houseboats, seasonal shanties,            |
+| temporary cabins, tents, tipis, yurts            |
++--------------------------------------------------+
+
+
++---------------------------+
+|     temporary income      |
++---------------------------+
+| day labor                 |
+| fishing or foraging       |
+| barter services           |
++---------------------------+
+
+
++---------------------------+
+|    temporary clothing     |
++---------------------------+
+| donated garments          |
+| repaired old clothing     |
+| improvised coverings      |
++---------------------------+
+
+
++---------------------------+
+|      temporary food       |
++---------------------------+
+| communal meals            |
+| foraged plants            |
+| preserved staples         |
++---------------------------+
+
+
++---------------------------+
+|   temporary education     |
++---------------------------+
+| oral instruction          |
+| skill demonstration       |
+| shared reading materials  |
++---------------------------+
+
+
++---------------------------+
+|    temporary training     |
++---------------------------+
+| apprenticeship tasks      |
+| hands-on practice         |
+| guided repetition         |
++---------------------------+
+
+
++---------------------------+
+|    temporary community    |
++---------------------------+
+| shared gatherings         |
+| mutual aid circles        |
+| rotating caretakers       |
++---------------------------+
+
+
++---------------------------+
+| temporary social capital  |
++---------------------------+
+| reputation through help   |
+| reciprocal favors         |
+| group endorsement         |
++---------------------------+
+```
+
 ## Anthropology
 ```
                            GLOBAL, THOUSAND-YEAR SCALE
