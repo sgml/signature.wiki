@@ -3810,7 +3810,7 @@ You control a single child (1×1 pixel) in 1K who must explore all screens befor
 * Elder (triangle)
 * Islanders (simple geometric shapes)
 
-####### Dialogue
+###### Dialogue
 * Elder: "Child of the drifting wood, the sea carried you here for a reason."
 * Islander: "Your vessel sleeps on our sand, but its story is not finished."
 * Elder: "Walk the island before the sun leaves the sky. Only then will the path open."
@@ -3818,14 +3818,14 @@ You control a single child (1×1 pixel) in 1K who must explore all screens befor
 * Elder: "If the day closes on you, the tide will return what it brought."
 * Vessel (memory flash): "The waves remember your name even when you do not."
 
-######## Timer
+###### Timer
 * Four-step sunset bar at top of screen
 
-######### Rules
+###### Rules
 * Explore all screens before sunset
 * Touching the Vessel triggers a memory flash
 
-########## Endings
+####### Endings
 * If all screens are explored before sunset → you depart in the vessel
 * If sunset arrives first → the day resets and you begin again
 
