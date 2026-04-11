@@ -2,7 +2,13 @@
 * JuCo
 * [Phone/Laptop Repair](https://www.yelp.com/search?find_desc=Gadget+traders&find_loc=CA)
 
+## Education
 
+https://account.lead4ward.com/docs/conferences/review23/resources/math/m_4_fractions_ti.pdf
+
+https://web.ped.nm.gov/wp-content/uploads/2025/01/G4-Fractions.pdf
+
+## MarketPlaces
 https://www.timelines.ws/cities/SFBA_D.HTML
 
 https://www.driveintheater.com/list/californ.htm
