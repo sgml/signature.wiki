@@ -3837,3 +3837,86 @@ You control a single child (1×1 pixel) in 1K who must explore all screens befor
 * Don't forget to give examples
 * Don't forget to have a sense of humor
 * Don't forget to have fun
+
+## Orphans and Widows Game
+
+### What kind of Roku game can this become
+* A turn-based strategy and resource management game.
+* A text-driven community simulation using region and category structures.
+
+### Why is this archive a good fit for Roku
+* Roku supports menu-driven, low-animation games.
+* The archive is deterministic and category-based.
+
+### What would the core gameplay loop look like
+* Choose a region.
+* Allocate resources to vulnerable groups.
+* Resolve seasonal events and maintain stability.
+
+### How would the Roku remote be used
+* Up and Down navigate categories.
+* Left and Right adjust allocations.
+* OK confirms actions.
+* Back cancels or undoes.
+
+### What would the graphics look like
+* Static backgrounds.
+* Simple icons.
+* Text overlays.
+* Minimal animation.
+
+### Do I need complex art
+* No.
+* Text and icons are sufficient.
+
+### How would regions differ in gameplay
+* Different starting resources.
+* Different environmental constraints.
+* Different seasonal risks.
+
+### What engine or framework would be used
+* BrightScript.
+* SceneGraph.
+
+### How would the archive map to code
+* Region definitions become data tables.
+* Categories become behavior modules.
+* Similarity labels become difficulty modifiers.
+
+### Could this be expanded into a larger game
+* Yes.
+* Random events, technology trees, rituals, and trade routes can be added.
+
+### Is this feasible for a one-person studio
+* Yes.
+* Low art requirements.
+* Deterministic systems.
+* Simple UI.
+
+### Core Actions
+
+#### Directional Input as Strategic Choice
+* Up and Down select a vulnerable group.
+* Left and Right adjust resource allocations.
+* OK confirms the decision.
+
+#### OK Button as Commitment
+* Confirms seasonal actions.
+* Resolves crises.
+* Advances the cycle.
+
+#### Back Button as Undo or Retreat
+* Undoes the last allocation.
+* Exits a menu.
+* Cancels an action.
+
+#### Play/Pause as Time Control
+* Pause reviews the region’s status.
+* Play advances time.
+
+### Winnable Conditions
+* Keep all vulnerable groups above a survival threshold.
+* Maintain social harmony for a set number of seasons.
+* Keep regional stability above zero.
+* Unlock all regions.
+* Survive a sequence of extreme events.
