@@ -1,7 +1,5 @@
 ## Homebrew Computer Club
 
-## interviews, memoirs, newsletters, meeting recollections, oral histories, and retrospective commentary.
-
 ### 1. Primary Anecdotal Sources (First‑Person Accounts)
 
 #### Lee Felsenstein — Oral Histories and Interviews
