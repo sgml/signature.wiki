@@ -551,6 +551,7 @@ Jay Electronica - Act II: The Patents of Nobility
 1993. Here Come the Lords
 1993. Illegal Business?
 1993. Comin' Out Hard
+1994. Thug Life Vol. 1
 1994. Above the Rim Soundtrack
 1994. Murder Was the Case Soundtrack
 1994. Southernplayalisticadillacmuzik
@@ -833,8 +834,15 @@ Jay Electronica - Act II: The Patents of Nobility
 2025. Big Krit - Dedicated To Cadalee Biarritz Vol. 1
 
 ### Most Consistent
-E-40, Big Krit, Masta Ace, Nipsey, Young Dolph, T.I., Scarface, A.Z
-
+* E-40
+* Big Krit
+* Masta Ace
+* Nipsey
+* Young Dolph
+* T.I.
+* Scarface
+* A.Z
+* Lil Simz 
 
 <pre>
 {
