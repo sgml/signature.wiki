@@ -518,8 +518,9 @@ Strong visualization skills and experience creating images and diagrams of compl
 * https://www.codementor.io/projects/tool/slack-bot-drink-water-reminder-atx32cnbx1
 
 
-## X12 / Hadoop / XSLT / SOAP
+## EDI / X12 / Hadoop / XSLT / SOAP
 * "data pipelines" site:greenhouse.io +dagster
+* https://nuljobsnetwork.com/jobs?keywords=edi&location=ca
 * https://my.greenhouse.io/jobs?query=edi&work_type[]=remote
 * https://nuljobsnetwork.com/jobs?keywords=edi&location=california&jobId=2347235
 * https://www.linkedin.com/jobs/search/?f_WT=2&keywords=x12
