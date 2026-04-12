@@ -1216,6 +1216,7 @@ else:
 - Combining all three gives you end-to-end visibility into why a request was denied.
 
 ## Cognito / Lambda API Proxy
+* https://docs.aws.amazon.com/powertools/python/latest/tutorial/#creating-metrics
 * https://docs.aws.amazon.com/cognito/latest/developerguide/amazon-cognito-user-pools-using-tokens-with-identity-providers.html
 * https://docs.aws.amazon.com/apigateway/latest/developerguide/apigateway-integrate-with-cognito.html
 * https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-lambda-authorizer.html
