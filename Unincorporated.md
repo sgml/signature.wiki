@@ -1,5 +1,119 @@
 >The unincorporated‑association equivalent of the Broken Windows solution is a culture of “organizational catadores”
 
+## Sustainable Art
+
+A. Requirements Profile
+
+Set 1 (1906):
+- requires no literacy
+- requires no equipment
+- requires no institutions
+- requires no money
+- requires no imported materials
+
+Set 2 (hip-hop foundational elements):
+- graffiti art
+- breakdance
+- emceeing
+- djaying
+- self-knowledge
+
+B. Material Demands
+
+Set 1:
+- uses local materials only
+- uses handmade instruments or body/voice
+- uses natural or improvised tools
+- zero-cost participation
+
+Set 2:
+- graffiti requires pigment, surfaces, tools
+- breakdance requires physical space and music
+- emceeing requires rhythmic accompaniment
+- djaying requires turntables, records, electricity
+- self-knowledge requires no materials
+
+C. Institutional Dependencies
+
+Set 1:
+- no institutions needed
+- no formal training
+- no venues
+- no distribution channels
+
+Set 2:
+- graffiti often emerges in urban infrastructure
+- breakdance emerges in street or community spaces
+- emceeing and djaying require sound systems
+- self-knowledge remains independent of institutions
+
+D. Social Structure
+
+Set 1:
+- communal participation
+- intergenerational transmission
+- tied to ritual, festival, and oral tradition
+
+Set 2:
+- collective but urban
+- tied to youth culture
+- tied to identity formation
+- tied to public space and visibility
+
+E. Technology Level
+
+Set 1:
+- pre-industrial
+- acoustic only
+- no electricity
+- no mechanical reproduction
+
+Set 2:
+- graffiti: low-tech but requires manufactured materials
+- breakdance: low-tech but requires recorded music
+- emceeing: requires amplification for full expression
+- djaying: high-tech for the era (turntables, electricity)
+- self-knowledge: no technology required
+
+F. Cultural Function
+
+Set 1:
+- ritual cohesion
+- storytelling
+- communal memory
+- seasonal or religious cycles
+
+Set 2:
+- identity assertion
+- resistance and expression
+- community formation
+- narrative of lived experience
+
+G. Portability and Spread
+
+Set 1:
+- spreads orally
+- spreads through migration and festivals
+- slow diffusion
+
+Set 2:
+- spreads through urban networks
+- spreads through recorded media
+- rapid diffusion once technology exists
+
+H. Overlap Zone
+
+Shared traits:
+- embodied performance (dance, voice)
+- community-centered
+- improvisational elements
+- accessible entry points
+- expressive of local identity
+
+Non-overlapping traits:
+- Set 1 is pre-modern, rural, low-tech
+- Set 2 is modern, urban, tech-dependent (except self-knowledge)
+
 ## Temporary Layoffs
 ```
 +--------------------------------------------------+
