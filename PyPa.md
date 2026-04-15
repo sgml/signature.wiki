@@ -1569,6 +1569,7 @@ Creating a metaclass can allow you to add behavior to a class, for example, addi
 
 ## 1st party vs 3rd party libraries
 
+### Rationale
 * Look for a first party library first
 * If there is one, try it
 * If not, look for a third party library second
@@ -1596,6 +1597,105 @@ d = DotDict()
 d.foo = 'bar'  # equivalent to d['foo'] = 'bar'
 print(d.foo)  # equivalent to print(d['foo'])
 </pre>
+
+### DMARC/DKIM/SPF
+```
+title = "FAQ — Python libraries for SPF, DKIM, and DMARC (annotated)"
+
+[[libraries]]
+name = "dnspython"
+purpose = "DNS lookups (TXT / MX / _domainkey)"
+notes = "Used to resolve DNS records required by SPF, DKIM, and DMARC checks."
+spec_refs = ["RFC 1035 - DNS resource records and TXT handling"]
+
+[[libraries]]
+name = "dkimpy"
+purpose = "DKIM signing and verification"
+notes = "Implements DKIM message signing and verification behavior."
+spec_refs = ["RFC 6376 - DKIM signature format, canonicalization, selector lookup, verification"]
+
+[[libraries]]
+name = "pyspf"
+purpose = "SPF policy evaluation"
+notes = "Performs SPF evaluation and returns SPF results for SMTP transactions."
+spec_refs = ["RFC 7208 - SPF record syntax, mechanism semantics, evaluation rules"]
+
+[[libraries]]
+name = "checkdmarc"
+purpose = "DMARC and SPF auditing"
+notes = "High-level auditor: parses DMARC and SPF, counts SPF DNS lookups, flags misconfigurations, exports reports."
+spec_refs = ["RFC 7489 - DMARC policy semantics and reporting"]
+
+[[specs]]
+name = "DNS"
+rfc = "RFC 1035"
+focus = "Resource records, TXT records, name resolution behavior"
+usage = "Resolve _domainkey and _dmarc names; fetch TXT records for SPF/DKIM/DMARC."
+
+[[specs]]
+name = "SPF"
+rfc = "RFC 7208"
+focus = "v=spf1 record syntax, mechanisms (ip4, include, mx, a, exists, etc.), evaluation results"
+usage = "Publish and evaluate SPF; observe lookup counting and the 10-lookup guidance."
+
+[[specs]]
+name = "DKIM"
+rfc = "RFC 6376"
+focus = "DKIM-Signature header, canonicalization, selector-based public key lookup, signature verification"
+usage = "Sign outbound messages and verify incoming signatures using selector._domainkey DNS TXT records."
+
+[[specs]]
+name = "DMARC"
+rfc = "RFC 7489"
+focus = "DMARC policy publishing (_dmarc TXT), policy tags (p=, rua=, ruf=), policy application and reporting"
+usage = "Combine SPF and DKIM results to apply policy; configure aggregate (rua) and forensic (ruf) reporting."
+
+[[integration_pattern]]
+step = 1
+action = "Resolve DNS records"
+tool = "dnspython"
+note = "Fetch TXT, _domainkey, and _dmarc records needed for checks."
+
+[[integration_pattern]]
+step = 2
+action = "Verify DKIM signatures"
+tool = "dkimpy"
+note = "Validate message-level signatures and canonicalization."
+
+[[integration_pattern]]
+step = 3
+action = "Run SPF checks"
+tool = "pyspf"
+note = "Evaluate SPF policy for the connecting IP and envelope sender."
+
+[[integration_pattern]]
+step = 4
+action = "Apply DMARC policy or run offline audits"
+tool = "checkdmarc"
+note = "Decide disposition based on SPF/DKIM alignment and DMARC policy; use checkdmarc for bulk audits."
+
+[[operational_tips]]
+topic = "SPF lookup limits"
+tip = "Count DNS lookups and avoid exceeding the 10-lookup limit; includes mechanisms like include, a, mx, ptr, exists."
+
+[[operational_tips]]
+topic = "DKIM key management"
+tip = "Securely store private keys, rotate selectors periodically, and ensure DNS publishes the correct public key TXT."
+
+[[operational_tips]]
+topic = "DNS reliability"
+tip = "Use DNS timeouts and retries to handle transient failures during live validation."
+
+[[operational_tips]]
+topic = "DMARC rollout"
+tip = "Monitor aggregate reports (rua) before enforcing quarantine or reject policies."
+
+[notes]
+disclaimer = "This TOML maps tools and operational guidance to the relevant RFCs. For exact RFC section numbers and authoritative text, consult the RFC documents directly."
+next_steps_prompt = "If you want a concise, non-code checklist (runbook) or exact RFC section pointers, reply with 'checklist' or 'rfc sections'."
+```
+
+## Metaprogramming
 * https://developer.ibm.com/tutorials/ba-metaprogramming-python/
 
 * https://pypi.org/project/phantom-types/
