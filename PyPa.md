@@ -3361,6 +3361,54 @@ CREATE TABLE rollbacks (
 -- If mismatch, INSERT INTO rollbacks (frame, reason, corrected_state) ...
 ```
 
+## Implicit Injection
+```
+"""
+hello_modulino.py — minimal Injector modulino with:
+- no annotations
+- no @provider
+- no binder.bind
+
+Why this works:
+Injector supports "implicit bindings" for any class that has a zero‑argument
+constructor. When injector.get(Greeter) is called, Injector sees that Greeter
+can be instantiated as Greeter() with no dependencies, so it automatically
+treats the class itself as its own provider. No modules, no providers, and
+no binding calls are required for this pattern.
+
+Use case for binder.bind:
+Use binder.bind when you need to control *what* gets injected — for example,
+binding an interface to a concrete implementation, binding a class to a
+pre‑constructed instance, or binding a class to a factory function. It is
+used when implicit construction is not enough or when you want to override
+the default behavior.
+
+Use case for @provider:
+Use @provider when you need to construct an object that cannot be created
+by calling its constructor directly — for example, when the object requires
+configuration, environment data, complex setup, or when you want to return
+different implementations depending on runtime conditions. Providers give
+fine‑grained control over how dependencies are created.
+"""
+
+from injector import Injector
+
+
+class Greeter:
+    def hello(self):
+        return "Hello, world!"
+
+
+def main():
+    injector = Injector()
+    greeter = injector.get(Greeter)
+    print(greeter.hello())
+
+
+if __name__ == "__main__":
+    main()
+```
+
 ## Constructor Injection
 ```
 from injector import Injector, inject, Module, singleton, Binder
