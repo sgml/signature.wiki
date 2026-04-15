@@ -499,6 +499,24 @@ frameworks:
 * https://www.patterns.dev/vue/provide-inject/
 * https://github.com/vuejs/vue/issues/12667
 
+### Angular.js vs Python Injection
+| AngularJS $injector Method | Python injector Equivalent |
+|----------------------------|----------------------------|
+| $injector.get(name) | Injector.get(ClassType) |
+| $injector.instantiate(Type) | Injector.create_object(ClassType) |
+| $injector.invoke(fn, [self], [locals]) | Injector.call_with_injection(fn) |
+| provider | Module + @provider |
+| factory | Module + @provider (factory pattern implemented in Python) |
+| service | Class bound via @provider returning an instance |
+| value | @provider returning a literal value |
+| $inject annotation | @inject + Python type annotations |
+| inline array annotation | @inject + explicit type annotations |
+| $injector.has(name) | try: injector.get(ClassType) except Exception: ... |
+| $injector.annotate(fn) | def fn(x: SomeType) -> None: ... |
+| $injector.strictDi | # Python injector always requires explicit types |
+| locals override in invoke/instantiate | injector = Injector([BaseModule(), OverrideModule()]) |
+| global application injector | injector = Injector([AppModule()]); service = injector.get(Service) |
+
 ## Schema Based Dependencies
 | Aspect | Service Locator | RADICORE Framework | How it avoids DI | Radicore Data Dictionary Example | Postgres Equivalent to Radicore Schema | Python Equivalent Idiom (PEP Quote) |
 |--------|----------------|--------------------|------------------|----------------------------------|----------------------------------------|-------------------------------------|
