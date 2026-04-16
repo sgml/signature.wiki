@@ -3833,6 +3833,58 @@ def test_main_prints_hello(capsys):
     assert "Hello, world!" in captured.out
 ```
 
+## SQLite Text Fixture
+```
+# conftest.py
+import pytest
+from injector import Injector
+from sqlalchemy import create_engine
+from sqlalchemy.exc import OperationalError
+from db_module import DBModule, DBConfig, DBSession
+
+
+POSTGRES_URL = "postgresql://user:pass@localhost/testdb"
+SQLITE_URL = "sqlite:///:memory:"
+
+
+def try_postgres(url: str) -> bool:
+    """
+    Attempts to connect to Postgres.
+    Returns True if successful, False otherwise.
+    """
+    try:
+        engine = create_engine(url)
+        with engine.connect() as conn:
+            conn.execute("SELECT 1")
+        return True
+    except OperationalError:
+        return False
+
+
+@pytest.fixture
+def db_injector():
+    """
+    Tries Postgres first; falls back to SQLite if unavailable.
+    """
+    if try_postgres(POSTGRES_URL):
+        url = POSTGRES_URL
+    else:
+        url = SQLITE_URL
+
+    injector = Injector([DBModule()])
+    config = injector.get(DBConfig)
+
+    engine = config.configure_engine("default", url)
+    config.configure_sessionmaker("default", engine)
+
+    return injector
+
+
+@pytest.fixture
+def db_session(db_injector):
+    return db_injector.get(DBSession)
+```
+
 ## Constructor Injection
 ```
 from injector import Injector, inject, Module, singleton, Binder
