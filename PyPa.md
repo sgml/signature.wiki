@@ -3889,6 +3889,235 @@ if __name__ == "__main__":
 * https://softwareengineering.stackexchange.com/questions/421212/dependency-injection-using-method-injection-vs-constructor-injection
 * https://gist.github.com/mahmoodkhan/038a5358e96323dfe532bff690a1724c
 
+### TypeAliasType
+#### Code
+```
+# db_module.py
+"""
+A simple module showing how to use:
+- TypeAliasType (PEP 695)
+- SQLAlchemy
+- injector
+to build a small DB session system.
+
+Includes a TODO comment warning against the anti-pattern of
+referencing the TypeAliasType constructor at runtime.
+"""
+
+from typing import Any
+from typing import TypeAliasType
+from injector import Injector, Module, provider, singleton
+from sqlalchemy import create_engine
+from sqlalchemy.engine import Engine
+from sqlalchemy.orm import sessionmaker, Session
+
+
+# ---------------------------------------------------------
+# Type aliases using TypeAliasType (PEP 695)
+# ---------------------------------------------------------
+# NOTE:
+# These aliases are *typing-only*. They do NOT create runtime
+# classes and must never be called or instantiated.
+#
+# TODO (anti-pattern warning):
+#   Do NOT write code like:
+#       s = SessionAlias()
+#   or:
+#       e = EngineAlias()
+#   This is a misuse of TypeAliasType and will raise:
+#       "TypeAliasType has no such method ..."
+#
+# Defensive check suggestion:
+#   If you must validate values, check *isinstance(value, Session)*
+#   or *isinstance(value, Engine)* — never against the alias.
+EngineAlias = TypeAliasType("EngineAlias", Engine)
+SessionAlias = TypeAliasType("SessionAlias", Session)
+
+
+# ---------------------------------------------------------
+# Registry for created engines and sessions
+# ---------------------------------------------------------
+class DBRegistry:
+    """
+    Stores engines and sessions created by DBConfig.
+    """
+
+    def __init__(self) -> None:
+        self.engines: dict[str, EngineAlias] = {}
+        self.sessions: dict[str, SessionAlias] = {}
+
+    def add_engine(self, name: str, engine: EngineAlias) -> None:
+        self.engines[name] = engine
+
+    def add_session(self, name: str, session: SessionAlias) -> None:
+        self.sessions[name] = session
+
+
+# ---------------------------------------------------------
+# Configurator for engine + sessionmaker
+# ---------------------------------------------------------
+class DBConfig:
+    """
+    Builds SQLAlchemy engines and sessionmakers.
+    """
+
+    def __init__(self, registry: DBRegistry) -> None:
+        self.registry = registry
+
+    def configure_engine(self, name: str, url: str, **kwargs: Any) -> EngineAlias:
+        """
+        Create an engine and return it as EngineAlias.
+        This is a valid use of TypeAliasType: the alias is
+        used only as a return type, not as a runtime object.
+        """
+        engine = create_engine(url, **kwargs)
+        self.registry.add_engine(name, engine)
+        return engine  # EngineAlias returned here
+
+    def configure_sessionmaker(self, name: str, engine: EngineAlias) -> sessionmaker:
+        maker = sessionmaker(bind=engine, expire_on_commit=False)
+        # Store a sample session instance for visibility
+        self.registry.add_session(name, maker())
+        return maker
+
+
+# ---------------------------------------------------------
+# Injectable DB session wrapper
+# ---------------------------------------------------------
+class DBSession:
+    """
+    A simple injectable wrapper that yields a SQLAlchemy Session.
+    """
+
+    def __init__(self, maker: sessionmaker) -> None:
+        self._maker = maker
+
+    def session(self) -> SessionAlias:
+        """
+        Return a real SQLAlchemy Session instance.
+        The return type is SessionAlias, but the object
+        is still a real Session at runtime.
+        """
+        return self._maker()  # SessionAlias returned here
+
+
+# ---------------------------------------------------------
+# Injector module wiring everything together
+# ---------------------------------------------------------
+class DBModule(Module):
+
+    @singleton
+    @provider
+    def provide_registry(self) -> DBRegistry:
+        return DBRegistry()
+
+    @singleton
+    @provider
+    def provide_config(self, registry: DBRegistry) -> DBConfig:
+        return DBConfig(registry)
+
+    @singleton
+    @provider
+    def provide_sessionmaker(self, config: DBConfig) -> sessionmaker:
+        # Default engine for demonstration
+        engine = config.configure_engine("default", "sqlite:///:memory:")
+        return config.configure_sessionmaker("default", engine)
+
+    @provider
+    def provide_db_session(self, maker: sessionmaker) -> DBSession:
+        return DBSession(maker)
+
+
+# ---------------------------------------------------------
+# Example usage
+# ---------------------------------------------------------
+if __name__ == "__main__":
+    injector = Injector([DBModule()])
+    db_session = injector.get(DBSession)
+
+    with db_session.session() as s:
+        print("Session opened:", s)
+```
+
+#### Test
+```
+import pytest
+from injector import Injector
+from sqlalchemy.engine import Engine
+from sqlalchemy.orm import Session, sessionmaker
+
+from db_module import (
+    DBModule,
+    DBRegistry,
+    DBConfig,
+    DBSession,
+    EngineAlias,
+    SessionAlias,
+)
+
+
+def test_engine_creation_and_registry_population():
+    injector = Injector([DBModule()])
+    config = injector.get(DBConfig)
+    registry = injector.get(DBRegistry)
+
+    engine = config.configure_engine("main", "sqlite:///:memory:")
+
+    assert isinstance(engine, Engine)
+    assert "main" in registry.engines
+    assert registry.engines["main"] is engine
+
+
+def test_sessionmaker_creation_and_registry_population():
+    injector = Injector([DBModule()])
+    config = injector.get(DBConfig)
+    registry = injector.get(DBRegistry)
+
+    engine = config.configure_engine("main", "sqlite:///:memory:")
+    maker = config.configure_sessionmaker("main", engine)
+
+    assert isinstance(maker, sessionmaker)
+    assert "main" in registry.sessions
+    assert isinstance(registry.sessions["main"], Session)
+
+
+def test_db_session_provides_real_session():
+    injector = Injector([DBModule()])
+    db_session = injector.get(DBSession)
+
+    s = db_session.session()
+
+    assert isinstance(s, Session)
+    assert isinstance(s, SessionAlias)  # type alias check
+
+
+def test_type_alias_is_not_callable():
+    """
+    Ensures the anti-pattern described in the TODO comment is caught:
+    TypeAliasType must NOT be called like a constructor.
+    """
+
+    # EngineAlias and SessionAlias are NOT runtime types.
+    # Calling them should raise a TypeError.
+    with pytest.raises(TypeError):
+        EngineAlias()  # incorrect usage
+
+    with pytest.raises(TypeError):
+        SessionAlias()  # incorrect usage
+
+
+def test_registry_stores_alias_types_correctly():
+    injector = Injector([DBModule()])
+    config = injector.get(DBConfig)
+    registry = injector.get(DBRegistry)
+
+    engine = config.configure_engine("alpha", "sqlite:///:memory:")
+    maker = config.configure_sessionmaker("alpha", engine)
+    session = maker()
+
+    assert isinstance(registry.engines["alpha"], EngineAlias)
+    assert isinstance(registry.sessions["alpha"], SessionAlias)
+```
 ##  Dependency vs Metadata
 
 | Aspect | Service Locator (Smalltalk perspective) | RADICORE Framework | How it avoids DI | Radicore Data Dictionary Example | Postgres Equivalent to Radicore Schema | Python Equivalent Idiom (PEP Quote) |
