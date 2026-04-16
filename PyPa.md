@@ -3900,6 +3900,79 @@ if __name__ == "__main__":
 | Testing | Configuration is driven by environment variables; objects read values at runtime instead of mocks, similar to how Smalltalk images rely on global settings. | Easier (tests can use schema-driven mocks) | Tests rely on schema-driven artifacts, not DI setup. | Schema metadata can be mocked to simulate different table states. | Use INSERT INTO customer ... with test data; Postgres schema enforces constraints automatically. | PEP 20: `Errors should never pass silently.` |
 | Philosophy | Convenience through indirection, but at the cost of clarity — reminiscent of relying on globals in Smalltalk rather than explicit collaboration. | Pragmatic, database-first, avoids DI complexity | RADICORE's philosophy is "no DI needed" — schema drives everything. | Example: Data dictionary entry defines validation rules (e.g., email must match regex). | ALTER TABLE customer ADD CONSTRAINT email_chk CHECK (email ~* '^[^@]+@[^@]+$'); | PEP 20: `Simple is better than complex.` |
 
+## Code Review
+### FAQ: Why the Refactoring Rules Exist (GoF + PEP References)
+
+#### Q1 — Why does the module default to the PostgreSQL dialect?
+Because a single explicit default avoids ambiguity and keeps behavior predictable.  
+**GoF:** Singleton — one authoritative dialect instance.  
+**PEP:** PEP 20 — “There should be one obvious way to do it.”
+
+#### Q2 — Why must the CLI use argparse?
+Because argparse is the standard, batteries‑included interface for command‑line parsing.  
+**GoF:** Facade — argparse wraps complex parsing behind a simple API.  
+**PEP:** PEP 8 — Prefer the standard library.
+
+#### Q3 — Why must CLI execution live under `if __name__ == "__main__"`?
+Because imports should never trigger execution or side effects.  
+**GoF:** Command — execution is invoked explicitly.  
+**PEP:** PEP 299 — Main module execution should be explicit.
+
+#### Q4 — Why must every `if` condition be a single predicate function call?
+Because isolating conditions improves clarity, testability, and reuse.  
+**GoF:** Strategy — each predicate is a strategy for evaluating a condition.  
+**PEP:** PEP 20 — “Simple is better than complex.”
+
+#### Q5 — Why must each conditional branch be handled by its own function?
+Because branching logic becomes modular and easier to maintain.  
+**GoF:** State — each branch is a state handler.  
+**PEP:** PEP 20 — “Readability counts.”
+
+#### Q6 — Why must all loops be moved into dedicated helper functions?
+Because loops are control flow and should not be embedded inside unrelated logic.  
+**GoF:** Iterator — iteration is encapsulated.  
+**PEP:** PEP 20 — “Flat is better than nested.”
+
+#### Q7 — Why must loops never appear inside conditionals?
+Because mixing iteration and branching creates hidden complexity.  
+**GoF:** Single Responsibility Principle — each block does one thing.  
+**PEP:** PEP 20 — “Complex is better than complicated.”
+
+#### Q8 — Why must predicate helpers be small, named, and reused?
+Because naming conditions makes intent explicit and avoids magic booleans.  
+**GoF:** Interpreter — predicates act like grammar rules.  
+**PEP:** PEP 20 — “Explicit is better than implicit.”
+
+#### Q9 — Why must the example SQLAlchemy statement be built in its own function?
+Because object creation is a separate concern from SQL rendering.  
+**GoF:** Factory Method — encapsulates construction.  
+**PEP:** PEP 20 — “Separate concerns.”
+
+#### Q10 — Why must rendering APIs be separated?
+Because each API has a distinct purpose and should not be overloaded.  
+**GoF:** Interface Segregation Principle — clients depend only on what they use.  
+**PEP:** PEP 20 — “Do one thing well.”
+
+#### Q11 — Why must parameter formatting be isolated?
+Because formatting is a transformation, not part of SQL compilation.  
+**GoF:** Decorator — formatting decorates raw values.  
+**PEP:** PEP 20 — “Explicit is better than implicit.”
+
+#### Q12 — Why must the dispatcher only route and never perform work?
+Because dispatching is coordination, not computation.  
+**GoF:** Mediator — coordinates without doing the work.  
+**PEP:** PEP 20 — “Separation of concerns improves clarity.”
+
+#### Q13 — Why must the public API remain import‑friendly and side‑effect‑free?
+Because modules should be safe to import in any context.  
+**GoF:** Proxy — stable interface without side effects.  
+**PEP:** PEP 328 — Imports should not cause execution.
+
+#### Q14 — Why must constraints and caveats be documented inline?
+Because documentation is part of the interface contract.  
+**GoF:** Design by Contract (conceptual) — document assumptions.  
+**PEP:** PEP 257 — Docstring conventions.
+
 ## Dumps
 ### Env
 ```
