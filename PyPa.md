@@ -2999,6 +2999,309 @@ run_if_main()
 
 ### SQLAlchemy
 
+#### Compiler
+```
+# sqlalchemy_sql_util_postgres.py
+"""
+Utilities to render SQLAlchemy statements into PostgreSQL SQL strings,
+with a small CLI using argparse.
+
+All `if` statements use predicate helper calls for conditions.
+All `for` loops are decoupled into dedicated helper functions.
+"""
+
+from typing import Optional, Tuple, Any, Dict, Callable
+from sqlalchemy.sql import ClauseElement
+from sqlalchemy.engine import Engine
+from sqlalchemy.dialects import postgresql
+import sqlalchemy
+import argparse
+import sys
+
+
+# --- Predicate helpers (every if uses one of these) ------------------------
+
+def _is_main() -> bool:
+    return __name__ == "__main__"
+
+
+def _is_none(obj) -> bool:
+    return obj is None
+
+
+def _is_true(val) -> bool:
+    return bool(val)
+
+
+def _is_falsey(val) -> bool:
+    return not bool(val)
+
+
+def _ns_is_literal_binds(ns) -> bool:
+    return bool(getattr(ns, "literal_binds", False))
+
+
+def _ns_is_substitute(ns) -> bool:
+    return bool(getattr(ns, "substitute", False))
+
+
+def _ns_is_example(ns) -> bool:
+    return bool(getattr(ns, "example", False))
+
+
+def _has_params(params) -> bool:
+    return bool(params)
+
+
+def _contains(text: str, substring: str) -> bool:
+    return substring in text
+
+
+# --- Core utilities ---------------------------------------------------------
+
+def _postgres_dialect():
+    """Return a PostgreSQL dialect instance."""
+    return postgresql.dialect()
+
+
+def compile_statement(
+    stmt: ClauseElement,
+    *,
+    engine: Optional[Engine] = None,
+    literal_binds: bool = False,
+    compile_kwargs: Optional[Dict[str, Any]] = None,
+) -> Tuple[str, Dict[str, Any]]:
+    """
+    Compile a SQLAlchemy statement into a PostgreSQL SQL string and params.
+
+    Returns (sql_text, params). If literal_binds is True the returned SQL will
+    attempt to inline values and params will be empty. Use literal_binds only
+    for debugging; it is not safe for untrusted input.
+    """
+    if _is_none(compile_kwargs):
+        compile_kwargs = {}
+
+    dialect = engine.dialect if not _is_none(engine) else _postgres_dialect()
+
+    kwargs = dict(compile_kwargs)
+    if _is_true(literal_binds):
+        kwargs.setdefault("literal_binds", True)
+
+    compiled = stmt.compile(dialect=dialect, compile_kwargs=kwargs)
+
+    sql_text = str(compiled)
+    params = {} if _is_true(kwargs.get("literal_binds", False)) else dict(compiled.params or {})
+
+    return sql_text, params
+
+
+def render_sql(
+    stmt: ClauseElement,
+    *,
+    engine: Optional[Engine] = None,
+    literal_binds: bool = False,
+    compile_kwargs: Optional[Dict[str, Any]] = None,
+) -> str:
+    """
+    Return the PostgreSQL SQL string for the statement.
+
+    If literal_binds is False the SQL will contain bind placeholders
+    appropriate for psycopg/psycopg2/psycopg3 (e.g., %(name)s or :name).
+    """
+    sql, _ = compile_statement(
+        stmt, engine=engine, literal_binds=literal_binds, compile_kwargs=compile_kwargs
+    )
+    return sql
+
+
+# --- Substitution helpers (contain loops) ----------------------------------
+
+def _default_param_formatter(v: Any) -> str:
+    if v is None:
+        return "NULL"
+    if isinstance(v, str):
+        return "'" + v.replace("'", "''") + "'"
+    if isinstance(v, bool):
+        return "TRUE" if v else "FALSE"
+    if isinstance(v, (bytes, bytearray)):
+        return "E'\\\\x" + v.hex() + "'"
+    return repr(v)
+
+
+def _replace_named_placeholders(rendered: str, params: Dict[str, Any], formatter: Callable[[Any], str]) -> str:
+    """
+    Replace named placeholders like :name and %(name)s using a loop.
+    """
+    result = rendered
+    for name, value in params.items():
+        formatted = formatter(value)
+        result = result.replace(":" + name, formatted)
+        result = result.replace("%(" + name + ")s", formatted)
+    return result
+
+
+def _substitute_percent_s(rendered: str, params: Dict[str, Any], formatter: Callable[[Any], str]) -> str:
+    """
+    Substitute anonymous %s placeholders in order using a loop.
+    """
+    result = rendered
+    if "%s" not in result:
+        return result
+    vals = list(params.values())
+    for v in vals:
+        result = result.replace("%s", formatter(v), 1)
+    return result
+
+
+def _replace_question_marks(rendered: str, params: Dict[str, Any], formatter: Callable[[Any], str]) -> str:
+    """
+    Replace '?' placeholders in order using a loop.
+    """
+    result = rendered
+    if "?" not in result:
+        return result
+    vals = list(params.values())
+    for v in vals:
+        result = result.replace("?", formatter(v), 1)
+    return result
+
+
+def render_sql_with_params_substituted(
+    stmt: ClauseElement,
+    *,
+    engine: Optional[Engine] = None,
+    param_formatter: Optional[Callable[[Any], str]] = None,
+    compile_kwargs: Optional[Dict[str, Any]] = None,
+) -> str:
+    """
+    Produce a single SQL string with parameters substituted for logging.
+
+    This is a heuristic formatter for human inspection. It does not perfectly
+    emulate PostgreSQL or DBAPI escaping rules and must not be used to execute
+    SQL against a database with untrusted input.
+    """
+    sql, params = compile_statement(
+        stmt, engine=engine, literal_binds=False, compile_kwargs=compile_kwargs
+    )
+
+    if _is_falsey(params):
+        return sql
+
+    if _is_none(param_formatter):
+        param_formatter = _default_param_formatter
+
+    # Use the decoupled loop helpers to perform substitutions
+    rendered = sql
+    rendered = _replace_named_placeholders(rendered, params, param_formatter)
+    rendered = _substitute_percent_s(rendered, params, param_formatter)
+    rendered = _replace_question_marks(rendered, params, param_formatter)
+
+    return rendered
+
+
+# --- Example statement builder ---------------------------------------------
+
+def _build_example_statement():
+    """
+    Build a simple example SQLAlchemy statement for demonstration:
+      SELECT users.id, users.name FROM users WHERE users.active = true AND users.id = :id
+    """
+    from sqlalchemy import table, column, select, true
+    users = table("users", column("id"), column("name"), column("active"))
+    stmt = select(users.c.id, users.c.name).where(users.c.active == true()).where(users.c.id == 42)
+    return stmt
+
+
+# --- CLI parsing -----------------------------------------------------------
+
+def _parse_cli_args(argv=None):
+    """
+    Parse CLI args using argparse.
+    Returns a namespace with attributes:
+      - literal_binds (bool)
+      - substitute (bool)
+      - example (bool)
+    """
+    parser = argparse.ArgumentParser(description="Render SQLAlchemy statements to Postgres SQL")
+    parser.add_argument("--literal-binds", action="store_true", help="Inline bound values into SQL (debug only)")
+    parser.add_argument("--substitute", action="store_true", help="Produce heuristic substituted SQL for logging")
+    parser.add_argument("--example", action="store_true", help="Run the built-in example statement")
+    return parser.parse_args(argv)
+
+
+# --- Output helpers (contain loops) ---------------------------------------
+
+def _print_params(params: Dict[str, Any]):
+    """
+    Print params using a loop; decoupled from any if statements.
+    """
+    for k, v in params.items():
+        print(f"{k} = {v!r}")
+
+
+# --- Split conditional logic into sub-methods -------------------------------
+
+def _select_statement_for_namespace(ns) -> ClauseElement:
+    """
+    Decide which statement to use based on parsed args.
+    """
+    if _ns_is_example(ns):
+        return _build_example_statement()
+    return _build_example_statement()
+
+
+def _handle_literal_binds(stmt: ClauseElement):
+    """
+    Handle the --literal-binds branch: compile with literal_binds and print the SQL.
+    """
+    sql = render_sql(stmt, literal_binds=True)
+    print(sql)
+
+
+def _handle_substitute(stmt: ClauseElement):
+    """
+    Handle the --substitute branch: produce heuristic substituted SQL for logging.
+    """
+    sql = render_sql_with_params_substituted(stmt)
+    print(sql)
+
+
+def _handle_default(stmt: ClauseElement):
+    """
+    Handle the default branch: compile to SQL with placeholders and print params.
+    """
+    sql, params = compile_statement(stmt, literal_binds=False)
+    print("-- SQL (placeholders):")
+    print(sql)
+    if _has_params(params):
+        _print_params(params)
+
+
+def _dispatch_by_namespace(ns):
+    """
+    Central dispatcher that routes to the appropriate handler based on CLI flags.
+    All conditional logic is delegated to the small handler functions above.
+    """
+    stmt = _select_statement_for_namespace(ns)
+
+    if _ns_is_literal_binds(ns):
+        _handle_literal_binds(stmt)
+        return
+
+    if _ns_is_substitute(ns):
+        _handle_substitute(stmt)
+        return
+
+    _handle_default(stmt)
+
+
+# --- Execute when run as script -------------------------------------------
+
+if _is_main():
+    ns = _parse_cli_args(sys.argv[1:])
+    _dispatch_by_namespace(ns)
+```
+
 #### Session Lifecycle
 ```
 from sqlalchemy.orm import sessionmaker
