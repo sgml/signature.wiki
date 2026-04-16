@@ -3509,6 +3509,27 @@ if __name__ == "__main__":
     main()
 ```
 
+### Test
+```
+# test_app.py
+from injector import Injector
+from app import Greeter, main
+
+
+def test_injector_returns_greeter_instance():
+    injector = Injector()
+    greeter = injector.get(Greeter)
+    assert greeter is not None
+    assert hasattr(greeter, "hello")
+    assert greeter.hello() == "Hello, world!"
+
+
+def test_main_prints_hello(capsys):
+    main()
+    captured = capsys.readouterr()
+    assert "Hello, world!" in captured.out
+```
+
 ## Constructor Injection
 ```
 from injector import Injector, inject, Module, singleton, Binder
