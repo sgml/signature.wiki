@@ -266,6 +266,7 @@ Thought I was a donut, you tried to glaze me
 * https://urbanintellectuals.com/creator-first-pro-black-egyptian-cartoon-gives-us-scoop-successful-launch/
 * https://eastbayexpress.com/best-coffeehouse-1/
 * https://eastbayexpress.com/livin-the-poplyfe-1/
+* https://www.youtube.com/results?search_query=bhundu+boys+live
 * https://en.wikipedia.org/wiki/Lil_Mosey
 * https://en.wikipedia.org/wiki/Kida_Burns
 * https://en.wikipedia.org/wiki/MC_Loma
