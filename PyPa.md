@@ -5402,3 +5402,7 @@ pylintn() {
     # here to validate behavior.
     pass
 ```
+
+## pytest
+
+`pytest tests --cov -n 12`
