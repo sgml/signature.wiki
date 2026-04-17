@@ -516,6 +516,10 @@ Nest try/except blocks to suppress:
 
 Nested double quotes or some other error, use syntax highlighter to find the root cause
 
+> Injector.UnknownProvider
+
+Pass a class to the Injector which includes a method using the `@provide` annotation/decorator, not one of its children
+
 >foo is an invalid keyword argument for Bar
 
 If Bar is the model of a database table, the arg name does not match the column name. Update the arg name to match the column name
