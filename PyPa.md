@@ -3936,6 +3936,112 @@ if __name__ == "__main__":
     bad = injector.get(BadApp)    # raises RuntimeError
 ```
 
+### Injector Module Provider Dependency Graph
+```
+from injector import Injector, inject
+from bar import Bar              # must import the CLASS, not the module
+from baz import Baz              # same here
+from modules.bar import BarModule
+from modules.baz import BazModule
+from attrs import define
+
+injector = Injector()
+
+@inject
+@define
+class Foo:
+    # CAVEAT 1:
+    # Bar MUST be defined as a proper Generic[T] class for Bar[Baz] to be a valid type.
+    #
+    # Example:
+    #   class Bar(Generic[T]):
+    #       @inject
+    #       def __init__(self, value: T): ...
+    #
+    # If Bar is not generic, Bar[Baz] is not a valid annotation and Injector cannot resolve it.
+    #
+    # CAVEAT 2:
+    # BarModule MUST provide a provider whose return annotation is EXACTLY Bar[Baz].
+    #
+    # Example inside BarModule:
+    #   @provider
+    #   def provide_bar(self, baz: Baz) -> Bar[Baz]:
+    #       return Bar(baz)
+    #
+    # CAVEAT 3:
+    # BazModule MUST provide Baz(), otherwise Bar[Baz] cannot be constructed.
+    #
+    bar: Bar[Baz]
+
+if __name__ == '__main__':
+    # CAVEAT 4:
+    # Injector requires MODULE INSTANCES, not classes.
+    # Passing BarModule or BazModule (the classes) does nothing.
+    #
+    # Correct:
+    injector = Injector([BarModule(), BazModule()])
+
+    # CAVEAT 5:
+    # If BarModule or BazModule fail to provide the correct types,
+    # this line will raise:
+    #   Injector.UnknownProvider: Couldn't determine provider for Foo
+    #
+    bop = injector.get(Foo)
+```
+
+### History
+#### Providers, Services, AND Decorators
+Dependency Injection (DI) emerged as a formalized pattern in the early 2000s,
+but its conceptual roots go back much further. The core idea — separating the
+construction of an object from its use — appears in Smalltalk-80 patterns,
+early Unix service registries, and even in the inversion-of-control principles
+described by Ralph Johnson and the Gang of Four (1994). DI became widely
+recognized when Martin Fowler published “Inversion of Control Containers and
+the Dependency Injection Pattern” (2004), which gave the pattern its modern
+name and taxonomy.
+
+##### Providers
+Providers originated as a way to externalize object creation logic. Instead of
+a class instantiating its own dependencies, a provider function or factory
+creates them. Java’s Spring Framework popularized provider-style factories in
+the early 2000s, and later Guice (Google, 2006) formalized `@Provides` methods
+as a first-class DI mechanism. Python's Injector library inherits this lineage:
+a provider method declares *how* to build a dependency, while the DI container
+decides *when* and *for whom* to build it.
+
+##### Services
+The term `service` predates DI and comes from distributed systems and
+component-based architectures in the 1980s and 1990s. A `service` is simply a
+long-lived, reusable component with a stable interface. DI frameworks adopted
+the term to describe injectable application components. In AngularJS (2010),
+`.service()` and `.factory()` formalized the distinction between constructor-
+based services and provider-based factories. The Injector library in Python 
+mirrors this concept: a service is any class that can be constructed and 
+injected by the container.
+
+##### Decorators
+Decorators as a language feature originated in Python (PEP 318, 2004) and later
+influenced annotation systems in Java, C#, and TypeScript. DI frameworks
+quickly adopted decorators/annotations to mark constructors or functions as
+injection points. Python’s @inject decorator follows this tradition: it signals
+that the function’s parameters should be resolved by the DI container. This
+mirrors JSR-330 from 2009.
+
+SUMMARY
+-------
+Modern DI combines:
+- *Inversion of Control* (objects do not build their own dependencies)
+- *Providers* (explicit construction rules)
+- *Services* (injectable components)
+- *Decorators/annotations* (declarative injection points)
+
+BarModule and BazModule have provider
+methods that tell Injector exactly how to construct Bar[Baz] and Baz,
+respectively. Foo's annotation `bar: Bar[Baz]` expresses the dependency graph,
+and the Injector resolves it according to the provider rules defined in these
+modules.
+"""
+
 ### References: 
 * https://stackoverflow.com/questions/3108023/passing-dependencies-of-dependencies-using-manual-constructor-injection-in-python 
 * https://softwareengineering.stackexchange.com/questions/421212/dependency-injection-using-method-injection-vs-constructor-injection
