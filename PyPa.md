@@ -5409,4 +5409,4 @@ pylintn() {
 
 `coverage run -m pytest`
 
-
+`poetry run pytest`
