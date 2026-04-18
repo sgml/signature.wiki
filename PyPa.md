@@ -5405,4 +5405,8 @@ pylintn() {
 
 ## pytest
 
-`pytest tests --cov -n 12`
+`pytest tests --cov -n 12 --cov-report=term-missing`
+
+`coverage run -m pytest`
+
+
