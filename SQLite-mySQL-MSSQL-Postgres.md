@@ -170,6 +170,11 @@ databases_supporting_u_and_char39:
 - **MeiliSearch**: "High-Speed Search API for Apps"
 - **Typesense**: "Lightning-Fast Search for Mobile & Web"
 
+### Help
+* https://the-pi-guy.com/blog/implementing_user_authentication_and_authorization_in_sqlite_applications/
+* https://sqlite.org/test-dbs/help
+* https://www.tutorialpedia.org/blog/setting-sqlite-temp-store-directory/
+
 ## Postgres
 ### MTLS
 * https://smallstep.com/hello-mtls/doc/server/postgresql
