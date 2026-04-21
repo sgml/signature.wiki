@@ -1752,6 +1752,88 @@ reports=no
 * https://github.com/python/cpython/blob/main/Objects/dictobject.c
 
 ## pytest
+### Architecture
+```
+                               ┌──────────────────────────────┐
+                               │        User Test Code         │
+                               │  - test_*.py                  │
+                               │  - asserts                    │
+                               │  - fixtures injected here     │
+                               └───────────────▲──────────────┘
+                                               │
+                                               │ calls
+                                               │
+                               ┌───────────────┴──────────────┐
+                               │         Fixture Layer          │
+                               │  - dependency injection        │
+                               │  - fixture scopes              │
+                               │  - parametrization             │
+                               └───────────────▲──────────────┘
+                                               │
+                                               │ requests fixtures
+                                               │
+                               ┌───────────────┴──────────────┐
+                               │        Plugin System           │
+                               │  - built‑in plugins            │
+                               │  - third‑party plugins         │
+                               │  - conftest.py hooks           │
+                               │  - monkeypatch fixture         │
+                               └───────────────▲──────────────┘
+                                               │
+                                               │ receives events
+                                               │
+                               ┌───────────────┴──────────────┐
+                               │         Hook Engine            │
+                               │  - pytest_configure            │
+                               │  - pytest_collection_modify    │
+                               │  - pytest_runtest_call         │
+                               │  - pytest_terminal_summary     │
+                               └───────────────▲──────────────┘
+                                               │
+                                               │ triggers hooks
+                                               │
+                               ┌───────────────┴──────────────┐
+                               │       Test Collection          │
+                               │  - file discovery              │
+                               │  - node creation               │
+                               │  - class/function adapters     │
+                               └───────────────▲──────────────┘
+                                               │
+                                               │ produces test items
+                                               │
+                               ┌───────────────┴──────────────┐
+                               │       Test Execution           │
+                               │  - run items                   │
+                               │  - manage setup/teardown       │
+                               │  - capture output              │
+                               └───────────────▲──────────────┘
+                                               │
+                                               │ produces results
+                                               │
+                               ┌───────────────┴──────────────┐
+                               │      Reporting Layer           │
+                               │  - terminal output             │
+                               │  - JUnit XML                   │
+                               │  - HTML reports                │
+                               └───────────────▲──────────────┘
+                                               │
+                                               │ uses
+                                               │
+                               ┌───────────────┴──────────────┐
+                               │      Assertion Rewriter        │
+                               │  - rewrites Python asserts     │
+                               │  - introspection               │
+                               └───────────────▲──────────────┘
+                                               │
+                                               │ runs inside
+                                               │
+                               ┌───────────────┴──────────────┐
+                               │        Python Runtime          │
+                               │  - interpreter                 │
+                               │  - import system               │
+                               │  - sys.modules                 │
+                               └──────────────────────────────┘
+```
 ### Logging
 * https://docs.pytest.org/en/stable/how-to/logging.html
 ### TDD
