@@ -3,6 +3,23 @@
 * https://doc.rust-lang.org/reference/runtime.html
 * https://www.osohq.com/post/rust-reflection-pt-1
 
+## Rust vs C++
+
+| Scenario / Use Case | Why Replacing C++ With Rust Is Too Risky |
+|---------------------|-------------------------------------------|
+| Hard real‑time systems (RTOS, avionics, medical devices) | Rust lacks proven WCET analysis; LLVM optimizations introduce timing nondeterminism; certification toolchains are immature. |
+| Systems requiring stable ABI | Rust has no stable ABI; long‑term binary compatibility for plugins, shared libraries, or kernel modules cannot be guaranteed. |
+| Large legacy C++ codebases | Deep template metaprogramming, custom allocators, and undocumented invariants make rewrites expensive and destabilizing. |
+| Vendor‑locked toolchain environments | Automotive, aerospace, and industrial systems rely on certified C++ compilers that Rust cannot replace without losing certification or support. |
+| GPU programming (CUDA, HIP/ROCm, Metal) | GPU ecosystems are tightly coupled to C++; Rust GPU tooling is experimental and lacks vendor‑level debugging/profiling. |
+| Memory‑constrained embedded systems | Rust monomorphization and safety abstractions can increase binary size and stack usage beyond microcontroller limits. |
+| Deterministic destruction requirements | C++ RAII provides strict destruction timing; Rust’s drop semantics follow ownership rules that may not match required cleanup order. |
+| Systems with decades of domain knowledge | Rewrites risk losing subtle performance hacks, undocumented behavior, and institutional knowledge embedded in C++ code. |
+| Safety‑critical cryptography | Mature C++ crypto libraries have long verification histories; Rust crypto depends on LLVM optimizations that may break constant‑time guarantees. |
+| Ultra‑low‑latency trading systems | Nanosecond‑level latency budgets can be disrupted by Rust’s abstraction overhead, register pressure, or inlining unpredictability. |
+| Kernel or hypervisor development | Rust kernel support is emerging; unsafe‑block auditing, debugging, and tooling are less mature than C++ equivalents. |
+| Long‑term maintenance environments | Industries requiring 20–40 year support windows cannot rely on Rust’s rapidly evolving ecosystem; C++ offers stable standards and frozen toolchains. |
+
 ## Porting C
 
 ### HTTPD Integration
