@@ -1265,6 +1265,13 @@ Certified Data Management Professional (CDMP)
 
 ## Non-Profit
 
+### Hardware
+| Scenario / Use Case | Why Replacing C++ With Rust Is Too Risky | Non‑Profit Relevance (1–5) | EdTech Relevance (1–5) | Example (Non‑profit) | Example (EdTech) |
+|---------------------|-------------------------------------------|-----------------------------|--------------------------|-----------------------|-------------------|
+| GPU programming (CUDA, HIP/ROCm, Metal) | GPU ecosystems are tightly coupled to C++; Rust GPU tooling is experimental. | 2 | 4 | scratchfoundation.org (GPU‑accelerated block rendering research) | khanacademy.org |
+| Systems with decades of domain knowledge | Rewrites risk losing subtle performance hacks and institutional knowledge. | 4 | 3 | 20‑year‑old donor‑management system maintained by rotating volunteers | SAT/ACT scoring and proctoring infrastructure |
+| Long‑term maintenance environments | Rust’s ecosystem evolves quickly; C++ offers stable standards and frozen toolchains. | 5 | 4 | Non‑profit archival system with 30‑year retention requirements | LMS platform required to run unchanged for 10+ years |
+
 ### Public APIs
 | Organization        | EIN          | URL                                      | GitHub presence                          | Type of Corporation | API availability | Active as of 2024 |
 |---------------------|--------------|------------------------------------------|------------------------------------------|---------------------|-----------------|-------------------|
