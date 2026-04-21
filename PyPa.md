@@ -1834,6 +1834,81 @@ reports=no
                                │  - sys.modules                 │
                                └──────────────────────────────┘
 ```
+
+#### Lifecycle
+```
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                           Developer Edits Code                                │
+│                           (github.com repository)                             │
+│   Time: 1–30 min (short), 30–120 min (long)                                   │
+└───────────────────────────┬───────────────────────────────────────────────────┘
+                            │ push branch
+                            ▼
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                           Create Pull Request                                 │
+│                   (GitHub PR triggers CI/CD pipeline)                         │
+│   Time: 1–2 min (short), 2–5 min (long)                                       │
+└───────────────────────────┬───────────────────────────────────────────────────┘
+                            │ CI starts
+                            ▼
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                     CI/CD Runs Pytest + Coverage                              │
+│          - pytest executes all tests                                           │
+│          - coverage summary printed in CI logs                                 │
+│   Time: 1–5 min (short), 5–15 min (long)                                       │
+└───────────────────────────┬───────────────────────────────────────────────────┘
+                            │ developer reads CI output manually
+                            ▼
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                     Developer Reviews Coverage Report                          │
+│          - identifies files with missing coverage                              │
+│          - copies file contents locally                                         │
+│   Time: 2–10 min (short), 10–30 min (long)                                     │
+└───────────────────────────┬───────────────────────────────────────────────────┘
+                            │ comments files with test assertions manually
+                            ▼
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                     Pen and Paper (Outside Infrastructure)                      │
+│          - receives file contents                                              │
+│          - analyzes missing branches                                           │
+│          - write pseudocode for tests                                          │
+│          - returns test code to developer                                      │
+│   Time: 10–60 sec (short), 1–3 min (long)                                      │
+└───────────────────────────┬───────────────────────────────────────────────────┘
+                            │ developer receives tests
+                            ▼
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                     Developer Adds Tests to PR Branch                          │
+│          - write tests directly in test branch                                 │
+│          - commits and pushes to PR                                            │
+│   Time: 1–5 min (short), 5–15 min (long)                                       │
+└───────────────────────────┬───────────────────────────────────────────────────┘
+                            │ triggers CI again
+                            ▼
+┌──────────────────────────────────────────────────────────────────────────────┐
+│                     CI/CD Runs Pytest + Coverage Again                         │
+│          - new tests executed                                                  │
+│          - coverage increases                                                  │
+│          - if <100%, loop continues                                            │
+│   Time: 1–5 min (short), 5–15 min (long)                                       │
+└───────────────────────────┬───────────────────────────────────────────────────┘
+                            │ if coverage < 100%
+                            └───────────────────────────────┐
+                                                            │
+                                                            ▼
+┌──────────────────────────────────────────────────────────────────────────────┐
+│     Loop Back: Developer adds Tests      │
+│     (repeat: CI pytest → developer reads → developer writes → developer commits) │
+│   Time per iteration: 5–20 min (short), 20–60 min (long)                      │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+                                Loop ends when:
+                                coverage == 100%
+
+                                PR approved → merged
+                                Total time: 10–60 min (short), 1–4 hours (long)
+```
+
 ### Logging
 * https://docs.pytest.org/en/stable/how-to/logging.html
 ### TDD
