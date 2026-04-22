@@ -1752,6 +1752,158 @@ reports=no
 * https://github.com/python/cpython/blob/main/Objects/dictobject.c
 
 ## pytest
+### Boilerplate
+```
+class PyTestTmpl:
+    """
+    Generic pytest template generator for Python keywords.
+    Each method returns a pytest test snippet as a string.
+    """
+
+    def class_tmpl(self, name="ClassName"):
+        return f"""
+def test_class_{name.lower()}():
+    obj = {name}()
+    assert isinstance(obj, {name})
+""".strip()
+
+    def def_tmpl(self, name="function"):
+        return f"""
+def test_{name}():
+    result = {name}()  # TODO: add args
+    assert result is not None
+""".strip()
+
+    def import_tmpl(self, module="module"):
+        return f"""
+def test_import_{module}():
+    import {module}
+    assert {module} is not None
+""".strip()
+
+    def if_tmpl(self, line=0):
+        return f"""
+def test_if_branch_line_{line}():
+    result = <function>(<true_input>)
+    assert result == <expected_true_branch>
+""".strip()
+
+    def if_else_tmpl(self, line=0):
+        return f"""
+def test_if_else_branches_line_{line}():
+        assert <function>(<true_input>) == <expected_true>
+        assert <function>(<false_input>) == <expected_false>
+""".strip()
+
+    def try_except_tmpl(self, line=0):
+        return f"""
+def test_try_except_line_{line}():
+    result = <function>(<input_that_raises>)
+    assert result == <fallback_or_error_value>
+""".strip()
+
+    def match_tmpl(self, pattern="pattern"):
+        return f"""
+def test_match_case_{pattern}():
+    result = <function>(<value_matching_{pattern}>)
+    assert result == <expected_output>
+""".strip()
+
+    def yield_tmpl(self, name="generator"):
+        return f"""
+def test_yield_{name}():
+    gen = {name}()
+    first = next(gen)
+    assert first == <expected_yield_value>
+""".strip()
+
+    def raise_tmpl(self, exc="Exception"):
+        return f"""
+def test_raise_{exc.lower()}():
+    import pytest
+    with pytest.raises({exc}):
+        <function>(<input_triggering_exception>)
+""".strip()
+
+    # -------------------------
+    # Corrected keyword templates
+    # -------------------------
+
+    def assert_tmpl(self, line=0):
+        return f"""
+def test_assert_condition_line_{line}():
+    result = <function>(<input>)
+    assert result == <expected_condition>
+""".strip()
+
+    def for_tmpl(self, line=0):
+        return f"""
+def test_for_loop_line_{line}():
+    results = []
+    for item in <iterable>:
+        results.append(<function>(item))
+    assert results == <expected_results>
+""".strip()
+
+    def with_tmpl(self, line=0):
+        return f"""
+def test_with_context_line_{line}():
+    with <context_manager> as ctx:
+        result = <function_under_context>()
+    assert result == <expected_value>
+""".strip()
+
+    # -------------------------
+    # Newly added keyword templates
+    # -------------------------
+
+    def async_tmpl(self, name="async_function"):
+        return f"""
+import pytest
+import asyncio
+
+@pytest.mark.asyncio
+async def test_async_{name}():
+    result = await {name}(<input>)
+    assert result == <expected_output>
+""".strip()
+
+    def await_tmpl(self, line=0):
+        return f"""
+import pytest
+import asyncio
+
+@pytest.mark.asyncio
+async def test_await_line_{line}():
+    result = await <async_function>(<input>)
+    assert result == <expected_value>
+""".strip()
+
+    def lambda_tmpl(self, line=0):
+        return f"""
+def test_lambda_line_{line}():
+    fn = <lambda_expression>
+    result = fn(<input>)
+    assert result == <expected_output>
+""".strip()
+
+    def abc_tmpl(self, name="MyABC"):
+        return f"""
+from abc import ABC, abstractmethod
+
+def test_abc_{name.lower()}():
+    class _Concrete{name}({name}):
+        @abstractmethod
+        def required_method(self):
+            return <expected_value>
+
+    obj = _Concrete{name}()
+    result = obj.required_method()
+    assert result == <expected_value>
+""".strip()
+
+```
+
 ### Architecture
 ```
                                ┌──────────────────────────────┐
