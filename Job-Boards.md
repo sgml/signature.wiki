@@ -275,7 +275,59 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 | Legal Counsel           | Advisor                               | Contract drafting, compliance checks automated | Cannot access privileged client information | Cannot preserve attorney‑client secrets |
 | Accountant              | Treasurer                             | Bookkeeping, ledger reconciliation, reporting automated | Cannot process private financial records | Cannot secure confidential budgets or donor lists |
 
-### Manager
+## Systems Engineer
+```
++-------------------------------------------------------------------------------------------+
+| CROSS‑ORGANIZATIONAL COLLABORATIONS                                                       |
+|     --> secure API boundary agreements; shared threat models; federated CI/CD hardening   |
++-------------------------------------------------------------------------------------------+
+| BUILDING CONSENSUS AMONG DIVERSE TECHNICAL TEAMS                                          |
+|     --> unified secure‑coding standards; cross‑team lint/type policies; reproducible envs |
++-------------------------------------------------------------------------------------------+
+| MENTORING AND DEVELOPING STAFF IN SYSTEMS ENGINEERING                                     |
+|     --> training on secure design patterns; cost‑aware design reviews; dependency hygiene |
++-------------------------------------------------------------------------------------------+
+| LONG‑RANGE PLANNING                                                                       |
+|     --> multi‑year infrastructure support roadmap; deprecation strategy; supply‑chain     |
+|         security lifecycle                                                                 |
++-------------------------------------------------------------------------------------------+
+| IDENTIFY AND DRIVE OPPORTUNITIES FOR INNOVATION                                           |
+|     --> automation of security scanning; cost‑saving refactors; performance‑driven        |
+|         architectural simplifications                                                      |
++-------------------------------------------------------------------------------------------+
+| REQUIREMENTS MANAGEMENT IN COMPLEX, MULTIDISCIPLINARY PROGRAMS                            |
+|     --> formalized security requirements; reproducible build constraints; deterministic   |
+|         packaging and deployment                                                           |
++-------------------------------------------------------------------------------------------+
+| ABILITY TO MEET DEADLINES                                                                 |
+|     --> predictable release cadence; automated regression suites; CI‑gated security tests |
++-------------------------------------------------------------------------------------------+
+| DEFINING MODELING STRATEGIES                                                              |
+|     --> threat‑model frameworks; cost‑risk tradeoff models; architecture decision records |
++-------------------------------------------------------------------------------------------+
+| EXPERIENCE DEVELOPING AND MAINTAINING SYSTEM MODELS                                       |
+|     --> dependency graphs; attack‑surface models; cost‑per‑module ownership maps          |
++-------------------------------------------------------------------------------------------+
+| GUIDING MODEL ARCHITECTURE                                                                |
+|     --> secure module boundaries; minimal‑surface APIs; cost‑efficient layering patterns  |
++-------------------------------------------------------------------------------------------+
+| INTEGRATION WITH BROADER DIGITAL ENGINEERING ECOSYSTEM                                    |
+|     --> SBOM pipelines; reproducible builds; artifact signing; cross‑toolchain security   |
++-------------------------------------------------------------------------------------------+
+| INDEPENDENT JUDGEMENT IN SYSTEMS ENGINEERING METHODS AND TECHNIQUES                       |
+|     --> choosing secure frameworks; rejecting unsafe patterns; cost‑aware runtime choices |
++-------------------------------------------------------------------------------------------+
+| SCHEDULING, COST ESTIMATING, ANALYZING AND MANAGING BUDGETS                               |
+|     --> cloud‑cost modeling for Python services; dependency‑cost audits; CI resource      |
+|         optimization                                                                       |
++-------------------------------------------------------------------------------------------+
+| REQUIREMENTS, DESIGNS, FUNCTIONS, FAILURE MECHANISMS, RISKS, ASSESSMENTS, VERIFICATIONS   |
+|     --> end‑to‑end secure SDLC; failure‑mode analysis; risk‑driven test coverage;         |
+|         verification pipelines                                                             |
++-------------------------------------------------------------------------------------------+
+```
+
+## Manager
 * membership database manager
 >Working remotely, small misunderstandings quickly grow into bigger problems. In distributed development teams managers must pay attention to communication practices
 * influence key decisions on architecture
