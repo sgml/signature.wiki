@@ -562,6 +562,7 @@ Jay Electronica - Act II: The Patents of Nobility
 1995. Friday Soundtrack
 1995. Me Against the World
 1995. The Best of Breed
+1995. New Jersey Drive, Vol. 1
 1996. All Eyes On Me
 1996. 7 Day Theory
 1996. Lost Boyz - Legal Drug Money
