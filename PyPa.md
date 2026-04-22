@@ -1781,6 +1781,14 @@ def test_import_{module}():
     assert {module} is not None
 """.strip()
 
+    def dunder_import_tmpl(self, module="module"):
+        return f"""
+def test_dunder_import_{module}():
+    mod = __import__("{module}")
+    assert mod is not None
+    assert hasattr(mod, "__dict__")
+""".strip()
+
     def if_tmpl(self, line=0):
         return f"""
 def test_if_branch_line_{line}():
