@@ -3658,10 +3658,119 @@ def session_scope(engine):
 | **Rust**        | Strict type enforcement at compile time         |
 | **Haskell**     | Strong type safety through functional programming |
 
-### Session Debugging
+#### Session Debugging
 * https://stackoverflow.com/questions/69307554/why-would-my-pytest-tests-hang-before-dropping-my-sqlalchemy-db
 
-### Runtime Debugging
+#### SQLAlchemy Linting
+```
+import ast
+from sqlalchemy import create_engine
+
+def validate_sqlalchemy_expression(expr):
+    engine = create_engine("sqlite://")
+    try:
+        compiled = expr.compile(engine)
+        return True, str(compiled)
+    except Exception as exc:
+        return False, str(exc)
+
+
+class ORMExtractor(ast.NodeVisitor):
+    """
+    Extracts SQLAlchemy ORM/Core expressions from source code.
+    Captures any assignment whose value is a function call.
+    """
+
+    def __init__(self):
+        self.expressions = []
+
+    def visit_Assign(self, node):
+        if isinstance(node.value, ast.Call):
+            self.expressions.append(node.value)
+        self.generic_visit(node)
+
+
+def dynamic_import_resolver(name: str):
+    """
+    Import a module or attribute using __import__.
+    Supports dotted paths like: models.user.User
+    """
+    parts = name.split(".")
+    module = __import__(parts[0])
+    obj = module
+
+    for part in parts[1:]:
+        obj = getattr(obj, part)
+
+    return obj
+
+
+def build_eval_env(model_modules):
+    """
+    Build an evaluation environment where model names resolve
+    through __import__ instead of globals().
+    """
+    env = {}
+
+    for alias, module_path in model_modules.items():
+        env[alias] = dynamic_import_resolver(module_path)
+
+    # SQLAlchemy functions must also be resolvable
+    from sqlalchemy import select
+    env["select"] = select
+
+    return env
+
+
+def extract_and_validate(filename, model_modules):
+    """
+    Parse a Python file, extract ORM expressions, evaluate them using
+    __import__-based model resolution, and validate them.
+    """
+
+    with open(filename, "r") as f:
+        source = f.read()
+
+    tree = ast.parse(source)
+    extractor = ORMExtractor()
+    extractor.visit(tree)
+
+    env = build_eval_env(model_modules)
+
+    results = []
+
+    for expr_node in extractor.expressions:
+        expr_src = ast.unparse(expr_node)
+
+        try:
+            expr_obj = eval(expr_src, env)
+            ok, info = validate_sqlalchemy_expression(expr_obj)
+            results.append((expr_src, ok, info))
+
+        except Exception as exc:
+            results.append((expr_src, False, str(exc)))
+
+    return results
+
+
+# --- Example usage ---
+if __name__ == "__main__":
+    # Map variable names in the source file to import paths
+    model_modules = {
+        "User": "models.user.User",
+        "Foo": "models.foo.Foo",
+    }
+
+    results = extract_and_validate("example.py", model_modules)
+
+    for expr_src, ok, info in results:
+        print("EXPRESSION:", expr_src)
+        print("VALID:", ok)
+        print("DETAIL:", info)
+        print()
+```
+
+### Jinja Idioms
 | Idiom | Example in Jinja Tests | Runtime / Compile Time | PEP URL |
 |-------|------------------------|------------------------|---------|
 | Duck typing / EAFP | Passing objects with only `__getitem__` or `__iter__` defined to simulate dict‑like behavior | Runtime | https://peps.python.org/pep-0020/ (EAFP principle in “Zen of Python”) |
