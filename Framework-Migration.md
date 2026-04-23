@@ -1720,6 +1720,33 @@ describe('QueryParamsService', () => {
 });
 ```
 
+## Java to Python
+```
+Python Feature Set
+        │
+        ├── contextvars
+        │       │
+        │       ├── Java ThreadLocal   (classic per-thread context)
+        │       │
+        │       └── Java ScopedValue   (Java 21+, structured concurrency context)
+        │
+        ├── generic built-in types
+        │       │
+        │       └── Java Generics
+        │              (List<T>, Map<K,V>, compile-time type parameters)
+        │
+        └── structural pattern matching
+                │
+                ├── Java instanceof pattern matching
+                │       (if (x instanceof String s) ...)
+                │
+                ├── Java switch pattern matching
+                │       (case String s -> ...)
+                │
+                └── Java record patterns
+                        (case Point(int x, int y) -> ...)
+```
+
 ## React to Vue
 * https://dev.to/nikhilverma/switching-from-react-to-vue-heres-what-to-expect-5i8
 
