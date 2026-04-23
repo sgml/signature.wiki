@@ -1,5 +1,5 @@
 ## Git Stash Local Branch Workflow
-* Create one branch from another
+* Create one branch from another using `git fetch --verbose`
 * Make code changes and commit
 * Create a third branch from the original
 * Patch a subset of the changes from the second branch
