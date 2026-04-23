@@ -1,3 +1,12 @@
+## Git Stash Local Branch Workflow
+* Create one branch from another
+* Make code changes and commit
+* Create a third branch from the original
+* Patch a subset of the changes from the second branch
+* Run tests
+* Fix code
+* Repeat running tests and fixing code
+
 ## MVC Workflow for parallel develop
 ```
 =====================================================================
