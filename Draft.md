@@ -150,6 +150,7 @@ Being able to double check the calculations by clicking the scores and seeing th
 * **Ivica Zubac**
 * **Walker Kessler**
 * **Steven Adams**
+* **Isaiah Hartenstein**
 
 * Kyle Filipowski
 * Guerschon Yabusele
