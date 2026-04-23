@@ -435,6 +435,9 @@ https://secure.rec1.com/CA/patterson-ca-parks-recreation/catalog
 
 https://library.livermoreca.gov/Home/Components/News/News/1333/3895
 
+## Academic Organizations
+* https://academicdecathlon.org/
+
 ## Community Services / Community Center / Pet Adoption
 * https://www.afscme.org/local/california
 * https://www.pattersonca.gov/218/Recreation-Community-Services
