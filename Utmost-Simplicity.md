@@ -3091,7 +3091,10 @@ Given a school-issued Chromebook with no browser extensions, Google Apps Scripts
 * https://www.linkedin.com/help/linkedin/answer/a6245087
 
 ## Simplest Authentication
-* SMS+OTP
+* FTP + AUTH TLS + ephemeral credentials
+* FTP + RFC 2228 AUTH/ADAT + Ephemeral PAKE (SRP or SPAKE2)
+* Server holds a public key (no secret, so no persistence risk); Client proves possession of the private key by signing a challenge; Transport can be raw TCP, SMTP, Unix socket, serial, etc.
+
 * htpasswd+bcrypt: https://httpd.apache.org/docs/2.4/misc/password_encryptions.html
 * SQLite user-auth extension: https://www.sqlite.org/src/doc/trunk/ext/userauth/user-auth.txt
 * SQLite AltHTTP daemon: https://sqlite.org/althttpd/doc/trunk/althttpd.md
