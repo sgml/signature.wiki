@@ -1665,6 +1665,7 @@ Review design frameworks and methodologies
 * Accounting (financial services)
 * Finance (insurance agent / financial advisor)
 * Economics (day trader)
+* Kinesiology (Strength and Conditioning Coach, Certified Personal Trainer)
 * Photography (Commercial photography)
 * Architecture 
 * Entrepreneurship (educational services)
