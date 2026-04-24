@@ -1663,7 +1663,8 @@ Review design frameworks and methodologies
 
 ## BS
 * Accounting (financial services)
-* Finance (day trader)
+* Finance (insurance agent / financial advisor)
+* Economics (day trader)
 * Photography (Commercial photography)
 * Architecture 
 * Entrepreneurship (educational services)
@@ -1675,8 +1676,9 @@ Review design frameworks and methodologies
 * Occupational therapy - defensive-driving.com
 * Radiologic technology
 * Public relations - trapital.co
-* Criminal justice - private investigator
-* Psychology - behavior technician
+* Criminal justice - Private Investigator
+* Psychology - Peer Support Specialist
+* Biology - Biomedical Technician / Veterinary Technician 
 
 ## Nothing
 * Book Scanner (digital preservation)
