@@ -2145,6 +2145,14 @@ https://docs.oracle.com/javase/8/docs/technotes/guides/troubleshoot/envvars002.h
 https://www.salesforce.com/blog/2014/03/5-closing-techniques-that-are-obsolete-gp.html
 https://www.salesforce.com/blog/2014/12/traditional-sales-obsolete-shift-consultative-selling-gp.html
 
+## Mac OS 9
+
+https://www.macintoshrepository.org/articles/660-set-up-mac-os-9-2-2-under-utm-on-a-modern-mac-with-file-sharing-through-ftp
+
+https://youtu.be/ZDz8r19YpP8?si=-4lut0Nk2IBKaT4q
+
+https://youtu.be/ZDz8r19YpP8?si=-4lut0Nk2IBKaT4q
+
 ## Windows Batch
 Stop Cortana
 <pre>
