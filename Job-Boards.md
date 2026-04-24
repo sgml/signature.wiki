@@ -1663,6 +1663,7 @@ Review design frameworks and methodologies
 
 ## BS
 * Accounting (financial services)
+* Finance (day trader)
 * Photography (Commercial photography)
 * Architecture 
 * Entrepreneurship (educational services)
@@ -2118,6 +2119,7 @@ Configuration file generators produce config files based on user selections, tog
 * https://losangeles.craigslist.org/search/los-angeles-ca/jjj?query=diagram%20wiring&search_distance=100
 * https://stockton.craigslist.org/search/stockton-ca/bbb?query=quickbooks&search_distance=50
 * https://www.linkedin.com/jobs/search/?f_SB2=9&f_WT=2&keywords=quickbooks
+* https://www.linkedin.com/jobs/search-results/?keywords=%22industrial%20design%22%20playstation
 * https://sacramento.craigslist.org/search/jjj?query=probate
 * https://sfbay.craigslist.org/search/ggg?query=audio
 * https://www.upwork.com/freelance-jobs/e-pub-formatting/
