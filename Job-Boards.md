@@ -1074,6 +1074,7 @@ footer:
 ## Network Engineer
 * https://www.linkedin.com/jobs/search/?keywords=snmp
 * https://www.linkedin.com/jobs/search/?keywords=ccna
+* https://www.linkedin.com/jobs/search-results/?keywords=ccna&geoId=105684438&distance=5.0
 
 ### Relevant Certifications for Network Testing
 
