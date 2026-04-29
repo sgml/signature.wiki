@@ -5838,7 +5838,6 @@ pylintn() {
 `poetry run pytest`
 
 ### Using ABC in lieu of monkeypatching
-
 ```
 # csv_to_sqlite_abc.py
 
@@ -5853,30 +5852,56 @@ compensate for tightly coupled code.
 Exact substitution mapping:
 
 1. pytest monkeypatch  →  ABC subclass override
-   - Instead of monkeypatching sqlite3.connect, pandas.read_csv, or internal
-     helpers, tests override the abstract methods directly.
-   - This eliminates monkeypatch brittleness and makes tests deterministic.
-
-2. pytest fixture-based dependency injection  →  ABC injection boundary
-   - Normally pytest fixtures are used to inject fake DB connections, fake
-     CSV readers, or fake DataFrames.
-   - With an ABC, tests create a FakeLoader subclass and override only the
-     methods they need. No pytest fixtures required.
-
-3. pytest mock.patch for filesystem or DB I/O  →  ABC method override
-   - Instead of mocking file reads, SQLite writes, or pandas.to_sql,
-     tests override import_csv_to_sqlite() or create_table_from_dataframe()
-     to bypass real I/O entirely.
-
+2. pytest DI fixtures  →  ABC injection boundary
+3. pytest mock.patch for I/O  →  ABC method override
 4. pytest plugin-style indirection  →  ABC abstract methods
-   - Abstract methods become the stable hook points that plugins or tests
-     would otherwise need pytest-level indirection to intercept.
 
 Summary:
 pytest monkeypatch                → replaced by ABC subclass overrides
 pytest DI fixtures                → replaced by ABC injection boundary
 pytest mock.patch for I/O         → replaced by ABC method overrides
 pytest plugin-style indirection   → replaced by ABC abstract methods
+"""
+
+"""
+BLOCK COMMENT: HOW ABC REMOVES THE NEED FOR DEPENDENCY INJECTION
+
+Traditional dependency injection (DI) frameworks or patterns are used when
+functions or classes have hard-coded dependencies that must be replaced in
+tests. DI introduces factories, providers, containers, or constructor
+injection to supply alternate implementations.
+
+Using an ABC eliminates the need for DI entirely because:
+
+1. The ABC *is* the dependency boundary.
+   - Instead of injecting dependencies, tests subclass the ABC and override
+     only the methods they need. No container, no wiring, no factories.
+
+2. Each abstract method is a natural injection point.
+   - DI frameworks create injection points artificially.
+   - ABCs provide them structurally and natively.
+
+3. No constructor injection is required.
+   - DI would normally require passing fake DB connections, fake CSV readers,
+     or fake type inference logic into the constructor.
+   - With an ABC, tests override the method that uses the dependency instead
+     of injecting the dependency itself.
+
+4. No service locator or container is needed.
+   - DI containers resolve dependencies at runtime.
+   - ABC subclassing resolves dependencies at definition time.
+
+5. The concrete implementation becomes optional.
+   - DI tries to decouple code from concrete implementations.
+   - ABCs enforce decoupling by design: the concrete class is never required
+     for testing.
+
+Summary:
+DI container → unnecessary
+DI constructor injection → unnecessary
+DI provider/factory → unnecessary
+DI service locator → unnecessary
+ABC subclass override → sufficient for all test seams
 """
 
 import sqlite3
@@ -5941,7 +5966,7 @@ class CSVToSQLite(CSVToSQLiteBase):
             columns.append(f'"{col}" {col_type}')
 
         ddl = (
-            f'CREATE TABLE IF NOT EXISTS "{table_name}" (\n'
+            f'CREATE TABLE IF NOT EXISTS "{table_name}" (\n"
             + "    " + ",\n    ".join(columns)
             + "\n);"
         )
