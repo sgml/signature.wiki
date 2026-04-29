@@ -5836,3 +5836,138 @@ pylintn() {
 `coverage run -m pytest`
 
 `poetry run pytest`
+
+### Using ABC in lieu of monkeypatching
+
+```
+# csv_to_sqlite_abc.py
+
+"""
+BLOCK COMMENT: HOW ABC REPLACES PARTS OF PYTEST
+
+This module uses an Abstract Base Class (ABC) to introduce explicit seams
+for testability. The ABC does NOT replace pytest itself; pytest still runs
+the tests. What the ABC replaces are pytest mechanisms that normally
+compensate for tightly coupled code.
+
+Exact substitution mapping:
+
+1. pytest monkeypatch  →  ABC subclass override
+   - Instead of monkeypatching sqlite3.connect, pandas.read_csv, or internal
+     helpers, tests override the abstract methods directly.
+   - This eliminates monkeypatch brittleness and makes tests deterministic.
+
+2. pytest fixture-based dependency injection  →  ABC injection boundary
+   - Normally pytest fixtures are used to inject fake DB connections, fake
+     CSV readers, or fake DataFrames.
+   - With an ABC, tests create a FakeLoader subclass and override only the
+     methods they need. No pytest fixtures required.
+
+3. pytest mock.patch for filesystem or DB I/O  →  ABC method override
+   - Instead of mocking file reads, SQLite writes, or pandas.to_sql,
+     tests override import_csv_to_sqlite() or create_table_from_dataframe()
+     to bypass real I/O entirely.
+
+4. pytest plugin-style indirection  →  ABC abstract methods
+   - Abstract methods become the stable hook points that plugins or tests
+     would otherwise need pytest-level indirection to intercept.
+
+Summary:
+pytest monkeypatch                → replaced by ABC subclass overrides
+pytest DI fixtures                → replaced by ABC injection boundary
+pytest mock.patch for I/O         → replaced by ABC method overrides
+pytest plugin-style indirection   → replaced by ABC abstract methods
+"""
+
+import sqlite3
+import pandas as pd
+from pathlib import Path
+from abc import ABC, abstractmethod
+
+
+class CSVToSQLiteBase(ABC):
+    """
+    Abstract base class defining the contract for CSV→SQLite loaders.
+
+    TESTABILITY BENEFITS:
+    - Tests can substitute a fake or stub implementation without touching real I/O.
+    - Each abstract method becomes a seam where mocks can be injected.
+    - Enforces consistent behavior across multiple loader implementations.
+    """
+
+    @abstractmethod
+    def infer_sqlite_type(self, series: pd.Series) -> str:
+        """
+        TESTABILITY:
+        - Allows unit tests to override type inference logic independently.
+        - Makes type inference testable without requiring a database.
+        """
+        pass
+
+    @abstractmethod
+    def create_table_from_dataframe(self, df: pd.DataFrame, table_name: str, conn: sqlite3.Connection):
+        """
+        TESTABILITY:
+        - Enables mocking the DB connection to verify generated DDL.
+        - Prevents tests from needing a real SQLite file.
+        """
+        pass
+
+    @abstractmethod
+    def import_csv_to_sqlite(self, csv_path: str, sqlite_path: str, table_name: str):
+        """
+        TESTABILITY:
+        - Allows end‑to‑end behavior to be tested with in‑memory SQLite or mocks.
+        - Lets tests override CSV reading or DB writing independently.
+        """
+        pass
+
+
+class CSVToSQLite(CSVToSQLiteBase):
+
+    def infer_sqlite_type(self, series: pd.Series) -> str:
+        if pd.api.types.is_integer_dtype(series):
+            return "INTEGER"
+        if pd.api.types.is_float_dtype(series):
+            return "REAL"
+        if pd.api.types.is_bool_dtype(series):
+            return "INTEGER"
+        return "TEXT"
+
+    def create_table_from_dataframe(self, df: pd.DataFrame, table_name: str, conn: sqlite3.Connection):
+        columns = []
+        for col in df.columns:
+            col_type = self.infer_sqlite_type(df[col])
+            columns.append(f'"{col}" {col_type}')
+
+        ddl = (
+            f'CREATE TABLE IF NOT EXISTS "{table_name}" (\n'
+            + "    " + ",\n    ".join(columns)
+            + "\n);"
+        )
+
+        cur = conn.cursor()
+        cur.execute(ddl)
+        conn.commit()
+
+    def import_csv_to_sqlite(self, csv_path: str, sqlite_path: str, table_name: str):
+        csv_path = Path(csv_path)
+        sqlite_path = Path(sqlite_path)
+
+        df = pd.read_csv(csv_path)
+        conn = sqlite3.connect(sqlite_path)
+
+        self.create_table_from_dataframe(df, table_name, conn)
+        df.to_sql(table_name, conn, if_exists="append", index=False)
+
+        conn.close()
+
+
+if __name__ == "__main__":
+    loader = CSVToSQLite()
+    loader.import_csv_to_sqlite(
+        csv_path="input.csv",
+        sqlite_path="output.db",
+        table_name="my_table"
+    )
+```
