@@ -133,6 +133,7 @@ Here are some security robustness specifications from various standard organizat
 * https://clearcode.cc/blog/intelligent-tracking-prevention/
 * https://moz.com/blog/machine-learning-and-link-spam-my-brush-with-insanity
 * https://blog.acolyer.org/2019/07/08/software-engineering-for-machine-learning/
+* https://publishedtodeath.blogspot.com/
 
 ## OTP
 
