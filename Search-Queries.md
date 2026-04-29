@@ -1,5 +1,6 @@
 ``Author + Glossary + Philosophy + Comparison + Diagram + Example
 
+
 ## Bible
 
 https://biblehub.net/search.php?q=guard+heart
@@ -23,6 +24,10 @@ okta sailpoint cyberark cve cves
 intel site:cloudfront.net -threads -notebookcheck -inet.temphost.net
 
 https://www.youtube.com/results?search_query=second+wind+cold+take
+
+## Country History
+
+alrihla site:pk -facebook -tiktok -youtube -wikipedia
 
 ## Amazon
 
