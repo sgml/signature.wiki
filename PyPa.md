@@ -5996,3 +5996,70 @@ if __name__ == "__main__":
         table_name="my_table"
     )
 ```
+
+### Pattern Matching in lieu of injector binding
+```
+"""
+BLOCK COMMENT: HOW PYTHON 3.10 PATTERN MATCHING FURTHER DECOUPLES CODE
+FROM THE INJECTOR MODULE
+
+Python 3.10 structural pattern matching (`match` / `case`) provides a
+compile‑time, language‑level dispatch mechanism. This eliminates the need
+for Injector-based runtime dispatch, factories, or provider lookups.
+
+Injector-based dispatch:
+- Requires binding keys, providers, modules, and runtime resolution.
+- Couples code to the Injector container and its configuration.
+- Introduces failure modes: missing bindings, incorrect scopes, provider drift.
+
+Pattern matching-based dispatch:
+- Uses pure Python syntax; no container, no bindings, no providers.
+- Dispatch is explicit, local, and statically visible.
+- No runtime lookup, no DI graph, no external configuration.
+
+Example conceptual comparison:
+
+    # Injector-style (runtime, container-coupled)
+    handler = injector.get(HandlerInterface)
+    handler.handle(event)
+
+    # Pattern matching (compile-time, container-free)
+    match event:
+        case {"type": "create", "payload": p}:
+            handle_create(p)
+        case {"type": "update", "payload": p}:
+            handle_update(p)
+        case _:
+            handle_default(event)
+
+Benefits of pattern matching for decoupling:
+
+1. Removes dependency on Injector’s runtime graph.
+   - No need for injector.get(), no provider lookup, no module wiring.
+
+2. Eliminates DI configuration drift.
+   - Pattern matching is local and explicit; DI bindings are global and fragile.
+
+3. Reduces brittleness in both tests and runtime code.
+   - Tests do not need Injector containers, fake providers, or DI scaffolding.
+   - Runtime code does not depend on external wiring or binding order.
+
+4. Makes control flow visible and deterministic.
+   - Injector hides dispatch behind configuration.
+   - Pattern matching exposes dispatch directly in the code.
+
+5. Replaces polymorphic DI with structural dispatch.
+   - Instead of injecting different handler classes, pattern matching selects
+     behavior based on data shape, not DI configuration.
+
+6. Enables pure-ABC design without DI.
+   - ABC defines the behavioral contract.
+   - Pattern matching defines the dispatch logic.
+   - No Injector module required anywhere.
+
+Summary:
+Injector-based dispatch → runtime, container-coupled, brittle
+Pattern matching dispatch → compile-time, container-free, explicit
+ABC + pattern matching → maximum decoupling, minimum configuration
+"""
+```
