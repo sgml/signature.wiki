@@ -127,6 +127,14 @@ https://lucasconstantino.github.io/graphiql-online/
 
 https://graphiql.github.io/
 
+https://github.com/graphql-python/flask-graphql/blob/master/tests/test_graphqlview.py#L440
+
+https://github.com/graphql-python/flask-graphql/blob/master/tests/test_graphiqlview.py#L37
+
+https://github.com/graphql-python/graphql-server/commits/main/src/tests/http/test_graphql_ide.py
+
+https://github.com/hasura/graphql-serverless/blob/master/aws-python/graphene-sqlalchemy/main.py
+
 https://blog.logrocket.com/graphql-variables-in-simple-terms/
 
 https://github.com/graphql/graphiql/issues/72
