@@ -1502,6 +1502,7 @@ Keywords
 * site:linkedin.com 501(c)(3) civicrm
 * +civicrm hiring site:com -linkedin -london -uk -wordpress -ziprecruiter -reddit -quora  -facebook -salesforce
 * dbt fivetrans "non-profit organizations" site:linkedin.com
+* https://jobs.philanthropy.com/jobs/working-from-home/?Keywords=infrastructure#browsing
 * crm ranking hubspot salesforce civicrm blackbaud free license open-source
 * flask fastapi postgresql site:www.linkedin.com "data engineer" hiring united develop
 * grief orphan propublica revenue
