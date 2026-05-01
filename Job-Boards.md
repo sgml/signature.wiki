@@ -92,6 +92,7 @@ Feb 2020 - Sep 2024  4 yrs 8 mos
 * Websphere
 * SPARQL
 * Neo4j
+* Playwright
 * cPanel
 * Filemaker
 * Clojure
@@ -891,6 +892,11 @@ footer:
 * https://careers.microsoft.com/professionals/us/en/search-results?keywords=dita
 * https://www.linkedin.com/jobs/search/?keywords=framemaker%20dita%20remote
 * https://writing.stackexchange.com/questions/16210/any-advice-on-how-to-learn-dita-for-technical-writing
+
+## Quality Assurance
+* https://www.linkedin.com/jobs/search-results/?currentJobId=4395969974&keywords=playwright
+* https://nuljobsnetwork.com/jobs?keywords=playwright
+* https://scionstaffing.com/search-jobs/?freetext=quality&employmentType=&onSite=Remote
 
 ## Tech Evangelist
 * https://en.wikipedia.org/wiki/Category:Technology_evangelists
