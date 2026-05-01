@@ -835,6 +835,8 @@ Jay Electronica - Act II: The Patents of Nobility
 2025. Godfather of Harlem: Season 4 Soundtrack
 2025. Erick Sermon - Dynamic Duos
 2025. Big Krit - Dedicated To Cadalee Biarritz Vol. 1
+2025. Mos Def - Money
+2026. Mos Def - Forensics
 
 ### Most Consistent
 * E-40
