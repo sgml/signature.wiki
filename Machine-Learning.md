@@ -1,3 +1,343 @@
+## Timeline
+```
++--------------------------------------------------------------------------------+
+| RDF 1.0                                                                        |
+| Pierre-Antoine Champin (Université de Lyon / LIRIS)                            |
+| Niklas Lindström (Independent / W3C contributor)                               |
+| Guus Schreiber (Vrije Universiteit Amsterdam)                                  |
+| Yves Raimond (BBC Research)                                                    |
+| Frank Manola (MITRE Corporation)                                               |
+| Eric Miller (W3C Semantic Web Activity Lead)                                   |
+| Brian McBride (HP Labs)                                                        |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| SPARQL 1.0                                                                     |
+| Eric Prud’hommeaux (W3C)                                                       |
+| Andy Seaborne (HP Labs)                                                        |
+| Steve Harris (Garlik)                                                          |
+| Lee Feigenbaum (Cambridge Semantics)                                           |
+| Kendall Grant Clark (Clark & Parsia)                                           |
+| Elias Torres (IBM)                                                             |
+| Gregory Williams (RPI)                                                         |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| SPARQL 1.1                                                                     |
+| Eric Prud’hommeaux (W3C)                                                       |
+| Andy Seaborne (HP Labs)                                                        |
+| Steve Harris (Garlik)                                                          |
+| Gregory Williams (RPI)                                                         |
+| Thomas Pellissier Tanon (Wikimedia Foundation)                                 |
+| Lee Feigenbaum (Cambridge Semantics)                                           |
+| Kendall Grant Clark (Clark & Parsia)                                           |
+| Elias Torres (IBM)                                                             |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| SHACL                                                                         |
+| Holger Knublauch (TopQuadrant)                                                 |
+| Dimitris Kontokostas (Leipzig University)                                      |
+| Thomas Bergwinkl (Independent)                                                 |
+| Yousouf Taghzouti (TopQuadrant)                                                |
+| Jesse Wright (TopQuadrant)                                                     |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Jena / ARQ                                                                     |
+| Andy Seaborne (HP Labs)                                                        |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Blazegraph                                                                     |
+| SYSTAP Engineering Team                                                        |
+| Bryan Thompson (SYSTAP)                                                        |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Wikidata Query Service                                                         |
+| Wikimedia Foundation & Wikidata Community (Wikimedia Foundation)               |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Virtuoso                                                                       |
+| Kingsley Idehen (OpenLink Software, Founder/CEO/CTO)                           |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Stardog                                                                        |
+| Kendall Clark (Stardog / Clark & Parsia)                                       |
+| Mike Grove (Stardog)                                                           |
+| Evren Sirin (Stardog)                                                          |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| GraphDB                                                                        |
+| Vassil Momtchev (Ontotext CTO)                                                 |
+| Ontotext Engineering Team                                                      |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Amazon Neptune                                                                 |
+| Eric Prud’hommeaux (W3C)                                                       |
+| Andy Seaborne (HP Labs)                                                        |
+| Steve Harris (Garlik)                                                          |
+| Ruben Taelman (Ghent University)                                               |
+| Gregory Williams (RPI)                                                         |
+| Thomas Pellissier Tanon (Wikimedia Foundation)                                 |
+| Lee Feigenbaum (Cambridge Semantics)                                           |
+| Kendall Grant Clark (Clark & Parsia)                                           |
+| Elias Torres (IBM)                                                             |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Neptune Streams                                                                |
+| Eric Prud’hommeaux (W3C)                                                       |
+| Andy Seaborne (HP Labs)                                                        |
+| Steve Harris (Garlik)                                                          |
+| Ruben Taelman (Ghent University)                                               |
+| Gregory Williams (RPI)                                                         |
+| Thomas Pellissier Tanon (Wikimedia Foundation)                                 |
+| Lee Feigenbaum (Cambridge Semantics)                                           |
+| Kendall Grant Clark (Clark & Parsia)                                           |
+| Elias Torres (IBM)                                                             |
++--------------------------------------------------------------------------------+
+```
+
+```
++--------------------------------------------------------------------------------+
+| Lucene                                                                         |
+| Doug Cutting (Xerox PARC)                                                      |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Solr                                                                           |
+| Yonik Seeley (CNET)                                                            |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| SolrCloud                                                                      |
+| Mark Miller (Lucidworks)                                                       |
+| Yonik Seeley (CNET / Lucidworks)                                               |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Elasticsearch                                                                  |
+| Shay Banon (Independent)                                                       |
+| Uri Boness (Elastic)                                                           |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Kibana                                                                         |
+| Rashid Khan (Independent → Elastic)                                            |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Logstash                                                                       |
+| Jordan Sissel (Independent → Elastic)                                          |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Beats Agents                                                                   |
+| Monica Sarbu (Packetbeat Founder)                                              |
+| Tudor Golubenco (Packetbeat Co‑Founder)                                        |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| OpenSearch                                                                     |
+| OpenSearch Engineering Team                                                    |
+| (Amazon + Community Contributors)                                              |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| OpenSearch k‑NN / Vector Search                                                |
+| OpenSearch Engineering Team                                                    |
+| (Amazon + Community Contributors)                                              |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| HNSW                                                                           |
+| Yury Malkov (Yandex)                                                           |
+| Dmitry Yashunin (Yandex)                                                       |
++--------------------------------------------------------------------------------+
+```
+
+```
++--------------------------------------------------------------------------------+
+| Word2Vec                                                                       |
+| Tomas Mikolov (Google)                                                         |
+| Kai Chen (Google)                                                              |
+| Greg Corrado (Google)                                                          |
+| Ilya Sutskever (Google)                                                        |
+| Jeff Dean (Google)                                                             |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| BERT                                                                           |
+| Jacob Devlin (Google)                                                          |
+| Ming-Wei Chang (Google)                                                        |
+| Kenton Lee (Google)                                                            |
+| Kristina Toutanova (Google)                                                    |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Sentence-BERT                                                                  |
+| Nils Reimers (UKP Lab, TU Darmstadt)                                           |
+| Iryna Gurevych (UKP Lab, TU Darmstadt)                                         |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Universal Sentence Encoder                                                      |
+| Tomas Mikolov (Google)                                                         |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| DPR / ColBERT                                                                  |
+| Tomas Mikolov (Google)                                                         |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| FAISS                                                                          |
+| Matthijs Douze (Facebook AI Research)                                          |
+| Alexandr Guzhva (Facebook AI Research)                                         |
+| Chengqi Deng (Facebook AI Research)                                            |
+| Jeff Johnson (Facebook AI Research)                                            |
+| Gergely Szilvasy (Facebook AI Research)                                        |
+| Pierre-Emmanuel Mazaré (Facebook AI Research)                                  |
+| Maria Lomeli (Facebook AI Research)                                            |
+| Lucas Hosseini (Facebook AI Research)                                          |
+| Hervé Jégou (Facebook AI Research)                                             |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Pinecone                                                                       |
+| Edo Liberty (Yahoo → Amazon → Pinecone Founder)                                |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Milvus                                                                         |
+| Zilliz Engineering Team                                                        |
+| (Zilliz Vector Database Division)                                              |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Chroma                                                                         |
+| ChromaDB Engineering Team                                                      |
+| (ChromaDB Vector Store Division)                                               |
++--------------------------------------------------------------------------------+
+```
+
+```
++--------------------------------------------------------------------------------+
+| Hybrid Semantic Retrieval                                                      |
+| RDF/SPARQL/SHACL Authors (W3C, HP Labs, Garlik, IBM, Cambridge Semantics,      |
+| Wikimedia Foundation, Ghent University, RPI, TopQuadrant, BBC Research, MITRE, |
+| HP Labs, Vrije Universiteit Amsterdam, Université de Lyon / LIRIS)             |
+| Neural Embedding Authors (Google, Facebook AI Research, UKP Lab, Yandex)       |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Neural-Symbolic Retrieval                                                      |
+| Combined Contributions from:                                                   |
+| Semantic Web Researchers (W3C, HP Labs, Garlik, IBM, Cambridge Semantics,      |
+| Wikimedia Foundation, Ghent University, RPI, TopQuadrant, BBC Research, MITRE) |
+| Vector Search Researchers (Google, Facebook AI Research, Yandex, Pinecone,     |
+| Zilliz, ChromaDB)                                                              |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Vector-Augmented SPARQL                                                        |
+| SPARQL Authors (W3C, HP Labs, Garlik, IBM, Cambridge Semantics, Wikimedia      |
+| Foundation, Ghent University, RPI)                                             |
+| Vector Search Authors (Google, Facebook AI Research, Yandex, Pinecone, Zilliz, |
+| ChromaDB)                                                                      |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Embedding-Enhanced Knowledge Graphs                                            |
+| Knowledge Graph Contributors (W3C, HP Labs, Garlik, IBM, Cambridge Semantics,  |
+| Wikimedia Foundation, Ghent University, RPI, TopQuadrant, BBC Research, MITRE) |
+| Embedding Contributors (Google, Facebook AI Research, UKP Lab, Yandex)         |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Semantic Vector Stores                                                         |
+| Combined Engineering Teams                                                     |
+| (Neptune, Blazegraph, Virtuoso, Stardog, Ontotext, OpenSearch, Milvus, Chroma) |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Cross-Modal Retrieval                                                          |
+| Multimodal Embedding Authors (Google, Facebook AI Research, UKP Lab)           |
+| Semantic Web Authors (W3C, HP Labs, Garlik, IBM, Cambridge Semantics,          |
+| Wikimedia Foundation, Ghent University, RPI)                                   |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Knowledge Graph + LLM Integration                                              |
+| LLM Authors (Google, Facebook AI Research, UKP Lab, Yandex)                    |
+| KG Authors (W3C, HP Labs, Garlik, IBM, Cambridge Semantics, Wikimedia          |
+| Foundation, Ghent University, RPI, TopQuadrant, BBC Research, MITRE)           |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Retrieval-Augmented Generation (RAG)                                           |
+| Vector Search Authors (Google, Facebook AI Research, Yandex, Pinecone, Zilliz, |
+| ChromaDB)                                                                      |
+| Knowledge Graph Authors (W3C, HP Labs, Garlik, IBM, Cambridge Semantics,       |
+| Wikimedia Foundation, Ghent University, RPI, TopQuadrant, BBC Research, MITRE) |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Hybrid Indexing Systems                                                        |
+| Search Stack Authors (Xerox PARC, CNET, Lucidworks, Elastic, Packetbeat,       |
+| Amazon, OpenSearch Community)                                                  |
+| Vector Stack Authors (Google, Facebook AI Research, Yandex, Pinecone, Zilliz,  |
+| ChromaDB)                                                                      |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| End-to-End Semantic + Neural Pipelines                                         |
+| Combined Contributions from:                                                   |
+| Semantic Web (W3C, HP Labs, Garlik, IBM, Cambridge Semantics, Wikimedia        |
+| Foundation, Ghent University, RPI, TopQuadrant, BBC Research, MITRE)           |
+| Search/Indexing (Xerox PARC, CNET, Lucidworks, Elastic, Packetbeat, Amazon)    |
+| Vector/LLM (Google, Facebook AI Research, UKP Lab, Yandex, Pinecone, Zilliz)   |
++--------------------------------------------------------------------------------+
+```
+
+```
++--------------------------------------------------------------------------------+
+| Cross-Encoder Models                                                           |
+| Nils Reimers (UKP Lab, TU Darmstadt)                                           |
+| Iryna Gurevych (UKP Lab, TU Darmstadt)                                         |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Bi-Encoder Models                                                              |
+| Nils Reimers (UKP Lab, TU Darmstadt)                                           |
+| Iryna Gurevych (UKP Lab, TU Darmstadt)                                         |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Dual Encoder Retrieval                                                          |
+| Google Research Teams                                                           |
+| (Neural Retrieval Division)                                                     |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Contrastive Embedding Models                                                   |
+| Google Research Teams                                                           |
+| Facebook AI Research Teams                                                      |
++--------------------------------------------------------------------------------+
+.
++--------------------------------------------------------------------------------+
+| Dense Passage Retrieval                                                         |
+| Google Research Teams                                                           |
+| (Neural Retrieval Division)                                                     |
++--------------------------------------------------------------------------------+
+```
+
 >Data preprocessing involves gathering and cleaning data, which is essential for any machine learning task.
 
 > In new research accepted for publication in Chaos, they showed that improved predictions of chaotic systems like the Kuramoto-Sivashinsky equation become possible by hybridizing the data-driven, machine-learning approach and traditional model-based prediction. Ott sees this as a more likely avenue for improving weather prediction and similar efforts, since we don’t always have complete high-resolution data or perfect physical models. “What we should do is use the good knowledge that we have where we have it,” he said, “and if we have ignorance we should use the machine learning to fill in the gaps where the ignorance resides.”
