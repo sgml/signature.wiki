@@ -2168,6 +2168,17 @@ Format:2xx0xx000
 * https://github.com/forcedotcom/aura
 * https://help.salesforce.com/s/articleView?id=000389618&type=1
 
+### Deprecated Tools and their Maintainers
+| Tool / Package            | Type                         | EOL / Retirement Status                                      | U.S.-Based Salesforce Bloggers | Notes |
+|---------------------------|------------------------------|---------------------------------------------------------------|--------------------------------|-------|
+| NPSP (Nonprofit Success Pack) | Managed package              | No EOL announced, but no major new features                  | Judi Sohn (NPSP community), Beth Breisnes | Supported; innovation shifted to Nonprofit Cloud. |
+| ANT Migration Tool        | Java/Ant metadata deployer   | Retired as of Spring ’24                                     | Andrew Fawcett (Salesforce architect/blogger) | Still runs but unsupported; no updates. |
+| Bulk API v1               | API                          | Deprecated but not retired                                   | David Liu (SFDC99), Jen Lee | Still functional; Salesforce encourages v2. |
+| Workbench (Bulk support)  | Web tool                     | No EOL announced; low‑priority maintenance                   | Brian Kwong (“Salesforce Wizard”), Mike Gerholdt | Still works; not actively enhanced. |
+| Data Loader (Bulk support)| Desktop app (Java)           | Supported, but no major new features                         | Ben McCarthy (Salesforce Ben, U.S. contributor), Zachary Jeans | Maintenance‑only; stable but not strategic. |
+| Eclipse (Salesforce tooling) | IDE + plugins                | Force.com IDE retired; Eclipse‑based Salesforce tooling deprecated | Jeff Douglas (developer blogger), Matt Lacey | Salesforce ended support for Eclipse plugins. |
+| WSDLs (Enterprise / Partner SOAP) | SOAP integration schema | Supported but non‑strategic; no new features                 | Keir Bowden (U.S.-based technical blogger), Chris Peterson | SOAP/WSDL integrations stable but not the future. |
+
 ## Exporting
 * https://help.salesforce.com/s/articleView?id=000383962&type=1
 * https://help.salesforce.com/articleView?id=exporting_data.htm&type=5
