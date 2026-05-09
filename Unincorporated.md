@@ -744,6 +744,17 @@ Shared Models (Overlap Zone):
 
 ## Alternate Timeline: WWE as an Unincorporated League
 
+### 1940s – Trusts, Trustees, and Common Law Foundation
+- **Organizational Form:** Wrestling promotions organized as *unincorporated associations* governed by common law trust principles.
+- **Key Decision:** Capitol Wrestling promoters establish a **league trust**, placing all gate receipts, touring revenues, and promotional rights into a pooled fund.
+- **Trustees:** Senior promoters and referees act as trustees, administering the fund for the benefit of wrestlers, staff, and widows of deceased talent.
+- **Common Law Basis:** The league operates under **trust law** rather than corporate law, relying on fiduciary duties and equitable principles to resolve disputes.
+- **Consequences:**
+  - **Liability shield:** Wrestlers are beneficiaries, not shareholders, avoiding corporate liability.
+  - **Revenue distribution:** Trustees allocate stipends and pensions through trust instruments, setting precedent for later scholarship and welfare programs.
+  - **Governance:** Disputes resolved in equity courts under common law, not corporate litigation.
+  - **Legacy:** This trust‑based framework becomes the DNA of the league, informing every later development — from houseboat residencies in the 2030s to orphan and widow funds in the 2050s.
+
 ### 1950s – Capitol Wrestling Association
 - Organizational Form: Unincorporated promoter club
 - Key Decision: Jess McMahon & Toots Mondt keep operations informal under NWA
