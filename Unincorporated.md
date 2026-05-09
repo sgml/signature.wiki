@@ -742,6 +742,66 @@ Shared Models (Overlap Zone):
         +-----------------------------------------------------------+
 ```
 
+## Alternate Timeline: WWE as an Unincorporated League
+
+### 1950s – Capitol Wrestling Association
+- Organizational Form: Unincorporated promoter club
+- Key Decision: Jess McMahon & Toots Mondt keep operations informal under NWA
+- Consequence: Avoids corporate filings, shields from antitrust scrutiny
+
+### 1963 – Break from NWA
+- Organizational Form: Still unincorporated
+- Key Decision: Vincent J. McMahon rebrands as WWWF but keeps it a voluntary association
+- Consequence: Expansion limited to handshake deals; no corporate contracts
+
+### 1980s – National Expansion Attempt
+- Organizational Form: Association of promoters
+- Key Decision: Vincent K. McMahon resists incorporation to avoid liability
+- Consequence: WrestleMania launched as a joint venture of promoters; revenue split informally
+
+### 1990s – Media Rights Era
+- Organizational Form: Informal syndicate
+- Key Decision: TV contracts signed by individuals, not a corporate entity
+- Consequence: Limits ability to enforce IP rights; piracy and bootlegging rampant
+
+### 2000s – Global Branding Pressure
+- Organizational Form: Association with licensing committees
+- Key Decision: WWE name adopted, but trademarks held by individuals
+- Consequence: Merchandising fragmented; lawsuits avoided but brand diluted
+
+### 2010s – NFL-Style League Structure
+- Organizational Form: Unincorporated league of franchises
+- Key Decision: WWE reorganizes as a federation of “teams” (Raw, SmackDown, NXT) akin to NFL clubs
+- Consequence: Central office manages scheduling and broadcast rights; franchises retain autonomy
+
+### 2020s – AFL/NFL-Style Merger
+- Organizational Form: Unified unincorporated league
+- Key Decision: WWE merges with a rival unincorporated federation (e.g., AEW or NJPW association)
+- Consequence: Creates a single dominant wrestling league; commissioner governs; talent unionized; revenue shared
+
+### 2030s – Employee-Oriented De Minimis, Houseboats, and Fair Use
+- Organizational Form: League experimenting with workforce policies
+- Key Decision: Introduces **de minimis labor rules** — minor off‑duty appearances exempt from formal contracts.
+- Key Decision: Expands **houseboat residency programs** — league-provided mobile housing for talent and staff.
+- Key Decision: Codifies **fair use for employee training** — internal reuse of footage for skill development.
+
+### 2040s – Variable Rate Demand Obligations, Scholarships, and Librarianship
+- Organizational Form: Financially adaptive unincorporated league
+- Key Decision: Issues **variable rate demand obligations (VRDOs)** to finance touring and infrastructure.
+- Key Decision: Establishes **scholarship programs** for wrestlers’ families and staff education.
+- Key Decision: Creates a **league librarianship office** to archive match footage, contracts, and training materials.
+
+### 2050s – Orphans, Widows, and Homelessness
+- Organizational Form: Socially responsive unincorporated league
+- Key Decision: WWE establishes **association funds** to support orphans of deceased wrestlers and widows of staff.
+- Consequence: Provides pensions and community housing, reinforcing the league’s identity as a mutual aid society.
+
+- Key Decision: Launches **homelessness initiatives**, converting unused touring venues and houseboats into shelters.
+- Consequence: Extends the league’s role beyond entertainment, functioning as a civic institution for vulnerable populations.
+
+- Key Decision: Formalizes **mutual aid charters** within the unincorporated framework, ensuring continuity of care.
+- Consequence: WWE becomes a hybrid of sports league and social welfare association, echoing medieval guild traditions.
+
 ## Ant-Inspired Unincorporated Associations
 
 ### "Go to the ant, thou sluggard; consider her ways, and be wise: which having no guide, overseer, or ruler, provideth her meat in the summer, and gathereth her food in the harvest." — Proverbs 6:6–8
