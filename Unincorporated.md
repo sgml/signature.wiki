@@ -744,6 +744,46 @@ Shared Models (Overlap Zone):
 
 ## Alternate Timeline: WWE as an Unincorporated League
 
+### 1920s – Copyright Clause and Marketing Trusts
+- Organizational Form: Wrestling promotions remain unincorporated associations but begin to rely on **copyright law** for legitimacy.
+- Legal Context:
+  - Copyright Clause (U.S. Constitution, Article I, Section 8): Promoters invoke federal authority to secure exclusive rights in creative works.
+  - International Copyright Act of 1891: Imported wrestling posters and lithographs gain U.S. protection, allowing promoters to license foreign imagery.
+- Trusts and Trustees:
+  - Promotional rights and advertising revenues are pooled into **marketing trusts**, administered by trustees.
+  - Trustees enforce copyright claims in equity courts, treating posters, programs, and handbills as trust property.
+- Marketing Materials of the Time:
+  - Color lithographs of wrestlers, circus‑style posters, and promotional photographs carry copyright notices.
+  - Programs distributed at matches are explicitly marked as copyrighted, signaling reliance on constitutional and statutory protections.
+- Consequences:
+  - Establishes intellectual property as trust assets rather than corporate holdings.
+  - Creates fiduciary duties around creative works, foreshadowing later broadcast rights and merchandising.
+
+#### Connection to 2050 – Copyright Expiration
+- Trust Continuity: The marketing trust model of the 1920s sets a precedent: all creative works (posters, footage, programs) are held in trust.
+- Expiration Milestone: By 2050, promotional materials and match footage created in the 1920s begin to expire into the public domain under U.S. copyright law.
+- League Response:
+  - Trustees establish public domain archives, releasing early posters and programs as cultural heritage.
+  - Simultaneously, they create new trust instruments to manage modern IP, ensuring continuity of fiduciary responsibility.
+- Social Impact: The expiration of 1920s copyrights in 2050 parallels the league’s welfare initiatives (orphans, widows, homelessness), reinforcing its identity as a benevolent guild that both preserves heritage and cares for its members.
+
+### 1930s – Paul Robeson as a Wrestler in the Style of Dwayne Johnson
+- Persona: Robeson, already a towering figure in athletics, music, and activism, enters the unincorporated wrestling league as a charismatic performer whose presence blends intellectual gravitas with physical dominance.
+- Style: His in‑ring persona mirrors what Dwayne Johnson would later perfect — a combination of theatrical bravado, crowd‑pleasing charisma, and a larger‑than‑life aura that transcends the sport.
+- Marketing Materials:
+  - Posters and handbills feature Robeson in heroic poses, echoing the lithographic tradition of the 1920s but now infused with his dual identity as both scholar and athlete.
+  - Programs highlight his dual appeal: “The Scholar Strongman,” marketed as both a cultural icon and a wrestling attraction.
+- Trusts and Trustees:
+  - Promotional rights for Robeson’s matches are pooled into the marketing trust established in the 1920s, ensuring his likeness and slogans are protected under common law fiduciary principles.
+  - Trustees emphasize his image as a trust asset, foreshadowing later celebrity‑driven merchandising.
+- Cultural Impact:
+  - Robeson’s wrestling persona bridges entertainment and activism, drawing audiences who see him as both a performer and a symbol of dignity.
+  - His presence sets precedent for wrestlers as cultural ambassadors, not just athletes.
+- Legacy:
+  - Establishes the archetype of the “charismatic megastar” within the unincorporated league.
+  - Provides a direct lineage to later figures like Dwayne Johnson, showing how charisma and cultural resonance can be trust‑managed assets.
+
+
 ### 1940s – Trusts, Trustees, and Common Law Foundation
 - **Organizational Form:** Wrestling promotions organized as *unincorporated associations* governed by common law trust principles.
 - **Key Decision:** Capitol Wrestling promoters establish a **league trust**, placing all gate receipts, touring revenues, and promotional rights into a pooled fund.
