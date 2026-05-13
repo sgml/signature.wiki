@@ -120,6 +120,12 @@
 
 >How many a small company has overcome a large company by permission
 
+>Who dares despise the day of small things
+
+>So if you cannot do such a small thing, why do you worry about the rest?
+
+>Is it a small thing for you to weary men, but will you weary my God also?
+
 >dream as few
 
 >So resolve upon your plan and then come [forward] in line. And he has succeeded today who overcomes.
