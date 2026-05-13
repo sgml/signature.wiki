@@ -1240,6 +1240,26 @@ create_llm_with_bad_quality_data:
 | Accessibility & internationalization blogs | High        | Sparse coverage of niche accessibility standards; difficulty applying region-specific regulations consistently | Proprietary compliance databases (WCAG audits, ISO standards) offer authoritative detail missing in LLM data |
 | Policy & institutional analysis blogs | High            | Weakness in synthesizing nuanced legal/political frameworks; risk of oversimplification or bias | Proprietary think-tank archives and legal databases provide depth and accuracy beyond LLM general text |
 
+### Binary Limitations
+- LLM APIs simplify geolocation integration by:
+  - Handling natural language queries directly.
+  - Returning structured, context‑aware outputs.
+  - Reducing developer overhead (no scraping/parsing needed).
+
+- Limitations of LLM APIs:
+  - Cannot natively process binary data (images, audio, video) without multimodal extensions.
+  - Limited in direct geospatial computation (coordinate math, GIS projections).
+  - May hallucinate or misinterpret ambiguous queries without authoritative grounding.
+  - Do not provide real‑time indexed binary datasets.
+  - Higher cost and latency compared to lightweight search queries.
+
+- Traditional search engine capabilities with binary data:
+  - Index and retrieve image files (JPEG, PNG) with metadata such as EXIF geotags.
+  - Index and retrieve audio/video files with embedded metadata (MP3 ID3 tags, MP4 geolocation).
+  - Provide reverse image search to locate visually similar content and infer location.
+  - Extract binary metadata (timestamps, GPS coordinates) directly from indexed files.
+  - Support file type filters (PDFs, images, videos) for geolocation clues.
+
 ### Extension API Limitations
 | [Training Area](https://arxiv.org/abs/2305.18290) | [SSI Model (0–100)](https://arxiv.org/abs/2105.00806) | [Custom Apache httpd Directives Model (0–100)](https://arxiv.org/abs/1405.6762) |
 |---------------------------------------------------|--------------------------------------------------------|----------------------------------------------------------------------------------|
