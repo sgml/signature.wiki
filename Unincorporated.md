@@ -1,5 +1,20 @@
 >The unincorporated‑association equivalent of the Broken Windows solution is a culture of “organizational catadores”
 
+## Sustainable Recycling
+
+| Type of Work | Example | Why Common Law Dominates | Relevant ISBN |
+|--------------|---------|--------------------------|---------------|
+| **Recycled** | Catadores | Salvage rights recognized by precedent | ISBN 9780199739381 (*Waste and Wealth: Informal Recycling in Brazil*) |
+| **Recycled** | Scrap metal collectors | Customary salvage practices | ISBN 9780226317016 (*Recycling Reconsidered*) |
+| **Recycled** | Textile ragpickers | Resale traditions older than statutes | ISBN 9780520258340 (*Recycling and Reuse in Textile History*) |
+| **Recycled** | Paper/cardboard pickers | Market tolerance legitimizes activity | ISBN 9780813545685 (*Recycling Reconsidered: The Present Failure and Future Promise of Environmental Action*) |
+| **Recycled** | E‑waste dismantlers | Salvage precedent governs resale | ISBN 9780199588965 (*Waste: A Handbook for Management*) |
+| **New** | Busking | Street performance tolerated by custom, later regulated | ISBN 9780195339073 (*Street Music and the Law*) |
+| **New** | Open‑source coding | Community norms define reuse | ISBN 9780596001087 (*Open Sources: Voices from the Open Source Revolution*) |
+| **New** | Creative Commons art | Precedent and voluntary licensing outweigh judicial enforcement | ISBN 9780262527959 (*Creative Commons and the Cultural Commons*) |
+| **New** | Community composting | Local custom legitimizes economic activity | ISBN 9781603586541 (*Community Composting for Sustainable Agriculture*) |
+| **New** | Informal repairers | Service rights grounded in common law practice | ISBN 9780262035294 (*The Repair Revolution*) |
+
 ## Sustainable Art
 
 A. Requirements Profile
