@@ -7,6 +7,31 @@
 * Fix code
 * Repeat running tests and fixing code
 
+### Git Stash Bash Utils
+```
+stash_with_label() {
+  local message="$1"
+  if [ -z "$message" ]; then
+    echo "Usage: stash_with_label <message>"
+    return 1
+  fi
+  echo "+ git stash push -m \"$message\""
+  git stash push -m "$message"
+}
+
+alias_pop_to_apply() {
+  echo "+ git config --global alias.pop 'stash apply'"
+  git config --global alias.pop 'stash apply'
+  echo "'git stash pop' is now aliased to 'git stash apply'"
+}
+
+remove_pop_alias() {
+  echo "+ git config --global --unset alias.pop"
+  git config --global --unset alias.pop
+  echo "Alias removed. 'git stash pop' now behaves normally again."
+}
+```
+
 ## MVC Workflow for parallel develop
 ```
 =====================================================================
