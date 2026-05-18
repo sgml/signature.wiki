@@ -1634,6 +1634,21 @@ https://www.imdb.com/title/tt8438530/fullcredits
 ## Simplest Game Database
 1. https://www.2kratings.com/teams/free-agency
 
+## Simplest Game Show
+1. https://archive.org/details/bbcmyword
+
+## Simplest Reason not to Compromise
+1. https://apps.dtic.mil/sti/tr/pdf/AD1015799.pdf
+
+## Simplest reason not to use Euphemisms
+1. https://archive.org/stream/HowNotToSayWhatYouMeanADictionaryOfEuphemisms/HolderRobertW-DictionaryOfEuphemisms_djvu.txt
+
+## Simplest reason not to be a Hypocrite
+1. https://archive.org/details/monarchsofminstr00rice
+
+## Simplest reason not to put anything past anybody
+1. Julia Wildman Gould
+
 ## Simplest Archive Database
 1. https://letterboxd.com/francisfcoppola/
 1. Delisted Financial Instrument (Stock, Bond, ETF) Database
