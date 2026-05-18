@@ -24,7 +24,7 @@
 
 >It's a simple protocol built on webhooks. These webhooks are provided by 3rd parties, known as hubs.
 
-Binary data is enclosed in angle brackets and encoded in hexadecimal ASCII. Spaces are ignored. For example: `<0fbd777 1c2735ae>`
+>Binary data is enclosed in angle brackets and encoded in hexadecimal ASCII. Spaces are ignored. For example: `<0fbd777 1c2735ae>`
 
 >Evaluation by others is not a guide for me
 
