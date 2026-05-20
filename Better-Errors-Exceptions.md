@@ -471,6 +471,10 @@ Check the status code of the response, and only assume it is JSON if it returns 
 
 The type of data you expect is really a string; add a try/except block when assigning its value and use len() and type() to see the data that's actually returned
 
+> MonkeyPatchWarning 
+
+Change order of imports and/or explicit [import locust](https://github.com/locustio/locust/issues/2661) before using `from locust import foo`
+
 > Unmatched quote
 
 The string literal needs double quotes with nested single quotes or vice versa:
