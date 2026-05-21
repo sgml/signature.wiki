@@ -2877,6 +2877,21 @@ https://jsonresume.org
 * https://trends.builtwith.com/websitelist/Adobe-Experience-Manager
 * https://trends.builtwith.com/websitelist/Adobe-Experience-Platform-Launch
 
+### AEM vs Drupal
+
+| Topic | United States | Rest of the World | Novel metaphor |
+|-------|---------------|-------------------|---------------------------------|
+| How governments buy software | Often buys from big companies that sell expensive software | Often chooses open-source and free software to stay flexible and save money | The Hunger Games (powerful central system vs people trying to share and survive) |
+| How governments think about technology | Likes large, polished tools sold by big vendors | Likes open digital tools that anyone can study, change, and reuse | Ready Player One (corporate control vs open, shared virtual spaces) |
+| Budgets | Big budgets make it easier to pay for costly platforms like AEM | Smaller budgets push teams toward free and open tools like Drupal | The Outsiders (difference between those with more money and those with less) |
+| Risk and safety rules | Wants strong promises and legal protection from vendors | Accepts more shared responsibility when using open-source tools | Divergent (strict control and safety vs taking risks to choose your own path) |
+| Tech rules and laws | Rules often favor big enterprise vendors and their certifications | Many places write rules that support open standards and open-source | Matched (a system that chooses for you vs the wish to choose freely) |
+| Government websites | No single common system across agencies | Many countries pick Drupal as a standard for government sites | City of Ember (confusing old systems vs building a clearer, shared plan) |
+| Local web-development companies | Many agencies focus on AEM and similar enterprise tools | Many agencies focus on Drupal and open-source work | Legend (elite structures vs street-level networks and skills) |
+| Tech culture | Strong pull toward commercial software and paid services | Strong pull toward open-source communities and shared code | Feed (heavy consumer culture) vs stories where communities build things together, like Eliza and Her Monsters |
+| Data rules | Cloud-first is common, with data often stored by big vendors | Many countries want data kept under local control and clear laws | Little Brother (who controls data and how that affects freedom) |
+| Overall result | AEM is used more by big companies and some agencies | Drupal is used more by governments, schools, and many groups | The Giver (one controlled way of doing things vs many different ways elsewhere) |
+
 ## Apache Solr
 * https://trends.builtwith.com/websitelist/SOLR
 
