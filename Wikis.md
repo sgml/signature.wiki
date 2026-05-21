@@ -10,6 +10,10 @@ https://docs.breezewiki.com/Developing_BreezeWiki.html
 
 ## MediaWiki
 
+### Groups
+
+https://meta.wikimedia.org/wiki/Wiki_for_Minorities
+
 ### Roles
 #### MediaWiki Project: Volunteer vs Employee Contributions
 
