@@ -344,6 +344,8 @@
 
 >It simply doesn't have data about full moon variables in its training data, so a branching series of decisions likely leads to lesser outcomes
 
+>LLMs are not Turing machines. They are approximations of Turing machines as designed by people who were trained as statisticians. Sometimes those approximations are pretty close. Sometimes they &ellip; hallucinate. 
+
 >AI is trial and error gamified
 
 >Machine learning is statistics gamified
