@@ -44,8 +44,10 @@
 * https://www.hoopladigital.com/artist/justin-a-reynolds/3893351508
 * https://www.hoopladigital.com/audiobook/i-done-clicked-my-heels-three-times-taylor-byas/16484935
 * https://www.hoopladigital.com/collection/black-history-month/14837?page=2
+* https://archive.org/details/primitive00hime
 
 ## Inventions
+
 * https://kb.osu.edu/server/api/core/bitstreams/365cd02a-fb6f-58fe-b44c-bd16f4b3ff85/content
 * http://www.blindnessprevention.org/news.php
 * https://web.archive.org/web/20240000000000*/www.thehistorymakers.org
