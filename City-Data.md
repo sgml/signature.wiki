@@ -463,6 +463,7 @@ https://library.livermoreca.gov/Home/Components/News/News/1333/3895
 * https://sfbay.craigslist.org/search/sss?query=dublin&srchType=T#search=1~gallery~0~0
 * https://www.pattersonca.gov/AgendaCenter/ViewFile/Agenda/_04112024-1236
 * https://www.cityofturlock.org/animalservices/shelteranimals/adoptionfees.asp
+* https://www.stanislausanimalservices.com/
 * https://www.petfinder.com/cat/lily-71215706/ca/merced/kitten-tales-rescue-ca2986/
 * http://k6man.org/location
 
