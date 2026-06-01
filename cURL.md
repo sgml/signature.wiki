@@ -17,6 +17,7 @@ curl -X POST \
 
 ## References
 * https://ec.haxx.se/
+* https://www.floxy.io/blog/how-to-use-curl-with-proxy
 * http://conqueringthecommandline.com/book/curl
 * https://codingnconcepts.com/postman/how-to-generate-curl-command-from-postman/
 * https://webplatform.github.io/docs/WPD/Projects/SSO/OAuth2_handshake_process_in_a_few_cURL_calls/
