@@ -694,6 +694,7 @@ IE6_Technologies:
 
 ## XML
 * http://exslt.org/
+* https://www.oxygenxml.com/partners.html
 * https://xml.apache.org/xindice/
 * http://xulfr.org/wiki/E4X
 * http://web.mit.edu/ghudson/dev/nokrb/third/firefox/extensions/transformiix/docs/readme.html
