@@ -129,6 +129,8 @@ Automate announcements related to changes in the dependencies of each project, e
 
 * https://github.com/civicrm/civicrm-core/blob/master/tools/patches/README.md?plain=1
 
+* https://lab.civicrm.org/dev/core/-/blob/master/contributor-key.yml?ref_type=heads
+
 * https://wikitech.wikimedia.org/wiki/Civicrm.wikimedia.org
 
 * https://trends.builtwith.com/websitelist/TiddlyWiki/Historical
