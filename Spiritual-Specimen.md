@@ -1653,7 +1653,6 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >He cleanses by pruning it, that it may bear more fruit
 
->Strengthen every weakling
 >He treated Abram well because of her, and Abram acquired flocks and herds, male and female donkeys, male and female slaves, and camels.
 
 >And the sons of the Elohim saw the daughters of the adam that they were good
