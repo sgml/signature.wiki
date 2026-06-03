@@ -723,6 +723,225 @@ writers_editors:
 * https://towardsdatascience.com/machine-learning-with-sql-ae46b1fe78a9?gi=bd255df749bd
 * https://towardsdatascience.com/learning-sql-201-optimizing-queries-regardless-of-platform-918a3af9c8b1
 
+### SQL Architecture
+### Why a SQLite-centric architecture is difficult for an LLM
+### Expanded using The Eight Fallacies of Distributed Computing
+
+### 1. The network is reliable
+
+LLMs assume:
+
+- databases live behind TCP
+- retries are cheap
+- connections can be recreated
+- failures are transient
+
+SQLite reality:
+
+- the "network" is the filesystem
+- a single failed write can corrupt the DB
+- WAL mode failures are catastrophic
+- file locks don't retry cleanly
+
+LLM-generated code often includes:
+
+- retry loops
+- async writes
+- background workers
+
+All of which can hammer the single writer and corrupt the file.
+
+### 2. Latency is zero
+
+LLMs assume:
+
+- queries are remote
+- latency is dominated by network hops
+- batching is optional
+
+SQLite reality:
+
+- latency is dominated by disk I/O
+- batching is mandatory
+- each write is a filesystem sync
+
+LLMs generate:
+
+- many small writes
+- chatty ORM patterns
+- per-row updates
+
+This destroys SQLite performance.
+
+### 3. Bandwidth is infinite
+
+LLMs assume:
+
+- databases can handle large result sets
+- ORMs can hydrate huge objects
+- schemas can grow arbitrarily
+
+SQLite reality:
+
+- the DB file must remain small
+- reads are memory-mapped
+- large rows block the writer
+
+LLMs generate:
+
+- wide tables
+- unbounded JSON blobs
+- `SELECT *` everywhere
+
+This bloats the DB file and slows everything.
+
+### 4. The network is secure
+
+LLMs assume:
+
+- the DB is behind a firewall
+- authentication is external
+- TLS is handled by the driver
+
+SQLite reality:
+
+- the DB is a file
+- security = filesystem permissions
+- no built-in auth
+
+LLMs generate:
+
+- connection strings with passwords
+- TLS config
+- user-based auth logic
+
+All of which are meaningless for SQLite.
+
+### 5. Topology doesn't change
+
+LLMs assume:
+
+- the DB endpoint is stable
+- replicas exist
+- failover is possible
+
+SQLite reality:
+
+- the DB file moves
+- the file may be replaced
+- the file may be copied
+- the file may be locked by another process
+
+LLMs generate:
+
+- connection pools
+- health checks
+- failover logic
+
+None of which apply to a file-based DB.
+
+### 6. There is one administrator
+
+LLMs assume:
+
+- migrations run in a controlled environment
+- schema changes are coordinated
+- only one actor modifies the DB
+
+SQLite reality:
+
+- multiple processes may touch the file
+- migrations can run out of order
+- the file may be replaced manually
+- the file may be edited by tools
+
+LLMs generate:
+
+- multi-step migrations
+- schema diffs
+- `ALTER TABLE` chains
+
+These break easily when the file changes unexpectedly.
+
+### 7. Transport cost is zero
+
+LLMs assume:
+
+- moving data is cheap
+- exporting/importing is trivial
+- backups are incremental
+
+SQLite reality:
+
+- copying the DB file is expensive
+- backups require locking
+- WAL mode complicates snapshots
+
+LLMs generate:
+
+- frequent full-file copies
+- naive backup scripts
+- sync-on-write patterns
+
+These cause writer stalls and corruption.
+
+### 8. The network is homogeneous
+
+LLMs assume:
+
+- all environments behave similarly
+- drivers behave consistently
+- SQL dialects are interchangeable
+
+SQLite reality:
+
+- SQLite SQL is unique
+- PRAGMA behavior varies by platform
+- filesystem semantics differ
+- locking differs across OSes
+
+LLMs generate:
+
+- PostgreSQL syntax
+- MySQL `LIMIT/OFFSET` patterns
+- unsupported PRAGMAs
+- nonexistent data types
+
+This leads to runtime errors and silent failures.
+
+### Synthesis: Why this breaks LLM reasoning
+
+LLMs implicitly assume a distributed, service-based mental model:
+
+- many writers
+- many readers
+- networked access
+- concurrency
+- retries
+- failover
+- schema evolution
+- background workers
+
+SQLite is the inverse:
+
+- one writer
+- many readers
+- file-based access
+- serialized writes
+- no retries
+- no failover
+- strict schema
+- no background workers
+
+This is why LLMs generate code that:
+
+- deadlocks
+- corrupts the DB
+- breaks migrations
+- spams writes
+- misuses concurrency
+- assumes nonexistent features
+
 ## Data Quality
 * http://www.oecd.org/statistics/statisticalresources.htm
 * https://apiumhub.com/tech-blog-barcelona/introduction-perceptual-hashes-measuring-similarity/
