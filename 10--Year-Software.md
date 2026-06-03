@@ -266,3 +266,21 @@ jquery = '''$("[id=':r0:']")'''
 | **Delphi** | Spring4D | https://github.com/spring4d/spring4d | **Q:** Which GoF pattern does Spring4D most closely reflect? **A:** The **Strategy Pattern**, because Spring4D enables substituting behaviors at runtime through interfaces. | https://refactoring.guru/design-patterns/strategy |
 | **COBOL** | COBOL Check | https://github.com/openmainframeproject/cobol-check | **Q:** Which GoF pattern underlies a unit‑testing framework? **A:** The **Command Pattern**, since each test is an encapsulated executable action. | https://refactoring.guru/design-patterns/command |
 | **ColdFusion** | ColdBox | https://github.com/coldbox/coldbox-platform | **Q:** Which GoF pattern best maps to an MVC event‑driven framework? **A:** The **Observer Pattern**, because handlers react to published events. | https://refactoring.guru/design-patterns/observer |
+
+### 10 Year Open Source Spec Implementations
+# Spec Comparison Table (Normative Spec Language, With Spec Names)
+
+| Spec | Spec Name | Original LLM Impact | Worst‑Case Zero‑Day (Total Wipeout) | Ease of Archiving via GitHub+GitLab | Probability of Edge Cases Unsolvable by LLMs | 1996 Competitor | 2026 Competitor | Normative Spec Features Missing in Both Competitors |
+|------|-----------|---------------------|--------------------------------------|-----------------------------------------|--------------------------------------------------|------------------|------------------|------------------------------------------------------|
+| SQLite | SQLite File Format Spec | 1 — Extremely High | Entire USB‑hosted DB file deleted | Very High — single‑file DB | Medium‑High | Microsoft Jet | DuckDB | defines page map layout, B‑tree table form, and pragma rule set not found in Jet or DuckDB |
+| BackdropCMS | BackdropCMS System Spec | 2 — Very High | CMS wiped | Medium‑Low | High | ColdFusion CMS | Drupal 11 | defines hook‑based exec path, node type schema, and theme layer API not present in ColdFusion or Drupal 11 |
+| WAI-ARIA | WAI‑ARIA 1.2 | 3 — High | Accessibility markup wiped | High | Low | HTML 3.2 hacks | WCAG 3.0 | defines role taxonomy, state and prop model, and user agent rule set not found in HTML 3.2 or WCAG 3.0 |
+| UIML | UIML 4.0 Spec | 4 — High | UI model wiped | High | Low‑Medium | Visual Basic Forms | Flutter UI Schema | defines abstract UI vocab, part‑tree model, and style‑bind rules not present in VB Forms or Flutter schema |
+| CiviCRM | CiviCRM Core Spec | 5 — Medium‑High | CRM data wiped | Low | Very High | ACT! CRM | Salesforce Nonprofit Cloud | defines entity‑rel schema, case flow model, and civic event API not found in ACT! or Salesforce Nonprofit Cloud |
+| cmi-5 | cmi‑5 Runtime and Data Spec | 6 — Medium‑High | xAPI + course definitions wiped | Medium | High | AICC | xAPI 3.0 | defines launch service, move‑on rule set, and mastery verb map not present in AICC or xAPI 3.0 |
+| OIDC | OpenID Connect Core 1.0 | 7 — Medium | IdP wiped | Low | Very High | LDAP Bind | Passkeys / WebAuthn | defines claim set model, auth code flow, and ID token form not found in LDAP Bind or Passkeys/WebAuthn |
+| OAuth 2.0 | OAuth 2.0 (RFC 6749) | 8 — Medium | Auth server wiped | Low | Very High | SAML 1.0 | GNAP | defines grant type set, scope rule model, and token issue flow not present in SAML 1.0 or GNAP |
+| WebDAV | WebDAV (RFC 4918) | 9 — Low‑Medium | Entire file tree deleted | Medium‑Low | High | FTP Ext | S3 API | defines PROPFIND model, lock token use, and resource state rules not found in FTP Ext or S3 API |
+| XMPP | XMPP Core (RFC 6120) | 10 — Low | Server wiped | Medium | High | IRC | Matrix | defines stanza frame model, presence state rules, and IQ query form not present in IRC or Matrix |
+| FTP | FTP (RFC 959 + ext) | 11 — Very Low | FTP root deleted | Low | High | Gopher | S3‑style store | defines mode switch rules, dir fact syntax, and byte range ops not found in Gopher or S3‑style stores |
+| DSSSL | DSSSL (ISO/IEC 10179:1996) | 12 — Minimal | Stylesheets wiped | High | Low‑Medium | SGML Stylesheets | XSLT 4.0 | defines flow object tree, style rule gram, and grove model not present in SGML stylesheets or XSLT 4.0 |
