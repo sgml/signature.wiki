@@ -1391,6 +1391,25 @@ Legacy MIME types that are completely unusable for machine learning are typicall
 In general, for machine learning, you want data in structured formats like JSON, XML, CSV, or specific file formats like images (JPEG, PNG) or audio (MP3, WAV) that can be easily parsed and processed by algorithms.
 ```
 
+### Dependency of LLMs on Prior Art
+
+LLM Assistance depends on these assumptions:
+
+- Specifications  
+  The model can only propose boilerplate because it has seen descriptions of how such boilerplate is organized.  
+  Without this exposure, it would not even know the naming conventions or order of operations.
+
+- Sample code  
+  The model can suggest parsing logic, test scaffolding, or refactoring patterns because it has seen similar code during training.  
+  Without this, it could not meaningfully comment on Pull Requests.
+
+- Existing literature  
+  The model can explain protocol concepts, enumerate edge cases, and identify inconsistencies because it has been exposed to general networking knowledge.  Without this, it would not be able to reason about syntax or semantics at all.
+
+#### Bottom line
+
+>Only trust technology to make you faster at the parts you already know how to verify.
+
 ## Unfriendly
 * Use non-semantic formatting: code block everything, insert bookmarks randomly, use bold fonts instead of headings
 * Prefer long, convoluted sentences with multiple clauses and unclear referents
