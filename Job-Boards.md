@@ -2140,6 +2140,7 @@ Configuration file generators produce config files based on user selections, tog
 * https://www.linkedin.com/jobs/search-results/?keywords=%22industrial%20design%22%20playstation
 * https://sacramento.craigslist.org/search/jjj?query=probate
 * https://sfbay.craigslist.org/search/ggg?query=audio
+* https://www.asgllc.com/careers/cad-design-engineer-part-time-remote/
 * https://www.upwork.com/freelance-jobs/e-pub-formatting/
 * https://www.fiverr.com/search/gigs?query=obituarywriter
 * https://www.programmableweb.com/api/obituarydatacom-rest-api
