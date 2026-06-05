@@ -1825,6 +1825,24 @@ When it comes to mathematics and large language models (LLMs), there are some in
   - ASCII is timestamp/log friendly
   - Leak: Markdown suits Git workflows; ASCII suits serial overlays
 
+### Structured vs Unstructured Code Generation Ranking
+# Combined Ranking Table (Updated with Odoo)
+
+| Technology                     | Leaky Abstraction Rank | Obscurity Rank | Cost (Annual Cloud License) | Combined Insights |
+|-------------------------------|--------------------------|----------------|------------------------------|-------------------|
+| Liferay Portal CE             | 3                        | 1              | $0                           | Free open-source portal; minimal GitHub presence; same leakiness as DXP. |
+| RPG                           | 4                        | 2              | $18,000                      | Very leaky legacy language with few GitHub repos; tooling partly commercial. |
+| HubSpot API                   | 6                        | 3              | $720                         | Large GitHub footprint; consistent REST API; paid cloud license required. |
+| Moodle                        | 8                        | 4              | $0                           | Large GitHub footprint; plugin-heavy; fully open-source; no required cloud license. |
+| Roku SceneGraph               | 10                       | 5              | $0                           | GitHub presence is small but more consistent than Roblox; tooling limited. |
+| MIT Scratch                   | 12                       | 6              | $0                           | Minimal leaks; GitHub repos exist but mostly metadata or exported projects. |
+| CIC Cockpit (Community Ed.)   | 3                        | 7              | $780                         | Low-cost cloud EDI GUI; extremely small GitHub footprint; mapping rules hidden. |
+| Rustici                       | 6                        | 8              | $1,595                       | SCORM/xAPI cloud APIs; moderate GitHub footprint; consistent but proprietary. |
+| Storybook                     | 9                        | 9              | $0                           | Mild leaks; moderately obscure; open-source but fragmented across ecosystems. |
+| FHIR                          | 6                        | 10             | $0                           | Large GitHub footprint; open-source servers available; consistent resource model. |
+| Odoo                          | 5                        | 11             | $373.20                      | Massive GitHub footprint; low-cost cloud license; consistent ORM-driven model. |
+| Drupal                        | 2                        | 12             | $0                           | Very leaky but widely open-source; LLMs fail due to hidden behaviors. |
+
 ### History
 | **Artist / Group**              | **Active Era**       | **Notable For**                                                                                                         | **URL / Reference**                                                                                 |
 |---------------------------------|----------------------|-------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
