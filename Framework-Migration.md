@@ -3095,3 +3095,72 @@ project-root/
     │
     └── package.json
 ```
+
+## Framework Metaphors
+### Flask
+- route -> function -> return
+- request -> context -> response
+- template -> variable -> render
+- SQLAlchemy -> model -> session -> commit
+
+### Spring Boot
+- @RestController -> @Service -> @Repository
+- starter -> autoconfiguration -> capability
+- entity -> JPA repository -> CRUD
+
+### EDIFACT
+- segment -> element -> component
+- UNH/UNB -> envelope
+- qualifier -> meaning -> mapping rule
+
+### Lightning Web Components
+- HTML template -> reactive binding
+- JS controller -> tracked state
+- Meta XML -> visibility
+- wire adapter -> Apex -> data
+
+### RStudio
+- tidyverse -> verbs -> dataframe semantics
+- Shiny -> reactive graph
+- RMarkdown -> chunk -> render
+
+### Storybook
+- component -> props -> controls
+- story -> args -> template function
+- decorator -> wrapper
+
+### Drupal
+- entity -> field -> storage -> view mode
+- module -> hook -> alter -> service
+- route -> controller -> render array
+
+### MIT Scratch
+- event block -> stack -> execution flow
+- sprite -> costume -> stage
+- motion -> looks -> control -> sensing
+- broadcast -> message -> handler
+
+### Roblox Studio
+- Instance -> Parent -> Children
+- event -> Connect -> function
+- property -> change -> replication
+- Service -> API -> method call
+
+### Android Studio
+- Activity -> View -> XML layout
+- Manifest -> permissions -> components
+- Gradle -> dependency -> build variant
+- Jetpack -> lifecycle -> ViewModel -> LiveData
+
+### Oxygen XML Studio
+- XML -> XSD -> validation
+- XSLT -> template -> match -> apply-templates
+- XPath -> node selection -> predicate
+- DITA -> topic -> map -> specialization
+
+### Liferay Studio
+- module -> service -> component
+- portlet -> MVC -> render/action/resource
+- fragment -> override -> theme
+- service builder -> entity -> persistence
+
