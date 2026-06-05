@@ -1002,8 +1002,8 @@ where uuid = 'fdfdfa-3r3434-sdfaf-334343'
 * https://www.reddit.com/r/FlutterDev/comments/1fx6ioo/best_way_to_synchronize_sqlite_drift_between_a/
 
 ### Flat File Interop
-*  https://www.pmwiki.org/wiki/Cookbook/SQLite
-*  https://stackoverflow.com/questions/54229962/how-to-programmatically-convert-multiple-db-files-to-csv-in-python-or-r/54230111
+* https://www.pmwiki.org/wiki/Cookbook/SQLite
+* https://stackoverflow.com/questions/54229962/how-to-programmatically-convert-multiple-db-files-to-csv-in-python-or-r/54230111
 * https://quality.mozilla.org/2013/04/volume-testing-the-import-feature-of-the-firefox-os-contacts-app/
 
 ### Restoration
@@ -1011,6 +1011,8 @@ where uuid = 'fdfdfa-3r3434-sdfaf-334343'
 ### Usage
 * https://www.twosixlabs.com/sqlite-as-a-shell-script/
 * https://aws.amazon.com/blogs/aws/another_databas/
+* https://solutions.posit.co/connections/db/r-packages/dbi/
+
 * https://kailaspatil.blogspot.com/2013/07/python-script-to-convert-json-file-into.html
 * https://www.phparch.com/2011/11/full-text-search-with-sqlite/
 * https://www.tutorialspoint.com/sqlite/sqlite_perl.htm
