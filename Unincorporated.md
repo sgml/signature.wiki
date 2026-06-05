@@ -1658,6 +1658,22 @@ wonder woman:
 
 ## Uncopyrightable
 
+### Sections
+
+| Feature / Dimension            | Section 121 (Chafee – Authority)                                     | Section 110 (Educational Performances)                                      | Incorporated vs. Unincorporated Nonprofit                                      |
+|--------------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| How authority is defined       | Actor‑based: “authorized entities” with a mission to serve disabled readers | Context‑based: instructors/pupils in accredited or nonprofit educational settings | Legal‑form‑based: authority derives from entity status (incorporated) or member contract (unincorporated) |
+| Who may act                    | Nonprofits or government agencies serving blind/print‑disabled persons | Instructors, pupils, accredited or nonprofit educational institutions          | Incorporated: board + officers; Unincorporated: members or managing committee     |
+| Who may receive the benefit    | “Eligible persons” with qualifying disabilities                        | Students enrolled in a course (for §110(2)); classroom participants (§110(1)) | Incorporated: public/beneficiaries defined by charter; Unincorporated: members or community served |
+| What is allowed                | Reproduction/distribution of accessible format copies                  | Performance/display of copyrighted works                                      | Incorporated: broad statutory powers; Unincorporated: limited to member‑authorized activities |
+| Key limitations                | Must be exclusively for eligible persons; accessible formats only      | Must occur in teaching context; lawfully made copies; technological controls   | Incorporated: compliance with state nonprofit law; Unincorporated: no separate legal entity |
+| Basis of legal authority       | Statutory definition of “authorized entity”                            | Statutory definition of educational context                                   | Incorporated: state charter; Unincorporated: private contract among members       |
+| Liability structure            | Entity‑based (nonprofit/government)                                    | Institution‑based (school/government body)                                    | Incorporated: limited liability; Unincorporated: members may bear liability       |
+| Governance                     | Must be a nonprofit or government agency                               | Must be an accredited or nonprofit educational institution                     | Incorporated: formal board; Unincorporated: informal or contractual governance    |
+| Digital restrictions           | Accessible formats only; exclusive use                                 | TEACH Act requires technological measures to prevent retention/redistribution  | Incorporated: can own IP and licenses; Unincorporated: IP held by individuals or trustees |
+| Interaction with fair use      | Displaces fair use when applicable                                     | Displaces fair use when applicable                                             | Legal form does not affect fair use; affects who is the “actor” under §§110/121   |
+
+### Cases
 - Case: Southco v. Kanebridge
   - Holding: You can't own short codes or numbers because they are too simple.
   - Note: Tiny names like part numbers are just helpers. They don't tell a story.
