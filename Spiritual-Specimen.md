@@ -2575,6 +2575,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >guard your heart, glean from rich fields, and drink water from your own well
 
+>Lest anyone damage it, I guard it night and day.
+
 >only accepts from the righteous
 
 >Walk, Stretch, Run. Feed yourself like you would your own children. Train every body part to be ready for whatever, whenever, wherever.
