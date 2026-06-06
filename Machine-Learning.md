@@ -2249,3 +2249,16 @@ key_takeaway:
 | GitHub Wiki existence     | No (no sitemap/metadata)  | Yes (URL patterns)  | Often invisible to crawlers             |
 | Underlying engine         | Not declared              | Must be deduced     | Not modeled in knowledge graphs         |
 | Machine discoverability   | Low                       | High                | Facts remain unindexed                  |
+
+## Sensory Blind Spots
+| Domain / Example                         | Explicit Data?                     | Implicit Signals?                                  | Why It Stays Invisible (School Perspective)                                   |
+|-------------------------------------------|------------------------------------|-----------------------------------------------------|--------------------------------------------------------------------------------|
+| Epilepsy risks in video                   | Rarely declared in lesson plans    | Rapid flashes, high-contrast strobing              | Teachers are not trained to detect seizure-trigger patterns in multimedia      |
+| Inconsistent audio volume                 | Not labeled in materials           | Sudden amplitude spikes, harsh consonant bursts    | AV checks focus on “is it audible,” not on safe loudness for sensitive groups  |
+| Colorblindness inaccessibility            | Accessibility rarely documented    | Red/green reliance, low contrast, hue-only cues    | Curriculum design often assumes typical vision and lacks color-accessibility review |
+| Diatomaceous earth inhalation hazard      | Safety notes often omitted         | Fine particulate drift, airborne dust behavior     | Materials seen as “harmless classroom supplies,” not respiratory hazards       |
+| Strong chemical odors (e.g., vinegar, ammonia) | Rarely documented in lesson plans | Sharp acidic smell, lingering fumes                | Schools assume ventilation is adequate; infants/elderly are more odor-sensitive |
+| Overly bright or flickering projector light | Not labeled as a hazard            | Flicker, glare, high-lumen hotspots                | Classroom lighting checks focus on visibility, not sensory overload risks       |
+| Low-frequency hum from electronics        | Not documented                     | HVAC rumble, projector ballast hum                 | Adults tune it out; infants/elderly may experience stress or disorientation    |
+| Scented markers, glues, or cleaners       | Often unlabeled beyond “non-toxic” | Sweet chemical scent, solvent-like undertones      | “Non-toxic” is misread as “safe to inhale,” ignoring sensitivity differences    |
+| Rapid temperature changes from experiments | Not explicitly noted               | Sudden heat bursts, steam, cold vapor              | Teachers focus on burn/scald risk, not respiratory or sensory shock for vulnerable groups |
