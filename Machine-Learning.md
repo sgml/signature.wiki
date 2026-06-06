@@ -2241,3 +2241,11 @@ key_takeaway:
 | **SB3** | foo.sb3 | Crawlers treat `foo.sb3` (Scratch project) as a binary ZIP archive. `foo.sb3` is not indexed; crawlers do not parse its JSON internals. | LLMs can interpret the JSON inside `foo.sb3` if extracted, explain sprites, scripts, and project logic. |
 | **CFML** | foo.cfml | Crawlers treat `foo.cfml` as server-side template code. `foo.cfml` is usually not served directly; if exposed, `foo.cfml` may be indexed as source code. | LLMs can read `foo.cfml`, explain CFML tags/functions, and analyze template logic. |
 | **Tiddler** | foo.tid | Crawlers treat `foo.tid` (TiddlyWiki tiddler file) as plain text or lightweight markup. If `foo.tid` is linked, it may be indexed as unstructured content; crawlers do not interpret TiddlyWiki fields. | LLMs can parse `foo.tid`, extract fields (title, tags, text), summarize content, or convert it into other formats. |
+
+## Wiki Blind Spots
+| Topic                     | Explicit Data Available? | Inference Required? | Result for Knowledge Graphs / Crawlers |
+|---------------------------|---------------------------|----------------------|-----------------------------------------|
+| Wikinvest CMS origin      | No                        | Yes (MediaWiki UI)  | Not captured                            |
+| GitHub Wiki existence     | No (no sitemap/metadata)  | Yes (URL patterns)  | Often invisible to crawlers             |
+| Underlying engine         | Not declared              | Must be deduced     | Not modeled in knowledge graphs         |
+| Machine discoverability   | Low                       | High                | Facts remain unindexed                  |
