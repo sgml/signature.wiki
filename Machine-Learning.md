@@ -2262,3 +2262,43 @@ key_takeaway:
 | Low-frequency hum from electronics        | Not documented                     | HVAC rumble, projector ballast hum                 | Adults tune it out; infants/elderly may experience stress or disorientation    |
 | Scented markers, glues, or cleaners       | Often unlabeled beyond “non-toxic” | Sweet chemical scent, solvent-like undertones      | “Non-toxic” is misread as “safe to inhale,” ignoring sensitivity differences    |
 | Rapid temperature changes from experiments | Not explicitly noted               | Sudden heat bursts, steam, cold vapor              | Teachers focus on burn/scald risk, not respiratory or sensory shock for vulnerable groups |
+
+## Simplified Mapping for Dyslexia
+
+```
+"Scrum Backlog: Wikivest to Wikia Mapping Project (Intern Backlog)"
+"================================================================="
+"EPIC: RECONSTRUCTING OLD WIKIVEST PAGES TO MATCH WIKIA SITES"
+"Description: Student assistant will read old, messy Wikivest pages. Student will find the company names and match them to fan sites on Wikia (Fandom) using a simple spreadsheet."
+"-----------------------------------------------------------------"
+"USER STORY 1: COPYING CLEAR TEXT HEADINGS"
+"What you need to do: Read old Wikivest pages and copy just the main titles into a text file. Skip over the confusing computer code, broken scripts, and dead Flash boxes."
+"How to know it is right (Criteria 1): Open the old files in a basic text editor like Notepad so code does not pop up."
+"How to know it is right (Criteria 2): Copy only the clear English words and main headings into a new text file."
+"How to know it is right (Criteria 3): If a page has no real words and only broken code, write the filename on a separate list called Blank Pages."
+"-----------------------------------------------------------------"
+"USER STORY 2: FINDING COMPANY NAMES NEAR BROKEN BOXES"
+"What you need to do: Read the sentences right above and right below any broken chart box to find and write down the specific company names or stock letters talked about."
+"How to know it is right (Criteria 1): Find a broken chart box on the archived page."
+"How to know it is right (Criteria 2): Read the short paragraph right above it and right below it."
+"How to know it is right (Criteria 3): Write down any company names (like Apple or Disney) or stock letters (like AAPL or DIS) you see."
+"How to know it is right (Criteria 4): If the sentences do not name a company, just write UNKNOWN in your notes."
+"-----------------------------------------------------------------"
+"USER STORY 3: CHECKING CATEGORIES ON WIKIPEDIA"
+"What you need to do: Take the company names we found and search for them on Wikipedia to match our old list with business categories people use today."
+"How to know it is right (Criteria 1): Type each company name into the search bar on Wikipedia."
+"How to know it is right (Criteria 2): Look at the very bottom of the Wikipedia page to see its main category."
+"How to know it is right (Criteria 3): Read the first paragraph to see if the company is still Open, Closed, or Bought Out, and write that status down."
+"-----------------------------------------------------------------"
+"USER STORY 4: BUILDING THE MATCHING SPREADSHEET"
+"What you need to do: Put all our company names into one Excel or Google Sheet to link each big company directly to its fan website on Wikia/Fandom."
+"How to know it is right (Criteria 1): Match the big owner company to the fan site it owns (for example: put Sony in column A and link it to ://fandom.com in column B)."
+"How to know it is right (Criteria 2): Keep the sheet neat with no double entries and no extra spaces at the ends of web links."
+"-----------------------------------------------------------------"
+"EPIC DEFINITION OF DONE (CHECKLIST TO FINISH THE WORK)"
+"Rule 1 (No Coding): You only need to read, type, and do basic web searches. No programming is used."
+"Rule 2 (Manager Check): A manager will pick 10 lines at random to double-check your typing. The copying accuracy must be 95% or higher."
+"Rule 3 (No Empty Boxes): Every box in your sheet must have something typed in it. If you cannot find the info, type NOT_FOUND or UNREADABLE instead of leaving it blank."
+"Rule 4 (Four Clear Columns): Your final spreadsheet file must have exactly four labeled columns: Original Page Title, Company or Stock Name, Wikipedia Category, and Wikia Website Link."
+"Rule 5 (Simple Steps Sheet): Write a short, bulleted 1-page guide explaining exactly where you searched and how you picked what to type so the next student can follow your steps."
+```
