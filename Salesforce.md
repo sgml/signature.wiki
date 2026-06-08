@@ -3384,3 +3384,53 @@ https://www.apnews.com/350bb628d1f7468489be90f4f7539181
 | - Python logs these calls into Postgres as well                       |
 +-----------------------------------------------------------------------+
 ```
+
+## Permission Set Audit Script
+``
+# audit-permissions.ps1
+param(
+    [string]$UsernameFilter = "",
+    [string]$PermissionSetFilter = "",
+    [string]$OutputFile = "psa_audit_$(Get-Date -Format yyyyMMdd_HHmmss).csv"
+)
+
+# Build WHERE clause dynamically
+$where = @()
+
+if ($UsernameFilter -ne "") {
+    $where += "Assignee.Username = '$UsernameFilter'"
+}
+
+if ($PermissionSetFilter -ne "") {
+    $where += "PermissionSet.Name = '$PermissionSetFilter'"
+}
+
+$whereClause = ""
+if ($where.Count -gt 0) {
+    $whereClause = "WHERE " + ($where -join " AND ")
+}
+
+# SOQL query
+$soql = @"
+SELECT
+    Assignee.Id,
+    Assignee.Name,
+    Assignee.Username,
+    PermissionSet.Id,
+    PermissionSet.Name,
+    PermissionSet.Label,
+    PermissionSet.ProfileId,
+    PermissionSet.IsOwnedByProfile
+FROM PermissionSetAssignment
+$whereClause
+ORDER BY Assignee.Username, PermissionSet.Label
+"@
+
+Write-Host "Running Salesforce audit query..."
+Write-Host $soql
+
+# Execute via sf CLI
+sf data query -q $soql --result-format csv > $OutputFile
+
+Write-Host "Audit complete. Output saved to $OutputFile"
+```
