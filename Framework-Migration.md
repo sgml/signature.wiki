@@ -3164,3 +3164,205 @@ project-root/
 - fragment -> override -> theme
 - service builder -> entity -> persistence
 
+## JavaScript and REST API Abstraction
+
+### 1. What is this architecture trying to achieve?
+
+The architecture creates a database-agnostic application platform where:
+
+- script-db describes resources, actions, and flows.
+- AtomPub provides a uniform resource abstraction.
+- PostgREST exposes PostgreSQL as an HTTP resource server.
+- UIML defines the frontend declaratively.
+
+
+### 2. How does AtomPub map onto PostgreSQL through PostgREST?
+
+AtomPub concepts map directly:
+
+- Collections map to tables or views.
+- Entries map to rows.
+- Categories map to enums or join tables.
+- The service document maps to a PostgreSQL function exposed as an RPC endpoint.
+- CRUD maps to HTTP verbs that PostgREST translates into SQL operations.
+
+### 3. How does UIML fit into this architecture?
+
+UIML becomes the frontend abstraction layer that binds UI components to AtomPub resources and script-db actions.
+
+UIML provides:
+
+- Declarative component trees.
+- Bindings to resource fields.
+- Event-to-action mappings.
+- Device-independent UI semantics.
+- Separation of structure, style, and behavior.
+
+### 4. What does script-db contribute?
+
+script-db is the glue language that binds:
+
+- UIML views.
+- AtomPub resources.
+- Declarative actions.
+- Navigation flows.
+
+It is intentionally non-imperative.
+
+### 5. What are the pros and cons of AtomPub as the database abstraction?
+
+#### Pros:
+
+- Uniform resource model across SQL, NoSQL, and file-based systems.
+- Hypermedia-friendly navigation.
+- Schema-agnostic content representation.
+- Transport-agnostic CRUD semantics.
+- Composable collections and categories.
+
+#### Cons:
+
+- XML verbosity.
+- No native join semantics.
+- Less modern tooling compared to JSON-first APIs.
+- PUT semantics differ from PATCH-oriented systems.
+
+### 6. What are the pros and cons of PostgREST as the AtomPub transport?
+
+#### Pros:
+
+- Zero application server.
+- Automatic CRUD for tables and views.
+- Row-Level Security support.
+- OpenAPI generation.
+- High performance.
+
+#### Cons:
+
+- PATCH instead of PUT.
+- No native XML output.
+- URI design tied to table/view names.
+- Business logic must be written in SQL.
+
+### 7. What are the pros and cons of PostgreSQL as the AtomPub backend?
+
+#### Pros:
+
+- Strong typing.
+- Native XML support.
+- Views as curated collections.
+- Row-Level Security.
+- Triggers for invariants.
+
+#### Cons:
+
+- No hierarchical storage.
+- No built-in Atom categories.
+- XML slower than JSONB.
+
+### 8. What are the pros and cons of UIML as the frontend abstraction?
+
+#### Pros:
+
+- Device-independent UI specification.
+- Separation of structure, style, and behavior.
+- Declarative bindings to data.
+- Reusable component definitions.
+- Consistent across platforms.
+
+#### Cons:
+
+- Requires a UIML renderer.
+- Not widely adopted today.
+- Limited expressive power for custom widgets.
+
+### 9. What are the pros and cons of script-db as the top-level language?
+
+Pros:
+
+- Database-agnostic.
+- Declarative UI, actions, and flows.
+- Resource-centric.
+- Composable.
+- Predictable execution model.
+
+Cons:
+
+- Requires AtomPub discipline.
+- No imperative logic.
+- Adapters needed for non-AtomPub backends.
+- Learning curve for declarative thinking.
+
+### 10. What does the full stack look like (in words)?
+
+- script-db describes the application.
+- UIML describes the UI.
+- AtomPub defines the resource model.
+- PostgREST exposes PostgreSQL as resources.
+- PostgreSQL stores the data and generates Atom XML.
+
+### 11. What is the biggest advantage of this architecture?
+
+It creates a fully declarative application platform with no application server, no ORM, and no imperative glue.
+
+#### 12. What is the biggest drawback?
+
+You must think in resources, not objects or endpoints. This is a conceptual shift.
+
+
+### 13. What about porting PostgREST to SQLite?
+
+Porting PostgREST to SQLite would allow script-db and AtomPub applications to run on lightweight, embedded, or offline-first environments.
+
+#### User Story:  
+As a systems architect, I want a SQLite-compatible version of PostgREST so that I can deploy AtomPub-based applications in edge devices, offline environments, and single-file portable deployments without requiring a full PostgreSQL server.
+
+#### Acceptance Criteria:
+
+- The SQLite-based server must expose AtomPub-style collections that behave identically to their PostgreSQL counterparts.
+- The server must support CRUD operations through HTTP verbs without requiring an application server.
+- The server must support views or equivalent mechanisms for curated collections.
+- The server must provide a service document that lists available collections.
+- The server must support row-level access control or a functional equivalent appropriate for SQLite.
+- The server must run without external dependencies beyond SQLite itself.
+
+#### Definition of Done:
+
+- A working prototype exists that exposes SQLite tables as AtomPub collections.
+- The prototype supports GET, POST, PATCH/PUT, and DELETE operations.
+- The prototype passes a compatibility test suite that mirrors PostgREST behavior for basic CRUD.
+- The service document is generated dynamically from SQLite metadata.
+- The implementation can run as a single binary or script with no external services.
+- Documentation exists describing how to configure, deploy, and use the SQLite-based server.
+
+### 14. How can the GitHub API update story status automatically?
+
+GitHub exposes events and metadata that can be used to update story status in an external system or in GitHub Issues themselves.
+
+The following events can be used to drive automation:
+
+- Commits to a feature branch indicate that a story is “In Progress.”
+- A merge into a QA branch indicates that a story is “Ready for QA.”
+- A merge into a main branch indicates that a story is “Done” or “Released.”
+- Code review comments indicate that a story is “Needs Review” or “Changes Requested.”
+- Test coverage reports indicate that a story is “Blocked,” “At Risk,” or “Ready for Merge” depending on thresholds.
+
+#### User Story:  
+As a delivery engineer, I want story status to update automatically based on GitHub activity so that the project board always reflects the true state of development without requiring manual updates.
+
+##### Acceptance Criteria:
+
+- When a commit is pushed to a feature branch, the associated story moves to “In Progress.”
+- When a pull request is opened, the story moves to “In Review.”
+- When review comments are added requesting changes, the story moves to “Changes Requested.”
+- When a pull request is merged into the QA branch, the story moves to “Ready for QA.”
+- When a pull request is merged into the main branch, the story moves to “Done” or “Released.”
+- When test coverage drops below an agreed threshold, the story moves to “At Risk.”
+- When test coverage meets or exceeds the threshold, the story moves to “Ready for Merge.”
+
+#####  Definition of Done:
+
+- A GitHub workflow or external automation service listens to repository events.
+- Story status updates automatically without human intervention.
+- The automation correctly handles commits, pull requests, merges, reviews, and coverage reports.
+- The project board reflects real-time status for all active stories.
+- Documentation exists describing how the automation works and how to maintain it.
