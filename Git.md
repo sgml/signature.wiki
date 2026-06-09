@@ -1647,3 +1647,32 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+
+## Squash FAQ
+
+### Why does a merge preserve all commits?
+A merge preserves all commits as a result of Git combining both branch histories into a merge commit, which records full ancestry.
+
+### Why does a squash merge create only one commit?
+A squash merge creates one commit as a result of Git collapsing all feature‑branch changes into a single snapshot before committing.
+
+### Why is merge only a valid workflow?
+Merge only is valid as a result of Git applying the full commit history and adding a merge commit that marks the branch as merged.
+
+### Why is squash only a valid workflow?
+Squash only is valid as a result of Git applying all changes but discarding the feature branch’s commit history, producing one new commit without marking the branch as merged.
+
+### Why does squash → merge produce both a squash commit and a merge commit?
+This sequence produces both commits as a result of Git first applying a squashed commit, then later merging the branch to record its ancestry even though its commits were not preserved earlier.
+
+### Why does merge → squash rewrite history after preserving the merge?
+This sequence rewrites history as a result of Git first creating a merge commit, then later collapsing subsequent history into a single squashed commit, embedding the merge inside the rewritten history.
+
+### Why are merge → merge and squash → squash trivial combinations?
+They are trivial as a result of Git simply repeating the same operation, producing multiple merge commits or multiple squashed commits without changing behavior.
+
+### Why does a squash merge prevent Git from marking a branch as merged?
+A squash merge prevents this as a result of Git not creating a merge commit, so Git sees no shared ancestry between the branches.
+
+### Why does deleting a squashed branch require force deletion?
+Force deletion is required as a result of Git detecting that the branch’s tip does not appear in the target branch’s history, causing Git to treat it as unmerged.
