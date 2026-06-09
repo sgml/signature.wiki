@@ -4415,6 +4415,270 @@ if __name__ == '__main__':
     bop = injector.get(Foo)
 ```
 
+## CRUD Util Injector Template
+```
+"""
+================================================================================
+Directory Structure (DDD + Injector‑friendly)
+================================================================================
+
+/domain
+    /models
+        user.py
+    /repositories
+        user_repository.py
+
+/infrastructure
+    /db
+        session.py
+    /repositories
+        user_repository_impl.py
+
+/util
+    crud_util.py   ← THIS FILE
+
+/tests
+    /util
+        test_crud_util.py   ← INLINE BELOW AS COMMENT BLOCK
+
+
+================================================================================
+ASCII Architecture Diagram (Literate Programming Style)
+================================================================================
+
++----------------------+        +---------------------------+
+|   Domain Model       |        |   Domain Repository       |
+|   (User, etc.)       |        |   Interface Only          |
++----------+-----------+        +-------------+-------------+
+           |                                  |
+           | implements                       | uses
+           v                                  v
++----------------------+        +---------------------------+
+| Infrastructure Repo  | -----> |   CrudUtil (this file)    |
+| (SQLAlchemy binding) |        |   - create                |
+|                      |        |   - get                   |
++----------+-----------+        |   - list                  |
+           |                    |   - update                |
+           | uses               |   - delete                |
+           v                    +-------------+-------------+
++----------------------+                      |
+| SQLAlchemy Session   | <--------------------+
++----------------------+
+
+
+================================================================================
+Inline Test Suite (Literate Programming Style)
+================================================================================
+
+Below is the full pytest + Injector test suite for this file.
+Copy/paste into /tests/util/test_crud_util.py if desired,
+but it is fully embedded here for literate programming.
+
+--------------------------------------------------------------------------------
+TEST CODE (INLINE)
+--------------------------------------------------------------------------------
+
+    import pytest
+    from injector import Injector, Binder, singleton
+    from sqlalchemy import create_engine, Column, Integer, String
+    from sqlalchemy.orm import sessionmaker, Session, declarative_base
+
+    from util.crud_util import CrudUtil, NotFoundError
+
+    Base = declarative_base()
+
+    class User(Base):
+        __tablename__ = "user"
+        id = Column(Integer, primary_key=True)
+        name = Column(String)
+
+    @pytest.fixture(scope="session")
+    def engine():
+        eng = create_engine("sqlite:///:memory:", future=True)
+        Base.metadata.create_all(eng)
+        return eng
+
+    @pytest.fixture
+    def session(engine) -> Session:
+        SessionLocal = sessionmaker(bind=engine, expire_on_commit=False, future=True)
+        with SessionLocal() as s:
+            yield s
+
+    def configure(binder: Binder, session: Session):
+        util = CrudUtil()
+        util.model = User
+        util.session = session
+
+        binder.bind(Session, to=session, scope=singleton)
+        binder.bind(User, to=User, scope=singleton)
+        binder.bind(CrudUtil, to=util, scope=singleton)
+
+    @pytest.fixture
+    def injector(session):
+        return Injector(lambda binder: configure(binder, session))
+
+    @pytest.fixture
+    def util(injector) -> CrudUtil:
+        return injector.get(CrudUtil)
+
+    def test_create_and_get(util: CrudUtil):
+        user = User(name="alice")
+        user_id = util.create(user)
+
+        fetched = util.get(user_id)
+        assert fetched is not None
+        assert fetched.name == "alice"
+
+    def test_list(util: CrudUtil):
+        util.create(User(name="bob"))
+        util.create(User(name="carol"))
+
+        users = util.list()
+        names = {u.name for u in users}
+
+        assert "bob" in names
+        assert "carol" in names
+
+    def test_update(util: CrudUtil):
+        user = User(name="dave")
+        user_id = util.create(user)
+
+        def apply(obj):
+            obj.name = "dave-updated"
+
+        updated = util.update(user_id, apply)
+        assert updated.name == "dave-updated"
+
+    def test_delete(util: CrudUtil):
+        user = User(name="erin")
+        user_id = util.create(user)
+
+        util.delete(user_id)
+        assert util.get(user_id) is None
+
+    def test_delete_missing(util: CrudUtil):
+        with pytest.raises(NotFoundError):
+            util.delete(9999)
+
+--------------------------------------------------------------------------------
+END OF INLINE TEST SUITE
+--------------------------------------------------------------------------------
+
+
+================================================================================
+CRUD Utility Template (Implicit __init__, Annotated Attributes)
+================================================================================
+"""
+
+from typing import Generic, TypeVar, List, Optional
+from sqlalchemy import select
+from sqlalchemy.orm import Session
+from sqlalchemy.exc import (
+    IntegrityError,
+    ProgrammingError,
+    OperationalError,
+    NoResultFound,
+    MultipleResultsFound,
+)
+
+T = TypeVar("T")  # ORM model
+K = TypeVar("K")  # primary key type
+
+
+class CrudError(Exception):
+    pass
+
+
+class NotFoundError(CrudError):
+    pass
+
+
+class MultipleRowsError(CrudError):
+    pass
+
+
+class DatabaseError(CrudError):
+    pass
+
+
+class CrudUtil(Generic[T, K]):
+    """
+    Generic CRUD utility using implicit __init__ and annotated attributes.
+
+    Usage:
+
+        util = CrudUtil()
+        util.model = User
+        util.session = session
+    """
+
+    model: type[T]
+    session: Session
+
+    # ----------------------------------------------------------------------
+    # CREATE
+    # ----------------------------------------------------------------------
+    def create(self, obj: T) -> K:
+        self.session.add(obj)
+        self.session.flush()  # ensure PK is available
+
+        try:
+            stmt = select(self.model.id).where(self.model.id == obj.id)
+            return self.session.scalar_one(stmt)
+
+        except NoResultFound as exc:
+            raise NotFoundError(f"{self.model.__name__} insert returned no row") from exc
+
+        except MultipleResultsFound as exc:
+            raise MultipleRowsError(f"{self.model.__name__} insert returned multiple rows") from exc
+
+        except (IntegrityError, ProgrammingError, OperationalError) as exc:
+            raise DatabaseError("Database error during insert") from exc
+
+    # ----------------------------------------------------------------------
+    # READ (single)
+    # ----------------------------------------------------------------------
+    def get(self, pk: K) -> Optional[T]:
+        try:
+            stmt = select(self.model).where(self.model.id == pk)
+            return self.session.scalars(stmt).first()
+        except Exception as exc:
+            raise DatabaseError("Unexpected error during read") from exc
+
+    # ----------------------------------------------------------------------
+    # READ (list)
+    # ----------------------------------------------------------------------
+    def list(self) -> List[T]:
+        try:
+            stmt = select(self.model)
+            return self.session.scalars(stmt).all()
+        except Exception as exc:
+            raise DatabaseError("Unexpected error during list") from exc
+
+    # ----------------------------------------------------------------------
+    # UPDATE
+    # ----------------------------------------------------------------------
+    def update(self, pk: K, apply) -> T:
+        obj = self.get(pk)
+        if obj is None:
+            raise NotFoundError(f"{self.model.__name__} {pk} not found")
+
+        apply(obj)
+        self.session.flush()
+        return obj
+
+    # ----------------------------------------------------------------------
+    # DELETE
+    # ----------------------------------------------------------------------
+    def delete(self, pk: K) -> None:
+        obj = self.get(pk)
+        if obj is None:
+            raise NotFoundError(f"{self.model.__name__} {pk} not found")
+
+        self.session.delete(obj)
+        self.session.flush()
+```
+ 
 ### History
 #### Providers, Services, AND Decorators
 Dependency Injection (DI) emerged as a formalized pattern in the early 2000s,
