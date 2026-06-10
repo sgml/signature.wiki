@@ -1,3 +1,7 @@
+## Git Rename
+
+```git branch -m new-name```
+
 ## Git Stash Local Branch Workflow
 * Create one branch from another using `git fetch --verbose`
 * Make code changes and commit
