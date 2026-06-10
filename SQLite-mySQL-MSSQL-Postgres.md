@@ -176,6 +176,14 @@ databases_supporting_u_and_char39:
 * https://www.tutorialpedia.org/blog/setting-sqlite-temp-store-directory/
 
 ## Postgres
+### REST API
+* https://sourceforge.net/projects/postgrest.mirror/
+
+### Templates
+* https://news.ycombinator.com/item?id=23781786
+## Physical vs Logical
+* https://supabase.com/blog/postgresql-physical-logical-backups
+ 
 ### MTLS
 * https://smallstep.com/hello-mtls/doc/server/postgresql
 * https://www.postgresql.org/docs/current/ssl-tcp.html
