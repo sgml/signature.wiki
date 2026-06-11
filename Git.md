@@ -681,6 +681,10 @@ Find all Vue.js files in the `pages` path with the word 'organization':
 ### Search and format non-merge commits
     git log --pretty=format:"%h%x09%an%x09%ad%x09%s" --no-merges --since 2024-03-01 --author Foo | awk '!/Merge/'
 
+## Show only Staged Files
+
+    git diff --cached
+
 ## Interactive Patch of Selected Files or Commits
  
     git pull origin develop
