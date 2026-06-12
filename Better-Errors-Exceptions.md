@@ -312,6 +312,10 @@ Postgres library and python bindings are not installed. Run the following:
     sudo apt-get install libpq-dev
     pip install psycopg2-binary
 
+>psycopg2.errors.InvalidTextRepresentation: invalid input syntax for type uuid: " "
+
+The uuid is whitespace; fill it in to fix the issue
+
 >Permission denied: '/usr/local/LICENSE.txt'
 
 The git:// URL is pointed to a branch using the `@` syntax; remove that syntax and hotfix the main branch
