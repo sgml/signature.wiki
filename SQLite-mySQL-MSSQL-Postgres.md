@@ -782,6 +782,7 @@ END;
 
 ## SQLAlchemy
 * sqlalchemy limit import offset site:gist.github.com
+* https://github.com/search?q=op+%22return_type%3DString%22+language%3APython+path%3Atest+sqlalchemy&type=code
 * https://github.com/sqlalchemy/sqlalchemy/wiki/UsageRecipes
 * https://github.com/sqlalchemy/sqlalchemy/wiki/Views
 * https://docs.sqlalchemy.org/en/13/orm/tutorial.html#common-filter-operators
