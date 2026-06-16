@@ -1,4 +1,5 @@
 ## Backdrop CMS
+* https://www.drupal.org/backdrop-cms#org-page-sa-credit
 * https://www.freeform.ca/upgrading-website-drupal-7-backdrop-cms
 * https://civicrm.org/blog/herbdool/drupal-7-end-life-coming-now-time-consider-backdrop-upgrade
 * https://github.com/platformsh-templates/backdrop
