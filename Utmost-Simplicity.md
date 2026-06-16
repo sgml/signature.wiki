@@ -2616,8 +2616,9 @@ document.addEventListener("click", function(event) {
 * https://loune.net/2017/04/using-aws-s3-as-a-database-with-pouchdb/
 * https://pouchdb.com/guides/conflicts.html
 
-## Simplest Web Page Deprecation
+## Simplest Web Page Aggregation
 * https://www.linkedin.com/mynetwork/network-manager/hashtags/
+* https://sports.yahoo.com/syndication/
 
 ## Simplest Cache
 * https://transcoding.org/javascript/get-element-by-xpath/
