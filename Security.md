@@ -1,3 +1,13 @@
+## Fakse Assumptions
+| cognitive dissonance                                   | Structure                          | problems               | false assumptions                                                                                     | Idiom (Wikiquote)                                      |
+|--------------------------------------------------------|------------------------------------|------------------------|--------------------------------------------------------------------------------------------------------|--------------------------------------------------------|
+| assuming precision guarantees safety                    | assuming P leads to Q               | trusting trust         | In this scenario the reader assumes that careful work implies safe work and therefore omits verifying the trust chain which allows a substitution attack to succeed | [Measure twice, cut once](https://en.wikiquote.org/wiki/Measure_twice,_cut_once) |
+| believing correct output implies correct authority      | assuming Q implies P                | the confused deputy    | Here the reader infers that correct results must come from a correct authority and therefore fails to separate capability from identity which enables unintended privilege use | [Dont judge a book by its cover](https://en.wikiquote.org/wiki/Dont_judge_a_book_by_its_cover) |
+| thinking missing rigor only affects minor details       | assuming not P leads to not Q       | man in the middle      | In this explanation the reader treats small lapses as harmless and therefore does not validate the communication path which allows an interceptor to alter or observe messages | [The devil is in the details](https://en.wikiquote.org/wiki/The_devil_is_in_the_details) |
+| treating bad outcomes as unrelated to flawed reasoning  | assuming not Q implies not P        | phishing               | In this narrative the reader assumes that deception must be obvious and therefore does not examine subtle inconsistencies which allows an attacker to imitate a trusted source | [Where theres smoke theres fire](https://en.wikiquote.org/wiki/Where_theres_smoke,_theres_fire) |
+| assuming attention to detail can contradict results     | assuming P leads to not Q           | clickjacking           | In this description the reader believes that visible interface elements reflect actual behavior and therefore does not inspect hidden overlays which allows an attacker to redirect actions | [A wolf in sheeps clothing](https://en.wikiquote.org/wiki/Wolf_in_sheeps_clothing) |
+
+## Basics
 * evaluating python code inside curly brackets
 * put expressions in form fields
 * see if an expression evaluates by looking for it in the dev tools
