@@ -1,4 +1,4 @@
-## Fakse Assumptions
+## False Assumptions
 | cognitive dissonance                                   | Structure                          | problems               | false assumptions                                                                                     | Idiom (Wikiquote)                                      |
 |--------------------------------------------------------|------------------------------------|------------------------|--------------------------------------------------------------------------------------------------------|--------------------------------------------------------|
 | assuming precision guarantees safety                    | assuming P leads to Q               | trusting trust         | In this scenario the reader assumes that careful work implies safe work and therefore omits verifying the trust chain which allows a substitution attack to succeed | [Measure twice, cut once](https://en.wikiquote.org/wiki/Measure_twice,_cut_once) |
