@@ -2118,6 +2118,7 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 1. https://news.ycombinator.com/item?id=27173728
 
 ## Simplest Forums
+* https://discussions.apple.com/
 1. https://en.wikipedia.org/wiki/Wikipedia:Village_pump_(miscellaneous)
 1. https://www.myfreemasonry.com
 1. https://archive.org/iathreads/forum-display.php?forum=general
