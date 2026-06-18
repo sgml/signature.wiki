@@ -1594,14 +1594,17 @@ Because when your HTTP stack collapses, you need something that works. These pro
 ## Data Mining
 * https://softwareengineering.stackexchange.com/questions/167175/whats-the-normal-way-machine-learning-algorithms-are-integrated-into-normal-pro/167211#167211
 
-## Tooling
+## ActionScript
+
+### Tooling
 * https://www.baeldung.com/java-flight-recorder-monitoring
 * https://medium.com/@igniteram/e2e-testing-with-protractor-cucumber-using-typescript-564575814e4a
 * https://www.buraks.com/asv/5.html
 * http://www.sociodox.com/theminer/faq.html
 * https://github.com/as3lang/ActionScript3/wiki/Debug
+* https://launchpad.net/ubuntu/xenial/+package/swftools
 
-# ActionScript
+### Vector Type
 * https://xoax.net/blog/declaring-and-using-vectors-in-actionscript-3-0/
 * https://www.jacksondunstan.com/articles/702
 * https://www.h3xed.com/programming/actionscript-3-array-vs-vector-performance
