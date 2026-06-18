@@ -943,6 +943,7 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 1. https://opensource.hcltechsw.com/
 1. https://github.com/graphql/graphiql
 1. https://www.techdirt.com/2024/10/29/some-slightly-biased-thoughts-on-the-state-of-decentralized-social-media/
+1. https://www.techdirt.com/tag/aaron-swartz
 1. https://www.craigslist.org/about/thanks
 1. https://511.org/about/faq/open-data
 1. https://github.com/sindresorhus/xml-char-classes
