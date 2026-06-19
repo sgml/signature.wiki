@@ -52,6 +52,10 @@ No, as long as you do not glue the rod to the latch, you only glue foil to foil,
 * Screw the hose into the socket on the water heater
 * Unscrew the drain value to start draining
 
+## Thermostat
+
+https://www.honeywellhome.com/blogs/support/how-do-i-fix-a-blank-display-on-my-series-2000-thermostat/
+
 ## Kitchen-Friendly Aquarium Water Treatment
 
 This README provides practical methods for neutralizing **ammonia** and **chlorine** in a small (e.g., 5-gallon) freshwater aquarium using items and processes that can be performed in a kitchen environment.
