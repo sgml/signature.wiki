@@ -2942,6 +2942,7 @@ Based on the number of GitHub projects, here is the reordered list from least to
 * https://brand.linkedin.com/en-us
 * https://blackmamba.mobi/
 * https://steamdb.info/
+* https://noveltoon.mobi/
 
 ## Simplest Subdomain Branding
 * https://pmd.github.io
