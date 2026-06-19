@@ -2940,6 +2940,7 @@ Based on the number of GitHub projects, here is the reordered list from least to
 
 ## Simplest Domain Branding
 * https://brand.linkedin.com/en-us
+* https://blackmamba.mobi/
 
 ## Simplest Subdomain Branding
 * https://pmd.github.io
