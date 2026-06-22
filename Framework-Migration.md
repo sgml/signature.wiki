@@ -1,5 +1,108 @@
 >The fact is that when node.js came along, JavaScript replaced Java and C#, but this led to things like classes in ES6, dependency injection in Angular.js, decorators in Ember, CSS-in-JS, ecosystem lock-in, engine-lock-in, etc, etc.
 
+## Adapter of Adapters
+
+Source: https://c2.com/cgi/fullSearch?search=adapter
+
+### 1. All seven are literally the Adapter / Wrapper pattern
+
+Each wraps an existing capability so a second, otherwise-incompatible implementation can stand in behind
+the same calling convention. That's the definition of an adapter — and the c2 advice "adapt, don't
+(re)implement" is exactly the stance every plan takes (reuse the seam, don't rewrite the callers).
+
+- <https://wiki.c2.com/?AdapterPattern>
+- <https://wiki.c2.com/?WrapperPattern>
+- <https://wiki.c2.com/?AdaptDontImplement>
+
+### 2. The real unifying frame: Ports and Adapters (Hexagonal)
+
+Collectively the seven are a Ports-and-Adapters architecture: the app core (clients, models, task logic,
+the Flask app) stays fixed behind a port, and interchangeable adapters plug in on the outside
+(requests/curl, DB engines, log sinks, runners, toolchains). This is the single best name for what the set
+is doing.
+
+- <https://wiki.c2.com/?PortsAndAdaptersArchitecture>
+- <https://wiki.c2.com/?HexagonalArchitecture>
+
+### 3. One stable interface, multiple interchangeable bodies
+
+Every plan splits a stable handle (a `Protocol`, a `logging.Handler`, a dispatcher contract) from >=2
+swappable implementations — the Bridge / Handle-Body / Pluggable-Adaptor shape: vary the implementation
+without disturbing the abstraction.
+
+- <https://wiki.c2.com/?BridgePattern>
+- <https://wiki.c2.com/?HandleBodyPattern>
+- <https://wiki.c2.com/?PluggableAdaptor>
+
+### 4. Program to an interface defined independently of any implementation
+
+Selection happens at one binding/factory/seam; callers depend on the abstraction, never the concrete
+backend. The c2 canon: define the interface independent of, and before, the classes that satisfy it.
+
+- <https://wiki.c2.com/?InterfacesIndependentOfImplementation>
+- <https://wiki.c2.com/?WriteInterfacesBeforeClasses>
+- <https://wiki.c2.com/?AbstractionFromInterface>
+
+### 5. Add a backend by retrofitting/extending, not rewriting
+
+In each plan the new backend arrives as a *new* implementation retrofitted onto an existing seam; the
+existing classes (vendor clients, task files, models, the app factory) are left untouched — open for
+extension.
+
+- <https://wiki.c2.com/?RetrofitInterfacePattern>
+- <https://wiki.c2.com/?ExtendToImplementInterfaces>
+- <https://wiki.c2.com/?FlexibleAndExtensible>
+
+### 6. The adapter is one well-bounded seam (modularity / micro-architecture)
+
+The swap concern is isolated from business logic — a thin stable middle layer through which everything
+routes. Each plan insists the branching live in exactly that one place.
+
+- <https://wiki.c2.com/?WhatIsModularity>
+- <https://wiki.c2.com/?MicroArchitecture>
+- <https://wiki.c2.com/?StableMiddleMan>
+
+### 7. Every plan admits the abstraction is leaky / best-effort
+
+None claims perfect equivalence: SQLite can't do plpgsql, curl can't pool connections, OPML isn't a
+stream, Flask isn't Lambda, moto isn't AWS, 3.10 != 3.12. Each ships an explicit escape hatch
+(requires_postgres, requires_requests, HTTP-only, --allow-aws). c2 names this honestly: you can't
+abstract much past the interface, abstractions get bypassed, and the result can be flimsy if you pretend
+otherwise.
+
+- <https://wiki.c2.com/?CantAbstractMuchPastInterfaces>
+- <https://wiki.c2.com/?BypassableAbstraction>
+- <https://wiki.c2.com/?FlimsyAndBarelyFunctional>
+
+### 8. The payoff is testability — substitute a fake/cheap backend for the real one
+
+A recurring justification is "now you can run against a cheap or fake backend": SQLite for Postgres, moto
+for AWS, a stub server for HTTP, modulino for a Lambda — i.e. substitute a class/double to test what the
+object does.
+
+- <https://wiki.c2.com/?SubstituteClass>
+- <https://wiki.c2.com/?HowToTestCallsMadeByAnObject>
+- <https://wiki.c2.com/?UnitTestsAndDatabases>
+
+### 9. The "adapter zoo" — proof the shape recurs across domains
+
+c2's adapter search is full of the *same* shape specialized per domain, which is exactly what the seven
+plans are (each adapts a different boundary). A sampler that maps onto our set:
+
+- <https://wiki.c2.com/?MessageAdapter>, <https://wiki.c2.com/?TwoWayAdapter> ~ requests<->curl
+- <https://wiki.c2.com/?TeeAdapter>, <https://wiki.c2.com/?MuxAdapter>, <https://wiki.c2.com/?DemuxAdapter> ~ a log sink fan-out
+- <https://wiki.c2.com/?ShieldAdapter>, <https://wiki.c2.com/?ExceptionAdapter> ~ fail-open guards / error mapping
+- <https://wiki.c2.com/?CompressAdapter>, <https://wiki.c2.com/?AsyncAdapter>, <https://wiki.c2.com/?LockAdapter>, <https://wiki.c2.com/?AdapterPipeline>
+
+### Honest meta-denominator: several are contrived / speculative
+
+A few adapters invent an interface purely to enable a switch the project may not need (curl transport,
+OPML logs, 3.10+sls3). Worth naming the counter-pressure: contrived interfaces and speculative reuse are a
+real cost, not a free win.
+
+- <https://wiki.c2.com/?ContrivedInterfaces>
+- <https://wiki.c2.com/?ReuseHasFailed>
+
 ## Wire Protocols
 ```
 COBOL (1959)
