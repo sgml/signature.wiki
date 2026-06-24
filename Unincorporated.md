@@ -1,5 +1,14 @@
 >The unincorporated‑association equivalent of the Broken Windows solution is a culture of “organizational catadores”
 
+## Freemium Unincorporators
+| Name                                                   | Why They Fit “Free + Donations” Fame |
+|--------------------------------------------------------|--------------------------------------|
+|  Dub FX                                                | Funded by tips |
+|  The Bad Piper                                         | Not a formal career |
+|  Allie Sherlock                                        | Street performances, donations and YouTube. |
+|  Caro Ferreira                                         | accordion fame |
+|  Juzzie Smith                                          | one‑man‑band |
+
 ## Unautomated Unincorporated Work
 
 | Type of Work | Example | Why Common Law Dominates | Relevant ISBN | Non‑Automatability |
