@@ -6432,3 +6432,57 @@ ABC + pattern matching → maximum decoupling, minimum configuration
 |  - Python used purely as a declarative DSL                                     |
 +--------------------------------------------------------------------------------+
 ```
+
+## IntegreSQL Integration
+```
+"""
+run_integresql.py — a Python modulino that runs the IntegreSQL container.
+
+Non‑Python steps (literate programming):
+
+1. IntegreSQL requires the templates directory to be mounted at /templates.
+   Docker does NOT infer this from env vars, so we must explicitly mount it:
+
+       docker run \
+         --name integresql \
+         -p 5000:5000 \
+         -v $INTEGRESQL_TEMPLATES:/templates \
+         ghcr.io/allaboutapps/integresql:latest
+
+2. The environment variable INTEGRESQL_TEMPLATES must point to a host directory
+   containing template subdirectories. Example:
+
+       export INTEGRESQL_TEMPLATES=/var/lib/integresql/templates
+
+3. This modulino simply shells out to Docker with the correct arguments.
+"""
+
+import os
+import subprocess
+import sys
+
+
+def run():
+    """Run the IntegreSQL Docker container using the correct flags."""
+    templates = os.environ.get("INTEGRESQL_TEMPLATES")
+    if not templates:
+        raise RuntimeError(
+            "INTEGRESQL_TEMPLATES is not set. "
+            "Export it before running this modulino."
+        )
+
+    cmd = [
+        "docker", "run",
+        "--name", "integresql",
+        "-p", "5000:5000",
+        "-v", f"{templates}:/templates",
+        "ghcr.io/allaboutapps/integresql:latest",
+    ]
+
+    print("Running:", " ".join(cmd))
+    subprocess.check_call(cmd)
+
+
+if __name__ == "__main__":
+    sys.exit(run())
+```
