@@ -1212,6 +1212,35 @@ options:
 * https://www.quora.com/How-do-I-design-a-system-to-query-the-database-based-on-natural-language-input
 
 ## Video Games
+### Perspectives
+```
++----------------------------------------------------------------------------------+
+|                           GAME DESIGNERS ON AI                                   |
++----------------------------------------------------------------------------------+
+|                                                                                  |
+|   John Carmack (Interview: IGN, 2023)                                            |
+|   https://en.wikipedia.org/wiki/John_Carmack                                     |
+|   --------------------------------------------------------------------------------|
+|   "AI should empower developers, not replace them."                               |
+|   - From an IGN interview discussing generative AI in game production             |
+|                                                                                  |
+|                                                                                  |
+|   John Romero (Interview: PC Gamer, 2023)                                        |
+|   https://en.wikipedia.org/wiki/John_Romero                                      |
+|   --------------------------------------------------------------------------------|
+|   "Game design is a human craft. AI can't replace the designer."                  |
+|   - From a PC Gamer interview on AI and creative authorship                       |
+|                                                                                  |
+|                                                                                  |
+|   Warren Spector (Interview: VentureBeat, 2022)                                  |
+|   https://en.wikipedia.org/wiki/Warren_Spector                                   |
+|   --------------------------------------------------------------------------------|
+|   "AI-generated content lacks intention and meaning."                              |
+|   - From a VentureBeat interview on generative AI in narrative design             |
+|                                                                                  |
++----------------------------------------------------------------------------------+
+```
+
 * https://aidungeon.com/
 * https://www.gamasutra.com/view/news/269634/7_examples_of_game_AI_that_every_developer_should_study.php
 * https://bleacherreport.com/articles/2796233-inside-nba2ks-journey-to-the-top-of-sports-gaming
