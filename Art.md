@@ -281,6 +281,7 @@ Thought I was a donut, you tried to glaze me
 * https://littlealandalus.wordpress.com/2013/08/15/the-moorish-essence-of-pensacola-little-al-andalus/
 * https://evolutionoftheprogress.com/ancient-acoustic-technologies/
 * https://www.pbs.org/wnet/black-in-latin-america/featured/qa-with-professor-henry-louis-gates-jr/164/
+* https://annanquaye.com/articles/details/Book%20review%20by%20Anang%20Tawiah:%20Joel%20Augustus%20Rogers%E2%80%99%20by%20100%20Amazing%20Facts%20About%20the%20Negro:%20With%20Complete%20Proof-499
 * https://gutenberg.org/ebooks/author/880
 * https://www.nypl.org/events/exhibitions/galleries/beginnings/item/3563
 * https://www.publicbooks.org/we-have-dared-to-be-free/
