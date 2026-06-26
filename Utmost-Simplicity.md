@@ -3084,6 +3084,67 @@ document.querySelector("html").removeAttribute("style")
 * -attraction -threads -vk -twitter -instagram -quotefancy -pinterest -facebook -tumblr
 * nes emulator region free
 
+## Simplest Social Marcom Merch
+```
+|   - Platform-specific strengths:                                             |
+|       * Tumblr: aesthetic poetry, quote culture, fandom energy               |
+|           1. Aesthetic poetry
+|              - Example: A stylized poem excerpt from "The Rose That Grew
+|                from Concrete" presented in a torn‑notebook visual theme
+|                spreads through Tumblr’s poetry tags.
+|
+|           2. Quote culture
+|              - Example: A single highlighted line from "The Salmon of Doubt"
+|                formatted as a minimalist quote card gets reblogged across
+|                quote‑collecting blogs.
+|
+|           3. Fandom energy
+|              - Example: A fan‑made crossover moodboard pairing Tupac’s
+|                handwritten journal style with Douglas Adams’ humor gains
+|                traction in fandom circles.
+|
+|       * Bluesky: culture-forward, early adopters                             |
+|           1. Culture-forward
+|              - Example: A post discussing the cultural impact of posthumous
+|                works sparks conversation among literary trendsetters.
+|
+|           2. Early adopters
+|              - Example: A micro‑essay about unfinished manuscripts is boosted
+|                by early‑adopter writers who favor experimental content.
+|
+|       * Mastodon: niche communities, thoughtful discussion                    |
+|           1. Niche communities
+|              - Example: A serialized “Notebook Fragment” series finds a
+|                dedicated audience in a philosophy‑focused Mastodon instance.
+|
+|           2. Thoughtful discussion
+|              - Example: A post comparing the introspective tone of Tupac’s
+|                journals with Douglas Adams’ humor leads to long, reflective
+|                comment threads.
+|
+|       * Discord: community retention + events                                 |
+|           1. Community retention
+|              - Example: A private channel for weekly writing prompts keeps
+|                members returning and engaging consistently.
+|
+|           2. Events
+|              - Example: A monthly live reading session featuring excerpts
+|                from both books builds a loyal, interactive audience.
+|
+|       * YouTube: global reach, authority, storytelling                        |
+|           1. Global reach
+|              - Example: A short documentary on the creative legacy of
+|                posthumous works attracts viewers from multiple continents.
+|
+|           2. Authority
+|              - Example: A well‑researched video essay on Douglas Adams’
+|                unfinished ideas positions the publisher as a credible voice.
+|
+|           3. Storytelling
+|              - Example: A narrative‑driven video exploring Tupac’s handwritten
+|                journals resonates with viewers seeking emotional depth.
+```
+
 ## Simplest Tutorial Site
 1. https://drupalize.me
  
