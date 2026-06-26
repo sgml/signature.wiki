@@ -935,6 +935,80 @@ A group that helps move fragile or meaningful belongings such as plants, memoria
 
 ## Busking Framework
 
+```
++----------------------------------------------------------------------------+
+|        BUSKING / CONSTRAINTS / STREET-ILLUSION INTERSECTION MAP           |
++----------------------------------------------------------------------------+
+
+                           +----------------------+
+                           |      CONSTRAINTS     |
+                           |----------------------|
+                           |  No politics         |
+                           |  No pro sports       |
+                           |  No rich family      |
+                           |  No songs            |
+                           |  No art              |
+                           |  No books            |
+                           |  No Hollywood films  |
+                           |  No pseudonym        |
+                           +----------+-----------+
+                                      |
+                                      |  (Busking avoids all of these)
+                                      v
+
++----------------------+      INTERSECTION      +---------------------------+
+|       BUSKING        | <--------------------> |    STREET ILLUSIONS       |
+|----------------------|                        |---------------------------|
+| Public performance   |                        | Close-up magic            |
+| No gatekeepers       |                        | Sleight-of-hand           |
+| No industry ties     |                        | Reactions-based           |
+| No capital needed    |                        | Ephemeral performance     |
+| No institutional     |                        | No artifacts created      |
+|   pathways           |                        | No music, no art          |
++----------+-----------+                        +-------------+-------------+
+           |                                                      |
+           |                                                      |
+           |                                                      |
+           |                                                      |
+           v                                                      v
+
++----------------------------------------------------------------------------+
+|                    WHY THE INTERSECTION IS “CONSTRAINT-CLEAN”              |
++----------------------------------------------------------------------------+
+|                                                                            |
+|  1. Busking is non-political → avoids “politician” constraint              |
+|  2. Busking is performance, not sport → avoids “pro athlete” constraint    |
+|  3. Busking requires no wealth → avoids “rich family” constraint           |
+|  4. Street magic is not music → avoids “song” constraint                   |
+|  5. Illusions produce no artifacts → avoids “art” constraint               |
+|  6. Busking fame doesn’t trigger book deals → avoids “authored book”       |
+|  7. Busking → TV specials, not films → avoids “Hollywood movie”            |
+|  8. Magicians often use real names → avoids “pseudonym” constraint         |
+|                                                                            |
++----------------------------------------------------------------------------+
+
++----------------------------------------------------------------------------+
+|                     RESULTING UNIQUE FAME VECTOR                           |
++----------------------------------------------------------------------------+
+|                                                                            |
+|   BUSKING → STREET ILLUSIONS → TV SPECIALS (AS HIMSELF) → GLOBAL FAME      |
+|                                                                            |
+|   This path bypasses:                                                      |
+|     • publishing                                                           |
+|     • Hollywood                                                            |
+|     • music industry                                                       |
+|     • art world                                                            |
+|     • sports                                                               |
+|     • political systems                                                    |
+|     • pseudonym-based branding                                             |
+|                                                                            |
+|   No other globally famous person follows a path that avoids               |
+|   *all* constraint-triggering fame pipelines.                              |
+|                                                                            |
++----------------------------------------------------------------------------+
+```
+
+
 | Concept | Definition | Application in Busking |
 |---------|------------|------------------------|
 | Facts not subject to copyright | Copyright protects creative expression, not bare facts. Facts themselves are free to use. | Buskers perform using public domain songs, factual storytelling, or historical reenactments, avoiding infringement. |
