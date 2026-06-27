@@ -3389,6 +3389,8 @@ content_ideas:
 1. https://www.usps.com/business/pdf/informed-delivery-year-review.pdf
 * https://media.licdn.com/dms/image/v2/D5622AQEI9pmwCEuQJA/feedshare-shrink_1280/feedshare-shrink_1280/0/1700362920468?e=1746057600&v=beta&t=bpDjeydTP--_kJS9N3TB--zrSsUNL5eclZDYc8PIDjA
 1. https://www.jstor.org/stable/3813180
+1. https://wiki.c2.com/?BehavioralEffectOfMetrics
+1. https://wiki.c2.com/?AreTheseMetrics
 
 ## Simplest Segmentation
 1. https://www.usps.com/business/pdf/Segmentation_WP.pdf
