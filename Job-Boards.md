@@ -2677,6 +2677,8 @@ https://www.husd.us/certificatedvacancies
 
 http://www.slzusd.org/
 
+https://uwaystan.org/careers
+
 https://www.linkedin.com/jobs/search/?currentJobId=4132810144&f_JT=P%2CC&f_WT=28&keywords=djangoorm
 
 https://stackoverflow.com/jobs/feed?dr=FrontendDeveloper&tl=javascript+sql+angularjs+node.js+reactjs
