@@ -1540,6 +1540,7 @@ Keywords
 * https://free.law/hiring
 * https://procurement.opengov.com/portal/saccounty/projects/55561/followers
 * https://calmatters.org/about/jobs/
+* https://jobs.calnonprofits.org/jobs/?keywords=reliability&location=United+States&location_completion=city%3D%24state%3D%24country%3DUnited+States&location_type=country&location_text=United+States&location_autocomplete=1&location_latlong=&radius=320&t60706=739005
 * https://www.afpgoldengate.org/job-board
 * https://carpentries.org/community/
 * https://codidact.org
