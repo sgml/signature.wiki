@@ -1854,10 +1854,11 @@ for (salesforce_data__c record : records) {
 * https://developer.salesforce.com/page/Best_Practices_for_Deployments_with_Large_Data_Volumes
 * https://developer.salesforce.com/docs/atlas.en-us.api_asynch.meta/api_asynch/async_api_headers_enable_pk_chunking.htm
 
-## CSV
+## Bulk API CSV CRUD
 * https://developer.salesforce.com/docs/atlas.en-us.api_bulk_v2.meta/api_bulk_v2/datafiles_csv_samples.htm
 * https://help.salesforce.com/articleView?id=000312803&type=1&mode=1
 * https://help.salesforce.com/articleView?id=000313396&type=1&mode=1
+* https://developer.salesforce.com/docs/atlas.en-us.api_asynch.meta/api_asynch/asynch_api_reference_jobinfo.htm
 
 ## DML and Triggers
 Here's a comprehensive, exhaustive table listing Trailhead courses specific to databases, in markdown source code:
