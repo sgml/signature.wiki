@@ -1,3 +1,48 @@
+## LLM Impedence Mismatch
+```
+┌──────────────────────────────┐      ┌────────────────────────────────┐
+│        COOKING RECIPES       │      │        LARGE LANGUAGE MODELS   │
+│     (Clear, Exact, Repeatable)│      │   (Probabilistic, Variable Output)│
+└──────────────┬───────────────┘      └───────────────┬────────────────┘
+               │                                       │
+               │  NEEDS PRECISION                      │  GENERATES VARIATION
+               ▼                                       ▼
+      ┌────────────────────┐                 ┌────────────────────────────┐
+      │ Exact Measurements │                 │ Token Sampling Variability │
+      │ 1 tsp = 1 tsp      │                 │ “1 tsp” → “a pinch” → “1 T”│
+      └─────────┬──────────┘                 └────────────┬──────────────┘
+                │                                       │
+                │  NEEDS ORDER                          │  MAY REORDER STEPS
+                ▼                                       ▼
+      ┌────────────────────┐                 ┌────────────────────────────┐
+      │ Step-by-Step Logic │                 │ Language Rearrangement     │
+      │ Step 1 → Step 2    │                 │ “Mix first…” vs “Heat first”│
+      └─────────┬──────────┘                 └────────────┬──────────────┘
+                │                                       │
+                │  NEEDS SAFETY                         │  CAN PRODUCE OUTLIERS
+                ▼                                       ▼
+      ┌────────────────────┐                 ┌────────────────────────────┐
+      │ Food Safety Rules  │                 │ Statistical Anomalies       │
+      │ Temps, timing      │                 │ 900°F, raw chicken steps    │
+      └─────────┬──────────┘                 └────────────┬──────────────┘
+                │                                       │
+                │  NEEDS REPEATABILITY                  │  OUTPUT CHANGES EACH RUN
+                ▼                                       ▼
+      ┌────────────────────┐                 ┌────────────────────────────┐
+      │ Deterministic      │                 │ Probabilistic              │
+      │ Same result each time│               │ Drift, randomness          │
+      └─────────┬──────────┘                 └────────────┬──────────────┘
+                │                                       │
+                └──────────────────────┬────────────────┘
+                                       ▼
+                     ┌────────────────────────────────────┐
+                     │   IMPEDANCE MISMATCH: RECIPES NEED │
+                     │   STABLE, EXACT INSTRUCTIONS; LLMs │
+                     │   PRODUCE VARIABLE, PROBABILISTIC  │
+                     │   TEXT THAT CAN CHANGE EACH RUN    │
+                     └────────────────────────────────────┘
+
+```
 ## Timeline
 ```
 +--------------------------------------------------------------------------------+
