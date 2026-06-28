@@ -1,3 +1,48 @@
+## Machine Learning Impedence Mismatch
+```
+┌──────────────────────────────┐      ┌────────────────────────────────┐
+│        COOKING RECIPES       │      │        MACHINE LEARNING        │
+│   (Exact, Repeatable Steps)  │      │   (Patterns, Probabilities)    │
+└──────────────┬───────────────┘      └───────────────┬────────────────┘
+               │                                       │
+               │  NEEDS PRECISION                      │  LEARNS FROM DATA
+               ▼                                       ▼
+      ┌────────────────────┐                 ┌────────────────────────────┐
+      │ Exact Measurements │                 │ Statistical Estimates       │
+      │ 1 cup = 1 cup      │                 │ “Most likely…”             │
+      └─────────┬──────────┘                 └────────────┬──────────────┘
+                │                                       │
+                │  NEEDS ORDER                          │  FINDS PATTERNS
+                ▼                                       ▼
+      ┌────────────────────┐                 ┌────────────────────────────┐
+      │ Step-by-Step Logic │                 │ Pattern Recognition         │
+      │ Step 1 → Step 2    │                 │ No fixed sequence           │
+      └─────────┬──────────┘                 └────────────┬──────────────┘
+                │                                       │
+                │  NEEDS SAFETY                         │  CAN MAKE MISTAKES
+                ▼                                       ▼
+      ┌────────────────────┐                 ┌────────────────────────────┐
+      │ Food Safety Rules  │                 │ Outliers & Errors           │
+      │ Temps, timing      │                 │ Wrong predictions           │
+      └─────────┬──────────┘                 └────────────┬──────────────┘
+                │                                       │
+                │  NEEDS REPEATABILITY                  │  OUTPUT VARIES
+                ▼                                       ▼
+      ┌────────────────────┐                 ┌────────────────────────────┐
+      │ Deterministic      │                 │ Probabilistic              │
+      │ Same result each time│               │ Depends on training data   │
+      └─────────┬──────────┘                 └────────────┬──────────────┘
+                │                                       │
+                └──────────────────────┬────────────────┘
+                                       ▼
+                     ┌────────────────────────────────────┐
+                     │   IMPEDANCE MISMATCH: RECIPES NEED │
+                     │   CLEAR, EXACT INSTRUCTIONS; ML    │
+                     │   PRODUCES VARIABLE, DATA-DRIVEN   │
+                     │   OUTPUT THAT CAN CHANGE OVER TIME │
+                     └────────────────────────────────────┘
+```
+
 ## LLM Impedence Mismatch
 ```
 ┌──────────────────────────────┐      ┌────────────────────────────────┐
