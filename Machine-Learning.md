@@ -1,4 +1,49 @@
-## Machine Learning Impedence Mismatch
+## DBA and Machine Learning Impedence Mismatch
+```
+┌────────────────────────────────┐      ┌────────────────────────────────┐
+│   POSTGRES CLUSTER UPGRADES    │      │        MACHINE LEARNING        │
+│ (Deterministic, Scripted DBA)  │      │ (Probabilistic, Data-Driven)   │
+└──────────────┬─────────────────┘      └───────────────┬────────────────┘
+               │                                         │
+               │  NEEDS EXACTNESS                        │  LEARNS PATTERNS
+               ▼                                         ▼
+      ┌────────────────────────┐               ┌────────────────────────────┐
+      │ Precise Commands       │               │ Statistical Predictions     │
+      │ pg_upgrade, scripts    │               │ “Most likely…”             │
+      └───────────┬────────────┘               └────────────┬──────────────┘
+                  │                                         │
+                  │  NEEDS ORDERED STEPS                    │  NO FIXED ORDER
+                  ▼                                         ▼
+      ┌────────────────────────┐               ┌────────────────────────────┐
+      │ Step-by-Step Workflow  │               │ Pattern Recognition         │
+      │ Backup → Stop → Upgrade│               │ No guaranteed sequence      │
+      └───────────┬────────────┘               └────────────┬──────────────┘
+                  │                                         │
+                  │  NEEDS SAFETY & INVARIANTS              │  CAN MAKE ERRORS
+                  ▼                                         ▼
+      ┌────────────────────────┐               ┌────────────────────────────┐
+      │ Data Integrity Rules   │               │ Outliers & Wrong Outputs   │
+      │ ACID, constraints      │               │ Misclassification, drift   │
+      └───────────┬────────────┘               └────────────┬──────────────┘
+                  │                                         │
+                  │  NEEDS REPEATABILITY                    │  OUTPUT VARIES
+                  ▼                                         ▼
+      ┌────────────────────────┐               ┌────────────────────────────┐
+      │ Deterministic Results  │               │ Probabilistic Behavior     │
+      │ Same upgrade each time │               │ Depends on training data   │
+      └───────────┬────────────┘               └────────────┬──────────────┘
+                  │                                         │
+                  └──────────────────────┬──────────────────┘
+                                         ▼
+                     ┌────────────────────────────────────┐
+                     │   IMPEDANCE MISMATCH: DB UPGRADES  │
+                     │   REQUIRE EXACT, SAFE, REPEATABLE  │
+                     │   STEPS; ML PRODUCES VARIABLE,     │
+                     │   DATA-DRIVEN OUTPUTS THAT CHANGE  │
+                     └────────────────────────────────────┘
+```
+
+## Cooking and Machine Learning Impedence Mismatch
 ```
 ┌──────────────────────────────┐      ┌────────────────────────────────┐
 │        COOKING RECIPES       │      │        MACHINE LEARNING        │
