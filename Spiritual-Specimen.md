@@ -412,6 +412,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >And if there should come to you guidance from Me - then whoever follows My guidance will neither go astray [in the world] nor suffer [in the Hereafter].
 
+>truth to make firm those who believe and as guidance
+
 >whoever He sends astray - you will never find for them protectors
 
 >Indeed, your Lord is most knowing of who has gone astray from His way
