@@ -759,6 +759,69 @@ Surveys: DeltaV
 
 Geocoding: USPS
 
+## Simplest Software Architecture
+### (SQLite × RADICOR × Unix)
+
+- **Local truth over distributed coordination**
+  - [Single Source Of Truth](http://wiki.c2.com/?SingleSourceOfTruth)
+  - Single source of truth
+  - No shared caches
+  - No invalidation protocols
+
+- **Direct CRUD over layered abstractions**
+  - [DontRepeatYourself](http://wiki.c2.com/?DontRepeatYourself)
+  - Simple operations
+  - No framework naming conventions
+  - No hidden state
+
+- **Small components over architectural sprawl**
+  - [UnixPhilosophy](http://wiki.c2.com/?UnixPhilosophy)
+  - Minimal moving parts
+  - Predictable behavior
+  - Reduced failure surface
+
+- **Explicit data over implicit state**
+  - [TransparentDatabaseAccess](http://wiki.c2.com/?TransparentDatabaseAccess)
+  - Stable snapshots
+  - No shared buffers
+  - No cache invalidation
+
+- **One file over many services**
+  - [FlatFileDatabase](http://wiki.c2.com/?FlatFileDatabase)
+  - Minimal naming
+  - No servers or clusters
+  - No routing or orchestration
+
+- **Predictable behavior over configurable behavior**
+  - [ConventionOverConfiguration](http://wiki.c2.com/?ConventionOverConfiguration)
+  - Fewer configuration names
+  - Reduced coordination
+  - Lower operational overhead
+
+- **Local operations over remote orchestration**
+  - [LocalityOfReference](http://wiki.c2.com/?LocalityOfReference)
+  - No distributed naming
+  - No distributed caching
+  - No multi-node consistency
+
+- **Simple naming over global naming schemes**
+  - [MeaningfulNames](http://wiki.c2.com/?MeaningfulNames)
+  - Names tied directly to data
+  - No cross-layer naming
+  - No environment-wide naming rules
+
+- **Minimalism over extensibility**
+  - [KeepItSimple](http://wiki.c2.com/?KeepItSimple)
+  - Avoid layers that require naming
+  - Avoid caches that require invalidation
+  - Avoid abstractions that require coordination
+
+- **Clarity over cleverness**
+  - [YouArentGonnaNeedIt](http://wiki.c2.com/?YouArentGonnaNeedIt)
+  - Transparent behavior
+  - Direct data access
+  - Stable operational model
+
 ## Simplest Tooling
 
 1. SQLiteManager
