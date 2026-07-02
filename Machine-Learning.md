@@ -133,7 +133,44 @@
                      └────────────────────────────────────┘
 
 ```
-## Timeline
+
+## Air Gap Tactics
+```
+  +------------------------------------------------------------------------------+
+  | MACHINE A   (ML/AIs runs here -- NO internet / air-gapped)                   |
+  | - THe ML/AIs do edits and generate template files, fully offline             |
+  | - no command reaches the network; works only from local context              |
+  +------------------------------------------------------------------------------+
+                                        |
+                            (1) produce files (offline)
+                                        v
+  +------------------------------------------------------------------------------+
+  | COPY across the AIR GAP   (offline media only)                               |
+  | - USB drive / one-time physical transfer; no live connection                 |
+  | - carries:  *.py  *.md  config  ...                                          |
+  +------------------------------------------------------------------------------+
+                                        |
+                            (2) carry across the gap
+                                        v
+  +------------------------------------------------------------------------------+
+  | MACHINE(s) B (NO ML/AIs installed here)                                      |
+  | - only receives the copied files and runs / builds / deploys them            |
+  | - ML/AIs never execute on this or these                                      |
+  +------------------------------------------------------------------------------+
+                                        |
+                            (3) set deny rules
+                                        v
+  +------------------------------------------------------------------------------+
+  | RULES on MACHINE A  --  deny any command that uses the internet              |
+  |   denied:                                                                    |
+  |     curl  wget  nc  ssh  scp  ftp  telnet                                    |
+  |     git                                                                      |
+  |     apt | apt-get | brew | dnf   (package downloads)                         |
+  |   match -> DENIED (never runs);  local-only commands -> ALLOWED              |
+  +------------------------------------------------------------------------------+
+```
+
+## Semantic Web Timeline
 ```
 +--------------------------------------------------------------------------------+
 | RDF 1.0                                                                        |
