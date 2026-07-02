@@ -730,6 +730,12 @@ IE6_Technologies:
 | [XBRL 2.1](https://specifications.xbrl.org/work-product-group/base-spec/)        | Financial reporting and regulatory filings        | Updated through 2020s |
 | [XForms](https://www.w3.org/TR/xforms/)        | Declarative XML-based web forms with validation and data binding | 2003–present |
 
+## ByteCode
+* https://gee.cs.oswego.edu/dl/html/j9mm.html
+
+## Assembly
+* https://www.cs.uaf.edu/2017/fall/cs301/lecture/09_13_memory.html
+
 ## XPL
 | Changelog Entry Count | Component         | Limit Type  | Value          | Enforced By     |
 |-----------------------|------------------|-------------|----------------|-----------------|
