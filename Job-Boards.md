@@ -1664,6 +1664,15 @@ organizations_using_laravel_or_symfony_or_keycloak:
 * https://www.indeed.com/jobs?q=title%3Abilingual+%28NOT+spanish%29+%28NOT+mandarin%29+%28NOT+korean%29+%28NOT+chinese%29+%28NOT+japanese%29+%28NOT+social%29+%28NOT+supervisor%29&l=California
 * https://www.indeed.com/jobs?q=title%3Acrm+bilingual&l=california&fromage=7
 
+## Niche Boards
+## Job Boards Ranked by Cost (with Combined “Site + Incorporation Lookup URL”, Moat, and Acquisition History)
+
+| Job Site + State Incorporation Lookup URL | Cost per Listing | Moat | Acquisition History |
+|-------------------------------------------|------------------|-------|----------------------|
+| **[Wellfound](https://bizfileonline.sos.ca.gov/search/business) | **$199/post** | Deep startup + tech community; strong founder/engineer network; integrated candidate profiles; high‑intent tech jobseekers. | Formerly AngelList Talent; rebranded to Wellfound in 2023. Not acquired; historically part of the AngelList ecosystem. |
+| **[Snagajob](https://cis.scc.virginia.gov) | **$89/post** | Dominant niche in hourly/shift‑work; large employer network in retail, food service, hospitality; strong applicant volume. | Acquired PeopleMatter (HR platform) in 2016; later divested it. Snagajob itself has not been acquired. |
+| **[JobServe](https://egov.maryland.gov/BusinessExpress/EntitySearch) | **$35/post** | Long‑standing specialization in tech/engineering; loyal niche audience; strong resume database; early mover advantage in IT job boards. | Acquired by Aspire Media Group; originally founded in 1993. Has acquired smaller niche boards over time. |
+
 ## 1099
 * https://www.nuljobsnetwork.com/e-tiag-jobs.html
 * https://losangeles.craigslist.org/search/montebello-ca/ggg?query=roadside
