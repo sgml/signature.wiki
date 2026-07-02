@@ -2464,6 +2464,39 @@ key_takeaway:
 | Scented markers, glues, or cleaners       | Often unlabeled beyond “non-toxic” | Sweet chemical scent, solvent-like undertones      | “Non-toxic” is misread as “safe to inhale,” ignoring sensitivity differences    |
 | Rapid temperature changes from experiments | Not explicitly noted               | Sudden heat bursts, steam, cold vapor              | Teachers focus on burn/scald risk, not respiratory or sensory shock for vulnerable groups |
 
+## Audio Niches for Accessibility
+### What made audio podcasting a strategic moat for Granity Studios?
+Audio allowed control of every part,  
+And kept constraints of video far apart.
+
+### Why was *The Punies* uniquely suited to audio?
+The show relied on voice to shape its pace,  
+And used no visual cues that video must face.
+
+### How did Granity use voice acting to create characters impossible in video?
+Actors could shift their roles without the frame,  
+And change their age or tone without the claim.
+
+### How did audio let Granity build worlds that video cannot?
+Audio defined each scene through structured sound,  
+And built each setting where no sets were found.
+
+### Why did Granity benefit from disembodied narration?
+Narration moved through scenes without a form,  
+And guided structure free from visual norm.
+
+### How did audio help Granity scale talent?
+Audio reduced the load of every task,  
+And let one actor serve in many masks.
+
+### Why can't video podcasts copy *The Punies*?
+Video requires alignment with the face,  
+And limits shifts that audio can embrace.
+
+### What is the final moat?
+Audio supports a range that film constrains,  
+And Granity grew strong within those gains.
+
 ## Simplified Mapping for Dyslexia
 
 ```
