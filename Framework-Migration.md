@@ -1215,6 +1215,33 @@ export default async () => {
 
 ```
 
+## AngularJS
+### Strict Equality to distinguish internal vs external strings
+```
+function isSafeString(s) {
+    return s === Object(s);
+}
+```
+
+```
++---------------------------+
+| External Input (unsafe)   |
+|   - primitives            |
++-------------+-------------+
+              |
+              v
+      Monkeypatched Gate
+      if (s === Object(s)) accept
+      else reject
+              |
+              v
++---------------------------+
+| Internal AngularJS Logic  |
+|   - wrapped strings       |
+|   - safe templates        |
++---------------------------+
+```
+
 ## Vue.js
 * Migration from AngularJS to Vue: https://www.slideshare.net/michailkuznetsov/vuejs-for-angular-developers
 * Comparison of Redux and VueX:https://www.codementor.io/@petarvukasinovic/redux-vs-vuex-for-state-management-in-vue-js-n10yd7g2f
