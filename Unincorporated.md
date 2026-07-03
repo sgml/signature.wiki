@@ -1808,6 +1808,18 @@ wonder woman:
 +------------------------------------------------------+
 ```
 
+## Opportunity
+| Item | Copyrightability (1–10) | Closest Wiki URL | Explanation |
+|------|--------------------------|------------------|-------------|
+| **A catchphrase** | 2 | https://en.wikipedia.org/wiki/Catchphrase | Short, common expressions rarely meet originality requirements. |
+| **A line of code (generic)** | 1 | https://en.wikipedia.org/wiki/Source_lines_of_code | Generic, functional code is not copyrightable. |
+| **A sound from outside (parrot imitating onomatopoeia)** | 2 | https://en.wikipedia.org/wiki/Natural_sounds | Natural sounds are uncopyrightable; onomatopoeia adds minimal protectable content. |
+| **Music from a busker (unrecorded)** | 3 | https://en.wikipedia.org/wiki/Music | Original but unfixed; without recording or notation, protection is weak. |
+| **Onomatopoeia** | 2 | https://en.wikipedia.org/wiki/Onomatopoeia | Usually too short or generic to qualify as original expression. |
+| **A recipe** | 1 | https://en.wikipedia.org/wiki/Recipe | Copyright protects expressive text, not functional instructions; recipes are mostly uncopyrightable unless accompanied by creative prose. |
+| **A magic trick** | 1 | https://en.wikipedia.org/wiki/Magic_(illusion) | Methods and procedures cannot be copyrighted; only expressive descriptions or performances can. |
+| **A weightlifting technique** | 1 | https://en.wikipedia.org/wiki/Weightlifting | Physical movements and techniques cannot be copyrighted; only written or filmed descriptions can. |
+
 ## Non-Income
 
 | Non‑Income Type        | Antonym (Opposite Concept) | Hybrid Concept (Neither Synonym nor Antonym) |
