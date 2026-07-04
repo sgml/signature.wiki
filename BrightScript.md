@@ -26,6 +26,7 @@
 * https://blog.roku.com/developer/debug-protocol
 
 ## Telnet
+* https://developer.roku.com/dev/docs/developer-setup
 * https://developer.roku.com/docs/developer-program/debugging/debugging-channels.md
 
 ## NPM
