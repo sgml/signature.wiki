@@ -179,6 +179,9 @@ databases_supporting_u_and_char39:
 ### REST API
 * https://sourceforge.net/projects/postgrest.mirror/
 
+### libpq
+* https://www.postgresql.org/docs/current/libpq.html
+
 ### Templates
 * https://news.ycombinator.com/item?id=23781786
 ## Physical vs Logical
