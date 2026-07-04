@@ -926,6 +926,58 @@ footer:
 ### Legacy Languages
 
 #### Comparison
+##### From Niche to Enterprise
+
+ 1. Yamlscript — N/A
+ 2. Haxe — N/A
+ 3. MIT Scratch — N/A
+ 4. 6502 Assembly — N/A
+ 5. DSSSL — N/A
+ 6. Prolog — libswipl — https://github.com/SWI-Prolog/swipl-devel
+ 7. Eiffel — N/A
+ 8. Lua — liblua — https://github.com/lua/lua
+ 9. Tcl — libtcl — https://github.com/tcltk/tcl
+10. Elm — N/A
+11. PostScript — N/A
+12. Haskell — N/A
+13. OCaml — N/A
+14. Lucee — N/A
+15. WSH — N/A
+16. IDL — N/A
+17. CoffeeScript — N/A
+18. Crystal — N/A
+19. BrightScript — N/A
+20. Racket — N/A
+21. Rakudo — N/A
+22. Ruby — libruby — https://github.com/ruby/ruby
+23. Perl — libperl — https://github.com/Perl/perl5
+24. PHP — libphp — https://github.com/php/php-src
+25. AWK — N/A
+26. ActionScript — N/A
+27. Visual Basic — N/A
+28. Delphi — N/A
+29. Qt — QtCore — https://github.com/qt/qtbase
+30. Elixir — N/A
+31. Clojure — N/A
+32. Go — N/A
+33. Rust — N/A
+34. XSLT — libxslt — https://github.com/GNOME/libxslt
+35. XSLT 3.0 — N/A
+36. Erlang — N/A
+37. Python — libpython — https://github.com/python/cpython
+38. COBOL — N/A
+39. JavaScript — libnode — https://github.com/nodejs/node
+40. ANSI C — glibc — https://github.com/bminor/glibc
+41. Ada — N/A
+42. PL/pgSQL — libpq — https://github.com/postgres/postgres/tree/master/src/interfaces/libpq
+43. ColdFusion — N/A
+44. F# — N/A
+45. C++ — libc++ — https://github.com/llvm/llvm-project/tree/main/libcxx
+46. PL/SQL — N/A
+47. Objective‑C — libobjc — https://github.com/llvm/llvm-project/tree/main/libobjc
+48. .Net — N/A
+49. Java — N/A
+
 ##### Language Moats
 
 | Platform / Language | Historical Advantage (Easy to Write, Hard to Port) | Why It Is Tied to a Proprietary OS | Database Interop | Non-Portable Vendor API (Specific Classes / Methods) |
