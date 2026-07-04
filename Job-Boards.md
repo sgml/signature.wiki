@@ -2931,6 +2931,7 @@ https://jsonresume.org
 
 ## Cobol/DB2
 * https://www.indeed.com/jobs?q=legacy+cobol&l=remote
+* https://ibm.ent.box.com/notes/664103872890?s=368tal6luh9ouv5pclbminh436hfsd1l
 * https://www.dice.com/jobs?q=COBOL&countryCode=US&radius=30&radiusUnit=mi&page=1&pageSize=20&filters.workplaceTypes=Remote&language=en
 * https://www.indeed.com/jobs?q=title%3Amainframe+db2&l=california
 * https://www.dice.com/jobs/q-mainframe+manager-jobs
