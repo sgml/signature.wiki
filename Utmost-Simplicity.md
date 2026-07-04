@@ -4086,6 +4086,7 @@ key_differences:
 * https://people.richland.edu/dkirby/compcases.htm
 * https://www.slideshare.net/slideshow/microkernel-evolution/19018410
 * https://en.wikipedia.org/wiki/Linux_for_PlayStation_2
+* https://www.cyberciti.biz/linux-news/
 
 # Simplest AR
 * https://p.datadoghq.com/sb/5c2fc00be-393be929c9c55c3b80b557d08c30787a?from_ts=1658158401324&to_ts=1658763201324&live=true
