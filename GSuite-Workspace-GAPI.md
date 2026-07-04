@@ -201,6 +201,10 @@ google_meet_router_optimization:
     - Dual-GPU setups may require manual routing of browser processes to discrete hardware.
 ```
 
+## Tools
+* https://tools.pdf24.org/en/webp-to-jpg
+* https://pixelartvillage.org/converter/webp-to-pixel-art/
+
 ## Backup and Sync
 setup both SMS sync and a recovery email which forwards to a third recovery email
 
