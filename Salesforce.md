@@ -1864,6 +1864,12 @@ for (salesforce_data__c record : records) {
 Here's a comprehensive, exhaustive table listing Trailhead courses specific to databases, in markdown source code:
 
 ```markdown
+## Trailhead
+### Trailhead Courses for Developers
+* https://trailhead.salesforce.com/content/learn/projects/quickstart-lightning-experience-sales/qs-lex-sales-1
+* https://trailhead.salesforce.com/content/learn/modules/identity_basics/identity_basics_product
+* https://trailhead.salesforce.com/content/learn/modules/salesforce_heroku_integration/integrating_with_salesforce_connect
+
 ### Trailhead Courses Specific to Databases
 
 | Course Name                                     | Description                                                                                             | Link                                                                                          |
