@@ -1586,3 +1586,75 @@ The high‑level policy here is simple: 'No negative orders.' But the enforcemen
   
 The low‑level is unavoidable; keep the policy and the enforcement practice documented, even if the wiring happens in the schema
 
+## Deterministic vs Non‑Deterministic Causes in Zero‑Downtime RDBMS Upgrade Automation
+
+### Deterministic Causes
+
+- https://en.wikipedia.org/wiki/Database_schema  
+  Schema drift patterns can be enumerated, validated, and rejected by rules.
+
+- https://en.wikipedia.org/wiki/Online_analytical_processing  
+  Online schema/DDL changes follow strict ordering and compatibility constraints.
+
+- https://en.wikipedia.org/wiki/Replication_(computing)  
+  Cross‑version replication behavior can be validated deterministically.
+
+- https://en.wikipedia.org/wiki/Data_type  
+  Type incompatibility rules are deterministic and discoverable.
+
+- https://en.wikipedia.org/wiki/Plug-in_(computing)  
+  Extension/plugin version requirements are static and machine‑checkable.
+
+- https://en.wikipedia.org/wiki/Backup  
+  Backup/restore fallback paths can be encoded as deterministic state transitions.
+
+- https://en.wikipedia.org/wiki/Computer_cluster  
+  Cluster topology (replicas, shards, failover rules) is known and enumerable.
+
+- https://en.wikipedia.org/wiki/Blue-green_deployment  
+  Zero‑downtime migration choreography (dual‑write, cutover) follows deterministic sequences.
+
+- https://en.wikipedia.org/wiki/Finite-state_machine  
+  All upgrade states can be represented in a finite deterministic automaton.
+
+### Non‑Deterministic Causes (Automation cannot fully encode these)
+
+- https://en.wikipedia.org/wiki/Load_balancing_(computing)  
+  Real‑time traffic patterns fluctuate unpredictably; draining is not fully predictable.
+
+- https://en.wikipedia.org/wiki/Transaction_processing  
+  Long‑running transaction duration depends on user behavior and workload spikes.
+
+- https://en.wikipedia.org/wiki/Lock_(computer_science)  
+  Lock contention chains emerge from unpredictable concurrency patterns.
+
+- https://en.wikipedia.org/wiki/Software_bug#Heisenbugs  
+  Version‑specific edge cases appear only under specific runtime conditions.
+
+- https://en.wikipedia.org/wiki/Exception_handling  
+  Transient network failures, partial writes, and retry storms are emergent.
+
+- https://en.wikipedia.org/wiki/Observability  
+  Missing metrics or misleading telemetry create unpredictable blind spots.
+
+
+### Summary Table
+
+| Category               | Deterministic | Non‑Deterministic |
+|------------------------|---------------|-------------------|
+| Schema drift           | Yes           | No                |
+| Online DDL             | Yes           | No                |
+| Replication            | Yes           | No                |
+| Traffic routing        | No            | Yes               |
+| Long transactions      | No            | Yes               |
+| Lock contention        | No            | Yes               |
+| Version quirks         | No            | Yes               |
+| Data‑type issues       | Yes           | No                |
+| Extensions/plugins     | Yes           | No                |
+| Fallback logic         | Yes           | No                |
+| Topology               | Yes           | No                |
+| Migration choreography | Yes           | No                |
+| Error handling         | No            | Yes               |
+| Observability          | No            | Yes               |
+
+
