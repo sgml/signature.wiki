@@ -7,7 +7,70 @@
 | Pharmaceutical Firms    | Filed trademarks for code names and chemical identifiers via proxies              | Shielded competitive intelligence          |
 | Tech Giants (e.g., Apple)| Filed marks for unreleased products under shell LLCs                             | Avoided media leaks, controlled narrative |
 
-### Case Law
+## Copyright
+### FAQ
+
+#### 1.
+Facts cannot be copyrighted. Even if copied from a copyrighted source, the
+facts themselves never gain protection.
+
+#### 2. 
+Facts about songs are uncopyrightable. Only creative expression is protected,
+not factual metadata.
+
+#### 3.
+Original instructional text is automatically copyrighted. If the manual
+includes someone else's copyrighted content, the manual is still protected,
+but it infringes the original owner.
+
+#### 4. 
+Original drawings receive automatic protection at creation, even if the
+artist is anonymous. Copied portions would be infringing but do not remove
+protection.
+
+#### 5.
+Original graffiti is copyrighted the moment it is created. Illegality
+of placement does not remove protection. Copied content would be infringing.
+
+#### 6.  
+If the feed contains only facts, neither the feed structure nor the factual
+content is copyrightable. Facts cannot receive protection.
+
+#### 7.
+Original text in comments is automatically copyrighted. If the comment includes
+someone else’s copyrighted content, the comment is still protected but infringes
+the original copyright holder.
+
+#### 8.
+A paraphrase is original expression and receives automatic protection.  
+If the paraphrase is too close to the original copyrighted text, it may
+infringe even though it is technically new expression.
+
+#### 9. 
+A summary is original expression. Even if summarizing someone else's opinion,
+the summary's wording is protected.  
+If the summary copies distinctive phrasing from the original, it may infringe.
+
+#### 10. 
+A translation — even a flawed or incorrect one — is considered a derivative
+work and is automatically copyrighted.  
+If the original text is copyrighted and the translation is unauthorized,
+the translation infringes despite being protected.
+
+#### 11. 
+Redaction does not remove copyright protection. The underlying work remains
+protected even if portions are blacked out or removed.  
+If the redaction itself involves creative editorial choices, those choices
+are also protected.
+
+#### 12. 
+Unfixed speech is not copyrighted.  
+The speaker does not own a separate copyright in the spoken content because
+unfixed speech is not protected.  
+Anonymity of the speaker does not affect protection or ownership.
+
+
+## Case Law
 
 | Case Name                          | Jurisdiction / Year | Trademark Issue Description                                                   | Relevance to Backdoor Filing Concept     |
 |-----------------------------------|----------------------|--------------------------------------------------------------------------------|-------------------------------------------|
