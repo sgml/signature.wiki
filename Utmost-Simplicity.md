@@ -2203,6 +2203,7 @@ https://www.welivesecurity.com/2020/05/11/breaking-news-app-promises-news-brings
 ## Simplest Entertainment Writing
 1. https://screenrant.com/page/about/
 1. https://www.movieguide.org/about
+1. 1. https://en.wikipedia.org/w/index.php?search=%22a+killing+in+choctaw%22
 1. https://en.wikipedia.org/wiki/Category:American_film_actor_stubs
 1. https://blavity.com/categories/news/film
 1. https://www.writersdigest.com/be-inspired/writers-digest-best-genre-niche-websites-2023
