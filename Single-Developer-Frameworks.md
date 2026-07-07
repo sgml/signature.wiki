@@ -1,3 +1,21 @@
+## Volunteer Scale Comparison
+| Employer                     | Internationalization Rank | Full‑time Employees (est.) | Unpaid Volunteers (est.) |
+|------------------------------|---------------------------|-----------------------------|---------------------------|
+| Drupal Association           | 10                        | 20–40                      | 1000–3000                |
+| Scratch Foundation (MIT)     | 6                         | 30–50                      | 500–2000                 |
+| Django Software Foundation   | 9                         | 10–20                      | 200–500                  |
+| IDUG (Db2)                   | 12                        | 10–20                      | 200–400                  |
+| Erlang Ecosystem Foundation  | 7                         | 10–20                      | 100–300                  |
+| Laravel LLC                  | 8                         | 10–20                      | 50–150                   |
+| Ruby on Rails Foundation     | 2                         | 5–15                       | 20–60                    |
+| HubSpot                      | 4                         | 7000+                      | 10–30                    |
+| Roblox Corporation           | 5                         | 2000+                      | 10–30                    |
+| Salesforce                   | 11                        | 70,000+                    | 10–50                    |
+| Adobe (ColdFusion)           | 1                         | 20–40                      | 0–10                     |
+| Roku                         | 3                         | 3000+                      | 0–10                     |
+
+* Smaller is regional
+
 ## Python
 ### web.py
 * https://github.com/webpy/webpy
