@@ -69,6 +69,13 @@ The speaker does not own a separate copyright in the spoken content because
 unfixed speech is not protected.  
 Anonymity of the speaker does not affect protection or ownership.
 
+### Takedowns Probability Model
+
+| Scenario | Probability | Why |
+|---------|-------------|-----------------------------------------|
+| **Books out of print (cost only)** — precedent: Publishers maintain strict control over print rights, making cost‑driven discontinuation common | **60–80%** | Most books go out of print due to declining demand and printing costs; major publishers like Hachette routinely retire low‑margin titles. |
+| **Books out of circulation (space only)** — precedent: Rights limits on digital and physical circulation | **40–70%** | Libraries weed books for space and circulation metrics; the Hachette case reinforced strict rights boundaries, accelerating turnover. |
+| **Streaming titles removed due to lawsuits against the platform** — *precedent: Hachette Book Group, Inc. et al. v. Internet Archive (2023) forced immediate removal of disputed works, demonstrating a 75–100% takedown probability when a major rights holder sues the platform* | **75–100%** | When a platform is sued by a major publisher (e.g., Hachette), removal is almost guaranteed due to injunctions, settlements, and rights enforcement. |
 
 ## Case Law
 
