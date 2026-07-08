@@ -468,3 +468,141 @@ date_driven_kpis:
         (doctrine_of_discovery "global entitlement to conquest"))))
 )
 ```
+
+## Unscalability on Purpose
+```
++--------------------------------------------------------------------------------------+
+|                                WHY CRAIGSLIST CANNOT BE IMPROVED                    |
++--------------------------------------------------------------------------------------+
+
+                                   +------------------+
+                                   |  CONWAY'S LAW    |
+                                   +------------------+
+                                             |
+                                             v
++--------------------------------------------------------------------------------------+
+| 1. ORGANIZATIONAL MINIMALISM                                                    |
++--------------------------------------------------------------------------------------+
+| - ~50 employees                                                                 |
+| - no PMs, no designers, no roadmap                                              |
+| - no growth teams, no innovation pipeline                                       |
+|                                                                                 |
+| RESULT:                                                                         |
+|   The organization cannot produce a more complex system.                        |
+|   Any "improvement" requires a new org → produces a new product → not CL.       |
++--------------------------------------------------------------------------------------+
+
+                                   +------------------+
+                                   |  VALUE PROPOSITION|
+                                   +------------------+
+                                             |
+                                             v
++--------------------------------------------------------------------------------------+
+| 2. IMPROVEMENT DESTROYS THE PRODUCT'S NICHE                                        |
++--------------------------------------------------------------------------------------+
+| Craigslist's value is:                                                             |
+|   - simplicity                                                                      |
+|   - anonymity                                                                       |
+|   - decentralization                                                                |
+|   - no algorithms                                                                   |
+|   - no surveillance                                                                  |
+|   - no friction                                                                      |
+|                                                                                     |
+| Any improvement → becomes a competitor:                                             |
+|   - identity verification → Facebook Marketplace                                    |
+|   - ratings → eBay                                                                  |
+|   - payments → Etsy                                                                 |
+|   - safety features → Airbnb                                                        |
+|   - modern UI → OfferUp                                                             |
+|   - moderation → Nextdoor                                                           |
++--------------------------------------------------------------------------------------+
+
+                                   +------------------+
+                                   | NETWORK EFFECTS  |
+                                   +------------------+
+                                             |
+                                             v
++--------------------------------------------------------------------------------------+
+| 3. ANTI-FRAGILE NETWORK EFFECTS                                                     |
++--------------------------------------------------------------------------------------+
+| Craigslist does NOT rely on:                                                        |
+|   - trust systems                                                                   |
+|   - identity                                                                        |
+|   - moderation                                                                      |
+|   - recommendation algorithms                                                        |
+|   - personalization                                                                  |
+|                                                                                     |
+| Its network effect is structural:                                                   |
+|   People use Craigslist because other people use Craigslist.                        |
+|                                                                                     |
+| This cannot be "improved" without breaking the effect.                              |
++--------------------------------------------------------------------------------------+
+
+                                   +------------------+
+                                   | ARCHITECTURE     |
+                                   +------------------+
+                                             |
+                                             v
++--------------------------------------------------------------------------------------+
+| 4. FROZEN TECHNICAL ARCHITECTURE                                                    |
++--------------------------------------------------------------------------------------+
+| - monolithic Perl                                                                   |
+| - minimal templating                                                                |
+| - minimal CSS                                                                       |
+| - no client-side JS frameworks                                                      |
+| - no microservices                                                                  |
+| - no personalization layer                                                           |
+|                                                                                     |
+| Any improvement requires a rewrite → becomes a new product.                         |
++--------------------------------------------------------------------------------------+
+
+                                   +------------------+
+                                   | BUSINESS MODEL   |
+                                   +------------------+
+                                             |
+                                             v
++--------------------------------------------------------------------------------------+
+| 5. BUSINESS MODEL FORBIDS IMPROVEMENT                                               |
++--------------------------------------------------------------------------------------+
+| - no investors                                                                      |
+| - no growth mandate                                                                 |
+| - no innovation goals                                                                |
+| - no competitive pressure                                                            |
+|                                                                                     |
+| Improvement → increases cost, liability, complexity, regulation.                    |
+| ROI is negative.                                                                     |
++--------------------------------------------------------------------------------------+
+
+                                   +------------------+
+                                   | CULTURAL ROLE    |
+                                   +------------------+
+                                             |
+                                             v
++--------------------------------------------------------------------------------------+
+| 6. IMPROVEMENT DESTROYS ITS CULTURAL IDENTITY                                       |
++--------------------------------------------------------------------------------------+
+| Craigslist is the last "old internet" artifact:                                     |
+|   - no personalization                                                               |
+|   - no surveillance                                                                   |
+|   - no algorithmic feeds                                                             |
+|   - no engagement optimization                                                        |
+|   - no dark patterns                                                                 |
+|                                                                                     |
+| Improving it erases the last pre-platform marketplace.                               |
++--------------------------------------------------------------------------------------+
+
++--------------------------------------------------------------------------------------+
+| FINAL SYNTHESIS                                                                      |
++--------------------------------------------------------------------------------------+
+| Craigslist is a local maximum:                                                       |
+|   Any movement in any direction reduces its value.                                   |
+|                                                                                     |
+| It cannot be improved because:                                                       |
+|   1. Org cannot produce complexity (Conway's Law).                                   |
+|   2. Improvement destroys its niche.                                                 |
+|   3. Network effects are structural, not experiential.                               |
+|   4. Architecture is frozen.                                                         |
+|   5. Business model forbids change.                                                  |
+|   6. Cultural role depends on non-improvement.                                       |
++--------------------------------------------------------------------------------------+
+```
