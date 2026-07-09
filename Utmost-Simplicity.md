@@ -1767,6 +1767,9 @@ Together, these games form a radical proposition: that the most portable, resili
 ## Simplest XML Standard
 1. https://indieweb.org/OPML
 
+## Simplest Plain Text Standard
+1. https://httpd.apache.org/docs/2.2/mod/mod_log_config.html#formats
+
 ## Simplest Unstructured Text Standard
 1. https://pe.usps.com/text/pub28/
 1. https://pe.usps.com/cpim/ftp/pubs/pub28/pub28.pdf
