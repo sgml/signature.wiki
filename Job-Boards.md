@@ -1393,6 +1393,173 @@ Certified Data Management Professional (CDMP)
 
 ## Non-Profit
 
+### FAQ: Industries Known for Poor Documentation, NIH Syndrome, Proprietary APIs
+
+#### 1. Which industries are most notorious for poor documentation?
+
+##### 1.1 Enterprise B2B SaaS (legacy or acquired platforms)
+**Largest non‑public, non‑profit vendor:** The Apache Software Foundation  
+- [Apache projects](https://apache.org/)
+
+##### 1.2 Industrial control systems (ICS/SCADA)
+**Largest non‑public, non‑profit vendor:** Eclipse Foundation (Eclipse IoT)  
+- [Eclipse IoT](https://iot.eclipse.org/)
+
+##### 1.3 Telecom and carrier systems
+**Largest non‑public, non‑profit vendor:** Linux Foundation Networking (LFN)  
+- [LF Networking](https://lfnetworking.org/)
+
+##### 1.4 Embedded systems and firmware
+**Largest non‑public, non‑profit vendor:** FreeRTOS (via the FreeRTOS open‑source community; stewarded by AWS but the project itself is non‑profit/open)  
+- [FreeRTOS](https://www.freertos.org/)
+
+#### 2. Which industries exhibit strong Not‑Invented‑Here (NIH) syndrome?
+
+##### 2.1 Fintech and banking
+**Largest non‑public, non‑profit vendor:** The Linux Foundation’s Hyperledger Project  
+- [Hyperledger](https://www.hyperledger.org/)
+
+##### 2.2 Gaming (especially AAA studios)
+**Largest non‑public, non‑profit vendor:** Godot Engine Foundation  
+- [Godot Engine](https://godotengine.org/)
+
+##### 2.3 Enterprise identity and SSO vendors
+**Largest non‑public, non‑profit vendor:** OpenID Foundation  
+- [OpenID Foundation](https://openid.net/)
+
+##### 2.4 Large hardware vendors
+**Largest non‑public, non‑profit vendor:** RISC‑V International  
+- [RISC‑V](https://riscv.org/)
+
+#### 3. Which industries rely heavily on proprietary, non‑public APIs and SDKs?
+
+##### 3.1 Mobile carriers and OEMs
+**Largest non‑public, non‑profit vendor:** GSM Association (GSMA)  
+- [GSMA](https://www.gsma.com/)
+
+##### 3.2 Automotive software (ECUs, infotainment, diagnostics)
+**Largest non‑public, non‑profit vendor:** Automotive Grade Linux (AGL)  
+- [AGL](https://www.automotivelinux.org/)
+
+##### 3.3 Medical devices
+**Largest non‑public, non‑profit vendor:** OpenMRS Foundation  
+- [OpenMRS](https://openmrs.org/)
+
+##### 3.4 Cloud providers' internal APIs
+**Largest non‑public, non‑profit vendor:** OpenStack Foundation  
+- [OpenStack](https://www.openstack.org/)
+
+#### 4. Why do these industries behave this way?
+
+##### 4.1 Regulatory constraints
+Some sectors (medical, automotive, finance) restrict documentation for compliance reasons.
+
+##### 4.2 Vendor lock‑in
+Proprietary APIs make switching vendors difficult.
+
+##### 4.3 Legacy systems
+Old systems lack modern documentation or maintainers.
+
+##### 4.4 Competitive secrecy
+Companies hide APIs to prevent competitors from reverse‑engineering capabilities.
+
+##### 4.5 Organizational silos
+Teams build internal tools without cross‑team visibility, leading to NIH syndrome.  
+- [Conway's Law](https://www.thoughtworks.com/insights/articles/conways-law)
+
+#### 5. What problems do developers face in these industries?
+
+##### 5.1 Reverse engineering requirements
+Developers must infer behavior from:
+- Network traces  
+- Binary blobs  
+- Error messages  
+
+##### 5.2 Trial‑and‑error integration
+APIs behave unpredictably, requiring empirical testing.
+
+##### 5.3 Fragile integrations
+Undocumented breaking changes occur without warning.
+
+##### 5.4 Security risks
+Opaque systems hide:
+- Rate limits  
+- Auth quirks  
+- State transitions  
+- [Black‑box testing](https://owasp.org/www-community/attacks/Black_Box_Testing)
+
+#### 6. What problems does this create for LLMs and agents?
+
+##### 6.1 LLMs cannot infer undocumented behavior
+LLMs rely on **textual training data**.  
+If the API is undocumented, the LLM has **no signal** to reason from.  
+- [Limits of LLM inference](https://arxiv.org/abs/2304.13712)
+
+##### 6.2 Agents cannot interact with hidden or proprietary endpoints
+Agents require:
+- Stable schemas  
+- Predictable responses  
+- Documented workflows  
+Proprietary APIs break all three.  
+- [Agent reliability challenges](https://arxiv.org/abs/2401.02412)
+
+##### 6.3 LLMs cannot discover runtime limits
+LLMs cannot measure:
+- Rate limits  
+- Payload boundaries  
+- Concurrency constraints  
+- Timeout behavior  
+These require **empirical probing**, not language.  
+- [Runtime vs language‑model limitations](https://arxiv.org/abs/2302.11382)
+
+##### 6.4 Agents cannot safely explore opaque systems
+Opaque APIs create:
+- Unknown side effects  
+- Hidden state transitions  
+- Undocumented error semantics  
+Agents cannot predict consequences.  
+- [Safety in autonomous agents](https://arxiv.org/abs/2309.07864)
+
+##### 6.5 LLMs cannot reverse‑engineer proprietary protocols
+Reverse engineering requires:
+- Packet inspection  
+- Binary analysis  
+- Timing observation  
+LLMs cannot perform these tasks.  
+- [Protocol reverse engineering](https://www.usenix.org/legacy/event/sec08/tech/full_papers/wang/wang.pdf)
+
+##### 6.6 Agents cannot guarantee correctness without schemas
+Without schemas, agents cannot:
+- Validate inputs  
+- Parse outputs  
+- Detect malformed responses  
+- Ensure type safety  
+- [Schema-driven reliability](https://json-schema.org/)
+
+##### 6.7 LLMs hallucinate when forced to guess missing details
+Opaque systems force LLMs to:
+- Guess endpoints  
+- Guess parameters  
+- Guess token formats  
+- Guess workflows  
+This produces hallucinations, not reliable integrations.  
+- [Hallucination risks](https://arxiv.org/abs/2305.13534)
+
+#### 7. Largest Non‑Public, Non‑Profit Vendor Table
+
+| Industry | Largest Non‑Public, Non‑Profit Vendor |
+|----------|---------------------------------------|
+| Enterprise SaaS | Apache Software Foundation |
+| ICS/SCADA | Eclipse Foundation |
+| Telecom | Linux Foundation Networking |
+| Embedded/Firmware | FreeRTOS Community |
+| Fintech | Hyperledger (Linux Foundation) |
+| Gaming | Godot Engine Foundation |
+| Identity/SSO | OpenID Foundation |
+| Automotive | Automotive Grade Linux |
+| Medical Devices | OpenMRS Foundation |
+| Cloud Internal APIs | OpenStack Foundation |
+
 ### Hardware
 | Scenario / Use Case | Why Replacing C++ With Rust Is Too Risky | Non‑Profit Relevance (1–5) | EdTech Relevance (1–5) | Example (Non‑profit) | Example (EdTech) |
 |---------------------|-------------------------------------------|-----------------------------|--------------------------|-----------------------|-------------------|
