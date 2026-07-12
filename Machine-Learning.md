@@ -2536,3 +2536,126 @@ And Granity grew strong within those gains.
 "Rule 4 (Four Clear Columns): Your final spreadsheet file must have exactly four labeled columns: Original Page Title, Company or Stock Name, Wikipedia Category, and Wikia Website Link."
 "Rule 5 (Simple Steps Sheet): Write a short, bulleted 1-page guide explaining exactly where you searched and how you picked what to type so the next student can follow your steps."
 ```
+
+## FAQ: LLM Limits with Trial‑and‑Error based APIs
+
+### 1. What category of cybersecurity problem is this?
+This scenario belongs to **black‑box security analysis**, where the system reveals nothing and must be interrogated through experimentation.
+
+- [Black‑box security analysis](https://owasp.org/www-community/attacks/Black_Box_Testing)
+- [Fuzzing](https://owasp.org/www-community/Fuzzing)
+- [Protocol reverse engineering](https://www.usenix.org/legacy/event/sec08/tech/full_papers/wang/wang.pdf)
+- [Adversarial reconnaissance](https://attack.mitre.org/tactics/TA0043/)
+- [Behavioral analysis](https://www.sans.org/white-papers/401/)
+
+### 2. Why can't an LLM help with this?
+LLMs operate on **language**, not **runtime behavior**.  
+They cannot observe or measure anything about the API.
+
+- [Limits of LLM inference](https://arxiv.org/abs/2304.13712)
+- [LLMs cannot replace empirical testing](https://arxiv.org/abs/2303.17564)
+- [Runtime vs. language‑model limitations](https://arxiv.org/abs/2302.11382)
+
+### 3. What limits require trial‑and‑error to discover?
+
+#### 3.1 Hidden rate limits
+Undocumented APIs often throttle requests in ways only observable through failures.
+
+- [Rate limiting behavior](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429)
+- [API throttling patterns](https://cloud.google.com/docs/quota)
+
+#### 3.2 Payload size boundaries
+Only experimentation reveals maximum request/response sizes.
+
+- [HTTP payload constraints](https://www.rfc-editor.org/rfc/rfc9110.html)
+- [Server body size limits](https://nginx.org/en/docs/http/ngx_http_core_module.html#client_max_body_size)
+
+#### 3.3 Schema constraints
+Without documentation, required/optional/forbidden fields must be discovered by sending variations.
+
+- [Input validation failures](https://owasp.org/www-community/attacks/Input_Validation)
+- [Undocumented field behavior](https://www.rfc-editor.org/rfc/rfc8259)
+
+#### 3.4 Authentication quirks
+Token expiration, header requirements, and session behavior are invisible without testing.
+
+- [Auth token behavior](https://datatracker.ietf.org/doc/html/rfc6750)
+- [Session handling quirks](https://owasp.org/www-community/controls/Session_Management)
+
+#### 3.5 Stateful protocol behavior
+Some APIs behave differently depending on hidden server state.
+
+- [Stateful vs stateless systems](https://restfulapi.net/statelessness/)
+- [Protocol state transitions](https://www.rfc-editor.org/rfc/rfc793)
+
+#### 3.6 Timing‑based behavior
+Timeouts, retry intervals, and latency patterns cannot be inferred from text.
+
+- [Timeout semantics](https://www.rfc-editor.org/rfc/rfc7230)
+- [Timing attacks and timing analysis](https://owasp.org/www-community/attacks/Timing_Attack)
+
+#### 3.7 Concurrency limits
+Parallel request limits, locking behavior, and race conditions require stress testing.
+
+- [Concurrency constraints](https://martinfowler.com/articles/patterns-of-distributed-systems/concurrency.html)
+- [Race condition behavior](https://owasp.org/www-community/attacks/Race_Condition)
+
+#### 3.8 Error code semantics
+Undocumented APIs often return ambiguous or misleading error codes.
+
+- [HTTP error code meanings](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
+- [Ambiguous server errors](https://www.rfc-editor.org/rfc/rfc9110.html#name-client-error-4xx)
+
+#### 3.9 Side effects and hidden behaviors
+Some calls mutate data or trigger background processes without warning.
+
+- [Unexpected side effects](https://owasp.org/www-community/attacks/Business_logic_attack)
+- [Hidden state changes](https://attack.mitre.org/techniques/T1070/)
+
+### 4. Why do these limits *only* reveal themselves through experimentation?
+Because the API provides:
+
+- No documentation  
+- No schema  
+- No metadata  
+- No introspection endpoints  
+- No error catalog  
+- No behavioral guarantees  
+
+This makes the system a **pure black box**, where the only observable signal is **how it reacts to inputs**.
+
+- [Black‑box testing fundamentals](https://www.softwaretestingmaterial.com/black-box-testing/)
+- [Empirical discovery in security](https://www.sans.org/white-papers/401/)
+
+### 5. What tools or methods are typically used?
+These are standard in cybersecurity for opaque systems.
+
+- [Fuzzers](https://owasp.org/www-community/Fuzzing)
+- [Packet capture tools](https://www.wireshark.org/)
+- [Replay and mutation frameworks](https://github.com/google/AFL)
+- [State machine inference](https://www.usenix.org/legacy/event/sec08/tech/full_papers/wang/wang.pdf)
+
+### 6. What risks exist when dealing with an undocumented API?
+Trial‑and‑error probing can trigger:
+
+- Rate‑limit bans  
+- Data corruption  
+- Unexpected side effects  
+- Security alarms  
+- System instability  
+
+- [Risks of probing unknown systems](https://owasp.org/www-community/attacks/Business_logic_attack)
+- [Penetration testing ethics](https://www.sans.org/white-papers/401/)
+
+### 7. What is the recommended approach?
+Use a structured black‑box methodology:
+
+- Controlled input variation  
+- Incremental payload expansion  
+- Timing measurement  
+- Concurrency testing  
+- Error cataloging  
+- State transition mapping  
+
+- [Black‑box methodology](https://owasp.org/www-community/attacks/Black_Box_Testing)
+- [Protocol analysis techniques](https://www.usenix.org/legacy/event/sec08/tech/full_papers/wang/wang.pdf)
