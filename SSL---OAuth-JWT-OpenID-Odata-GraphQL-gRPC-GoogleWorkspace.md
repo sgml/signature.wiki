@@ -3,6 +3,164 @@
 * https://www.f5.com/labs/articles/threat-intelligence/api-authentication-incidents-2020-apr-vol2
 * https://auth0.com/blog/mcp-streamable-http/
 
+## Undocumented OAuth Deviations
+
+### 1. What category of problem is this?
+
+- [OAuth 2.0 RFC 6749](https://datatracker.ietf.org/doc/html/rfc6749)
+- [OAuth 2.0 Threat Model](https://datatracker.ietf.org/doc/html/rfc6819)
+- [OpenID Connect Core](https://openid.net/specs/openid-connect-core-1_0.html)
+
+### 2. What do I absolutely need from the provider?
+Even without an SDK, you need a minimal set of endpoints and parameters:
+
+- Authorization endpoint  
+- Token endpoint  
+- Client ID  
+- Client secret (if applicable)  
+- Redirect URI  
+- Supported grant types  
+
+- [OAuth endpoints overview](https://oauth.net/2/)
+- [Grant types explained](https://auth0.com/docs/get-started/authentication-and-authorization-flow)
+
+### 3. What parts of OAuth must I implement manually?
+
+#### 3.1 Authorization URL construction
+You must build the authorization URL yourself.
+
+- [Authorization request parameters](https://datatracker.ietf.org/doc/html/rfc6749#section-4.1.1)
+- [State parameter best practices](https://auth0.com/docs/secure/security-guidance/state-parameter)
+
+#### 3.2 Token exchange
+You must POST to the token endpoint manually.
+
+- [Token request format](https://datatracker.ietf.org/doc/html/rfc6749#section-4.1.3)
+- [Token response format](https://datatracker.ietf.org/doc/html/rfc6749#section-5.1)
+
+#### 3.3 Refresh token handling
+You must manage refresh tokens yourself.
+
+- [Refresh token flow](https://datatracker.ietf.org/doc/html/rfc6749#section-6)
+- [Token rotation](https://auth0.com/docs/secure/tokens/refresh-tokens/refresh-token-rotation)
+
+#### 3.4 Token storage and security
+You must store tokens securely.
+
+- [Secure token storage](https://owasp.org/www-community/controls/Session_Management)
+- [Token confidentiality](https://datatracker.ietf.org/doc/html/rfc6819#section-5.2.3)
+
+### 4. What problems arise when the provider is poorly documented?
+
+#### 4.1 Unknown required parameters
+Some providers require nonstandard parameters.
+
+- [Nonstandard OAuth extensions](https://oauth.net/articles/authentication/)
+- [Vendor-specific quirks](https://openid.net/specs/openid-connect-core-1_0.html#Additional)
+
+#### 4.2 Undocumented error codes
+You must infer error meanings from behavior.
+
+- [OAuth error responses](https://datatracker.ietf.org/doc/html/rfc6749#section-5.2)
+- [HTTP error semantics](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
+
+#### 4.3 Nonstandard token formats
+Tokens may be opaque, JWT, or proprietary.
+
+- [JWT specification](https://datatracker.ietf.org/doc/html/rfc7519)
+- [Opaque token handling](https://oauth.net/2/access-tokens/)
+
+#### 4.4 Redirect behavior inconsistencies
+Some providers behave unpredictably with redirects.
+
+- [Redirect URI rules](https://datatracker.ietf.org/doc/html/rfc6749#section-3.1.2)
+- [Security considerations](https://auth0.com/docs/secure/security-guidance/redirect-uri-best-practices)
+
+### 5. What security risks exist when implementing OAuth manually?
+
+#### 5.1 CSRF via missing state parameter
+If you omit `state`, you risk CSRF attacks.
+
+- [State parameter security](https://auth0.com/docs/secure/security-guidance/state-parameter)
+- [OAuth CSRF risks](https://datatracker.ietf.org/doc/html/rfc6819#section-4.4.1.8)
+
+#### 5.2 Token leakage
+Tokens can leak through:
+
+- Logs  
+- Browser history  
+- Query strings  
+- Misconfigured redirects  
+
+- [Token leakage risks](https://datatracker.ietf.org/doc/html/rfc6819#section-5.2.2)
+- [Secure redirect handling](https://owasp.org/www-community/attacks/Redirect_Based_Attacks)
+
+#### 5.3 Improper token storage
+Storing tokens insecurely exposes accounts.
+
+- [Secure storage guidelines](https://owasp.org/www-community/controls/Session_Management)
+- [Token confidentiality](https://datatracker.ietf.org/doc/html/rfc6819#section-5.2.3)
+
+#### 5.4 Incorrect PKCE implementation
+PKCE must be implemented correctly for public clients.
+
+- [PKCE RFC 7636](https://datatracker.ietf.org/doc/html/rfc7636)
+- [PKCE best practices](https://auth0.com/docs/secure/security-guidance/pkce)
+
+### 6. How do I test an OAuth provider without an SDK?
+
+#### 6.1 Manual HTTP testing
+Use tools to send raw requests.
+
+- [curl](https://curl.se/docs/)
+- [Postman](https://www.postman.com/)
+
+#### 6.2 Inspecting redirect flows
+You must manually inspect redirect behavior.
+
+- [Browser devtools](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_are_browser_developer_tools)
+- [HTTP tracing](https://www.wireshark.org/)
+
+#### 6.3 Token validation testing
+Validate tokens manually.
+
+- [JWT validation](https://jwt.io/)
+- [OAuth token introspection](https://datatracker.ietf.org/doc/html/rfc7662)
+
+### 7. What is the recommended implementation strategy?
+
+#### 7.1 Follow the OAuth spec strictly
+Do not rely on assumptions.
+
+- [OAuth 2.0 spec](https://datatracker.ietf.org/doc/html/rfc6749)
+
+#### 7.2 Implement PKCE for public clients
+PKCE is mandatory for mobile and SPA clients.
+
+- [PKCE RFC](https://datatracker.ietf.org/doc/html/rfc7636)
+
+#### 7.3 Use secure token storage
+Never store tokens in insecure locations.
+
+- [OWASP storage guidance](https://owasp.org/www-community/controls/Session_Management)
+
+#### 7.4 Build a robust error-handling layer
+Expect undocumented behavior.
+
+- [OAuth error handling](https://datatracker.ietf.org/doc/html/rfc6749#section-5.2)
+
+### 8. What should I document internally?
+Even if the provider has no SDK, you should document:
+
+- Endpoints  
+- Required parameters  
+- Token formats  
+- Error codes  
+- Redirect behavior  
+- Security considerations  
+
+- [Internal API documentation best practices](https://www.writethedocs.org/guide/writing/best-practices/)
+
 ## Rate Limiting
 ```
     +-----------------------------------+
