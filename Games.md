@@ -2609,7 +2609,6 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Front Mission Evolved
 * Earth Defense Force 2025
 * Persona 5
-* Steins;Gate
 * Drakengard 3
 * Valkyria Chronicles
 * Star Ocean: The Last Hope
@@ -2731,6 +2730,16 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * Jetfighter 2015 ( UPC: 710425312700 )
 * Sid Meier's Pirates ( UPC: 710425313943 )
 * Attack on Pearl Harbor ( UPC: 894388002011 )
+* Steins;Gate Re:Boot
+* Akatori
+* Dog Man: Bark in Action
+* Disgaea Mayhem
+* Valheim
+* Aero the Acro-Bat Legacy + Sunsoft Lost Gems
+* Danger Mouse
+* Cat Me If You Can
+* Trine 6: Together in Time
+* Final Fantasy Resonance
 
 ### Mods
 * http://swfans.wikia.com/wiki/The_Sith_Lords_Restored_Content_Mod
