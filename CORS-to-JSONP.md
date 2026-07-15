@@ -1,3 +1,68 @@
+## CORS FAQ
+
+### 1. HTTP OPTIONS Method Troubleshooting
+
+#### Q1: When does an OPTIONS request appear during a CORS exchange?
+It appears whenever the browser performs a preflight for a non‑simple cross‑origin request.
+
+#### Q2: Where does an OPTIONS request get sent before the actual cross‑origin request?
+It is sent to the same URL and origin as the intended request, but with the OPTIONS method.
+
+#### Q3: When does a server need to respond to OPTIONS for non‑simple requests?
+It must respond whenever the browser sends a preflight for methods like PUT, DELETE, PATCH, or custom headers.
+
+#### Q4: Where do OPTIONS requests commonly fail due to intermediary components?
+They commonly fail at reverse proxies, load balancers, and API gateways.
+
+#### Q5: When should OPTIONS return a success status for preflight handling?
+It should return success whenever the browser performs a preflight.
+
+### 2. Browsers With **No** OPTIONS Support
+
+#### Q6: When does Opera Mini skip sending OPTIONS during cross‑origin requests?
+It skips OPTIONS whenever a non‑simple request is attempted.
+
+#### Q7: Where do older Android WebViews fail to emit OPTIONS preflights?
+They fail in WebViews prior to Android 4.4.
+
+#### Q8: When does UC Browser avoid sending OPTIONS for performance reasons?
+It avoids OPTIONS during cross‑origin requests that would normally require preflight.
+
+#### Q9: Where do embedded or IoT browsers omit OPTIONS entirely?
+They omit OPTIONS in environments with minimal or non‑standard browser engines.
+
+### 3. Browsers With **Partial or Inconsistent** OPTIONS Support
+
+#### Q10: When does Safari send OPTIONS but apply inconsistent CORS behavior?
+It does so during cross‑origin requests involving custom headers or non‑simple methods.
+
+#### Q11: Where does Mobile Safari intermittently skip OPTIONS under resource pressure?
+It skips OPTIONS during low‑memory conditions or backgrounded page states.
+
+#### Q12: When does Chrome on iOS behave differently due to WebKit’s CORS implementation?
+It behaves differently whenever a preflight is required, because Chrome iOS uses WebKit.
+
+#### Q13: Where does Samsung Internet send OPTIONS inconsistently for background requests?
+It does so during background fetches or service‑worker‑related operations.
+
+#### Q14: When does EdgeHTML mishandle credentialed OPTIONS preflights?
+It mishandles them during cross‑origin requests that include cookies or authorization headers.
+
+#### Separate FAQ: Where to Find Reference Documentation
+
+##### Q15: Where can I find official CORS reference documentation?
+OWASP: https://owasp.org/www-community/attacks/HTML5_Security_Cheat_Sheet#cross-origin-resource-sharing
+
+##### Q16: Where can I find documentation about CORS header requirements?
+OWASP: https://owasp.org/www-community/attacks/CORS_OriginHeaderScrutiny
+
+##### Q17: Where can I find documentation about proxy behavior affecting CORS?
+OWASP: https://owasp.org/www-community/attacks/Proxy_Abuse
+
+##### Q18: Where can I find documentation about browser‑specific CORS behaviors?
+OWASP: https://owasp.org/www-community/attacks/HTML5_Security_Cheat_Sheet
+
+
 ## Test URLs
 ```
 | REST API          | Description                                                                                  | Documentation Link                                                                                                   |
