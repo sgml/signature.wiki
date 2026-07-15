@@ -246,6 +246,7 @@ Thought I was a donut, you tried to glaze me
 * https://www.imdb.com/title/tt7851422/
 
 ## Diasporization
+* https://www.pinterest.com/search/pins/?q=twist%20up%20comb&rs=typed
 * https://afropop.org/audio-programs/african-sounds-of-the-indian-subcontinent
 *  https://www.nypl.org/spotlight/the-rap-up
 * https://theconversation.com/the-incredible-story-of-how-east-african-culture-shaped-the-music-of-a-state-in-india-198412
