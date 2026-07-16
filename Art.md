@@ -281,6 +281,24 @@ Thought I was a donut, you tried to glaze me
 # Super OGs
 * https://littlealandalus.wordpress.com/2013/08/15/the-moorish-essence-of-pensacola-little-al-andalus/
 * https://docsouth.unc.edu/nc/walker/walker.html
+* https://thewestendmuseum.org/history/era/west-boston/david-walker/
+* https://genealogycenter.info/results_mtaframerican.php
+* https://www.dncr.nc.gov/blog/2016/09/28/david-walker-and-his-appeal-transformative-book
+* https://archives.ncdcr.gov/educators/lesson-plans/north-carolina-during-civil-war-primary-source-sets
+* https://www.cfhi.net/DavidWalkerBlackWilmingtonAbolitionist.php
+* https://latrobefamily.com/getperson.php?personID=I17609&tree=mytree
+* https://blackpresence.episcopalny.org/person/the-reverend-peter-williams-jr-3/
+* https://latrobefamily.com/getperson.php?personID=I17609&tree=mytree
+* https://www.worldhistory.org/Nat_Turner's_Rebellion/
+* https://www.natturnerproject.org/survivors
+* https://www.lexisnexis.com/documents/academic/upa_cis/100539_AmSlaveTradeSerDPt1.pdf
+* https://thewestendmuseum.org/history/era/west-boston/david-walker/
+* https://genealogycenter.info/results_mtaframerican.php
+* https://gullahgeecheenation.com/
+* https://www.cfhi.net/DavidWalkerBlackWilmingtonAbolitionist.php
+* https://www.dncr.nc.gov/blog/2016/09/28/david-walker-and-his-appeal-transformative-book
+* https://www.blackhistoryminidocs.com/john-anthony-copeland-jr.html
+* https://archives.ncdcr.gov/educators/lesson-plans/north-carolina-during-civil-war-primary-source-sets
 * https://evolutionoftheprogress.com/ancient-acoustic-technologies/
 * https://www.pbs.org/wnet/black-in-latin-america/featured/qa-with-professor-henry-louis-gates-jr/164/
 * https://annanquaye.com/articles/details/Book%20review%20by%20Anang%20Tawiah:%20Joel%20Augustus%20Rogers%E2%80%99%20by%20100%20Amazing%20Facts%20About%20the%20Negro:%20With%20Complete%20Proof-499
