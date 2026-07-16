@@ -4268,3 +4268,45 @@ When things break, you don’t whine. You look for the inversion. The redemption
 | Technique            | Description | Example (Vibe Coding) | Helpful Perspective |
 |----------------------|-------------|-----------------------|---------------------|
 | Reductio ad Absurdum | Extending a thought to its logical extreme to see if it still holds | "If vibe coding alone were always sufficient, then every mission‑critical system &mdash; from hospital ventilators to spacecraft navigation &mdash; could be written without tests, documentation, or design. That would quickly collapse into chaos." | Shows that while vibe coding can spark creativity, it cannot be the sole method for high‑stakes or safety‑critical software. Balance is needed. |
+
+## ETF / INVERSE FUND GAINS DURING CRISIS MONTHS
+```
+(One instrument per month, each ≈ +10%)
+
+|
+|  NOVEMBER 4, 1992
+|  RYVNX — Rydex Nova Fund (inverse S&P 500 exposure)
+|  ~10% gain around the early‑November 1992 volatility event
+|  (ETFs did not yet exist; Rydex inverse mutual funds were the only
+|   liquid inverse index vehicles available.)
+|
+v
+---------------------------------------------------------------
+
+|
+|  SEPTEMBER 2001
+|  RYURX — Rydex Inverse S&P 500 Fund
+|  ~10–12% gain during the post‑9/11 market drop
+|  (Again, inverse mutual funds were the primary instruments.)
+|
+v
+---------------------------------------------------------------
+
+|
+|  JUNE 2008
+|  DOG — ProShares Short Dow 30 ETF
+|  ~10.7% gain during pre‑Lehman financial‑sector stress
+|
+v
+---------------------------------------------------------------
+
+|
+|  FEBRUARY 2020
+|  TLT — iShares 20+ Year Treasury Bond ETF
+|  ~10% gain during the COVID‑19 fear spike
+|
+v
+---------------------------------------------------------------
+
+END OF VERTICAL TIMELINE
+```
