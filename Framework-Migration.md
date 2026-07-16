@@ -3496,3 +3496,69 @@ As a delivery engineer, I want story status to update automatically based on Git
 - The automation correctly handles commits, pull requests, merges, reviews, and coverage reports.
 - The project board reflects real-time status for all active stories.
 - Documentation exists describing how the automation works and how to maintain it.
+
+```
++================================================================================================+
+|                                      SME 2026                                                  |
+|                               [BIG NAME + TITLE]                                               |
+|                          "Senior"                                                              |
++================================================================================================+
+
++----------------------+------------------------------+-------------------------------------------+
+| CONTACT              | PROFILE                      | CORE STACK (ICON GRID)                    |
+|----------------------|------------------------------|-------------------------------------------|
+| email                | Short 2–3 line summary:      | [JS]  JavaScript                          |
+| phone                | - Expert                     | [SQL] SQLite                              |
+| location             | - SPA performance & UX       | [MVC] Middleware                          |
+| GitHub               | - Testing & CI/CD            | [SOAP] CRM                                |
+| LinkedIn             |                              | [REST] curl                               |
++----------------------+------------------------------+-------------------------------------------+
+
++-----------------------------------------------------------------------------------------------+
+| FULL STACK SKILL BARS (GRAPHIC)                                                               |
+|-----------------------------------------------------------------------------------------------|
+| Legacy Vanilla JS       [##########] 10/10                                                    |
+| Modern Web Components     [#########-]  9/10                                                  |
+| CSS                 [########--]  8/10                                                        |
+| DevOps           [##########] 10/10                                                           |
+| ETLs and ELTs        [#######---]  7/10                                                       |
++-----------------------------------------------------------------------------------------------+
+
++-----------------------------------------------------------------------------------------------+
+| FEATURED PROJECTS (VISUAL CARDS)                                                              |
+|-----------------------------------------------------------------------------------------------|
+| [CARD 1] E-commerce SPA Refactor (JS)                                                  |
+|   - Cut load time by 50% (lazy loading, bundling, caching)                                    |
+|   - Improved conversion +18% via UX and A/B-tested flows                                      |
+|   - Tech: JS, Router, Webpack, REST API                                                       |
+|                                                                                               |
+| [CARD 2] Real-time Dashboard (JS + CORS)                                                      |
+|   - 2K updates/sec with zero UI lag (queues, middleware, promises)                            |
+|   - Reduced wasted CPU, RAM, and Disk Space                                                   |
+|   - Tech: JS, SQL, Scripts, YAML, JSON                                                        |
+|                                                                                               |
+| [CARD 3] Component Library                                                                   |
+|   - 40+ reusable components (forms, tables, charts)                                          |
+|   - Cut new project setup time by 40%                                                        |
+|   - Tech: Templates, Markdown, CSVs for BDD                                                         |
++-----------------------------------------------------------------------------------------------+
+
++-----------------------------------------------------------------------------------------------+
+| TIMELINE (GRAPHIC)                                                                            |
+|-----------------------------------------------------------------------------------------------|
+| 2020–2026  Senior AngularJS / Front-end Engineer – Company A                                 |
+|            - Led SPA architecture, performance, and testing                                  |
+|            - Mentored team on AngularJS best practices                                       |
+|                                                                                               |
+| 2016–2020  AngularJS Developer – Company B                                                   |
+|            - Built dashboards, admin panels, and customer portals                            |
++-----------------------------------------------------------------------------------------------+
+
++-----------------------------------------------------------------------------------------------+
+| CERTS / COMMUNITY                                                                             |
+|-----------------------------------------------------------------------------------------------|
+| - Google Mobile Web Specialist                                                                |
+| - Speaker: "Scaling AngularJS SPAs" (Meetup / Conf)                                           |
+| - OSS: AngularJS directives, RxJS utilities                                                   |
++-----------------------------------------------------------------------------------------------+
+```
