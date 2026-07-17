@@ -2659,3 +2659,56 @@ Use a structured black‑box methodology:
 
 - [Black‑box methodology](https://owasp.org/www-community/attacks/Black_Box_Testing)
 - [Protocol analysis techniques](https://www.usenix.org/legacy/event/sec08/tech/full_papers/wang/wang.pdf)
+
+
+## Unscalability FAQ: Simultaneous Python→Go migration and 2→1000 acquisition
+
+### 1. Where does an LLM fail when architecture and organizational fragmentation happen together?
+It fails where architecture fragmentation overlaps with org fragmentation, as described in the C2 pages on:
+* https://wiki.c2.com/?ArchitectureAstronaut  
+* https://wiki.c2.com/?OrganizationalPatterns
+
+### 2. When does an LLM fail to prevent microservice sprawl during a large-scale acquisition?
+It fails when microservice sprawl coincides with team sprawl, similar to the dynamics in:
+* https://wiki.c2.com/?MicroServices  
+* https://wiki.c2.com/?TeamStructure
+
+### 3. Where does an LLM fail to mitigate concurrency hazards in Go across many teams?
+It fails where Go concurrency patterns intersect with distributed ownership, reflecting issues in:
+* https://wiki.c2.com/?Concurrency  
+* https://wiki.c2.com/?DistributedDevelopment
+
+### 4. When does an LLM fail to help reconcile conflicting toolchains?
+It fails when Go's rigid toolchain meets enterprise tooling sprawl, consistent with:
+* https://wiki.c2.com/?ToolChain  
+* https://wiki.c2.com/?IntegrationHell
+
+### 5. Where does an LLM fail during rewrite pressure combined with acquisition pressure?
+It fails where Python→Go rewrite pressure overlaps with acquisition integration pressure, similar to:
+* https://wiki.c2.com/?BigRewrite  
+* https://wiki.c2.com/?CorporateTakeover
+
+### 6. When does an LLM fail to preserve institutional knowledge?
+It fails when loss of boutique expertise happens during mass hiring variance, as seen in:
+* https://wiki.c2.com/?KnowledgeLoss  
+* https://wiki.c2.com/?ScalingUp
+
+### 7. Where does an LLM fail to reduce operational noise from Go's error handling?
+It fails where Go's verbose error returns intersect with enterprise incident volume, echoing:
+* https://wiki.c2.com/?ErrorHandling  
+* https://wiki.c2.com/?OperationalComplexity
+
+### 8. When does an LLM fail to help with rigid service boundaries?
+It fails when Go service boundaries align with org boundary rigidity, similar to:
+* https://wiki.c2.com/?ServiceOrientedArchitecture  
+* https://wiki.c2.com/?DepartmentalFiefdoms
+
+### 9. Where does an LLM fail to improve observability in a Go-based system?
+It fails where Go's limited introspection meets enterprise observability demands, consistent with:
+* https://wiki.c2.com/?Introspection  
+* https://wiki.c2.com/?MonitoringAndLogging
+
+### 10. When does an LLM fail completely during simultaneous technical and organizational transformation?
+It fails when simultaneous rewrite and org explosion occur, reflecting patterns in:
+* https://wiki.c2.com/?SecondSystemEffect  
+* https://wiki.c2.com/?ConwayLaw
