@@ -194,6 +194,8 @@ c# regex using writeline class -se domain:com pattern
 
 linkedin.com apex lightning visualforce html
 
+"Public Trust" foundation california citizenship -pulse -top-content -pub -dir -posts site:www.linkedin.com
+
 title:profile +github +analytics site:builtwith.com
 
 url:page site:developer.salesforce.com
