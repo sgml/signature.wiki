@@ -2873,3 +2873,377 @@ Total cost: zero.
 
 ### 8. Final Summary
 This specification defines a zero cost system that automates dependency compatibility discovery by brute force trial and error. GitHub Actions provides free compute. SQLite provides free storage. The system evolves a dictionary of known failures and successes, reducing future failures and accelerating convergence. It is an engineering automation platform similar to IFTTT, but for dependency compatibility.
+
+## ASCII Art FAQ: Why ASCII Art Is “Write‑Only” for an LLM
+
+### [Why can an LLM generate ASCII art but not reliably read it?](https://www.archive.org/details/youtube-rWtMkoRhm-M)
+LLMs learn ASCII art statistically, not geometrically.  
+They can output patterns that *look* right, but they cannot reconstruct the intended shape because they do not interpret characters as pixels.  
+This makes ASCII art “write‑only”: the model can write it, but cannot reliably understand it.
+
+### [Why does whitespace break ASCII art for an LLM?](https://www.archive.org/details/youtube-rWtMkoRhm-M)
+ASCII art depends on exact spacing.  
+LLMs often normalize or reinterpret whitespace, collapsing alignment.  
+A single shifted space can destroy the image, and the model cannot detect the damage because it does not reason spatially.
+
+### [Why does tokenization distort ASCII art?](https://www.archive.org/details/youtube-rWtMkoRhm-M)
+ASCII art is tokenized as arbitrary symbols rather than structured geometry.  
+Token boundaries do not map to visual boundaries, so the model cannot reconstruct adjacency, alignment, or shape.
+
+### [Why does an LLM fail to round‑trip ASCII art?](https://www.archive.org/details/youtube-rWtMkoRhm-M)
+If you ask an LLM to read ASCII art it previously generated, it often cannot explain or reproduce it.  
+The geometry is lost during interpretation, so the output cannot be round‑tripped.
+
+### [Why are ASCII characters non‑semantic for an LLM?](https://www.archive.org/details/youtube-rWtMkoRhm-M)
+Characters like `/`, `\`, `_`, `|`, and `.` have no semantic meaning in ASCII art.  
+They are purely visual.  
+LLMs treat them as text, not pixels, so they cannot infer the intended shape.
+
+### [Why does formatting sensitivity make ASCII art unreadable to an LLM?](https://www.archive.org/details/youtube-rWtMkoRhm-M)
+ASCII art is extremely sensitive to formatting.  
+LLMs frequently alter spacing, indentation, or line breaks when reprocessing text, breaking the art even if the model believes it preserved it.
+
+### [Why does an LLM lose the coordinate system of ASCII art?](https://www.archive.org/details/youtube-rWtMkoRhm-M)
+ASCII art has an implicit grid.  
+LLMs do not maintain a stable coordinate system across generations, so they cannot reason about adjacency, alignment, or spatial relationships.
+
+### [Why does intent collapse when an LLM interprets ASCII art?](https://www.archive.org/details/youtube-rWtMkoRhm-M)
+ASCII art is compressed into latent patterns that do not preserve exact geometry.  
+When asked to interpret or modify the art, the model reconstructs only statistical fragments, not the original shape.
+
+### [Why is ASCII art just statistical imitation for an LLM?](https://www.archive.org/details/youtube-rWtMkoRhm-M)
+LLMs imitate ASCII art patterns from training data.  
+They do not understand the geometry behind the shapes.  
+This makes generation possible, but interpretation unreliable.
+
+## Metaprogramming
+```
+---------------------------------------------------------------------
+[Why does metaprogramming limit an LLM's ability to read code?]
+---------------------------------------------------------------------
+
+Metaprogramming allows code to generate, modify, or redefine other code
+at runtime. This creates behavior that cannot be fully understood by
+static inspection alone. LLMs operate purely on text and patterns, so
+they cannot execute the program to discover what the metaprogrammed
+logic actually does.
+
+Limitations caused by lack of runtime analysis:
+
+    - The LLM cannot evaluate dynamic method creation.
+    - It cannot resolve symbols generated at runtime.
+    - It cannot follow control flow that depends on executed code.
+    - It cannot inspect objects, closures, or blocks created on the fly.
+    - It cannot see the final structure of tasks, rules, or dependencies
+      that only exist after the program runs.
+
+In languages like Ruby (and tools like Rake), metaprogramming is used to
+define tasks implicitly, override methods dynamically, and alter class
+behavior during execution. Without runtime evaluation, an LLM sees only
+the surface syntax, not the actual program.
+
+Thus metaprogramming makes code effectively write-only for an LLM:
+    - It can generate the text.
+    - It cannot reliably understand the behavior.
+    - It cannot safely modify the logic.
+    - It cannot reconstruct the runtime state that the code depends on.
+```
+
+## Write-Only Artifacts
+```
+=====================================================================
+FAQ: MODERN PROJECTS THAT USE WRITE-ONLY ARTIFACTS
+=====================================================================
+
+---------------------------------------------------------------------
+[Why are regexes write-only for an LLM?]
+---------------------------------------------------------------------
+
+LLMs can generate complex regular expressions, but they cannot reliably
+interpret or modify them. Regexes depend on exact punctuation, escaping,
+and ordering — all of which LLMs frequently alter. A single misplaced
+character changes the entire meaning, making regexes effectively
+write-only.
+
+Modern GitHub project using regex heavily:
+    ripgrep
+    https://github.com/BurntSushi/ripgrep
+
+
+---------------------------------------------------------------------
+[Why is Perl golf write-only for an LLM?]
+---------------------------------------------------------------------
+
+Perl golf encourages writing the shortest possible Perl program, often
+using symbolic operators, implicit variables, magical defaults, and
+dense punctuation. LLMs can imitate these patterns, but cannot reliably
+interpret or modify them because the meaning depends on subtle,
+non-obvious interactions between syntax rules.
+
+Modern GitHub project using Perl golf:
+    Perl Power Tools (contains many golfed utilities)
+    https://github.com/briandfoy/PerlPowerTools
+
+
+---------------------------------------------------------------------
+[Why is Perl both esoteric and non-esoteric at the same time?]
+---------------------------------------------------------------------
+
+Perl is non-esoteric because:
+    - It is a mainstream language used in production systems.
+    - It has a large ecosystem (CPAN).
+    - It powers real infrastructure (sysadmin tools, text processing).
+
+Perl is esoteric because:
+    - Its syntax allows symbolic, unreadable constructs.
+    - It supports implicit variables, magical contexts, and hidden
+      behaviors.
+    - Perl golf pushes the language into puzzle-like territory where
+      programs resemble esolangs.
+
+Thus Perl is simultaneously:
+    - A practical engineering language.
+    - A playground for esoteric, write-only code.
+
+
+---------------------------------------------------------------------
+[Why are finite-state machines in ASCII write-only?]
+---------------------------------------------------------------------
+
+ASCII FSM diagrams rely on exact spacing and grid alignment. LLMs do not
+maintain a stable coordinate system, so they cannot reliably read or
+modify them. The visual meaning collapses when whitespace shifts.
+
+Modern GitHub project using FSMs:
+    state-machine-cat
+    https://github.com/sverweij/state-machine-cat
+
+
+---------------------------------------------------------------------
+[Why are Rakefiles write-only for an LLM?]
+---------------------------------------------------------------------
+( Guided Link → ca://s?q=Discuss_Rakefiles_write_only_behavior )
+
+Rakefiles use Ruby's DSL to define tasks, dependencies, and execution
+graphs. The syntax is flexible, implicit, and often relies on Ruby
+metaprogramming. LLMs can generate Rakefiles, but they cannot reliably
+interpret them because:
+
+    - Task dependencies may be implicit.
+    - Blocks, symbols, and Ruby magic can alter behavior invisibly.
+    - Whitespace and indentation still matter for readability.
+    - Metaprogramming makes static reasoning extremely difficult.
+
+Thus Rakefiles become write-only: easy for an LLM to emit, hard for it
+to understand or safely modify.
+
+Modern GitHub project using Rakefiles:
+    Ruby on Rails (core tasks and build automation)
+    https://github.com/rails/rails
+
+
+---------------------------------------------------------------------
+[Why are diff patches write-only for an LLM?]
+---------------------------------------------------------------------
+
+Unified diffs rely on exact line numbers, context blocks, and unchanged
+whitespace. LLMs can produce diffs but often misinterpret them when asked
+to apply or explain them. Any formatting drift destroys the patch.
+
+Modern GitHub project using diff patches:
+    git
+    https://github.com/git/git
+
+
+---------------------------------------------------------------------
+[Why are ASCII tables write-only for an LLM?]
+---------------------------------------------------------------------
+
+ASCII tables require precise column alignment. LLMs often collapse
+spacing or misread column boundaries, making the table unreadable or
+misinterpreted. They can generate tables, but cannot reliably parse them.
+
+Modern GitHub project using ASCII tables:
+    htop
+    https://github.com/htop-dev/htop
+
+
+---------------------------------------------------------------------
+[Why is JVM bytecode write-only for an LLM?]
+---------------------------------------------------------------------
+( Guided Link → ca://s?q=Discuss_JVM_bytecode_write_only_behavior )
+
+LLMs can output byte sequences or hex dumps, but they cannot reliably
+decode or reason about them. JVM bytecode has no semantic markers — only
+positional structure. The model can emit patterns but cannot interpret
+the underlying machine instructions or stack operations.
+
+Modern GitHub project using JVM bytecode:
+    OpenJDK
+    https://github.com/openjdk/jdk
+
+
+=====================================================================
+END OF ASCII FAQ
+=====================================================================
+```
+
+## Ruby Metaprogramming
+```
+---------------------------------------------------------------------
+[What are the closest equivalents to Ruby metaprogramming in Python,
+ and Java?]
+---------------------------------------------------------------------
+
+Ruby's metaprogramming is unusually powerful because the language treats
+classes, methods, and objects as fully mutable at runtime. Features like
+`method_missing`, `define_method`, `class << self`, open classes, and
+runtime DSL construction make Ruby code highly dynamic and difficult for
+LLMs to interpret without executing it.
+
+Below are the closest equivalents in other languages, and why they still
+fall short of Ruby's flexibility.
+
+---------------------------------------------------------------------
+Python (closest equivalent: reflection + dynamic attribute creation)
+---------------------------------------------------------------------
+Python supports:
+    - `getattr`, `setattr`, `hasattr`
+    - dynamic method injection
+    - decorators that wrap or replace functions
+    - metaclasses that modify class creation
+    - monkey-patching modules and classes
+
+Python can emulate much of Ruby's metaprogramming, but:
+    - Python discourages heavy runtime mutation.
+    - Metaclasses are powerful but rarely used.
+    - The language favors explicit behavior over magical defaults.
+
+Thus Python is dynamic, but not as fluid or DSL-friendly as Ruby.
+
+---------------------------------------------------------------------
+Java (closest equivalent: reflection + bytecode manipulation)
+---------------------------------------------------------------------
+Java supports:
+    - reflection to inspect classes and methods
+    - dynamic proxies
+    - annotation processors
+    - bytecode manipulation via ASM or Javassist
+    - runtime classloading
+
+However:
+    - Java's type system restricts mutation.
+    - Methods cannot be redefined at runtime without external tooling.
+    - Reflection is verbose and limited compared to Ruby’s open classes.
+
+Java can simulate metaprogramming, but only through heavy machinery.
+
+---------------------------------------------------------------------
+Summary: Why Ruby remains uniquely metaprogrammable
+---------------------------------------------------------------------
+Ruby combines:
+    - open classes
+    - runtime method creation
+    - method lookup hooks
+    - pervasive reflection
+    - DSL-friendly syntax
+    - blocks and closures as first-class citizens
+
+Other languages have fragments of this power, but none combine them as
+cleanly or as idiomatically as Ruby.
+
+This is why Ruby metaprogramming is especially difficult for LLMs:
+    - The runtime defines the final program.
+    - The syntax hides dynamic behavior.
+    - The code cannot be understood without execution.
+    - The language encourages patterns that defeat static reasoning.
+
+Ruby's metaprogramming is both a strength and a write-only hazard.
+
+## JavaScript Macros
+```
+---------------------------------------------------------------------
+[How does JavaScript exceed Ruby in metaprogramming power?]
+---------------------------------------------------------------------
+( Guided Link → ca://s?q=Explain_JS_vs_Ruby_metaprogramming_power )
+
+Ruby is famous for metaprogramming, but JavaScript contains several
+features that exceed Ruby’s flexibility and make dynamic behavior even
+harder for an LLM to interpret.
+
+---------------------------------------------------------------------
+JavaScript can implement Ruby’s method_missing
+---------------------------------------------------------------------
+Ruby’s `method_missing` intercepts calls to undefined methods. JavaScript
+can emulate this behavior using `Proxy` objects, dynamic property access,
+and prototype mutation.
+
+Examples of JavaScript “method_missing” exist on StackOverflow, where
+developers show how to intercept unknown method calls using:
+
+    - Proxy traps (get, apply)
+    - dynamic function creation
+    - prototype fallback chains
+
+This means JavaScript can replicate Ruby’s magic method dispatch.
+
+---------------------------------------------------------------------
+JavaScript prototypes can be self-modifying
+---------------------------------------------------------------------
+JavaScript allows runtime mutation of prototypes:
+
+    - A prototype can rewrite itself.
+    - A prototype can delete its own methods.
+    - A prototype can replace its entire method table.
+    - A prototype can redirect property lookup to arbitrary objects.
+
+If every prototype rewrites itself, the entire prototype chain becomes a
+no-op: any method lookup can be intercepted, replaced, or nullified.
+
+This is more powerful than Ruby’s open classes because:
+
+    - Ruby cannot rewrite its method lookup chain arbitrarily.
+    - Ruby cannot nullify inheritance dynamically without structural
+      changes.
+    - Ruby cannot replace class behavior with arbitrary objects at
+      runtime.
+
+JavaScript’s prototype system is effectively a programmable inheritance
+engine.
+
+---------------------------------------------------------------------
+JavaScript macro ecosystems are larger than Ruby’s
+---------------------------------------------------------------------
+Komodo Edit includes a full JavaScript macro facility, allowing users to
+write:
+
+    - editor automation
+    - dynamic code generation
+    - runtime behavior injection
+    - custom commands and UI logic
+
+JavaScript macro systems are far more common than Ruby macro systems:
+
+    - Browsers use JavaScript for extensions.
+    - Editors use JavaScript for automation.
+    - Build tools use JavaScript for dynamic configuration.
+    - Node.js encourages runtime code generation.
+
+Ruby has metaprogramming, but JavaScript has an entire macro culture.
+
+---------------------------------------------------------------------
+Why this is difficult for an LLM
+---------------------------------------------------------------------
+LLMs cannot perform runtime analysis. They cannot:
+
+    - execute prototype mutations
+    - evaluate Proxy traps
+    - observe dynamic method creation
+    - inspect macro-generated code
+    - follow rewritten inheritance chains
+
+Thus JavaScript metaprogramming is even more write-only than Ruby:
+    - The runtime defines the program.
+    - The prototype chain can rewrite itself.
+    - Method lookup can be intercepted arbitrarily.
+    - Macros can generate code the LLM cannot reason about.
