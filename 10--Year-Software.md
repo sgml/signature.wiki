@@ -284,3 +284,6 @@ jquery = '''$("[id=':r0:']")'''
 | XMPP | XMPP Core (RFC 6120) | 10 — Low | Server wiped | Medium | High | IRC | Matrix | defines stanza frame model, presence state rules, and IQ query form not present in IRC or Matrix |
 | FTP | FTP (RFC 959 + ext) | 11 — Very Low | FTP root deleted | Low | High | Gopher | S3‑style store | defines mode switch rules, dir fact syntax, and byte range ops not found in Gopher or S3‑style stores |
 | DSSSL | DSSSL (ISO/IEC 10179:1996) | 12 — Minimal | Stylesheets wiped | High | Low‑Medium | SGML Stylesheets | XSLT 4.0 | defines flow object tree, style rule gram, and grove model not present in SGML stylesheets or XSLT 4.0 |
+
+## Tech Standards
+* SKOS, SHACL, Neo4J, Cypher, GraphQL, Apache Iceberg
