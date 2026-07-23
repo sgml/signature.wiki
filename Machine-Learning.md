@@ -3247,3 +3247,60 @@ Thus JavaScript metaprogramming is even more write-only than Ruby:
     - The prototype chain can rewrite itself.
     - Method lookup can be intercepted arbitrarily.
     - Macros can generate code the LLM cannot reason about.
+
+## Guaranteed Hallucination FAQ
+
+### When will an LLM hallucinate if the API is private?
+An LLM will hallucinate whenever the API is not publicly visible, not described in training data, and not represented in any known protocol patterns. A private API from the year 2000, such as PayflowPro, provides no signals for the model to anchor its reasoning. The model will invent endpoints, fields, formats, and workflows because it has no factual grounding.
+
+### When will an LLM hallucinate if the API has no documentation?
+An LLM will hallucinate immediately when asked to produce request formats, response formats, error codes, authentication flows, or integration steps for an undocumented legacy API. Without documentation, the model cannot infer the correct structure and will fabricate plausible but incorrect details.
+
+### When will an LLM hallucinate if the API has no client or server requirements?
+An LLM will hallucinate whenever the protocol is undefined. If the system does not specify whether it uses HTTP, TCP, SOAP, XML, name-value pairs, or custom binary formats, the model will guess. Legacy systems like PayflowPro often used nonstandard name-value pairs and proprietary gateways, which the model cannot reconstruct without examples.
+
+### When will an LLM hallucinate about authentication for PayflowPro (year 2000)?
+An LLM will hallucinate when asked to describe authentication flows, credential formats, or session handling for PayflowPro. The system used merchant-specific configurations, legacy credential fields, and gateway-specific validation rules. Without examples, the model will invent modern patterns such as JSON tokens or REST headers.
+
+### When will an LLM hallucinate about field names in PayflowPro?
+An LLM will hallucinate when asked to list or explain fields such as TRXTYPE, TENDER, ACCT, or EXPDATE. These fields existed in PayflowPro, but the model cannot reliably recall them without documentation. It may invent fields, rename fields, or assume JSON structures that did not exist in the year 2000.
+
+### When will an LLM hallucinate about error codes in PayflowPro?
+An LLM will hallucinate when asked to interpret or generate error codes. PayflowPro used proprietary numeric codes and merchant-specific behaviors. The model will fabricate codes that resemble modern APIs or mix unrelated patterns from other payment gateways.
+
+### When will an LLM hallucinate about protocol behavior?
+An LLM will hallucinate when asked to describe how the server validates fields, handles timeouts, manages sessions, or processes transactions. Legacy systems often had undocumented quirks, conditional logic, and hidden flags. The model will invent deterministic behavior that never existed.
+
+### When will an LLM hallucinate about integration steps?
+An LLM will hallucinate when asked to produce integration guides, sample code, or workflow diagrams for PayflowPro. Without documentation, the model will generate modern REST examples, JSON payloads, or OAuth flows that are incompatible with a year 2000 payment gateway.
+
+### When will an LLM hallucinate about transport formats?
+An LLM will hallucinate when asked whether PayflowPro used XML, JSON, SOAP, or binary formats. The system used name-value pairs over HTTP, but the model may guess based on modern conventions. Any missing detail forces the model to fabricate a plausible but incorrect transport layer.
+
+### When will an LLM hallucinate about server responses?
+An LLM will hallucinate when asked to describe server responses, success messages, failure messages, or transaction logs. Legacy systems often returned plain text, partial fields, or merchant-specific formats. The model will invent structured responses that never existed.
+
+### When will an LLM hallucinate about versioning?
+An LLM will hallucinate when asked to describe version numbers, release cycles, or compatibility rules. PayflowPro had internal versions and merchant-specific configurations that were not publicly documented. The model will invent semantic versioning or modern release patterns.
+
+### When will an LLM hallucinate about debugging or troubleshooting?
+An LLM will hallucinate when asked to provide debugging steps, diagnostic commands, or troubleshooting workflows. Legacy systems often required manual log inspection, vendor support calls, or proprietary tools. The model will invent modern debugging workflows that do not apply.
+
+### When will an LLM hallucinate about security requirements?
+An LLM will hallucinate when asked to describe encryption, TLS versions, or PCI compliance for PayflowPro in the year 2000. The model may assume modern security standards that did not exist at the time.
+
+### When will an LLM hallucinate about migration paths?
+An LLM will hallucinate when asked to describe how to migrate from PayflowPro to modern APIs. Without documentation, the model will invent fields, workflows, or compatibility rules.
+
+### When will an LLM hallucinate even if examples are provided?
+An LLM may still hallucinate if examples are incomplete, inconsistent, or ambiguous. Legacy systems often behave differently depending on merchant configuration. The model may generalize incorrectly or invent missing details.
+
+### When will an LLM stop hallucinating?
+An LLM stops hallucinating only when provided with:
+- real request examples
+- real response examples
+- real error codes
+- real field definitions
+- real protocol descriptions
+- real authentication flows
+Without these, hallucination is guaranteed.
