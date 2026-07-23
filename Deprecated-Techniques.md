@@ -1459,6 +1459,9 @@ all:
 
 ###  References
 
+- [Payflow Pro Credentials](https://developer.paypal.com/api/nvp-soap/payflow/payflow-pro/payflow-pro-credentials/)
+- [NVP-SOAP API](https://developer.paypal.com/api/nvp-soap/payflow/integration-guide/)
+- [NetSuite Payflow Integration](https://docs.oracle.com/en/cloud/saas/netsuite/ns-online-help/section_N1572588.html#bridgehead_N1572795)
 - [Transaction Responses - PayPal Developer](https://developer.paypal.com/api/nvp-soap/payflow/integration-guide/transaction-responses/)
 - [Payflow Pro 400 Errors - PayPal Community](https://www.paypal-community.com/t5/Payflow/Intermittent-quot-400-Bad-Request-quot-from-payflow-api/td-p/2747816)
 - [Payflow Gateway SDK - GitHub](https://github.com/paypal/payflow-gateway)
