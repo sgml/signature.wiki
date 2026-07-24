@@ -1,3 +1,38 @@
+## Open-Source GUI Systems Using SOAP, XML-RPC, OData, WebDAV, CMIS, XMPP, MicroPub, or JSON-RPC
+### (Enterprise-free, trademarked, GUI-based, YouTube channel required, native protocol support only)
+
+#### Native XML-RPC
+##### [Zope](https://github.com/zopefoundation/Zope)
+
+#### Native OData
+##### [Apache Olingo](https://github.com/apache/olingo-odata4)
+
+#### Native WebDAV
+##### [Zope](https://github.com/zopefoundation/Zope)
+
+#### Native XMPP
+##### [Zope](https://github.com/zopefoundation/Zope)
+##### [Apache Guacamole](https://github.com/apache/guacamole-client)
+
+#### Native JSON-RPC
+##### [Eclipse Theia](https://github.com/eclipse-theia/theia)
+
+#### Native SOAP / CMIS / MicroPub
+None.
+
+#### Native RPC in GNU / GNOME / JS Foundation
+None.
+
+### Summary Table
+
+| System                                            | SOAP | XML-RPC | OData | WebDAV | CMIS | XMPP | MicroPub | JSON-RPC | GitHub URL |
+|---------------------------------------------------|------|---------|-------|--------|------|------|----------|-----------|------------|
+| [Zope](https://github.com/zopefoundation/Zope)                        | No   | Yes     | No    | Yes    | No   | Yes  | No       | No        | https://github.com/zopefoundation/Zope |
+| [Apache Olingo](https://github.com/apache/olingo-odata4)              | No   | No      | Yes   | No     | No   | No   | No       | No        | https://github.com/apache/olingo-odata4 |
+| [Apache Guacamole](https://github.com/apache/guacamole-client)        | No   | No      | No    | No     | No   | Yes  | No       | No        | https://github.com/apache/guacamole-client |
+| [Eclipse Theia](https://github.com/eclipse-theia/theia)               | No   | No      | No    | No     | No   | No   | No       | Yes       | https://github.com/eclipse-theia/theia |
+
+
 ## Comparison
 ### Microformats vs Microdata vs JSON-LD
 
