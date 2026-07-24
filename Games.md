@@ -1334,7 +1334,6 @@ http://www.amazon.com/dp/B0001VNNE8/
 * Sam & Max Save The World Remastered
 * Sam & Max: Beyond Time and Space Remastered
 * Batman - The Enemy Within Shadows Edition
-* Double Dragon: Neon
 * Tetris Effect: Connected
 * Runbow
 * Blue Fire
@@ -2424,6 +2423,8 @@ https://www.microsoft.com/en-us/store/top-paid/games/pc?gameCapabilities=XboxLiv
 * Dreams
 * Knack II
 * Arcade Archives
+* Double Dragon: Revive
+* Final Fantasy Tactics – The Ivalice Chronicles 
 * Tales of Graces f Remastered
 * Project Sakura Wars https://www.bestbuy.com/site/sakura-wars-launch-edition-playstation-4/6403610.p?skuId=6403610
 * Valkyria Chronicles Remastered
