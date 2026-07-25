@@ -3096,7 +3096,8 @@ https://jsonresume.org
 * https://www.ziprecruiter.com/Jobs/Ziprecruiter
 * https://www.dice.com/jobs?q=ziprecruiter
 
-## Cobol/DB2
+## Cobol+DB2+z/OS
+* https://builtin.com/jobs/remote/1-10/11-50/51-200/201-500?search=z%2Fos&country=USA&allLocations=true
 * https://www.indeed.com/jobs?q=legacy+cobol&l=remote
 * https://ibm.ent.box.com/notes/664103872890?s=368tal6luh9ouv5pclbminh436hfsd1l
 * https://www.dice.com/jobs?q=COBOL&countryCode=US&radius=30&radiusUnit=mi&page=1&pageSize=20&filters.workplaceTypes=Remote&language=en
