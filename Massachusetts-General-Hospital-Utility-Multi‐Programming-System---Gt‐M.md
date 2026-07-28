@@ -13,6 +13,18 @@
 ## References
 https://sourceforge.net/projects/fis-gtm/
 
+https://learning.intersystems.com/
+
+https://www.ihs.gov/rpms/Downloads/RPMS_ProgrammingSAC_2009.pdf
+
+https://www.hhs.gov/sites/default/files/ihs-ht-mod-legacy-assessment.pdf
+
 https://metacpan.org/release/SZECK/Db-GTM-1.27/source/GTM.pm
 
 https://www.altexsoft.com/blog/comparing-database-management-systems-mysql-postgresql-mssql-server-mongodb-elasticsearch-and-others/
+
+## Greystone Technology M
+
+https://www.oit.va.gov/services/trm/ToolPage.aspx?tid=6632
+
+https://pmc.ncbi.nlm.nih.gov/articles/PMC150357/
