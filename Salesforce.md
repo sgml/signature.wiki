@@ -1469,6 +1469,7 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://www.npmjs.com/package/muenzpraeger-sfdx-plugin
 
 ## MuleSoft/AWS Proxy Setup
+* https://salesforce.stackexchange.com/questions/342928/create-tcp-connection-and-send-data-to-external-server-in-apex-like-fsockopen-a/427151#427151
 * https://github.com/karanmalhi/mulesoft-docs/blob/master/mule-fundamentals/v/3.7/mule-connectors.adoc
 * https://blogs.mulesoft.com/dev/api-dev/salesforce-integration-inbound-outbound/
 * https://developer.mulesoft.com/download-mule-esb-runtime
