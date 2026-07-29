@@ -1,3 +1,25 @@
+## Comparison
+| Language | Ordered List of Shared Characteristics | Unordered Sublists (Details) |
+|----------|----------------------------------------|-------------------------------|
+| [MUMPS](https://wiki.c2.com/?MumpsLanguage) | 1. Enterprise origins and longevity | - Built for institutional computing in the 1960s<br>- Still used in health systems and transactional workloads |
+|          | 2. Structured, high‑volume data processing | - Hierarchical global storage<br>- Real‑time updates<br>- Predictable data access patterns |
+|          | 3. Mainframe‑class reliability | - Long‑running processes<br>- Stable runtime environments<br>- Deterministic concurrency |
+|          | 4. Database‑centric operational model | - Native hierarchical database<br>- Integrated language+database design |
+|          | 5. Reliability emphasis | - Deterministic behavior<br>- Predictable memory usage<br>- Long‑term maintainability |
+|          | 6. Hard to replace | - Mission‑critical workloads<br>- Decades of accumulated logic |
+| [COBOL](ca://s?q=Explain_COBOL_language) | 1. Enterprise origins and longevity | - Built for business data processing<br>- Still used in finance and government |
+|          | 2. Structured, high‑volume data processing | - Record‑oriented layouts<br>- Fixed‑format data<br>- Batch workflows |
+|          | 3. Mainframe‑class reliability | - Stable batch systems<br>- Predictable I/O<br>- Strict concurrency |
+|          | 4. Database‑centric operational model | - External bindings to IMS, VSAM, DB2 |
+|          | 5. Reliability emphasis | - Deterministic pipelines<br>- Clear data structures |
+|          | 6. Hard to replace | - Large legacy systems<br>- High migration cost |
+| [PL/I]() | 1. Enterprise origins and longevity | - Built for scientific and business workloads<br>- Still used in mainframe environments |
+|          | 2. Structured, high‑volume data processing | - Strong typing<br>- Structured data types<br>- Mixed scientific/business workloads |
+|          | 3. Mainframe‑class reliability | - Stable runtime<br>- Predictable execution<br>- Long‑term deployment |
+|          | 4. Database‑centric operational model | - External bindings to IMS, VSAM, DB2 |
+|          | 5. Reliability emphasis | - Deterministic behavior<br>- Maintainable codebases |
+|          | 6. Hard to replace | - Deep integration with mainframe systems |
+
 ## Downloadables
 
 `sudo apt install -y fis-gtm`
