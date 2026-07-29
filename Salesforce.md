@@ -679,6 +679,7 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://help.salesforce.com/articleView?id=code_email_services.htm&type=5
 
 ## Metadata Enumeration/Serialization
+* https://resources.docs.salesforce.com/262/latest/en-us/sfdc/pdf/salesforce_field_names_reference.pdf
 * https://engineering.salesforce.com/metadata-software-the-way-you-want-it-2367b179558d
 * https://help.salesforce.com/articleView?id=000273888&type=1&language=en_US
 * https://medium.com/inside-the-salesforce-ecosystem/forbidden-secrets-of-the-metadata-api-c38208e9a818
