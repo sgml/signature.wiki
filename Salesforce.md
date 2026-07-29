@@ -1870,6 +1870,17 @@ Here's a comprehensive, exhaustive table listing Trailhead courses specific to d
 * https://trailhead.salesforce.com/content/learn/projects/quickstart-lightning-experience-sales/qs-lex-sales-1
 * https://trailhead.salesforce.com/content/learn/modules/identity_basics/identity_basics_product
 * https://trailhead.salesforce.com/content/learn/modules/salesforce_heroku_integration/integrating_with_salesforce_connect
+* https://trailhead.salesforce.com/content/learn/modules/sales_admin_duplicate_management/sales_admin_duplicate_management_unit_2
+* https://trailhead.salesforce.com/content/learn/modules/sales_admin_duplicate_management
+* https://trailhead.salesforce.com/content/learn/modules/contact-and-account-settings-in-nonprofit-success-pack/merge-duplicate-contacts-and-accounts-npsp
+* https://trailhead.salesforce.com/content/learn/modules/sales_admin_duplicate_management/sales_admin_duplicate_management_unit_1
+* https://trailhead.salesforce.com/content/learn/projects/build-a-simple-flow
+* https://trailhead.salesforce.com/content/learn/modules/troubleshooting-best-practices/replicate-the-problem-and-research-solutions
+* https://trailhead.salesforce.com/content/learn/modules/app-integration-patterns/app-integration-patterns-3
+* https://trailhead.salesforce.com/content/learn/modules/essential-habits-for-salesforce-admins/delve-into-data-management
+* https://trailhead.salesforce.com/content/learn/modules/ai-data-project-planning/prepare-your-data-ai
+* https://trailhead.salesforce.com/content/learn/modules/lex_implementation_data_management/lex_implementation_data_import
+* https://trailhead.salesforce.com/content/learn/projects/import-and-export-with-data-management-tools/use-the-data-import-wizard
 
 ### Trailhead Courses Specific to Databases
 
