@@ -2986,6 +2986,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 ## C64/128/Amiga
 * [First Samurai](https://en.wikipedia/org/wiki/First_Samurai)
 * [0verkill](https://www.linuxlinks.com/0verkill/)
+* Omega (aka  T.A.N.C.)
 * Tau Omega
 * F-16 Combat Pilot
 * Creatures II: Torture Trouble
