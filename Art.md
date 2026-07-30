@@ -337,6 +337,7 @@ Thought I was a donut, you tried to glaze me
 * https://www.sportsnet.ca/mlb/article/these-stories-should-never-be-lost-to-time-on-the-enduring-impact-of-jackie-robinson/
 * https://www.syracuse.com/news/2024/05/syracuses-first-black-judge-langston-mckinney-dies-after-trailblazing-career.html
 * https://foleyhoag.com/culture-community/foley-hoag-foundation/
+* https://sightlinesmag.org/rachel-winston-archives-as-activisim
 * https://www.youtube.com/watch?v=K3xuz9ogh7M
 * https://theblackwallsttimes.com/2023/05/31/mark-deans-pc-inventions-and-improvements-were-patently-genius/
 * https://www.pcgamer.com/dr-mark-dean-interview-ibm-engineer/
