@@ -1,3 +1,74 @@
+## Relational Diagram
+```
+                         +---------------------------+
+                         |        ROGUELIKES        |
+                         | 1. Anti‑mainstream        |
+                         | 2. Randomness as meaning  |
+                         | 3. Player interpretation  |
+                         | 4. High barrier to entry  |
+                         | 5. Experimental community |
+                         +-------------+-------------+
+                                       \
+                                        \
+                                         \
+                     +--------------------+--------------------+
+                     |   ROGUELIKE + POEM |  ROGUELIKE + UA    |
+                     | - Emergent meaning | - DIY structure    |
+                     | - Nonlinear form   | - Anti‑institution |
+                     | - Personal story   | - Fluid outcomes   |
+                     +--------------------+--------------------+
+                                        / \
+                                       /   \
+                                      /     \
+                         +-------------+-------------+
+                         |          POEMS            |
+                         | 1. Anti‑mainstream        |
+                         | 2. Ambiguity as meaning   |
+                         | 3. Reader interpretation  |
+                         | 4. High barrier to entry  |
+                         | 5. Experimental community |
+                         +-------------+-------------+
+                                       \
+                                        \
+                                         \
+                     +--------------------+--------------------+
+                     |    POEM + UA       |   ALL THREE (R/P/UA)|
+                     | - Meaning emerges  | - Countercultural   |
+                     | - Nonlinear norms  | - Structure rigid   |
+                     | - Interpretation   | - Meaning fluid     |
+                     +--------------------+--------------------+
+                                        / \
+                                       /   \
+                                      /     \
+                         +-------------+-------------+
+                         | UNINCORPORATED ASSOCIATIONS |
+                         | 1. Anti‑institutional       |
+                         | 2. Fluidity as meaning      |
+                         | 3. Member interpretation    |
+                         | 4. High barrier to stability|
+                         | 5. Experimental community   |
+                         +-------------+-------------+
+                                       \
+                                        \
+                                         \
+                     +--------------------+--------------------+
+                     |      MUMPS + R     |     MUMPS + P      |
+                     | - Integrated rules | - Structured form  |
+                     | - Emergent usage   | - Compressed meaning|
+                     +--------------------+--------------------+
+                                        / \
+                                       /   \
+                                      /     \
+                         +-----------------------------+
+                         |          MUMPS PROGRAMMING  |
+                         | 1. Data‑centric structure   |
+                         | 2. Integrated database      |
+                         | 3. Emergent system behavior |
+                         | 4. High barrier to entry    |
+                         | 5. Niche, mission‑critical  |
+                         +-----------------------------+
+
+```
 ## Comparison
 | Language | Ordered List of Shared Characteristics | Unordered Sublists (Details) |
 |----------|----------------------------------------|-------------------------------|
