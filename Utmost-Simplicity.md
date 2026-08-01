@@ -62,6 +62,7 @@ Each game moment is a separate chapter:
 
 ## Simplest Trojan Horse
 1. Office Suite Feature Deprecation: https://support.google.com/jamboard/answer/14084927
+1. XSLT Polyfill: https://github.com/mfreed7/xslt_extension/issues/3
 
 ## Simplest CV
 >Deep technical expertise in ET***, dev***, data e***, API i***, and web d***. Work experience as a tech lead, an individual contributor, and an independent consultant.
