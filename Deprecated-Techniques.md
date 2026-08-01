@@ -972,6 +972,110 @@ best_practices:
 </xsl:stylesheet>
 ```
 
+### libxslt Browser-Based XSLT Support
+
+#### 1. Open source specification that becomes a commercial engine
+* XSLT specification began as an open source W3C standard.  
+* It was non commercial, designed for universal XML transformation.  
+* Commercial engines such as Saxonica later provided optimized implementations.  
+* Non commercial origin, commercial outcome.
+
+#### 2. Built in transformation pipeline that coexists with commercial processors
+* Early XSLT workflows used free, built in transformation engines inside XML tools.  
+* Commercial processors such as Saxonica existed in parallel for enterprise workloads.  
+* Non commercial pipeline, commercial engine.
+
+#### 3. Client side transformations that migrate into server side pipelines due to deprecation intent, except in XUL supporting Gecko browsers
+* Chrome development team lobbying promotes removal of built in XSLT support.  
+* This creates a forced migration toward server side Saxonica pipelines.  
+* XUL supporting Gecko browsers will not deprecate XSLT.  
+* This mirrors how Gecko did not drop XUL, preserving XML based UI systems.  
+* XUL supporting Gecko browsers will splinter the market by maintaining native XSLT while Chromium based browsers remove it.  
+* WebKit has indicated plans to remove XSLT, but named WebKit browsers still support XSLT until upstream removal.
+
+##### XUL supporting Gecko browsers
+* Pale Moon  
+  - OS support: Windows, Linux  
+  - Latest release: April 2026  
+  - Notes: Fully retains XUL, UXP, and native XSLT support.
+
+* Basilisk  
+  - OS support: Windows, Linux  
+  - Latest release: March 2026  
+  - Notes: Built on Unified XUL Platform, retains XUL and XSLT.
+
+* SeaMonkey  
+  - OS support: Windows, macOS, Linux  
+  - Latest release: January 2026  
+  - Notes: Classic suite with browser, mail, composer; retains XUL and XSLT.
+
+##### WebKit non Safari actively developed browsers with XSLT support
+* GNOME Web (Epiphany)  
+  - Engine: WebKitGTK  
+  - OS support: Linux  
+  - Latest release: 2026  
+  - Notes: Named WebKit browser; XSLT support present until WebKit removes it.
+
+* Tangram  
+  - Engine: WebKitGTK  
+  - OS support: Linux  
+  - Latest release: 2026  
+  - Notes: Named WebKit browser focused on web app containers; XSLT support present until WebKit removes it.
+
+#### 4. Community XSLT libraries that generate commercial outputs
+* Open source XSLT libraries are non commercial.  
+* They generate commercial outputs such as invoices, reports, and publishing workflows.  
+* Non commercial code, commercial documents.
+
+#### 5. Open source XSLT editors that coexist with commercial IDE plugins
+* Free editors support XSLT development.  
+* Commercial IDE plugins provide debugging, profiling, and optimization.  
+* Non commercial tools, commercial enhancements.
+
+#### 6. Hybrid deployments that blur client and server boundaries
+* Some systems use lightweight client previews and full server transformations.  
+* This hybrid model mixes non commercial preview logic with commercial server engines.  
+* Client preview, server production.
+
+#### 7. Deprecation intent, FUD, and CVEs create a forced commercial migration
+* Deprecation intent from browser vendors introduces uncertainty.  
+* FUD spreads through developer communities about security risks and future support.  
+* CVEs related to XML parsing increase pressure to remove native XSLT engines.  
+* This forces migration to Saxonica running on a web server.  
+* Non commercial open source specification becomes commercial enterprise infrastructure.
+
+### Summary table
+
+| Archetype | Non commercial aspect | Commercial aspect |
+|-----------|------------------------|-------------------|
+| XSLT specification | open source standard | enterprise adoption |
+| Saxonica | academic roots | commercial processor |
+| Gecko XUL browsers | preserved client engine | market splintering |
+| Epiphany | open source client engine | pending deprecation |
+| Tangram | open source client engine | pending deprecation |
+| Deprecation pipeline | free client logic | server based commercial engine |
+
+#### Interpretation
+
+XSLT becomes both non commercial and commercial when:
+
+* Its intent is open source transformation, educational experimentation, or client side rendering.  
+* Its effects include commercial engines, enterprise pipelines, or server based processing.  
+* Its members transcend the tool based on the output they produce as a result of their participation.  
+* Deprecation intent, FUD, and CVEs push non commercial workflows into commercial infrastructure.  
+* XUL supporting Gecko browsers preserve non commercial client side XSLT, splintering the market as Chromium based browsers remove it.  
+* Named WebKit browsers such as Epiphany and Tangram maintain XSLT support until upstream removal, creating a temporary parallel non commercial path.
+
+These examples show how open source specifications, hybrid deployments, and deprecation pressure often begin as non commercial experiments, yet evolve into commercial processors, enterprise pipelines, or server based architectures.
+
+#### Footer: GitHub repositories for all named browsers
+
+* https://github.com/MoonchildProductions/Pale-Moon  
+* https://github.com/MoonchildProductions/Basilisk  
+* https://hg.mozilla.org/comm-central/  
+* https://gitlab.gnome.org/GNOME/epiphany  
+* https://github.com/sonnyp/Tangram
+
 ## MVC Frameworks
 ```
 portal_javascript_dependencies_with_transitives:
