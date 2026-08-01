@@ -2634,3 +2634,66 @@ The fan needed a channel to contribute to causes aligned with athlete-led philan
 ### Q14  
 Why did a sports writer reference *Hollow Man* when mapping celebrity influence networks that include Wembanyama?  
 The writer needed an example of how a central figure's actions ripple through a community, prompting them to use a film built around the consequences of visibility.
+
+## Ways a game can be both non commercial and commercial, and both physical and video, using the pinball/pong archetype
+
+### 1. Physical arcade prototypes that become commercial video releases  
+Pong began as a physical prototype in a bar.  
+It was non commercial at first, built only to test circuitry.  
+It later became a commercial video game that launched an industry.  
+Non commercial origin, commercial outcome.
+
+### 2. Coin operated machines that inspire free community variants  
+[Pinball](ca://s?q=Explain_Steve_Kordek) existed as a commercial coin operated machine.  
+Hobbyists built free, non commercial homebrew versions using wood, springs, and recycled parts.  
+Commercial machine, non commercial derivative.
+
+### 3. Physical gameplay loops that migrate into digital form  
+Early pinball tables used mechanical bumpers and flippers.  
+Later, digital pinball simulations recreated the same physics in video form.  
+Non commercial fan simulations coexisted with commercial licensed tables.  
+Physical origin, video adaptation.
+
+### 4. Community tournaments that generate commercial media  
+Local pinball or pong tournaments are non commercial community events.  
+Recordings, commentary, and highlight reels become commercial media products.  
+Non commercial gatherings, commercial media production.
+
+### 5. Open source clones that coexist with commercial originals  
+Open source pong clones are non commercial software.  
+Commercial pong releases still exist on consoles and handhelds.  
+Non commercial code, commercial brand.
+
+### 6. Hybrid installations that blur physical and digital boundaries  
+Museums and maker spaces build physical pong tables using motors and LEDs.  
+These installations are non commercial educational tools.  
+Commercial versions of the same concept appear in arcades and retail stores.  
+Physical educational tool, commercial entertainment product.
+
+### 7. Physics lab experiments that led to arcade Pong paralleled virtual physics lab simulators that became Roblox  
+Early physics lab experiments used oscilloscopes and analog circuits to simulate ball motion.  
+These experiments inspired the physical‑to‑video transition that produced Pong.  
+Later, virtual physics lab simulators evolved into [Roblox](ca://s?q=Explain_Roblox_physics_engine), which began as a non commercial educational sandbox.  
+Roblox became a commercial platform with micro transactions while retaining non commercial user‑generated physics experiments.  
+Non commercial physics sandbox, commercial micro transaction ecosystem.
+
+#### Summary table
+
+| Archetype | Founder link | Non commercial aspect | Commercial aspect |
+|-----------|--------------|------------------------|-------------------|
+| [Pong](Al_Alcorn) | Al Alcorn | prototype circuit test | mass market video game |
+| [Pinball](Steve_Kordek) | Steve Kordek | homebrew tables | coin operated machines |
+| [Roblox physics sandbox](Roblox_physics_engine) | [Erik Cassel](https://rblxnn.blogspot.com/2013/02/in-memory-of-erik-cassel.html) | educational physics lab | commercial micro transactions |
+
+
+### Interpretation
+
+A game becomes both non commercial and commercial when:
+
+- Its intent is experimentation, community play, or physical tinkering.  
+- Its effects include commercial releases, licensed versions, or media production.  
+- Its members transcend the game space based on the output they produce as a result of their participation.
+
+These examples show how physical prototypes, community variants, hybrid installations, and physics‑lab simulators often begin as **non commercial experiments**, yet evolve into **commercial video games, arcade machines, or micro transaction platforms**.
+
+
