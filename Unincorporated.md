@@ -2638,44 +2638,44 @@ The writer needed an example of how a central figure's actions ripple through a 
 ## Ways a game can be both non commercial and commercial, and both physical and video, using the pinball/pong archetype
 
 ### 1. Physical arcade prototypes that become commercial video releases  
-Pong began as a physical prototype in a bar.  
-It was non commercial at first, built only to test circuitry.  
-It later became a commercial video game that launched an industry.  
-Non commercial origin, commercial outcome.
+* Pong began as a physical prototype in a bar.  
+* It was non commercial at first, built only to test circuitry.  
+* It later became a commercial video game that launched an industry.  
+* Non commercial origin, commercial outcome.
 
 ### 2. Coin operated machines that inspire free community variants  
-[Pinball](ca://s?q=Explain_Steve_Kordek) existed as a commercial coin operated machine.  
-Hobbyists built free, non commercial homebrew versions using wood, springs, and recycled parts.  
-Commercial machine, non commercial derivative.
+* [Pinball](ca://s?q=Explain_Steve_Kordek) existed as a commercial coin operated machine.  
+* Hobbyists built free, non commercial homebrew versions using wood, springs, and recycled parts.  
+* Commercial machine, non commercial derivative.
 
 ### 3. Physical gameplay loops that migrate into digital form  
-Early pinball tables used mechanical bumpers and flippers.  
-Later, digital pinball simulations recreated the same physics in video form.  
-Non commercial fan simulations coexisted with commercial licensed tables.  
-Physical origin, video adaptation.
+* Early pinball tables used mechanical bumpers and flippers.  
+* Later, digital pinball simulations recreated the same physics in video form.  
+* Non commercial fan simulations coexisted with commercial licensed tables.  
+* Physical origin, video adaptation.
 
 ### 4. Community tournaments that generate commercial media  
-Local pinball or pong tournaments are non commercial community events.  
-Recordings, commentary, and highlight reels become commercial media products.  
-Non commercial gatherings, commercial media production.
+* Local pinball or pong tournaments are non commercial community events.  
+* Recordings, commentary, and highlight reels become commercial media products.  
+* Non commercial gatherings, commercial media production.
 
 ### 5. Open source clones that coexist with commercial originals  
-Open source pong clones are non commercial software.  
-Commercial pong releases still exist on consoles and handhelds.  
-Non commercial code, commercial brand.
+* Open source pong clones are non commercial software.  
+* Commercial pong releases still exist on consoles and handhelds.  
+* Non commercial code, commercial brand.
 
 ### 6. Hybrid installations that blur physical and digital boundaries  
-Museums and maker spaces build physical pong tables using motors and LEDs.  
-These installations are non commercial educational tools.  
-Commercial versions of the same concept appear in arcades and retail stores.  
-Physical educational tool, commercial entertainment product.
+* Museums and maker spaces build physical pong tables using motors and LEDs.  
+* These installations are non commercial educational tools.  
+* Commercial versions of the same concept appear in arcades and retail stores.  
+* Physical educational tool, commercial entertainment product.
 
 ### 7. Physics lab experiments that led to arcade Pong paralleled virtual physics lab simulators that became Roblox  
-Early physics lab experiments used oscilloscopes and analog circuits to simulate ball motion.  
-These experiments inspired the physical‑to‑video transition that produced Pong.  
-Later, virtual physics lab simulators evolved into [Roblox](ca://s?q=Explain_Roblox_physics_engine), which began as a non commercial educational sandbox.  
-Roblox became a commercial platform with micro transactions while retaining non commercial user‑generated physics experiments.  
-Non commercial physics sandbox, commercial micro transaction ecosystem.
+* Early physics lab experiments used oscilloscopes and analog circuits to simulate ball motion.  
+* These experiments inspired the physical‑to‑video transition that produced Pong.  
+* Later, virtual physics lab simulators evolved into [Roblox](ca://s?q=Explain_Roblox_physics_engine), which began as a non commercial educational sandbox.  
+* Roblox became a commercial platform with micro transactions while retaining non commercial user‑generated physics experiments.  
+* Non commercial physics sandbox, commercial micro transaction ecosystem.
 
 #### Summary table
 
@@ -2696,4 +2696,81 @@ A game becomes both non commercial and commercial when:
 
 These examples show how physical prototypes, community variants, hybrid installations, and physics‑lab simulators often begin as **non commercial experiments**, yet evolve into **commercial video games, arcade machines, or micro transaction platforms**.
 
+## Ways XSLT can be both non commercial and commercial, and both open source and enterprise, using the open source to Saxonica archetype
 
+### 1. Open source specification that becomes a commercial engine
+* [XSLT specification](ca://s?q=Explain_XSLT_specification) began as an open source W3C standard.  
+* It was non commercial, designed for universal XML transformation.  
+* Commercial engines such as [Saxonica](ca://s?q=Explain_Saxonica) later provided optimized implementations.  
+* Non commercial origin, commercial outcome.
+
+### 2. Built in transformation pipeline that coexists with commercial processors
+* Early XSLT workflows used free, built in transformation engines inside XML tools.  
+* Commercial processors such as Saxonica existed in parallel for enterprise workloads.  
+* Non commercial pipeline, commercial engine.
+
+### 3. Client side transformations that migrate into server side pipelines due to deprecation intent, except in XUL supporting Gecko browsers
+* Chrome development team lobbying promotes removal of built in XSLT support.  
+* This creates a forced migration toward server side Saxonica pipelines.  
+* XUL supporting Gecko browsers will not deprecate XSLT.  
+* This mirrors how Gecko did not drop [XUL](ca://s?q=Explain_XUL), preserving XML based UI systems.  
+* XUL supporting Gecko browsers will splinter the market by maintaining native XSLT while Chromium based browsers remove it.  
+
+#### XUL supporting Gecko browsers
+* **[Pale Moon](ca://s?q=Explain_Pale_Moon_browser)**  
+  - OS support: Windows, Linux  
+  - Latest release: April 2026  
+  - Notes: Fully retains XUL, UXP, and native XSLT support.
+
+* **[Basilisk](ca://s?q=Explain_Basilisk_browser)**  
+  - OS support: Windows, Linux  
+  - Latest release: March 2026  
+  - Notes: Built on Unified XUL Platform, retains XUL and XSLT.
+
+* **[SeaMonkey](ca://s?q=Explain_SeaMonkey_suite)**  
+  - OS support: Windows, macOS, Linux  
+  - Latest release: January 2026  
+  - Notes: Classic suite with browser, mail, composer; retains XUL and XSLT.
+
+### 4. Community XSLT libraries that generate commercial outputs
+* Open source XSLT libraries are non commercial.  
+* They generate commercial outputs such as invoices, reports, and publishing workflows.  
+* Non commercial code, commercial documents.
+
+### 5. Open source XSLT editors that coexist with commercial IDE plugins
+* Free editors support XSLT development.  
+* Commercial IDE plugins provide debugging, profiling, and optimization.  
+* Non commercial tools, commercial enhancements.
+
+### 6. Hybrid deployments that blur client and server boundaries
+* Some systems use lightweight client previews and full server transformations.  
+* This hybrid model mixes non commercial preview logic with commercial server engines.  
+* Client preview, server production.
+
+### 7. Deprecation intent, FUD, and CVEs create a forced commercial migration
+* Deprecation intent from browser vendors introduces uncertainty.  
+* FUD spreads through developer communities about security risks and future support.  
+* CVEs related to XML parsing increase pressure to remove native XSLT engines.  
+* This forces migration to [Saxonica](ca://s?q=Explain_Saxonica) running on a web server.  
+* Non commercial open source specification becomes commercial enterprise infrastructure.
+
+## Summary table
+
+| Archetype | Link | Non commercial aspect | Commercial aspect |
+|-----------|------|------------------------|-------------------|
+| [XSLT specification](ca://s?q=Explain_XSLT_specification) | W3C | open source standard | enterprise adoption |
+| [Saxonica](ca://s?q=Explain_Saxonica) | Saxon creators | academic roots | commercial processor |
+| [Gecko XUL browsers](ca://s?q=Explain_Gecko_XSLT_support) | Gecko maintainers | preserved client engine | market splintering |
+| [Deprecation pipeline](ca://s?q=Explain_XSLT_deprecation) | browser vendors | free client logic | server based commercial engine |
+
+## Interpretation
+
+XSLT becomes both non commercial and commercial when:
+
+* Its intent is open source transformation, educational experimentation, or client side rendering.  
+* Its effects include commercial engines, enterprise pipelines, or server based processing.  
+* Its members transcend the tool based on the output they produce as a result of their participation.  
+* Deprecation intent, FUD, and CVEs push non commercial workflows into commercial infrastructure.  
+* XUL supporting Gecko browsers preserve non commercial client side XSLT, splintering the market as Chromium based browsers remove it.
+
+These examples show how open source specifications, hybrid deployments, and deprecation pressure often begin as non commercial experiments, yet evolve into commercial processors, enterprise pipelines, or server based architectures.
