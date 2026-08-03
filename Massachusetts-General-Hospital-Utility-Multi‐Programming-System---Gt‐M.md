@@ -131,3 +131,115 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC150357/
 https://www.dice.com/jobs/q-epic+cache+ehr
 
 https://www.intersystems.com/knowledge-hub/certification-program/
+
+## Comparison
+
+### compare chronicles, iris database, salesforce s controls, and gtm
+
+#### chronicles overview  
+* chronicles is the data model used inside the epic platform  
+* chronicles stores records in master files  
+* master files contain items, values, contacts, and time slices  
+* chronicles flow is visible through item definitions and rule driven workflows  
+* chronicles is used for clinical, billing, and operational data
+
+#### iris database overview  
+* iris is a database and application platform  
+* iris uses globals as storage  
+* iris adds objects, sql, and interoperability tools  
+* iris flow is visible through classes, routines, and business rules  
+* iris is used in health, finance, and logistics
+
+#### salesforce s controls overview  
+* s controls are old salesforce components  
+* s controls embed html and javascript inside salesforce pages  
+* s controls run logic in the browser  
+* s controls have no built in database  
+* s controls flow is visible because scripts show intent  
+* s controls were used before visualforce and lightning
+
+#### gtm overview  
+* gtm means greystone technology m  
+* gtm is an open source implementation of the m language  
+* gtm uses globals as storage  
+* gtm uses routines for logic  
+* gtm adds triggers, processes, and modern tooling  
+* gtm is used in health and finance
+
+#### compare chronicles to s controls  
+* chronicles uses master files  
+  structure is visible  
+* s controls use html and javascript  
+  structure is visible  
+* chronicles separates data and logic  
+  logic is in rules and workflows  
+* s controls mix layout and logic  
+* chronicles flow is rule based  
+* s controls flow is event based  
+* chronicles is used for clinical and operational data  
+* s controls are used for crm page logic
+
+#### compare iris to chronicles  
+* iris uses globals and objects  
+  objects show shape  
+* chronicles uses master files  
+  schema is visible  
+* iris uses business rules and routines  
+  flow is visible  
+* chronicles uses workflows and rule engines  
+  flow is visible  
+* iris is a database and application engine  
+* chronicles is a domain specific data model
+
+#### compare iris to s controls  
+* iris uses globals, objects, and sql  
+  structure can be visible  
+* s controls use html and javascript  
+  structure is visible  
+* iris separates data and logic  
+* s controls mix layout and logic  
+* iris flow is rule or routine based  
+* s controls flow is event based  
+* iris is used for enterprise apps  
+* s controls are used for crm page logic
+
+#### compare gtm to chronicles  
+* gtm uses globals  
+  globals hide shape  
+* chronicles uses master files  
+  shape is visible  
+* gtm flow is silent  
+* chronicles flow is rule based  
+* gtm is a language and storage  
+* chronicles is a structured domain model
+
+#### compare gtm to iris  
+* gtm uses globals  
+  globals hide shape  
+* iris uses globals and objects  
+  objects show shape  
+* gtm mixes code and data  
+* iris separates code and data through classes  
+* gtm flow is silent  
+* iris flow is visible  
+* gtm is used for data logic  
+* iris is used for full applications
+
+#### compare gtm to s controls  
+* gtm uses globals  
+  no schema  
+* s controls use fields  
+  schema is visible  
+* gtm flow is silent  
+* s controls flow is javascript events  
+* gtm runs server logic  
+* s controls run browser logic
+
+#### Summary  
+* chronicles structures meaning through master files and workflows  
+* iris structures meaning through objects, sql, and business rules  
+* s controls expose meaning through html and javascript  
+* gtm hides meaning through globals and silent flow  
+* chronicles and iris are the most structured  
+* s controls are simpler and ui centric  
+* gtm is the most opaque because globals and flow rules are hidden
