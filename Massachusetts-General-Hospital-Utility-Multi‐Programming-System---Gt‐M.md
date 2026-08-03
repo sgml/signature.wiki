@@ -126,120 +126,109 @@ https://www.oit.va.gov/services/trm/ToolPage.aspx?tid=6632
 
 https://pmc.ncbi.nlm.nih.gov/articles/PMC150357/
 
-## Cache / IRIS
+## Certification Path
 
 https://www.dice.com/jobs/q-epic+cache+ehr
 
 https://www.intersystems.com/knowledge-hub/certification-program/
 
-## Comparison
+## Historical Comparison
+### Chronicles
 
-### compare chronicles, iris database, salesforce s controls, and gtm
-
-#### chronicles overview  
-* chronicles is the data model used inside the epic platform  
 * chronicles stores records in master files  
 * master files contain items, values, contacts, and time slices  
-* chronicles flow is visible through item definitions and rule driven workflows  
+* chronicles flow is shown through item definitions and rule driven workflows  
 * chronicles is used for clinical, billing, and operational data
 
-#### iris database overview  
-* iris is a database and application platform  
-* iris uses globals as storage  
-* iris adds objects, sql, and interoperability tools  
-* iris flow is visible through classes, routines, and business rules  
+### Iris
+
+* iris uses globals for persistent storage  
+* iris uses objects for structured storage  
+* both globals and objects store hierarchical data  
+* iris logic runs through routines and class methods  
 * iris is used in health, finance, and logistics
 
-#### salesforce s controls overview  
-* s controls are old salesforce components  
-* s controls embed html and javascript inside salesforce pages  
-* s controls run logic in the browser  
-* s controls have no built in database  
-* s controls flow is visible because scripts show intent  
-* s controls were used before visualforce and lightning
+### S-Expressions
 
-#### gtm overview  
-* gtm means greystone technology m  
-* gtm is an open source implementation of the m language  
+* s expressions use nested lists  
+* parentheses show structural relationships  
+* s expressions can be treated as plain data  
+* s expressions can be evaluated as code  
+* s expressions are used in symbolic and functional systems
+
+### GTM
+
 * gtm uses globals as storage  
 * gtm uses routines for logic  
 * gtm adds triggers, processes, and modern tooling  
 * gtm is used in health and finance
 
-#### compare chronicles to s controls  
-* chronicles uses master files  
-  structure is visible  
-* s controls use html and javascript  
-  structure is visible  
-* chronicles separates data and logic  
-  logic is in rules and workflows  
-* s controls mix layout and logic  
-* chronicles flow is rule based  
-* s controls flow is event based  
-* chronicles is used for clinical and operational data  
-* s controls are used for crm page logic
+### Chronicles VS S-Expressions
 
-#### compare iris to chronicles  
-* iris uses globals and objects  
-  objects show shape  
-* chronicles uses master files  
-  schema is visible  
-* iris uses business rules and routines  
-  flow is visible  
+* chronicles uses master files with defined structure  
+* s expressions use nested lists with structural relationships  
+* chronicles separates data and logic  
+* s expressions can serve as data or code  
+* chronicles flow is determined by rules  
+* s expression flow depends on evaluation  
+* chronicles is used for clinical and operational data  
+* s expressions are used for symbolic and functional logic
+
+### IRIS VS Chronicles
+
+* iris uses globals and objects for hierarchical storage  
+* chronicles uses master files with defined schema  
+* iris uses routines and class methods for logic  
 * chronicles uses workflows and rule engines  
-  flow is visible  
 * iris is a database and application engine  
 * chronicles is a domain specific data model
 
-#### compare iris to s controls  
-* iris uses globals, objects, and sql  
-  structure can be visible  
-* s controls use html and javascript  
-  structure is visible  
-* iris separates data and logic  
-* s controls mix layout and logic  
-* iris flow is rule or routine based  
-* s controls flow is event based  
-* iris is used for enterprise apps  
-* s controls are used for crm page logic
+### IRIS VS S-Expressions
 
-#### compare gtm to chronicles  
-* gtm uses globals  
-  globals hide shape  
-* chronicles uses master files  
-  shape is visible  
-* gtm flow is silent  
-* chronicles flow is rule based  
-* gtm is a language and storage  
+* iris stores hierarchical data  
+* s expressions represent hierarchical lists  
+* iris separates data and logic  
+* s expressions unify data and logic when evaluated  
+* iris flow is determined by routines or rules  
+* s expression flow is determined by evaluation  
+* iris is used for enterprise applications  
+* s expressions are used for symbolic computation
+
+### GTM VS Chronicles
+
+* gtm uses globals without defined schema  
+* chronicles uses master files with defined schema  
+* gtm flow depends on routine execution  
+* chronicles flow depends on rule engines  
+* gtm is a language and storage system  
 * chronicles is a structured domain model
 
-#### compare gtm to iris  
-* gtm uses globals  
-  globals hide shape  
-* iris uses globals and objects  
-  objects show shape  
+## GTM VS Iris
+
+* gtm uses globals without defined structure  
+* iris uses globals and objects with defined structure  
 * gtm mixes code and data  
 * iris separates code and data through classes  
-* gtm flow is silent  
-* iris flow is visible  
+* gtm flow depends on routines  
+* iris flow is defined through routines and rules  
 * gtm is used for data logic  
 * iris is used for full applications
 
-#### compare gtm to s controls  
-* gtm uses globals  
-  no schema  
-* s controls use fields  
-  schema is visible  
-* gtm flow is silent  
-* s controls flow is javascript events  
-* gtm runs server logic  
-* s controls run browser logic
+### GTM VS S-Expressions
 
-#### Summary  
+* gtm uses globals without schema  
+* s expressions use nested lists with structural relationships  
+* gtm flow depends on routines  
+* s expression flow depends on evaluation  
+* gtm runs server logic  
+* s expressions run symbolic or functional logic
+
+### SUMMARY
+
 * chronicles structures meaning through master files and workflows  
-* iris structures meaning through objects, sql, and business rules  
-* s controls expose meaning through html and javascript  
-* gtm hides meaning through globals and silent flow  
+* iris structures meaning through hierarchical storage and routines  
+* s expressions structure meaning through nested lists  
+* gtm stores data in globals without predefined structure and relies on routine driven flow  
 * chronicles and iris are the most structured  
-* s controls are simpler and ui centric  
-* gtm is the most opaque because globals and flow rules are hidden
+* s expressions are simple and uniform  
+* gtm is the most opaque because its data layout is not externally defined
