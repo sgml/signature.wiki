@@ -232,3 +232,9 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 * chronicles and iris are the most structured  
 * s expressions are simple and uniform  
 * gtm is the most opaque because its data layout is not externally defined
+
+## Architecture
+* https://www.intersystems.com/news/intersystems-iris-data-platform-adopted-by-epic-for-its-new-generation-of-high-performance-scalability-and-architecture-flexibility/
+* https://joshuamandel.com/ehi-living-manual/00-04-epic-data-architecture/
+* https://www.suretysystems.com/insights/the-backbone-of-epic-understanding-the-role-of-epic-chronicles/
+* https://docs.netapp.com/us-en/ontap-apps-dbs/epic/epic-arch-overview.html
