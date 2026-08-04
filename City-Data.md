@@ -146,6 +146,11 @@ https://sanjoaquinhistory.org/news-and-events/upcoming-events/
 https://nahc.ca.gov/san-joaquin-county-museums/
 
 https://www.sjgov.org/residents/museums-art-galleries
+
+http://artexpressions.org/
+
+https://atthegrand.org/art-education-program/
+
 https://www.mapquest.com/us/central-valley-chess-club-779811346
 
 https://oaklandlibrary.bibliocommons.com/v2/events?q=video
