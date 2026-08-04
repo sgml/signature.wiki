@@ -1372,6 +1372,10 @@ https://help.salesforce.com/articleView?id=collab_files_connect_share.htm&type=5
 * https://developer.salesforce.com/blogs/2018/06/working-with-modular-development-and-unlocked-packages-part-1.html
 * https://developer.salesforce.com/blogs/2018/06/working-with-modular-development-and-unlocked-packages-part-2.html
 * https://developer.salesforce.com/blogs/2018/02/announcing-unlocked-packages-beta.html
+* https://github.com/samlopez-dev/Salesforce-CLI-v2-Commands-CheatSheet/blob/main/salesforce_cli_v2_cheatsheet.md
+* https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_data_query.htm
+* https://github.com/Avinava/sf-documentation-knowledge/blob/master/knowledge/current/cli-commands/data-query.md
+* https://developer.salesforce.com/docs/platform/salesforce-cli-reference/guide/cli_reference_sobject_describe.html
 * https://lekkimworld.com/2018/10/22/salesforce-dx-error-output-will-go-to-stdout-starting-with-v45/
 * https://www.linkedin.com/pulse/salesforce-dx-praneel-pidikiti/
 * https://www.linkedin.com/pulse/salesforce-dx-simplify-development-platform-resolving-sourav-basak/
