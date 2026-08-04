@@ -3053,6 +3053,7 @@ Each object has:
 * [Show Trailhead badges or Salesforce certifications on your Community Profile](https://help.salesforce.com/articleView?id=000339833&type=1&mode=1)
 
 # Non-Profit / Education
+* https://github.com/lmeerkatz?tab=repositories
 * https://powerofus.force.com/s/article/NPSP-Documentation
 * http://developer.salesforce.org/Cumulus/Contributor/Developer-Edition-Salesforce-Instance.html
 * https://s3-us-west-2.amazonaws.com/sfdo-docs/npsp_upgrade_guide.pdf
