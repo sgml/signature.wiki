@@ -1113,6 +1113,9 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 ## Simplest Miseducation
 1. https://stackoverflow.com/questions/487258
 
+## Simplest Lease
+1. Spirit Halloween
+
 ## Simplest Ownership
 1# . https://www.rogerebert.com/reviews/slamnation-1998
 1. https://web.archive.org/web/20001216071800/http://switchouse.com/useragreement.html
