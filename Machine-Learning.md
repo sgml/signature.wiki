@@ -3304,3 +3304,123 @@ An LLM stops hallucinating only when provided with:
 - real protocol descriptions
 - real authentication flows
 Without these, hallucination is guaranteed.
+
+## UnVibe
+```
+<opml version="2.0">
+  <head>
+    <title>Why a Product Manager Can Vibe-Code CRUD with Open-Source Data and Where Engineering Is Required</title>
+  </head>
+  <body>
+
+    <outline text="Why a Product Manager Can Vibe-Code CRUD with Open-Source Data">
+
+      <outline text="Predefined Schema">
+        <outline text="Schema already exists, lowering barrier to CRUD scripting"/>
+        <outline text="Tables, columns, constraints, relationships are known"/>
+        <outline text="PM can map fields without designing schema"/>
+        <outline text="[Predefined schema](ca://s?q=Explain_predefined_database_schema)"/>
+      </outline>
+
+      <outline text="Open-Source Data Structure">
+        <outline text="Open datasets often come in CSV, JSON, Parquet"/>
+        <outline text="Predictable fields make mapping easy"/>
+        <outline text="[Open data sources](ca://s?q=Explain_open_source_data_sets)"/>
+      </outline>
+
+      <outline text="CRUD Simplicity">
+        <outline text="Create, Read, Update, Delete are conceptually simple"/>
+        <outline text="PMs can write basic loops to insert data"/>
+        <outline text="[CRUD basics](ca://s?q=Explain_CRUD_operations)"/>
+      </outline>
+
+      <outline text="Modern Tooling Abstraction">
+        <outline text="ORMs hide SQL complexity"/>
+        <outline text="PMs can write simple create/update calls"/>
+        <outline text="[ORM abstraction](ca://s?q=Explain_ORM_abstraction)"/>
+      </outline>
+
+    </outline>
+
+    <outline text="Where PM’s Approach Breaks Down (Engineering-Only Problems)">
+
+      <outline text="Referential Integrity">
+        <outline text="Open-source data rarely matches relational constraints"/>
+        <outline text="Engineers handle foreign keys, missing parents, duplicates"/>
+        <outline text="[Referential integrity](ca://s?q=Explain_referential_integrity)"/>
+      </outline>
+
+      <outline text="Bulk Ingestion Performance">
+        <outline text="PM scripts fail at scale"/>
+        <outline text="Engineers solve batching, pooling, transactions, retries"/>
+        <outline text="[Bulk ingestion patterns](ca://s?q=Explain_bulk_ingestion_patterns)"/>
+      </outline>
+
+      <outline text="Schema Constraints and Validation">
+        <outline text="Open-source data violates NOT NULL, unique, enum, type constraints"/>
+        <outline text="Engineers build validation and sanitization pipelines"/>
+        <outline text="[Data validation pipeline](ca://s?q=Explain_data_validation_pipeline)"/>
+      </outline>
+
+      <outline text="Error Handling and Recovery">
+        <outline text="PM scripts fail on first bad row"/>
+        <outline text="Engineers build retry queues, dead-letter tables, observability"/>
+        <outline text="[Idempotent ingestion](ca://s?q=Explain_idempotent_ingestion)"/>
+      </outline>
+
+      <outline text="Scalability and Concurrency">
+        <outline text="Engineers solve parallel ingestion, locking, partitioning, sharding"/>
+        <outline text="[Database scalability](ca://s?q=Explain_database_scalability)"/>
+      </outline>
+
+      <outline text="Security and Compliance">
+        <outline text="Engineers handle PII, encryption, access control, audit trails"/>
+        <outline text="[Data compliance](ca://s?q=Explain_data_compliance_requirements)"/>
+      </outline>
+
+      <outline text="Idempotency (Engineer-Only)">
+        <outline text="PM scripts cause duplicates when re-run"/>
+        <outline text="Engineers implement natural keys, upsert semantics, idempotency keys"/>
+        <outline text="Engineers define transactional boundaries and retry-safe operations"/>
+        <outline text="Idempotency ensures repeated imports produce same final state"/>
+        <outline text="[Idempotent ingestion](ca://s?q=Explain_idempotent_ingestion)"/>
+      </outline>
+
+      <outline text="Deduplication (Engineer-Only)">
+        <outline text="Open-source data contains duplicates, conflicting IDs, inconsistent spellings"/>
+        <outline text="Engineers build deterministic and fuzzy dedupe pipelines"/>
+        <outline text="Engineers implement merge strategies, survivorship rules, identity graphs"/>
+        <outline text="Deduplication ensures accurate representation of real-world entities"/>
+        <outline text="[Deduplication strategies](ca://s?q=Explain_data_deduplication_strategies)"/>
+      </outline>
+
+    </outline>
+
+    <outline text="Summary: PM CRUD vs Engineer Ingestion">
+
+      <outline text="PM Capabilities">
+        <outline text="Field mapping"/>
+        <outline text="Simple CRUD scripts"/>
+        <outline text="Small imports"/>
+        <outline text="Prototype logic"/>
+        <outline text="Validate product assumptions"/>
+        <outline text="Demonstrate feasibility"/>
+      </outline>
+
+      <outline text="Engineer Responsibilities">
+        <outline text="Schema constraint enforcement"/>
+        <outline text="Scalable ingestion pipelines"/>
+        <outline text="Error handling and retries"/>
+        <outline text="Data integrity"/>
+        <outline text="Idempotency"/>
+        <outline text="Deduplication"/>
+        <outline text="Performance optimization"/>
+        <outline text="Security and compliance"/>
+        <outline text="Long-term maintainability"/>
+      </outline>
+
+    </outline>
+
+  </body>
+</opml>
+```
