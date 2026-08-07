@@ -2201,11 +2201,15 @@ https://honeyfortheheart.wordpress.com/gardens-of-purification/following-desires
 1. https://devforum.roblox.com/t/introducing-assistant-in-studio-beta/2725977/51?page=3
 
 ## Simplest Technical Writing
+1. https://devtut.github.io/git/cherry-picking.html
 1. https://www.mobygames.com/info/standards
 1. https://web.archive.org/web/*/https://daringfireball.net/
 1. 
 https://www.welivesecurity.com/2020/05/11/breaking-news-app-promises-news-brings-ddos-attacks/
 1. https://www.linkedin.com/search/results/content/?fromMember=[%22ACoAAACs1msBG7WwrFq8eN_g8q5F8qb7LadykjU%22]&keywords=simon%20st.laurent&origin=FACETED_SEARCH&sid=wVR&sortBy=%22date_posted%22
+1. https://en.wikibooks.org/wiki/Special:Contributions/Cmsmcq
+1. https://en.m.wikinews.org/wiki/Special:NewPages
+1. https://en.wikibooks.org/wiki/Markdown
 
 ## Simplest Entertainment Writing
 1. https://screenrant.com/page/about/
@@ -3274,11 +3278,6 @@ Given a school-issued Chromebook with no browser extensions, Google Apps Scripts
 ## Simplest Media Training
 * https://video.ibm.com/recorded/132789022
 
-## Simplest Technical Writing Volunteership
-* https://en.wikibooks.org/wiki/Special:Contributions/Cmsmcq
-* https://en.m.wikinews.org/wiki/Special:NewPages
-* https://en.wikibooks.org/wiki/Markdown
-
 ## Simplest Transport Specification
 * DNS: https://tools.ietf.org/html/rfc1034
 * GRDDL: https://www.w3.org/TR/grddl-scenarios/
@@ -3668,8 +3667,8 @@ https://realhistoryww.com/world_history/ancient//Misc/Rock_n_Roll/Rock_n_roll.ht
 # Simplest BASF
 https://www.imdb.com/title/tt10648356/ (Tidal Vimeo Dailymotion)
 
-# Simplest Technical Writing
-https://devtut.github.io/git/cherry-picking.html
+# Simplest Creative Writing
+https://live.fundza.mobi/
 
 # Full Stack Architecture
 
