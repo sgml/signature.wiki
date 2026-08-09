@@ -446,6 +446,12 @@ https://www.causeiq.com/organizations/california-montessori-project,680472923/
 * https://www.bamboohr.com/careers/application
 * hris analyst california site:greenhouse.io
 
+## Universities
+* https://talents.vaia.com/companies/university-of-california-merced/merced/business-intelligence-analyst-onsite-98261877/
+* https://talents.vaia.com/companies/university-of-california-merced/merced/bi-analyst-on-site-higher-ed-data-insights-133474724/
+* https://talents.vaia.com/companies/university-of-california-merced/merced/campus-card-systems-analyst-4-hybrid-140272997/
+* https://talents.vaia.com/companies/university-of-california-merced/california/strategic-bi-analyst-for-higher-education-148648241/
+
 ## Consultants (Neo4J/Elasticsearch/Teradata/HBase/CRM)
 * https://www.ziprecruiter.com/Jobs/Database-Teradata/--in-California
 * https://www.ziprecruiter.com/Jobs/Neo4J/--in-California
