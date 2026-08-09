@@ -2373,6 +2373,7 @@ Configuration file generators produce config files based on user selections, tog
 * "fully remote" javascript site:www.paycomonline.net
 
 ## Shortlist
+* https://talents.vaia.com/companies/university-of-california-merced/
 * https://losangeles.craigslist.org/search/los-angeles-ca/jjj?query=diagram%20wiring&search_distance=100
 * https://stockton.craigslist.org/search/stockton-ca/bbb?query=quickbooks&search_distance=50
 * https://www.linkedin.com/jobs/search/?f_SB2=9&f_WT=2&keywords=quickbooks
