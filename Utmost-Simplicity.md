@@ -4316,3 +4316,101 @@ v
 
 END OF VERTICAL TIMELINE
 ```
+
+## Book Club
+```
+<opml version="2.0">
+  <head>
+    <title>Combined Book and Non‑Book Commercial Entities</title>
+  </head>
+  <body>
+
+    <outline text="Commercial Entities Originating from Book Clubs">
+
+      <outline text="Book-of-the-Month Club">
+        <outline text="URL: https://www.bookofthemonth.com"/>
+        <outline text="Owner: Pride Tree Holdings"/>
+        <outline text="Date: 1926"/>
+      </outline>
+
+      <outline text="Willoughby Book Club">
+        <outline text="URL: https://www.thewilloughbybookclub.co.uk"/>
+        <outline text="Owner: Willoughby Book Club Ltd."/>
+        <outline text="Date: 2012"/>
+      </outline>
+
+      <outline text="Book Box (Australia)">
+        <outline text="URL: https://www.bookbox.com.au"/>
+        <outline text="Owner: Book Box Pty Ltd."/>
+        <outline text="Date: 2015"/>
+      </outline>
+
+      <outline text="Rebel Book Club">
+        <outline text="URL: https://www.rebelbook.club"/>
+        <outline text="Owner: Rebel Book Club Ltd."/>
+        <outline text="Date: 2015"/>
+      </outline>
+
+      <outline text="Book Club Chat">
+        <outline text="URL: https://bookclubchat.com"/>
+        <outline text="Owner: Heather Caliendo"/>
+        <outline text="Date: 2018"/>
+      </outline>
+
+      <outline text="Foreword Reviews">
+        <outline text="URL: https://www.forewordreviews.com"/>
+        <outline text="Owner: Foreword Magazine, Inc."/>
+        <outline text="Date: 1998"/>
+      </outline>
+
+    </outline>
+
+    <outline text="Non‑Book Commercial Entities Originating from Book Clubs">
+
+      <outline text="Independent Order of Odd Fellows">
+        <outline text="URL: https://www.ioof.org"/>
+        <outline text="Owner: Independent Order of Odd Fellows"/>
+        <outline text="Date: 1730s"/>
+      </outline>
+
+      <outline text="Freemasons">
+        <outline text="URL: https://www.ugle.org.uk"/>
+        <outline text="Owner: United Grand Lodge of England"/>
+        <outline text="Date: 1717"/>
+      </outline>
+
+      <outline text="Fabian Society">
+        <outline text="URL: https://fabians.org.uk"/>
+        <outline text="Owner: The Fabian Society"/>
+        <outline text="Date: 1884"/>
+      </outline>
+
+      <outline text="Royal Society">
+        <outline text="URL: https://royalsociety.org"/>
+        <outline text="Owner: The Royal Society of London"/>
+        <outline text="Date: 1660"/>
+      </outline>
+
+      <outline text="Junto Club (Franklin’s Junto)">
+        <outline text="URL: https://www.ushistory.org/franklin/junto"/>
+        <outline text="Owner: Historical documentation only"/>
+        <outline text="Date: 1727"/>
+      </outline>
+
+      <outline text="Lyceum Movement">
+        <outline text="URL: https://www.britannica.com/topic/Lyceum-movement"/>
+        <outline text="Owner: Historical movement"/>
+        <outline text="Date: 1826"/>
+      </outline>
+
+      <outline text="Chautauqua Institution">
+        <outline text="URL: https://www.chq.org"/>
+        <outline text="Owner: Chautauqua Institution"/>
+        <outline text="Date: 1874"/>
+      </outline>
+
+    </outline>
+
+  </body>
+</opml>
+```
