@@ -20,6 +20,12 @@ https://www.thegiftcardshop.com/visa-gift-cards?
 
 ## Web
 * https://www.mobygames.com/platform/browser/
+* https://[srufaculty.sru.edu/david.dailey/svg/newstuff/SMIL7g.svg](https://srufaculty.sru.edu/david.dailey/svg/newstuff/SMIL7g.svg)
+* https://bisqwit.iki.fi/jutut/xslt-mandelbrot/mandelbrot.xml
+* https://www.cssplay.co.uk/menu/cssplay-random-heroes.html
+* https://[tecfa.unige.ch/guides/svg/ex/smil-dom/pendula.svg](https://tecfa.unige.ch/guides/svg/ex/smil-dom/pendula.svg)
+* https://lea.verou.me/blog/2011/06/pure-css-tic-tac-toe/
+* https://upload.wikimedia.org/wikipedia/commons/4/4d/Animated_analog_SVG_clock.svg
 * http://slither.com/io
 * https://archive.org/details/softwarelibrary_msdos_games
 * https://archive.org/details/ispy_gba
