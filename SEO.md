@@ -1,4 +1,63 @@
-# Platforms as a Service SEO/Syndication Services
+## SEO Cost/Benefit: Why, How, and When (2016 → 2026)
+
+### JSON‑LD
+#### Why
+Search engines moved toward semantic understanding and entity extraction, and JSON‑LD expresses entities in a clean machine‑readable block that does not depend on layout or markup structure.  
+#### How
+Search engines began ingesting structured data as independent semantic objects, and JSON‑LD aligned with modern frameworks and serverless rendering.  
+#### When
+The transition accelerated between 2017 and 2023 and became standard by 2026.
+
+### Microdata
+#### Why
+Microdata ties meaning to HTML structure, and modern rendering systems break this assumption.  
+#### How
+Component‑based frameworks fragmented HTML output, which made inline annotations brittle and expensive to maintain.  
+#### When
+Decline began around 2018 and continued steadily through 2026.
+
+### Markdown (plain, no HTML output)
+#### Why
+Plain Markdown provides no structured data and no semantic markup beyond headings and links, so search engines treat it as text rather than a web document.  
+#### How
+Search engines index Markdown content directly, and AI systems extract meaning without inferring entities or relationships from Markdown syntax.  
+#### When
+Behavior remained consistent from 2016 through 2026.
+
+### RSS
+#### Why
+RSS provides machine‑readable publication metadata, and search engines use it to detect new content quickly.  
+#### How
+RSS feeds supply update frequency, publication order, and freshness signals, which support discovery and indexing.  
+#### When
+RSS remained relevant from 2016 through 2026.
+
+### Atom
+#### Why
+Atom offered technical improvements over RSS, but adoption required social momentum. Web communities favored simplicity and familiarity, and RSS became a cultural default. Atom never surpassed RSS because communities did not collectively shift to a new standard once RSS norms were established.  
+#### How
+Blogging platforms, CMS ecosystems, and early social networks standardized around RSS. Developers continued to produce RSS feeds because communities shared tools, tutorials, and norms built around RSS. Atom remained a minority format because communities did not shift collectively.  
+#### When
+Atom stalled between 2005 and 2010 and remained niche from 2016 through 2026.
+
+### PDF
+#### Why
+PDF contains text that search engines can index, but PDF cannot express structured data or interactive signals.  
+#### How
+Search engines extract text and metadata, and AI systems interpret content semantically without deriving rich markup or entity relationships.  
+#### When
+Behavior remained stable from 2016 through 2026, with improved semantic extraction around 2021.
+
+### CSV
+#### Why
+CSV is raw data with no semantic markup, and search engines index it as plain text.  
+#### How
+AI systems can read CSV content but do not treat it as meaningful web content.  
+#### When
+CSV had no SEO value from 2016 through 2026.
+
+
+## Platforms as a Service SEO/Syndication Services
 
 | Platform        | Email-Based Distribution | Social Sharing | XML Support |
 |---------------|------------------------|---------------|------------|
