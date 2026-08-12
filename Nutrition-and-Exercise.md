@@ -111,6 +111,10 @@ While **rest and energy conservation** can be shortâ€‘term benefits, the **longâ
 | Intestines    | Fiber, Probiotics, Zinc, Vitamin A     | Psyllium husk (fiber), pumpkin seeds (zinc) |
 | Bladder       | Vitamin D, Magnesium, D-mannose        | Flaxseeds (magnesium, bladder anti-inflammatory support) |
 
+## Seeds
+
+https://www.amazon.com/s?k=fiber+seed&i=grocery
+
 ## Fun
 
 1. Hitting each other with long socks or pool noodles
