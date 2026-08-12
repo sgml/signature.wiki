@@ -53,6 +53,8 @@ http://www.stancounty.com/er/hazmat/e-waste-recycle.shtm
 
 http://www.stanislauslibrary.org/stan_read_write.shtm
 
+https://www.loc.gov/nls/find-your-library/#california
+
 https://www.library.ca.gov/services/to-public/k-12-online-content-project/
 
 https://www.hayward-ca.gov/public-library/services
