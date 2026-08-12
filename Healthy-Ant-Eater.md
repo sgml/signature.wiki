@@ -1,3 +1,38 @@
+## natural items that clean teeth and gums
+
+### fibrous vegetables
+
+- **[carrots]()**  
+  Carrots have firm fiber that scrapes tooth surfaces and increases saliva flow.
+
+### seeds
+
+- **[sunflower seeds]()**  
+  Sunflower seeds provide coarse texture that helps remove soft debris during chewing.
+
+- **[chia seed]()**  
+  Chia seed forms a gel when hydrated, which can help reduce food adhesion and support gentle abrasion.
+
+- **[flax seed]()**  
+  Flax seed has a mild abrasive effect and increases saliva production during chewing.
+
+- **[hemp seed]()**  
+  Hemp seed has a firm surface that supports gentle mechanical cleaning.
+
+- **[pumpkin seed]()**  
+  Pumpkin seed offers coarse surfaces that help dislodge soft buildup.
+
+### aromatic sticks
+
+- **[cinnamon sticks](ca://s?q=Explain_cinnamon_stick_teeth_cleaning_effect)**  
+  Cinnamon sticks are firm and fibrous.  
+  Chewing small sections can create scraping action similar to natural chew sticks used by primates.
+
+### summary
+
+Carrots, sunflower seeds, chia seed, flax seed, hemp seed, pumpkin seed, and cinnamon sticks all provide natural mechanical cleaning through fiber, abrasion, and saliva stimulation.  
+These items help remove soft debris and support gum health through gentle friction and increased chewing effort.
+
 ## Cancer
 ```
 (dataset
