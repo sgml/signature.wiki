@@ -59,6 +59,8 @@ https://www.buttecounty.ca.gov/579/California-State-Library-Parks-Pass
 
 https://www.library.ca.gov/services/to-public/k-12-online-content-project/
 
+https://library.livermoreca.gov/digital-library/books-more/book-clubs
+
 https://www.hayward-ca.gov/public-library/services
 
 https://hayward.bibliocommons.com/user/login?destination=%2Fuser_dashboard
