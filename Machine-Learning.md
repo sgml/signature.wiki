@@ -2363,6 +2363,7 @@ This README outlines key limitations of large language models (LLMs) when used f
 * https://arxiv.org/abs/2310.03128
 
 ## Security
+* https://github.com/OWASP/Agent-Security-Regression-Harness
 * https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2023.pdf
 * https://news.ycombinator.com/item?id=44957454
 * https://owasp.org/www-project-top-10-for-large-language-model-applications/
