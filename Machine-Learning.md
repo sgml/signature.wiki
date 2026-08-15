@@ -134,6 +134,204 @@
 
 ```
 
+## LLM Impedance Mismatches
+```
+<opml version="2.0">
+  <head>
+    <title>LLM Impedance Mismatches Example Based Apache httpd Hardening With XML Comments And CDATA Examples</title>
+  </head>
+  <body>
+
+    <outline text="Deterministic Configuration vs Probabilistic Output">
+      <!-- Apache hardening requires exact reproducible directives. LLM output varies because token sampling is probabilistic. -->
+      <outline text="Hardening requires exact reproducible directives"/>
+      <outline text="LLM may output different Header directives across runs"/>
+      <outline text="Example">
+        <![CDATA[
+Run 1:
+  Header always set X-Frame-Options "DENY"
+
+Run 2:
+  Header set X-Frame-Options "SAMEORIGIN"
+
+Impact:
+  Both appear valid, but only one matches the intended security policy.
+        ]]>
+      </outline>
+      <outline text="[Deterministic systems](ca://s?q=explain_llm_determinism_mismatch)"/>
+    </outline>
+
+    <outline text="Grounded Security Meaning vs Pattern Matching">
+      <!-- LLM does not understand security impact. It may output patterns that look correct but violate security goals. -->
+      <outline text="LLM does not understand security impact"/>
+      <outline text="Example">
+        <![CDATA[
+Correct directive:
+  Options -Indexes
+
+Incorrect but plausible directive:
+  Options None
+
+Impact:
+  The second disables more features than intended and may break site functionality.
+        ]]>
+      </outline>
+      <outline text="Pattern match may produce secure or broken config"/>
+      <outline text="[Grounded meaning](ca://s?q=explain_llm_symbol_grounding_issue)"/>
+    </outline>
+
+    <outline text="Executable Reasoning vs Descriptive Simulation">
+      <!-- Apache validation requires running apachectl -t. LLM can only describe likely outcomes, not test them. -->
+      <outline text="LLM cannot run apachectl -t"/>
+      <outline text="Example">
+        <![CDATA[
+LLM output:
+  "This configuration should work."
+
+Actual server output:
+  Invalid command 'Header', perhaps misspelled or defined by a module
+  not included in the server configuration
+
+Impact:
+  LLM cannot detect missing modules or syntax errors.
+        ]]>
+      </outline>
+      <outline text="[Executable reasoning](ca://s?q=explain_llm_runtime_analysis_limitation)"/>
+    </outline>
+
+    <outline text="Formal Semantics vs Flexible Language">
+      <!-- Apache directives have strict syntax rules. LLM language generation is flexible and may violate exact semantics. -->
+      <outline text="Apache directives require strict syntax"/>
+      <outline text="Example">
+        <![CDATA[
+LLM output:
+  Header always set Content-Security-Policy "default-src 'self'"
+
+Problem:
+  Incorrect quoting or escaping may cause Apache to reject the directive.
+
+Impact:
+  Security header fails to load, reducing protection.
+        ]]>
+      </outline>
+      <outline text="[Formal semantics](ca://s?q=explain_llm_formal_semantics_mismatch)"/>
+    </outline>
+
+    <outline text="State Management vs Stateless Tokens">
+      <!-- Hardening requires consistent cross-file constraints. LLM has no internal state and may contradict earlier rules. -->
+      <outline text="LLM cannot maintain cross-file constraints"/>
+      <outline text="Example">
+        <![CDATA[
+Earlier requirement:
+  Disable PHP entirely.
+
+Later LLM suggestion:
+  php_admin_value upload_max_filesize 10M
+
+Impact:
+  LLM contradicts earlier constraints because it cannot track state across steps.
+        ]]>
+      </outline>
+      <outline text="[State management](ca://s?q=explain_llm_statefulness_mismatch)"/>
+    </outline>
+
+    <outline text="Tool Execution vs Textual Imitation">
+      <!-- Hardening depends on real module inspection. LLM can only guess based on patterns, not actual server state. -->
+      <outline text="LLM cannot inspect actual enabled modules"/>
+      <outline text="Example">
+        <![CDATA[
+LLM guess:
+  mod_ssl, mod_rewrite, mod_headers
+
+Actual server:
+  mod_proxy, mod_proxy_http, mod_security2
+
+Impact:
+  Hardening steps may be incorrect because module presence is misidentified.
+        ]]>
+      </outline>
+      <outline text="[Tool execution](ca://s?q=explain_llm_tool_execution_mismatch)"/>
+    </outline>
+
+    <outline text="Safety Invariants vs Rare Outliers">
+      <!-- Security requires zero mistakes. LLMs occasionally produce dangerous low-probability errors. -->
+      <outline text="Security requires zero mistakes"/>
+      <outline text="Example">
+        <![CDATA[
+LLM output:
+  ProxyPass / http://backend/
+  ProxyPassReverse / http://backend/
+
+Missing:
+  ProxyPreserveHost On
+  RequestHeader set X-Forwarded-Proto "https"
+
+Impact:
+  TLS assumptions break and internal topology may leak.
+        ]]>
+      </outline>
+      <outline text="[Safety invariants](ca://s?q=explain_llm_safety_constraint_mismatch)"/>
+    </outline>
+
+    <outline text="Precision Tasks vs Approximate Reasoning">
+      <!-- SSL and TLS directives require exact values. LLMs approximate and may output subtly incorrect configurations. -->
+      <outline text="Hardening requires exact SSLProtocol values"/>
+      <outline text="Example">
+        <![CDATA[
+LLM output:
+  SSLProtocol all -SSLv3
+
+Required:
+  SSLProtocol -all +TLSv1.2 +TLSv1.3
+
+Impact:
+  Weak protocols may remain enabled or strong ones may be omitted.
+        ]]>
+      </outline>
+      <outline text="[Precision tasks](ca://s?q=explain_llm_precision_mismatch)"/>
+    </outline>
+
+    <outline text="Extended Coherence vs Context Limits">
+      <!-- Hardening guides are long and interconnected. LLM context windows are finite and lose earlier constraints. -->
+      <outline text="LLM may forget earlier constraints in long guides"/>
+      <outline text="Example">
+        <![CDATA[
+Earlier rule:
+  Only use mod_security rulesets A and B.
+
+Later LLM suggestion:
+  Enable ruleset C.
+
+Impact:
+  LLM loses track of earlier constraints due to context window limits.
+        ]]>
+      </outline>
+      <outline text="[Extended coherence](ca://s?q=explain_llm_long_range_coherence_mismatch)"/>
+    </outline>
+
+    <outline text="Semantic Config Logic vs Surface Patterns">
+      <!-- Apache rewrite logic requires semantic correctness. LLMs generate surface patterns that may miss required directives. -->
+      <outline text="LLM cannot guarantee semantic correctness of rewrite rules"/>
+      <outline text="Example">
+        <![CDATA[
+LLM output:
+  RewriteCond %{REQUEST_URI} !^/health$
+  RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [L,R=301]
+
+Missing:
+  RewriteEngine On
+
+Impact:
+  Rewrite rules fail or behave unpredictably due to missing context.
+        ]]>
+      </outline>
+      <outline text="[Semantic code manipulation](ca://s?q=explain_llm_metaprogramming_mismatch)"/>
+    </outline>
+
+  </body>
+</opml>
+```
+
 ## Air Gap Tactics
 ```
   +------------------------------------------------------------------------------+
