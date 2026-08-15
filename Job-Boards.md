@@ -2496,6 +2496,8 @@ Configuration file generators produce config files based on user selections, tog
 * https://www.hbcujobs.org/search.php?s=database
 
 ## Gov
+* togaf site:ca.gov
+* https://industry.visitcalifornia.com/about/careers/it-solution-architect-2
 * https://www.urban.org/
 * https://infratech.gihub.org/
 * https://www.indeed.com/jobs?q=%22of+california%22+rdbms&l=California&
