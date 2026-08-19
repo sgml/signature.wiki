@@ -3679,3 +3679,155 @@ These systems move data between sources and destinations using strict schemas, t
 
 - Hevo  
   Hevo uses data movement pipelines that depend on schema fidelity and predictable ingestion. LLM systems cannot ensure stable or safe transformations.
+
+## WWE
+```
+{
+  "@context": {
+    "name": "http://schema.org/name",
+    "Person": "http://schema.org/Person",
+    "height": "http://schema.org/height",
+    "description": "http://schema.org/description"
+  },
+  "@graph": [
+    {
+      "@type": "Person",
+      "name": "Rey Mysterio",
+      "height": "5 ft 6 in",
+      "description": "Held multiple WWE titles including World Heavyweight, Tag, Intercontinental, Cruiserweight, and United States."
+    },
+    {
+      "@type": "Person",
+      "name": "Eddie Guerrero",
+      "height": "5 ft 8 in",
+      "description": "Held WWE Championship, Intercontinental, United States, European, and Tag titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Spike Dudley",
+      "height": "5 ft 8 in",
+      "description": "Held ECW World, WWE Tag, and WWE Hardcore titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Tazz",
+      "height": "5 ft 9 in",
+      "description": "Held ECW World, ECW Television, WWE Hardcore, and WWE Tag titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Eddie Gilbert",
+      "height": "5 ft 9 in",
+      "description": "Held multiple NWA and USWA regional championships."
+    },
+    {
+      "@type": "Person",
+      "name": "Tajiri",
+      "height": "5 ft 9 in",
+      "description": "Held WWE Cruiserweight, WWE Tag, and United States titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Carlito",
+      "height": "5 ft 9 in",
+      "description": "Held WWE United States, Intercontinental, and Tag titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Santino Marella",
+      "height": "5 ft 9 in",
+      "description": "Held WWE Intercontinental, United States, and Tag titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Hornswoggle",
+      "height": "4 ft 5 in",
+      "description": "Held WWE Cruiserweight Championship."
+    },
+    {
+      "@type": "Person",
+      "name": "Mascarita Sagrada",
+      "height": "4 ft 5 in",
+      "description": "Held mini division titles in promotions recognized in WWE lineage."
+    },
+    {
+      "@type": "Person",
+      "name": "Crash Holly",
+      "height": "5 ft 7 in",
+      "description": "Held WWE Hardcore and Tag titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Jamie Noble",
+      "height": "5 ft 9 in",
+      "description": "Held WWE Cruiserweight Championship."
+    },
+    {
+      "@type": "Person",
+      "name": "Gregory Helms",
+      "height": "5 ft 9 in",
+      "description": "Held WWE Cruiserweight, WWE Hardcore, and WCW Cruiserweight titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Chavo Guerrero",
+      "height": "5 ft 9 in",
+      "description": "Held ECW World, WWE Cruiserweight, and WWE Tag titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Billy Kidman",
+      "height": "5 ft 9 in",
+      "description": "Held WCW Cruiserweight, WCW Tag, and WWE Tag titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Super Crazy",
+      "height": "5 ft 9 in",
+      "description": "Held ECW Television and ECW Tag titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Jerry Lynn",
+      "height": "5 ft 9 in",
+      "description": "Held ECW World Championship."
+    },
+    {
+      "@type": "Person",
+      "name": "Mikey Whipwreck",
+      "height": "5 ft 7 in",
+      "description": "Held ECW World, ECW Television, and ECW Tag titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Reckless Youth",
+      "height": "5 ft 9 in",
+      "description": "Held multiple NWA regional championships."
+    },
+    {
+      "@type": "Person",
+      "name": "Ultimo Dragon",
+      "height": "5 ft 8 in",
+      "description": "Held WCW Television, WCW Cruiserweight, and J-Crown unified titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Dean Malenko",
+      "height": "5 ft 8 in",
+      "description": "Held WCW United States, WCW Cruiserweight, and WWE Light Heavyweight titles."
+    },
+    {
+      "@type": "Person",
+      "name": "Nunzio",
+      "height": "5 ft 7 in",
+      "description": "Held WWE Cruiserweight Championship."
+    },
+    {
+      "@type": "Person",
+      "name": "Terry Funk",
+      "height": "5 ft 9 in",
+      "description": "Held NWA World Heavyweight, ECW World, and WCW Hardcore titles."
+    }
+  ]
+}
+```
