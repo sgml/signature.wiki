@@ -69,6 +69,144 @@
                          +-----------------------------+
 
 ```
+
+## FAQ: Government‑Origin Technologies, Their Cost, Complexity, VistA Subsystems, and Python 2.x Equivalents
+
+### Q: Which of these is the cheapest to install on Linux?
+### Answer
+* Expect is free and included in most distros  
+* FORTRAN is free via gfortran  
+* COBOL is free via gnucobol, though commercial compilers are expensive  
+* VistA is free via FOIA plus GT.M/YottaDB, but time cost is high  
+
+### Q: Which is the most expensive if enterprise support is required?
+### Answer
+* COBOL enterprise compilers such as Micro Focus and IBM are costly  
+* VistA commercial support such as InterSystems IRIS or MEDITECH is expensive  
+* FORTRAN commercial compilers cost money but less than COBOL  
+* Expect has no meaningful enterprise cost  
+
+### Q: Which is the easiest to install?
+### Answer
+* Expect installs with a single package command  
+* FORTRAN installs easily with gfortran  
+* COBOL installs easily with gnucobol  
+* VistA requires GT.M/YottaDB and multiple subsystems  
+
+### Q: Which is the hardest to install?
+### Answer
+* VistA requires a full EHR stack including a MUMPS database, RPC Broker, TaskMan, and HL7 listeners  
+* COBOL legacy mainframe assumptions complicate setup  
+* FORTRAN compiler installation is easy but scientific models may need libraries  
+* Expect is trivial  
+
+### Q: Which has the most complex runtime environment?
+### Answer
+* VistA uses globals, RPC Broker, TaskMan, HL7, and Kernel/FileMan  
+* COBOL uses VSAM, EBCDIC, JCL, and SORT utilities  
+* FORTRAN uses scientific libraries, MPI, and NetCDF/HDF5  
+* Expect uses a Tcl interpreter and scripts  
+
+### Q: Which requires the most specialized knowledge?
+### Answer
+* VistA requires MUMPS, GT.M/YottaDB, and VA Kernel/FileMan  
+* COBOL requires mainframe concepts  
+* FORTRAN requires numerical methods  
+* Expect requires basic scripting  
+
+### Q: What are Python 2.x equivalents for the VistA stack?
+### Answer
+* Python 2.x can approximate VistA’s architecture but cannot replicate MUMPS global semantics  
+* Database layer equivalents include sqlite3, psycopg2, SQLAlchemy 0.8  
+* RPC Broker equivalents include Flask 0.10, Twisted, xmlrpclib  
+* TaskMan equivalents include Celery 3.x, APScheduler 2.x, Twisted reactor  
+* HL7 listener equivalents include hl7apy 0.7, python-hl7, Twisted TCP servers  
+* FileMan equivalents include Marshmallow 1.x and SQLAlchemy models  
+* Security equivalents include Flask-Login and Django 1.11 auth  
+* A Python 2.x “VistA-like” stack can be built from Flask 0.10, SQLAlchemy 0.8, Celery 3.x, hl7apy 0.7, and Twisted  
+
+### Q: Why is the difficulty of installing the VistA Kernel overestimated?
+### Answer
+* Kernel initialization scripts are deterministic  
+* Security keys are simple globals  
+* Naming conventions create the illusion of complexity  
+
+### Q: Why is the difficulty of installing FileMan overestimated?
+### Answer
+* FileMan appears to be a database engine  
+* It is only a schema stored in globals  
+* The data dictionary loads automatically  
+
+### Q: Why is the difficulty of installing the RPC Broker overestimated?
+### Answer
+* The Broker is mistaken for a complex networking subsystem  
+* It is a simple MUMPS TCP listener  
+* It has only one main entry point  
+
+### Q: Why is the difficulty of installing TaskMan overestimated?
+### Answer
+* TaskMan is perceived as a complex scheduler  
+* It is a basic background job loop  
+* Scheduling rules are numeric and straightforward  
+
+### Q: Why is the difficulty of installing HL7 listeners overestimated?
+### Answer
+* HL7 has a reputation for complexity  
+* VistA’s listeners are small TCP routines  
+* Most issues originate from external systems  
+
+### Q: Why is the difficulty of installing MailMan overestimated?
+### Answer
+* MailMan is confused with a full SMTP server  
+* It is an internal messaging system  
+* It requires no external mail configuration  
+
+### Q: Why is the difficulty of installing Scheduling overestimated?
+### Answer
+* Scheduling complexity comes from VA workflow rules  
+* The code itself loads cleanly  
+* Installation is straightforward  
+
+### Q: Why is the difficulty of installing Pharmacy overestimated?
+### Answer
+* Pharmacy complexity is in drug data and regulations  
+* Installation is simply loading globals and routines  
+* Technical setup is minimal  
+
+### Q: Why is the difficulty of installing Laboratory (LR) overestimated?
+### Answer
+* Laboratory complexity is in instrument mapping  
+* LR loads like any other package  
+* Installation is simple  
+
+### Q: Why is the difficulty of installing TIU overestimated?
+### Answer
+* TIU is tied to clinical workflows  
+* Technically it is just globals and routines  
+* It has no external dependencies  
+
+### Q: Why is the difficulty of installing CPRS overestimated?
+### Answer
+* CPRS is a Windows GUI  
+* Server‑side requirements are minimal  
+* Only the RPC Broker listener must be running  
+
+## Summary Table: Why VistA Difficulty Is Overestimated
+Subsystem | Why Difficulty Seems High | Actual Reality
+---------|----------------------------|----------------
+Kernel | Unfamiliar naming | Simple initialization  
+FileMan | Looks like a DB engine | Just globals  
+RPC Broker | “Complex networking” | Simple TCP listener  
+TaskMan | “Complex scheduler” | Basic job loop  
+HL7 | HL7 reputation | Small TCP routines  
+MailMan | Confused with SMTP | Internal messaging  
+Scheduling | VA workflow complexity | Straightforward globals  
+Pharmacy | Regulated domain | Easy install  
+Lab | Instrument mapping | Simple load  
+TIU | Clinical workflow | Easy globals  
+CPRS | GUI complexity | Minimal server setup  
+
+
 ## Comparison
 | Language | Ordered List of Shared Characteristics | Unordered Sublists (Details) |
 |----------|----------------------------------------|-------------------------------|
