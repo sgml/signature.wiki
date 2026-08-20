@@ -88,6 +88,7 @@
 * JavaScript: Boomerang (https://github.com/akamai/boomerang)
 * JavaScript: Org-Mode Parsers (https://www.npmjs.com/search?page=0&q=orgmode&sortBy=published_at)
 * JavaScript: URL Shortener (https://www.npmjs.com/package/node-url-shortener)
+* JavaScript: PgBoss (https://github.com/timgit/pg-boss)
 * TypeScript: VSCodium (https://vscodium.com/)
 * TypeScript: ESLintConfig (https://github.com/ArkadiumInc/eslint-config)
 * TypeScript: BCMS (https://github.com/bcms/cms)
