@@ -2497,6 +2497,9 @@ Configuration file generators produce config files based on user selections, tog
 
 ## Gov
 * togaf site:ca.gov
+* "Veterans Information Systems and Technology Architecture" vista redacted download
+* https://jobs.csum.edu/en-us/job/557136/waterfront-assistant-solano-campus-student-assistant
+* https://www.calvet.ca.gov/veteran-services-benefits/employment
 * https://industry.visitcalifornia.com/about/careers/it-solution-architect-2
 * https://www.urban.org/
 * https://infratech.gihub.org/
