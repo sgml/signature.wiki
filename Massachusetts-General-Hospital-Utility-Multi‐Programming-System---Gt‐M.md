@@ -376,3 +376,11 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 * https://joshuamandel.com/ehi-living-manual/00-04-epic-data-architecture/
 * https://www.suretysystems.com/insights/the-backbone-of-epic-understanding-the-role-of-epic-chronicles/
 * https://docs.netapp.com/us-en/ontap-apps-dbs/epic/epic-arch-overview.html
+* https://department.va.gov/privacy/wp-content/uploads/sites/5/2026/02/FY26VACentralCancerRegistryEnterpriseCloudVACCRECPIA.pdf
+* https://www.facebook.com/VeteransAffairs/posts/va-is-in-the-process-of-bringing-the-new-federal-electronic-health-record-manage/1893800941264570/
+* https://www.oit.va.gov/services/trm/ToolPage.aspx?tid=8212
+* https://veterans.house.gov/uploadedfiles/text_of_the_senator_elizabeth_dole_act_may_06_final.xml.pdf
+* https://www.va.gov/vdl/
+* https://www.archives.gov/research/guides/still-pictures-guide
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC2244903/
+* https://sam.gov/opp/326e71c24874a08ac4c8897e3eff1722/view
