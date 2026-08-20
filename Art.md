@@ -690,6 +690,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2009. Ryan Leslie – Transition
 2009. Afro Samurai Resurrection Soundtrack
 2009. Mos Def - The Ecstatic
+2009. Freddie Gibbs - The Miseducation of Freddie Gibbs
 2010. Kanye West - My Beautiful Dark Twisted Fantasy
 2010. Scarface - Emeritus
 2010. AZ - Doe Or Die: 15th Anniversary Edition
@@ -813,6 +814,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2021. Lil Simz - Sometimes I Might Be Introvert
 2021. Wale - Folarin II
 2021. DMX - Exodus 7:1
+2022. Logic - Vinyl Days
 2022. Cormega – The Realness II
 2022. Nas - King's Disease III
 2022. Key Glock - PRE5L
