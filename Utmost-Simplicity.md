@@ -379,6 +379,9 @@ w3c_table_related_paths:
 }
 ```
 
+## Simplest Vector Graphics
+1. https://www.xml.com/pub/a/2001/03/21/files/ex1b_svg.html
+
 ## Simplest Geo API
 1. https://aa.usno.navy.mil/data/api
 
