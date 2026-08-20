@@ -17,6 +17,10 @@ https://www.reaganfoundation.org/education/ge-reagan-foundation-scholarship
 
 https://jackierobinson.org/apply/additional-resources/
 
+### Universities
+
+https://financialaid.berkeley.edu/types-of-aid-at-berkeley/scholarships/fiat-lux-scholarship/
+
 ## Summer Programs
 
 ### Math
