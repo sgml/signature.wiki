@@ -7,6 +7,8 @@
 
 >Facts themselves cannot be copyrighted. Copyright does not extend to facts, ideas, systems, or methods of operation. Original expressions are the prerequesite.
 
+>African American faculty experiences in the construction of academic life at a community college
+
 ## Structured Prose
 | Format | Date Range | Hemisphere | Strict Limit Type | Definition |
 |--------|------------|------------|-------------------|------------|
