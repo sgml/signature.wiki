@@ -3562,3 +3562,12 @@ As a delivery engineer, I want story status to update automatically based on Git
 | - OSS: AngularJS directives, RxJS utilities                                                   |
 +-----------------------------------------------------------------------------------------------+
 ```
+
+## EOL Anti-Patterns
+### CVE Exposure Risk if Refactoring Is Not Done (EOL Postgres, EOL AWS Lambda Code, EOL Vue2)
+
+| Layer | CVE Exposure Risk (%) | Why Risk Rises When EOL Code Is Not Refactored | Typical Failure Modes |
+|------|------------------------|-----------------------------------------------|------------------------|
+| [Database schema refactoring](https://c2.com/cgi/wiki?DatabaseRefactoring) | 75–90% | EOL Postgres engine, unpatched extensions, stale migrations, unsafe SQL paths | Injection, privilege escalation, corrupted data, unsafe PL/pgSQL |
+| [Middleware dependency graph refactoring](https://c2.com/cgi/wiki?DependencyGraph) | 60–80% | EOL Lambda runtimes, outdated SDKs, stale IAM assumptions, dependency CVEs | RCE via libraries, IAM privilege drift, unsafe serialization, SSRF |
+| [GUI accessibility refactoring](https://c2.com/cgi/wiki?UserInterface) | **45–65%** | Real Vue2 CVEs, outdated Vue2 runtime, vulnerable build chain, legacy DOM APIs | **XSS via Vue2 reactivity bugs, unsafe template interpolation, CSP bypasses, prototype pollution via old dependencies** |
