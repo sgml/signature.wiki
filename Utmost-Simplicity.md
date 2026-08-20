@@ -1162,6 +1162,9 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 1. Music Club: https://directory.shoutcast.com/Winamp
 1. City Council: * https://www.paloaltoonline.com/news/2024/03/15/valley-water-board-member-censured-booted-off-committees/
 
+## Simplest War
+1. /https://diplomacy.state.gov/teacher-resources/barbary-pirates-hostage-crisis/
+
 ## Simplest Deployment
 1. https://blog.lichter.io/posts/jamstack-nuxt-netlify/
 
