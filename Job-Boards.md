@@ -3394,3 +3394,19 @@ platforms:
 * Many small branches of the same idea  
 * Local or niche relevance  
 * Participation based on personal professional identity rather than formal membership  
+
+## Government Modernization Deadlines (Full Table + Technology Certainty Legend)
+
+| Legacy System / Agency | Old Language | Backend DB Binding | Backend HTTP Binding | Backend Cache Layer | Backend Target | Middleware Target | GUI Target | OS Target | Congressional Bill ID | Deadline Year |
+|------------------------|--------------|--------------------|----------------------|----------------------|----------------|-------------------|------------|-----------|------------------------|---------------|
+| **[VA VistA](ca://s?q=Explain_VA_VistA_modernization)** | MUMPS (!!!) | Postgres (???) | ASP.NET Core (???) / Spring REST (???) | Redis (???) | Java (???) / C# (???) microservices | REST (!!!) / FHIR (!!!) | React (???) / Vue (???) | Linux (!!!) | Public Law 115‑182 | 2031 |
+| **[IRS IMF](ca://s?q=Explain_IRS_IMF_modernization_deadline)** | COBOL (!!!) | Postgres (???) / Oracle (!!!) | Java Spring REST (???) | Redis (???) / Hazelcast (???) | Java services (!!!) | Kafka (???) / API Gateway (???) | Angular (???) / React (???) | Linux (???) | H.R. 3151 | 2030 |
+| **[SSA Mainframes](ca://s?q=Explain_SSA_mainframe_modernization)** | COBOL (!!!) | Postgres (???) | Java REST (???) / MQ bridge (!!!) | Redis (???) | Java batch + services (???) | MQ → REST (???) | Web SPA (???) | Linux (???) | H.R. 133 | 2029 |
+| **[FAA ERAM/STARS](ca://s?q=Explain_FAA_STARS_ERAM_modernization)** | Ada (!!!) | Postgres (???) / RT stores (???) | gRPC (???) / DDS (!!!) | RT shared‑memory caches (???) | C++ (!!!) / Rust (???) | gRPC (???) / DDS (!!!) | Custom ATC UI (!!!) | Real‑time Linux (???) | H.R. 3935 | 2028–2035 |
+| **[DoD JWCC](ca://s?q=Explain_DoD_JWCC_migration_deadline)** | Ada (!!!) / COBOL (!!!) / C (!!!) | Postgres (???) / DynamoDB (???) | Go REST (???) / Java REST (???) | Redis (???) / Memcached (???) | Go (???) / Java (???) / Python (???) | Zero‑trust mesh (???) | Web SPA (???) | Hardened Linux (???) | Public Law 118‑31 | 2027 |
+| **[CMS Medicaid MES](ca://s?q=Explain_CMS_MES_modernization_deadline)** | COBOL (!!!) | Postgres (???) | Node REST (???) / Java REST (???) | Redis (???) | Java (???) / Node (???) | REST (!!!) / FHIR (!!!) | React (???) | Linux (???) | Public Law 111‑148 | 2028 |
+| **[NOAA Climate Models](ca://s?q=Explain_NOAA_supercomputing_refresh)** | Fortran (!!!) | HPC parallel FS (!!!) / Postgres (???) | MPI endpoints (!!!) | GPU memory caches (!!!) | Fortran/C++ hybrid (!!!) | MPI (!!!) / GPU middleware (!!!) | Scientific viz tools (???) | HPC Linux (!!!) | H.R. 4521 | 2027–2030 |
+| **[FBI CJIS](ca://s?q=Explain_FBI_CJIS_modernization_deadline)** | COBOL (!!!) | Postgres (???) | Java REST (???) | Redis (???) | Java microservices (???) | REST (???) / MQ bridge (!!!) | Web SPA (???) | Linux (???) | H.R. 2882 | 2029 |
+| **[USPTO Systems](ca://s?q=Explain_USPTO_modernization_deadline)** | COBOL (!!!) / PL/SQL (!!!) | Postgres (???) | Java REST (???) | Redis (???) | Java (!!!) | REST (???) | Angular (???) | Linux (???) | H.R. 6758 | 2027 |
+| **[HUD FHA Connection](ca://s?q=Explain_HUD_FHA_connection_migration)** | COBOL (!!!) / Oracle Forms (!!!) | Postgres (???) | Java REST (???) | Redis (???) | Java (???) | REST (???) | Web SPA (???) | Linux (???) | Public Law 110‑289 | 2028 |
+
