@@ -384,3 +384,9 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 * https://www.archives.gov/research/guides/still-pictures-guide
 * https://pmc.ncbi.nlm.nih.gov/articles/PMC2244903/
 * https://sam.gov/opp/326e71c24874a08ac4c8897e3eff1722/view
+
+## Compilers
+* https://github.com/wecsam/mumpsc
+
+## Tutorials
+* https://www.cs.uni.edu/~okane/source/MUMPS-MDH/[MumpsTutorial.pdf](https://www.cs.uni.edu/~okane/source/MUMPS-MDH/MumpsTutorial.pdf)
