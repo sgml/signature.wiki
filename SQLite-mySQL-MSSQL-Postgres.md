@@ -1012,6 +1012,7 @@ where uuid = 'fdfdfa-3r3434-sdfaf-334343'
 ### Architecture
 * https://medium.com/technology-in-essence/how-sqlite-database-works-b10ac80e4f07
 * https://www.reddit.com/r/FlutterDev/comments/1fx6ioo/best_way_to_synchronize_sqlite_drift_between_a/
+* https://rxdb.info/
 
 ### Flat File Interop
 * https://www.pmwiki.org/wiki/Cookbook/SQLite
