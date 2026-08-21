@@ -390,3 +390,105 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 
 ## Tutorials
 * https://www.cs.uni.edu/~okane/source/MUMPS-MDH/[MumpsTutorial.pdf](https://www.cs.uni.edu/~okane/source/MUMPS-MDH/MumpsTutorial.pdf)
+
+## Global Storage for GT.M Migration
+```
+.plan
+----------------------------------------------------------------------
+GIT SUBMODULES AS A GT.M‑LIKE GLOBAL STORAGE MODEL
+----------------------------------------------------------------------
+
+SECTION: OVERVIEW
+----------------------------------------------------------------------
+
+Git submodules, when unlimited in depth and treated as monorepos, form
+a persistent, hierarchical, sparse, multidimensional, mutable global
+storage system. Gitconfig provides the shared mutable global state.
+This combination satisfies nearly all GT.M global properties except
+ACID semantics and language‑integrated storage.
+
+----------------------------------------------------------------------
+
+SECTION: GT.M GLOBAL PROPERTIES
+----------------------------------------------------------------------
+
+1. Persistence
+2. Hierarchical keys
+3. Sparse multidimensional associative indexing
+4. ACID safety
+5. Crash‑safe durability
+6. Cross‑process concurrency
+7. Language‑integrated storage
+8. Mutable global nodes
+
+----------------------------------------------------------------------
+
+SECTION: SYSTEM COMPARISON
+----------------------------------------------------------------------
+
+VIMINFO / SHADA
+- Persistence: yes
+- Hierarchical keys: no
+- Sparse arrays: no
+- ACID safety: no
+- Crash durability: no
+- Cross‑process concurrency: no
+- Language‑integrated storage: no
+- Mutable global nodes: no
+
+GDBM
+- Persistence: yes
+- Hierarchical keys: no
+- Sparse arrays: no
+- ACID safety: partial
+- Crash durability: partial
+- Cross‑process concurrency: no
+- Language‑integrated storage: no
+- Mutable global nodes: yes
+
+ELISP
+- Persistence: partial
+- Hierarchical keys: yes
+- Sparse arrays: yes
+- ACID safety: no
+- Crash durability: no
+- Cross‑process concurrency: yes
+- Language‑integrated storage: yes
+- Mutable global nodes: yes
+
+GIT (UNLIMITED SUBMODULES + GITCONFIG)
+- Persistence: yes
+- Hierarchical keys: yes
+- Sparse arrays: yes
+- ACID safety: partial
+- Crash durability: yes
+- Cross‑process concurrency: yes
+- Language‑integrated storage: partial
+- Mutable global nodes: yes
+
+----------------------------------------------------------------------
+
+SECTION: SUMMARY
+----------------------------------------------------------------------
+
+Git, when modeled as unlimited monorepo submodules with gitconfig as
+shared mutable global state, satisfies all structural properties of
+GT.M globals except ACID semantics and language‑integrated storage.
+Elisp remains closest in language‑integrated behavior, but git exceeds
+it in durability, persistence, and multidimensional indexing.
+
+----------------------------------------------------------------------
+
+FOOTNOTE: BIGGEST DIFFERENCE BETWEEN GIT SUBMODULES AND HG SUBREPOS
+----------------------------------------------------------------------
+
+Git submodules are independent repositories with their own `.git`
+directories, allowing arbitrary recursive nesting and multidimensional
+associative indexing. Mercurial subrepos are not fully independent:
+they are tied to the parent repo’s manifest and lack git’s unlimited
+recursive autonomy, making their hierarchy shallower and less flexible.
+
+----------------------------------------------------------------------
+
+.end
+```
