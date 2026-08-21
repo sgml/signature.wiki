@@ -3946,3 +3946,107 @@ You control a single child (1×1 pixel) in 1K who must explore all screens befor
 * Keep regional stability above zero.
 * Unlock all regions.
 * Survive a sequence of extreme events.
+
+## .plan
+```
+.plan
+
+SECTION: OVERVIEW
+----------------------------------------------------------------------
+
+This .plan lists games with full developer‑diary‑style documentation.
+
+----------------------------------------------------------------------
+
+SECTION: CONTENTS
+----------------------------------------------------------------------
+
+[DOOM](ca://s?q=Tell_me_more_about_Doom_dev_diaries)
+[Gamebook](ca://s?q=Tell_me_more_about_Gamebook)
+[MirrorCore](ca://s?q=Explain_MirrorCore_devlog)
+[Project Plateau](ca://s?q=Explain_Project_Plateau_devlog)
+[Aftertrace](ca://s?q=Explain_Aftertrace_design_docs)
+[Why Developer Diaries Matter](ca://s?q=Explain_why_dev_diaries_matter)
+[Contributing](ca://s?q=How_can_I_contribute_to_this_list)
+
+----------------------------------------------------------------------
+
+SECTION: DOOM
+----------------------------------------------------------------------
+
+Doom maintains one of the most complete historical developer diaries.
+It includes daily notes, engine design logs, level journals, toolchain
+evolution, planning artifacts, and post‑release maintenance records.
+This documentation culture set the precedent for transparent game
+development.
+
+----------------------------------------------------------------------
+
+SECTION: GAMEBOOK
+----------------------------------------------------------------------
+
+Gamebook is a unified game design document convention used across
+multiple GitHub projects. It provides developer‑view and player‑view
+documentation, chronological design logs, planning artifacts, and
+versioned design decisions. It is a framework for developer diaries.
+
+----------------------------------------------------------------------
+
+SECTION: MIRRORCORE
+----------------------------------------------------------------------
+
+MirrorCore is a game engine project with a complete chronological
+devlog. It documents architecture decisions, UI evolution, module
+creation, bug‑fix journals, and version‑to‑version reasoning. It is a
+modern equivalent to Doom‑style documentation.
+
+----------------------------------------------------------------------
+
+SECTION: PROJECT PLATEAU
+----------------------------------------------------------------------
+
+Project Plateau is a 3D exploration game adaptation of The Lost World.
+It maintains planning ownership logs, adaptation constraints, runtime
+selection reasoning, provenance documentation, release evidence, and a
+full devlog directory from concept to release.
+
+----------------------------------------------------------------------
+
+SECTION: AFTERTRACE
+----------------------------------------------------------------------
+
+Aftertrace is a 2D puzzle‑platformer with a complete design document,
+weekly development schedule, version history, session‑based devlogs,
+architecture notes, and gameplay evolution logs. It is one of the most
+thorough modern GitHub game devlogs.
+
+----------------------------------------------------------------------
+
+SECTION: WHY DEVELOPER DIARIES MATTER
+----------------------------------------------------------------------
+
+Developer diaries provide transparency, historical context, design
+reasoning, architecture evolution, long‑term maintainability, and a
+record of decisions, cuts, and changes. They are essential for
+preservation, education, and future developers.
+
+----------------------------------------------------------------------
+
+SECTION: CONTRIBUTING
+----------------------------------------------------------------------
+
+Games may be added if they include chronological devlogs, design
+documents tied to shipped builds, planning artifacts, commit‑based
+journals, and architecture notes.
+
+----------------------------------------------------------------------
+
+SECTION: LICENSE
+----------------------------------------------------------------------
+
+Public domain. Use freely.
+
+----------------------------------------------------------------------
+
+.end
+```
