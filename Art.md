@@ -848,6 +848,7 @@ Jay Electronica - Act II: The Patents of Nobility
 2023. Conway the Machine x 38 Spesh - Speshal Machinery
 2023. Nas - Magic 3
 2023. Big Krit - Regardless It's Still Timeless
+2023. [Mach-Hommy](https://www.albumoftheyear.org/artist/36663-mach-hommy/) - #RICHAXXHAITIAN
 2024. Tierra Whack - Whack World
 2024. Big Sean - Better Me Than You 
 2024. Locksmith - No Atheists in Foxholes
@@ -867,13 +868,29 @@ Jay Electronica - Act II: The Patents of Nobility
 2025. Big Krit - Dedicated To Cadalee Biarritz Vol. 1
 2025. Mos Def - Money Christmas
 2025. Mos Def - Forensics
+2025. Tory Lanez - PETERSON
 2026. A.Z. - Doe or Die III
+2026. [Ella Mai](https://www.albumoftheyear.org/artist/22157-ella-mai/) - Do You Still Love Me?
+2026. [T.I.](https://www.albumoftheyear.org/artist/321-ti/) - Kill The King
+2026. [Juicy J](https://www.albumoftheyear.org/artist/4333-juicy-j/) & [Project Pat](https://www.albumoftheyear.org/artist/9767-project-pat/) - Dem Goats
+2026. [Momo Boyd](https://www.albumoftheyear.org/artist/326630-momo-boyd/) - Miss Michigan
+2026. [Mach-Hommy](https://www.albumoftheyear.org/artist/36663-mach-hommy/) - 5786 AM: Easy Listen
+2026. [Afreekassia](https://www.albumoftheyear.org/artist/137659-afreekassia/) - Cacau 50%, Vol.2
+2026. [Ebony](https://www.albumoftheyear.org/album/1700830-ebony-menelik.php - Menelik
+2026. [Nas](https://www.albumoftheyear.org/artist/241-nas/) - Feature Presentation 2025
+2026. [Lupe Fiasco](https://www.albumoftheyear.org/artist/208-lupe-fiasco/) & [Nu Deco Ensemble](https://www.albumoftheyear.org/artist/516369-nu-deco-ensemble/) - Live From Miami Beach
+2026. [Sadder Days](https://www.albumoftheyear.org/artist/399165-sadder-days/) - Yin and Yang
+2026. [Freddie Gibbs](https://www.albumoftheyear.org/artist/936-freddie-gibbs/) - RBT
 2026. Key Glock - Project X
 2026. J. Cole - The Fall Off
-2026. 6Lack - Love is the new Gangsta
+2026. [6LACK](https://www.albumoftheyear.org/artist/26503-6lack/) - Love is the new Gangsta
 2026. Goat Soundtrack
 2026. Michael Soundtrack
 2026. Tyga - Starface
+2026. [Makala](https://www.albumoftheyear.org/artist/58319-makala/) - Yamoto
+2026. [The Game](https://www.albumoftheyear.org/artist/1926-game/) - The Documentary III
+
+
 
 ### Most Consistent
 * E-40
