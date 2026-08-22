@@ -703,16 +703,27 @@ This routine creates a file named output.txt and saves the text Hello World insi
 
 ----------------------------------------------------------------------
 
-FOOTNOTE: BIG DIFFERENCE BETWEEN GIT SUBMODULES AND HG SUBREPOS
+
+SECTION: VERIFIED BILLS WITH THE WORD MODERNIZATION IN THE TITLE
 ----------------------------------------------------------------------
 
-"Git submodules are independent repositories with its own .git
-directory allowing arbitrary recursive nesting and multidimensional
-associative indexing. Mercurial subrepos are not fully independent
-it is tied to the parent repo manifest and lacks git free recursive
-autonomy making its hierarchy shallower and less flexible."
+Bill ID: [H.R‑2227](https://www.congress.gov/bill/115th-congress/house-bill/2227)
+Title: Modernizing Government Technology Act of 2017
 
-----------------------------------------------------------------------
+Bill ID: [S‑990](https://www.congress.gov/bill/115th-congress/senate-bill/990)
+Title: Modernizing Government Technology Act of 2017
+
+Bill ID: [S‑2521](https://www.congress.gov/bill/113th-congress/senate-bill/2521)
+Title: Federal Information Security Modernization Act of 2014
+
+Bill ID: [H.R‑4909](https://www.congress.gov/bill/114th-congress/house-bill/4909)
+Title: National Computer Forensics Institute Modernization Act of 2016
+
+Bill ID: [S‑2845](https://www.congress.gov/bill/114th-congress/senate-bill/2845)
+Title: National Computer Forensics Institute Modernization Act of 2016
+
+Bill ID: [H.R‑7310](https://www.congress.gov/bill/116th-congress/house-bill/7310)
+Title: Workforce Innovation and Opportunity Act Modernization Act of 2020
 
 .end
 ```
