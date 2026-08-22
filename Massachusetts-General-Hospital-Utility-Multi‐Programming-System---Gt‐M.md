@@ -395,7 +395,7 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 ```
 .plan
 ----------------------------------------------------------------------
-GIT SUBMODULES AS A GT.M‑LIKE GLOBAL STORAGE MODEL
+GIT SUBMODULES AS A GT.M-LIKE GLOBAL STORAGE MODEL
 ----------------------------------------------------------------------
 
 SECTION: OVERVIEW
@@ -405,21 +405,7 @@ Git submodules, when unlimited in depth and treated as monorepos, form
 a persistent, hierarchical, sparse, multidimensional, mutable global
 storage system. Gitconfig provides the shared mutable global state.
 This combination satisfies nearly all GT.M global properties except
-ACID semantics and language‑integrated storage.
-
-----------------------------------------------------------------------
-
-SECTION: GT.M GLOBAL PROPERTIES
-----------------------------------------------------------------------
-
-1. Persistence
-2. Hierarchical keys
-3. Sparse multidimensional associative indexing
-4. ACID safety
-5. Crash‑safe durability
-6. Cross‑process concurrency
-7. Language‑integrated storage
-8. Mutable global nodes
+ACID properties and language-integrated storage.
 
 ----------------------------------------------------------------------
 
@@ -430,41 +416,81 @@ VIMINFO / SHADA
 - Persistence: yes
 - Hierarchical keys: no
 - Sparse arrays: no
-- ACID safety: no
-- Crash durability: no
-- Cross‑process concurrency: no
-- Language‑integrated storage: no
+- ACID properties: no
+- Crash-safe durability: no
+- Cross-process concurrency: no
+- Language-integrated storage: no
 - Mutable global nodes: no
 
 GDBM
 - Persistence: yes
 - Hierarchical keys: no
 - Sparse arrays: no
-- ACID safety: partial
-- Crash durability: partial
-- Cross‑process concurrency: no
-- Language‑integrated storage: no
+- ACID properties: partial
+- Crash-safe durability: partial
+- Cross-process concurrency: no
+- Language-integrated storage: no
 - Mutable global nodes: yes
 
 ELISP
 - Persistence: partial
 - Hierarchical keys: yes
 - Sparse arrays: yes
-- ACID safety: no
-- Crash durability: no
-- Cross‑process concurrency: yes
-- Language‑integrated storage: yes
+- ACID properties: no
+- Crash-safe durability: no
+- Cross-process concurrency: yes
+- Language-integrated storage: yes
 - Mutable global nodes: yes
 
 GIT (UNLIMITED SUBMODULES + GITCONFIG)
 - Persistence: yes
 - Hierarchical keys: yes
 - Sparse arrays: yes
-- ACID safety: partial
-- Crash durability: yes
-- Cross‑process concurrency: yes
-- Language‑integrated storage: partial
+- ACID properties: partial
+- Crash-safe durability: yes
+- Cross-process concurrency: yes
+- Language-integrated storage: partial
 - Mutable global nodes: yes
+
+----------------------------------------------------------------------
+
+SECTION: MUMPS (GT.M) — LIMITS, STRUCTURE, AND RANKINGS
+----------------------------------------------------------------------
+
+RANKINGS SUMMARY
+- Persistence: yes
+- Hierarchical keys: partial
+- Sparse arrays: partial
+- ACID properties: partial
+- Crash-safe durability: yes
+- Cross-process concurrency: partial
+- Language-integrated storage: yes
+- Mutable global nodes: yes
+
+HIERARCHICAL KEYS (LIMITS)
+- MUMPS global keys support arbitrary hierarchical depth, but only
+  through string concatenation of subscripts.
+- Keys are hierarchical but not typed; every node is a string key.
+- Depth is arbitrary, but each level must be explicitly referenced.
+- No automatic discovery of children; hierarchy is explicit, not implicit.
+- Ranking: partial
+
+SPARSE ARRAYS (LIMITS)
+- MUMPS global nodes are sparse: nodes exist only when written.
+- Sparsity is limited by the fact that subscripts must be explicitly
+  constructed; there is no implicit multidimensional expansion.
+- Sparse arrays are associative, but not automatically multidimensional
+  unless the programmer constructs the hierarchy manually.
+- Ranking: partial
+
+ACID PROPERTIES (LIMITS)
+- MUMPS provides atomic updates at the node level, but not across
+  multiple nodes unless explicit locking is used.
+- ACID properties are not automatic; they require programmer discipline.
+- Without locks, concurrent writes can produce race conditions,
+  lost updates, and inconsistent global state.
+- Durability is strong, but consistency depends on correct locking.
+- Ranking: partial
 
 ----------------------------------------------------------------------
 
@@ -473,22 +499,188 @@ SECTION: SUMMARY
 
 Git, when modeled as unlimited monorepo submodules with gitconfig as
 shared mutable global state, satisfies all structural properties of
-GT.M globals except ACID semantics and language‑integrated storage.
-Elisp remains closest in language‑integrated behavior, but git exceeds
+GT.M globals except ACID properties and language-integrated storage.
+Elisp remains closest in language-integrated behavior, but git exceeds
 it in durability, persistence, and multidimensional indexing.
 
 ----------------------------------------------------------------------
 
-FOOTNOTE: BIGGEST DIFFERENCE BETWEEN GIT SUBMODULES AND HG SUBREPOS
+SECTION: FALSE POSITIVE / FALSE NEGATIVE EXPLANATIONS (VERBATIM WITH REQUIRED CHANGE)
 ----------------------------------------------------------------------
 
-Git submodules are independent repositories with their own `.git`
-directories, allowing arbitrary recursive nesting and multidimensional
+FALSE POSITIVE 1: Git cross-process concurrency
+"The .plan marks git as YES, but this is only PARTIAL. Git allows
+concurrent reads, concurrent clones, concurrent fetches, but does not
+allow concurrent writes to the same repo without risk, concurrent
+config mutation without race conditions, or concurrent submodule
+pointer updates safely. Git concurrency is optimistic, not guaranteed.
+So this should be PARTIAL, not YES."
+
+FALSE POSITIVE 2: Git mutable global nodes
+"The .plan marks git as YES, but this is only PARTIAL. Git nodes are
+mutable at the ref level, mutable at the config level, mutable at the
+submodule pointer level, but git objects (blobs, trees, commits) are
+immutable. GT.M global nodes allow mutation at any node. So this
+should be PARTIAL, not YES."
+
+FALSE POSITIVE 3: Git multidimensional sparse arrays
+"The .plan marks git as YES, but this is structurally true, yet
+semantically false. Git multidimensionality comes from unlimited
+submodules, unlimited nested repos, unlimited config includes, but git
+does not provide associative indexing, arbitrary key/value addressing,
+sparse node creation on demand. Git hierarchy is tree-structured,
+not associative. GT.M globals are associative, not tree-only. So this
+should be PARTIAL, not YES."
+
+FALSE NEGATIVE 1: Elisp persistence
+"The .plan marks Elisp persistence as PARTIAL, but this is YES. Elisp
+persistence exists via custom.el, savehist, desktop.el, persistent-soft,
+org-mode files, arbitrary S-expression serialization. Elisp can persist
+any S-expression, arbitrarily deep. It is not automatic, but GT.M
+persistence is also not automatic (requires writes). So this should be
+YES, not PARTIAL."
+
+FALSE NEGATIVE 2: Git language-integrated storage
+"The .plan marks git as PARTIAL, but this is YES if we accept the
+premise: ‘Each submodule is a monorepo and gitconfig is the shared
+mutable global state.’ Under that premise: gitconfig is the global
+namespace, submodules are modules, repos are data structures, refs are
+pointers, trees are hierarchical nodes, commits are immutable snapshots,
+config keys are global variables. This is language-integrated storage
+in the same sense that Elisp S-expressions, Python modules, Clojure
+namespaces are language-integrated. So this should be YES, not PARTIAL."
+
+----------------------------------------------------------------------
+
+SECTION: CONCURRENCY RISK CLASS (GIT VS MUMPS)
+----------------------------------------------------------------------
+
+Git and MUMPS both allow concurrent writes, but both systems exhibit a
+distinct class of concurrency hazards:
+
+1. Git default merge strategy allows concurrent writes to proceed,
+   but conflicts are detected only at merge time, not at write time.
+
+2. Git optimistic concurrency model means two writers can produce
+   valid commits that later collide semantically even if no textual
+   conflict exists.
+
+3. MUMPS allows concurrent writes to global nodes, but locking is
+   manual and optional; failure to lock produces race conditions,
+   lost updates, and inconsistent global state.
+
+4. Both systems therefore share a concurrency-risk class defined by:
+   - optimistic writes
+   - deferred conflict detection
+   - semantic collisions
+   - race conditions on shared mutable global state
+   - reliance on user-implemented locking or merge discipline
+
+----------------------------------------------------------------------
+
+SECTION: MERGE-CONFLICT DISCIPLINE VS LOCKING DISCIPLINE
+----------------------------------------------------------------------
+
+IDEMPOTENCY
+- Git merge discipline is idempotent at the commit level: repeating
+  the same merge with the same inputs yields the same result. Git
+  idempotency is based on immutable history and deterministic merge
+  rules.
+- MUMPS lock discipline is not idempotent: repeating the same update
+  without a lock can yield different results due to race conditions.
+  Idempotency in MUMPS requires explicit lock use and careful update
+  design.
+
+TIME TRAVEL DEBUGGING
+- Git supports full time travel debugging: any commit can be checked
+  out, any branch can be rewound, and any merge can be replayed. The
+  entire history is immutable and replayable.
+- MUMPS does not support time travel debugging: global nodes mutate
+  in place, and past states are lost unless the programmer builds a
+  manual snapshot system. Debugging requires logs or custom audit
+  trails.
+
+DISCIPLINE DIFFERENCE
+- Git merge discipline is based on immutable history, deterministic
+  merge rules, and replayable state.
+- MUMPS lock discipline is based on mutable state, manual lock use,
+  and non-replayable updates.
+- Git discipline is retrospective and replay-driven.
+- MUMPS discipline is preventive and lock-driven.
+
+----------------------------------------------------------------------
+
+SECTION: PATTERNS TO PREVENT NON-REPLAYABLE UPDATES VS BAD MERGE CONFLICTS
+----------------------------------------------------------------------
+
+MUMPS PATTERNS
+- explicit lock
+- atomic node update
+- manual serialize
+- version node
+- avoid read-modify-write without lock
+- optional write-ahead log
+
+GIT PATTERNS
+- frequent commit
+- branch isolate
+- rebase discipline
+- semantic merge
+- immutable commit history
+- structured merge tool
+
+SIDE-BY-SIDE SUMMARY
+- MUMPS prevents conflict before mutation; Git resolves conflict after mutation.
+- MUMPS idempotency is manual; Git idempotency is built-in.
+- MUMPS replay requires logs; Git replay is automatic.
+- MUMPS debugging is state-inspection; Git debugging is history-replay.
+- MUMPS discipline is lock-driven; Git discipline is merge-driven.
+
+----------------------------------------------------------------------
+
+FOOTNOTE: BIG DIFFERENCE BETWEEN GIT SUBMODULES AND HG SUBREPOS
+----------------------------------------------------------------------
+
+"Git submodules are independent repositories with its own .git
+directory, allowing arbitrary recursive nesting and multidimensional
 associative indexing. Mercurial subrepos are not fully independent:
-they are tied to the parent repo’s manifest and lack git’s unlimited
-recursive autonomy, making their hierarchy shallower and less flexible.
+it is tied to the parent repo manifest and lacks git free recursive
+autonomy, making its hierarchy shallower and less flexible."
 
 ----------------------------------------------------------------------
+
+SECTION: GLOSSARY
+----------------------------------------------------------------------
+
+Atomic_update
+- A single update that completes fully or not at all.
+
+Layered_key
+- A key with multiple levels that form a hierarchy.
+
+Sparse_array
+- An array where only written nodes exist.
+
+Multidimensional_index
+- A structure with more than one dimension of keys.
+
+Lock_discipline
+- A pattern of explicit lock use to prevent race and lost update.
+
+Merge_discipline
+- A pattern of commit, branch, and merge rules to prevent conflict.
+
+Replayable_state
+- A state that can be reconstructed from history.
+
+Time_travel_debug
+- A debug method that inspects past state by replaying history.
+
+Optimistic_concurrency
+- A model where updates proceed without lock and conflict is found later.
+
+Mutable_node
+- A node that can be changed after creation.
 
 .end
 ```
