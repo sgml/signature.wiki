@@ -25,3 +25,11 @@
 * https://communitychange.org/wp-content/uploads/2017/11/HousingTrustWorkbook1-1.pdf
 * https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf
 * https://www.fiscal.treasury.gov/files/ussgl/fsreports/tfintro.pdf
+
+## Qualified Blind Trusts
+* https://www.ethics.senate.gov/public/_cache/files/139314b8-e41c-4b63-b044-6969d2542316/qualified-blind-trusts-guide---october-2020.pdf
+* https://danggarrett.com/wp-content/uploads/2023/10/jmp_revision.pdf
+* https://www.nabl.org/wp-content/uploads/2023/03/[Moore_Ethics-Conflicts-of-Interest.pdf](https://www.nabl.org/wp-content/uploads/2023/03/Moore_Ethics-Conflicts-of-Interest.pdf)
+* https://www.ethics.senate.gov/public/index.cfm/ConflictsOfInterest
+* https://www.oge.gov/web/OGE.nsf/0/25DFFA704AC2BA8C852585B6005A1F8A/$FILE/Assets.pdf
+* https://www.oge.gov/web/278eGuide.nsf/FAQs
