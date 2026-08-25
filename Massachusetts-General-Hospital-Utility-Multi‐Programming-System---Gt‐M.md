@@ -727,3 +727,20 @@ Title: Workforce Innovation and Opportunity Act Modernization Act of 2020
 
 .end
 ```
+
+## Consulting Firms
+* https://henryelliott.com/m-mumps/
+
+## Corporate Users
+* https://hackaday.com/2025/12/03/the-database-powering-americas-hospitals-may-not-be-what-you-expect/
+
+## Developer Relations
+* https://opensource.com/health/12/2/join-m-revolution
+* https://www.theregister.com/software/2005/12/23/a-nice-case-of-mumps/1324873
+* https://arxiv.org/html/2411.14971v1
+
+## Training
+* https://learning.intersystems.com/course/view.php?id=28
+
+## Synthetic Data
+* https://synthetichealth.github.io/synthea/
