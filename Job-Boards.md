@@ -2850,6 +2850,8 @@ https://www.pacific.edu/Documents/student-life/crc/Cover_Letter_Handbook.pdf
 
 title:salesforce title:developer site:linkedin.com title:us +pulse
 
+site:craigslist.org salesforce gigs
+
 sac: sunrun kings lennar vsp
 
 solano: community-college bio-rad thatsmybank statefundca
