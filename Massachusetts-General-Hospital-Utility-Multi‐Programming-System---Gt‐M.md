@@ -974,6 +974,52 @@ Format remains ASCII‑only, deterministic, no h1 headers, no non‑ASCII, no po
                 ANSI_SQL
 ```
 
+## Prior Art
+```
+.plan
+    GT.M_Prior_Art_With_Canonical_And_Noncanonical_URLs
+
+        Performance_And_Locking_Demos
+            Definition
+                This header covers GT.M mechanisms for concurrency control,
+                including lock acquisition, lock contention, and multi-process
+                coordination. It focuses on how GT.M ensures data integrity
+                under simultaneous access.
+            Closest_C2_URL
+                http://wiki.c2.com/?Concurrency
+            GT.M_Locking
+                Canonical_URL
+                    https://tinco.pair.com/bhaskar/gtm/doc/books/pg/UNIX_manual/ch07.html#locking
+                Noncanonical_URL
+                    https://www.mgateway.com/gtm/locking.html
+
+        Security_And_Audit_Tooling
+            Definition
+                This header covers GT.M features for journaling, audit trails,
+                durability, and recovery. It focuses on how GT.M records changes
+                for compliance, rollback, and forensic analysis.
+            Closest_C2_URL
+                http://wiki.c2.com/?AuditTrail
+            GT.M_Journaling
+                Canonical_URL
+                    https://tinco.pair.com/bhaskar/gtm/doc/books/pg/UNIX_manual/ch07.html#journaling
+                Noncanonical_URL
+                    https://www.mgateway.com/gtm/journaling.html
+
+        Global_Level_Utilities
+            Definition
+                This header covers tools for inspecting, exporting, and navigating
+                GT.M and YottaDB globals. It focuses on utilities that reveal the
+                structure and contents of hierarchical global storage.
+            Closest_C2_URL
+                http://wiki.c2.com/?HierarchicalDatabase
+            YottaDB_GO_Routine
+                Canonical_URL
+                    https://docs.yottadb.com/ProgrammersGuide/routines.html#go
+                Noncanonical_URL
+                    https://www.mgateway.com/yottadb/go.html
+```
+
 ## Consulting Firms
 * https://henryelliott.com/m-mumps/
 * https://www.4wtech.com/intersystems-programming
