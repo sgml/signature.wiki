@@ -1038,16 +1038,20 @@ Format remains ASCII‑only, deterministic, no h1 headers, no non‑ASCII, no po
 ## Synthetic Data
 * https://synthetichealth.github.io/synthea/
 
+## Middleware
+* https://pypi.org/project/intersystems-irispython/
+
 ## Data Dict
 * https://www.4wtech.com/data-dictionary-creation
 
 ## Docker
 * https://github.com/robtweed/mg-showcase
+* https://docs.intersystems.com/components/csp/docbook/DocBook.UI.Page.cls?KEY=PAGE_containerregistry
 
 ## Localhost DB
 * https://github.com/chrisemunt/mgsi
 * https://sourceforge.net/p/worldvista/news/
-
+* https://github.com/piyushisc/vectorsearchusingiris
 ## Videos
 * https://www.youtube.com/watch?v=HFiaMPXpP9Y
 * https://www.youtube.com/watch?v=S1hA_016XEE
