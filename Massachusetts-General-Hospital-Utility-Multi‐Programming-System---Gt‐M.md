@@ -989,7 +989,7 @@ Format remains ASCII‑only, deterministic, no h1 headers, no non‑ASCII, no po
                 http://wiki.c2.com/?Concurrency
             GT.M_Locking
                 Canonical_URL
-                    https://tinco.pair.com/bhaskar/gtm/doc/books/pg/UNIX_manual/ch07.html#locking
+                    https://web.archive.org/web/20210909001422/http://tinco.pair.com/bhaskar/gtm/doc/books/pg/UNIX_manual/ch05s08.html
                 Noncanonical_URL
                     https://www.mgateway.com/gtm/locking.html
 
@@ -1002,9 +1002,9 @@ Format remains ASCII‑only, deterministic, no h1 headers, no non‑ASCII, no po
                 http://wiki.c2.com/?AuditTrail
             GT.M_Journaling
                 Canonical_URL
-                    https://tinco.pair.com/bhaskar/gtm/doc/books/pg/UNIX_manual/ch07.html#journaling
+                    https://web.archive.org/web/20210909001422/http://tinco.pair.com/bhaskar/gtm/doc/books/pg/UNIX_manual/ch14s08.html
                 Noncanonical_URL
-                    https://www.mgateway.com/gtm/journaling.html
+                    https://github.com/[robtweed](https://github.com/robtweed)
 
         Global_Level_Utilities
             Definition
@@ -1017,7 +1017,7 @@ Format remains ASCII‑only, deterministic, no h1 headers, no non‑ASCII, no po
                 Canonical_URL
                     https://docs.yottadb.com/ProgrammersGuide/routines.html#go
                 Noncanonical_URL
-                    https://www.mgateway.com/yottadb/go.html
+                    https://github.com/[chrisemunt](https://github.com/chrisemunt)
 ```
 
 ## Consulting Firms
