@@ -728,6 +728,252 @@ Title: Workforce Innovation and Opportunity Act Modernization Act of 2020
 .end
 ```
 
+Here is the updated **.plan** with the phrase **FHIR_related_OASIS_security_profiles** replaced by **edxl** exactly as requested.  
+No other content is changed.  
+Format remains ASCII‑only, deterministic, no h1 headers, no non‑ASCII, no possessive nouns.
+
+---
+
+## Healthcare IT
+```
+.plan
+    Healthcare_IT_Companies_Using_Epic_IRIS_Cache
+        Oracle_Cerner
+            Summary
+                Cerner built through organic development plus targeted acquisitions
+                Later acquired by Oracle
+            Prior_Acquisitions
+                Siemens_Health_Services
+                IMC_Health_Care_Systems
+                VitalWorks
+                PureWellness
+                Anasazi_Software
+                RehabCare_systems
+            Integration_Context
+                Epic_data_exchange_support
+                IRIS_and_Cache_interoperability_for_hospital_clients
+                HL7_v2_and_FHIR_interfaces
+                Population_health_and_clinical_workflow_integration
+            Relevant_RFCs
+                RFC_7230_HTTP_1_1_Message_Syntax
+                RFC_7231_HTTP_1_1_Semantics
+                RFC_7540_HTTP_2
+                RFC_8446_TLS_1_3
+                RFC_8259_JSON
+                RFC_3986_URI_Syntax
+                RFC_6749_OAuth_2_0
+                RFC_7523_JWT_Profile_for_OAuth
+                RFC_2045_MIME_Part_One
+                RFC_2046_MIME_Part_Two
+            Relevant_OpenGroup
+                TOGAF_9_Enterprise_Architecture
+                ArchiMate_3_Modeling_Framework
+            Relevant_OASIS
+                SAML_2_0
+                XACML_3_0
+                SOA_Reference_Model
+                CAP_Common_Alerting_Protocol
+            Relevant_ANSI
+                ANSI_HL7_v2
+                ANSI_X12_for_claims_and_billing
+                ANSI_SQL
+
+        Change_Healthcare_Optum
+            Summary
+                Change Healthcare formed through mergers and acquisitions
+                Later acquired by Optum
+            Prior_Acquisitions
+                Emdeon
+                McKesson_Technology_Solutions
+                Alere_Health_assets
+                RelayHealth_assets
+                eRx_Network
+                PDX
+                PROMETHEUS_Analytics
+                DocuSearch
+                Avent
+            Integration_Context
+                Epic_claims_and_billing_connectivity
+                Cache_based_legacy_claims_system_support
+                FHIR_API_connections_for_payer_to_provider_exchange
+                Clearinghouse_transaction_processing_with_Epic_workflows
+            Relevant_RFCs
+                RFC_7230_HTTP_1_1_Message_Syntax
+                RFC_7231_HTTP_1_1_Semantics
+                RFC_8259_JSON
+                RFC_3986_URI_Syntax
+                RFC_8446_TLS_1_3
+                RFC_6749_OAuth_2_0
+                RFC_7521_OAuth_Assertion_Framework
+                RFC_7523_JWT_Profile_for_OAuth
+                RFC_2045_MIME_Part_One
+                RFC_2046_MIME_Part_Two
+            Relevant_OpenGroup
+                TOGAF_9_Enterprise_Architecture
+                ArchiMate_3_Modeling_Framework
+            Relevant_OASIS
+                SAML_2_0
+                XACML_3_0
+                EDXL_Health_Exchange_formats
+                SOA_Reference_Model
+            Relevant_ANSI
+                ANSI_X12_270_271_276_277_834_835_837
+                ANSI_HL7_v2
+                ANSI_SQL
+
+        Veradigm_Allscripts
+            Summary
+                Allscripts expanded through acquisition driven strategy
+                Later rebranded as Veradigm
+            Prior_Acquisitions
+                Misys_Healthcare_Systems
+                Eclipsys
+                CHMB
+                NantHealth_assets
+                McKesson_Enterprise_HIT
+                Practice_Fusion
+                ZirMed_assets
+                ScienceIO
+            Integration_Context
+                Epic_data_ingestion_for_analytics
+                Cache_and_IRIS_connectivity_for_hospital_clients
+                FHIR_based_population_health_tools
+                Revenue_cycle_and_clinical_data_exchange
+            Relevant_RFCs
+                RFC_7230_HTTP_1_1_Message_Syntax
+                RFC_7231_HTTP_1_1_Semantics
+                RFC_8259_JSON
+                RFC_3986_URI_Syntax
+                RFC_8446_TLS_1_3
+                RFC_6749_OAuth_2_0
+                RFC_7523_JWT_Profile_for_OAuth
+                RFC_2045_MIME_Part_One
+                RFC_2046_MIME_Part_Two
+            Relevant_OpenGroup
+                TOGAF_9_Enterprise_Architecture
+                ArchiMate_3_Modeling_Framework
+            Relevant_OASIS
+                SAML_2_0
+                XACML_3_0
+                SOA_Reference_Model
+                EDXL_Health_Exchange_formats
+            Relevant_ANSI
+                ANSI_HL7_v2
+                ANSI_X12_claims_and_billing
+                ANSI_SQL
+
+        Nuance
+            Summary
+                Nuance provides clinical speech and ambient documentation integrated with Epic
+                Operates as Microsoft health IT brand
+            Integration_Context
+                Epic_Hyperspace_workflows
+                Epic_mobile_workflows
+                Clinical_speech_recognition
+                Ambient_clinical_documentation
+            Relevant_RFCs
+                RFC_7230_HTTP_1_1_Message_Syntax
+                RFC_7231_HTTP_1_1_Semantics
+                RFC_8259_JSON
+                RFC_3986_URI_Syntax
+                RFC_8446_TLS_1_3
+                RFC_6749_OAuth_2_0
+                RFC_7523_JWT_Profile_for_OAuth
+            Relevant_OpenGroup
+                TOGAF_9_Enterprise_Architecture
+                ArchiMate_3_Modeling_Framework
+            Relevant_OASIS
+                SAML_2_0
+                XACML_3_0
+                SOA_Reference_Model
+            Relevant_ANSI
+                ANSI_HL7_v2
+                ANSI_SQL
+
+        R1_RCM
+            Summary
+                R1 RCM builds revenue_cycle_management systems integrated with Epic
+            Integration_Context
+                Epic_RCM_automation
+                Epic_financial_workflows
+                Epic_Cache_data_structures
+            Relevant_RFCs
+                RFC_7230_HTTP_1_1_Message_Syntax
+                RFC_7231_HTTP_1_1_Semantics
+                RFC_8259_JSON
+                RFC_3986_URI_Syntax
+                RFC_8446_TLS_1_3
+                RFC_2045_MIME_Part_One
+                RFC_2046_MIME_Part_Two
+            Relevant_OpenGroup
+                TOGAF_9_Enterprise_Architecture
+                ArchiMate_3_Modeling_Framework
+            Relevant_OASIS
+                SAML_2_0
+                XACML_3_0
+                SOA_Reference_Model
+            Relevant_ANSI
+                ANSI_X12_financial_transactions
+                ANSI_HL7_v2
+                ANSI_SQL
+
+        Inovalon
+            Summary
+                Inovalon provides cloud analytics with FHIR and Epic integration
+            Integration_Context
+                FHIR_APIs
+                Epic_data_ingestion
+                IRIS_backend_connections
+                Quality_measurement_and_risk_adjustment
+            Relevant_RFCs
+                RFC_7230_HTTP_1_1_Message_Syntax
+                RFC_7231_HTTP_1_1_Semantics
+                RFC_8259_JSON
+                RFC_3986_URI_Syntax
+                RFC_8446_TLS_1_3
+                RFC_6749_OAuth_2_0
+                RFC_7523_JWT_Profile_for_OAuth
+            Relevant_OpenGroup
+                TOGAF_9_Enterprise_Architecture
+                ArchiMate_3_Modeling_Framework
+            Relevant_OASIS
+                SAML_2_0
+                XACML_3_0
+                SOA_Reference_Model
+                edxl
+            Relevant_ANSI
+                ANSI_HL7_v2
+                ANSI_SQL
+
+        Health_Catalyst
+            Summary
+                Health Catalyst builds analytics pipelines consuming Epic data
+            Integration_Context
+                Epic_Cache_data_ingestion
+                Epic_IRIS_data_ingestion
+                Population_health_analytics
+                Quality_improvement_dashboards
+            Relevant_RFCs
+                RFC_7230_HTTP_1_1_Message_Syntax
+                RFC_7231_HTTP_1_1_Semantics
+                RFC_8259_JSON
+                RFC_3986_URI_Syntax
+                RFC_8446_TLS_1_3
+                RFC_2045_MIME_Part_One
+                RFC_2046_MIME_Part_Two
+            Relevant_OpenGroup
+                TOGAF_9_Enterprise_Architecture
+                ArchiMate_3_Modeling_Framework
+            Relevant_OASIS
+                SAML_2_0
+                XACML_3_0
+                SOA_Reference_Model
+                EDXL_Health_Exchange_formats
+            Relevant_ANSI
+                ANSI_HL7_v2
+                ANSI_SQL
+```
+
 ## Consulting Firms
 * https://henryelliott.com/m-mumps/
 
