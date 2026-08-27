@@ -976,6 +976,7 @@ Format remains ASCII‑only, deterministic, no h1 headers, no non‑ASCII, no po
 
 ## Consulting Firms
 * https://henryelliott.com/m-mumps/
+* https://www.4wtech.com/intersystems-programming
 
 ## Corporate Users
 * https://hackaday.com/2025/12/03/the-database-powering-americas-hospitals-may-not-be-what-you-expect/
@@ -990,3 +991,18 @@ Format remains ASCII‑only, deterministic, no h1 headers, no non‑ASCII, no po
 
 ## Synthetic Data
 * https://synthetichealth.github.io/synthea/
+
+## Data Dict
+* https://www.4wtech.com/data-dictionary-creation
+
+## Docker
+* https://github.com/robtweed/mg-showcase
+
+## Localhost DB
+* https://github.com/chrisemunt/mgsi
+* https://sourceforge.net/p/worldvista/news/
+
+## Videos
+* https://www.youtube.com/watch?v=HFiaMPXpP9Y
+* https://www.youtube.com/watch?v=S1hA_016XEE
+* https://www.youtube.com/watch?v=htD-DwXrffI
