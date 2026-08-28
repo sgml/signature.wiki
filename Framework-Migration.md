@@ -3746,3 +3746,57 @@ jobs:
         #   http://localhost:8000  (FastAPI submodule)
         #   http://localhost:52773 (IRIS CE)
 ```
+
+## ngrok
+
+```text
+.plan
+    Reproducibility
+        CI environments eliminate drift across machines.
+        All versions of Python, Node, IRIS CE, Playwright browsers, and dependencies are pinned.
+        Every contributor receives the same execution graph without relying on local OS differences.
+
+    Onboarding_Speed
+        Developers do not install Python, Node, Nuxt, Flask, FastAPI, IRIS CE, Docker, or browsers.
+        CI runs the entire stack automatically after a clone and push.
+        This reduces onboarding friction and improves contributor success rates.
+
+    Cross_Service_Integration
+        CI reliably starts Flask on port 5000, Nuxt on port 3000, FastAPI on port 8000, and IRIS CE on port 52773.
+        Localhost setups rarely run four services simultaneously with consistent port mapping.
+        CI guarantees reachability, startup order, isolation, and logging for all services.
+
+    Browser_Automation_Reliability
+        Playwright uses native headless browsers bundled with the framework.
+        CI avoids mismatched Chrome versions, mismatched drivers, GPU issues, and OS-specific quirks.
+        Tests become deterministic, stable, and cross-platform.
+
+    IRIS_Container_Consistency
+        IRIS CE runs in a clean container with fixed ports and a fixed version.
+        CI ensures consistent REST endpoint availability and consistent Management Portal behavior.
+        Local IRIS setups require Docker Desktop, correct memory allocation, and manual configuration.
+
+    Works_On_My_Machine_Elimination
+        CI produces identical builds, identical test results, identical dependency graphs, and identical environment variables.
+        Localhost setups produce inconsistent results due to OS differences, background processes, and version drift.
+
+    Documentation_Via_Code
+        The workflow itself documents ports, directory structure, submodule usage, service startup order, dependency installation, and test orchestration.
+        This is superior to external documentation that developers may misinterpret.
+
+    Submodule_Correctness
+        CI guarantees submodule correctness because:
+            CI always runs "git submodule update --init --recursive" during workflow execution.
+            CI always checks out the exact commit recorded in the parent repository.
+            CI never forgets to update submodules, unlike local machines where developers may skip initialization.
+            CI ensures the FastAPI submodule is always at the correct version, preventing stale or mismatched API behavior.
+            CI enforces deterministic dependency resolution for the submodule, eliminating local drift.
+
+    Ngrok_GitHub_Actions_Hosts_File
+        Ngrok provides a secure outbound tunnel from the CI runner to a public URL.
+        GitHub Actions runners are inbound-isolated, so ngrok is the only safe way to expose CI services to a browser.
+        A local hosts file can map a friendly name to the ngrok URL, improving developer ergonomics.
+        This pattern allows developers to preview Airflow, Flask, Nuxt, FastAPI, or IRIS CE running inside CI without installing them locally.
+        The hosts file affects only the developer’s machine, preserving CI isolation and security.
+        CI remains the authoritative environment, while ngrok provides controlled visibility for debugging and developer relations workflows.
+```
