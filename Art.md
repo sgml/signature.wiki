@@ -1058,3 +1058,57 @@ Attributed to the Bolden-era repertoire; circulating in New Orleans musician cir
 ## 1920
 Milneburg Joys  
 Associated with New Orleans musicians performing around Lake Pontchartrain; origin placed around 1920 in local band tradition.
+
+```
+Rastafari_Movement (1930s_Jamaica)
+    |
+    +-- Nyabinghi_Order (1930s_1940s)
+    |       |
+    |       +-- Cultural_Exports
+    |               |
+    |               +-- Drumming_Chants -> Jamaican_Sound_System_Culture
+    |                                       |
+    |                                       +-- Influences_DJ_Kool_Herc (1970s_Bronx)
+    |
+    +-- Bobo_Ashanti (1958_Bull_Bay_Jamaica)
+    |       |
+    |       +-- Cultural_Exports
+    |               |
+    |               +-- Livity_Priestly_Ethics
+    |               +-- Emphasis_On_African_Identity
+    |                       |
+    |                       +-- Influences_Afrika_Bambaataa (Zulu_Nation_1970s_1980s)
+    |
+    +-- Twelve_Tribes_Of_Israel (1968_Kingston_Jamaica)
+            |
+            +-- Cultural_Exports
+                    |
+                    +-- Biblical_Study
+                    +-- Social_Justice_Themes
+                            |
+                            +-- Influences_KRS_One (Boogie_Down_Productions_1980s_1990s)
+
+
+HipHop_Lineage (1970s_Onward)
+    |
+    +-- DJ_Kool_Herc
+    |       |
+    |       +-- Jamaican_Sound_System_Roots
+    |               |
+    |               +-- Connects_Back_To
+    |                       Nyabinghi_Order
+    |
+    +-- Afrika_Bambaataa
+    |       |
+    |       +-- Afrocentric_Community_Organizing
+    |               |
+    |               +-- Connects_Back_To
+    |                       Bobo_Ashanti
+    |
+    +-- KRS_One
+            |
+            +-- Conscious_Rap_And_Biblical_Themes
+                    |
+                    +-- Connects_Back_To
+                            Twelve_Tribes_Of_Israel
+```
