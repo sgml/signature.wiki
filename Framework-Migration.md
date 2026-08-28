@@ -3571,3 +3571,178 @@ As a delivery engineer, I want story status to update automatically based on Git
 | [Database schema refactoring](https://c2.com/cgi/wiki?DatabaseRefactoring) | 75–90% | EOL Postgres engine, unpatched extensions, stale migrations, unsafe SQL paths | Injection, privilege escalation, corrupted data, unsafe PL/pgSQL |
 | [Middleware dependency graph refactoring](https://c2.com/cgi/wiki?DependencyGraph) | 60–80% | EOL Lambda runtimes, outdated SDKs, stale IAM assumptions, dependency CVEs | RCE via libraries, IAM privilege drift, unsafe serialization, SSRF |
 | [GUI accessibility refactoring](https://c2.com/cgi/wiki?UserInterface) | **45–65%** | Real Vue2 CVEs, outdated Vue2 runtime, vulnerable build chain, legacy DOM APIs | **XSS via Vue2 reactivity bugs, unsafe template interpolation, CSP bypasses, prototype pollution via old dependencies** |
+
+## No Localhost
+
+```
+name: flask-nuxt-playwright-fastapi-iris
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-stack:
+    runs-on: ubuntu-latest
+
+    steps:
+      # =========================================================
+      # ASSUMPTIONS ABOUT REPO STRUCTURE + SUBMODULE NOTES + IRIS
+      #
+      # Directory layout expected:
+      #
+      #   /
+      #   ├── flask/
+      #   │     ├── app.py            # Flask entrypoint (port 5000)
+      #   │     └── requirements.txt
+      #   │
+      #   ├── nuxt/
+      #   │     ├── package.json      # Nuxt project (port 3000)
+      #   │     └── pages/
+      #   │
+      #   ├── tests/
+      #   │     └── playwright/       # Playwright tests
+      #   │
+      #   ├── fastapi/                # Git submodule (port 8000)
+      #   │     ├── app.py
+      #   │     └── requirements.txt
+      #   │
+      #   └── iris/                   # IRIS CE container config
+      #         └── Dockerfile        # Optional, or use official image
+      #
+      # ---------------------------------------------------------
+      # SUBMODULE NOTES:
+      #
+      # The "fastapi/" directory is a Git submodule pointing to
+      # another repository containing a FastAPI application.
+      #
+      # To add it:
+      #   git submodule add https://github.com/you/fastapi-app fastapi
+      #
+      # To update it locally:
+      #   git submodule update --init --recursive
+      #
+      # GitHub Actions must initialize submodules explicitly unless
+      # checkout@v4 is configured with submodules: true.
+      #
+      # FastAPI must expose:
+      #   app = FastAPI()
+      # inside fastapi/app.py so uvicorn can run it.
+      #
+      # ---------------------------------------------------------
+      # IRIS NOTES:
+      #
+      # InterSystems IRIS Community Edition runs as a container.
+      # Default ports:
+      #   IRIS Management Portal -> 52773
+      #   IRIS SuperServer Port  -> 1972
+      #
+      # In CI we expose:
+      #   http://localhost:52773
+      #
+      # IRIS CE image:
+      #   containers.intersystems.com/intersystems/iris-community:latest
+      #
+      # Playwright tests may hit IRIS if you expose an HTTP endpoint
+      # via a REST handler or CSP page.
+      #
+      # =========================================================
+
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      # ---------------------------------------------------------
+      # 1. Initialize Git submodules (FastAPI)
+      # ---------------------------------------------------------
+      - name: Update submodules
+        run: |
+          git submodule update --init --recursive
+
+      # ---------------------------------------------------------
+      # 2. Python + Flask (port 5000)
+      # ---------------------------------------------------------
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Flask dependencies
+        run: |
+          pip install -r flask/requirements.txt
+
+      - name: Start Flask (port 5000)
+        run: |
+          python flask/app.py &
+          sleep 5
+
+      # ---------------------------------------------------------
+      # 3. Python + FastAPI (port 8000)
+      # ---------------------------------------------------------
+      - name: Install FastAPI dependencies
+        run: |
+          pip install -r fastapi/requirements.txt
+
+      - name: Start FastAPI (port 8000)
+        run: |
+          uvicorn fastapi.app:app --host 0.0.0.0 --port 8000 &
+          sleep 5
+
+      # ---------------------------------------------------------
+      # 4. Node + Nuxt (port 3000)
+      # ---------------------------------------------------------
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Nuxt dependencies
+        run: |
+          cd nuxt
+          npm ci
+
+      - name: Build Nuxt
+        run: |
+          cd nuxt
+          npm run build
+
+      - name: Start Nuxt (port 3000)
+        run: |
+          cd nuxt
+          npm run start &
+          sleep 10
+
+      # ---------------------------------------------------------
+      # 5. InterSystems IRIS Community Edition (port 52773)
+      # ---------------------------------------------------------
+      - name: Start IRIS Community Edition (port 52773)
+        run: |
+          docker run -d \
+            -p 52773:52773 \
+            -p 1972:1972 \
+            --name iris \
+            containers.intersystems.com/intersystems/iris-community:latest
+          sleep 20
+        # IRIS Management Portal:
+        #   http://localhost:52773/csp/sys/UtilHome.csp
+        # IRIS REST endpoints (if configured):
+        #   http://localhost:52773/your-endpoint
+
+      # ---------------------------------------------------------
+      # 6. Playwright (tests assume all ports are live)
+      # ---------------------------------------------------------
+      - name: Install Playwright
+        run: |
+          npm install -D @playwright/test
+          npx playwright install --with-deps
+
+      - name: Run Playwright tests
+        run: |
+          npx playwright test
+        # Tests may hit:
+        #   http://localhost:5000  (Flask)
+        #   http://localhost:3000  (Nuxt)
+        #   http://localhost:8000  (FastAPI submodule)
+        #   http://localhost:52773 (IRIS CE)
+```
