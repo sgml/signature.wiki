@@ -1020,6 +1020,17 @@ Format remains ASCII‑only, deterministic, no h1 headers, no non‑ASCII, no po
                     https://github.com/[chrisemunt](https://github.com/chrisemunt)
 ```
 
+## Browser Extensions
+| Community | Implementable Idea (Browser Extension Compatible) | Relevant Browser Extension APIs & Why |
+|----------|----------------------------------------------------|---------------------------------------|
+| Salesforce | Improved global search UI | `tabs`, `scripting`, `activeTab` — inject enhanced search UI into Salesforce pages and intercept search queries client‑side. |
+| Salesforce | Reusable Flow components (UI helper overlays) | `scripting`, `storage`, `runtime` — overlay helper panels, store reusable UI snippets, and inject Flow‑related guidance into the page. |
+| Salesforce | Better case merge tooling (UI overlay + guided merge assistant) | `scripting`, `DOM access`, `notifications` — augment the Case UI with merge guidance, highlight fields, and notify users of conflicts. |
+| InterSystems | Globals editor (browser‑based UI using REST endpoints) | `scripting`, `fetch`, `storage` — call IRIS REST endpoints, render globals in a custom panel, and store user preferences locally. |
+| InterSystems | VS Code test coverage (browser‑based coverage viewer) | `scripting`, `fetch`, `storage` — parse UnitTest output via REST, visualize coverage in the browser, and store coverage snapshots. |
+| InterSystems | Class reference generator (browser‑side documentation viewer) | `scripting`, `fetch`, `DOM access` — retrieve class metadata via REST and render documentation overlays directly in the IRIS portal. |
+| InterSystems | Data analyzer (browser‑side SQL metadata explorer) | `scripting`, `fetch`, `storage` — query SQL metadata endpoints, visualize table/column stats, and store analysis presets. |
+
 ## Consulting Firms
 * https://henryelliott.com/m-mumps/
 * https://www.4wtech.com/intersystems-programming
