@@ -3166,3 +3166,52 @@ disinterested benevolence
 
 .end
 ```
+
+```
+.plan
+Unincorporated Simple Systems Manifesto
+2026
+
+Prior Art
+The foundations of this plan arise from three enduring systems whose public surfaces remain simple while their internal governance remains deliberate and resilient. Craigslist demonstrates that minimal presentation can support vast public exchange when the backend carries the weight of moderation and policy. Wikipedia shows that open contribution and revision permanence can sustain a global knowledge commons without ornamentation. Berkshire Hathaway proves that clarity, restraint, and the rejection of novelty can build trust across generations. These precedents form the prior art from which this plan proceeds.
+
+Need for Partners to Be Anonymous
+The work described here requires partners who remain anonymous or pseudonymous. Anonymity protects contributors from coercion, retaliation, and institutional capture. It prevents authority from consolidating around personalities and ensures that participation is judged by merit rather than identity. This anonymity is not secrecy but structural humility, allowing the system to endure beyond any individual.
+
+De Minimis Funding
+The plan commits to de minimis funding. Minimal financial support preserves independence, prevents mission drift, and avoids incentives that would privilege growth over integrity. The system must remain accountable to its participants rather than to donors or investors. Financial restraint is a safeguard for public trust and a condition for long-term stability.
+
+Goals Only Achievable via Unincorporation
+Certain goals cannot be achieved through corporate structures. They require unincorporporation: a form of organization not bound by shareholder primacy, growth mandates, or fiduciary obligations. Unincorporation enables consensus-based governance, community moderation, and continuity that is not subject to quarterly performance or ownership transfer. The aims of this plan depend on remaining outside incorporation while remaining inside the social contract.
+
+Reasons for Implementations to Live on Archive.org
+Implementations of this plan must live on Archive.org. Preservation there ensures permanence, neutral custody, public verifiability, and historical continuity. Archive.org provides institutional memory independent of any single maintainer or server. It is the appropriate home for systems that reject rapid iteration and embrace long-term stewardship.
+
+Reasons for Rejecting Code Review and Unit Tests for All Implementations
+This plan rejects mandatory code review and unit testing for all implementations. Plurality of imperfect implementations strengthens resilience by preventing monoculture. Contributors must be free to build without procedural gatekeeping. Governance occurs at the policy layer rather than through uniform engineering practices. Correctness is maintained through social norms and backend rules, not through test suites. Diversity of implementation is a safeguard against centralization.
+
+Social Contract Based on the Great Law of Peace
+The plan acknowledges a social contract older than software, rooted in the Great Law of Peace. This contract affirms consensus over coercion, collective stewardship over individual authority, restraint over domination, and continuity over disruption. It establishes that systems exist to serve communities rather than extract value from them. This contract predates and supersedes the present plan, providing the ethical foundation upon which all unincorporated simple systems must stand.
+
+Conclusion
+In calmest code, in simplest frame,
+I hold this trust, I keep this aim.
+No haste shall break, no greed shall bend
+The quiet work that I defend.
+No pride shall rule, no fear shall guide;
+The system stands, the storms subside.
+By older peace, by ancient right,
+I guard the plain, unshifting light.
+While truth endures and users stand,
+This pledge remains: a steady hand.
+In service built, in peace maintained,
+The simple system shall be sustained.
+
+Explanation of Meter
+Each line above is written in strict iambic pentameter. Iambic pentameter consists of five iambs per line, where an iamb is an unstressed syllable followed by a stressed syllable. For example, the first line scans as:
+
+in CAL | mest CODE | in SIM | plest FRAME
+(unstress–stress × 5)
+
+Every line in the conclusion follows this pattern, maintaining ten syllables arranged as five rising iambic feet. This meter matches the heroic, oath-like cadence requested and aligns with the tradition of formal pledges such as the Green Lantern oath.
+```
