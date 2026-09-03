@@ -1578,6 +1578,13 @@ event_bubbling_issues:
       url: https://lit.dev/docs/components/events/
 ```
 
+## Wordpress Events
+* wp-polyfill   earliest, universal dep        earliest
+* wp-dom-ready  utility, depth 1               early but unrelated to listeners
+* wp-element    script tag layer               DEFAULT (clear intent, always present)
+* wp-block-editor / wp-editor                  too late to override script tags
+* wp-edit-post (+bootstrap) = MOUNT            never anchor here
+
 ## DOM Events
 ```
 <!-- Vue 1-->
