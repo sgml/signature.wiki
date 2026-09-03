@@ -922,6 +922,7 @@ footer:
 * https://www.linkedin.com/jobs/search-results/?keywords=Intersystems%20cache%20jobs
 * https://www.indeed.com/jobs?q=%22assembly+language%22&l=remote
 * https://stackoverflow.com/questions/16674494/how-to-convert-xslt-version-2-0-to-version-1-0
+* https://www.indeed.com/jobs?q=hl7+fhir+engineer+sql&l=California
 * https://www.indeed.com/jobs?q=emulator&l=remote
 * https://www.indeed.com/jobs?q=title%3Ahl7
 * https://www.indeed.com/jobs?q=title%3Aintegration+legacy&l=Remote&
