@@ -919,6 +919,7 @@ footer:
 
 ## Legacy Integration Specialist
 * https://www.linkedin.com/search/results/content/?keywords=%23objectscript&origin=CLUSTER_EXPANSION
+* https://www.linkedin.com/jobs/search-results/?keywords=Intersystems%20cache%20jobs
 * https://www.indeed.com/jobs?q=%22assembly+language%22&l=remote
 * https://stackoverflow.com/questions/16674494/how-to-convert-xslt-version-2-0-to-version-1-0
 * https://www.indeed.com/jobs?q=emulator&l=remote
