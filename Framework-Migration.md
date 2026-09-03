@@ -1585,6 +1585,33 @@ event_bubbling_issues:
 * wp-block-editor / wp-editor                  too late to override script tags
 * wp-edit-post (+bootstrap) = MOUNT            never anchor here
 
+### Earliest handles (load first on Block Editor screens)
+
+- **wp-polyfill** — Registered by WordPress core in `wp-includes/script-loader.php`
+  (`wp_default_packages_scripts`). No standalone package page; documented via the core
+  script registration and the Block Editor Handbook "Packages" reference.
+- **wp-dom-ready** — The `@wordpress/dom-ready` package. Documented on npm and in the
+  Block Editor Handbook → Package Reference.
+- **wp-hooks** — The `@wordpress/hooks` package. Documented on npm and in the Block
+  Editor Handbook → Package Reference.
+
+### Near-universal handles (present across most of wp-admin)
+
+- **jquery-core** — The raw jQuery library, registered in core's default scripts
+  (`wp_default_scripts`, `wp-includes/script-loader.php`). API documented at
+  api.jquery.com; the handle is listed in the WordPress "Default Scripts Included and
+  Registered by WordPress" table (wp_enqueue_script reference / Plugin Handbook).
+- **jquery** — Meta-handle depending on `jquery-core` + `jquery-migrate`. Same core
+  default-scripts registration and "Default Scripts" table.
+- **underscore** — Underscore.js library (docs at underscorejs.org); registered in
+  core's default scripts and listed in the "Default Scripts" table.
+- **lodash** — Lodash library (docs at lodash.com); registered in core's default
+  scripts and listed in the "Default Scripts" table.
+- **utils** — Core `wp-includes/js/utils.js`. Documented only via the core source and
+  the "Default Scripts" table (no external API page).
+- **common** — Core `wp-admin/js/common.js`. Documented via the core source and the
+  "Default Scripts" table; enqueued on standard admin screens.
+
 ## DOM Events
 ```
 <!-- Vue 1-->
