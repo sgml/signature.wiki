@@ -613,3 +613,134 @@ date_driven_kpis:
 |   6. Cultural role depends on non-improvement.                                       |
 +--------------------------------------------------------------------------------------+
 ```
+
+## NPSP
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Direct Cash Nonprofits Overview</title>
+  </head>
+  <body>
+
+    <outline text="Direct Cash Nonprofits Overview">
+
+      <outline text="Overview">
+        <outline text="This plan file lists addresses, URLs, and founders for nonprofits and NGOs focused on direct cash transfers, trust-based philanthropy, or guaranteed income initiatives." />
+      </outline>
+
+      <outline text="Global Direct-Cash Organizations">
+
+        <outline text="GiveIndia">
+          <outline text="Address: 1st Floor, West Wing, Khan House, Opp. Metro Pillar 27, Saki Vihar Road, Andheri East, Mumbai 400072, India" />
+          <outline text="URL: https://www.giveindia.org" />
+          <outline text="Founder: Venkat Krishnan" />
+        </outline>
+
+        <outline text="One Acre Fund">
+          <outline text="Address: 2237 W 30th Street, Chicago, IL 60608, USA" />
+          <outline text="URL: https://www.oneacrefund.org" />
+          <outline text="Founder: Andrew Youn" />
+        </outline>
+
+        <outline text="BRAC">
+          <outline text="Address: BRAC Centre, 75 Mohakhali, Dhaka 1212, Bangladesh" />
+          <outline text="URL: https://www.brac.net" />
+          <outline text="Founder: Sir Fazle Hasan Abed" />
+        </outline>
+
+        <outline text="Concern Worldwide (U.S.)">
+          <outline text="Address: 355 Lexington Avenue, 16th Floor, New York, NY 10017, USA" />
+          <outline text="URL: https://www.concernusa.org" />
+          <outline text="Founder: John O’Shea and colleagues" />
+        </outline>
+
+        <outline text="International Rescue Committee (IRC)">
+          <outline text="Address: 122 East 42nd Street, New York, NY 10168, USA" />
+          <outline text="URL: https://www.rescue.org" />
+          <outline text="Founder: Albert Einstein (co-founder)" />
+        </outline>
+
+        <outline text="Norwegian Refugee Council (NRC)">
+          <outline text="Address: Prinsens gate 2, 0152 Oslo, Norway" />
+          <outline text="URL: https://www.nrc.no" />
+          <outline text="Founder: Norwegian humanitarian coalition" />
+        </outline>
+
+        <outline text="Oxfam International">
+          <outline text="Address: John Smith House, City Gate East, Nottingham NG1 5FS, United Kingdom" />
+          <outline text="URL: https://www.oxfam.org" />
+          <outline text="Founder: Canon Theodore Richard Milford and the Oxford Committee for Famine Relief" />
+        </outline>
+
+        <outline text="Mercy Corps">
+          <outline text="Address: 45 SW Ankeny Street, Portland, OR 97204, USA" />
+          <outline text="URL: https://www.mercycorps.org" />
+          <outline text="Founder: Dan O’Neill" />
+        </outline>
+
+      </outline>
+
+      <outline text="U.S. Direct-Cash Nonprofits">
+
+        <outline text="UpTogether (formerly FII)">
+          <outline text="Address: 2201 Broadway, Suite 200, Oakland, CA 94612, USA" />
+          <outline text="URL: https://www.uptogether.org" />
+          <outline text="Founder: Mauricio Lim Miller" />
+        </outline>
+
+        <outline text="Springboard To Opportunities / Magnolia Mother’s Trust">
+          <outline text="Address: 125 South Congress Street, Jackson, MS 39201, USA" />
+          <outline text="URL: https://www.springboardto.org" />
+          <outline text="Founder: Aisha Nyandoro" />
+        </outline>
+
+        <outline text="Economic Security Project">
+          <outline text="Address: 548 Market Street, PMB 82015, San Francisco, CA 94104, USA" />
+          <outline text="URL: https://www.economicsecurityproject.org" />
+          <outline text="Founders: Natalie Foster, Dorian Warren, Chris Hughes" />
+        </outline>
+
+        <outline text="Mayors for a Guaranteed Income (MGI)">
+          <outline text="Address: c/o Economic Security Project, 548 Market Street, PMB 82015, San Francisco, CA 94104, USA" />
+          <outline text="URL: https://www.mayorsforagi.org" />
+          <outline text="Founder: Michael D. Tubbs" />
+        </outline>
+
+        <outline text="Compton Pledge">
+          <outline text="Address: Compton Community Development Corporation, 600 N. Alameda Street, Compton, CA 90221, USA" />
+          <outline text="URL: https://www.comptonpledge.org" />
+          <outline text="Founder: Nika Soon-Shiong (with Mayor Aja Brown)" />
+        </outline>
+
+        <outline text="Tipping Point Community">
+          <outline text="Address: 220 Montgomery Street, Suite 850, San Francisco, CA 94104, USA" />
+          <outline text="URL: https://www.tippingpoint.org" />
+          <outline text="Founder: Daniel Lurie" />
+        </outline>
+
+        <outline text="Open Collective Foundation">
+          <outline text="Address: 340 S Lemon Ave #4925, Walnut, CA 91789, USA" />
+          <outline text="URL: https://www.opencollective.foundation" />
+          <outline text="Founders: Pia Mancini, Xavier Damman" />
+        </outline>
+
+        <outline text="JustFund">
+          <outline text="Address: 548 Market Street, PMB 59250, San Francisco, CA 94104, USA" />
+          <outline text="URL: https://www.justfund.us" />
+          <outline text="Founder: Carmen Rojas" />
+        </outline>
+
+        <outline text="Decolonizing Wealth Project">
+          <outline text="Address: 228 Park Ave S, PMB 30088, New York, NY 10003, USA" />
+          <outline text="URL: https://www.decolonizingwealth.com" />
+          <outline text="Founder: Edgar Villanueva" />
+        </outline>
+
+      </outline>
+
+    </outline>
+
+  </body>
+</opml>
+```
