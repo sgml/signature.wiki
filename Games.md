@@ -339,6 +339,7 @@ http://www.reddit.com/r/Games/comments/1asysg/the_100_best_free_pc_games
 * Saro
 * The Precinct
 * 1000 Deaths
+* Restory: Chill Electronics Repairs
 * realMyst: Masterpiece Edition
 * Deathloop Standard Edition - PC
 * Saga Emerald Beyond
