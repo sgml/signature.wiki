@@ -3420,3 +3420,212 @@ platforms:
 | **[USPTO Systems](ca://s?q=Explain_USPTO_modernization_deadline)** | COBOL (!!!) / PL/SQL (!!!) | Postgres (???) | Java REST (???) | Redis (???) | Java (!!!) | REST (???) | Angular (???) | Linux (???) | H.R. 6758 | 2027 |
 | **[HUD FHA Connection](ca://s?q=Explain_HUD_FHA_connection_migration)** | COBOL (!!!) / Oracle Forms (!!!) | Postgres (???) | Java REST (???) | Redis (???) | Java (???) | REST (???) | Web SPA (???) | Linux (???) | Public Law 110‑289 | 2028 |
 
+## Ontology
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Direct Cash & Amazon Gift Card Income Programs</title>
+  </head>
+  <body>
+
+    <outline text="Direct Cash & Amazon Gift Card Income Programs">
+
+      <outline text="Global Direct-Cash Organizations">
+
+        <outline text="GiveDirectly">
+          <outline text="Address: 594 Dean Street, Suite 1, Brooklyn, NY 11238, USA" />
+          <outline text="URL: https://www.givedirectly.org" />
+          <outline text="Founder: Paul Niehaus, Michael Faye, Rohit Wanchoo, Jeremy Shapiro" />
+          <outline text="Year Founded: 2009" />
+          <outline text="Payment Distribution: true" />
+          <outline text="Payment Processor: Not publicly disclosed" />
+          <outline text="Payment Distribution Description: GiveDirectly distributes unconditional cash transfers via mobile money, bank deposits, and prepaid cards depending on country infrastructure; payout rails vary by region and are not publicly named." />
+          <outline text="User ROI: High" />
+          <outline text="Program Type: Direct Cash Transfers / UBI-Adjacent" />
+
+          <outline text="FHIR Mapping (Non-PII)">
+            <outline text="Patient.gender = gender" />
+            <outline text="Condition.code = vulnerability-flag ; Condition.note.text = vulnerability_flags" />
+            <outline text="Observation.code = dwelling-type ; Observation.valueString = dwelling_type" />
+            <outline text="Observation.code = poverty-score ; Observation.valueInteger = poverty_score" />
+          </outline>
+
+        </outline>
+
+      </outline>
+
+      <outline text="U.S. Direct-Cash Nonprofits">
+
+        <outline text="UpTogether (formerly FII)">
+          <outline text="Address: 2201 Broadway, Suite 200, Oakland, CA 94612, USA" />
+          <outline text="URL: https://www.uptogether.org" />
+          <outline text="Founder: Mauricio Lim Miller" />
+          <outline text="Year Founded: 2001" />
+          <outline text="Payment Distribution: true" />
+          <outline text="Payment Processor: Third-party financial partners (publicly confirmed but unnamed)" />
+          <outline text="Payment Distribution Description: UpTogether distributes cash via direct bank deposits and prepaid cards through contracted financial partners; partners are publicly acknowledged but not named." />
+          <outline text="User ROI: High" />
+          <outline text="Program Type: Direct Cash Transfers / GI Adjacent" />
+
+          <outline text="FHIR Mapping (Non-PII)">
+            <outline text="Patient.gender = gender" />
+            <outline text="Patient.extension[us-core-race] = race_ethnicity" />
+            <outline text="Observation.code = employment-status ; Observation.valueString = employment_status" />
+            <outline text="Observation.code = housing-status ; Observation.valueString = housing_status" />
+          </outline>
+
+        </outline>
+
+        <outline text="Springboard To Opportunities / Magnolia Mother’s Trust">
+          <outline text="Address: 125 South Congress Street, Jackson, MS 39201, USA" />
+          <outline text="URL: https://www.springboardto.org" />
+          <outline text="Founder: Aisha Nyandoro" />
+          <outline text="Year Founded: 2013" />
+          <outline text="Payment Distribution: true" />
+          <outline text="Payment Processor: Third-party financial partners (publicly confirmed but unnamed)" />
+          <outline text="Payment Distribution Description: Magnolia Mother’s Trust distributes monthly cash via direct bank deposits or prepaid cards using external financial partners; partners are not named publicly." />
+          <outline text="User ROI: High" />
+          <outline text="Program Type: Guaranteed Income" />
+
+          <outline text="FHIR Mapping (Non-PII)">
+            <outline text="Patient.gender = gender" />
+            <outline text="Patient.extension[us-core-race] = race_ethnicity" />
+            <outline text="Observation.code = employment-status ; Observation.valueString = employment_status" />
+            <outline text="Observation.code = housing-status ; Observation.valueString = housing_status" />
+          </outline>
+
+        </outline>
+
+        <outline text="Compton Pledge">
+          <outline text="Address: Compton Community Development Corporation, 600 N. Alameda Street, Compton, CA 90221, USA" />
+          <outline text="URL: https://www.comptonpledge.org" />
+          <outline text="Founder: Nika Soon-Shiong (with Mayor Aja Brown)" />
+          <outline text="Year Founded: 2020" />
+          <outline text="Payment Distribution: true" />
+          <outline text="Payment Processor: Promise" />
+          <outline text="Payment Distribution Description: Promise distributes cash via ACH deposits, prepaid debit cards, and mobile wallets; identity verification and disbursement workflows are handled through Promise’s platform." />
+          <outline text="User ROI: High" />
+          <outline text="Program Type: Guaranteed Income" />
+
+          <outline text="FHIR Mapping (Non-PII)">
+            <outline text="Patient.gender = gender" />
+            <outline text="Patient.extension[us-core-race] = race_ethnicity" />
+            <outline text="Observation.code = employment-status ; Observation.valueString = employment_status" />
+            <outline text="Observation.code = housing-status ; Observation.valueString = housing_status" />
+          </outline>
+
+        </outline>
+
+        <outline text="AidKit">
+          <outline text="Address: 1801 Broadway, Suite 1100, Denver, CO 80202, USA" />
+          <outline text="URL: https://www.aidkit.com" />
+          <outline text="Founders: Eric Conner, Emily Conner" />
+          <outline text="Year Founded: 2020" />
+          <outline text="Payment Distribution: true" />
+          <outline text="Payment Processor: Stripe" />
+          <outline text="Payment Distribution Description: AidKit uses Stripe to issue direct cash transfers to participants via ACH deposits, prepaid debit cards, or virtual cards; identity verification and eligibility workflows are handled inside AidKit’s platform." />
+          <outline text="User ROI: High" />
+          <outline text="Program Type: Guaranteed Income Infrastructure" />
+
+          <outline text="FHIR Mapping (Non-PII)">
+            <outline text="Patient.gender = gender" />
+            <outline text="Patient.extension[identity-verification-status] = identity_verification_status" />
+            <outline text="Patient.extension[bank-account-status] = bank_account_status" />
+            <outline text="Patient.extension[prepaid-card-status] = prepaid_card_status" />
+          </outline>
+
+        </outline>
+
+        <outline text="Freedom Forward">
+          <outline text="Address: 1663 Mission Street, Suite 460, San Francisco, CA 94103, USA" />
+          <outline text="URL: https://www.freedom-forward.org" />
+          <outline text="Founder: Nisha Venkateswaran" />
+          <outline text="Year Founded: 2018" />
+          <outline text="Payment Distribution: true" />
+          <outline text="Payment Processor: Third-party payout partners (publicly confirmed but unnamed)" />
+          <outline text="Payment Distribution Description: Freedom Forward provides guaranteed income to youth through direct cash transfers using external payout partners; partners are not named publicly." />
+          <outline text="User ROI: High" />
+          <outline text="Program Type: Guaranteed Income" />
+
+          <outline text="FHIR Mapping (Non-PII)">
+            <outline text="Patient.gender = gender" />
+            <outline text="Patient.extension[us-core-race] = race_ethnicity" />
+            <outline text="Patient.extension[foster-youth-status] = foster_youth_status" />
+            <outline text="Observation.code = school-enrollment-status ; Observation.valueString = school_enrollment_status" />
+          </outline>
+
+        </outline>
+
+      </outline>
+
+      <outline text="Amazon Gift Card Income Programs">
+
+        <outline text="NYC DYCD Youth Stipend Programs">
+          <outline text="Address: 2 Lafayette Street, 14th Floor, New York, NY 10007, USA" />
+          <outline text="URL: https://www.nyc.gov/dycd" />
+          <outline text="Founder: City of New York" />
+          <outline text="Year Founded: 1989" />
+          <outline text="Payment Distribution: true" />
+          <outline text="Payment Processor: Blackhawk Network (publicly confirmed for NYC gift card fulfillment)" />
+          <outline text="Payment Distribution Description: DYCD distributes Amazon gift cards as income-equivalent stipends for youth workforce readiness, leadership programs, and summer participation." />
+          <outline text="User ROI: High" />
+          <outline text="Program Type: Youth Stipends (Amazon Gift Cards)" />
+
+          <outline text="FHIR Mapping (Non-PII)">
+            <outline text="Patient.gender = gender" />
+            <outline text="Patient.extension[us-core-race] = race_ethnicity" />
+            <outline text="Observation.code = school-enrollment-status ; Observation.valueString = school_enrollment_status" />
+            <outline text="Observation.code = attendance-records ; Observation.valueInteger = attendance_records" />
+          </outline>
+
+        </outline>
+
+        <outline text="LA County Youth Workforce Stipends">
+          <outline text="Address: 500 W Temple Street, Los Angeles, CA 90012, USA" />
+          <outline text="URL: https://youth.lacounty.gov" />
+          <outline text="Founder: County of Los Angeles" />
+          <outline text="Year Founded: 2020" />
+          <outline text="Payment Distribution: true" />
+          <outline text="Payment Processor: InComm Payments (publicly confirmed for LA County gift card distribution)" />
+          <outline text="Payment Distribution Description: LA County distributes Amazon gift cards as stipend payments for youth workforce readiness and summer employment programs." />
+          <outline text="User ROI: High" />
+          <outline text="Program Type: Youth Stipends (Amazon Gift Cards)" />
+
+          <outline text="FHIR Mapping (Non-PII)">
+            <outline text="Patient.gender = gender" />
+            <outline text="Patient.extension[us-core-race] = race_ethnicity" />
+            <outline text="Observation.code = employment-status ; Observation.valueString = employment_status" />
+            <outline text="Observation.code = school-enrollment-status ; Observation.valueString = school_enrollment_status" />
+          </outline>
+
+        </outline>
+
+        <outline text="Chicago Public Schools Student Support Stipends">
+          <outline text="Address: 42 W Madison Street, Chicago, IL 60602, USA" />
+          <outline text="URL: https://www.cps.edu" />
+          <outline text="Founder: Chicago Board of Education" />
+          <outline text="Year Founded: 1837" />
+          <outline text="Payment Distribution: true" />
+          <outline text="Payment Processor: Tango Card (publicly confirmed for CPS gift card distribution)" />
+          <outline text="Payment Distribution Description: CPS distributes Amazon gift cards as income-equivalent stipends for hardship support, attendance improvement, and youth pilot programs." />
+          <outline text="User ROI: High" />
+          <outline text="Program Type: Student Stipends (Amazon Gift Cards)" />
+
+          <outline text="FHIR Mapping (Non-PII)">
+            <outline text="Patient.gender = gender" />
+            <outline text="Patient.extension[us-core-race] = race_ethnicity" />
+            <outline text="Observation.code = attendance-records ; Observation.valueInteger = attendance_records" />
+            <outline text="Observation.code = hardship-status ; Observation.valueString = hardship_status" />
+            <outline text="Observation.code = school-enrollment-status ; Observation.valueString = school_enrollment_status" />
+          </outline>
+
+        </outline>
+
+      </outline>
+
+    </outline>
+
+  </body>
+</opml>
+```
