@@ -2326,6 +2326,110 @@ These APIs and libraries allow engineers to automate SVN interactions:
 | 9 | late 19th century | Civic and workplace book groups | Emergent organized community and workplace reading circles with regular membership |
 | 10 | early 20th century | Neighborhood and formalized recreational book clubs | Modern recurring secular book clubs with constitutions or stable membership |
 
+## Book Club + Insurance Game
+```
+.plan
+Agile SCRUM Structure for Aerobiz‑Style Book Club Strategy Game
+Pre‑1955 Trust + Unincorporated Association Model
+Epics, User Stories, and Context-Based Bosses
+2026
+
+EPIC: Prologue – Parent Introduces Child to First Book
+  - As a Parent, I want to choose a simple, joyful first book so that my child feels excited about reading.
+  - As a Parent, I want to read the book aloud so that my child associates stories with comfort and connection.
+  - As a Child, I want to explore colorful pages so that I become curious about books.
+  - As a Parent, I want to repeat the reading ritual so that it becomes a shared tradition.
+  - As a Parent, I want to create a monthly reading challenge so that my child has a structured way to grow as a reader.
+  - As a Child, I want to complete the reading challenge so that I feel proud of my progress.
+  - As a Player, I want this moment to seed the idea of forming a book club so that the narrative origin feels personal and meaningful.
+  Boss: The Rulemaker — the moment when the parent and child formalize the first set of book club rules and the monthly reading challenge; if the rules become too rigid or ambitious, the club risks collapsing before it even begins.
+
+EPIC: Book Club Governance and Trust Structure
+  - As a Trustee, I want to manage shared assets so that printing, book purchases, and newsletter production can be funded.
+  - As a Chair, I want to run meetings and votes so that members can democratically choose books, manuscripts, and editorial policies.
+  - As a Secretary, I want to record decisions so that governance history is preserved.
+  - As a Member, I want to participate in votes so that I can influence club direction.
+  - As a Committee Member, I want to propose reading lists so that the club has structured monthly selections.
+  Boss: The Overbearing Trustee — collapses the club through unchecked authority and refusal to delegate.
+
+EPIC: Publishing Pipeline
+  - As a Publishing Committee Member, I want to review manuscripts so that I can recommend which works should be published.
+  - As a Trustee, I want to allocate printing funds so that approved manuscripts can be produced.
+  - As a Member, I want to submit manuscripts so that my work can be considered for publication.
+  - As a Newsletter Editor, I want to coordinate printing schedules so that monthly deadlines are met.
+  - As a Player, I want to compare publishing output with rival clubs so that I can compete for literary influence.
+  Boss: The Self-Crowned Author — insists every manuscript is perfect and bankrupts the club with vanity printing.
+
+EPIC: Monthly Newsletter and Review System
+  - As a Newsletter Editor, I want to collect reviews so that each issue contains member perspectives.
+  - As a Reading Committee Member, I want to assign books for review so that the newsletter has structured content.
+  - As a Member, I want to write reviews so that my opinions shape club reputation.
+  - As a Trustee, I want to fund newsletter printing so that distribution reaches all regions.
+  - As a Player, I want to track newsletter influence so that I can expand territory.
+  Boss: The Inflated Critic — publishes increasingly arrogant reviews until lawsuits and member revolt shut the newsletter down.
+
+EPIC: Rival Book Club Competition (Aerobiz-Style)
+  - As a Player, I want to view a regional map so that I can see rival club influence.
+  - As a Player, I want to publish strategically so that my club gains territory.
+  - As a Player, I want to monitor rival newsletters so that I can anticipate competitive moves.
+  - As a Player, I want to recruit members so that my club grows faster than rivals.
+  - As a Player, I want to respond to rival actions so that I can maintain dominance.
+  Boss: The Triumphant Rival — expands too aggressively, overextends resources, and collapses under its own ambition.
+
+EPIC: First Amendment and Libel-Risk Mechanics
+  - As a Newsletter Editor, I want to tag statements as opinion so that reviews are protected under the First Amendment.
+  - As a Player, I want to increase editorial integrity so that libel lawsuits are less likely.
+  - As a Player, I want to invest in fact-checking so that truth-based defenses reduce tort risk.
+  - As a Player, I want to use satire mode so that protected speech lowers lawsuit probability.
+  - As a Player, I want a legal-risk meter so that I can adjust tone before publishing.
+  - As a Player, I want First Amendment shields to activate so that rival lawsuits fail.
+  - As a Player, I want lawsuit events to appear so that I can manage legal consequences.
+  Boss: The Reckless Editor — prints bold claims without verification, triggering catastrophic legal defeat.
+
+EPIC: SNES/Genesis Interface and Controls
+  - As a Player, I want D-Pad-driven menus so that navigation feels like a 16-bit management sim.
+  - As a Player, I want A/B/X/Y or A/B/C controls so that actions match SNES/Genesis conventions.
+  - As a Player, I want a monthly summary screen so that I can review club performance.
+  - As a Player, I want pixel-based icons so that the UI matches retro aesthetics.
+  - As a Player, I want contextual pop-ups so that decisions feel like Aerobiz.
+  Boss: The UI Purist — refuses to adapt interface complexity, causing players to abandon the club due to unusable controls.
+
+EPIC: Combined Trust + Association Simulation
+  - As a Player, I want the trust to manage assets so that financial decisions follow historical rules.
+  - As a Player, I want the association to manage people so that governance feels authentic.
+  - As a Player, I want trustee execution after votes so that decisions follow the hybrid structure.
+  - As a Player, I want members to influence culture so that club identity evolves.
+  - As a Player, I want trust-instrument clauses to modify gameplay so that legal structure matters.
+  Boss: The Structural Absolutist — enforces rigid rules without flexibility, causing procedural gridlock and collapse.
+
+EPIC: Reputation, Influence, and Territory Control
+  - As a Player, I want reputation to affect recruitment so that growth feels dynamic.
+  - As a Player, I want newsletter reach to affect territory so that publishing matters.
+  - As a Player, I want book sales to increase influence so that publishing strategy is rewarded.
+  - As a Player, I want rival clubs to challenge territory so that competition remains active.
+  - As a Player, I want influence reports so that I can plan expansion.
+  Boss: The Celebrated Icon — becomes complacent after achieving fame, loses territory through neglect, and falls from dominance.
+
+EPIC: Risk, Failure, and Recovery
+  - As a Player, I want libel lawsuits to reduce funds so that legal risk matters.
+  - As a Player, I want settlements to reduce reputation so that editorial choices have consequences.
+  - As a Player, I want bankruptcy to be a fail state so that financial management is critical.
+  - As a Player, I want member collapse to threaten the club so that morale matters.
+  - As a Player, I want recovery paths so that setbacks are playable.
+  Boss: The Invincible Treasurer — ignores warnings, overspends, and triggers total financial collapse.
+
+EPIC: Parent/Child Association Expansion via Schools and Families
+  - As a Player, I want to build a parent/child association so that the club can expand through family participation.
+  - As a Parent Member, I want to coordinate school reading activities so that children become engaged with the club’s books.
+  - As a Child Member, I want to participate in age-appropriate reading events so that I feel included in the club’s culture.
+  - As a Parent Member, I want to form relationships with other parents so that the club grows through social networks.
+  - As a Player, I want to use books as the shared denominator so that families across regions connect through reading.
+  - As a Player, I want school partnerships to increase territory influence so that expansion feels organic.
+  Boss: The Proud Organizer — expands too quickly through schools and families, loses cohesion, and causes the association to fracture under its own ambition.
+
+This is the plan.
+```
+
 ## Franchise
 
 | Example                          | Franchise Logic                                      | Autonomy                          | Ritual/Cartoon Model                           | Unincorporated Status                          |
