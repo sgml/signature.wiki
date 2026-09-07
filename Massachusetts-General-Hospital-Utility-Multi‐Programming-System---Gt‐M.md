@@ -1031,6 +1031,70 @@ Format remains ASCII‑only, deterministic, no h1 headers, no non‑ASCII, no po
 | InterSystems | Class reference generator (browser‑side documentation viewer) | `scripting`, `fetch`, `DOM access` — retrieve class metadata via REST and render documentation overlays directly in the IRIS portal. |
 | InterSystems | Data analyzer (browser‑side SQL metadata explorer) | `scripting`, `fetch`, `storage` — query SQL metadata endpoints, visualize table/column stats, and store analysis presets. |
 
+## Upskilling for Free
+```
+.plan
+
+EPIC: Government Research for Open-Source Redacted FHIR and HL7 Data
+  - As a Researcher, I want to identify government repositories so that I can locate redacted HL7 and FHIR examples.
+  - As a Researcher, I want to use federal health IT portals so that I can gather open-source interoperability test data.
+  - As a Researcher, I want to access synthetic patient datasets so that I can safely train models without PHI.
+  - As a Researcher, I want to incorporate global COVID-19 studies so that I can leverage internationally published, government-owned datasets containing redacted clinical structures.
+  - As a Researcher, I want to use global COVID-19 case, hospitalization, and surveillance datasets so that the model learns international variation in HL7 and FHIR reporting.
+  - As a Researcher, I want to explore international government datasets so that I can incorporate global interoperability patterns.
+  - As a Researcher, I want to validate dataset provenance so that only legally safe, government-owned data enters the training pipeline.
+  - As a Researcher, I want to categorize datasets by HL7v2, FHIR R4, and cross-border standards so that training is structured and domain-specific.
+  - As a Researcher, I want to integrate global synthetic datasets so that the model learns international variation in message formats.
+  Boss: The Data Sovereign — assumes all government data is interchangeable, mixes incompatible global standards, and destabilizes the entire training corpus through overconfidence.
+
+EPIC: covid-19 open source data in csv format
+  - As a Researcher, I want to locate government-owned COVID-19 datasets in CSV format so that I can use structured, machine-readable data for model training.
+  - As a Researcher, I want to ingest redacted case, hospitalization, and surveillance CSVs so that the model learns safe, PHI-free clinical patterns.
+  - As a Researcher, I want to combine CSV datasets with synthetic COVID-19 data so that training covers edge cases and rare clinical scenarios.
+  - As a Researcher, I want to map CSV fields to HL7v2 and FHIR structures so that the model can generate interoperability-ready transformations.
+  - As a Researcher, I want to validate CSV provenance so that only government-owned, open-source datasets enter the pipeline.
+  Boss: The CSV Purist — relies solely on CSV formats, ignores schema evolution, and causes downstream interoperability failures through rigid assumptions.
+
+EPIC: LLM Training on InterSystems IRIS for Health
+  - As a Developer, I want to ingest HL7v2 examples so the model can generate transformations.
+  - As a Developer, I want to ingest FHIR schemas so the model can reason about resource structures.
+  - As a Developer, I want to ingest ObjectScript examples so the model can generate correct IRIS code.
+  - As an Architect, I want to ingest production configuration examples so the model can propose routing logic.
+  - As an Engineer, I want to ingest SDA structures so the model can map legacy data to modern formats.
+  Boss: The Clinical Over-Engineer — assumes IRIS for Health can be modeled without schema discipline, causing the LLM to hallucinate clinical structures and break interoperability.
+
+EPIC: LLM Training on InterSystems HealthShare
+  - As an HIE Engineer, I want to ingest MPI merge examples so the model can reason about identity resolution.
+  - As an Architect, I want to ingest consent rule examples so the model can generate compliant logic.
+  - As a Developer, I want to ingest edge-gateway routing examples so the model can propose exchange flows.
+  - As an Analyst, I want to ingest clinical viewer assembly examples so the model can generate aggregation logic.
+  Boss: The HIE Monarch — centralizes all authority, ignores consent boundaries, and collapses the exchange network through overconfidence in global control.
+
+EPIC: LLM Training on InterSystems Caché
+  - As a Developer, I want to ingest global structures so the model can reason about hierarchical storage.
+  - As an Engineer, I want to ingest ObjectScript examples so the model can generate legacy-compatible code.
+  - As an Integrator, I want to ingest CSP page examples so the model can generate UI logic.
+  - As a Maintainer, I want to ingest migration patterns so the model can propose modernization steps.
+  Boss: The Global Emperor — assumes every global can be expanded infinitely, causing catastrophic performance collapse and structural corruption.
+
+EPIC: Cross-Platform LLM Training (IRIS + HealthShare + Caché)
+  - As an Architect, I want unified training so the model can reason across all InterSystems platforms.
+  - As a Developer, I want shared ObjectScript patterns so the model can generate code for any subsystem.
+  - As an Engineer, I want unified HL7/FHIR/HIE logic so the model can propose end-to-end flows.
+  - As a Maintainer, I want legacy-to-modern migration reasoning so the model can bridge Caché to IRIS.
+  Boss: The InterSystems Arch-Overseer — believes all platforms behave identically, causing the LLM to misapply logic and break multi-system interoperability.
+
+EPIC: researching ingesting sources via the mediawiki rest api on rosettacode.org
+  - As a Researcher, I want to query the MediaWiki REST API so that I can ingest open-source programming examples from RosettaCode.org.
+  - As a Researcher, I want to extract redacted, public-domain code samples so that the model can learn multi-language algorithm patterns safely.
+  - As a Researcher, I want to normalize MediaWiki JSON responses so that ingestion pipelines remain consistent.
+  - As a Researcher, I want to map RosettaCode tasks to HL7, FHIR, and InterSystems transformation logic so that the model learns cross-domain reasoning.
+  - As a Researcher, I want to validate that all RosettaCode content is open and safe for training so that no proprietary material enters the corpus.
+  Boss: The Wiki Harvester — over-ingests unrelated MediaWiki content, pollutes the dataset, and destabilizes training through uncontrolled expansion.
+
+This is the plan.
+```
+
 ## ObjectScript XML, JSON, RDF Serializations
 ```
 .plan
