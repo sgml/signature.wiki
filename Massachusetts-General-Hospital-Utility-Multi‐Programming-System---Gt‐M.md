@@ -1031,6 +1031,182 @@ Format remains ASCII‑only, deterministic, no h1 headers, no non‑ASCII, no po
 | InterSystems | Class reference generator (browser‑side documentation viewer) | `scripting`, `fetch`, `DOM access` — retrieve class metadata via REST and render documentation overlays directly in the IRIS portal. |
 | InterSystems | Data analyzer (browser‑side SQL metadata explorer) | `scripting`, `fetch`, `storage` — query SQL metadata endpoints, visualize table/column stats, and store analysis presets. |
 
+## ObjectScript XML, JSON, RDF Serializations
+```
+.plan
+ObjectScript Static Data Layer
+Metadata Only, Built‑ins Only, OS Env Vars with Non‑Null Defaults
+2026
+
+Ask how the static ObjectScript data layer defines structure when the only persistent metadata is the global name and its subscript pattern. (MUMPS | ^$DEVICE | OBJECTSCRIPT | ^$DEVICE | GT.M | ^$DEVICE | ENV | PATH)
+
+Examine how a global name forms the root of a metadata space, where each subscript position defines a structural dimension. (MUMPS | ^$EC | OBJECTSCRIPT | ^$EC | GT.M | ^$EC | ENV | HOME)
+
+Consider how metadata describes the path shape of a global by inspecting the built‑in global that holds the current job number. (MUMPS | ^$JOB | OBJECTSCRIPT | ^$JOB | GT.M | ^$JOB | ENV | SHELL)
+
+Ask how metadata defines subscript ordering rules by referencing the built‑in global that stores the current principal device. (MUMPS | ^$PRINCIPAL | OBJECTSCRIPT | ^$PRINCIPAL | GT.M | ^$PRINCIPAL | ENV | LANG)
+
+Examine how metadata defines extent boundaries by using the built‑in global that records the current stack level. (MUMPS | ^$STACK | OBJECTSCRIPT | ^$STACK | GT.M | ^$STACK | ENV | TERM)
+
+Consider how metadata defines multi‑dimensional structures through the built‑in global that stores the current system error information. (MUMPS | ^$ZS | OBJECTSCRIPT | ^$ZS | GT.M | ^$ZS | ENV | TZ)
+
+Ask how metadata represents composite keys through multi‑subscript paths. (MUMPS | ^$USER | OBJECTSCRIPT | ^$USER | GT.M | ^$USER | ENV | PATH)
+
+Examine how metadata encodes implicit relationships through matching subscript shapes across globals. (MUMPS | ^$IO | OBJECTSCRIPT | ^$IO | GT.M | ^$IO | ENV | HOME)
+
+Consider how metadata defines traversal order through the lexical or numeric nature of subscripts. (MUMPS | ^$PRI | OBJECTSCRIPT | ^$PRI | GT.M | ^$PRI | ENV | SHELL)
+
+Ask how metadata defines sparse structures by describing possible subscript positions without requiring node existence. (MUMPS | ^$MODE | OBJECTSCRIPT | ^$MODE | GT.M | ^$MODE | ENV | LANG)
+
+Examine how metadata defines arrays through sequential numeric subscript conventions. (MUMPS | ^$ENV("NAME") | OBJECTSCRIPT | ^$ENV("NAME") | GT.M | ^$ENV("NAME") | ENV | TERM)
+
+Consider how metadata defines maps through arbitrary subscript keys. (MUMPS | ^$PARAM("X") | OBJECTSCRIPT | ^$PARAM("X") | GT.M | ^$PARAM("X") | ENV | TZ)
+
+Ask how metadata defines records through fixed subscript sets under a common root. (MUMPS | ^$SYSTEM("CFG") | OBJECTSCRIPT | ^$SYSTEM("CFG") | GT.M | ^$SYSTEM("CFG") | ENV | PATH)
+
+Examine how metadata defines nested records through deeper hierarchical subscript paths. (MUMPS | ^$ZLANG("LOCALE") | OBJECTSCRIPT | ^$ZLANG("LOCALE") | GT.M | ^$ZLANG("LOCALE") | ENV | HOME)
+
+Consider how metadata defines storage patterns through global naming and subscript arrangement. (MUMPS | ^$ZDEV("CHAR") | OBJECTSCRIPT | ^$ZDEV("CHAR") | GT.M | ^$ZDEV("CHAR") | ENV | SHELL)
+
+Ask how metadata defines literal domains through naming conventions rather than stored values. (MUMPS | ^$ZV | OBJECTSCRIPT | ^$ZV | GT.M | ^$ZV | ENV | LANG)
+
+Examine how metadata defines identity structures through designated subscript positions. (MUMPS | ^$PID | OBJECTSCRIPT | ^$PID | GT.M | ^$PID | ENV | TERM)
+
+Consider how metadata defines structural conventions through global names, subscript orders, and hierarchical patterns. (MUMPS | ^$NAMESPACE | OBJECTSCRIPT | ^$NAMESPACE | GT.M | ^$NAMESPACE | ENV | TZ)
+
+[Footnote: Option B Language-Level Differences with GT.M/YottaDB Extensions]
+
+MUMPS                | ObjectScript                     | GT.M/YottaDB
+-------------------- | -------------------------------- | ------------------------------
+$ECODE               | $ECODE                           | $ECODE
+$DEVICE              | $DEVICE                          | $DEVICE
+$JOB                 | $JOB                             | $JOB
+$IO                  | $IO                              | $IO
+$PRINCIPAL           | $PRINCIPAL                       | $PRINCIPAL
+$STACK               | $STACK                           | $STACK
+$SYSTEM              | $SYSTEM                          | $SYSTEM
+$ZV                  | $ZVERSION                        | $ZV
+$ZDATE               | $ZDATE                           | $ZDATE
+$ZTIME               | $ZTIME                           | $ZTIME
+$ZLANG               | $ZLANG                           | $ZLANG
+$ZTRNLNM             | $SYSTEM.Util.GetEnviron()        | $ZTRNLNM
+$ZMODE               | $ZMODE                           | $ZMODE
+$ZPID                | $ZPID                            | $ZPID
+$ZLEVEL              | $ZLEVEL                          | $ZLEVEL
+$ZEOF                | $ZEOF                            | $ZEOF
+$ZERROR              | $ZERROR                          | $ZERROR
+$ZPOS                | $ZPOS                            | $ZPOS
+$ZQUIT               | $ZQUIT                           | $ZQUIT
+$ZROUTINES           | $ZROUTINES                       | $ZROUTINES
+$ZSTATUS             | $ZSTATUS                         | $ZSTATUS
+$ZSTEP               | $ZSTEP                           | $ZSTEP
+$ZTIMEZONE           | $ZTIMEZONE                       | $ZTIMEZONE
+$ZVERSION            | $ZVERSION                        | $ZVERSION
+
+Intrinsic Functions  | Intrinsic Functions              | Intrinsic Functions
+$ASCII               | $ASCII                           | $ASCII
+$CHAR                | $CHAR                            | $CHAR
+$DATA                | $DATA                            | $DATA
+$EXTRACT             | $EXTRACT                         | $EXTRACT
+$FIND                | $FIND                            | $FIND
+$GET                 | $GET                             | $GET
+$JUSTIFY             | $JUSTIFY                         | $JUSTIFY
+$LENGTH              | $LENGTH                          | $LENGTH
+$ORDER               | $ORDER                           | $ORDER
+$PIECE               | $PIECE                           | $PIECE
+$QLENGTH             | $QLENGTH                         | $QLENGTH
+$QSUBSCRIPT          | $QSUBSCRIPT                      | $QSUBSCRIPT
+$REVERSE             | $REVERSE                         | $REVERSE
+$SELECT              | $SELECT                          | $SELECT
+$TRANSLATE           | $TRANSLATE                       | $TRANSLATE
+$VIEW                | $VIEW                            | $VIEW
+
+GT.M/YottaDB Extensions
+-----------------------
+$ZPARSE              | n/a                              | $ZPARSE
+$ZSEARCH             | n/a                              | $ZSEARCH
+$ZSIG                | n/a                              | $ZSIG
+$ZSYSLOG             | n/a                              | $ZSYSLOG
+$ZUT                 | n/a                              | $ZUT
+$ZHEX                | n/a                              | $ZHEX
+$ZSTR                | n/a                              | $ZSTR
+$ZSUB                | n/a                              | $ZSUB
+$ZC                  | n/a                              | $ZC
+$ZB                  | n/a                              | $ZB
+$ZD                  | n/a                              | $ZD
+$ZL                  | n/a                              | $ZL
+$ZP                  | n/a                              | $ZP
+$ZQ                  | n/a                              | $ZQ
+
+[Footer: Why ObjectScript XML and FHIR XML Give an XSLT Developer an Advantage]
+
+ObjectScript XML and FHIR XML give an XSLT developer a structural advantage because both formats
+are tree‑first, schema‑aware, and transformation‑centric:
+
+1. Both formats are hierarchical and deterministic.
+2. Both formats map directly to XPath navigation.
+3. Both formats separate metadata from data.
+4. Both formats use stable, predictable element names.
+5. Both formats rely on canonical paths.
+6. Both formats are designed for declarative transformation pipelines.
+7. Both formats align with XSLT’s strengths: pattern matching, template dispatch, and structural rewriting.
+
+An XSLT developer already thinks in trees, paths, templates, and declarative rules — exactly the
+mental model required to manipulate ObjectScript XML and FHIR XML.
+
+[Example: ObjectScript XML for a Native Tree]
+
+<ObjectScript>
+  <Global name="$SYSTEM">
+    <Node name="CFG"/>
+    <Node name="ENV"/>
+  </Global>
+</ObjectScript>
+
+[Example: “Hello World” FHIR XML (Minimal Patient Resource)]
+
+<Patient xmlns="http://hl7.org/fhir">
+  <id value="hello-world"/>
+  <active value="true"/>
+</Patient>
+
+[FHIR Serialization Decision Tree]
+
+Start →
+  |
+  |-- Do you need strict schema validation? →
+  |       Use FHIR XML
+  |       Example:
+  |       <Patient xmlns="http://hl7.org/fhir">
+  |         <id value="hello-world"/>
+  |       </Patient>
+  |
+  |-- Do you need REST API performance or mobile/web compatibility? →
+  |       Use FHIR JSON
+  |       Example:
+  |       {
+  |         "resourceType": "Patient",
+  |         "id": "hello-world"
+  |       }
+  |
+  |-- Do you need bulk export, streaming, or analytics pipelines? →
+  |       Use FHIR NDJSON
+  |       Example:
+  |       {"resourceType":"Patient","id":"hello-world"}
+  |
+  |-- Do you need semantic reasoning or graph queries? →
+  |       Use FHIR RDF/Turtle
+  |       Example:
+  |       @prefix fhir: <http://hl7.org/fhir/> .
+  |       <#hello-world> a fhir:Patient ;
+  |         fhir:id [ fhir:value "hello-world" ] .
+  |
+  |-- Do you need canonical transformation or XSLT workflows? →
+          Use FHIR XML
+
+This is the plan.
+```
+
 ## Consulting Firms
 * https://henryelliott.com/m-mumps/
 * https://www.4wtech.com/intersystems-programming
