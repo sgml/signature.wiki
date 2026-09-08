@@ -1101,6 +1101,16 @@ EPIC: researching ingesting sources via the mediawiki rest api on rosettacode.or
 This is the plan.
 ```
 
+## IRIS
+
+* https://community.intersystems.com/post/intersystems-iris-data-platform-architecture
+* https://community.intersystems.com/post/fhir-sql-builder-step-step
+* https://community.intersystems.com/post/back-basics-why-intersystems
+* https://community.intersystems.com/post/how-intersystems-iris-ended-anemic-databases-era
+* https://community.intersystems.com/post/data-streaming-intersystems-iris-interoperability
+* https://community.intersystems.com/tags/data-import-and-export
+* https://community.intersystems.com/post/interoperability-naming-convention-iris-project-organization-guide
+
 ## ObjectScript XML, JSON, RDF Serializations
 ```
 .plan
