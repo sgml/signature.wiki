@@ -10,6 +10,107 @@
 ## GMail
 * [Storage of large email attachments](https://one.google.com/u/1/storage/management/gmail/large)
 
+## Google Voice
+```
+.plan
+
+# Messaging API Structure
+The messaging subsystem is hierarchical. Threads contain messages. Messages contain attachments.
+Voicemail is parallel but not nested.
+
+# Request Arguments
+threads.list:
+  args:
+    - pageToken (optional)
+    - pageSize  (optional)
+    - includeArchived (optional)
+
+messages.list:
+  args:
+    - threadId (required)
+    - pageToken (optional)
+    - pageSize  (optional)
+    - includeDeleted (optional)
+    - includeArchived (optional)
+
+attachments.list:
+  args:
+    - messageId (required)
+    - pageToken (optional)
+    - pageSize  (optional)
+
+voicemail.list:
+  args:
+    - pageToken (optional)
+    - pageSize  (optional)
+    - includeArchived (optional)
+
+# Security Options
+All list methods accept one of the following authentication modes:
+
+  OAuth:
+    - Google OAuth2 bearer token
+    - Standard for browser, mobile, and server-side flows
+
+  Cookie:
+    - Authenticated Google session cookie
+    - Used by the Voice web client
+    - Includes anti-CSRF token
+
+  API Key:
+    - Only valid for server-to-server or internal Voice endpoints
+    - Cannot access user-specific private data without OAuth
+    - Typically restricted or unavailable for messaging endpoints
+
+# Hierarchy Summary with Request Args and Security
+threads.list(pageToken, pageSize, includeArchived) [OAuth | cookie | api key]
+  -> messages.list(threadId, pageToken, pageSize, includeDeleted, includeArchived) [OAuth | cookie | api key]
+       -> attachments.list(messageId, pageToken, pageSize) [OAuth | cookie | api key]
+voicemail.list(pageToken, pageSize, includeArchived) [OAuth | cookie | api key]  (parallel, not nested)
+
+# Payload Summary
+threads.list: thread metadata, participants, snippet, unread counts.
+messages.list: message bodies, timestamps, media references.
+attachments.list: MMS media metadata, download URLs.
+voicemail.list: voicemail metadata, transcription, audio URLs.
+
+# Error Codes Summary
+400 BAD_REQUEST
+  - missing required argument
+  - invalid pageToken
+  - unsupported query parameter
+
+401 UNAUTHORIZED
+  - missing or invalid OAuth token
+  - expired session cookie
+  - invalid API key
+
+403 FORBIDDEN
+  - insufficient permissions
+  - blocked thread or restricted resource
+
+404 NOT_FOUND
+  - threadId, messageId, or attachmentId not found
+
+409 CONFLICT
+  - concurrent modification
+  - inconsistent revision state
+
+429 TOO_MANY_REQUESTS
+  - rate limit exceeded
+
+500 INTERNAL_SERVER_ERROR
+  - backend failure
+  - storage or indexing error
+
+503 SERVICE_UNAVAILABLE
+  - temporary outage
+  - backend maintenance
+
+.end
+```
+
+
 ## Admin SDK
 ```
 import os
