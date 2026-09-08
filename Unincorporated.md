@@ -2964,6 +2964,76 @@ Risk management begins at launch and continues throughout operation.
 ### Conclusion
 This plan uses a proven model. The club becomes a social group through discussion and connection. It becomes a tastemaker through selection and interpretation. Free venue access, free digital platforms, free marketing channels, and IFTTT automation create a structure that is efficient, scalable, and culturally influential.
 
+## Bookclub Newsletter
+
+```
+.plan
+BookclubNewsletter
+  Purpose
+    Provide free literary commentary, reading guides, and curated facts.
+    Maintain a noncommercial structure.
+    Preserve hobby classification by avoiding service triggers.
+
+  ContentModel
+    FreeNewsletter
+      Publish reading notes, book facts, and editorial opinions.
+      No paid tiers.
+      No sponsorships.
+      No deliverable obligations.
+      No service exchange.
+
+    AmazonWishlistLink
+      Provide optional wishlist link for readers.
+      Gifts treated as personal gifts.
+      No compensation.
+      No quid pro quo.
+      No business classification.
+
+  TaxModel
+    HobbyActivity
+      Free newsletter content is not a service.
+      Voluntary wishlist gifts are non-taxable.
+      No income reporting for wishlist gifts.
+      No self-employment tax.
+      No Schedule C.
+
+    ServiceTriggers
+      Avoid sponsorships.
+      Avoid paid access.
+      Avoid paid perks.
+      Avoid custom research.
+      Avoid statements implying payment supports newsletter operations.
+
+  OperationalRules
+    Maintain free distribution.
+    Maintain editorial independence.
+    Maintain separation between content and wishlist.
+    Maintain no deliverable promises.
+    Maintain no paid benefits.
+
+  RiskControls
+    If any paid feature is introduced, reclassify as business.
+    If any sponsor is accepted, reclassify as advertising service.
+    If wishlist items are used as business tools, classify as assets.
+
+  OutputCadence
+    Weekly or monthly reading notes.
+    Bookclub discussion prompts.
+    Literary analysis.
+    No paid deliverables.
+
+  ReaderInteraction
+    Readers may send wishlist gifts voluntarily.
+    Readers receive no perks for gifts.
+    Readers receive no exclusive content.
+
+  ComplianceNotes
+    Hobby classification maintained.
+    Wishlist gifts treated as personal gifts.
+    No taxable income generated.
+    No business entity required.
+```
+
 ## Trust Municipal Bonds
 ```
 .plan
