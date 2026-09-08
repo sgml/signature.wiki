@@ -962,6 +962,9 @@ sounder:
 2. **[ClassicCultFilms.net](http://classiccultfilms.net)**: A website that features articles, reviews, and lists of cult classic movies.
 3. **[CultClassicsArchive.org](http://cultclassicsarchive.org)**: An archive of information and resources related to cult classic films.
 
+### Album Reviews
+1. https://soulinstereo.com/category/album-reviews/
+
 ## ...
 * https://www.gunviolencearchive.org/incident/3192542
 * https://www.gunviolencearchive.org/incident/3195125
