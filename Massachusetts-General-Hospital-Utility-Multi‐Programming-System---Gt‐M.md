@@ -286,6 +286,12 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 * iris logic runs through routines and class methods  
 * iris is used in health, finance, and logistics
 
+### Java Integration
+* https://community.intersystems.com/post/json-schema-applied-intersystems-iris
+
+### Python Integration
+* https://github.com/[intersystems-ib/json2class](https://github.com/intersystems-ib/json2class)
+
 ### S-Expressions
 
 * s expressions use nested lists  
