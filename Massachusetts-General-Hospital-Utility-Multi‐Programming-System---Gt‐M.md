@@ -1110,6 +1110,12 @@ This is the plan.
 * https://community.intersystems.com/post/data-streaming-intersystems-iris-interoperability
 * https://community.intersystems.com/tags/data-import-and-export
 * https://community.intersystems.com/post/interoperability-naming-convention-iris-project-organization-guide
+* https://community.intersystems.com/post/art-mapping-globals-classes-1-3
+* https://www.intersystems.com/sa/resources/intersystems-healthshare-interoperability-platform-for-healthcare-delivery-organizations/
+* https://community.intersystems.com/post/machine-learning-architecture-massive-data
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RERR_gen
+* https://community.intersystems.com/post/fraud-management-intersystems-iris
+
 
 ## ObjectScript XML, JSON, RDF Serializations
 ```
