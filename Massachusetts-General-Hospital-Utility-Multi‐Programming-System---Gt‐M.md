@@ -1293,6 +1293,24 @@ Start →
 This is the plan.
 ```
 
+## Synchronous 
+
+| Feature Category | InterSystems IRIS | WorldQuine |
+|------------------|------------------|------------|
+| Storage Engine | globals (hierarchical, transactional) | The tiddler itself (text) |
+| Replication | journal shipping | Copying the tiddler |
+| Replay | deterministic journal replay | Reading the tiddler |
+| Durability | synchronous commit with backup acknowledgment | When a device writes something down, it also shares that same thing with a friend device. The write counts only after both the device and its friend have saved it. |
+| Failover | automatic, arbiter‑protected | Copying the tiddler to another device |
+| Data Model | SQL + objects + globals + JSON | Only the tiddler |
+| Cluster Definition | Nodes running IRIS mirror | Devices containing the tiddler |
+| Consistency | ACID, deterministic | Self‑consistent by definition |
+| Complexity Resolution | Multi‑model engine | Quine (the only complex thing) |
+| Schema | Explicit relational + NoSQL | None beyond the log table |
+| Operational Model | Engine-driven | Text-driven |
+| Node Identity | IRIS instance | Any device containing the tiddler |
+| System Description | External documentation | The tiddler itself |
+
 ## Consulting Firms
 * https://henryelliott.com/m-mumps/
 * https://www.4wtech.com/intersystems-programming
