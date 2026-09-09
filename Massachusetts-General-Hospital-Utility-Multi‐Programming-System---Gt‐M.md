@@ -278,6 +278,12 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 * chronicles flow is shown through item definitions and rule driven workflows  
 * chronicles is used for clinical, billing, and operational data
 
+### EPIC
+* https://www.scribd.com/document/901853935/EPIC-EHR-System-Architecture-Tutorial
+
+### VISTA
+* https://www.oit.va.gov/Services/TRM/ToolPage.aspx?tid=6450
+
 ### Iris
 
 * iris uses globals for persistent storage  
@@ -286,11 +292,18 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 * iris logic runs through routines and class methods  
 * iris is used in health, finance, and logistics
 
+#### Plugins
+* https://openexchange.intersystems.com/package/[docbook-markdown-extension](https://openexchange.intersystems.com/package/docbook-markdown-extension)
+* https://openexchange.intersystems.com/package/IRIS-WHIZ---HL7v2-Browser-Extension-1
+* https://github.com/intersystems/git-source-control
+* https://intersystems-community.github.io/webterminal/
+
 ### Java Integration
 * https://community.intersystems.com/post/json-schema-applied-intersystems-iris
 
 ### Python Integration
 * https://github.com/[intersystems-ib/json2class](https://github.com/intersystems-ib/json2class)
+* https://www.reddit.com/r/intersystems/comments/1w6in09/embedded_python_vs_objectscript_for_xml_parsing/
 
 ### S-Expressions
 
