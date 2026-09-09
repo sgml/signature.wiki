@@ -410,6 +410,271 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 ## Tutorials
 * https://www.cs.uni.edu/~okane/source/MUMPS-MDH/[MumpsTutorial.pdf](https://www.cs.uni.edu/~okane/source/MUMPS-MDH/MumpsTutorial.pdf)
 
+## Postgres Mapping
+```text
+.plan
+section: five_axis_capability_matrix_lossless
+
+technology: GT.M
+  link: https://sourceforge.net/projects/fis-gtm/
+  postgresql_shared_functionality:
+    - block_size_optimization
+    - wal_style_journaling
+    - streaming_replication_topology
+    - trigger_execution_semantics
+    - performance_instrumentation_metrics
+  xmpp_shared_functionality:
+    - none
+  icu_shared_functionality:
+    - none
+  oasis_shared_functionality:
+    - none
+  ietf_rfc_shared_functionality:
+    - none
+
+technology: FileMan
+  link: https://github.com/topics/fileman
+  postgresql_shared_functionality:
+    - system_catalog_like_data_dictionary
+    - computed_generated_column_semantics
+    - trigger_execution_semantics
+  xmpp_shared_functionality:
+    - none
+  icu_shared_functionality:
+    - none
+  oasis_shared_functionality:
+    - none
+  ietf_rfc_shared_functionality:
+    - none
+
+technology: InterSystems_Cache
+  link: https://github.com/topics/intersystems-cache
+  postgresql_shared_functionality:
+    - cost_based_query_optimizer
+    - bitmap_index_support
+    - heap_and_toast_like_storage_mapping
+    - lock_manager_behavior
+    - transaction_isolation_levels
+  xmpp_shared_functionality:
+    - none
+  icu_shared_functionality:
+    - none
+  oasis_shared_functionality:
+    - none
+  ietf_rfc_shared_functionality:
+    - none
+
+technology: InterSystems_IRIS
+  link: https://github.com/topics/intersystems-iris
+  postgresql_shared_functionality:
+    - cost_based_query_optimizer
+    - parallel_query_plans
+    - sharding_partitioning_semantics
+    - containerized_deployment_patterns
+  xmpp_shared_functionality:
+    - message_routing
+    - message_queueing
+    - stanza_like_request_response_patterns
+  icu_shared_functionality:
+    - none
+  oasis_shared_functionality:
+    - soa_orchestration_patterns
+    - ws_star_style_message_routing
+  ietf_rfc_shared_functionality:
+    - none
+
+technology: MUMPS
+  link: https://github.com/topics/mumps
+  postgresql_shared_functionality:
+    - hierarchical_jsonb_like_structures
+    - lock_hierarchy
+    - deadlock_detection_semantics
+  xmpp_shared_functionality:
+    - none
+  icu_shared_functionality:
+    - none
+  oasis_shared_functionality:
+    - none
+  ietf_rfc_shared_functionality:
+    - none
+
+technology: VistA
+  link: https://github.com/topics/vista
+  postgresql_shared_functionality:
+    - system_catalog_overlay_behavior
+  xmpp_shared_functionality:
+    - stanza_like_request_response_patterns
+    - event_driven_messaging
+    - queued_message_routing
+  icu_shared_functionality:
+    - none
+  oasis_shared_functionality:
+    - ws_rpc_style_request_response
+    - amqp_like_message_queueing
+  ietf_rfc_shared_functionality:
+    - rfc_864_character_generator_protocol_framing
+
+section: postgresql_core_datatype_mappings
+
+technology: GT.M
+  link: https://sourceforge.net/projects/fis-gtm/
+  datatype_mappings:
+    boolean: global_node_truth_value
+    smallint: numeric_string_scalar
+    integer: numeric_string_scalar
+    bigint: numeric_string_scalar
+    numeric: numeric_string_scalar
+    real: numeric_string_scalar
+    double_precision: numeric_string_scalar
+    money: numeric_string_scalar
+    char: m_string
+    varchar: m_string
+    text: m_string
+    bytea: m_string_binary_safe
+    date: m_string_date_format
+    time: m_string_time_format
+    timestamp: m_string_timestamp_format
+    timestamptz: m_string_timestamp_format
+    interval: m_string_interval_representation
+    uuid: m_string
+    json: m_string
+    jsonb: m_string
+    xml: m_string
+    array: multi_subscript_global
+
+technology: FileMan
+  link: https://github.com/topics/fileman
+  datatype_mappings:
+    boolean: set_of_codes
+    smallint: numeric_field
+    integer: numeric_field
+    bigint: numeric_field
+    numeric: numeric_field
+    real: numeric_field
+    double_precision: numeric_field
+    money: dollar_amount_field
+    char: free_text_field
+    varchar: free_text_field
+    text: word_processing_field
+    bytea: word_processing_field
+    date: date_field
+    time: time_field
+    timestamp: date_time_field
+    timestamptz: date_time_field
+    interval: computed_field_expression
+    uuid: free_text_field
+    json: word_processing_field
+    jsonb: word_processing_field
+    xml: word_processing_field
+    array: multiple_field
+
+technology: InterSystems_Cache
+  link: https://github.com/topics/intersystems-cache
+  datatype_mappings:
+    boolean: %Boolean
+    smallint: %SmallInt
+    integer: %Integer
+    bigint: %BigInt
+    numeric: %Numeric
+    real: %Float
+    double_precision: %Double
+    money: %Currency
+    char: %String
+    varchar: %String
+    text: %String(MAX)
+    bytea: %Binary
+    date: %Date
+    time: %Time
+    timestamp: %TimeStamp
+    timestamptz: %TimeStamp
+    interval: %TimeStampInterval
+    uuid: %UUID
+    json: %DynamicObject
+    jsonb: %DynamicObject
+    xml: %XML.Text
+    array: %List
+
+technology: InterSystems_IRIS
+  link: https://github.com/topics/intersystems-iris
+  datatype_mappings:
+    boolean: %Boolean
+    smallint: %SmallInt
+    integer: %Integer
+    bigint: %BigInt
+    numeric: %Numeric
+    real: %Float
+    double_precision: %Double
+    money: %Currency
+    char: %String
+    varchar: %String
+    text: %String(MAX)
+    bytea: %Binary
+    date: %Date
+    time: %Time
+    timestamp: %TimeStamp
+    timestamptz: %TimeStamp
+    interval: %TimeStampInterval
+    uuid: %UUID
+    json: %DynamicObject
+    jsonb: %DynamicObject
+    xml: %XML.Text
+    array: %List
+
+technology: MUMPS
+  link: https://github.com/topics/mumps
+  datatype_mappings:
+    boolean: truthy_string
+    smallint: numeric_string
+    integer: numeric_string
+    bigint: numeric_string
+    numeric: numeric_string
+    real: numeric_string
+    double_precision: numeric_string
+    money: numeric_string
+    char: m_string
+    varchar: m_string
+    text: m_string
+    bytea: m_string_binary_safe
+    date: m_string_date_format
+    time: m_string_time_format
+    timestamp: m_string_timestamp_format
+    timestamptz: m_string_timestamp_format
+    interval: m_string_interval_representation
+    uuid: m_string
+    json: m_string
+    jsonb: m_string
+    xml: m_string
+    array: multi_subscript_global
+
+technology: VistA
+  link: https://github.com/topics/vista
+  datatype_mappings:
+    boolean: set_of_codes
+    smallint: numeric_field
+    integer: numeric_field
+    bigint: numeric_field
+    numeric: numeric_field
+    real: numeric_field
+    double_precision: numeric_field
+    money: dollar_amount_field
+    char: free_text_field
+    varchar: free_text_field
+    text: word_processing_field
+    bytea: word_processing_field
+    date: date_field
+    time: time_field
+    timestamp: date_time_field
+    timestamptz: date_time_field
+    interval: computed_field_expression
+    uuid: free_text_field
+    json: word_processing_field
+    jsonb: word_processing_field
+    xml: word_processing_field
+    array: multiple_field
+
+.end
+```
+
 ## Global Storage for GT.M Migration
 ```
 .plan
