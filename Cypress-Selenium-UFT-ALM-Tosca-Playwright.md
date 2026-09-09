@@ -50,6 +50,98 @@ llm_impact_on_testing_tools:
     predictive_test_maintenance: "LLMs analyze test failures and suggest fixes, minimizing maintenance overhead."
 ```
 
+## Playwright Doc Gen from a Markdown Single Source of Truth
+```
+"""
+# Playwright UI Automation Prerequisites (Python)
+
+This script uses Playwright to:
+1. Open a GitHub Markdown file in the browser
+2. Click the "Raw" view
+3. Extract the Markdown text
+4. Paste it into Jira, Slack, and Google Docs
+5. Without using any APIs
+
+## Installation Steps
+
+### 1. Install Python 3.9+
+Ensure Python is installed:
+    python3 --version
+
+### 2. Create and activate a virtual environment
+    python3 -m venv venv
+    source venv/bin/activate   # macOS/Linux
+    venv\Scripts\activate      # Windows
+
+### 3. Install Playwright for Python
+    pip install playwright
+
+### 4. Install Playwright browser binaries
+    playwright install
+
+This installs:
+- Chromium
+- Firefox
+- WebKit
+
+### 5. Install clipboard helper
+    pip install pyperclip
+
+### 6. Optional: Run Playwright doctor
+    playwright doctor
+
+This verifies:
+- Browser availability
+- Permissions
+- Dependencies
+
+After these steps, the script below will run without APIs.
+"""
+
+from playwright.sync_api import sync_playwright
+import pyperclip
+
+GITHUB_MD_URL = "https://github.com/openai/skills/blob/main/skills/.curated/playwright/SKILL.md"
+
+with sync_playwright() as p:
+    browser = p.chromium.launch(headless=False)
+    context = browser.new_context()
+    page = context.new_page()
+
+    # --- 1. Load GitHub Markdown file ---
+    page.goto(GITHUB_MD_URL)
+    page.click("a[title='Raw']")  # click the Raw button
+
+    # Wait for raw markdown <pre> element
+    page.wait_for_selector("pre")
+
+    # Extract raw markdown text
+    markdown_text = page.locator("pre").inner_text()
+    pyperclip.copy(markdown_text)
+
+    # --- 2. Paste into Jira ---
+    page.goto("https://your-jira-url.com/secure/CreateIssue!default.jspa")
+    page.wait_for_selector("#summary")
+    page.fill("#summary", "Imported Markdown Documentation")
+    page.click("#description")
+    page.keyboard.press("Control+V")
+    page.click("#create-issue-submit")
+
+    # --- 3. Paste into Slack Web ---
+    page.goto("https://app.slack.com/client/your-workspace-id/your-channel-id")
+    page.wait_for_selector("div[role='textbox']")
+    page.click("div[role='textbox']")
+    page.keyboard.press("Control+V")
+    page.keyboard.press("Enter")
+
+    # --- 4. Paste into Google Docs ---
+    page.goto("https://docs.google.com/document/create")
+    page.wait_for_selector("canvas")  # Google Docs editor loads as a canvas
+    page.keyboard.press("Control+V")
+
+    browser.close()
+```
+
 ## Issues
 * https://github.com/cypress-io/cypress/issues/5577
 * https://github.com/cypress-io/cypress/issues/4062
