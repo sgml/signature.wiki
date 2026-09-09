@@ -918,6 +918,7 @@ footer:
 * https://www.linkedin.com/jobs/search/?f_WT=3&keywords=wikipedia
 
 ## Legacy Integration Specialist
+* https://www.gdit.com/careers/search/?q=legacy&page=1&filterLocation=Remote
 * iris cache healthshare it position remote -indeed -dice -linkedin -ziprecruiter
 * https://www.linkedin.com/search/results/content/?keywords=%23objectscript&origin=CLUSTER_EXPANSION
 * https://www.linkedin.com/jobs/search-results/?keywords=Intersystems%20cache%20jobs
