@@ -4053,3 +4053,145 @@ Public domain. Use freely.
 
 .end
 ```
+
+## FFBall Leagues
+
+```
+.plan
+version: 1.0
+title: Free Best-Ball Platforms and MFL Offseason Capabilities
+author: ettaews
+updated: 2026-09-09
+
+section: platforms.free_best_ball
+  item: sleeper
+    max_teams: 32
+    max_roster_size: 40
+    max_bench_size: 28
+    best_ball_modes: 1
+    custom_scoring_fields: 35
+    custom_roster_positions: 14
+    flex_types: 3
+    player_pools: 1
+    draft_formats: 2
+    lineup_slots: 10
+    scoring_weeks: 17
+    cost: 0
+
+  item: fantrax
+    max_teams: 96
+    max_roster_size: 100
+    max_bench_size: 60
+    best_ball_modes: 1
+    custom_scoring_fields: 200
+    custom_roster_positions: 30
+    flex_types: 8
+    player_pools: 3
+    draft_formats: 4
+    lineup_slots: 20
+    scoring_weeks: 17-21
+    cost: 0
+
+  item: mfl
+    max_teams: 32
+    max_roster_size: 90
+    max_bench_size: 70
+    best_ball_modes: 2
+    custom_scoring_fields: 300
+    custom_roster_positions: 40
+    flex_types: 10
+    player_pools: 2
+    draft_formats: 6
+    lineup_slots: 30
+    scoring_weeks: 17-21
+    cost: 0_offseason
+
+section: glossary
+  term: offseason
+    definition:
+      cost_window: 0
+      start: week17_scoring_finalized
+      end: july_1_rollover
+      duration_months: 6
+      features_available: all_configuration_and_management
+
+  term: mfl_best_ball_optimal_lineup
+    definition:
+      scoring_method: highest_scoring_eligible_players
+      evaluation_frequency: weekly
+      evaluation_cycles: 17-21
+      bench_evaluation: unlimited
+      replacement_rule: score_based
+      lineup_slots_supported: 30
+      roster_size_supported: 90
+
+  term: mfl_best_ball_weighted
+    definition:
+      scoring_method: weighted_score_aggregation
+      weight_types: topN_weighted,tiered_weights
+      weighted_slots: 0-30
+      bench_evaluation: unlimited
+      evaluation_frequency: weekly
+      roster_size_supported: 90
+      scoring_periods: 17-21
+
+section: mfl_offseason_activity
+  category: configuration
+    editable_settings: 450
+    scoring_fields: 300
+    roster_positions: 40
+    flex_types: 10
+    lineup_slots: 30
+    draft_formats: 6
+    player_pools: 2
+
+  category: roster_management
+    roster_moves: unlimited
+    commissioner_edits: unlimited
+    player_adds_drops: unlimited
+    trades: unlimited
+    contract_assignments: unlimited
+    franchise_renames: 1_per_team
+    franchise_transfers: 1_per_team
+
+  category: draft_preparation
+    draft_room_access: full
+    pre_draft_ranking_fields: 200
+    pre_draft_queue_size: unlimited
+    pre_draft_pick_trading: enabled
+    draft_timer_fields: 20
+
+  category: best_ball_configuration
+    modes_available: 2
+    evaluation_cycles: 17-21
+    weighted_slot_range: 0-30
+    bench_evaluation: unlimited
+    replacement_rules: 2
+
+  category: data_import_export
+    import_types: players,rosters,scoring_rules,league_settings
+    export_types: csv,html,xml
+    report_types: 50
+    historical_seasons: 30
+
+  category: automation
+    scheduled_jobs: lineup_validation,scoring_checks,roster_audits
+    commissioner_automation_fields: 40
+    email_templates: 20
+    custom_rule_triggers: unlimited
+
+  category: access
+    pages: all
+    reports: all
+    league_chat: full
+    mobile_access: full
+    api_access: full_optional
+
+  category: cost
+    offseason_cost: 0
+    in_season_cost_range: 69.95-89.95
+    offseason_duration_months: 6
+    rollover_date: july_1
+
+.end
+```
