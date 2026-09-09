@@ -1,3 +1,131 @@
+## Defictionalization
+```text
+ASCII DIAGRAM: "PIXEL PANIC: CARD CLASH"
+
+                           +----------------------------------+
+                           |     PIXEL PANIC: CARD CLASH      |
+                           +----------------------------------+
+
+                                      |
+                                      v
+
++---------------------------------------------------------------+
+|                         CARD DECK                             |
++---------------------------------------------------------------+
+|  SUITS:                                                       |
+|    [Platformer]  [RPG]  [Shooter]  [Stealth]                  |
+|                                                               |
+|  CARD TYPES:                                                  |
+|    - Number cards: 0–9 (per suit)                            |
+|    - Action cards: Skip, Reverse, Draw 2                     |
+|    - Special cards:                                          |
+|        * Glitch Swap                                         |
+|        * Lag Spike (Draw 4)                                  |
+|        * Patch Update (Wild)                                 |
+|        * Rage Quit                                           |
+|        * Inventory Overflow                                  |
++---------------------------------------------------------------+
+
+                                      |
+                                      v
+
++---------------------------------------------------------------+
+|                        PLAYER AREA                            |
++---------------------------------------------------------------+
+|  Each player has:                                             |
+|    - Character card (parody role)                             |
+|    - Hand of cards                                            |
+|    - Once-per-game power tracker                              |
++---------------------------------------------------------------+
+|  Parody Characters:                                           |
+|    - The Plumberoid                                           |
+|    - The Blue Hedgebeast                                      |
+|    - The Spacey Marine                                        |
+|    - The Tomb Raideress                                       |
+|    - The Electric Rodent                                      |
+|    - The Stealthy Spy                                         |
++---------------------------------------------------------------+
+
+                                      |
+                                      v
+
++---------------------------------------------------------------+
+|                        TABLE LAYOUT                           |
++---------------------------------------------------------------+
+|  [DRAW PILE]        [DISCARD PILE]                            |
+|      ||                  ||                                   |
+|      ||                  ||                                   |
+|   +------+           +--------+                               |
+|   |#######|          | TOP    |                               |
+|   |#######|          | CARD   |                               |
+|   +------+           +--------+                               |
++---------------------------------------------------------------+
+
+                                      |
+                                      v
+
+TURN FLOW (UNO-LIKE)
+--------------------
+
++-------------------+
+|   START OF TURN   |
++---------+---------+
+          |
+          v
++-------------------+
+|  PLAY OR DRAW     |
+|  - Play card that |
+|    matches suit   |
+|    OR number      |
+|  - Or draw 1 card |
++---------+---------+
+          |
+          v
++-------------------+
+|  RESOLVE EFFECT   |
+|  - Number: normal |
+|  - Action: Skip / |
+|    Reverse / Draw2|
+|  - Special: Glitch|
+|    Swap / Lag     |
+|    Spike / Patch  |
+|    Update / Rage  |
+|    Quit / Inventory|
+|    Overflow        |
++---------+---------+
+          |
+          v
++-------------------+
+|  CHARACTER ABILITY|
+|  - Passive effect |
+|  - Optional once- |
+|    per-game power |
++---------+---------+
+          |
+          v
++-------------------+
+|   END OF TURN     |
++-------------------+
+
+                                      |
+                                      v
+
+WIN CONDITION
+-------------
+
++---------------------------------------------------+
+|            WIN CONDITION: EMPTY HAND              |
++---------------------------------------------------+
+|  IF player.hand_size == 0 THEN                    |
+|     IF last_card_played IS number card            |
+|        -> player wins immediately                 |
+|     ELSE                                          |
+|        -> draw 1 card (Glitch Check)              |
+|           if hand_size returns to 0 next turn,    |
+|           player wins.                            |
++---------------------------------------------------+
+```
+
 ## Project Spark
 * https://www.kidscodecs.com/project-spark/
 * https://www.reddit.com/r/projectsparkgame/
