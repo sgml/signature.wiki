@@ -24,6 +24,80 @@
 | **New** | Community composting | Local custom legitimizes economic activity | ISBN 9781603586541 (*Community Composting for Sustainable Agriculture*) | Medium – composting can be mechanized, but community organization and trust are human‑driven |
 | **New** | Informal repairers | Service rights grounded in common law practice | ISBN 9780262035294 (*The Repair Revolution*) | High – diagnostic improvisation and customer interaction resist automation |
 
+## Unbankruptable
+```text
+ASCII DIAGRAM: BUSINESSES WITH FREE GLOBAL INPUTS
+
++-------------------------------------------------------------+
+|                 BUSINESSES WITH FREE INPUTS                 |
+|      (No capture equipment, no storage equipment needed)    |
++-------------------------------------------------------------+
+
+                        +----------------+
+                        |   CRITERIA     |
+                        +----------------+
+                        | Input free     |
+                        | No equipment   |
+                        | Replenished    |
+                        | Global supply  |
+                        | Ops-only risk  |
+                        +----------------+
+                                 |
+                                 v
+
++-------------------------------------------------------------+
+|                        BUSINESS TYPES                       |
++-------------------------------------------------------------+
+| [TRASH COLLECTION]                                          |
+|   - Trash is free globally                                  |
+|   - Requires only labor + logistics                         |
++-------------------------------------------------------------+
+| [PUBLIC-DOMAIN BOOK/MEDIA CLUB]                             |
+|   - Books, films, audio, art in public domain are free      |
+|   - Requires only curation                                  |
++-------------------------------------------------------------+
+| [COMPOST / ORGANIC WASTE COLLECTION]                        |
+|   - Organic waste is free                                   |
+|   - Requires containers + transport                         |
++-------------------------------------------------------------+
+| [RECYCLING / UPCYCLING INTAKE]                              |
+|   - Scrap materials are free                                |
+|   - Business is sorting, not acquiring                      |
++-------------------------------------------------------------+
+| [LOST-AND-FOUND AGGREGATION]                                |
+|   - Lost items are free inputs                              |
+|   - Business is organization + retrieval                    |
++-------------------------------------------------------------+
+| [DONATION-BASED RESALE / REDISTRIBUTION]                    |
+|   - Donated goods are free                                  |
+|   - Business is sorting + redistribution                    |
++-------------------------------------------------------------+
+| [PUBLIC-DOMAIN DATA ARCHIVING]                              |
+|   - Government datasets, expired copyrights are free        |
+|   - Business is indexing + presentation                     |
++-------------------------------------------------------------+
+| [NATURAL DEBRIS REMOVAL]                                    |
+|   - Leaves, branches, driftwood are free                    |
+|   - Business is cleanup                                     |
++-------------------------------------------------------------+
+| [COMMUNITY SWAP / EXCHANGE HUB]                             |
+|   - Inputs come from participants                           |
+|   - Free items circulate                                    |
++-------------------------------------------------------------+
+| [GRASS COLLECTION]                                          |
+|   - Grass is free, grows everywhere                         |
+|   - Business is removal + processing                        |
++-------------------------------------------------------------+
+
+                        +----------------+
+                        |    NOTES       |
+                        +----------------+
+                        | Noise/light/air|
+                        | excluded: need |
+                        | capture gear   |
+                        +----------------+
+```
+
 ## Sustainable Art
 
 A. Requirements Profile
