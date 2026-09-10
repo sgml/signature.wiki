@@ -2386,6 +2386,11 @@ Configuration file generators produce config files based on user selections, tog
 ## Shortlist
 * https://talents.vaia.com/companies/university-of-california-merced/
 * "vector databases" site:craigslist.org
+* https://henryelliott.com/epic/
+* https://henryelliott.com/ge-idx/
+* https://www.jobleads.com/us/job/healthshare-application-engineer-overnight-shift-remote-opportunity--united-states--eab9c3ea2e5defeeccf1ba970e9035537
+* https://community.intersystems.com/tags/job-opportunity
+* https://jobs.workable.com/search?query=intersystems
 * https://losangeles.craigslist.org/search/los-angeles-ca/jjj?query=diagram%20wiring&search_distance=100
 * https://stockton.craigslist.org/search/stockton-ca/bbb?query=quickbooks&search_distance=50
 * https://www.linkedin.com/jobs/search/?f_SB2=9&f_WT=2&keywords=quickbooks
