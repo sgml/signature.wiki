@@ -280,6 +280,7 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 
 ### EPIC
 * https://www.scribd.com/document/901853935/EPIC-EHR-System-Architecture-Tutorial
+* https://open.epic.com/TechnicalSpecifications
 
 ### VISTA
 * https://www.oit.va.gov/Services/TRM/ToolPage.aspx?tid=6450
@@ -1626,7 +1627,19 @@ This is the plan.
 * https://github.com/chrisemunt/mgsi
 * https://sourceforge.net/p/worldvista/news/
 * https://github.com/piyushisc/vectorsearchusingiris
+
 ## Videos
 * https://www.youtube.com/watch?v=HFiaMPXpP9Y
 * https://www.youtube.com/watch?v=S1hA_016XEE
 * https://www.youtube.com/watch?v=htD-DwXrffI
+* https://govciomedia.com/modernizing-data-for-operational-efficiency/
+
+## Articles
+* https://www.nextgov.com/modernization/2026/06/ehr-modernization-needs-better-cyber-and-privacy-collaboration-gao-says/413959/
+* https://armedia.com/blog/records-management-usps/
+* https://fedscoop.com/senators-electronic-health-record-matching/
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC11892818/
+* https://asapnet.org/wp-content/uploads/2022/03/Project_US_FINAL_Technical_Specification_Version_1.0.pdf
+* https://pmc.ncbi.nlm.nih.gov/articles/PMC4400314/
+* https://www.federalregister.gov/documents/2014/09/11/2014-21633/2014-edition-release-2-electronic-health-record-ehr-certification-criteria-and-the-onc-hit
+* https://www.census.gov/programs-surveys/demographic-surveys/updates/volume8/issue-1.html
