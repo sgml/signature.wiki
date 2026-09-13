@@ -1595,6 +1595,248 @@ This is the plan.
 | Node Identity | IRIS instance | Any device containing the tiddler |
 | System Description | External documentation | The tiddler itself |
 
+## yottadb.integration.mechanisms
+### plugins
+- definition: shared-library extensions loaded into YottaDB runtime
+- purpose: extend engine behavior; expose new callable functions to M
+- notes: closest analogue to PostgreSQL extensions
+
+### call_ins
+- definition: external languages call into YottaDB to run M routines or manipulate globals
+- purpose: embed YottaDB as a library inside external applications
+- notes: used by python, node.js, go, java, php, ruby, c#, c++
+
+### call_outs
+- definition: M code calls out to external C functions via C ABI
+- purpose: integrate OS services, cryptography, networking, external libraries
+- notes: inverse direction of call-ins
+
+### octo
+- definition: open-source ANSI SQL layer over YottaDB globals
+- schema: declarative `.sql` schema files mapping globals → tables
+- connectivity: ODBC/JDBC
+- purpose: analytics, reporting, SQL access without altering M code
+
+### kb_sql
+- definition: commercial SQL engine for GT.M/Caché
+- schema: proprietary schema definitions
+- licensing: commercial
+- purpose: legacy VistA reporting and SQL access
+- comparison_to_octo: octo is open-source, modern, container-friendly; kb_sql is proprietary and older
+
+## yottadb.language.bindings
+### python
+- binding: yottadb-python
+- mechanism: call-ins
+
+### perl
+- binding: YottaDB.pm
+- mechanism: call-ins
+
+### golang
+- binding: yottadb-go
+- mechanism: call-ins
+
+### java
+- binding: JNI + octo JDBC
+- mechanism: call-ins
+
+### php
+- binding: php-yottadb extension
+- mechanism: call-ins
+
+### node_js
+- binding: yottadb-node (N-API)
+- mechanism: call-ins
+
+### ruby
+- binding: ruby-yottadb
+- mechanism: call-ins
+
+### c_sharp
+- binding: .NET via P/Invoke
+- mechanism: call-ins
+
+### c
+- binding: native API
+- mechanism: direct
+
+### cpp
+- binding: c api wrapped for c++
+- mechanism: direct
+
+## mvi.data.model
+### identity_core
+- icn: master identifier
+- correlation_ids: facility-specific identifiers
+- demographics: name, dob, gender
+- status: active, inactive, deceased
+
+### relationships
+- nok: next-of-kin
+- contacts: emergency contacts
+- related_persons: non-patient individuals linked to patient
+
+### address
+- street
+- city
+- state
+- zip
+- usage_flags
+
+### telecom
+- phone
+- email
+- usage_flags
+
+### merge_events
+- replaced_by
+- replaces
+- historical_identity_links
+
+## mvi.to.fhir.mapping
+### person
+- maps: core identity (icn, demographics)
+- links: alias, historical identities
+
+### patient
+- maps: facility-specific patient correlations
+- identifiers: station numbers, dfns
+- deceased: deceased[x]
+
+### related_person
+- maps: nok, emergency contacts
+
+### address
+- maps: mvi address entity
+
+### contact_point
+- maps: telecom entity
+
+### identifier
+- maps: icn, edipi, ssn, facility ids
+
+## poc.framework
+### goals
+- demonstrate deterministic GT.M → FHIR transformation
+- validate global-to-resource mapping correctness
+- show interoperability with open-source tooling (octo, bindings, plugins)
+
+### prerequisites
+- yottadb runtime
+- octo installed
+- language binding of choice (python recommended)
+- mvi sample globals (synthetic or de-identified)
+
+### components
+- global_extractor: reads GT.M/YottaDB globals; emits structured records
+- fhir_mapper: converts extracted records into FHIR Person/Patient/RelatedPerson
+- validator: checks FHIR output against official schemas
+- sql_overlay: optional octo schema for SQL inspection of MVI data
+- plugin_layer: optional plugin for custom identity normalization
+
+## poc.steps
+### step_01.extract_globals
+- action: enumerate MVI globals using $ORDER or ^%GD
+- output: structured identity records (json or python objects)
+
+### step_02.map_to_fhir
+- action: apply deterministic mapping rules (see mvi.to.fhir.mapping)
+- output: fhir resources (patient, person, relatedperson)
+
+### step_03.validate_fhir
+- action: run fhir validator (hl7 official or hapi)
+- output: validation report
+
+### step_04.expose_via_sql
+- action: define octo schema mapping mvi globals → sql tables
+- output: sql queryable identity dataset
+
+### step_05.integrate_bindings
+- action: use python/node/go to run extraction + mapping pipeline
+- output: language-level poc demonstrating interoperability
+
+### step_06.extend_with_plugins
+- action: optional plugin for identity normalization or custom logic
+- output: enhanced transformation pipeline
+
+### step_07.demo_end_to_end
+- action: run full pipeline: global → fhir → sql → api
+- output: poc demonstration artifact
+
+## poc.artifacts
+### fhir_output
+- patient.json
+- person.json
+- relatedperson.json
+
+### sql_schema
+- octo schema file mapping mvi globals → tables
+
+### code_samples
+- python extractor
+- go mapper
+- node.js validator
+
+### documentation
+- mapping_rules.md
+- architecture_diagram.md
+- test_cases.md
+
+## mvi.covid19.use_case
+### scope
+- aligned strictly with VA COVID-19 National Summary dataset (f6q6-hh5x)
+- aggregate counts only; no patient-level lab or encounter data
+
+### dataset_fields
+- confirmed_cases_total
+- inpatients_total
+- icu_total
+- ventilator_total
+- deaths_total
+- recovered_total
+
+### goals
+- demonstrate linking aggregate covid-19 counts to mvi identity registry for facility-level attribution
+- show yottadb storage of covid-19 summary data alongside mvi identity data
+- enable fhir-based reporting using aggregate-level resources
+
+### yottadb_storage_model
+- global: ^COVID19("facility",station_number,"metric")=count
+- metrics: confirmed, inpatient, icu, ventilator, deaths, recovered
+- linkage: station_number correlates with mvi correlation_ids
+
+### covid_to_fhir.mapping
+- aggregate counts → FHIR MeasureReport
+- facility identifiers → FHIR Organization
+- date range → FHIR Period
+
+### yottadb_pipeline
+- step_01: ingest covid-19 summary counts into ^COVID19 globals
+- step_02: join facility station_number with mvi correlation_ids
+- step_03: generate FHIR Organization for each facility
+- step_04: generate FHIR MeasureReport for covid-19 metrics
+- step_05: validate MeasureReport resources
+
+### octo_sql_overlay
+- covid_summary table (facility, confirmed, inpatient, icu, ventilator, deaths, recovered)
+- mvi_facility table (station_number, facility_name)
+- sql queries for:
+  - facility-level covid burden
+  - trend analysis across reporting periods
+
+### language_bindings_usage
+- python: ingest dataset, populate ^COVID19, generate MeasureReport
+- node_js: expose facility-level covid summary API
+- golang: batch refresh of covid summary data
+- java: analytics dashboards via octo jdbc
+
+### poc_outputs
+- covid19_measurereport.json
+- covid19_octobase_schema.sql
+- covid19_facility_summary.ipynb
+- covid19_api_spec.yaml
+
 ## Consulting Firms
 * https://henryelliott.com/m-mumps/
 * https://www.4wtech.com/intersystems-programming
