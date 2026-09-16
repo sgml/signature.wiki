@@ -1876,6 +1876,10 @@ This is the plan.
 * https://www.youtube.com/watch?v=htD-DwXrffI
 * https://govciomedia.com/modernizing-data-for-operational-efficiency/
 
+## QEWD-JSDB
+* https://github.com/robtweed/qewd-jsdb
+* https://www.npmjs.com/package/qewd-jsdb-piscina
+
 ## Articles
 * https://www.nextgov.com/modernization/2026/06/ehr-modernization-needs-better-cyber-and-privacy-collaboration-gao-says/413959/
 * https://armedia.com/blog/records-management-usps/
