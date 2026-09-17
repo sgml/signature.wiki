@@ -27,6 +27,7 @@
 ## Poetry
 * https://www.discogs.com/master/435272-Tupac-The-Rose-Vol-2?redirected=true
 * https://blavity.com/tags/blavity-original
+
 ## Arts and Crafts
 * https://www.twinkl.com/resources/usa-resources/christian-education-usa/bible-stories-christian-education-usa
 * https://blkwomen.art/
@@ -37,6 +38,7 @@
 ## Youth
 * https://brooklyn.org/albert-vann-legacy-scholarship-fund/
 * https://nymag.com/intelligencer/2022/07/al-vann-the-brooklyn-progressive-who-reshaped-new-york.html
+* https://www.wivb.com/news/local-news/buffalo/journalism-scholarship-to-enrich-reporting-boosts-us-all/
 
 ## Books
 * We Killed Mangy Dog and Other Mozambican Stories 
