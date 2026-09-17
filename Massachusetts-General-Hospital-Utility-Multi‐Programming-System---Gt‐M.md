@@ -426,9 +426,19 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 ### Master Veterans Index
 * https://catalog.data.gov/dataset/master-veteran-index-mvi
 * https://www.data.va.gov/dataset/Master-Veteran-Index-MVI-Service/c7db-tep2/about_data
+* https://data.amerigeoss.org/dataset/master-veteran-index-mvi1
+* https://depo-platform-documentation.scrollhelp.site/developer-docs/mvi-request-xml
 
 ## FHIR
 * https://fhir.hl7.org/fhir/formats.html
+* https://github.com/HL7/fhir/tree/master/implementations/xmltools
+* https://advisories.gitlab.com/maven/ca.uhn.hapi.fhir/org.hl7.fhir.utilities/CVE-2026-55471/
+
+## TypeORM
+* https://community.intersystems.com/post/introducing-typeorm-iris-typeorm-intersystems-iris-node-js
+
+## ObjectScript
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=TOS
 
 ## Tutorials
 * https://www.cs.uni.edu/~okane/source/MUMPS-MDH/[MumpsTutorial.pdf](https://www.cs.uni.edu/~okane/source/MUMPS-MDH/MumpsTutorial.pdf)
