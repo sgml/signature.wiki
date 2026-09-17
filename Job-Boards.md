@@ -1405,6 +1405,9 @@ Certified Data Management Professional (CDMP)
 | Kiwanis Children’s Fund Grants | False | False | False | True | False | https://www.kiwanis.org |
 | Lions Clubs International Foundation | False | False | False | True | False | https://www.lcif.org |
 
+## Fellowships
+* https://www.opportunitiesforafricans.com/category/call-for-applications/
+
 ## Non-Profit
 
 ### FAQ: Industries Known for Poor Documentation, NIH Syndrome, Proprietary APIs
