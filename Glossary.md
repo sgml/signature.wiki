@@ -132,4 +132,8 @@ underlying business proposition.
 
 * Kanopy: Afro
 
+* Kanopy Kids: Public
+
 * Hoopla: 1980
+
+* Tubi: https://tubitv.com/search/economics
