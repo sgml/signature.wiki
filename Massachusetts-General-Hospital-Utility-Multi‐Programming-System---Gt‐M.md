@@ -281,6 +281,8 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 ### EPIC
 * https://www.scribd.com/document/901853935/EPIC-EHR-System-Architecture-Tutorial
 * https://open.epic.com/TechnicalSpecifications
+* https://www.beckershospitalreview.com/healthcare-information-technology/innovation/a-blistering-pace-cios-react-to-epics-ai-rollout-speed/
+* https://acorntalks.com/blog/kb-sql-enters-the-chat/
 
 ### VISTA
 * https://www.oit.va.gov/Services/TRM/ToolPage.aspx?tid=6450
