@@ -283,6 +283,9 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 * https://open.epic.com/TechnicalSpecifications
 * https://www.beckershospitalreview.com/healthcare-information-technology/innovation/a-blistering-pace-cios-react-to-epics-ai-rollout-speed/
 * https://acorntalks.com/blog/kb-sql-enters-the-chat/
+* https://unanswered.io/guide/epic-systems-database-technology
+* https://medblocks.com/blog/epic-ehr-guide
+* https://smtd.substack.com/p/the-history-of-epic
 
 ### VISTA
 * https://www.oit.va.gov/Services/TRM/ToolPage.aspx?tid=6450
@@ -418,6 +421,14 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 
 ## Compilers
 * https://github.com/wecsam/mumpsc
+
+## Data Sources
+### Master Veterans Index
+* https://catalog.data.gov/dataset/master-veteran-index-mvi
+* https://www.data.va.gov/dataset/Master-Veteran-Index-MVI-Service/c7db-tep2/about_data
+
+## FHIR
+* https://fhir.hl7.org/fhir/formats.html
 
 ## Tutorials
 * https://www.cs.uni.edu/~okane/source/MUMPS-MDH/[MumpsTutorial.pdf](https://www.cs.uni.edu/~okane/source/MUMPS-MDH/MumpsTutorial.pdf)
