@@ -153,6 +153,10 @@ http://www.quuxlabs.com/blog/2010/09/paper-token-gutenbergs-version-of-one-time-
 
 https://dwheeler.com/trusting-trust/
 
+## Compliance Checklists
+
+https://app.vanta.com/aidkit/trust/vcouh7uo7q3bmvy0rja27t/controls#internal-security-procedures
+
 ## References
 * https://www.owasp.org/index.php/OWASP_Periodic_Table_of_Vulnerabilities
 * https://owasp.org/www-pdf-archive/OWASP_Cheatsheets_Book.pdf
