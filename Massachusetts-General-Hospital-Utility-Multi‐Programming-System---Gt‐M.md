@@ -307,9 +307,13 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 ### Java Integration
 * https://community.intersystems.com/post/json-schema-applied-intersystems-iris
 
+### Postgres Integration
+* https://wiki.postgresql.org/wiki/Foreign_data_wrappers
+
 ### Python Integration
 * https://github.com/[intersystems-ib/json2class](https://github.com/intersystems-ib/json2class)
 * https://www.reddit.com/r/intersystems/comments/1w6in09/embedded_python_vs_objectscript_for_xml_parsing/
+* https://community.intersystems.com/post/python-and-iris-practice-examples
 
 ### S-Expressions
 
@@ -1879,6 +1883,14 @@ This is the plan.
 ## QEWD-JSDB
 * https://github.com/robtweed/qewd-jsdb
 * https://www.npmjs.com/package/qewd-jsdb-piscina
+
+## Fileman Documentation
+* https://www.hardhats.org/fileman/pm/gfs_frm.htm
+* https://tutorials.worldvista.org/open-source-databases-tutorial/FileMan/Overview.html
+* https://www.va.gov/vdl/documents/Infrastructure/Fileman/[fm22_2ig.pdf](https://www.va.gov/vdl/documents/Infrastructure/Fileman/fm22_2ig.pdf)
+
+## Vista Documentation
+* https://www.vistapedia.net/index.php?title=MUMPS_Overview
 
 ## Articles
 * https://www.nextgov.com/modernization/2026/06/ehr-modernization-needs-better-cyber-and-privacy-collaboration-gao-says/413959/
