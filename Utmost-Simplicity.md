@@ -4080,6 +4080,7 @@ key_differences:
 # Simplest Financial Gauge
 * https://www.marketwatch.com/investing/index/vix
 * https://www.marketbeat.com/stocks/OTCMKTS/
+* https://www.cbsnews.com/news/oakland-500-month-basic-income-residents/
 
 # Simplest Investment
 * https://complyadvantage.com/press-media/complyadvantage-acquires-golden/
