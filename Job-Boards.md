@@ -925,6 +925,7 @@ footer:
 * https://nuljobsnetwork.com/jobs?keywords=intersystems
 * https://www.linkedin.com/search/results/content/?keywords=%23objectscript&
 * https://www.linkedin.com/jobs/search-results/?keywords=Intersystems%20cache%20jobs
+* https://www.dice.com/jobs?filters.workplaceTypes=Remote&q=coldfusion
 * https://www.indeed.com/jobs?q=%22assembly+language%22&l=remote
 * https://stackoverflow.com/questions/16674494/how-to-convert-xslt-version-2-0-to-version-1-0
 * https://www.indeed.com/jobs?q=hl7+fhir+engineer+sql&l=California
