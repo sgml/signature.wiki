@@ -3834,3 +3834,700 @@ jobs:
         The hosts file affects only the developer’s machine, preserving CI isolation and security.
         CI remains the authoritative environment, while ngrok provides controlled visibility for debugging and developer relations workflows.
 ```
+
+
+## CFML to ObjectScript
+```
+You asked for a lossless reproduction of the original content in .plan form while preserving the original hierarchy, ordering, and whitespace semantics as closely as possible, rather than converting it into a summarized ontology.
+
+.plan
+
+    If you assume
+
+        Lucee/CFML uses only application scope as the persistence mechanism
+
+    then the conceptual distance to ObjectScript becomes much smaller.
+
+    At that point, both environments are essentially:
+
+        Object graph
+        +
+        Process-wide shared memory
+        +
+        Lookup by key
+        +
+        Runtime mutation
+
+    rather than
+
+        Object graph
+        +
+        Relational database
+        +
+        Object persistence
+
+    Application scope ~= a global
+
+        CFML/Lucee:
+
+            application.users[123] = {
+                name = "Alice"
+            };
+
+        ObjectScript:
+
+            Set ^Users(123,"Name")="Alice"
+
+        Conceptually both are:
+
+            persistent-ish key/value storage
+            shared across requests
+            indexed by arbitrary keys
+            globally accessible
+
+        The biggest difference is that:
+
+            application scope
+                = tree of CFML values in memory
+
+            ^global
+                = sparse multidimensional tree stored by database engine
+
+    Structures map surprisingly well
+
+        CFML:
+
+            application.store = {
+                customers = {
+                    1 = {
+                        name = "Alice"
+                    }
+                }
+            };
+
+        ObjectScript:
+
+            Set ^Store("Customers",1,"Name")="Alice"
+
+        Both naturally become:
+
+            root
+             -> collection
+                -> id
+                   -> attribute
+
+        A CFML developer who already thinks in nested structures often understands globals far faster than a Java developer.
+
+    CFCs resemble persistent classes
+
+        CFML:
+
+            component {
+
+                property name="id";
+                property name="name";
+
+            }
+
+        ObjectScript:
+
+            Class Customer
+            {
+            Property Id As %Integer;
+            Property Name As %String;
+            }
+
+        The class definitions are doing almost the same job.
+
+        The difference is what happens afterward.
+
+        CFML application-scope persistence:
+
+            application.customers[id] = customer;
+
+        ObjectScript persistence:
+
+            Do customer.%Save()
+
+        The save operation is built into the platform rather than manually managing a structure.
+
+    Application scope resembles globals more than Java collections
+
+        Java developers tend to think:
+
+            Object
+             -> ORM
+                -> Database row
+
+        CFML developers using application scope often think:
+
+            Object
+             -> Shared structure
+                -> Lookup key
+
+        That second model is extremely close to how many ObjectScript applications are designed.
+
+        For example:
+
+        CFML
+
+            application.inventory["books"]["123"] = {
+                title = "Test"
+            };
+
+        ObjectScript
+
+            Set ^Inventory("books","123","Title")="Test"
+
+        Both are effectively traversing a hierarchical tree.
+
+    Sparse arrays are the biggest overlap
+
+        Many CFML developers use structures as sparse trees:
+
+            application.data["a"]["b"]["c"] = "x";
+
+        ObjectScript globals are fundamentally sparse trees:
+
+            Set ^Data("a","b","c")="x"
+
+        This is arguably the closest conceptual match between the platforms.
+
+        The difference is that ObjectScript globals:
+
+            survive process restarts
+            are transaction-aware
+            are journaled
+            are indexed on disk
+            support enormous trees
+
+        while application scope usually exists only in server memory.
+
+    Locking comparison
+
+        CFML application scope:
+
+            lock scope="application" {
+                application.counter++;
+            }
+
+        ObjectScript:
+
+            Lock +^Counter
+            Set ^Counter=^Counter+1
+            Lock -^Counter
+
+        The mental model is nearly identical:
+
+            acquire lock
+            update shared state
+            release lock
+
+    Querying data
+
+        A large application-scope structure often leads to code like:
+
+            for(id in application.users) {
+                if(application.users[id].status == "active") {
+                    ...
+                }
+            }
+
+        ObjectScript often does:
+
+            Set id=""
+            For {
+                Set id=$Order(^Users(id))
+                Quit:id=""
+                Continue:^Users(id,"Status")'="active"
+            }
+
+        Again the data access patterns are remarkably similar.
+
+    Closest equivalences
+
+        CFML/Lucee                    ObjectScript
+
+        application                  ^Global
+
+        struct                       multidimensional global
+
+        cfc                          class
+
+        application lock             LOCK command
+
+        structKeyExists()            $Data()
+
+        structDelete()               Kill
+
+        application cache tree       global tree
+
+        for-in struct traversal      $Order()
+
+        shared memory                process-visible global data
+
+    Revised similarity ranking
+
+        Java                         85%
+        Apex                         80%
+        CFML/Lucee (application-only) 80%
+        Haxe                         75%
+        ActionScript 3               65%
+        ActionScript 2               50%
+
+        In fact, a Lucee developer who heavily uses:
+
+            application.foo.bar.baz
+
+        may find globals (^foo("bar","baz")) more intuitive than a typical Java developer does,
+
+        because both systems encourage thinking in terms of a shared hierarchical tree rather than tables, rows, and ORM entities.
+
+    The major remaining gap is that
+
+        application scope
+            = shared memory
+
+        whereas
+
+        globals
+            = shared memory abstraction
+            + persistence engine
+            + transaction manager
+            + storage engine
+            + indexing system
+
+        Therefore a global is not merely shared memory.
+
+        It is the native storage engine itself.
+```
+
+## M-Routines to ObjectScript to Embedded Python
+```
+.plan
+
+    topic
+        intersystems_recommended_migration_path
+
+    historical_evolution
+
+        original_state
+
+            m_routines
+
+            globals
+
+            procedural_design
+
+            direct_global_access
+
+            screenmanagers
+                roll_and_scroll
+                terminal_ui
+                character_ui
+
+        transitional_state
+
+            objectscript
+
+            classes
+
+            methods
+
+            encapsulation
+
+            persistent_classes
+
+            sql_projection
+
+            object_access
+
+        modern_state
+
+            interoperability
+
+            restful_services
+
+            production_frameworks
+
+            persistent_objects
+
+            sql_access
+
+            objectscript
+
+            python_integration
+
+            embedded_python
+
+    legacy_migration_path
+
+        stage_1
+
+            mumps
+
+                routine
+
+                    label
+
+                        goto
+                        do
+                        quit
+
+                direct_global_references
+
+                    ^patient
+                    ^order
+                    ^billing
+
+        stage_2
+
+            introduce_objectscript_syntax
+
+                methods
+
+                classmethods
+
+                properties
+
+                classes
+
+            goal
+
+                preserve_existing_globals
+
+                improve_maintainability
+
+        stage_3
+
+            encapsulate_global_access
+
+                before
+
+                    application
+                        directly_reads
+                            globals
+
+                after
+
+                    application
+                        calls
+                            methods
+
+                    methods
+                        manipulate
+                            globals
+
+            objective
+
+                separate_storage_from_logic
+
+        stage_4
+
+            introduce_persistent_classes
+
+                global_structure
+
+                    becomes
+
+                        storage_definition
+
+                object_access
+
+                    becomes
+
+                        preferred_api
+
+            migration
+
+                direct_global_navigation
+
+                    ->
+                object_navigation
+
+        stage_5
+
+            introduce_sql_projection
+
+                classes
+
+                    projected_as_tables
+
+                globals
+
+                    projected_as_rows
+
+            benefit
+
+                object_access
+
+                sql_access
+
+                same_storage
+
+        stage_6
+
+            introduce_framework_services
+
+                csp
+
+                zen
+
+                zen_reports
+
+                interoperability
+
+                productions
+
+                rest
+
+        resulting_architecture
+
+            classes
+
+            persistent_objects
+
+            sql
+
+            interoperability
+
+            globals_hidden_behind_abstractions
+
+    modern_migration_path
+
+        starting_point
+
+            legacy_objectscript_application
+
+                direct_global_references
+
+                procedural_methods
+
+                large_routines
+
+                sparse_class_usage
+
+        stage_1
+
+            identify_storage_model
+
+                globals
+
+                persistent_classes
+
+                sql_tables
+
+        stage_2
+
+            preserve_storage
+
+                globals_remain_authoritative
+
+            recommendation
+
+                avoid_restructuring_storage_first
+
+        stage_3
+
+            create_class_abstractions
+
+                global_access
+
+                    moved_into
+
+                        classes
+
+                goal
+
+                    isolate_storage_logic
+
+        stage_4
+
+            convert_procedural_code
+
+                routine_entrypoints
+
+                    ->
+                classmethods
+
+                utility_routines
+
+                    ->
+                utility_classes
+
+        stage_5
+
+            introduce_persistent_classes
+
+                for_entities
+
+                    patient
+
+                    order
+
+                    encounter
+
+                    invoice
+
+            recommendation
+
+                interact_through_objects
+
+                not_through_raw_globals
+
+        stage_6
+
+            expose_sql_projection
+
+                reporting
+
+                analytics
+
+                ad_hoc_queries
+
+        stage_7
+
+            expose_service_interfaces
+
+                rest
+
+                interoperability_productions
+
+                interoperability_business_services
+
+                interoperability_business_processes
+
+                interoperability_business_operations
+
+        stage_8
+
+            introduce_embedded_python
+
+                where_appropriate
+
+            recommendation
+
+                keep_storage_in_iris
+
+                keep_authoritative_data_in_globals
+
+                use_python_for_specialized_logic
+
+        resulting_architecture
+
+            iris_database
+
+                remains_system_of_record
+
+            globals
+
+                remain_storage_engine
+
+            classes
+
+                become_primary_programming_model
+
+            sql
+
+                becomes_access_model
+
+            services
+
+                become_integration_model
+
+    intersystems_best_practice_arc
+
+        oldest
+
+            m_routines
+                +
+            direct_globals
+
+        preferred_transition
+
+            objectscript_classes
+                +
+            encapsulation
+
+        preferred_destination
+
+            persistent_classes
+                +
+            sql_projection
+                +
+            interoperability
+                +
+            service_interfaces
+
+    key_principle
+
+        intersystems_generally_does_not_recommend
+
+            abandoning_globals
+
+        intersystems_generally_recommends
+
+            hiding_globals_behind
+
+                classes
+
+                persistent_objects
+
+                sql_projections
+
+                service_interfaces
+
+        therefore
+
+            the_migration
+
+                from_legacy_objectscript
+
+            is_not
+
+                globals
+                    ->
+                no_globals
+
+            but
+
+                exposed_globals
+                    ->
+                abstracted_globals
+
+    concise_summary
+
+        legacy_path
+
+            routines
+                ->
+            objectscript
+                ->
+            persistent_classes
+                ->
+            sql_projection
+                ->
+            interoperability
+
+        modern_path
+
+            legacy_globals
+                ->
+            encapsulation
+                ->
+            persistent_classes
+                ->
+            sql_projection
+                ->
+            service_interfaces
+                ->
+            embedded_python_when_needed
+
+        destination
+
+            same_storage_engine
+
+            better_abstractions
+
+            fewer_direct_global_references
+```
