@@ -621,6 +621,9 @@ w3c_table_related_paths:
 1. https://www.redbubble.com/shop/xkcd+t-shirts
 1. https://scratch.mit.edu/studios/25152735/
 
+## Simplest Anime Blog
+1. https://marduking.blogspot.com/
+
 ## Simplest Animation
 1. https://giphy.com/search/actionscript
 1. SVG + Unicode text + keyframe animation: https://stackoverflow.com/questions/33563586/css-keyframes-animation-with-transform-not-working-on-svg + https://stackoverflow.com/questions/190396/adding-html-entities-using-css-content
