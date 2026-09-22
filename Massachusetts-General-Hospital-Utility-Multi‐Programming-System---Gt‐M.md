@@ -310,6 +310,8 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 * https://intersystems-community.github.io/webterminal/
 
 ### Changelog
+* https://www.intersystems.com/intersystems-iris20211-opensource-list-pdf
+* https://www.intersystems.com/iris-2026-1-0-sbom.pdf
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GCRN_discontinued_features
 
 ### Java Integration
