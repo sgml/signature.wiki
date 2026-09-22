@@ -422,7 +422,31 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 ## Compilers
 * https://github.com/wecsam/mumpsc
 
+## Unit Testing
+* https://docs.intersystems.com/irislatest/csp/documatic/%25CSP.Documatic.cls?LIBRARY=%25SYS&CLASSNAME=%25UnitTest.TestCase
+* https://docs.intersystems.com/latest/csp/docbook/DocBook.UI.Page.cls?KEY=TUNT_AssertX
+
 ## Data Sources
+### Operating System
+* https://docs.intersystems.com/irislatest/csp/documatic/%25CSP.Documatic.cls?LIBRARY=%25SYS
+
+### ORM
+* https://community.intersystems.com/post/intersystems-iris-data-models-explained-hierarchical-key-value-object-document-relational-and
+
+### XML/XSD
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=D2ANLY_pdfconfig
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GXML_xslt
+* https://docs.intersystems.com/latest/csp/docbook/DocBook.UI.Page.cls?KEY=GRPT_report_display
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=D2ANLY_pdfconfig
+* https://community.intersystems.com/post/running-healthshare-xslts-terminal
+* https://community.intersystems.com/post/how-manage-xslt-conversion-healthshare
+* https://moldstud.com/articles/p-leveraging-xslt-for-healthcare-interoperability-a-complete-guide
+* https://community.intersystems.com/post/using-xslt-add-background-image
+* https://caretdev.github.io/docs-intersystems/ref/_iKnow.Model.domain.cls
+* https://docs.intersystems.com/supplychain20241/csp/docbook/DocBook.UI.Page.cls?KEY=GXMLPROJ_types
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GXML_export
+* https://docs.intersystems.com/irislatest/csp/documatic/%25CSP.Documatic.cls?LIBRARY=%25SYS&CLASSNAME=%25XML.Reader
+
 ### Master Veterans Index
 * https://catalog.data.gov/dataset/master-veteran-index-mvi
 * https://www.data.va.gov/dataset/Master-Veteran-Index-MVI-Service/c7db-tep2/about_data
