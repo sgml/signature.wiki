@@ -289,3 +289,14 @@ jquery = '''$("[id=':r0:']")'''
 
 ## Tech Standards
 * SKOS, SHACL, Neo4J, Cypher, GraphQL, Apache Iceberg
+
+### Products as Specs
+* Saxon Enterprise
+* Altova XMLSpy
+* CrushFTP
+* HiveMQ
+* Jabber
+* Alfresco
+* Nuxeo
+* OpenText
+* OpenSplice
