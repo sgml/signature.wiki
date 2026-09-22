@@ -309,6 +309,9 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 * https://github.com/intersystems/git-source-control
 * https://intersystems-community.github.io/webterminal/
 
+### Changelog
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GCRN_discontinued_features
+
 ### Java Integration
 * https://community.intersystems.com/post/json-schema-applied-intersystems-iris
 
@@ -319,6 +322,10 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 * https://github.com/[intersystems-ib/json2class](https://github.com/intersystems-ib/json2class)
 * https://www.reddit.com/r/intersystems/comments/1w6in09/embedded_python_vs_objectscript_for_xml_parsing/
 * https://community.intersystems.com/post/python-and-iris-practice-examples
+* https://datapoints.castos.com/episodes/embedded-python-s2-e1
+* https://www.youtube.com/watch?v=qhNnS7rN7XE
+* https://dev.to/intersystems/intersystems-embedded-python-with-pandas-part-1-19j4?ysclid=mucvgz4w2993082106
+* https://deepwiki.com/intersystems/pyprod
 
 ### S-Expressions
 
@@ -463,6 +470,7 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 
 ## ObjectScript
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=TOS
+* https://github.com/intersystems-community/vscode-objectscript/blob/master/CHANGELOG.md
 
 ## Tutorials
 * https://www.cs.uni.edu/~okane/source/MUMPS-MDH/[MumpsTutorial.pdf](https://www.cs.uni.edu/~okane/source/MUMPS-MDH/MumpsTutorial.pdf)
