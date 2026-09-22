@@ -1537,6 +1537,11 @@ options:
 ## Dictionaries
 * https://www.tutorialspoint.com/adobe_robohelp/adobe_robohelp_creating_indexes_keywords.htm
 
+## Vendors
+* https://dodsoco.ogc.osd.mil/Portals/102/Documents/Conflicts/2025%2025K%20(FY2024).pdf
+* https://www.academia.edu/7921844/THE_QUEST_FOR_ARTIFICIAL_INTELLIGENCE
+* https://www.mdpi.com/2079-9292/15/9/1833
+
 ## Chatbots
 * https://chatbotslife.com/text-classification-using-algorithms-e4d50dcba45
 * https://www.codeproject.com/Articles/12454/Developing-AI-chatbots
