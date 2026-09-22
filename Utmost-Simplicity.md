@@ -1153,7 +1153,12 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 1. A subscription service should be backed up by an on-demand service if an outage occurs which blocks normal communications (CircleCI <=> Github Actions).
 
 ## Simplest Directory
+1. https://gist.github.com/np43/d2fec3d06b44300029bf6ca943d40186
+1. https://dodsoco.ogc.osd.mil/Portals/102/Documents/Conflicts/2025%2025K%20(FY2024).pdf?ver=6UGEr9NtBuZqMfmcfNap6A%3D%3D
+
+## Simplest Comment Form
 1. http://bbb.org/
+
 
 ## Simplest Reclamation Project
 1. baby belts
@@ -1186,7 +1191,7 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 ## Simplest Accessibility Example
 1. https://www.csb-cde.ca.gov/about/history/
 
-Simplest Tokenizer
+## Simplest Tokenizer
 * https://stackoverflow.com/questions/16593485/how-do-i-replace-global-regexp-matches-with-object-literal-values-in-javascript
 
 ## Simplest Parser with Example Data
@@ -3253,6 +3258,13 @@ Hypertext Application Language (HAL)
 ## Simplest Language Preference UI
 * https://usahello.org/#gref
 
+## Simplest Language Revival
+* https://www.omniglot.com/writing/amami.htm
+* https://dbpedia.org/page/Amami_%C5%8Cshima_language
+* https://profilbaru.com/Code_international_des_signaux
+* https://skip-and-loafer.fandom.com/wiki/Sosuke_Shima
+* https://www.youtube.com/watch?v=thuNHhb54ZU
+* https://www.youtube.com/watch?v=uv5kZI5x2zE&t=2s
 ## Simplest Self-Deprecating Hype
 * Man is Machine: https://gutenberg.org/cache/epub/70/pg70-images.html
 * Containers are not the answer: https://www.infoworld.com/article/2337720/when-containers-are-not-the-answer.html
