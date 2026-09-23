@@ -928,6 +928,7 @@ footer:
 * https://www.dice.com/jobs?filters.workplaceTypes=Remote&q=coldfusion
 * https://www.indeed.com/jobs?q=%22assembly+language%22&l=remote
 * https://stackoverflow.com/questions/16674494/how-to-convert-xslt-version-2-0-to-version-1-0
+* https://www.roberthalf.com/us/en/jobs/all/fhir-hl7?remote=Yes
 * https://www.indeed.com/jobs?q=hl7+fhir+engineer+sql&l=California
 * https://www.indeed.com/jobs?q=emulator&l=remote
 * https://www.indeed.com/jobs?q=title%3Ahl7
