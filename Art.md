@@ -215,6 +215,7 @@ Thought I was a donut, you tried to glaze me
 * https://en.wikipedia.org/wiki/Inside_Straight_(film)
 * https://www.moviequotes.com/s-movie/fresh/
 * https://www.commonsensemedia.org/movie-reviews/brewsters-millions
+* https://reelgood.com/movie/riverbend-1989
 * https://www.thequiz.com/can-you-match-the-epic-samuel-l-jackson-quote-to-the-movie/
 * https://screenblabs.wordpress.com/2015/05/13/treasure-chest-some-things-are-always-fresh-1994/
 * https://en.m.wikipedia.org/wiki/Get_Christie_Love!#Reboot
