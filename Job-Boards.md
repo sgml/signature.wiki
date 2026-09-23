@@ -918,7 +918,8 @@ footer:
 * https://jobs.blackenterprise.com/jobs/results/keyword/sodexo+google?page=2
 * https://www.linkedin.com/jobs/search/?f_WT=3&keywords=wikipedia
 
-## Legacy Integration Specialist
+## EHR Legacy Integration Specialist
+* https://scionstaffing.com/search-jobs/?post_type=bullhornjoblisting&freetext=ehr
 * https://www.gdit.com/careers/search/?q=legacy&page=1&filterLocation=Remote
 * iris cache healthshare it position remote -indeed -dice -linkedin -ziprecruiter
 * chronicles objectscript site:linkedin.com
