@@ -742,6 +742,240 @@ technology: VistA
 .end
 ```
 
+### Postgres Conceptual Equivalents
+
+#### PostgreSQL -> Caché / IRIS / YottaDB Equivalents
+
+| PostgreSQL | Caché | IRIS | YottaDB |
+|------------|--------|------|----------|
+| PL/pgSQL functions | ObjectScript methods, SQL stored procedures, SQL functions (`LANGUAGE OBJECTSCRIPT`) | Same as Caché: ObjectScript methods, SQL procedures/functions, embedded SQL | M routines/functions; Octo `CREATE FUNCTION`; business logic typically implemented in M |
+| Database migration | DDL scripts, XML export/import, class definitions, `%Dictionary` metadata | DDL scripts, class/package deployment, manifests, ZPM packages | M routine deployment, global definitions, Octo DDL |
+| VACUUM | No direct equivalent | No direct equivalent | No direct equivalent |
+| Constraints | PRIMARY KEY, FOREIGN KEY, UNIQUE, CHECK, NOT NULL | PRIMARY KEY, FOREIGN KEY, UNIQUE, CHECK, NOT NULL | PRIMARY KEY and CHECK constraints in Octo |
+| Materialized views | No native PostgreSQL-style equivalent; usually summary tables or cached data | No native PostgreSQL-style equivalent; usually summary tables, triggers, cached aggregates | No native equivalent; implemented manually using globals or tables |
+| Indexes | Standard, bitmap, bitslice, custom index classes | Standard, bitmap, bitslice, and other IRIS index types | Global subscripts plus AIM/Octo indexing |
+| psql | SQL Shell (`:sql`, `$SYSTEM.SQL.Shell()`) | SQL Shell (`:sql`, `$SYSTEM.SQL.Shell()`) | `octo` SQL shell, `rocto` PostgreSQL-wire-protocol server |
+
+#### PL/pgSQL Functions
+
+PostgreSQL:
+
+```sql
+CREATE FUNCTION myfunc()
+RETURNS text
+LANGUAGE plpgsql
+AS $$
+BEGIN
+  RETURN 'hello';
+END;
+$$;
+```
+
+IRIS/Caché:
+
+```sql
+CREATE FUNCTION MYFUNC()
+RETURNS VARCHAR
+LANGUAGE OBJECTSCRIPT
+{
+    Quit "hello"
+}
+```
+
+YottaDB:
+
+```mumps
+MYFUNC()
+    QUIT "hello"
+```
+
+or via an Octo SQL function definition.
+
+#### Database Migration
+
+PostgreSQL commonly uses:
+
+- Flyway
+- Liquibase
+- Alembic
+- SQL migration scripts
+
+IRIS/Caché commonly use:
+
+- Class definitions as source code
+- DDL scripts
+- XML exports
+- Deployment manifests
+- ZPM packages (IRIS)
+
+YottaDB commonly uses:
+
+- M routines
+- Global structure definitions
+- Octo DDL
+- Application deployment scripts
+
+#### VACUUM
+
+PostgreSQL:
+
+```sql
+VACUUM;
+VACUUM ANALYZE;
+```
+
+Purpose:
+
+- Remove dead tuples
+- Reclaim storage
+- Update statistics
+
+IRIS/Caché/YottaDB:
+
+- No direct equivalent
+- No PostgreSQL-style heap cleanup requirement
+- Maintenance is usually index rebuilding, statistics updates, journal management, or database reorganization when needed
+
+#### Constraints
+
+PostgreSQL:
+
+```sql
+PRIMARY KEY
+FOREIGN KEY
+UNIQUE
+CHECK
+NOT NULL
+```
+
+IRIS/Caché:
+
+```sql
+CREATE TABLE Person (
+    ID INT PRIMARY KEY,
+    Age INT CHECK (Age >= 0)
+);
+```
+
+YottaDB Octo supports:
+
+```sql
+PRIMARY KEY
+CHECK
+```
+
+Constraint enforcement is generally less comprehensive than PostgreSQL.
+
+#### Materialized Views
+
+PostgreSQL:
+
+```sql
+CREATE MATERIALIZED VIEW sales_summary AS
+SELECT ...
+```
+
+Typical IRIS/Caché/YottaDB approach:
+
+```text
+Source table
+    |
+    +-- trigger
+    |
+    +-- summary table
+```
+
+or
+
+```text
+Source data
+    |
+    +-- cached global
+```
+
+Materialized data is usually application-managed rather than DBMS-managed.
+
+#### Indexes
+
+PostgreSQL:
+
+- B-tree
+- Hash
+- GiST
+- GIN
+- BRIN
+
+IRIS/Caché:
+
+- Standard indices
+- Bitmap indices
+- Bitslice indices
+- Custom index classes
+
+YottaDB:
+
+- Global subscripts are inherently ordered tree structures
+- AIM and Octo can provide SQL-accessible indexes
+
+#### psql
+
+PostgreSQL:
+
+```bash
+psql mydb
+```
+
+IRIS/Caché:
+
+```objectscript
+DO $SYSTEM.SQL.Shell()
+```
+
+or:
+
+```text
+USER>:sql
+```
+
+YottaDB:
+
+```bash
+octo
+```
+
+or access through:
+
+```text
+rocto
+```
+
+which exposes a PostgreSQL-compatible network interface.
+
+#### Mental Model Translation
+
+```text
+PostgreSQL             Caché / IRIS                YottaDB
+-------------------    ------------------------    --------------------------
+Schema                 Class Definition            Global Structure + DDL
+PL/pgSQL               ObjectScript                M
+VACUUM                 N/A                         N/A
+Materialized View      Summary Table              Summary Global/Table
+Index                  SQL/Object Index           Global Subscript/AIM
+psql                   SQL Shell                  octo
+```
+
+#### Closest Overall Mappings
+
+```text
+PL/pgSQL Function      -> ObjectScript Method / M Routine
+Migration              -> Class Deployment / Routine Deployment
+VACUUM                 -> No Equivalent
+Constraint             -> SQL Constraint
+Materialized View      -> Maintained Summary Table
+Index                  -> SQL Index / Global Design
+psql                   -> SQL Shell / octo
+```
+
 ## Global Storage for GT.M Migration
 ```
 .plan
