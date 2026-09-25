@@ -295,6 +295,262 @@ https://www.intersystems.com/knowledge-hub/certification-program/
 * https://www.va.gov/vdl/documents/Infrastructure/Fileman/fm22_2tm.pdf
 * https://www.va.gov/vdl/documents/Infrastructure/Fileman/fm22_2um1.pdf
 
+##### Mapping FHIR to Fileman
+
+## FHIR Resource Domains -> VistA FileMan
+
+This is necessarily approximate because FHIR is a modern interoperability model while FileMan is a persistence layer containing thousands of VistA application files.
+
+| FHIR Resource | Typical FileMan File(s) |
+|---------------|-------------------------|
+| Patient | PATIENT (#2) |
+| Practitioner | NEW PERSON (#200) |
+| PractitionerRole | NEW PERSON (#200), PERSON CLASS (#8932.1), service-specific files |
+| Organization | INSTITUTION (#4), MEDICAL CENTER DIVISION (#40.8) |
+| Location | HOSPITAL LOCATION (#44), CLINIC STOP (#40.7) |
+| Encounter | VISIT (#9000010), OUTPATIENT ENCOUNTER (#409.68), PTF (#45) |
+| Appointment | HOSPITAL LOCATION (#44), SDEC files, appointment multiples |
+| Condition | PROBLEM (#9000011), ICD DIAGNOSIS (#80) |
+| AllergyIntolerance | PATIENT ALLERGIES (#120.8) |
+| Observation | V LAB DATA (#63), V MEASUREMENT (#9000010.01), VITAL MEASUREMENT files |
+| DiagnosticReport | LAB DATA (#63), RADIOLOGY files (#70-79 range) |
+| ServiceRequest | CPRS ORDER (#100), ORDER files |
+| Procedure | V PROCEDURE (#9000010.08), SURGERY files (#130 etc.) |
+| Medication | DRUG (#50), NATIONAL DRUG (#50.6) |
+| MedicationRequest | ORDER (#100), PHARMACY PATIENT files |
+| MedicationDispense | PRESCRIPTION (#52), CMOP-related files |
+| MedicationAdministration | BCMA MEDICATION LOG files |
+| Immunization | IMMUNIZATION (#9999999.14), V IMMUNIZATION (#9000010.11) |
+| CarePlan | CARE PLAN and CPRS order/planning structures |
+| CareTeam | TEAM/POSITION-related files, CPRS assignment files |
+| Coverage | INSURANCE COMPANY (#36), PATIENT INSURANCE multiples |
+| Claim | Integrated Billing (IB) files |
+| ExplanationOfBenefit | Integrated Billing (IB) and Accounts Receivable files |
+| Device | EQUIPMENT/DEVICE inventory files |
+| DocumentReference | TIU DOCUMENT (#8925) |
+| Composition | TIU DOCUMENT (#8925) |
+| Binary | TIU storage or external document repositories |
+| RelatedPerson | PATIENT CONTACT/KIN multiples |
+| Consent | CONSENT and authorization files |
+| Goal | Care-planning files |
+| Questionnaire | Survey/template files |
+| QuestionnaireResponse | Survey response files |
+| AuditEvent | AUDIT (#1.1), Kernel audit files |
+| Provenance | Audit and package-specific tracking files |
+
+---
+
+## FHIR Infrastructure -> FileMan Concepts
+
+| FHIR Concept | FileMan Equivalent |
+|--------------|-------------------|
+| Resource | FileMan record |
+| Resource Type | FileMan file |
+| Resource ID | IEN (Internal Entry Number) |
+| Element | Field |
+| Complex Element | Multiple/subfile |
+| Reference | Pointer field |
+| Extension | Site-defined field |
+| ValueSet | File of coded entries |
+| CodeSystem | File containing standard terminology |
+| Bundle | Record set/export |
+| Search Parameter | Cross-reference/index |
+| Versioning | Audit/history mechanisms |
+| REST API | RPC/Broker/HL7/FHIR gateway |
+
+---
+
+## FHIR Modules -> FileMan Areas
+
+### Foundation
+
+```text
+FHIR:
+  Patient
+  Practitioner
+  Organization
+  Location
+
+FileMan:
+  #2      PATIENT
+  #200    NEW PERSON
+  #4      INSTITUTION
+  #44     HOSPITAL LOCATION
+```
+
+### Administration
+
+```text
+FHIR:
+  Encounter
+  Appointment
+  Coverage
+
+FileMan:
+  VISIT
+  PTF
+  Scheduling files
+  Insurance files
+```
+
+### Clinical
+
+```text
+FHIR:
+  Condition
+  Observation
+  Procedure
+  AllergyIntolerance
+  CarePlan
+
+FileMan:
+  PROBLEM
+  LAB DATA
+  V PROCEDURE
+  PATIENT ALLERGIES
+  Care management files
+```
+
+### Diagnostics
+
+```text
+FHIR:
+  DiagnosticReport
+  Observation
+
+FileMan:
+  LAB DATA (#63)
+  RADIOLOGY/NM files
+  Pathology files
+```
+
+### Medications
+
+```text
+FHIR:
+  Medication
+  MedicationRequest
+  MedicationDispense
+  MedicationAdministration
+
+FileMan:
+  DRUG (#50)
+  ORDER (#100)
+  PRESCRIPTION (#52)
+  BCMA files
+```
+
+### Documents
+
+```text
+FHIR:
+  DocumentReference
+  Composition
+  Binary
+
+FileMan:
+  TIU DOCUMENT (#8925)
+  TIU components
+  External storage
+```
+
+### Financial
+
+```text
+FHIR:
+  Coverage
+  Claim
+  ExplanationOfBenefit
+
+FileMan:
+  INSURANCE COMPANY (#36)
+  INTEGRATED BILLING
+  ACCOUNTS RECEIVABLE
+```
+
+### Workflow
+
+```text
+FHIR:
+  ServiceRequest
+  Task
+
+FileMan:
+  ORDER (#100)
+  CPRS workflow structures
+```
+
+---
+
+## Conceptual Mapping
+
+```text
+FHIR                           FileMan
+
+Resource                        File
+Resource Instance               Record
+Element                         Field
+Nested Element                  Multiple
+Reference                       Pointer
+CodeableConcept                 Pointer to coded file
+ValueSet                        Lookup file
+Bundle                          Export global
+Search Parameter                Cross-reference
+REST Endpoint                   RPC / Broker / FHIR Gateway
+Server                          VistA Namespace
+Persistence Layer               Globals
+```
+
+## YottaDB / GT.M View
+
+Because FileMan stores records in globals:
+
+```text
+FHIR Resource
+    ->
+FileMan File
+    ->
+Global
+
+Patient
+    ->
+File #2
+    ->
+^DPT()
+
+DocumentReference
+    ->
+File #8925
+    ->
+^TIU(8925)
+
+Prescription
+    ->
+File #52
+    ->
+^PSRX()
+```
+
+A useful rule of thumb is:
+
+```text
+FHIR Resource Type
+        ~
+Major VistA Package
+
+FHIR Resource Instance
+        ~
+FileMan Record
+
+FHIR Reference
+        ~
+FileMan Pointer
+
+FHIR Server
+        ~
+FileMan + Globals + Application Logic
+```
+
 ### Iris
 
 * iris uses globals for persistent storage  
