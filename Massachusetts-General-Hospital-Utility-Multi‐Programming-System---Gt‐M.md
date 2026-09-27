@@ -2449,6 +2449,7 @@ This is the plan.
 * https://mihin.org/exchange-ccda/
 * https://www.leadnorthllc.com/post/ccda-integration-in-iris-healthshare-part-2-demystifying-the-solution
 * https://en.wikipedia.org/wiki/Consolidated_Clinical_Document_Architecture
+* https://www.hl7.org/cda/us/ccda/
 
 ### SDA
 * https://docs.intersystems.com/healthconnectlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXSDA_ch_about
