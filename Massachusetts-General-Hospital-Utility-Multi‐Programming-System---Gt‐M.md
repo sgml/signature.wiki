@@ -2472,3 +2472,29 @@ This is the plan.
 * https://pmc.ncbi.nlm.nih.gov/articles/PMC4400314/
 * https://www.federalregister.gov/documents/2014/09/11/2014-21633/2014-edition-release-2-electronic-health-record-ehr-certification-criteria-and-the-onc-hit
 * https://www.census.gov/programs-surveys/demographic-surveys/updates/volume8/issue-1.html
+
+## FHIR Mapping
+```
+Epic: Patient Identity Matching
+  - US-001
+  - US-002
+  - US-003
+  - US-014
+
+Epic: Duplicate Resolution
+  - US-004
+  - US-005
+  - US-006
+  - US-007
+  - US-013
+
+Epic: Enterprise Identity Management
+  - US-008
+  - US-009
+  - US-012
+
+Epic: Governance and Compliance
+  - US-010
+  - US-011
+  - US-015
+```
