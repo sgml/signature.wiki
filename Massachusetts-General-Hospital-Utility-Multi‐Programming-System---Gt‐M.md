@@ -578,6 +578,7 @@ FileMan + Globals + Application Logic
 
 ### Python Integration
 * https://github.com/[intersystems-ib/json2class](https://github.com/intersystems-ib/json2class)
+* https://openexchange.intersystems.com/package/Python-Gateway-Samples
 * https://www.reddit.com/r/intersystems/comments/1w6in09/embedded_python_vs_objectscript_for_xml_parsing/
 * https://community.intersystems.com/post/python-and-iris-practice-examples
 * https://datapoints.castos.com/episodes/embedded-python-s2-e1
