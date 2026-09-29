@@ -730,6 +730,52 @@ FileMan + Globals + Application Logic
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=TOS
 * https://github.com/intersystems-community/vscode-objectscript/blob/master/CHANGELOG.md
 
+### Depth
+Taking this as InterSystems ObjectScript (IRIS / Caché), the MUMPS descendant.
+
+#### 3 years — enumerable surface plus its traps
+
+| API | The part that takes the three years |
+|---|---|
+| `$PIECE` / `$EXTRACT` / `$LENGTH` | The delimited-string worldview; that `$P` is the idiomatic parser and where it silently returns `""` |
+| `$ORDER` | The traversal idiom — and that it returns `""` for "done", so a subscript of `""` will end your loop early |
+| `$DATA` | The 0 / 1 / 10 / 11 encoding: node exists, has a value, has descendants, or both |
+| `%Status` | `$$$OK`, `$$$ERROR`, and the discipline of checking every single return, because nothing throws |
+| `$HOROLOG` and date functions | Days since 1840-12-31 plus seconds since midnight; converting at every boundary |
+| `$LISTBUILD` / `$LIST` | It's a binary format that merely looks like a string — and what happens when you `$P` it anyway |
+
+The syntax itself belongs here too: the whitespace rules, one space after a command, two for argumentless, and `H` meaning `HANG` with an argument but `HALT` without.
+
+#### 7 years — the API is a projection of a model you must reconstruct
+
+| API | The model underneath |
+|---|---|
+| Globals (`^Name(sub,…)`) | A sparse, persistent, ordered B-tree. Subscript collation (canonical numerics before strings), physical block layout, and the fact that your subscript design *is* your index strategy |
+| Storage definitions | One set of bytes projected three ways — object, SQL, and raw global. What `%Save` actually writes, and what hand-editing storage costs you |
+| `LOCK` and `TSTART`/`TCOMMIT` | Incremental locking, the lock table, nesting semantics, journaling — and that locks are advisory, so correctness is a convention the whole codebase must keep |
+| `NEW` | Stack-based save-and-restore, not lexical scoping. Which variables survive a `DO` level, and why omitting `NEW` leaks across call boundaries |
+| Namespaces and mappings | Global, routine, and package mappings: the same compiled code reading different data depending on deployment topology |
+| Indirection (`@`) and `XECUTE` | Names and code are runtime data. The model is homoiconic-ish, and nothing checks you |
+
+#### 21 years — no bottom, and the target moves
+
+| API | Why it never closes |
+|---|---|
+| Global subscript architecture | There is no DDL. The shape of `^Data(a,b,c)` fixes your access paths, lock granularity, journal volume, and ECP traffic simultaneously — and a decision made in 1994 is still load-bearing |
+| The class compiler and method generators | `[CodeMode = objectgenerator]` — the compiler is programmable, and generated code is what actually runs |
+| Journaling, mirroring, ECP, the WIJ | What commit *really* guarantees, what failover *really* preserves, and the gap between the two |
+| The MUMPS stratigraphy | `$ZTRAP`, dot syntax, `%` routines, `$ZU` — five decades of idiom, all still compiling, none of it dated |
+| Interoperability productions | Business services/processes/operations, BPL, DTL, the persistent message store — arguably its own separate 21 years |
+| Undocumented system internals | The `%SYS` substrate, passed person to person rather than written down |
+
+#### Where ObjectScript breaks the frame
+
+**The database isn't an API — it's syntax.** In Python and C++, persistence is a library you import, so you can learn the language for years before meeting the storage engine. Here `^Global` is a language primitive. Learning the API and learning the database engine are one activity, which pulls tier 2 forward into week one and pushes tier 3 from "advanced language features" into "architecture that outlives you."
+
+**Nothing was ever deprecated.** C++ has the un-teaching problem; ObjectScript has it worse, because InterSystems' backward compatibility is close to absolute. Code written in 1985 compiles and runs today, in production, in hospitals. A student reading an internal codebase meets five eras at once, undated and all confidently written — and unlike C++, there's no large public corpus to calibrate against.
+
+**Tier 3 is transmitted by people, not text.** You cannot learn global design from Stack Overflow, GitHub, or a conference talk, because the corpus is small and mostly private. The real knowledge lives in InterSystems documentation, the Developer Community, and senior engineers sitting next to junior ones. That makes the 21 years *literal* rather than a figure of speech — the bandwidth of the transmission channel is what sets the duration.
+
 ## Tutorials
 * https://www.cs.uni.edu/~okane/source/MUMPS-MDH/[MumpsTutorial.pdf](https://www.cs.uni.edu/~okane/source/MUMPS-MDH/MumpsTutorial.pdf)
 
