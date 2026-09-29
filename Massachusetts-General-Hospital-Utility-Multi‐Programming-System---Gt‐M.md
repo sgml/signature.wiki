@@ -2544,3 +2544,13 @@ Epic: Governance and Compliance
   - US-011
   - US-015
 ```
+
+## Date/Time Constructs
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RCOS_VHOROLOG
+
+## Error Codes
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RERR
+
+## Vector Lists
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RCOS_FLISTBUILD
+
