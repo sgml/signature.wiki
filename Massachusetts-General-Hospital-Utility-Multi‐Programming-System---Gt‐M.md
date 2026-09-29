@@ -2491,6 +2491,9 @@ This is the plan.
 
 ## Data Interchange
 
+### Deduplication
+* https://docs.intersystems.com/healthconnectlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXSDA_CH_SDA
+
 ### C-CDA
 * https://mihin.org/exchange-ccda/
 * https://www.leadnorthllc.com/post/ccda-integration-in-iris-healthshare-part-2-demystifying-the-solution
@@ -2499,6 +2502,7 @@ This is the plan.
 
 ### SDA
 * https://docs.intersystems.com/healthconnectlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXSDA_ch_about
+* https://community.intersystems.com/post/xml-hl7-fhir-and-v2-conversion
 
 ### CDA and SDA
 * https://docs.intersystems.com/healthconnectlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXCDA_ch_cda_sda_annotations
