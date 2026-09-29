@@ -2558,3 +2558,6 @@ Epic: Governance and Compliance
 ## Vector Lists
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RCOS_FLISTBUILD
 
+## SQL Admin
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RSQL_defaultusernamepassword
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RSQL
