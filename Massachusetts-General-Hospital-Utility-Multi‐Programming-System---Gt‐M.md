@@ -2583,3 +2583,47 @@ Epic: Governance and Compliance
 ## Publishing for Open Exchange and non-Open Exchange
 * https://www.youtube.com/watch?v=DBh79bCayh4
 * https://www.youtube.com/watch?v=NVEOe-F5O80
+
+## VISTA References
+### Relationships
+```
+@prefix va:  <http://example.org/va#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
+va:VistA rdf:type va:ElectronicHealthRecordSystem .
+
+va:ADT rdf:type va:ClinicalAdministrativeModule .
+va:PCE rdf:type va:ClinicalDocumentationModule .
+va:AICS rdf:type va:DataCollectionSystem .
+va:FISMA rdf:type va:SecurityComplianceFramework .
+
+va:ADT va:isModuleOf va:VistA .
+va:PCE va:isModuleOf va:VistA .
+
+va:AICS va:feedsDataTo va:PCE .
+va:PCE va:storesDataIn va:VistA .
+va:ADT va:storesDataIn va:VistA .
+
+va:PCE va:sharesPatientDataWith va:ADT .
+va:ADT va:providesEncounterContextFor va:PCE .
+
+va:FISMA va:governsSecurityOf va:VistA .
+va:FISMA va:governsSecurityOf va:ADT .
+va:FISMA va:governsSecurityOf va:PCE .
+va:FISMA va:governsSecurityOf va:AICS .
+
+va:VistA va:containsModule va:ADT .
+va:VistA va:containsModule va:PCE .
+```
+
+### Glossary
+
+ADT = Admission, Discharge, and Transfer
+
+PCE = Patient Care Encounter
+
+AICS = Automated Information Collection System
+
+FISMA = Federal Information Security Modernization Act (formerly Federal Information Security Management Act)
+
+VistA = Veterans Health Information Systems and Technology Architecture
