@@ -2494,6 +2494,10 @@ This is the plan.
 
 ### Deduplication
 * https://docs.intersystems.com/healthconnectlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXSDA_CH_SDA
+* https://www.intersystems.com/fi/resources/streamline-clinical-workflows-reduce-errors-and-improve-patient-outcomes-with-intersystems-trakcare/
+
+### Security Issues
+* https://www.intersystems.com/hs-2023-2-alert-document.pdf
 
 ### C-CDA
 * https://mihin.org/exchange-ccda/
@@ -2504,6 +2508,7 @@ This is the plan.
 ### SDA
 * https://docs.intersystems.com/healthconnectlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXSDA_ch_about
 * https://community.intersystems.com/post/xml-hl7-fhir-and-v2-conversion
+* https://docs.intersystems.com/healthconnectlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXSDA_ch_sda_custom#HXSDA_sda_custom_extensions
 
 ### CDA and SDA
 * https://docs.intersystems.com/healthconnectlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXCDA_ch_cda_sda_annotations
