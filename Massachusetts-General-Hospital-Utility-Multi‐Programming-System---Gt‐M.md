@@ -2521,6 +2521,7 @@ This is the plan.
 
 ## Articles
 * https://www.nextgov.com/modernization/2026/06/ehr-modernization-needs-better-cyber-and-privacy-collaboration-gao-says/413959/
+* https://www.intersystems.com/fi/resources/streamline-clinical-workflows-reduce-errors-and-improve-patient-outcomes-with-intersystems-trakcare/
 * https://armedia.com/blog/records-management-usps/
 * https://fedscoop.com/senators-electronic-health-record-matching/
 * https://pmc.ncbi.nlm.nih.gov/articles/PMC11892818/
