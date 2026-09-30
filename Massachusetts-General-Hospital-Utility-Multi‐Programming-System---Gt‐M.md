@@ -578,6 +578,7 @@ FileMan + Globals + Application Logic
 
 ### Python Integration
 * https://github.com/[intersystems-ib/json2class](https://github.com/intersystems-ib/json2class)
+* https://community.intersystems.com/post/learning-path-beginners
 * https://openexchange.intersystems.com/package/Python-Gateway-Samples
 * https://www.reddit.com/r/intersystems/comments/1w6in09/embedded_python_vs_objectscript_for_xml_parsing/
 * https://community.intersystems.com/post/python-and-iris-practice-examples
@@ -2578,3 +2579,7 @@ Epic: Governance and Compliance
 ## SQL Admin
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RSQL_defaultusernamepassword
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RSQL
+
+## Publishing for Open Exchange and non-Open Exchange
+* https://www.youtube.com/watch?v=DBh79bCayh4
+* https://www.youtube.com/watch?v=NVEOe-F5O80
