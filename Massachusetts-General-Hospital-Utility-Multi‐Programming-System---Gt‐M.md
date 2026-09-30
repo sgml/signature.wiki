@@ -2530,6 +2530,12 @@ This is the plan.
 * https://www.federalregister.gov/documents/2014/09/11/2014-21633/2014-edition-release-2-electronic-health-record-ehr-certification-criteria-and-the-onc-hit
 * https://www.census.gov/programs-surveys/demographic-surveys/updates/volume8/issue-1.html
 
+## Master Patient Index
+* https://www.intersystems.com/use-cases/empi/
+* https://docs.intersystems.com/payer/csp/docbook/DocBook.UI.Page.cls?KEY=APayerPAS_submit
+* https://www.intersystems.com/streamlining-health-data-integration-fhir.pdf
+* https://docs.intersystems.com/irisforhealthlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXFHIRPROD_transforms
+
 ## FHIR Mapping
 ```
 Epic: Patient Identity Matching
@@ -2555,6 +2561,10 @@ Epic: Governance and Compliance
   - US-011
   - US-015
 ```
+
+### Custom Coding
+* https://openexchange.intersystems.com/package/POST-HL7-Message-to-REST-API-Endpoint
+* https://community.intersystems.com/post/intersystems-programming-contest-ai-agents-fhir
 
 ## Date/Time Constructs
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RCOS_VHOROLOG
