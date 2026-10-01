@@ -1856,6 +1856,7 @@ Together, these games form a radical proposition: that the most portable, resili
 
 ## Simplest Contact Us Form
 1. https://www.afp.com/en/contact
+1. https://www.thegregcoteshow.com/contact/
 
 ## Simplest Layout
 1. http://www.quicklyusa.com/quicprod.html
