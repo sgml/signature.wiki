@@ -725,6 +725,13 @@ FileMan + Globals + Application Logic
 * https://github.com/HL7/fhir/tree/master/implementations/xmltools
 * https://advisories.gitlab.com/maven/ca.uhn.hapi.fhir/org.hl7.fhir.utilities/CVE-2026-55471/
 
+### FHIR Abstractions
+1. Terminology services - CodeSystem - ValueSet - ConceptMap - Terminology binding - SNOMED CT, LOINC, RxNorm, ICD integration 
+
+2. Profiles and Implementation Guides - Formal constraints on resources - Published conformance artifacts - Cross-vendor validation against shared specifications
+
+3. Clinical document and messaging exchange - Bundle(type=document) - Bundle(type=message) - Standardized exchange artifacts
+
 ## TypeORM
 * https://community.intersystems.com/post/introducing-typeorm-iris-typeorm-intersystems-iris-node-js
 
