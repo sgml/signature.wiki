@@ -2634,3 +2634,268 @@ AICS = Automated Information Collection System
 FISMA = Federal Information Security Modernization Act (formerly Federal Information Security Management Act)
 
 VistA = Veterans Health Information Systems and Technology Architecture
+
+### IRIS Chrome Extension Architecture
+```
+.plan
+
+	diagram
+		name WindowObjectCentered
+
+		+--------------------------------------+
+		|           Global Nodes              |
+		+--------------------------------------+
+		                |
+		                | storedIn
+		                v
+
+		+--------------------------------------+
+		|        ObjectScript Class           |
+		+--------------------------------------+
+		                |
+		                | serializedAs
+		                v
+
+		+--------------------------------------+
+		|           JSON Payload              |
+		+--------------------------------------+
+		                |
+		                | hydrates
+		                v
+
+		+--------------------------------------+
+		|          window.Object              |
+		|                                     |
+		|           CENTER NODE               |
+		+--------------------------------------+
+		                |
+		                | bindsTo
+		                v
+
+		+--------------------------------------+
+		|         Framework State             |
+		+--------------------------------------+
+		                |
+		                | rendersInto
+		                v
+
+		+--------------------------------------+
+		|            DOM Nodes                |
+		+--------------------------------------+
+
+
+
+	diagram
+		name Rotated90Degrees
+
+		+----------+     +----------+     +----------+
+		| Global   | --> | ObjectS. | --> | JSON     |
+		+----------+     +----------+     +----------+
+		                                          |
+		                                          |
+		                                          v
+
+		+--------------------------------------+
+		|          window.Object              |
+		|                                     |
+		|           CENTER NODE               |
+		+--------------------------------------+
+		              |              |
+		              |              |
+		              v              v
+
+		+----------+        +----------------+
+		| State    | -----> | DOM Nodes      |
+		+----------+        +----------------+
+
+
+
+	diagram
+		name FullRelationshipMap
+
+		+--------------------------------------+
+		|           Global Nodes              |
+		+--------------------------------------+
+		                 |
+		                 v
+
+		+--------------------------------------+
+		|        ObjectScript Class           |
+		+--------------------------------------+
+		         |                    |
+		         |                    |
+		         v                    v
+
+		+--------------------------------------+
+		|             SQL Table               |
+		+--------------------------------------+
+
+		+--------------------------------------+
+		|           JSON Payload              |
+		+--------------------------------------+
+		                 |
+		                 |
+		                 v
+
+		+--------------------------------------+
+		|          window.Object              |
+		|                                     |
+		|  Example: window.Patient            |
+		+--------------------------------------+
+		     |           |           |
+		     |           |           |
+		     v           v           v
+
+		+--------------------------------------+
+		|         Framework State             |
+		+--------------------------------------+
+
+		+--------------------------------------+
+		|         Browser Cache               |
+		+--------------------------------------+
+
+		+--------------------------------------+
+		|        REST Operations              |
+		+--------------------------------------+
+
+		     |
+		     |
+		     v
+
+		+--------------------------------------+
+		|            DOM Nodes                |
+		+--------------------------------------+
+
+
+
+	diagram
+		name PropertyLineage
+
+		+--------------------------------------+
+		| ^Demo.PatientD(123,"Name")          |
+		+--------------------------------------+
+		                 |
+		                 v
+
+		+--------------------------------------+
+		| Demo.Patient.Name                   |
+		+--------------------------------------+
+		                 |
+		                 v
+
+		+--------------------------------------+
+		| JSON.name                           |
+		+--------------------------------------+
+		                 |
+		                 v
+
+		+--------------------------------------+
+		| window.Patient.name                 |
+		|                                     |
+		| PRIMARY PROPERTY NODE               |
+		+--------------------------------------+
+		           |               |
+		           |               |
+		           v               v
+
+		+--------------------------------------+
+		| ReactState.patient.name             |
+		+--------------------------------------+
+
+		+--------------------------------------+
+		| BrowserCache.patient.name           |
+		+--------------------------------------+
+		           |
+		           v
+
+		+--------------------------------------+
+		| <span>Smith</span>                  |
+		+--------------------------------------+
+
+
+
+	rdf
+
+		window.Patient
+			derivedFrom
+			Demo.Patient
+
+		window.Patient
+			hydratedFrom
+			PatientJSON
+
+		window.Patient
+			boundTo
+			ReactPatientStore
+
+		window.Patient
+			cachedIn
+			BrowserCache
+
+		window.Patient
+			renderedInto
+			PatientDOMView
+
+		window.Patient
+			updatedBy
+			PatientRESTEndpoint
+
+		Demo.Patient
+			storedIn
+			^Demo.PatientD
+
+		Demo.Patient
+			mappedTo
+			Demo_Patient
+
+		Demo.Patient
+			serializedAs
+			PatientJSON
+
+		PatientJSON
+			hydrates
+			window.Patient
+
+		ReactPatientStore
+			renders
+			PatientDOMView
+
+
+
+	diagram
+		name InspectorTraversal
+
+		START
+
+		   |
+		   v
+
+		+--------------------------------------+
+		|          window.Object              |
+		+--------------------------------------+
+
+		   |        |        |        |
+		   |        |        |        |
+		   v        v        v        v
+
+		JSON     State     DOM     Cache
+
+		   |
+		   v
+
+		ObjectScript
+
+		   |
+		   +------------+
+		                |
+		                v
+
+		            SQL
+
+		                |
+		                v
+
+		            Global
+
+
+```
