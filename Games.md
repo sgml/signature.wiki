@@ -4196,3 +4196,100 @@ section: mfl_offseason_activity
 
 .end
 ```
+
+## Demake
+```
+PS2 PLATFORM REFERENCE
+----------------------
+
+The project shall treat the PlayStation 2 as a design target rather than a hardware limitation.
+
+The PlayStation 2 combined the Emotion Engine processor, vector units, DVD-ROM storage, DualShock 2 controller, and memory card system into one coherent design platform. 【1-7a2158】【2-c5aca0】
+
+Because the platform encouraged close cooperation between hardware and software, many successful PlayStation 2 games exposed technical strengths through gameplay systems instead of hiding them. 【1-7a2158】
+
+The project shall recreate that same design philosophy through modern implementation.
+
+PS2 SYSTEM STRENGTHS
+--------------------
+
+The PlayStation 2 provided a custom Emotion Engine processor with dedicated vector processing units for graphics and simulation work. 【1-7a2158】
+
+Because the hardware emphasized specialized processing paths, developers often built gameplay systems around motion, animation, particle effects, and world streaming. 【1-7a2158】
+
+The PlayStation 2 also provided DVD-ROM storage and memory card support within the standard platform package. 【1-7a2158】【2-c5aca0】
+
+Because those storage systems offered clear physical boundaries and strengths, developers frequently designed save systems, loading systems, and world structures around them. 【1-7a2158】【2-c5aca0】
+
+The project shall treat hardware characteristics as gameplay opportunities rather than hidden implementation details.
+
+DUALSHOCK 2 REFERENCE
+---------------------
+
+The DualShock 2 controller provided dual analog sticks, force feedback support, and analog face, shoulder, and directional buttons. 【1-7a2158】【3-9e8811】
+
+Because the controller exposed many simultaneous inputs, players could perform movement, combat, camera control, and mode switching without changing control contexts. 【1-7a2158】【3-9e8811】
+
+The project shall use that design lesson by assigning meaningful functions to every major input group.
+
+Because the controller supported fine analog control, the combat system shall reward gradual mastery rather than simple button repetition. 【1-7a2158】【3-9e8811】
+
+Because the controller supported force feedback, important gameplay events shall provide immediate sensory confirmation. 【1-7a2158】【3-9e8811】
+
+The mask system, combat system, map system, and archive system shall all remain accessible through direct controller actions instead of deep menu navigation.
+
+DVD REFERENCE
+-------------
+
+The PlayStation 2 distributed software through CD-ROM and DVD-ROM media and also played DVD video content. 【1-7a2158】【4-9d63ed】
+
+Because DVD media provided substantially larger storage capacity than earlier cartridge-based systems, developers could build larger worlds, richer audio assets, and longer experiences. 【2-c5aca0】【4-9d63ed】
+
+Because optical media required seek operations and streaming strategies, developers often organized data physically to support smooth world traversal. 【1-7a2158】
+
+The project shall elevate that physical organization into a gameplay feature.
+
+Because streamed worlds depend on storage layout, the Atlas shall eventually reveal parts of the Grid.
+
+As the Grid reveals more world structure, the Seeker shall discover how geography and storage relate.
+
+Because geography and storage gradually converge, the Vault shall become a core gameplay system rather than a hidden technical system.
+
+MEMORY CARD REFERENCE
+---------------------
+
+The standard PlayStation 2 memory card provided 8 MB of storage and used MagicGate security technology. 【1-7a2158】
+
+Because memory card space remained visibly limited, players often formed a strong mental connection between progress and storage. 【1-7a2158】
+
+The project shall recreate that connection through visible knowledge storage systems.
+
+Because the Atlas records exploration progress, the Atlas shall function as a living memory card for the world.
+
+As the Atlas records routes, landmarks, and sector links, the Book shall preserve a growing body of world knowledge.
+
+Because accumulated world knowledge acts as stored progress, exploration data shall become as valuable as combat rewards.
+
+As exploration data becomes more valuable, the player shall increasingly protect and expand informational assets.
+
+Because informational assets mirror memory card saves, the Atlas and Book shall serve as diegetic persistence systems.
+
+TECHNICAL ACHIEVEMENT GOALS
+---------------------------
+
+The project shall expose world structure without breaking immersion.
+
+Because exposed world structure could overwhelm new players, the Atlas shall reveal technical details in carefully staged layers.
+
+The project shall expose streaming behavior without revealing implementation noise.
+
+Because streaming behavior underpins exploration, the Grid shall transform loading knowledge into gameplay knowledge.
+
+The project shall expose archive topology without requiring engineering expertise.
+
+Because archive topology supports world mastery, the Vault shall translate technical relationships into understandable player actions.
+
+The project shall eventually unite combat mastery, exploration mastery, map mastery, streaming mastery, and archive mastery within one progression framework.
+
+Because all major systems share one progression framework, the final design shall demonstrate the same hardware-software unity that distinguished many ambitious PlayStation 2 projects. 【1-7a2158】【2-c5aca0】
+```
