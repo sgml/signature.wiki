@@ -4531,3 +4531,24 @@ You asked for a lossless reproduction of the original content in .plan form whil
 
             fewer_direct_global_references
 ```
+
+## Healthcare Application Developer
+```
+Learn M syntax
+        ↓
+Learn globals
+        ↓
+Learn ObjectScript
+        ↓
+Learn Caché architecture
+        ↓
+Learn HL7 v2
+        ↓
+Learn FHIR<->CDA Interop (https://www.youtube.com/watch?v=Sf4s6_f7aOQ)
+        ↓
+Healthcare integration role
+        ↓
+Epic sponsorship
+        ↓
+Epic certification
+```
