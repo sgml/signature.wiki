@@ -3839,4 +3839,6 @@ These systems move data between sources and destinations using strict schemas, t
 
 >The model is not reasoning over the table. It is reasoning about the language we use to talk about the table.
 
-That gap shows up in practice. LLMs are good at [writing SQL](https://coginiti.co/glossary/text-to-sql/), but they do not know whether the SQL is semantically correct. They can generate plausible queries that reference columns that do not exist, join tables in ways that double count metrics, or produce aggregations that violate business logic. We call these [hallucinations](https://coginiti.co/glossary/hallucination/), but that framing is misleading. The model is not hallucinating in some pathological way. It is doing exactly what it was trained to do: produce likely looking text given prior examples. The problem is that correctness in data work is not a property of text. It is a property of how that text maps onto real schemas, real relationships, and real [semantics](https://coginiti.co/glossary/data-semantics/) in a live system.
+>LLMs are good at [writing SQL](https://coginiti.co/glossary/text-to-sql/), but they do not know whether the SQL is semantically correct
+
+>The model is not hallucinating in some pathological way. It is doing exactly what it was trained to do: produce likely looking text given prior examples.
