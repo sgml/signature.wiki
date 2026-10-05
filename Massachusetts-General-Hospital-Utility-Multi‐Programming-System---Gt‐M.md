@@ -2925,3 +2925,25 @@ VistA = Veterans Health Information Systems and Technology Architecture
 
 
 ```
+
+### Keyword Mapping
+```
+Source Language      Concept               YottaDB                Epic
+------------------   -------------------   --------------------   --------------------
+JavaScript           debugger              BREAK                 BREAK
+
+Java                 assert                IF 'expr SET         IF 'expr DO ^%ERR
+                                           $ECODE=...           (site-specific)
+
+OCaml                raise exception       SET $ECODE=...        SET $ECODE=...
+                                                                  or DO ^%ET etc.
+
+XSLT                 xsl:message           WRITE ...             WRITE ...
+                                           / SET $ECODE         / SET $ECODE
+
+XSLT                 xsl:fallback          IF/ELSE              IF/ELSE
+
+XSLT                 xsl:apply-templates   DO @handler          DO @handler
+
+XSLT                 xsl:function          $$FUNC(...)          $$FUNC(...)
+```
