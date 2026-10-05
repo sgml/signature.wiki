@@ -2543,6 +2543,7 @@ This is the plan.
 
 ### CDA and SDA
 * https://docs.intersystems.com/healthconnectlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXCDA_ch_cda_sda_annotations
+* https://bluebrix.health/blogs/fhir-vs-c-cda-healthcare-leaders-guide-to-modernizing-data-exchange
 
 ### HIE
 * https://github.com/HIE-DEV/
