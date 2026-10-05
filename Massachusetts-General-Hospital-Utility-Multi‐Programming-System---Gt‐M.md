@@ -1992,7 +1992,7 @@ This is the plan.
 ```
 
 ## IRIS
-
+### Basics
 * https://community.intersystems.com/post/intersystems-iris-data-platform-architecture
 * https://community.intersystems.com/post/fhir-sql-builder-step-step
 * https://community.intersystems.com/post/back-basics-why-intersystems
@@ -2006,6 +2006,8 @@ This is the plan.
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RERR_gen
 * https://community.intersystems.com/post/fraud-management-intersystems-iris
 
+### LLM Integration
+* https://skills.rest/explore?q=intersystems+iris
 
 ## ObjectScript XML, JSON, RDF Serializations
 
