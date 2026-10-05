@@ -2008,6 +2008,29 @@ This is the plan.
 
 
 ## ObjectScript XML, JSON, RDF Serializations
+
+### Mapping
+
+#### From Globals
+`^patient(123,"visit",4,"diagnosis")`
+
+#### To
+
+```
+XPath
+/patient[@id=123]/visit[4]/diagnosis
+
+JSON
+patient.123.visit.4.diagnosis
+
+Python
+patient[123]["visit"][4]["diagnosis"]
+
+WebDAV
+/patient/123/visit/4/diagnosis
+```
+
+### Data Mapping
 ```
 .plan
 ObjectScript Static Data Layer
