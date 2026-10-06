@@ -136,7 +136,7 @@ underlying business proposition.
 
 * Kanopy Kids: Public
 
-* Hoopla: 1980
+* Hoopla: "dear mama"
 
 * Tubi: Explicit
 
