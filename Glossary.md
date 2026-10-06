@@ -136,4 +136,6 @@ underlying business proposition.
 
 * Hoopla: 1980
 
-* Tubi: https://tubitv.com/search/amazon
+* Tubi: Explicit
+
+* Tubi: Amazon
