@@ -128,6 +128,8 @@ underlying business proposition.
 
 * Netflix: Sweatshop
 
+* Netflix: Vietnam
+
 * Max: Classic
 
 * Kanopy: Afro
