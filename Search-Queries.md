@@ -270,6 +270,8 @@ https://tubitv.com/search/programming
 
 https://tubitv.com/search/calisthenics
 
+https://tubitv.com/search/explicit
+
 Burn Hollywood Burn (1997) -wikipedia -imdb -reddit -ebay -rotten -dailymotion -amazon -roku
 
 filmography "Manoel de Oliveira" -apple -plex -wikipedia -imdb -rotten -amazon
