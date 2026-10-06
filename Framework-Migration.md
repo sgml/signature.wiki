@@ -4552,3 +4552,71 @@ Epic sponsorship
         ↓
 Epic certification
 ```
+
+## FHIR to Resource Patient Management System
+
+| Color | Class | RPMS Module | RPMS Entity | FHIR Resource | FHIR Element(s) | RPMS Field(s) | Notes |
+|---------|---------|---------|---------|---------|---------|---------|---------|
+| `#005A9C` | DIRECT | Patient Registry | Patient | Patient | id | patient_id | 1:1 mapping |
+| `#005A9C` | DIRECT | Patient Registry | Patient | Patient | name.given | first_name | 1:1 mapping |
+| `#005A9C` | DIRECT | Patient Registry | Patient | Patient | name.family | last_name | 1:1 mapping |
+| `#005A9C` | DIRECT | Patient Registry | Patient | Patient | birthDate | birth_date | 1:1 mapping |
+| `#005A9C` | DIRECT | Patient Registry | Patient | Patient | gender | gender | 1:1 mapping |
+| `#8A3B00` | DERIVED | Patient Registry | Patient | Patient | identifier[] | mrn | identifier selection rules |
+| `#005A9C` | DIRECT | Staffing | Staff | Practitioner | id | staff_id | 1:1 mapping |
+| `#8A3B00` | DERIVED | Staffing | Staff | PractitionerRole | specialty | specialty | terminology normalization |
+| `#8A3B00` | DERIVED | Staffing | Staff | PractitionerRole | organization | department | organization lookup |
+| `#005A9C` | DIRECT | Scheduling | Appointment | Appointment | id | appointment_id | 1:1 mapping |
+| `#005A9C` | DIRECT | Scheduling | Appointment | Appointment | start | start_time | 1:1 mapping |
+| `#005A9C` | DIRECT | Scheduling | Appointment | Appointment | end | end_time | 1:1 mapping |
+| `#005A9C` | DIRECT | Scheduling | Appointment | Appointment | status | status | 1:1 mapping |
+| `#8A3B00` | DERIVED | Scheduling | Appointment | Appointment.participant | Patient reference | patient_id | reference resolution |
+| `#8A3B00` | DERIVED | Scheduling | Appointment | Appointment.participant | Practitioner reference | provider_id | reference resolution |
+| `#005A9C` | DIRECT | Admissions | Visit | Encounter | id | visit_id | 1:1 mapping |
+| `#005A9C` | DIRECT | Admissions | Visit | Encounter | subject | patient_id | 1:1 mapping |
+| `#005A9C` | DIRECT | Admissions | Visit | Encounter.period.start | admission_date | 1:1 mapping |
+| `#005A9C` | DIRECT | Admissions | Visit | Encounter.period.end | discharge_date | 1:1 mapping |
+| `#8A3B00` | DERIVED | Admissions | Visit | Encounter.class | visit_type | code translation |
+| `#005A9C` | DIRECT | Pharmacy | Prescription | MedicationRequest | id | prescription_id | 1:1 mapping |
+| `#005A9C` | DIRECT | Pharmacy | Prescription | MedicationRequest | subject | patient_id | 1:1 mapping |
+| `#8A3B00` | DERIVED | Pharmacy | Prescription | MedicationRequest | medication[x] | medication | reference expansion |
+| `#8A3B00` | DERIVED | Pharmacy | Prescription | MedicationRequest | dosageInstruction | dosage | normalization required |
+| `#005A9C` | DIRECT | Laboratory | Lab Result | Observation | id | result_id | 1:1 mapping |
+| `#8A3B00` | DERIVED | Laboratory | Lab Result | Observation.code | test_name | terminology mapping |
+| `#005A9C` | DIRECT | Laboratory | Lab Result | Observation.valueQuantity.value | value | value | 1:1 mapping |
+| `#005A9C` | DIRECT | Laboratory | Lab Result | Observation.valueQuantity.unit | unit | unit | 1:1 mapping |
+| `#005A9C` | DIRECT | Laboratory | Lab Result | Observation.effectiveDateTime | result_date | 1:1 mapping |
+| `#005A9C` | DIRECT | Equipment | Equipment | Device | id | equipment_id | 1:1 mapping |
+| `#005A9C` | DIRECT | Equipment | Equipment | Device | serialNumber | serial_number | 1:1 mapping |
+| `#005A9C` | DIRECT | Equipment | Equipment | Device | manufacturer | manufacturer | 1:1 mapping |
+| `#8A3B00` | DERIVED | Equipment | Equipment | Device.location | location | lookup required |
+| `#006B3C` | ENRICHED | Resource Management | Bed | Location | id | bed_id | custom hierarchy required |
+| `#006B3C` | ENRICHED | Resource Management | Bed | Encounter.location | occupancy_status | operational logic |
+| `#006B3C` | ENRICHED | Resource Management | Room | Location | partOf | room_id | hierarchy traversal |
+| `#006B3C` | ENRICHED | Resource Management | Ward | Location | partOf | ward_id | hospital-specific model |
+| `#006B3C` | ENRICHED | Resource Management | Staff Assignment | PractitionerRole | practitioner | assigned_staff | scheduling engine |
+| `#006B3C` | ENRICHED | Resource Management | Shift | Schedule + Slot | start/end | shift_window | staffing rules |
+| `#7A0019` | RPMS ONLY | Resource Management | Bed Cleaning Queue | None | None | queue tables | no FHIR equivalent |
+| `#7A0019` | RPMS ONLY | Equipment | Maintenance Schedule | None | None | maintenance tables | no FHIR equivalent |
+| `#7A0019` | RPMS ONLY | Operations | Occupancy Forecast | None | None | forecast tables | analytics derived |
+| `#7A0019` | RPMS ONLY | Scheduling | Waitlist | None | None | waitlist tables | operational feature |
+| `#7A0019` | RPMS ONLY | Operations | Capacity Planning | None | None | planning tables | analytics feature |
+| `#7A0019` | RPMS ONLY | Inventory | Consumables | None | None | inventory tables | not represented in core FHIR |
+
+### Legend
+
+| Color | Class | Meaning | Render Example |
+|---------|---------|---------|---------|
+| `#005A9C` | DIRECT | Direct FHIR -> RPMS field mapping with little or no transformation | Patient.id -> patient_id |
+| `#8A3B00` | DERIVED | Mapping requires lookup, terminology translation, normalization, or reference resolution | Encounter.class -> visit_type |
+| `#006B3C` | ENRICHED | FHIR provides partial data; RPMS business logic must enrich the model | Location -> Bed / Ward hierarchy |
+| `#7A0019` | RPMS ONLY | No corresponding FHIR resource or element; RPMS owns the data model | Maintenance Schedule |
+
+### Accessible Palette
+
+| Hex | Foreground | Intended Meaning |
+|---------|---------|---------|
+| `#005A9C` | Dark Blue | Direct mappings |
+| `#8A3B00` | Dark Orange-Brown | Derived mappings |
+| `#006B3C` | Dark Green | Enriched mappings |
+| `#7A0019` | Dark Burgundy | RPMS-only concepts |
