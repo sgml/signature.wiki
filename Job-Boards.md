@@ -1168,7 +1168,17 @@ footer:
 * https://www.linkedin.com/jobs/search/?keywords=ccna
 * https://www.linkedin.com/jobs/search-results/?keywords=ccna&geoId=105684438&distance=5.0
 
-### Relevant Certifications for Network Testing
+### Relevant Certifications
+
+### Practice Tests
+* https://open-exam-prep.com/practice/oscp
+* https://www.intersystems.com/knowledge-hub/certification-program/
+* https://exam-prep.es/
+* https://medium.com/fluffyspidertechnologies/a-quick-guide-to-intersystems-iris-core-solutions-developer-specialist-certification-exam-c1325b2e4499
+* https://www.jobtestprep.co.uk/intersystems-online-assessment
+* https://www.credly.com/org/intersystems-certification/badge/intersystems-iris-system-administration-specialist
+* https://community.intersystems.com/post/get-certified-intersystems-technology
+* https://www.intersystems.com/certifications/intersystems-iris-sql-specialist/
 
 #### Traditional
 - **Cisco Certified Network Associate (CCNA)** – Covers network fundamentals, IP connectivity, and security.
