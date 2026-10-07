@@ -391,6 +391,9 @@ w3c_table_related_paths:
 ## Simplest Geo Definition
 1. https://docs.precisely.com/docs/sftw/spectrum/22.1/en/webhelp/AddressingGuide/Shared/source/DPV/DPV.html
 
+## Simplest Physics Definition
+1. https://www.olcf.ornl.gov/2015/08/18/code-speedup-strengthens-researchers-grasp-of-neutrons/
+
 ## Simplest Physical Hardware API
 1. https://www.w3.org/TR/vibration/
 1. https://assignment-api.uspto.gov/documentation-patent/
