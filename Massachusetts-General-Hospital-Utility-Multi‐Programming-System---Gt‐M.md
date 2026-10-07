@@ -2523,10 +2523,12 @@ This is the plan.
 * https://github.com/robtweed/qewd-jsdb
 * https://www.npmjs.com/package/qewd-jsdb-piscina
 
-## Fileman Documentation
+## Fileman/RPMS Documentation
 * https://www.hardhats.org/fileman/pm/gfs_frm.htm
 * https://tutorials.worldvista.org/open-source-databases-tutorial/FileMan/Overview.html
 * https://www.va.gov/vdl/documents/Infrastructure/Fileman/[fm22_2ig.pdf](https://www.va.gov/vdl/documents/Infrastructure/Fileman/fm22_2ig.pdf)
+* https://www.hhs.gov/sites/default/files/[pia-ihs-resource-patient-management-system.pdf](https://www.hhs.gov/sites/default/files/pia-ihs-resource-patient-management-system.pdf)
+* https://www.hhs.gov/sites/default/files/ihs-ht-mod-legacy-assessment.pdf
 
 ## Vista Documentation
 * https://www.vistapedia.net/index.php?title=MUMPS_Overview
@@ -2536,6 +2538,9 @@ This is the plan.
 ### Vendors
 * https://vendorservices.epic.com/Developer/Index
 * https://vendorservices.epic.com/FAQ/Index
+* https://www.hhs.gov/sites/default/files/[pia-ihs-resource-patient-management-system.pdf](https://www.hhs.gov/sites/default/files/pia-ihs-resource-patient-management-system.pdf)
+* https://www.ihs.gov/rpms/applications/
+* https://www.ihs.gov/RPMS/
 
 ### IHE
 * https://open.epic.com/interface/IHE
