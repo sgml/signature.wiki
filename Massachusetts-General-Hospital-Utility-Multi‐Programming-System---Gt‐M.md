@@ -689,9 +689,17 @@ FileMan + Globals + Application Logic
 ## Compilers
 * https://github.com/wecsam/mumpsc
 
+## Architecture
+* https://international.kaiserpermanente.org/wp-content/uploads/2019/07/EHR_Journey_final.pdf
+* https://healthy.kaiserpermanente.org/northern-california/pages/technical-information
+* https://divisionofresearch.kaiserpermanente.org/research/health-care-delivery-and-policy/health-care-delivery-and-policy-publications/
+* https://open.epic.com/clinical/ehrtoehr
+* https://showroom.epic.com/Listing?id=3342&returnTitle=6
+
 ## Unit Testing
 * https://docs.intersystems.com/irislatest/csp/documatic/%25CSP.Documatic.cls?LIBRARY=%25SYS&CLASSNAME=%25UnitTest.TestCase
 * https://docs.intersystems.com/latest/csp/docbook/DocBook.UI.Page.cls?KEY=TUNT_AssertX
+* https://openexchange.intersystems.com/package/[iris-datatransform-unittest](https://openexchange.intersystems.com/package/iris-datatransform-unittest)
 
 ## Data Sources
 ### Operating System
@@ -2524,6 +2532,17 @@ This is the plan.
 * https://www.vistapedia.net/index.php?title=MUMPS_Overview
 
 ## Data Interchange
+
+### Vendors
+* https://vendorservices.epic.com/Developer/Index
+* https://vendorservices.epic.com/FAQ/Index
+
+### IHE
+* https://open.epic.com/interface/IHE
+
+### HL7 V2
+* https://open.epic.com/interface/hl7v2
+* https://open.epic.com/Identity/HL7v2
 
 ### Deduplication
 * https://docs.intersystems.com/healthconnectlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXSDA_CH_SDA
