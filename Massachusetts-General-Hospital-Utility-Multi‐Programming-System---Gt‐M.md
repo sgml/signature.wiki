@@ -700,6 +700,7 @@ FileMan + Globals + Application Logic
 * https://docs.intersystems.com/irislatest/csp/documatic/%25CSP.Documatic.cls?LIBRARY=%25SYS&CLASSNAME=%25UnitTest.TestCase
 * https://docs.intersystems.com/latest/csp/docbook/DocBook.UI.Page.cls?KEY=TUNT_AssertX
 * https://openexchange.intersystems.com/package/[iris-datatransform-unittest](https://openexchange.intersystems.com/package/iris-datatransform-unittest)
+* https://community.intersystems.com/post/mocking-tools-unit-testing
 
 ## Data Sources
 ### Operating System
@@ -745,9 +746,20 @@ FileMan + Globals + Application Logic
 ## TypeORM
 * https://community.intersystems.com/post/introducing-typeorm-iris-typeorm-intersystems-iris-node-js
 
+## IRIS CLI
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GSA_USING_INSTANCE
+
 ## ObjectScript
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=TOS
 * https://github.com/intersystems-community/vscode-objectscript/blob/master/CHANGELOG.md
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=ROBJ_method_codemode
+* https://community.intersystems.com/post/exploring-code-generation-cach%C3%A9-method-generators
+* https://community.intersystems.com/post/db-changelog-keeping-track-database-changes-using-sql-triggers-and-codemode-objectgenerator
+* https://docs.intersystems.com/latest/csp/docbook/DocBook.UI.Page.cls?KEY=GOBJ_generators
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RSQL_call
+* https://community.intersystems.com/post/practical-use-xecute-intersystems-objectscript
+* https://community.intersystems.com/post/running-routine-name-non-conventional-way
+* https://community.intersystems.com/post/running-shell-commands-objectscript
 
 ### Depth
 Taking this as InterSystems ObjectScript (IRIS / Caché), the MUMPS descendant.
@@ -2018,6 +2030,8 @@ This is the plan.
 
 ### LLM Integration
 * https://skills.rest/explore?q=intersystems+iris
+* https://community.intersystems.com/post/intersystems-dummies-%E2%80%93-iris-vector-search-part-i
+* https://community.intersystems.com/post/copy-and-try-compile-and-verify
 
 ## ObjectScript XML, JSON, RDF Serializations
 
@@ -2650,6 +2664,7 @@ Epic: Governance and Compliance
 
 ## Error Codes
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RERR
+* https://community.intersystems.com/tags/error-handling
 
 ## Vector Lists
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RCOS_FLISTBUILD
