@@ -707,6 +707,8 @@ FileMan + Globals + Application Logic
 
 ### ORM
 * https://community.intersystems.com/post/intersystems-iris-data-models-explained-hierarchical-key-value-object-document-relational-and
+* https://openexchange.intersystems.com/package/[Mapped-Tables](https://openexchange.intersystems.com/package/Mapped-Tables)
+* https://community.intersystems.com/post/example-globals-sparse-data
 
 ### XML/XSD
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=D2ANLY_pdfconfig
@@ -2519,9 +2521,11 @@ This is the plan.
 * https://www.youtube.com/watch?v=htD-DwXrffI
 * https://govciomedia.com/modernizing-data-for-operational-efficiency/
 
-## QEWD-JSDB
+## EWD/QEWD-JSDB
 * https://github.com/robtweed/qewd-jsdb
 * https://www.npmjs.com/package/qewd-jsdb-piscina
+* https://groups.google.com/g/enterprise-web-developer-community/c/b1GHsxUC4Mc
+* https://github.com/robtweed/ewdVistATerm
 
 ## Fileman/RPMS Documentation
 * https://www.hardhats.org/fileman/pm/gfs_frm.htm
@@ -2530,12 +2534,29 @@ This is the plan.
 * https://www.hhs.gov/sites/default/files/[pia-ihs-resource-patient-management-system.pdf](https://www.hhs.gov/sites/default/files/pia-ihs-resource-patient-management-system.pdf)
 * https://www.hhs.gov/sites/default/files/ihs-ht-mod-legacy-assessment.pdf
 
-## Vista Documentation
+##  Documentation
+### VISTA
 * https://www.vistapedia.net/index.php?title=MUMPS_Overview
+* https://vistapedia.net/index.php/MUMPS_FAQ/Version_1.9
+* https://vistapedia.net/index.php/M/MUMPS-4b
+* https://vistapedia.net/index.php/Mumps_Class_13
+* https://support.medsphere.com/ehr/faq/open-vista-quick-reference-guide-tips-and-tricks/
+
+### IHS RPMS
+* https://www.ihs.gov/rpms/packagedocs/EHR/bmag0300.193u.pdf
+* https://smh101.com/articles/rpms_vista_convergence.html
+* https://s3images.coroflot.com/user_files/individual_files/570470_efmkVaQ_qkhgb6dcMRsOxVI2P.pdf
+* https://www.ihs.gov/rpms/training/course-materials/?p=rpmstraining\DiabetesManagementSystem\03DMS_SystemOverview.pdf&flname=03DMS_SystemOverview.pdf&download=1
 
 ## Data Interchange
 
-### Vendors
+### Model Context Protocol
+* https://groups.google.com/g/hardhats/c/3vuUvOupkjQ
+
+### Glossaries
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RGOT_complete#RGOT_P
+
+### History
 * https://vendorservices.epic.com/Developer/Index
 * https://vendorservices.epic.com/FAQ/Index
 * https://www.hhs.gov/sites/default/files/[pia-ihs-resource-patient-management-system.pdf](https://www.hhs.gov/sites/default/files/pia-ihs-resource-patient-management-system.pdf)
