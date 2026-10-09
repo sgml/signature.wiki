@@ -957,6 +957,12 @@ Impact:
 - Licensing and weight distribution constraints offline
 - Higher operational cost for power and cooling
 
+## Copilot Instructions
+
+### Repository Instruction File Documentation:
+
+- URL: https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/configure-custom-instructions/add-repository-instructions-in-your-ide
+- GitHub Instruction File: `.github/copilot-instructions.md`
 
 ## Child Psychology
 * https://www.hackster.io/Fryden-Learning/ai-and-machine-learning-for-kids-2baa1f
@@ -3842,3 +3848,4 @@ These systems move data between sources and destinations using strict schemas, t
 >LLMs are good at [writing SQL](https://coginiti.co/glossary/text-to-sql/), but they do not know whether the SQL is semantically correct
 
 >The model is not hallucinating in some pathological way. It is doing exactly what it was trained to do: produce likely looking text given prior examples.
+
