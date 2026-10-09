@@ -270,6 +270,10 @@ https://www.dice.com/jobs/q-epic+cache+ehr
 
 https://www.intersystems.com/knowledge-hub/certification-program/
 
+https://www.hl7.org/certification/cda.cfm
+
+https://www.hl7.org/certification/fhir.cfm
+
 ## Historical Comparison
 ### Chronicles
 
