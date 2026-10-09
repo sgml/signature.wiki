@@ -2032,6 +2032,7 @@ This is the plan.
 * https://skills.rest/explore?q=intersystems+iris
 * https://community.intersystems.com/post/intersystems-dummies-%E2%80%93-iris-vector-search-part-i
 * https://community.intersystems.com/post/copy-and-try-compile-and-verify
+* https://community.intersystems.com/post/developer-community-search-skill-claude-code
 
 ## ObjectScript XML, JSON, RDF Serializations
 
@@ -2596,6 +2597,10 @@ This is the plan.
 * https://www.leadnorthllc.com/post/ccda-integration-in-iris-healthshare-part-2-demystifying-the-solution
 * https://en.wikipedia.org/wiki/Consolidated_Clinical_Document_Architecture
 * https://www.hl7.org/cda/us/ccda/
+
+#### Schematron
+* https://community.intersystems.com/post/schematron-xml-documents-validation-using-python
+* https://www.youtube.com/watch?v=ooppqbvmTFE
 
 ### SDA
 * https://docs.intersystems.com/healthconnectlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXSDA_ch_about
