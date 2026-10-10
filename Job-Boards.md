@@ -920,6 +920,7 @@ footer:
 
 ## EHR Legacy Integration Specialist
 * https://scionstaffing.com/search-jobs/?post_type=bullhornjoblisting&freetext=ehr
+* https://www.dice.com/jobs?filters.workplaceTypes=Hybrid&location=Livermore%2C+CA%2C+USA&q=ehr
 * https://www.gdit.com/careers/search/?q=legacy&page=1&filterLocation=Remote
 * iris cache healthshare it position remote -indeed -dice -linkedin -ziprecruiter
 * chronicles objectscript site:linkedin.com
