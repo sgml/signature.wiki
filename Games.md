@@ -3257,6 +3257,20 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 | Pocahontas        | Genesis               | ~1996            | Unknown (Russia)       | Extremely rare; limited distribution. |
 
 
+## Procedural Generation
+* https://en.wikipedia.org/wiki/Little_Noah:_Scion_of_Paradise
+* https://en.wikipedia.org/wiki/Pajama_Sam:_No_Need_to_Hide_When_It%27s_Dark_Outside
+* https://en.wikipedia.org/wiki/The_Guided_Fate_Paradox
+* https://en.wikipedia.org/wiki/Chronicles_of_Elyria
+* https://en.wikipedia.org/wiki/Stranded_Deep
+* https://en.wikipedia.org/wiki/Reassembly_(video_game)
+* https://en.wikipedia.org/wiki/Scarab_of_Ra
+* https://en.wikipedia.org/wiki/Stellaris_(video_game)
+* https://en.wikipedia.org/wiki/Sir,_You_Are_Being_Hunted
+* https://en.wikipedia.org/wiki/Virtual_Hydlide
+* https://en.wikipedia.org/wiki/Wild_Bastards
+* https://en.wikipedia.org/wiki/Where%27s_Waldo%3F_(video_game)
+
 ## CONSOLES
 PSP 1000: ( UPC: 711719850700 )
 PSP 2000: ( UPC: 711719851004 )
