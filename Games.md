@@ -3270,7 +3270,10 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 * https://en.wikipedia.org/wiki/Virtual_Hydlide
 * https://en.wikipedia.org/wiki/Wild_Bastards
 * https://en.wikipedia.org/wiki/Where%27s_Waldo%3F_(video_game)
-
+* Crystal Project
+* Elona+
+* Tales of Maj'Eyal
+* Terranigma
 ## CONSOLES
 PSP 1000: ( UPC: 711719850700 )
 PSP 2000: ( UPC: 711719851004 )
