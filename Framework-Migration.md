@@ -4620,3 +4620,122 @@ Epic certification
 | `#8A3B00` | Dark Orange-Brown | Derived mappings |
 | `#006B3C` | Dark Green | Enriched mappings |
 | `#7A0019` | Dark Burgundy | RPMS-only concepts |
+
+## All SQL
+Component
+  SQLite
+    - local cache
+    - offline mode
+    - desktop/mobile storage
+
+  PostgreSQL
+    - system of record
+    - reporting
+    - workflow
+    - project management
+    - documentation
+    - API-facing views
+
+  PostgREST
+    - REST API generation
+    - role-based access
+    - view exposure
+    - aggregation endpoints
+    - joins without custom backend code
+
+  InterSystems IRIS
+    - interoperability
+    - FHIR
+    - HL7
+    - analytics
+    - vector search
+    - hierarchical data
+    - integration engine
+
+
+Snowflake
+  IRIS analytics
+  PostgreSQL materialized views
+  PostgREST API layer
+
+Databricks
+  PostgreSQL views
+  IRIS analytics
+  PostgREST endpoints
+
+Data Pipelines
+  IRIS interoperability productions
+  PostgreSQL staging tables
+  PostgREST monitoring views
+
+Redshift
+  PostgreSQL analytical schemas
+  PostgreSQL materialized views
+  PostgREST access
+
+Vector Databases
+  IRIS Vector Search
+  pgvector
+  PostgREST similarity-search endpoints
+
+Infrastructure as Code
+  PostgreSQL configuration tables
+  PostgREST configuration APIs
+
+Jira
+  PostgreSQL tables
+  PostgreSQL workflow views
+  PostgREST CRUD APIs
+
+Confluence
+  PostgreSQL content tables
+  PostgreSQL search views
+  PostgREST content APIs
+
+IRIS
+  HL7
+  FHIR
+  integration
+  patient data
+
+PostgreSQL
+  operational reporting
+  workflow
+  project tracking
+  documentation
+
+PostgREST
+  REST APIs
+  dashboards
+  low-code integration
+
+SQLite
+  offline synchronization
+  local cache
+
+### Data Engineer with pure SQL
+```
+Snowflake     -> PostgreSQL views + IRIS analytics
+Databricks    -> PostgreSQL views + IRIS analytics
+Redshift      -> PostgreSQL
+Vector DB     -> pgvector or IRIS Vector Search
+Jira          -> PostgreSQL + PostgREST
+Confluence    -> PostgreSQL + PostgREST
+Data Pipeline -> IRIS Interoperability
+API Platform  -> PostgREST
+Offline Apps  -> SQLite
+```
+
+```
+table
+  -> authoritative data
+
+view
+  -> business rule
+
+PostgREST endpoint
+  -> integration surface
+
+IRIS production
+  -> enterprise workflow
+```
