@@ -740,6 +740,25 @@ FileMan + Globals + Application Logic
 * https://github.com/HL7/fhir/tree/master/implementations/xmltools
 * https://advisories.gitlab.com/maven/ca.uhn.hapi.fhir/org.hl7.fhir.utilities/CVE-2026-55471/
 
+### FHIR Schema Validation
+
+1. What was the DDL equivalent to FHIR Schema for FHIR before FHIR Schema?
+
+2. Compare:
+   - HAPI FHIR
+   - LinuxForHealth FHIR
+   - Microsoft FHIR
+   - Oracle FHIR
+   - Epic FHIR
+
+   to JSON Schema.
+
+3. What about embedding a FHIR Schema validator as a PostgreSQL function to unify the database representation with the validation?
+
+4. PostgreSQL already supports JSONPath.
+
+5. Generate CHECK constraints from profiles.
+
 ### FHIR Abstractions
 1. Terminology services - CodeSystem - ValueSet - ConceptMap - Terminology binding - SNOMED CT, LOINC, RxNorm, ICD integration 
 
