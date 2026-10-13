@@ -148,6 +148,10 @@ These techniques weren’t just technical hacks—they were **philosophical work
 </opml>
 ```
 
+### Charity Events
+
+https://en.wikipedia.org/wiki/Games_Done_Quick
+
 
 ### Bug Ticket Anti-Pattern and Bug vs. Feature Distinction
 
