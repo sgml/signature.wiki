@@ -103,11 +103,11 @@ https://www.stancountyparks.com/volunteer
 
 https://www.pointsoflight.org/volunteer/
 
+https://shinglespringsrancheria.com/sitemap/
+
 https://www.communitycenterfortheblind.org/Volunteer
 
 https://www.change.org/p/patterson-city-council-ask-teacher-mayor-dennis-mccord-to-resign-due-to-an-inappropriate-relationship-w-a-minor
-
-https://www.mlb.com/giants/community/fund/junior-giants/scholars
 
 https://data.huffingtonpost.com/
 
@@ -514,6 +514,13 @@ https://library.livermoreca.gov/Home/Components/News/News/1333/3895
 * https://www.stanislausanimalservices.com/
 * https://www.petfinder.com/cat/lily-71215706/ca/merced/kitten-tales-rescue-ca2986/
 * http://k6man.org/location
+
+## Scholarships and Stipends
+* https://www.stanislauscf.org/scholarships
+* https://info.caregistry.org/stipend-programs/
+* https://calbridge.org/portfolio-item/csu-stanislaus/
+* https://ourpattersonfoundation.org/scholarships/
+* https://ssric.calstate.edu/icpsr-summer-workshop-stipend-awards
 
 ## Consumer Psychology
 
