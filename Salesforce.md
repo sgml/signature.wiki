@@ -7,6 +7,7 @@
 | Salesforce Inspector     | Data inspection | Quick view/export of object data directly from Salesforce UI | Free |
 | Force.com CLI (sfdx)     | Command‑line interface | Scripted data and metadata operations | Free, open‑source |
 | Apache Ant               | Build automation | General build tool used with Salesforce metadata tasks | Free, open‑source |
+| [Salesforce Inspector Reloaded](https://microsoftedge.microsoft.com/addons/detail/salesforce-inspector-relo/noclfopoifgfgnflgkakofglfeeambpd) | Debugging | Browser Based SOQL | Free |
 | Salesforce Migration Tool | Metadata migration | Deploy/retrieve metadata between Salesforce orgs using Ant scripts (ant-salesforce.jar) | Free, included with Salesforce |
 
 
