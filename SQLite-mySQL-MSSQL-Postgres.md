@@ -78,7 +78,8 @@ postgis.net
 postgresql.org
 
 ### Vector Search
-
+* https://www.sqliteforum.com/p/sqlite-as-a-vector-database
+* https://github.com/asg017/sqlite-vec/
 * https://www.tigerdata.com/learn/full-text-search-vs-vector-search
 * https://stackoverflow.com/questions/55209116/indexing-dbpedia-datasets-onto-elasticsearch
 * https://neo4j.com/blog/knowledge-graph/knowledge-graph-search-elasticsearch-neo4j/
