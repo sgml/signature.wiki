@@ -3691,6 +3691,13 @@ These systems move data between sources and destinations using strict schemas, t
 - Hevo  
   Hevo uses data movement pipelines that depend on schema fidelity and predictable ingestion. LLM systems cannot ensure stable or safe transformations.
 
+## Impedance Mismatches
+* https://docs.getdbt.com/blog/semantic-layer-vs-text-to-sql-2026
+* https://www.selectstar.com/resources/text-to-sql-llm
+* https://coginiti.co/blog/llm-data-impedance-mismatch/
+* https://arxiv.org/pdf/2402.01763
+* https://docs.getdbt.com/blog/semantic-layer-vs-text-to-sql-2026
+
 ## WWE
 ```
 {
