@@ -145,6 +145,7 @@ Thought I was a donut, you tried to glaze me
 * http://www.fractal.org/Fractalary/Fractalary.htm
 * http://thevscn.blogspot.com/2013/02/the-heart-plan-mandelbrot-set-and-torus.html
 * https://www.nature.com/news/2009/090904/full/news.2009.880.html
+* https://medium.com/@imonikemohammed/african-fractals-the-mathematics-of-kente-adire-cloth-and-ipako-elede-hairstyle-explained-77d4b9bd46c
 
 ## SysEng
 * https://www.infoworld.com/article/2262310/hidden-figures-7-black-programmers-you-should-know.html
