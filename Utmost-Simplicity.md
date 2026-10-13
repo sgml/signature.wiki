@@ -1038,6 +1038,7 @@ https://docs.pytest.org/en/stable/reference/plugin_list.html
 1. https://github.com/johnno1962/SwiftTrace/graphs/contributors
 1. https://en.wikibooks.org/wiki/HTML_5_Programming_and_Web_development/HTML_5_Elements
 1. pylint--list-msgs2json
+1. https://www.bennadel.com/blog/4908-programming-as-a-hobby-in-the-age-of-ai.htm
 
 ## Simplest Open Source Delegation
 1. https://github.com/eslint/eslint/graphs/contributors
