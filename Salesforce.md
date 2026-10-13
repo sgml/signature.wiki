@@ -1815,6 +1815,10 @@ for (salesforce_data__c record : records) {
 * activityhistory
 * oauthToken
 
+### Declarative Lookup Rollup Summaries (DLRS)
+* https://sfdo-community-sprints.github.io/DLRS-Documentation/Architecture/relationship-criteria.html
+* https://appexchange.salesforce.com/appxListingDetail?listingId=a0N3000000B45gWEAR
+
 ### References
 * https://ideas.salesforce.com/s/idea/a0B8W00000GdZkoUAF/change-rest-query-api-to-accept-post-requests-for-large-soql-queries
 * https://help.salesforce.com/articleView?id=000181277&type=1
