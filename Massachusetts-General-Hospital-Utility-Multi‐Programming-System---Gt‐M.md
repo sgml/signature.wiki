@@ -2614,12 +2614,14 @@ This is the plan.
 
 ### Security Issues
 * https://www.intersystems.com/hs-2023-2-alert-document.pdf
+* https://www.lantanagroup.com/tag/trifolia/
 
 ### C-CDA
 * https://mihin.org/exchange-ccda/
 * https://www.leadnorthllc.com/post/ccda-integration-in-iris-healthshare-part-2-demystifying-the-solution
 * https://en.wikipedia.org/wiki/Consolidated_Clinical_Document_Architecture
 * https://www.hl7.org/cda/us/ccda/
+* https://www.lantanagroup.com/transitioning-from-cda-to-fhir/
 
 #### Schematron
 * https://community.intersystems.com/post/schematron-xml-documents-validation-using-python
