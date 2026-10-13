@@ -1,4 +1,5 @@
 * Rails => Sails (https://github.com/balderdashy/sails/)
+* InkScape => https://yqnn.github.io/svg-path-editor/, https://editor.method.ac/, https://editsvgcode.com/
 * phpBB => EpochTalk (https://github.com/epochtalk/epochtalk)
 * phpMyAdmin => ExpressAdmin (https://www.npmjs.com/package/express-admin)
 * MediaWiki => TiddlyWiki (https://www.npmjs.com/package/tiddlywiki)
