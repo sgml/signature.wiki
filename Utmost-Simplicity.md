@@ -1961,6 +1961,7 @@ Together, these games form a radical proposition: that the most portable, resili
 * https://www.theverge.com/analysis/711575/netflix-games-apple-arcade-mobile-games
 * https://mynintendonews.com/2015/07/21/nintendo-wins-patent-case-filed-against-3ds-and-other-hand-held-systems/
 * https://playeressence.com/shigeru-miyamoto-unlikely-to-take-over-as-nintendo-president-says-analysts/
+* https://boingboing.net/tag/mandelbrot
 
 ## Simplest Spec Review
 1. https://www6.ietf.org/iesg/appeal/otis-2013-05-30.txt
