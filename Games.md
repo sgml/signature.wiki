@@ -916,6 +916,9 @@ AAA_non_console_PC_games_south_of_equator:
 ### CPU
 * https://www.bestbuy.com/site/searchpage.jsp?id=pcat17071&qp=category_facet%3DCPUs%20%2F%20Processors~abcat0507010&st=ryzen
 
+### GPU
+* https://www.reddit.com/r/Amd/search/?q=sega
+
 ### Motherboard
 * https://motherboarddb.com/motherboards/?year=2019,2020&chipset=2,64,77
 
