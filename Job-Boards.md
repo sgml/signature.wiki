@@ -2888,7 +2888,7 @@ sac: sunrun kings lennar vsp
 
 solano: community-college bio-rad thatsmybank statefundca
 
-## No BABS
+## No BA/BS
 * personal trainer
 * nutritionist
 * pilot
@@ -2902,6 +2902,37 @@ solano: community-college bio-rad thatsmybank statefundca
 * paralegal
 * radiology technician
 * train engineer
+
+## Gift Economy
+* A custom-written story that only makes sense to one friend because it references years of shared experiences.
+* A hand-curated digital mixtape with annotations explaining why each song relates to moments in a relationship.
+* A personal genealogy narrative assembled from family memories that exist nowhere online.
+* A board game where characters, places, and conflicts are symbolic representations of a particular person's life.
+* A highly customized calendar, interactive fiction, or visual novel made for a single individual.
+* A digital time capsule connecting photos, messages, dates, and inside jokes known only to a small group.
+
+### Moats
+* Community reputation
+* Reciprocal gratitude
+* Implicit social bonds
+* Pricing is negotiable
+* Scalability is impossible
+* One-of-one is the point
+* Authenticity is priceless
+
+## Github Portfolio
+| Requirement | GitHub Evidence | Sample URL | Suggested README Title |
+|------------|----------------|------------|------------------------|
+| Progressive software engineering experience | Profile showing evolution from individual contributor work to architecture and platform leadership | https://github.com/username | Software Portfolio and Engineering Evolution |
+| Significant leadership experience | Organization ownership, repository stewardship, contributor governance, release oversight | https://github.com/orgname | Engineering Leadership and Governance |
+| Proven experience | Active repositories with code, releases, issue management, and adoption evidence | https://github.com/username | Selected Deliverables and Technical Impact |
+| Defining and implementing software engineering best practices | Standards, ADRs, contribution guidelines, CI/CD, testing and review processes | https://github.com/orgname/engineering-playbook | Engineering Playbook |
+| Partnering with Product Management and executive stakeholders | Business-aligned technical proposals, roadmap planning, prioritization artifacts | https://github.com/orgname/rfcs | Requests for Comment (RFCs) |
+| Partnering with Product Management and executive stakeholders | Strategic planning and investment rationale for major initiatives | https://github.com/orgname/technical-strategy | Technical Strategy and Roadmaps |
+| Leading large engineering organizations through multiple layers of management | Organization-wide standards, platform guidance, and multi-team alignment | https://github.com/orgname/platform-standards | Platform Standards and Engineering Principles |
+| Leading large engineering organizations through multiple layers of management | Cross-functional architecture and technology direction | https://github.com/orgname/reference-architecture | Reference Architecture |
+| Leading large engineering organizations through multiple layers of management | Engineering effectiveness, enablement, onboarding, and developer productivity | https://github.com/orgname/developer-experience | Developer Experience Program |
+| Significant leadership experience | Governance processes, decision frameworks, and organizational accountability | https://github.com/orgname/governance | Engineering Governance Framework |
 
 ## IT Manager
 * https://www.indeed.com/q-it-manager-l-stanislaus-county,-ca-jobs.html?vjk=8a94f820d46fd9e3
