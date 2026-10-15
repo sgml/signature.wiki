@@ -1923,6 +1923,7 @@ Together, these games form a radical proposition: that the most portable, resili
 ## Simplest Changelog
 1. https://www.tumblr.com/changes
 1. https://www.w3.org/publishing/epub32/epub-changes.html
+1. https://github.blog/changelog/
 
 ## Simplest Requirements Redesign
 1. RSS 3.0: https://communitywiki.org/wiki/RSS_3.0
