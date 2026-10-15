@@ -81,6 +81,8 @@ postgresql.org
 * https://www.sqliteforum.com/p/sqlite-as-a-vector-database
 * https://github.com/asg017/sqlite-vec/
 * https://www.tigerdata.com/learn/full-text-search-vs-vector-search
+* https://aiindigo.com/blog/bringing-the-model-to-the-data-a-deep-dive-into-postgresml-in-2026
+* https://7wdata.be/tool/postgresml/
 * https://stackoverflow.com/questions/55209116/indexing-dbpedia-datasets-onto-elasticsearch
 * https://neo4j.com/blog/knowledge-graph/knowledge-graph-search-elasticsearch-neo4j/
 * https://project-a.github.io/on-site-search-design-patterns-for-e-commerce/
