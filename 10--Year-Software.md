@@ -92,6 +92,7 @@
 * TypeScript: VSCodium (https://vscodium.com/)
 * TypeScript: ESLintConfig (https://github.com/ArkadiumInc/eslint-config)
 * TypeScript: BCMS (https://github.com/bcms/cms)
+* TypeScript: TsDav (https://www.npmjs.com/package/tsdav)
 * JSON: JSONata (https://docs.jsonata.org/programming)
 * JSON: Kaashi (https://www.github.com/loreanvictor/kaashi)
 * XPath: SelectorsHub (https://selectorshub.com/)
