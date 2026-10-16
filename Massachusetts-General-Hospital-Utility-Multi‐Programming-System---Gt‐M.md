@@ -740,6 +740,14 @@ FileMan + Globals + Application Logic
 * https://github.com/HL7/fhir/tree/master/implementations/xmltools
 * https://advisories.gitlab.com/maven/ca.uhn.hapi.fhir/org.hl7.fhir.utilities/CVE-2026-55471/
 
+### FHIR Open Source
+* https://pypi.org/project/messagefoundry/
+* https://pypi.org/project/carestack/
+* https://pypi.org/project/fyron/
+* https://pypi.org/project/fhirpy/
+* https://pypi.org/project/fhirschemapy/
+* https://www.npmjs.com/package/fhirpath
+
 ### FHIR Schema Validation
 
 1. What was the DDL equivalent to FHIR Schema for FHIR before FHIR Schema?
@@ -2056,6 +2064,7 @@ This is the plan.
 * https://community.intersystems.com/post/intersystems-dummies-%E2%80%93-iris-vector-search-part-i
 * https://community.intersystems.com/post/copy-and-try-compile-and-verify
 * https://community.intersystems.com/post/developer-community-search-skill-claude-code
+* https://pypi.org/project/iris-vector-graph/
 
 ## ObjectScript XML, JSON, RDF Serializations
 
