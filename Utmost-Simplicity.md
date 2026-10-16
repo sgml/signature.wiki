@@ -1453,6 +1453,9 @@ Canonical and alternate relationships for mobile and XML:
 ## Simplest FAQ
 1. http://www.webdav.org/other/faq.html
 
+## Simplest About Us
+1. https://about.usps.com/postal-bulletin/2008/html/pb22239/html/FOONkit_020.html
+
 ## Simplest Culture Design
 1. https://tiddlywiki.com/#Contributing
 
