@@ -1,5 +1,9 @@
 * https://wikidata-exports.toolforge.org/rdf/
 
+* https://postalpro.usps.com/mailing/current-wsdls
+
+* https://postalpro.usps.com/resources-list/tech_guides
+
 * https://jsontypedef.com/
 
 * http://www.perfectxml.com/
