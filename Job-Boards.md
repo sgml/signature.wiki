@@ -924,6 +924,7 @@ footer:
 * https://www.gdit.com/careers/search/?q=legacy&page=1&filterLocation=Remote
 * iris cache healthshare it position remote -indeed -dice -linkedin -ziprecruiter
 * chronicles objectscript site:linkedin.com
+* objectscript remote site:dice.com
 * https://nuljobsnetwork.com/jobs?keywords=intersystems
 * https://www.linkedin.com/search/results/content/?keywords=%23objectscript&
 * https://www.linkedin.com/jobs/search-results/?keywords=Intersystems%20cache%20jobs
