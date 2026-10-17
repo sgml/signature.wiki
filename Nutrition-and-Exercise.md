@@ -444,3 +444,7 @@ Nard is an aromatic root whose fragrance symbolizes renewal, inner vitality, and
 * Eucalyptus / Cedar: optimism rooted in strength — the hope that stands tall.
 * Succulents / Tamarisk: optimism in scarcity — the hope that survives drought.
 * Turmeric / Nard: optimism of renewal — the hope that returns after loss.
+
+## Bars
+* https://www.amazon.com/ProBar-Meal-Oatmeal-Choco-Chip/dp/B078K6G8N8/
+* https://www.amazon.com/PEAK4RATION-Energy-Emergency-Ration-Biscuits/dp/B0F4X93XSJ/
