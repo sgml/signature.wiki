@@ -131,6 +131,11 @@ https://www.amazon.com/s?k=fiber+seed&i=grocery
 
 1. Pretend to fly like superheroes while lying on the tummy. Strengthens core and imagination.
 
+## Liquid Energy
+* Frozen coffee drink
+* Large frozen mocha frappe
+* Malted milkshake
+
 ## Prevention
 ```
 # Calisthenics-focused finger and toe strength program (TOML)
