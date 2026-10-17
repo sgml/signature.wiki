@@ -171,3 +171,9 @@ iwconfig
 * https://wiki.janforman.com/raspberrypi
 * https://retropie.org.uk/forum/topic/23143/raspberry-pi-4b-4gb-and-the-sega-saturn/157
 * https://github.com/airbytehq/airbyte/discussions/44391
+
+## Kubernetes
+* https://tutorials.technology/tutorials/k3s-lightweight-kubernetes-tutorial-2026.html
+* https://raspberrytips.com/kubernetes-raspberry-pi/
+* https://anthonynsimon.com/blog/kubernetes-cluster-raspberry-pi/
+* https://homeautomation-wiki.github.io/post/k3s-the-hard-way/
