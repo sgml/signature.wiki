@@ -119,6 +119,7 @@
 * Lua: VLC (https://code.videolan.org/videolan/vlc/-/tree/master/share/lua)
 * Lua: lodash.lua (https://github.com/flowyroll/lodash.lua)
 * Lua: Lanes (https://github.com/LuaLanes/lanes)
+* Lua: Xavante (https://github.com/keplerproject/xavante)
 * Emoji: Emojicode (https://www.emojicode.org/)
 * Swift: Dollar (https://github.com/ankurp/Dollar)
 
