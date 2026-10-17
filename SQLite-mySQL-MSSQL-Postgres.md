@@ -1662,3 +1662,71 @@ The low‑level is unavoidable; keep the policy and the enforcement practice doc
 | Observability          | No            | Yes               |
 
 
+## Locking
+```
+import sqlite3
+import threading
+import os
+
+# Database file path
+DB_FILE = "example.db"
+
+# Ensure database exists with a sample table
+def init_db():
+    conn = sqlite3.connect(DB_FILE, check_same_thread=False)  # Allow usage across threads
+    try:
+        conn.execute("""
+            CREATE TABLE IF NOT EXISTS messages (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                thread_name TEXT NOT NULL,
+                content TEXT NOT NULL
+            )
+        """)
+        conn.commit()
+    finally:
+        conn.close()
+
+# Function to insert data from a thread
+def insert_message(thread_name, content):
+    # Each thread gets its own connection
+    conn = sqlite3.connect(DB_FILE, check_same_thread=False)
+    try:
+        conn.execute("INSERT INTO messages (thread_name, content) VALUES (?, ?)", (thread_name, content))
+        conn.commit()
+    finally:
+        conn.close()
+
+# Function to read all messages
+def read_messages():
+    conn = sqlite3.connect(DB_FILE, check_same_thread=False)
+    try:
+        cursor = conn.execute("SELECT id, thread_name, content FROM messages")
+        return cursor.fetchall()
+    finally:
+        conn.close()
+
+# Worker thread function
+def worker(thread_id):
+    thread_name = threading.current_thread().name
+    insert_message(thread_name, f"Hello from thread {thread_id}")
+
+# Initialize DB
+init_db()
+
+# Create multiple threads
+threads = []
+for i in range(5):
+    t = threading.Thread(target=worker, args=(i,), name=f"Thread-{i}")
+    threads.append(t)
+    t.start()
+
+# Wait for all threads to finish
+for t in threads:
+    t.join()
+
+# Read and display messages
+messages = read_messages()
+print("Messages in DB:")
+for msg in messages:
+    print(msg)
+```
