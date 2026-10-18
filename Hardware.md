@@ -11,6 +11,11 @@
 3. Roku Streaming Stick Remote: UPC 829610001791
 4. Roku Ultra Remote: UPC 829610000244
 
+## Echo Dot
+* https://community.home-assistant.io/t/de-amazonizing-an-echo-dot-5th-generation-for-use-as-a-wyoming-satellite-and-multiroom-speaker-in-home-assistant/726094
+* https://linustechtips.com/topic/1507292-willow-an-open-source-alexa-replacement-that-respects-your-privacy/
+* https://www.howtogeek.com/reuse-old-echo-dot/
+
 ## Blu-Ray
 
 1. https://www.newegg.com/p/pl?N=8000&d=floppy&page=1
