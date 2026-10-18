@@ -735,6 +735,12 @@ FileMan + Globals + Application Logic
 * https://data.amerigeoss.org/dataset/master-veteran-index-mvi1
 * https://depo-platform-documentation.scrollhelp.site/developer-docs/mvi-request-xml
 
+## HL7
+
+### HL7 Open Source
+* https://github.com/hapifhir/hapi-hl7v2/issues
+* https://github.com/usnistgov/gvt-core/issues
+
 ## FHIR
 * https://fhir.hl7.org/fhir/formats.html
 * https://github.com/HL7/fhir/tree/master/implementations/xmltools
