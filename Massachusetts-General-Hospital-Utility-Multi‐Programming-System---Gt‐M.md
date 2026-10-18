@@ -740,6 +740,8 @@ FileMan + Globals + Application Logic
 ### HL7 Open Source
 * https://github.com/hapifhir/hapi-hl7v2/issues
 * https://github.com/usnistgov/gvt-core/issues
+* https://jiraker.atlassian.net/browse/GZL-9600
+* [Gazelle EVSClient](https://gitlab.inria.fr/gazelle/public/core/evs-client)
 
 ## FHIR
 * https://fhir.hl7.org/fhir/formats.html
