@@ -20,8 +20,13 @@
 * falsehood can neither begin [anything] nor repeat [it].
 * We have created them and strengthened their forms, and when We will, We can change their likenesses with [complete] alteration.
 * Indeed, this is a reminder, so he who wills may take to his Lord a way.
+* I will be queen forever.
+* man may not be destroyed from the face of the earth.
 
 ## Ambi-Reincarnation
 * Then He keeps those for which He has decreed death and releases the others for a specified term.
 
 * And there is no creature on [or within] the earth or bird that flies with its wings except [that they are] communities like you. We have not neglected in the Register a thing. Then unto their Lord they will be gathered.
+
+* cast lots over the nations
+
