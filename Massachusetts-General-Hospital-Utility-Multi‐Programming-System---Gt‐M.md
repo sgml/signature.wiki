@@ -3055,3 +3055,147 @@ XSLT                 xsl:apply-templates   DO @handler          DO @handler
 
 XSLT                 xsl:function          $$FUNC(...)          $$FUNC(...)
 ```
+
+## Command Line Programming
+### Architecture of a CLI Game
+```
+Here's a high-level architecture diagram for a terminal Tetris-like game in IRIS ObjectScript, using [] as the visible block representation.
+
++------------------------------------------------+
+|                  CLI TETRIS                    |
+|                (IRIS ObjectScript)             |
++------------------------------------------------+
+                    |
+                    v
++------------------------------------------------+
+| Main Loop                                      |
+|                                                |
+| while gameRunning                              |
+|   readInput()                                  |
+|   updatePiece()                                |
+|   detectCollision()                            |
+|   clearLines()                                 |
+|   renderBoard()                                |
++------------------------------------------------+
+                    |
+        +-----------+-----------+
+        |                       |
+        v                       v
++---------------+      +----------------------+
+| Input Handler |      | Gravity Timer        |
+|               |      |                      |
+| A = left      |      | move piece down      |
+| D = right     |      | every N ticks        |
+| W = rotate    |      +----------------------+
+| S = drop      |
++---------------+
+        |
+        v
++------------------------------------------------+
+| Current Tetromino                              |
+|                                                |
+|   [][]                                         |
+|   [][]                                         |
+|                                                |
+| stored as local array                          |
+| piece(x,y)=1                                   |
++------------------------------------------------+
+        |
+        v
++------------------------------------------------+
+| Collision Engine                               |
+|                                                |
+| check:                                         |
+|   left wall                                    |
+|   right wall                                   |
+|   floor                                        |
+|   existing blocks                              |
++------------------------------------------------+
+        |
+        v
++------------------------------------------------+
+| Board Model                                    |
+|                                                |
+| board(row,col)=0 or 1                          |
+|                                                |
+| Example:                                       |
+|                                                |
+| 20 |[]      [][]      [] []|                   |
+| 19 |[][][]  [][]  [][][][]|                   |
+| 18 |[][][]  [][]  [][][][]|                   |
++------------------------------------------------+
+        |
+        v
++------------------------------------------------+
+| Optional IRIS Global Storage                   |
+|                                                |
+| ^Tetris("Board",row,col)=1                     |
+| ^Tetris("Score")=1200                          |
+| ^Tetris("HighScore")=99999                     |
+|                                                |
+| enables persistence                            |
++------------------------------------------------+
+        |
+        v
++------------------------------------------------+
+| Renderer                                       |
+|                                                |
+|  +----------+                                 |
+|  |          |                                 |
+|  |    []    |                                 |
+|  |  [][][]  |                                 |
+|  |          |                                 |
+|  +----------+                                 |
+|                                                |
+| print [] for occupied cells                    |
+| print two spaces for empty cells               |
++------------------------------------------------+
+
+
+Example board display:
+
+Score: 012340
+
++--------------------+
+|                    |
+|        [][]        |
+|      [][][][]      |
+|                    |
+|                    |
+|                    |
+|[][][][]            |
+|[][][][]      [][]  |
+|[][][][]  [][][][]  |
++--------------------+
+
+
+IRIS-specific storage layout:
+
+^Tetris("Game",gameId,"Board",row,col)
+^Tetris("Game",gameId,"Score")
+^Tetris("Game",gameId,"Piece","Type")
+^Tetris("Game",gameId,"Piece","X")
+^Tetris("Game",gameId,"Piece","Y")
+^Tetris("HighScore",player)
+
+
+The interesting IRIS advantage is that the playfield naturally maps to sparse multidimensional globals:
+
+^Board(1,4)=1
+^Board(1,5)=1
+^Board(2,4)=1
+^Board(2,5)=1
+
+
+which closely resembles the logical structure of a Tetris grid and allows save/resume without any additional serialization layer.
+```
+
+### Syntax
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GTER_BATCH
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GTER_INTRO
+* https://docs.intersystems.com/latest/csp/docbook/DocBook.UI.Page.cls?KEY=TBAS_Terminal
+* https://intersystems-community.github.io/webterminal/#docs
+* https://dev.to/intersystems/running-os-level-commands-from-the-intersystems-iris-command-prompt-819
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GTER_SCRIPTS_COMMAND_DESC
+* https://openexchange.intersystems.com/package/[iriscmd](https://openexchange.intersystems.com/package/iriscmd)
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RCOS_fzf-100
