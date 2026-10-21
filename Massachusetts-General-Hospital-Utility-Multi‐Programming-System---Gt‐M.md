@@ -3190,6 +3190,8 @@ The interesting IRIS advantage is that the playfield naturally maps to sparse mu
 which closely resembles the logical structure of a Tetris grid and allows save/resume without any additional serialization layer.
 ```
 
+#### Design Doc
+
 ### Syntax
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GTER_BATCH
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GTER_INTRO
