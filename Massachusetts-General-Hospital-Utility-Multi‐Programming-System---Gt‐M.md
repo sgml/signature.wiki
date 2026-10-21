@@ -3192,6 +3192,834 @@ which closely resembles the logical structure of a Tetris grid and allows save/r
 
 #### Design Doc
 
+# Game Design Proposal
+
+## Title
+
+Elektronika 60 Tetris for InterSystems IRIS
+
+## Summary
+
+Recreate the original Elektronika 60 implementation of Tetris as a terminal-native InterSystems IRIS application.
+
+The objective is historical accuracy rather than modernization.
+
+The game will:
+
+* Execute entirely within IRIS.
+* Use pure ObjectScript.
+* Operate through a terminal interface.
+* Avoid bitmap graphics.
+* Avoid game engines.
+* Avoid browser dependencies.
+* Preserve the architecture and constraints of the original Elektronika 60 implementation.
+
+---
+
+## Design Goals
+
+### Primary Goals
+
+* Demonstrate ObjectScript proficiency.
+* Demonstrate IRIS global structures.
+* Demonstrate terminal device programming.
+* Demonstrate game loop architecture.
+* Demonstrate coordinate mapping and collision detection.
+* Demonstrate deterministic state management.
+
+### Secondary Goals
+
+* Provide a memorable Open Exchange portfolio project.
+* Provide a historically interesting software artifact.
+* Provide a distributable executable for itch.io.
+
+---
+
+## Historical Constraints
+
+### Preserve Original Characteristics
+
+* Character-cell graphics only.
+* No sprite engine.
+* No framebuffer.
+* No pixel coordinates.
+* No bitmap assets.
+* No physics engine.
+* No external rendering framework.
+
+### Rendering Model
+
+Original architecture:
+
+```text
+Game State
+    ->
+Terminal Output
+    ->
+Display Hardware
+```
+
+Not:
+
+```text
+Game State
+    ->
+Framebuffer
+    ->
+Renderer
+    ->
+Display
+```
+
+---
+
+## Runtime Architecture
+
+```text
++-------------------+
+| Main Loop         |
++-------------------+
+          |
+          v
++-------------------+
+| Input Processing  |
++-------------------+
+          |
+          v
++-------------------+
+| Piece Engine      |
++-------------------+
+          |
+          v
++-------------------+
+| Collision Engine  |
++-------------------+
+          |
+          v
++-------------------+
+| Terminal Driver   |
++-------------------+
+```
+
+---
+
+## Class Design
+
+```objectscript
+Class Tetris.E60
+{
+
+ClassMethod Main()
+
+ClassMethod InitializeGame()
+
+ClassMethod InitializeBoard()
+
+ClassMethod InitializePieces()
+
+ClassMethod MainLoop()
+
+ClassMethod SpawnPiece()
+
+ClassMethod SelectNextPiece()
+
+ClassMethod ReadInput()
+
+ClassMethod MoveLeft()
+
+ClassMethod MoveRight()
+
+ClassMethod Rotate()
+
+ClassMethod SoftDrop()
+
+ClassMethod GravityTick()
+
+ClassMethod CanMove(dx,dy)
+
+ClassMethod CanRotate()
+
+ClassMethod LockPiece()
+
+ClassMethod CheckCompletedRows()
+
+ClassMethod RemoveRow(row)
+
+ClassMethod MoveRowsDown(row)
+
+ClassMethod UpdateScore(lines)
+
+ClassMethod IsGameOver()
+
+ClassMethod Render()
+
+ClassMethod RenderBoard()
+
+ClassMethod RenderPiece()
+
+ClassMethod DrawCharacter(x,y,ch)
+
+ClassMethod ClearCharacter(x,y)
+
+ClassMethod Delay(milliseconds)
+
+}
+```
+
+---
+
+## Persistent State
+
+### Board
+
+```objectscript
+^Tetris("Board",Y,X)
+```
+
+### Active Piece
+
+```objectscript
+^Tetris("Current","Type")
+^Tetris("Current","Rotation")
+^Tetris("Current","X")
+^Tetris("Current","Y")
+```
+
+### Upcoming Piece
+
+```objectscript
+^Tetris("Next")
+```
+
+### Score
+
+```objectscript
+^Tetris("Score")
+```
+
+### Game State
+
+```objectscript
+^Tetris("GameOver")
+```
+
+---
+
+## Piece Definitions
+
+```objectscript
+^Tetris("Piece","I",rotation,index)
+^Tetris("Piece","J",rotation,index)
+^Tetris("Piece","L",rotation,index)
+^Tetris("Piece","O",rotation,index)
+^Tetris("Piece","S",rotation,index)
+^Tetris("Piece","T",rotation,index)
+^Tetris("Piece","Z",rotation,index)
+```
+
+Each piece consists of:
+
+* Relative block coordinates.
+* Rotation definitions.
+* Four occupied cells.
+
+---
+
+## Terminal Driver Layer
+
+### Purpose
+
+Abstract terminal operations from game logic.
+
+### Methods
+
+```objectscript
+ClassMethod VT52Cursor(x,y)
+
+ClassMethod VT52PutChar(ch)
+
+ClassMethod VT52ClearScreen()
+
+ClassMethod VT52Beep()
+```
+
+### Principle
+
+Gameplay systems shall not manage terminal escape sequences directly.
+
+---
+
+## Coordinate System
+
+### Board Coordinates
+
+Upper-left origin:
+
+```text
+0,0
+```
+
+Coordinate directions:
+
+```text
+X increases right
+Y increases downward
+```
+
+Example grid:
+
+```text
+      X
+
+    0123456789
+Y 0 ..........
+Y 1 ..........
+Y 2 ..........
+Y 3 ..........
+```
+
+Storage:
+
+```objectscript
+^Board(y,x)
+```
+
+---
+
+## Piece Coordinate Model
+
+Store only an anchor coordinate.
+
+Example:
+
+```objectscript
+CurrentX
+CurrentY
+Rotation
+PieceType
+```
+
+T piece:
+
+```text
+. X .
+X X X
+```
+
+Relative coordinates:
+
+```text
+( 0,-1)
+
+(-1,0)
+( 0,0)
+( 1,0)
+```
+
+Anchor:
+
+```text
+CurrentX = 5
+CurrentY = 10
+```
+
+Resolved coordinates:
+
+```text
+(5,9)
+
+(4,10)
+(5,10)
+(6,10)
+```
+
+---
+
+## Timing Model
+
+### Philosophy
+
+Movement occurs only through discrete state transitions.
+
+### Trigger Sources
+
+```text
+1. Gravity timer
+2. Move left
+3. Move right
+4. Rotate
+5. Soft drop
+```
+
+### Gravity State
+
+```objectscript
+^Game("LastTick")
+^Game("GravityDelay")
+```
+
+Main loop:
+
+```objectscript
+While 1 {
+
+    Do ReadKeyboard()
+
+    If ($ZHOROLOG-^Game("LastTick"))'<^Game("GravityDelay") {
+        Do MoveTetromino(0,1)
+        Set ^Game("LastTick")=$ZHOROLOG
+    }
+
+}
+```
+
+Concept:
+
+```text
+every N milliseconds:
+
+(x,y)
+  |
+  v
+(x,y+1)
+```
+
+---
+
+## Movement Algorithm
+
+### Process
+
+```text
+Current Position
+       |
+       v
+Generate Candidate Position
+       |
+       v
+Collision Check
+       |
+       +--> Reject
+       |
+       +--> Commit
+```
+
+### Pseudocode
+
+```objectscript
+MoveTetromino(dx,dy)
+{
+    If '..CanMove(dx,dy) {
+        Quit
+    }
+
+    Set CurrentX=CurrentX+dx
+    Set CurrentY=CurrentY+dy
+
+    Do Render()
+}
+```
+
+---
+
+## Collision Detection
+
+### Principle
+
+Only occupied blocks are tested.
+
+### Process
+
+```objectscript
+For block=1:1:4 {
+
+    Set dx=...
+    Set dy=...
+
+    Set testX=CurrentX+dx+MoveDX
+    Set testY=CurrentY+dy+MoveDY
+
+}
+```
+
+---
+
+## Boundary Detection
+
+Reject movement when:
+
+```objectscript
+testX < 0
+```
+
+or
+
+```objectscript
+testX >= BoardWidth
+```
+
+or
+
+```objectscript
+testY >= BoardHeight
+```
+
+---
+
+## Occupancy Detection
+
+Reject movement when:
+
+```objectscript
+$Data(^Board(testY,testX))
+```
+
+returns true.
+
+Collision rule:
+
+```text
+Any failing block
+        ->
+Entire move rejected
+```
+
+---
+
+## Example: Move Right
+
+Current piece:
+
+```text
+....XX....
+.....XX...
+```
+
+Anchor:
+
+```text
+(4,5)
+```
+
+Requested move:
+
+```text
+dx = 1
+dy = 0
+```
+
+Candidate coordinates:
+
+```text
+(5,5)
+(6,5)
+(6,6)
+(7,6)
+```
+
+Validation:
+
+```text
+Inside board
+AND
+Not occupied
+```
+
+Move commits only if all blocks pass.
+
+---
+
+## Rotation Detection
+
+### Process
+
+```text
+Current Rotation
+        |
+        v
+Next Rotation
+        |
+        v
+Generate Candidate Cells
+        |
+        v
+Boundary Check
+        |
+        v
+Occupancy Check
+```
+
+### Pseudocode
+
+```objectscript
+CanRotate()
+{
+    ; calculate next rotation
+
+    ; test all candidate cells
+
+    Quit 1
+}
+```
+
+---
+
+## Piece Locking
+
+### Condition
+
+Downward movement fails:
+
+```objectscript
+CanMove(0,1)=0
+```
+
+### Sequence
+
+```text
+Collision Below
+        |
+        v
+Lock Piece
+        |
+        v
+Clear Rows
+        |
+        v
+Spawn New Piece
+```
+
+### Pseudocode
+
+```objectscript
+If '..CanMove(0,1) {
+
+    Do LockPiece()
+
+    Do CheckCompletedRows()
+
+    Do SpawnPiece()
+
+    Quit
+}
+```
+
+---
+
+## Line Clearing
+
+### Process
+
+```objectscript
+CheckCompletedRows()
+{
+    ; scan from bottom upward
+
+    ; detect full rows
+
+    ; remove rows
+
+    ; collapse board downward
+
+    ; update score
+}
+```
+
+### Internal Methods
+
+```objectscript
+RemoveRow(row)
+
+MoveRowsDown(row)
+
+UpdateScore(lines)
+```
+
+---
+
+## Rendering Model
+
+### Board to Terminal Mapping
+
+Board coordinate:
+
+```text
+BoardX = 5
+BoardY = 10
+```
+
+Terminal coordinate:
+
+```text
+CursorColumn = LeftMargin + 5
+
+CursorRow = TopMargin + 10
+```
+
+Rendering:
+
+```text
+Move Cursor
+      |
+      v
+Print Character
+```
+
+Example:
+
+```text
+cursor(row,column)
+
+print("[]")
+```
+
+---
+
+## Character Rendering
+
+### Draw
+
+```objectscript
+ClassMethod DrawCharacter(x,y,ch)
+{
+    ; move cursor
+
+    ; output character
+}
+```
+
+### Clear
+
+```objectscript
+ClassMethod ClearCharacter(x,y)
+{
+    Do ..DrawCharacter(x,y," ")
+}
+```
+
+---
+
+## Main Loop
+
+```objectscript
+ClassMethod MainLoop()
+{
+    While ('^Tetris("GameOver")) {
+
+        Do ..ReadInput()
+
+        Do ..GravityTick()
+
+        Do ..Render()
+
+        Do ..Delay(500)
+    }
+}
+```
+
+---
+
+## Open Exchange Positioning
+
+### Audience
+
+```text
+InterSystems developers
+Architects
+Hiring managers
+Community members
+```
+
+### Demonstrated Skills
+
+* ObjectScript.
+* Global design.
+* State machines.
+* Terminal I/O.
+* Data structures.
+* Algorithms.
+* Coordinate transforms.
+* Timing systems.
+* Collision systems.
+
+### Portfolio Value
+
+More distinctive than:
+
+```text
+Employee CRUD demo
+Generic REST service
+Simple SQL example
+```
+
+Because it visibly demonstrates software engineering rather than business forms.
+
+---
+
+## itch.io Positioning
+
+### Audience
+
+```text
+Retro computing enthusiasts
+Tetris historians
+Programmers
+Terminal software enthusiasts
+Indie developers
+```
+
+### Product Description
+
+```text
+A faithful recreation of the original
+Elektronika 60 Tetris implemented
+entirely in InterSystems IRIS using
+pure ObjectScript and terminal graphics.
+```
+
+### Differentiators
+
+* Historical accuracy.
+* Pure terminal implementation.
+* Pure ObjectScript implementation.
+* No modern game engine.
+* Educational source code.
+
+---
+
+## Strategic Outcome
+
+### Open Exchange
+
+Demonstrates:
+
+```text
+I can engineer software in IRIS.
+```
+
+### itch.io
+
+Demonstrates:
+
+```text
+I can package, document,
+market, and distribute software.
+```
+
+### Combined Effect
+
+Creates a portfolio artifact that showcases:
+
+* Algorithms.
+* Game loop architecture.
+* State management.
+* ObjectScript expertise.
+* IRIS platform knowledge.
+* Product packaging and distribution.
+
+The primary value is portfolio differentiation rather than direct game revenue.
+
+
 ### Syntax
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GTER_BATCH
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GTER_INTRO
