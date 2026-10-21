@@ -3183,6 +3183,8 @@ document.querySelector("html").removeAttribute("style")
 * https://indieweb.org/ActivityPub
 * https://openlibrary.org
 * https://libre.fm
+* https://www.dailymotion.com/user/cellularmagazine
+
 
 ## Simplest Social Content Farmer
 * https://bugs.mysql.com/search.php?cmd=display&status=All&severity=all&reporter=2848900
