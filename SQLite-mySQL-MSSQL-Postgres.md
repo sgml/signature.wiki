@@ -1730,3 +1730,468 @@ print("Messages in DB:")
 for msg in messages:
     print(msg)
 ```
+
+## Local SQLite Mirrors
+
+### Core Idea
+
+Traditional architectures often place a cache between applications and PostgreSQL:
+
+```text
+                +------------+
+                | PostgreSQL |
+                +------------+
+                      ^
+                      |
+                +-----------+
+                |   Cache   |
+                | Redis/etc |
+                +-----------+
+                      ^
+                      |
+                +------------+
+                | Application|
+                +------------+
+```
+
+The cache stores derived state and usually has no direct participation in transaction ordering or consistency guarantees.
+
+A mirror architecture instead treats SQLite as a local replica of PostgreSQL state:
+
+```text
+                +------------+
+                | PostgreSQL |
+                +------------+
+                 /    |    \
+                /     |     \
+               v      v      v
+        +--------+ +--------+ +--------+
+        | SQLite | | SQLite | | SQLite |
+        | Node A | | Node B | | Node C |
+        +--------+ +--------+ +--------+
+```
+
+The SQLite databases are not caches. They are locally queryable replicas with known replication state.
+
+---
+
+### Cache Consistency Problem
+
+Consider two simultaneous requests:
+
+```text
+Initial balance = 100
+
+Node A:
+    read balance=100
+
+Node B:
+    read balance=100
+
+Node A:
+    withdraw 10
+
+Node B:
+    withdraw 20
+```
+
+Both nodes make decisions based on the same stale state.
+
+Possible outcomes:
+
+```text
+Expected:
+    100 - 10 - 20 = 70
+
+Actual:
+    80
+    90
+```
+
+depending on update ordering and race conditions.
+
+A cache cannot generally explain:
+
+```text
+Which transaction produced this value?
+How old is this value?
+What ordering guarantees exist?
+```
+
+---
+
+### Mirror Consistency Model
+
+Instead of replicating values, replicate ordered changes.
+
+```text
+PostgreSQL
+     |
+     v
+Transaction Log
+     |
+     v
+SQLite Replicas
+```
+
+Example event stream:
+
+```sql
+event_id | operation
+---------+-----------
+1001     | deposit
+1002     | deposit
+1003     | withdraw
+```
+
+Each SQLite replica receives the same ordered event sequence.
+
+A node can determine its consistency state:
+
+```sql
+SELECT max(event_id)
+FROM replication_state;
+```
+
+Result:
+
+```text
+Node A:
+    state=1003
+```
+
+Every decision becomes tied to a known database version.
+
+---
+
+### Deterministic Reads
+
+Cache read:
+
+```text
+Read balance
+Unknown freshness
+Unknown ordering
+```
+
+Mirror read:
+
+```text
+Read balance
+Version = 1003
+Transaction lineage known
+```
+
+The important difference is not speed.
+
+The important difference is version awareness.
+
+---
+
+### Read-After-Write Consistency
+
+A common distributed systems issue:
+
+```text
+Request 1:
+    update address
+
+Request 2:
+    immediately read address
+```
+
+Cache model:
+
+```text
+Request 1:
+    commit succeeded
+
+Cache invalidation:
+    delayed or failed
+
+Request 2:
+    stale result
+```
+
+Mirror model:
+
+```text
+Request 1:
+    commit version=5001
+
+Request 2:
+    local replica version=5001
+```
+
+Check:
+
+```text
+local_version >= required_version
+```
+
+If true:
+
+```text
+Read from SQLite
+```
+
+Otherwise:
+
+```text
+Read from PostgreSQL
+```
+
+Consistency becomes measurable rather than assumed.
+
+---
+
+### Cache Invalidation vs Replication Progress
+
+Classic cache flow:
+
+```text
+Write PostgreSQL
+Invalidate cache
+```
+
+Failure scenario:
+
+```text
+Write succeeded
+Cache invalidation failed
+```
+
+Result:
+
+```text
+Stale cache
+```
+
+Mirror flow:
+
+```text
+Write PostgreSQL
+Generate replication event
+Apply event to SQLite
+```
+
+Known state:
+
+```text
+PostgreSQL version = 5001
+SQLite version    = 4998
+Lag               = 3 events
+```
+
+The system can quantify inconsistency.
+
+---
+
+### Detecting Replica Divergence
+
+SQLite mirrors can maintain a replication ledger.
+
+```sql
+CREATE TABLE replication_log (
+    seq INTEGER PRIMARY KEY,
+    checksum TEXT
+);
+```
+
+Node A:
+
+```text
+seq=5000
+checksum=abcd
+```
+
+Node B:
+
+```text
+seq=5000
+checksum=abcd
+```
+
+Consistent.
+
+Node C:
+
+```text
+seq=5000
+checksum=efgh
+```
+
+Divergence immediately detected.
+
+Caches generally provide no equivalent lineage tracking.
+
+---
+
+### Preventing RPC Ordering Errors
+
+Consider two RPC requests:
+
+```text
+Request A
+    correlation=123
+
+Request B
+    correlation=456
+```
+
+Bug:
+
+```text
+Response A applied to Request B
+
+Response B applied to Request A
+```
+
+Store responses as durable events:
+
+```sql
+event_id
+correlation_id
+payload
+```
+
+Validation:
+
+```sql
+SELECT *
+FROM events
+WHERE correlation_id = ?;
+```
+
+Before applying state, each node verifies the expected correlation identifier.
+
+Network ordering mistakes become durable consistency checks.
+
+---
+
+### Event-Sourced Replication
+
+Traditional cache storage:
+
+```text
+inventory = 104
+```
+
+Mirror storage:
+
+```text
++5 inventory
+-2 inventory
++1 inventory
+```
+
+SQLite replays operations:
+
+```text
+100
++5
+-2
++1
+----
+104
+```
+
+Benefits:
+
+```text
+Deterministic replay
+Auditability
+Verification
+Recovery
+Rebuildability
+```
+
+The mirror contains history rather than only current state.
+
+---
+
+### Healthcare Example
+
+Architecture:
+
+```text
+IRIS
+  |
+PostgreSQL
+  |
+Event Stream
+  |
+SQLite Edge Replicas
+```
+
+Events:
+
+```text
+PatientCreated
+PatientUpdated
+AddressChanged
+InsuranceChanged
+```
+
+Each site tracks replication progress:
+
+```text
+last_applied_event = 81234567
+```
+
+Query logic:
+
+```text
+if local_event >= required_event:
+    read SQLite
+else:
+    read PostgreSQL
+```
+
+Benefits:
+
+```text
+Reduced central database load
+Known consistency boundaries
+Offline query capability
+Auditable synchronization
+```
+
+---
+
+### Comparison
+
+| Property | Cache | SQLite Mirror |
+|-----------|--------|--------------|
+| Local reads | Yes | Yes |
+| Transaction lineage | No | Yes |
+| Version tracking | Usually no | Yes |
+| Deterministic replay | No | Yes |
+| Audit trail | No | Yes |
+| Divergence detection | Weak | Strong |
+| Read-after-write verification | Difficult | Straightforward |
+| Offline operation | Limited | Strong |
+| Event ordering validation | Weak | Strong |
+
+---
+
+## Key Insight
+
+A cache answers:
+
+```text
+What is the value?
+```
+
+A SQLite mirror answers:
+
+```text
+What is the value?
+Which transaction produced it?
+Which event sequence produced it?
+How far behind the source am I?
+Can another node independently verify it?
+Can the state be reconstructed from history?
+```
+
+For distributed systems, those additional properties are often more valuable than the latency benefits traditionally associated with caching. SQLite functioning as a PostgreSQL mirror shifts the architecture from "trust the cache" to "verify against a known replication state," making race conditions, stale reads, response-ordering issues, and replica divergence significantly easier to detect and reason about.
