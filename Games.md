@@ -2816,6 +2816,7 @@ https://www.engadget.com/2010-12-07-netflix-ported-webkit-to-the-ps3-to-enable-h
 ## Wii Homebrew
 * https://html.com/blog/best-wii-homebrew-games/
 * https://wiibrew.org/wiki/List_of_all_homebrew
+* https://wiibrew.org/wiki/Homebrew_setup#Part_1:_Preparing_the_SD_Card
 
 ## Colecovision
 * Buck Rogers: Planet of Zoom
