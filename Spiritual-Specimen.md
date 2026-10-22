@@ -4,7 +4,11 @@
 
 >Didn't the One who made the outside make the inside too? Rather, give as alms what is inside, and then everything will be clean for you!
 
+>What they have crafted is but the trick of a magician
+
 >I will show you my faith by means of works
+
+>the reward of one who purifies himself
 
 >And I know not; perhaps it is a trial for you and enjoyment for a time.
 
