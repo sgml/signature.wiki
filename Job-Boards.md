@@ -2082,6 +2082,13 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * census field rep
 * pest control field rep
 
+## L'oncle
+1. Used enterprise hardware liquidation
+2. Surplus software license resale
+3. Expired-domain trading
+4. Abandonware acquisition
+5. Source code acquisition
+
 ## Titles
 * technical trainer
 * technical writer
