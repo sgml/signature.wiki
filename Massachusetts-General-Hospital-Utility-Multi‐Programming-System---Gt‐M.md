@@ -2645,6 +2645,23 @@ This is the plan.
 * https://community.intersystems.com/post/schematron-xml-documents-validation-using-python
 * https://www.youtube.com/watch?v=ooppqbvmTFE
 
+##### EDIfecs
+
+###### Transferable Skills
+```
+Knowledge Area                    Transferability to Edifecs
+
+X12 270/271/276/277/278/834/835   Very High
+HL7 v2.x                          Very High
+FHIR                              High
+XML Schema                        Very High
+JSON                              Very High
+XPath                             Very High
+Schematron                        Moderate-High
+EDI validation rules              Very High
+Healthcare workflows              Very High
+```
+
 ### SDA
 * https://docs.intersystems.com/healthconnectlatest/csp/docbook/DocBook.UI.Page.cls?KEY=HXSDA_ch_about
 * https://community.intersystems.com/post/xml-hl7-fhir-and-v2-conversion
