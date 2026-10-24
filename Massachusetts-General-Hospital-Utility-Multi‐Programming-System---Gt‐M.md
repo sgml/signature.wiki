@@ -585,6 +585,7 @@ FileMan + Globals + Application Logic
 * https://community.intersystems.com/post/learning-path-beginners
 * https://openexchange.intersystems.com/package/Python-Gateway-Samples
 * https://www.reddit.com/r/intersystems/comments/1w6in09/embedded_python_vs_objectscript_for_xml_parsing/
+* https://www.intersystems.com/es/python-en-intersystems-iris-la-puerta-a-un-nuevo-universo-jose-tomas-salvador-sales-engineer-manager
 * https://community.intersystems.com/post/python-and-iris-practice-examples
 * https://datapoints.castos.com/episodes/embedded-python-s2-e1
 * https://www.youtube.com/watch?v=qhNnS7rN7XE
