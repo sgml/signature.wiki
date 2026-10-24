@@ -1,5 +1,5 @@
 * Perl: Bugzilla (https://www.bugzilla.org/docs/developer.html)
-* Perl: Delta (https://www.cloudbees.com/blog/delta-coolest-tool-youve-never-heard)
+* Perl: Delta (https://web.archive.org/web/20210116000428/http://delta.tigris.org/)
 * Perl: Mojolicious (https://github.com/mojolicious/)
 * Perl: TvTropes (https://news.ycombinator.com/item?id=33586129)
 * Perl: PerlDTrace (https://metacpan.org/dist/perl/view/pod/perldtrace.pod)
