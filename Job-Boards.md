@@ -2028,6 +2028,7 @@ https://www.irs.gov/pub/irs-soi/5783paar.pdf
 * acupuncturist
 * deejay
 * multimedia engineer
+* Certified Professional Medical Auditor
 * https://www.womenofsiliconvalley.org/index
 
 ### REAL 
