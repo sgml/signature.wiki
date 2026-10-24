@@ -49,6 +49,7 @@
 ## Documents
 * http://brightsignbiz.s3.amazonaws.com/documents/BrightScript%20Reference%20Manual%203.0.pdf
 * https://www.slideshare.net/invalidname/introduction-to-the-roku-sdk
+* https://developer.roku.com/dev/docs/sgnode-access
 
 ## Examples
 * https://github.com/rokudev/samples/tree/master/ux%20components
