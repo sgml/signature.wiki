@@ -1771,6 +1771,10 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >And what will explain to thee the path that is steep? (It is:) freeing the bondman; Or the giving of food in a day of privation to the orphan with claims of relationship, or to the indigent (down) in the dust.
 
+>render ineffective the one who had power
+
+>set free those who had been in bondage all their lives because of their fear
+
 >a man will observe what his hands have put forth and the disbeliever will say, "Oh, I wish that I were dust!
 
 >He who sets me at naught and does not receive my teachings is not left without a judge: the Message which I have spoken will judge him on the last day.
