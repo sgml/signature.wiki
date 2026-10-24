@@ -84,6 +84,8 @@
 
 >be broken
 
+>Release the constraints of impiety; relieve the burdens that oppress; freely forgive those who are broken; and break apart every burden.
+
 >Who finds a diligent woman?
 
 >Who finds much booty?
@@ -409,6 +411,8 @@ Our signs: he detached himself from them; so Satan pursued him
 >Every soul will taste death. And We test you with evil and with good as trial; and to Us you will be returned.
 
 >establish prayer and fear Him. And it is He to whom you will be gathered.
+
+>the Spirit of wisdom and of understanding, the Spirit of counsel and of might, the Spirit of the knowledge and fear
 
 >But those who hold fast to the Book and establish prayer - indeed, We will not allow to be lost the reward of the reformers
 
@@ -2204,6 +2208,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >aside therefore all filthiness, and excess of malice, receive with meekness
 
+>bring good news to the meek, so as to heal the contrite of heart, to preach leniency to captives and release to the confined
+
 >he who subdues his body ceases from all sin
 
 >Success is really attained by him who purifies it, and failure is really suffered by him who pollutes it
@@ -2461,6 +2467,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 >Go forth, whether light or heavy, and strive with your wealth and your lives in the cause
 
 >gives wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask [for help], and for freeing slaves; [and who] establishes prayer and gives zakah; [those who] fulfill their promise when they promise; and [those who] are patient in poverty and hardship and during battle
+
+>people are slaves to whatever has mastered them
 
 >Bring to mind Our servant Job who cried to his Lord, "Satan has afflicted me with weariness and suffering." 'Stamp your foot! Here is cool water for you to wash in and drink'
 
