@@ -515,6 +515,9 @@ https://library.livermoreca.gov/Home/Components/News/News/1333/3895
 * https://www.petfinder.com/cat/lily-71215706/ca/merced/kitten-tales-rescue-ca2986/
 * http://k6man.org/location
 
+## Internships and Fellowships
+* https://www.californiavolunteers.ca.gov/college-corps/
+
 ## Scholarships and Stipends
 * https://www.stanislauscf.org/scholarships
 * https://info.caregistry.org/stipend-programs/
