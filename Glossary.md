@@ -134,7 +134,7 @@ underlying business proposition.
 
 * Kanopy: Afro
 
-* Kanopy Kids: Public
+* Kanopy Kids: australia
 
 * Hoopla: "dear mama"
 
