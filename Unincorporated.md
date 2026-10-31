@@ -3463,3 +3463,202 @@ in CAL | mest CODE | in SIM | plest FRAME
 
 Every line in the conclusion follows this pattern, maintaining ten syllables arranged as five rising iambic feet. This meter matches the heroic, oath-like cadence requested and aligns with the tradition of formal pledges such as the Green Lantern oath.
 ```
+
+## Writer vs Mediator
+
+Publishing information-> publication
+
+Publishing information about people-> directory
+
+Helping people find each other-> service
+
+Helping people interact-> platform
+
+Helping people exchange things-> marketplace
+
+Helping people exchange things repeatedly-> business
+
+### Linking vs Collecting
+
+#### Yes:
+- Static HTML
+- Alphabetical list
+- Craigslist links
+- eBay links
+- Historical information
+- Open-source code
+- Screenshots
+- Documentation
+- Optional newsletter
+
+#### No:
+- Accounts
+- Forms
+- Search
+- Comments
+- Messaging
+- Matching
+- Listings
+- Profiles
+- User submissions
+- Moderation
+- Exchange coordination
+- Transaction coordination
+
+#### Rule of Thumb
+```
+(switchouse-crossing-the-line-checklist
+
+  (purpose
+    "Determine whether a publication is an archive or is becoming an operating service.")
+
+  (scoring
+    (0-2  publication-or-archive)
+    (3-5  service-adjacent)
+    (6-10 operating-service)
+    (11+  functionally-a-business))
+
+  (third-party-interaction
+    (visitor-submits-content)
+    (visitor-causes-new-pages-to-appear)
+    (visitor-communicates-with-other-visitors)
+    (site-helps-find-other-visitors)
+    (site-helps-contact-other-visitors)
+    (site-connects-complementary-goals))
+
+  (matching-and-coordination
+    (site-performs-matching)
+    (site-recommends-connections)
+    (site-suggests-trades)
+    (site-suggests-exchanges)
+    (site-notifies-one-visitor-about-another)
+    (newsletter-introduces-people-to-each-other))
+
+  (user-participation
+    (accounts)
+    (profiles)
+    (visitor-submitted-wishlists)
+    (comments)
+    (discussions)
+    (ratings)
+    (reputation-systems))
+
+  (service-operation
+    (support-function)
+    (abuse-handling)
+    (moderation)
+    (dispute-resolution)
+    (content-review)
+    (participant-rules))
+
+  (transaction-adjacency
+    (hosts-listings)
+    (aggregates-user-listings)
+    (facilitates-exchanges)
+    (facilitates-donations)
+    (facilitates-bartering)
+    (facilitates-item-transfers))
+
+  (newsletter-test
+    (publication-like
+      (reports-information)
+      (announces-updates)
+      (shares-links)
+      (shares-history)
+      (score 0))
+    (service-like
+      (connects-specific-people)
+      (promotes-specific-requests)
+      (acts-as-matchmaker)
+      (coordinates-exchanges)
+      (score 1-each)))
+
+  (publication-test
+    (everything-static-html)
+    (visitor-cannot-change-other-visitor-experience)
+    (no-visitor-to-visitor-interaction)
+    (publishes-information-only)
+    (links-elsewhere-only)
+    (works-with-completely-anonymous-visitors)
+    (does-not-coordinate-activities)
+    (operator-not-an-intermediary))
+
+  (rules-of-thumb
+
+    (publishing-information
+      publication)
+
+    (publishing-information-about-people
+      directory)
+
+    (helping-people-find-each-other
+      service)
+
+    (helping-people-interact
+      platform)
+
+    (helping-people-exchange-things
+      marketplace)
+
+    (helping-people-exchange-things-repeatedly
+      business))
+
+  (risk-spectrum
+
+    (least-business-like
+      (static-archive)
+      (documentation)
+      (screenshots)
+      (source-code)
+      (blog)
+      (directory)
+      (wishlist-catalog)
+      (link-tree))
+
+    (most-business-like
+      (search)
+      (user-submissions)
+      (forums)
+      (profiles)
+      (messaging)
+      (matching)
+      (exchange-coordination)
+      (marketplace)))
+
+  (extreme-low-risk
+
+    (contains
+      (static-html)
+      (alphabetical-lists)
+      (craigslist-links)
+      (ebay-links)
+      (historical-information)
+      (open-source-code)
+      (documentation)
+      (optional-newsletter))
+
+    (does-not-contain
+      (accounts)
+      (forms)
+      (search)
+      (comments)
+      (messaging)
+      (matching)
+      (user-listings)
+      (user-profiles)
+      (user-submissions)
+      (moderation)
+      (exchange-coordination)
+      (transaction-coordination)))
+
+  (bright-line-test
+
+    (question
+      "Does it act as an intermediary between unrelated third parties?")
+
+    (if-no
+      publication-directory-archive)
+
+    (if-yes
+      service-platform-marketplace)))
+```
