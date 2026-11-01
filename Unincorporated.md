@@ -3662,3 +3662,223 @@ Helping people exchange things repeatedly-> business
     (if-yes
       service-platform-marketplace)))
 ```
+
+##### Competitive Analysis
+```
+(linktree-competitor-crossing-the-line-checklist
+
+  (purpose
+    "Determine whether a Linktree-style project remains a personal
+     publishing tool or is becoming an operating platform/service.")
+
+  (scoring
+    (0-2  publishing-tool)
+    (3-5  hosted-service)
+    (6-10 platform)
+    (11+  functionally-a-business))
+
+  (core-linktree-functionality
+
+    (static-profile-page)
+    (list-of-links)
+    (custom-description)
+    (avatar-or-logo)
+    (manual-html-edits)
+
+    (classification
+      minimal-risk
+      publication-like))
+
+  (user-content-management
+
+    (users-create-pages)
+    (users-edit-pages)
+    (users-delete-pages)
+    (users-upload-images)
+    (users-manage-links)
+    (users-control-their-own-content))
+
+  (identity-and-accounts
+
+    (accounts)
+    (passwords)
+    (profiles)
+    (email-verification)
+    (authentication)
+    (password-recovery)
+    (account-management))
+
+  (platform-operation
+
+    (hosting-third-party-content)
+    (serving-user-generated-content)
+    (retaining-user-data)
+    (providing-user-dashboard)
+    (providing-user-settings)
+    (providing-user-support)
+    (abuse-handling))
+
+  (community-features
+
+    (comments)
+    (messaging)
+    (followers)
+    (likes)
+    (shares)
+    (discussions)
+    (social-graph))
+
+  (analytics-features
+
+    (view-counts)
+    (click-counts)
+    (engagement-metrics)
+    (visitor-tracking)
+    (analytics-dashboard)
+    (audience-insights))
+
+  (discovery-features
+
+    (user-search)
+    (creator-search)
+    (user-directory)
+    (featured-creators)
+    (recommended-pages)
+    (trending-pages))
+
+  (advertising-and-promotion
+
+    (paid-placement)
+    (featured-placement)
+    (sponsorships)
+    (advertisements)
+    (affiliate-links)
+    (promoted-pages))
+
+  (newsletter-test
+
+    (publication-like
+      (product-updates)
+      (development-notes)
+      (new-features)
+      (service-status)
+      (score 0))
+
+    (platform-like
+      (promotes-specific-users)
+      (matches-creators-and-followers)
+      (introduces-users-to-each-other)
+      (recommends-connections)
+      (score 1-each)))
+
+  (publication-test
+
+    (all-pages-can-be-static-html)
+    (no-user-generated-content)
+    (no-accounts)
+    (no-user-data-storage)
+    (no-user-to-user-interaction)
+    (no-recommendation-engine)
+    (no-search)
+    (operator-publishes-all-content))
+
+  (rules-of-thumb
+
+    (publishing-own-links
+      publication)
+
+    (hosting-links-for-others
+      service)
+
+    (managing-identities
+      platform)
+
+    (helping-users-find-each-other
+      social-platform)
+
+    (helping-users-promote-themselves
+      creator-platform)
+
+    (coordinating-relationships-between-users
+      business))
+
+  (risk-spectrum
+
+    (least-business-like
+      (static-links-page)
+      (personal-homepage)
+      (webring-member-page)
+      (bookmark-page)
+      (directory))
+
+    (moderate
+      (user-profiles)
+      (page-builder)
+      (analytics)
+      (creator-tools))
+
+    (most-business-like
+      (recommendation-engine)
+      (social-features)
+      (advertising-network)
+      (creator-monetization)
+      (marketplace)))
+
+  (extreme-low-risk-linktree-competitor
+
+    (contains
+      (static-html)
+      (manual-link-list)
+      (about-page)
+      (contact-email)
+      (optional-newsletter))
+
+    (does-not-contain
+      (accounts)
+      (profiles)
+      (uploads)
+      (analytics)
+      (search)
+      (comments)
+      (messaging)
+      (recommendations)
+      (tracking)
+      (advertising)
+      (user-generated-content)))
+
+  (bright-line-test
+
+    (question
+      "Does the system host, manage, or facilitate relationships involving content that belongs to other people?")
+
+    (if-no
+      publication-tool-directory)
+
+    (if-yes
+      hosted-service-platform))
+
+  (zero-business-example
+
+    (site
+      (title "Linktree Alternative")
+
+      (contains
+        (static-links-to-other-sites)
+        (documentation)
+        (sample-html-templates)
+        (github-repository)
+        (newsletter))
+
+      (contains-no
+        (accounts)
+        (user-pages)
+        (customization)
+        (tracking)
+        (creator-management)
+        (content-hosting)))
+
+    (classification
+      publication
+      software-project
+      directory)))
+```
