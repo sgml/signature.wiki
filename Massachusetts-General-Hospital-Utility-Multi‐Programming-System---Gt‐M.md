@@ -368,6 +368,12 @@ This is necessarily approximate because FHIR is a modern interoperability model 
 
 ---
 
+## RPC Gateways
+### WSDL
+* https://www.w3.org/wiki/WsdlValidator
+* https://dev.w3.org/cvsweb/[2006/wsdlConverter/](https://dev.w3.org/cvsweb/2006/wsdlConverter/)
+* https://oneuptime.com/blog/post/2026-01-25-use-listen-notify-real-time-postgresql/view
+* 
 ## FHIR Modules -> FileMan Areas
 
 ### Foundation
@@ -4051,3 +4057,8 @@ The primary value is portfolio differentiation rather than direct game revenue.
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=GTER_SCRIPTS_COMMAND_DESC
 * https://openexchange.intersystems.com/package/[iriscmd](https://openexchange.intersystems.com/package/iriscmd)
 * https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RCOS_fzf-100
+* https://docs.intersystems.com/irislatest/csp/docbook/DocBook.UI.Page.cls?KEY=RCOS_op_pattern
+
+## Semantics
+* https://community.intersystems.com/post/beyond-code?searchquery=stackoverflow
+* https://community.intersystems.com/post/odbc-error-single-table-no-columns-were-bound-prior-calling-sqlfetch
