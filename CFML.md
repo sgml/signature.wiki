@@ -10,6 +10,330 @@
 | Platform expansion    | Targeted J2EE servers and .NET frameworks                                     | Extended CFML beyond ColdFusion’s native runtime                              | High (multiple runtime branches) |
 | Custom tag support    | Re‑implemented `<CFINCLUDE>` and custom tag execution pipelines               | Preserved developer workflows without needing original internals              | Medium‑High (nested execution flows) |
 
+## Py Compiler (MX)
+
+```
+#!/usr/bin/env python3
+
+import re
+
+
+class CFMXCompiler:
+
+    OPERATORS = {
+        " EQ ": " == ",
+        " NEQ ": " != ",
+        " GT ": " > ",
+        " GTE ": " >= ",
+        " LT ": " < ",
+        " LTE ": " <= ",
+        " AND ": " and ",
+        " OR ": " or ",
+        " NOT ": " not ",
+    }
+
+    def __init__(self):
+
+        self.lines = []
+
+        self.indent = 1
+
+    def emit(self, text=""):
+
+        self.lines.append(
+            ("    " * self.indent) + text
+        )
+
+    def translate_expr(self, expr):
+
+        expr = f" {expr.strip()} "
+
+        for old, new in self.OPERATORS.items():
+            expr = expr.replace(old, new)
+
+        return expr.strip()
+
+    def compile_cfset(self, tag):
+
+        m = re.search(
+            r"<cfset\s+(.+?)=(.+?)>",
+            tag,
+            re.I | re.S,
+        )
+
+        if not m:
+            return
+
+        name = m.group(1).strip()
+        expr = m.group(2).strip()
+
+        expr = self.translate_expr(expr)
+
+        self.emit(
+            f'context["{name}"] = ({expr})'
+        )
+
+    def compile_cfparam(self, tag):
+
+        m_name = re.search(
+            r'name="([^"]+)"',
+            tag,
+            re.I,
+        )
+
+        m_default = re.search(
+            r'default="([^"]*)"',
+            tag,
+            re.I,
+        )
+
+        if not m_name:
+            return
+
+        name = m_name.group(1)
+
+        default = "None"
+
+        if m_default:
+            default = m_default.group(1)
+
+        default = self.translate_expr(default)
+
+        self.emit(
+            f'if "{name}" not in context:'
+        )
+
+        self.indent += 1
+
+        self.emit(
+            f'context["{name}"] = ({default})'
+        )
+
+        self.indent -= 1
+
+    def compile_cfif(self, tag):
+
+        m = re.search(
+            r"<cfif\s+(.+?)>",
+            tag,
+            re.I | re.S,
+        )
+
+        if not m:
+            return
+
+        expr = self.translate_expr(
+            m.group(1)
+        )
+
+        self.emit(
+            f"if ({expr}):"
+        )
+
+        self.indent += 1
+
+    def compile_cfelse(self):
+
+        self.indent -= 1
+
+        self.emit("else:")
+
+        self.indent += 1
+
+    def compile_cfendif(self):
+
+        self.indent -= 1
+
+    def compile_cfloop(self, tag):
+
+        index_match = re.search(
+            r'index="([^"]+)"',
+            tag,
+            re.I,
+        )
+
+        from_match = re.search(
+            r'from="([^"]+)"',
+            tag,
+            re.I,
+        )
+
+        to_match = re.search(
+            r'to="([^"]+)"',
+            tag,
+            re.I,
+        )
+
+        if (
+            not index_match
+            or not from_match
+            or not to_match
+        ):
+            return
+
+        index = index_match.group(1)
+
+        start = self.translate_expr(
+            from_match.group(1)
+        )
+
+        end = self.translate_expr(
+            to_match.group(1)
+        )
+
+        self.emit(
+            f"for {index} in range(int({start}), int({end}) + 1):"
+        )
+
+        self.indent += 1
+
+        self.emit(
+            f'context["{index}"] = {index}'
+        )
+
+    def compile_endloop(self):
+
+        self.indent -= 1
+
+    def emit_text(self, text):
+
+        if not text:
+            return
+
+        pos = 0
+
+        pattern = re.compile(
+            r"#([A-Za-z_][A-Za-z0-9_]*)#"
+        )
+
+        for m in pattern.finditer(text):
+
+            literal = text[pos:m.start()]
+
+            if literal:
+
+                self.emit(
+                    f"out({literal!r})"
+                )
+
+            name = m.group(1)
+
+            self.emit(
+                f'out(str(context.get("{name}", "")))'
+            )
+
+            pos = m.end()
+
+        remainder = text[pos:]
+
+        if remainder:
+
+            self.emit(
+                f"out({remainder!r})"
+            )
+
+    def compile(self, source):
+
+        self.lines = []
+
+        self.lines.append(
+            "def template(context, out):"
+        )
+
+        tokens = re.split(
+            r"(<cf.*?>|</cfif>|</cfloop>)",
+            source,
+            flags=re.I | re.S,
+        )
+
+        for token in tokens:
+
+            if not token:
+                continue
+
+            lower = token.lower().strip()
+
+            if lower.startswith("<cfset"):
+                self.compile_cfset(token)
+
+            elif lower.startswith("<cfparam"):
+                self.compile_cfparam(token)
+
+            elif lower.startswith("<cfif"):
+                self.compile_cfif(token)
+
+            elif lower == "<cfelse>":
+                self.compile_cfelse()
+
+            elif lower == "</cfif>":
+                self.compile_cfendif()
+
+            elif lower.startswith("<cfloop"):
+                self.compile_cfloop(token)
+
+            elif lower == "</cfloop>":
+                self.compile_endloop()
+
+            else:
+                self.emit_text(token)
+
+        return "\n".join(self.lines)
+
+
+def render(source, context=None):
+
+    if context is None:
+        context = {}
+
+    compiler = CFMXCompiler()
+
+    generated = compiler.compile(source)
+
+    namespace = {}
+
+    exec(generated, namespace)
+
+    result = []
+
+    namespace["template"](
+        context,
+        result.append
+    )
+
+    return "".join(result)
+
+
+if __name__ == "__main__":
+
+    template = """
+<cfparam name="name" default="'Guest'">
+
+<cfset age=21>
+
+<cfif age GTE 18>
+
+Adult: #name#
+
+<cfelse>
+
+Minor: #name#
+
+</cfif>
+
+<cfloop index="i"
+         from="1"
+         to="3">
+
+Iteration #i#
+
+</cfloop>
+"""
+
+    print(
+        render(template)
+    )
+```
+
 ## Longevity
 | Big Idea                     | Easy, Kinder Meaning                          |
 |------------------------------|-----------------------------------------------|
