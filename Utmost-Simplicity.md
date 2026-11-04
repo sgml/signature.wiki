@@ -1425,6 +1425,7 @@ Canonical and alternate relationships for mobile and XML:
 1. https://www.truepeoplesearch.com/removal/removalrecord?recordid=prn8u9082n6rrll09n92
 1. http://www.patentbuddy.com/Patent/US-5813142-A?ft=true&sr=true
 1. https://newbible.biz/matt.htm
+1. https://www.internetmosque.net/read/english_translation_of_the_quran_meaning/90/index.html
 
 ## Simplest Patent
 1. https://www.fmglaw.com/intellectual-property/u-s-supreme-court-denies-petition-regarding-on-sale-bar-for-secret-processes/
