@@ -2652,6 +2652,9 @@ This is the plan.
 * https://www.hl7.org/cda/us/ccda/
 * https://www.lantanagroup.com/transitioning-from-cda-to-fhir/
 
+### X12
+* https://github.com/topics/x12
+
 #### Schematron
 * https://community.intersystems.com/post/schematron-xml-documents-validation-using-python
 * https://www.youtube.com/watch?v=ooppqbvmTFE
@@ -3082,6 +3085,23 @@ XSLT                 xsl:fallback          IF/ELSE              IF/ELSE
 XSLT                 xsl:apply-templates   DO @handler          DO @handler
 
 XSLT                 xsl:function          $$FUNC(...)          $$FUNC(...)
+```
+
+```
+JavaScript            MUMPS
+eval()                XECUTE (X)
+eval                  XECUTE
+assert()              $ASSERT (vendor-specific) or IF+error
+label: stmt           labels/tags (native language feature)
+break                 QUIT
+continue              QUIT (from inner block)
+goto (none)           GOTO
+function()            tag entry point
+object property       global node
+Map                   global
+JSON                  FileMan/global hierarchy
+throw                 error trap ($ETRAP)
+try/catch             $ETRAP / $ZTRAP
 ```
 
 ## Command Line Programming
