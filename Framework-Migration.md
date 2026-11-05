@@ -1453,6 +1453,16 @@ documentation:
     url: "https://v2.nuxt.com/docs/internals-glossary/context/"
 ```
 
+## Migration Complexity
+```
+jQuery -> Vanilla JS          1/10
+React -> Vanilla JS           3/10
+Vue 3 -> Vanilla JS           4/10
+Vue 2 -> Vanilla JS           5/10
+Angular (2+) -> Vanilla JS    7/10
+AngularJS 1.x -> Vanilla JS   10/10
+```
+
 ## Window Object Keys
 ### Framework Specific Object Literals:
 
