@@ -667,6 +667,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >I will attach tendons to you and make flesh come upon you and cover you with skin; I will put breath in you, and you will come to life. Then you will know that I am the LORD.’”
 
+>blessed are you, when men shall hate you, discard you, reproach you, and treat you as infamous, for your attachment to the son of man.
+
 >You clothed me with skin and flesh, and wove me together with bones and tendons. Then you tied my bones together with muscles and covered them with flesh and skin
 
 >You clothed me with skin and flesh, and you knit my bones and sinews together.
