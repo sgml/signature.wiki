@@ -1,3 +1,29 @@
+## Site
+
+### Assumptions
+
+Repository Root (github.com):
+├── .github/
+│   └── workflows/
+│       ├── process-quotes.yml   # Workflow 1: Wiki Markdown -> quotes.html
+│       └── hydrate-index.yml    # Workflow 2: quotes.html -> hidden  in index.html
+├── index.html                   # Frontend page hosting boilerplate, #quote-display, & hydrated #quote-pool
+├── quotes.js                    # Client-side randomizer reading from #quote-pool li
+└── quotes.html                  # Intermediate blockquote file auto-committed by Workflow 1
+Associated Wiki Repository (github.com):
+└── Quotes.md                    # Source Markdown file containing list items
+• Wiki Page Name:   "Quotes" (resolves to "Quotes.md" on the wiki; overridden
+automatically by payload.pages[0].page_name on gollum events).
+• Markdown Syntax:  Unordered list items prefixed with "-", "*", or "+"
+(e.g., "- First quote").
+• Intermediate Out: "quotes.html" containing ....
+• Hydration Target: "index.html" using  and  markers.
+• DOM Pool ID:      "quote-pool" (hidden ...).
+• DOM Target ID:    "quote-display" (visible  container where active quotes render).
+• Timer Interval:   5000ms (5 seconds) between non-repeating random quotes.
+• Lucky Number:     3 random single digits (0-9) formatted as "#-#-#".
+
+### Code
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
