@@ -611,6 +611,7 @@ Jay Electronica - Act II: The Patents of Nobility
 1996. Foxxy Brown - Ill Nana
 1996. Too Short - Gettin' It
 1996. Shaquille O'neal - You Can't Stop the Reign
+1996. High School High Soundtrack
 1997. Bone Thugz - The Art of War
 1997. O.C. - Jewelz
 1997. Gridlock'd Soundtrack
