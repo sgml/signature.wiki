@@ -898,8 +898,9 @@ Jay Electronica - Act II: The Patents of Nobility
 2026. Tyga - Starface
 2026. [Makala](https://www.albumoftheyear.org/artist/58319-makala/) - Yamoto
 2026. [The Game](https://www.albumoftheyear.org/artist/1926-game/) - The Documentary III
-
-
+2026. K-Os - BlackNeck
+2026. Anderson .Paak / Cordae - Heavy is the Crown
+2026. Hit Boy - The Chauncey Hollis Project II
 
 ### Most Consistent
 * E-40
