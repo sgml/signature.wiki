@@ -3882,3 +3882,34 @@ Helping people exchange things repeatedly-> business
       software-project
       directory)))
 ```
+
+## Gift Definition
+Person gives $20 because they appreciate
+
+Person A reads a public FAQ.
+Person A sends $20.
+Nothing new is provided.
+
+Strong gift argument.
+
+"I sent $20 because I appreciate that this site exists."
+
+Evidence toward gift:
+- Amount chosen by sender
+- No promised content
+- No exclusive access
+- Site remains available whether payment occurs or not
+- Recipient owes nothing
+
+Strong evidence of gift
+
+1. No agreement
+2. No invoice
+3. No price list
+4. No requested deliverable
+5. No expectation of future deliverables
+6. No special access granted
+7. No consulting relationship
+8. No referral relationship
+9. No advertising relationship
+10. Payment amount chosen entirely by donor
