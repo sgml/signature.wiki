@@ -130,6 +130,8 @@
 * https://cmd-it.org/2022-news/8-black-pioneers-in-computing-in-tech/
 * https://www.redhat.com/en/command-line-heroes/season-6/roy-clay
 * https://thoughtandmortar.com/articles/5-black-tech-pioneers-you-ve-probably-not-heard-of-but-should-have
+* https://djbooth.net/features/how-conductor-williams-left-a-20-year-career-to-make-beats-full-time-060225/
+* https://v13.net/2026/07/j-cole-launches-the-fall-off-magazine-celebrating-hip-hops-past-present-and-future/
 * https://a16z.com/ken-coleman/
 
 ## Proverbs
