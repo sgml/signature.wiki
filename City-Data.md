@@ -534,6 +534,12 @@ https://library.livermoreca.gov/Home/Components/News/News/1333/3895
 ## Recycler
 * https://www.batteryrecyclersofamerica.com/blog/scrap-battery-prices/
 * https://brooklynbedding.com/pages/california-mattress-haul-away-form
+* https://calrecycle.ca.gov/electronics/cew/
+* https://dtsc.ca.gov/electronic-hazardous-waste/
+* https://pirg.org/articles/6-surprising-facts-from-the-uns-2024-electronic-waste-report/
+* https://www.library.ca.gov/law/ca-statutes/
+* https://blog.idrenvironmental.com/10-electronic-waste-statistics-you-need-to-know
+* https://calrecycle.ca.gov/laws/legislation/calhist/
 
 ## Supplier
 * https://www.iesupply.com/
