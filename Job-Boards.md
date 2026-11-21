@@ -1172,8 +1172,12 @@ footer:
 * https://www.linkedin.com/jobs/search-results/?keywords=ccna&geoId=105684438&distance=5.0
 
 ### Relevant Certifications
+1. InterSystems IRIS
+2. OSCP
+3. Oracle Database OCP
+4. ITIL Foundation
 
-### Practice Tests
+#### Practice Tests
 * https://open-exam-prep.com/practice/oscp
 * https://www.intersystems.com/knowledge-hub/certification-program/
 * https://exam-prep.es/
