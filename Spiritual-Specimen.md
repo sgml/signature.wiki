@@ -2460,6 +2460,8 @@ Then we caused to inherit the Book those We have chosen of Our servants; and amo
 
 >You shall not fear other gods, nor bow down to them nor serve them nor sacrifice to them
 
+>Bats, swallows, and birds alight on their bodies and heads; and so do cats. All this makes it abundantly clear that they are not gods. Therefore, have no fear of them.
+
 >gods which create nothing, while they are created, and possess not for themselves any harm or benefit
 
 >We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits
