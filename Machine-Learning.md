@@ -3856,3 +3856,176 @@ These systems move data between sources and destinations using strict schemas, t
 
 >The model is not hallucinating in some pathological way. It is doing exactly what it was trained to do: produce likely looking text given prior examples.
 
+## Worst Case And Best Case Usage
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>LLM Anti-Patterns Similar to "There Is No Silver Bullet"</title>
+  </head>
+  <body>
+
+    <outline text="Principle">
+      <outline text="Replacing a deterministic system with a probabilistic system is usually an architectural regression."/>
+      <outline text="If the old system enforced properties, do not replace it with an LLM."/>
+      <outline text="If the old system generated artifacts, an LLM may help."/>
+    </outline>
+
+    <outline text="Anti-Patterns">
+
+      <outline text="Replacing relational constraints with prompts">
+        <outline text="CHECK constraints become instructions in a prompt"/>
+        <outline text="FOREIGN KEY constraints become model compliance"/>
+        <outline text="UNIQUE constraints become best-effort generation"/>
+        <outline text="Integrity enforcement becomes optional"/>
+      </outline>
+
+      <outline text="Replacing structured queries with semantic guessing">
+        <outline text="Exact identifiers replaced by similarity"/>
+        <outline text="Joins replaced by inference"/>
+        <outline text="Identity resolution becomes probabilistic"/>
+      </outline>
+
+      <outline text="Replacing APIs with screen scraping through an LLM">
+        <outline text="Contracts replaced by interpretation"/>
+        <outline text="Machine-readable inputs replaced by visual extraction"/>
+        <outline text="Schema stability replaced by prompt stability"/>
+      </outline>
+
+      <outline text="Replacing source-of-truth systems with generated summaries">
+        <outline text="Summaries become canonical"/>
+        <outline text="Documentation drifts from implementation"/>
+        <outline text="Compression replaces authority"/>
+      </outline>
+
+      <outline text="Replacing domain models with prompts">
+        <outline text="Entities disappear into unstructured context"/>
+        <outline text="Relationships become implicit"/>
+        <outline text="Business concepts become hidden knowledge"/>
+      </outline>
+
+      <outline text="Replacing business rules with examples">
+        <outline text="Specifications become demonstrations"/>
+        <outline text="Decision tables become few-shot prompts"/>
+        <outline text="Coverage becomes unknowable"/>
+      </outline>
+
+      <outline text="Replacing version control with conversation history">
+        <outline text="Commits replaced by chat transcripts"/>
+        <outline text="Auditability replaced by recollection"/>
+        <outline text="Provenance becomes ambiguous"/>
+      </outline>
+
+      <outline text="Replacing normalization with embeddings">
+        <outline text="Canonical identities replaced by nearest-neighbor search"/>
+        <outline text="Data quality becomes retrieval quality"/>
+        <outline text="Entity management becomes vector management"/>
+      </outline>
+
+      <outline text="Replacing workflows with autonomous agents">
+        <outline text="Defined processes become emergent behavior"/>
+        <outline text="Control flow becomes difficult to inspect"/>
+        <outline text="Execution paths become non-deterministic"/>
+      </outline>
+
+      <outline text="Replacing monitoring with explanations">
+        <outline text="Metrics replaced by narratives"/>
+        <outline text="Logs replaced by summaries"/>
+        <outline text="Observability replaced by storytelling"/>
+      </outline>
+
+      <outline text="Replacing schema evolution with model adaptability">
+        <outline text="Versioning becomes optional"/>
+        <outline text="Contracts become inferred"/>
+        <outline text="Data formats lose formal ownership"/>
+      </outline>
+
+      <outline text="Replacing search indexes with universal RAG">
+        <outline text="Filtering becomes retrieval"/>
+        <outline text="Purpose-built indexes become embedding stores"/>
+        <outline text="Simple lookups become context assembly"/>
+      </outline>
+
+      <outline text="Replacing expert vocabulary with conversational language">
+        <outline text="Precision replaced by approximation"/>
+        <outline text="Technical terminology discarded"/>
+        <outline text="Domain meaning diluted"/>
+      </outline>
+
+      <outline text="Replacing compiler errors with model suggestions">
+        <outline text="Verification replaced by speculation"/>
+        <outline text="Mechanical certainty replaced by plausibility"/>
+        <outline text="Diagnostics become advisory"/>
+      </outline>
+
+      <outline text="Replacing specifications with prompts">
+        <outline text="Contracts become intentions"/>
+        <outline text="Requirements become examples"/>
+        <outline text="Compliance becomes subjective"/>
+      </outline>
+
+      <outline text="Replacing knowledge representation with token prediction">
+        <outline text="Taxonomies disappear"/>
+        <outline text="Ontologies become latent"/>
+        <outline text="Reasoning becomes difficult to audit"/>
+      </outline>
+
+      <outline text="Replacing reproducibility with prompt retries">
+        <outline text="Deterministic execution replaced by regeneration"/>
+        <outline text="Failures solved by rerunning"/>
+        <outline text="Outputs become difficult to reproduce"/>
+      </outline>
+
+      <outline text="Replacing databases with context windows">
+        <outline text="Persistence replaced by prompt assembly"/>
+        <outline text="Storage replaced by token budgets"/>
+        <outline text="State becomes ephemeral"/>
+      </outline>
+
+      <outline text="Replacing architecture with orchestration">
+        <outline text="Components replaced by chains of agents"/>
+        <outline text="Ownership boundaries disappear"/>
+        <outline text="Complexity migrates into coordination logic"/>
+      </outline>
+
+      <outline text="Replacing uncertainty with confidence">
+        <outline text="Unknown values become plausible values"/>
+        <outline text="Explicit absence becomes implicit fabrication"/>
+        <outline text="Trustworthiness decreases while apparent capability increases"/>
+      </outline>
+
+    </outline>
+
+    <outline text="Rule of Thumb">
+
+      <outline text="Good LLM Use Cases">
+        <outline text="Draft generation"/>
+        <outline text="Summarization"/>
+        <outline text="Translation"/>
+        <outline text="Classification"/>
+        <outline text="Extraction"/>
+        <outline text="Brainstorming"/>
+      </outline>
+
+      <outline text="Poor LLM Replacement Targets">
+        <outline text="Databases"/>
+        <outline text="Type systems"/>
+        <outline text="Compilers"/>
+        <outline text="Constraint engines"/>
+        <outline text="Authentication systems"/>
+        <outline text="Cryptographic systems"/>
+        <outline text="Formal specifications"/>
+      </outline>
+
+      <outline text="Architecture Heuristic">
+        <outline text="Use deterministic systems to establish truth."/>
+        <outline text="Use LLMs to interpret, transform, or present truth."/>
+        <outline text="Do not use LLMs as the primary mechanism for enforcing truth."/>
+      </outline>
+
+    </outline>
+
+  </body>
+</opml>
+```
