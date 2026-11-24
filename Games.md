@@ -4319,3 +4319,74 @@ The project shall eventually unite combat mastery, exploration mastery, map mast
 
 Because all major systems share one progression framework, the final design shall demonstrate the same hardware-software unity that distinguished many ambitious PlayStation 2 projects. 【1-7a2158】【2-c5aca0】
 ```
+
+## Generational Feature Parity
+```
+====================================================================================================
+     ARCHITECTURAL HOMOGENEITY & CROSS-GENERATIONAL PARITY: NEO GEO (1990) vs. XBOX (2013-2026)
+====================================================================================================
+
+  [ PARADIGM 1: STATIC PARITY ]                           [ PARADIGM 2: ELASTIC PARITY ]
+  SNK NEO GEO (MVS ARCADE <-> AES HOME)                   MICROSOFT XBOX (ONE <-> SERIES X|S)
+ ---------------------------------------                 --------------------------------------
+
+          +-------------------+                                   +-------------------+
+
+          |  SINGLE ROM CODE  |                                   | UNIFIED GAME CODE |
+          | (Up to 716 Megs)  |                                   |  (C++ / DirectX)  |
+          +---------+---------+                                   +---------+---------+
+
+                    |                                                       |
+         [ Bit-for-Bit Identical ]                               [ Smart Delivery & GDK ]
+
+                    |                                                       |
+         +----------+----------+                                 +----------+----------+
+
+         |                     |                                 |                     |
+         v                     v                                 v                     v
+ +---------------+     +---------------+                 +---------------+     +---------------+
+
+ |  NEO GEO MVS  |     |  NEO GEO AES  |                 |   XBOX ONE    |     | XBOX SERIES X |
+ |   (Arcade)    |     |    (Home)     |                 |  (8th Gen)    |     |   (9th Gen)   |
+ +---------------+     +---------------+                 +---------------+     +---------------+
+
+ | CPU: M68000   |     | CPU: M68000   |                 | CPU: Jaguar   |     | CPU: Zen 2    |
+ | GPU: Custom   |     | GPU: Custom   |                 | GPU: GCN      |     | GPU: RDNA 2   |
+ | RAM: Identical|     | RAM: Identical|                 | I/O: 5400 HDD |     | I/O: NVMe SSD |
+ +-------+-------+     +-------+-------+                 +-------+-------+     +-------+-------+
+
+         |                     |                                 |                     |
+         +----------+----------+                                 |                     |
+                    |                                            v                     v
+                    v                                    +---------------+     +---------------+
+       +-------------------------+                       | LOW SCALING   |     | ULTRA SCALING |
+
+       |   1:1 HARDWARE OUTPUT   |                       | - 720p-1080p  |     | - Native 4K   |
+       | - Identical Sprites     |                       | - TAAU / FSR  |     | - Ray Tracing |
+       | - Identical Frame Rate  |                       | - Lower LODs  |     | - 60-120 FPS  |
+       | - Zero Porting Loss     |                       | - Base Assets |     | - 4K Textures |
+       +-------------------------+                       +-------+-------+     +-------+-------+
+
+                                                                 |                     |
+                                                                 +----------+----------+
+                                                                            |
+                                                                            v
+                                                              +---------------------------+
+
+                                                              |  1:1 MECHANIC & CONTENT   |
+                                                              |  PARITY ACROSS TIERS      |
+                                                              +---------------------------+
+
+====================================================================================================
+  KEY BOTTLENECKS & INDUSTRY CONTRAST
+====================================================================================================
+  * Neo Geo Limit  : Physical cartridge manufacturing costs as ROM sizes scaled up.
+  * Xbox One Limit : Jaguar CPU single-thread ceiling & mechanical HDD streaming speeds.
+  * Sony Contrast  : Third-party publishers treat PS5 as the lead current-gen SKU due to rapid
+                     user-base migration and high software attach rates, shifting third-party
+                     mindshare toward current-gen baselines faster than Xbox's tiered model.
+  * Nintendo Limit : Switch's strict handheld thermal envelope (~7W-15W TDP) and passive/low-
+                     profile cooling cap clock speeds and memory bandwidth, preventing direct
+                     cross-gen scaling from home console engines without bespoke down-porting.
+====================================================================================================
+```
