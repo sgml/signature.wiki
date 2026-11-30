@@ -2874,6 +2874,16 @@ https://codecanyon.net/category/html5/media
 
 https://www.fiverr.com/gigs/xml
 
+https://www.fiverr.com/gigs/file-server
+
+https://www.fiverr.com/gigs/ssh
+
+https://www.fiverr.com/gigs/css3
+
+https://www.fiverr.com/gigs/yaml
+
+https://www.fiverr.com/gigs/rss
+
 https://www.quora.com/What-is-an-alternative-to-CodeCanyon-to-buy-software-or-pieces-of-code
 
 https://skillcrush.com/2015/11/19/25-top-sites-for-finding-freelance-jobs/
