@@ -772,6 +772,7 @@ postal_mail_difficult_to_digitize:
 * https://www.fiverr.com/search/gigs?query=sparql
 * https://www.fiverr.com/search/gigs?query=alfresco
 * https://www.fiverr.com/search/gigs?query=brightscript
+* https://www.fiverr.com/search/gigs?query=dlink
 * https://www.freelancer.com/jobs/?keyword=perl%20cpan
 * https://www.freelancer.com/jobs/?keyword=terraform
 * https://www.freelancer.com/jobs/?keyword=rss
