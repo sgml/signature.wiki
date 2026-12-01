@@ -157,6 +157,9 @@ These methods are **kitchen-friendly adaptations**. For long-term aquarium healt
 * sm30n76487
 * 04266M8410C
 
+## Ooma Telo
+* https://www.ifixit.com/Teardown/Ooma+Telo+Rev+A00+Teardown/112973
+
 ## Cords
 * https://www.wikihow.com/Organize-Cords
 
