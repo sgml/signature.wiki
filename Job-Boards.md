@@ -3712,3 +3712,64 @@ platforms:
   </body>
 </opml>
 ```
+
+## SAASpacalypse
+```
+Tasks vulnerable to saaspocalypse
+
+Known process
++ Public knowledge
++ Repeatable inputs
++ Cheap mistakes
+
+Tasks resistant to saaspocalypse
+
+Unknown process
++ Private knowledge
++ Historical entropy
++ Expensive mistakes
+```
+
+#### NPSP => NPC
+```
+- custom objects
+- custom flows
+- custom Apex
+- package dependencies
+- nonprofit-specific workflows
+- historical data anomalies
+- undocumented business rules
+- duplicate records
+- changes across multiple releases
+```
+
+### Google Drive Cleanup
+```
+Google Drive cleanup
+
+10,000 files
+  ->
+unknown owners
+  ->
+unknown naming conventions
+  ->
+duplicate folders
+  ->
+historical exceptions
+  ->
+abandoned projects
+  ->
+implicit business processes
+```
+
+### Poor LLM Use Cases
+1. Undocumented APIs
+2. Private APIs
+3. Legacy software
+4. Backporting fixes
+5. Obscure standards
+6. Ambiguous specifications
+7. Enterprise integrations
+8. Organizational tribal knowledge
+9. Google Drive disorganization
+10. Salesforce NPSP -> Nonprofit Cloud mapping
