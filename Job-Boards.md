@@ -3774,3 +3774,43 @@ implicit business processes
 8. Organizational tribal knowledge
 9. Google Drive disorganization
 10. Salesforce NPSP -> Nonprofit Cloud mapping
+
+
+## Principal Enterprise Interoperability & Data Architect
+
+### Role Summary
+We are seeking a **Principal Enterprise Interoperability & Data Architect** to own the end-to-end architecture, semantic data modeling, edge security, and lifecycle governance of our B2B and healthcare data exchange platforms. In this role, you will bridge legacy and modern integration standards—spanning X12, EDIFACT, HL7 FHIR, AS2, SFTP, CORBA, XSLT 3.0, and event-driven webhook infrastructure—while enforcing strict canonical ontologies, entity deduplication, and regulatory data-retention policies across upstream and downstream enterprise systems.
+
+### Key Responsibilities
+
+#### 1. Canonical Data Architecture & Lifecycle Governance
+* **Ontology & Semantic Modeling:** Design and maintain enterprise canonical data models and formal ontologies that harmonize conflicting entity definitions across healthcare (HL7 FHIR), supply chain (X12/EDIFACT), and internal ERP/clinical systems.
+* **Deduplication & Entity Resolution:** Architect deterministic and probabilistic matching pipelines, blocking strategies, and survivorship rules to maintain clean golden records and prevent cross-system entity fragmentation or false-positive merges.
+* **Data Retention & Deletion Governance:** Define and enforce **soft-delete vs. hard-delete** architectures that balance non-repudiation and regulatory audit retention (HIPAA, SOX, B2B dispute windows) against privacy compliance (GDPR/CCPA "Right to be Forgotten") without allowing replay pipelines to resurrect purged records.
+
+#### 2. B2B, Healthcare & Legacy Interoperability Engineering
+* **EDI & Healthcare Standards:** Architect, validate, and troubleshoot high-volume **X12** (e.g., 850, 856, 810, 837, 835, 270/271), **EDIFACT** (ORDERS, DESADV, INVOIC), and **HL7 FHIR** (R4/R5 RESTful APIs & Bundles) integrations, including functional acknowledgments (`TA1`, `997`, `999`) and companion guide compliance.
+* **XSLT Modernization & Maintenance:** Maintain legacy browser- and client-side **XSLT 1.0** rendering pipelines—specifically resolving **Transformiix** (Gecko/Firefox) and **MSXSL** (Trident/IE proprietary extensions and embedded scripts)—and lead systematic migrations to standards-compliant **XSLT 3.0** (SaxonJS / server-side streaming transforms).
+* **Legacy System Interfacing:** Maintain, wrap, and modernize legacy distributed interfaces built on **CORBA** (IDL mapping and bridge services) to safely expose core business operations to modern API and event-driven consumers.
+
+#### 3. Event-Driven Ingestion, Edge Proxies & Transport Security
+* **Webhook & Proxy Architecture:** Design, deploy, and operate high-availability **webhook endpoints** and **proxy webhook servers** in DMZ/edge environments, enforcing HMAC payload signature verification, idempotency keys, rate limiting, dead-letter queuing, and zero-downtime traffic routing.
+* **Managed File Transfer & B2B Protocols:** Configure and govern secure partner transport channels over **AS2** (synchronous/asynchronous MDNs, payload signing/encryption) and hardened **SFTP** workflows.
+* **Certificate & PKI Lifecycle Management:** Own end-to-end X.509 certificate lifecycle operations across **mTLS**, **HTTPS**, **AS2**, and **SFTP**—managing CSR generation, key rotation, trust-store updates, and coordinated cutovers with external trading partners and healthcare clearinghouses to guarantee zero unplanned outages.
+* **API Diagnostics & Contract Verification:** Build automated integration test suites, diagnostic harnesses, and reproducible partner troubleshooting workflows using **Postman** and **curl**.
+
+### Required Qualifications
+* **7+ years** of experience in enterprise B2B/healthcare integration, data architecture, or interoperability engineering.
+* Deep hands-on expertise with **EDI (ANSI X12, UN/CEFACT EDIFACT)** and **HL7 FHIR** specifications, validation rules, and trading-partner onboarding.
+* Proven experience designing **canonical ontologies**, master data **deduplication/survivorship logic**, and compliant **soft/hard delete** data lifecycles.
+* Production experience building and securing **webhook ingestion endpoints**, reverse/edge **proxy webhook servers**, and **AS2 / SFTP** transport infrastructure.
+* Strong command of **PKI and certificate management** (TLS/mTLS, AS2 encryption/signing certificates, SSH keys, OpenSSL) including live partner key-rotation coordination.
+* Advanced proficiency in **XSLT (1.0, 2.0, and 3.0)** and XPath, including hands-on experience maintaining or migrating **MSXSL** and **Transformiix** stylesheets.
+* Working familiarity with legacy **CORBA** architectures and IDL-based service integration.
+* Fluency in API testing, scripting, and debugging using **curl** and **Postman**.
+
+### Preferred Qualifications
+* Experience integrating B2B/FHIR pipelines into core ERP systems of record (such as **Oracle EBS / Oracle Cloud Financials** or SAP) via open interface tables, SOAP/REST APIs, or iPaaS platforms.
+* Familiarity with **SaxonJS** for migrating legacy client-side XSLT 1.0 rendering into modern web architectures.
+* Background working under **HIPAA**, **SOX**, **GDPR**, or **CCPA** audit and data-governance frameworks.
+* Experience automating integration validation and regression testing within **GitLab CI/CD** or **GitHub Actions** pipelines.
