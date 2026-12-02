@@ -332,6 +332,9 @@ Thought I was a donut, you tried to glaze me
 ## OGs
 * https://vimeo.com/222527568
 * https://talesfromthelaboratory.typepad.com/tales_from_the_microbial_/2007/05/pearl_fryars_to.html
+* https://history.army.mil/Publications/Publications-Catalog/The-Employment-of-Negro-Troops/
+* https://cafriseabove.org/james-h-harvey-iii/
+* https://www.andersen.af.mil/News/Commentaries/Display/Article/416806/excellence-in-all-we-do-profile-of-an-american-airman/
 * https://gateway.okhistory.org/ark:/67531/metadc1806697/m1/13/
 * https://carolinanewsandreporter.cic.sc.edu/fate-and-fortune-align-for-pearl-fryar-topiary-garden-restoration/
 * https://texashistory.unt.edu/explore/collections/BLACKA/
