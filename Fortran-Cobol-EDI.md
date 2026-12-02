@@ -1154,6 +1154,8 @@ end program validate_iso_date
 * https://www.odoo.com/documentation/19.0/applications/finance/accounting/customer_invoices/electronic_invoicing.html
 * https://www.edi2xml.com/blog/edi-x12-explained-codes-standards-and-real-world-impact/
 * https://edifix.vercel.app/
+* https://www.postman.com/postman/postman-open-technologies-edi/overview?sideView=agentMode
+* https://neutronedi.com/
 * https://github.com/MicrosoftDocs/biztalk-docs/blob/main/biztalk/core/walkthrough-x12--receive-edi-interchanges-and-send-back-an-acknowledgement.md
 * https://en.wikipedia.org/wiki/X12_EDIFACT_Mapping
 * https://news.ycombinator.com/item?id=22782336
