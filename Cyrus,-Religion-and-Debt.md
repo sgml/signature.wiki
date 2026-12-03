@@ -321,3 +321,9 @@ The FAQ concept is not credited as a derivative of the book of Job as the covena
 | Artwork  | “In the beginning God created…” (Genesis 1:1) |
 | Dialogue | “Come now, let us reason together.” (Isaiah 1:18) |
 | Motif    | “Precept upon precept; line upon line.” (Isaiah 28:10) |
+
+| Biblical Trait / Archetype | Francisco Solano López | Adam Neumann (WeWork) | Ashurbanipal | Trevor Milton (Nikola) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Genesis 49:27** *(Conquest & Spoils)* | Invaded Brazil, Argentina, and Uruguay simultaneously | Rapidly leased global real estate; cashed out hundreds of millions | Sacked Egypt and Elam; looted treasures for Nineveh | Captured $30B+ peak valuation & GM deal; bought $32.5M ranch |
+| **Proverbs 28:15** *(Tyrannical Rule)* | Executed generals, diplomats, and his own brothers | Demanded cult-like loyalty; arbitrary firings and self-dealing | Flayed captives; ruled with absolute terror | Silenced internal engineers; attacked critics and short-sellers |
+| **Psalm 7:15** *(Self-Inflicted Pit)* | Destroyed Paraguay's population and died in battle | S-1 IPO filing exposed fatal flaws, leading to ouster and bankruptcy | Overextended Assyria, causing immediate post-death collapse | Faked rolling-truck video exposed fraud, leading to prison & bankruptcy |
