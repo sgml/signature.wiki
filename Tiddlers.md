@@ -2171,3 +2171,6 @@ tiddlywiki wiki_folder \
 * https://www.w3.org/2001/09/rdfprimer/section2.html
 * https://book.validatingrdf.com/bookHtml008.html
 * https://www.w3.org/TR/sparql12-results-json/#abstract
+
+## Alternatives
+* https://gwern.net/gwtar
