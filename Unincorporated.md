@@ -1882,6 +1882,25 @@ wonder woman:
 +------------------------------------------------------+
 ```
 
+## Legal History
+```
+Collective Building
+|
++-- Covenant Judgment
+|   (Nehemiah)
+|
++-- Precedential Judgment
+|   (Common Law)
+|
++-- Codified Judgment
+|   (Napoleonic Law)
+|
++-- Regulatory Judgment
+|   (Modern State)
+|
++-- Construction
+```
+
 ## Opportunity
 | Item | Copyrightability (1–10) | Closest Wiki URL | Explanation |
 |------|--------------------------|------------------|-------------|
