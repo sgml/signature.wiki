@@ -4391,3 +4391,34 @@ Because all major systems share one progression framework, the final design shal
                      cross-gen scaling from home console engines without bespoke down-porting.
 ====================================================================================================
 ```
+
+## Collectibles
+* Video games
+* Handheld game consoles
+* Tablet games
+* Books
+* Comic books
+* Board games
+* LEGO sets
+* Building blocks
+* Stuffed animals
+* Dolls
+* Action figures
+* Toy vehicles
+* Playset toys
+* Portable media players
+* Walkie-talkies
+* Flashlights
+* Headphones
+* Portable speakers
+* Graphing calculators
+* Calculators
+* Electronic learning toys
+* Children's bicycles
+* Scooters
+* Sports equipment
+* Beginner musical instruments
+* Cameras
+* E-readers
+* DVDs
+* Blu-rays
