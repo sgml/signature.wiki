@@ -1856,6 +1856,7 @@ Virtual Console
 
 ### Platform
 * Wario: Master of Disguise
+* Garfield's Nightmare
 * Legend of Starfy
 * Henry Hatsworth
 * Wreck-it-Ralph
