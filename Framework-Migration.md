@@ -1,5 +1,83 @@
 >The fact is that when node.js came along, JavaScript replaced Java and C#, but this led to things like classes in ES6, dependency injection in Angular.js, decorators in Ember, CSS-in-JS, ecosystem lock-in, engine-lock-in, etc, etc.
 
+## Simplicity
+1. Parent CSS Model
+2. HTML Document
+3. IFrame Process
+4. Blockquote Viewport
+5. Local CSS Model
+6. Hyperlink Navigation
+7. Mailto Communication
+
+### Dark Mode
+```
++------------------------------------------------------------------------------+
+|                           PARENT CSS MODEL                                  |
+|------------------------------------------------------------------------------|
+| dark mode                                                                    |
+| typography                                                                   |
+| density                                                                       |
+| color policy                                                                  |
+|                                                                              |
+| affects every iframe                                                         |
++------------------------------------------------------------------------------+
+                                   |
+                                   v
+
++------------------------------------------------------------------------------+
+|                            HTML DOCUMENT                                    |
++------------------------------------------------------------------------------+
+                                   |
+                +------------------+------------------+
+                |                  |                  |
+                v                  v                  v
+
+       +---------------+  +---------------+  +---------------+
+       | IFRAME        |  | IFRAME        |  | IFRAME        |
+       | Navigation    |  | Workspace     |  | Inspector     |
+       +---------------+  +---------------+  +---------------+
+                |                  |                  |
+                v                  v                  v
+
+       +---------------+  +---------------+  +---------------+
+       | BLOCKQUOTE    |  | BLOCKQUOTE    |  | BLOCKQUOTE    |
+       | Context View  |  | Document View |  | Detail View   |
+       +---------------+  +---------------+  +---------------+
+                |                  |                  |
+                v                  v                  v
+
+       +---------------+  +---------------+  +---------------+
+       | LOCAL CSS     |  | LOCAL CSS     |  | LOCAL CSS     |
+       | Nav Model     |  | Work Model    |  | Detail Model  |
+       +---------------+  +---------------+  +---------------+
+
+                \                  |                  /
+                 \                 |                 /
+                  \                |                /
+                   +---------------+---------------+
+                                   |
+                                   v
+
+                         +-------------------+
+                         | HYPERLINKS        |
+                         |-------------------|
+                         | document changes  |
+                         | viewport changes  |
+                         | process changes   |
+                         +-------------------+
+
+                                   |
+                                   v
+
+                         +-------------------+
+                         | MAILTO FAQ        |
+                         |-------------------|
+                         | opens new window  |
+                         | launches mail     |
+                         | human support     |
+                         +-------------------+
+```
+
 ## Adapter of Adapters
 
 Source: https://c2.com/cgi/fullSearch?search=adapter
