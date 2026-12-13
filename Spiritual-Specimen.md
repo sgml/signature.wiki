@@ -1551,6 +1551,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Oh, I wish I had not associated with my Lord anyone.
 
+>they endeavor to make you associate with Me that of which you have no knowledge
+
 >Surely We have made on their necks shackles, so they are up to the chins, so they are stiff-necked. And We have made before them (Literally: between their hands) a barrier and behind them a barrier, then We enveloped them, so they do not behold (the Truth).
 
 >you responded to me. So blame me not, but blame yourselves.
