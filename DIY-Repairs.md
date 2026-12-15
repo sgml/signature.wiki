@@ -44,13 +44,24 @@ It can last a long time if reinforced, but it is best considered a functional te
 No, as long as you do not glue the rod to the latch, you only glue foil to foil, and you avoid forcing the rod up or down. This method is safe and reversible.
 
 ## Water Heater
-* Shut off water valve (perpendicular)
-* Shut off gas value (perpendicular)
-* Turn on hot water faucet in each bathroom and kitchen
-* Get a screwdriver
-* Get a hose
-* Screw the hose into the socket on the water heater
-* Unscrew the drain value to start draining
+1. Shut off gas value (perpendicular) and put the water heater on pilot mode
+2. Shut off water valve (perpendicular)
+3. Turn on hot water faucet in each bathroom and kitchen
+4. Get a hose and a bucket
+5. Screw the hose into the socket on the water heater
+6. Get a screwdriver
+7. Unscrew the drain value and the hose nozzle
+8. Put the hose into the bucket
+9. Fill the bucket twice
+10. Turn off the hot water faucet in each room
+11. Turn on the water valve
+12. Open the air valve to release the air pressure
+13. Turn on the hot water faucet in each room
+14. Wait until the water is at full power
+15. Turn on the gas value and put the water heater on medium heat
+16. Wait until the water is warm
+17. Mark the date on the calendar for next year
+
 
 ## Thermostat
 
