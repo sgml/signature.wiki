@@ -1541,6 +1541,266 @@ Angular (2+) -> Vanilla JS    7/10
 AngularJS 1.x -> Vanilla JS   10/10
 ```
 
+## Anti-Migration
+```
+================================================================================
+   DETERMINISTIC ZERO-BUILD STATIC ARCHITECTURE (GITHUB PAGES / NO BUNDLER)
+   Unix Philosophy | Crockford Strategy | Armstrong Tactics | XSLT Portability
+================================================================================
+
+  [INGRESS] -> [UNIX PIPES: Pure Filters] -> [AIRLOCK] -> [SUPERVISED SINKS]
+  (CSV/MD/     (Lodash / Luxon / Marked /    (DOMPurify   (jQuery / D3 / Leaflet
+   PouchDB)     PapaParse / XML+XSLT)         / XHTML)     Three / DataTables /
+                                                           Handlebars / GSAP /
+                                                           JSZip)
+
+  NOTE ON XSLT PORTABILITY: Because browsers began deprecating native client
+  XSLT 1.0 engines in 2025-2026, author declarative XSLT 1.0/3.0 transforms
+  over canonical XML/XHTML and execute via self-hosted SaxonJS when native
+  XSLTProcessor is unavailable.
+
+================================================================================
+ 1. CORE UTILITIES & DOM
+================================================================================
+
++------------------------------------------------------------------------------+
+| [01] jQuery (DOM & Events)                                                   |
++------------------------------------------------------------------------------+
+| UNIX      : Thin I/O adapter reading user events at the edge and writing     |
+|             finished DOM fragments; never stores application state.          |
+| CROCKFORD : Seal selectors inside capability closures; forbid global         |
+|             $('...') queries or mutating data-* attributes as state.         |
+| ARMSTRONG : One mailbox per widget; abort superseded jqXHR requests and      |
+|             flush animation queues via .stop(true, true) on new messages.    |
+| XSLT      : Consume pre-transformed XHTML fragments directly via             |
+|             .replaceChildren() or .empty().append() instead of string        |
+|             concatenation.                                                   |
+| SAFE ALLOW: .on(), .off(), .find(), .val(), .prop(), .attr(), .addClass(),   |
+|             .removeClass(), .ajax()                                          |
+| SAFE BAN  : .html(untrusted), .evalScripts(), $.extend(deep), legacy shims   |
++------------------------------------------------------------------------------+
+
++------------------------------------------------------------------------------+
+| [02] Lodash (Data Utilities)                                                 |
++------------------------------------------------------------------------------+
+| UNIX      : Compose stateless array-to-array transformation pipes (_.flow)   |
+|             rather than multi-purpose state mutators.                        |
+| CROCKFORD : Freeze payloads at module boundaries (Object.freeze) and rely    |
+|             strictly on explicitly sorted arrays -- never object key order.  |
+| ARMSTRONG : Route rapid event streams through a single mailbox and call      |
+|             .cancel() on _.debounce timers during supervisor restarts.       |
+| XSLT      : Normalize flat records into deterministic XML-serializable tree  |
+|             structures ({ tag, attrs, children }) with explicit sort keys.    |
+| SAFE ALLOW: _.map, _.filter, _.reduce, _.sortBy, _.groupBy, _.cloneDeep,     |
+|             _.get, _.debounce                                                |
+| SAFE BAN  : _.merge, _.defaultsDeep (prototype pollution), _.template, _()   |
++------------------------------------------------------------------------------+
+
+================================================================================
+ 2. VISUALIZATIONS, MAPS & 3D
+================================================================================
+
++------------------------------------------------------------------------------+
+| [03] D3.js (2D Charts & SVG)                                                 |
++------------------------------------------------------------------------------+
+| UNIX      : Pure terminal renderer mapping sorted data streams into <svg>    |
+|             elements with all aggregation performed upstream.                |
+| CROCKFORD : Bind every join with an explicit identity key                    |
+|             (.data(rows, d => d.id)) and deterministic initial coordinates.  |
+| ARMSTRONG : Supervise each <svg> mount point so a layout or join fault wipes |
+|             the node cleanly and respawns from the last good snapshot.       |
+| XSLT      : Output standards-compliant standalone <svg xmlns="..."> trees    |
+|             with explicit viewBox and inline attributes for non-JS XSLT.    |
+| SAFE ALLOW: d3.select, scaleLinear/scaleBand/scaleUtc, axisBottom/axisLeft,  |
+|             d3.line/area, .join()                                            |
+| SAFE BAN  : Unseeded d3.forceSimulation, d3.event globals, .html() injection |
++------------------------------------------------------------------------------+
+
++------------------------------------------------------------------------------+
+| [04] Leaflet (Interactive Maps)                                              |
++------------------------------------------------------------------------------+
+| UNIX      : Dedicated geographic sink consuming normalized GeoJSON streams   |
+|             and emitting coordinate-selection events.                        |
+| CROCKFORD : Wrap L.map() behind a frozen facade accepting declarative layer  |
+|             payloads, hiding mutable map internals from sibling modules.     |
+| ARMSTRONG : Tag GeoJSON fetches with monotonic reference IDs to drop stale   |
+|             replies; send invalidateSize() messages on visibility changes.   |
+| XSLT      : Transform GML/KML or custom XML waypoints into canonical RFC     |
+|             7946 GeoJSON via XSLT before passing to Leaflet.                 |
+| SAFE ALLOW: L.map, L.tileLayer, L.geoJSON, L.layerGroup, L.circleMarker      |
+| SAFE BAN  : L.divIcon with raw HTML strings, preferCanvas: false on huge sets|
++------------------------------------------------------------------------------+
+
++------------------------------------------------------------------------------+
+| [05] Three.js (3D WebGL)                                                     |
++------------------------------------------------------------------------------+
+| UNIX      : Separate pure scene-graph state math from the disposable WebGL   |
+|             frame-buffer sink.                                               |
+| CROCKFORD : Advance motion strictly by bounded clock.getDelta() intervals    |
+|             and a seeded PRNG rather than frame ticks or Math.random().      |
+| ARMSTRONG : Supervise renderer to trap webglcontextlost, dispose geometries  |
+|             and textures explicitly, and restart cleanly from initial state. |
+| XSLT      : Drive scene manifests and camera/mesh hierarchies from           |
+|             declarative X3D-style XML definitions transformed into JSON.     |
+| SAFE ALLOW: BufferGeometry, MeshStandardMaterial, PerspectiveCamera,         |
+|             WebGLRenderer, explicit .dispose() calls                         |
+| SAFE BAN  : Legacy Geometry, Math.random(), unclamped rAF frame-step loops   |
++------------------------------------------------------------------------------+
+
+================================================================================
+ 3. TABLES, TEMPLATING & ANIMATION
+================================================================================
+
++------------------------------------------------------------------------------+
+| [06] DataTables (Interactive Tables)                                         |
++------------------------------------------------------------------------------+
+| UNIX      : Interactive tabular sink driven by explicit raw data columns     |
+|             rather than scraped HTML text.                                   |
+| CROCKFORD : Separate raw numeric values from formatted display strings using |
+|             orthogonal data objects to prevent locale coercion.              |
+| ARMSTRONG : Run one persistent table worker processing serialized            |
+|             .clear().rows.add(data).draw() messages; never re-instantiate.   |
+| XSLT      : Render accessible semantic <table><thead><tbody> markup via XSLT |
+|             as a progressive-enhancement baseline before attaching DT.       |
+| SAFE ALLOW: Client-side array data, explicit columns, order, deferRender:true|
+| SAFE BAN  : ajax string URLs with eval callbacks, unsanitized HTML renderers |
++------------------------------------------------------------------------------+
+
++------------------------------------------------------------------------------+
+| [07] Handlebars.js (HTML Templating)                                         |
++------------------------------------------------------------------------------+
+| UNIX      : Pure text filter (JSON in -> HTML string out) with zero side     |
+|             effects or network calls.                                        |
+| CROCKFORD : Register pure, stateless helpers once at boot and freeze the     |
+|             helper registry so templates cannot read outer scope.            |
+| ARMSTRONG : Render strictly from immutable message payloads                  |
+|             ({{#each sortedArray}}) so output is deterministic.              |
+| XSLT      : Mirror Handlebars templates with equivalent XSLT 1.0             |
+|             <xsl:template> stylesheets over XML equivalents for portability. |
+| SAFE ALLOW: {{escapedVar}}, {{#each}}, {{#if}}, pure helpers with            |
+|             { strict: true, noEscape: false }                                |
+| SAFE BAN  : Triple-stash {{{rawHtml}}}, Handlebars.SafeString, proto access  |
++------------------------------------------------------------------------------+
+
++------------------------------------------------------------------------------+
+| [08] GSAP (Timeline & SVG Animation)                                         |
++------------------------------------------------------------------------------+
+| UNIX      : Transient visual decorator strictly decoupled from application   |
+|             state transitions.                                               |
+| CROCKFORD : Bind tweens only to explicit element references measured after   |
+|             document.fonts.ready resolves; ban global selector strings.      |
+| ARMSTRONG : Enforce overwrite: "auto" (or gsap.killTweensOf) as a preemptive |
+|             kill signal when new state messages arrive mid-flight.           |
+| XSLT      : Target SMIL-compatible SVG attributes (transform, opacity,       |
+|             stroke-dashoffset) generated by XSLT for valid XML fallbacks.    |
+| SAFE ALLOW: gsap.to(), gsap.fromTo(), gsap.timeline(), gsap.killTweensOf()   |
+| SAFE BAN  : gsap.set() as persistent CSS state, onComplete mutating state    |
++------------------------------------------------------------------------------+
+
+================================================================================
+ 4. DATA PARSING, DATES & CONTENT
+================================================================================
+
++------------------------------------------------------------------------------+
+| [09] Papa Parse (CSV Parsing)                                                |
++------------------------------------------------------------------------------+
+| UNIX      : Ingress filter at the pipeline edge                              |
+|             (raw CSV text -> validated JSON record stream).                  |
+| CROCKFORD : Disable dynamicTyping to avoid loose type coercion traps; pass   |
+|             raw strings through an explicit schema validator.                |
+| ARMSTRONG : Execute parsing as a supervised async task with explicit timeout |
+|             and reference token, discarding stale completions.               |
+| XSLT      : Emit rows into a canonical <dataset><row><col name="..."> XML    |
+|             wrapper when downstream XSLT reporting or SVG output is needed.  |
+| SAFE ALLOW: Papa.parse(csv, { header: true, dynamicTyping: false,            |
+|             skipEmptyLines: true })                                          |
+| SAFE BAN  : dynamicTyping: true, worker: true (blob-URL CSP failures)        |
++------------------------------------------------------------------------------+
+
++------------------------------------------------------------------------------+
+| [10] Luxon (Date & Time)                                                     |
++------------------------------------------------------------------------------+
+| UNIX      : Normalize all temporal inputs into canonical ISO-8601 UTC strings|
+|             at ingress; format to local display strings only at UI edge.     |
+| CROCKFORD : Ban ambient OS timezones by requiring { zone: "utc" } or an      |
+|             explicit IANA zone inside a pure wrapper.                        |
+| ARMSTRONG : Pass immutable UTC strings across all inter-module messages so   |
+|             timestamps remain invariant across worker boundaries.            |
+| XSLT      : Store and exchange timestamps strictly as ISO-8601               |
+|             YYYY-MM-DDTHH:mm:ssZ (xs:dateTime) for native XSLT 1.0 sorting.  |
+| SAFE ALLOW: DateTime.fromISO(..., { zone: "utc" }), fromFormat, .toISO(),    |
+|             .toFormat()                                                      |
+| SAFE BAN  : DateTime.now() inside pure domain logic, ambient local zones     |
++------------------------------------------------------------------------------+
+
++------------------------------------------------------------------------------+
+| [11] Marked (Markdown Rendering)                                             |
++------------------------------------------------------------------------------+
+| UNIX      : Stateless stdin-to-stdout text filter                            |
+|             (Markdown string -> raw HTML string) piped into DOMPurify.       |
+| CROCKFORD : Instantiate isolated new marked.Marked(options) parsers with     |
+|             frozen options instead of mutating the global marked singleton.  |
+| ARMSTRONG : Normalize \r\n to \n upstream before parsing, letting malformed  |
+|             input fail fast to a clean fallback banner.                      |
+| XSLT      : Enforce CommonMark/XHTML-compliant tag output (<br />, <hr />)   |
+|             so rendered markup parses as well-formed XML via DOMParser.      |
+| SAFE ALLOW: Isolated marked.parse(src, { async: false, gfm: true }) -> Purify|
+| SAFE BAN  : marked.use() global mutation, direct .innerHTML assignment       |
++------------------------------------------------------------------------------+
+
++------------------------------------------------------------------------------+
+| [12] DOMPurify (HTML Sanitization)                                           |
++------------------------------------------------------------------------------+
+| UNIX      : Mandatory security filter between every untrusted text generator |
+|             and every DOM sink.                                              |
+| CROCKFORD : Forbid global addHook mutations and return DOM fragments         |
+|             ({ RETURN_DOM_FRAGMENT: true }) to avoid .innerHTML re-parsing.  |
+| ARMSTRONG : Run sanitization as an atomic airlock step that drops malformed  |
+|             markup before any UI worker touches the DOM.                     |
+| XSLT      : Sanitize into well-formed XHTML                                  |
+|             ({ PARSER_MEDIA_TYPE: "application/xhtml+xml" }) for XSLT input. |
+| SAFE ALLOW: DOMPurify.sanitize(dirty, { USE_PROFILES: { html: true },        |
+|             RETURN_DOM_FRAGMENT: true })                                     |
+| SAFE BAN  : ADD_TAGS: ["script","iframe","object"], FORCE_BODY, sticky hooks |
++------------------------------------------------------------------------------+
+
+================================================================================
+ 5. STORAGE & FILE EXPORT
+================================================================================
+
++------------------------------------------------------------------------------+
+| [13] PouchDB (Client-Side Storage)                                           |
++------------------------------------------------------------------------------+
+| UNIX      : Append-only event/document log at the persistence boundary       |
+|             rather than a shared global object cache.                        |
+| CROCKFORD : Seal DB behind a capability module validating schemas and        |
+|             enforcing explicit sort and limit bounds on every query.         |
+| ARMSTRONG : Serialize mutations per _id through a dedicated mailbox queue to |
+|             eliminate 409 _rev write races, with auto_compaction: true.      |
+| XSLT      : Export document collections as deterministic                     |
+|             <collection><doc id="..." rev="..."> XML snapshots for XSLT.     |
+| SAFE ALLOW: new PouchDB(name, { auto_compaction: true }), .get(), .put(),    |
+|             .allDocs({ include_docs: true }), bounded .find()                |
+| SAFE BAN  : Unbounded .find(), eval map/reduce design docs, unqueued .put()  |
++------------------------------------------------------------------------------+
+
++------------------------------------------------------------------------------+
+| [14] JSZip (Client-Side File Export)                                         |
++------------------------------------------------------------------------------+
+| UNIX      : Pure batch packager at the end of a pipeline                     |
+|             (sorted (path, bytes) stream -> deterministic .zip blob).        |
+| CROCKFORD : Assemble archives from sorted (path, immutableBuffer) pairs      |
+|             using fixed date: new Date(0) for bit-for-bit reproducibility.   |
+| ARMSTRONG : Resolve all upstream asset fetches via Promise.all with explicit |
+|             timeouts before spawning zip worker; fail cleanly on hang.       |
+| XSLT      : Bundle raw XML datasets alongside .xsl stylesheets and           |
+|             pre-rendered XHTML/SVG outputs for self-contained offline use.   |
+| SAFE ALLOW: new JSZip(), zip.file(cleanPath, uint8, { date: new Date(0) }),  |
+|             zip.generateAsync({ type: "blob", compression: "DEFLATE" })      |
+| SAFE BAN  : Unsanitized ../ zip-slip paths, loadAsync() without size caps    |
++------------------------------------------------------------------------------+
+```
+
 ## Window Object Keys
 ### Framework Specific Object Literals:
 
