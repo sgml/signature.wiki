@@ -125,6 +125,8 @@ Automate announcements related to changes in the dependencies of each project, e
 
 * https://forum.civicrm.org/index.php?board=22.0
 
+* site:civicrm.org career
+
 * https://github.com/sakaiproject/sakai/blob/master/CONTRIBUTING.md
 
 * https://github.com/civicrm/civicrm-core/blob/master/tools/patches/README.md?plain=1
