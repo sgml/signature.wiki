@@ -500,6 +500,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >lead and as mercy
 
+>And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.
+
 >And he said to a son of man: ‘the awe of God is wisdom, and to depart from evil is understanding’
 
 >neither desiring it or transgressing its limit
