@@ -963,6 +963,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >do not follow their inclinations
 
+>So follow not [personal] inclination, lest you not be just
+
 >And if We had not strengthened you, you would have almost inclined to them a little
 
 >And cooperate in righteousness and piety, but do not cooperate in sin and aggression.
