@@ -1017,6 +1017,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >Have you seen the one who denies the Recompense? For that is the one who drives away the orphan
 
+>Did He not find you an orphan and give [you] refuge?
+
 >But if you do not drive out the inhabitants of the land, those you allow to remain will become barbs in your eyes and thorns in your sides. 
 
 >And indeed, they were about to tempt you away from that which We revealed to you in order to [make] you invent about Us something else; and then they would have taken you as a friend.
