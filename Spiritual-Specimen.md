@@ -354,6 +354,8 @@ Our signs: he detached himself from them; so Satan pursued him
 
 >patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous.
 
+>And We removed from you your burden Which had weighed upon your back And raised high for you your repute
+
 >if the fly should steal away from them a [tiny] thing, they could not recover it from him. Weak are the pursuer and pursued.
 
 >No one wonders at a thief when he is caught stealing, for he steals to satisfy himself when he is hungry
